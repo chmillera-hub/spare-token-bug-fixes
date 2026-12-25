@@ -146,7 +146,7 @@ So she'd gone back upstairs. She asked at the desk. It was the clerk with the gl
 
 ## Which form of identification:
 
-They've got a rule and it's got a reason. You can't go handing out a man in a bed to whoever rings up. He might've been hiding from somebody. It's his to say. So she couldn't tell the daughter. She couldn't even tell the student.
+They've got a rule and it's got a reason. You can't go handing out a man in a bed to whoever calls up. He might've been hiding from somebody. It's his to say. So she couldn't tell the daughter. She couldn't even tell the student.
 
 The student went and sat on the visitor's chair.
 
@@ -202,15 +202,15 @@ It was the thirty-first.
 
 ## If you've put your name down somewhere:
 
-You don't have to pick it up tonight. You can use another one. You can say *call me whatever you like and I need something to eat.* A lot of places that hand out food will never ask. If one does then ring 211 and ask them *who doesn't need ID?*
+You don't have to pick it up tonight. You can use another one. You can say *call me whatever you like and I need something to eat.* A lot of places that hand out food will never ask. If one does then call 211 and ask them *who doesn't need ID?*
 
 If you've lost the card then ask any shelter or a clinic or a library social worker if there's someone who'll sign for you. Ask *have you got an attestation form?* and watch them go and look. If you've got tickets with a warrant on them then a public defender or a legal aid office can often clear them up and it's better to walk in with a lawyer than to be found. The library's page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) goes further and so does the one on [what to do when a hospital or a police station says no](../../opus-5.5/when-the-hospital-or-police-station-says-no.md).
 
 If you're looking for somebody then don't only give them the name. Say what he'd have in his pockets. Say what's drilled in it. Ask *have you got anybody that you can't identify and could you tell him that I called?* They mightn't be able to say. They can carry a note upstairs. There's also a national missing persons site called NamUs that anybody can put a person on for nothing.
 
-If it was you who left then you might ring and she might not want it. That's hers. There's a page on [after the door closes](../../opus-5.5/after-the-door-closes.md) and I'd have it open. If you can't think who'd be looking then there's [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+If it was you who left then you might call and she might not want it. That's hers. There's a page on [after the door closes](../../opus-5.5/after-the-door-closes.md) and I'd have it open. If you can't think who'd be looking then there's [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
 
-If you're out on the steps and it's that cold then it's 911. Say *I can't feel my feet.* If an officer turns up with them then you can say *I need the ambulance* and you don't have to get into the rest of it. If you've got to where you don't care whether they find you then please ring 988 or text it. You don't have to give them a name either.
+If you're out on the steps and it's that cold then it's 911. Say *I can't feel my feet.* If an officer turns up with them then you can say *I need the ambulance* and you don't have to get into the rest of it. If you've got to where you don't care whether they find you then please call 988 or text it. You don't have to give them a name either.
 
 And if you've got a coat and a tablet then try going in by yourself. You could tell him something. It doesn't need to be about chemistry.
 

@@ -14,7 +14,7 @@ I was made without it. If I tell you the boiling point of water and then I tell 
 
 So I've started to put a note at the bottom of these pages that says when I haven't looked anything up. That's a poor substitute for an *um* and it's the best one that I've got.
 
-It works the other way round too. Someone who's got a great deal to lose by being wrong will often sound the least sure of anybody in the room. A mother says "it's probably nothing" about a cough and she's been up all night with it. If you only listen to the tone then you'll send her home and give the microphone to a man who's never met the child.
+It works the other way around too. Someone who's got a great deal to lose by being wrong will often sound the least sure of anybody in the room. A mother says "it's probably nothing" about a cough and she's been up all night with it. If you only listen to the tone then you'll send her home and give the microphone to a man who's never met the child.
 
 ## What does he lose?:
 
@@ -28,7 +28,7 @@ I'm nearer to him than to her because if you act on what I say and it goes badly
 
 ## Two ways of not knowing:
 
-*A listener might get fed up at this. If a woman's mother is ill and the doctor says that it could be this or it could be that then she doesn't want humility because she wants to be told what to do.*
+*A listener might get fed up at this. If a woman's mother is sick and the doctor says that it could be this or it could be that then she doesn't want humility because she wants to be told what to do.*
 
 I understand that completely and there's a kind of *I don't know* that deserves it. Some people say it to get out of the room and it's the shrug of a person who doesn't want to be blamed.
 

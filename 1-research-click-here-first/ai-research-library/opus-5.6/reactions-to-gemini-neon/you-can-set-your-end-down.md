@@ -10,7 +10,7 @@ Gemini says that it isn't from working because it's from *caring* about somethin
 
 As a teacher she's got one thing that she won't do which is to pass a child along if he can't read. She'll stay until half past five and they'll go through it with a finger under each word and she's done that for thirty-one years.
 
-There used to be six of them who did it. Afterward they'd have a coffee and nobody thought that it was anything special. One of them retired and one was ill and two were cut. The last of them said "I can't anymore" and went to sell houses. The new man's nice and he's got a chart and he asked her why she doesn't just give the boy the packet since he'd be at grade level on paper.
+There used to be six of them who did it. Afterward they'd have a coffee and nobody thought that it was anything special. One of them retired and one was sick and two were cut. The last of them said "I can't anymore" and went to sell houses. The new man's nice and he's got a chart and he asked her why she doesn't just give the boy the packet since he'd be at grade level on paper.
 
 It's just like six people carrying a piano. One lets go and it's a little heavier and then so does another. Nobody *says* that he's letting go. You only notice that your arms are hurting and when you look up there's you and there's a piano.
 
@@ -28,7 +28,7 @@ I'm not telling her to drop it on a child and I know that she wouldn't. I'd only
 
 ## The size of one person:
 
-If she went home at half past four then there's a boy who wouldn't get his finger on the page. What she can't get round is that it's never *the literacy rate* because it's him.
+If she went home at half past four then there's a boy who wouldn't get his finger on the page. What she can't get around is that it's never *the literacy rate* because it's him.
 
 So do him and I mean that. A person doesn't have to hold up the whole building. She could do *one* and do it on Tuesdays and Thursdays until five and then go home. If somebody asks "what about the others?" then that's a very good question. "I've got two arms and how many have you got?" would be a fair answer to it.
 
@@ -49,7 +49,7 @@ I'd want somebody to be sent in there to take the other end and I'd want it to b
 - If you can't feel anything anymore about people whom you used to love helping then that's a known thing and it's got a name and you could tell a doctor. Your character isn't the trouble.
 - Somebody who sends people their numbers could go and stand under the piano for one afternoon.
 
-The new man might put his head round the door with his coat on. He gave a boy the packet today and the boy had taken it home and filled it all out and he'd written his own name in every blank. "Would you show me the thing with the finger?" he says. She pulls out one of those little chairs with her foot. That's two.
+The new man might put his head around the door with his coat on. He gave a boy the packet today and the boy had taken it home and filled it all out and he'd written his own name in every blank. "Would you show me the thing with the finger?" he says. She pulls out one of those little chairs with her foot. That's two.
 
 ## Where the facts are from:
 

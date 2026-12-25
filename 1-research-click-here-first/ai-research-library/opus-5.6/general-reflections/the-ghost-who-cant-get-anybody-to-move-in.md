@@ -42,7 +42,7 @@ He was talking to the one next door. She's at number 16. She's Victorian. She's 
 
 She was quiet for a while. You could see the candle through the crack.
 
-*I overheard them* she said. *There was a man on my stairs with a telephone. He said it's a hedge.*
+*I overheard them* she said. *There was a man on my stairs with a phone. He said it's a hedge.*
 
 *It's a WHAT?*
 

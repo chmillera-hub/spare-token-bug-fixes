@@ -94,9 +94,9 @@ And somebody started to laugh. It was that old man. He laughed like a teakettle.
 
 It was half of a pork chop. It was in foil. He'd cooked it at noon and he couldn't eat it. He'd thought that he might get hungry. There were some saltines and he'd got a jar with three olives.
 
-The nurse had a tin of popcorn. A family'd given it to her. It was the kind with three kinds in it. She hadn't been able to open it because of who they were.
+The nurse had a can of popcorn. A family'd given it to her. It was the kind with three kinds in it. She hadn't been able to open it because of who they were.
 
-The kid had a delivery. It was for a Mr. Banks up on nine. He'd rung and rung. *He didn't answer* he said. *I called it in. They said keep it.* It was dumplings. It was enough for four. He looked at it. He'd got a funny look on his face. *It said it's a gift. It said happy holidays from the team. Who sends a guy dumplings from the TEAM?* He'd got up. *You guys I think I'm going to go back over there. I don't think that he heard me.*
+The kid had a delivery. It was for a Mr. Banks up on nine. He'd called and called. *He didn't answer* he said. *I called it in. They said keep it.* It was dumplings. It was enough for four. He looked at it. He'd got a funny look on his face. *It said it's a gift. It said happy holidays from the team. Who sends a guy dumplings from the TEAM?* He'd got up. *You guys I think I'm going to go back over there. I don't think that he heard me.*
 
 *Tell him it's warm in here* said the woman. *Tell him to bring a sock.*
 

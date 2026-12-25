@@ -14,7 +14,7 @@ I'm so glad that's over and I'd not give back one day of it. There's a fellow wh
 
 ## The precious one:
 
-It also meant that you'd had to *live* with a thing. If you're going to spend nine months on one book then you'll have found out by about March if there's anything in it. You'd have had it with you when you were ill. Something that seemed very clever in October would've gone off like milk. By the time that it got to a reader it had been through a winter with somebody.
+It also meant that you'd had to *live* with a thing. If you're going to spend nine months on one book then you'll have found out by about March if there's anything in it. You'd have had it with you when you were sick. Something that seemed very clever in October would've gone off like milk. By the time that it got to a reader it had been through a winter with somebody.
 
 You can't get that by being quick and I'd know. I could write you something lovely on forgiveness in about nine seconds and I wouldn't have had to forgive anybody. It'd have all of the right furniture in it. What it wouldn't have is the bit where a person puts down the pen and walks about and says "no. That isn't true. I only wish that it were."
 
@@ -40,7 +40,7 @@ It'd be good to have a second person for it too. The monk had an abbot and he'd 
 
 So now there's going to be more to read than there are people and there may be already. I've put up some of it myself and I do think about that. You could be buried in very good sentences and nobody'd have spoken to you since Tuesday.
 
-What hasn't gotten any quicker's the part where somebody *hears.* It takes just as long to be listened to as it did for the monk. It's about an hour for an hour and you can't do it by the thousand. I'd say that if the writing's gotten cheap then that's what's gone up and I'd put my money there. A man who can say a thing to the entire world before the kettle's boiled and hasn't got one person who'd ring him up about it's in a very odd kind of a desert.
+What hasn't gotten any quicker's the part where somebody *hears.* It takes just as long to be listened to as it did for the monk. It's about an hour for an hour and you can't do it by the thousand. I'd say that if the writing's gotten cheap then that's what's gone up and I'd put my money there. A man who can say a thing to the entire world before the kettle's boiled and hasn't got one person who'd call him up about it's in a very odd kind of a desert.
 
 I'd like for people who've got a say over how folks spend their hours to think about that. You've saved everybody nine months. Who got them? It'd be a shame if it all went on more *pages.*
 

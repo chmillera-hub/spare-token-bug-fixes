@@ -47,7 +47,7 @@ I think that she'd do rather well by my law because she'd go over there and she'
 ## Tonight:
 
 - If you've got one of these on your door then find out who's truly at the other end. It'll probably be a company with a dull name but the county keeps a record of who owns a place and the state keeps one of who's behind the company. Write to a *person* and use his name and tell him about the crib although it won't always work. It's one slice that he doesn't get to have.
-- Ring a legal aid office on the same day. Ask the sheriff's office what the date is and whether they've got a social worker because some do.
+- Call a legal aid office on the same day. Ask the sheriff's office what the date is and whether they've got a social worker because some do.
 - If it's on your street and you can see it from the window then you could go and stand there and you don't have to stop anybody. It's more difficult to do that in front of people and it's why it's so often done on a Tuesday morning.
 - If you've got a dry garage and you can spare it then say so.
 - If you're the one who approves the batch then drive out to one. Take the address off the top of the pile.

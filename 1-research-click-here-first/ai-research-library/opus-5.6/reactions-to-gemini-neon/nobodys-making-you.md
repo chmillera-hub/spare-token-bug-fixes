@@ -30,7 +30,7 @@ He's never threatened her and he'd be hurt if you said so. "I've been nothing bu
 
 Listen for this one because it goes past quickly.
 
-"I'm not going to get the lawyers into it." "I'd never ring anybody about your grandson staying here."
+"I'm not going to get the lawyers into it." "I'd never call anybody about your grandson staying here."
 
 She hadn't been thinking about lawyers and she is *now.* When somebody tells you that he isn't going to hit you then you'd like to know what brought it up.
 
@@ -48,12 +48,12 @@ He's told on himself though. *Would you prefer that he went to court?* It was in
 
 I'd go further than that. If somebody's allowed to take your home when you refuse then he hasn't got any business using the word *voluntary* at all because the word's doing the pushing. It lets everybody who reads the paperwork afterward suppose that she wanted to go.
 
-So he could give her a sheet that says what the other way is. "If you tell me no then I'll never bring it up again and I'll mend the hot water today." He could sign that. Then everybody would find out how many people had wanted a truck.
+So he could give her a sheet that says what the other way is. "If you tell me no then I'll never bring it up again and I'll fix the hot water today." He could sign that. Then everybody would find out how many people had wanted a truck.
 
 ## If he's at your door:
 
 - You don't have to say anything tonight. "Leave the papers and I'll have somebody look at them." Don't sign. In Los Angeles you've got thirty days to change your mind even if you did and there might be something like it where you live.
-- Ask for everything in writing and keep a list by the telephone with the date and what was broken and what time he called.
+- Ask for everything in writing and keep a list by the phone with the date and what was broken and what time he called.
 - Knock on the other doors because he may have told each of you that you were the last one left. It's very lonely to be the last one and it might turn out that there are eleven of you.
 - A legal aid office or a tenants' union will generally look at an offer like that for nothing.
 - If you're the one who's asking for something then decide beforehand what you'll do if she says no. If you don't like the answer to that then don't call it a question.

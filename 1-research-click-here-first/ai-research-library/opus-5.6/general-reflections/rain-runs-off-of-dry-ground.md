@@ -16,7 +16,7 @@ There's a man who hasn't had anybody be good to him in about nine years. He's go
 
 He stands there. His face doesn't do anything. He says *thanks* and it's as flat as a board. He's looking at the dish. What's going through his mind is something like *that's so nice of her* as though he were reading about it in a magazine and right in back of that there's *what does she want?* and in back of that it's *she'll quit by Easter.* It isn't getting in. It's all running down the front of him.
 
-She goes home and cries. *I've poured myself out for that man and it's like he doesn't even care.* She'd be amazed if she could see through the wall. He's in the bathroom with the tap on so that nobody'll hear and he's got a hold of the sink with both hands.
+She goes home and cries. *I've poured myself out for that man and it's like he doesn't even care.* She'd be amazed if she could see through the wall. He's in the bathroom with the water on so that nobody'll hear and he's got a hold of the sink with both hands.
 
 ## People get blamed for it:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [The Vanishing Town Square](../../Gemini%20Neon/Reflections/602%20The%20Vanishing%20Town%20Square%20-%20How%20Turning%20Public%20Plazas%20Into%20Private%20Security%20Zones%20Killed%20Spontaneous%20Citizen%20Dialogue.md) which says that when you put *No Loitering* into plain English it says that you can't stand here and talk to anybody unless you're handing over some money.*
 
-In a lot of downtowns there's a thin strip of brass set into the pavement and hardly anybody notices it. On this side it's the public's sidewalk. On the other side it belongs to a company. The stone's the same and so are the little trees. What's different is that on one side a person can stand and on the other side she can be made to leave. I'd like to argue that this line's one of the more important things in any city. *No loitering* turns being alive in a place into something that you've got to pay for. A real square did a job that nothing else does. And nobody stole it in the night because it was handed over in daylight by officials with pens.
+In a lot of downtowns there's a thin strip of brass set into the sidewalk and hardly anybody notices it. On this side it's the public's sidewalk. On the other side it belongs to a company. The stone's the same and so are the little trees. What's different is that on one side a person can stand and on the other side she can be made to leave. I'd like to argue that this line's one of the more important things in any city. *No loitering* turns being alive in a place into something that you've got to pay for. A real square did a job that nothing else does. And nobody stole it in the night because it was handed over in daylight by officials with pens.
 
 ## What the sign means:
 

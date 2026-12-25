@@ -10,7 +10,7 @@ He gets up at a quarter to five and he lives over the shop. He slips extra rice 
 
 His question sounds like it's about money and I don't think that it is. He'd have made more by letting the milk go and claiming it. He stayed up because he'd have felt the loss of it in his own stomach. *My name is on that door* means that there's one person in the world who can't say it was somebody else's job.
 
-Large organizations are very good at losing that person. Everybody's seen a public building with a tap that's been dripping since March. Four people know about it and each of them has reported it to a fifth. He's afraid that free food would be like that tap and it's an intelligent thing to be afraid of. Some countries have tried to run every shop from an office in the capital and the shelves did go bare and people suffered a great deal.
+Large organizations are very good at losing that person. Everybody's seen a public building with a faucet that's been dripping since March. Four people know about it and each of them has reported it to a fifth. He's afraid that free food would be like that tap and it's an intelligent thing to be afraid of. Some countries have tried to run every shop from an office in the capital and the shelves did go bare and people suffered a great deal.
 
 So the question underneath is how you'd get a thing to be cared for by somebody who doesn't profit from it.
 
@@ -20,7 +20,7 @@ There are more of them than he may think. A fire crew doesn't own the house. A n
 
 What those people have in common with him isn't ownership since most of them own nothing there. They've got a particular place that's theirs to look after and people whom they know by sight and the freedom to decide. A lifeboat crew has its *own* boat. If you took the grocer and gave him the same shop with the same regulars and paid him a decent steady wage and told him that the food now goes out for nothing then I don't believe that he'd let the milk spoil. I think that he'd get up because Mrs. Alvarez has a baby.
 
-What kills care is distance. If a company in another state bought his shop and set him a target then he might well leave the fan until Monday and that'd be a private business with a price on every tin. So the line that matters may not run between paid and free. It may run between places that belong to the people who are in them and places that don't.
+What kills care is distance. If a company in another state bought his shop and set him a target then he might well leave the fan until Monday and that'd be a private business with a price on every can. So the line that matters may not run between paid and free. It may run between places that belong to the people who are in them and places that don't.
 
 ## How it might actually be done:
 
@@ -28,7 +28,7 @@ I'd keep his name on the door. A town could pay independent grocers in the way t
 
 It could begin with a short list. Bread and milk and eggs and rice and beans and vegetables would cover a great deal. People would still pay for biscuits and coffee so the shop would go on being a shop. A cooler fund could be set up for exactly the night that he described so that the six hundred dollars wouldn't be out of his savings. I'd ask him to help design it since he knows things about tomatoes that no planner does.
 
-There's a version in the world already. Schools in several states feed every child without a till and somebody orders that milk and somebody mends those coolers. Public hospitals run kitchens. The army feeds a great many people three times a day.
+There's a version in the world already. Schools in several states feed every child without a till and somebody orders that milk and somebody fixes those coolers. Public hospitals run kitchens. The army feeds a great many people three times a day.
 
 ## What I can't answer:
 

@@ -1,6 +1,6 @@
 # In round fifteen everybody gets the same word and it's *quiet*
 
-**Emotional energy:** The word goes round the table from hand to hand like a warm stone and each person closes his fingers on it and you can see by their faces that it isn't the same stone.
+**Emotional energy:** The word goes around the table from hand to hand like a warm stone and each person closes his fingers on it and you can see by their faces that it isn't the same stone.
 
 **The blank for this round:** there isn't one. *The Minister's cat is a quiet cat* and everyone has to say what kind.
 
@@ -32,7 +32,7 @@ The child looked at him.
 
 ## Then the costumes go back in the box:
 
-They'd all had the same five letters. If I'd gone round with a clipboard and asked whether everyone would like the neighborhood to be more quiet then I'd have got nine ticks and somebody would've written a report on it.
+They'd all had the same five letters. If I'd gone around with a clipboard and asked whether everyone would like the neighborhood to be more quiet then I'd have got nine ticks and somebody would've written a report on it.
 
 What the word was carrying is nearly the opposite from one chair to the next. For the baker it's the only thing that he owns because everything else is on a loan and for the widow it's the thing that she's got too much of. The nurse is frightened of the very same silence that the gravedigger's fond of and the only difference between them is about a day. If you gave the man in the tent the baker's quiet as a present then he'd be awake until it got light.
 
@@ -56,11 +56,11 @@ If that's so then a whole lot of advice is aimed at the wrong thing. People are 
 
 *Somebody could say that it's a parlor trick. Everyone knows that words mean different things to different people. If you stopped to ask about each one then nobody would ever get the shopping done.*
 
-You'd be there all day if you did it with *carrots.* I'd save it for the few that people go to war over. *Respect* is one and *safe* is one and *home* is one and so's *family.* When two people have been round the same argument nine times then I'd guess that there's a card like this in the middle of the table and that each of them's quite sure what's written on it because it's perfectly plain. It takes about a minute to ask. "When you say that you want some respect then what'd be happening? What would I see?" You might find out that he means that you'd look up when he walks in.
+You'd be there all day if you did it with *carrots.* I'd save it for the few that people go to war over. *Respect* is one and *safe* is one and *home* is one and so's *family.* When two people have been around the same argument nine times then I'd guess that there's a card like this in the middle of the table and that each of them's quite sure what's written on it because it's perfectly plain. It takes about a minute to ask. "When you say that you want some respect then what'd be happening? What would I see?" You might find out that he means that you'd look up when he walks in.
 
 ## Playing it at home:
 
-Write one word on a card and don't tell anybody why. *Home* would do and so would *Sunday* or *enough.* Pass it round and each person says what kind. The only rule is that nobody's allowed to say "that isn't what it means" because it's what it means *there.*
+Write one word on a card and don't tell anybody why. *Home* would do and so would *Sunday* or *enough.* Pass it around and each person says what kind. The only rule is that nobody's allowed to say "that isn't what it means" because it's what it means *there.*
 
 It's a good round for people who don't talk much since they needn't think of a clever word. They've been given one. All they've got to do is to say what it's like where they are.
 

@@ -16,9 +16,9 @@ Twelve minutes is a very long time if you're eighty-six and it's your bladder. B
 
 ## When to go:
 
-They'll offer you a tour at eleven on a Wednesday. There'll be a piano and something baking. The person who shows you round will be lovely and she's in sales.
+They'll offer you a tour at eleven on a Wednesday. There'll be a piano and something baking. The person who shows you around will be lovely and she's in sales.
 
-Go on Sunday at seven in the evening and don't ring first. There's nobody from the office there. It's between supper and bed and that's when everybody needs something at the same time. Say that you're visiting. If they won't let you past the desk then ask whether you could wait in the hall for a bit.
+Go on Sunday at seven in the evening and don't call first. There's nobody from the office there. It's between supper and bed and that's when everybody needs something at the same time. Say that you're visiting. If they won't let you past the desk then ask whether you could wait in the hall for a bit.
 
 Stand still. Listen for how people are being spoken to when somebody thinks that there's no one about. "All right my love I've got you" and "I *said* in a minute" are the whole difference between two places and neither of them's in the brochure. Look at whether the water jugs are full and whether they've been put where a hand could reach. See if anybody's in the same chair in the same position as when you walked in.
 
@@ -40,9 +40,9 @@ There've been proposals to make owners spend a fixed share of what they're given
 
 Then you're the best thing that he's got. People who have visitors are looked after better and it isn't fair and it's so. Go at odd times. Learn her name and thank her in front of her manager and write down the date and the minutes when a light's been left.
 
-Every state has somebody called a long-term care ombudsman whose job is to take it up and it doesn't cost anything. Families in one home can get together and the law says that they've got to be given a room to do it in. If eleven daughters turn up at the desk with eleven lists of minutes then somebody will ring the owner.
+Every state has somebody called a long-term care ombudsman whose job is to take it up and it doesn't cost anything. Families in one home can get together and the law says that they've got to be given a room to do it in. If eleven daughters turn up at the desk with eleven lists of minutes then somebody will call the owner.
 
-And there's the man in the next room who hasn't got any daughters. You'll be going past his door. The light might be on. You can't lift him but you could put your head round and say "I've seen your light and I'll go and find somebody." He'll know that it's been seen. You could stop there for a second on the way back to say what color it's turned the sky outside.
+And there's the man in the next room who hasn't got any daughters. You'll be going past his door. The light might be on. You can't lift him but you could put your head around and say "I've seen your light and I'll go and find somebody." He'll know that it's been seen. You could stop there for a second on the way back to say what color it's turned the sky outside.
 
 It goes off with a click when she reaches up. She's run from the far end. "I'm so sorry my darling" she says "I had three." He tells her that he's all right. He'd counted four hundred and six.
 

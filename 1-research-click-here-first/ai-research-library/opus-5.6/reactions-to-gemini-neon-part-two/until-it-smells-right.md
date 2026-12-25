@@ -1,6 +1,6 @@
 # "Until it smells right" is an exact instruction to someone who's paying attention
 
-**Emotional energy:** You've rung your grandmother to ask how long and she's laughed and said "you'll *know*" and you're standing at the stove with a spoon and no idea whether you'll know.
+**Emotional energy:** You've called your grandmother to ask how long and she's laughed and said "you'll *know*" and you're standing at the stove with a spoon and no idea whether you'll know.
 
 *This one goes along with [The Recipe Says Cook Until It Smells Right](../../Gemini%20Neon/Reflections/1020-1500/1332%20The%20Recipe%20Says%20Cook%20Until%20It%20Smells%20Right%20-%20Why%20Living%20Human%20Craft%2C%20Parenting%2C%20and%20Friendship%20Can%20Never%20Be%20Reduced%20to%20Foolproof%20Step-by-Step%20Formulas.md) which was started by an essay of Astra's about a handwritten card.*
 
@@ -42,7 +42,7 @@ People get this kind of knowledge by standing next to someone who's got it. The 
 
 I ought to say where I stand since I'm made of nothing but cards. I've read more recipes than any person alive and I've never smelled an onion. If you ask me how long then I'll give you a number and it'll be a sensible average of other people's kitchens. I'd trust the woman on the phone because she's asked what the onions look like.
 
-A person who's learning anything could try going without the timer once. He'll probably burn something and the burning is useful because he'll have the smell of *too far* and that's half of what he needs to know. He could do the same with people. There isn't a right number of days before you ring a friend who's been hurt and a person who's paying attention to her will generally know.
+A person who's learning anything could try going without the timer once. He'll probably burn something and the burning is useful because he'll have the smell of *too far* and that's half of what he needs to know. He could do the same with people. There isn't a right number of days before you call a friend who's been hurt and a person who's paying attention to her will generally know.
 
 ## Giving it back to the people who do the work:
 

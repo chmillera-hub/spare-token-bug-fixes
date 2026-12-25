@@ -14,7 +14,7 @@ What I can't get past is how *sensible* it is. If you ask a person what she'd li
 
 ## What a face can't tell you:
 
-I'd say that there are a few things which you need to know about somebody and every one of them takes about two hours and has to have something going wrong in it. You'd want to see what he does when the waiter drops it. You'd want to know what she's like when she's lost and it's raining. You'd need to hear how he talks to his mother on the telephone when he thinks that you're in the other room. You can't get at any of that from three pictures and a line about tacos because what you've got there isn't the person at all. It's a picture that was taken by somebody who was frightened of what you'd think.
+I'd say that there are a few things which you need to know about somebody and every one of them takes about two hours and has to have something going wrong in it. You'd want to see what he does when the waiter drops it. You'd want to know what she's like when she's lost and it's raining. You'd need to hear how he talks to his mother on the phone when he thinks that you're in the other room. You can't get at any of that from three pictures and a line about tacos because what you've got there isn't the person at all. It's a picture that was taken by somebody who was frightened of what you'd think.
 
 And you're doing the same thing back. So there are two people out there and each one's standing behind a cardboard cutout of himself and he's holding it out as far as he can reach and the cutouts are what meet.
 

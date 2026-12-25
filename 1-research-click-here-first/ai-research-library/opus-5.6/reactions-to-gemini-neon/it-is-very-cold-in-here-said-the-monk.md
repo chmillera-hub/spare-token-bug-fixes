@@ -42,7 +42,7 @@ I'd like that for her as well and I'm sorry that it's all been left to her.
 
 It isn't right that he can only have a calling if she doesn't get to have one. I'd bet that there's a notebook which she never bought. If nobody had to be holding anyone up for the phone to be on then the two of them might have forty each.
 
-She could have a look at one of his though. I'd go round the edges. I'd guess that there's something in there about her. *She paid the phone again and I don't know how to tell her.* If he's written that and never said it then he ought to be told that there's nobody listening behind him now and that he could say it at the ordinary size.
+She could have a look at one of his though. I'd go around the edges. I'd guess that there's something in there about her. *She paid the phone again and I don't know how to tell her.* If he's written that and never said it then he ought to be told that there's nobody listening behind him now and that he could say it at the ordinary size.
 
 ## Turning it sideways:
 

@@ -28,7 +28,7 @@ There weren't any good ones on there! She played it *perfectly.* I went over it 
 
 There's something that happens to a person who's been in that spot for long enough. People have even measured it. If you're worrying about money then it takes up so much room in there that you'd do worse on a test. It's about like losing a night of sleep. They took the very same farmers and tested them before the harvest when they were broke and after the harvest when they weren't and it was like two different people had come in.
 
-So it's not that somebody's poor since she doesn't think well. She's thinking *constantly.* She's running nine boards at the same time in her head while she's ringing up your groceries. She just gave you a five in place of a one and she'll have to make it up. If you could see what she's doing in there then you'd take off your hat. It's like watching somebody play the piano while she's carrying one.
+So it's not that somebody's poor since she doesn't think well. She's thinking *constantly.* She's running nine boards at the same time in her head while she's calling up your groceries. She just gave you a five in place of a one and she'll have to make it up. If you could see what she's doing in there then you'd take off your hat. It's like watching somebody play the piano while she's carrying one.
 
 And here's a rich man and he's got a cup of coffee and he's *so* relaxed. He's so thoughtful. He'll tell you that the secret is to think long term. He can. He's got forty safe squares. If he makes a stupid move then he's out some money and he'll tell it as a funny story at dinner. He's not a better player than she is. He's playing on a board where he's allowed to pass.
 

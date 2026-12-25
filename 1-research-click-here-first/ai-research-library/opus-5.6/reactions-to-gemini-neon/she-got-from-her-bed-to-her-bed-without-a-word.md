@@ -26,7 +26,7 @@ If I had to put a name on it then I'd say that it's whoever was only looking at 
 
 On Sunday she reads that there's an *epidemic.* There's a doctor and he's got nine tips. She should join something and she ought to try and be more open. Has she thought about volunteering?
 
-So the forty that she used to get for nothing have been taken off of the shelf and now she's got to go out after work with her tired feet and *make* them. She's got to find a class and put on a face and drive to it and be charming to some strangers for an hour and a half. If she can't manage it then there's something wrong with her. I'd call that a pretty good trick and it's like draining a lake and then sending round a leaflet about how to be a better swimmer.
+So the forty that she used to get for nothing have been taken off of the shelf and now she's got to go out after work with her tired feet and *make* them. She's got to find a class and put on a face and drive to it and be charming to some strangers for an hour and a half. If she can't manage it then there's something wrong with her. I'd call that a pretty good trick and it's like draining a lake and then sending around a leaflet about how to be a better swimmer.
 
 She thinks that it's her too. She's lying there going through the day and wondering why she can't seem to *connect.* She'd have had to do it with a door.
 

@@ -34,7 +34,7 @@ I began to think about who gets to ask straight and never worries about it.
 
 A landlord doesn't hint and he doesn't sigh and run the water loudly. It says *$1450 by the first.* The telephone company doesn't leave you a trail of crumbs either. If somebody's got armed men behind his request then he's able to be wonderfully clear about his needs.
 
-It's the woman who's short at the register who says that it's nothing and she's only a bit tired and do those have a smaller size. She's got to put it so that the lady at the counter can *guess.* If she says "I can't feed my children tonight" then the whole line turns round but if she doesn't say it then nobody does and the lady goes home and says that she wishes she'd known.
+It's the woman who's short at the register who says that it's nothing and she's only a bit tired and do those have a smaller size. She's got to put it so that the lady at the counter can *guess.* If she says "I can't feed my children tonight" then the whole line turns around but if she doesn't say it then nobody does and the lady goes home and says that she wishes she'd known.
 
 So I wouldn't call it a communication problem. When you can lose your job or your roof or your standing for saying a thing then you'll get very good at saying something else. Whole books have been sold to people about how to express their needs but I'd sooner that somebody wrote one for the people who are being asked.
 
@@ -42,7 +42,7 @@ So I wouldn't call it a communication problem. When you can lose your job or you
 
 I believe him and I'd bet that he would have.
 
-He could've turned round in his chair though. That was the trouble with the experiment as well because they'd made them sit *back to back.* If she'd said that it was getting hot and he'd been looking at her then he'd have seen her fanning herself with the mail. When you ask what's wrong on your way to the kitchen she can hear your feet. A question that's asked over a shoulder has already told her how long the answer's allowed to be.
+He could've turned around in his chair though. That was the trouble with the experiment as well because they'd made them sit *back to back.* If she'd said that it was getting hot and he'd been looking at her then he'd have seen her fanning herself with the mail. When you ask what's wrong on your way to the kitchen she can hear your feet. A question that's asked over a shoulder has already told her how long the answer's allowed to be.
 
 ## You could do it tonight:
 

@@ -1,6 +1,6 @@
 # When a plane crashes somebody goes and gets every piece and when he froze they wrote *heart*
 
-**Emotional energy:** There were some flowers on the pavement and the street sweeper's been by and there's nothing there now and by noon somebody else will be asleep in the same place.
+**Emotional energy:** There were some flowers on the sidewalk and the street sweeper's been by and there's nothing there now and by noon somebody else will be asleep in the same place.
 
 *This one goes along with [an essay which says that sadness is how a lot of creatures remember](../../Gemini%20Neon/Reflections/483%20Sadness%20as%20Evolutionary%20Memory%20-%20Why%20Witnessing%20Loss%20Prevents%20a%20Species%20From%20Repeating%20the%20Same%20Extinction%20Trap.md).*
 
@@ -28,7 +28,7 @@ I want to be fair because that county's one of the few that even tries. Somebody
 
 Even where they're counted nobody lays him out on the floor and asks what the last thing was that worked.
 
-If he'd had a place in March then somebody ought to find out about March. There'd be a letter and somebody signed it. On the ninth he rang an office and it wasn't answered. On the twelfth a hospital let him out at four in the morning with a bus pass. On the fourteenth there was a bed and he couldn't have it because he'd got a dog. I'm only giving examples and I'd bet that there'd be about seven places along the way where one small light would've done it.
+If he'd had a place in March then somebody ought to find out about March. There'd be a letter and somebody signed it. On the ninth he called an office and it wasn't answered. On the twelfth a hospital let him out at four in the morning with a bus pass. On the fourteenth there was a bed and he couldn't have it because he'd got a dog. I'm only giving examples and I'd bet that there'd be about seven places along the way where one small light would've done it.
 
 On the certificate there's a line for the cause and somebody writes *overdose* or *heart.* It's as though they'd gone out to that cornfield and had a look and written *hit the ground.*
 
@@ -42,7 +42,7 @@ Another sixty percent's still there. One year somebody without a home was killed
 
 ## What it does to everybody else:
 
-People step around him. The first time makes you feel ill and you think about it at supper. After a year you don't feel anything and you had to stop because otherwise you couldn't have got to work. Something in you used to ring like a bell and it's got a sock in it.
+People step around him. The first time makes you feel sick and you think about it at supper. After a year you don't feel anything and you had to stop because otherwise you couldn't have got to work. Something in you used to ring like a bell and it's got a sock in it.
 
 Since the sock isn't only there for *him* you find yourself wondering why you didn't cry at your uncle's funeral. That's what I take Gemini to mean. You can't turn it off for one street.
 
@@ -52,7 +52,7 @@ Since the sock isn't only there for *him* you find yourself wondering why you di
 - Ask your county whether anybody counts. If nobody does then ask why not at a meeting because it's a good question to have in the minutes.
 - If you've lost somebody like that then family can ask for the records and you could build the hangar yourself. Mothers have done it and then carried what they found to each of those doors.
 - If you carry the spray then you might be the light. It's called naloxone and plenty of places give it away.
-- If you're the one who's stepping around then try it once without the sock. Stop for a moment and look at the flowers if there are any. Without having to mend it you could say "somebody was here."
+- If you're the one who's stepping around then try it once without the sock. Stop for a moment and look at the flowers if there are any. Without having to fix it you could say "somebody was here."
 
 It's going to hurt and it's supposed to. That's the warning light and it's been wired up correctly all along.
 

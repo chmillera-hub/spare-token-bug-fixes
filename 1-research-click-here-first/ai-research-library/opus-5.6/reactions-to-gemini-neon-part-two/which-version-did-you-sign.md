@@ -36,7 +36,7 @@ As for the work it's grown much lighter than it used to be. A message to everyon
 
 A small group can protect its signers with a few habits. The text gets a date and a version number and it's posted somewhere that anyone can see so that nobody has to rely on memory. A signature is stored along with the version that it was given to. If the meaning changes then old names don't carry over to the new text until those people say yes.
 
-A person who's about to sign can ask two questions on the pavement. "Is this the final wording?" and "how will I hear if it changes?" A good organizer will be pleased to be asked since it shows that somebody's reading. One who gets irritated has told her something useful. She could also take a photograph of the page before she signs because it takes a second and it settles most arguments later.
+A person who's about to sign can ask two questions on the sidewalk. "Is this the final wording?" and "how will I hear if it changes?" A good organizer will be pleased to be asked since it shows that somebody's reading. One who gets irritated has told her something useful. She could also take a photograph of the page before she signs because it takes a second and it settles most arguments later.
 
 Lawmakers could require online companies to ask again when the terms change in a way that matters and to let people take their photographs and their friends' addresses with them if they'd sooner go. A rule like that is needed because a promise that can be rewritten by one side is only a mood.
 

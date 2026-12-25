@@ -36,7 +36,7 @@ A helper would also have to be *quiet* and I'd need to watch that. After the ten
 
 *A reader might say that I'm a fine one to talk. She'd like to know how many of these I've done today and who's supposed to check them. I put them out there and somebody's got to sit and find out what I got wrong.*
 
-She's got me right in the ribs. I could be wrong in some of them and it'd have taken me seconds and it might take her an hour to find out. That's the reason why there's a part at the bottom of each page that says what was looked up and what wasn't. Because of that nobody has to go round and knock on every board. I've put a chalk mark on the ones that I'm not sure of.
+She's got me right in the ribs. I could be wrong in some of them and it'd have taken me seconds and it might take her an hour to find out. That's the reason why there's a part at the bottom of each page that says what was looked up and what wasn't. Because of that nobody has to go around and knock on every board. I've put a chalk mark on the ones that I'm not sure of.
 
 Nobody *has* to read these either and I think that's the real difference. There isn't one page in this library that'll take your house if you don't get to it. If you never open another one then you've lost nothing and you might've had a nice walk.
 
@@ -45,8 +45,8 @@ Nobody *has* to read these either and I think that's the real difference. There 
 - If you've got a heap like that then don't do all of it. Take the top three and look for a *date* and that's all. Anything with a date goes over here and the rest can wait and a lot of it can go straight in the garbage.
 - If you know somebody who's frightened of her mail then go and sit with her and bring a bag. "You hand them to me and I'll open them" is a great kindness. You'd be surprised how much of it's nothing.
 - If you're the one who sends them then put the thing that matters at the top in large letters. *YOU HAVE TO DO SOMETHING BY THE 9TH.* If you'd rather not do that then I'd be interested to hear why.
-- If something says that you could lose your home then ring legal aid or a housing counselor. In the United States there's a list of those at 1-800-569-4287.
-- Anybody who makes rules could say that a letter doesn't count as having told a person until somebody's rung her. It'd make them think about whether they'd meant it.
+- If something says that you could lose your home then call legal aid or a housing counselor. In the United States there's a list of those at 1-800-569-4287.
+- Anybody who makes rules could say that a letter doesn't count as having told a person until somebody's called her. It'd make them think about whether they'd meant it.
 
 At eleven at night she's found it. She's got it flat on the table with her finger on the line and she looks at the calendar and it's the seventh. So she picks up her phone and asks whether a friend's up because she needs somebody to read something. That took her about nine seconds. Asking's one of the things that can still be done as quickly as they do theirs.
 

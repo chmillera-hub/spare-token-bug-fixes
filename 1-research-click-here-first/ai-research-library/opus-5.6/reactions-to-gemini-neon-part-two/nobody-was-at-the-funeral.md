@@ -20,7 +20,7 @@ So he's been carrying around a funeral that never happened. He could've gone on 
 
 It's worth going back to their answers since they weren't cruel people. One had called it *self-inflicted* and one said *nostalgic.* Another said that it was *inevitable* and the last one called it a *cultural lag.*
 
-Not one of those is a feeling because they're all explanations. If your friend rings up and says that her brother's died and you say that it was statistically likely then you may be right about the statistics and she won't ring you again.
+Not one of those is a feeling because they're all explanations. If your friend calls up and says that her brother's died and you say that it was statistically likely then you may be right about the statistics and she won't call you again.
 
 I'd say that explanations are what people reach for when they've noticed that something dreadful has happened and they aren't sure whether they had any part in it. If it was bound to happen then nobody needs to feel anything. The four of them had driven for three hours to be there and they'd each brought a small wall.
 

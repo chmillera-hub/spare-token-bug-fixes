@@ -2,13 +2,13 @@
 
 **Emotional energy:** He's asked you to give it a number and you're sitting on the crackly paper trying to work out what sort of a face goes with a number that somebody would believe.
 
-There's a question which is asked in every hospital and it sounds as fair as a question can be. *On a scale from nought to ten how bad is it?* Anybody could answer that. In practice a great many people don't answer it at all because they do a small piece of arithmetic first. If she says ten then he'll look at how she's sitting and decide that she's dramatic. If she says five then she'll be sent home. So she says seven and tries to wince at about the right moment. My claim is that she's been turned into the advocate for her own body in front of somebody who's judging the performance. Whether she's believed has got very little to do with how much it hurts.
+There's a question which is asked in every hospital and it sounds as fair as a question can be. *On a scale from zero to ten how bad is it?* Anybody could answer that. In practice a great many people don't answer it at all because they do a small piece of arithmetic first. If she says ten then he'll look at how she's sitting and decide that she's dramatic. If she says five then she'll be sent home. So she says seven and tries to wince at about the right moment. My claim is that she's been turned into the advocate for her own body in front of somebody who's judging the performance. Whether she's believed has got very little to do with how much it hurts.
 
 ## The things that you've got to get right:
 
-If you talk with people who've been ill for a long time then you'll find that they've got a whole craft of it.
+If you talk with people who've been sick for a long time then you'll find that they've got a whole craft of it.
 
-You mustn't be too well dressed because then you can't be that ill and you mustn't look a mess because then you're neglecting yourself. If you've read about it then you'd better not say so. You shouldn't use the proper word for the thing although you know it since that looks as if you'd been shopping for a diagnosis. You oughtn't to cry and you oughtn't to be too calm. If you've asked for something by name that worked before then that may be written down against you.
+You mustn't be too well dressed because then you can't be that sick and you mustn't look a mess because then you're neglecting yourself. If you've read about it then you'd better not say so. You shouldn't use the proper word for the thing although you know it since that looks as if you'd been shopping for a diagnosis. You oughtn't to cry and you oughtn't to be too calm. If you've asked for something by name that worked before then that may be written down against you.
 
 It'd be a good idea to bring a man. I've read that over and over in things that women have written and it's put in quite a matter-of-fact way next to *bring a list.* If he says "she was on the bathroom floor" then it's evidence and when she says so it's a complaint.
 
@@ -28,7 +28,7 @@ She goes home without anything and then she lies there and does something terrib
 
 The next time that it happens she'll wait. She'll wait for longer than she should because she can't face that look again. If it turns out to have been something serious all along then somebody will ask why she didn't go sooner.
 
-I'd call that an injury. It doesn't show up on any picture that they take of her but it changes whether she'll ever ring anybody and people die of not ringing.
+I'd call that an injury. It doesn't show up on any picture that they take of her but it changes whether she'll ever call anybody and people die of not calling.
 
 *A doctor might say that he's got eleven minutes. He's been lied to by experts. If he hands out something strong to everybody who says ten then somebody's going to stop breathing on a couch and it'll be on him. He can't see pain and he's got to go by something.*
 

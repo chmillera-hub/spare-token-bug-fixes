@@ -16,7 +16,7 @@ So that's where this starts. I'd like to go through it a day at a time.
 
 ## The first day:
 
-People were late. You'd have to say that they were all late or that none of them were. The school bell didn't go because the man who rings it didn't know when to. So the kids showed up when they woke up and that was in a kind of a dribble and by the middle of the morning there was a pretty good crowd. A teacher said that it was the first time in nineteen years that every one of them had *slept.*
+People were late. You'd have to say that they were all late or that none of them were. The school bell didn't go because the man who calls it didn't know when to. So the kids showed up when they woke up and that was in a kind of a dribble and by the middle of the morning there was a pretty good crowd. A teacher said that it was the first time in nineteen years that every one of them had *slept.*
 
 There was a big fight at the factory. There's a man there who's paid to stand by the door with a list and he'd write down who was four minutes late and take fifteen off of them. He had his pencil. They all walked in past him in twos and threes. "You're late" he told somebody. "For *what?*" she said. She wasn't being smart. She really wanted to know. He looked at the pencil.
 

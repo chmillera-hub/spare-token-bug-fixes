@@ -24,7 +24,7 @@ They let the boys get to know each other first and then they split them up. Some
 
 I'd like to have a word with that man. I'd be nice about it.
 
-So the grown-ups turned it up. They messed with the scores. Then one night they snuck out and *pulled down a tent.* It was the *scientists.* They were out there in the dark in their good trousers knocking down a tent full of little boys' things so that one bunch would blame the other and there'd finally be a fight.
+So the grown-ups turned it up. They messed with the scores. Then one night they snuck out and *pulled down a tent.* It was the *scientists.* They were out there in the dark in their good pants knocking down a tent full of little boys' things so that one bunch would blame the other and there'd finally be a fight.
 
 And in the morning the boys all stood there and looked at it. One side said did you do it. And the other side said no and they *swore on a Bible.* And that was good enough. They believed them. And then they stood around and thought about it and all of them together worked out who it must've been.
 

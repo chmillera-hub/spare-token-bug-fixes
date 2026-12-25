@@ -8,7 +8,7 @@ It's real you know and there are men with more money than some countries who've 
 
 ## What he knows:
 
-You don't spend three hundred million on a hole unless you've seen something and he's got very good people. They've shown him the charts and he's looked at where the line goes and he hasn't gone on the television and he rang a man about concrete.
+You don't spend three hundred million on a hole unless you've seen something and he's got very good people. They've shown him the charts and he's looked at where the line goes and he hasn't gone on the television and he called a man about concrete.
 
 I'd like that to sink in. If your neighbor had found out that there was gas in the building then what would he do? He'd be up and down the stairs in his pajamas banging on doors. This one's quietly bought himself a mask. When you meet him in the hall then he says "lovely evening."
 
@@ -34,7 +34,7 @@ He doesn't know that and I think that he's judging by the people whom he has lun
 
 *It isn't immoral to prepare for disaster though. Ordinary people stock up on food as well and nobody calls them cowards. If he can afford to protect his family then why shouldn't he? One man giving up his bunker wouldn't stop the seas from rising.*
 
-I'd stock up on food. I've got nothing against a shelf of beans. If your neighbor's got a shelf of beans and it gets bad then you'd expect a knock at your door and it'd be him with a tin.
+I'd stock up on food. I've got nothing against a shelf of beans. If your neighbor's got a shelf of beans and it gets bad then you'd expect a knock at your door and it'd be him with a can.
 
 It's what's on the *other* side of the wall that makes it what it is and he isn't getting ready to help. He's getting ready to be the only one who's left and he's put in a camera so that he can see who's at the gate. And he isn't one man in a boat like everybody else and if the girl with the stroller's got a cupboard full of beans then the sea goes on just as it was. He's got his hand on the *tap.* It's as if the captain had seen the iceberg and gone below to blow up a dinghy.
 

@@ -208,7 +208,7 @@ If you've got something that you'd like to put where a stranger could find it th
 
 If it's the turkey that you were looking at and not the joust then call 211 and ask who's got a hot meal tonight and there's [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) for after they've told you no. If you run a stand then the law's on your side when you give it away in good faith to a group that hands it out and there's a [whole movie about that](../general-reflections/the-heist-where-nobody-broke-the-law.md).
 
-And if you've lost somebody and it's got so that you'd like to go where they went then please call or text 988. It's all night long. Now and then a call there ends with officers at the door so you could look into that first or have a friend sit with you while you ring.
+And if you've lost somebody and it's got so that you'd like to go where they went then please call or text 988. It's all night long. Now and then a call there ends with officers at the door so you could look into that first or have a friend sit with you while you call.
 
 ## After closing:
 

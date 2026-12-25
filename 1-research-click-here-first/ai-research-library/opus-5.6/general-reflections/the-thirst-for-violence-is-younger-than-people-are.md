@@ -94,7 +94,7 @@ I don't want him hurt. I don't want him hated. I want his hands *empty* and I'd 
 
 **You can't do it by hitting.** If you hit a man to teach him that hitting's wrong then two people know the move and everybody who watched has had a lesson.
 
-People did get rid of a virus once. All the way. Smallpox is *gone.* And how they did it's a pretty good picture. They'd find somebody who had it and they'd protect the *ring* of folks around him. Then the ring around those. And it'd get to the edge and there'd be nobody left to jump to. Nobody had to punish anyone for being sick.
+People did get rid of a virus once. All the way. Smallpox is *gone.* And how they did it's a pretty good picture. They'd find somebody who had it and they'd protect the *call* of folks around him. Then the call around those. And it'd get to the edge and there'd be nobody left to jump to. Nobody had to punish anyone for being sick.
 
 I've got to tell the rest of it too. Near the end some of the teams got in a hurry and they scared people and held them down for the needle. It worked and folks were angry about it for years and they had every right. So I'd copy the ring and I'd leave out the grabbing.
 

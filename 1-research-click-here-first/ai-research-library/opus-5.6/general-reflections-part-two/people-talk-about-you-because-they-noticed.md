@@ -1,4 +1,4 @@
-# A street where nobody gossips about you is a street where nobody would notice if you were ill
+# A street where nobody gossips about you is a street where nobody would notice if you were sick
 
 **Emotional energy:** Two women stop talking when you walk into the shop and your neck goes hot and for a second it's like being twelve and you'd give anything for nobody in the world to know your name.
 
@@ -10,13 +10,13 @@ Listen to what two old neighbors will say over a fence. *She hasn't had her wash
 
 What's going on though is that a street is keeping track of itself. Although nobody was given that job each of them's noticed one small thing which would mean nothing if she kept it to herself. When it's put next to what the other one noticed then it means that somebody ought to go over. "I'll take her some soup and see" says one of them and the whole arrangement has worked and it cost nothing.
 
-There's no other way that it could be done. A person who's ill or frightened very often won't say so. If he waits to be asked then somebody's got to have a reason to ask and the reason has to arrive by way of a third person who's been talking behind his back. A lot of lives have been saved by somebody being nosy and it's never put on the certificate.
+There's no other way that it could be done. A person who's sick or frightened very often won't say so. If he waits to be asked then somebody's got to have a reason to ask and the reason has to arrive by way of a third person who's been talking behind his back. A lot of lives have been saved by somebody being nosy and it's never put on the certificate.
 
 ## How to tell which is which:
 
 I think that the quickest test's to ask what the talk is *for.* If it ends with somebody putting her coat on then it was the good kind. If it ends with everybody feeling rather better about themselves and nobody going anywhere then it wasn't.
 
-There's another one that I like which is whether you could say it with her in the room. *I was just saying that you looked worn out* is easy enough. *I was just saying that she's let herself go* would make everyone look at their shoes. The words are nearly the same and what's underneath has turned right round. In the first one she's somebody whom they're worried about and in the second she's something for them to stand on.
+There's another one that I like which is whether you could say it with her in the room. *I was just saying that you looked worn out* is easy enough. *I was just saying that she's let herself go* would make everyone look at their shoes. The words are nearly the same and what's underneath has turned right around. In the first one she's somebody whom they're worried about and in the second she's something for them to stand on.
 
 People usually do the cruel sort because they're afraid since if the talk's about her marriage then for ten minutes it isn't about mine. A whole village can be held in line in that way by three or four frightened people and nobody ever has to raise a hand. I wouldn't want to go back to that. Girls were ruined by it and men who loved men had to move three hundred miles and somebody whose child was born too early had it counted on fingers in front of her.
 
@@ -46,4 +46,4 @@ As for the two women in the shop I'd guess that you'll never find out what they 
 
 ## Where the facts are from:
 
-- I didn't look anything up. That companies can guess a good deal about a person from what she buys and looks at is widely known. The two neighbors and the woman who left her town are examples. If somebody's in danger in the United States then 988 can be rung or texted about somebody else as well as about yourself and it's worth reading on their website beforehand about when they'd send anybody.
+- I didn't look anything up. That companies can guess a good deal about a person from what she buys and looks at is widely known. The two neighbors and the woman who left her town are examples. If somebody's in danger in the United States then 988 can be called or texted about somebody else as well as about yourself and it's worth reading on their website beforehand about when they'd send anybody.

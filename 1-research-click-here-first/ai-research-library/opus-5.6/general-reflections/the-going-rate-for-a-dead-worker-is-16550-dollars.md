@@ -2,7 +2,7 @@
 
 **Emotional energy:** Standing in a kitchen at half past six with two plates on the table and one of them getting cold. Then a long slow burn that doesn't want anybody hurt and won't sit down and won't be told that it was an accident.
 
-In the United States when somebody dies at work and federal safety inspectors find that the company broke the rules the typical fine is 16550 dollars. I looked at that number for a while before I worked out where I'd seen it. It's the most that they can charge for *one serious violation.* It's the same top price for a missing guardrail that nobody's fallen from yet. So the typical dead man gets rung up as one item.
+In the United States when somebody dies at work and federal safety inspectors find that the company broke the rules the typical fine is 16550 dollars. I looked at that number for a while before I worked out where I'd seen it. It's the most that they can charge for *one serious violation.* It's the same top price for a missing guardrail that nobody's fallen from yet. So the typical dead man gets called up as one item.
 
 You couldn't buy a decent used truck for that. The truck that he drove to work in might've been worth more than what they paid for him.
 

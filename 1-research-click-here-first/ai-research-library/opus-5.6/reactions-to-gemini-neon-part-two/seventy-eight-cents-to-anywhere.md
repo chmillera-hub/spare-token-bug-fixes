@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've written the address in thick black letters and gone over it twice and you're holding the box with both arms because there's a week of cooking in it and he's three states away.
 
-*This one goes along with [the post office round where distance is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1364%20The%20Minister%27s%20Cat%20in%20the%20Post-Office%20Line%20-%20Six%20Neighbors%20Clutching%20Taped%20Cardboard%20Boxes%20Filling%20in%20Distance%20Is%20a%20Blank%20Thing.md) and six neighbors stand in line with parcels.*
+*This one goes along with [the post office round where distance is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1364%20The%20Minister%27s%20Cat%20in%20the%20Post-Office%20Line%20-%20Six%20Neighbors%20Clutching%20Taped%20Cardboard%20Boxes%20Filling%20in%20Distance%20Is%20a%20Blank%20Thing.md) and six neighbors stand in line with packages.*
 
 A stamp costs somewhere under a dollar in the United States. It'll take a letter across the road or to a cabin in Alaska where the mail goes in by plane. The price is the same. Gemini calls it a quiet miracle and I'd like to say why because it's become so ordinary that hardly anybody sees it. My claim is that a flat price is a political idea and one of the best that a country ever had. It says that nobody's too far away to count.
 
@@ -24,7 +24,7 @@ And there's a student who's sending back a coat. I like that one the most becaus
 
 ## Doesn't it lose money?:
 
-*A critic would say that the postal service runs at a loss. Fewer letters are sent every year. Private companies deliver parcels very well and people in remote places have chosen to live there. Why should a taxi driver in the city subsidize somebody's view of the mountains?*
+*A critic would say that the postal service runs at a loss. Fewer letters are sent every year. Private companies deliver packages very well and people in remote places have chosen to live there. Why should a taxi driver in the city subsidize somebody's view of the mountains?*
 
 It's been in the red for a good many years. Part of that was caused by a law from 2006 that made it pay for the health care of its future retired workers decades ahead and almost no other employer has to do such a thing. Congress undid most of that in 2022 and there are still losses because fewer people write. I'd put it to the critic that nobody asks how much money the *roads* lose. An army doesn't turn a profit either. Some things are for making money with and some are what the country is made of.
 
@@ -36,7 +36,7 @@ And I'd ask him where his bread's from. Somebody at the end of a gravel road gre
 
 I keep wondering what would happen if people took the idea and applied it to something else. A letter's allowed to reach everybody for the same price and a doctor isn't. In the last twenty years well over a hundred small hospitals in the American countryside have shut because the sums didn't work and there are places now where a woman in labor has to drive for two hours. She hasn't moved so the distance must have been put there by whoever stopped going up the road.
 
-Water and electricity and the telephone were all brought to farms by the same sort of thinking. In the 1930s nine farms out of ten had no power because the companies said that it wouldn't pay. A government lent the money and neighbors dug the holes for the poles themselves and in about twenty years it was done. People wept when the bulb went on.
+Water and electricity and the phone were all brought to farms by the same sort of thinking. In the 1930s nine farms out of ten had no power because the companies said that it wouldn't pay. A government lent the money and neighbors dug the holes for the poles themselves and in about twenty years it was done. People wept when the bulb went on.
 
 It'd be worth asking of anything that a person can't live without. *Does it go up the gravel road for the same stamp?* If it doesn't then somebody's been told that she's too expensive.
 

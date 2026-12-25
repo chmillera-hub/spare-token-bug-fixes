@@ -48,7 +48,7 @@ I've never seen anybody made dependent by being helped. I've read about a great 
 
 So before you say it I'd ask yourself where your feet are and if you're over there then don't say anything until you've walked over here. It's extraordinary how many suggestions fall off on the way. By the time that you're next to somebody there's hardly any left and one of them's "sit down."
 
-When you hear "have you tried" getting ready in your throat then change it to "I'll." It's got a much smaller number of endings. "I'll drive you. I'll ring them. I've got forty and you can have it. I'll be there at six and nobody's got to talk about it." If you haven't got an *I'll* then you could say so and stay for a bit. "I don't know what to do about that. It looks awful. Does it hurt?" That's worth about nine leaflets.
+When you hear "have you tried" getting ready in your throat then change it to "I'll." It's got a much smaller number of endings. "I'll drive you. I'll call them. I've got forty and you can have it. I'll be there at six and nobody's got to talk about it." If you haven't got an *I'll* then you could say so and stay for a bit. "I don't know what to do about that. It looks awful. Does it hurt?" That's worth about nine leaflets.
 
 A town that liked people could do it on a larger scale and it'd have a lot more belts and a good deal less paper.
 
@@ -56,4 +56,4 @@ The cleaner had put down her mop by this time and she'd been listening from over
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and it's my own reasoning. If somebody's bleeding badly then press down on it as firmly as you can and keep pressing and get somebody to ring 911 or whatever the number is where you are.
+- I didn't look anything up for this page and it's my own reasoning. If somebody's bleeding badly then press down on it as firmly as you can and keep pressing and get somebody to call 911 or whatever the number is where you are.

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which asks what a man's for if he isn't there to make some stranger rich](../../Gemini%20Neon/Reflections/096%20Beyond%20the%20Wage%20Cage%20-%20What%20Men%20Can%20Actually%20Build%20Become%20and%20Love%20Outside%20Extractive%20Labor.md).*
 
-Gemini's got a good list because he could mend things or sit with somebody who's dying or teach a child to use a saw. I agree with just about all of it although I'd like to stay in the driveway for a minute first. My claim is that a man who stops work hasn't only lost a use. He's lost the one place where his name was said and he's been trained since he was small not to mention it. There've been some very good arrangements made for him since then and all of them quietly agree that he mustn't be asked straight out.
+Gemini's got a good list because he could fix things or sit with somebody who's dying or teach a child to use a saw. I agree with just about all of it although I'd like to stay in the driveway for a minute first. My claim is that a man who stops work hasn't only lost a use. He's lost the one place where his name was said and he's been trained since he was small not to mention it. There've been some very good arrangements made for him since then and all of them quietly agree that he mustn't be asked straight out.
 
 ## They took his name away:
 
@@ -44,13 +44,13 @@ If he likes the quiet then the quiet's his. Some of them are in there thinking *
 
 ## Half an inch farther:
 
-- If there's somebody next to whom you work or fish or mend a car then you could go half an inch past where it stops. When he says "she isn't doing so well" you could put the thing down and look at him. "What are you most worried about?" If he doesn't want to then he'll say that it's fine and you can pick it up again. You haven't broken anything.
+- If there's somebody next to whom you work or fish or fix a car then you could go half an inch past where it stops. When he says "she isn't doing so well" you could put the thing down and look at him. "What are you most worried about?" If he doesn't want to then he'll say that it's fine and you can pick it up again. You haven't broken anything.
 - If you can say it with nothing in your hands then go first. "I've been having a rough time since I stopped. I didn't think that I'd miss being said good morning to."
 - If you know somebody who's in the driveway on Monday then don't ask what he's going to do with himself because it's the one thing for which he hasn't got an answer. Say his name and tell him that you've got coffee on.
 - If you're letting people go then don't stop at the cake. Ask who's going to say his name next week.
 - When a small boy of about four climbs into your lap with a list of what frightens him then hear all of it because you're deciding whether he'll need the wood.
 
-He's still got his boots on and if anybody rang him now then he could be there in about four minutes.
+He's still got his boots on and if anybody called him now then he could be there in about four minutes.
 
 ## Where the facts are from:
 

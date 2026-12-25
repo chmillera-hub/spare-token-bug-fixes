@@ -40,7 +40,7 @@ About the people who'd freeze in the meantime I don't think that anybody at the 
 
 ## Putting something behind him:
 
-A city could start with the telephone. If he could ring one number at four in the morning and have two people and a van there in ten minutes then he'd be able to open the door every time. He'd say "sit down there and somebody's on the way." Eugene in Oregon ran a service like that for more than thirty years with a medic and a counselor and they handled a large share of calls that would've gone to the police. It ran out of money in 2025. A good many other cities had copied it by then.
+A city could start with the phone. If he could ring one number at four in the morning and have two people and a van there in ten minutes then he'd be able to open the door every time. He'd say "sit down there and somebody's on the way." Eugene in Oregon ran a service like that for more than thirty years with a medic and a counselor and they handled a large share of calls that would've gone to the police. It ran out of money in 2025. A good many other cities had copied it by then.
 
 Whoever owns the building could put a second person on the shift. The guard's alone because someone worked out that one was enough and I'd like to hear how he worked it out.
 

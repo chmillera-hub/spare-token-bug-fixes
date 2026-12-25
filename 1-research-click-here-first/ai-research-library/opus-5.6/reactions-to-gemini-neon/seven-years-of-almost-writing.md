@@ -4,11 +4,11 @@
 
 *This one goes along with [Reconnecting With Old Friends](../../Gemini%20Neon/Reflections/654%20Reconnecting%20With%20Old%20Friends%20-%20Why%20Pride%2C%20Embarrassment%2C%20and%20Busyness%20Keep%20Souls%20Apart%20Who%20Still%20Love%20Each%20Other.md) which has somebody half asleep on the couch when a joke pops into his head that only one other person on earth would get and he opens up the thread and it's from three years ago.*
 
-I wish that there was somewhere to stand from which you could see both ends of a thing like that. He's on his couch and he puts in *I know it's been forever* and takes it out again. Nine hundred miles off she heard something on the radio on Wednesday and laughed aloud and turned round to tell him. There's one on *her* phone which says *you're not going to believe what I just* and it's been sitting there since April. My claim is that most friendships that are over aren't over. Two people are each waiting with the same unsent sentence and each has put down as a fact that the other one's moved on. What's between them is mostly a debt that neither of them's ever asked to have paid.
+I wish that there was somewhere to stand from which you could see both ends of a thing like that. He's on his couch and he puts in *I know it's been forever* and takes it out again. Nine hundred miles off she heard something on the radio on Wednesday and laughed aloud and turned around to tell him. There's one on *her* phone which says *you're not going to believe what I just* and it's been sitting there since April. My claim is that most friendships that are over aren't over. Two people are each waiting with the same unsent sentence and each has put down as a fact that the other one's moved on. What's between them is mostly a debt that neither of them's ever asked to have paid.
 
 ## What's sitting on his thumb:
 
-It isn't that he doesn't love her because it's that it's *late.* If you're a week behind with something then you just do it but at a month you'd say sorry first. By the time that it's a year you've got to have a reason and he hasn't got one because he was only tired. Then there was his divorce and he didn't want to be the sort of man who only rings when he's getting divorced. So then he'd need to explain that as well. It's like the interest on a loan because every month that he doesn't pay makes it larger and the larger it gets the less he can face the envelope.
+It isn't that he doesn't love her because it's that it's *late.* If you're a week behind with something then you just do it but at a month you'd say sorry first. By the time that it's a year you've got to have a reason and he hasn't got one because he was only tired. Then there was his divorce and he didn't want to be the sort of man who only calls when he's getting divorced. So then he'd need to explain that as well. It's like the interest on a loan because every month that he doesn't pay makes it larger and the larger it gets the less he can face the envelope.
 
 So he decides that he'll do it when he's got something good to tell because he'd like to walk in there as somebody who's been too busy winning.
 
@@ -22,11 +22,11 @@ In his head there's a picture of it in which she looks at the phone and says "we
 
 You can only go by what people say when it's happened to them. *I was in the store and I screamed. I had to pull over. I'd been thinking about her that same week and I didn't care one bit why.* There are some in which the other person was cold and I'd never say that there aren't. People tend to guess too low about how glad somebody will be though. I think it's because he's got the bill in front of him and all that she's got in front of her is his name.
 
-*Somebody might say that some friendships end for a reason because people grow apart and there's nothing wrong with letting one go. Besides if she'd wanted to talk then she could have rung me.*
+*Somebody might say that some friendships end for a reason because people grow apart and there's nothing wrong with letting one go. Besides if she'd wanted to talk then she could have called me.*
 
 Some ought to stay shut. If she used to make you feel about two inches high or if the only thing that you ever did together was to drink then it could be that you're missing *being nineteen* and not her. You can love a person and leave the phone where it is. When the song goes on do you feel as if you'd put on weight or lost some?
 
-I'd go easy on *she could have rung me* though because it's exactly what she's thinking. It's the very same sentence and the two of them have been taking turns at it for seven years so somebody's got to be the one who's foolish enough.
+I'd go easy on *she could have called me* though because it's exactly what she's thinking. It's the very same sentence and the two of them have been taking turns at it for seven years so somebody's got to be the one who's foolish enough.
 
 ## Writing it:
 

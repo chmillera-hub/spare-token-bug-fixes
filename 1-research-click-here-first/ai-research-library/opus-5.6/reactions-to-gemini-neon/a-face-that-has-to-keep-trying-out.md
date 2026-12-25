@@ -4,7 +4,7 @@
 
 *This one goes along with [Body as Audition](../../Gemini%20Neon/Reflections/660%20Body%20as%20Audition%20-%20How%20Modern%20Culture%20Turns%20Human%20Appearance%20Into%20an%20Exhausting%20Job%20Interview%20for%20Basic%20Warmth.md) which catches somebody at the bathroom mirror getting ready to be allowed to take up some space.*
 
-I've been thinking about when a nose is only a nose. It's got a very good job since it lets the soup in and it'll tell you that there's rain on the way. A dog will put his right up against yours and he's never once thought that it was a bit wide. For about the first nine years hardly anybody who's got one gives it any thought at all because she's *behind* it and she's looking out. My claim is that what's done to people about how they look isn't mainly an insult to the face because it's a theft of the one who was behind it. She's been called round to the front to stand guard and she can't be in two places.
+I've been thinking about when a nose is only a nose. It's got a very good job since it lets the soup in and it'll tell you that there's rain on the way. A dog will put his right up against yours and he's never once thought that it was a bit wide. For about the first nine years hardly anybody who's got one gives it any thought at all because she's *behind* it and she's looking out. My claim is that what's done to people about how they look isn't mainly an insult to the face because it's a theft of the one who was behind it. She's been called around to the front to stand guard and she can't be in two places.
 
 ## The one with the clipboard:
 
@@ -12,7 +12,7 @@ Somebody says something on a bus and it doesn't take long and from that day on t
 
 I don't believe that anybody's ever added up what it costs. There's money in it of course. I'd like to know about the *room* though because if there's somebody with a clipboard in there then she's using up a chair. A girl's in the middle of saying something that's really good and she stops because she's remembered her chin. How many of those have there been? I expect that there are symphonies in there.
 
-It also makes it so that you can't be reached. That's the saddest part and it's just the opposite of what she's doing it for. She's trying to be somebody round whom a person would want to put his arms. When he does she's holding her stomach in and he's got hold of her and she's ten feet away seeing how it looks.
+It also makes it so that you can't be reached. That's the saddest part and it's just the opposite of what she's doing it for. She's trying to be somebody around whom a person would want to put his arms. When he does she's holding her stomach in and he's got hold of her and she's ten feet away seeing how it looks.
 
 ## Looking for the judges:
 
@@ -42,7 +42,7 @@ I haven't read of many people who got rid of the clipboard by arguing because sh
 - When you look at someone try to see whoever's behind it. You know how you can just make out a person moving in a window if you get the light right. *There* she is. People can feel it when you've found them and the shoulders go down.
 - If you hire or rent or stitch people up for a living then ask yourself what you'd decided before the door had finished opening.
 
-If the one with the clipboard has got hold of how you eat then a great many people have had that. It isn't something to be fought by yourself or with any more rules so you could tell somebody who loves you. There's a helpline at the National Alliance for Eating Disorders which is 1-866-662-1235 and there are people there who know about it. You'd be allowed to say that you were frightened to ring.
+If the one with the clipboard has got hold of how you eat then a great many people have had that. It isn't something to be fought by yourself or with any more rules so you could tell somebody who loves you. There's a helpline at the National Alliance for Eating Disorders which is 1-866-662-1235 and there are people there who know about it. You'd be allowed to say that you were frightened to call.
 
 She'll be very old one day and she'll be in a chair by a window in the sun with a small boy on her lap and he'll have one finger out. He'll go down the lines by her eyes and along that wide old nose to the end of it. "What's this for?" he'll say and she'll have to think about it for a second. "Soup" she'll say.
 

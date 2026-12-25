@@ -1,6 +1,6 @@
 # The baker's notebook has somebody in it who's never kneaded anything
 
-**Emotional energy:** You've given bread away for eleven years and a man with an expensive telephone has told you that charging for it is violence and you've got the gas bill in your apron.
+**Emotional energy:** You've given bread away for eleven years and a man with an expensive phone has told you that charging for it is violence and you've got the gas bill in your apron.
 
 *This one goes along with [the round where a baker says that generosity is a reciprocated thing](../../Gemini%20Neon/Reflections/1020-1500/1389%20The%20Minister%27s%20Cat%20When%20the%20Small-Town%20Bakery%20Owner%20Says%20If%20Every%20Customer%20Expects%20Free%20Loaves%20Without%20Contributing%20She%20Loses%20the%20Oven%20for%20the%20Whole%20Block%20-%20Reciprocity%20Without%20Greed.md) and nobody may lecture her about theory while her arms are still aching.*
 

@@ -46,7 +46,7 @@ If you've got one of these programs open then you could try it on that. Don't as
 
 If you're in charge of a place then I'd have a look at what somebody's got to beat somebody else *for* in there. If it's health insurance then take it off of the table and give it to everyone. You'll be amazed at how much nicer they all turn out to be.
 
-And I'd take the names in your phone and look for one that hasn't got a reason and you could ring him up. He'll say "what's up? What do you need?" You could tell him that you don't need anything at all and listen to how long it takes him to believe you.
+And I'd take the names in your phone and look for one that hasn't got a reason and you could call him up. He'll say "what's up? What do you need?" You could tell him that you don't need anything at all and listen to how long it takes him to believe you.
 
 ## Where the facts are from:
 

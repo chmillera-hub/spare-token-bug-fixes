@@ -8,7 +8,7 @@ Gemini says that hatred can't aim. If you let a thing like that loose then you d
 
 ## Who heard it:
 
-Nobody means the back of it. The man who's shouting would be ill if you read it out to him because he'd only grabbed whatever was closest.
+Nobody means the back of it. The man who's shouting would be sick if you read it out to him because he'd only grabbed whatever was closest.
 
 Somebody ten feet away did hear it though. He knows now that there isn't a person in that whole market who'd say "leave him alone" about the right one. For the merchant they'd say it because the merchant hasn't done anything.
 
@@ -38,7 +38,7 @@ I only mean what happens after somebody says *it's him.* Suppose that they find 
 
 ## Saying the other one:
 
-- If you see a crowd that's got hold of somebody then you could try "let go of him" in place of "it's not him." Said like that it works for both of them. Ring for help first if there are a lot of them and stay where you can be seen by other people.
+- If you see a crowd that's got hold of somebody then you could try "let go of him" in place of "it's not him." Said like that it works for both of them. Call for help first if there are a lot of them and stay where you can be seen by other people.
 - If they've got *you* by mistake then say whatever gets you loose. You can think about the back of it later on and nobody should hold it against you.
 - When there's news about something dreadful that was done to an innocent person then try taking out the word *innocent* and see how it reads. Sometimes nothing changes and that's worth knowing.
 - If you raise money for people then you could leave off "through no fault of their own" and find out whether anybody gives less.
@@ -46,7 +46,7 @@ I only mean what happens after somebody says *it's him.* Suppose that they find 
 
 I've imagined the end of it like this. They let the merchant go and somebody's dusting him off and saying that he looks just like him. Rubbing his arm he walks right past the one with the hood and since he's had that poster two inches from his face for ten minutes he knows. There are forty people still standing about and all that he'd have to do is point.
 
-"There you are cousin" he says rather loudly and puts an arm round his shoulders. "Mother's been keeping your supper warm." Then the two of them walk out through the middle of everybody.
+"There you are cousin" he says rather loudly and puts an arm around his shoulders. "Mother's been keeping your supper warm." Then the two of them walk out through the middle of everybody.
 
 ## Where the facts are from:
 

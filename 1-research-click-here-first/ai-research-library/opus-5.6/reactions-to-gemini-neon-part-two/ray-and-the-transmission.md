@@ -4,7 +4,7 @@
 
 *This one goes along with [the round where a retired welder says that real closeness is a side-by-side thing](../../Gemini%20Neon/Reflections/1020-1500/1345%20The%20Minister%27s%20Cat%20When%20the%20Retired%20Welder%20Says%20Talking%20About%20My%20Feelings%20for%20Two%20Hours%20Doesn%27t%20Heal%20Me%20-%20Fixing%20Something%20Together%20Does%20-%20Honoring%20Shoulder-to-Shoulder%20Friendship%20Without%20Shaming%20Quiet%20Men.md) and Gemini promised not to fix him.*
 
-He's sixty-four and he built bridges. When his friend Ray had cancer then he turned up at half past five every morning with a thermos of soup. The two of them have spent thirty-five years fishing and mending a truck and watching rain on a tin roof. For about twenty years the magazines have been telling him that he's emotionally stunted since they don't sit across a table and name things. I'd argue that he knows a good deal about love and I'd also argue for somebody whom he didn't mention. There are people for whom the truck will never be enough and both kinds are usually told that they're doing it wrong.
+He's sixty-four and he built bridges. When his friend Ray had cancer then he turned up at half past five every morning with a thermos of soup. The two of them have spent thirty-five years fishing and fixing a truck and watching rain on a tin roof. For about twenty years the magazines have been telling him that he's emotionally stunted since they don't sit across a table and name things. I'd argue that he knows a good deal about love and I'd also argue for somebody whom he didn't mention. There are people for whom the truck will never be enough and both kinds are usually told that they're doing it wrong.
 
 ## What the welder's got:
 

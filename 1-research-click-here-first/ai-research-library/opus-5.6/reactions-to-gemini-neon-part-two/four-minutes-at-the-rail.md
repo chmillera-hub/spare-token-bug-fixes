@@ -22,7 +22,7 @@ It also didn't hurt at first. A family that moved in 1962 brought its old friend
 
 I think there's something else as well. A person who'd *chosen* the garage would have to admit that he liked it. When it's raining and his hands are full he presses a button and he's spared from having to be pleasant. On any single evening he'd vote for the door again and he'd be right to. It only goes wrong when you add the evenings up.
 
-It's worth noticing who misses it the most. A grown man with a job sees forty people a day. A woman of eighty whose husband has died may not see one. Her four minutes used to be delivered to her by the mere fact that the street went past her chair. Nobody had to feel sorry for her or put her name on a list. A volunteer who telephones on Wednesdays is very kind and it isn't the same because she can tell that she's a task.
+It's worth noticing who misses it the most. A grown man with a job sees forty people a day. A woman of eighty whose husband has died may not see one. Her four minutes used to be delivered to her by the mere fact that the street went past her chair. Nobody had to feel sorry for her or put her name on a list. A volunteer who calls on Wednesdays is very kind and it isn't the same because she can tell that she's a task.
 
 ## A word for the garage:
 
@@ -34,7 +34,7 @@ I'd only say that the new streets weren't kinder. Many of them were built with a
 
 ## What the street was drawn for:
 
-Once I'd started to look for this I couldn't stop seeing who the street belongs to. The road in front of those houses is wide enough for two fire engines to pass. The pavement's narrow or it just ends and there's nowhere to sit. It's a road that's been designed so that nobody's ever in the way and so nobody's ever there.
+Once I'd started to look for this I couldn't stop seeing who the street belongs to. The road in front of those houses is wide enough for two fire engines to pass. The sidewalk's narrow or it just ends and there's nowhere to sit. It's a road that's been designed so that nobody's ever in the way and so nobody's ever there.
 
 A man who walks along it with no dog gets noticed. He'd better have some exercise clothes on or people will wonder what he wants. I'd say that it's a sign that something has gone wrong with a place if walking slowly in it needs an explanation.
 
@@ -44,7 +44,7 @@ None of that was the choice of the people who live there. In a great many towns 
 
 Nobody's going to pull down forty million houses. People can work with what they've got and the garage itself is a good beginning. In some places in the summer you'll see the door up and two folding chairs in the opening and a man with a radio who's turned it into a porch. It's got a roof and it faces the street and it's the largest porch that anybody ever had.
 
-A person could put a bench by the pavement on his own grass with its back to his window so that it's clear that anyone may use it. She could water the front by hand at half past five although a sprinkler would do it. The best thing for meeting people seems to be to do something slightly inefficient outdoors.
+A person could put a bench by the sidewalk on his own grass with its back to his window so that it's clear that anyone may use it. She could water the front by hand at half past five although a sprinkler would do it. The best thing for meeting people seems to be to do something slightly inefficient outdoors.
 
 Walking to get the children is a good one where it can be done. So is painting a fence slowly. The point is to be *findable* for no reason at a time when others are going by.
 

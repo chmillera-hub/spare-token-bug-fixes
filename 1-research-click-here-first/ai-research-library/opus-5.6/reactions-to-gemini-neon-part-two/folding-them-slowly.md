@@ -26,7 +26,7 @@ The young man who washes dishes says that dignity is *unhurried.* All day somebo
 
 I'd like people who design jobs to think about that sentence. Being rushed tells a person that his time belongs to somebody else and that there's something the matter with him because he hasn't got enough of it. An hour in which nobody's allowed to say *hurry up* gives him back to himself. It's worth noticing that he had to go to a laundromat to find one.
 
-The old tailor says *mended.* He's pressing a frayed collar flat with his palms. A shop would call that shirt finished. The tailor can see that there are ten years left in it so he turns the collar and sews it down with the good side out and nobody will ever know. I'd guess that he handles a shirt in the way that he'd like people to be handled because something can be worn through at the edge and still be entirely worth the trouble.
+The old tailor says *fixed.* He's pressing a frayed collar flat with his palms. A shop would call that shirt finished. The tailor can see that there are ten years left in it so he turns the collar and sews it down with the good side out and nobody will ever know. I'd guess that he handles a shirt in the way that he'd like people to be handled because something can be worn through at the edge and still be entirely worth the trouble.
 
 ## The widower's small load:
 
@@ -42,7 +42,7 @@ That may be another meaning of the word altogether. *Someone's taken the other e
 
 I'd bow to those survivors. Several of them also wrote about washing without any soap in cold dirty water every morning because it was a way of refusing to agree with the guards. So they'd have understood the aide very well because she's saying the same thing with better plumbing. They did it at a dreadful cost and I don't think that any of them would say that other people should be made to pay the same price in order to prove a point.
 
-And the proud and spotless are proving her right as well. Look at what it takes them. They carry forty pounds of washing down three flights and along a wet pavement at eleven at night and wait and carry it back. Being clean costs a rich person the lifting of a lid. The pride is magnificent and nobody ought to have to be magnificent about socks.
+And the proud and spotless are proving her right as well. Look at what it takes them. They carry forty pounds of washing down three flights and along a wet sidewalk at eleven at night and wait and carry it back. Being clean costs a rich person the lifting of a lid. The pride is magnificent and nobody ought to have to be magnificent about socks.
 
 The teenager with the ripped jacket and the man who cleans buses all night were there as well. Six people who'd never meet in the daytime were passing each other quarters because everybody's machine eats one now and then. I'd call that a seventh meaning for the word. A person has dignity in a room where he can say *I'm a quarter short* and it's no more than a remark about quarters.
 
@@ -50,7 +50,7 @@ The teenager with the ripped jacket and the man who cleans buses all night were 
 
 Some towns have put showers and washing machines into old buses and drive them to where people are. In Australia two young men started doing it with a van and it spread to hundreds of places. They found that the hour while the machine ran was what brought people back because there were two chairs beside the van and somebody was sitting in the other one.
 
-Schools have put a washer in a cupboard and found that some children who'd been staying home began to turn up. The children had told everyone that they were ill because they were ashamed of their clothes.
+Schools have put a washer in a cupboard and found that some children who'd been staying home began to turn up. The children had told everyone that they were sick because they were ashamed of their clothes.
 
 Landlords could be required to provide a machine for each so many apartments. Employers who make people wear a uniform could wash it. Anyone who's got a dryer and a neighbor who hasn't could say "I'm doing a half load tonight and it's silly to waste it."
 

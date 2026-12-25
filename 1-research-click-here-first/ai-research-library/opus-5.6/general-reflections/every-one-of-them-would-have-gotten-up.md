@@ -14,7 +14,7 @@ It's got three hundred people in it and I made every one of them kind. I'd like 
 
 The only thing that's wrong is what they know. A hundred and eighteen of them start out believing that there's nobody and they're mistaken about it. About once a year each person has a night that's too much to get through alone. If he thinks that he's got somebody then he'll nearly always call. If he thinks that he hasn't then he'll try it anyhow about two times in a hundred since people do sometimes get desperate enough to dial a number.
 
-When somebody does call then the other one gets up and there are *two* people who've found something out. There's the one who called and he knows now that there's somebody. And there's the one who got the call because if a man rings you up in the middle of the night then you've been told something about what you are to him.
+When somebody does call then the other one gets up and there are *two* people who've found something out. There's the one who called and he knows now that there's somebody. And there's the one who got the call because if a man calls you up in the middle of the night then you've been told something about what you are to him.
 
 And it fades. I had to put that in since it'd be a fairy tale without it. People move away and they get a new job and they die and there's a year when you don't get around to it. So I had what you know wear out after about a year and a half.
 

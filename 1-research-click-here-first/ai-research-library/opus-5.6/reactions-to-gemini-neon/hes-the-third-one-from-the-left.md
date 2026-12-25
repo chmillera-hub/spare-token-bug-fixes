@@ -14,7 +14,7 @@ You've probably seen it because it's used whenever somebody needs a picture for 
 
 None of them was in a breadline because there'd been a *flood.* The river had taken a large part of the city and those people were waiting for water and food and medicine since their houses were under it. Some of them will have had jobs and they'd had a kitchen on Tuesday. So the third man from the left has been standing there for nearly ninety years and he's been the wrong thing the whole time.
 
-## Following it round:
+## Following it around:
 
 I tried to go along with that picture and see who'd touched it.
 

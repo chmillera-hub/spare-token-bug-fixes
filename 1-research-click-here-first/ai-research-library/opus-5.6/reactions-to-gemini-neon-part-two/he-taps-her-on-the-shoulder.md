@@ -34,7 +34,7 @@ The same argument gets made about the second person in the cab of a train and th
 
 I'd let the company have its detector. If I were kneeling on that rail then I'd want the machine and the man. They go wrong in different ways because a sensor can't tell that the welder's hands have started to shake and that he's been on for eleven hours and ought to stop. The partner can and he'll say "that'll do. Let's get some of that chili." If the company was only thinking of safety then it'd be adding things. When it's swapping one for the other it's thinking about something else.
 
-A tap has to be believed as well. If the welder thought that his partner might be playing a joke then he'd look round to check and he'd lose the weld. He's got to drop everything and roll clear on nothing more than a hand. People can only do that for somebody who's never once wasted it. So the man with the lantern doesn't tap for anything small and that's another part of the job which nobody's written down.
+A tap has to be believed as well. If the welder thought that his partner might be playing a joke then he'd look around to check and he'd lose the weld. He's got to drop everything and roll clear on nothing more than a hand. People can only do that for somebody who's never once wasted it. So the man with the lantern doesn't tap for anything small and that's another part of the job which nobody's written down.
 
 ## The switch that makes no noise:
 

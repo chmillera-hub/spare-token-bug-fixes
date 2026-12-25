@@ -24,7 +24,7 @@ It takes for granted that she knew. It's always the one who's standing here with
 
 People will beat that girl for thirty years. If they saw somebody doing it to a real one on the street then they'd call for help.
 
-When I look at regret I don't think that it's there to punish anybody. It hurts because it's got something in its hand. It's a piece of information that got there late. *That mattered to you.* If she's thinking about the boats after all of this time then there's something about boats. If it's that she never told her brother that she was sorry then there's a telephone. It only turns to poison if nobody ever takes the thing out of its hand. It'll just keep standing there and knocking.
+When I look at regret I don't think that it's there to punish anybody. It hurts because it's got something in its hand. It's a piece of information that got there late. *That mattered to you.* If she's thinking about the boats after all of this time then there's something about boats. If it's that she never told her brother that she was sorry then there's a phone. It only turns to poison if nobody ever takes the thing out of its hand. It'll just keep standing there and knocking.
 
 ## Whose choice was it:
 

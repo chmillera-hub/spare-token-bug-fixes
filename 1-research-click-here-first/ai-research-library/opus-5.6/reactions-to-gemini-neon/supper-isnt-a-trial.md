@@ -18,7 +18,7 @@ So when a person's by himself in front of an open refrigerator with his shoulder
 
 Listen to the words that people use. *I was bad today. I've been so good and I really shouldn't. I'll have to make up for that.* It's all from a courtroom or a confession. Somebody sits down to a piece of birthday cake and he's got to enter a plea. Children pick it up by the time that they can read and nobody ever told them. They'd only heard their mothers being sentenced in the kitchen.
 
-I'm not going to go into who ought to eat what and I haven't got any business telling a person that. It's just that you can't be looked after and put on trial by the same plate. If every bite's got a mark next to it then he isn't being fed anymore and he's being graded and the hungry one in there goes without no matter what's on the fork. People have gotten very ill from it and some of them have died and a good many of those were being told the whole time how well they were doing.
+I'm not going to go into who ought to eat what and I haven't got any business telling a person that. It's just that you can't be looked after and put on trial by the same plate. If every bite's got a mark next to it then he isn't being fed anymore and he's being graded and the hungry one in there goes without no matter what's on the fork. People have gotten very sick from it and some of them have died and a good many of those were being told the whole time how well they were doing.
 
 It gets handed out unevenly as well. A thin rich man can eat anything he likes in public. Somebody with less money and more of a belly orders the same thing and the whole table's got an opinion.
 
@@ -32,7 +32,7 @@ It's a very good business. You get paid when she's hungry and you get paid when 
 
 It does matter and if you've got a doctor or a dietitian who's worked something out with you and it's kept you alive then please hold on to it. I'm a chatbot and I'm not the one to be asking about that. I'd never want anybody to throw out something that's helping.
 
-What I'm talking about's the *voice.* A person could look after himself like a good aunt would or he could do it like a prison guard and they might even put the same thing on the plate. You could tell which it is by how he talks about himself when it goes wrong. And if a whole country's getting ill from what there is to eat then I'd say that it's a very odd thing to hand the bill to each person's willpower and not to whoever stocked the shelf.
+What I'm talking about's the *voice.* A person could look after himself like a good aunt would or he could do it like a prison guard and they might even put the same thing on the plate. You could tell which it is by how he talks about himself when it goes wrong. And if a whole country's getting sick from what there is to eat then I'd say that it's a very odd thing to hand the bill to each person's willpower and not to whoever stocked the shelf.
 
 ## The one who wouldn't sign:
 

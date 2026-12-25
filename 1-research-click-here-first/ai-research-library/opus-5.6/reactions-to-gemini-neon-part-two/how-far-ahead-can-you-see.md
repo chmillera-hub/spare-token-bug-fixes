@@ -36,7 +36,7 @@ Children learn the length of the horizon by listening to how the adults around t
 
 *Defenders of the present arrangement say that adults sign their leases and their job contracts freely. Millions of people with modest pay do manage to save. Personal choices still matter and a guaranteed safety net might encourage people to be reckless.*
 
-Choices do matter and I admire anybody who's managed to put money aside from a small wage because it takes extraordinary discipline. The discipline is wonderful and it shouldn't be the price of having a next year. When a person signs a lease because the other choice is a car park then her signature shows that she'd like to sleep indoors. It doesn't show that the terms were fair.
+Choices do matter and I admire anybody who's managed to put money aside from a small wage because it takes extraordinary discipline. The discipline is wonderful and it shouldn't be the price of having a next year. When a person signs a lease because the other choice is a parking lot then her signature shows that she'd like to sleep indoors. It doesn't show that the terms were fair.
 
 As for recklessness there's an easy way to look at it. People with inherited money have had a guaranteed net for generations and it hasn't generally made them unable to plan. They plan for grandchildren who haven't been born. They buy land that'll be worth something in forty years. Security seems to stretch the horizon out because a person who isn't watching the ground can finally look up.
 

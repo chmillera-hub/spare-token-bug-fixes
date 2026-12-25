@@ -34,7 +34,7 @@ The barber cut the sequence in one place. He's got a rule that interviews are fr
 
 *Somebody may object that this makes people passive. A man should want to stand on his own feet. If you tell everyone that being looked after is dignity then who's going to get up and do the looking after?*
 
-The apprentice answers that better than I can. He says that dignity is spinning the chair round and seeing somebody's chin go up by two inches. The apprentice is the one who's doing it and he's getting as much out of it as the man in the chair. I don't think that there are two sorts of people because that boy will be under a towel himself in sixty years and he'd better hope that he's trained somebody.
+The apprentice answers that better than I can. He says that dignity is spinning the chair around and seeing somebody's chin go up by two inches. The apprentice is the one who's doing it and he's getting as much out of it as the man in the chair. I don't think that there are two sorts of people because that boy will be under a towel himself in sixty years and he'd better hope that he's trained somebody.
 
 I'd add that standing on your feet's a very fine thing if your feet work and there's a floor.
 

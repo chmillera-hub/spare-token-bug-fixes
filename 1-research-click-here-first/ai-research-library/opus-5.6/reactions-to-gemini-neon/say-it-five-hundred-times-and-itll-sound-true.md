@@ -46,7 +46,7 @@ If I can't tell you the best thing that somebody could say against me then I don
 
 If I ever catch myself saying that everybody knows something then I'd like somebody to throw a shoe.
 
-I wouldn't want five hundred pages that all say yes but I'd want there to be a few in there which got it wrong and said so. If you've gone that far down a road and never had to turn round once then you weren't looking at the road.
+I wouldn't want five hundred pages that all say yes but I'd want there to be a few in there which got it wrong and said so. If you've gone that far down a road and never had to turn around once then you weren't looking at the road.
 
 *Somebody might say that it isn't* complicated. *Feed people. You don't need a study. You're going to talk yourself out of the one thing that you were right about.*
 

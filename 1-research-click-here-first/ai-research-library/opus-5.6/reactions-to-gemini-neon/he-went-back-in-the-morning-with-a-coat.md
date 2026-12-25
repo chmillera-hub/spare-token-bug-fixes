@@ -26,7 +26,7 @@ What makes that dangerous is that it can be repeated. If feeling bad is the pric
 
 So he gets up at six and takes his good brown coat down from the hook. He drives around asking for a man with a cough and nobody'll tell him anything because he's still got the uniform pants on. In a big town I don't think that he finds him. What he finds is somebody else in the doorway of a shoe store with two sweatshirts on. "This was for another fella" he says. "I'm another fella" says the man.
 
-As a picture that's very good and it'd be easy to stop there because he'd feel better. Then it'd be eleven at night and there'd be somebody sitting in the waiting room with a cough and a telephone on the desk and a mortgage at home. If all that the wrench did was to give away a coat then the bolt's still loose. The rule put one man out last night and it'll put another one out tonight.
+As a picture that's very good and it'd be easy to stop there because he'd feel better. Then it'd be eleven at night and there'd be somebody sitting in the waiting room with a cough and a phone on the desk and a mortgage at home. If all that the wrench did was to give away a coat then the bolt's still loose. The rule put one man out last night and it'll put another one out tonight.
 
 What it fits is the *job.* He'd need to say it before the shift and not after. "I'll walk the floors and I'll break up a fight and I'll carry somebody in. I'm not putting any more people out in the cold because they were cold." His voice would be going up because he'd be terrified. The hospital might tell him that this is the job and might find somebody else who'll do it by the weekend. If he can't risk that then I wouldn't call him a coward since his own family would be looking for a mat of their own.
 
@@ -42,7 +42,7 @@ I don't know that he ever gets to be finished with it. He can be *useful* though
 
 - When something's keeping you up then you could try her question word for word. *What's this for?* It may fit a phone call or a coat or a sentence that you'd have to say to your boss. If you can't find anything then it could be that it isn't yours. Some people have been handed guilt that belongs to somebody else and that's worth finding out too.
 - If somebody you love tells you that he feels terrible about something he's done then you needn't tell him that it's fine and you needn't tell him off. You could keep your hand on his back and ask him.
-- Anybody who's got a say over a waiting room could walk round it tonight and look for a place where six chairs would go.
+- Anybody who's got a say over a waiting room could walk around it tonight and look for a place where six chairs would go.
 - If you're cold and sick and in the United States then a hospital's emergency room has to look at you whether you can pay or not. Say "I need to be seen" and say what hurts.
 
 It might be March before he goes by the chapel and there's a man asleep in the third chair with his chin on his chest. The guard would know that cough anywhere. I hope that he doesn't wake him to explain himself. There's a thermostat on the wall and he could turn it up two.

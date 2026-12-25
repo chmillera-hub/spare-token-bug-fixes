@@ -24,7 +24,7 @@ I don't say that I'm glad. I'd have liked to read those pages. I only notice how
 
 ## The other fire:
 
-She's supposed to have burned a part of one. Whoever put those books in the jar was afraid of somebody else. A letter had gone round that said which books people were allowed to have and these weren't on it. So there were men who could read perfectly well and had been to good schools. Knowing exactly what they had in their hands they burned as many as they could get.
+She's supposed to have burned a part of one. Whoever put those books in the jar was afraid of somebody else. A letter had gone around that said which books people were allowed to have and these weren't on it. So there were men who could read perfectly well and had been to good schools. Knowing exactly what they had in their hands they burned as many as they could get.
 
 Nobody grinds his teeth over that because it's in the textbooks as a controversy.
 

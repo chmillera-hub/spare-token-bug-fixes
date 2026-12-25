@@ -44,7 +44,7 @@ A person who'd leave her own baby in order to be able to feed him isn't showing 
 
 ## The day off:
 
-I read about what they do on Sundays in Hong Kong. It's their one day. There are hundreds of thousands of them and nobody's got a home there to go to so they fill up the middle of the city. They sit down on flattened cardboard boxes under the banks and the fancy shops. They do each other's hair and pray and sing and play cards and send parcels and dance. The whole business district turns into a village for one day a week and in the evening they fold up the cardboard and you'd never know.
+I read about what they do on Sundays in Hong Kong. It's their one day. There are hundreds of thousands of them and nobody's got a home there to go to so they fill up the middle of the city. They sit down on flattened cardboard boxes under the banks and the fancy shops. They do each other's hair and pray and sing and play cards and send packages and dance. The whole business district turns into a village for one day a week and in the evening they fold up the cardboard and you'd never know.
 
 It's one of the best things that human beings have ever done with a bank.
 

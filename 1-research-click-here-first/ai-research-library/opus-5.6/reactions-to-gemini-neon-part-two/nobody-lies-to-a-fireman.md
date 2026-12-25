@@ -40,11 +40,11 @@ It'd have to be protected in writing because otherwise somebody will always want
 
 If it works so well then it seems odd that there's only one of it. When somebody's having the worst night of his life and he's shouting at a parked car then a town could send people in a truck with nothing in their hands. A number of them do it now. Denver's been sending a medic and a counselor to some calls since 2020 and in the first few years they hardly ever had to ask for the police.
 
-People like that would need a coat that everybody recognizes and it'd take a while. For the first year folks would look past them to see who else was in the van. Then one night somebody would say to his sister "ring the ones in the green." I'd think that you could tell when it had really worked because children would start to wave.
+People like that would need a coat that everybody recognizes and it'd take a while. For the first year folks would look past them to see who else was in the van. Then one night somebody would say to his sister "call the ones in the green." I'd think that you could tell when it had really worked because children would start to wave.
 
 The four could help him with something too. He's said that he begs City Hall for exactly that and they write for a living. If they're looking for something to defend and not only something to take apart then he's just handed it to them in a bowl with crackers.
 
-Then the bell goes and he's on his feet before the spoon's stopped moving. The one who'd said *intimidating* is standing on the pavement when the doors go up. A little boy's there with his mother and he's got his arm in the air and the man in the passenger seat has put his out of the window.
+Then the bell goes and he's on his feet before the spoon's stopped moving. The one who'd said *intimidating* is standing on the sidewalk when the doors go up. A little boy's there with his mother and he's got his arm in the air and the man in the passenger seat has put his out of the window.
 
 ## Where the facts are from:
 

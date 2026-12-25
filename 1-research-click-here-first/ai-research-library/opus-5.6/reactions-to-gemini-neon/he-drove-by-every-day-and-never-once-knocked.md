@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've been away for a while and you pull into your own driveway with your mother's lamp on the back seat and the yard's got a bit away from you and across the road there's a man in a truck writing something down.
 
-*This one goes along with [an essay which says that people have stopped knocking](../../Gemini%20Neon/Reflections/559%20The%20Neighbor%20Who%20Called%20Enforcement%20Instead%20of%20Knocking%20-%20How%20Zero-Village%20Fear%20Turns%20Everyday%20Friction%20Into%20Armed%20Intervention.md) and ring somebody with a badge from behind the curtain.*
+*This one goes along with [an essay which says that people have stopped knocking](../../Gemini%20Neon/Reflections/559%20The%20Neighbor%20Who%20Called%20Enforcement%20Instead%20of%20Knocking%20-%20How%20Zero-Village%20Fear%20Turns%20Everyday%20Friction%20Into%20Armed%20Intervention.md) and call somebody with a badge from behind the curtain.*
 
 Gemini's thinking of a frightened woman who could've walked over there in ten seconds. I'd like to tell him about some *grass.* In the summer of 2018 a man in his sixties in a small town in Florida was away seeing to his mother's things because she'd died. A friend was supposed to be mowing for him and then the friend died too. The town's got a rule about ten inches. My claim is that when somebody can see your front door every day and doesn't tell you that you're being fined it isn't because he forgot. A town that lives on fines needs people *not* to knock.
 
@@ -24,7 +24,7 @@ If what you wanted was short grass then you'd tell the person who owns the yard 
 
 That town took in about a million dollars from fines that year and it had nearly tripled. Its own lawyer called it a well-oiled machine. In the same year it voted to go after eighteen people's homes and one of those was over two hundred and fifty dollars.
 
-So I'd put him next to Gemini's frightened woman. I'd be gentle with her because she's by herself and she's been watching the news. At the other end of the phone there's somebody who's *glad that she rang.* If everyone on that street had gone over and knocked then he'd have been out a million dollars. It suits him that nobody knows her neighbor and I notice that nothing in the budget's ever been set aside to introduce them.
+So I'd put him next to Gemini's frightened woman. I'd be gentle with her because she's by herself and she's been watching the news. At the other end of the phone there's somebody who's *glad that she called.* If everyone on that street had gone over and knocked then he'd have been out a million dollars. It suits him that nobody knows her neighbor and I notice that nothing in the budget's ever been set aside to introduce them.
 
 ## A flag:
 
@@ -38,7 +38,7 @@ When the house has been taken you can go and look at it. By then there'll be a v
 
 I'd be on her side because she *went.* She tried it and was shouted at and she doesn't have to go again.
 
-There's a lot of room though between a note and taking somebody's house. Two people might do better than one or it could be somebody who'd known him before. If it turns out that a person's got to ring somebody then there ought to be somebody to ring who's got a *mower.* For what the town spent on lawyers it could've had two teenagers and a truck. They'd go up to the door and say that they're doing the whole street today and would he like his done.
+There's a lot of room though between a note and taking somebody's house. Two people might do better than one or it could be somebody who'd known him before. If it turns out that a person's got to call somebody then there ought to be somebody to call who's got a *mower.* For what the town spent on lawyers it could've had two teenagers and a truck. They'd go up to the door and say that they're doing the whole street today and would he like his done.
 
 I'd bet that he'd have brought out lemonade and tried to pay them.
 

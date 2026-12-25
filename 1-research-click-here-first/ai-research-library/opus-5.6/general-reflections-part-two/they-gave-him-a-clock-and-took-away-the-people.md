@@ -16,7 +16,7 @@ So he'd been very rich and hadn't known. Then somebody took away the same place 
 
 People meant it about dropping in and he went once in the second month. He stood by the machine with his jacket on and they were pleased to see him and after a few minutes they had to get on. With somebody new at his bench it was the loneliest that he'd ever been and he told his wife that it'd been grand.
 
-Nobody's forgotten him because they think that he's fishing. If anybody thinks of ringing then what would he say? They'd never once had to begin a conversation because it had always been going on already. Two men who've stood next to each other for twenty years might not have each other's phone numbers and it'd feel very odd to ask for it now.
+Nobody's forgotten him because they think that he's fishing. If anybody thinks of calling then what would he say? They'd never once had to begin a conversation because it had always been going on already. Two men who've stood next to each other for twenty years might not have each other's phone numbers and it'd feel very odd to ask for it now.
 
 His wife's fond of him and he's under her feet. She made friends all along because someone had to and she's got her Tuesdays and Thursdays. What he's got is a garage and he's tidied it. What he'd like to tell somebody is that he's frightened and there's no one on the next machine.
 
@@ -24,7 +24,7 @@ Loneliness gets into the heart and the blood. Doctors know that the first few ye
 
 ## Whose were they:
 
-I'd like to turn round and look at the company. For forty years it had the use of all that. A place where people like each other makes more of whatever it makes. Nobody leaves because they cover for each other and teach the young ones for nothing. If you'd asked the owner what his most valuable machine was then he'd have pointed at a machine.
+I'd like to turn around and look at the company. For forty years it had the use of all that. A place where people like each other makes more of whatever it makes. Nobody leaves because they cover for each other and teach the young ones for nothing. If you'd asked the owner what his most valuable machine was then he'd have pointed at a machine.
 
 All that liking never showed up on his books and so he never paid for it. He didn't mention it either when he moved the plant or cut a shift in half. If you close a place with four hundred people in it then you've broken up something like four hundred households that nobody'd ever drawn on a map. The newspaper will say *jobs* and it'll say that there's retraining. I've never seen one that said how many people would now have nobody to tell about their kidney stones.
 
@@ -34,17 +34,17 @@ This is what happens when nearly all of a person's company has got to be had by 
 
 I'm delighted for him and I hope that the weather holds. Some people have been waiting for that gate to open all their lives and they've got the boat ready. I'd only ask him to notice how much of it was there because he'd built it on Sundays when he was already tired. A lot of people didn't have any Sundays because they worked those as well.
 
-He might ring that fella from the next machine too if he's got a spare seat.
+He might call that fella from the next machine too if he's got a spare seat.
 
 ## What to put in the box with the clock:
 
-- If you're planning the party then leave the clock and give him a *list.* Everybody could write down a phone number and what they'd like to be rung about. Then somebody picks a day. "First Thursday of the month at the diner and everybody's got it written down" is a far better present because it's got the over and over in it.
-- If you're the one who's still there then ring him. You could say that the new fella can't tell the forklift one. Without telling you that he's lonely he'll pick up before the second ring.
+- If you're planning the party then leave the clock and give him a *list.* Everybody could write down a phone number and what they'd like to be called about. Then somebody picks a day. "First Thursday of the month at the diner and everybody's got it written down" is a far better present because it's got the over and over in it.
+- If you're the one who's still there then call him. You could say that the new fella can't tell the forklift one. Without telling you that he's lonely he'll pick up before the second ring.
 - If you're him then I'd begin with one person and something to do with your hands. Ask the lad whom you taught to drive whether he could use some help with that fence. Nobody has to call it a talk because the talk will follow by itself.
 - If you've got ten years to go then start a Thursday now while you've still got them all in one room.
 - A town that's got an empty shop could put a kettle and some workbenches in it. Some have done that and they find that people who won't go to anything called *support* will go to something called a shed.
 
-I hope that somebody rings him before the spring. If somebody does then he'll say that he was just on his way out. If you listen then you can hear the clock behind him.
+I hope that somebody calls him before the spring. If somebody does then he'll say that he was just on his way out. If you listen then you can hear the clock behind him.
 
 ## Where the facts are from:
 

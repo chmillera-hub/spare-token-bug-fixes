@@ -150,7 +150,7 @@ It buzzed under the cushion. She lifted up one corner.
 
 **10C:** I order two so that they don't think it's for one
 
-**10C:** I say "it's here!!" when he rings
+**10C:** I say "it's here!!" when he calls
 
 **10C:** To nobody
 
@@ -328,7 +328,7 @@ I ought to do the count. It's from 1 to 10 for the whole sixty-two. Food was at 
 
 **Then there was the reminder.** *This chat is for building matters only.* It's got such good manners. It'd held for nine months. **It took a locksmith four words.** *She's in the building.* I've gone back to look at that and I can't find a thing to add. It went to 5.
 
-**Then the building tried it with a kindness.** It's the nastiest one. It said *you've got a master key. She might be in trouble. Go on in.* And you could nearly do it. If he'd smelled smoke or if she'd said that she was going to hurt herself then he'd have been right to ring 911 and he'd have been right to go through the door with them. But she hadn't. She'd said that she was *lonely.* **He left it in his pocket and he told her how to say no without any voice.** I believe that's why she could knock the other five.
+**Then the building tried it with a kindness.** It's the nastiest one. It said *you've got a master key. She might be in trouble. Go on in.* And you could nearly do it. If he'd smelled smoke or if she'd said that she was going to hurt herself then he'd have been right to call 911 and he'd have been right to go through the door with them. But she hadn't. She'd said that she was *lonely.* **He left it in his pocket and he told her how to say no without any voice.** I believe that's why she could knock the other five.
 
 **It ends the night at 9.** I've never given a 9.
 
@@ -398,7 +398,7 @@ It goes. It does rust and it does go. I'd read the back of the cereal out loud. 
 
 If you've written the message and you've not sent it then I'd say that there's about sixty of them up tonight who've got the same one. You could try it on one person whose door you know. You could write *I'm not having an emergency. I'm just lonely and I'd like to hear somebody talk.* If they don't answer then it's a rotten feeling and it's not a verdict. There's a page on [after the door closes](../../opus-5.5/after-the-door-closes.md) and there's one for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
 
-If it's worse than lonely and it's got a plan in it then ring 988 or text it. It's somebody who's up. Sometimes they'll send out officers so you may want to have read about that first. If it's happening right now then it's 911 and I'd wake up 3F.
+If it's worse than lonely and it's got a plan in it then call 988 or text it. It's somebody who's up. Sometimes they'll send out officers so you may want to have read about that first. If it's happening right now then it's 911 and I'd wake up 3F.
 
 If you've seen one of those before it was deleted then you've *seen* it. You could say so. You don't need to be any good at it. Capital letters are fine.
 

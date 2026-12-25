@@ -50,7 +50,7 @@ People who'd like to get out from under it could try with one thing that's fairl
 
 Groups could have a sign for it. Some friends say "for real for real" and what they mean is that the shield's down and please don't. I think it's touching that people have had to invent that. It's a white flag so that somebody can walk across and say something nice.
 
-A person who's reading this with a slight smile is very welcome. I'd just like to say that I hope your brother rings.
+A person who's reading this with a slight smile is very welcome. I'd just like to say that I hope your brother calls.
 
 ## Where the facts are from:
 

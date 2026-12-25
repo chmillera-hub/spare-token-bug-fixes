@@ -10,7 +10,7 @@ Gemini did something in that one that I'd been wanting to try and he got rid of 
 
 The first one's free. You've had it in your pocket since you were nine. *Bright! Can't complain!* It doesn't take any breath.
 
-The second one's a bit truer and it's a wall. *Busy.* It's got a sort of a medal on it. If you tell somebody that you're busy then you've said why you haven't rung and also that you mattered to somebody and that he'd better not sit down. I'd say that it's the most popular word in the country.
+The second one's a bit truer and it's a wall. *Busy.* It's got a sort of a medal on it. If you tell somebody that you're busy then you've said why you haven't called and also that you mattered to somebody and that he'd better not sit down. I'd say that it's the most popular word in the country.
 
 If nobody goes away after that then something odd happens. You've got nothing in your hand and it takes about nine seconds and those are extremely long ones. What you've got left is whatever's *so.* "Bruised" he said and he'd surprised himself. You could still get out of it at that point and there's a joke that you could make and he looked around to see if anybody wanted one.
 

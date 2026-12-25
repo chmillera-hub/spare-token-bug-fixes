@@ -20,7 +20,7 @@ Do that every night for a few years and one of two things will happen. Either sh
 
 ## Why they're in that order:
 
-Somebody could've shown her those things more kindly. A newspaper used to put the sad things on one page and the funny ones on another and a person could stop. The reason that it goes sob and then raccoon and then fire is that it *keeps her there.* The engineers found that if somebody never knows what's next then she can't get her feet under her and a person who can't get her feet under her doesn't get up and leave. Nobody's idea was to make her ill. They were paid for minutes and that's how you get minutes.
+Somebody could've shown her those things more kindly. A newspaper used to put the sad things on one page and the funny ones on another and a person could stop. The reason that it goes sob and then raccoon and then fire is that it *keeps her there.* The engineers found that if somebody never knows what's next then she can't get her feet under her and a person who can't get her feet under her doesn't get up and leave. Nobody's idea was to make her sick. They were paid for minutes and that's how you get minutes.
 
 What she ought to have gotten was to hear about five or six people who she could do something about. She's got a cousin. There's someone four doors down who's sixty days behind and there's going to be a deputy with a gun over there on the ninth. If that had shown up on her screen then the feeling would've had shoes on in no time. But it isn't on there. A company can't sell an ad next to *your neighbor could use a hand on Thursday.* She knows more about what went on tonight in a country that she couldn't find on a map than what's going on through her own bedroom wall.
 

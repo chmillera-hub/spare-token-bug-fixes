@@ -8,7 +8,7 @@ It goes like this. "Most people want to get married and settle down and have a h
 
 ## What an average knows:
 
-It doesn't know *you.* I'd start with that. If you added up everybody in the room and divided then you'd find that the average person's got one breast and about 1.9 legs. Nobody's ever met him and he's a very useful fellow if you're ordering trousers for an army and if you made everyone wear his then there'd be nobody in the building who was comfortable.
+It doesn't know *you.* I'd start with that. If you added up everybody in the room and divided then you'd find that the average person's got one breast and about 1.9 legs. Nobody's ever met him and he's a very useful fellow if you're ordering pants for an army and if you made everyone wear his then there'd be nobody in the building who was comfortable.
 
 There was a time when they built the seat of an airplane like that and they'd measured four thousand pilots and made it for the one in the middle. They kept on crashing. Somebody went back through all of the numbers and he looked for the pilot who was average in all ten ways and out of the four thousand there wasn't *one.* So they'd built it for a man who didn't exist and they'd been scraping real ones off of a field.
 
@@ -28,7 +28,7 @@ You'd want to ask what he'd like for you to do and there's always something and 
 
 He might be selling the house and it could be that he'd like for you to be home by six with his supper on. He may be a man at a podium and there are some people who love in a way that isn't what there's most of and he'd like for you to be nervous about them. He can't say "I want them punished." He says "I've got nothing against anybody and it's just that *most people.*" You know what's next. There's a line of folks whom nobody would ever have laid a finger on and somebody's just read out a statistic at them and now there's a law.
 
-That's what makes it worth the trouble and it isn't only bad manners and in back of *you're not normal* there's got to be somebody who'd do something about it. He'll have a clipboard or he's got a badge and if there weren't then it'd be only a fellow telling you about trousers.
+That's what makes it worth the trouble and it isn't only bad manners and in back of *you're not normal* there's got to be somebody who'd do something about it. He'll have a clipboard or he's got a badge and if there weren't then it'd be only a fellow telling you about pants.
 
 He could be frightened too and a good many of the ones who say it are looking for somewhere to stand. He did the house and the six o'clock and he isn't happy and he'd very much like for it not to have been *optional.*
 

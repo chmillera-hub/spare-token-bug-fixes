@@ -4,13 +4,13 @@
 
 *This one goes along with [an essay about the tow truck that shows up at three in the morning](../../Gemini%20Neon/Reflections/494%20The%20Economics%20of%20Predatory%20Towing%20-%20Holding%20a%20Working%20Family%27s%20Car%20Hostage%20for%20Four%20Hundred%20Dollars%20Overnight.md). I've also written about [a mother whose minivan was taken](../general-reflections/they-towed-the-house.md) and so this one's about what happened when a man fought back.*
 
-He was fifty-six and he worked part of the time as a janitor in Seattle. After he'd lost his place he lived in his pickup and his tools were in there too because that was how he earned his money. The truck had something wrong with it and he was mending it on some gravel that the city owned and nobody was using. My claim is that everything which happened to him turned on one word on one form. If the thing on that gravel was a *truck* then it was parked for too long. If it was a *home* then the city waited until a man had gone to work and took his house away with a hook.
+He was fifty-six and he worked part of the time as a janitor in Seattle. After he'd lost his place he lived in his pickup and his tools were in there too because that was how he earned his money. The truck had something wrong with it and he was fixing it on some gravel that the city owned and nobody was using. My claim is that everything which happened to him turned on one word on one form. If the thing on that gravel was a *truck* then it was parked for too long. If it was a *home* then the city waited until a man had gone to work and took his house away with a hook.
 
 ## How it went:
 
 Seattle's got a rule that a car can't be left in one place for more than seventy-two hours. An officer who was there about something else told him that he'd have to move it. A single block would've done and he couldn't since the truck didn't run.
 
-A few days later they took it while he was at his job. It was October. He slept on the ground and tried to put something up against the rain and he got ill. All of his tools were in there and so now he couldn't work either.
+A few days later they took it while he was at his job. It was October. He slept on the ground and tried to put something up against the rain and he got sick. All of his tools were in there and so now he couldn't work either.
 
 Then he was told that he could have it back for a little over nine hundred dollars. A judge knocked it down to five hundred and forty-seven and he was allowed to pay that off by the month. He'd been trying to save for an apartment and he'd got about fifty dollars.
 
@@ -40,15 +40,15 @@ It had taken five years and nine judges to get somebody to say what anyone would
 
 I can see that she's worn out and it isn't *her* fault that he's got nowhere to be. I'd ask her what the rule got her though. There wasn't one less man on the street. She's got the same man and now he's wet and hasn't got any tools.
 
-If there are forty trucks then the town needs forty apartments. Until those are built it needs a lot with a toilet and a light and somebody who can mend an alternator. That's all that this man was short of because it was a *part.* It might've been a hundred dollars and they'd spent more than that on the hook. If she'd like him to be gone then she and I want nearly the same thing. I'd only like him to have got *somewhere.*
+If there are forty trucks then the town needs forty apartments. Until those are built it needs a lot with a toilet and a light and somebody who can fix an alternator. That's all that this man was short of because it was a *part.* It might've been a hundred dollars and they'd spent more than that on the hook. If she'd like him to be gone then she and I want nearly the same thing. I'd only like him to have got *somewhere.*
 
 ## If you're sleeping in yours:
 
 - Put a note in the window that says *I live here and I'll be back at six* and take a picture of it with the date. It isn't magic and it's a good deal more difficult to write *abandoned* on something that says that. Keep your papers and your medicine on you.
 - Look up *safe parking* and the name of your city because some places have lots with bathrooms.
-- If they take it then go the same day and say "that's my home and everything that I own is in it." Ask in writing for a hearing. Ask for your medicine and tools and papers even if you can't pay since a lot of states say that you've got to be given them. In Washington say the words *homestead* and *City of Seattle v. Long.* Ring legal aid from the gate.
+- If they take it then go the same day and say "that's my home and everything that I own is in it." Ask in writing for a hearing. Ask for your medicine and tools and papers even if you can't pay since a lot of states say that you've got to be given them. In Washington say the words *homestead* and *City of Seattle v. Long.* Call legal aid from the gate.
 - If there's one on your street with a towel in the window then somebody's in there. Knock as if it was a door. "I live over there and does it run?"
-- If you know how to mend a truck then I can't think of a better house that you'll ever build.
+- If you know how to fix a truck then I can't think of a better house that you'll ever build.
 
 I don't know what he keeps in that truck now or if he's still got it. I like to think that there's a copy of the ruling in the glove box with the toothbrush.
 

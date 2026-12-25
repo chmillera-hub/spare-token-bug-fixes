@@ -28,7 +28,7 @@ Think of who else is sitting in a car like that. There's a nurse who's got a que
 
 Each of them knows a truly nice person whom he could talk to. That nice person's got a form in the drawer.
 
-So I'd turn it round because people are always being told to be brave and open up. I'd sooner go to whoever's holding the form and ask what he's going to do to them.
+So I'd turn it around because people are always being told to be brave and open up. I'd sooner go to whoever's holding the form and ask what he's going to do to them.
 
 ## Warm ears with a wire in them:
 
@@ -59,7 +59,7 @@ She's got that already though because she's got him and he's up there at this mo
 - If you've got one of those then you can ask what happens to it before you tell anybody. "Who sees this? Do you have to write it down? Is there anything that you'd have to report?" You're allowed to ask that in the first minute.
 - If you've got a license then your union or a lawyer who does license work can tell you what's on the form before you're sitting in front of it.
 - If it's the sort of thing where you're thinking about dying then tell somebody tonight and don't wait for the perfect ears. In the United States you can call or text 988. In some cases they can send people out and you can read on their website beforehand about when they'd do that.
-- If somebody tells *you* one then don't do anything for a minute. You needn't mend it because he's just handed you something which he's been carrying with both arms.
+- If somebody tells *you* one then don't do anything for a minute. You needn't fix it because he's just handed you something which he's been carrying with both arms.
 - If you write the form then find out what people do in order not to fill it in.
 
 He's still in the car and I'd like for there to be a second door on that building with a sign which says that nobody in there can ground you. I think that there'd be a line and that some of them would be wearing the uniform.

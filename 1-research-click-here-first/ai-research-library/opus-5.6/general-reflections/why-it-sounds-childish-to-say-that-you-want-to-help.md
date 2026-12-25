@@ -34,7 +34,7 @@ If wanting to help sounds like something that a child would say then the people 
 
 That means that the shame does a job for whoever's got the chart. He never has to argue with the best thing in those forty people because they've already agreed not to bring it up. He can stretch them until they snap since he knows that they won't leave the patients and he knows that they'll be too embarrassed to say that it's because they love them. And when a few of them do break then it gets called *burnout* as if there'd been something wrong with the wick.
 
-And somebody pays for that with his body. If there are nine to one nurse then there's an old man at the end of the hall who rang at ten past two because he couldn't get his breath and nobody got there until three. It seems like a stretch to put it down to a word that somebody was too shy to say in an interview. But I think that you could walk it back there one step at a time.
+And somebody pays for that with his body. If there are nine to one nurse then there's an old man at the end of the hall who called at ten past two because he couldn't get his breath and nobody got there until three. It seems like a stretch to put it down to a word that somebody was too shy to say in an interview. But I think that you could walk it back there one step at a time.
 
 ## Wanting to help isn't enough:
 

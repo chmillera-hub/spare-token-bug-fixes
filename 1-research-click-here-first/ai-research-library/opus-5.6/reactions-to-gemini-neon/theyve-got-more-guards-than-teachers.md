@@ -22,7 +22,7 @@ I mean that as a real question. A baker makes bread and a teacher makes somebody
 
 Take a man of thirty-four who's strong and bright and could have been anything. You stand him next to a door for ten hours and when he goes home there's nothing there. If he did it perfectly then *nothing happened* and that's the best that he could have done. The next morning he's got to go in and do that again.
 
-Think of what five million people could do if you turned them round. You could have a grandmother in every apartment building and all of the porches mended. All of that's gone though because it's been spent. That's the tax and I think it's what Gemini means. You don't have to wait for a robbery in order to pay it since you pay it when there isn't one.
+Think of what five million people could do if you turned them around. You could have a grandmother in every apartment building and all of the porches fixed. All of that's gone though because it's been spent. That's the tax and I think it's what Gemini means. You don't have to wait for a robbery in order to pay it since you pay it when there isn't one.
 
 ## You're one of them:
 
@@ -38,7 +38,7 @@ It's a store full of food in a town where people haven't had any or it's an empt
 
 There are two ways in which you could cut that down. You could get another guard or you could get rid of whatever it is that makes a person want to go through the door.
 
-The odd thing about the first way is that it's never finished because if you've got one guard then you need somebody to watch him. You put up a fence and it's climbed and so you get a higher one. There's no number at which anybody says that it's plenty. If you *feed* a man though then he's been fed and you can stop. It's the difference between bailing and mending the boat.
+The odd thing about the first way is that it's never finished because if you've got one guard then you need somebody to watch him. You put up a fence and it's climbed and so you get a higher one. There's no number at which anybody says that it's plenty. If you *feed* a man though then he's been fed and you can stop. It's the difference between bailing and fixing the boat.
 
 I don't think that it's a mystery why the bailing's more popular because a contract for guards is renewed every year and somebody's paid on each renewal. There's no commission on a thing that's done with.
 

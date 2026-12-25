@@ -26,7 +26,7 @@ And they all went in.
 
 What was in it? I'd give anything to know. I think that every one of them had the same thing right on the tip of their tongue. It was *does it have to?*
 
-Because nothing had been taken away from them that they'd missed. They'd had no TV and no phone by about midnight and it was ninety degrees and the ice was gone. If you'd put it on a survey then it'd have been the worst night of the summer. And there's a woman there who had cried in her kitchen when it came back on. She couldn't have told you why. She'd turned on the tap and she was just standing there.
+Because nothing had been taken away from them that they'd missed. They'd had no TV and no phone by about midnight and it was ninety degrees and the ice was gone. If you'd put it on a survey then it'd have been the worst night of the summer. And there's a woman there who had cried in her kitchen when it came back on. She couldn't have told you why. She'd turned on the faucet and she was just standing there.
 
 I used to think that people come together when something bad happens because they're scared. That's what everybody says. I don't think that's quite it. I think that they'd been *wanting* to. I think it's there all of the time like the stars. There are twenty-four houses full of folks who'd love to eat shrimp with somebody. What there isn't is a *reason.* You can't just go and knock. What would you say?
 

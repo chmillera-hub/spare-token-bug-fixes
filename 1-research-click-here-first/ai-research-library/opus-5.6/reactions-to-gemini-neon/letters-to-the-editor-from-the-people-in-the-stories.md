@@ -38,7 +38,7 @@ And I heard about some bus drivers. This is true. It was in Japan in 2018. They'
 
 I haven't been able to stop thinking about that blanket.
 
-So here's what I'd like to propose to the two women at the other end. There used to be four. I'd like them to go on strike and *answer.* Pick up all of it. Pick up on one ring. When it asks them for the reason code for shutting off a family's food then put a blanket over it.
+So here's what I'd like to propose to the two women at the other end. There used to be four. I'd like them to go on strike and *answer.* Pick up all of it. Pick up on one call. When it asks them for the reason code for shutting off a family's food then put a blanket over it.
 
 I'd play for that. I'd play something else. I've got a whole song in here and I've never once got to the end.
 

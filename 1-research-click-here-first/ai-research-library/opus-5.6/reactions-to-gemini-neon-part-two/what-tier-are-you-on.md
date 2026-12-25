@@ -38,17 +38,17 @@ I don't mind about the room and he could have a bigger television and a bowl of 
 
 It's the bottle that I'm talking about. If what he's paying for is to be *treated* first when somebody else is sicker then it isn't helping to keep the hospital open. It's helping to keep it shut.
 
-And a long wait that everybody's in is a very different thing from a long wait that only some people are in and if the man with the harp had to sit there for nine hours next to you then I'd give it a fortnight. He'd know who to ring.
+And a long wait that everybody's in is a very different thing from a long wait that only some people are in and if the man with the harp had to sit there for nine hours next to you then I'd give it a couple of weeks. He'd know who to call.
 
 ## There used to be only one:
 
 It's an odd thing but everyone starts off on the same tier and you got here with nothing on and somebody counted your toes. Nobody said that you'd been born a silver. If you go down to the other end then the gravedigger will tell you that it's the same there and he's never been asked for an upgrade that made any difference.
 
-So it's only in the middle that somebody's put up all of these shelves. I'd like for the folks who are standing on them to have a look at how they're fixed to the wall. A union can get everybody onto one plan and there are whole countries that've done it with a pencil and an argument. If you're one of the ones who says "let me see what tier you're on" then you might try saying "I think that this is wrong and here's the form to appeal it and here's what you ought to put in box nine." They turn a lot of those around when somebody fights it and hardly anybody does because by then they're too ill.
+So it's only in the middle that somebody's put up all of these shelves. I'd like for the folks who are standing on them to have a look at how they're fixed to the wall. A union can get everybody onto one plan and there are whole countries that've done it with a pencil and an argument. If you're one of the ones who says "let me see what tier you're on" then you might try saying "I think that this is wrong and here's the form to appeal it and here's what you ought to put in box nine." They turn a lot of those around when somebody fights it and hardly anybody does because by then they're too sick.
 
 You're sitting there with your coat on and she's looking up and it's gone a bit pink around her eyes and she does see you. It's the third time today.
 
-"What did he write down?" she says. "Is it the one in the brown bottle?" She looks behind her and lowers her voice. "My mum was on that."
+"What did he write down?" she says. "Is it the one in the brown bottle?" She looks behind her and lowers her voice. "My mom was on that."
 
 ## Where the facts are from:
 

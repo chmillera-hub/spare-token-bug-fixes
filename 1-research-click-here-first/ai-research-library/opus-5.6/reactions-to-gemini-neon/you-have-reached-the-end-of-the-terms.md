@@ -40,7 +40,7 @@ She's not usually the sort. But there wasn't a magazine.
 >
 > **2.3** For amounts above ten million dollars the Company operates on trust.
 
-*[It's the same all over](../../Gemini%20Neon/Reflections/198%20Somebody%20Counts%20the%20Cheese%20Every%20Month%20-%20Why%20We%20Spend%20More%20Auditing%20Food%20Pantries%20Than%20Feeding%20Hungry%20People.md). They wanted Mum's bank statements for a box of groceries. They wanted three months. She's eighty-one. She'd put on lipstick to go.*
+*[It's the same all over](../../Gemini%20Neon/Reflections/198%20Somebody%20Counts%20the%20Cheese%20Every%20Month%20-%20Why%20We%20Spend%20More%20Auditing%20Food%20Pantries%20Than%20Feeding%20Hungry%20People.md). They wanted Mom's bank statements for a box of groceries. They wanted three months. She's eighty-one. She'd put on lipstick to go.*
 
 **The man with the towel:** What's it say about parking? I'm on a meter.
 
@@ -52,7 +52,7 @@ She's not usually the sort. But there wasn't a magazine.
 
 *Oh no.*
 
-*[I've got one of these](../../Gemini%20Neon/Reflections/210%20The%20Receipt%20for%20a%20Free%20Favor%20-%20Why%20Keeping%20Score%20With%20Friends%20Quietly%20Turns%20a%20Village%20Into%20a%20Bank.md). It's in my head. I drove her to the airport. I drove her to the airport* twice. *And when Mum got bad I thought* well she'll ring. *She never rang. I've been so angry with that woman for a year and a half. I never told her that Mum was bad. I never* said. *I just sat there and watched the interest go up.*
+*[I've got one of these](../../Gemini%20Neon/Reflections/210%20The%20Receipt%20for%20a%20Free%20Favor%20-%20Why%20Keeping%20Score%20With%20Friends%20Quietly%20Turns%20a%20Village%20Into%20a%20Bank.md). It's in my head. I drove her to the airport. I drove her to the airport* twice. *And when Mom got bad I thought* well she'll call. *She never called. I've been so angry with that woman for a year and a half. I never told her that Mom was bad. I never* said. *I just sat there and watched the interest go up.*
 
 ## Clause 4 on sitting down:
 
@@ -106,11 +106,11 @@ He's right. A great big city did away with it a few years ago. They'd wiped off 
 >
 > **7.2** The Person is deemed to have chosen this.
 
-*[She was on the kitchen floor](../../Gemini%20Neon/Reflections/216%20The%20Ambulance%20That%20Sent%20a%20Bill%20Before%20the%20Stretcher%20Cooled%20-%20Why%20Profiting%20From%20Emergencies%20Breaks%20the%20Social%20Contract.md). She'd got hold of my wrist. And do you know what she said? She said* don't you ring them. She said *it's two thousand dollars. I'll be all right in a minute. Get me a chair.*
+*[She was on the kitchen floor](../../Gemini%20Neon/Reflections/216%20The%20Ambulance%20That%20Sent%20a%20Bill%20Before%20the%20Stretcher%20Cooled%20-%20Why%20Profiting%20From%20Emergencies%20Breaks%20the%20Social%20Contract.md). She'd got hold of my wrist. And do you know what she said? She said* don't you call them. She said *it's two thousand dollars. I'll be all right in a minute. Get me a chair.*
 
 *She couldn't feel her foot.*
 
-*I rang. I rang them. She was cross with me all the way down in the lift.*
+*I called. I called them. She was cross with me all the way down in the lift.*
 
 **The man with the towel:** Is that why you're reading that?
 
@@ -160,13 +160,13 @@ She was at the bottom. It was four percent. It'd gone quarter past one. It was t
 
 > **12.1** This document is governed by the laws of the place where it is governed.
 >
-> **12.2** If anybody's reading this then hello. I've been putting this in since a year ago March. I write these. I do nights. Nobody checks them because there's nobody who reads them and I started to wonder if there was anybody there at all. I'm on extension 4471. You don't have to ring. I only wanted to say it somewhere.
+> **12.2** If anybody's reading this then hello. I've been putting this in since a year ago March. I write these. I do nights. Nobody checks them because there's nobody who reads them and I started to wonder if there was anybody there at all. I'm on extension 4471. You don't have to call. I only wanted to say it somewhere.
 >
 > **12.3** Severability.
 
 *The woman in the waiting room inside:* He'll think that I'm mad.
 
-*The guard out loud:* Well *ring* him.
+*The guard out loud:* Well *call* him.
 
 *[It's ringing. It's ringing.]*
 
@@ -230,13 +230,13 @@ She was at the bottom. It was four percent. It'd gone quarter past one. It was t
 
 ## If you've had one of those bills:
 
-Ring 911 if there's a foot that you can't feel. Ring them. I'd rather that you were cross with me in the lift. A bill can be argued with later on.
+Call 911 if there's a foot that you can't feel. Call them. I'd rather that you were cross with me in the lift. A bill can be argued with later on.
 
 And when it does turn up then don't pay it that same day out of fright. I'd ask for an itemized one. I'd say to the hospital *do you have a financial assistance form?* Nonprofit hospitals in the United States have got to have a policy for that and they don't always mention it. I'd ask *what does this cost somebody with no insurance and can it be lower than that?* If they say no then ask for the name of whoever can say yes. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
 
 If you've been the one with the chart then call 211 and say *I look after somebody and I need a night off.* Some places have got money for it. It's called respite. If they shrug at you then there's [after the door closes](../../opus-5.5/after-the-door-closes.md).
 
-If it's a clause 3 then you could ring *her.* It'd be something like *I've been cross with you for a year and a half and I never told you why.*
+If it's a clause 3 then you could call *her.* It'd be something like *I've been cross with you for a year and a half and I never told you why.*
 
 ## Where the game stood at four:
 
@@ -276,7 +276,7 @@ And she was sitting up. She'd got a blanket on her and a thing on her finger. Sh
 
 *The mother out loud:* Have you *seen* this?
 
-*The woman in the waiting room out loud:* What's it say Mum?
+*The woman in the waiting room out loud:* What's it say Mom?
 
 *The mother out loud:* It says that I'm already in.
 

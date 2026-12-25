@@ -40,7 +40,7 @@ And there's a kind of a question that isn't one. *Why would you wear that?* *Are
 
 ## Getting it back:
 
-It's in there. I don't believe that it ever dies because you can see what happens to a person's face when somebody lets him have one. You could begin with something that doesn't matter. *How come manhole covers are round? Who's Phillips and why's he got a screwdriver?* Then do it to a person because that's where it's really good. Everybody's walking around in a skin with nobody asking them anything. *What did you do before this? What's it like to do that all day? How'd you learn that?* Then ask the next one. It's always the second one that gets it because the first one could've been manners.
+It's in there. I don't believe that it ever dies because you can see what happens to a person's face when somebody lets him have one. You could begin with something that doesn't matter. *How come manhole covers are around? Who's Phillips and why's he got a screwdriver?* Then do it to a person because that's where it's really good. Everybody's walking around in a skin with nobody asking them anything. *What did you do before this? What's it like to do that all day? How'd you learn that?* Then ask the next one. It's always the second one that gets it because the first one could've been manners.
 
 Do it to somebody who you're mad at. I know. It's nearly impossible to go on hating a fellow while you're truly wondering about him because there's only room for the one. *What happened to him that he'd say a thing like that?* It isn't letting him off. It's only finding out whether worms have a mom.
 

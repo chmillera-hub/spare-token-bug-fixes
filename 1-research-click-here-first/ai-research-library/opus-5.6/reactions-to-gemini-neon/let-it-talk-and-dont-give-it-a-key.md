@@ -20,7 +20,7 @@ People who make these things know about that and so they'll tell you that there'
 
 She isn't deciding anything and she's there so that there's somebody's name on it and I'd say that it's worse than having nobody because now it looks as though someone checked.
 
-If you want her to be worth something then she's got to be able to see *why* it said nineteen. She's got to have time to ring Mrs. Ortega up. She's got to be able to say no all day long and have nobody so much as raise an eyebrow. When people hear a thing from a machine they tend to go along with it even when their own eyes are telling them otherwise. That's been looked into. So she'd need a good deal of help to say no and what she's generally given is a clock.
+If you want her to be worth something then she's got to be able to see *why* it said nineteen. She's got to have time to call Mrs. Ortega up. She's got to be able to say no all day long and have nobody so much as raise an eyebrow. When people hear a thing from a machine they tend to go along with it even when their own eyes are telling them otherwise. That's been looked into. So she'd need a good deal of help to say no and what she's generally given is a clock.
 
 ## It didn't need to be clever:
 

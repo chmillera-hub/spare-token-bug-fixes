@@ -42,7 +42,7 @@ I'd only say that I don't think that anybody ought to be glad of it. By the time
 
 He drew it and you can stop him with open hands and it's all borrowed. So if somebody ever leans in at you like that then I'd say one thing to him. "I'm not going to hurt you. You're not going to hurt her either." Then I'd raise my voice and it wouldn't be at him. "Would everybody get in here please." You're not in a hallway anymore.
 
-I'd want it practiced beforehand and a school or a church or a block could do it on a Saturday. Who'd go out the back with her? Who'd ring for help and who'd stand where? It'd feel silly for about ten minutes. People who've done it say that it's the difference between freezing and not.
+I'd want it practiced beforehand and a school or a church or a block could do it on a Saturday. Who'd go out the back with her? Who'd call for help and who'd stand where? It'd feel silly for about ten minutes. People who've done it say that it's the difference between freezing and not.
 
 If you're the one who does what he says then I'd like for you to know that you're a bigger part of it than he is. You could be slow and you could lose the paper and you might ask the fellow next to you if he slept last night.
 

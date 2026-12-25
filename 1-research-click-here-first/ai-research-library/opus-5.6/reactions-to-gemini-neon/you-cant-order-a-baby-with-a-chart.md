@@ -42,7 +42,7 @@ About the old people it *is* a real thing. Somebody's got to lift your grandmoth
 
 If you're the man in the suit then I'd have you put the pointer down and go and hold him. He's right there and she'd let you and he weighs about eleven pounds and I'd leave you with him for forty minutes and then I'd ask how you'd like to vote.
 
-If there's somebody near you with a new one then skip the balloon. You could say "I'll take the envelope." Ring up the hospital and ask for financial assistance in those words since if it's a nonprofit then they've got to have a policy. Or do the dishes and it'd be the first thing that anyone's done for the birth rate all year.
+If there's somebody near you with a new one then skip the balloon. You could say "I'll take the envelope." Call up the hospital and ask for financial assistance in those words since if it's a nonprofit then they've got to have a policy. Or do the dishes and it'd be the first thing that anyone's done for the birth rate all year.
 
 And whoever's got him asleep on her chest I'd like to tell her that he isn't a line on a graph going up by one. He's got hold of her collar and he wasn't born to fix anything and he got here and that was the whole of what he had to do.
 

@@ -8,7 +8,7 @@ If you're the one who people tell then it goes in and it doesn't go anywhere. He
 
 It isn't only ministers and rabbis and imams. It's a nurse on a cancer floor and somebody who answers a crisis line and the woman who does hair. It's whoever in your family gets called. Every one of those people is a place where something gets set down and hardly anybody ever wonders where *she* puts it. It's as though everybody on the street was so pleased to have a drain that nobody'd asked where the pipe went.
 
-And he's got one of his own. It's been about three years. He's up there on Sunday and he says *let's pray* and all of their heads go down and he looks out over them and he's got a feeling as if he'd picked up a telephone and there isn't anybody on the line. He's never said that out loud. He's standing there with his arms out over four hundred people and there's nothing in his hands.
+And he's got one of his own. It's been about three years. He's up there on Sunday and he says *let's pray* and all of their heads go down and he looks out over them and he's got a feeling as if he'd picked up a phone and there isn't anybody on the line. He's never said that out loud. He's standing there with his arms out over four hundred people and there's nothing in his hands.
 
 ## Who'd he tell?
 

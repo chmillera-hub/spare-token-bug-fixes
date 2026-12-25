@@ -16,7 +16,7 @@ A year isn't either of those because it was awful in March and there was a day i
 
 ## A shape that fits in a doorway:
 
-There's one that I'd suggest and it's got two parts. *One thing that was difficult and one thing that I want to keep.* "My brother was ill in the spring and I was frightened for about three months. And there was an afternoon in July when we got him down to the river and he fell asleep in a chair with his hat over his face."
+There's one that I'd suggest and it's got two parts. *One thing that was difficult and one thing that I want to keep.* "My brother was sick in the spring and I was frightened for about three months. And there was an afternoon in July when we got him down to the river and he fell asleep in a chair with his hat over his face."
 
 An answer like that takes twenty seconds and it works because the listener's got two handles on it. If she's feeling brave then she can ask about the brother and if she isn't then she can ask about the river and either way she'll get to him.
 
@@ -44,7 +44,7 @@ Please don't look around at the others because he's watching to see whether you 
 
 A person who's lost someone this year may find that the good half is the one that hurts to say. The afternoon by the river turned out to be the last one. She might want to say it anyway since it's the thing that she'd most like somebody else to know about. The listener doesn't have to make anything of it. He could ask what the river was called.
 
-## A family round:
+## A family around:
 
 Some households do it on the last night of the year. Each person says one thing that he's glad is over and one that he'd like to keep. The youngest generally goes first and it's usually about a tooth. By the time that it gets to grandfather nobody's joking. It takes about a quarter of an hour and people have found out in that quarter of an hour that somebody in the room had been thinking of leaving his job or had been in love since May.
 

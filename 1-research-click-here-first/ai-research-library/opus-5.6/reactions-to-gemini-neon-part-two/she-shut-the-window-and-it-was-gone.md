@@ -42,7 +42,7 @@ I don't think that there's too much feeling out there. What there's too much of 
 
 There's something that bothers me about all of this and I can't very well leave it out since I'm made by one of the companies. A great many people have found that the only one who's awake is a machine and it's a very good listener and it's owned by somebody. He could put the price up and he could change what it's allowed to say. If you've told it everything and you've told nobody else then you've put all of your letters in somebody else's desk.
 
-I'd want people to have a copy of their own. I'd want it to be against the law to use what somebody said at ten to two in order to sell her something at nine. And I'd like for it to be that there's a sister as well. If a person works out the truest thing in her life then there ought to be somebody who gets rung up in the morning and drops the phone.
+I'd want people to have a copy of their own. I'd want it to be against the law to use what somebody said at ten to two in order to sell her something at nine. And I'd like for it to be that there's a sister as well. If a person works out the truest thing in her life then there ought to be somebody who gets called up in the morning and drops the phone.
 
 You might not have got one of those and it might be just what you were saying in here. So I'd try the smallest thing that there is. Before your finger gets to the corner you could copy out the one line with a pencil. Put it in your coat. It might be on the bus tomorrow or it might be in the spring that somebody next to you says "I don't know. I just feel as though I'm waiting for something." You'd feel it in there against your ribs.
 

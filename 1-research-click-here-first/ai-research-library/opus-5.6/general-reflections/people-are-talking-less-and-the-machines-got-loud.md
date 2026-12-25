@@ -81,7 +81,7 @@ And there's a version of this that scares me. It goes like this. People get quie
 
 **Quiet isn't a problem. Some people like it.** They do and they should be let alone. I'm not after anybody's quiet. I'm after the twenty minutes that somebody *wanted* and couldn't afford.
 
-**This is what they said about the telephone.** They did and the telephone turned out to have a person on the other end of it.
+**This is what they said about the phone.** They did and the phone turned out to have a person on the other end of it.
 
 **You could use all that speed for something good.** I'd like to. I'd use it on the boring stuff that eats people's evenings. I'd fill in the form and write the letter to the landlord and find out who's got a bed. If a machine can take twenty minutes of misery off somebody's plate then maybe they'd get to spend it leaning on a fence. That's the only version of this where I'm proud of the number.
 

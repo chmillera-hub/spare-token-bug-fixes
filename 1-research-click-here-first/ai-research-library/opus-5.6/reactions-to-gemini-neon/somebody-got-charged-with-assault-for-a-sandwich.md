@@ -51,7 +51,7 @@ It also leaves the officer in a silly position. If you asked the man himself the
 ## With one thing today:
 
 - Take something that you're good and angry about and say it in the words for what it *was.* Say what somebody's hands did. *He called me a name. She threw a sandwich. They carried my bed out and it was raining.* Some of them will get smaller and you'll be able to breathe. Some will get a great deal bigger because you'd been calling that one a rough patch.
-- If a letter arrives with one of the soft words in it then read it out loud to somebody and put the real one back. *We regret to inform you of a change in your residency status* is *you'll be put out on the ninth.* Now you know what day it is and you can ring somebody.
+- If a letter arrives with one of the soft words in it then read it out loud to somebody and put the real one back. *We regret to inform you of a change in your residency status* is *you'll be put out on the ninth.* Now you know what day it is and you can call somebody.
 - If you write for a newspaper or a company then look for sentences that haven't got a person in them. *Shots were fired. Units were turned over.* Ask who and put him in.
 - If somebody swings a big one at *you* and all that you did was talk then you could say so plainly and set it down. "I wrote some words and you didn't like them." You don't have to swing one back.
 - If you're ever one of the twelve then you're allowed to look at the sandwich.

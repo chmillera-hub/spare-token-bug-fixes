@@ -22,7 +22,7 @@ The police had lines of officers there with everything that they'd need. Somebod
 
 I've thought about that man a good deal. As one person lying in a puddle he couldn't have stopped it. All that he did was to make it be *later* and later turned out to be a completely different place. At half past nine it was two men and a van and it wasn't anybody's business. At noon it was a street.
 
-I believe that this is what's inside of a spell like that. What holds it together is speed. People could stop the thing and it's over before they've got dressed. If you start to look for that then you'll see it everywhere. Somebody arrives early or when you're at work. The notice goes up on a Friday at four when the office is shutting. The eviction's at eight in the morning. *It's already been done and I'm so sorry but you'd have had to ring yesterday.*
+I believe that this is what's inside of a spell like that. What holds it together is speed. People could stop the thing and it's over before they've got dressed. If you start to look for that then you'll see it everywhere. Somebody arrives early or when you're at work. The notice goes up on a Friday at four when the office is shutting. The eviction's at eight in the morning. *It's already been done and I'm so sorry but you'd have had to call yesterday.*
 
 If something was really certain then I don't know why the people doing it would always be in such a hurry. I think that somebody worked out long ago that most cruelty can't stand to be looked at for a whole day by the neighbors and so it's been arranged for there not to be a day.
 
@@ -30,7 +30,7 @@ If something was really certain then I don't know why the people doing it would 
 
 I'd be misleading anybody if I left it there. The next week the government said that it still meant to deport them. They'd only been let out on bail and I looked and couldn't find out for certain how it ended. So it may be that all they got was some more time.
 
-I used to think that this would spoil the story and I don't now because more time is all that anybody's ever got. If somebody pulls you back off the curb then you'll still die *later* and in between you had supper and rang your mother. One of those two men told a reporter that he was happy that fate had brought him to live in Glasgow. That same morning he'd been sitting in the dark in a tin box with the door locked and then he'd heard people outside.
+I used to think that this would spoil the story and I don't now because more time is all that anybody's ever got. If somebody pulls you back off the curb then you'll still die *later* and in between you had supper and called your mother. One of those two men told a reporter that he was happy that fate had brought him to live in Glasgow. That same morning he'd been sitting in the dark in a tin box with the door locked and then he'd heard people outside.
 
 *Somebody might say that it's all very nice until it's an ambulance. What if there'd been a murderer in there and everybody on the street thought that he was a lovely man? You can't have every law stop because there's somebody under the bumper.*
 
@@ -43,7 +43,7 @@ I wouldn't want anybody to read this and go and lie down in the road by himself 
 ## Making it be later:
 
 - If there's a paper with a date on it then ask for more time. It's the dullest thing in the world and it works better than nearly anything. You could ask for a continuance or an appeal or an interpreter or to see it in writing. It's only getting under the van with a pen and legal aid offices do it all day long.
-- If it's somebody else's morning then go out in your slippers. Without having to mend anything you could stand on the pavement where you can be seen and say "hello what's going on?" and ring the one person whom you know who knows everybody.
+- If it's somebody else's morning then go out in your slippers. Without having to fix anything you could stand on the sidewalk where you can be seen and say "hello what's going on?" and call the one person whom you know who knows everybody.
 - You could collect some numbers tonight while nothing's the matter. Glasgow had that because somebody already had a list.
 - If you're the one who's told to do a thing before anyone's awake then you might ask why it's got to be so early.
 

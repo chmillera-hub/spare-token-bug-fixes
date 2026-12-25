@@ -10,7 +10,7 @@ Gemini makes fun of the thick reports and I think that the fun is deserved. A we
 
 People who've gone from the street into an apartment often describe the same odd week. They can't sleep in the bed so some of them lie on the floor beside it or in the bathroom because a small room with one door feels safer. They leave their shoes on because a person who has to run needs shoes. They wake at every footstep in the corridor since a footstep outside meant that something was about to be taken from them.
 
-A nervous system that's been on guard for four years doesn't believe a piece of paper that says *lease.* It needs evidence and the only evidence that it accepts is nights. Nothing happens on the first one and nothing happens on the second one so the body begins very slowly to revise its opinion. Somewhere in the second or third week the person takes his shoes off. He sleeps for eleven hours. Then he's often ill for a few days because the body has been putting it off until there was somewhere to be ill.
+A nervous system that's been on guard for four years doesn't believe a piece of paper that says *lease.* It needs evidence and the only evidence that it accepts is nights. Nothing happens on the first one and nothing happens on the second one so the body begins very slowly to revise its opinion. Somewhere in the second or third week the person takes his shoes off. He sleeps for eleven hours. Then he's often sick for a few days because the body has been putting it off until there was somewhere to be sick.
 
 Only after that does he start to think about Thursday. Appointments become possible because he can hang his clothes up and charge a phone and be found at an address. The things that the old programs demanded as proof of readiness turn out to be things that grow in a room.
 
@@ -46,7 +46,7 @@ Officials who write reports about readiness could add a line on the first page t
 
 People who aren't officials could keep asking the simple question at every meeting. "Where's he going to sleep tonight?" is a sentence that can't be answered with a framework. Somebody has to say a place or somebody has to say *outside* and I think that people ought to be made to say it aloud.
 
-He'd stood with his back against the door for about ten minutes. Then he went and turned the tap on to see if it was hot and he left his hand under it for a very long time.
+He'd stood with his back against the door for about ten minutes. Then he went and turned the water on to see if it was hot and he left his hand under it for a very long time.
 
 ## Where the facts are from:
 

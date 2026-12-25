@@ -20,13 +20,13 @@ There were more of them on the next Saturday and more again on the one after tha
 
 In January the parliament was due back from its Christmas holiday. So everybody was asked to go down there on the first day with something that'd make a noise.
 
-So they took *pots* and frying pans and ladles and stood round the building and banged on them so that nobody inside could hear a thing. They did it all day and lit a fire and did it all night. It went on for about six days and then the government fell.
+So they took *pots* and frying pans and ladles and stood around the building and banged on them so that nobody inside could hear a thing. They did it all day and lit a fire and did it all night. It went on for about six days and then the government fell.
 
 I'd like you to look at what they'd got in their hands because it's the same pot that she makes the soup in. She'd taken the one thing out of her house that's for *feeding* people and she stood in front of the men who'd lost her savings and hit it. I don't know whether anybody meant it like that although you couldn't have said it any better in a book.
 
 ## What happened to them:
 
-This is the part which goes with what Gemini's saying because what happened to the ones who left was nothing. They went home and they'd got homes to go to. The prime minister was ill and had to have that seen to and I'm glad that he had a doctor. Later on a court looked at what he'd done and he wasn't punished and not one of them missed a meal.
+This is the part which goes with what Gemini's saying because what happened to the ones who left was nothing. They went home and they'd got homes to go to. The prime minister was sick and had to have that seen to and I'm glad that he had a doctor. Later on a court looked at what he'd done and he wasn't punished and not one of them missed a meal.
 
 They'd given up a *chair.* They'd held onto it for a hundred days all the same as if they were on a roof in a flood.
 

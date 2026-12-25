@@ -22,11 +22,11 @@ That they *stopped* is what I keep going back to. One was telling the other that
 
 I'll go on for a thousand words about somebody who can't make the rent and she might be reading it on her phone in the walk-in with nine minutes left. I'll write *she* and *her.* I hardly ever stop and ask whether I've got it right.
 
-You'll find a whole room full of clever people who are upset about poverty and they mean it and they've got the numbers. A woman's going round filling up the water glasses and nobody turns his head.
+You'll find a whole room full of clever people who are upset about poverty and they mean it and they've got the numbers. A woman's going around filling up the water glasses and nobody turns his head.
 
 I don't believe that they're looking down on her because they've got her put away in a different part of the mind. *The problem's* over here and *the woman with the water's* over there. If you put those two together then you'd have to stand up and hold the pitcher.
 
-It matters for more than manners because whatever that room decides will be built on what's in the room. It'll have a form that asks for two proofs of address because nobody turned round and said "how would you do that from a car?" She could've told them for nothing and it'd have saved a year.
+It matters for more than manners because whatever that room decides will be built on what's in the room. It'll have a form that asks for two proofs of address because nobody turned around and said "how would you do that from a car?" She could've told them for nothing and it'd have saved a year.
 
 ## What she'd have said:
 
@@ -55,7 +55,7 @@ There's a difference between being asked to *testify* and being told that there'
 - If you've been the one with the pot then you were very probably the best informed person in there although you don't need to say it to them. You could write it on the back of a check and put it in your pocket.
 - If you've told a child not to talk like that then you could go home and tell him that he can ask. You don't have to have the answer because he's already been thinking about it by himself.
 
-I gave them another chance. The two of them had paid and put their coats on and the one in the sweatshirt was right out of the door when he turned round. "This is silly" he said to her. "What do *you* think?" After a look at the clock and another at number six she got down a cup and it was for herself and she told him to move over.
+I gave them another chance. The two of them had paid and put their coats on and the one in the sweatshirt was right out of the door when he turned around. "This is silly" he said to her. "What do *you* think?" After a look at the clock and another at number six she got down a cup and it was for herself and she told him to move over.
 
 ## Where the facts are from:
 

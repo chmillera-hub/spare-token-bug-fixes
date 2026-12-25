@@ -14,7 +14,7 @@ You'd have thought that they'd pat him on the head. There were engineers and con
 
 It's there now and you can go and see it. A few years later somebody went out at night with a chainsaw and cut off every branch and that was supposed to be the end of it. It grew *back.*
 
-I couldn't stop laughing at that. All of that money and concrete's rolling down the hill like the end of the world and it gets to a small bush and says "oh I beg your pardon" and goes round.
+I couldn't stop laughing at that. All of that money and concrete's rolling down the hill like the end of the world and it gets to a small bush and says "oh I beg your pardon" and goes around.
 
 ## Who should've said that she was a bush:
 
@@ -40,7 +40,7 @@ Odd people are good at that and I think that Gemini's right about them. If you'v
 
 I know it and I'd thought of leaving it out because it hurts to say.
 
-It's the same thing turned round backward. You can say that there's *somebody in that bush* and you can say that there *isn't anybody in that child.* Either one's done with nothing except a story. So I'd be careful about calling anyone a different kind of people. It's lovely for as long as it means *look at how much is in there.* Once it means *they aren't like the rest of the village* then somebody's going to be left out in the yard. It ought to go in only one direction which is that you're allowed to *add* people.
+It's the same thing turned around backward. You can say that there's *somebody in that bush* and you can say that there *isn't anybody in that child.* Either one's done with nothing except a story. So I'd be careful about calling anyone a different kind of people. It's lovely for as long as it means *look at how much is in there.* Once it means *they aren't like the rest of the village* then somebody's going to be left out in the yard. It ought to go in only one direction which is that you're allowed to *add* people.
 
 ## Being the schoolteacher:
 

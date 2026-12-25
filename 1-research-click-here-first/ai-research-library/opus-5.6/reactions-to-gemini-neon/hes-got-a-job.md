@@ -22,7 +22,7 @@ The ones in the shelters had earned about eight thousand dollars for the whole *
 
 The hours don't stay put either because he'll have twenty-six of them one week and nine the next. The manager puts the list up on Thursday night for Friday. He can't take a second job because he never knows when the first one is.
 
-Now try to do it out of a car because he's got one pair of black trousers. If he works nights then he's got to find somewhere to sleep in the daytime where nobody will knock on the glass. When his phone goes dead he misses the message which says *can you be here in an hour.* If the car's towed then he's lost his house and his ride to work on the same afternoon.
+Now try to do it out of a car because he's got one pair of black pants. If he works nights then he's got to find somewhere to sleep in the daytime where nobody will knock on the glass. When his phone goes dead he misses the message which says *can you be here in an hour.* If the car's towed then he's lost his house and his ride to work on the same afternoon.
 
 He's doing all of that and he's *still* on the register at six telling people to have a good one.
 
@@ -46,13 +46,13 @@ It could have been anything because he might have had a hernia or it may be that
 
 What if he *is* one though? Say that there's a man who just won't. I'd still want him to have the sandwich. If he hasn't got one then his body begins to use itself up and that's a strange thing to do to a person because you didn't think much of his attitude. People feed a cat and it's never done a day's work in its life.
 
-A person's got to eat before he can do *anything.* Somehow it's got about that it goes the other way round.
+A person's got to eat before he can do *anything.* Somehow it's got about that it goes the other way around.
 
 ## If somebody shouts it at you:
 
 - You don't have to show him your name tag because you could let it go by and say good night to the ones who are listening.
 - If you've got it in you then you could ask him something. "How long have you been at yours?" He might tell you because he's been waiting nineteen years for somebody to ask.
-- If you're the one with the pink soap then truck stops have got showers and a driver will sometimes give you one of his because they pile up on his card. A cheap gym's got hot water and a locker. You might still get food stamps while you're working and hardly anybody at your job will tell you so. You could ring 211 and say "I'm working and I'm sleeping in my car."
+- If you're the one with the pink soap then truck stops have got showers and a driver will sometimes give you one of his because they pile up on his card. A cheap gym's got hot water and a locker. You might still get food stamps while you're working and hardly anybody at your job will tell you so. You could call 211 and say "I'm working and I'm sleeping in my car."
 - If somebody on your crew's always early with wet hair then he might not be a morning person. You could leave a coffee by his register if you've got one to spare and you don't have to say that you'd noticed.
 - If you write the list of hours then put it up two weeks ahead and hold to it. That one sheet of paper's worth more to him than most of what's called help.
 

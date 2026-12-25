@@ -42,7 +42,7 @@ I'd get angry about the other thing. She works all week and three dollars is a *
 
 ## Send her to the store:
 
-She'd like a turn and she's tired of being let off and you could leave out the onions. If you've got somebody like that and you've been waving her off then you could ring her up now and say "I've been thinking about it and I got that wrong and I'd like for you to do the bread on Sunday because I'll be counting on it." She'll know precisely what you mean.
+She'd like a turn and she's tired of being let off and you could leave out the onions. If you've got somebody like that and you've been waving her off then you could call her up now and say "I've been thinking about it and I got that wrong and I'd like for you to do the bread on Sunday because I'll be counting on it." She'll know precisely what you mean.
 
 People who run the places where a lot of folks get fed could do it as well. There's a line and there's a counter and on one side there are the ones with aprons and on the other side there are the ones with trays. I'd have a peg by the door with aprons on it for *anybody.* I've heard that when you do that then the room gets loud.
 

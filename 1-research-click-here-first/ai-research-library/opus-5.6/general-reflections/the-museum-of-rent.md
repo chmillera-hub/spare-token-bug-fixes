@@ -150,7 +150,7 @@
 
 *Now this is the one that everybody writes to us about. They want for there to be a battle. I'm sorry to tell you that there's no battle.*
 
-*(It's a long table. That's all. It's an old one and it's got rings on it from cups. There's a pencil and there's a pizza box and somebody's written on the back of it.* WHAT DOES IT COST? *it says.)*
+*(It's a long table. That's all. It's an old one and it's got calls on it from cups. There's a pencil and there's a pizza box and somebody's written on the back of it.* WHAT DOES IT COST? *it says.)*
 
 *It wasn't in one place. It was in about ten thousand places. There'd be some people in a hall or in a laundry room and they'd find out that everybody else was adding too. That's nearly the whole thing. They'd each thought that they were the only one. And somebody would go and ask what it costs to keep a roof on and it'd be about a third. And then they just kept* sitting *there. They sat down in the halls and on the steps. When the men with the truck came then there were so many people sitting there with coffee. They'd move over and make a place. After a while the men with the truck sat down.*
 

@@ -24,7 +24,7 @@ The old pay for it just as much as the young. The retired carpenter in the group
 
 ## The pool:
 
-I'd like to say something for the water. The postman says that for forty-five minutes it hands him back twenty years. Nobody in a pool is graceful or clumsy in the way that they are on land and a tremor doesn't show.
+I'd like to say something for the water. The mailman says that for forty-five minutes it hands him back twenty years. Nobody in a pool is graceful or clumsy in the way that they are on land and a tremor doesn't show.
 
 A public pool also has a particular kind of equality in it. There's nothing to say what anybody earned. A judge and a woman who worked in the hospital laundry are both in a rubber cap. The woman from the laundry is eighty-one and learning to swim. She nursed her husband for seven years and before that there were the children and the night shifts and she says that until last winter there'd never been an hour when nobody needed something from her. Then she lay on her back in the shallow end and floated.
 
@@ -36,7 +36,7 @@ That's a sentence that's worth stopping at. Her first hour was at eighty-one. Sh
 
 She'd get an incomplete one. I'd agree that whoever's in a bed on the fourth floor of a home isn't on that bench and that he's been hidden more thoroughly than anybody. I don't think that the cure is to make the picture of the pool a bit gloomier. She should get to know him as well.
 
-And I'm not sure that the six are as protected from it as all that. One of them had her taxes doubled and she's hemming wedding dresses at sixty-eight with bad hands so that she can stay in a house that's already been paid for. When somebody misses a week they all know what it might mean and they ring up. The girl's been watching them do that as well and it may be the most useful thing that she's seen.
+And I'm not sure that the six are as protected from it as all that. One of them had her taxes doubled and she's hemming wedding dresses at sixty-eight with bad hands so that she can stay in a house that's already been paid for. When somebody misses a week they all know what it might mean and they call up. The girl's been watching them do that as well and it may be the most useful thing that she's seen.
 
 ## Getting people into the same room:
 

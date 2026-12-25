@@ -16,7 +16,7 @@ That's what makes it a rule. You can point at a person who's safer because of it
 
 Now look at the five months in the pile. Who's safer? Nobody had read it yet. The roof wasn't getting any stronger while the envelope lay there. The old woman was on the couch and the nurse was paying the architect to draw the same drainpipe a second time.
 
-For a firm that builds towers five months hardly shows. It's got nine other sites and it's borrowed the money cheaply and it can hire a person who used to work behind that window and knows whom to ring. The land may even be going up in value while everybody waits. For a man with four apprentices at thirty-four dollars an hour five months is the entire business. He's got to pay them out of his own pocket or let them go and once he's let them go they'll be working for the tower.
+For a firm that builds towers five months hardly shows. It's got nine other sites and it's borrowed the money cheaply and it can hire a person who used to work behind that window and knows whom to call. The land may even be going up in value while everybody waits. For a man with four apprentices at thirty-four dollars an hour five months is the entire business. He's got to pay them out of his own pocket or let them go and once he's let them go they'll be working for the tower.
 
 So the same delay has gone into two different pockets and amounted to nothing in one of them and everything in the other. If somebody in the city had stood up and proposed a tax on small builders that large ones didn't have to pay then he'd have been laughed out of the room. It's been brought in anyway and nobody ever voted on it because it doesn't look like a tax. It looks like a chair in a hallway.
 
@@ -30,7 +30,7 @@ The large firms notice that it suits them and they don't complain. If you ever h
 
 *The organizer's got a reason to be suspicious all the same. She's seen this movie. Somebody finds a nice carpenter with a nice old lady and holds them up in front of the cameras and then the law that gets passed lets a billionaire build next to a gas plant. Every loophole began with a cottage.*
 
-I think she should hold on to that suspicion and use it. There's a simple way to tell which kind of change is being offered. If it takes a safety rule out then she should fight it. If it takes the *time* out and leaves every rule where it is then the billionaire gets nothing from it that he hasn't already got. He's been skipping the queue for years. She'd only be letting the carpenter do the same.
+I think she should hold on to that suspicion and use it. There's a simple way to tell which kind of change is being offered. If it takes a safety rule out then she should fight it. If it takes the *time* out and leaves every rule where it is then the billionaire gets nothing from it that he hasn't already got. He's been skipping the line for years. She'd only be letting the carpenter do the same.
 
 ## Taking the time out:
 

@@ -50,7 +50,7 @@ It's only that the landlord's program isn't in *his* house. It's in hers. He's g
 
 ## Look for where nobody's looking:
 
-If you ever build something or run something then find the part that goes off by itself. It's the shutoff or the late fee or the letter. Ask what it does if there's a hand in it. Then make it stop and ring somebody.
+If you ever build something or run something then find the part that goes off by itself. It's the shutoff or the late fee or the letter. Ask what it does if there's a hand in it. Then make it stop and call somebody.
 
 If you're the one who it came down on then call them up and make it be a *person.* Say *did somebody look at this or did it go out by itself?* You'd be surprised how often there's a long quiet. You could say *would you look at it now?* That's you putting the switch in.
 

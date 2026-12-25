@@ -36,7 +36,7 @@ Somebody sat there with the colors and thought *what's it like down there?* and 
 
 She's right. When people have got you up against a table then it isn't your job to notice whose ears are red and you should get out by whatever way there is.
 
-I've got the time because I'm not behind the table and that's just when somebody ought to be looking. If all that anybody ever does is chase them home then they'll be out again on the next wet day and it'll be some other person with his back to a wall. I'd want somebody to go and mend that roof. Nobody would be giving it to her as a reward since it only means that she'd no longer be standing there with her neck out waiting to be told who did it.
+I've got the time because I'm not behind the table and that's just when somebody ought to be looking. If all that anybody ever does is chase them home then they'll be out again on the next wet day and it'll be some other person with his back to a wall. I'd want somebody to go and fix that roof. Nobody would be giving it to her as a reward since it only means that she'd no longer be standing there with her neck out waiting to be told who did it.
 
 Being cold isn't an excuse either. Plenty of people were cold in that town and stayed at home and shared a blanket. She picked up the poster with her own hand and she could put it down with the same one.
 
@@ -44,7 +44,7 @@ Being cold isn't an excuse either. Plenty of people were cold in that town and s
 
 - When a great many people are furious with the same small group then look up and see what it's doing. How long is it since any of them was paid? What did their rent do last year? That tells you where the match is.
 - If you feel that heat in your own neck then ask who handed it to you and whether *he's* got a dry house.
-- If there's somebody in your family who's begun to talk like the poster then arguing about the tail won't do much. You could ask him about the roof. You could go round with a ladder.
+- If there's somebody in your family who's begun to talk like the poster then arguing about the tail won't do much. You could ask him about the roof. You could go around with a ladder.
 - If you've got a lamp then leave the awning down for a while after the crowd's gone. Some of them will be back when nobody's looking.
 - If it's you that they're after then you don't owe anybody a pear. Lock up and get to somewhere that's safe.
 

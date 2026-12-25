@@ -24,7 +24,7 @@ After a while the skin turns white and wrinkles and *cracks* and there's a name 
 
 That was more than a hundred years ago and there was a man in Nova Scotia who'd had it three times when somebody asked him about it. He was thirty-one and he was living in a tent in a city with a university in it.
 
-If it goes on for long enough then it gets infected and goes into the bone. Then he can't get to the lunch and at the far end of it there's a surgeon who takes the foot. It was a two-dollar problem and it'll be a great many thousands for the operation and then he'll be back on the pavement in a paper gown with one shoe.
+If it goes on for long enough then it gets infected and goes into the bone. Then he can't get to the lunch and at the far end of it there's a surgeon who takes the foot. It was a two-dollar problem and it'll be a great many thousands for the operation and then he'll be back on the sidewalk in a paper gown with one shoe.
 
 ## Nobody asked him:
 
@@ -53,7 +53,7 @@ So give him the house and do it today. It's going to rain tonight though and the
 - If your own feet are wet then get them dry before anything else. Sit in a library or a hospital lobby and take the shoes off for as long as they'll let you. Put a plastic bag between a dry sock and a wet shoe. If they've gone white or numb or they smell or there's a red line going up then it's a doctor today. An emergency room in the United States has got to look at it whether or not you can pay.
 - If you've got a few dollars that you won't miss then get a bag of new ones and get wool or the thick sort and get them large. You could keep a pair in the car.
 - When you give them to him ask "what else are you short of?" and see what he says.
-- If you run a food drive then ring the shelter first and put what they told you on the poster in place of a picture of a can.
+- If you run a food drive then call the shelter first and put what they told you on the poster in place of a picture of a can.
 - Leave the corn at home unless somebody asked for corn because somebody might and it'd be the first time.
 
 I'd like to be there when he takes the old pair off. He'll sit on the edge of something with his feet out in front of him and look at them for a bit as though they'd been away.

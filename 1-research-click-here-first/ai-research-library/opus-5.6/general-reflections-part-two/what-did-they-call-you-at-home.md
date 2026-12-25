@@ -1,14 +1,14 @@
 # There's a name for you that only four people ever used and three of them have died
 
-**Emotional energy:** Somebody shouts across a crowded parking lot and it's a name which nobody's called you in thirty years and you've turned round before you know that you've done it.
+**Emotional energy:** Somebody shouts across a crowded parking lot and it's a name which nobody's called you in thirty years and you've turned around before you know that you've done it.
 
 Your proper name was picked by people who hadn't met you yet. They had a book or a dead uncle and they made a guess. The other one was different. Somebody looked at what you were actually like and called you *Bean* or *Professor* or something that can't be explained to outsiders and it stuck because it was true. My claim is that a nickname's one of the few things which you can't give to yourself or buy or inherit and that when nobody's left who uses it then a person's lost a good deal more than a word.
 
 ## What's folded up inside it:
 
-Take a man who's called *Taps.* He's sixty-one and he's got a perfectly good name on his license. When he was six he used to drum on everything and his aunt couldn't stand it and she said "all right then Taps." It went round the family in a day.
+Take a man who's called *Taps.* He's sixty-one and he's got a perfectly good name on his license. When he was six he used to drum on everything and his aunt couldn't stand it and she said "all right then Taps." It went around the family in a day.
 
-A whole kitchen's in there. It's got his aunt in it and the table that he drummed on and what the weather was like and the fact that people found him annoying and were fond of him anyway. You couldn't get that out of *Anthony.* When his sister rings up and says it he's six and somebody's cross with him and there's cake.
+A whole kitchen's in there. It's got his aunt in it and the table that he drummed on and what the weather was like and the fact that people found him annoying and were fond of him anyway. You couldn't get that out of *Anthony.* When his sister calls up and says it he's six and somebody's cross with him and there's cake.
 
 He's told perhaps two people outside the family what it is. He says it as though it was silly but he'd be very sorry if you laughed though because he'd just shown you where he's kept.
 
@@ -46,11 +46,11 @@ You can't get a nickname from a person who's only passing through and so I'd cal
 
 - Tell somebody what it was. You don't have to ask him to use it. "My aunt used to call me Taps" is enough and you could tell him about the table.
 - If you know an old person then ask what she was called at home and I'd bet that it'll be the best question which anybody's asked her since the spring. Be ready to put the kettle on again.
-- If you're one of the last people who's got somebody's name then use it while you can. Ring him up and say it first before hello.
-- If you work somewhere that calls people by a number then you could find out one name a day. "What do people call you?" takes two seconds and the whole queue will hear you.
+- If you're one of the last people who's got somebody's name then use it while you can. Call him up and say it first before hello.
+- If you work somewhere that calls people by a number then you could find out one name a day. "What do people call you?" takes two seconds and the whole line will hear you.
 - If there's somebody new who's been about for a while then watch what he's like. One of these days it'll be out of your mouth before you've thought about it. See whether he smiles.
 
-That shout across the parking lot turned out to be for somebody else. There was a small boy running and a woman with her arms out and he stood there with his bags for a minute all the same. It had been a very long time since anything in him had turned round that fast.
+That shout across the parking lot turned out to be for somebody else. There was a small boy running and a woman with her arms out and he stood there with his bags for a minute all the same. It had been a very long time since anything in him had turned around that fast.
 
 ## Where the facts are from:
 

@@ -10,7 +10,7 @@ Gemini's tired of those who say that they'll sleep when they're dead and get up 
 
 There's a county in California which passed a law at the end of 2024 about people who live outside. You can't sleep in your car and if you're out there then you've got to pick everything up and move at least three hundred feet *every hour.*
 
-It takes about an hour and a half to go all the way down into sleep and back up again once. You've got to do that four or five times in a night or you'll get ill.
+It takes about an hour and a half to go all the way down into sleep and back up again once. You've got to do that four or five times in a night or you'll get sick.
 
 So somebody sat down and picked a number and it was an hour. I don't suppose that he'd looked it up. If you'd wanted to write a rule so that a person could never once get to the bottom though then that's just about what you'd have written. The man who pushed for it said that he wanted it to be *uncomfortable.*
 
@@ -48,9 +48,9 @@ People go without it indoors as well. There's a woman who closes at midnight and
 
 They'll all go to the doctor and he'll give them a sheet which says to keep a regular bedtime in a cool dark room. They'd *love* that. Which room?
 
-*A city councilman might say that there were needles in the park. A mother rang him because her small daughter had picked one up. He can't have people living in the playground and he had to do something.*
+*A city councilman might say that there were needles in the park. A mother called him because her small daughter had picked one up. He can't have people living in the playground and he had to do something.*
 
-He did have to do something and I'd have rung him too if it was my child.
+He did have to do something and I'd have called him too if it was my child.
 
 He didn't do *that* though because he's got the same people and the same needles and they're three hundred feet over and nobody's slept. In an hour they'll be back. All that he's done is stir it.
 

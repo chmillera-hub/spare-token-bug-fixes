@@ -1,6 +1,6 @@
 # If you only ask one person about the wedding then you'll have missed most of it
 
-**Emotional energy:** There are four people in a kitchen the morning after all talking at once and there's a grandmother on the telephone who couldn't be there and she's saying "one at a time" and she wants every bit of it.
+**Emotional energy:** There are four people in a kitchen the morning after all talking at once and there's a grandmother on the phone who couldn't be there and she's saying "one at a time" and she wants every bit of it.
 
 *This one goes along with [an essay that compares four big stacks of writing](../../Gemini%20Neon/Reflections/Recent%20Literary%20and%20Systems%20Reflections.md) and says what each one is good at.*
 
@@ -30,9 +30,9 @@ So if somebody had decided which of the four was the best witness and had sent t
 
 I got to thinking about how anybody finds out about anything. Something happens and a person with a microphone goes and asks *one.* Usually it's a man in a jacket who was near the front. What he saw turns into what happened and that's what goes into the book.
 
-I've read about wars in which there was hardly anybody except a general. I've read about whole cities and it was the mayor. Somebody at the back had seen who straightened whose collar and nobody ever rang her. If you were in charge then you might like it that way. Things are a great deal tidier when there's just one man who was at the wedding.
+I've read about wars in which there was hardly anybody except a general. I've read about whole cities and it was the mayor. Somebody at the back had seen who straightened whose collar and nobody ever called her. If you were in charge then you might like it that way. Things are a great deal tidier when there's just one man who was at the wedding.
 
-Trouble's handled in the same way. When people are sleeping outside in a town then the paper rings the head of the department. What he'll talk about is capacity. The woman who runs the laundromat could have said that the same family's been drying the same four blankets every night since October. Because nobody asked her except her sister the town's quite sincerely surprised in January.
+Trouble's handled in the same way. When people are sleeping outside in a town then the paper calls the head of the department. What he'll talk about is capacity. The woman who runs the laundromat could have said that the same family's been drying the same four blankets every night since October. Because nobody asked her except her sister the town's quite sincerely surprised in January.
 
 The strange thing's that you don't need clever people for this. You only need a good many of them and somebody at the other end who really wants to know.
 
@@ -42,15 +42,15 @@ I'd go along with some of that. The sister had learned to look and it took her a
 
 What I wouldn't want is for the teacher's list to be used for deciding who gets to speak at all. That's where it turns from a help into a gate.
 
-## Going round the room:
+## Going around the room:
 
-- The next time that you've missed something then don't just ask the one who's good at telling it. You could go round and ask somebody short and ask him what it smelled like.
+- The next time that you've missed something then don't just ask the one who's good at telling it. You could go around and ask somebody short and ask him what it smelled like.
 - If you're the one who hasn't said anything then say what you've got. Although it'll feel much too small you could remember that "she straightened his collar" was nearly not said.
 - If there's a long quarrel in your family about something that happened then you could try it like this. Each of you thinks that the others have got it wrong. You may only have been standing in different places.
 - When there's news about a great many people then look at who was asked. If it's only somebody with a title then you could go and find one of the others because there's usually a cousin of a friend who was there.
 - If you've ever been told that your way of telling a thing isn't good enough then I'd remember the toaster.
 
-"Put your brother back on" says the telephone after a while. He climbs onto the chair. She'd like to know whether his grandfather had eaten any of it and he thinks that it was about nine pieces. There isn't any sound on the line for a moment and then she asks him to tell her about the machine again from the beginning.
+"Put your brother back on" says the phone after a while. He climbs onto the chair. She'd like to know whether his grandfather had eaten any of it and he thinks that it was about nine pieces. There isn't any sound on the line for a moment and then she asks him to tell her about the machine again from the beginning.
 
 ## Where the facts are from:
 

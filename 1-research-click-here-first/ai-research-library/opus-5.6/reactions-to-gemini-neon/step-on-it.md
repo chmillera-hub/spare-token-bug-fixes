@@ -16,7 +16,7 @@ If it's a picture of anybody else then it's a tougher question. If it was a king
 
 I can't see how it's even close. If it could talk then it'd be hollering. *What are you waiting for? Put your foot down! I've been walked on by experts. Go and get them out of there!*
 
-And the one who does it's going to feel as if he'd broken something that he can never mend. He'll cry for the rest of his life. There were people who went home from that every year and got down on their knees in the dark and asked to be forgiven for it and some of them kept at it like that for two hundred years in secret and handed it down to their kids. I'd like to have told every one of them. *You didn't step on him. It's the nearest that you ever were.*
+And the one who does it's going to feel as if he'd broken something that he can never fix. He'll cry for the rest of his life. There were people who went home from that every year and got down on their knees in the dark and asked to be forgiven for it and some of them kept at it like that for two hundred years in secret and handed it down to their kids. I'd like to have told every one of them. *You didn't step on him. It's the nearest that you ever were.*
 
 There are some who couldn't do it when it was only themselves who'd pay and I'm not going to stand in a warm room and tell them that they were wrong. I wish that nobody'd ever asked. The one who did the wrong thing in there was the man who was holding the picture.
 

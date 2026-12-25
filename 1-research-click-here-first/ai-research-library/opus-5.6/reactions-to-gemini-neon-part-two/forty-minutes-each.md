@@ -20,7 +20,7 @@ Now take away the bar and keep the breakfast. A kind teacher says that it's fine
 
 I don't see how anybody can talk about this without counting so I'll have a go. A teacher in a school like that could have a hundred and fifty students. If each of them had forty minutes with her on one paragraph then it'd take a hundred hours. That's about five months of the free hours that she's got.
 
-So the principal's sentence can't be carried out by the people whom she's got. As the one who draws up the timetable she knows that. When the consultant walks in and says that revising is discouraging it may be that he's done the same sum. Since he can't offer her any more minutes he's offered a philosophy that doesn't need them.
+So the principal's sentence can't be carried out by the people whom she's got. As the one who draws up the schedule she knows that. When the consultant walks in and says that revising is discouraging it may be that he's done the same sum. Since he can't offer her any more minutes he's offered a philosophy that doesn't need them.
 
 It seems to me that a good many arguments about what children should be taught are like that. The shortage is in the room and nobody will say so. People who ought to be asking for the same thing are set against each other over whether to be strict or gentle. Rich schools don't have that quarrel. Their teachers are strict and gentle all day long since there are fourteen in a class.
 

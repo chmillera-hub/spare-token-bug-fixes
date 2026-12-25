@@ -16,7 +16,7 @@ A spoon hits the floor and there they all are and it isn't about a spoon and it 
 
 ## Everybody's gone home:
 
-Think about who was around when she was in the car and there was a woman from the school and a cousin who kept calling. Somebody at work knew and when she got the keys there was a little party with a plant and they hugged her in the hall and cried and every one of them went off feeling lighter. It was *over.* They quit calling and it wasn't coldness since you don't keep ringing somebody up about a fire that's out.
+Think about who was around when she was in the car and there was a woman from the school and a cousin who kept calling. Somebody at work knew and when she got the keys there was a little party with a plant and they hugged her in the hall and cried and every one of them went off feeling lighter. It was *over.* They quit calling and it wasn't coldness since you don't keep calling somebody up about a fire that's out.
 
 So she's on the floor and she can't very well call. What would she say? "I've got a home and I'm falling to bits?" She thinks that they'd be disappointed in her. She's a bit ashamed because she knows how many people are out there in cars tonight who'd give anything and she'll tell the kids that she's got a cold.
 

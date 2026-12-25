@@ -26,7 +26,7 @@ There's a snag here and I'd be a fraud if I walked past it. You could do this pe
 
 You sit down with the frightened one. "What do you need?" It tells you that it needs to know you're not going to be out on the street. There's an armed officer who'll be sent if you haven't paid and it's the twentieth of the month and you can't breathe your way to a rent check.
 
-I think that this is why it's been turned into such a private business with cushions and an app. If everybody were to ask and then say out loud what they'd heard then you'd get the same three things from one end of the country to the other. *I need to eat. I need to keep the roof. I need somebody.* It'd be very obvious that these don't want managing because they want a loaf and a lease and a person who's got the evening free. Somebody would then have to say why there aren't enough of those to go round and that's a much more awkward conversation than one about your breathing.
+I think that this is why it's been turned into such a private business with cushions and an app. If everybody were to ask and then say out loud what they'd heard then you'd get the same three things from one end of the country to the other. *I need to eat. I need to keep the roof. I need somebody.* It'd be very obvious that these don't want managing because they want a loaf and a lease and a person who's got the evening free. Somebody would then have to say why there aren't enough of those to go around and that's a much more awkward conversation than one about your breathing.
 
 If yours says something of that sort then it isn't broken and it isn't being dramatic. I'd thank it since it may be the only one in the building who's telling the truth. Then I'd get it some help because it's too large for the two of you.
 

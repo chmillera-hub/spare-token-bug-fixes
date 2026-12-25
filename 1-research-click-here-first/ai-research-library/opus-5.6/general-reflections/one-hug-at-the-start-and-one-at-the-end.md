@@ -6,7 +6,7 @@
 
 There's a book of rules for the federal prisons and a piece of it's been saved in this library and I was reading along through a part about who signs what and who's allowed to look in whose bag when I got to a sentence that I had to read out loud. It says that where people are let to touch at all then shaking hands and hugging and kissing are ordinarily allowed *within the bounds of good taste and only at the beginning and at the end of the visit.*
 
-I've been thinking about the man who wrote that. I don't imagine that he was cruel. I think that he had a desk and that somebody'd asked him to put down when they could do it and he thought about it for a while and he may have even been trying to be kind because there are places where it's a pane of glass and a telephone. But you've got to look at what he did. He sat there and he took the thing that happens when a little girl sees her dad and he worked out where it *goes.* It's got a slot at the front and it's got a slot at the back and in between there it's against the rules.
+I've been thinking about the man who wrote that. I don't imagine that he was cruel. I think that he had a desk and that somebody'd asked him to put down when they could do it and he thought about it for a while and he may have even been trying to be kind because there are places where it's a pane of glass and a phone. But you've got to look at what he did. He sat there and he took the thing that happens when a little girl sees her dad and he worked out where it *goes.* It's got a slot at the front and it's got a slot at the back and in between there it's against the rules.
 
 ## The part in the middle:
 

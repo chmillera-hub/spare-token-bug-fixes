@@ -18,7 +18,7 @@ I'd set that next to how it's often done in places where old people live. Someon
 
 There's a man of thirty-two on the bench who moved to town four weeks ago and doesn't know a soul. I'd ask people to think about his skin for a moment. He's shaken hands with somebody at the new job and otherwise nobody's touched him since his sister hugged him at the station.
 
-Human beings do badly without touch. Babies who are hardly ever held can fail to grow and grown people don't grow out of needing it. They get a sort of ache that they can't place. He may think that he's tired or that he's ill. Then somebody folds his ear down with one finger to get at the hair behind it and he finds that his eyes have filled up.
+Human beings do badly without touch. Babies who are hardly ever held can fail to grow and grown people don't grow out of needing it. They get a sort of ache that they can't place. He may think that he's tired or that he's sick. Then somebody folds his ear down with one finger to get at the hair behind it and he finds that his eyes have filled up.
 
 More people have had that happen than would admit it. They'll have told themselves that it was the hair tonic because the truth would've been embarrassing.
 
@@ -40,7 +40,7 @@ The ten-year-old's having his first grown-up cut. Sitting still under the clippe
 
 I'd say that the boy's learning something in that chair which he'll need. He's finding out that a grown man can be strong and careful at once. And he's learning to ask for what he wants and to be able to say "a bit shorter there." The lesson's a small one and it matters because it's about being touched. You get to say.
 
-The track coach and the retired mail carrier have been waiting for forty minutes and neither of them minds. A place where men are allowed to sit about with no purpose is nearly as rare as the towel. Both of them are half listening to a lie about a fish. Someone will notice if one of those chairs is empty two Saturdays running and he'll be rung up.
+The track coach and the retired mail carrier have been waiting for forty minutes and neither of them minds. A place where men are allowed to sit about with no purpose is nearly as rare as the towel. Both of them are half listening to a lie about a fish. Someone will notice if one of those chairs is empty two Saturdays running and he'll be called up.
 
 ## More hands:
 

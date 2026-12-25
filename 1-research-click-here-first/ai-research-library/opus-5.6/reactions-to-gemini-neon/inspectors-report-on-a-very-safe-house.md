@@ -274,7 +274,7 @@ I looked at that crack across the ceiling. It'd closed up. You couldn't have got
 
 *The client:* I haven't been to bed.
 
-*The inspector:* Go on up and lie down. Leave the door open. I'll be here for a bit. I've got to wait for my trousers.
+*The inspector:* Go on up and lie down. Leave the door open. I'll be here for a bit. I've got to wait for my pants.
 
 I sat on the stairs. I had one of his blankets. I gave it twenty minutes and I went up and I had a look at him.
 

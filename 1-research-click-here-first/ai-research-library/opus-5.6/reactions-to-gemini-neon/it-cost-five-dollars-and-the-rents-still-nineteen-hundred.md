@@ -22,7 +22,7 @@ You'll be told that you can copy a film and you can't copy a house. That's quite
 
 Look at what it costs to make the thing though and then at what's *charged.* A good part of that nineteen hundred hasn't got one nail in it because the building may have been paid off in 1988 and it hasn't got any larger. All that's happened is that there are more people who've got to sleep somewhere and they've got nowhere else to go.
 
-A film's allowed to get cheap since you don't *have* to have it because if it was twenty dollars then you'd shrug. Nobody's ever shrugged at a roof. So whatever a machine saves you over here can be collected from you over there. If everything on the screen was free tomorrow then I'd half expect the rent to go up by about what you used to pay for it. It's a bath with two taps and one drain and somebody owns the drain.
+A film's allowed to get cheap since you don't *have* to have it because if it was twenty dollars then you'd shrug. Nobody's ever shrugged at a roof. So whatever a machine saves you over here can be collected from you over there. If everything on the screen was free tomorrow then I'd half expect the rent to go up by about what you used to pay for it. It's a bath with two faucets and one drain and somebody owns the drain.
 
 I've got to be fair about this because people who study it argue. They'll say that a lot of it's simply that there aren't enough houses and that's part of it too. I'd only ask why there aren't since nobody's ever announced a shortage of cartoons.
 

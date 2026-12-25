@@ -18,7 +18,7 @@ Guarding it isn't stupid of him. For most people who've got a collection like th
 
 I'd be surprised if you couldn't guess some of these. I've made them up though I'd stand behind the sort of thing that they are.
 
-A woman's got a room full of yarn and she doesn't knit that much. The year was 2009 she says because that's when they did the layoffs and then she turns round and looks at the yarn.
+A woman's got a room full of yarn and she doesn't knit that much. The year was 2009 she says because that's when they did the layoffs and then she turns around and looks at the yarn.
 
 A man knows everything about a certain ship that sank. He was eight and his parents were splitting up. "I just liked knowing what time everything happened" he says.
 
@@ -30,7 +30,7 @@ Not all of them are sad because sometimes it was the year that he met a person w
 
 If a thing's plugging a hole then you wouldn't want somebody to walk up and yank it out. That's what he's afraid of when he shouts because he's got his thumb in a dam.
 
-A sensible person would say that he ought to mend the hole. I'd ask what he was supposed to mend it with. Let's say that his brother died in ninety-seven when he was twenty-nine and that he had three days off and then had to be back. Nobody said "tell me about him." People asked how his mother was holding up. So he went to work and on the way home he stopped to get gas and there was a bin of polished stones by the register and he stood there and put his hand in it. That was the only thing all week that had been cool and heavy and hadn't wanted him to say that he was fine.
+A sensible person would say that he ought to fix the hole. I'd ask what he was supposed to fix it with. Let's say that his brother died in ninety-seven when he was twenty-nine and that he had three days off and then had to be back. Nobody said "tell me about him." People asked how his mother was holding up. So he went to work and on the way home he stopped to get gas and there was a bin of polished stones by the register and he stood there and put his hand in it. That was the only thing all week that had been cool and heavy and hadn't wanted him to say that he was fine.
 
 If one person had gone over and sat down in that basement with him then there might be about four rocks.
 
@@ -52,7 +52,7 @@ I'd be careful as well of getting clever about it. If you've worked out what's s
 - If somebody's just lost a person then go over this month. If you ask what he was like then you might save him a good deal of shelving.
 - If anybody ever laughed at yours then he didn't know what he was looking at. What's up there is a wall of nights that you got through.
 
-There's only ever been one of him down there so there isn't a second chair. So he'll look round for somewhere to put you. When he turns a bucket over and dusts the top of it with his sleeve then you've been told something and I'd sit down.
+There's only ever been one of him down there so there isn't a second chair. So he'll look around for somewhere to put you. When he turns a bucket over and dusts the top of it with his sleeve then you've been told something and I'd sit down.
 
 ## Where the facts are from:
 

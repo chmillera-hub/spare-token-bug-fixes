@@ -2,9 +2,9 @@
 
 **Emotional energy:** There's a knock and you open the door and it's a woman with a clipboard and a small boy with a label pinned to his coat and he's got a paper bag and he's looking at your shoes.
 
-*This one goes along with [an essay which says that there's plenty and that the wall round it's made of paper](../../Gemini%20Neon/Reflections/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md).*
+*This one goes along with [an essay which says that there's plenty and that the wall around it's made of paper](../../Gemini%20Neon/Reflections/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md).*
 
-Gemini wants you to look at how many bedrooms there are with nobody in them. There's a man on the pavement and there's a warm room with a sewing machine that hasn't been used since 2011. He thinks that people could simply share and I'd like to tell him about the time when somebody went and *counted.* My claim is that the shortage of beds has never been a shortage of beds because it's a shortage of alarm. When people became frightened enough the beds were found in a weekend. What happened next shows that a bed isn't the whole of it either.
+Gemini wants you to look at how many bedrooms there are with nobody in them. There's a man on the sidewalk and there's a warm room with a sewing machine that hasn't been used since 2011. He thinks that people could simply share and I'd like to tell him about the time when somebody went and *counted.* My claim is that the shortage of beds has never been a shortage of beds because it's a shortage of alarm. When people became frightened enough the beds were found in a weekend. What happened next shows that a bed isn't the whole of it either.
 
 ## They counted the rooms:
 
@@ -34,9 +34,9 @@ Not all of it was lovely and I'd be hiding something if I left it at that.
 
 The children were lined up in church halls and people would walk down the row and *pick.* A big strong boy went first because he could help on the farm. A brother and sister who wouldn't let go of each other's hands would be the last ones standing there. Some of those children were loved as if they'd been born in that house although some of them were hit and some had worse than that done to them and nobody had checked. By January about half of them had gone home again.
 
-So I'd put that next to what he said. A room's a wonderful thing and you can't just drop somebody in one and go off with your clipboard. You've got to knock again on Tuesday and you've got to talk to the boy by himself. He's got to have somebody to ring and he's got to be able to leave.
+So I'd put that next to what he said. A room's a wonderful thing and you can't just drop somebody in one and go off with your clipboard. You've got to knock again on Tuesday and you've got to talk to the boy by himself. He's got to have somebody to call and he's got to be able to leave.
 
-The person whose house it is needs the same. She ought to be able to say who and she ought to have somebody to ring too since nobody should have to be frightened in her own kitchen. It's got to be a door that works from both sides.
+The person whose house it is needs the same. She ought to be able to say who and she ought to have somebody to call too since nobody should have to be frightened in her own kitchen. It's got to be a door that works from both sides.
 
 *A woman might say that she worked for thirty years for that room and it's where the grandchildren stay. She's by herself and she isn't putting some man in there whom she doesn't know. Why's it always the regular people who've got to give something up? There's a whole tower downtown with its lights off.*
 
@@ -48,7 +48,7 @@ I'd only leave my card with her. It might be that it's rather quiet in there. Th
 
 ## Counting yours:
 
-- Walk round your town and write down which buildings haven't got any lights on and put the addresses. Do it for a month and then go to a meeting and read it out. You needn't be angry. It'll take a while and that's all right.
+- Walk around your town and write down which buildings haven't got any lights on and put the addresses. Do it for a month and then go to a meeting and read it out. You needn't be angry. It'll take a while and that's all right.
 - If you've got a room and you've wondered about it then look up *home sharing* and the name of your county. Ask how they check people and what happens if it doesn't work. Don't do it from a card on a bulletin board.
 - If you're arranging beds for people then arrange the second visit before you arrange the first.
 - If there's a child who's new in your building with everything that he owns in a bag then don't ask him about it. "There's a dog in here and would you like to see him?" is a better beginning.

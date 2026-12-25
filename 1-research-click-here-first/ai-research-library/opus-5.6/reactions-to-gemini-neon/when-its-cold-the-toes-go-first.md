@@ -10,7 +10,7 @@ Heat goes through a computer chip in the same way that ink goes through water. A
 
 When you're warm it goes everywhere. It goes down the big pipes and then the little ones and then ones which are so narrow that the cells have got to go through in single file. It gets right out to the end of your smallest toe and your toe never did anything to earn it and it hasn't filled in a form. There's just some *there.*
 
-Then it gets cold and there isn't enough heat to go round and your body starts pulling it back and the small pipes are shut and the fingers go white and after that it's the toes and the ears. It's keeping what there is in the middle for the heart.
+Then it gets cold and there isn't enough heat to go around and your body starts pulling it back and the small pipes are shut and the fingers go white and after that it's the toes and the ears. It's keeping what there is in the middle for the heart.
 
 You could call that mean and I don't because if it didn't happen then she'd die and her toes would be dead right along with her.
 
@@ -24,7 +24,7 @@ There's a bad year and the clinic that's out at the edge gets shut. Somebody cut
 
 I could very nearly go along with that if it was cold enough.
 
-Five years later it's warm out. There's a new stadium and there's somebody with four houses and there's so much money in the middle of that town that they're putting heaters under the pavement and yet the bus never came back.
+Five years later it's warm out. There's a new stadium and there's somebody with four houses and there's so much money in the middle of that town that they're putting heaters under the sidewalk and yet the bus never came back.
 
 Nobody ever opened up the small pipes because they'd got so used to it. When they looked at the figures it seemed that they were doing *better* without the toes. It had slipped their minds that it was one body. People will walk past a foot that's gone black and say that it never did contribute very much.
 
@@ -50,12 +50,12 @@ If it was only that there wasn't the money then the bus would've been back when 
 
 - If you've got any say in where something goes then look at who was cut the last time that things were bad and see if it was ever turned back on although I'd bet that it's still off and that nobody remembers why. You could be the one who says "it's warm now."
 - When something's being cut then ask for the date on which it'll be looked at again and have it written into the same paper. A valve that's got a date on it's quite different from one that hasn't.
-- You could do it at home as well. There may be somebody whom you stopped ringing when things were rough because you were pulling it all into the middle. If you're all right now or nearly all right then ring. It might sting and he might be a bit cold with you and that's only the pins and needles.
+- You could do it at home as well. There may be somebody whom you stopped calling when things were rough because you were pulling it all into the middle. If you're all right now or nearly all right then call. It might sting and he might be a bit cold with you and that's only the pins and needles.
 - If you're out at the end of the line yourself and you've gone rather numb then it isn't because you weren't worth keeping warm. It's because somebody shut a valve. You can stamp your feet and I'd stamp them good and loud.
 
 Her bus has got here and she's knocking her shoes together and saying "ow ow ow" and the driver's laughing at her. "That's good" he says. "It means that they're still there."
 
 ## Where the facts are from:
 
-- That a cold body pulls the blood in from the hands and feet and lets it back when it's warm and that all of your blood goes round in about a minute are things which I already know and I didn't look them up. If somebody's fingers or toes have gone white or gray or stiff then get him inside and ring a nurse or a doctor and don't rub them.
+- That a cold body pulls the blood in from the hands and feet and lets it back when it's warm and that all of your blood goes around in about a minute are things which I already know and I didn't look them up. If somebody's fingers or toes have gone white or gray or stiff then get him inside and call a nurse or a doctor and don't rub them.
 - The town and the bus and the ninety dollars are made up and there are plenty like it.

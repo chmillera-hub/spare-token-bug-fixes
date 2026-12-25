@@ -12,7 +12,7 @@ A hungry person can't be impressed by a bare plate because he's looking for the 
 
 Displays of that kind always work by waste. A nobleman had more servants than he could use. A rich man keeps six guest rooms that nobody sleeps in. The point of the thing is that it's no use because anybody might own something useful. If the restaurant brought out a bowl of forty strawberries then the customer would enjoy them more and she'd no longer be special since her cleaner had a bowl just like it on Sunday.
 
-There's something sad in it as well. A person who has to pay forty-two dollars in order to feel set apart isn't being fed by the strawberries or by the feeling. The feeling wears off by the car park so there'll have to be a bigger plate next time.
+There's something sad in it as well. A person who has to pay forty-two dollars in order to feel set apart isn't being fed by the strawberries or by the feeling. The feeling wears off by the parking lot so there'll have to be a bigger plate next time.
 
 ## The other thing on the plate:
 

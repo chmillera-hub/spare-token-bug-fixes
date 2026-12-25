@@ -28,7 +28,7 @@ I've got an idea about why it's gotten to be a crime and if people need each oth
 
 ## When it goes bad:
 
-It can and I'd be lying if I left that out and there's a person who rings up every night at eleven and he's never once asked how she is. She puts down the phone and she's gray. He feels *marvelous.* He'd tell you how much he needs her and it's true.
+It can and I'd be lying if I left that out and there's a person who calls up every night at eleven and he's never once asked how she is. She puts down the phone and she's gray. He feels *marvelous.* He'd tell you how much he needs her and it's true.
 
 So what's the difference? I'd look at the both of them when they get up from the table. If he's got more in him and she's got more in her then leave them alone. If he's got more and she's got less and it's like that every time then somebody's eating somebody. It wasn't the needing that did it and it's that it only ran in one direction and nobody checked.
 
@@ -36,7 +36,7 @@ You can fix that sometimes with one question. "What was *yours* like?" He might 
 
 *Relying on one person is risky though. What if she moves or gets sick? It isn't fair to make somebody responsible for your happiness. You should be whole on your own first and then relationships are a bonus.*
 
-It's risky and I'd never tell you that it wasn't and you're going to lose her one day or she'll lose you and that's on the bill for anything worth having and I'd pay it. I'd like for her to have four or five who she could ring and for you to have the same so that nobody's got to be the whole roof.
+It's risky and I'd never tell you that it wasn't and you're going to lose her one day or she'll lose you and that's on the bill for anything worth having and I'd pay it. I'd like for her to have four or five who she could call and for you to have the same so that nobody's got to be the whole roof.
 
 I don't know about *whole.* I've never seen one of those. A baby who's got every single thing that he needs except for somebody to hold him will die of it. That's been seen and he hadn't failed to be complete on his own and people don't grow out of that and they only get better at not mentioning it.
 

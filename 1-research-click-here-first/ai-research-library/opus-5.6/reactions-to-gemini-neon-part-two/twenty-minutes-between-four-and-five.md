@@ -22,7 +22,7 @@ For the first bit they were all just what they were on the way in. The surgeon h
 
 It wore off and I don't think anybody could tell you when. He'd got his hands up and his nose itched and he was trying to do it with his shoulder. She watched him for as long as she could stand to and then she put down her oranges and got out a hankie and she said "keep still" and *did* it for him.
 
-You can't be a consultant after that. He'd laughed and he said thank you and he said it like a boy of about six. He told her that he hadn't had anybody do that since his mum. She said "well you can't very well do it with those." He'd looked at his own hands as though they were somebody else's.
+You can't be a consultant after that. He'd laughed and he said thank you and he said it like a boy of about six. He told her that he hadn't had anybody do that since his mom. She said "well you can't very well do it with those." He'd looked at his own hands as though they were somebody else's.
 
 There's nothing that he could do in there and that's what I'd think about. He could take you to bits and put you together again and there wasn't one of them who had a hip that wanted doing. The most useful one in that box was a woman with a hankie and then it was the man with forty dinners.
 

@@ -6,7 +6,7 @@
 
 ## Minute one and the lines go off:
 
-I've got the seat by the heater. I've got a hundred and forty pages left. I've got my shoes half off. If there's a heaven then it has a bench along one wall and it smells like wet wool and diesel and nobody in it knows my telephone number.
+I've got the seat by the heater. I've got a hundred and forty pages left. I've got my shoes half off. If there's a heaven then it has a bench along one wall and it smells like wet wool and diesel and nobody in it knows my phone number.
 
 I'll tell you what people get wrong about me. They see a woman by herself with a book and they think *oh the poor thing.* You can see them deciding. They get a tilt.
 
@@ -122,7 +122,7 @@ I've had a lot of time to think about who keeps wanting this seat. I score it. I
 
 **The man with the buttons nearly took it second.** He used *help.* He'd have had me wearing my insides on my coat. **The answer** was that I said what I wanted out loud and one other person backed me up. It took about nine seconds. Connection went to 4 and I hadn't talked to anyone about anything.
 
-**Then it was the company's turn.** They sent a memo that said the cabin heater runs from November to March only and that passengers are *encouraged to keep moving.* It saved them about what they spend on flags. That's the one that would've got me. You can't argue with a memo. It hasn't got a face. **The answer** was the alterations woman. She'd taken in the trousers of the man who signed it. She told him with a mouthful of pins that there were two nurses on the 7:10 who'd been up for fourteen hours and that she'd be very interested to see him keep *moving.* The heater's on. I've got my shoes off.
+**Then it was the company's turn.** They sent a memo that said the cabin heater runs from November to March only and that passengers are *encouraged to keep moving.* It saved them about what they spend on flags. That's the one that would've got me. You can't argue with a memo. It hasn't got a face. **The answer** was the alterations woman. She'd taken in the pants of the man who signed it. She told him with a mouthful of pins that there were two nurses on the 7:10 who'd been up for fourteen hours and that she'd be very interested to see him keep *moving.* The heater's on. I've got my shoes off.
 
 **And there's a bridge.** You can see it from here. There's a crane on it. I haven't got an answer to that. It's going to save some people from losing their jobs over a late boat and it's going to get the ambulance across. I'd vote for it. I'd vote for it and go home and lie on the floor. **What stays open** is where forty-one people are supposed to go to not talk to each other.
 

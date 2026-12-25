@@ -20,7 +20,7 @@ They're all quite right and it's all of them.
 
 If the trouble was only that people didn't want it then there'd be nothing to do. A trouble of *timing* is different because those can be solved with a piece of paper.
 
-So somebody could go round. "Some of the children will be out in front on Thursday from four until half past five. Would yours like to?" An hour like that doesn't need any equipment and it's better without a plan because the adults will want to run it. All that they've got to do is to be there with some chairs and a flask and mostly look the other way.
+So somebody could go around. "Some of the children will be out in front on Thursday from four until half past five. Would yours like to?" An hour like that doesn't need any equipment and it's better without a plan because the adults will want to run it. All that they've got to do is to be there with some chairs and a flask and mostly look the other way.
 
 In a number of British towns parents asked for their street to be closed to cars for a couple of hours every so often and it began with one road in Bristol in 2009. A few people in bright vests stand at the ends and walk a car through if somebody lives there. There are more than a thousand streets that have done it. What people hadn't expected was the grown-ups. They'd lived opposite each other for years and it was the first time that they'd been introduced and that's because there was finally something to stand about and look at.
 
@@ -28,9 +28,9 @@ Even if it's only once a month to begin with it lets the eleven of them see each
 
 ## The mother who's afraid:
 
-The mother at the door had a reason for looking both ways and it wasn't only cars. She's read about a woman who was arrested because her daughter had been playing in a park by herself. If she isn't white then she knows that it doesn't get handled in the same way for everybody. She'd let him out and she can't afford for somebody to pick up a telephone.
+The mother at the door had a reason for looking both ways and it wasn't only cars. She's read about a woman who was arrested because her daughter had been playing in a park by herself. If she isn't white then she knows that it doesn't get handled in the same way for everybody. She'd let him out and she can't afford for somebody to pick up a phone.
 
-She's got to be able to rely on the twenty-five other houses. If each of those has met her boy on a Thursday and knows that he's called what he's called and that he belongs at number nine then nobody will be ringing about an unknown child. They'll say "your mum's looking for you."
+She's got to be able to rely on the twenty-five other houses. If each of those has met her boy on a Thursday and knows that he's called what he's called and that he belongs at number nine then nobody will be calling about an unknown child. They'll say "your mom's looking for you."
 
 Some states have written into law that letting a sensible child walk about isn't neglect. Utah was the first and there are several more now. Anybody could find out if hers is one. A parents' group might print it on a card.
 
@@ -42,11 +42,11 @@ And if a street isn't safe because there've been shots then it's cruel to tell a
 
 ## The other people it's for:
 
-An empty street's bad for others as well. The old man at number fourteen used to be told the score. He'd get a ball in his hedge every week and he'd shout about it and everyone knew that he kept a tin of toffees. Nobody's kicked anything into his hedge for nineteen years. I'm sure that he tells people how peaceful it is.
+An empty street's bad for others as well. The old man at number fourteen used to be told the score. He'd get a ball in his hedge every week and he'd shout about it and everyone knew that he kept a can of toffees. Nobody's kicked anything into his hedge for nineteen years. I'm sure that he tells people how peaceful it is.
 
 What the children themselves lose is a place where they're in charge. When there's a coach then he picks the teams. By the storm drain they had to find out for themselves what to do about a boy who cheats and a girl who's smaller than everybody else and wants to play. They'd stop the game and shout for ten minutes and work something out. It's the only parliament that most people are ever in.
 
-At four o'clock on Thursday there's a folding chair on the pavement outside number nine and a woman's sitting in it with some chalk and feeling very silly because nobody's there. Her boy's drawn a square and he's standing in it.
+At four o'clock on Thursday there's a folding chair on the sidewalk outside number nine and a woman's sitting in it with some chalk and feeling very silly because nobody's there. Her boy's drawn a square and he's standing in it.
 
 Across the way a curtain's moved. You can tell that somebody short is behind it. Then you can hear feet going down some stairs.
 

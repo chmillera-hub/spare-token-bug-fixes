@@ -104,7 +104,7 @@ It's entirely dark. I'm told that I should say something about bioluminescence.
 
 *His inner evil genius:* Say it's nothing. He'll do the voice at you. You'll be a *fascinating creature of the deep.*
 
-*The pilot out loud:* She's three weeks from being out. That's all. She's behind. If she can't find it by the fourth then a couple of deputies with guns on their hips walk her and the kid down to the sidewalk and it's December. She rang me last night. She wasn't asking me for money. She was asking if the ball's warm. She said *is it warm down there.*
+*The pilot out loud:* She's three weeks from being out. That's all. She's behind. If she can't find it by the fourth then a couple of deputies with guns on their hips walk her and the kid down to the sidewalk and it's December. She called me last night. She wasn't asking me for money. She was asking if the ball's warm. She said *is it warm down there.*
 
 *[Nobody says anything. The recordist's levels show breathing.]*
 
@@ -206,7 +206,7 @@ We broke the surface right beside one of the boats and there was a woman in it. 
 
 *The daughter out loud:* I'm the daughter.
 
-She'd been holding that rope since the funeral. The lawyers had gone round the grave with a clipboard. There was a meeting at two. She'd had half a sandwich. Someone had put the rope into her hands and said *whatever you do don't let go or it's gone* and nobody had come back to tell her when she could stop. Her palms were raw.
+She'd been holding that rope since the funeral. The lawyers had gone around the grave with a clipboard. There was a meeting at two. She'd had half a sandwich. Someone had put the rope into her hands and said *whatever you do don't let go or it's gone* and nobody had come back to tell her when she could stop. Her palms were raw.
 
 *The daughter inside:* If I let go of it then he's dead. That's stupid. He's dead. But if I let go then I'm the one who dropped him.
 
@@ -244,7 +244,7 @@ She doesn't let go of all of it. I'd be lying if I told you that. She unties one
 
 It takes a second. Then the tail starts to go down.
 
-**Where it stands:** shelter 7 and food 7 and connection 6 because the sister rang her brother that night and they talked until the kid woke up. Ten boats are still pumping. The rule is still the rule. One daughter with raw hands isn't a policy and there are a lot of whales.
+**Where it stands:** shelter 7 and food 7 and connection 6 because the sister called her brother that night and they talked until the kid woke up. Ten boats are still pumping. The rule is still the rule. One daughter with raw hands isn't a policy and there are a lot of whales.
 
 ## The size of what's up there:
 

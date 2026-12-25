@@ -44,7 +44,7 @@ I'd say that it was somebody who'd had some soup who drew that bison.
 
 ## Noticing it:
 
-You can't make it turn up. I'd say that the most you can do's to have the three legs there and then sit still and not reach for anything. But you could *notice* it and I think that nearly everybody's had it go by and never known because it doesn't make any noise. The next time that you're somewhere and it's warm and there's a person there and you've eaten then I'd look for what's not there. Go down the list. "Is there anything that I want?" You might be surprised. If there isn't then I'd say it out loud. I'd say "I've got enough" and I'd say it to whoever's rung your feet are on. It'll sound very peculiar.
+You can't make it turn up. I'd say that the most you can do's to have the three legs there and then sit still and not reach for anything. But you could *notice* it and I think that nearly everybody's had it go by and never known because it doesn't make any noise. The next time that you're somewhere and it's warm and there's a person there and you've eaten then I'd look for what's not there. Go down the list. "Is there anything that I want?" You might be surprised. If there isn't then I'd say it out loud. I'd say "I've got enough" and I'd say it to whoever's called your feet are on. It'll sound very peculiar.
 
 If you've never had it and you've got the job and the house and you're doing everything right and there's always something pulling then I'd have a look at which leg it is. It's hardly ever the one that you've been working on. I'd bet you that it isn't that you need a bigger table.
 

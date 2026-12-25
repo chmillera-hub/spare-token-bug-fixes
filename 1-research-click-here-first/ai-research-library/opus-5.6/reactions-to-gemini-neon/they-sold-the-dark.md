@@ -26,7 +26,7 @@ It isn't only the stars either. It gets into people's bedrooms and keeps them aw
 
 *Light keeps people safe though. A woman walking home doesn't want a romantic darkness. And compared with rent and hunger this is a pretty precious thing to be upset about.*
 
-If it's between her getting home and my seeing Orion then turn on the light. I'd never argue with that. The thing is that a bare lamp glaring in her eyes makes the shadows next to it blacker and she can see less of who's in them. A lamp with a hood on it that points down at the pavement does her more good and it leaves the sky alone and it uses less power. So it's a rare case where nobody has to lose anything apart from whoever wants his sign to be seen from the highway.
+If it's between her getting home and my seeing Orion then turn on the light. I'd never argue with that. The thing is that a bare lamp glaring in her eyes makes the shadows next to it blacker and she can see less of who's in them. A lamp with a hood on it that points down at the sidewalk does her more good and it leaves the sky alone and it uses less power. So it's a rare case where nobody has to lose anything apart from whoever wants his sign to be seen from the highway.
 
 As for its being precious I'd say that hungry people have always wanted the sky too. It seems to me that there's something a bit cruel in deciding that somebody who's poor can only care about bread. She'd like the bread and she'd like to lie on the roof with her kid. It's the same few people who are in the way of both.
 

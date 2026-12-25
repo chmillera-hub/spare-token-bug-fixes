@@ -26,7 +26,7 @@ The machine that cut him's still running and somebody else's hand is next to it 
 
 ## What it does to friendship:
 
-There's something in it that I find uglier than the money. A person who's got twelve friends at work has got something precious. They notice when he's pale and they'd carry him out of a fire. The bonus takes just that and turns it round. Because he's fond of them he keeps quiet and because they're fond of him they pretend not to have seen the towel.
+There's something in it that I find uglier than the money. A person who's got twelve friends at work has got something precious. They notice when he's pale and they'd carry him out of a fire. The bonus takes just that and turns it around. Because he's fond of them he keeps quiet and because they're fond of him they pretend not to have seen the towel.
 
 It's a clever piece of work to get people to keep a dangerous secret by way of their love for each other. I don't suppose that anybody designed it like that. I do think that somebody ought to have noticed. A manager who'd set out to find what would stop people from telling him the truth could hardly have done better.
 

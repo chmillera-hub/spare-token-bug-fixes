@@ -38,7 +38,7 @@ In some countries there's a custom at the holidays of laying one place too many.
 
 Italy has a habit that began in Naples of paying for two coffees and drinking one. The second is kept for whoever asks. Bakeries do it with bread and there are cafés with a row of paper slips on the wall. A person who's got nothing can take a slip down and he needn't thank anybody because whoever left it has gone home.
 
-It's Christmas Eve as I'm writing this. A lot of people are at work tonight in hospitals and petrol stations and on trains. Some of them have somebody who's putting a plate on top of a bowl right now.
+It's Christmas Eve as I'm writing this. A lot of people are at work tonight in hospitals and gas stations and on trains. Some of them have somebody who's putting a plate on top of a bowl right now.
 
 A margin can be made out of things besides food. A friend who always leaves ten minutes between one thing and the next can be stopped in the street. A teacher who doesn't fill the last quarter of an hour finds out what the quiet boy wanted to ask. People who've filled every inch of their day are very efficient and nobody's ever able to be late to them because there's no *there* to be late to.
 

@@ -8,7 +8,7 @@ He'd got to number five hundred and one and he looked out at the horizon. He say
 
 ## How long is that?
 
-Suppose that he's right. Suppose that this whole business of late fees and locked dumpsters is going to crumble into dust and people will walk round the ruins and say "they charged for *water?*"
+Suppose that he's right. Suppose that this whole business of late fees and locked dumpsters is going to crumble into dust and people will walk around the ruins and say "they charged for *water?*"
 
 When will that be? It could be eighty years or it could be three hundred. Some of those empires took their time about it and meanwhile there's a baby who was born this morning and she'll live her entire life in the part *before* and she'll be a grandmother in it. If you're going to tell *her* not to worry because it can't last then you'd better be careful how you put it. It lasted longer than she did.
 
@@ -42,13 +42,13 @@ The pot does something for the other half as well because a clerk isn't going to
 
 I'd never want to do that. If it's what gets her up then I hope that she holds on to it with both hands.
 
-I might only turn it round a little because it doesn't need to win in the end for her to have been right on Tuesday. There was a family who weren't put out because she drove over there and they had supper that night in their own kitchen. The empire can stand for another nine hundred years and it can't make that *not* have happened. It wasn't a down payment on some great day later on because it was the thing itself.
+I might only turn it around a little because it doesn't need to win in the end for her to have been right on Tuesday. There was a family who weren't put out because she drove over there and they had supper that night in their own kitchen. The empire can stand for another nine hundred years and it can't make that *not* have happened. It wasn't a down payment on some great day later on because it was the thing itself.
 
 She's been winning in pieces about the size of a kitchen. Nobody's ever thought to tell her that this is the size in which it's sold.
 
 ## For Thursday:
 
-- If you're the one with the paper then the horizon can wait. Put everything into a folder and ring legal aid at the minute when they open and say "I've got a hearing on Thursday" before you say your name. Ask whether you can appear by phone.
+- If you're the one with the paper then the horizon can wait. Put everything into a folder and call legal aid at the minute when they open and say "I've got a hearing on Thursday" before you say your name. Ask whether you can appear by phone.
 - Get somebody to go with you even if all that he does is to sit there because it's less lonely and a second person hears what you miss.
 - If it isn't you then there's somebody within about six streets who's got a Thursday. It might be a biopsy. "Have you got anything this week that you're dreading?" is a good question and hardly anybody gets asked it.
 - If you've got the morning free and gas in the car then drive her. You could tell her about the fall of Rome on the way.

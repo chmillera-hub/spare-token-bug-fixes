@@ -20,7 +20,7 @@ You don't paint and you don't hang the heavy mirror. You keep the boxes because 
 
 A man across the hall seems nice and you haven't learned his name because what would be the point.
 
-Your daughter wants a dog and she'd like to put her name down for the thing at school which starts in the autumn. "We'll see" you say. You've said it so many times that she's stopped asking and that's worse.
+Your daughter wants a dog and she'd like to put her name down for the thing at school which starts in the fall. "We'll see" you say. You've said it so many times that she's stopped asking and that's worse.
 
 You don't go to the meeting about the park and you haven't found a dentist. You don't tell that woman at church what's really going on with you because it takes about two years to get to where you can and you've never had two years.
 
@@ -28,11 +28,11 @@ None of that's on any chart because she's *housed* and she'd be put down as one 
 
 ## What takes longer than a year:
 
-It takes more than a year to have a friend who'd fetch you at three in the morning. It takes more than that for a child to have a tree that's *his.* It might take ten for the old woman on the corner to know your boy well enough to shout at him and then ring you.
+It takes more than a year to have a friend who'd fetch you at three in the morning. It takes more than that for a child to have a tree that's *his.* It might take ten for the old woman on the corner to know your boy well enough to shout at him and then call you.
 
 You need that woman. A neighborhood isn't the houses because it's a number of people who've been watching each other for long enough to know when something's wrong. If the shades aren't up by nine then somebody walks over. You can't have that where a large part of the street changes every summer because nobody's there for long enough to notice shades.
 
-So then you've got a street on which nobody knows anybody. Somebody writes an article about how lonely everyone's become and supposes that it's the telephones. I'd look at the leases.
+So then you've got a street on which nobody knows anybody. Somebody writes an article about how lonely everyone's become and supposes that it's the phones. I'd look at the leases.
 
 ## Somebody wants it in a bucket:
 

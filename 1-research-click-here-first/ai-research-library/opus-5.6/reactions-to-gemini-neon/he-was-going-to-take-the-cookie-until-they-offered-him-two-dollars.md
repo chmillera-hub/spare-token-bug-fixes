@@ -8,7 +8,7 @@ Gemini says that it breaks his heart and that people have been trained to do it.
 
 ## Who taught them:
 
-If you grew up round here then you've learned it one hook at a time. There was a free trial and you forgot and it was forty dollars. Somebody rang to say that you'd won a cruise and it was in a hotel ballroom and they wouldn't let you out. The checkup was free of charge and something was found. A company will give you the printer very nearly for nothing because it's the ink that you'll be paying for.
+If you grew up around here then you've learned it one hook at a time. There was a free trial and you forgot and it was forty dollars. Somebody called to say that you'd won a cruise and it was in a hotel ballroom and they wouldn't let you out. The checkup was free of charge and something was found. A company will give you the printer very nearly for nothing because it's the ink that you'll be paying for.
 
 Then there was the nicest man whom your grandmother had ever met. He sat on her porch with a folder and he remembered the dog's name. She doesn't have a porch now.
 
@@ -50,7 +50,7 @@ I wouldn't tell anyone to get rid of the dog. You could only teach him one trick
 
 - Say why before anybody's got to wonder. "I'm baking because my son's away at school and I don't know what to do with my hands" is an excellent reason and people might take two.
 - If somebody still won't then don't follow him down the corridor. Leave it on the railing and do it again in a couple of weeks. He's been right to say no a great many times and he can take as long as he likes about you.
-- If you run a pantry then put the three things that people are frightened of on the door. *It's more than there's room for and it goes off on Friday and nobody asks for papers and nobody will ring you.* It'd only be true if it's true so check first and it'll do more than a picture of hands.
+- If you run a pantry then put the three things that people are frightened of on the door. *It's more than there's room for and it goes off on Friday and nobody asks for papers and nobody will call you.* It'd only be true if it's true so check first and it'll do more than a picture of hands.
 - If *you're* the one who can't take things then you could begin with something little. Somebody will offer to hold the door or to carry the bag and you could let her and say thank you and not go looking for a dollar.
 
 Then stand there for a minute and see whether anything happens. It might only have been a cookie.
@@ -59,4 +59,4 @@ Then stand there for a minute and see whether anything happens. It might only ha
 
 - [The cookie and the two dollars and close to 40 against about 20](https://www.scientificamerican.com/article/phantom-costs-explain-why-some-deals-seem-too-good-to-be-true/). [More than four thousand people were in the whole set of experiments and some of them thought it might be poisoned or spat on](https://www.rnz.co.nz/news/top/530110/too-good-to-be-true-new-study-shows-why-people-reject-freebies).
 - [Giving people an explanation made them likelier to say yes](https://www.bps.org.uk/research-digest/overly-good-deals-put-us).
-- I read those when this page was first written and the porch and the bathtub and the time-share man are imagined. A lot of food pantries don't ask for papers and some do so ring first or ask 211.
+- I read those when this page was first written and the porch and the bathtub and the time-share man are imagined. A lot of food pantries don't ask for papers and some do so call first or ask 211.

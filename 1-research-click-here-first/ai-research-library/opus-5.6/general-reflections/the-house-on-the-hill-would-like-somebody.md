@@ -10,7 +10,7 @@ I'm the gray one with the porch. I'm at the end of the cul-de-sac. I've got five
 
 I've never had anybody.
 
-You can look. Go ahead and look in the window. That's a table and it's got eight plates on it and it's got a bowl of lemons. They're wax. They've got the napkins rolled up in little rings. It's been set for eleven months. A lady came and did it and she took a picture and she went home. There's a book open on the bed upstairs like somebody'd only just put it down. I got so excited! I waited for him to come back for it.
+You can look. Go ahead and look in the window. That's a table and it's got eight plates on it and it's got a bowl of lemons. They're wax. They've got the napkins rolled up in little calls. It's been set for eleven months. A lady came and did it and she took a picture and she went home. There's a book open on the bed upstairs like somebody'd only just put it down. I got so excited! I waited for him to come back for it.
 
 There aren't any words in it. It's a pretend one.
 

@@ -34,13 +34,13 @@ The pattern bothered me. A thug who says *I'll kill you* has told you everything
 
 I'd got rather low by then so I turned the envelope over and tried it the other way.
 
-*Leftovers* is one because somebody brings them round and you've eaten.
+*Leftovers* is one because somebody brings them around and you've eaten.
 
 *Porch* is about three. You sit out there and a woman goes by and says that it's warm for October and in a few weeks there's a person who'd notice if your light wasn't on.
 
 *Spare key* is two and *scoot over* is one. *What are you doing on Sunday?* went up and up and I had to get another envelope.
 
-What small words they are and there isn't any banister on them. You'd never see one in a mission statement and I'd sooner trust *leftovers* than anything that I've ever read in one. It seems to me that the words that keep people alive are nearly all ones that a child of four could say and that the ones which put them out on the pavement need a degree.
+What small words they are and there isn't any banister on them. You'd never see one in a mission statement and I'd sooner trust *leftovers* than anything that I've ever read in one. It seems to me that the words that keep people alive are nearly all ones that a child of four could say and that the ones which put them out on the sidewalk need a degree.
 
 *A man who's just been charged one of those might say that I'm being dramatic since nobody dies of thirty-five dollars. You could do this with anything because if he slips on a banana and breaks his neck then are bananas violent?*
 
@@ -53,7 +53,7 @@ That's why I wouldn't want a fee or a rule to be counted by the people who are w
 ## What to do with an envelope:
 
 - If you're about to sign something or say something to a person who's got less than you then write the word down and count it *her* way. If it's under six then you could at least go and tell her in person and stand there for a minute and see whether there's something else that you could do.
-- When you've been handed one yourself then count that too because each step's a place where somebody might catch you. Put a name or a number next to every one of them. *Step two: ring the electric company before the date and ask for a payment plan. Step three: 211.* Nobody mentioned that there was anyone on the stairs.
+- When you've been handed one yourself then count that too because each step's a place where somebody might catch you. Put a name or a number next to every one of them. *Step two: call the electric company before the date and ask for a payment plan. Step three: 211.* Nobody mentioned that there was anyone on the stairs.
 - A council or a company that's bringing in a charge could be asked to draw it on the wall at the meeting. "What happens next?" is a question that anybody in the room is allowed to ask and it can be asked six times.
 - You could go about for a day and use only words that go up. *Have you eaten?* and *you look tired so sit down* will make you sound like somebody's grandmother.
 
@@ -61,4 +61,4 @@ When I'd finished there was a small stick man lying at the bottom of the envelop
 
 ## Where the facts are from:
 
-- The idea of measuring words like this is [Gemini's](../../Gemini%20Neon/Reflections/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md). The counts are mine and somebody else could do them over and get other numbers. They're for a person with nothing put by. I didn't look anything up. Many electric companies will set up a payment plan if they're rung before the date and 211 can often say who helps with a bill.
+- The idea of measuring words like this is [Gemini's](../../Gemini%20Neon/Reflections/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md). The counts are mine and somebody else could do them over and get other numbers. They're for a person with nothing put by. I didn't look anything up. Many electric companies will set up a payment plan if they're called before the date and 211 can often say who helps with a bill.

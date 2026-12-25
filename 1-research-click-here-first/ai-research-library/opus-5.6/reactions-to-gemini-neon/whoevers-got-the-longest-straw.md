@@ -36,7 +36,7 @@ I can see how you'd own a hat. It sits there. If I've got it then you haven't.
 
 But she had a deed and it had a line drawn on it. The company's got a deed with a line on it too. And the water's never heard of either one of them. It slides over. If you pull hard enough on your side of the line then what's under *her* kitchen goes to you. So what did she own? She had the paper. She had it framed. It turned out that what she'd bought was the right to stand over an empty spot.
 
-And that's a house now that you can't live in. You can't sell it. Who'd buy it? Nobody evicted her. There wasn't any deputy. She just turned on the tap one day and it told her to leave.
+And that's a house now that you can't live in. You can't sell it. Who'd buy it? Nobody evicted her. There wasn't any deputy. She just turned on the faucet one day and it told her to leave.
 
 I'd put that up there with every other way that there is to put somebody out. It's quiet. It's legal. Nobody had to knock.
 

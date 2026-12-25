@@ -48,7 +48,7 @@ Neighbors could give themselves the permission ahead of time. A list on the insi
 
 Tenants who've reported the same fault can report it together with copies and dates. In many cities a housing inspector has the power to order a repair and to fine the owner and in some places tenants can pay for an urgent repair and take it off the rent. It's worth asking a tenants' group how that works locally before trying it since a mistake can be used against them.
 
-Cities could treat a dead boiler in January as the emergency that it is. An official could fix it that night and send the owner the bill with a penalty on it. The threat alone would mend a good many valves in October because a penalty is the one kind of cold that reaches an owner.
+Cities could treat a dead boiler in January as the emergency that it is. An official could fix it that night and send the owner the bill with a penalty on it. The threat alone would fix a good many valves in October because a penalty is the one kind of cold that reaches an owner.
 
 The old woman's sentence is the one that I'd put on the leaflet. If my heat dies and nobody knows that I'm here then three locks only make sure that I won't be found. Every apartment building should have it up by the mailboxes along with the number of whoever's supposed to look after the boiler and what he was told in October.
 

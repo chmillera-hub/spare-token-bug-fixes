@@ -4,11 +4,11 @@
 
 *This one goes along with [an essay which says that the largest thing you can do for somebody is to stay awake](../../Gemini%20Neon/Reflections/546%20Staying%20Awake%20With%20Someone%20in%20the%20Dark%20-%20Why%20Real%20Human%20Presence%20Matters%20Most%20When%20Nobody%20Has%20a%20Quick%20Fix.md).*
 
-I'd like to tell you about somebody who meant to. In 1986 there was a nurse in Oregon who was on the night shift with seven patients. One of them was an old man who was nearly at the end and so weak that you'd have had to lean down to hear him. On her first time round he asked her whether she'd stay with him. "Sure" she said. "As soon as I check on my other patients." My claim is that nobody in that story was unkind and that this is just what makes it worth looking at. A person can be left entirely alone by a building that's full of good people if every one of them has been counted down to the minute.
+I'd like to tell you about somebody who meant to. In 1986 there was a nurse in Oregon who was on the night shift with seven patients. One of them was an old man who was nearly at the end and so weak that you'd have had to lean down to hear him. On her first time around he asked her whether she'd stay with him. "Sure" she said. "As soon as I check on my other patients." My claim is that nobody in that story was unkind and that this is just what makes it worth looking at. A person can be left entirely alone by a building that's full of good people if every one of them has been counted down to the minute.
 
 ## She said *sure:*
 
-So she went on with her round and gave out the pills and took somebody to the bathroom. A new patient had to be settled and the phone kept ringing and it took her about an hour and a half. When she got back he'd died and his arm was stretched out.
+So she went on with her around and gave out the pills and took somebody to the bathroom. A new patient had to be settled and the phone kept ringing and it took her about an hour and a half. When she got back he'd died and his arm was stretched out.
 
 She thought about it for some fifteen years.
 
@@ -22,7 +22,7 @@ That's how these things usually happen. Nobody decides to let old men die alone.
 
 ## What she did about it:
 
-The nurse couldn't get it out of her head and in 2001 she got her hospital to try something. She asked round for anybody who'd be willing to sit with a person who was dying and had no one. The call might be at any hour and there wasn't any money in it.
+The nurse couldn't get it out of her head and in 2001 she got her hospital to try something. She asked around for anybody who'd be willing to sit with a person who was dying and had no one. The call might be at any hour and there wasn't any money in it.
 
 People *lined up.* Some were from the kitchen and some were carpenters. At one point she'd got about two hundred of them on a list. The phone would ring at two in the morning and somebody would put a coat on and drive over there in the rain to hold the hand of a person whom he'd never met. Now there are more than five hundred programs of that kind.
 

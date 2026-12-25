@@ -1,4 +1,4 @@
-# A slap on the back is what's left of an arm round the shoulders
+# A slap on the back is what's left of an arm around the shoulders
 
 **Emotional energy:** They've got their good collars on and one of them's sitting in the other one's lap and they've got very straight faces and each of them has paid a day's wages to have it taken.
 
@@ -22,7 +22,7 @@ You can lay them out in a row by the year and they get farther apart because by 
 
 What happened is partly that somebody made up a name for it. Once there was a name it was a thing that you could *be.* If you could be it then you could be dismissed for it or arrested or beaten in an alley where nobody would help. They were after one group of people. It isn't possible to frighten one group though without everybody else checking to see where his own hands are.
 
-So a man would go to put his arm round his friend and there'd be a small stop in it of about half a second. Then he'd slap him on the back and that's what's left. It's a *hit* because it was turned into the only sort of touching about which nobody would ask.
+So a man would go to put his arm around his friend and there'd be a small stop in it of about half a second. Then he'd slap him on the back and that's what's left. It's a *hit* because it was turned into the only sort of touching about which nobody would ask.
 
 When a man's fist goes up because somebody said "I love you" I think that it's often that. I'm guessing and I'd say that he's *scared* because an alarm's gone off in him that was put in before he was born and he's looking about to see who heard. It isn't a reason to hit anybody and the one who's hit is just as hurt. I only find it sad because he might be the one who'd most like to hear it.
 

@@ -10,7 +10,7 @@ A man says that he hasn't eaten since seven and people point to the sandwiches. 
 
 Nobody in that room had to be a good person to deal with the first three. The sandwiches were there and so were the coffee pot and the dial. If somebody hadn't eaten then all that it took from the others was a finger to point with.
 
-When he said the fourth one I'd like to believe that they looked round for the dial because people generally want to be of use and there wasn't one. What he'd asked for is made of time and of being let in and none of them was carrying any that wasn't spoken for. One of them has got forty minutes to herself between the bus and the children's supper. Somebody else hasn't told his own wife that he feels exactly the same.
+When he said the fourth one I'd like to believe that they looked around for the dial because people generally want to be of use and there wasn't one. What he'd asked for is made of time and of being let in and none of them was carrying any that wasn't spoken for. One of them has got forty minutes to herself between the bus and the children's supper. Somebody else hasn't told his own wife that he feels exactly the same.
 
 So the woman gave him what there was because an app's what people hand over when they've got nothing on them. I doubt that she wished him any harm and it still left him standing there with the name of an app where a person should have been.
 
@@ -32,7 +32,7 @@ If you look at when it's said then you'll notice that it turns up just when some
 
 ## Somebody in the room could object:
 
-*One of the six may say that it's too much to put on a person at work. Having her own troubles she's afraid that if she says something kind then she'll be on the hook and he'll be ringing her every night. She isn't cold because she's just full.*
+*One of the six may say that it's too much to put on a person at work. Having her own troubles she's afraid that if she says something kind then she'll be on the hook and he'll be calling her every night. She isn't cold because she's just full.*
 
 I believe her and she's allowed to be full. Nobody owes him a friendship because he asked for one. It'd be a poor sort of friendship if it was squeezed out of somebody who's got forty minutes a day.
 

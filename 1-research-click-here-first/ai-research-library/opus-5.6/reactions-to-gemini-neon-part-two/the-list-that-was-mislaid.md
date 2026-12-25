@@ -28,7 +28,7 @@ Nearly all of them had somebody who agreed such as a wife or a priest or a broth
 
 Put those together and it looks as though courage has a kind of ladder with low rungs. A person who's never once said "I'm not comfortable with that" about a small thing will find that his mouth doesn't work on the day of the large thing.
 
-So it might be worth practicing. A clerk who's asked to tell a caller that the manager's out when he isn't could say "I'd sooner not say that. Shall I tell her that he'll ring back?" Nothing dreadful happens so the next one's a bit easier. A worker who's told to sign for a safety check that he didn't do could hand the pen back. His heart will pound and he'll find out that he's still standing there afterward. The body remembers so the next no has something under it.
+So it might be worth practicing. A clerk who's asked to tell a caller that the manager's out when he isn't could say "I'd sooner not say that. Shall I tell her that he'll call back?" Nothing dreadful happens so the next one's a bit easier. A worker who's told to sign for a safety check that he didn't do could hand the pen back. His heart will pound and he'll find out that he's still standing there afterward. The body remembers so the next no has something under it.
 
 *A commander or a manager could say that nothing works if everyone obeys only the orders he likes. Nurses who invent their own rules can kill people. A clerk who loses a list may just as easily lose one for a friend and call it conscience.*
 

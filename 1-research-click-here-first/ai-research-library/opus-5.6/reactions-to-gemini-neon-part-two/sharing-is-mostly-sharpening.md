@@ -20,7 +20,7 @@ Somebody always is doing it if the thing still works. If a church has got a clea
 
 She's hardly ever noticed since the whole point of what she does is that there's nothing to notice. If you walked into that room and all nine hundred were sharp then you'd say "what a lovely place" and you'd thank whoever lent you the drill. The drill's the part that you can see and she'd been there since seven.
 
-That's a pity because upkeep's the one job that keeps all the others going and it wears people out in a particular way. Someone who gives a big present gets thanked once and it's over. Someone who wipes down a saw knows that she'll be wiping it down on Tuesday. If she gets ill then the place will go on looking fine for about six weeks and then it'll fall to pieces and people will say that folks these days don't know how to share.
+That's a pity because upkeep's the one job that keeps all the others going and it wears people out in a particular way. Someone who gives a big present gets thanked once and it's over. Someone who wipes down a saw knows that she'll be wiping it down on Tuesday. If she gets sick then the place will go on looking fine for about six weeks and then it'll fall to pieces and people will say that folks these days don't know how to share.
 
 ## Couldn't everyone just do his own bit?:
 

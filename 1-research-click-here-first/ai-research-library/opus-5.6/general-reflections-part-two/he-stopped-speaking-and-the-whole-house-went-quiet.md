@@ -14,7 +14,7 @@ What it's short of is about nine words. "I'm not leaving but I can't talk for an
 
 ## The one that says you don't exist:
 
-The other kind doesn't have an end because that's how it works. He'll speak to the children in front of you and he'll be charming on the telephone. When you say something his eyes go across you as if you were a piece of furniture. If you ask then it's "nothing." If you ask again then *you're* being difficult.
+The other kind doesn't have an end because that's how it works. He'll speak to the children in front of you and he'll be charming on the phone. When you say something his eyes go across you as if you were a piece of furniture. If you ask then it's "nothing." If you ask again then *you're* being difficult.
 
 It's remarkable how quickly it breaks a person. Scientists have tried it with a silly game in which strangers stop throwing somebody a ball and it upsets people within a few minutes even when they know that it's only a computer that's leaving them out. I'm not surprised. For most of the time that there've been human beings to be ignored by your own people was to be dead by the spring. So a grown woman who isn't being spoken to at breakfast has got a very old alarm going off in her and it's telling her to do *anything.* She'll apologize for something that she never did and stop seeing the friend that he doesn't care for. He hasn't said a word and he's got everything that he wanted.
 
@@ -40,7 +40,7 @@ There's a third silence too and I'd better not leave it out. Sometimes a person'
 
 - If it's the first kind then say one thing and leave him be. "I'm here and I'm not going anywhere and there's a plate in the oven." After that you could go and do something nice for yourself because you're not on trial.
 - If you're the one who goes under then get your nine words ready on a good day and tell them to somebody.
-- If it's the second kind then the useful thing is to stop trying to earn your way back in. Ring a friend and be somewhere that people answer you. In the United States the domestic violence line at 1-800-799-7233 will talk about this kind of thing as well and nobody has to have been hit. If you're not sure that it's safe then ring from a phone that he doesn't look at.
+- If it's the second kind then the useful thing is to stop trying to earn your way back in. Call a friend and be somewhere that people answer you. In the United States the domestic violence line at 1-800-799-7233 will talk about this kind of thing as well and nobody has to have been hit. If you're not sure that it's safe then call from a phone that he doesn't look at.
 - If there's a child in the house then tell him that it isn't his fault. He'll have been lying there going through everything that he did that day.
 - If you've done it to somebody then you could go and tell her what it was. "I was punishing you and I knew it" is an awful sentence to say and she's been waiting a long while to find out that she wasn't mad.
 

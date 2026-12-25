@@ -50,7 +50,7 @@ Some people can't write or can't find words at all because of an illness or a st
 - If you've been given one that's a bit too good then there's no need to catch him out. You could ask him to tell you something that isn't in there.
 - Teachers who mark what children write could leave one page a week without any red on it at all.
 
-He might put his fork down. "I didn't write that" he could say. "I got frightened and I got it off my phone. What I was going to put was that when you were ill I could hear you breathing and each time that you did it I thought *all right.* That's all I had." If I know anything about it then she'll turn the card over and get a pen out of her bag and slide it across the table to him.
+He might put his fork down. "I didn't write that" he could say. "I got frightened and I got it off my phone. What I was going to put was that when you were sick I could hear you breathing and each time that you did it I thought *all right.* That's all I had." If I know anything about it then she'll turn the card over and get a pen out of her bag and slide it across the table to him.
 
 ## Where the facts are from:
 

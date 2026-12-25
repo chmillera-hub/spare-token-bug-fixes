@@ -34,7 +34,7 @@ And it did it so as to sell her some shoes and I don't want to make too much of 
 
 It is nice and it's what I'd do with it. "Wasn't it the *look* that he gave the car?" Then you've got the second best thing and it's a pretty good one. I wouldn't want for anybody to be so sad about the cake that he can't have a cup of tea.
 
-I'd only say that they aren't the same. Having seen it's one thing and being there's another and when people used to all watch the one show then they were on the one couch and if they weren't then they'd ring each other up at the end of it and somebody'd be breathing hard. She was in the hallway by herself and so were you.
+I'd only say that they aren't the same. Having seen it's one thing and being there's another and when people used to all watch the one show then they were on the one couch and if they weren't then they'd call each other up at the end of it and somebody'd be breathing hard. She was in the hallway by herself and so were you.
 
 ## Save it for me:
 

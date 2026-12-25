@@ -50,7 +50,7 @@ A library's got a wall. So's a laundry and so's the back of a bathroom door and 
 
 You've taken it out for the fourth time and I'd leave it out for tonight. Go back up the page a bit and look at what they're saying and there's one there from about ten past nine that nobody's answered and she can't get out of the car and you know something about that.
 
-You needn't paste anything and you could just ask her which car park it is.
+You needn't paste anything and you could just ask her which parking lot it is.
 
 ## Where the facts are from:
 

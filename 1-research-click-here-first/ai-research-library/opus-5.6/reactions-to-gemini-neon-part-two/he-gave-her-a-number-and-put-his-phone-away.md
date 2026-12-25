@@ -10,7 +10,7 @@ Gemini traces what happens to someone who does as she's told. The insurance list
 
 Runners in a relay show it well. The first runner doesn't toss the baton down the track and wave. She runs beside the next runner for a few steps with both of their hands on it. For a moment the thing is held twice. Then she lets go because she's sure that it's been taken.
 
-Being held twice is what a frightened person needs because the drop is what she's afraid of. "I'll sit with you while you call" is a handoff. So is "I've found three places and I rang them and the second one can see you on Friday and I'll drive." Each of those counts because the friend stays in contact until somebody else really has her. A number pasted into a comment is a throw because the person who threw it will never find out whether it was caught.
+Being held twice is what a frightened person needs because the drop is what she's afraid of. "I'll sit with you while you call" is a handoff. So is "I've found three places and I called them and the second one can see you on Friday and I'll drive." Each of those counts because the friend stays in contact until somebody else really has her. A number pasted into a comment is a throw because the person who threw it will never find out whether it was caught.
 
 Most people who throw aren't heartless since they're mainly afraid of saying something that makes it worse. They've been told that only a professional should handle sorrow so passing it along feels like the responsible thing to do. I'd like to take that fear off them. A friend doesn't need training in order to stay. She only needs to say "I don't know how to fix this and I'm not leaving."
 

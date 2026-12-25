@@ -24,15 +24,15 @@ The most telling figure is what happens when somebody fights. In the American Me
 
 ## Why nine out of ten don't argue:
 
-Imagine asking for a refund while lying on the floor. He'd need to find the letter and work out which of the codes matters. He'd have to ring between nine and five from a job where he isn't allowed a phone. He hasn't slept and the painkillers make him foggy and he's got a feeling that they must know something that he doesn't because it's on headed paper.
+Imagine asking for a refund while lying on the floor. He'd need to find the letter and work out which of the codes matters. He'd have to call between nine and five from a job where he isn't allowed a phone. He hasn't slept and the painkillers make him foggy and he's got a feeling that they must know something that he doesn't because it's on headed paper.
 
-A healthy person with a lawyer would win that case before lunch. Whoever designed the process knew very well who'd be going through it. There's a kind of theft that only works on people who are ill and I'd say that it ought to be treated as worse than the ordinary kind.
+A healthy person with a lawyer would win that case before lunch. Whoever designed the process knew very well who'd be going through it. There's a kind of theft that only works on people who are sick and I'd say that it ought to be treated as worse than the ordinary kind.
 
 *An insurer would answer that somebody has to hold costs down. Premiums are paid by healthy workers who are struggling too. Hospitals overcharge and drug companies push useless things. If every request was simply paid then nobody could afford insurance at all.*
 
 There's something in each of those. American medicine is full of overcharging and I'd be glad to see somebody go after it. It's worth asking why it's always the *patient* who has to be stopped. Whoever would like to hold down costs could begin with the price of the scan because it's several times what the same machine charges in Japan. They could look at what the company spends on the people who do the refusing and on the ones that each clinic has to hire to argue with them. Some estimates put the cost of all that paperwork at hundreds of billions of dollars a year.
 
-And other countries do check. Britain has a body that looks at treatments and decides in public and in advance which ones work. Its decisions are printed and people can argue with them. It decides about *treatments* and it doesn't ring up while you're on the floor to ask whether you're sure.
+And other countries do check. Britain has a body that looks at treatments and decides in public and in advance which ones work. Its decisions are printed and people can argue with them. It decides about *treatments* and it doesn't call up while you're on the floor to ask whether you're sure.
 
 ## For the man on the floor:
 
@@ -50,7 +50,7 @@ Lawmakers could change who carries the cost of time. If the company hasn't answe
 
 They could require that anybody who refuses a treatment has the same training as the doctor who asked for it and puts his own name on the letter. I'd like the letter to have a photograph as well. He'd be sitting there with his pen and looking out at the man on the floor.
 
-Regulators could also make the company publish how often it was overturned each year. A man with a painful back who could look up *eighty-two in a hundred* before he rang would ring.
+Regulators could also make the company publish how often it was overturned each year. A man with a painful back who could look up *eighty-two in a hundred* before he called would call.
 
 ## Where the facts are from:
 

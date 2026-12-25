@@ -38,7 +38,7 @@ He thinks that he's being the grown-up. What he's done is to leave out the only 
 
 A mob's about as emotional as it gets and I'd be up a tree. What I'd look at's how many feelings it's *got.* It's got one. It's been boiled down to only the one and it's roaring. Everything else in there got told to shut up. There's somebody in the back who feels sick and there's somebody who looked at the man's shoes and thought of her brother. If you could turn up all of *those* then it'd be over in about a minute.
 
-So it isn't that they'd had too much. The coldest thing that people ever did was done with timetables. There were fellows at desks who weren't angry at anyone. They were very *reasonable* and there were trains.
+So it isn't that they'd had too much. The coldest thing that people ever did was done with schedules. There were fellows at desks who weren't angry at anyone. They were very *reasonable* and there were trains.
 
 With the judge I'd want her to be fair and I'd want her to know what it is that she's being fair *to.* She should have her pins in. Then she's got to be careful that she isn't only seeing her own field.
 

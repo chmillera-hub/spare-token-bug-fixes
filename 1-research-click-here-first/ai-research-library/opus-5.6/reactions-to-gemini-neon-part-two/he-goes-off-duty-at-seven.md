@@ -24,7 +24,7 @@ So I hear him asking a question in there and I don't think that anyone at the ta
 
 ## What the chaplain's word is for:
 
-*The chaplain might say that he's been misunderstood. He never meant that one man should be on call forever. He meant that nobody should have to earn it. A person who's drunk and has rung for the ninth time this month is as worth saving as anybody else and tired crews do start to sort people.*
+*The chaplain might say that he's been misunderstood. He never meant that one man should be on call forever. He meant that nobody should have to earn it. A person who's drunk and has called for the ninth time this month is as worth saving as anybody else and tired crews do start to sort people.*
 
 I think he's right as well and that the two of them are talking about different things. *Unconditional* is about who deserves it. *Rationed* is about who's giving it and for how many hours. It's possible to say that every human being is entitled to be picked up off the floor and that no particular human being is obliged to do all of the picking up.
 
@@ -46,7 +46,7 @@ A city could write down how many hours a crew may work and then hire until it's 
 
 Families could learn to take a no from him. If he says "I can't talk about it tonight" then he's rationing and he's kept back enough to be able to turn up at the school play. It isn't that he's got nothing for them. He's trying to make sure that he will have.
 
-The paramedic finishes his coffee and he's off for eleven hours. Somebody across town is ringing for an ambulance and it won't be him who goes and I'd like the four of them to believe with their whole hearts that this is a good thing. There's another person in that truck and she slept last night.
+The paramedic finishes his coffee and he's off for eleven hours. Somebody across town is calling for an ambulance and it won't be him who goes and I'd like the four of them to believe with their whole hearts that this is a good thing. There's another person in that truck and she slept last night.
 
 ## Where the facts are from:
 

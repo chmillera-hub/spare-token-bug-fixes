@@ -10,9 +10,9 @@ Gemini's idea is that if you've only got doubt then you'll stand there forever a
 
 People love to talk about who's brave and they'll tell you about a man who left college and started a company in a garage and *bet on himself.* I always want to know whose garage it was.
 
-If he'd gone broke then he'd have gone back into the house and his mother would have made him a sandwich and he could've gone back to college in the autumn. He took a large jump and it was about two feet off the ground onto a mattress.
+If he'd gone broke then he'd have gone back into the house and his mother would have made him a sandwich and he could've gone back to college in the fall. He took a large jump and it was about two feet off the ground onto a mattress.
 
-I'm not angry with him because that's how it ought to be. There was another young man of the same age who was every bit as clever and had just as good an idea. He's got a small brother and his mother's ill and if he misses one paycheck then they're out. So he looks at that drawing and his doubt says no and his doubt's *right.* Then somebody's sent to his school to give a talk about mindset.
+I'm not angry with him because that's how it ought to be. There was another young man of the same age who was every bit as clever and had just as good an idea. He's got a small brother and his mother's sick and if he misses one paycheck then they're out. So he looks at that drawing and his doubt says no and his doubt's *right.* Then somebody's sent to his school to give a talk about mindset.
 
 ## Somebody put in a floor and counted:
 

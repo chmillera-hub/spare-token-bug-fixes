@@ -54,7 +54,7 @@ It's worth noticing what had to be there for that sentence to get made. There wa
 - If you're the one who's got a silly idea about how to feed people then tell somebody before you've finished stirring.
 - If there's a child at your table then put the phone down because you'll miss the only time that anybody ever says it.
 
-She'd gone round the table by then and got down next to him. Then up went her arms with the elbows sticking out like a chicken. "Look" she said. "If I do mine and you do yours then yours can see mine." He had a look and got up onto his knees. "They're saying hello" he said. As far as I know that hadn't been said before either.
+She'd gone around the table by then and got down next to him. Then up went her arms with the elbows sticking out like a chicken. "Look" she said. "If I do mine and you do yours then yours can see mine." He had a look and got up onto his knees. "They're saying hello" he said. As far as I know that hadn't been said before either.
 
 ## Where the facts are from:
 

@@ -121,7 +121,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **A shower's the door that the other doors are behind:** if somebody can't wash then he's shut out of work and libraries and buses without anybody having to say so.
 - **Gossip's a way of looking after somebody who isn't there:** the test is whether anyone puts her coat on afterward.
-- **She was the telephone exchange:** when the one who always rings stops then nobody hears about anybody.
+- **She was the telephone exchange:** when the one who always calls stops then nobody hears about anybody.
 - **There are two silences that look alike:** one needs a minute and the other's a way of controlling somebody.
 - **His friends had been on loan from the company:** what to give a person who's retiring.
 - **The old day of rest was a law about employers:** it lists the maid and the foreigner and the donkey.
@@ -141,7 +141,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **People ask about whatever was once missing for them:** a mother who always wants to know if you've got a coat was cold once.
 - **A king's sentences all go down at the end:** nobody who's had everything brought to him gets any practice at asking.
-- **The letter turns everybody round to look at each other:** nobody asked why there was only money for five.
+- **The letter turns everybody around to look at each other:** nobody asked why there was only money for five.
 - **The ones who've been put out most often make it easy for you:** on the record it says that he left.
 
 ## Six more essays of my own that don't answer anybody:
@@ -177,7 +177,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
-- **Every one of them rang *her:*** what a family's asking for when it asks somebody to forgive.
+- **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
 - **A very long conversation between a woman and the weather:** what was in the jar.
 - **She asks it because of him and not in order to protect the blood:** a gift that nobody has to deserve.
 - **The first thing to ask is who isn't in it:** how to read a success rate.
@@ -259,7 +259,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Hunger takes longer than a fire:** what happened to a man who hadn't paid seventy-five dollars.
 - **Being sorry doesn't tap anybody on the shoulder:** what solidarity is on a railroad track.
 - **She only needs the one that's got her kitchen in it:** what a pile of essays is for.
-- **Something smaller than an accusation:** why nobody rang and whom they could've rung.
+- **Something smaller than an accusation:** why nobody called and whom they could've called.
 - **A hundred people and two hundred hours of work:** the sum that nobody's supposed to do.
 - **The fact that she's missing exists:** it's on a screen in a warm room.
 
@@ -459,7 +459,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A hungry person never puts himself on the agenda and a font does:** where the reason goes.
 - ***Do you mean that there's a lot of it or that it's good?*** a foot in the door for the word normal.
 - **A film shows you something and a sentence asks you for it:** twenty words from the back row.
-- **He rang a man about concrete:** what a bunker tells you that its owner knows.
+- **He called a man about concrete:** what a bunker tells you that its owner knows.
 
 ## The four hundred and seventeenth batch on eight more Gemini essays:
 
@@ -485,7 +485,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The four hundred and fifteenth batch on eight more Gemini essays:
 
-- **Somebody worked out how to take the friend out and keep the debt:** a ladder and a pawn shop and a telephone.
+- **Somebody worked out how to take the friend out and keep the debt:** a ladder and a pawn shop and a phone.
 - **I'll keep this bit going until you can get back to it:** what the man with the hot dish knew.
 - **A number hasn't got any hooks on it:** why one good day stays overnight and another one doesn't.
 - **One who keeps things and one who makes them and one who holds them up:** whose wall it is.
@@ -1668,7 +1668,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What makes it work is that it's rude:** it takes something that's happening to him and it makes it be happening to you.
 - **You only ever have to go from the ninth one to the tenth:** nobody'd ever go from the first one to the four hundredth in one step.
 
-## The two hundred and sixty-first batch on a cart and a telephone:
+## The two hundred and sixty-first batch on a cart and a phone:
 
 - **All that a cart'll tell you is where a cart is:** one got left by the light pole and the other one's got a picture of a girl in a cap and gown in it.
 - **He was guarding a pot:** he could've been working all along.
@@ -2211,7 +2211,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He's after the part of you that noticed:** it isn't lying. It's getting somebody to fire her only witness.
 - **Never mind:** it might be the saddest thing that anybody says in a house.
-- **He's been running a spy ring by himself for forty-six years:** that's how smart a person's got to be to hide that he can't read.
+- **He's been running a spy call by himself for forty-six years:** that's how smart a person's got to be to hide that he can't read.
 - **Who's going to get him to school in the morning:** they took away his ride and called it attendance.
 - **Every one of those is a night:** somebody looked around the room and thought about what was left.
 
@@ -3756,14 +3756,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Being alone at the end can come down to who got told what time it starts:** nineteen people had taken a mint from the same man on the same bus. Not one had known his name.
 - **A crying person may not need the part of somebody that fixes boilers:** the dog buried the wrench. The man had only got his hands then and he sat down.
 
-## The thirteenth batch on who eats it and who waits in line and who gets rung up:
+## The thirteenth batch on who eats it and who waits in line and who gets called up:
 
 - **The dirtiest job goes to whoever hasn't had breakfast:** nobody who'd eaten ever took the sin eater's bread on those terms. The one man who did it on a full stomach did it out of grief and he was let in by the front.
 - **Paying somebody to carry a wrong may only store it:** the sin was in the critic for nineteen years and the boiler was broken the whole time.
 - **What a person was shunned for may never have been in him:** the editor waited for the taste of eleven hundred and four sins and it was a bit dry and it needed butter.
 - **One empty home at the top can move nine and one hoarded home can stop nine:** it's the same sum forward and backward. Crabs do it in seconds and the study of moving vans says about three to five years for people and the smallest one's only got till the tide.
 - **Everybody in a line can be stuck behind one person's embarrassment:** the biggest crab had her claw on the best shell on the beach for hours because she'd have had to be seen without the old one.
-- **People may practice on the dead what they can't say to the living:** about a third of the callers on a phone with no wire had the number in their coat. A father and a son had been ringing each other from the same booth on different days for seven months.
+- **People may practice on the dead what they can't say to the living:** about a third of the callers on a phone with no wire had the number in their coat. A father and a son had been calling each other from the same booth on different days for seven months.
 - **The one who keeps the list can leave himself off it:** the gardener had everybody's calls written down and there was a page turned over with a paper clip on it.
 
 ## The twelfth batch where Gemini's parables finally meet each other:
@@ -3781,14 +3781,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The eleventh batch written back to Gemini Neon with help from some birds and some ants:
 
-- **A lonely start can be mended by the ones who copy it badly:** a finch raised alone sang a broken song. His pupils got it wrong in the direction of the right one and by about the fourth or fifth generation it was whole. An old man who'd only ever learned to tap on a door frame got a hug with that same tap in the middle of it.
+- **A lonely start can be fixed by the ones who copy it badly:** a finch raised alone sang a broken song. His pupils got it wrong in the direction of the right one and by about the fourth or fifth generation it was whole. An old man who'd only ever learned to tap on a door frame got a hug with that same tap in the middle of it.
 - **A clean word can be a glove:** an interpreter gave a courtroom a polite word for something that guards had shouted and the politeness hid what was done. The dirty word was the accurate one.
 - **Stopping something can take one finger and most people never get told that the button's theirs:** a typist lit a red bulb and four governments went quiet for two minutes. She went cold when she thought about the signalman and the girl with the fresh ribbon.
 - **Some people have to get quiet before they can hold on to anybody:** argon wouldn't join with anything for about a century of heat and sparks. It held on when somebody got it still and shone a little light on it. A man who hadn't said a word in the hospital talked after a student sat there for four hours.
 - **A rule that guards a person can hide him from the one who's looking:** a son asked for his father by his own name and was told that nobody there had it. The card on the desk could ask *would you want to be told that somebody called?*
 - ***Somebody should* is invisible until it's got an apartment number after it:** for eleven days everybody stopped at the purple ink and went on up. It changed when they had to write *4C can do knees.*
 - **The one who gets carried can be the one in charge of it:** she wrote the instructions. Being picked up without being asked had felt like being a rug.
-- **The person who thrashes when help arrives may be the one who's hurt the worst:** even the ants leave her because she can't hold still. A man sat down on the edge of a tub in wet trousers and said that he was on till six.
+- **The person who thrashes when help arrives may be the one who's hurt the worst:** even the ants leave her because she can't hold still. A man sat down on the edge of a tub in wet pants and said that he was on till six.
 
 ## The tenth batch on who gets counted and who gets a room and who gets a good word:
 
@@ -3888,10 +3888,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Drive safe can be three other words in a coat:** some people have been saying it every Sunday for thirty years and are waiting by the window to find out whether anyone cracked the cipher.
 - **Feeling nothing the first time isn't a verdict:** after a long stretch without touch the first hand might land flat. The breath under it might be the part that gets through.
 
-## The second batch on phone queues and dead ends and empty houses:
+## The second batch on phone lines and dead ends and empty houses:
 
 - **A person on hold tells the truth because nobody important is listening:** the things people say to a recording are the things they needed to say to somebody. A wall between two apartments can carry the same song in both directions for months before either person knocks.
-- **A line with one open door at a time decides who eats by who can wait longest:** the arithmetic of a phone queue is a choice made by whoever sets the number of people answering. Calling the wait a delay hides a kitchen with nothing in it.
+- **A line with one open door at a time decides who eats by who can wait longest:** the arithmetic of a phone line is a choice made by whoever sets the number of people answering. Calling the wait a delay hides a kitchen with nothing in it.
 - **Finding everyone and knowing anyone are two separate jobs:** a slime mold can reach every plate in town and can't tell a widow from an oat. A town can fill every stomach and leave every one of those people looking at a wall at nine at night.
 - **A dead end feels like bad manners until somebody else describes the same dead end:** people who walk the same loop between closed doors each believe that they asked wrong. A public list of doors that said no turns separate shames into one repair.
 - **Nature is a good scout and a lousy conscience:** a living network finds hungry places quickly and drops thin lines without a thought. Keeping a thin line to eleven people under a bridge is a decision that people have to make.

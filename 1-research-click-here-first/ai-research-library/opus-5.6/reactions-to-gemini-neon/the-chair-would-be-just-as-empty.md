@@ -20,17 +20,17 @@ I can't find any way of doing that sum where it ends up as less and if I thought
 
 *Closure.* I'd like to know who thought that word up. It sounds like something that you'd do to a road. People who've really lost somebody will tell you that there's no such thing. You don't close it. You sort of build a house around it.
 
-But a man who wants to be elected can stand up there and say it. He tells her that it'll be over when the other fellow's dead and so she waits and it's fourteen years or it's twenty-five. There's a hearing and she's got to go and hear it all again and see the photographs. Every time that it starts to heal somebody rings up with a date and he's tied her to it. I've read what some of them said afterward and it's things like "I thought that I'd feel something" and "it was so quiet." Others said that they were glad it was done and I'd believe them too. Nobody said that it gave her back.
+But a man who wants to be elected can stand up there and say it. He tells her that it'll be over when the other fellow's dead and so she waits and it's fourteen years or it's twenty-five. There's a hearing and she's got to go and hear it all again and see the photographs. Every time that it starts to heal somebody calls up with a date and he's tied her to it. I've read what some of them said afterward and it's things like "I thought that I'd feel something" and "it was so quiet." Others said that they were glad it was done and I'd believe them too. Nobody said that it gave her back.
 
 And there are families who've stood up and said *not in her name.* They've gone all over the country together. Some of them went and met him and they didn't do it for his sake to begin with. One said that she was tired of him having the best room in her head and I wouldn't ever tell anybody that she's got to do that. I'd only want her to know that there's a door there since the man with the promise never mentions it.
 
-They get it wrong as well. There've been around two hundred people in the United States who were sentenced to die and turned out not to have done it. You can't ring one of them up and say sorry if you've already been to the room with the window.
+They get it wrong as well. There've been around two hundred people in the United States who were sentenced to die and turned out not to have done it. You can't call one of them up and say sorry if you've already been to the room with the window.
 
 ## What she needs:
 
 So let me turn around and look at *her.* What'd she have liked to have?
 
-The funeral was nine thousand dollars and she put it on a card. She couldn't go back to work and nobody pays you for that and after eleven weeks there was a letter about the house. Her son quit speaking and there ought to have been somebody for him and she'd have liked to know what happened. I mean really know and the only one who could've told her had been told by a lawyer never to say a word. In the second year people quit ringing. She'd like for somebody to say her girl's *name.*
+The funeral was nine thousand dollars and she put it on a card. She couldn't go back to work and nobody pays you for that and after eleven weeks there was a letter about the house. Her son quit speaking and there ought to have been somebody for him and she'd have liked to know what happened. I mean really know and the only one who could've told her had been told by a lawyer never to say a word. In the second year people quit calling. She'd like for somebody to say her girl's *name.*
 
 A death sentence costs a state about a million dollars more than the other thing and you could've buried her and kept the house and sat with that boy every Tuesday until he was thirty. There'd be money left over for a streetlight where it happened and nobody ever brought it to a vote.
 
@@ -44,7 +44,7 @@ He can't be let near anyone again if he's dangerous and that's settled by a wall
 
 If there's a chair like that where you're going to be this week then I'd say something. You might be afraid that you'll remind them. They hadn't forgotten. "She'd have had her feet on that rung." You'll see the whole table breathe out.
 
-If you know somebody who's in the second year or the ninth then ring her on the day. Put it in your calendar now. Find out what's happened with the house. If you make laws then I'd take whatever was going to be spent on that room with the window and give it to her with no form to fill in.
+If you know somebody who's in the second year or the ninth then call her on the day. Put it in your calendar now. Find out what's happened with the house. If you make laws then I'd take whatever was going to be spent on that room with the window and give it to her with no form to fill in.
 
 And if it's *your* chair then leave it wherever you'd like and you don't have to close anything. I've got nobody's permission to say this and I'll say it and she was real and she had her feet up and it ought never to have happened. I'd rather sit here with you and look at it than have anybody tell you that somebody else's death is going to help.
 

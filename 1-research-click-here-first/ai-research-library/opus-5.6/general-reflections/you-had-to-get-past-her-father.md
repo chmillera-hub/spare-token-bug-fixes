@@ -14,7 +14,7 @@ I've been thinking about that minute because I believe that something important 
 
 ## What was in the minute:
 
-You couldn't get to her without going *through* them. That's what it was. If you wanted one person then you got a whole family on you like cat hair. By about the tenth time that Danny called there he and her father had a sort of a thing going. It wasn't much. "They stunk up the place on Friday" he'd say. "Yes sir they did" said Danny. And her mother would pick up sometimes and she'd say "have you eaten?" She'd ask it over a *telephone.* Her grandmother'd get it once in a while and she hadn't got much English and she'd just hold on to it and shout "ANGELA!" right in his ear.
+You couldn't get to her without going *through* them. That's what it was. If you wanted one person then you got a whole family on you like cat hair. By about the tenth time that Danny called there he and her father had a sort of a thing going. It wasn't much. "They stunk up the place on Friday" he'd say. "Yes sir they did" said Danny. And her mother would pick up sometimes and she'd say "have you eaten?" She'd ask it over a *phone.* Her grandmother'd get it once in a while and she hadn't got much English and she'd just hold on to it and shout "ANGELA!" right in his ear.
 
 So by the time that he walked into that house he'd already been in it. He knew what the dog sounded like. And they knew him because he'd been turning up in their kitchen as a voice since October.
 

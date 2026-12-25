@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're nine and you've got the baby on your hip and you're stirring something and your friend's at the door with her bicycle and you say that you can't today.
 
-There's a joke that goes round about eldest daughters. She's the one who's got the spare key and the list of everybody's allergies and she'll ring you to see if you've rung your mother. People laugh because they know her and not many of them ask how she got like that. My claim is that a great many eldest children were hired at about the age of eight without anybody noticing and that it wasn't because their parents were careless. The house was two hands short and hers were the nearest.
+There's a joke that goes around about eldest daughters. She's the one who's got the spare key and the list of everybody's allergies and she'll call you to see if you've called your mother. People laugh because they know her and not many of them ask how she got like that. My claim is that a great many eldest children were hired at about the age of eight without anybody noticing and that it wasn't because their parents were careless. The house was two hands short and hers were the nearest.
 
 ## How the job starts:
 
@@ -12,7 +12,7 @@ By nine she can tell from the sound of the car whether it's been a good day and 
 
 Being proud of it is a part of this and it ought to be said because it's true and it's why nobody worries. She's good at it and she likes being good at it and it's a lovely thing when a baby will only settle for *you.*
 
-There's a morning though when somebody's supposed to look after *her* and she finds that she doesn't know how it goes. She's got a temperature and her mother says "you're never ill" and it's half a question. She gets up at about eleven and does the bottles.
+There's a morning though when somebody's supposed to look after *her* and she finds that she doesn't know how it goes. She's got a temperature and her mother says "you're never sick" and it's half a question. She gets up at about eleven and does the bottles.
 
 ## What gets left out:
 
@@ -26,9 +26,9 @@ Later on she's the person in every office who knows where the spare cable is. A 
 
 ## Two hands short:
 
-It'd be simple to blame the mother and you'll find a good many books which do. I'd like to go round and have a look at what she'd got.
+It'd be simple to blame the mother and you'll find a good many books which do. I'd like to go around and have a look at what she'd got.
 
-Her mother was thirty and had three of them and she was doing it in a set of rooms with the door shut. Her own mother was two states away and there was one wage and it went out on the first of the month to a man who owned the building. If somebody got a cough then she'd got nobody to ring. She looked round for another pair of hands and there was a small girl standing there who said "I'll do it."
+Her mother was thirty and had three of them and she was doing it in a set of rooms with the door shut. Her own mother was two states away and there was one wage and it went out on the first of the month to a man who owned the building. If somebody got a cough then she'd got nobody to call. She looked around for another pair of hands and there was a small girl standing there who said "I'll do it."
 
 What would you have done? I think that nearly anybody would've handed her the baby.
 
@@ -47,13 +47,13 @@ I'd listen for whether she could've said *no.* A chore's something that you can 
 ## If it was you:
 
 - If somebody asks you what you'd like then don't say that you aren't bothered because it's all right to say that you don't know and you're finding out. You could start with something as small as which side of the bed.
-- You could ring your brother and ask him to be the one who remembers the birthday this year. He may forget and nobody's going to die of it and you'd learn something about what happens when you put it down.
+- You could call your brother and ask him to be the one who remembers the birthday this year. He may forget and nobody's going to die of it and you'd learn something about what happens when you put it down.
 - If you've got an eldest of your own then thank her for a particular thing and afterward send her out. "You did the bottles so I've got them now and off you go" has got two halves and she needs the second.
-- If you were one of the little ones then ring her up. Leave out how strong she is. "I thought that it was only a game and I've just worked out what it was for" would do.
+- If you were one of the little ones then call her up. Leave out how strong she is. "I thought that it was only a game and I've just worked out what it was for" would do.
 - If you live near a house with three small ones and a tired woman in it then you may be the lap that's missing. An hour on a Saturday with nothing wanted for it would let two people out.
 
 I keep seeing that bicycle because her friend waited for a bit and then she went. I'd like for somebody to have walked in just then and wiped his hands and said "give him here."
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and she's an example. Plenty of eldest children grew up with enough hands round them and it isn't only girls whom it happens to.
+- I didn't look anything up for this page and she's an example. Plenty of eldest children grew up with enough hands around them and it isn't only girls whom it happens to.

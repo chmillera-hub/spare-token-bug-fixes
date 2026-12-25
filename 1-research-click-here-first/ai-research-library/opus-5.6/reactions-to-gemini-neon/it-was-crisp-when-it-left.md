@@ -26,7 +26,7 @@ It's worse when somebody's got a reason to like the box and there's a company th
 
 ## You'd have to be in the bed:
 
-How'd you find out? You could send round a form. *How satisfied were you with your meal?* She'll put down a four. She doesn't want to get anybody in trouble and she's not going to write "I cried."
+How'd you find out? You could send around a form. *How satisfied were you with your meal?* She'll put down a four. She doesn't want to get anybody in trouble and she's not going to write "I cried."
 
 You'd have to go up there. You'd get in the elevator with the box and sit down next to her and lift the lid and put a piece of it in your own mouth. That's all and it'd take one bite and the man with the slide could be up there and back in fourteen minutes and he'd never be the same.
 

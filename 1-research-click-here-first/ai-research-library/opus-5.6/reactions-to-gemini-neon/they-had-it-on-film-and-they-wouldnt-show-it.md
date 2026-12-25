@@ -36,7 +36,7 @@ If a man's shot by a bandit then it's a story but if he's shot because he asked 
 
 You're allowed to feel just as bad as you like and to cry your eyes out. The only thing that isn't wanted is for you to turn your head and see who did it.
 
-So Gemini's right about his two little films. The one with the spear's got nobody in it whom you could ring up because all of those soldiers have been dead for two thousand years. The man on the bed with his phone has got a *landlord* and so have you. It might even be the same one.
+So Gemini's right about his two little films. The one with the spear's got nobody in it whom you could call up because all of those soldiers have been dead for two thousand years. The man on the bed with his phone has got a *landlord* and so have you. It might even be the same one.
 
 ## It got out:
 

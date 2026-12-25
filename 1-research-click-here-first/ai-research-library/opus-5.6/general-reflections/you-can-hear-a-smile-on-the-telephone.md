@@ -1,4 +1,4 @@
-# You can hear a smile on the telephone
+# You can hear a smile on the phone
 
 **Emotional energy:** A voice on a line that's gone just a little bit flat in the middle of the word *good.* Something in the listener standing up before he knows why.
 

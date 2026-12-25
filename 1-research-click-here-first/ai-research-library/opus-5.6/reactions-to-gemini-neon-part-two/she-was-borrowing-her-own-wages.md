@@ -40,7 +40,7 @@ The simplest thing would be for whoever employs her to say yes. "Could I have wh
 
 There are apps that do it as well and some of them are free if the employer pays and others charge her a few dollars each time. She'd want to look out for that. A three dollar fee on a hundred dollars for four days is a very high rate and it's the yellow sign again with a nicer font.
 
-Some credit unions in the United States offer a small loan that was designed to kill off this kind of shop. It's got a cap of 28 percent and she'd have months to repay it. Anybody can ring up and ask for a *payday alternative loan.* Churches have done it too. In a number of towns a congregation has paid off a stack of these loans and let people pay the church back at nothing.
+Some credit unions in the United States offer a small loan that was designed to kill off this kind of shop. It's got a cap of 28 percent and she'd have months to repay it. Anybody can call up and ask for a *payday alternative loan.* Churches have done it too. In a number of towns a congregation has paid off a stack of these loans and let people pay the church back at nothing.
 
 If somebody's already in it then she can ask the shop for an *extended payment plan* before the next Friday. In a good many states they've got to offer one and they won't bring it up.
 
@@ -48,7 +48,7 @@ And a union or a lawmaker could ask for something larger which is that a day's w
 
 ## Friday:
 
-I'd like to see it done the right way round just once. The aide's by the ramp with her phone and she rings the office and says that it's the tire. The woman there says "how much have you got owing? A thousand and fifty. I'll send it now."
+I'd like to see it done the right way around just once. The aide's by the ramp with her phone and she rings the office and says that it's the tire. The woman there says "how much have you got owing? A thousand and fifty. I'll send it now."
 
 The money would be in there before the mechanic had wiped his hands and she'd be at Mrs. Ferraro's by four. On Friday there'd be a bit less than usual and that wouldn't frighten her because it was hers and she'd already spent it.
 

@@ -40,7 +40,7 @@ I'd not want anyone to think that I'm saying a person who was treated badly by a
 
 I'd like for there to be places where it's understood that everybody's bad at it and you'd have about nine people and the same nine every week and some soup. There'd be somebody old who's not shockable. You could say "I'd like to tell you something and I'm going to do it wrong." Folks would lean in. When it went *screech* then they'd wince and laugh and say "go on. Do the second line again."
 
-You could do that with one friend. It'd take some nerve. "I'm no good at this. I never had anywhere to learn. Could I be rubbish at it with you for a while and you'd tell me when it's flat?" I can't think of many people who'd say no to that. Most of them would let out a breath that they'd been holding since about the seventh grade and they can't play either.
+You could do that with one friend. It'd take some nerve. "I'm no good at this. I never had anywhere to learn. Could I be trash at it with you for a while and you'd tell me when it's flat?" I can't think of many people who'd say no to that. Most of them would let out a breath that they'd been holding since about the seventh grade and they can't play either.
 
 If somebody ever does it *to* you then you'll know what you're hearing. It'll be too long and there'll be a bit in the middle where he forgets what he was going to say. Don't mark it and it's the twinkle one. He's been up in his room with the door shut for twenty years with that thing in its case and he's just opened it in front of you.
 

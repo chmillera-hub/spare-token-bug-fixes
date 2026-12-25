@@ -30,7 +30,7 @@ She's mostly just stayed and I'd say it's about nine parts staying and you can't
 
 Here's the thing that I like best about the picture from the cell. When the right shape goes in then it doesn't *do* very much and it isn't carrying the cure in a bag. It only makes it a bit easier for something to happen that'd been trying to happen all along and it'd have taken a thousand years otherwise and now it goes in a second.
 
-I think that it's how people mend and he's got everything that he needs in there. He's been trying to be sad about his father for eleven years and it couldn't get past the *glad.* All that you'd have done is to say the one word that let the two of them out of the same small box. He does the crying and you didn't make that and you could've been anybody with the right shaped question.
+I think that it's how people fix and he's got everything that he needs in there. He's been trying to be sad about his father for eleven years and it couldn't get past the *glad.* All that you'd have done is to say the one word that let the two of them out of the same small box. He does the crying and you didn't make that and you could've been anybody with the right shaped question.
 
 It'd take some of the pride out of helping if everyone thought of it that way and it'd take a lot of the fear out as well.
 
@@ -46,9 +46,9 @@ If somebody tells you plainly that he doesn't want his doors tried then you take
 
 You've got more keys than you'd think. Every single thing that ever opened something in you is one and it's still good. I'd write a few of those down. *Somebody asked what she was like and not how she died and a man said "that must've been boring" about the hospital and I laughed for the first time.* You'll never know whose they'll turn out to be.
 
-A town could make a lot more of them if it wanted and if a person's only ever got one other person to talk to then there's only the one ring. It's got nine keys on it and none of them's for the dog. If he had fifteen people at supper every week then somebody's uncle would say something daft about spaniels and it'd go *click.* I think that this is a very good argument for long tables and cheap rent and for people having time to sit around. You can't plan for which one it'll be and you can only see to it that there are a great many hands.
+A town could make a lot more of them if it wanted and if a person's only ever got one other person to talk to then there's only the one call. It's got nine keys on it and none of them's for the dog. If he had fifteen people at supper every week then somebody's uncle would say something daft about spaniels and it'd go *click.* I think that this is a very good argument for long tables and cheap rent and for people having time to sit around. You can't plan for which one it'll be and you can only see to it that there are a great many hands.
 
-He might ring you up in about a month. You'll be asleep. "What you said about it not being my fault" he'll say. "I've been thinking. That isn't it. Can I tell you what it is?"
+He might call you up in about a month. You'll be asleep. "What you said about it not being my fault" he'll say. "I've been thinking. That isn't it. Can I tell you what it is?"
 
 It *had* turned something then and it just wasn't the door that you were looking at.
 

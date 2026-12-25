@@ -10,7 +10,7 @@ He'd run a big company and he'd been caught and you know how it goes and people 
 
 A person's got two eyes and they both point the same way and he's the one with the picture and he's got a yacht and a chin. If you've got four minutes at a bus stop then of course you'll look at the chin. You typed one thing about him and it was a perfectly reasonable thing.
 
-It's only when you stand back from it that you see. Every single one of three hundred people did that. There wasn't anybody whose job it was to say "and has somebody rung the wife?" It's like a table of nineteen where everyone thought that someone else had asked whether Aunt June had a ride home. Nobody forgot her and there were just nineteen small not-askings in a pile and she's out in the parking lot.
+It's only when you stand back from it that you see. Every single one of three hundred people did that. There wasn't anybody whose job it was to say "and has somebody called the wife?" It's like a table of nineteen where everyone thought that someone else had asked whether Aunt June had a ride home. Nobody forgot her and there were just nineteen small not-askings in a pile and she's out in the parking lot.
 
 So I'd not go in there and scold and I'd say that it's a thing that crowds do. They've got a hundred times as many eyes as a person has and they use them all to look at the same spot.
 

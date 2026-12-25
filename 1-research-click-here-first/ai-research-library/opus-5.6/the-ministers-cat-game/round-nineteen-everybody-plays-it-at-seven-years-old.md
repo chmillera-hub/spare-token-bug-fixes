@@ -14,7 +14,7 @@ I'd played it with tired people and with frightened people and once with the ren
 
 **The soldier** laughed and that's a thing which I hadn't heard before. "*Fast*" he said. "Oh she's so fast." He'd used to race one to the end of the lane.
 
-**The night nurse** said "poorly." She'd had a box with a towel in it and at any one time there'd be somebody in the box. "Mostly they weren't ill at all" she said. "I used to have to talk them into it."
+**The night nurse** said "poorly." She'd had a box with a towel in it and at any one time there'd be somebody in the box. "Mostly they weren't sick at all" she said. "I used to have to talk them into it."
 
 **The widow** said "going home with *me*" and she put her hand to her mouth. There'd been a cat on the corner whom all of the children wanted and she'd used to stand at the gate with a saucer.
 
@@ -26,7 +26,7 @@ I'd played it with tired people and with frightened people and once with the ren
 
 **The child** said that it wasn't fair because he was seven already. So the Minister told him that he'd have to be eighty. He folded his hands and looked down at the cat for some time. "Still here" he said and he'd got the voice exactly.
 
-**The king** had been turning his crown round and round on his knee. "Soft" he said. "She was a *soft* cat. I wasn't supposed to have her in the bed." He didn't say anything else and after a moment he put the crown under his chair.
+**The king** had been turning his crown around and around on his knee. "Soft" he said. "She was a *soft* cat. I wasn't supposed to have her in the bed." He didn't say anything else and after a moment he put the crown under his chair.
 
 **The cat** was asleep and she was also hungry and fast and up. She's never been told that she's got to pick.
 
@@ -38,7 +38,7 @@ I'd like to call that knowing who you are and I think that it's partly so. A gir
 
 It's got another side to it though. The baker says *hungry* because he was the fifth of six and there wasn't enough. He became a man who can't watch anybody not eat. It's beautiful and it was also done to him. If there'd been plenty on that table then he might've said *orange* and grown up to paint. When people say that hardship builds character they're generally looking at the bread and not at the paintings which nobody'll ever see.
 
-## The ones that turned right round:
+## The ones that turned right around:
 
 Then there are the king and the landlord. *Soft* turned into *mine.* *Am I allowed in* turned into *is she on the lease.*
 
@@ -60,7 +60,7 @@ It works very well late at night and with old people and children at the same ta
 
 - Say the word first and tell the story afterward if you'd like to. Nobody has to tell it.
 - Whoever's really seven has got to be eighty. They're surprisingly good at it and it's worth listening to what they suppose will have lasted.
-- When it's been round then ask one more thing. "Who was the last person to hear you say that word?" I tried it on my ten and most of them had to go back a very long way.
+- When it's been around then ask one more thing. "Who was the last person to hear you say that word?" I tried it on my ten and most of them had to go back a very long way.
 - If somebody goes quiet then let him because it may not have been a good house. He can be any age that he likes.
 
 It got to one in the morning. The king asked whether he could hold her and there was a certain amount of rearranging because of the robe. "She's heavier" he said. The landlord had got up to go home and he'd stopped at the door with his hand on it. He stood there looking at the outside of it and the inside of it. Then he knocked on it twice very softly from the wrong side and everybody at the table shouted that it was open.

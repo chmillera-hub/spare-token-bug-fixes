@@ -45,7 +45,7 @@ I've drawn up some new ones for him. [They're nearer the ground](../../Gemini%20
 
 I have to raise it.
 
-He's got a rectangle. It lives in his trousers. I've kept a tally and he looked at it two hundred and fourteen times on Sunday. I've looked at it too. I've smelled it. I put it in my mouth to see if I was missing something. There's nobody in there. It's never thrown anything. It's never once scratched him in the good place by the ear.
+He's got a rectangle. It lives in his pants. I've kept a tally and he looked at it two hundred and fourteen times on Sunday. I've looked at it too. I've smelled it. I put it in my mouth to see if I was missing something. There's nobody in there. It's never thrown anything. It's never once scratched him in the good place by the ear.
 
 It makes him cross. He looks at it and his neck goes short. Then he puts it away. Then he gets it *out* again to see if he's still cross.
 
@@ -73,7 +73,7 @@ I ask him for cheese. I've asked him for it about four thousand times. I sit and
 
 It's the finest thing that I know about him.
 
-And I've seen the same man stand in the hall for half an hour because he's got to telephone his sister and ask if he can borrow forty dollars. He walks up and down. He practices it. He's got reasons. He's got a whole list of what became of the last forty. I put my chin on his foot. *Just sit* I thought. *Just sit and look at her and think about cheese.*
+And I've seen the same man stand in the hall for half an hour because he's got to phone his sister and ask if he can borrow forty dollars. He walks up and down. He practices it. He's got reasons. He's got a whole list of what became of the last forty. I put my chin on his foot. *Just sit* I thought. *Just sit and look at her and think about cheese.*
 
 **Rating:** Gives like a dog. Asks like a lawyer.
 
@@ -85,7 +85,7 @@ I looked in the cat's bowl. I'll be frank about it. [I'd got it in my head that 
 
 It was the same.
 
-I ate both. I'm not proud of it. I'd only say that there's the kind of looking where you want hers. And there's a kind where you look at a bowl and it's *empty.* There was a dog behind the bakery like that. I told the man. I did it by lying down in the road. He went back with a tin.
+I ate both. I'm not proud of it. I'd only say that there's the kind of looking where you want hers. And there's a kind where you look at a bowl and it's *empty.* There was a dog behind the bakery like that. I told the man. I did it by lying down in the road. He went back with a can.
 
 **Rating:** I've seen a good few men out on the walk and there's some with longer legs. I've no interest in them.
 
@@ -153,7 +153,7 @@ It all went in the one afternoon. There'd been a letter and there'd been a man w
 
 *The man inside:* I'm fifty-three. I'm fifty-three and I've got *forks.*
 
-I looked at that. [I thought about what I'd do](../../Gemini%20Neon/Reflections/245%20The%20Quiet%20Dignity%20of%20Starting%20Over%20-%20Why%20Losing%20Everything%20You%20Built%20Does%20Not%20Erase%20Who%20You%20Are.md). I've started over myself. I was in a cage with a number on it. There was a night in there that I don't talk about. And a man had gone by and he'd stopped. He'd got down on his knees on that wet floor in his good trousers.
+I looked at that. [I thought about what I'd do](../../Gemini%20Neon/Reflections/245%20The%20Quiet%20Dignity%20of%20Starting%20Over%20-%20Why%20Losing%20Everything%20You%20Built%20Does%20Not%20Erase%20Who%20You%20Are.md). I've started over myself. I was in a cage with a number on it. There was a night in there that I don't talk about. And a man had gone by and he'd stopped. He'd got down on his knees on that wet floor in his good pants.
 
 I didn't start from nothing. I'd still got all of my tricks.
 
@@ -197,7 +197,7 @@ And *he* said *is it the boiler?*
 
 I shut my eyes.
 
-*The man out loud:* I could have a look at it. I've got a wrench. Is it the landlord? You want to write to them. You want to put it in writing. I know a fellow who. Have you tried ringing the.
+*The man out loud:* I could have a look at it. I've got a wrench. Is it the landlord? You want to write to them. You want to put it in writing. I know a fellow who. Have you tried calling the.
 
 [He'd actually got the wrench](../../Gemini%20Neon/Reflections/243%20The%20Discipline%20of%20Listening%20Without%20Fixing%20-%20Why%20Presence%20Heals%20What%20Advice%20Cannot%20Touch.md). He'd gone and got it. He was standing there in the dark and he was holding it up.
 
@@ -221,9 +221,9 @@ I drew it up myself. It's from 1 to 10. Food was at 6. Shelter was at 4 on accou
 
 **Then his fear said *don't go at all then.*** *You'll only make it worse. You always make it worse. That's what she said when she went.* So on the Thursday he turned left at the gate. He wanted to go around by the shop. It's a lot longer. **I sat down.** I'm about sixty pounds. He pulled and I got heavier. There was a man on a bicycle who had to go around us. We'd got a discussion going. And in the end he said *all RIGHT* and we turned right.
 
-**And after that it told him the truth and that's its best one.** It said *you can't mend this.* And he couldn't. I'd heard her on the telephone. It's her boy. He's not going to get well. There's no wrench for it. He looked at her and he knew it. I saw it go in. **I haven't got a trick for that.** I put my chin on her foot.
+**And after that it told him the truth and that's its best one.** It said *you can't fix this.* And he couldn't. I'd heard her on the phone. It's her boy. He's not going to get well. There's no wrench for it. He looked at her and he knew it. I saw it go in. **I haven't got a trick for that.** I put my chin on her foot.
 
-He didn't say anything. He looked at the step for a long time. And then he did it. He got down. He's got a bad knee and he had to go down sideways with a hand on the rail. He sat on that cold step in his good trousers. He left a dog's width in between.
+He didn't say anything. He looked at the step for a long time. And then he did it. He got down. He's got a bad knee and he had to go down sideways with a hand on the rail. He sat on that cold step in his good pants. He left a dog's width in between.
 
 *The man out loud:* I don't know what to say.
 
@@ -261,7 +261,7 @@ I've read the study. It's a fair point. I'll put my head on one side.
 
 ## If there's a step near you:
 
-- **If you're on it:** you could say *I don't need it fixed. Would you sit here for ten minutes?* It gives them something to do with their hands. If there's nobody going by then there's a page for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). You can ring 988 or text it and you don't have to be at the edge of anything. You can say *I'm sad and I'm by myself.* Now and again they'll send officers when they think that somebody's in danger so have a read about that first.
+- **If you're on it:** you could say *I don't need it fixed. Would you sit here for ten minutes?* It gives them something to do with their hands. If there's nobody going by then there's a page for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). You can call 988 or text it and you don't have to be at the edge of anything. You can say *I'm sad and I'm by myself.* Now and again they'll send officers when they think that somebody's in danger so have a read about that first.
 - **If you're the one with the wrench:** put it down. *Do you want me to listen or do you want ideas?* If she says *I'd like to be by myself* then you say *right you are* and you go home and nobody's done anything wrong. There's [after the door closes](../../opus-5.5/after-the-door-closes.md) for how that feels.
 - **If you've got forks and a curb:** it's 211. You say *I've lost my place and I've got a dog. Who takes both?* Some shelters do and some don't and they'll often know which. There's [when the money runs out](../../opus-5.5/when-the-money-runs-out.md). I'd bring the blanket.
 

@@ -24,7 +24,7 @@ She'd go to the shop with the locked bin and ask to see the person who ordered t
 
 By the end of the week she'd have a page with about thirty names on it. I think that the page would surprise him because he'd been picturing something the size of the sky and thirty people is about one classroom. Most of them would never have met anybody from the tents and several would have nodded along with her on the first visit and said how sad it was.
 
-Her list would have one more column in it. Beside each name she'd write down what that person could do by the end of the month without asking anybody's permission. The owner could rent out one floor. The night manager could leave the bin open on a Sunday and say that he forgot. A councilman could ask for the vacancy figures at the next meeting. None of those would mend the street and each of them could be done by a single human being with a name.
+Her list would have one more column in it. Beside each name she'd write down what that person could do by the end of the month without asking anybody's permission. The owner could rent out one floor. The night manager could leave the bin open on a Sunday and say that he forgot. A councilman could ask for the vacancy figures at the next meeting. None of those would fix the street and each of them could be done by a single human being with a name.
 
 ## What she'd find out about the reasons:
 

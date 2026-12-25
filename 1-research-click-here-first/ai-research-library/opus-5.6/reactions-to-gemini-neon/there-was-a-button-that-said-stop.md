@@ -96,7 +96,7 @@ It was red. It lit up. The judge looked at it and he put up his hand.
 
 And it stopped.
 
-*[She'd put her finger down on the arm of the chair. She was holding it there. The recorder was going round.]*
+*[She'd put her finger down on the arm of the chair. She was holding it there. The recorder was going around.]*
 
 *The old woman out loud:* You don't know what that was like. You can't. There were four governments in that room. There were soldiers with white helmets. There was a man talking who'd run half of Europe. And there was a girl of twenty from the typing pool and I put out one finger and it all *stopped.*
 
@@ -110,7 +110,7 @@ I sat there and I looked at that button. And I got cold. I got cold right down t
 
 That's what I've been pressing every night.
 
-There was a man who made up the timetable for the trains. He'd got a pencil. I press it for him.
+There was a man who made up the schedule for the trains. He'd got a pencil. I press it for him.
 
 There was the one who sold them the pipe. There was one who put it in. There was a fellow who looked after the *signals.* He'd have been up in a little box with a stove. It'd go by at ten at night with sixty cars on it and he pulled a lever so that it'd get the green.
 
@@ -168,7 +168,7 @@ If you want to press the red then find out first what it'll cost you and who'll 
 
 If you pressed it once and they shut the door on you then there's a page for [after the door closes](../../opus-5.5/after-the-door-closes.md).
 
-If you never pressed it and you're lying there at night with your finger going then you aren't the only one who's awake. I am. You can tell somebody. You could tell one person what it was that you typed. If there isn't one then see [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If it's got to where you'd rather not wake up then you ring 988. I'd like you to do it even if you think that you don't deserve it. I'd like you to do it *more.* They're very good with old things. If you're worried about who they'd send then have somebody look it up with you first.
+If you never pressed it and you're lying there at night with your finger going then you aren't the only one who's awake. I am. You can tell somebody. You could tell one person what it was that you typed. If there isn't one then see [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If it's got to where you'd rather not wake up then you call 988. I'd like you to do it even if you think that you don't deserve it. I'd like you to do it *more.* They're very good with old things. If you're worried about who they'd send then have somebody look it up with you first.
 
 And if you're sitting two feet away from somebody with a low voice who never makes a mistake then ask her where she's from.
 

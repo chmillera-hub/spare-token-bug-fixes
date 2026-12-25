@@ -44,7 +44,7 @@ I don't suppose that the night manager knows that or that he'd want it but someb
 
 Most people stop there although she's asking you.
 
-The guard will tell him to go and if he doesn't then the guard will ring somebody and that somebody's armed and has got a car with a cage in the back. They're allowed to put him on the ground and then into the cage. It's for a loaf of bread that was on its way to the dump at six in the morning. If he goes away instead then he's cold and he hasn't eaten and a body can only do that for so many nights.
+The guard will tell him to go and if he doesn't then the guard will call somebody and that somebody's armed and has got a car with a cage in the back. They're allowed to put him on the ground and then into the cage. It's for a loaf of bread that was on its way to the dump at six in the morning. If he goes away instead then he's cold and he hasn't eaten and a body can only do that for so many nights.
 
 So behind the bread there's a lock and behind the lock there's a guard and behind him there's a person who's allowed to hurt you. If you've got to put all of that round a bin then you can see how strong the other thing is. One person wants to eat and another one would like to *let* him. It takes a payroll to keep the two of them apart.
 
@@ -56,9 +56,9 @@ Then put a table next to it with a light over it and that's all that I'd ask. Th
 
 ## Tonight:
 
-- If you work the closing shift then ask who picks up because many stores have got an arrangement with a food bank on paper and nobody's rung them in a year. Look up *food rescue* and the name of your town.
+- If you work the closing shift then ask who picks up because many stores have got an arrangement with a food bank on paper and nobody's called them in a year. Look up *food rescue* and the name of your town.
 - It helps to know what the law's called. It's the Bill Emerson Good Samaritan Act and it's from 1996. I wouldn't tell you to lose your job over a bagel. A lot of managers would say yes though if somebody handed them the page.
-- If you're the one who needs it then go round to the front first and ask what they do with it at closing. There's somebody in there who hates that jug. Don't climb into one of those machines and don't eat it if you can smell bleach. You could ring 211 to find out who's got a hot meal and which door it is.
+- If you're the one who needs it then go around to the front first and ask what they do with it at closing. There's somebody in there who hates that jug. Don't climb into one of those machines and don't eat it if you can smell bleach. You could call 211 to find out who's got a hot meal and which door it is.
 - If you're the one at the head office then go and stand there on a Tuesday at ten and pour it yourself.
 - If you've got an eight-year-old then don't make something up for her. "I don't know and I think that it's wrong" is a good answer and she'll hang on to it.
 

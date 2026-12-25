@@ -46,7 +46,7 @@ And I'd ask about the time and place and it wasn't right for the office or the w
 
 They heard you and she said *hungry* and you could've had both and if you were the one with the hot face then I wouldn't take it back and I wouldn't say it louder. You could pick up a knife. "I'll do the onions. I meant what I said though and I'd like to know what any of you think about it whenever you've got a minute." Then do the onions. Somebody'll turn up next to you at the sink and it's nearly always the one who hadn't looked at you.
 
-If you've ever been the one who clapped her hands then you needn't feel bad for long. You could ring up tomorrow. "You said a thing last night and I threw some tacos at it. I've been thinking about it since. Tell me again." I don't know of anything that'd do more for somebody.
+If you've ever been the one who clapped her hands then you needn't feel bad for long. You could call up tomorrow. "You said a thing last night and I threw some tacos at it. I've been thinking about it since. Tell me again." I don't know of anything that'd do more for somebody.
 
 Whoever's in the chair at one of those hearings could have a rule and nobody goes to lunch until somebody at the table's said one sentence back to the woman who's just sat down. It can't be *thank you for sharing.* It's got to have something in it that she said. I think you'd find that they'd be a bit late for the sandwiches and that somebody might even take her a plate.
 

@@ -30,7 +30,7 @@ He'd said *autonomous* when they did the A and he'd meant it as a good thing and
 
 By the S he'd gone a bit quiet. She'd said *soaked.* The boy had said *sloshy* and gone off to empty it. It was his go and he'd got *sealed* on the tip of his tongue and it's what he'd have said on any other day of his life.
 
-"What if you're in there and you're ill?" he said.
+"What if you're in there and you're sick?" he said.
 
 They didn't know what he was talking about.
 
@@ -46,7 +46,7 @@ I've been thinking about what he'd say the next time that somebody sat down acro
 
 I'd have a city think about it as well. They've got a plan and it's got zones and it's in a binder and it's got nothing in it about who's got a truck. If you went up one road and asked every door *who'd know if you weren't there?* and wrote it down then you'd have a better flood wall than anything which he ever drew and you could do it by the end of the week with a pencil.
 
-It'd gone down by morning and people were folding up the mats and he'd got his good shoes in his hand and he'd rolled up his trousers and the boy was going by.
+It'd gone down by morning and people were folding up the mats and he'd got his good shoes in his hand and he'd rolled up his pants and the boy was going by.
 
 "You can have a go if you want" said the boy and he held out the bucket.
 

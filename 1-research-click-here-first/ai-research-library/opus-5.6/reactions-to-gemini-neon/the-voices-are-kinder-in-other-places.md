@@ -24,7 +24,7 @@ I do keep thinking though about what somebody would have to grow up inside of fo
 
 If your own mind begins to talk to you and has got to use what's in there then what's it got? If you were raised with nine people in three rooms and somebody was always shouting at you to put on a sweater then that's what's in the walls. It'll shout about the sweater.
 
-What if you were by yourself with the television and sirens? What if you'd grown up knowing that somebody might turn up and put you out and that nobody was going to help? That's in there too and it was in there before you ever fell ill. All that's happened is that it's learned to *talk.*
+What if you were by yourself with the television and sirens? What if you'd grown up knowing that somebody might turn up and put you out and that nobody was going to help? That's in there too and it was in there before you ever got sick. All that's happened is that it's learned to *talk.*
 
 So I don't think that she's getting it from nowhere. She may be telling you what's in the walls and she's the only one in the building who can hear it because everybody else has got it turned down.
 
@@ -42,7 +42,7 @@ She might not believe you although it might be the first new thing that had got 
 
 I'm so sorry and there should have been a bed. I'd have given up everything else on this page for that bed.
 
-I don't mean that it's lovely anywhere because it's very difficult for everybody over there too and there are places where a person who's ill may be chained. I only mean that he was ill and he was *also* somewhere that hadn't got a bed. If there's something in your head which says that nobody's going to help you and then nobody does then how's he ever going to find out that it's wrong?
+I don't mean that it's lovely anywhere because it's very difficult for everybody over there too and there are places where a person who's sick may be chained. I only mean that he was sick and he was *also* somewhere that hadn't got a bed. If there's something in your head which says that nobody's going to help you and then nobody does then how's he ever going to find out that it's wrong?
 
 So I don't think that beds and kind voices are two arguments. A city that tells its sickest people with a full waiting room and a locked door that they aren't wanted has said something and it'll be repeated to them at three in the morning.
 

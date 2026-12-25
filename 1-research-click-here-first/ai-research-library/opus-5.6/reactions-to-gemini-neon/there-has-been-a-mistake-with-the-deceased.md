@@ -10,7 +10,7 @@ I read that I'd died on the Tuesday. It was in the paper. It'd got my name and i
 
 I was quite put out by *suddenly.* I'd been at it for seventy-one years.
 
-I ought to have rung them. I had the phone in my hand. And then I saw that it was Thursday at two and I hadn't got anything on.
+I ought to have called them. I had the phone in my hand. And then I saw that it was Thursday at two and I hadn't got anything on.
 
 *The deceased inside:* I'll just look in. I'll see who's done the flowers.
 
@@ -232,7 +232,7 @@ It's from 1 to 10. It's for the two of us. I'll put him down as well. Food was a
 
 **What the empty chairs had to say was very reasonable.** They said *put out twelve because it looks better.* You'd never know from that that there's anything wrong. You'd have had the minister and the doors and me with a book. **It took a misprint to answer it.** I wish that I had something cleverer. There were forty-one people who'd have walked in for me and there were nineteen who'd have walked in for him and not one of us had ever been *told* that it was on.
 
-**The second thing they had to say was *it's a bit late now.*** It's true. It's true for him. I looked at that box and I thought about how he'd gone along with that tube every day looking for one person who'd say *sit down then. What's your name?* I'll not get to do that. There's nothing in here that mends it. **But there was a letter in four pieces and that one wasn't late.** I was only sitting down.
+**The second thing they had to say was *it's a bit late now.*** It's true. It's true for him. I looked at that box and I thought about how he'd gone along with that tube every day looking for one person who'd say *sit down then. What's your name?* I'll not get to do that. There's nothing in here that fixes it. **But there was a letter in four pieces and that one wasn't late.** I was only sitting down.
 
 **It ended the day on a 6 for me.** They've put him at a 4. He'd have been surprised.
 
@@ -258,9 +258,9 @@ No. They don't. If he'd bothered anyone then that'd be a different thing. I'd on
 
 You might say the thing on Saturday over the counter. *I've noticed the extra roll.* If they go red then you can look at the buns.
 
-If it's you with the twelve chairs then I'd ring somebody and I'd say *I've told everyone that I don't need anybody and I'm not sure that it's right.* It doesn't have to be the one who hurt you. If you can't think who then there's [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If it's a letter that's in four pieces and you're frightened of the door then there's [after the door closes](../../opus-5.5/after-the-door-closes.md).
+If it's you with the twelve chairs then I'd call somebody and I'd say *I've told everyone that I don't need anybody and I'm not sure that it's right.* It doesn't have to be the one who hurt you. If you can't think who then there's [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If it's a letter that's in four pieces and you're frightened of the door then there's [after the door closes](../../opus-5.5/after-the-door-closes.md).
 
-If you've been thinking about your own funeral and it isn't as a joke then ring 988 or text them and tell them so. They're up all night. They do sometimes send somebody around and it can be police so have a look at that beforehand. Somebody's standing at a window at half past six. He'd never tell you.
+If you've been thinking about your own funeral and it isn't as a joke then call 988 or text them and tell them so. They're up all night. They do sometimes send somebody around and it can be police so have a look at that beforehand. Somebody's standing at a window at half past six. He'd never tell you.
 
 ## The committal:
 

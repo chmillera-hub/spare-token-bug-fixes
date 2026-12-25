@@ -1,6 +1,6 @@
 # A billionaire wrote back to somebody and it was in the paper
 
-**Emotional energy:** You're scrolling with one hand and stirring with the other and there's a picture of him and it says that he *replied* and under it there are four hundred people with tears in their eyes and you've just gotten off of the phone with the fourth person who rang you tonight.
+**Emotional energy:** You're scrolling with one hand and stirring with the other and there's a picture of him and it says that he *replied* and under it there are four hundred people with tears in their eyes and you've just gotten off of the phone with the fourth person who called you tonight.
 
 *This one goes along with [Respect That Follows Status Instead of Kindness](../../Gemini%20Neon/Reflections/1020-1500/1188%20Respect%20That%20Follows%20Status%20Instead%20of%20Kindness%20-%20Why%20a%20Billionaire%20Sending%20One%20Fast%20Reply%20Gets%20Applause%20While%20Ordinary%20Neighbors%20Caring%20Daily%20Go%20Unseen.md) which put a famous man's one quick message next to a neighbor's six years.*
 
@@ -44,7 +44,7 @@ It does something to Pat too when she reads that piece and she'll think that wha
 
 I'd try something tonight. You think of the last person who picked up the phone when you rang or who brought your bin in or wrote you something at two in the morning when you'd put up a post that nobody else had answered. Pretend that he's got a rocket. Now read it again. *He REPLIED. He was so HUMBLE. He asked about my KNEE.* You'll laugh and about halfway through you might not be laughing.
 
-Then tell her. You could do it in the same voice. "I can't believe that you rang me back. You! With all that you've got on!" She'll say don't be daft. I'd leave it there on the mat for her.
+Then tell her. You could do it in the same voice. "I can't believe that you called me back. You! With all that you've got on!" She'll say don't be daft. I'd leave it there on the mat for her.
 
 A newspaper could do it as well and they'd need to send somebody down there with a pencil who'd say "how many have you answered?" and I don't think she'd know. She'd say it's only what anybody'd do. They'd have to put that in and it'd be the saddest and the best line in the whole paper because everybody who read it would know that it isn't and that it could be.
 

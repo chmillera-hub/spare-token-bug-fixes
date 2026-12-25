@@ -16,13 +16,13 @@ Then he goes home and does it all again. *Why did I say "you too" when she told 
 
 ## How it feeds itself:
 
-What makes it cruel is how neatly it goes round. Being afraid that people won't like him he doesn't look at them and gives short answers and stands with his arms folded because he hasn't got anywhere to put his hands. They think that he doesn't like *them* and they leave him be. He sees that they've left him be and there's his proof.
+What makes it cruel is how neatly it goes around. Being afraid that people won't like him he doesn't look at them and gives short answers and stands with his arms folded because he hasn't got anywhere to put his hands. They think that he doesn't like *them* and they leave him be. He sees that they've left him be and there's his proof.
 
 Nobody's done anything unkind. Two people have each protected the other from a thing which neither of them was thinking.
 
 I don't believe that anybody's born with the shouting part. Some babies are more easily startled than others and that's true of puppies too. The shouting had to be put in. Somebody laughed or a teacher made him stand up or he said a thing at a table when he was seven and there was a silence. After that a face isn't just a face because it's a judge.
 
-There's a good deal of money in keeping it there. A man who's sure that there's something wrong with him will buy whatever's supposed to mend it. If he was told that nearly half of the room's got the same stain then he'd have more change in his pocket.
+There's a good deal of money in keeping it there. A man who's sure that there's something wrong with him will buy whatever's supposed to fix it. If he was told that nearly half of the room's got the same stain then he'd have more change in his pocket.
 
 ## What a room could do:
 
@@ -45,7 +45,7 @@ I don't blame her and she shouldn't have to beg. I'd guess that the questions we
 - Give him a job. "Could you help me carry this?" has rescued more people than any amount of drawing them out.
 - When you're running a thing then say at the door that nobody has to talk and put out some potatoes to peel.
 - If it's you then you might try saying it. "I'm shy so I'll look at the floor for a bit and it isn't about you" is only one sentence and it takes the disguise off. Most people will be so relieved. Some of them will tell you that they are too.
-- If it's so bad that you can't get to a shop or ring a doctor then that's got a name and there's help for it and it's a very common thing. You didn't make it up.
+- If it's so bad that you can't get to a shop or call a doctor then that's got a name and there's help for it and it's a very common thing. You didn't make it up.
 
 The parked cars have heard some wonderful conversation. One night I'd like there to be somebody sitting on a wall just past the last of them who says "sorry but what was the end of that?" He'd go scarlet to the roots of his hair and then I think that he'd tell her.
 

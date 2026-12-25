@@ -20,17 +20,17 @@ They got at least three hundred and twenty million dollars in about two years an
 
 I'm not going to spend long on the thieves although they stole from hungry people and that's a wretched thing to do. A thief will try every door on the street though. I'd like to know who left that *one* unlocked and why it was hers.
 
-Nobody sat down and said that the poor should be robbed because it wasn't necessary. I imagine a meeting at which somebody said what it'd cost to put a chip into all of those cards and then somebody else said "well who's losing money?" They looked round the table and it wasn't any of them.
+Nobody sat down and said that the poor should be robbed because it wasn't necessary. I imagine a meeting at which somebody said what it'd cost to put a chip into all of those cards and then somebody else said "well who's losing money?" They looked around the table and it wasn't any of them.
 
 ## Then they stopped paying it back:
 
 For a while you could get some of it put back on because Congress had said so. That ran out on the twentieth of December in 2024 and it was right before Christmas. They could've kept it going and it was allowed to drop.
 
-So since then if somebody empties her card then in nearly every state that's just how it is. She rings and they're very sorry although in a couple of places the state pays it from its own pocket.
+So since then if somebody empties her card then in nearly every state that's just how it is. She calls and they're very sorry although in a couple of places the state pays it from its own pocket.
 
-Think of it being you. You wake up and your checking account's empty and you ring the bank. You're angry and frightened and you know how it ends because they'll put it back and you'll get a new card and an apology.
+Think of it being you. You wake up and your checking account's empty and you call the bank. You're angry and frightened and you know how it ends because they'll put it back and you'll get a new card and an apology.
 
-She rings and there isn't any *back* because there's just the rest of the month. She'll skip meals so that the children don't have to and by the last week they may be skipping them too.
+She calls and there isn't any *back* because there's just the rest of the month. She'll skip meals so that the children don't have to and by the last week they may be skipping them too.
 
 It's the same crime and it was done with the same machine. When it happens to you then the bank was robbed but when it happens to her then *she* was.
 
@@ -52,10 +52,10 @@ They did find the money to *watch* her though because there's money for somebody
 
 ## Locking it up tonight:
 
-- If you've got one of those cards then see whether there's an app for it. Many states have got one where you can *freeze* the card and only turn it on when you're standing in the store. You could also ring the number on the back and ask whether they can lock it.
+- If you've got one of those cards then see whether there's an app for it. Many states have got one where you can *freeze* the card and only turn it on when you're standing in the store. You could also call the number on the back and ask whether they can lock it.
 - Change your PIN and do it again right before the money goes on and don't use one that's easy such as 1234. If the card reader's loose or looks fatter than it ought to then use another.
-- If they've already got yours then ring today and say "I want to report it stolen and I want that in writing." Ask whether your state pays it back. Even if they say no then keep the copy because if it's ever started up again you'll want to have asked.
-- Then ring 211 or a food bank and say that your food money's been stolen and you need groceries this week because you've been robbed and that's all that it is.
+- If they've already got yours then call today and say "I want to report it stolen and I want that in writing." Ask whether your state pays it back. Even if they say no then keep the copy because if it's ever started up again you'll want to have asked.
+- Then call 211 or a food bank and say that your food money's been stolen and you need groceries this week because you've been robbed and that's all that it is.
 - If you've got any say over a budget then ask of every lock in the building when it was last changed and whose it is.
 - If you're the one behind her when it says seven cents and you've got it to spare then you know what to do.
 

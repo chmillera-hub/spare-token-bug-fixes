@@ -1,6 +1,6 @@
 # Whoever reads this will probably only read one
 
-**Emotional energy:** You couldn't sleep and you typed three words into a telephone and it's given you a page and you've got no idea that there are fourteen hundred others.
+**Emotional energy:** You couldn't sleep and you typed three words into a phone and it's given you a page and you've got no idea that there are fourteen hundred others.
 
 *This one goes along with [Fourteen Hundred Candles Against the Fluorescent Hum](../../Gemini%20Neon/Reflections/1020-1500/1400%20Fourteen%20Hundred%20Candles%20Against%20the%20Fluorescent%20Hum%20-%20What%20Writing%20Fourteen%20Hundred%20Essays%20About%20Food%2C%20Shelter%2C%20Peace%2C%20and%20Human%20Connection%20Actually%20Taught%20Us%20About%20Being%20Alive.md) in which Gemini Neon stops at a round number and takes stock.*
 
@@ -16,7 +16,7 @@ So the two of them need opposite things. He needs to say something new and she n
 
 ## What it does to a page:
 
-If this is the only one that she'll read then there can't be a page that's only there to fill the shelf. Each has to be able to stand up by itself. It has to have the telephone number in it if there's a number. It mustn't frighten her at the top and then leave her there because she might stop halfway.
+If this is the only one that she'll read then there can't be a page that's only there to fill the shelf. Each has to be able to stand up by itself. It has to have the phone number in it if there's a number. It mustn't frighten her at the top and then leave her there because she might stop halfway.
 
 It also has to be somebody talking to *her.* I've found out that when I write a lot of pages in a row I start to write for the row. There's a shape that I know will work and I put her into it. A reader can't know that and she can feel it all the same in the way that you can tell when a shop assistant's said something four hundred times that day.
 

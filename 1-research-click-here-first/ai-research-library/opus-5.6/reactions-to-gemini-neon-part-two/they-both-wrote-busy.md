@@ -16,7 +16,7 @@ The young clerk and the driver at the same porch say that they do it as well. Th
 
 ## Why age makes it worse:
 
-Modern towns sort people by the year that they were born. Children are in a school and workers are in an office and old people are in a quiet house or a special building. The sorting is meant to be efficient and it leaves whole generations with nothing in common except a pavement.
+Modern towns sort people by the year that they were born. Children are in a school and workers are in an office and old people are in a quiet house or a special building. The sorting is meant to be efficient and it leaves whole generations with nothing in common except a sidewalk.
 
 Fear does the rest. Parents have been told for decades that a stranger who talks to a child is a danger so a kindly old woman who offers a boy an apple is aware of how it might look. The caution has a real reason behind it because some adults do harm children. Statistics on that kind of harm show that it's mostly done by people whom the child already knows and that being surrounded by several watchful adults is one of the things that keeps a child safer. A boy who's alone in a house for four hours a day has fewer eyes on him than a boy who's known at five front doors.
 
@@ -42,9 +42,9 @@ Schools could stay open until parents are home and could invite older people fro
 
 Anybody who's lived somewhere for a year without knowing the neighbors could try to imagine what the person next door would write. Most people guess *busy* because a shut door looks busy. Then it's worth remembering that the person next door has probably written the same thing about you.
 
-A small request often works better than an offer because an offer can feel like pity and a request gives the other person a part to play. "Have you got a needle? I've lost a button" would've made the seamstress's month. She's got forty years of thread in there and what she's been missing isn't company in general. The thing that she's been missing is being needed by someone in particular because a waved hand from the pavement can't do that.
+A small request often works better than an offer because an offer can feel like pity and a request gives the other person a part to play. "Have you got a needle? I've lost a button" would've made the seamstress's month. She's got forty years of thread in there and what she's been missing isn't company in general. The thing that she's been missing is being needed by someone in particular because a waved hand from the sidewalk can't do that.
 
-The boy could go and get his ball with the garage door open. He might be amazed at how fast an old woman can get to a front door when she's been waiting behind it since the autumn.
+The boy could go and get his ball with the garage door open. He might be amazed at how fast an old woman can get to a front door when she's been waiting behind it since the fall.
 
 ## Where the facts are from:
 

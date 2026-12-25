@@ -56,11 +56,11 @@ So you could go and check. There's somebody that everybody walks by and they thi
 
 You could get down by him. You don't have to use a knife. I'd use a song. You'd find out what was on the radio when he was about seventeen. There are people who haven't said a word in two years and you play them that and their *foot* goes. It's green.
 
-If you're in a ring around somebody then I'd like to say that I see you. It doesn't show. There isn't a thing to look at from up on top. You'd have to know. It's all being done down there in the dark with nobody clapping and it's one spoon at a time. If there's one of you who's getting thin then say so. *I need for somebody to take Tuesdays.* The whole idea's that it goes *around.*
+If you're in a call around somebody then I'd like to say that I see you. It doesn't show. There isn't a thing to look at from up on top. You'd have to know. It's all being done down there in the dark with nobody clapping and it's one spoon at a time. If there's one of you who's getting thin then say so. *I need for somebody to take Tuesdays.* The whole idea's that it goes *around.*
 
 And if you're the stump then I know what you're thinking. You think that you're a drain. You've done the arithmetic and you can't see how come they don't quit. You haven't got a leaf on you. You'd tell them to stop except that you can't even do that.
 
-You're what they all grew up around. Did you ever think about that? If you go and look at that ring then you'll see that it's got a *shape* and it's because there was somebody in the middle.
+You're what they all grew up around. Did you ever think about that? If you go and look at that call then you'll see that it's got a *shape* and it's because there was somebody in the middle.
 
 If you've been thinking that they'd be better off then please say it out loud to one of them today or call 988 in the United States. That's the one thing that you've got wrong. I'd go and ask the brother. I'd ask the girl with the barrettes.
 

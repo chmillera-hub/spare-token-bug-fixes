@@ -18,11 +18,11 @@
 
 When I met the author he was one of thousands of identical birds standing in the dark with an egg on his feet. He had no vision. He had no moat. I told him the same thing I tell every young penguin who swims by. *Come closer.*
 
-In my line of work I've noticed that a huddle is very difficult to do business with. It moves. It's round. Everybody in it seems to know where everybody else is. What I like is a penguin who stands alone and believes in himself.
+In my line of work I've noticed that a huddle is very difficult to do business with. It moves. It's around. Everybody in it seems to know where everybody else is. What I like is a penguin who stands alone and believes in himself.
 
 I've never lost money on a penguin.
 
-*In pencil:* He isn't evil you know. He's a seal and he's hungry and he hasn't had a real conversation since autumn. But for the love of God he told you what he likes. He put it in the *foreword.*
+*In pencil:* He isn't evil you know. He's a seal and he's hungry and he hasn't had a real conversation since fall. But for the love of God he told you what he likes. He put it in the *foreword.*
 
 ## Chapter one is how I earned the middle:
 
@@ -102,7 +102,7 @@ Some birds have been unkind. I've printed their objections along with my respons
 
 *"What about a bird who squats in the middle and won't take his turn? Isn't your way at least upfront about that?"* I love this one. Yes. Exactly. There's always a freeloader so somebody may as well get paid.
 
-*In pencil:* I've been out there. I'll answer that. When a big sleepy lump won't take his step then nobody needs to peck him. The wave goes round him. It nudges him and it nudges him and it gets him in the end because there's thousands of them and they're all going a little bit left. I've seen it carry a bird who was sound asleep. He woke up on the edge with his mouth open and said *is it me already.* That's all you'd ever have to do about a freeloader. You'd just need everybody else to not become one.
+*In pencil:* I've been out there. I'll answer that. When a big sleepy lump won't take his step then nobody needs to peck him. The wave goes around him. It nudges him and it nudges him and it gets him in the end because there's thousands of them and they're all going a little bit left. I've seen it carry a bird who was sound asleep. He woke up on the edge with his mouth open and said *is it me already.* That's all you'd ever have to do about a freeloader. You'd just need everybody else to not become one.
 
 *In pencil:* And an old bird with a bad foot got short turns outside and long turns in. Nobody voted. The one beside him leaned a certain way.
 
@@ -174,7 +174,7 @@ A disciplined founder tracks his rivals. I didn't expect any. The following occu
 
 My mentor says that humans are far ahead of us in this area. I've included this for inspiration.
 
-It's a laundromat at eleven at night. There's a man sitting in front of dryer nine. The dryer's going round. He's wearing his coat and he's got his hands flat on the glass. Inside the dryer is one sock.
+It's a laundromat at eleven at night. There's a man sitting in front of dryer nine. The dryer's going around. He's wearing his coat and he's got his hands flat on the glass. Inside the dryer is one sock.
 
 The city has a warm room that he could sleep in. It opens on nights when the forecast drops to twenty degrees. Tonight's forecast is for twenty-one.
 

@@ -1,6 +1,6 @@
 # The only difference between the two robberies was whether anybody brought him a casserole
 
-**Emotional energy:** The lights are going round and round and you're standing behind your truck with your hands on the tailgate and you hear somebody at the glove box say "hey look at this."
+**Emotional energy:** The lights are going around and around and you're standing behind your truck with your hands on the tailgate and you hear somebody at the glove box say "hey look at this."
 
 *This one goes along with [an essay which says that some laws are built just like a con](../../Gemini%20Neon/Reflections/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md).*
 
@@ -38,7 +38,7 @@ It's worth asking who carries that much cash as well. A person whose bank shut i
 
 - If somebody asks whether he can look in your truck then you're allowed to say "no sir and I don't consent to a search." Say it politely and keep your hands where he can see them and don't get in his way. He may do it anyhow and it matters later on that you said it.
 - Don't sign anything at the side of the road that says the money isn't yours because they'll have a form for that and if you sign it then it's gone.
-- Look on the paper for the *date* since there's a day by which you've got to answer and it's soon. Then ring a lawyer or a legal aid office. There are some groups that'll take these for nothing because they're so angry about it.
+- Look on the paper for the *date* since there's a day by which you've got to answer and it's soon. Then call a lawyer or a legal aid office. There are some groups that'll take these for nothing because they're so angry about it.
 - If it's a neighbor who's telling you about it then you needn't ask what he was doing with all that cash because it was his. You could take him the casserole.
 - If you've got a statehouse then it's one sentence. *Nobody keeps it unless somebody's convicted and whatever's kept goes to the schools and not to whoever took it.* I'd be interested to see how much less suspicious the highway got.
 

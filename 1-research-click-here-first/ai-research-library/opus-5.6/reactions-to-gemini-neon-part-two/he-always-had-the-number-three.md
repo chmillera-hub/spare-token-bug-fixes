@@ -8,7 +8,7 @@ One man there is fifty-four and used to be in construction and his word is *un-h
 
 ## The size of a secret:
 
-Think of everything that he'll have said no to. I'm imagining these. If there was a foreman's job then he'd have told his wife that he didn't want the headache. If somebody asked him to read something at a wedding then he'd have had a cold. When a birthday card went round to be signed he'd have been needed on the roof.
+Think of everything that he'll have said no to. I'm imagining these. If there was a foreman's job then he'd have told his wife that he didn't want the headache. If somebody asked him to read something at a wedding then he'd have had a cold. When a birthday card went around to be signed he'd have been needed on the roof.
 
 No one would have known what any of those were about. They'd have thought that he wasn't ambitious or that he was a bit unfriendly. His wife may have thought that he didn't trust her with something and she'd have been right and she'd have guessed at the wrong thing.
 
@@ -20,7 +20,7 @@ If you could draw the shape of a life then his would have had a big soft dent in
 
 The cruel part is that he was guarding it against something which may not have been there. I'd guess that if he'd told the crew in 1989 then one of them would have made a joke and two of them would have gone quiet because they couldn't either.
 
-In the United States something like one adult in five has trouble with ordinary written things such as a form or a bus timetable. So in a diner with forty people in it there'd have been about eight. Perhaps all eight of them were having the Number 3 and each was watching the others read.
+In the United States something like one adult in five has trouble with ordinary written things such as a form or a bus schedule. So in a diner with forty people in it there'd have been about eight. Perhaps all eight of them were having the Number 3 and each was watching the others read.
 
 I don't blame him for not saying so because he'd probably been taught very early what happens. Somewhere there'd have been a classroom in which he was asked to stand up. I'd only like to know who'd been in charge of that room and why it had thirty-four other children in it and whether anybody had written to his mother in words that she'd be able to follow.
 
@@ -28,7 +28,7 @@ I don't blame him for not saying so because he'd probably been taught very early
 
 *It might be said that it was up to him. There've been free classes all along and a grown man could've gone at twenty-five because other people did.*
 
-He could have. I'd ask what he'd have needed to do to find out about them. The poster had to be read and the number was on a leaflet. When he rang then somebody would have said "I'll just send you a form."
+He could have. I'd ask what he'd have needed to do to find out about them. The poster had to be read and the number was on a leaflet. When he called then somebody would have said "I'll just send you a form."
 
 A good many of the doors that are meant for people who can't read have got a sign on them. That'd be a simple thing to put right because somebody could say it on the radio at six in the morning when crews are driving to work. A clinic that hands over a clipboard could have a person who says to *everybody* "would you like to do this on paper or shall I ask you?" and says it in just the same voice as she'd offer someone a seat. That man would've taken her up on it and no one would ever have known.
 

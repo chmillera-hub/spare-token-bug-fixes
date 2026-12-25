@@ -30,7 +30,7 @@ He's getting his keys out and the car's down the block.
 
 She's got the chips and she could stay and if she does then it'll be a nice evening and at about two in the morning she'll be lying there and she'll hear the door click. It'll go on clicking for years. I've read about old people who were asked what they were sorry for and it wasn't that they'd been laughed at and it was generally that they'd been *with* the ones who were laughing.
 
-Or she could put the bowl down. "I'm just going to." She doesn't have to finish the sentence. She'll be on the pavement in her socks. "Wait! Have you got the one with the lighthouse?"
+Or she could put the bowl down. "I'm just going to." She doesn't have to finish the sentence. She'll be on the sidewalk in her socks. "Wait! Have you got the one with the lighthouse?"
 
 What's he going to say? He might say something about the giggle. I doubt it. I think he'll say "I've got *two* lighthouses."
 

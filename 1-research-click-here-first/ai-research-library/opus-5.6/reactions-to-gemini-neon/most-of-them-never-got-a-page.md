@@ -16,7 +16,7 @@ Think of a man who pulled an oar and a girl who was sold and a boy who worked in
 
 ## Somebody was carrying the tray:
 
-I can't get round the next part. If there's a man at a desk and he's got four hours and he's trying to think of a word then somebody else has got his lunch. Another person's washing his shirt and another dug the coal that's in his stove and he couldn't have written a line without them. You can look all through the book and she'll appear with a tray at about page ninety. "Will there be anything else sir?" she says and then she goes out again.
+I can't get around the next part. If there's a man at a desk and he's got four hours and he's trying to think of a word then somebody else has got his lunch. Another person's washing his shirt and another dug the coal that's in his stove and he couldn't have written a line without them. You can look all through the book and she'll appear with a tray at about page ninety. "Will there be anything else sir?" she says and then she goes out again.
 
 The woman with the tray was holding up the whole thing.
 
@@ -46,7 +46,7 @@ I only wish that she'd been *asked.* Walking past a desk because you've got some
 
 ## Putting one on:
 
-- You probably know somebody who's never going to write it down. Ring her up and ask her one thing and write what she says in just the way that she says it. You could ask what she used to think about when she was doing the dishes. Don't tidy it because the back of an envelope will do.
+- You probably know somebody who's never going to write it down. Call her up and ask her one thing and write what she says in just the way that she says it. You could ask what she used to think about when she was doing the dishes. Don't tidy it because the back of an envelope will do.
 - If you're the one who's folding the sheets then I'd like to know what happens after the brother returns. You could tell it to your phone in the car in about four minutes and nobody's got to hear it.
 - If you've got a desk and four hours then find out who's got your lunch. Change places for a day if the two of you would like to.
 - If you teach then let them hand it in spoken. Some of the best sentences in the room belong to people who can't spell them.

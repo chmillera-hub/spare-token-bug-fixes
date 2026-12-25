@@ -16,7 +16,7 @@ She mostly doesn't know what it is either. She isn't hiding it because she'd hav
 
 ## What gets in the way:
 
-There's the one who mends things because he can't bear to see it hurting. There's *that reminds me* and I've got a lot of sympathy for that one. It's usually somebody saying that you aren't alone and he's only got one way of saying so which is to tell you all about Portugal. There's the one who makes a joke and there's the one who's nodding and has got his own thing ready.
+There's the one who fixes things because he can't bear to see it hurting. There's *that reminds me* and I've got a lot of sympathy for that one. It's usually somebody saying that you aren't alone and he's only got one way of saying so which is to tell you all about Portugal. There's the one who makes a joke and there's the one who's nodding and has got his own thing ready.
 
 I think that they've all got something in common because each of them's been going without the very same thing and nobody's let *him* finish for years. If you put six people like that round a table then they've all got a hand on one sandwich.
 

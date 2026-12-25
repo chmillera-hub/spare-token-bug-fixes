@@ -48,7 +48,7 @@ The people sitting behind her can lower the price. If she's told to leave and so
 
 ## If you've got a jar:
 
-Somebody who's getting brown water out of a tap can ask the water company for a test and shouldn't stop there because the company's testing itself. In the United States a state-certified lab will test for lead for somewhere around twenty to a hundred dollars and some health departments and universities do it for nothing. Run the test on water that's been sitting in the pipes overnight and keep a copy. A child under six can get a blood test for lead at a clinic and it's covered under the insurance that poor children get. Use a filter that says that it's certified for lead and don't bother boiling it because boiling makes lead stronger.
+Somebody who's getting brown water out of a faucet can ask the water company for a test and shouldn't stop there because the company's testing itself. In the United States a state-certified lab will test for lead for somewhere around twenty to a hundred dollars and some health departments and universities do it for nothing. Run the test on water that's been sitting in the pipes overnight and keep a copy. A child under six can get a blood test for lead at a clinic and it's covered under the insurance that poor children get. Use a filter that says that it's certified for lead and don't bother boiling it because boiling makes lead stronger.
 
 If you go to the hearing then bring a second jar and set it down in front of the one in the middle. *Would you like some?* In more than one town that did it.
 

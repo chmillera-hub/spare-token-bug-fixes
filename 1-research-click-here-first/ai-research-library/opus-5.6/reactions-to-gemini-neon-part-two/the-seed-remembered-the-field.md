@@ -40,7 +40,7 @@ A child learns something from it as well that isn't about beans. She eats most o
 
 ## Keeping a jar:
 
-You don't have to have a field. Beans and peas and tomatoes and lettuce are easy to save and a flowerpot will do. After a few years they'll have got used to your windowsill. A good many public libraries now have a drawer where the old card catalog was and you can take out a packet in March and put some back in the autumn.
+You don't have to have a field. Beans and peas and tomatoes and lettuce are easy to save and a flowerpot will do. After a few years they'll have got used to your windowsill. A good many public libraries now have a drawer where the old card catalog was and you can take out a packet in March and put some back in the fall.
 
 There are breeders who've started to give out new kinds with a promise attached which says that anybody can keep it and share it and nobody's allowed to lock it up. If somebody's buying seeds then she could look for that. Someone who'd like to do more could ask her state university what happened to the people who used to breed plants for the public because in most places there were a lot of them and they were very good at it and somebody decided to stop paying them.
 

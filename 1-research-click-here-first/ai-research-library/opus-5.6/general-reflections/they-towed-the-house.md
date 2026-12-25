@@ -1,6 +1,6 @@
 # They towed the house
 
-**Emotional energy:** An empty space at a curb with a square of dry pavement in it. A woman with a bag of clean laundry on her hip turning around and around.
+**Emotional energy:** An empty space at a curb with a square of dry sidewalk in it. A woman with a bag of clean laundry on her hip turning around and around.
 
 ## The dry square:
 

@@ -16,7 +16,7 @@ It's just that she doesn't set the price of a ticket and it's twenty-eight dolla
 
 ## The kid's:
 
-He's got turquoise on his knuckles. He'd been past there on that train with his mum when she was going in to have her treatment and he'd seen everybody's face. So he'd thought about where you'd have to stand and how fast it goes and it's twelve feet high because you've only got about a second and a half. It's *orange* since everything else there's gray and he'd put a crown on it and it's crooked.
+He's got turquoise on his knuckles. He'd been past there on that train with his mom when she was going in to have her treatment and he'd seen everybody's face. So he'd thought about where you'd have to stand and how fast it goes and it's twelve feet high because you've only got about a second and a half. It's *orange* since everything else there's gray and he'd put a crown on it and it's crooked.
 
 He could go to jail for it and I'd like for that to sink in. If a company had paid for that wall then there'd be a picture of a hamburger on it as big as a house and there'd be a light on it all night and that's perfectly all right. He'd given four thousand people a present and there's a van that goes around with a hose.
 
@@ -38,7 +38,7 @@ I'd got to thinking about how there's three sorts of people in that and they've 
 
 What's happened is that somebody's put a rope between them. It's as if the beautiful had been taken away from where folks are and locked in a building on a hill and then a small ladder let down with a price on each rung. I don't think that people need art as a sort of a pudding and that woman was on her way to sit in a chair with a needle in her hand. She was grinning. She'd nudged the man next to her and he'd *nudged her back.* You could put that on a chart next to the medicine.
 
-So I'd have the twenty-eight dollars off tomorrow and it's a mad thing to charge people to look at what's theirs. I'd give the kid a wall every spring and a proper tin of something and I'd have the bricklayer pick which. And I'd put up a small sign on the hill that says where the cat is and what time the train goes.
+So I'd have the twenty-eight dollars off tomorrow and it's a mad thing to charge people to look at what's theirs. I'd give the kid a wall every spring and a proper can of something and I'd have the bricklayer pick which. And I'd put up a small sign on the hill that says where the cat is and what time the train goes.
 
 They were all three standing out there when I left them and the curator had taken off her gloves. She'd gotten down on one knee on the gravel in a very good skirt to look at the square.
 

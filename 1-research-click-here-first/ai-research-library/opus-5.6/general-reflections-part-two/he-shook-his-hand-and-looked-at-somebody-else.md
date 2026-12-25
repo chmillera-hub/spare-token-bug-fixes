@@ -18,7 +18,7 @@ I'd say that it feels like being turned into a doorway because you're something 
 
 For some people that's one bad moment at a party. For others it's the whole climate.
 
-If you wait on tables then you may be looked past two hundred times in a shift. A cleaner can walk through a meeting and not one head will move and people in wheelchairs will tell you that the question gets put to whoever's pushing. *Does she take sugar?* A man on the pavement with a cup says that some of them swear at him and that he doesn't mind those nearly so much as the ones who develop a sudden interest in the traffic. If you swear at a person then you've at least agreed that he's there.
+If you wait on tables then you may be looked past two hundred times in a shift. A cleaner can walk through a meeting and not one head will move and people in wheelchairs will tell you that the question gets put to whoever's pushing. *Does she take sugar?* A man on the sidewalk with a cup says that some of them swear at him and that he doesn't mind those nearly so much as the ones who develop a sudden interest in the traffic. If you swear at a person then you've at least agreed that he's there.
 
 Think about what years of that would do. You'd begin to check whether you were visible. You'd speak a bit louder or you'd stop speaking or you might do something rather foolish one day only because it's a relief when a head turns. When it does turn somebody will say that you were asking for attention as though that was a sort of greed. I'd call it about the most reasonable request that there is.
 
@@ -47,7 +47,7 @@ So it doesn't cost more *time.* What it costs him is the sum because he'd have t
 - The next time that you take somebody's hand look at his face until you've seen what color his eyes are and nobody will notice you doing it. He'll only feel that it was nice to have met you and he won't know why.
 - If you catch yourself looking over a shoulder then go back. "I'm sorry because I drifted off there and what were you saying about your brother?" is a very handsome thing to say.
 - When there's somebody whom nobody's looking at then ask *him* the question and if it's his tea then ask him about the sugar.
-- If you're going past a man on the pavement and you can't stop then you can still look and nod because it isn't nothing and it isn't a contract.
+- If you're going past a man on the sidewalk and you can't stop then you can still look and nod because it isn't nothing and it isn't a contract.
 - If it's you who's been looked through all day then I'd like you to know that it was his sum and not your size. Find one face before you go to bed. It may be a cat's.
 
 I think about how it was done to begin with. You held your open hand out to show that there wasn't a stone in it. Then you'd both have to look because that was the entire point. *Who's this? Is it all right?* It must have been quite something to be met by a person who truly wanted to know.

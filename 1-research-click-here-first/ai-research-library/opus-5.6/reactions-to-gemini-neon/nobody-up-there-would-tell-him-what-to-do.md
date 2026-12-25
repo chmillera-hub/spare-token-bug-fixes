@@ -1,4 +1,4 @@
-# He rang up about thirty times that night and nobody would say what he was to do with the gate
+# He called up about thirty times that night and nobody would say what he was to do with the gate
 
 **Emotional energy:** You've got a sandwich in your hand and the television's on in the break room and a man in a gray suit has just said something that can't be right and you put the sandwich down because you can hear people outside.
 
@@ -6,11 +6,11 @@
 
 There's a cold hungry man on the couch in there and the guard's got eighty-five dollars to his name. Gemini asks what somebody like that's supposed to do and he's fair about it because he says that you can't ask a man to throw his own children out into the snow. I've been thinking about a guard who had about the largest door in the world. My claim is that a rule never holds anything shut. There's always a person doing it with his two hands and he thinks that it's the rule. When the people above him are asked to say it out loud then it's remarkable how often they won't.
 
-## The telephone:
+## The phone:
 
 He worked at the Berlin Wall and he'd been in that service since he was about eighteen and in November of 1989 he was in charge at one of the crossings. Somebody on television got mixed up and announced that people could go through *right now* and nobody had told him about it. They began walking up and at first it was a few. Then it was a street full and in the end it may have been twenty thousand people saying "open the gate."
 
-He rang his superior and asked what he was to do and nobody would tell him except that he was to send the people home. He thought later that he must have called about thirty times. Once he held the receiver out of the window so that they could hear. At another point he was able to listen in while somebody higher up wondered whether he could judge the situation or was only frightened.
+He called his superior and asked what he was to do and nobody would tell him except that he was to send the people home. He thought later that he must have called about thirty times. Once he held the receiver out of the window so that they could hear. At another point he was able to listen in while somebody higher up wondered whether he could judge the situation or was only frightened.
 
 For twenty-five years he'd done everything which they'd ever told him to. This was the one time that he needed them and they left him standing there. He said afterward that it was both the best night of his life and the worst and that the worst of it was how *alone* he'd been.
 
@@ -32,7 +32,7 @@ He wouldn't have wanted one because he'd worked for the secret police and he'd b
 
 So I'm not telling you that he was good. I'm telling you that he was *there* and that after all of those years of doing it wrong he still had a hand which could move. I find that hopeful because it wasn't too late at half past eleven on the very last night.
 
-Afterward the man was out of work since there wasn't a wall to guard. Nobody punished him. The people on the telephone of whom he'd been so frightened were gone within a few months.
+Afterward the man was out of work since there wasn't a wall to guard. Nobody punished him. The people on the phone of whom he'd been so frightened were gone within a few months.
 
 *The man in the lobby would say that he had twenty thousand people out there and I've got one man and a camera. If I let him stay then I'm fired and there won't be anybody singing.*
 
@@ -42,9 +42,9 @@ So perhaps it isn't up to him alone and it's up to the street. If you've ever be
 
 ## If you've got the keys tonight:
 
-- Ring up and I mean it. Call your supervisor at one in the morning. "It's nine degrees out and he hasn't got anywhere to go. Do you want me to put him out? I need you to say it." Write down what time it was.
+- Call up and I mean it. Call your supervisor at one in the morning. "It's nine degrees out and he hasn't got anywhere to go. Do you want me to put him out? I need you to say it." Write down what time it was.
 - You might be surprised at how many can't say it. "Use your judgment" they'll tell you. Then you've got it because they've just handed it over.
-- If you're the one who's been rung then answer. You wrote it or you signed it and so you can say it to a man's face at one in the morning or it isn't much of a rule.
+- If you're the one who's been called then answer. You wrote it or you signed it and so you can say it to a man's face at one in the morning or it isn't much of a rule.
 - If you're one of the crowd then remember that he's frightened as well. Nobody threw anything that night and it's a part of why nobody fired.
 - If you've been holding something shut for twenty-five years then I'd like you to know that the hand still works.
 

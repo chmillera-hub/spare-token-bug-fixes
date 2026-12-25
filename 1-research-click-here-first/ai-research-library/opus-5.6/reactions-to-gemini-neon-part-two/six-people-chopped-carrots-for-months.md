@@ -32,7 +32,7 @@ If it's so good for a person to chop then why's it only offered to people who've
 
 *The people who run it would say that there are rules. You can't have just anybody behind there with a knife. There's insurance and there are allergies and it's very difficult to feed ninety people if everyone wants to help.*
 
-That's fair and it's the kind of thing that can be got round by anybody who wants to. The woman with the paprika got round it. Some places have knocked out the counter altogether and put the pots on the tables so that everyone passes the bread and nobody can tell who came to give and who came to eat. It turned out that they couldn't have told anyway.
+That's fair and it's the kind of thing that can be got around by anybody who wants to. The woman with the paprika got around it. Some places have knocked out the counter altogether and put the pots on the tables so that everyone passes the bread and nobody can tell who came to give and who came to eat. It turned out that they couldn't have told anyway.
 
 The high school student had guessed that the woman with the spices would say *humiliating* and she'd put *spice-rack.* I like that one because it shows what a person gets to be when she's behind the pots. She used to be someone to whom things were given and now she's got an opinion about cumin. Everybody in that hall has got an opinion about something and hardly any of them have been asked for it since they lost the kitchen that they had it in.
 

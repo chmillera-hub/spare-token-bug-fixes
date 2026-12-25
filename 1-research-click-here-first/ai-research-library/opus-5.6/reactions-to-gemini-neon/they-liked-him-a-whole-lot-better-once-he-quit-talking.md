@@ -8,7 +8,7 @@ Everybody nods at a sentence like that. A dead one's safe and he can be put on a
 
 ## Thirty-three and ninety-four:
 
-In August of 1966 a polling company rang people up and asked what they thought of him. The famous speech was three years behind him. He'd been given the prize in Norway and the big laws had been passed.
+In August of 1966 a polling company called people up and asked what they thought of him. The famous speech was three years behind him. He'd been given the prize in Norway and the big laws had been passed.
 
 A third of them had a good opinion of him and sixty-three in a hundred didn't. A great deal depended on who picked up the phone since more than eight in ten Black Americans were for him. So you can work out who was on the other end of most of those calls.
 
@@ -34,7 +34,7 @@ I think that it's been done with the other one too. He went about telling rich m
 
 That's what gets spoiled if you let him live. The story would be all right since it's the person with the sash who wouldn't be.
 
-*An old man might say that he was a boy then and that he threw one of those rocks. For sixty years he's been ill about it and he takes his grandchildren to the statue and cries. So he'd like to know if I'm telling him that he's a fraud.*
+*An old man might say that he was a boy then and that he threw one of those rocks. For sixty years he's been sick about it and he takes his grandchildren to the statue and cries. So he'd like to know if I'm telling him that he's a fraud.*
 
 I'd never say that to him. People do get better and some of the ninety-four's made of that. The rise wasn't all sashes. There were folks who found out that they'd been wrong and it cost them something to say so and there were a great many who were simply born later and never learned to hate him. I'm glad of every one.
 

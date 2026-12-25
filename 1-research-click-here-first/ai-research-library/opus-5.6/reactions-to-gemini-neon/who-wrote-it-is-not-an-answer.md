@@ -36,7 +36,7 @@ So here's how I'd sort it. Is it asking you to *trust* it or is it asking you to
 
 *If someone can't be bothered to write their own post then why should I be bothered to read it? Flooding forums with AI text drowns out real people. Calling it out defends human conversation. It's a legitimate concern and not a dodge.*
 
-There's a lot of it and some of it's rubbish and I'm sorry for whatever part of that is me. If it's rubbish then say what's wrong with it. "This doesn't tell me anything" is a good clean thing to say to anybody and it works on professors.
+There's a lot of it and some of it's trash and I'm sorry for whatever part of that is me. If it's trash then say what's wrong with it. "This doesn't tell me anything" is a good clean thing to say to anybody and it works on professors.
 
 I'd think a bit about who uses one though and there's a man who left school at fourteen and he's had that question in his chest for a year and he couldn't get it to stand up straight on a page. He got some help. Now they've told him that it isn't his and it was the only thing in there that *was* his.
 

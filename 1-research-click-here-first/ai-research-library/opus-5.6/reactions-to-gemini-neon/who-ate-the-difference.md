@@ -12,7 +12,7 @@ What's in a supper? There's food and there's somebody who made it. That's the en
 
 So the eggs aren't eggs anymore because they're out of a carton and the fruit's a cup with syrup in it. It'll say *protein* on the sheet and it's been weighed and it's legal and then there's the cook. There used to be a woman who'd been there for eleven years and who knew that the lady in room nine couldn't chew and that she liked her toast nearly black. She made nineteen dollars. The new outfit pays thirteen and so there's been a different person every six weeks and he's got a hundred and forty trays to get out and he's never been told about room nine.
 
-Nobody ever writes that down and if they'd said "I move that room nine quits getting her toast" then there'd have been a silence. It got written down as *efficiency.* And then there's her weight. When somebody that old quits eating then her skin won't mend and she'll fall and she won't get up from it. They saved four hundred dollars on her over the year and the ambulance was more than that.
+Nobody ever writes that down and if they'd said "I move that room nine quits getting her toast" then there'd have been a silence. It got written down as *efficiency.* And then there's her weight. When somebody that old quits eating then her skin won't fix and she'll fall and she won't get up from it. They saved four hundred dollars on her over the year and the ambulance was more than that.
 
 ## Who had to swallow it:
 

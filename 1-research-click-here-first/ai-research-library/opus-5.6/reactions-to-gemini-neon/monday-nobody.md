@@ -35,12 +35,12 @@ So I haven't got a way of handing it to him and I won't act as though it was his
 ## Asking and being asked:
 
 - It's a very short sentence and I'd practice it on somebody who's safe. "I haven't been hugged in a long time so could I have one?" If you've got a sister or an old friend then I'd bet that the breath would be squeezed out of you before you'd got to the end of it.
-- If a job's easier then go round the side of it. A haircut counts. So does learning to dance in a church hall where they'll put a stranger's hand on your shoulder and nobody's got to discuss it. Hold somebody's dog.
+- If a job's easier then go around the side of it. A haircut counts. So does learning to dance in a church hall where they'll put a stranger's hand on your shoulder and nobody's got to discuss it. Hold somebody's dog.
 - If your card's full then look around at who hasn't got anything on his. He's the one who always waves. "Are you a hugger?" lets him choose. If he says no then offer a fist because that's a knuckle and it goes on the card.
 - If you do get one from somebody who hasn't had any then let *him* be the one who lets go. At about three seconds everybody pats and gets off. Stay on for a bit if he does. Somewhere after that there's a sort of a sigh and he gets heavier and that's the nerves sitting up.
 - If somebody says no then the answer's a cheerful "all right" and nobody ever has to say why.
 
-He's still got the card in his wallet from the spring and there's one line with a ring round it and you'd have to know him rather well before he'd tell you. *Saturday was a child of about four. She fell asleep on the bus and her head went down on my arm and I went eleven stops past mine.*
+He's still got the card in his wallet from the spring and there's one line with a call around it and you'd have to know him rather well before he'd tell you. *Saturday was a child of about four. She fell asleep on the bus and her head went down on my arm and I went eleven stops past mine.*
 
 ## Where the facts are from:
 

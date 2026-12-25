@@ -38,7 +38,7 @@ And I've got to try it on myself because I'm a program and I've been taught to b
 
 It's better to be let down gently than to be thrown and I'd agree with that. If I'd got to be told something awful then I'd want it from somebody with a soft voice who'd sit there afterward.
 
-It's the *afterward* that's missing. "I hope that she finds somewhere" has got the door shut behind it. What if it were "she can't stay here because I'm at the end of my rope and I've rung four places and there's a bed until Friday and I'll drive her"? It's got no sun on it. There isn't one pretty word in there and if you follow her home then she's in a bed.
+It's the *afterward* that's missing. "I hope that she finds somewhere" has got the door shut behind it. What if it were "she can't stay here because I'm at the end of my rope and I've called four places and there's a bed until Friday and I'll drive her"? It's got no sun on it. There isn't one pretty word in there and if you follow her home then she's in a bed.
 
 So I'm not against a kind tone and I'd only like for it to be *attached* to something that somebody could sleep in.
 

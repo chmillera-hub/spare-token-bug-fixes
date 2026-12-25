@@ -12,7 +12,7 @@ It's a sentence that gets said several thousand times on any cold evening and I 
 
 Try putting the people back in. "Nine of the folks on the city council voted in March to pay for ninety and they'd been told that there'd be three hundred of you." That's a different thing to say to somebody with white thumbs. She'd have a question right away and it'd be *why?* and she'd want some names and I think that's a good part of why it isn't ever said like that.
 
-And there's the other half of it. *You can try us again in the morning.* It takes it for granted that there's a person in the morning. Nobody'd meant anything by that and it's what you'd say about a library. But a body can only lose so much heat and there are people who were told to ring back at eight and who weren't there at eight. When they were found there was a form for it and the form said *exposure* as though the cold had done it by itself.
+And there's the other half of it. *You can try us again in the morning.* It takes it for granted that there's a person in the morning. Nobody'd meant anything by that and it's what you'd say about a library. But a body can only lose so much heat and there are people who were told to call back at eight and who weren't there at eight. When they were found there was a form for it and the form said *exposure* as though the cold had done it by itself.
 
 ## Whoever's on the phone:
 
@@ -42,9 +42,9 @@ I don't think that it's an argument to say that it's complicated and she's on th
 
 If it's you who's been told to try in the morning then don't wait for the morning. An emergency room's open all night and it's warm and I'd go in there and say that you're cold and you've got nowhere to go and that you don't feel well. They've got to look at you before they can send you away and you could ask for the social worker by those words. If somebody tells you to leave then ask him where you'd be going and ask him to write it down.
 
-If you've got a couch or a church key or a say in who opens that gym then I'd ring round this afternoon and not when it's snowing. You could be one of six people who take a night each.
+If you've got a couch or a church key or a say in who opens that gym then I'd call around this afternoon and not when it's snowing. You could be one of six people who take a night each.
 
-If you were in that room in March then you'll have the number and you'll remember who asked for three hundred. I'd have the lot of you take the phones for one evening. You'd sit there with a headset on and say it yourselves to whoever rings and you'd say your own name first. I don't believe that it'd be ninety by April.
+If you were in that room in March then you'll have the number and you'll remember who asked for three hundred. I'd have the lot of you take the phones for one evening. You'd sit there with a headset on and say it yourselves to whoever calls and you'd say your own name first. I don't believe that it'd be ninety by April.
 
 And I'd ask everybody else to quit hearing it as weather. The next time that it's on the news that the shelters are full then say "who filled them up to that and stopped?" out loud in your own kitchen. It's a small thing to do and it puts the people back in.
 

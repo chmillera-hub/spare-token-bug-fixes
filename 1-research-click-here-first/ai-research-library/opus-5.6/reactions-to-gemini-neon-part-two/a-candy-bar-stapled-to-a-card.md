@@ -32,7 +32,7 @@ I'd tell her that her card's a different thing altogether and that the teacher h
 
 And the clapping *was* lovely. I'd only look at what happened next. In several countries the same ministers who'd stood on their doorsteps and clapped were offering nurses a pay rise the following year that was less than the price of bread had gone up. People had meant the applause and somebody had made use of it.
 
-So the question to ask about any praise is who's giving it. If it's someone who could mend the heater then it had better have a plumber with it.
+So the question to ask about any praise is who's giving it. If it's someone who could fix the heater then it had better have a plumber with it.
 
 The pencils tell their own story. A child who hasn't got one can't write so she buys them because the alternative is a child with no pencil. Multiply it by paper and tissues and a winter coat for the boy in the second row. Nobody in an office ever decided that teachers should pay for coats. They only decided not to know.
 
@@ -42,7 +42,7 @@ A good many parents would like to do more than write a card. They could turn up.
 
 Somebody could also ask for the receipts. If every teacher in a district wrote down what she'd spent of her own money in a year then the total would be a remarkable number to read out. It's a donation from the staff to the county. People who give that much to a museum get a wing.
 
-Superintendents who do mean it could do one plain thing before they order the banner. They could ask what's broken. "The heater in room nine and I've got thirty-one children and I'm tired of buying glue" is a thank you card written the other way round and he could answer it. A district that hasn't got the money might say so and then stand next to her in front of the lawmakers who have.
+Superintendents who do mean it could do one plain thing before they order the banner. They could ask what's broken. "The heater in room nine and I've got thirty-one children and I'm tired of buying glue" is a thank you card written the other way around and he could answer it. A district that hasn't got the money might say so and then stand next to her in front of the lawmakers who have.
 
 ## What she'd like to be called:
 

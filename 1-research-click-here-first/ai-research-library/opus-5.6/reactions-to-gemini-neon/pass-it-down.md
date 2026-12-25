@@ -1,6 +1,6 @@
 # They had enough water and enough arms and nobody had told them how to stand
 
-**Emotional energy:** The whole sky's orange and there's a man in his underwear running with a bucket and he throws it and it goes *hiss* and it's nothing and he turns round and runs back for another.
+**Emotional energy:** The whole sky's orange and there's a man in his underwear running with a bucket and he throws it and it goes *hiss* and it's nothing and he turns around and runs back for another.
 
 *This one goes along with [an essay about somebody who said that you can't eat a sentence](../../Gemini%20Neon/Reflections/028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md).*
 

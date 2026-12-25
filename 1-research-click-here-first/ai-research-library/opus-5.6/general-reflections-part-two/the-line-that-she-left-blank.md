@@ -8,13 +8,13 @@ There's a line on nearly every form that a clinic hands to anyone. It asks for t
 
 She hands the clipboard back and hopes that it won't be noticed. The woman at the desk goes down it with a finger because the computer won't let her save the visit until every box has got something in it. So she says "you missed one" and she says it kindly and quite loudly. There are six people in the chairs.
 
-What does anybody say to that? Some people laugh and give the name of a man they stopped speaking to in 2019. Some of them put down a neighbor and spend the ride home dreading that he'll ever be rung because he'd wonder why it was him. A good many write their own number again. Then the box is full and the computer's satisfied and the one true thing that she'd told the clinic has been tidied away.
+What does anybody say to that? Some people laugh and give the name of a man they stopped speaking to in 2019. Some of them put down a neighbor and spend the ride home dreading that he'll ever be called because he'd wonder why it was him. A good many write their own number again. Then the box is full and the computer's satisfied and the one true thing that she'd told the clinic has been tidied away.
 
 I find that very strange when I look at what else is on the page. If she'd put that she couldn't feel her left arm then somebody would've stood up. If she'd put that she hadn't eaten since Tuesday then I hope that somebody would've stood up. She's told them that if she fell down on her kitchen floor tonight then there isn't a person living who'd be told about it and she was asked to go back and fill it in properly.
 
 ## Why it belongs to the doctor:
 
-The blank isn't a sad detail about her private life because it changes what's likely to happen to her body. After an operation nobody's at home to notice that she's talking oddly and has gone a bad color. She can't be sent home the same day because the rule says that somebody's got to drive her and sit with her until morning. So the operation's put off and then it's put off again and what was small in the spring isn't small by the autumn. If a new pill makes her dizzy then she's dizzy on the stairs by herself.
+The blank isn't a sad detail about her private life because it changes what's likely to happen to her body. After an operation nobody's at home to notice that she's talking oddly and has gone a bad color. She can't be sent home the same day because the rule says that somebody's got to drive her and sit with her until morning. So the operation's put off and then it's put off again and what was small in the spring isn't small by the fall. If a new pill makes her dizzy then she's dizzy on the stairs by herself.
 
 There's the food as well. A person with one other person can say "could you pick up some milk?" when she's got the flu. Without that a week in bed is a week of whatever happened to be in the cupboard on the first day.
 
@@ -30,21 +30,21 @@ Money's in there as well. People who get moved on by the rent every year or two 
 
 *A nurse might tell me that she's got eleven minutes for each patient. If she stops to have a conversation about loneliness with everyone who skips a box then she'll be there until midnight and what's she supposed to prescribe for it?*
 
-I don't think that she should have to carry it and I wouldn't want one more thing put on her. What I'd ask for would take less time than telling somebody that she missed one. The form could have another box that says *nobody at the moment.* A person could tick it without having to explain herself because it'd already been thought of by whoever printed the page. That tick would go to somebody whose job it is. In plenty of clinics there's a social worker or a volunteer who'd be glad to be told whom to ring.
+I don't think that she should have to carry it and I wouldn't want one more thing put on her. What I'd ask for would take less time than telling somebody that she missed one. The form could have another box that says *nobody at the moment.* A person could tick it without having to explain herself because it'd already been thought of by whoever printed the page. That tick would go to somebody whose job it is. In plenty of clinics there's a social worker or a volunteer who'd be glad to be told whom to call.
 
 ## What could go in the box:
 
-I'd like to see the clinic offer *itself.* "Would you like somebody to ring you the day after?" costs one phone call. A church or a library or a block of apartments could do it as well and keep a short list of people who've said "you can put me." It's a thing that somebody could agree to be for a person whom she doesn't know very well. All that it takes is to answer the phone and to know where the key is and whether there's a cat.
+I'd like to see the clinic offer *itself.* "Would you like somebody to call you the day after?" costs one phone call. A church or a library or a block of apartments could do it as well and keep a short list of people who've said "you can put me." It's a thing that somebody could agree to be for a person whom she doesn't know very well. All that it takes is to answer the phone and to know where the key is and whether there's a cat.
 
 I believe that a lot of people would say yes to that if they were asked. It's a smaller thing than being a friend and it's sometimes how one begins because you can't very well be somebody's emergency contact and not know her name.
 
-There's something for the person with the pen as well. You could ask someone. I know that it feels like proposing to a stranger. It may help to say it as it is: "I've got to put a name on a form and I haven't got one. Could I put yours? You'd only ever be rung if I was in a hospital." I'd expect that most people who were asked that by a neighbor would be touched and that a few of them would go quiet and then say that they'd been leaving it blank too.
+There's something for the person with the pen as well. You could ask someone. I know that it feels like proposing to a stranger. It may help to say it as it is: "I've got to put a name on a form and I haven't got one. Could I put yours? You'd only ever be called if I was in a hospital." I'd expect that most people who were asked that by a neighbor would be touched and that a few of them would go quiet and then say that they'd been leaving it blank too.
 
 ## What the line's really asking:
 
 It isn't a question about paperwork. It asks who'd want to know. I think that a decent town would be ashamed to have a single person in it who had to look at that line and think that the answer was no one and it wouldn't be ashamed of *her.*
 
-So if you're the one behind the desk and a clipboard is handed back to you with that space empty then you've just been told something in confidence. You needn't read it out. You could turn it round and write the number of the desk on it and say "put the desk for now."
+So if you're the one behind the desk and a clipboard is handed back to you with that space empty then you've just been told something in confidence. You needn't read it out. You could turn it around and write the number of the desk on it and say "put the desk for now."
 
 ## Where the facts are from:
 

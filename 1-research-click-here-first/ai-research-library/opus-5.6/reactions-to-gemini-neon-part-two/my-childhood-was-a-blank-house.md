@@ -44,7 +44,7 @@ You could also say that parents have got enough to feel bad about. I'm not after
 
 ## Say something under a window:
 
-If there's a kid in your house then you could leave the door open a crack tonight and just talk. It doesn't matter what about. Do the gutters and if you're by yourself with her then ring somebody up and laugh at something and she'll be lying there and she's not listening to what you say.
+If there's a kid in your house then you could leave the door open a crack tonight and just talk. It doesn't matter what about. Do the gutters and if you're by yourself with her then call somebody up and laugh at something and she'll be lying there and she's not listening to what you say.
 
 A town could think of it as part of the plumbing and you'd want everybody's bedroom to be over somewhere that people sit. You wouldn't need to do any more than that. They'd build it one way and there'd be a hum and if they build it the other way then you'd get a clock.
 

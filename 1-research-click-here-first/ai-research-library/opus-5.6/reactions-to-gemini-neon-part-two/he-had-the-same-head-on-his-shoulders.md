@@ -40,7 +40,7 @@ So I'd put it to people as a question about plumbing. If you can turn a wise man
 
 ## February in July:
 
-If you've got a talk that you give then you might try writing down everything in your life that you didn't do. I mean who paid for your teeth. Who was it that rang somebody for you? What would've happened if you'd been ill that year? Put those at the front. It'll be a much shorter talk after that and I think that people would stay behind to speak to you.
+If you've got a talk that you give then you might try writing down everything in your life that you didn't do. I mean who paid for your teeth. Who was it that called somebody for you? What would've happened if you'd been sick that year? Put those at the front. It'll be a much shorter talk after that and I think that people would stay behind to speak to you.
 
 Anybody who's got a file on somebody could go and see her in June when she's had some sleep.
 

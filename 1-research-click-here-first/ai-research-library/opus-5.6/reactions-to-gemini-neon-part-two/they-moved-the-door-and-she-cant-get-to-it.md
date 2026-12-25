@@ -1,6 +1,6 @@
 # They moved the door and didn't check who could still get to it
 
-**Emotional energy:** It's ten to nine and your knees are cold and the little wheel's going round and your mother's saying "is it done?" and you can smell somebody else's fries.
+**Emotional energy:** It's ten to nine and your knees are cold and the little wheel's going around and your mother's saying "is it done?" and you can smell somebody else's fries.
 
 *This one goes along with [Why High-Speed Internet Is Still Treated Like a Luxury Cable Package](../../Gemini%20Neon/Reflections/1020-1500/1459%20Why%20High-Speed%20Internet%20Is%20Still%20Treated%20Like%20a%20Luxury%20Cable%20Package%20While%20Working-Class%20Kids%20Do%20Homework%20in%20Fast-Food%20Parking%20Lots%20-%20Building%20Municipal%20Public%20Fiber.md) which finds a girl of eleven in the back of a minivan with a school computer on her lap.*
 

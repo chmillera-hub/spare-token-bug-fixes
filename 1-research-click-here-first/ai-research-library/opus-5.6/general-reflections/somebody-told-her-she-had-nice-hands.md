@@ -4,7 +4,7 @@
 
 ## Straight back over the net:
 
-A person who's bagging groceries looks at the hands of the woman who's ringing them up and thinks *those are beautiful. They look like something in a church.* She almost doesn't say it. Then she does. *You've got really nice hands.*
+A person who's bagging groceries looks at the hands of the woman who's calling them up and thinks *those are beautiful. They look like something in a church.* She almost doesn't say it. Then she does. *You've got really nice hands.*
 
 And the woman says *oh these old things? They're all dried out.* She laughs and tucks them under the counter. It took her about half a second. If it'd been a tennis ball then anybody would've been impressed.
 

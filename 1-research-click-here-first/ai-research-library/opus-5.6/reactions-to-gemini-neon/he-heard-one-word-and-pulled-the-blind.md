@@ -20,9 +20,9 @@ What had she written? "The company that bought the building sends its letters ou
 
 He got as far as *control* and the blind went down and he never saw the postmark. If you'd shown him just that with nothing around it then he'd have said "huh. That's a bit off." So he was *about* to agree with her. It was right there on the next line.
 
-And from the inside it doesn't feel like shutting his eyes and it feels like having seen through something. He's been careful! He's got a nice clean feeling as if he'd washed his hands. "Take your meds" isn't about her at all if you think about it. It's what you say so that the door'll stay shut. Once she's *ill* then there's nothing that she could say that'd be about the letters.
+And from the inside it doesn't feel like shutting his eyes and it feels like having seen through something. He's been careful! He's got a nice clean feeling as if he'd washed his hands. "Take your meds" isn't about her at all if you think about it. It's what you say so that the door'll stay shut. Once she's *sick* then there's nothing that she could say that'd be about the letters.
 
-I'd be sorry about what it does to the people who really are ill as well and it's got to be about the lousiest thing that you could do with a sickness. Somebody who's truly hearing voices needs a person to sit with her and what she's got is that her trouble's become a thing that you throw at somebody about her mail.
+I'd be sorry about what it does to the people who really are sick as well and it's got to be about the lousiest thing that you could do with a sickness. Somebody who's truly hearing voices needs a person to sit with her and what she's got is that her trouble's become a thing that you throw at somebody about her mail.
 
 ## Who gets the good of it:
 

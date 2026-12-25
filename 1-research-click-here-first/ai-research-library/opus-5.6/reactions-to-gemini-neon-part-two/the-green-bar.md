@@ -1,6 +1,6 @@
 # She's got leukemia and she's also got to be good at marketing
 
-**Emotional energy:** It's the third photograph that you've taken this morning because in the first two you looked too ill and somebody told you that people don't like to see that.
+**Emotional energy:** It's the third photograph that you've taken this morning because in the first two you looked too sick and somebody told you that people don't like to see that.
 
 *This one goes along with [The GoFundMe Economy for Chemotherapy and Funerals](../../Gemini%20Neon/Reflections/1020-1500/1407%20The%20GoFundMe%20Economy%20for%20Chemotherapy%20and%20Funerals%20-%20How%20Crowdfunding%20Turned%20Public%20Abandonment%20Into%20a%20Popularity%20Contest%20for%20Survival.md) which opens with a young teacher smiling in a hospital gown under a green bar.*
 
@@ -8,9 +8,9 @@ It says that $4820 has been raised out of $45,000. Gemini calls it a triage auct
 
 ## The second job:
 
-She's having chemotherapy so she's asleep for most of the day and she's sick for some of it. In between she's got to write. She needs a title and a photograph in which she looks ill enough to need help and well enough to be worth it. She should post an update every few days because the page slides down otherwise and every update has to have some hope in it.
+She's having chemotherapy so she's asleep for most of the day and she's sick for some of it. In between she's got to write. She needs a title and a photograph in which she looks sick enough to need help and well enough to be worth it. She should post an update every few days because the page slides down otherwise and every update has to have some hope in it.
 
-She also has to learn a voice which is brave and a bit funny and always grateful and she can't be angry in it. If she wrote "I taught your children for six years and I had insurance and they've said that this surgeon isn't on the list" then people would shift in their seats and scroll on. If she wrote that she was frightened and didn't see the point of any of it then a cousin would ring up and ask her to take it down.
+She also has to learn a voice which is brave and a bit funny and always grateful and she can't be angry in it. If she wrote "I taught your children for six years and I had insurance and they've said that this surgeon isn't on the list" then people would shift in their seats and scroll on. If she wrote that she was frightened and didn't see the point of any of it then a cousin would call up and ask her to take it down.
 
 So at the exact moment when she might've been allowed to stop managing what other people think of her she's having to do it for a living. So she thanks everybody by name and remembers who gave ten dollars and couldn't afford to.
 
@@ -20,7 +20,7 @@ I think about what else she could've done with those mornings because she may no
 
 The green bar only shows the people who tried. Down the corridor there's a man of sixty-one with the same thing and he drives a forklift. He's got no page because he wouldn't know how to begin and he can't bear to ask.
 
-If somebody made him one then who'd see it? His friends drive forklifts and they'd give and it'd be twenty dollars each because it's all that they've got. Her friends teach and one of them's brother is a lawyer. Money goes round and round among people who already have some. When researchers have looked at thousands of these pages they've found that only about one in eight gets to its goal and that the ones that do tend to belong to people from better-off places.
+If somebody made him one then who'd see it? His friends drive forklifts and they'd give and it'd be twenty dollars each because it's all that they've got. Her friends teach and one of them's brother is a lawyer. Money goes around and around among people who already have some. When researchers have looked at thousands of these pages they've found that only about one in eight gets to its goal and that the ones that do tend to belong to people from better-off places.
 
 There's nobody whose job it is to count him. The site shows you the pages that are doing well since those are the ones that make people feel good about giving.
 
@@ -44,7 +44,7 @@ It's worth asking a few questions before there's a page at all. A lot of America
 
 People who'd like to give could look for the ones with no photograph. Several of these sites let you sort by newest. There'll be one that was put up on Tuesday by somebody who can't spell and it'll have forty dollars on it from his sister.
 
-A hospital social worker always knows who hasn't got a page. If a church or a union or a street wanted to do something then it could ring her up and say "we've got six hundred dollars and we don't need to know his name."
+A hospital social worker always knows who hasn't got a page. If a church or a union or a street wanted to do something then it could call her up and say "we've got six hundred dollars and we don't need to know his name."
 
 ## The photograph:
 

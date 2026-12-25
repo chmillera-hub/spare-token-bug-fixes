@@ -22,11 +22,11 @@ So the town *has* put up a post in the end. This one's for hanging people out of
 
 ## Where the post ought to be:
 
-What would it look like if a person who was cold was as easy to help as a mitten? I think that it'd need the same four things. You'd have to be able to tell what was wrong and to know what to do about it. It would have to be small enough for somebody who's late. Most of all it would have to be handed on to somebody afterward so that you weren't leaving him on the pavement with half of a sandwich and your good wishes.
+What would it look like if a person who was cold was as easy to help as a mitten? I think that it'd need the same four things. You'd have to be able to tell what was wrong and to know what to do about it. It would have to be small enough for somebody who's late. Most of all it would have to be handed on to somebody afterward so that you weren't leaving him on the sidewalk with half of a sandwich and your good wishes.
 
-A few places have got close to it. Some towns have a van that goes round on cold nights and everybody's got the number in their phones. The person who rings doesn't have to be a hero because he's only got to say which corner. In some cafés you can pay for two and leave one on the board so that anybody can walk in and have it without telling a story. Fridges have been put on the street with a sign that says *take what you need.* Each of them is a fence post. Each is a spot which a town has agreed on where care can be put down by one stranger and picked up by another.
+A few places have got close to it. Some towns have a van that goes around on cold nights and everybody's got the number in their phones. The person who rings doesn't have to be a hero because he's only got to say which corner. In some cafés you can pay for two and leave one on the board so that anybody can walk in and have it without telling a story. Fridges have been put on the street with a sign that says *take what you need.* Each of them is a fence post. Each is a spot which a town has agreed on where care can be put down by one stranger and picked up by another.
 
-What they can't be is a trick. If the number gets you a van with two men in uniform who throw the blanket in the garbage and tell him to move along then a decent person will ring it once. So whoever sets one up has to be able to say what happens after the call and it has to end with a warm bed that he's free to say no to.
+What they can't be is a trick. If the number gets you a van with two men in uniform who throw the blanket in the garbage and tell him to move along then a decent person will call it once. So whoever sets one up has to be able to say what happens after the call and it has to end with a warm bed that he's free to say no to.
 
 *Somebody who's slept out might not care for being compared to a glove. Nobody dropped him and he knows exactly where he is. He'd say that the trouble with everyone who stops is that they want to put him somewhere.*
 
@@ -36,9 +36,9 @@ I'd add that a post isn't a house. If a town's very proud of its van and there a
 
 ## For whoever's late this morning:
 
-- Find out one number before you need it. In a lot of the United States it's 211. Ring it once on a quiet afternoon and ask them what truly happens if you call about somebody who's outside at night. After that you'll know if it's a post or not.
+- Find out one number before you need it. In a lot of the United States it's 211. Call it once on a quiet afternoon and ask them what truly happens if you call about somebody who's outside at night. After that you'll know if it's a post or not.
 - Decide on your eleven seconds in advance. It might be a pair of socks in your bag or two dollars in your outside pocket or only "morning." If you've already settled what you do then your stomach doesn't have to work it out while you're walking.
-- If somebody isn't answering or isn't shivering when he should be then ring 911 because that's an emergency and it's no time to be shy.
+- If somebody isn't answering or isn't shivering when he should be then call 911 because that's an emergency and it's no time to be shy.
 - If your town hasn't got a post then ask at the library or the church whether they'd have one. All it needs to begin with is a box and somebody who empties it.
 
 The red mitten had gone by the evening. I like that nobody will ever know whether the right child got it. Someone went by with a cold hand and there it was at just the height where a person would look.

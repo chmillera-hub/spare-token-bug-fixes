@@ -18,7 +18,7 @@ So they both hold. I'd like for everybody to know the difference.
 
 ## Two people and a piece of rope:
 
-People talk about *tying the knot.* They talk about *bonds* and *ties* and being *attached.* And when they want to say that it's a good one they'll say *nothing could ever pull them apart!* They mean it kindly. There's a card with some rings on it.
+People talk about *tying the knot.* They talk about *bonds* and *ties* and being *attached.* And when they want to say that it's a good one they'll say *nothing could ever pull them apart!* They mean it kindly. There's a card with some calls on it.
 
 I always wonder what a sailor would say. He'd want to see the back of it.
 

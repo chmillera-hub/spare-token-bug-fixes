@@ -8,11 +8,11 @@ I'd [done a page on the diapers too](../general-reflections/its-four-diapers-or-
 
 ## Swan Island:
 
-In 1943 in Portland a great many ships were needed and most of the young men were gone. So women were taken on. There'd be a welder with her hood on and a boy at home with a key round his neck.
+In 1943 in Portland a great many ships were needed and most of the young men were gone. So women were taken on. There'd be a welder with her hood on and a boy at home with a key around his neck.
 
-The people in charge noticed something. If her child was ill then she stayed at home and if she stayed at home then the ship wasn't finished. They called it a *production problem.*
+The people in charge noticed something. If her child was sick then she stayed at home and if she stayed at home then the ship wasn't finished. They called it a *production problem.*
 
-So they put up a nursery right at the gate of the shipyard where you'd walk past it on your way in. The doors were open all day and all night and it took children from as young as a year and a half. There was a kitchen and there were cots for the night shift. If your little one had a cold then nobody rang you up and sent you home because they'd got a nurse and a room for it. When you finished your shift you could pick up a hot supper to take with you.
+So they put up a nursery right at the gate of the shipyard where you'd walk past it on your way in. The doors were open all day and all night and it took children from as young as a year and a half. There was a kitchen and there were cots for the night shift. If your little one had a cold then nobody called you up and sent you home because they'd got a nurse and a room for it. When you finished your shift you could pick up a hot supper to take with you.
 
 I keep going back to that supper. Somebody had thought about what it's like to finish at midnight with a child on your hip and nothing in the house.
 
@@ -32,7 +32,7 @@ So nobody can say that it can't be done or that it'd be bad for the children. Th
 
 By 1945 the ships were done. The one on Swan Island closed on the first of September and the war hadn't been over for a month. Most of the rest went in the next year.
 
-The mothers wrote letters and some of them marched. Some had lost their husbands and some had never had one and they said that they still had to work. In California they made so much noise that it hung on out there. Mostly though somebody turned the key in the door and there was a woman on the pavement with a two-year-old and her lunch pail.
+The mothers wrote letters and some of them marched. Some had lost their husbands and some had never had one and they said that they still had to work. In California they made so much noise that it hung on out there. Mostly though somebody turned the key in the door and there was a woman on the sidewalk with a two-year-old and her lunch pail.
 
 It had never been for *her.* She'd been told that she was the backbone of the country and she'd been put on a poster with her sleeve rolled up. The whole time they'd thought of that nursery in the way that you'd think of grease. When they'd finished with the machine they weren't going to go on greasing it. If somebody had only once thought *there's a baby in there* then it might be open now.
 

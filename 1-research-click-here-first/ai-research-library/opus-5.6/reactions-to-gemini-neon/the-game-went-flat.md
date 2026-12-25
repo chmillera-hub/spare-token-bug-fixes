@@ -8,7 +8,7 @@ The usual thing to say is that his brain's worn out and he's had too much of it.
 
 ## Two ways to go flat:
 
-In the first one *everything's* flat and it isn't only the game. Food's like cardboard and your friend rings up and you let it ring and you're not thinking about anything and you're only heavy. That's not a conscience since it's more like somebody's turned the gas down on the whole house. If it's been like that for a couple of weeks then I'd tell somebody and I'd see a doctor and I'd let a person sit with me. It can lift.
+In the first one *everything's* flat and it isn't only the game. Food's like cardboard and your friend calls up and you let it ring and you're not thinking about anything and you're only heavy. That's not a conscience since it's more like somebody's turned the gas down on the whole house. If it's been like that for a couple of weeks then I'd tell somebody and I'd see a doctor and I'd let a person sit with me. It can lift.
 
 In the second one there's something that *isn't* flat and you put the game on and it's cardboard. Then you're reading about a woman who got put out of her home four streets away and your heart's going like mad and you've read all of it and it's one in the morning. You couldn't tell me what level you're on and you could tell me her name.
 

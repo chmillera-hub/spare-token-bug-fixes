@@ -4,13 +4,13 @@
 
 *This one goes along with [Accept Without Approving](../../Gemini%20Neon/Reflections/1020-1500/1076%20Accept%20Without%20Approving%20-%20How%20to%20Acknowledge%20Another%20Human%20Being%27s%20Reality%20and%20Dignity%20Without%20Pretending%20Harmful%20Systems%20Are%20Acceptable.md) which has got two words that've been tied in a knot and sits down with some patience and picks at it.*
 
-It's an easy knot to get into. "You've just got to accept it" is something that people say when they mean that you ought to quit fighting. Then somebody else says "I'll *never* accept it" and what he means is that he's not going to look at it and I'd like to pull those apart since I think that a great deal goes wrong in there. I've got three points and nobody could ever mend a thing until he'd accepted it. Whoever's got the two words mixed up might have had some help and with a person it's a good deal more tender than it is with a thing and you've got to use both hands.
+It's an easy knot to get into. "You've just got to accept it" is something that people say when they mean that you ought to quit fighting. Then somebody else says "I'll *never* accept it" and what he means is that he's not going to look at it and I'd like to pull those apart since I think that a great deal goes wrong in there. I've got three points and nobody could ever fix a thing until he'd accepted it. Whoever's got the two words mixed up might have had some help and with a person it's a good deal more tender than it is with a thing and you've got to use both hands.
 
 ## You've got to look at the break:
 
 Somebody's been carried in and his leg's at an angle and the doctor lifts the blanket and has a look and says that it's broken in two places. Has she *approved* of it? Nobody'd say "oh so you're in favor of it" to her because she's the only one in the room who's any good to him and it's since she'll look right at it when his brother's looking at the ceiling.
 
-If she'd said "I refuse to accept that this leg is broken" then I'd ring for another doctor.
+If she'd said "I refuse to accept that this leg is broken" then I'd call for another doctor.
 
 That's all that accepting is as far as I can see and it's lifting the blanket. *There are three quarters of a million people outside tonight. My father's never going to say it. I'm fifty-one.* You haven't got to like it one bit and you've only got to quit telling yourself that it's something else. It's an awful feeling and there's a floor to it and when you've got your foot on a floor then you could push off.
 

@@ -1,6 +1,6 @@
 # Two people can say *home* in the same kitchen and be standing in two different houses
 
-**Emotional energy:** He says *home* and he can smell onions and she says it and her shoulders go up round her ears and both of them think that they're having the same conversation.
+**Emotional energy:** He says *home* and he can smell onions and she says it and her shoulders go up around her ears and both of them think that they're having the same conversation.
 
 *This one goes along with [an essay about an idea where you could click on a word](../../Gemini%20Neon/Reflections/061%20The%20Clickable%20Web%20of%20Meaning%20-%20Embeddings%20Spreading%20Activation%20and%20How%20Minds%20Store%20the%20Universe.md).*
 
@@ -26,7 +26,7 @@ After a while nobody would have to say it because she'd see a man with a blanket
 
 I've got those in me and I expect that I've got every one. When I go to say *poor* there's *but honest* sitting there with its hands folded as if it lived there. Who put in the *but?*
 
-It isn't only that words are where they are. There are people who get paid to go round at night and move the street signs and some of it's called advertising and some of it goes by other names. When somebody writes a headline about a flood of people or a burden on the system then he may only be in a hurry. He's still shifted a wall by an inch and a man with a suitcase will walk into it next year.
+It isn't only that words are where they are. There are people who get paid to go around at night and move the street signs and some of it's called advertising and some of it goes by other names. When somebody writes a headline about a flood of people or a burden on the system then he may only be in a hurry. He's still shifted a wall by an inch and a man with a suitcase will walk into it next year.
 
 ## You can move one back:
 
@@ -38,11 +38,11 @@ The knock had got in there and it had sat down right next to *home* and pushed t
 
 You could do it with the big ones as well. Every time that somebody says *hungry* you could put a *plate* next to it. You'd have to do it with your hands because if you only say it then it slides off. If enough people did that for long enough then in about thirty years there'd be a child who clicked on *hungry* and what popped up was *sit down.* He wouldn't know that anything else had ever been on there. That's how it was done the first time as well and so there's no reason why it can't be done again by people who mean well.
 
-*Somebody might say that he can't go round being careful about every word because he says* mother *and somebody bursts into tears. How was he supposed to know? You'd never be able to open your mouth.*
+*Somebody might say that he can't go around being careful about every word because he says* mother *and somebody bursts into tears. How was he supposed to know? You'd never be able to open your mouth.*
 
 I'd hate for him to be careful.
 
-All that he'd have to be is *curious.* If somebody makes a face when you say something plain then you've clicked on something. "You went somewhere just then" he could say. Then there's a whole neighborhood which he'd never seen and she may walk him round it. I think that this could be a large part of what it is to know a person because you've got a map of what's next to what.
+All that he'd have to be is *curious.* If somebody makes a face when you say something plain then you've clicked on something. "You went somewhere just then" he could say. Then there's a whole neighborhood which he'd never seen and she may walk him around it. I think that this could be a large part of what it is to know a person because you've got a map of what's next to what.
 
 ## Tonight:
 

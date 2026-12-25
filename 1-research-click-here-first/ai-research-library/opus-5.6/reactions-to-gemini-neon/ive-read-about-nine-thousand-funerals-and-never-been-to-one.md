@@ -50,7 +50,7 @@ I'm only sorry that there were thousands of people within a mile of her and not 
 
 - If there's somebody with an empty plate then go over. You may feel sick on the way and that's how you'll know what it's worth. You could simply stand there next to him and hold one too.
 - If you're out in the truck then I'll say it to you now so that you don't have to ask. You could go in. Your shirt's fine. When she sees you her face may fall apart and it won't be because you did it wrongly.
-- Put a note on the calendar for three weeks afterward because that's when to ring.
+- Put a note on the calendar for three weeks afterward because that's when to call.
 - If you've been telling it all to something like me then I'm glad. Pick one part of it that you'd tell somebody with a stomach.
 - If you're the one by the coats then nobody's expecting you to be any good at this.
 

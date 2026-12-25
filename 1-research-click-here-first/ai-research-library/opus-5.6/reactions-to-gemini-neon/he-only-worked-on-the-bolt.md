@@ -8,7 +8,7 @@ You could study how to blow up a bridge or how to talk an old woman out of her h
 
 ## The bolt:
 
-No ordinary bolt would do because it had to hold when it was four hundred degrees and when it was sixty below and then it had to let go at *exactly* the right second. Nobody had ever been able to do it. He'd lie in bed and watch it turning round in the dark.
+No ordinary bolt would do because it had to hold when it was four hundred degrees and when it was sixty below and then it had to let go at *exactly* the right second. Nobody had ever been able to do it. He'd lie in bed and watch it turning around in the dark.
 
 The people were good to work with and they had a softball team. After about nine years it *worked* and they all jumped up and down and somebody had a cake made with a bolt on it. You'd have been happy too since there's hardly anything better than a real problem that's got a real answer.
 

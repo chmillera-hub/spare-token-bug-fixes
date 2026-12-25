@@ -66,7 +66,7 @@ They both looked. She was swaying. She had her feathers all puffed out. She put 
 
 You've got about a minute. That's what they tell you. You drop your tools and you *go.*
 
-He'd got the cage off of the hook. He was going already. He was running along folded over under that roof with the water flying and he'd got that thing up against his chest and he had his big black thumb on the little door. He shut it. He couldn't see. He was doing it by feel. He could hardly get his own breath. He found the tap and it's about as big as a pea.
+He'd got the cage off of the hook. He was going already. He was running along folded over under that roof with the water flying and he'd got that thing up against his chest and he had his big black thumb on the little door. He shut it. He couldn't see. He was doing it by feel. He could hardly get his own breath. He found the faucet and it's about as big as a pea.
 
 *Pssssssss.*
 

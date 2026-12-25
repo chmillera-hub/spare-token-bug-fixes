@@ -26,7 +26,7 @@ Families that do this well can be alarming to visitors. Everybody's shouting. So
 
 There's a table where the soup never stops and nobody says a word about the lease. They all looked at each other when he said it. On the drive home they'll agree that it's madness. He'll find out in June when he's sleeping on somebody's couch and his friend says "I did wonder at the time."
 
-That's lonely in a way that's difficult to put a finger on because he's surrounded by nice people and every one of them decided on his own that he couldn't be told. They'd have said that they didn't want to upset him so he's been handled like a parcel. When a person finds out that his friends have been agreeing with him out of politeness then he has to go back over years of things that they said and wonder which ones they meant.
+That's lonely in a way that's difficult to put a finger on because he's surrounded by nice people and every one of them decided on his own that he couldn't be told. They'd have said that they didn't want to upset him so he's been handled like a package. When a person finds out that his friends have been agreeing with him out of politeness then he has to go back over years of things that they said and wonder which ones they meant.
 
 *A person may object that bluntness gets used as an excuse. Plenty of cruel people say that they're only being honest. And some people grew up in houses where there was shouting and there was dinner and it wasn't loving at all.*
 

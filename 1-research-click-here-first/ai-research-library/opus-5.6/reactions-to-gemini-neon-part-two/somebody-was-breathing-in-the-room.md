@@ -20,7 +20,7 @@ Parents of a newborn know this from the opposite direction. The baby drops off o
 
 Look at who else is at the counter. The janitor cleans a hospital at night so that sick people wake up in a clean ward. The baker's apprentice gets up at four so that there'll be bread at seven. The trucker is bringing the milk. The waitress has kept a light on for eleven hours. Each of them is awake so that a town can sleep and nobody in the town is thinking about it because the point of a good watchman is that people forget him.
 
-Their own rest gets treated as an odd request. The janitor tries to sleep at eleven in the morning while a lawnmower goes past his window and a cousin rings to ask if he's *still* in bed. Rotating shifts are linked with heart trouble and accidents so these people are paying for the arrangement with their bodies. The trucker's break is recorded by a box because an insurance lawyer wants a record. Nobody's checking whether he could actually sleep beside a row of running engines because the box can only see the wheels.
+Their own rest gets treated as an odd request. The janitor tries to sleep at eleven in the morning while a lawnmower goes past his window and a cousin calls to ask if he's *still* in bed. Rotating shifts are linked with heart trouble and accidents so these people are paying for the arrangement with their bodies. The trucker's break is recorded by a box because an insurance lawyer wants a record. Nobody's checking whether he could actually sleep beside a row of running engines because the box can only see the wheels.
 
 A town that relied on somebody to stay awake all night in the old days would have made sure that she got the quiet spot in the morning. People would've hushed the children. A modern town sends the leaf blower.
 

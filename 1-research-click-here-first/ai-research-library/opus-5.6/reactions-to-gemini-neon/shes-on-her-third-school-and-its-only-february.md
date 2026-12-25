@@ -12,7 +12,7 @@ The letter's very polite and they've got sixty days. The only place that her mot
 
 On Friday the girl had a best friend and the two of them had a thing which they did with their hands. She was going to be a tree in the play and she knew where the good swing was and which of the lunch ladies would give you extra. She'd very nearly got the hang of borrowing in subtraction.
 
-On Monday she doesn't know where the bathroom is. They're doing fractions here because they did borrowing in the autumn. Everybody's already got somebody to sit with so she holds her tray and makes her face go flat and she learned how to do that at the last one.
+On Monday she doesn't know where the bathroom is. They're doing fractions here because they did borrowing in the fall. Everybody's already got somebody to sit with so she holds her tray and makes her face go flat and she learned how to do that at the last one.
 
 People who study it say that a child loses about three months of reading and arithmetic when she changes schools. So if it's October and then it's February she's lost six and there have only *been* six. She's worked as much as anyone in that room and she's back where she began and she's going to think that it's because she's slow.
 

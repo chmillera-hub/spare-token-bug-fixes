@@ -8,7 +8,7 @@ There was a sound that went through the whole crowd and it was the sound of nine
 
 ## What the braid's for:
 
-Think about what he does for a living if you say it in plain words. He tells some big fellows to go and put a woman out in the road and if she won't go then they'll hit her until she does. If he did that in his undershirt then you'd ring somebody. You'd want to know who he thinks he is.
+Think about what he does for a living if you say it in plain words. He tells some big fellows to go and put a woman out in the road and if she won't go then they'll hit her until she does. If he did that in his undershirt then you'd call somebody. You'd want to know who he thinks he is.
 
 So there's got to be a hat. There's got to be a robe and some Latin and a building with pillars on it that makes you feel about nine inches tall. You'll lower your voice when you go in there and there's a hammer on the desk. It isn't that somebody's trying to look nice since all of it's there so that when the thing gets said you won't hear it as "hit her." You'll hear it as *the court so orders.*
 

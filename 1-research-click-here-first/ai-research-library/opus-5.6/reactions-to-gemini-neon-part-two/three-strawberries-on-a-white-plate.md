@@ -34,7 +34,7 @@ So I had a go at unpicking it. I'm guessing at some of this and there's a good b
 
 You could double that and it'd be eighteen dollars and two cents and I'd like for people to have that number in their pockets. Whenever anybody says that if you paid them properly then nobody'd be able to afford the food then I'd take it out and put it on the table. It's *two cents.* It isn't the picking that's dear.
 
-And he can't say so and if he did then there's a van and it's a very neat arrangement if you own the field. You've got somebody who's marvelous at it and who can't be late and can't be ill and can't ever ring up the paper. If he's got a thing to say then he's got to say it in an alley to two people who can't do anything about it.
+And he can't say so and if he did then there's a van and it's a very neat arrangement if you own the field. You've got somebody who's marvelous at it and who can't be late and can't be sick and can't ever call up the paper. If he's got a thing to say then he's got to say it in an alley to two people who can't do anything about it.
 
 There's a fellow who'd tell me that nobody's making him and that it's better money than he'd get at home and I'd believe the second half. I'd want to know why it is that a man's got to go four hundred miles from his little girl to get two cents and who it was that made *home* like that. There's generally a strawberry in it somewhere.
 

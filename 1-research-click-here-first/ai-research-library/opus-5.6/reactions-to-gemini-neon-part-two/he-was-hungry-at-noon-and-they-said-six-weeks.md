@@ -8,7 +8,7 @@ A body keeps very good time and you could set your watch by it. If a man's had n
 
 ## It could be done by lunch:
 
-Nobody'd believe that it takes six weeks to find out if a person's hungry. You could ask him. If you're worried that he might be a duke then you could look it up. They know what everybody earned. They'll know it to the cent by about April if you've gotten it wrong the other way. Your bank can tell whether to lend you nine thousand dollars for a sofa while you're standing in the shop. If you use your card in Portugal then there's somebody ringing you up before you've put it back in your pocket.
+Nobody'd believe that it takes six weeks to find out if a person's hungry. You could ask him. If you're worried that he might be a duke then you could look it up. They know what everybody earned. They'll know it to the cent by about April if you've gotten it wrong the other way. Your bank can tell whether to lend you nine thousand dollars for a sofa while you're standing in the shop. If you use your card in Portugal then there's somebody calling you up before you've put it back in your pocket.
 
 So everything that you'd need for doing it by lunch has been invented and it's on somebody's desk. It gets used when there's money to be made and when it's money that's going the other way then out come the envelopes.
 
@@ -24,11 +24,11 @@ That's forty suppers a night that nobody's got to pay for. There's a phrase that
 
 ## What he does with the six weeks:
 
-He doesn't sit in a chair for it and I'd like for somebody to put that in the report. He sells the drill and that's what he worked with and he doesn't pay the phone and so now they can't ring him. He'll borrow a hundred from a man who'd like a hundred and forty. His girl's quit putting her hand up in class.
+He doesn't sit in a chair for it and I'd like for somebody to put that in the report. He sells the drill and that's what he worked with and he doesn't pay the phone and so now they can't call him. He'll borrow a hundred from a man who'd like a hundred and forty. His girl's quit putting her hand up in class.
 
 By the time that it's gone through he needs four times as much of it as he did on that Monday. It'd have cost you a bag of groceries. Now it's groceries and a drill and a phone and a dentist. It's like a fire brigade that goes to look at a chip pan and says "somebody'll be back on the ninth of next month" and then sends the bill for the house.
 
-You'd never have it from the fire brigade and that's what I find so odd. There are some things where everyone can see that the clock belongs to whoever's in trouble. If you ring up and say that you can't breathe then nobody posts you a mask.
+You'd never have it from the fire brigade and that's what I find so odd. There are some things where everyone can see that the clock belongs to whoever's in trouble. If you call up and say that you can't breathe then nobody posts you a mask.
 
 There's a point that people make about cheats and I think it's fair to go through it. Some will. If you're quick then there'll be a fellow who gets three weeks of groceries that he wasn't supposed to have. You'd find out in the spring and you could ask for it back. So on the one side you've got a man who's had some cheese that he hadn't a right to and on the other you've got a girl who had a right to it and got none. You're going to make one of those mistakes or the other. It's only a matter of which you'd sooner have made. I'd say that anybody who has to think about that for very long ought to be sent home without his lunch while he does it.
 
@@ -38,7 +38,7 @@ I'd have one rule and it'd be up on the wall under the clock. *He eats first and
 
 If you've got a vote on that then you could look up how long it takes where you live. It's a number and they've got to keep it and I'd ask at a meeting why it isn't today.
 
-Whoever's got the slip in his hand ought to know something that hardly anyone gets told. For food stamps in the United States there's a fast lane and it's supposed to be within seven days if you've got next to nothing. They won't always say. You can say "I'd like to be screened for *expedited* service" and you can hand in the form on the first day with only your name and your address and a signature on it because the clock starts from then. A food bank won't ask for any of that and most have got something today. You could ring 211 and say "today" three times.
+Whoever's got the slip in his hand ought to know something that hardly anyone gets told. For food stamps in the United States there's a fast lane and it's supposed to be within seven days if you've got next to nothing. They won't always say. You can say "I'd like to be screened for *expedited* service" and you can hand in the form on the first day with only your name and your address and a signature on it because the clock starts from then. A food bank won't ask for any of that and most have got something today. You could call 211 and say "today" three times.
 
 He's outside now. He's standing there with the slip in his hand and he's got the sun in his eyes. It says the nineteenth. It's only a small thing and I don't know that anyone else would've noticed but there's a clock on the front of that building and it stopped some time ago and somebody's left it like that at ten to two.
 

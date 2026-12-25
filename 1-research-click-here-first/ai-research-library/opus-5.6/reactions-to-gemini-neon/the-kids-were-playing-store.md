@@ -18,7 +18,7 @@ Without being angry she says it as you'd tell somebody the time. If you're playi
 
 ## Where she got it:
 
-Nobody would've said that sentence to her. From the back seat she'll have worked it out for herself. She's heard how quiet it goes when a light appears on the dashboard and she's heard *put it back* and seen her mother's hand stay on the handle of the cart for a second longer than it needed to. She's been hurried past somebody on a pavement and when she asked what was wrong with him the answer was in a different voice from the usual one.
+Nobody would've said that sentence to her. From the back seat she'll have worked it out for herself. She's heard how quiet it goes when a light appears on the dashboard and she's heard *put it back* and seen her mother's hand stay on the handle of the cart for a second longer than it needed to. She's been hurried past somebody on a sidewalk and when she asked what was wrong with him the answer was in a different voice from the usual one.
 
 A child's got nothing else to do at that age except to find out what the rules are. A grown-up's words can't fool her since she's listening to the breathing instead. So she's put together a dashboard and a cart and a man on the ground and she's got it down to five words. Some very clever people have written thousands of pages about money and hardly any of them have got to it as fast.
 
@@ -42,10 +42,10 @@ He might also say that it does children no harm to know how things are. I've got
 
 - If there's a shop on your lawn then go and be the customer without any leaves. "I haven't got any and I'm so hungry" and then see what they do. If you're told to die then you could ask whether there's anything else that might happen and give them a minute. They're better at that than any parliament if somebody asks.
 - When you hear yourself start to say *you don't want to end up on the street* to somebody small then you could swap it. "I'd like you to do something that you enjoy" is just as good a reason for homework.
-- Tell her who'd look after her if it all went wrong and say their names. *If I got ill then your aunt would be here by supper and you'd sleep in the blue room.* A child who's got the rest of the story can put it down and go back to the rock and the peas. If you can't fill in the names then that's something for the grown-ups to work on this week and it isn't your fault that it's blank.
+- Tell her who'd look after her if it all went wrong and say their names. *If I got sick then your aunt would be here by supper and you'd sleep in the blue room.* A child who's got the rest of the story can put it down and go back to the rock and the peas. If you can't fill in the names then that's something for the grown-ups to work on this week and it isn't your fault that it's blank.
 - If you wear the glasses for a living then take them off for a moment before you say the number.
 
-I'd like to give those two an ending. The one on the grass opens an eye after a while and asks how long she has to be dead. The shopkeeper's gone a bit quiet and she pushes the glasses up. "I don't like this one" she says. Then she walks round to the front of the box and scoops up as many as she can hold and drops the lot on her friend. "Now you're rich."
+I'd like to give those two an ending. The one on the grass opens an eye after a while and asks how long she has to be dead. The shopkeeper's gone a bit quiet and she pushes the glasses up. "I don't like this one" she says. Then she walks around to the front of the box and scoops up as many as she can hold and drops the lot on her friend. "Now you're rich."
 
 That took about four seconds and it wasn't against any law of nature because she only had to walk around to the other side of the box.
 

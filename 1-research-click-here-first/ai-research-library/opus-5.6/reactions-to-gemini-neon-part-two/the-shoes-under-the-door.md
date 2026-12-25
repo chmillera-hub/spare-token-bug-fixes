@@ -22,7 +22,7 @@ He'd have needed a room with a person in it whose job it was. There are such pla
 
 People who use one of those often get talking to her. After the fortieth time that she's said good morning she can say "there's a bed on Thursday if you'd like it" and it's the forty mornings that he says yes to.
 
-Where there isn't a place like that there's a telephone line. It's called Never Use Alone and the number in the United States is 1-877-696-1996. Somebody stays on with you and if you stop answering then they send for help to the address that you gave at the start and you can ask them before you begin exactly whom they'd send. The medicine in the orange box is called naloxone and pharmacies sell it without a prescription and a lot of health departments give it away. It can't hurt anyone who turns out not to need it. If you give it to somebody then ring for an ambulance too since it can wear off before the drug does.
+Where there isn't a place like that there's a telephone line. It's called Never Use Alone and the number in the United States is 1-877-696-1996. Somebody stays on with you and if you stop answering then they send for help to the address that you gave at the start and you can ask them before you begin exactly whom they'd send. The medicine in the orange box is called naloxone and pharmacies sell it without a prescription and a lot of health departments give it away. It can't hurt anyone who turns out not to need it. If you give it to somebody then call for an ambulance too since it can wear off before the drug does.
 
 ## Isn't this making it easier?:
 
@@ -34,7 +34,7 @@ She and the custodian and the young man in the stall would all have been better 
 
 ## Twenty minutes in the car:
 
-I keep thinking about him in the parking lot. An ambulance crew who'd done what he did would have had each other. They'd have had a word for it and somebody would have made them a cup of tea and there'd be a person whom they can ring. The custodian had a steering wheel.
+I keep thinking about him in the parking lot. An ambulance crew who'd done what he did would have had each other. They'd have had a word for it and somebody would have made them a cup of tea and there'd be a person whom they can call. The custodian had a steering wheel.
 
 He'd held a young man's head and counted. Then somebody wheeled him away and nobody told the custodian what happened next and there was still the floor to do so I'd guess that he did the floor. On the following Tuesday he'll have looked under that door and he'll do it every Tuesday until he retires.
 

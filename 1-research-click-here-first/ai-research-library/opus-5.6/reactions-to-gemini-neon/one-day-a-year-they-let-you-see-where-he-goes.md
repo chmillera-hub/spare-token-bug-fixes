@@ -24,9 +24,9 @@ I don't think that he ought to be scolded for it. He's doing the only bit that h
 
 ## Who's got it:
 
-In the old story that Gemini's writing about there's a wild man in a cage and the key's under the mother's pillow and the boy has to steal it. I've got some trouble with that. If you looked under there now then I think you'd find a telephone with the alarm set for five and a tissue. She's up as early as he is. In a great many houses she's the one who drives off in the dark.
+In the old story that Gemini's writing about there's a wild man in a cage and the key's under the mother's pillow and the boy has to steal it. I've got some trouble with that. If you looked under there now then I think you'd find a phone with the alarm set for five and a tissue. She's up as early as he is. In a great many houses she's the one who drives off in the dark.
 
-I'd say that the key's on a hook in an office. Somebody bought the best ten hours of that man's day and sent back what was left and nobody at the office ever looked to see what had been in it. If you went there and said that they've got something which belongs to a child then they'd ring security. He didn't wander off either. If he'd stayed at home then armed officers would have put the lot of them on the pavement for the rent. So when people talk about *absent fathers* I'd like to hear them name who was holding the other end of the rope.
+I'd say that the key's on a hook in an office. Somebody bought the best ten hours of that man's day and sent back what was left and nobody at the office ever looked to see what had been in it. If you went there and said that they've got something which belongs to a child then they'd call security. He didn't wander off either. If he'd stayed at home then armed officers would have put the lot of them on the sidewalk for the rent. So when people talk about *absent fathers* I'd like to hear them name who was holding the other end of the rope.
 
 *A man of sixty might be offended by this. His father never said a word to him in forty years at the plant and lost two fingers there and nobody in that house went hungry. He doesn't need to know how his father felt because he showed up and that's how he felt.*
 
@@ -37,7 +37,7 @@ If he's still about then you could ask him. "What did you use to think about out
 ## Telling them about the stapler:
 
 - If you've got a child then tell him one true thing about your day tonight. It needn't be good. "There's a man there who scares me a bit" or "I did something daft and I had to say sorry" or "I was thinking about you at about two o'clock." I'd guess that the last one will hold him for a month.
-- Let him see you be wrong about something and then let him see you go back in and mend it. Leave the door open for that. It's the most useful thing that you'll ever teach him.
+- Let him see you be wrong about something and then let him see you go back in and fix it. Leave the door open for that. It's the most useful thing that you'll ever teach him.
 - If you're the one who was never told then you might be gentle with the boy in the bed. He'd worked out that he was the reason. He was six and it was the best that he could do with a badge and a stripe of light.
 - If there's a neighbor's child who hangs around when you've got the hood of the car up then hand him the flashlight. He's very likely not there about the car.
 

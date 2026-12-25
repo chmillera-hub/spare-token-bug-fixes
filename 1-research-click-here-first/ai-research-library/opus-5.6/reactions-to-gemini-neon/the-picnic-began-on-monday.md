@@ -34,9 +34,9 @@ I'd guess that there are millions of folks like that. They've got a whole color 
 
 *Businesses can't always predict staffing though. People get sick. Customers want things on weekends. Nurses and firefighters get called in too. And part of being an adult is learning to be flexible when plans change.*
 
-If there's a fire then ring me and I'll leave the pie. Somebody whose job it is to save people knows that when she signs on and she ought to be paid a great deal for it. This was sandwiches.
+If there's a fire then call me and I'll leave the pie. Somebody whose job it is to save people knows that when she signs on and she ought to be paid a great deal for it. This was sandwiches.
 
-And somebody *will* be sick and everybody knows that and you could have one more person than you need on a Sunday and that's what they used to do. It'd cost about a hundred dollars and somebody's going to be out a hundred dollars either way and it's either him or her. What I'd say about being flexible is that it only ever seems to get asked of one end of the stick. If she rang up at ten on a Saturday night and said "I need you to pay me double tomorrow thx" then I wonder how flexible he'd be.
+And somebody *will* be sick and everybody knows that and you could have one more person than you need on a Sunday and that's what they used to do. It'd cost about a hundred dollars and somebody's going to be out a hundred dollars either way and it's either him or her. What I'd say about being flexible is that it only ever seems to get asked of one end of the stick. If she called up at ten on a Saturday night and said "I need you to pay me double tomorrow thx" then I wonder how flexible he'd be.
 
 ## Two weeks' notice for joy:
 

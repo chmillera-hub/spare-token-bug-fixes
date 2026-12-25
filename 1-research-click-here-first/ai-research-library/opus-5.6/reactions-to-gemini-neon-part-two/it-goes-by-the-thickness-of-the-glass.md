@@ -16,11 +16,11 @@ So there's plenty of both on that avenue. It's got joy and it's got sleep and no
 
 ## The musician isn't wrong:
 
-The musician has seen what happens when somebody rings about noise. A car turns up and it's hardly ever for the party on the roof of the hotel because it's for four boys with a speaker outside a shop and one of them's got his hands on the hood before anybody's asked him to turn it down. When he hears the word *quiet* that's what he hears.
+The musician has seen what happens when somebody calls about noise. A car turns up and it's hardly ever for the party on the roof of the hotel because it's for four boys with a speaker outside a shop and one of them's got his hands on the hood before anybody's asked him to turn it down. When he hears the word *quiet* that's what he hears.
 
-There's also nowhere else to go because the clubs want thirty dollars and the park shuts at dusk. If you're twenty and you live with your parents and two brothers in three rooms then the pavement's your living room.
+There's also nowhere else to go because the clubs want thirty dollars and the park shuts at dusk. If you're twenty and you live with your parents and two brothers in three rooms then the sidewalk's your living room.
 
-So each of them is telling the truth about a different set of people with badges and landlords and closing times and the two truths have been pointed at each other. I'd guess that this happens a lot. If there's a fight on the pavement between two people with nothing then it's worth looking to see who built the pavement.
+So each of them is telling the truth about a different set of people with badges and landlords and closing times and the two truths have been pointed at each other. I'd guess that this happens a lot. If there's a fight on the sidewalk between two people with nothing then it's worth looking to see who built the sidewalk.
 
 ## Isn't it simply a matter of manners?:
 
@@ -28,7 +28,7 @@ So each of them is telling the truth about a different set of people with badges
 
 Some of them do and I've got no wish to defend it. A person who's doing that at ten past three wants somebody to know that he exists. That works too because four hundred people are lying there in the dark thinking about him.
 
-It'd be better if there was somebody who could go and talk to him. If he's told by a nurse in her dressing gown "I've got to put a line into a child at six" then I believe that there's a fair chance that he'd be mortified. He's probably never met anybody whom he woke up. As it is she can lie there or she can ring for armed officers and she doesn't want to do that to him so she lies there.
+It'd be better if there was somebody who could go and talk to him. If he's told by a nurse in her dressing gown "I've got to put a line into a child at six" then I believe that there's a fair chance that he'd be mortified. He's probably never met anybody whom he woke up. As it is she can lie there or she can call for armed officers and she doesn't want to do that to him so she lies there.
 
 It'd help as well to say out loud who's been left out of the room where these things are decided. A meeting about nightlife is generally held at eleven in the morning when she's asleep and so are most of the people who work at night. The man from the twenty-fourth floor can get to it. If it was held at half past seven in the evening then a nurse and a baker and a man who drives a street sweeper might all turn up and find that they've been cross with the wrong floor.
 
@@ -36,9 +36,9 @@ It'd help as well to say out loud who's been left out of the room where these th
 
 A window can be changed. New glass costs some hundreds of dollars and in the cold months it pays for part of itself. There are towns near airports where the airport had to put new glass into every house under the flight path because somebody finally agreed that if you make the noise then you buy the window. A city that's putting up a sign that says *entertainment district* could do the same. The bars could chip in and so could whoever owns the building since he's charging sixteen hundred dollars for a place that nobody can sleep in.
 
-Cities have also tried having a person whose job is the night. Someone like that isn't a policewoman and she's got everybody's number and knows when the nurse is on shift and which corner's got offices round it where nobody minds. The first one of those was in Amsterdam and there are dozens now. When there's trouble she walks over.
+Cities have also tried having a person whose job is the night. Someone like that isn't a policewoman and she's got everybody's number and knows when the nurse is on shift and which corner's got offices around it where nobody minds. The first one of those was in Amsterdam and there are dozens now. When there's trouble she walks over.
 
-The four guests have something to offer as well. The man who runs the festival knows about speakers and he could tell people that it's the *bass* which goes through walls and that turning a box round to face the other way does more than turning it down. The musician might write something for one in the morning that only needs a guitar. He'd probably enjoy that.
+The four guests have something to offer as well. The man who runs the festival knows about speakers and he could tell people that it's the *bass* which goes through walls and that turning a box around to face the other way does more than turning it down. The musician might write something for one in the morning that only needs a guitar. He'd probably enjoy that.
 
 And the nurse could be asked for her rota. I mean it quite seriously. If there were a card on a board by the taco cart which said that a nurse on the third floor sleeps from eight in the morning on these four days then somebody would see it. The children on the steps would tell each other to shush. People are much better with a person than they are with a rule.
 

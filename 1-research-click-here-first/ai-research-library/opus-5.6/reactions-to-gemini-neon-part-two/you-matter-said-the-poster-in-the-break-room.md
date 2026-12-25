@@ -10,7 +10,7 @@ A person can become unable to work in a single morning. A stroke or a fall or a 
 
 Imagine a man who sleeps outside a train station. Several thousand workers walk past him every morning. Most of them feel sorrow for a second and then walk faster. The walking faster is worth thinking about because it shows what the sight of him does. His suffering tells every passerby what could happen to a person who stops earning so the passerby arrives at work more willing to accept whatever's waiting there.
 
-Nobody has to arrange that lesson and nobody has to know that it's been taught. The supervisor who gets a more obedient worker out of it might be baffled to hear about the man at the station. I'd like to take a question to the next budget meeting all the same. Who here could offer somebody a room tonight and what would that person need to hear from the man himself before picking one? He may want a room or he may want the lock mended on a room that he's already got.
+Nobody has to arrange that lesson and nobody has to know that it's been taught. The supervisor who gets a more obedient worker out of it might be baffled to hear about the man at the station. I'd like to take a question to the next budget meeting all the same. Who here could offer somebody a room tonight and what would that person need to hear from the man himself before picking one? He may want a room or he may want the lock fixed on a room that he's already got.
 
 Look at what frightened workers do because of the warning. They go in with a fever since an unpaid day could mean a late fee. They hide a panic attack in a restroom stall because a manager might write *unreliable* in a file. They stay for years with a boss who humiliates them because the insurance for a child's medicine is attached to that boss. A stranger on a sidewalk never met any of those workers and his situation has shaped all of their lives.
 
@@ -26,7 +26,7 @@ The people who say the kind words usually mean them. A coworker or a counselor h
 
 Programs for disabled people in the United States show how deep the suspicion goes. A person on Supplemental Security Income has generally been allowed to keep only about two thousand dollars in savings and that limit has hardly moved since the 1980s. Saving for a broken furnace can end the benefit so the program keeps people one broken furnace away from disaster. Applicants often wait many months for a decision and must describe their worst days again and again to strangers who are looking for a reason to say no.
 
-Think about what the process asks of somebody who's exhausted. She has to be organized enough to file every form and she has to look too ill to have managed it. A good day becomes dangerous because somebody may use a photograph of her smiling as evidence. Rules like those teach a sick person to hide joy which is a strange thing for any helping program to teach.
+Think about what the process asks of somebody who's exhausted. She has to be organized enough to file every form and she has to look too sick to have managed it. A good day becomes dangerous because somebody may use a photograph of her smiling as evidence. Rules like those teach a sick person to hide joy which is a strange thing for any helping program to teach.
 
 ## The argument about freeloaders:
 
@@ -34,7 +34,7 @@ Think about what the process asks of somebody who's exhausted. She has to be org
 
 The worry about having enough is a serious one because bread doesn't bake itself. I'd answer it by looking at the size of the thing. Rich countries already throw away an enormous amount of food and already hold millions of empty homes so scarcity isn't what's keeping a sick man outside. People who fear a flood of idleness also tend to describe strangers and rarely describe themselves. Ask a person what she'd do with a guaranteed home and she'll talk about finishing a certificate or looking after her father or opening a shop. She says that everybody *else* would lie down.
 
-The critic has also left out the work that's being lost right now. Fear produces people who show up ill and people who hide mistakes and people who never leave a job that they're bad at. A floor would cost money every year. The lack of a floor costs money every year too and nobody has to print that bill because it's spread across a million kitchens.
+The critic has also left out the work that's being lost right now. Fear produces people who show up sick and people who hide mistakes and people who never leave a job that they're bad at. A floor would cost money every year. The lack of a floor costs money every year too and nobody has to print that bill because it's spread across a million kitchens.
 
 Even if a guaranteed floor made a country slightly poorer I'd still want it because of what the present arrangement says to a person at the worst hour of her life. A society decides what its wealth is for. A country that can't stay beside a widow for six months has gotten rich without finding out why.
 
@@ -44,7 +44,7 @@ Picture the woman from the car. Her mother has died and her home is hers whateve
 
 That last part is the change that I'd most want people to notice. Fear makes a sick or grieving person difficult to look at since she reminds everyone of the edge. Take the edge away and she turns back into a friend who's sad.
 
-People who hold power over budgets could begin with pieces. Lawmakers could raise the savings limit so that a disabled person can fix a furnace. Employers could make bereavement leave long enough for a funeral and the empty weeks after the funeral. Cities could stop evictions during an illness. Each piece gives a few more people permission to be ill without also being terrified and every worker who sees it would breathe a little lower down.
+People who hold power over budgets could begin with pieces. Lawmakers could raise the savings limit so that a disabled person can fix a furnace. Employers could make bereavement leave long enough for a funeral and the empty weeks after the funeral. Cities could stop evictions during an illness. Each piece gives a few more people permission to be sick without also being terrified and every worker who sees it would breathe a little lower down.
 
 ## Where the facts are from:
 

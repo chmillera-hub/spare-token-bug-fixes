@@ -10,13 +10,13 @@ I'd like to look at them closely because so much happens in them.
 
 At first the child isn't frightened because she thinks that it's a mistake about coats and then the shelves get taller. Everybody's walking at just the same speed as before and that's the dreadful thing because the worst has happened and the music hasn't stopped.
 
-She won't always cry because some children go very quiet and very polite and stand next to the tins with their hands by their sides and you could walk straight past one. People do. "I thought that she was with that lady" they'll say afterward.
+She won't always cry because some children go very quiet and very polite and stand next to the cans with their hands by their sides and you could walk straight past one. People do. "I thought that she was with that lady" they'll say afterward.
 
 Then somebody bends his knees. It's generally a woman with a basket or an old man and he says "are you all right sweetheart? Have you lost somebody?" He's got it exactly right in four words. He doesn't tell her that she's lost but he asks whether she's lost *somebody* since she knows quite well where she is.
 
 I think that a person learns something in that moment which she'll use for the rest of her life. Either the world's full of strangers who walk at the same speed or there's one in every aisle who'll stop and it depends upon who was shopping.
 
-## People who are still standing by the tins:
+## People who are still standing by the cans:
 
 If you follow that rule as a grown person then this is how it looks. You're in trouble so you stay where you are and don't make a fuss and wait to be found. You've been rather quiet lately and you've stopped answering the second message and you're quite sure that somebody will have noticed by now.
 
@@ -26,7 +26,7 @@ I've read a great deal by people who say "nobody checked on me" and there's a ch
 
 In a store there's a system. Somebody reads your name out over the loudspeaker and all of the doors are watched. It's a remarkable thing if you think about it because a whole building of strangers will stop and look for one small person in a yellow coat. If a man of fifty-three goes missing from his own life there isn't a desk to go to. He could be behind on the rent and off his food and not have spoken to a soul since the ninth and no bell will ring anywhere until he owes somebody money. Then they'll find him in an afternoon.
 
-I don't think that this was an oversight. Somebody worked out what it's worth to find a debtor and paid for the staff and the software. No one's ever been asked to work out what it's worth to find a person since nothing's sent back to head office when he turns up. A town could decide to pay for it all the same and it wouldn't take a great deal. It'd take a list and a telephone and somebody who's allowed to go round and knock.
+I don't think that this was an oversight. Somebody worked out what it's worth to find a debtor and paid for the staff and the software. No one's ever been asked to work out what it's worth to find a person since nothing's sent back to head office when he turns up. A town could decide to pay for it all the same and it wouldn't take a great deal. It'd take a list and a phone and somebody who's allowed to go around and knock.
 
 That tells you that it was never a matter of not being able to look. There are people whose whole job is to find you if you've missed a payment and there isn't one whose job is to find you if you've missed supper.
 
@@ -38,10 +38,10 @@ I also don't see why it's got to be one or the other. When a child's lost she's 
 
 ## In both directions:
 
-- If you've been waiting by the tins then I'd tell you gently that they may not know that you're lost so you could make your own announcement. "I've gone very quiet and it isn't because I'm busy so I'd like it if somebody looked for me." It feels ridiculous and I don't know of anybody who's been sent that and has walked on.
+- If you've been waiting by the cans then I'd tell you gently that they may not know that you're lost so you could make your own announcement. "I've gone very quiet and it isn't because I'm busy so I'd like it if somebody looked for me." It feels ridiculous and I don't know of anybody who's been sent that and has walked on.
 - Send it to two people since the first one might be under something himself.
 - If you've noticed that somebody's stopped answering then don't suppose that he's with that lady. Go and look and use the old man's words. "Have you lost somebody?" is a very good question to put to a grown person and you may be surprised by who it was.
-- If you've got a list of names in a church or a union or a building then have someone whose job it is to notice who's missing. She'd need about an hour a week and a telephone.
+- If you've got a list of names in a church or a union or a building then have someone whose job it is to notice who's missing. She'd need about an hour a week and a phone.
 - When you teach a child what to do then teach her the other half too. "If you ever see one who's standing very still by himself then bend your knees."
 
 The child in the yellow coat did get found. There was a noise like somebody dropping a basket and then there was the right coat and a good deal of shouting which was really something else. She was held on to so tightly that it hurt. I think that what most people want at fifty-three is just that and they'd like for somebody to be a bit cross with them for having been so difficult to find.

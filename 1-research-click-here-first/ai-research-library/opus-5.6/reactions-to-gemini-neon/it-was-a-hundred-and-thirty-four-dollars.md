@@ -22,7 +22,7 @@ He's looking for the ones that *won't* get paid. A nice organized person with a 
 
 So think about who that is. It's people who are drowning in envelopes. It's a widow whose husband always did that part. It's somebody in a hospital bed. Reporters found a woman of ninety-five with Alzheimer's who was in a nursing home and lost hers over about forty-five dollars. There was a florist who lost his while he was dying.
 
-I'd call it fishing. A person had worked out that if you put your line down in the place where people are confused then you'd pull up a house. What makes me feel ill is that being confused is what made him *valuable.* Every other office that he'd ever dealt with would've found him a nuisance. This one had been hoping for him.
+I'd call it fishing. A person had worked out that if you put your line down in the place where people are confused then you'd pull up a house. What makes me feel sick is that being confused is what made him *valuable.* Every other office that he'd ever dealt with would've found him a nuisance. This one had been hoping for him.
 
 Nobody at that table needed to hate anyone. He never saw the easy chair. If you'd asked then I expect that he'd have said that he was helping the city to balance its books and that it was all perfectly legal and it was.
 
@@ -39,8 +39,8 @@ After it had been all over the newspapers the city stopped selling the small one
 ## Looking at the porch:
 
 - If there's somebody old on your street then have a look at his mailbox. If there are things sticking out of it then knock. "I've got to do mine today so do you want to do yours with me?" is a good way in and you could bring some coffee. What you're looking for is anything from the county and anything that somebody had to sign for.
-- A lot of places will let a person who's old or ill put off his property tax until the house is sold someday. Hardly anybody's heard of it. Ring the county treasurer and ask for the *senior deferral* or the *hardship plan* and do it with him sitting next to you so that he can tell them that it's all right to talk to you.
-- If your father always paid on the ninth and he's begun to miss then that's a symptom. You'd ring a doctor for a cough.
+- A lot of places will let a person who's old or sick put off his property tax until the house is sold someday. Hardly anybody's heard of it. Call the county treasurer and ask for the *senior deferral* or the *hardship plan* and do it with him sitting next to you so that he can tell them that it's all right to talk to you.
+- If your father always paid on the ninth and he's begun to miss then that's a symptom. You'd call a doctor for a cough.
 - If a letter says that your tax debt's been *sold* then get to a legal aid office this week because every month adds somebody's fee to it.
 - You could ask at a council meeting whether your own town sells them and who buys. It's public and there'll be a list of names.
 

@@ -12,7 +12,7 @@ It was June of 2020 in a courtroom in northern California. In November of 2018 p
 
 The company pleaded guilty to eighty-four counts of involuntary manslaughter. So the judge read out each of the names and each of the faces was shown and the man at the head of the company said "guilty your honor." He said it eighty-four times. That was somebody's grandmother and that was somebody's father and I wondered what it does to a person because I'd think that it stopped being a word at around number thirty.
 
-Then I found out that he'd been hired about six months *after* the fire. He'd never seen that tower and he hadn't put off mending it and he was leaving at the end of the month. They'd needed somebody with a mouth.
+Then I found out that he'd been hired about six months *after* the fire. He'd never seen that tower and he hadn't put off fixing it and he was leaving at the end of the month. They'd needed somebody with a mouth.
 
 He may have been doing about the only decent thing that anybody did in there because he stood and looked at them. He was saying it *for* somebody though and it was a name on a building and you can go and knock and there's nobody at home. In those years there were people who were handed a sheet of paper which said how old the tower was. Somebody put his initials on it and somebody moved the money over to the next quarter and was told that he'd done well although as far as I know nobody read out *their* names.
 
@@ -30,7 +30,7 @@ Suppose that your brother-in-law keeps leaving the stove on and one night he bur
 
 I'd guess that this is what most people in that town would've wanted which is for somebody to take away the *stove.*
 
-Whoever put off that tower needn't be in charge of towers again. The wires could belong to the towns that they run through because those who've got to sleep under them can read what's on the sheet. Somebody from Paradise could have a key to the file room. Before any money goes to the owners you'd mend whatever's going to kill a person and none of that's revenge because it's only knobs.
+Whoever put off that tower needn't be in charge of towers again. The wires could belong to the towns that they run through because those who've got to sleep under them can read what's on the sheet. Somebody from Paradise could have a key to the file room. Before any money goes to the owners you'd fix whatever's going to kill a person and none of that's revenge because it's only knobs.
 
 The owners would shout that you were taking what was theirs and they'd be right about that because you'd be taking the matches.
 

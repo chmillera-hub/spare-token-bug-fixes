@@ -30,7 +30,7 @@ If you know somebody who's four months in then he isn't going to tell you. I'd g
 
 Sit with him while he does the next one and it's a different thing with somebody there. You'd say "let me see that. You ran a *kitchen* for nine years. Why's it say 'food service'?" And after you've done one shut the lid and go and eat something and talk about anything else. He's forgotten that he's a person who's got opinions about soup.
 
-It's mostly by knowing somebody that people get in anyhow. So I'd have everyone who loves him ring up two people. "I've got a friend who's very good." You could do that before lunch.
+It's mostly by knowing somebody that people get in anyhow. So I'd have everyone who loves him call up two people. "I've got a friend who's very good." You could do that before lunch.
 
 *Employers can't respond to every applicant though. And plenty of people get through long job searches. It's important to keep a positive attitude and treat it as a numbers game. Telling him that the system's rigged might make him give up entirely.*
 
@@ -42,7 +42,7 @@ And there's a thing that I'd like for him to be able to put down and it's that h
 
 ## Tonight and the first of the month:
 
-I'd do two things if it's you. Tell somebody the number. "I'm four hundred and ten short on the first and I'm scared out of my mind." I'd say it to more than one person. Ring your landlord before the first and not after since a good many of them will take part of it. Legal aid's free and so's a food bank and that's four hundred dollars that you'd not have to spend on groceries and in this country you could ring 211 and ask who's got rent money this month.
+I'd do two things if it's you. Tell somebody the number. "I'm four hundred and ten short on the first and I'm scared out of my mind." I'd say it to more than one person. Call your landlord before the first and not after since a good many of them will take part of it. Legal aid's free and so's a food bank and that's four hundred dollars that you'd not have to spend on groceries and in this country you could call 211 and ask who's got rent money this month.
 
 If you're somebody who does the hiring then go and open the pile. Read ten that the machine threw out and you'll feel sick and I'd have it be a law that a company's got to say how many real jobs it's got and to answer everybody.
 

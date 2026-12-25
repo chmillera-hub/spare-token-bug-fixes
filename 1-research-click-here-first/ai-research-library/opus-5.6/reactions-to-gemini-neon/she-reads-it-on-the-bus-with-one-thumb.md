@@ -38,7 +38,7 @@ When she's owed something then it's got seven columns. If ten thousand people do
 
 I'd never say that a table's no good. If I was choosing between two trucks then I'd want one.
 
-I'd ask her to go and try it on the bus with a bag of flour in her other arm. If she can still find out what she needs then I'd have it framed. If she can't then it isn't beautiful yet because it's only beautiful from *there.* I'd bet that she'd be the best person to mend it since she knows what the page is for. The one thing that somebody needs would have to go at the top where the thumb is.
+I'd ask her to go and try it on the bus with a bag of flour in her other arm. If she can still find out what she needs then I'd have it framed. If she can't then it isn't beautiful yet because it's only beautiful from *there.* I'd bet that she'd be the best person to fix it since she knows what the page is for. The one thing that somebody needs would have to go at the top where the thumb is.
 
 There's a small cruelty in the timing as well. The help's generally looked for on the worst day that a person's had. She's got a notice in her bag and she slept badly and somebody's crying. That's when she's asked to be at her cleverest. If I could make one rule about such pages then it'd be that they've got to be possible for somebody who's just had bad news.
 
@@ -46,8 +46,8 @@ There's a small cruelty in the timing as well. The help's generally looked for o
 
 - If you make something that people have got to use then get up out of the chair. Look at it on the oldest phone you can find while you're standing up. Turn the brightness down because she's saving the battery.
 - If a thing's too small or won't fit then *say so* and write it to them. "I tried to do this on my phone and I couldn't" isn't being a nuisance. You're cutting a ramp.
-- If somebody tells you that he can't read what you wrote then thank him and mend it for everybody and not just for him.
-- If you're the one on the bus then turn the phone on its side because that sometimes stretches it out. If it still doesn't work then it isn't you and you could ring 211 and have a person tell you.
+- If somebody tells you that he can't read what you wrote then thank him and fix it for everybody and not just for him.
+- If you're the one on the bus then turn the phone on its side because that sometimes stretches it out. If it still doesn't work then it isn't you and you could call 211 and have a person tell you.
 - When there's a meeting about why so few people apply then ask whether anybody in the room has applied.
 
 A boy of about fifteen with his hood up has been watching her slide it back and forth. "You can turn it" he says and he gets up and does it for her. The whole row stretches out and there it is. He asks if she'd like to sit down. She goes along it with her thumb and says "oh." She'd have got off at the next one and she stays on.

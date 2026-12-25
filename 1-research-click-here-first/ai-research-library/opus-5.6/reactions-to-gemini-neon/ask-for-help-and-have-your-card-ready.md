@@ -34,9 +34,9 @@ I'd say that people have gotten it mixed up because they think that they're bein
 
 *You can't be somebody's therapist though. Amateurs can make things worse. Setting boundaries matters because some people will drain you completely. Suggesting professional help is responsible and it may be the best thing that you could do for someone who's really struggling.*
 
-You can't and I'd never want you to try and if she's frightened you then say so and ring somebody *with* her. If you've got nothing left then you might say "I've got twenty minutes and I'm yours for all of it." That's a boundary with a person inside of it.
+You can't and I'd never want you to try and if she's frightened you then say so and call somebody *with* her. If you've got nothing left then you might say "I've got twenty minutes and I'm yours for all of it." That's a boundary with a person inside of it.
 
-I'd only want for it to be *and.* "I think that you ought to see somebody. I'll sit here while you ring and I'll take you and I'll be outside with a sandwich." It's that word that does it. When it's an *instead* then what she hears is the register and when it's an *and* then there are two of you going in.
+I'd only want for it to be *and.* "I think that you ought to see somebody. I'll sit here while you call and I'll take you and I'll be outside with a sandwich." It's that word that does it. When it's an *instead* then what she hears is the register and when it's an *and* then there are two of you going in.
 
 And about being drained I'd say that it's what happens when one person's got to be a whole village and if there were six then nobody'd run dry. She's only got you because the other five have all been turned around by the shoulders as well.
 

@@ -18,7 +18,7 @@ There's an old observation that a man who's done you a small favor will like you
 
 The part that I'm fondest of is Saturday because a ladder has to go back. So the borrower has to turn up again and a second visit is a very different thing from a first. They've now got something in common because they both know about the gutter. "How did you get on?" is the easiest opening line in the world.
 
-Buying creates no Saturday. A parcel arrives and nobody has to be thanked or told that the leg sticks. Each purchase is a perfectly closed circle with one person in it.
+Buying creates no Saturday. A package arrives and nobody has to be thanked or told that the leg sticks. Each purchase is a perfectly closed circle with one person in it.
 
 I'd say that this is why a road where people lend things feels different from one where they don't. The lending leaves threads hanging. She's got his hedge clippers and he's got her cake tin and somebody still has the folding table from June. Nobody's quite even with anybody so a bookkeeper would hate the sight of it. The whole street is being held together by the untidiness because every loose end is a reason to see each other.
 
@@ -40,7 +40,7 @@ There are ways of making it easier. Writing "back by Saturday?" on a scrap of pa
 
 ## Starting on a street that doesn't:
 
-Somebody has to be the first one to need something. A person could look at the next thing that he's about to order and wonder who within two hundred yards already has it. Then he could go and ask even though the parcel would be here tomorrow because he'd be doing it for the sake of the road.
+Somebody has to be the first one to need something. A person could look at the next thing that he's about to order and wonder who within two hundred yards already has it. Then he could go and ask even though the package would be here tomorrow because he'd be doing it for the sake of the road.
 
 An offer in writing makes it easier for shy people. "I've got a ladder and a wheelbarrow and a very large pot. Number twelve" on a card by the mailboxes will produce two or three more cards within a week. After a while someone will say that the entire lot could live in one shed.
 

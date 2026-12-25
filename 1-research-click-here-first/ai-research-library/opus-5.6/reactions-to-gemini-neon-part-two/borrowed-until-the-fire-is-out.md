@@ -16,7 +16,7 @@ So obeying him makes sense even for people who hate being told what to do. The b
 
 He knows what he's doing and they've watched him know it for years. The danger's real and everybody can see the smoke. The order is about getting *them* out alive so the person who's obeying is the person who benefits. And he scrubs the toilets alongside every nineteen-year-old so nobody can think that the helmet has turned him into another sort of creature.
 
-There's a fifth and it's the most important. When the fire's out then the order stops. He can't tell them whom to marry or what to pay for their apartments. If he rang one of them on a Sunday and said "left hand on the wall and walk" then she'd hang up. His authority ends at the curb because it only ever existed on account of the fire.
+There's a fifth and it's the most important. When the fire's out then the order stops. He can't tell them whom to marry or what to pay for their apartments. If he called one of them on a Sunday and said "left hand on the wall and walk" then she'd hang up. His authority ends at the curb because it only ever existed on account of the fire.
 
 That's a wonderful test because it's so easy to apply. *What's the fire and when will it be out?* Someone who's got a good claim to be obeyed can answer both.
 

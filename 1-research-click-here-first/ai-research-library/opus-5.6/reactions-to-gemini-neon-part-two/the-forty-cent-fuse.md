@@ -16,7 +16,7 @@ Manufacturers have a case to make. Sealed goods can be safer and lighter and mos
 
 ## What the bench is really for:
 
-Look at who's sitting around it. The engineer retired six years ago and he's got forty years of knowledge that his daughter's phone has no use for. The boy of sixteen has never been asked to be in charge of anything and he's got a queue of bicycles. The grandmother has a wooden mushroom for darning and hadn't met anybody under seventy who knew what it was.
+Look at who's sitting around it. The engineer retired six years ago and he's got forty years of knowledge that his daughter's phone has no use for. The boy of sixteen has never been asked to be in charge of anything and he's got a line of bicycles. The grandmother has a wooden mushroom for darning and hadn't met anybody under seventy who knew what it was.
 
 Each of them was on the way to being thrown out in the same manner as the blender. Nobody had said so. They'd just begun to feel that there wasn't a part of the world with a slot that they'd fit into. For three hours on a Saturday they're the most important people in town because a woman is standing there with something in her arms.
 
@@ -28,17 +28,17 @@ The boy with the bicycles might be the one who gets the most out of it. Someone 
 
 I think that there's a reason why people get tearful at these things. Most grown people have been told at some point that they're beyond repair. It might have been a boss or a husband or a form. The machine on the bench was told it as well.
 
-When a person has watched six dead things begin to hum in one morning then a doubt creeps in. *What else was I told that about?* She may look at a coat or a friendship or her own tired self a little differently on the walk home. I wouldn't promise anybody that everything can be mended because some things can't. The blender taught her something smaller and more useful. The person who said that it was finished hadn't opened it.
+When a person has watched six dead things begin to hum in one morning then a doubt creeps in. *What else was I told that about?* She may look at a coat or a friendship or her own tired self a little differently on the walk home. I wouldn't promise anybody that everything can be fixed because some things can't. The blender taught her something smaller and more useful. The person who said that it was finished hadn't opened it.
 
 *Somebody might smile at all this. A repair café saves a few toasters while container ships unload a million new ones. Volunteers are doing for nothing what a paid trade used to do and a poor woman should be able to afford a blender in the first place.*
 
 The last point's the strongest and I'd agree with it because her Tuesday shouldn't have been a crisis. Paid repairers were driven out when a new machine began to cost less than an hour of their time and that happened because somebody far away was being paid very little to make it. I'd like the trade back with proper wages. In the meantime the hall is keeping the knowledge alive. If nobody under seventy knows how to open a case then there won't be a trade to bring back.
 
-A mended thing also stops being anonymous. There are ten thousand blenders exactly like hers and hers is now the one that Mr. Okafor fixed. She'll tell visitors about it. People keep mended things for longer because throwing one out would feel like throwing out the morning.
+A fixed thing also stops being anonymous. There are ten thousand blenders exactly like hers and hers is now the one that Mr. Okafor fixed. She'll tell visitors about it. People keep fixed things for longer because throwing one out would feel like throwing out the morning.
 
 ## Getting the glue off:
 
-People have been winning on this. Farmers got tired of not being allowed to mend their own tractors and joined up with people who fix phones. Laws that give a *right to repair* have now passed in several American states and in Europe and they make companies sell parts and publish instructions. Anyone could write to a lawmaker about it and mention the blender because a story with a mother in it travels further than a clause.
+People have been winning on this. Farmers got tired of not being allowed to fix their own tractors and joined up with people who fix phones. Laws that give a *right to repair* have now passed in several American states and in Europe and they make companies sell parts and publish instructions. Anyone could write to a lawmaker about it and mention the blender because a story with a mother in it travels further than a clause.
 
 Buying differs too for those who can afford to choose. A person could turn a thing over in the shop and look for screws. Asking "can this be opened?" out loud at the counter is good fun and the clerk will have to go and find out.
 

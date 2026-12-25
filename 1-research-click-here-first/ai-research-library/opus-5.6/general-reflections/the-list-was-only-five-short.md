@@ -10,7 +10,7 @@ That's really not bad. If you ran that office then you'd tell people that you we
 
 And now it looks like the ocean. A man could stand up at a meeting and say that there are twelve hundred people on that list and that the town will never be able to build its way out of that and everybody would shake their heads. It's so *big.* It's human nature. It's the times.
 
-It was five. It's always been five. It's like a tub with the plug in and a tap that's running a tiny bit faster than the drain. The floor's under water and folks are going around with mops and nobody's looked at the tap.
+It was five. It's always been five. It's like a tub with the plug in and a faucet that's running a tiny bit faster than the drain. The floor's under water and folks are going around with mops and nobody's looked at the faucet.
 
 ## The one that never had a list:
 
@@ -30,9 +30,9 @@ And after some of that she isn't who she was when she got on it. She was all rig
 
 *You can say it's only five a month but there are twelve hundred real people on there now. You can't build twelve hundred homes. It's too late to fix it with arithmetic.*
 
-It takes longer to drain a tub than it did to not fill it and that's so. I tried it. If they'd gone from five short to six over and that's all that they did then it took seventeen more years to get down to nothing. That's a terrible thing to say to anybody who's on it. So you'd want to do two things and people always want to pick one. Fix the tap *and* get a bucket.
+It takes longer to drain a tub than it did to not fill it and that's so. I tried it. If they'd gone from five short to six over and that's all that they did then it took seventeen more years to get down to nothing. That's a terrible thing to say to anybody who's on it. So you'd want to do two things and people always want to pick one. Fix the faucet *and* get a bucket.
 
-The bucket's twelve hundred homes. In a town that's got a hundred people a month who need one it's a fair sized town. It'd be about two years of regular building if somebody meant it. They did more than that in about eleven months in a good many places in 1946 when the soldiers got home because everybody'd decided that it had to be done and nobody asked if the soldiers had been *trying.* If you do the bucket and don't touch the tap then you'll be back where you were in twenty years and he'll say that it doesn't work. If you only do the tap then she'll be sixty before she's got a key. Do them both and it's over. I mean that. It'd be *over* and there'd be some kid someday who asked what a list was.
+The bucket's twelve hundred homes. In a town that's got a hundred people a month who need one it's a fair sized town. It'd be about two years of regular building if somebody meant it. They did more than that in about eleven months in a good many places in 1946 when the soldiers got home because everybody'd decided that it had to be done and nobody asked if the soldiers had been *trying.* If you do the bucket and don't touch the faucet then you'll be back where you were in twenty years and he'll say that it doesn't work. If you only do the tap then she'll be sixty before she's got a key. Do them both and it's over. I mean that. It'd be *over* and there'd be some kid someday who asked what a list was.
 
 ## Asking about the tap:
 

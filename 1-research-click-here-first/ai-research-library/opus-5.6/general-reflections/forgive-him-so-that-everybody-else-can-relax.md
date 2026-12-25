@@ -68,9 +68,9 @@ And if it's you who's got the buzzing phone then you can turn it face down. You 
 
 ## The twelfth call:
 
-It rang again at ten to nine. She was looking at the ceiling. She let it go four times and then she picked it up and said *what.*
+It called again at ten to nine. She was looking at the ceiling. She let it go four times and then she picked it up and said *what.*
 
-It was her grandmother. She doesn't call. She doesn't care for the telephone.
+It was her grandmother. She doesn't call. She doesn't care for the phone.
 
 *I was at his house* said her grandmother.
 

@@ -14,7 +14,7 @@ So what does his hand know?
 
 A great change is going to happen to him in about a minute and that's what everybody talks about. His hand was already there though because it had got there ahead of him and it was standing about waiting for the rest of him to catch up.
 
-He'd have been *ashamed* of it because he's a soldier and he'd have looked round to see whether anybody had noticed and he'd have squeezed the thing tighter. When it happened the first time at seventeen somebody very likely shouted at him and told him that he'd get over it. They were pretty nearly right.
+He'd have been *ashamed* of it because he's a soldier and he'd have looked around to see whether anybody had noticed and he'd have squeezed the thing tighter. When it happened the first time at seventeen somebody very likely shouted at him and told him that he'd get over it. They were pretty nearly right.
 
 ## Working on the hand:
 
@@ -42,7 +42,7 @@ I've got to be careful since a hand will shake for a lot of reasons.
 
 It'll shake when you're about to do something *good.* You'd shake if you were going to tell somebody that you loved her or stand up in the meeting. If you only ever did what didn't make you tremble then you'd never leave the house.
 
-I think that you can usually tell though. If you're shaking and you'd like somebody to *see* it then it's probably the good kind. When you're looking round and hoping that nobody noticed then I'd want to know what you've got in your hand.
+I think that you can usually tell though. If you're shaking and you'd like somebody to *see* it then it's probably the good kind. When you're looking around and hoping that nobody noticed then I'd want to know what you've got in your hand.
 
 *A nurse might say that she once had to put a needle into a baby's scalp and her hands shook badly the first time. If she'd listened to that then he'd have died.*
 

@@ -18,7 +18,7 @@ If a scientist said "I tried it four times and got no effect" then nobody would 
 
 Shame works on people who still feel that they belong to something. A man who's been told for years that he's been let down by everybody will hear one more person looking down at him. He'll also notice when she turned up because nobody knocked for three years and ten months. Then there were forty postcards and all of them wanted something.
 
-It resembles how a certain sort of relative only rings when he needs money. A better script for the call won't help because after a while people know it from the ringtone.
+It resembles how a certain sort of relative only calls when he needs money. A better script for the call won't help because after a while people know it from the ringtone.
 
 There's also something in the lecture that lets powerful people off. If the trouble is that citizens like him are apathetic then the candidates needn't change anything. A party that lost by a few thousand votes in a county could ask what it did there. It's much more comfortable to conclude that the county let *it* down.
 

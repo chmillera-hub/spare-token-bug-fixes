@@ -34,7 +34,7 @@ The student's word is worth a thought as well since he's the only one who's trav
 
 ## Making a bit of the night train at home:
 
-A family could borrow some of what the carriage has. Drive somewhere in the dark. People say extraordinary things in the back of a car because nobody can look at them and there's a set amount of time left. Do the dishes with one washing and one drying. Teenagers will talk to a tap.
+A family could borrow some of what the carriage has. Drive somewhere in the dark. People say extraordinary things in the back of a car because nobody can look at them and there's a set amount of time left. Do the dishes with one washing and one drying. Teenagers will talk to a faucet.
 
 It helps to ask as a stranger would. "What's your life like at the moment?" isn't something that people say to their own brothers. He might look at you as though you'd got a temperature and then he might tell you.
 

@@ -62,7 +62,7 @@ There are people who *love* it. One lady had it for her father and he was ninety
 
 I'm glad. I really am. I'd sign my own mother up if I had one.
 
-And the postmen's union said something about it that I can't get out of my head. They said that most of them were *already doing that.*
+And the mailmen's union said something about it that I can't get out of my head. They said that most of them were *already doing that.*
 
 They'd been doing it for nothing. He'd always asked her. And now there's a price on it and there's a woman next door who hasn't got a daughter with a credit card. He can see her. She's in the window. *She's not on the list.*
 

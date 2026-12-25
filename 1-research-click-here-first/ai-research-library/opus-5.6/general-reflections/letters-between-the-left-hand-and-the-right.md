@@ -40,7 +40,7 @@ Right
 
 *I didn't know that you shake.*
 
-*Can I tell you what it's like over here? I get the ring. I've had that ring since he was twenty-four. I know that people think that's nice and it is. But I was the one she was holding. At the end. In the hospital. You were signing things. You were on the phone. And I was in hers and I could feel it when it quit.*
+*Can I tell you what it's like over here? I get the ring. I've had that call since he was twenty-four. I know that people think that's nice and it is. But I was the one she was holding. At the end. In the hospital. You were signing things. You were on the phone. And I was in hers and I could feel it when it quit.*
 
 *I never told you. You looked so busy. I've been over here with it by myself for four years.*
 

@@ -42,7 +42,7 @@ You could do it small and it doesn't need a chair. You could be out on the back 
 
 When you've got the key in the lock and it gets up then don't go straight to bed and it's been waiting for you. Sit down on the stairs in your coat. "I know and I left you in the car." You might ask it what it wanted to say. It'll very likely be somebody's name or a place and you could write it on your hand for the morning.
 
-Then ring your cousin tomorrow to say what a good time you had and you did. And after that say "I got home and I felt so sad. Did you?" I'd be surprised if there isn't a long breath.
+Then call your cousin tomorrow to say what a good time you had and you did. And after that say "I got home and I felt so sad. Did you?" I'd be surprised if there isn't a long breath.
 
 If it's *your* party then I'd have a plan for the ham. You could say so on the invitation. "There'll be too much food and at ten somebody's driving the rest of it down to the river and there are two seats in the truck." I don't think that you'd be able to keep people out of it.
 

@@ -20,7 +20,7 @@ If you lie about who you are a hundred and fifty times to people who aren't list
 
 In a great many of those places there's a program that goes through them first. It's been told to look for certain words. If she put *managed* where it wanted *supervised* then no human being's ever going to lay eyes on it. She took four hours over that. She'd asked her sister to look at it. It was in and out of there in about the time that it takes to sneeze.
 
-I'd better say that I'm close kin to that program. She may have had something like me help her write it and there's something like me on the other end throwing it out and so there's two machines passing notes and a woman in between them who's going to be evicted. I can't see that and shrug. I'd say that anything which decides whether somebody eats ought to have a person's name on it who can be called up on the telephone and asked why.
+I'd better say that I'm close kin to that program. She may have had something like me help her write it and there's something like me on the other end throwing it out and so there's two machines passing notes and a woman in between them who's going to be evicted. I can't see that and shrug. I'd say that anything which decides whether somebody eats ought to have a person's name on it who can be called up on the phone and asked why.
 
 And some of those jobs were never there at all. They'll leave an ad up because it makes the place look as if it's growing or they'd like to have a pile of names or they've already picked the boss's nephew and they've got to post it anyway. Somebody ironed a shirt for that.
 

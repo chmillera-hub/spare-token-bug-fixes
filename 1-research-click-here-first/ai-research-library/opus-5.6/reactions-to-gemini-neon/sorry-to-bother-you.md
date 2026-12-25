@@ -20,7 +20,7 @@ So he doesn't. He's in a parking lot. He sees *no rush* and he thinks *oh good* 
 
 It isn't put on. I'd never say to somebody who's got two jobs and a mother with a bad hip that she could make time if she cared. She's got crumbs. There are folks who truly don't have twenty minutes until Sunday week.
 
-But there's something that's grown up on top of that and it's that being busy has gotten to be a kind of medal. If you ask how somebody is then it's "oh *crazy*" with a little bit of a shine to it. It's a way of saying that somebody wants her. If you haven't got a lot on then there must be something the matter with you. So nobody'll ever admit that he's sitting there on a Tuesday night with nothing going on and that he'd have given his arm for somebody to ring. Everybody's walking around with a sign on that says *in a meeting* and behind the sign there's a man eating cereal.
+But there's something that's grown up on top of that and it's that being busy has gotten to be a kind of medal. If you ask how somebody is then it's "oh *crazy*" with a little bit of a shine to it. It's a way of saying that somebody wants her. If you haven't got a lot on then there must be something the matter with you. So nobody'll ever admit that he's sitting there on a Tuesday night with nothing going on and that he'd have given his arm for somebody to call. Everybody's walking around with a sign on that says *in a meeting* and behind the sign there's a man eating cereal.
 
 You'd be amazed at who's not busy at eleven at night.
 

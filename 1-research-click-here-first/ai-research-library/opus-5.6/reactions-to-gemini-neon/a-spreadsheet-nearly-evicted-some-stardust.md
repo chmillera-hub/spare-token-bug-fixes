@@ -22,7 +22,7 @@ You can't laugh like that. You've got to let go of your stomach. Your shoulders 
 
 I'd say that's why people who do the worst jobs in the world are often the funniest ones who you'll ever meet and there's somebody who sits with the dying and she'll have you on the floor and it isn't that she doesn't feel it. If she'd held on to that solemn face for eleven years then she'd have cracked like a plate. She's found out how to give a little so that she can walk back in there tomorrow.
 
-And whoever's holding the clipboard can't stand it and you could argue with him all day and he'd enjoy it and if somebody giggles then he's got to look down and check his trousers.
+And whoever's holding the clipboard can't stand it and you could argue with him all day and he'd enjoy it and if somebody giggles then he's got to look down and check his pants.
 
 ## Who's laughing with you at the end:
 

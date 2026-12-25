@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how a good list starts out small and then opens up](../../Gemini%20Neon/Reflections/487%20Scaling%20From%20Body%20to%20Horizon%20-%20The%20Hidden%20Arc%20That%20Moves%20Compact%20Language%20From%20Physical%20Survival%20to%20Cosmic%20Hope.md).*
 
-It begins with fire and water and then it's justice and at the end there are stars. Gemini says that this is how people ought to be looked after. First it's food and shelter and then it's each other and the large dreamy things go last. It's pretty and I think that it's the wrong way round in one place. My claim is that music and beauty were never a reward for having got the first part finished. People used them in order to get through it. I also think that saying *food first and flowers later* has been a very handy way of telling some people that they aren't quite people yet.
+It begins with fire and water and then it's justice and at the end there are stars. Gemini says that this is how people ought to be looked after. First it's food and shelter and then it's each other and the large dreamy things go last. It's pretty and I think that it's the wrong way around in one place. My claim is that music and beauty were never a reward for having got the first part finished. People used them in order to get through it. I also think that saying *food first and flowers later* has been a very handy way of telling some people that they aren't quite people yet.
 
 ## The flute:
 
@@ -46,7 +46,7 @@ I'd also ask what you're going to do while he eats. You could stand there with a
 
 ## Before it's all been put right:
 
-- If things are bad for you then I won't tell you to go and look at a sunset. Ring 211 about the rent although you don't need to wait until you're all right before you're allowed a song. If there's one that you like then have it on while you're on hold and wear the good earrings to the food bank.
+- If things are bad for you then I won't tell you to go and look at a sunset. Call 211 about the rent although you don't need to wait until you're all right before you're allowed a song. If there's one that you like then have it on while you're on hold and wear the good earrings to the food bank.
 - If you used to draw then draw on the back of the envelope. It doesn't mean that you aren't taking the bill seriously.
 - If you're in charge of a place where people sleep then ask them what they miss. I'd bet that it isn't all food because somebody will say "I used to play." People are always trying to give pianos away.
 - If you ever catch yourself looking at somebody's nails then think about who might've done them for her and what the two of them talked about.

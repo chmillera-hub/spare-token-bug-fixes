@@ -20,7 +20,7 @@ I'd been putting this off and people have killed each other over what goes in th
 
 **The child:** *A hungry God.* "Has he had his *supper?*" Somebody said that God doesn't need any supper. "Then who's he sitting with?" said the child.
 
-**The widow:** *A late God.* "I was ever so angry. I'd rung and rung. I'm not now or I'm not on most days. I think that he got there about ten minutes after and he's been as sorry as I am."
+**The widow:** *A late God.* "I was ever so angry. I'd called and called. I'm not now or I'm not on most days. I think that he got there about ten minutes after and he's been as sorry as I am."
 
 **The soldier:** He took so long that they turned over the timer. *A down-there God.* "People always look up" he said. "I was in a ditch with a fellow and he was hurt and I'd run out of everything and I put my coat on him. It was the only time that I ever felt anybody else was there. He wasn't *up.*"
 

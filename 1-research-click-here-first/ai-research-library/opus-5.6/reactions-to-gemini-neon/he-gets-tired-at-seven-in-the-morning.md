@@ -1,6 +1,6 @@
 # The bed's there and it's locked and he's just gotten off work
 
-**Emotional energy:** It's ten to seven and there's flour in your eyebrows and the sun's in your eyes and you're so tired that the pavement's tilting and there's a man putting a chain on the door that you'd have slept behind.
+**Emotional energy:** It's ten to seven and there's flour in your eyebrows and the sun's in your eyes and you're so tired that the sidewalk's tilting and there's a man putting a chain on the door that you'd have slept behind.
 
 *This one goes along with [Is the Bed Available When I'm Tired](../../Gemini%20Neon/Reflections/564%20Is%20the%20Bed%20Available%20When%20Im%20Tired%20-%20Why%20Night-Shift%20Workers%20and%20Unhoused%20Neighbors%20Are%20Punished%20for%20Sleeping%20Outside%20Standard%20Hours.md) which looks at what happens to somebody who's got a job and no home and works while everybody's asleep.*
 

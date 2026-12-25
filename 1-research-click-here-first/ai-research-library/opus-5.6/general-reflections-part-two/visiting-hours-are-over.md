@@ -2,7 +2,7 @@
 
 **Emotional energy:** Your daughter's got her coat on and she's bending down to kiss you and you're telling her to drive carefully and you've already begun to be frightened of how long the night's going to be.
 
-Every hospital has got a rule about it and most of them have loosened it a good deal over the years although there's still an hour at which the corridor empties. You can hear the lift going down over and over and then it's quiet and there's somebody coughing two doors along. My claim is that this is the time when most of the suffering gets done and that hardly any of it's got to do with what's written on the chart. A person who's ill needs to be known as much as he needs to be treated. The building was only ever designed for the second one.
+Every hospital has got a rule about it and most of them have loosened it a good deal over the years although there's still an hour at which the corridor empties. You can hear the lift going down over and over and then it's quiet and there's somebody coughing two doors along. My claim is that this is the time when most of the suffering gets done and that hardly any of it's got to do with what's written on the chart. A person who's sick needs to be known as much as he needs to be treated. The building was only ever designed for the second one.
 
 ## What goes home with her:
 
@@ -12,13 +12,13 @@ She'd moved the water to the side that he can reach. She told the young doctor t
 
 At eight o'clock all of that puts its coat on and goes down in the lift.
 
-What's left is a very good nurse with eleven other people. She'll do everything that she's supposed to do but she doesn't know about the yogurt and so she'll write *ate little.* She's got a scale for pain that goes from nought to ten and he'll say three because he's the sort of man who says three. If he goes quiet then he's *settled.*
+What's left is a very good nurse with eleven other people. She'll do everything that she's supposed to do but she doesn't know about the yogurt and so she'll write *ate little.* She's got a scale for pain that goes from zero to ten and he'll say three because he's the sort of man who says three. If he goes quiet then he's *settled.*
 
 So I'd say that a visitor isn't company in the way that a television is because she's a piece of equipment. She translates him.
 
 ## Who's got nobody to send home:
 
-If you walk down the corridor at half past seven then you'll see chairs round the beds. Count the beds that haven't got one.
+If you walk down the corridor at half past seven then you'll see chairs around the beds. Count the beds that haven't got one.
 
 There'll be a woman in there who's told the nurse that her family's very busy and she's got her handbag on the bed where a person might sit. When the bell goes she looks a bit relieved because for the next twelve hours she's no different from anybody else.
 
@@ -30,9 +30,9 @@ When she's well enough to go somebody will ask who's picking her up and she'll s
 
 ## Two sorts of care:
 
-I don't believe that anybody's to blame for having built it like this. When you've got something wrong with your heart then you want the person who knows about hearts and you don't much mind whether he knows about you. Everything in the place has been arranged round that and it's marvelous and I wouldn't undo it.
+I don't believe that anybody's to blame for having built it like this. When you've got something wrong with your heart then you want the person who knows about hearts and you don't much mind whether he knows about you. Everything in the place has been arranged around that and it's marvelous and I wouldn't undo it.
 
-It's only that being ill has always had another half. Until fairly recently you'd have done it at home with somebody's hand on your forehead. She couldn't have done anything about your heart but she'd have known who you *were* and you'd have died or got better in a room where the curtains were yours.
+It's only that being sick has always had another half. Until fairly recently you'd have done it at home with somebody's hand on your forehead. She couldn't have done anything about your heart but she'd have known who you *were* and you'd have died or got better in a room where the curtains were yours.
 
 Then it was moved to where the machines are and that was right. The hand was supposed to go along as well but somebody measured the corridors and there wasn't a place to put it and so it was given an hour in the afternoon.
 
@@ -54,7 +54,7 @@ I'd ask for one more thing which is that somebody should be paid to sit with who
 - If you can spare an evening a week then a hospital or a hospice near you probably trains people to do exactly that. It's sitting down for the most part.
 - If you're the one who does the floors then I hope that somebody's told you what you are.
 
-She'll ring him when she gets in to say that she's home and he'll have been waiting for it with the phone on his chest. Neither of them will have very much to say and it'll take about ten minutes.
+She'll call him when she gets in to say that she's home and he'll have been waiting for it with the phone on his chest. Neither of them will have very much to say and it'll take about ten minutes.
 
 ## Where the facts are from:
 

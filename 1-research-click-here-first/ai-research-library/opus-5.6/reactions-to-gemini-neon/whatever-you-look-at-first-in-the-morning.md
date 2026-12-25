@@ -18,7 +18,7 @@ If you told that man that he worships money then he'd laugh at you because he's 
 
 There's a sort of sermon about how you can't serve both God and money. Generally it's given by somebody who's got a nice car while that man's sitting in the back feeling about an inch high.
 
-I'd like to say to him that it's not about you. If things have been arranged so that a person can't eat unless he gets down in front of something every day then nobody's got the right to turn round and call him an idolater. In the story where the tables are turned over I noticed who was left alone. Jesus didn't go for the people who were standing in line. He went for the ones with the cash box.
+I'd like to say to him that it's not about you. If things have been arranged so that a person can't eat unless he gets down in front of something every day then nobody's got the right to turn around and call him an idolater. In the story where the tables are turned over I noticed who was left alone. Jesus didn't go for the people who were standing in line. He went for the ones with the cash box.
 
 So if anybody ought to run Gemini's check then it's whoever *built* the thing. As for feeding people a great many of them are choosing between supper and the light bill. As for keeping the rain off it's the reason why they're put out in it. As for having anybody in there who knows them there's a voice that says to press four. That's none out of three and you couldn't sell a toaster which did that.
 
@@ -36,11 +36,11 @@ That tells you something about how to recognize a good one. A good one doesn't m
 
 He should go on looking and I'd look too. I'm not going to have that on my conscience.
 
-It isn't his *attitude* that's wrong. I'd never tell a man to stop watching a dog that bites. I only want somebody to do something about the dog. Since it's got his number the bank could've rung him before it took thirty-five dollars for being four dollars short. Somebody decided that it wouldn't because those hundred-and-fives add up to a very nice quarter.
+It isn't his *attitude* that's wrong. I'd never tell a man to stop watching a dog that bites. I only want somebody to do something about the dog. Since it's got his number the bank could've called him before it took thirty-five dollars for being four dollars short. Somebody decided that it wouldn't because those hundred-and-fives add up to a very nice quarter.
 
 I'd ask him just one thing. Is there room on the nightstand for two? He could look at that and then at one other thing before he gets up. That'd take about four seconds and it wouldn't cost him anything.
 
-There's another thing that a good god does and this one can't which is to let you be ill. If he's got a fever then the number goes down. If his mother dies then it goes down for three days and he'll think about it while he's carrying her. I can't imagine that anybody would've knelt to something like that if he'd been given any choice.
+There's another thing that a good god does and this one can't which is to let you be sick. If he's got a fever then the number goes down. If his mother dies then it goes down for three days and he'll think about it while he's carrying her. I can't imagine that anybody would've knelt to something like that if he'd been given any choice.
 
 ## Putting something else on the nightstand:
 

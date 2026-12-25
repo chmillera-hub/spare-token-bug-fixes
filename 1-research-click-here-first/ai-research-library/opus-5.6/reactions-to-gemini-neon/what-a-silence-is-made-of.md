@@ -18,7 +18,7 @@ He looks up and sees thirty faces with nothing on them. *No objections* he write
 
 ## What it cost:
 
-You've got to get hold of something that's on its way up and turn it round and push it back down past your own heart and keep your face still while you're doing it. Then you've got to nod with your *own neck.* I think that this is what does the harm because if somebody had held her down then she could have said afterward that it was done to her. As it is she was made to do it herself.
+You've got to get hold of something that's on its way up and turn it around and push it back down past your own heart and keep your face still while you're doing it. Then you've got to nod with your *own neck.* I think that this is what does the harm because if somebody had held her down then she could have said afterward that it was done to her. As it is she was made to do it herself.
 
 So she'll take that home and it'll be there when she's cutting up an onion. *Why didn't I say something?* She'll be angrier with herself than she is with him. He's asleep and he thinks that it went rather well.
 

@@ -22,7 +22,7 @@ Everybody who's ever lived was fed by a *crowd.* The man in the comments was too
 
 I'm not trying to hand him a bill because I'd like to tear one up.
 
-Nobody ever sent it and if you asked your aunt what you owe her for the rabbit then she'd think that you were ill. It's the largest thing which anybody's ever going to give you and it was so *free* that no one even mentioned it. So you can't tell me that people won't do anything unless they're paid because it's how you got here.
+Nobody ever sent it and if you asked your aunt what you owe her for the rabbit then she'd think that you were sick. It's the largest thing which anybody's ever going to give you and it was so *free* that no one even mentioned it. So you can't tell me that people won't do anything unless they're paid because it's how you got here.
 
 Then there's some day when it stops and he turns eighteen and there's a cake. The next morning everybody starts to speak to him differently. What have you got? What do you bring to the table? He'd been *at* the table for eighteen years and nobody had ever asked him that.
 
@@ -51,9 +51,9 @@ So he isn't the reason why she's got nothing left over because she's doing the w
 - If there's a mother on your street who's by herself then you could be the uncle and you needn't be any good at it. Leave a bag on the doorknob if you've got some to spare with a note that says "I made too much and there's no need to knock." If she knows you then offer to have them at the park from two until four so that she can lie down.
 - If you're the one on the curb then you've got nothing to be ashamed of in being hungry. You've been hungry every day since you were born and it was always all right with somebody. Go to the nearest place that's giving out supper and you could ask whether they'd like a hand with the chairs. It isn't to pay for it because it's only that it's awfully lonely when nobody needs you.
 - When somebody turns eighteen then give him the cake and leave the plate where it was.
-- If you know somebody who carried you then ring her up. She might be ninety. Don't thank her for all of it because there isn't any way of doing that. Ask what she used to sing.
+- If you know somebody who carried you then call her up. She might be ninety. Don't thank her for all of it because there isn't any way of doing that. Ask what she used to sing.
 
-If you do ring then hum a bit of it first because it may be that you've got the tune and she's got the words.
+If you do call then hum a bit of it first because it may be that you've got the tune and she's got the words.
 
 ## Where the facts are from:
 

@@ -1,6 +1,6 @@
 # Who gets the good voice?
 
-**Emotional energy:** Hearing your husband laugh on the telephone with somebody from work and standing in the hall with the laundry because you hadn't heard that one in about a year.
+**Emotional energy:** Hearing your husband laugh on the phone with somebody from work and standing in the hall with the laundry because you hadn't heard that one in about a year.
 
 ## The two voices:
 

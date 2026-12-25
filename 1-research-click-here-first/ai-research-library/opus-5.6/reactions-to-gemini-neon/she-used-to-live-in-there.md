@@ -4,7 +4,7 @@
 
 *This one goes along with [The Body as a Permanent Audition](../../Gemini%20Neon/Reflections/1020-1500/1025%20The%20Body%20as%20a%20Permanent%20Audition%20-%20How%20Modern%20Visual%20Culture%20Turns%20Ordinary%20Human%20Skin%20Into%20a%20Performance%20Review%20Instead%20of%20a%20Home.md) which says that people have been moved out of their own skin and that now they stand outside of it and give it marks.*
 
-There was a time when she didn't know that she had a look. She was three and she was running down a hill in a bathing suit and what she had was *speed.* If you'd asked her about her legs then she'd have told you what they could do. I'd like to find out when she moved out and who's got the place now. I've got three points and there's a difference between being in your arms and looking at your arms and somebody taught her to do the second one. There's a lot of money in keeping her out on the pavement and I think there's a way back in and it doesn't go past a mirror.
+There was a time when she didn't know that she had a look. She was three and she was running down a hill in a bathing suit and what she had was *speed.* If you'd asked her about her legs then she'd have told you what they could do. I'd like to find out when she moved out and who's got the place now. I've got three points and there's a difference between being in your arms and looking at your arms and somebody taught her to do the second one. There's a lot of money in keeping her out on the sidewalk and I think there's a way back in and it doesn't go past a mirror.
 
 ## Being in and looking at:
 
@@ -26,7 +26,7 @@ It's not only women who it happens to and there's a boy who won't take his shirt
 
 ## The way in:
 
-People will tell her to love how she looks. "You're beautiful just as you are!" I know that it's kindly meant. It's only that it's somebody standing out on the pavement with her and talking about the front of the house. She might be beautiful and she might not and I'd like for it to be about the ninth most interesting thing about her.
+People will tell her to love how she looks. "You're beautiful just as you are!" I know that it's kindly meant. It's only that it's somebody standing out on the sidewalk with her and talking about the front of the house. She might be beautiful and she might not and I'd like for it to be about the ninth most interesting thing about her.
 
 I think that you get back in by *feeling* something. What's warm? When you put your feet in a bath then you're in there again for a second. When a dog leans his whole weight on you then nobody's across the street. It's singing in a car or digging or having your hair brushed by somebody who isn't in a hurry. It's when you laugh so much that you make an ugly noise. You've never once in your life thought about your chin during that.
 

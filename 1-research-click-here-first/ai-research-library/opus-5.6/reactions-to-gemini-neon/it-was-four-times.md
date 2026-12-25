@@ -30,7 +30,7 @@ It gets done with bigger things as well. A woman'll stand up and say "they're *k
 
 Here's the thing that I can't get over. She's told him something a million times and what was it?
 
-It's gone and he could tell you how many minutes there are in two years and he couldn't tell you that and it might've been the towels and it's hardly ever about towels. It could've been "would you ring me if you're going to be late? I get frightened. My dad." There it was. It'd been said four times in a perfectly quiet voice and it went by him each time and now she's shouting and he's looking at the *number.*
+It's gone and he could tell you how many minutes there are in two years and he couldn't tell you that and it might've been the towels and it's hardly ever about towels. It could've been "would you call me if you're going to be late? I get frightened. My dad." There it was. It'd been said four times in a perfectly quiet voice and it went by him each time and now she's shouting and he's looking at the *number.*
 
 *Exaggeration does make arguments worse though. "You always" and "you never" put people on the defensive. If someone accuses me of something that I didn't do a million times then it's fair to push back. Accuracy matters in a relationship.*
 

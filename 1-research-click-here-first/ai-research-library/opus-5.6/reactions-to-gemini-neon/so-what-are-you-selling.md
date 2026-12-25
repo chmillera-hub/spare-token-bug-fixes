@@ -12,7 +12,7 @@ People will say that everyone's gotten so cynical and I don't think that's what 
 
 There's a whole trade in it. There are courses where a person pays three hundred dollars to learn how to *build rapport.* You ask about the kids. You say the person's name a lot. You find out what she's afraid of and then you turn out to have just the thing for it in the car. Every bit of that is something that friends do for nothing. Somebody took it out of friendship and put it in a sales manual and now when a real friend does it she can't tell the difference.
 
-I'd say that it's a kind of a poisoning of a well and the fellow with the vitamins made about sixty dollars from it. What it cost was that the next forty people who ask her how she is will be asking it of somebody with her hand on her purse. Nobody sent him a bill for that. And he wasn't rich either since he'd been told by somebody above him that his friends were a *market* and the one who owns the company has never had to ring up his own cousin.
+I'd say that it's a kind of a poisoning of a well and the fellow with the vitamins made about sixty dollars from it. What it cost was that the next forty people who ask her how she is will be asking it of somebody with her hand on her purse. Nobody sent him a bill for that. And he wasn't rich either since he'd been told by somebody above him that his friends were a *market* and the one who owns the company has never had to call up his own cousin.
 
 ## What it feels like when there's no bill:
 

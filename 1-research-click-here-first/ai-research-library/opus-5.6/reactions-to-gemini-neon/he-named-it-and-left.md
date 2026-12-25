@@ -18,7 +18,7 @@ So the word was the beginning of something and it was like being handed the end 
 
 Now take that same word and throw it at somebody from the doorway. What's it do? It *stops* things. You were in the middle of a sentence. What you'd been saying was about a kitchen and your father's coat on a hook and all at once it's about you and what's the matter with you. There's no answer to it and if you say "that isn't it" then that's just what somebody with that would say.
 
-I'd guess at why a person does it and he heard you. Something in what you said went in and it began to open and he felt a draft and if you're lonely then he might be. If it's possible to go for a year with nobody ringing you up then it's possible for *him.* That's a dreadful thing to have to feel on a Wednesday. But if it's a *condition* then it's yours and he hasn't got it and he can put the lid on and press down until it clicks and he'll even feel that he's done you a good turn.
+I'd guess at why a person does it and he heard you. Something in what you said went in and it began to open and he felt a draft and if you're lonely then he might be. If it's possible to go for a year with nobody calling you up then it's possible for *him.* That's a dreadful thing to have to feel on a Wednesday. But if it's a *condition* then it's yours and he hasn't got it and he can put the lid on and press down until it clicks and he'll even feel that he's done you a good turn.
 
 It's only one possibility and I can't see into him and he may've truly thought that he was helping and he'd read a book once where somebody said the right word and the other one wept and was well. They left out the hour and three quarters.
 

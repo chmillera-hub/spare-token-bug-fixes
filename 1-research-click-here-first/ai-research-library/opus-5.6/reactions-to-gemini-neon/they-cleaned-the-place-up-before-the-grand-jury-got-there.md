@@ -22,7 +22,7 @@ I think that I know why and it's that she'd put in the *small* things. She didn'
 
 You can mop a floor and you can't mop that. Nobody makes up the butter.
 
-There were women in there who weren't ill at all because they were *foreign.* A doctor would ask one of them something and she'd answer in German and he'd write that she was talking nonsense and that was her whole life settled. Nobody in the room could say "she's telling you about her husband."
+There were women in there who weren't sick at all because they were *foreign.* A doctor would ask one of them something and she'd answer in German and he'd write that she was talking nonsense and that was her whole life settled. Nobody in the room could say "she's telling you about her husband."
 
 After the inquiry some people were sent for who could *translate.* I believe that this may be the best thing that ever resulted from it and I'd put it above the money. Some woman had been saying the same thing for two years and one morning somebody sat down across from her and said it back.
 
@@ -36,7 +36,7 @@ There were sixteen hundred women over there and a good many of them had been tel
 
 So if you ask me what a library could do then I'd say that it depends on who's in it. The number of words doesn't come into it much. I'd want to know whether there's anybody in there who hasn't got a lawyer on the way.
 
-It's still going on as well. If that woman's daughter had rung the state this morning then somebody would've made an appointment and there'd have been a new tablecloth by the time that he got there. So whoever's got the job of listening needs to ask himself what he'd accept as proof before he drives over and whether a person in a bed could ever possibly have it.
+It's still going on as well. If that woman's daughter had called the state this morning then somebody would've made an appointment and there'd have been a new tablecloth by the time that he got there. So whoever's got the job of listening needs to ask himself what he'd accept as proof before he drives over and whether a person in a bed could ever possibly have it.
 
 I'd ask the same about who gets quoted. When a place is written about there's generally a visitor who was shocked and an official who was sorry while the person who lives in it is described. You'll read that she was *found.* She'd known where she was.
 
@@ -51,7 +51,7 @@ If a woman keeps on saying that they took her glasses though then I'd go and loo
 - If there's a place that you need to tell about then begin writing it down tonight and put in the small things. Write what time it was and what was on the tray and what somebody said in just the words that he used. You needn't write that it was terrible.
 - Do it before they know that you're looking because they'll mop. Keep it somewhere that isn't in the building.
 - If you visit somebody in a home or a hospital then go at a different hour from the one that you said and go twice.
-- If you've got a way out yourself then ask the next person on your way to the door what her name is and whom she'd like you to ring. That's one telephone number and you could keep it in your shoe.
+- If you've got a way out yourself then ask the next person on your way to the door what her name is and whom she'd like you to call. That's one phone number and you could keep it in your shoe.
 - If you're the one with the clipboard then ask for a person who speaks her language before you write down that she isn't making sense.
 
 She'd say it to you slowly because she's been waiting for two years for somebody to get it down right.

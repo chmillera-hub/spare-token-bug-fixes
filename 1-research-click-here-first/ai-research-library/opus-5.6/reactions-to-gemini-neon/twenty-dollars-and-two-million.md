@@ -6,7 +6,7 @@
 
 If you wanted to know how many laws there are against stealing then you'd get told that there's just the one and it's carved in the front of the building and it goes for everybody. So I'd like to follow two people through it on the same Tuesday because I think that you learn more from their *afternoons* than you do from the marble.
 
-The one's got a loaf and some milk and a thing of lunch meat in his coat. It's about twenty dollars. The other's in a conference room on the ninth floor and she's found out that if the clocks round down by seven minutes at each end then it's worth two million a year to them across three thousand people. She hasn't touched anybody. It's a checkbox.
+The one's got a loaf and some milk and a thing of lunch meat in his coat. It's about twenty dollars. The other's in a conference room on the ninth floor and she's found out that if the clocks around down by seven minutes at each end then it's worth two million a year to them across three thousand people. She hasn't touched anybody. It's a checkbox.
 
 They've each taken something that wasn't theirs from somebody who hadn't said that they could. I can't find any other difference that'd matter to a kid. His was from a company that'll never notice and hers was from a woman named Rosa who was wondering why it never seems to add up.
 
@@ -40,7 +40,7 @@ If you get paid by the hour then I'd write down when you really started and stop
 
 If you're in the store and you see somebody slide something into his coat and it's *food* then it's all right if you've suddenly gotten very interested in the soup. If you can spare it then you could catch up to him by the door and say "hey you dropped this" and put a twenty in his hand. I've read about people who've had that done to them and they can tell you to this day what the weather was.
 
-And if you've got a badge then you know which one you could do. There's a call and it's for some lunch meat. I've read about a few who got there and looked at the man and looked at what he'd got and took out their own wallets. It didn't get written up as anything. She rang it through and put it in a bag for him. "Do you need a receipt?" she'd said.
+And if you've got a badge then you know which one you could do. There's a call and it's for some lunch meat. I've read about a few who got there and looked at the man and looked at what he'd got and took out their own wallets. It didn't get written up as anything. She called it through and put it in a bag for him. "Do you need a receipt?" she'd said.
 
 ## Where the facts are from:
 

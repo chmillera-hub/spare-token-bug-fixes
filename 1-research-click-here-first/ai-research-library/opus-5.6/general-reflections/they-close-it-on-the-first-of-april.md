@@ -16,7 +16,7 @@ There's a thing about freezing that hardly anybody knows and it's that it doesn'
 
 Some places don't even go by the calendar and it's worse. They'll go by the *thermometer.* If it's going to be thirty-two or under then they'll open and if it's thirty-three then they don't. So at three in the afternoon there are ninety people trying to find out what the man on the television thinks. They'll be asking strangers with phones. I've tried to picture sitting under a bridge and *hoping* that it gets colder. It'd have to drop by one degree. Somebody wrote that number down and he was indoors.
 
-And I'd point out that heat doesn't count at all. It was a hundred and fifteen in Phoenix for most of a summer and hundreds of people died of it and a great many of those were living outside and some of them had burns from lying down on the pavement. There isn't any gym for July.
+And I'd point out that heat doesn't count at all. It was a hundred and fifteen in Phoenix for most of a summer and hundreds of people died of it and a great many of those were living outside and some of them had burns from lying down on the sidewalk. There isn't any gym for July.
 
 ## What it costs to stay open:
 

@@ -4,7 +4,7 @@
 
 ## The bulb:
 
-She's changed that bulb about forty times. She's got the kind now that's supposed to go for years and she changes it anyhow every Mother's Day because she couldn't stand it if it went out some night while she was asleep. She's had the same telephone number since he left and the phone company told her that she could save eleven dollars a month if she'd switch and she said no thank you and couldn't say why to the young man. She hasn't moved. It's too big for her and the roof's going. *If I moved then he wouldn't know where to go* she'd say if you were somebody who she could say it to.
+She's changed that bulb about forty times. She's got the kind now that's supposed to go for years and she changes it anyhow every Mother's Day because she couldn't stand it if it went out some night while she was asleep. She's had the same phone number since he left and the phone company told her that she could save eleven dollars a month if she'd switch and she said no thank you and couldn't say why to the young man. She hasn't moved. It's too big for her and the roof's going. *If I moved then he wouldn't know where to go* she'd say if you were somebody who she could say it to.
 
 He was nineteen. He went out to get some cigarettes in the fall of 1994 and I'm not saying that to be funny because sometimes that's really how it is. They found the car. She's seventy-six now and there isn't a night in all of that time when she's gone up to bed without looking out at the end of the walk.
 

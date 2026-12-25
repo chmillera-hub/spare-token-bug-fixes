@@ -8,7 +8,7 @@ There's an old fellow who does that and his kids are grown and nobody's due. At 
 
 ## It's addressed to nobody:
 
-Most of what anybody does for another person's got a name on it. You make a sandwich for *him.* You ring *her.* It's lovely and it depends on somebody having thought of you. If you're not on anyone's list then you could go a whole year without being the person that something was for.
+Most of what anybody does for another person's got a name on it. You make a sandwich for *him.* You call *her.* It's lovely and it depends on somebody having thought of you. If you're not on anyone's list then you could go a whole year without being the person that something was for.
 
 A light over a door hasn't got a name on it and that's the beauty of it and it's for whoever. He doesn't know if you're a nice man or if you've paid your taxes. He'd not thought about you at all and he'd thought about the *dark* and that there might be somebody in it. So you can walk along underneath of it with everything that's wrong with you and it's yours just as much as it's anyone's.
 

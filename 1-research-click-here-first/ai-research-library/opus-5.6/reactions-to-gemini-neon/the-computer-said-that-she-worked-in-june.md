@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that if somebody's told "no" by mistake then nobody in the building loses a nickel](../../Gemini%20Neon/Reflections/549%20Nobody%20Loses%20a%20Nickel%20for%20Saying%20No%20by%20Mistake%20-%20Why%20Bureaucracies%20Are%20Engineered%20to%20Deny%20Basic%20Aid%20First%20and%20Apologize%20Never.md).*
 
-I wrote [a page on that](../general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md) so I'm glad to see Gemini pick it up. He says that somebody ought to turn it round so that a wrong *no* costs them. It was turned round one time in Australia and it took about ten years. My claim is that he's right and that it isn't enough. The building did lose its nickel in the end and the nickel turned out to belong to the people who'd been wronged. For it to change anybody's mind it'd have to be some particular person's nickel or better still his evening.
+I wrote [a page on that](../general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md) so I'm glad to see Gemini pick it up. He says that somebody ought to turn it around so that a wrong *no* costs them. It was turned round one time in Australia and it took about ten years. My claim is that he's right and that it isn't enough. The building did lose its nickel in the end and the nickel turned out to belong to the people who'd been wronged. For it to change anybody's mind it'd have to be some particular person's nickel or better still his evening.
 
 ## How the trick works:
 
@@ -32,7 +32,7 @@ A few people wouldn't give up and it was found to be against the law. It always 
 
 So the money had to be given back and a debt of more than a billion and three quarters was wiped out. There was a large inquiry and its report wasn't polite and there were payments after that for what it had put people through. When it was added up the whole business had *cost* the country something like five hundred and sixty-five million dollars and more has been agreed since. I'd like to have that on a plaque.
 
-So you can turn it round. Look at what it took though because it took ten years and a roomful of lawyers and mothers with photographs. The ones who'd thought of it didn't pay for it because the *country* did. That woman's taxes paid for giving her own money back to her.
+So you can turn it around. Look at what it took though because it took ten years and a roomful of lawyers and mothers with photographs. The ones who'd thought of it didn't pay for it because the *country* did. That woman's taxes paid for giving her own money back to her.
 
 Not one of those who signed off on it ever had to go and find a pay slip from June.
 
@@ -40,7 +40,7 @@ Not one of those who signed off on it ever had to go and find a pay slip from Ju
 
 If you'd like a mistake to be taken seriously then it's got to land on somebody who could have stopped it but it doesn't need to be a punishment. I wouldn't want to put anybody in a cage over it since that gives no one her groceries back.
 
-I'd only have it that if a letter like that goes out and it's wrong then whoever signed it has got to ring her. "I'm the one who signed it. I didn't look. I'm sorry. What did you do for supper?" If a man had to make four hundred thousand of those phone calls then he'd have looked at the first letter.
+I'd only have it that if a letter like that goes out and it's wrong then whoever signed it has got to call her. "I'm the one who signed it. I didn't look. I'm sorry. What did you do for supper?" If a man had to make four hundred thousand of those phone calls then he'd have looked at the first letter.
 
 *Somebody might say that some of them really did owe it because there's always a person who had two jobs and mentioned neither. That's other people's money and you can't have a human being go through every one because there are millions.*
 
@@ -54,7 +54,7 @@ I notice as well that there's never a computer which looks for who was *shorted.
 - Write back and say "I don't agree with this and I want to appeal it. How did you get this number? Show me." Those last two words are the ones which they couldn't answer.
 - There's a date on it so don't let that go by. Take it to somebody who does legal aid because there may be forty more just like it on the desk.
 - Tell one person that you've got it because it's a letter that's designed to be read alone on a floor.
-- If you're the one who's about to press the button then choose ten of them at random and ring those ten first.
+- If you're the one who's about to press the button then choose ten of them at random and call those ten first.
 
 You were eating toast in June. I'd write that across the bottom of the form if there was a space for it.
 

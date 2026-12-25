@@ -40,13 +40,13 @@ So if you'd like people to be able to say no without anybody being arrested then
 
 I haven't got anything clever to say about that because I'd want her out of there and I'd want anybody who could hear it to run over.
 
-I'd want ten porch lights to go on. I'd want somebody's grandmother to be standing in the yard in her robe telling him to go home. There ought to be a room with a lock on it across town and a ride there which doesn't cost anything. If she wants to ring the police then she should ring them. I'd only like for her to have six other people to ring *first* because a lot of the time she's frightened of what happens next.
+I'd want ten porch lights to go on. I'd want somebody's grandmother to be standing in the yard in her robe telling him to go home. There ought to be a room with a lock on it across town and a ride there which doesn't cost anything. If she wants to call the police then she should call them. I'd only like for her to have six other people to call *first* because a lot of the time she's frightened of what happens next.
 
 If there's a boot in the door then get safe in any way that you can. The words can be sorted out later.
 
 ## Finishing yours:
 
-- If there's something that you've been asking somebody to stop then try finishing it out loud with your own feet. "If you go on shouting then I'm going to hang up and I'll ring you tomorrow." Say it once in an ordinary voice and then do it. It's the doing that's heard.
+- If there's something that you've been asking somebody to stop then try finishing it out loud with your own feet. "If you go on shouting then I'm going to hang up and I'll call you tomorrow." Say it once in an ordinary voice and then do it. It's the doing that's heard.
 - If somebody says that to *you* then let her go and don't follow her with a reason. "All right" is a whole sentence and it may be the best thing that you say all night.
 - If you find that you can't finish it because there's nowhere for you to go then that isn't your fault. "I need somewhere that I could go if I had to" is worth saying to one person this week and you may never use it and you'd still stand differently.
 - If you've got a spare room or a couch and you'd be glad to then tell somebody that it's there before she needs it.

@@ -10,7 +10,7 @@ Good. I hope that you sleep until ten. Before I say one other thing about Gemini
 
 She doesn't owe anybody anything tonight. I'd like that to be in the largest letters on here.
 
-She needn't say why and she doesn't have to be ill enough and if she says that she can't then she can't. She may have been on her feet since five. Somebody might have hurt her a long time ago and there's a certain sort of phone call which she doesn't take any more and she may only want to watch her program. It's hers because she's got one back and one head and she's the one who's got to sleep in them.
+She needn't say why and she doesn't have to be sick enough and if she says that she can't then she can't. She may have been on her feet since five. Somebody might have hurt her a long time ago and there's a certain sort of phone call which she doesn't take any more and she may only want to watch her program. It's hers because she's got one back and one head and she's the one who's got to sleep in them.
 
 If anybody's ever told you that you were being cold because you turned the phone over then I'd say that he was wrong and I'd say it to his face. I don't want anything on this page to be used against her. If somebody tries it then you can tell him that I said so.
 
@@ -40,16 +40,16 @@ The girl who answers the phones for them *is* a person. She was given the senten
 
 I hear her and that's a true one and I'd never put her in with the gas company.
 
-She's got four and there are three hundred and she didn't do that. I only wish that she could put the rest of it on there. *I've got four people and I need thirty and this is the office that won't pay for them. Here's the number.* Then whoever's reading it would know that it isn't about him and he'd know that somebody wanted to see him. He might even ring the number for her while he waits.
+She's got four and there are three hundred and she didn't do that. I only wish that she could put the rest of it on there. *I've got four people and I need thirty and this is the office that won't pay for them. Here's the number.* Then whoever's reading it would know that it isn't about him and he'd know that somebody wanted to see him. He might even call the number for her while he waits.
 
 That's another way of telling them apart. If it's a true shortage then the person who's short will generally be glad to tell you who caused it. A building won't because there's usually a shareholder at the end of that sentence.
 
 ## Turning it over:
 
 - If you're worn out tonight then turn it over. You needn't finish this page since it'll be here.
-- If a friend tells you that she can't then "all right and I love you and go to sleep" is the best thing that you could write back. After that find somebody else who's up. If you've only got the one then that isn't her fault and it isn't yours either because there ought to be more people round the two of you.
+- If a friend tells you that she can't then "all right and I love you and go to sleep" is the best thing that you could write back. After that find somebody else who's up. If you've only got the one then that isn't her fault and it isn't yours either because there ought to be more people around the two of you.
 - If a *company* tells you about its boundaries then you could say it back plainly. "I'm not asking how anybody feels and I need to know who can turn it on. What's your supervisor's name?" You can be kind to the girl while you do it. "I know that it isn't you" takes a second.
-- A lot of states don't allow somebody's heat to be shut off in the winter or when a person in the house is ill. Ask about that by name and ring 211.
+- A lot of states don't allow somebody's heat to be shut off in the winter or when a person in the house is sick. Ask about that by name and call 211.
 - If you've got nobody tonight then 988 answers calls and texts at any hour in the United States. You could read about how they do things on their website beforehand so that you know what to expect.
 
 While she was asleep it lit up again at about two. "Got you" it said. "I'm with somebody tonight so go back to sleep." She never saw it until ten and that's just how it ought to work.

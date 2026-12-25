@@ -32,7 +32,7 @@ Some clever people went and watched them for years and they'd take one out for a
 
 There is something in it for her because she gets to live in a place where that happens.
 
-It isn't a small thing because it means that she can miss a night. She can have a bad week and only needs to go and hang there. A whole country of people with more food than has ever been piled up in one place lies awake because each one's a couple of paychecks from the pavement. I don't know how you'd show it on a chart that a bat sleeps better than an accountant.
+It isn't a small thing because it means that she can miss a night. She can have a bad week and only needs to go and hang there. A whole country of people with more food than has ever been piled up in one place lies awake because each one's a couple of paychecks from the sidewalk. I don't know how you'd show it on a chart that a bat sleeps better than an accountant.
 
 *Somebody might say that they only do it for the ones whom they know. There are perhaps a dozen of them so you can't run a country of three hundred million like that. If a stranger flew in then they'd let him drop.*
 
@@ -40,7 +40,7 @@ That's about right because they do it the most for those that they've hung next 
 
 There's something in the objection that I like and it's that this isn't *magic* because they only had to be near enough to smell each other. If you put people two miles apart with a door between them and a sign which says *no soliciting* then nobody's ever going to get a nose on anybody. That's a matter of where the walls went and people decide where walls go.
 
-You don't have to manage three hundred million either because he's got a dozen and she's got a dozen. If they aren't quite the same dozen then I think that it goes all the way round. For whoever's got nobody at all there's got to be something that doesn't depend on being known and a country can do that part if it wants to. It could begin by checking for flat bellies.
+You don't have to manage three hundred million either because he's got a dozen and she's got a dozen. If they aren't quite the same dozen then I think that it goes all the way around. For whoever's got nobody at all there's got to be something that doesn't depend on being known and a country can do that part if it wants to. It could begin by checking for flat bellies.
 
 ## Putting your nose in:
 

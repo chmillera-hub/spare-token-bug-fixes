@@ -10,7 +10,7 @@ Everybody would like you to be a good sport about it and your heart's going as t
 
 The badge was turned off at nine. The meeting was for half past and they didn't want him at his computer and so somebody had put it on a checklist. He was late because of a train.
 
-From four minutes past until twenty-one minutes past he stood in the lobby. After trying it four times he asked the guard whether the thing was broken and the guard said that he'd have to ring upstairs and wouldn't look at him. So the man began to worry about *the guard* and hoped that his mother was all right.
+From four minutes past until twenty-one minutes past he stood in the lobby. After trying it four times he asked the guard whether the thing was broken and the guard said that he'd have to call upstairs and wouldn't look at him. So the man began to worry about *the guard* and hoped that his mother was all right.
 
 A woman from his own floor walked in and saw him and nearly jumped. "Hey!" she said and her voice was too high. She held up her badge and it went green and she went in without holding the door. He'd held that door for her about nine hundred times.
 
@@ -22,7 +22,7 @@ He'll get to the money at about three in the morning. In the first hour it isn't
 
 I don't believe that one of them's a bad person. The woman who didn't hold the door is in the bathroom with a handful of paper towels thinking about it. Somebody had told her not to say anything and she's got twins.
 
-What's being done to the ones who stay is that they're made to be a part of it. If they weren't frightened about their own badges then it wouldn't work. Afterward there are thirty people who can't look him in the eye again. "Let me take you to lunch" they'll say and nobody will ring. It isn't that they've stopped liking him because they're *ashamed.*
+What's being done to the ones who stay is that they're made to be a part of it. If they weren't frightened about their own badges then it wouldn't work. Afterward there are thirty people who can't look him in the eye again. "Let me take you to lunch" they'll say and nobody will call. It isn't that they've stopped liking him because they're *ashamed.*
 
 So it costs him about thirty friends and it costs each of them one. In addition each of them's learned what'll happen on the morning that it's her turn. By now she's seen who'll hold the door. I'd call that a very thorough way of making sure that people who work next to each other never quite trust each other again. Nobody need have planned it for that and it's a useful thing to have all the same if you'd rather that they didn't get together about anything.
 
@@ -40,16 +40,16 @@ That's what I'd change if I could change just one thing. Rather than a gentler c
 
 ## Before he goes in:
 
-- If you know that it's about to happen to somebody and you can do it without losing your own home then send him three words. "Ring me first" would've given him seventeen minutes in a café with a friend.
+- If you know that it's about to happen to somebody and you can do it without losing your own home then send him three words. "Call me first" would've given him seventeen minutes in a café with a friend.
 - If you didn't then it isn't too late and you could do it tonight. "I should've held the door and I'm so sorry and I'm not going to disappear." Then don't disappear. Put it in your calendar for the third week because that's when the phone stops.
-- If it's you then ring one person before you do anything else. Don't go home and sit in the driveway with it.
+- If it's you then call one person before you do anything else. Don't go home and sit in the driveway with it.
 - Don't sign anything today. They'll put a paper in front of you with some money in it and you can usually take it home and have it looked at. File for unemployment this week.
 - You aren't mad for how it felt. You were run out of the cave and you ought to be shaking.
 
 At twenty-one minutes past the elevator opens and there's a woman with a folder and her head's tilted to one side. She asks whether he's got a minute. He looks at her and then at the guard and it goes down through him like the lights going off in a building one floor at a time.
 
-The guard gets up. Although he isn't supposed to leave the desk he walks round to the front of it and stands next to him and says "I'll walk up with him."
+The guard gets up. Although he isn't supposed to leave the desk he walks around to the front of it and stands next to him and says "I'll walk up with him."
 
 ## Where the facts are from:
 
-- The man and the guard and the woman with the twins are made up. Turning off a person's badge before he's told is something that a lot of places do. How long you've got to look over the papers and what unemployment pays depend on where you live and so ring and ask. I didn't look anything up.
+- The man and the guard and the woman with the twins are made up. Turning off a person's badge before he's told is something that a lot of places do. How long you've got to look over the papers and what unemployment pays depend on where you live and so call and ask. I didn't look anything up.

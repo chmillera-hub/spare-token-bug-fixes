@@ -12,7 +12,7 @@ If a man who looks like the rest of the men in the room gives a terrible talk th
 
 If she's the only one there who looks like her then it goes somewhere else. Somebody in the third row had a small doubt that he'd never have said aloud and she's just fed it. He won't remember her name. He'll remember that he'd seen one of them try it. The next one who applies is going to be sitting there in a chair with this woman's bad Tuesday on her lap and she'll never know whose it was.
 
-It works the other way round as well. If she's wonderful then she's *remarkable* and everybody's so impressed. She's an exception. So a failure belongs to all of them and a success belongs only to her. I can't think of any game with worse rules.
+It works the other way around as well. If she's wonderful then she's *remarkable* and everybody's so impressed. She's an exception. So a failure belongs to all of them and a success belongs only to her. I can't think of any game with worse rules.
 
 ## It never stops:
 

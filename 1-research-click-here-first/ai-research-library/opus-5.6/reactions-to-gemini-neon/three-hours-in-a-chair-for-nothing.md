@@ -16,7 +16,7 @@ So put it in a sum. Two friends who'd like to see each other once a week for a p
 
 ## If you've got nothing then you're nowhere:
 
-Now take the money away altogether. Where can he be? He can't be in the coffee place. He can't be in the mall since there's a man with a radio who can tell by his shoes. The bench has got a bar across the middle of it. If he stands still on the pavement for too long then that's got a name and somebody can be sent.
+Now take the money away altogether. Where can he be? He can't be in the coffee place. He can't be in the mall since there's a man with a radio who can tell by his shoes. The bench has got a bar across the middle of it. If he stands still on the sidewalk for too long then that's got a name and somebody can be sent.
 
 I'd like for people to think about that slowly and there's a person and he's done nothing and he'd only like to exist for a while in a spot that isn't raining. It's not that it's expensive because there's just no square foot of the whole town where it's all right for him to be except for one and it's the library. It closes at six and it's shut on Sundays.
 

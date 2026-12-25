@@ -12,7 +12,7 @@ He's Customer 14 at the coffee counter and a headcount at work and a member numb
 
 Now look for one that couldn't. "You've had your hair cut." "Did your dad hear back?" "I saw a hawk and I thought of you." Those have only got one address. If somebody else had been standing there then they'd have made no sense at all.
 
-A person might get through four hundred sentences and find that the total for the second kind is nought. That's what the ache is and it's as real as a stomachache. He isn't ungrateful because he's been standing in a crowded post office all day and there hasn't been a single letter for him.
+A person might get through four hundred sentences and find that the total for the second kind is zero. That's what the ache is and it's as real as a stomachache. He isn't ungrateful because he's been standing in a crowded post office all day and there hasn't been a single letter for him.
 
 ## It isn't about being friendly:
 
@@ -44,7 +44,7 @@ It should be about something that he *did* or something that he's said and not a
 
 With the people whom you live with it's worth doing the count as well. It's surprising how a whole evening can go by on *have you seen my charger* and *what time tomorrow?* Those could be said to a lodger. A daughter of eleven could be asked how the thing with the girl who took her pen turned out. If she'd mentioned it on Tuesday while you were looking for something then she'll stop with her fork in the air.
 
-If you're the one who's had nought today then you might tell somebody the count. "I had about four hundred sentences today and I don't think that any of them was for me" is a good way of saying something that's otherwise very difficult to say. The person whom you've said it to has now got one that couldn't have been from anybody else.
+If you're the one who's had zero today then you might tell somebody the count. "I had about four hundred sentences today and I don't think that any of them was for me" is a good way of saying something that's otherwise very difficult to say. The person whom you've said it to has now got one that couldn't have been from anybody else.
 
 ## Half past seven:
 

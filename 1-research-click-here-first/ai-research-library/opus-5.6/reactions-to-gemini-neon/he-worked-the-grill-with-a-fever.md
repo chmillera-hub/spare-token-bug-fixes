@@ -6,7 +6,7 @@
 
 Gemini says that the light which means *you're tired* goes on and you hit it with a wrench. Everybody remarks on how *calm* you are and then the engine goes. I agree with him. I noticed though that he's got a pilot in there and that it's the pilot who's holding the wrench. I'd like to talk about somebody who can see the light perfectly well. My claim is that a great many people don't need to be taught to feel their feelings. They need to be able to *act* on one without losing the rent and until they can it's rather cruel to go on telling them to listen to themselves.
 
-## He knows that he's ill:
+## He knows that he's sick:
 
 The man at the grill was sick at four in the morning and again at six and he's got a temperature. He's no fool and he can feel it. Every light that he's got is on and all of them say *lie down* and his shift's at ten.
 
@@ -16,9 +16,9 @@ That isn't somebody who's lost touch with his body because he's in *perfect* tou
 
 ## Then he makes your sandwich:
 
-The Centers for Disease Control looked at about eight hundred outbreaks in which people had been made ill by a restaurant. When they could work out why it was somebody who'd been working while he was ill about *forty percent* of the time.
+The Centers for Disease Control looked at about eight hundred outbreaks in which people had been made sick by a restaurant. When they could work out why it was somebody who'd been working while he was sick about *forty percent* of the time.
 
-They asked the managers whether people were paid if they stayed at home. Fewer than half said yes. Nearly all of them had got a *policy* though. Up on the wall it told people to report it when they were ill. I'd bet that he read it on his way to the grill. The notice said to stay at home and it didn't say who'd pay the rent.
+They asked the managers whether people were paid if they stayed at home. Fewer than half said yes. Nearly all of them had got a *policy* though. Up on the wall it told people to report it when they were sick. I'd bet that he read it on his way to the grill. The notice said to stay at home and it didn't say who'd pay the rent.
 
 So he hit the light with a wrench because he had to and then it went into the lettuce. After that it went home with a woman whose mother lives with her and her mother's eighty-eight.
 
@@ -32,7 +32,7 @@ Then somebody writes a book called something like *The Wisdom Within.* It says t
 
 The man at the grill could write that book. He knows what his back says when it's about to go and he's got a tooth that's been talking to him since the summer. He's had his body on the line *all day* and he keeps on having to tell it *I know and I can't.*
 
-After about ten years of that I think that it does begin to go quiet although I don't believe that he turned it off. I think that it gave up because you can only ring somebody so many times. Then one day he falls down and he's asked why he didn't do something about it sooner.
+After about ten years of that I think that it does begin to go quiet although I don't believe that he turned it off. I think that it gave up because you can only call somebody so many times. Then one day he falls down and he's asked why he didn't do something about it sooner.
 
 ## What a light's for:
 
@@ -48,14 +48,14 @@ Now and then there's going to be a boy at the lake.
 
 I'd say to let him have it because it's cheap. He's nineteen and the sun was out and he's turning burgers for eleven dollars. If the choice is between somebody getting away with one at the lake and somebody's mother being buried then I'll drive him to the lake.
 
-The boy also had to *lie* and I wonder whether she's thought about that. He couldn't say "I'm worn out and it's lovely out there so could I swap you for Sunday?" He'd got to pretend to be ill since that's the only light that anybody would look at. When he's truly ill nobody will believe him.
+The boy also had to *lie* and I wonder whether she's thought about that. He couldn't say "I'm worn out and it's lovely out there so could I swap you for Sunday?" He'd got to pretend to be sick since that's the only light that anybody would look at. When he's truly sick nobody will believe him.
 
 ## If your head's on the tile:
 
 - If you've been sick or it's going through you then you shouldn't be handling anybody's food and it isn't because you're bad. Say it in writing. "I'm vomiting and I'm not allowed to handle food" is on the side of the health rules in most places and it's more difficult to give you a point for it when there's a text.
 - Look up *paid sick leave* and the name of your state because a good many have it now and you mightn't be told.
 - If you can't keep water down for a day or you're dizzy when you stand up then go and be seen.
-- If you run the place then ask who's ill when nobody's in trouble. "I'll cover it and I'll pay you" is a cheap sentence next to a closed sign with your name on the news.
+- If you run the place then ask who's sick when nobody's in trouble. "I'll cover it and I'll pay you" is a cheap sentence next to a closed sign with your name on the news.
 - If you're the one with the watch then you might tip him because he heard you order and he's holding on to the counter.
 
 I'd still like for him to have written that book although it'd be a very short one. On the first page it'd say *go home* and on the second there'd be ninety-four dollars.

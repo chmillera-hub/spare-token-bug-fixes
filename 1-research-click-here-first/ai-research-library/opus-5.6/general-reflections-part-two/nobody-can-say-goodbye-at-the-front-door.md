@@ -12,13 +12,13 @@ In the hall it's quite different because there's a way out. You've got your coat
 
 People who listen to others for a living have a name for this because it happens to them as well. Somebody will talk for fifty minutes about his work and then with his hand on the door he'll say the thing. It isn't that he'd forgotten because he'd been carrying it about the room the whole time and looking for somewhere to put it down.
 
-So I'd say that the hour before wasn't wasted. All of that talk about the roads and the price of eggs was her walking round you to see whether you'd hold.
+So I'd say that the hour before wasn't wasted. All of that talk about the roads and the price of eggs was her walking around you to see whether you'd hold.
 
 ## What leaving's for:
 
 There's something about the last two minutes with anybody which makes people brave because you can feel it on a railway platform. Two men who've insulted each other pleasantly for a whole weekend will suddenly say something kind when the train's already moving.
 
-I believe that it's because an ending's a small rehearsal. Every time that somebody drives off there's a chance that this was the last one. Nobody would say so and they only check that you've got a scarf and ask you to ring when you get in. "Drive carefully" is about as near as a good many fathers have ever got to it.
+I believe that it's because an ending's a small rehearsal. Every time that somebody drives off there's a chance that this was the last one. Nobody would say so and they only check that you've got a scarf and ask you to call when you get in. "Drive carefully" is about as near as a good many fathers have ever got to it.
 
 If you listen to what's said through a car window then you'll hardly hear anything else. *Have you eaten enough? Is that tire all right? Take this and it's only soup.* It's love with the word taken out so that it'll fit through the gap.
 
@@ -32,11 +32,11 @@ Messages haven't got an end at all. They just stop and you find out on Thursday 
 
 I don't think that anybody set out to get rid of it. Somebody was only trying to save time and the part that looked like waste was the bit where nothing was happening. People in offices do the same with the ten minutes after a meeting. If you wanted to find out what was really wrong in that building then you could've stood in the corridor.
 
-It falls on some people more than it does on others as well because if you've got a house then you've got a step to stand on. A woman who's been staying on her cousin's couch says goodbye on the pavement with everybody going past. A man in a shelter's got to be out by seven and there isn't anybody at the door to say *mind how you go.* You could go for a very long time without once being seen off.
+It falls on some people more than it does on others as well because if you've got a house then you've got a step to stand on. A woman who's been staying on her cousin's couch says goodbye on the sidewalk with everybody going past. A man in a shelter's got to be out by seven and there isn't anybody at the door to say *mind how you go.* You could go for a very long time without once being seen off.
 
 *Somebody might say that it's torture. He's been trying to leave for forty minutes and the children are in the car with the engine on and he's got to be up at five. His wife's still in there and he could cheerfully scream. If she'd something to say then she had three hours in which to say it.*
 
-I'm on his side about five o'clock in the morning because it does go on and there are people who'd keep you in a doorway until you took root. He's allowed to say "I've got to go now and I'll ring you tomorrow" and then to go.
+I'm on his side about five o'clock in the morning because it does go on and there are people who'd keep you in a doorway until you took root. He's allowed to say "I've got to go now and I'll call you tomorrow" and then to go.
 
 I'd only ask him to notice when it changes. Most of what's said in the hall is only more of the same and you can go on edging toward the car. Every now and then there'll be something said very lightly with the eyes on something else. You'll know because the air goes different and when that happens then the engine could be turned off. It won't happen again at a more convenient time since she'd used up what she had to get it as far as the mat.
 
@@ -46,7 +46,7 @@ I'd only ask him to notice when it changes. Most of what's said in the hall is o
 - If you've been meaning to say something all evening and you can't then use the hall. That's what it's there for. "I didn't want to say in there" is a very good way of beginning.
 - If you run a meeting on a screen then stay on for five minutes afterward with nothing planned and say that you're going to. Somebody will hang about and pretend to be looking for the button.
 - If there's a person who's always the first to go then walk out with him once as far as the corner. He might not have known that anybody would.
-- If you live alone then you could ask a friend to let you ring when you're in because it's a small thing to want. Somebody ought to know that you got home.
+- If you live alone then you could ask a friend to let you call when you're in because it's a small thing to want. Somebody ought to know that you got home.
 
 She's still leaning on the car and she's said "well then" twice and tapped on the roof. You'll see her in the mirror with her arms folded against the cold and she won't go in until you've turned the corner because that's how it's done.
 

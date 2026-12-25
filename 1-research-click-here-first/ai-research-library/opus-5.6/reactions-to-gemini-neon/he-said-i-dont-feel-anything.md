@@ -10,7 +10,7 @@ I'd like to write this one mostly for whoever's been told that. I'll say somethi
 
 If he were sobbing then you'd know what to do. You'd get up. This gets said in the same voice that he'd use to ask if there's any milk and so you might say "yeah I've been a bit blah too."
 
-I'd read it again. *I'm not hiding anything. I'm trying. I know that it's supposed to be there and it isn't.* It's a man who's gone down into his own house at night and he's tried every switch and he's standing there in the dark and he's rung you up. He's not in pain and that's what he's frightened about.
+I'd read it again. *I'm not hiding anything. I'm trying. I know that it's supposed to be there and it isn't.* It's a man who's gone down into his own house at night and he's tried every switch and he's standing there in the dark and he's called you up. He's not in pain and that's what he's frightened about.
 
 There are a good many ways to get there and it might be that something happened which was too big and a breaker went. It could be that it's been a small thing every day for six years and it can be an illness and it can be a pill that he's on or no sleep. Some people go like that when they're worn all the way out and I couldn't tell you which it is and you couldn't either and it's worth finding out and you needn't find out tonight.
 
@@ -18,7 +18,7 @@ And you ought to ask him one thing straight out and I'd do it kindly and I would
 
 ## Why the usual things don't work:
 
-"You've got to let yourself *feel* it." He'd love to. That's like telling somebody whose leg's asleep to go for a run and if he could then he wouldn't have rung you.
+"You've got to let yourself *feel* it." He'd love to. That's like telling somebody whose leg's asleep to go for a run and if he could then he wouldn't have called you.
 
 "Think of everything that you've got to be grateful for." So he'll think of his little girl and nothing happens. Now he's a man who looked at his own daughter and felt nothing. You've given him something to be horrified by and he can't even be horrified.
 
@@ -42,7 +42,7 @@ And I'd get him to a doctor and I'd go along and you'd sit in the waiting room. 
 
 You can't fix him and nobody's asking you to and you're only keeping the stove lit. I'd get the professional *as well.* She's got fifty minutes and he's got the other hundred and sixty-seven hours.
 
-And you mustn't do it by yourself and I mean that. Ring somebody else tonight. "It's Mike. I'll do Monday if you could do Wednesday." If there were four of you then nobody'd go under. It's a rotten thing that it should ever fall on one person. There ought to be a house on every street with a lamp and a stove where you could take somebody like that at any hour and nobody'd ask him to fill in anything.
+And you mustn't do it by yourself and I mean that. Call somebody else tonight. "It's Mike. I'll do Monday if you could do Wednesday." If there were four of you then nobody'd go under. It's a rotten thing that it should ever fall on one person. There ought to be a house on every street with a lamp and a stove where you could take somebody like that at any hour and nobody'd ask him to fill in anything.
 
 ## To the one who said it:
 

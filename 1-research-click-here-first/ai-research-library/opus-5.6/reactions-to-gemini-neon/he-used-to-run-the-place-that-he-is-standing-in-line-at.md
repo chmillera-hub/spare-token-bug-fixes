@@ -38,7 +38,7 @@ That's what I'd like people on boards to know. The things that hurt in that room
 
 I don't need her to feel anything. Six years is a very long time to stand up and I'm sorry about her mother.
 
-I'd only say that I don't want it to be his turn because I don't want it to be anybody's. If the thing goes round and gets him and everyone says *good* then it's still running. All that's happened is that it's taken somebody whom nobody liked and it'll be back. I don't want him in there with a number while she's out here with the scissors. I'd like for the two of them to unplug it.
+I'd only say that I don't want it to be his turn because I don't want it to be anybody's. If the thing goes around and gets him and everyone says *good* then it's still running. All that's happened is that it's taken somebody whom nobody liked and it'll be back. I don't want him in there with a number while she's out here with the scissors. I'd like for the two of them to unplug it.
 
 He might be some use with that. Having been on the *board* he knows where the plug is and which three people decide and what time they have lunch. People who've been on both sides of a counter are the most valuable ones in the building and they're nearly always too ashamed to speak. If somebody said "you'd know how to get them to change it" then he'd have something to do with his good hand.
 
@@ -47,9 +47,9 @@ It'd be better still if nobody had to stand in it at all. A pantry's what you ge
 ## Before it's your number:
 
 - If you've got a say over a place like that then go and stand in the line. Don't tell anyone who you are and bring your own papers and see whether they're good enough. Then you'll know what to do on Friday.
-- If you're doing all right then look at the last thing that you voted for as though it had your name on it. *What happens to me under this if I'm on the ladder?* I'm not trying to frighten you because it's only a great deal cheaper to mend while you've still got two hands.
+- If you're doing all right then look at the last thing that you voted for as though it had your name on it. *What happens to me under this if I'm on the ladder?* I'm not trying to frighten you because it's only a great deal cheaper to fix while you've still got two hands.
 - If you're in the line and somebody in a good coat can't look at anyone then you know what that is because it's his first day. You could tell him where it's best to lean.
-- When a hand stops working or half of a face droops or the words turn out wrong all of a sudden then ring 911 at once. Don't wait to see whether it goes off since the first few hours matter most.
+- When a hand stops working or half of a face droops or the words turn out wrong all of a sudden then call 911 at once. Don't wait to see whether it goes off since the first few hours matter most.
 
 I expect that the woman behind him has looked at the picture by now and at the back of his head. There's a good deal that she could say. Some people in that position have been known to lean forward and say quietly "if you tell her that you can't lift then she'll give you two bags so that they aren't so heavy." He sat on that board for nine years and he never knew that the girl did that.
 

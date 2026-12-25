@@ -22,9 +22,9 @@ If they live nine hundred miles apart because that's where the work was then she
 
 Somebody's always ready to sell the gap back to you and there's a box with the sauce in it and a video with a very clean spoon. There's a course on how to talk to your son. Some of those are quite good. I'd only notice that a thing which was free as long as people had time for each other turns into a product at just about the moment when they haven't.
 
-It's harder on some people than on others as well. When a family's been scattered by a war or a flood or by the price of an apartment then it may be the *cards* that are lost too. Somebody's standing in a strange kitchen trying to remember whether it was cumin. She'd give anything to be able to ring up and ask and the number belongs to a dentist now.
+It's harder on some people than on others as well. When a family's been scattered by a war or a flood or by the price of an apartment then it may be the *cards* that are lost too. Somebody's standing in a strange kitchen trying to remember whether it was cumin. She'd give anything to be able to call up and ask and the number belongs to a dentist now.
 
-So I'd be careful about blaming anybody's grandchildren. You'll hear it said that young people can't cook or can't mend a thing or can't talk to each other. It's put as though they'd dropped something that was handed to them. I'd ask who was in the kitchen. If a person was raised by three jobs and a television then nobody passed him anything to drop.
+So I'd be careful about blaming anybody's grandchildren. You'll hear it said that young people can't cook or can't fix a thing or can't talk to each other. It's put as though they'd dropped something that was handed to them. I'd ask who was in the kitchen. If a person was raised by three jobs and a television then nobody passed him anything to drop.
 
 ## It isn't hers:
 

@@ -34,7 +34,7 @@ It's dull because there isn't anybody to be angry at and nobody ever got elected
 
 He can't be let near anybody that he'd hurt and I'd want that settled the same night and I'd want it for as long as it's so. Somebody'd have to see to it that he's kept apart from people and that he's fed and warm in there and not beaten and that there's somebody trying to find out what went wrong in him. That's *stopping* him and it's a different thing from hurting him even though they get called by the same name.
 
-As for the family I'd ask them and I wouldn't tell them. What I've read is that a good many people who've lost somebody will say that they waited for the sentence to make it stop and that it didn't. They needed to know what happened. They needed for the funeral to be paid for and for somebody to be ringing them in the second year. Nobody'd budgeted for that and it'd all been spent on him.
+As for the family I'd ask them and I wouldn't tell them. What I've read is that a good many people who've lost somebody will say that they waited for the sentence to make it stop and that it didn't. They needed to know what happened. They needed for the funeral to be paid for and for somebody to be calling them in the second year. Nobody'd budgeted for that and it'd all been spent on him.
 
 ## Put the pencil down:
 

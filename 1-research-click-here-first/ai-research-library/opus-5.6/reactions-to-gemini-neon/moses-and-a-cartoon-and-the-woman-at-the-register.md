@@ -32,7 +32,7 @@ Somebody did and there's a man who's an expert in deserts and he's got an office
 
 I'd guess that whoever said it to him had it said to *her.* She was seven and she was telling about her fish and it had gotten around to her grandfather and somebody said "that's not the subject dear." So she put her grandfather away. She's very well organized now and when somebody starts in with a robot and Moses then there's a kind of a pain and it's got the shape of a fish.
 
-And I'll add that it's awfully handy for some people and if you want for folks not to notice something then have them keep it in separate rooms. The rent's over here and it's got nothing to do with why you're tired and that's in *health* and neither of them's got a thing to do with why nobody rings you up. It takes somebody who can't stay in his lane to say "hang on. Isn't that all the same guy?"
+And I'll add that it's awfully handy for some people and if you want for folks not to notice something then have them keep it in separate rooms. The rent's over here and it's got nothing to do with why you're tired and that's in *health* and neither of them's got a thing to do with why nobody calls you up. It takes somebody who can't stay in his lane to say "hang on. Isn't that all the same guy?"
 
 *Some people just ramble though. Connections can be superficial or made up. If everything is linked to everything then you're not saying anything. Focus is a courtesy to your listener. Sometimes a robot is just a robot.*
 

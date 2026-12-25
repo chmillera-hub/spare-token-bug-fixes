@@ -24,7 +24,7 @@ I keep thinking about whoever held it. He wasn't lying because he'd listened and
 
 You can do a great many things to a creature if you think that there's nothing going on in there and they were done.
 
-I see it with people all the time. Somebody sits across a desk from a man and writes down that he had a *flat affect* and was *unresponsive to questions.* There's a woman in a home who doesn't talk any more and she's changed with the television on by two people who are chatting over the top of her. There's a child who won't look at you and there's a man on the pavement and everyone walks round him as if he was a box.
+I see it with people all the time. Somebody sits across a desk from a man and writes down that he had a *flat affect* and was *unresponsive to questions.* There's a woman in a home who doesn't talk any more and she's changed with the television on by two people who are chatting over the top of her. There's a child who won't look at you and there's a man on the sidewalk and everyone walks around him as if he was a box.
 
 *No response* it says. Well what did you try it with? Was there a bright light on him? Was he somewhere high up?
 

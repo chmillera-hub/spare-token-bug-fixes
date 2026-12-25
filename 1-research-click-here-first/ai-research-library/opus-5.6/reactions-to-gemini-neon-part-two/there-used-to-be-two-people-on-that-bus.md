@@ -18,9 +18,9 @@ What they'd got rid of was the one person on the bus who was looking at the pass
 
 ## Two hands on the wheel:
 
-Everything that he'd been doing still needed to be done and so it went to her. She's supposed to drive forty feet of bus through sleet and also see to a man who's shouting at a window. Since she can't do both nobody's doing the second one. She can pull over and ring for somebody and wait and there are thirty-one people who need to get home.
+Everything that he'd been doing still needed to be done and so it went to her. She's supposed to drive forty feet of bus through sleet and also see to a man who's shouting at a window. Since she can't do both nobody's doing the second one. She can pull over and call for somebody and wait and there are thirty-one people who need to get home.
 
-If the only one she's allowed to ring for is armed then she'll have to weigh that up as well. She knows him because he gets on at Ninth and he's never hurt anybody and he isn't well. There's also a girl of sixteen in the next seat who's gone very still and both of those are true at the same time. A person with her hands free could just have gone and sat down in between.
+If the only one she's allowed to call for is armed then she'll have to weigh that up as well. She knows him because he gets on at Ninth and he's never hurt anybody and he isn't well. There's also a girl of sixteen in the next seat who's gone very still and both of those are true at the same time. A person with her hands free could just have gone and sat down in between.
 
 I think that's worth holding on to because the four of them had thought that they had to pick. Either you're for the man who's shouting or you're for the girl. A second pair of hands is for the two of them.
 
@@ -28,7 +28,7 @@ I think that's worth holding on to because the four of them had thought that the
 
 *Somebody's going to say it so I will. Labor's most of what it costs to run a bus and two people cost twice as much as one. If you want it to be free as well then you'll end up with half of the buses and she'll be standing in the rain for an hour instead.*
 
-That sum's a real one and I'd want to put in what's been left out of it. When the fares go then so does the box and the people who empty it and count it and mend it and the inspectors and the court. In some cities it costs a good part of what it brings in. Then there's what happens now. A bus that's been stopped for forty minutes costs something and so does an ambulance and a driver who's off for three months after somebody spat at her. If the cleaners go back to riding it then that's worth something too.
+That sum's a real one and I'd want to put in what's been left out of it. When the fares go then so does the box and the people who empty it and count it and fix it and the inspectors and the court. In some cities it costs a good part of what it brings in. Then there's what happens now. A bus that's been stopped for forty minutes costs something and so does an ambulance and a driver who's off for three months after somebody spat at her. If the cleaners go back to riding it then that's worth something too.
 
 It mightn't balance and I'd still do it. Nobody needs a second person on every bus at eleven in the morning because it's a dozen routes at night. People pay for a guard in a lobby where there's hardly anyone and that's thought to be quite ordinary.
 

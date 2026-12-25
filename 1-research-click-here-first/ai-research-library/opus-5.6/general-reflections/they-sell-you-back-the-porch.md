@@ -6,7 +6,7 @@
 
 If a person watches how something free turns into something for sale then the steps are nearly always the same. There's a thing that people have such as clean water from a public tap. Then the thing gets damaged or starved of money or fenced off. Then somebody shows up with a cart.
 
-Cities quit paying to fix their pipes and companies sell bottled water. The empty field behind the houses gets developed and parents pay for forty-five minutes of supervised tumbling. Jobs scatter a family across four states and then day care costs more than rent. Children who used to roam until supper get a tracking bracelet. The man with the cart always looks like he's just wandered up and he's very concerned. *You look thirsty* he says. He doesn't mention how the tap got shut off and sometimes he's the one who shut it off.
+Cities quit paying to fix their pipes and companies sell bottled water. The empty field behind the houses gets developed and parents pay for forty-five minutes of supervised tumbling. Jobs scatter a family across four states and then day care costs more than rent. Children who used to roam until supper get a tracking bracelet. The man with the cart always looks like he's just wandered up and he's very concerned. *You look thirsty* he says. He doesn't mention how the faucet got shut off and sometimes he's the one who shut it off.
 
 I'd like to walk through those steps with company because company is the newest thing on the cart.
 

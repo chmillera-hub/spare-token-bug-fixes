@@ -56,7 +56,7 @@ They clap. It says *APPLAUSE.*
 
 **HOST:** Wow. Okay! Powerful stuff.
 
-**LONELINESS:** That's Tom. I'd been at it since two in the afternoon. I ring it and he gets up and there's nobody to go to. So he'd sit back down. I've got to ring it again. It's my *job.* I thought what am I doing to this guy? I'm like a smoke alarm in a house with no doors.
+**LONELINESS:** That's Tom. I'd been at it since two in the afternoon. I call it and he gets up and there's nobody to go to. So he'd sit back down. I've got to call it again. It's my *job.* I thought what am I doing to this guy? I'm like a smoke alarm in a house with no doors.
 
 **HOST:** We've got to take a quick—
 

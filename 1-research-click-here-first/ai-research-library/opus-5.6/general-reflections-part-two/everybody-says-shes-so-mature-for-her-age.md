@@ -22,7 +22,7 @@ There's a sentence which such people say about themselves when they're grown. *I
 
 ## Whose job it was:
 
-I don't want this to turn into a way of scolding her mother. In a great many of those homes there's one adult with two jobs or there's an adult who's ill. Her mother knows what the girl's doing and lies awake over it. If she could be in two places then she would be and somebody's told her that a sitter costs more in an hour than she does.
+I don't want this to turn into a way of scolding her mother. In a great many of those homes there's one adult with two jobs or there's an adult who's sick. Her mother knows what the girl's doing and lies awake over it. If she could be in two places then she would be and somebody's told her that a sitter costs more in an hour than she does.
 
 So when a ten-year-old's packing lunches it's worth following it back. An employer changed the shifts on a Thursday for the Friday and a landlord wanted another two hundred. There used to be an aunt downstairs and she was priced out in the spring. By the time that you've gone up the whole of that chain there are about five grown people who are each being paid quite well and the end of it's being held by somebody who still likes to sleep with a rabbit.
 
@@ -37,9 +37,9 @@ I'd ask her too whether she ever got to be silly. If she has to think about it t
 ## If you know one:
 
 - You could stop telling her how mature she is. Tell her something else that you like such as that she does a very good impression of the bus driver and nobody's ever mentioned it.
-- "Who looks after you when you're ill?" is a gentle question that she can answer without telling on anyone. If she has to think about it then you've learned something.
+- "Who looks after you when you're sick?" is a gentle question that she can answer without telling on anyone. If she has to think about it then you've learned something.
 - Give her something with no use to it. Since she might not know what to do with an afternoon you could sit near her and be bored together.
-- If you ring anybody about it then remember what she's most afraid of which is that it'll be her fault if the family's split up. Go to the mother first where it's safe. "I'm doing a big pot on Thursdays so could I send some up?" takes one evening off a child of ten.
+- If you call anybody about it then remember what she's most afraid of which is that it'll be her fault if the family's split up. Go to the mother first where it's safe. "I'm doing a big pot on Thursdays so could I send some up?" takes one evening off a child of ten.
 - If something's happening to her that isn't just tiredness then she needs a grown person to act and in the United States there's a children's help line at 1-800-422-4453 that'll talk it through with an adult or a child. It's worth finding out beforehand what they have to pass on.
 - If you were her then I'd like to say that it was a great deal and that you did it well and that you should never have had to. You're allowed to be some trouble now. People who love you would be delighted.
 

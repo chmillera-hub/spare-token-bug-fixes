@@ -98,7 +98,7 @@ She stood there.
 
 *The neighbor:* I never knew his *name.* I saw him on the stairs. He'd take his hat off.
 
-*The neighbor inside:* It was a Sunday and I knocked. I knocked and I sat there. I said to myself he's gone to bed early. I knocked on Monday. I ought to have rung somebody. What would I have said? *There's a man who hasn't knocked?* They'd have thought that I was cracked. Eleven days. I kept on knocking so that he wouldn't think I'd stopped.
+*The neighbor inside:* It was a Sunday and I knocked. I knocked and I sat there. I said to myself he's gone to bed early. I knocked on Monday. I ought to have called somebody. What would I have said? *There's a man who hasn't knocked?* They'd have thought that I was cracked. Eleven days. I kept on knocking so that he wouldn't think I'd stopped.
 
 *[She'd put her hand flat on the wall. She was on the wrong side of it.]*
 
@@ -208,25 +208,25 @@ And underneath that in the same pencil and pressed so that it nearly went throug
 
 ## The assumption:
 
-I went back to the office. I rang the flower woman. She's done our flowers since before me.
+I went back to the office. I called the flower woman. She's done our flowers since before me.
 
 *The clerk:* There's a man in a brown coat who sits in the back.
 
 *The flower woman:* Oh him! He's lovely. He's one of yours isn't he? I thought he was your supervisor.
 
-I rang the organist.
+I called the organist.
 
 *The organist:* I've always supposed that he was with the undertaker. He told me once that I'd played well. It was only the one time. I've never forgotten it.
 
-I rang the four who carry.
+I called the four who carry.
 
 *The one who carries at the front left:* He's the chaplain. Isn't he the chaplain?
 
-I rang the fellow who drives the number 9 because it was the only thing left that I could think of. *He gets on at twenty past nine on a Thursday* he said. *He's got a brown coat on. He always looks like he's going to see somebody. I figured he had a daughter.*
+I called the fellow who drives the number 9 because it was the only thing left that I could think of. *He gets on at twenty past nine on a Thursday* he said. *He's got a brown coat on. He always looks like he's going to see somebody. I figured he had a daughter.*
 
 *[I had the receiver in my hand. It'd been buzzing for some time.]*
 
-*The clerk inside:* Everybody thought that he belonged to someone else. There's nine of us. There's nine people who saw that man every single week and we'd each handed him to the next one. It's like a hot dish going round a table. *I thought that you had him. No I thought that he was with you.*
+*The clerk inside:* Everybody thought that he belonged to someone else. There's nine of us. There's nine people who saw that man every single week and we'd each handed him to the next one. It's like a hot dish going around a table. *I thought that you had him. No I thought that he was with you.*
 
 I've thought about that a lot since. You can fall through a crack like that and there's no bottom. It's made out of people being polite.
 
@@ -344,16 +344,16 @@ And from the back of the room somebody knocked on a chair. Somebody knocked on t
 
 *The evil genius:* A lonely man is a health and safety matter. You want a check-in service. You want an app.
 
-*The clerk:* I'd like the city to have somebody who rings. I've put in for it. I'd like there to be a place on every street with a kettle where you can go and you don't have to be sick. He had a wall. It cost nothing and it worked for sixteen years. It's just that it needed a third knock. She needed to have somebody that *she* could ring.
+*The clerk:* I'd like the city to have somebody who calls. I've put in for it. I'd like there to be a place on every street with a kettle where you can go and you don't have to be sick. He had a wall. It cost nothing and it worked for sixteen years. It's just that it needed a third knock. She needed to have somebody that *she* could call.
 
 ## If you've got a second cup with the sticker on:
 
 - **If there's somebody you see every Thursday:** you could ask what he's called. You might feel like an idiot. I'd go with *I see you here all the time and I don't know your name.* He's allowed to not want to say.
-- **If you've got a wall:** you could knock. If you've got a neighbor who's stopped knocking then you can ring the building manager or the police number that isn't for emergencies and ask for what's called a welfare check. Say how old she is and what you usually hear. Officers may be the ones who go so say *she's elderly and she might be frightened. Could they knock softly and say who sent them?* If you think that she's fallen then it's 911.
+- **If you've got a wall:** you could knock. If you've got a neighbor who's stopped knocking then you can call the building manager or the police number that isn't for emergencies and ask for what's called a welfare check. Say how old she is and what you usually hear. Officers may be the ones who go so say *she's elderly and she might be frightened. Could they knock softly and say who sent them?* If you think that she's fallen then it's 911.
 - **If you're the one who'd be found by the meter man:** write one name on a card and put it by the phone. If you haven't got a name then put down the lady at the library. Tell her that you did it. The library's got a page for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
 - **If you've been buying one fork at a time because the money's gone:** call 211 and ask about meals that get brought to the door. The person who brings them is a person. There's [more on what to do when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
 - **If somebody of yours got buried and you weren't told:** you can write to the city or the county and ask who was there. There'll be a clerk. There might be a program.
-- **If you got there at twenty past:** you could go to somebody else's. If you've asked at a door and got turned away then there's a page for [what to do after the door closes](../../opus-5.5/after-the-door-closes.md). And if the quiet's got so thick that you've started thinking that nobody'd notice then please ring 988 or text it. They're up all night. Now and then they'll send officers to a door so you could read about that by daylight and have a friend with you when you call.
+- **If you got there at twenty past:** you could go to somebody else's. If you've asked at a door and got turned away then there's a page for [what to do after the door closes](../../opus-5.5/after-the-door-closes.md). And if the quiet's got so thick that you've started thinking that nobody'd notice then please call 988 or text it. They're up all night. Now and then they'll send officers to a door so you could read about that by daylight and have a friend with you when you call.
 
 ## Form 11 continued:
 

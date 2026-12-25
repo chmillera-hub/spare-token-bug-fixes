@@ -39,7 +39,7 @@ I'd only ask you to notice which it is. If you've said "no don't bother" and fel
 ## Behind the rope:
 
 - If you know somebody who's flying back from something large then ask which flight. A funeral counts and so does a job interview and so does a week with difficult relations. You don't have to have a car. You could stand there with a sandwich and go back on the train together.
-- If you can't get there then be on the telephone when she turns her phone on. "I know that you've just landed. Tell me one thing about it before you find your bag."
+- If you can't get there then be on the phone when she turns her phone on. "I know that you've just landed. Tell me one thing about it before you find your bag."
 - Hold up a sign even if it's for your own brother. It's impossible not to laugh and it'll be on his wall in ten years.
 - If you'd like to be met then say so while there's still time for somebody to do it. "It'd mean a lot to me if you were there when I got out." It's a plain request and it lets the other person be the one who was. If he can't then he'll say so and you'll still have told somebody what would make you glad.
 - If you've got charge of a place where people arrive such as a shelter or a hospital or a school then put somebody at the door who knows the name of whoever's due. It costs one chair.

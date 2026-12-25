@@ -24,9 +24,9 @@ There's one more and I think it's the biggest. She believes that somebody else w
 
 ## What she could do:
 
-It'd take four seconds. She doesn't need to say it well. "Read this in a car park. Thank you." It isn't for the troll and she needn't go anywhere near him. She'd just be putting on a match so that he could see there's a second row.
+It'd take four seconds. She doesn't need to say it well. "Read this in a parking lot. Thank you." It isn't for the troll and she needn't go anywhere near him. She'd just be putting on a match so that he could see there's a second row.
 
-I've thought about what that does and it isn't only that it's nice. It changes the *sum.* If he's got one that says it's rubbish then that's a hundred out of a hundred. When there are two then it's a half. If four of them did it then the fellow at the front's a man who doesn't care for this sort of thing and what of it?
+I've thought about what that does and it isn't only that it's nice. It changes the *sum.* If he's got one that says it's trash then that's a hundred out of a hundred. When there are two then it's a half. If four of them did it then the fellow at the front's a man who doesn't care for this sort of thing and what of it?
 
 There's a bit of a trick to it that I'd like people to know. If you want to get it to him while it's any use then do it *early.* It's in the first hour. He's got it open on the table and he's pretending to do the dishes and a match at ten past nine is worth about four hundred of them on Sunday.
 

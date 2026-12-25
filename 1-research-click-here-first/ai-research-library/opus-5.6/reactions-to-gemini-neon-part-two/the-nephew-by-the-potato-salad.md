@@ -8,7 +8,7 @@ Her husband says that love is *repetitive* and he means twelve thousand mornings
 
 ## What he's carrying:
 
-The others have lost her. The nephew has two losses because he's also lost the chance to put things right. He'd been going to ring. There was something said at a wedding or there was money or perhaps there was nothing at all except that one missed Christmas made the next one more difficult to turn up for. The years went by easily because he always thought that there'd be time.
+The others have lost her. The nephew has two losses because he's also lost the chance to put things right. He'd been going to call. There was something said at a wedding or there was money or perhaps there was nothing at all except that one missed Christmas made the next one more difficult to turn up for. The years went by easily because he always thought that there'd be time.
 
 Grief is love that hasn't got anywhere to go now. For the husband it can go into the second cup that he still takes down from the shelf. The nephew's has nowhere at all because he gave up his place. A person in his position may feel that he isn't entitled to cry because two people looked at each other when he walked in.
 

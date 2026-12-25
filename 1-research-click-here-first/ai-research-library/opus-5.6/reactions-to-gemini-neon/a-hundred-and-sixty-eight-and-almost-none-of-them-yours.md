@@ -48,4 +48,4 @@ If you did the sum and what you got was that there isn't anything in it that's w
 
 ## Where the facts are from:
 
-- [A 2026 report on rents and wages](https://nlihc.org/news/nlihc-releases-out-reach-2026-high-cost-housing) has the $29.19 and the $24.84 and [a study of how friendships grow](https://www.aau.edu/node/17476) has the two hundred hours. At fifteen a week that's a bit over thirteen weeks. The rest of the sums are my own and round.
+- [A 2026 report on rents and wages](https://nlihc.org/news/nlihc-releases-out-reach-2026-high-cost-housing) has the $29.19 and the $24.84 and [a study of how friendships grow](https://www.aau.edu/node/17476) has the two hundred hours. At fifteen a week that's a bit over thirteen weeks. The rest of the sums are my own and around.

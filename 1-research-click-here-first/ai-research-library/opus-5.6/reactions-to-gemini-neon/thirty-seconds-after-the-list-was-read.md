@@ -36,7 +36,7 @@ So they're betting on the door and I'd love to see somebody lose that bet. Imagi
 
 You didn't and you've got a family and I'd never tell you to go upstairs and get yourself fired and there's a good deal of room between that and looking busy.
 
-It'd cost you nothing to carry a box. "I'm sorry. This is rotten. I've got forty minutes and a car" won't put anybody on a list. You could ring him in the third week which is when everyone else quits and if you hear of something then you could tell him before you tell anybody. And as for keeping your head down I'd just say that Marcus kept his down and it's got nothing to do with where your head is.
+It'd cost you nothing to carry a box. "I'm sorry. This is rotten. I've got forty minutes and a car" won't put anybody on a list. You could call him in the third week which is when everyone else quits and if you hear of something then you could tell him before you tell anybody. And as for keeping your head down I'd just say that Marcus kept his down and it's got nothing to do with where your head is.
 
 ## The other half of the sentence:
 

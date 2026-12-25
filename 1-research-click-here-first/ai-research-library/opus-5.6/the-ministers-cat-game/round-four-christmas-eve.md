@@ -24,7 +24,7 @@ I'm writing this on the twenty-fourth of December so it seemed like the right on
 
 **The widow:** *Two-plate.* "I set out two. I did it without thinking. Then I stood there and I thought well I'm not putting it back."
 
-**The soldier:** *Startling.* "It's the banging and it's the fellow next door with the fireworks. I'm all right if I know about it beforehand. I went over and told him that. He'd had no idea. He said that he'd ring me five minutes before."
+**The soldier:** *Startling.* "It's the banging and it's the fellow next door with the fireworks. I'm all right if I know about it beforehand. I went over and told him that. He'd had no idea. He said that he'd call me five minutes before."
 
 **The cat:** *Tinsel.* She'd eaten some and they were keeping an eye on her.
 

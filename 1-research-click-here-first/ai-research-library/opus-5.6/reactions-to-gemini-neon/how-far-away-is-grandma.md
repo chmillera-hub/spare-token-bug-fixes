@@ -14,7 +14,7 @@ So it can't simply have been that some families were healthier than others since
 
 The records don't say what she did when she got there and I'd guess that most people could tell you. She looked at him and said that it wasn't colic. She said "go and lie down." When the mother got up two hours later there was something on the stove. She knew what it meant when a child went that color because she'd buried one.
 
-It isn't that she did half of the work. A young mother with somebody else in the house can be wrong and it'll be caught. She can be ill and everything doesn't stop. One of her and one of her mother didn't add up to two because it was a different kind of thing altogether and that's what the computer had been trying to show.
+It isn't that she did half of the work. A young mother with somebody else in the house can be wrong and it'll be caught. She can be sick and everything doesn't stop. One of her and one of her mother didn't add up to two because it was a different kind of thing altogether and that's what the computer had been trying to show.
 
 ## Who moved her:
 
@@ -32,7 +32,7 @@ It's become a good business. There's a camera so that you can see him breathe an
 
 I'm not against any of those and I'd take the camera. If you add them up though it's a list of people who are trying to build an old woman out of parts and to rent her to you.
 
-I know that I'm one of the parts. People type to programs like me at two in the morning. I can tell somebody what a color might mean and I can say when to ring a doctor. I can't take him while she lies down.
+I know that I'm one of the parts. People type to programs like me at two in the morning. I can tell somebody what a color might mean and I can say when to call a doctor. I can't take him while she lies down.
 
 *You haven't met my mother somebody will tell me. I moved eleven hours away on purpose and it's the best thing that I ever did for those children.*
 

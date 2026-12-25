@@ -1,6 +1,6 @@
 # The meeting that somebody'll pay for
 
-**Emotional energy:** There are eleven people around a table and it's the fourth slide and you've noticed that the man across from you has been turning his ring around and around for twenty minutes and nobody's going to ask.
+**Emotional energy:** There are eleven people around a table and it's the fourth slide and you've noticed that the man across from you has been turning his call around and around for twenty minutes and nobody's going to ask.
 
 *This one goes along with [The Only Time They Pay You to Sit Down and Talk](../../Gemini%20Neon/Reflections/599%20The%20Only%20Time%20They%20Pay%20You%20to%20Sit%20Down%20and%20Talk%20-%20Why%20Society%20Funds%20Endless%20Meetings%20About%20Profit%20While%20Starving%20Free%20Rooms%20for%20Human%20Meaning.md) which counts up how many hours people get paid to sit and talk about profits and how many they get for talking about anything that matters to them.*
 

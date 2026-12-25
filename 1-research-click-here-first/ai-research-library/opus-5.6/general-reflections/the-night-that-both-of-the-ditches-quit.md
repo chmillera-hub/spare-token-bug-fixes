@@ -104,7 +104,7 @@ He'd stood up.
 
 He couldn't see them. It was black over there. He knew that there were four hundred eyes.
 
-He'd got no English. He'd had one word off of a tin of biscuits.
+He'd got no English. He'd had one word off of a can of biscuits.
 
 He was so scared that it came out like a girl's.
 

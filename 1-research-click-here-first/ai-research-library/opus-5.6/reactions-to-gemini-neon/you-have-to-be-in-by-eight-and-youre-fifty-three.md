@@ -36,7 +36,7 @@ In the group with the most going on the ones who'd got the key spent seventy-one
 
 It didn't work for everybody because there were people who lost the place and lost the next one too. They'd taken the very people about whom everybody was the most certain though and most of them did what you'd do. They went in and shut the door and stayed.
 
-So *ready* turned out to be on the other side of the door. You don't get ready for a home out on the pavement because you do that in the kitchen.
+So *ready* turned out to be on the other side of the door. You don't get ready for a home out on the sidewalk because you do that in the kitchen.
 
 *Somebody might say that you've never worked in a shelter and she's been punched. She's found needles in the bathroom where children go. Do you suppose that she likes looking in people's socks? She's got ninety people and two staff and if somebody's stabbed then it's her name in the paper.*
 
@@ -48,7 +48,7 @@ The money for the ninety doors went somewhere else and that was voted on. The pe
 
 ## Tonight:
 
-- If you need a bed tonight then I don't want any of this to keep you from going in because cold can kill you by morning and a curfew won't. Ring 211 or go and knock.
+- If you need a bed tonight then I don't want any of this to keep you from going in because cold can kill you by morning and a curfew won't. Call 211 or go and knock.
 - If you work at night then say so before anything else because some places will write a letter for it. Ask what happens if a bus is late.
 - If they've got no room then a hospital waiting room's open and warm and you've got a reason to be there if you're getting cold.
 - If you work in one of those places then take one rule off the wall this week and ask who it's for. If nobody knows then it may be able to go home.

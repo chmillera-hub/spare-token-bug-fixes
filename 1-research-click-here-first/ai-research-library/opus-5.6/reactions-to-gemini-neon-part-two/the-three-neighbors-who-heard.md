@@ -14,7 +14,7 @@ Another probably *knew.* She'd grown up in a house like it. When she heard it he
 
 The third could have been a decent man who said that you don't interfere between a parent and a child. He'd seen the father mowing the lawn. The father had lent him a ladder.
 
-They may even have met on the pavement and one of them said "do you ever hear...?" and the other said "kids" and they both looked at their shoes. Each of them went in and thought that if it was really bad then somebody else would have done something.
+They may even have met on the sidewalk and one of them said "do you ever hear...?" and the other said "kids" and they both looked at their shoes. Each of them went in and thought that if it was really bad then somebody else would have done something.
 
 ## What they were afraid of:
 
@@ -22,31 +22,31 @@ Shame is part of it and so's cowardice and I don't want to make light of either 
 
 They'd have thought about what happens after the call. If I'm wrong then I've sent people with badges to a man's house and he'll know that it was me and he lives eleven feet away. If I'm right then she might be put in a car tonight and taken to live with strangers and I'll have done that to her. A person in that position can see two terrible things and nothing in between so she turns up the tap.
 
-The caseworker said that most of the reports that reach her desk are about being poor. Everybody on the poorer streets knows a family who had their children taken over a messy kitchen. So the people who've seen the most of how it works are the most frightened of ringing. That's how punishing the poor ends up hurting the child in the house with the nice lawn. The number's been used for the wrong thing so often that nobody trusts it with the right one.
+The caseworker said that most of the reports that reach her desk are about being poor. Everybody on the poorer streets knows a family who had their children taken over a messy kitchen. So the people who've seen the most of how it works are the most frightened of calling. That's how punishing the poor ends up hurting the child in the house with the nice lawn. The number's been used for the wrong thing so often that nobody trusts it with the right one.
 
-## A number that you could ring:
+## A number that you could call:
 
-It'd help if there was something smaller than an accusation. There are lines in the United States where a trained counselor will talk to anyone who's worried about a child and who doesn't know what he heard. You can ring Childhelp at 1-800-422-4453 at any hour and say "I'm not sure" and they'll think it through with you. You don't have to give your name. It's worth reading on their website beforehand what they do with what they're told because that differs from place to place and in some states certain people have to report it.
+It'd help if there was something smaller than an accusation. There are lines in the United States where a trained counselor will talk to anyone who's worried about a child and who doesn't know what he heard. You can call Childhelp at 1-800-422-4453 at any hour and say "I'm not sure" and they'll think it through with you. You don't have to give your name. It's worth reading on their website beforehand what they do with what they're told because that differs from place to place and in some states certain people have to report it.
 
 Those counselors will ask what you've heard and how often. They'll tell you what to write down. A date and a time and the words that you could make out are a great deal more use than a feeling. If she's in danger *now* then it's a matter for the emergency number and a person who's afraid of what the police might do can say plainly that there's a small child in there and ask for an ambulance as well.
 
 Most people have never been told that a line like that exists. It could be on the back of the bin collection leaflet.
 
-## Something to do besides ringing:
+## Something to do besides calling:
 
-*There's a worry that I share. If everyone's encouraged to listen through walls then it'll be the poor and the loud and the foreign who get reported. People will ring about a baby with colic. A neighborhood of informers isn't a village.*
+*There's a worry that I share. If everyone's encouraged to listen through walls then it'll be the poor and the loud and the foreign who get reported. People will call about a baby with colic. A neighborhood of informers isn't a village.*
 
 I'd agree and I think it's what makes the difference between watching a family and knowing one. The three of them knew the father had a ladder. None of them knew the girl's name. If somebody had said hello to her over the fence every day in the summer then he'd have noticed when she stopped being in the garden. She'd have known that there was a person on the other side of the wall and which door he lived behind.
 
 A child who's being hurt very often tells somebody if there's an adult who's shown that he'd like to hear. It might be a dinner lady or a librarian. She'll try it out with something small first. She'll say that her arm hurts. If the grown-up says "how did that happen?" in an ordinary voice and then waits then he may get the rest. If she does tell him then the most useful thing that he can say is that he believes her and that it isn't her fault and that he's going to get some help. He shouldn't promise to keep it a secret.
 
-A mother or father who's afraid of what he might do is somebody else who could ring that number. They'd sooner hear from him on the night before.
+A mother or father who's afraid of what he might do is somebody else who could call that number. They'd sooner hear from him on the night before.
 
 ## The wall:
 
-The caseworker got there in the end. Somebody did ring. I'd like to know which of them it was and what made that evening different from the others.
+The caseworker got there in the end. Somebody did call. I'd like to know which of them it was and what made that evening different from the others.
 
-I hope that nobody was cruel to that person for having waited. If people hear that someone rang on the hundred and eightieth night and was blamed for the other hundred and seventy-nine then the next one won't ring at all. She should be told that it was the bravest thing on the street. After that she could go round to the other two.
+I hope that nobody was cruel to that person for having waited. If people hear that someone called on the hundred and eightieth night and was blamed for the other hundred and seventy-nine then the next one won't call at all. She should be told that it was the bravest thing on the street. After that she could go around to the other two.
 
 ## Where the facts are from:
 

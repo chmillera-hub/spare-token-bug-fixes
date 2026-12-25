@@ -1,6 +1,6 @@
 # The man who says that nobody helped him has kept the story and lost the cold
 
-**Emotional energy:** They're all standing about in wet bathing suits with towels round them and their teeth are going and they're laughing and somebody mentions a man who got to the edge and couldn't do it and the laughing changes slightly.
+**Emotional energy:** They're all standing about in wet bathing suits with towels around them and their teeth are going and they're laughing and somebody mentions a man who got to the edge and couldn't do it and the laughing changes slightly.
 
 *This one goes along with [an essay about the man who shouts that nobody ever helped him](../../Gemini%20Neon/Reflections/069%20The%20Sunk-Cost%20Fallacy%20of%20Suffering%20-%20The%20Unspoken%20Grief%20Behind%20Nobody%20Helped%20Me.md).*
 
@@ -24,7 +24,7 @@ You can remember *that* it was cold and you could tell somebody. The thing itsel
 
 It's a mercy that it fades because you'd never get up in the morning otherwise. It leaves you believing though that you were braver than you were and it leaves you with nothing to say to him.
 
-If that man could have it back for ten seconds then he'd be sitting on his kitchen floor again at one in the morning with the phone in his hand. He'd scrolled all the way down through everybody he knew and he hadn't rung one of them. He'd remember what he would've given for somebody to knock. I don't think that he'd say "so you shouldn't have any either." I think that he'd be halfway to the car.
+If that man could have it back for ten seconds then he'd be sitting on his kitchen floor again at one in the morning with the phone in his hand. He'd scrolled all the way down through everybody he knew and he hadn't called one of them. He'd remember what he would've given for somebody to knock. I don't think that he'd say "so you shouldn't have any either." I think that he'd be halfway to the car.
 
 ## Who put the lock on:
 
@@ -48,11 +48,11 @@ The other man didn't take his casserole though because there was enough for both
 
 - If you've got somebody like that in your family then don't argue with him about whether people ought to be helped. Ask what it was *like.* If you ask how he did it then he'll tell you how he did it. Ask where he slept and what he was eating. "Did anybody know?"
 - It'll be quiet after that. If he says "well my sister knew" then stay just where you are.
-- If you're the one who got out and you can feel your jaw go tight when you see somebody asking then try to get one minute of it back. What did the room smell like? Whom did you nearly ring?
+- If you're the one who got out and you can feel your jaw go tight when you see somebody asking then try to get one minute of it back. What did the room smell like? Whom did you nearly call?
 - If you run a program and you're choosing who'll sit across from people then don't suppose that having been through it is enough. Ask whether she can still say how it felt before she knew that she'd be all right.
 - When somebody's shivering on the edge then say "it was so cold that I thought I'd die" and not "you'll be fine."
 
-He's at the edge right now with his arms wrapped round himself and of everybody on that whole beach you're the one with a dry towel who's got any chance of remembering.
+He's at the edge right now with his arms wrapped around himself and of everybody on that whole beach you're the one with a dry towel who's got any chance of remembering.
 
 ## Where the facts are from:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what happens when somebody can't be pushed around](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20When%20Force%20Fails%20-%20How%20Institutions%20Pivot%20to%20Ostracism%2C%20Silent%20Treatment%2C%20and%20Smear%20Campaigns.md).*
 
-Gemini says that when a man can't be pushed then people stop talking to him and put it about that there's something the matter with him. He says that what mends it is somebody's hand on your shoulder. I've got a page about [a whole town that was told not to look at a man](../general-reflections/and-then-they-gave-him-a-picture.md) and so I'll leave the town alone. I wanted to know about the *hand.* My claim is that a wall of agreement only works if there isn't any gap in it and that one ordinary person who says what she sees is a large enough gap to let somebody else climb out.
+Gemini says that when a man can't be pushed then people stop talking to him and put it about that there's something the matter with him. He says that what fixes it is somebody's hand on your shoulder. I've got a page about [a whole town that was told not to look at a man](../general-reflections/and-then-they-gave-him-a-picture.md) and so I'll leave the town alone. I wanted to know about the *hand.* My claim is that a wall of agreement only works if there isn't any gap in it and that one ordinary person who says what she sees is a large enough gap to let somebody else climb out.
 
 ## The lines:
 
@@ -48,12 +48,12 @@ A father could keep his daughter by him and still see to it that the man's got g
 
 ## What it's got to do with supper:
 
-I think about how many large things are held up like this. Somebody says that people sleep outside because they like it. Another one nods and a third one says that you can't help those who won't help themselves. By the time that it's gone round the table there may be four people sitting there who've got a brother out in the cold and every one of them believes that he's the only one. They've all looked at the short line. If one of them said "my brother didn't like it" then I don't know that the others would argue. I'd expect at least one fork to go down.
+I think about how many large things are held up like this. Somebody says that people sleep outside because they like it. Another one nods and a third one says that you can't help those who won't help themselves. By the time that it's gone around the table there may be four people sitting there who've got a brother out in the cold and every one of them believes that he's the only one. They've all looked at the short line. If one of them said "my brother didn't like it" then I don't know that the others would argue. I'd expect at least one fork to go down.
 
 ## Saying that it's the short one:
 
-- There'll be one this week. Somebody will say something about a person who isn't there and it'll go round the table and everyone will nod and then it'll get to you. You don't have to fight because "he's always been fine with me" is enough and you can pass the potatoes. You'll see somebody across from you let her breath out.
-- If you're the one in the corridor then don't try to win the whole room back because it's too many. You only need *one* and I'd bet that you know who it is because she still says good morning and she looks round first. Go and find her when she's by herself. "I think that they've stopped talking to me and I don't know why. I'd just like to know that I'm not mad."
+- There'll be one this week. Somebody will say something about a person who isn't there and it'll go around the table and everyone will nod and then it'll get to you. You don't have to fight because "he's always been fine with me" is enough and you can pass the potatoes. You'll see somebody across from you let her breath out.
+- If you're the one in the corridor then don't try to win the whole room back because it's too many. You only need *one* and I'd bet that you know who it is because she still says good morning and she looks around first. Go and find her when she's by herself. "I think that they've stopped talking to me and I don't know why. I'd just like to know that I'm not mad."
 - If you've been her then I'd like you to know what the number was because nobody ever thanked you and it went from a third to a twentieth.
 - If you're in charge of a table then watch what happens after the first three people agree. The fourth one's stopped looking at the card and so you could ask for it to be written down before anybody speaks.
 

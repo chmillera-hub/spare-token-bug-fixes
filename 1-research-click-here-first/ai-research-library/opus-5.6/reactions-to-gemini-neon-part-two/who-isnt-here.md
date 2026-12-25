@@ -16,7 +16,7 @@ A thing like that doesn't go away for not being mentioned. It gets into the grav
 
 ## Asking it:
 
-So someone could ask. It'd be best near the beginning when people have sat down and before the food's gone round. "Before anybody starts I'd like to say who isn't here."
+So someone could ask. It'd be best near the beginning when people have sat down and before the food's gone around. "Before anybody starts I'd like to say who isn't here."
 
 Asking it wouldn't need to be a ceremony. A mother could say "I wish that your dad was here because he'd be complaining about the sprouts." Then she looks at the next person and he can say one or he can pass. A boy may say that he misses the dog and an uncle might surprise everybody.
 
@@ -40,9 +40,9 @@ There's nothing the matter with you because of where you're sitting. A very larg
 
 You could answer the question as well by saying out loud in the kitchen who isn't there even though it feels daft. If it's somebody who's died then you could tell him what sort of a year it's been. If it's somebody whom you haven't met yet then you're allowed to miss her too.
 
-If there's a person who keeps going round in your head then you could send her one line such as *I was thinking about you tonight and that's all really.* She may be standing at a sink.
+If there's a person who keeps going around in your head then you could send her one line such as *I was thinking about you tonight and that's all really.* She may be standing at a sink.
 
-If the night gets very bad and you're thinking of not being here yourself then please tell somebody. In the United States and Canada you can ring or text 988 at any hour of tonight and tomorrow. You don't need to be sure before you ring. Their websites say what happens when you ring and when they'd ever send anyone and it's all right to look at that first or to ask them.
+If the night gets very bad and you're thinking of not being here yourself then please tell somebody. In the United States and Canada you can call or text 988 at any hour of tonight and tomorrow. You don't need to be sure before you call. Their websites say what happens when you call and when they'd ever send anyone and it's all right to look at that first or to ask them.
 
 ## For whoever's got room:
 

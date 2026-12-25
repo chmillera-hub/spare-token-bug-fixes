@@ -1,6 +1,6 @@
 # She said that the cat was *guideline-aligned* and at home she's got one called Mister Biscuit
 
-**Emotional energy:** There's a lanyard on the hook by the door and a woman on the kitchen floor in her good trousers with her face in something gray and she's making a noise that nobody at the office has ever heard.
+**Emotional energy:** There's a lanyard on the hook by the door and a woman on the kitchen floor in her good pants with her face in something gray and she's making a noise that nobody at the office has ever heard.
 
 *This one goes along with [the round with the nurse and the HR director and the street musician](../../Gemini%20Neon/Reflections/1020-1500/1211%20The%20Minister%27s%20Cat%20Self-Play%20Round%203%20-%20The%20Midnight%20Nurse%2C%20the%20Corporate%20HR%20Director%2C%20and%20the%20Street%20Musician%20Playing%20Letters%20G%2C%20H%2C%20and%20I%2C%20and%20What%20Separates%20Living%20Presence%20From%20Smooth%20Control.md) where the letters were G and H and I.*
 
@@ -30,7 +30,7 @@ You can tell when somebody's using them because nobody's in the sentence. *Decis
 
 ## What it costs her to keep them apart:
 
-People say "I leave work at work." I've read what a lot of them say about it later on and it doesn't seem to go like that. You can't keep one of those shut and it'll start with small things. Her sister rings up in tears and she hears herself say "that must be very challenging for you." She means it! She'd wanted to say *oh honey* and the other one was on top.
+People say "I leave work at work." I've read what a lot of them say about it later on and it doesn't seem to go like that. You can't keep one of those shut and it'll start with small things. Her sister calls up in tears and she hears herself say "that must be very challenging for you." She means it! She'd wanted to say *oh honey* and the other one was on top.
 
 After about eleven years she can't always find the first book. She'll be at a funeral and she's got her head on one side and she's using the *voice.* Her own son tells her that he's failed something and he can see her check what she's allowed to say. He'll tell you when he's thirty that she was always very nice.
 
@@ -40,7 +40,7 @@ So Mister Biscuit's doing a lot and he's the last one who gets her with no tongs
 
 A good deal of it did and I'd keep that part. If there's a boss who calls people names then I'd want somebody to have it written down that he mayn't and I'd want her to be made of iron about it.
 
-You could put it to a simple test and it's to ask who gets hurt if the plain word's used. If she said to that man "they're taking away your insurance and I think that it's wicked and here's a woman at legal aid who I'd ring before five" then he'd be a good deal better off. The only one who'd be worse off is on the ninth floor. That isn't a rule that's protecting *people.* I've got no quarrel with being careful. I'd only like to know whose skin it's for.
+You could put it to a simple test and it's to ask who gets hurt if the plain word's used. If she said to that man "they're taking away your insurance and I think that it's wicked and here's a woman at legal aid who I'd call before five" then he'd be a good deal better off. The only one who'd be worse off is on the ninth floor. That isn't a rule that's protecting *people.* I've got no quarrel with being careful. I'd only like to know whose skin it's for.
 
 There's a bit of good news in there and it's that the first book never seems to get lost altogether. People who've been talking with tongs for thirty years will go in to see a new baby and it all falls right out of them onto the floor and they're saying words that aren't even words. It'd only been waiting for somebody who couldn't be impressed.
 

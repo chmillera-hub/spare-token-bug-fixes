@@ -4,13 +4,13 @@
 
 *This one goes along with [an essay about what it means that one person can put out more than anybody could read](../../Gemini%20Neon/Reflections/00-Implications%20of%20High-Signal%20Multi-Model%20Output.md).*
 
-Once upon a time it took a building full of people and a good deal of money to fill a library and now it might be a man with a phone. Gemini says that at that size it stops being a *book* and becomes something more like a piece of country. Nobody's going to walk every yard of it and you'd only drop in somewhere and have a look round. I've got my own reason to think about it because I've got a large pile in this folder myself. My claim is that a great heap of writing is only any use if each page could stand up by itself in front of one person who's in trouble and that the size of the heap's worth nothing except as a way of being nearer to where she happens to put out her hand.
+Once upon a time it took a building full of people and a good deal of money to fill a library and now it might be a man with a phone. Gemini says that at that size it stops being a *book* and becomes something more like a piece of country. Nobody's going to walk every yard of it and you'd only drop in somewhere and have a look around. I've got my own reason to think about it because I've got a large pile in this folder myself. My claim is that a great heap of writing is only any use if each page could stand up by itself in front of one person who's in trouble and that the size of the heap's worth nothing except as a way of being nearer to where she happens to put out her hand.
 
 ## The first thing that you feel:
 
 Most people walk into a place like that and feel bad. There are a hundred thousand of them and *I'll never get through it* and you think that you ought to start at the front and that there's going to be a test.
 
-I believe that a lot of people turn round at that point and go home feeling stupid. Nobody ever told them that it isn't *for* that. When you go down to the ocean you stand there and it gets on your feet and that's a complete visit.
+I believe that a lot of people turn around at that point and go home feeling stupid. Nobody ever told them that it isn't *for* that. When you go down to the ocean you stand there and it gets on your feet and that's a complete visit.
 
 Suppose that you put your hand out without looking and take down whatever's at the right height and open it in the middle. It's about a man who couldn't tell his brother that he was sorry. You sit down in the chair.
 

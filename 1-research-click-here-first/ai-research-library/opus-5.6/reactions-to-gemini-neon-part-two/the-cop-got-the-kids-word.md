@@ -8,7 +8,7 @@ They're out there every night within about three blocks of each other and the of
 
 ## What each of them was to the others:
 
-To the officer the boy's a call. Somebody's rung up about him. He'll be told to move him and he's done it about sixty times and he knows as well as anyone that there's nowhere to move him to. So he's worked out a way of doing it with his eyes on the wall.
+To the officer the boy's a call. Somebody's called up about him. He'll be told to move him and he's done it about sixty times and he knows as well as anyone that there's nowhere to move him to. So he's worked out a way of doing it with his eyes on the wall.
 
 The preacher's got something to give him and I'd not sneer at the socks and they're good socks and he's got it into his head though that what the boy needs is what's on the leaflet. He's never sat down and he's leaning over.
 
@@ -28,7 +28,7 @@ The boy didn't say anything and he'd looked up.
 
 It isn't a confession and I'd not want anyone to stand up and cheer. He'd got to say *awake* as though it were his own and he went looking for a reason and there was only the one and it was him with a torch. I don't know how else you'd have gotten him to see it and he's had the training and it's got a video.
 
-The boy got the preacher's and it was *saved.* He laughed. Then he had a go since those were the rules. "I had a phone" he said. "It had my mum's voice on it. She'd left me a message about picking up some milk and I'd saved it. It got nicked." That was the whole of what he'd got to say about being saved and the man with the leaflets had put his hand over his own mouth.
+The boy got the preacher's and it was *saved.* He laughed. Then he had a go since those were the rules. "I had a phone" he said. "It had my mom's voice on it. She'd left me a message about picking up some milk and I'd saved it. It got nicked." That was the whole of what he'd got to say about being saved and the man with the leaflets had put his hand over his own mouth.
 
 And the preacher had been given *careful* from the officer. He'd thought that he was going to do something on the Good Shepherd. "I'm careful" he said. "I'm careful to give out the socks and go. I've got a spare room."
 
@@ -52,8 +52,8 @@ So he didn't fill it in. He'd asked him first. "What'd *you* like?" It had taken
 
 It was the preacher's wife who opened the door and she'd got her coat on over her nightdress. She looked at the three of them on the step and she looked at the one with the bag. "Do you take milk?" she said and she couldn't think why it was that all of them had gone quiet.
 
-A town could be like that on purpose. It could have it that when somebody's rung up about there's a person who goes with a key and not a person who goes with a torch. It's been tried and it's cheaper and if you're somebody who rings then you might go out there first with a mug and I know that you're frightened. So's he and he'd only got off to sleep about ten minutes ago.
+A town could be like that on purpose. It could have it that when somebody's called up about there's a person who goes with a key and not a person who goes with a torch. It's been tried and it's cheaper and if you're somebody who calls then you might go out there first with a mug and I know that you're frightened. So's he and he'd only got off to sleep about ten minutes ago.
 
 ## Where the facts are from:
 
-- The three players are from the Gemini essay that's linked at the top. What they say here is made up. I didn't look anything up for this page. Some American cities do send a medic and a crisis worker to calls like that in place of police. In the United States a young person who's got nowhere to sleep can ring the National Runaway Safeline at 1-800-786-2929 and it's worth asking at the start what they'd have to tell anybody.
+- The three players are from the Gemini essay that's linked at the top. What they say here is made up. I didn't look anything up for this page. Some American cities do send a medic and a crisis worker to calls like that in place of police. In the United States a young person who's got nowhere to sleep can call the National Runaway Safeline at 1-800-786-2929 and it's worth asking at the start what they'd have to tell anybody.

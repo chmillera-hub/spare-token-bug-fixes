@@ -64,7 +64,7 @@ The third lesson also carries a warning because a loyal guard with an expired or
 
 ## A tax that forgot its war:
 
-American lawmakers passed a telephone tax in 1898 to help pay for a war with Spain. The fighting lasted a few months and the tax lapsed and returned across the decades as later lawmakers wanted money for later wars and later budgets. In 2006 people calling their grandmothers long distance were paying three percent under a tax with that family tree. Five federal appeals courts had ruled against collecting the tax on modern long distance calls before Treasury officials agreed to stop. The part on local calls outlived even that.
+American lawmakers passed a phone tax in 1898 to help pay for a war with Spain. The fighting lasted a few months and the tax lapsed and returned across the decades as later lawmakers wanted money for later wars and later budgets. In 2006 people calling their grandmothers long distance were paying three percent under a tax with that family tree. Five federal appeals courts had ruled against collecting the tax on modern long distance calls before Treasury officials agreed to stop. The part on local calls outlived even that.
 
 Emergencies tend to grow desks because somebody collects the money and somebody's budget starts to lean on the money and after a while nobody at the desk can say what the money was for.
 
@@ -221,5 +221,5 @@ A pair of hip waders hangs over the railing with the feet pointing up so the las
 
 - [Perfectionism among college students from 1989 to 2016](https://www.apa.org/news/press/releases/2018/01/perfectionism-young-people) gives the 10 percent and 33 percent increases and notes that the suggested causes haven't been tested. The [research paper](https://researchonline.lse.ac.uk/id/eprint/101352) gives the count of 41641 students.
 - [The lieutenant on the island](https://en.wikipedia.org/wiki/Hiroo_Onoda) covers the leaflets and the family photographs and the four-day search and the order read on 9 March 1974 and the reported deaths of up to thirty islanders.
-- [The end of the long distance telephone tax](https://www.irs.gov/pub/irs-news/ir-2006-082.pdf) is the 2006 announcement that mentions the 1898 start and the five appeals courts and the part on local calls that remained. A [2006 radio report](https://marketplace.org/2006/05/25/telephone-tax-refund) describes how the tax came and went alongside wars.
+- [The end of the long distance phone tax](https://www.irs.gov/pub/irs-news/ir-2006-082.pdf) is the 2006 announcement that mentions the 1898 start and the five appeals courts and the part on local calls that remained. A [2006 radio report](https://marketplace.org/2006/05/25/telephone-tax-refund) describes how the tax came and went alongside wars.
 - The birthday woman and the captain and the director and every score are invented. The reading of why outside pressure rose is a guess.

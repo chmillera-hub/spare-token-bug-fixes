@@ -10,7 +10,7 @@ The second number's awfully small. For a good many people it's nobody at all. Th
 
 If she hears "I got it!" then what can she say to that besides "oh that's wonderful!" and mean it? It's over in about eight seconds because she's been handed a photograph of a party that she wasn't at.
 
-Now say "I might get it and I find out on Thursday and I feel sick" and look at what she's got. She's got Wednesday night and she could ring you up and she can be looking at the clock at ten past two while she's at work and if you do get it then she'll *scream* since some of it's hers. She was in it and so she'll tell people about how you wouldn't open the envelope in the car when you're both old.
+Now say "I might get it and I find out on Thursday and I feel sick" and look at what she's got. She's got Wednesday night and she could call you up and she can be looking at the clock at ten past two while she's at work and if you do get it then she'll *scream* since some of it's hers. She was in it and so she'll tell people about how you wouldn't open the envelope in the car when you're both old.
 
 That's what a friend's for I think and if you only ever hand people endings then you'll have a lot of folks who know what's happened to you and not one who was there.
 

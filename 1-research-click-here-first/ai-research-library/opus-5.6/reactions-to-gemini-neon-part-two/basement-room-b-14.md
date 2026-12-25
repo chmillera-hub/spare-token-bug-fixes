@@ -8,11 +8,11 @@ Somebody leaves a bag on a train. The company will sell her a ticket at any hour
 
 ## Two doors:
 
-Every company and office has a front door for money and a side door for trouble. It's interesting to put them next to each other because only one of them has been looked after. The first one's been polished by clever people for years. They've tested whether a green button works better than a blue one. If it takes one second too long then somebody's called in at the weekend.
+Every company and office has a front door for money and a side door for trouble. It's interesting to put them next to each other because only one of them has been looked after. The first one's been polished by clever people for years. They've tested whether a green button works better than a blue one. If it takes one second too long then somebody's called in on the weekend.
 
-The other door sticks. The phone line's open from nine until half past three so anyone who works those hours can't ring it. The form has to be posted. She's told to have her reference number ready and she's told it by a recording that goes on for four minutes. Nobody's called in about that because nobody upstairs has ever had to use it. When a company that can put a parcel on a doorstep by the morning says that it doesn't know how to answer a telephone then I don't think that anybody should believe it.
+The other door sticks. The phone line's open from nine until half past three so anyone who works those hours can't call it. The form has to be posted. She's told to have her reference number ready and she's told it by a recording that goes on for four minutes. Nobody's called in about that because nobody upstairs has ever had to use it. When a company that can put a package on a doorstep by the morning says that it doesn't know how to answer a phone then I don't think that anybody should believe it.
 
-Economists have a word for the sticking. They call it *sludge.* It's friction that somebody's gaining from. Every person who gives up on a refund is money kept and it never shows as theft because she just stopped ringing.
+Economists have a word for the sticking. They call it *sludge.* It's friction that somebody's gaining from. Every person who gives up on a refund is money kept and it never shows as theft because she just stopped calling.
 
 ## Who's in the basement:
 
@@ -30,7 +30,7 @@ I'd bet that there *is* one clerk and that she's got nine other jobs. I'm not cr
 
 It's true that people can be too ready to see a plot. There's a simple way of finding out which it is. Offer them an easy fix and see how fast it's taken. "Could I pay for you to post it?" or "could it be left with the station manager until six?" would cost nothing. If they say "what a good idea" then it was a small office because small offices love to be let off. If there's a policy against it then you've found the other thing.
 
-It's worth trying on kindnesses too. A charity that takes a gift in two taps and asks a hungry person for four documents has both doors and it may never have looked at the second one. Most people who work there would be horrified and would fix it by Friday. That's another way of telling a small office from the other thing.
+It's worth trying on kindnesses too. A charity that takes a gift in two faucets and asks a hungry person for four documents has both doors and it may never have looked at the second one. Most people who work there would be horrified and would fix it by Friday. That's another way of telling a small office from the other thing.
 
 ## The one-minute test:
 
@@ -46,7 +46,7 @@ A town could publish the two times side by side for each of its departments in t
 
 Lawmakers have begun to say that it's got to be as easy to leave as it was to join. The rule sounds almost too plain to be a law and companies have spent a good deal of money on fighting it. That's a fair measure of what the sticking door's worth to them.
 
-A person in charge of any counter could spend one morning on the wrong side of it. She'd ring her own number and time it because no report can tell her what four minutes of that recording is like. Then she'd move the hours so that one of them's after six and one's on a Saturday and put the notice where people lose things and not in the basement where nobody's ever lost anything.
+A person in charge of any counter could spend one morning on the wrong side of it. She'd call her own number and time it because no report can tell her what four minutes of that recording is like. Then she'd move the hours so that one of them's after six and one's on a Saturday and put the notice where people lose things and not in the basement where nobody's ever lost anything.
 
 People who are stuck can help each other by writing down what worked. "Ask for Denise and say it's about an inhaler" on a neighborhood page will save forty mornings because Denise has a key and the recording hasn't. A union could ask for an hour a month of paid time to deal with offices because everyone's got one of those waiting and nobody's allowed to say so.
 

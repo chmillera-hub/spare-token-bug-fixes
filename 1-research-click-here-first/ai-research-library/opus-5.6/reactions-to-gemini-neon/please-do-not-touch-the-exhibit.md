@@ -4,13 +4,13 @@
 
 *This one goes along with [a pretend report from the year 2400](../../Gemini%20Neon/Reflections/051%20Year%202400%20Field%20Report%20-%20How%20the%2021st%20Century%20Turned%20Mammal%20Intimacy%20into%20an%20HR%20Incident.md) in which a professor can't work out how people from our time ever managed to have babies.*
 
-Her trouble is that they plainly wanted each other as much as anybody ever has and that saying so out loud could cost a person his job and make everyone laugh at him. She says that it's as if they'd tied their own hands and then complained about the rope. I'd like to go round the museum. My claim is that the saddest things in it aren't cruel things. Most of them are the clever and kindly meant ones that people had to invent because touching each other had been made so difficult and nearly every one of them began with a wound that was real.
+Her trouble is that they plainly wanted each other as much as anybody ever has and that saying so out loud could cost a person his job and make everyone laugh at him. She says that it's as if they'd tied their own hands and then complained about the rope. I'd like to go around the museum. My claim is that the saddest things in it aren't cruel things. Most of them are the clever and kindly meant ones that people had to invent because touching each other had been made so difficult and nearly every one of them began with a wound that was real.
 
 ## What's in the cases:
 
 There's a weighted blanket with small beads sewn into it. You'd lie under it at night and it'd feel a little as though somebody was holding you. A child on a school trip would want to know why they hadn't just asked somebody to hold them. I've tried to think of what the guide would say.
 
-Next to that is a pillow with one arm that's shaped like half of a man in a shirt so that a person could lie down and put it round herself. Every child in the group will ask where the rest of him was and there wasn't any rest of him.
+Next to that is a pillow with one arm that's shaped like half of a man in a shirt so that a person could lie down and put it around herself. Every child in the group will ask where the rest of him was and there wasn't any rest of him.
 
 A handbook from an office is lying open at a page that begins *employees shall refrain from.* The note beside it says that in some places a sideways hug was allowed and that you'd bump your hip against the other person so that nobody could think you meant it.
 

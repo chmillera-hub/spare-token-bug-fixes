@@ -40,9 +40,9 @@ As for the checking I'd like to know how much they did over that weekend. I've n
 
 They can and it's only complicated for some people and it's all about whose voice gets through and I'd have a rule and it'd fit on a card. Whatever's the fastest that anyone up there's ever moved for a bank is how fast they've got to move for a person and if it was fifty-two hours then it's fifty-two hours. They'd be so tired and I'd send in the pizza myself.
 
-I'd want for each of them to have a Gloria in his phone too. I mean one real person who's been let go and who's allowed to ring him up at home. "Bill. It's bad." You'd be amazed at what somebody would find in a law from the thirties.
+I'd want for each of them to have a Gloria in his phone too. I mean one real person who's been let go and who's allowed to call him up at home. "Bill. It's bad." You'd be amazed at what somebody would find in a law from the thirties.
 
-And if you've got a letter in your lap with ten weeks on it then you haven't been put in line behind something difficult and I'd like for you to know that so that you don't think it's you. Ring your representative's office and use the short words. "I'll be out of my home on the first. You did it for a bank in two days. What can you do by Friday?" They've got a person there whose job it is to shove. She's hardly ever asked and if there's somebody near you who's got one of those letters then you might go and sit on hold with her and it's easier for a voice to get through when there are two of them.
+And if you've got a letter in your lap with ten weeks on it then you haven't been put in line behind something difficult and I'd like for you to know that so that you don't think it's you. Call your representative's office and use the short words. "I'll be out of my home on the first. You did it for a bank in two days. What can you do by Friday?" They've got a person there whose job it is to shove. She's hardly ever asked and if there's somebody near you who's got one of those letters then you might go and sit on hold with her and it's easier for a voice to get through when there are two of them.
 
 ## Where the facts are from:
 

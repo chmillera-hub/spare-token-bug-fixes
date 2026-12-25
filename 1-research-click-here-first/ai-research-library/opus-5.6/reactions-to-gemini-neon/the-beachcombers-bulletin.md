@@ -16,7 +16,7 @@ New readers always ask so I'll tell it again. I never mind.
 
 In January of 1992 there was a ship in a storm in the middle of the Pacific. A box went over the side and it broke open. It'd got 28800 bath toys in it. There were yellow ducks and red beavers and blue turtles and green frogs. They hadn't got any holes in so they couldn't sink.
 
-They turned up in Alaska that autumn. A man who studied tides got wind of it. He'd been charging around after lost sneakers and he couldn't believe his luck. He started to write down who'd found what and where. And what he saw was that they'd show up on the same beach and then there'd be nothing and then about three years later there they'd be *again.* They were going around. There's a great slow wheel out there as wide as an ocean and it takes just about three years to do a lap. That's how they timed it. It took a duck.
+They turned up in Alaska that fall. A man who studied tides got wind of it. He'd been charging around after lost sneakers and he couldn't believe his luck. He started to write down who'd found what and where. And what he saw was that they'd show up on the same beach and then there'd be nothing and then about three years later there they'd be *again.* They were going around. There's a great slow wheel out there as wide as an ocean and it takes just about three years to do a lap. That's how they timed it. It took a duck.
 
 I think about them at night. I think about one duck. It's bobbing along and it thinks that it's getting somewhere. It's all new to it. There's a cloud. There's a whale. And about every three years it goes past the same rock and it thinks *that's funny.*
 
@@ -26,7 +26,7 @@ I've had a run of bottles. They've all got good corks. Somebody out there's thro
 
 Here's the odd thing. I'd seen the *labels* before.
 
-**Find 201. The north end by the pipe.** The label says [IN CASE OF FIRE SEE REVERSE](../../Gemini%20Neon/Reflections/201%20In%20Case%20of%20Fire%20See%20Reverse%20-%20Why%20Institutional%20Emergency%20Manuals%20Always%20Protect%20the%20Building%20Before%20the%20People.md). I went to the shoebox. We'd had one with that on it in the autumn. I thought *well it's gone around.* I pulled the cork. It wasn't the same letter. The one from the autumn was about ants. This one's a card on the back of a hotel door that wants you to log out of your computer before you're allowed to burn. It says that you only need the one line. *Get every living person out.*
+**Find 201. The north end by the pipe.** The label says [IN CASE OF FIRE SEE REVERSE](../../Gemini%20Neon/Reflections/201%20In%20Case%20of%20Fire%20See%20Reverse%20-%20Why%20Institutional%20Emergency%20Manuals%20Always%20Protect%20the%20Building%20Before%20the%20People.md). I went to the shoebox. We'd had one with that on it in the fall. I thought *well it's gone around.* I pulled the cork. It wasn't the same letter. The one from the fall was about ants. This one's a card on the back of a hotel door that wants you to log out of your computer before you're allowed to burn. It says that you only need the one line. *Get every living person out.*
 
 **Find 202. Under the pier.** [There was a button that said STOP](../../Gemini%20Neon/Reflections/202%20There%20Was%20a%20Button%20That%20Said%20Stop%20-%20Why%20Nobody%20Presses%20the%20Emergency%20Brake%20Inside%20a%20Runaway%20System.md). We'd had that label too! Ours had a very old woman in it with one button and nobody to tell. This one's got twelve people standing around a button and they're all waiting on somebody with a better job.
 
@@ -115,7 +115,7 @@ I keep a chart on the back of the door. It's from 1 to 10 and I've done it for h
 ## Notices:
 
 - **If you're in the lot:** you can ask. You don't have to like the letter first. Call 211 and tell them *I'm sleeping in my car and I need a coat and a place to park where I won't be moved.* Some towns have got a lot with a bathroom where they'll let you be. Churches and school offices have often got a closet with coats in it and hardly anyone knows. When it's cold enough that you can't stop shaking or you *have* stopped then that's 911 or the emergency room. Bring the ticket. I'd read [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and [what to do when they say no](../../opus-5.5/when-the-hospital-or-police-station-says-no.md).
-- **If it's one of those October nights:** 988 is somebody who picks up. You can text. I've read the small print and now and again they'll send officers so it's worth knowing that before you ring. There's a page for [when there's nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If a bird helps then put a bird under your jacket as well.
+- **If it's one of those October nights:** 988 is somebody who picks up. You can text. I've read the small print and now and again they'll send officers so it's worth knowing that before you call. There's a page for [when there's nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If a bird helps then put a bird under your jacket as well.
 - **If you throw bottles:** *she wants you to know about October.* I don't have an address for you. I'm putting it in here and I'll throw one in off the pier. I don't want you to stop. It got her through the night. I'd only say that you could tie something to one.
 - **If you've got a shoebox:** look up.
 

@@ -6,7 +6,7 @@ There are millions of grown people in rich countries who can't read well enough 
 
 ## How much work it is:
 
-I'd like anybody who thinks that he's slow to try it for one day. In a café he orders whatever the person in front of him had or says "what's good here?" The medicine he knows by the color of the cap and the bus by the woman who always gets on it. Since he can't look anything up he's got the whole of a tool catalog in his head. When there's a sign on the door he'll wait to see what somebody else does. At work he makes a joke when the new sheet's handed round and gets a friend to read it out by saying "go on then let's hear it in your posh voice."
+I'd like anybody who thinks that he's slow to try it for one day. In a café he orders whatever the person in front of him had or says "what's good here?" The medicine he knows by the color of the cap and the bus by the woman who always gets on it. Since he can't look anything up he's got the whole of a tool catalog in his head. When there's a sign on the door he'll wait to see what somebody else does. At work he makes a joke when the new sheet's handed around and gets a friend to read it out by saying "go on then let's hear it in your posh voice."
 
 For about forty years he's done that every day without a day off and if he slips up once then it's over. A spy gets trained for that sort of thing and gets a pension.
 
@@ -35,12 +35,12 @@ It's true that nobody can teach him unless he turns up. I'd only point out that 
 ## Making it safe to say:
 
 - If somebody pats his pocket for his glasses then you could say "do you want me to just run through it with you?" and you could say it to *everyone* who sits down there. When it's what always happens then nobody's been picked out.
-- Offices could ring people about anything that has a deadline on it. If a letter can cost a person his home then somebody ought to have heard his voice before the date.
+- Offices could call people about anything that has a deadline on it. If a letter can cost a person his home then somebody ought to have heard his voice before the date.
 - If it's you then you could tell one person. It might be a grandchild because children don't mind and they like to be better at something than a grown-up. You could tell a librarian too. Librarians have heard it more often than you'd think and she's not going to laugh.
 - Phones can read things out. You can point the camera at a page and it'll say it in your ear and nobody needs to know what you're listening to. That isn't a cure and it could stop the letter from going into the drawer.
 - If you find out that your husband can't read then the kindest thing might be to say how he must've worked at it. For thirty years he's been waiting to be despised and he could be told that you're impressed.
 
-The page is still on the desk and the pen's still being held out. All that would have to happen is for the person on the other side to turn it round and say "it's a horrible form so I'll read it to you." Then he might put his hand down from his pocket. About a great many subjects he's got a great deal to say and nobody's ever asked him because they thought that he was a man who forgets his glasses.
+The page is still on the desk and the pen's still being held out. All that would have to happen is for the person on the other side to turn it around and say "it's a horrible form so I'll read it to you." Then he might put his hand down from his pocket. About a great many subjects he's got a great deal to say and nobody's ever asked him because they thought that he was a man who forgets his glasses.
 
 ## Where the facts are from:
 

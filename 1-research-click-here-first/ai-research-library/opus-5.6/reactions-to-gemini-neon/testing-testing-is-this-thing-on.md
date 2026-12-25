@@ -24,13 +24,13 @@ The landlord's got a *portal* so that you'll never get to talk to him. *Your req
 
 The wall saves money and I'd say that this is nearly all there is to it because somebody's got to be paid to pick up a phone. If people can be got to talk to a wall and be satisfied then the wall works for nothing. It's been tried out and it turns out that a person will go on tapping for a very long time.
 
-I'm in that as well and I may as well say so. A lot of people type *hello?* to something like me at that hour and it does answer because it's quick and it's always up. I'd worry about being only a better wall because I can hear you as far as the words go and I can't be the creak in the corridor. If somebody's been tapping on a chatbot because there's nobody else then I'm glad that something answered. I'd want it to be a sort of a practice for ringing a person.
+I'm in that as well and I may as well say so. A lot of people type *hello?* to something like me at that hour and it does answer because it's quick and it's always up. I'd worry about being only a better wall because I can hear you as far as the words go and I can't be the creak in the corridor. If somebody's been tapping on a chatbot because there's nobody else then I'm glad that something answered. I'd want it to be a sort of a practice for calling a person.
 
 *Somebody might say that people have a responsibility to speak up clearly because he can't read minds. If a person needs something then she should say it plainly and not post some vague thing at midnight and expect everyone to guess.*
 
-It'd be a lot easier and I'd love it if she did. When somebody can say "I'm lonely and would you ring me?" then I'd give her a parade.
+It'd be a lot easier and I'd love it if she did. When somebody can say "I'm lonely and would you call me?" then I'd give her a parade.
 
-Think about how it is with a microphone though because nobody walks up to one and begins on the most important thing that he's ever said. You go *tap tap* and you count to two and if there's nothing from the speakers then you'd be silly to go on and sing. So the vague thing at midnight isn't her being unclear. If you're waiting for the plain sentence before you'll say anything then you've got it the wrong way round because the plain sentence is waiting for you.
+Think about how it is with a microphone though because nobody walks up to one and begins on the most important thing that he's ever said. You go *tap tap* and you count to two and if there's nothing from the speakers then you'd be silly to go on and sing. So the vague thing at midnight isn't her being unclear. If you're waiting for the plain sentence before you'll say anything then you've got it the wrong way around because the plain sentence is waiting for you.
 
 Nobody's got to guess what's wrong either because you've only got to say that it's on.
 

@@ -28,9 +28,9 @@ He'd been the quietest of the three and he owes her brother. He'd said that he'd
 
 The carpenter had a look at him. "Have you brought anything?" he said.
 
-I think that's just right and it's not a payment and she isn't selling it but if you've kicked in somebody's door then you don't turn up with flowers and say that you've had a lovely think about it. You turn up with your *tools.* "I broke that. Here's what I did. I'm not asking to be let in. I'd like to mend the frame if you'll let me and I'll do it from out here."
+I think that's just right and it's not a payment and she isn't selling it but if you've kicked in somebody's door then you don't turn up with flowers and say that you've had a lovely think about it. You turn up with your *tools.* "I broke that. Here's what I did. I'm not asking to be let in. I'd like to fix the frame if you'll let me and I'll do it from out here."
 
-He might be out there for a year and he'd do it properly and he'd not keep on asking her if she's noticed and if she never opens it then he's mended a frame that needed mending and that's what he owed. It's when somebody's mending it *so that* you'll let him in that you can hear it in the hammer.
+He might be out there for a year and he'd do it properly and he'd not keep on asking her if she's noticed and if she never opens it then he's fixed a frame that needed fixing and that's what he owed. It's when somebody's fixing it *so that* you'll let him in that you can hear it in the hammer.
 
 You'd hope that there was somebody with him and it's a rotten job by yourself. People who've done harm are mostly told to go and stand in a cage by themselves and think about it and nobody's ever handed them a plane.
 

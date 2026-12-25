@@ -34,7 +34,7 @@ He says it about the shelter and so there are metal bunks and the lights go on a
 
 Somebody else is always the one who needs toughening and you never hear a man say that he's noticed his second house is making him soft. If comfort was so bad for people then you'd see the rich ones trying to get away from it and they'd be out there at five in the morning begging to unload a truck.
 
-I've never heard of a person who slept for eight hours in a bed that was all her own and got up *worse.* When a woman's had her first good night in two years she rings her sister and she looks for her birth certificate and she laughs at something. She was in there the whole time and what was keeping her from being seen was the bunk.
+I've never heard of a person who slept for eight hours in a bed that was all her own and got up *worse.* When a woman's had her first good night in two years she calls her sister and she looks for her birth certificate and she laughs at something. She was in there the whole time and what was keeping her from being seen was the bunk.
 
 So if you say that comfort's a cage to somebody who's got three hundred channels then you might do him some good. If it gets into the hands of whoever's running the shelter then you've helped him to choose the bunks.
 
@@ -44,11 +44,11 @@ I'd say that everybody needs three things because you need to eat and you need a
 
 That isn't a sickness since it's simply the next thing on the list. If a man had a sandwich and was still thirsty then you wouldn't tell him that he'd been spoiled by the sandwich.
 
-*Somebody might say that he* did *go and chop wood. He got off the couch and learned to mend engines and it saved his life. It wasn't a person because it was the engine.*
+*Somebody might say that he* did *go and chop wood. He got off the couch and learned to fix engines and it saved his life. It wasn't a person because it was the engine.*
 
 I'm glad and I'd never try to take that engine away from him. It's a very good feeling when something's stuck and then it isn't and I'm sure that some people do need more rough things under their hands.
 
-I'd only ask him whom he told because I'd bet that there was somebody. There was an old man at the shop or he took a picture of it and sent it to his brother. When you get an engine to turn over the very next thing that you do is to look round.
+I'd only ask him whom he told because I'd bet that there was somebody. There was an old man at the shop or he took a picture of it and sent it to his brother. When you get an engine to turn over the very next thing that you do is to look around.
 
 ## Tonight:
 

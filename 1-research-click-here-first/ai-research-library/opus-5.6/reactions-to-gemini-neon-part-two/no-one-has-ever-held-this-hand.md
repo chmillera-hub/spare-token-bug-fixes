@@ -16,7 +16,7 @@ So when I hear "there aren't any new ideas" I'd ask what he's counting and if he
 
 ## The ones who say there isn't any other way:
 
-I'd listen for who says it and when and you hardly ever hear it about telephones. Somebody's got nine thousand people working on a telephone and they're told to think of something that nobody's ever thought of. Then you say "couldn't everyone have somewhere to live?" and all at once it's "well you've got to be *realistic.* It's been tried. There are really only two ways of running a country."
+I'd listen for who says it and when and you hardly ever hear it about phones. Somebody's got nine thousand people working on a phone and they're told to think of something that nobody's ever thought of. Then you say "couldn't everyone have somewhere to live?" and all at once it's "well you've got to be *realistic.* It's been tried. There are really only two ways of running a country."
 
 *Two!* There are more ways than that to lay out four cards. There are twenty-four of them. A country's got a good many more parts than four and somebody would like for you to believe that he's been through the lot and there's only this one and the one with the bread lines.
 

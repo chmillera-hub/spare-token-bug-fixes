@@ -1,6 +1,6 @@
 # The first answer's the one that he keeps by the door and you've got to ask again for the other
 
-**Emotional energy:** She asks you how you are and you say *good* and she goes on stirring and then she turns round and looks at you and says the same three words again.
+**Emotional energy:** She asks you how you are and you say *good* and she goes on stirring and then she turns around and looks at you and says the same three words again.
 
 *This one goes along with [an essay about two cartoons that were made from the same page](../../Gemini%20Neon/Reflections/072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md).*
 
@@ -34,7 +34,7 @@ Think of what the other way would do. If there was a rule that nobody could lose
 
 *A man might say that his wife does this. She asks what's wrong and he says that it's nothing and she asks again and in the end he's got to make something up so that she'll stop. Sometimes a person's just tired.*
 
-That's fair because he said it and he meant it and if I ask twice and he says "I'm good" twice then he's good. Nobody ought to go round the house after him with a flashlight.
+That's fair because he said it and he meant it and if I ask twice and he says "I'm good" twice then he's good. Nobody ought to go around the house after him with a flashlight.
 
 Asking twice isn't a trick for getting something out of a person. If you can hear that he'd like to be left alone then leave him alone and he can bring it out when he wants to or never.
 

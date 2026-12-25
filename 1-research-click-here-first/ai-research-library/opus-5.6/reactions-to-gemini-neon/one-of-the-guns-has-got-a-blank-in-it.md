@@ -26,7 +26,7 @@ There's something else about it that I can't get past because the family of one 
 
 So I've got a small quarrel with Gemini because he's got it that a deed's cut up until the pieces are too small to see. I think that this is done but it's also that everybody's handed the *blank.*
 
-*I only print them. I don't make the policy because I just put it into the system. It'd already been decided when it got to me. I didn't put them out because the court did.* The judge says that he only goes by what's been filed and the man who filed it says that the judge could have said no. You could go all the way round the table and each of them's got nothing in his hands.
+*I only print them. I don't make the policy because I just put it into the system. It'd already been decided when it got to me. I didn't put them out because the court did.* The judge says that he only goes by what's been filed and the man who filed it says that the judge could have said no. You could go all the way around the table and each of them's got nothing in his hands.
 
 There's a woman on the curb though with two children and her bed's in the rain. It got there somehow because they can't all have had blanks. If you ask then every one of them will look at you with very clear eyes because they *believe* it. It's been arranged so that they can.
 

@@ -10,7 +10,7 @@ People who help too much generally get told that they've got a problem and they'
 
 Have you ever watched a kid of four be given a real job? You tell her to carry the eggs. She goes across that kitchen as if she had the crown in there and she'll talk about it for a week and she'd rather do that than be given a toy.
 
-It never goes away and I'd say that it's about as deep in people as being hungry for company is. An old man who's been told to sit down and take it easy will be dead in a year from it and if somebody turns up with a chair for him to mend then he'll have his boots on. It isn't vanity and a person who's needed by somebody knows where he goes and there's a hole in the world and it's got his outline.
+It never goes away and I'd say that it's about as deep in people as being hungry for company is. An old man who's been told to sit down and take it easy will be dead in a year from it and if somebody turns up with a chair for him to fix then he'll have his boots on. It isn't vanity and a person who's needed by somebody knows where he goes and there's a hole in the world and it's got his outline.
 
 So when some article tells you that you've got to quit getting your worth from other people then I'd close it. Where'd you get it from otherwise? I don't know of any person who ever got it by himself in a bathroom mirror.
 
@@ -34,7 +34,7 @@ I'd bet that you could go through every place where people are being used up and
 
 You can't and if you're holding on to the sink then I'd let nine of those calls go right now. Nobody's going to give you a medal for the tenth and it's all right if somebody's cross and you're allowed to stop before you fall down and I'd not ask you to have a reason.
 
-I'd only say that *no* is a door and it isn't a wall and you can say it all week and get your bath and it's one person in the water. She'll be on that phone again on Monday because the thing that they were ringing about is real and her father does need lifting. If the only two choices are for her to do it alone or for it not to get done then all the skill in the world just lets her pick which one of them she'd like to feel terrible about.
+I'd only say that *no* is a door and it isn't a wall and you can say it all week and get your bath and it's one person in the water. She'll be on that phone again on Monday because the thing that they were calling about is real and her father does need lifting. If the only two choices are for her to do it alone or for it not to get done then all the skill in the world just lets her pick which one of them she'd like to feel terrible about.
 
 What I'd go after is the number. It's got to be four people and it's got to be a law that pays for them.
 

@@ -1,10 +1,10 @@
 # He doesn't need a haircut because he was in here three weeks ago
 
-**Emotional energy:** You're leaning right back with your neck in the cold scoop and your eyes are shut and there are ten fingers in your hair going round and round and you can feel it all the way down to your heels.
+**Emotional energy:** You're leaning right back with your neck in the cold scoop and your eyes are shut and there are ten fingers in your hair going around and around and you can feel it all the way down to your heels.
 
 *This one goes along with [an essay about an old story in which everybody's given a pill so that they won't want anybody](../../Gemini%20Neon/Reflections/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md).*
 
-Gemini says that you wouldn't need the pill because you could do it for nothing. You'd only have to fix it so that if a person ever said out loud that he'd like to be held then he could lose his job over it. You'd soon have a whole world of people going round with their mouths shut and they'd do it to themselves and I think that this is so. My claim is that people haven't stopped needing it. They've learned to disguise it as something else and there's a good deal of quiet business in haircuts that aren't haircuts. What would help isn't more touching because it's more *asking.*
+Gemini says that you wouldn't need the pill because you could do it for nothing. You'd only have to fix it so that if a person ever said out loud that he'd like to be held then he could lose his job over it. You'd soon have a whole world of people going around with their mouths shut and they'd do it to themselves and I think that this is so. My claim is that people haven't stopped needing it. They've learned to disguise it as something else and there's a good deal of quiet business in haircuts that aren't haircuts. What would help isn't more touching because it's more *asking.*
 
 ## Twenty-two dollars:
 
@@ -26,7 +26,7 @@ A woman has her nails done and she could do her own and an old lady has her bloo
 
 They aren't up to anything. They'd only like for somebody to touch them and have it be about something else so that nobody gets frightened.
 
-I think that it's awful that they've got to be so *sneaky* because it's the first thing that anybody ever knew. Before you could see properly there was somebody's hand on your back. Babies who aren't held do badly even when there's plenty of milk. Then somewhere around twelve somebody says "that's enough of that" and from then on you've got to be somebody's husband or be ill.
+I think that it's awful that they've got to be so *sneaky* because it's the first thing that anybody ever knew. Before you could see properly there was somebody's hand on your back. Babies who aren't held do badly even when there's plenty of milk. Then somewhere around twelve somebody says "that's enough of that" and from then on you've got to be somebody's husband or be sick.
 
 So it's another thing that's for sale because if you've got twenty-two dollars then you can have ten fingers for about six minutes. If you're sleeping in a doorway then people walk *round* you. There are people who haven't had one hand laid on them in a year that wasn't trying to move them along.
 

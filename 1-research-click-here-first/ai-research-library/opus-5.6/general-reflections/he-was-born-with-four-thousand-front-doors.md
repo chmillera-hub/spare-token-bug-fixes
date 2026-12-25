@@ -26,7 +26,7 @@ I believe that this is where a lot of contempt for poor people starts. The child
 
 *Parents have a right to leave what they've got to their children. It's one of the main reasons that people work. Taking it away would be stealing from a family that's grieving.*
 
-I'd never want to take somebody's mother's ring or the house that she raised him in or the shop with his name on the sign. When somebody dies then the ones who are left ought to be able to hold on to something that smells like her. I'd make that much untouchable.
+I'd never want to take somebody's mother's call or the house that she raised him in or the shop with his name on the sign. When somebody dies then the ones who are left ought to be able to hold on to something that smells like her. I'd make that much untouchable.
 
 But nobody ever needed four thousand homes in order to remember grandma. Past a certain size it stops being an inheritance and turns into a *position.* It's the power to decide whether thousands of families sleep indoors and it's being handed to somebody because of who his father was. People had a word for that when it was a whole country that got handed down and they fought wars to stop doing it. The crown went into a museum and the arrangement moved into a trust.
 

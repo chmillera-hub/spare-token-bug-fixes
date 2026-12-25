@@ -30,9 +30,9 @@ What bothers me is how the two got mixed together. The nurse and the tape. As so
 
 ## Taking something around:
 
-If you've got a plate and a foil lid and a car that starts then you could make a run. A family that did it every year would have kids who thought that it was part of the holiday like the tree. Nobody has to go in and make a speech. Just leave a tin at the desk at the fire station and at the nurses' desk on whatever floor's got the oldest people on it and with the man at the gas station. *Somebody's glad that you're here.* It's good to put on there what's in it on account of nuts.
+If you've got a plate and a foil lid and a car that starts then you could make a run. A family that did it every year would have kids who thought that it was part of the holiday like the tree. Nobody has to go in and make a speech. Just leave a can at the desk at the fire station and at the nurses' desk on whatever floor's got the oldest people on it and with the man at the gas station. *Somebody's glad that you're here.* It's good to put on there what's in it on account of nuts.
 
-If all that you've got's a mouth then use that. If you're out for tape then look at whoever's ringing you up and don't say *I can't believe that they've got you working!* since she's had that one sixty times tonight and she has to laugh every time. Try *what time do you get off? Is there going to be anybody up?* If you hear a plow go by then flash the porch light at him. He'll see it.
+If all that you've got's a mouth then use that. If you're out for tape then look at whoever's calling you up and don't say *I can't believe that they've got you working!* since she's had that one sixty times tonight and she has to laugh every time. Try *what time do you get off? Is there going to be anybody up?* If you hear a plow go by then flash the porch light at him. He'll see it.
 
 If you run the place then go in. Send somebody home and stand there yourself in the paper hat. Pay double and don't wait to be asked.
 

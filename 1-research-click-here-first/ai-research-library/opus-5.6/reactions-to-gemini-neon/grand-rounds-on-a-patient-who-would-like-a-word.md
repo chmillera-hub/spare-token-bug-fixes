@@ -198,7 +198,7 @@ They scored it afterward because the chief likes a number. It's from 1 to 10 and
 - **If you've got an hour:** the National Domestic Violence Hotline is 1-800-799-7233 in the United States. You can text START to 88788. Use a phone that he's never had his hands on if you can. They'll make a plan with you and you don't have to be leaving.
 - **If the shelter's full:** ask *who else has a bed and will you call them with me here?* Ask if there's money for a motel. Then 211. There's a page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and one on [when the hospital or the police station says no](../../opus-5.5/when-the-hospital-or-police-station-says-no.md).
 - **If you're the one with the keys and you're shaking:** the same hotline will talk to you. You can put the keys in somebody's mailbox and walk around till it's light. If it's yourself that you're frightened for then it's 988.
-- **If you're the man from downstairs:** there's one person who knows. She isn't going to clap and she isn't going to look at the wall. If you can't face her then a crisis line has heard about the shoe before. Some calls there can bring officers so you can ask a friend to sit with you while you ring.
+- **If you're the man from downstairs:** there's one person who knows. She isn't going to clap and she isn't going to look at the wall. If you can't face her then a crisis line has heard about the shoe before. Some calls there can bring officers so you can ask a friend to sit with you while you call.
 - **If you walked past the car:** there'll be another one. The page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) is for the ones who are in it.
 
 ## Discharge:

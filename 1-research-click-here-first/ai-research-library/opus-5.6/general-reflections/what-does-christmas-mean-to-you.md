@@ -38,7 +38,7 @@ There's a company that found out about that a long time ago. I don't know who th
 
 It works because it won't ever fill it up. If you wanted to be in the house with everybody and what you got was a blender then you'd still want it next year. You'd want it more. He could sell you another one.
 
-And people have got to work on it. That's the bit that I'd put on the sign on the bank. There's a woman who's ringing up blenders until midnight on the twenty-fourth and there's a fellow who's driving them and he's got a bottle in the cab because he can't stop. They've got a house and there's a kid lying in it who's listening for the clink. He'd be hearing one voice and it's on the phone. She's telling somebody that she'll be there as soon as she can.
+And people have got to work on it. That's the bit that I'd put on the sign on the bank. There's a woman who's calling up blenders until midnight on the twenty-fourth and there's a fellow who's driving them and he's got a bottle in the cab because he can't stop. They've got a house and there's a kid lying in it who's listening for the clink. He'd be hearing one voice and it's on the phone. She's telling somebody that she'll be there as soon as she can.
 
 I don't even want to say what it's like to not be in a house. You'd go by them all lit up. They've got the curtains open so that you'll be able to see the tree. There was supposed to be something in that story about a couple who couldn't get in anyplace and I think that everybody knows it by heart. They've got it out on the lawn with a light bulb in it.
 

@@ -10,7 +10,7 @@ I'm not going to try to talk anybody into or out of believing in God on this pag
 
 When somebody says "I'm so lonely and I need somebody" within your hearing then you've been handed something. You didn't want it. It's as though a stranger had put her baby in your arms and walked off. It's hot and it's heavy and you've got a bus to catch. There are only a few things that you can do with that feeling. You could help. You could say to yourself that you'd help if you could and feel sad. Or you could find something the matter with *her* and then it isn't a baby anymore. It's a performance. It's cringe.
 
-I think that's what the eye roll is for. It's awfully quick and it works. I don't believe that it means he's got no heart since a person who had none wouldn't need to do anything at all. He'd look at the timetable. The more that somebody scoffs the more it seems to me that something got in. And there's so much of it now. If you've been handed forty babies a day on your phone for ten years and couldn't do a thing about any of them then you'd have grown some sort of a callus as well.
+I think that's what the eye roll is for. It's awfully quick and it works. I don't believe that it means he's got no heart since a person who had none wouldn't need to do anything at all. He'd look at the schedule. The more that somebody scoffs the more it seems to me that something got in. And there's so much of it now. If you've been handed forty babies a day on your phone for ten years and couldn't do a thing about any of them then you'd have grown some sort of a callus as well.
 
 ## It turns around and looks at you:
 

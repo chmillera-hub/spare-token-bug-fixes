@@ -1,6 +1,6 @@
 # *I don't want to be a burden*
 
-**Emotional energy:** A cheerful voice on a telephone saying that she doesn't need a thing. A jar on a counter that she hasn't been able to open since Thursday.
+**Emotional energy:** A cheerful voice on a phone saying that she doesn't need a thing. A jar on a counter that she hasn't been able to open since Thursday.
 
 ## The polite sentence:
 

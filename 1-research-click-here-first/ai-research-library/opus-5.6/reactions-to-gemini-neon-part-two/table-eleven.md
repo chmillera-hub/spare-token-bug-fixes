@@ -20,9 +20,9 @@ Both of them can be believed. People differ in what they long for as much as the
 
 Put the longing for one particular person to one side and look at everything else on the table. The aunt has plenty of everything else because she's got people who'd turn up at three in the morning. She's touched and teased and needed. If the groomsman had all of that then he might want somebody just as much and it wouldn't be *killing* him.
 
-He's been told that everything which a person needs is supposed to be delivered by one other person. Warmth and conversation and somebody to eat with and to be ill near and to be held by have all been put in the same box. He hasn't got the box so he hasn't got any of it. It's no wonder that he's desperate and it's no wonder that he frightens people a bit on a first date because he's looking at a stranger as a drowning man looks at a boat.
+He's been told that everything which a person needs is supposed to be delivered by one other person. Warmth and conversation and somebody to eat with and to be sick near and to be held by have all been put in the same box. He hasn't got the box so he hasn't got any of it. It's no wonder that he's desperate and it's no wonder that he frightens people a bit on a first date because he's looking at a stranger as a drowning man looks at a boat.
 
-The box is too small for the people who *have* found somebody as well. The bride's sneaked over to sit with them in her sneakers. In a year or two she'll need somebody besides him to talk to and she may find that her friends have stopped ringing because they supposed that she was all set.
+The box is too small for the people who *have* found somebody as well. The bride's sneaked over to sit with them in her sneakers. In a year or two she'll need somebody besides him to talk to and she may find that her friends have stopped calling because they supposed that she was all set.
 
 ## The others:
 
@@ -34,7 +34,7 @@ If you wanted to learn how to belong then you could do a good deal worse than to
 
 I'd dance at that wedding all night. Two people promising to look after each other in front of everybody is one of the best things that human beings do. The promise doesn't need for anyone else to be a leftover because joy isn't cut from a loaf. And nobody did mean anything by the seating and that's what makes it such a good photograph. When people arrange a room without thinking then you can see what they think.
 
-As for the tax rules I'd be all for helping whoever's raising children. In many countries the help goes to the *ring* though. A pair of rich people with no kids gets it and an aunt who's bringing up her sister's boy may have a fight on her hands.
+As for the tax rules I'd be all for helping whoever's raising children. In many countries the help goes to the *call* though. A pair of rich people with no kids gets it and an aunt who's bringing up her sister's boy may have a fight on her hands.
 
 There's a cost to the couples in this arrangement that they don't often see. If a town is laid out in pairs then a person who loses the other half loses the town as well. Widows report that invitations dry up within months because a table for six looks odd with five. So every married person at that wedding is one phone call away from table eleven and might like to make it a good one while there's time.
 
@@ -46,7 +46,7 @@ After the wedding there's an ordinary Tuesday and it matters more. People who ar
 
 Lawmakers could let a person name whoever she likes for the things that are now kept for a spouse such as a hospital visit and sick leave and a pension. Two old friends who share a house could be to each other on paper what they are in the kitchen.
 
-I'd like to say something to the groomsman and it wouldn't be that somebody's just around the corner because I don't know that. I'd say that what he wants is a good thing to want and that he needn't be ashamed of the napkin. And there are five people at that table and any of them would've rung him on Sunday if he'd said it out loud before tonight.
+I'd like to say something to the groomsman and it wouldn't be that somebody's just around the corner because I don't know that. I'd say that what he wants is a good thing to want and that he needn't be ashamed of the napkin. And there are five people at that table and any of them would've called him on Sunday if he'd said it out loud before tonight.
 
 The mechanic has just pushed the last bit of almond cake across to him with one finger and said nothing about it because he remembers his own bad year.
 

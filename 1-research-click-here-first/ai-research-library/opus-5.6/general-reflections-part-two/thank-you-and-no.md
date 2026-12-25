@@ -44,7 +44,7 @@ There's the other end of it as well and I don't think that anybody gets taught t
 
 Most people go a bit cold. They'll say "well it's up to *you*" and it's got frost on it. Or they'll keep on pushing it across the table. It's because it feels as if it were you that got handed back. I'd try to remember what it was *for.* If you'd told her because you love her then she's still got that. If you'd told her so that she'd do as you say then you've found out something about yourself that's worth knowing.
 
-I like to think about what it'd be like if you said "all right. I'd love to hear how it goes." You've put it down. You haven't taken anything back. She'll walk off feeling about a foot taller because somebody who disagreed with her thinks that she can work it out. If it does go wrong then you're the first one who she'll ring. Whoever said "I told you so" won't hear about the next one until it's in the newspaper.
+I like to think about what it'd be like if you said "all right. I'd love to hear how it goes." You've put it down. You haven't taken anything back. She'll walk off feeling about a foot taller because somebody who disagreed with her thinks that she can work it out. If it does go wrong then you're the first one who she'll call. Whoever said "I told you so" won't hear about the next one until it's in the newspaper.
 
 And there are times when she'd have been right all along and you'll only see it in about nine years. I'd want to be the kind of person who drives over there to say so.
 

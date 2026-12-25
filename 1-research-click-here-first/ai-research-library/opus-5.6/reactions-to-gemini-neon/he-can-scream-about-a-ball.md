@@ -20,7 +20,7 @@ I'd say that it's hardly ever meant to be cruel. They've been asked it themselve
 
 You could think that people just like games better than moths and I don't believe it. Watch any four-year-old turn over a rock.
 
-It's that he's got *others.* There are seventy thousand of them in there and they've all got the same shirt on. If he was the only one in the world who'd ever watched it and he stood on a couch by himself and shrieked then you'd ring somebody. What makes it all right is that there's an arm around him. So it's never been the excitement that gets people looked at. It's being excited *alone.*
+It's that he's got *others.* There are seventy thousand of them in there and they've all got the same shirt on. If he was the only one in the world who'd ever watched it and he stood on a couch by himself and shrieked then you'd call somebody. What makes it all right is that there's an arm around him. So it's never been the excitement that gets people looked at. It's being excited *alone.*
 
 And somebody built him a place to do it and there's a stadium that the town paid for and there's a whole channel and there's a day of the week for it. A person could go her whole life and never find a room where eleven folks jumped up at the same time because of how a moth gets home.
 

@@ -44,7 +44,7 @@ I'd only say that he's hungry in the meantime. As for who decides I don't think 
 
 The next time that somebody says "but what about all of the *others?*" I'd not go through the trapdoor. You could smile. "Tell me about somebody from one of those who was good to you." He'll have one. Everybody has and you'll be back in the warm room and it'll be his story.
 
-If you've got a building with a steeple or a dome or a gong or only a sign then you could try this for a month. Ring up the one across the road that you think has got it all wrong. "I'm doing supper on Thursdays. Would you do Fridays?" Nobody'd have to agree about anything except for onions.
+If you've got a building with a steeple or a dome or a gong or only a sign then you could try this for a month. Call up the one across the road that you think has got it all wrong. "I'm doing supper on Thursdays. Would you do Fridays?" Nobody'd have to agree about anything except for onions.
 
 And I'd leave one with whoever's on the step with his coat on and I don't know which house that is or what it says over the door. That isn't the fruit of any god who I'd want to know about and there's a lamp a little way down the road and I think that they've already put out a chair.
 

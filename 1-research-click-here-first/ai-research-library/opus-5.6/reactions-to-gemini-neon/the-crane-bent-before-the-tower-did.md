@@ -1,6 +1,6 @@
 # When they finally put the weight on him it was the crane that gave way
 
-**Emotional energy:** You're eighty feet up in the air with a bucket on your arm and you're pressing a bit of blue plate into wet cement with your thumb and somebody down on the pavement's laughing at you and you can hear it because it's Sunday.
+**Emotional energy:** You're eighty feet up in the air with a bucket on your arm and you're pressing a bit of blue plate into wet cement with your thumb and somebody down on the sidewalk's laughing at you and you can hear it because it's Sunday.
 
 *This one goes along with [an essay which says that when somebody calls a stranger sick over a story it's an insult in a lab coat](../../Gemini%20Neon/Reflections/548%20Weaponized%20Pathologizing%20-%20How%20Calling%20Unconventional%20Expression%20Clinically%20Unwell%20Turns%20Fake%20Concern%20Into%20a%20Silencing%20Weapon.md).*
 
@@ -14,7 +14,7 @@ He curved the pipe and wrapped it in wire and packed it with cement and pushed i
 
 All of that was done by one man for *thirty-three years* and when he'd finished there were towers almost a hundred feet tall and you could see the sun through the green glass.
 
-People said that he was crazy and during the war there was a rumor that he was sending signals to the Japanese from the top of it. Boys went by and broke the glass and he'd go up and mend it.
+People said that he was crazy and during the war there was a rumor that he was sending signals to the Japanese from the top of it. Boys went by and broke the glass and he'd go up and fix it.
 
 One day in 1954 when he was about seventy-five he climbed down and gave the place to a neighbor and left and he never went back. Years later somebody found him in another town and asked how he could simply walk away from it. He said that some people thought that he was crazy and that's all that he said although I think that you can hear the whole of the thirty-three years in it.
 
@@ -22,13 +22,13 @@ I don't know what he'd have been like if anybody had ever walked up to the fence
 
 ## Then the city wanted to help:
 
-After he'd gone the building department had a look at it and there was an order which said that it was dangerous and it had to be pulled down. They weren't against it you see because they were worried about *safety.* There wasn't any permit and nobody had drawn it on paper and it had been put up out of rubbish by a crazy old man.
+After he'd gone the building department had a look at it and there was an order which said that it was dangerous and it had to be pulled down. They weren't against it you see because they were worried about *safety.* There wasn't any permit and nobody had drawn it on paper and it had been put up out of trash by a crazy old man.
 
 I'd say that it's the same thing that Gemini's talking about. Nobody said "I don't understand it." They said that it wasn't *sound.* Nobody there had touched it because they'd only looked at who made it and supposed that they knew what it'd do if you leaned on it.
 
 Some people loved it by then and one of them worked on airplanes. He said that they should find out.
 
-So in October of 1959 a steel cable was run round the tallest one and hooked onto a crane and about a thousand people stood in the street. It was going to be pulled with ten thousand pounds and if it was as rotten as everybody had said then that'd be the end of it. The pull went up a little at a time and people in the crowd had their hands in the air as though they could hold it.
+So in October of 1959 a steel cable was run around the tallest one and hooked onto a crane and about a thousand people stood in the street. It was going to be pulled with ten thousand pounds and if it was as rotten as everybody had said then that'd be the end of it. The pull went up a little at a time and people in the crowd had their hands in the air as though they could hold it.
 
 At ten thousand pounds a seashell fell off.
 
@@ -54,8 +54,8 @@ So this is what I'd ask of anybody who'd like to say that a stranger isn't right
 
 ## If you've got one in the yard:
 
-- Then go on up although you might never hear anything except for the one on the pavement because he's loud and the ones who love it go quiet while he's there. Some child carried a blue plate six blocks for that man with a penny on his mind.
-- If you're on the pavement then you can always ask how he got that blue.
+- Then go on up although you might never hear anything except for the one on the sidewalk because he's loud and the ones who love it go quiet while he's there. Some child carried a blue plate six blocks for that man with a penny on his mind.
+- If you're on the sidewalk then you can always ask how he got that blue.
 - If you've really been worried about somebody then tell *him* and say what you saw and don't tell the street.
 - If you sign orders then write down who's touched it. If nobody has then that's the first thing to put right.
 - If you gave something up at nine because a person laughed then the cement's still wet as far as I'm concerned.

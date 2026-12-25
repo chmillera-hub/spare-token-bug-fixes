@@ -24,7 +24,7 @@ I tried it on some things.
 
 So I'd count. If I got a letter which took three goes before I could find out what was going to happen to me then I'd suppose that somebody already knew I wouldn't like it.
 
-It isn't a perfect ruler. Some people talk round and round because they're afraid of you. "I don't want to bother you and it's probably nothing and I know that you're busy" she'll say. You've got to wait for that one since she's hiding it because she thinks that *she's* the bad news. You can tell the two apart though if you listen. Hers has got *I'm sorry* all the way through it. His hasn't got it anywhere.
+It isn't a perfect ruler. Some people talk around and around because they're afraid of you. "I don't want to bother you and it's probably nothing and I know that you're busy" she'll say. You've got to wait for that one since she's hiding it because she thinks that *she's* the bad news. You can tell the two apart though if you listen. Hers has got *I'm sorry* all the way through it. His hasn't got it anywhere.
 
 That's quite a sad thing to notice because it's the person who's in trouble who apologizes for the length of the message and the one who's making the trouble encloses a brochure.
 

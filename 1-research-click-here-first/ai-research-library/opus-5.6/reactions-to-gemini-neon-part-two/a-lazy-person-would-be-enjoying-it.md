@@ -18,9 +18,9 @@ I'd say that *lazy* is about the only insult that disproves itself. If it hurts 
 
 ## Who loaded it:
 
-There's one thing in the story about the donkey that Gemini goes past quite quickly. A donkey doesn't pack itself. When its knees go then you look at what's on its back and after that you look round for whoever put it there.
+There's one thing in the story about the donkey that Gemini goes past quite quickly. A donkey doesn't pack itself. When its knees go then you look at what's on its back and after that you look around for whoever put it there.
 
-A person can do that with a pencil. He writes down everything that he's carrying at the moment and he puts it all in and not only the respectable ones. It isn't just *work* because it's also having to remember when the car's due and his mother's pills. He told a friend that he'd ring and there's a letter that he hasn't opened and he doesn't know if his job's going to be there in the spring.
+A person can do that with a pencil. He writes down everything that he's carrying at the moment and he puts it all in and not only the respectable ones. It isn't just *work* because it's also having to remember when the car's due and his mother's pills. He told a friend that he'd call and there's a letter that he hasn't opened and he doesn't know if his job's going to be there in the spring.
 
 Next to each one he puts who loaded it. That's when it gets interesting because he'll be writing things like *my boss when he didn't replace anybody* and *the insurance people* and *the school since they moved it all to an app.* A few of them will say *me.* There'll be some with nobody's name on at all and I'd look most closely at those because it's where things have been left by people who hoped that you wouldn't ask.
 
@@ -42,7 +42,7 @@ If you live with him then you'll have seen it. He's snappish and he's not doing 
 
 You could fold one towel without making a speech and without doing the whole pile with a face on. Sit down by his feet and do one and say "what's the worst thing on the list?" If he says that he doesn't know then you could say what's on yours. There may be something on both of them that neither of you ever agreed to.
 
-And if it goes on for weeks and nothing's any fun and he's started to say that everybody would be better off without him then that isn't tiredness and it isn't laziness either. Ask him straight out if he's thinking of ending his life and stay with him. A doctor can help with the kind that doesn't lift and in the United States he can ring or text 988 at any time and their website says what they do with a call.
+And if it goes on for weeks and nothing's any fun and he's started to say that everybody would be better off without him then that isn't tiredness and it isn't laziness either. Ask him straight out if he's thinking of ending his life and stay with him. A doctor can help with the kind that doesn't lift and in the United States he can call or text 988 at any time and their website says what they do with a call.
 
 As for right now it's twenty to ten and he's been told a hundred times that he's got to be kinder to himself. I'd ask for something smaller which is that he moves the laundry off the couch onto the floor. That isn't folding and then he'd be able to stretch his legs out. If he's not going to do it anyway then he might as well have a nice time not doing it.
 

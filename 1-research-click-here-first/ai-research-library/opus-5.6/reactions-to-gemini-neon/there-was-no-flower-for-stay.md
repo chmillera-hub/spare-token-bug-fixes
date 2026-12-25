@@ -32,7 +32,7 @@ Nobody's got a mother on the sofa anymore and you could say anything that you li
 
 There's a small yellow face with a tear on it and there's one with hearts for eyes and you'll see a black heart and there'll be a whole discussion about it. She posted a song at two in the morning and she's hoping that a certain person will work out who it's for. He liked a picture from *nine weeks* ago and what does that mean? Somebody's put up "some people never change" and there are forty folks wondering if it's them.
 
-It's the same four hundred flowers and it's got jealousy and it's got devotion and it's quick and it's got the very same holes in it. There's no little yellow face for *I haven't talked to anybody since Friday and would you ring me?*
+It's the same four hundred flowers and it's got jealousy and it's got devotion and it's quick and it's got the very same holes in it. There's no little yellow face for *I haven't talked to anybody since Friday and would you call me?*
 
 So somebody must be in the room and I'd guess that it's a different sort of a price now and it isn't that you'll be ruined. It's that you'll be *cringe.* If you put a face on it then you can always say that you didn't mean it. It's got a back door and if you say it straight and he doesn't answer then there you are in the middle of the floor with it.
 

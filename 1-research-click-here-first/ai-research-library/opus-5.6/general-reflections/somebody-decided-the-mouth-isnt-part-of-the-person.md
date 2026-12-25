@@ -46,7 +46,7 @@ There's a retired dentist who volunteers there. He says that they've got a name 
 
 At another one in Tennessee they pulled 1467 teeth in a weekend. And at the one near the Capitol somebody took a picture of a *jar.* It's just what you think it is. I can't quit thinking about that jar. Every one of those was in somebody's smile once.
 
-And there was a man that a reporter met at one of these some years back. He'd been pulling his own. He'd used a pair of pliers that are made for *hog rings.* He'd changed them a bit so that they'd fit. He'd pulled one for his neighbor too. The neighbor paid him in whiskey.
+And there was a man that a reporter met at one of these some years back. He'd been pulling his own. He'd used a pair of pliers that are made for *hog calls.* He'd changed them a bit so that they'd fit. He'd pulled one for his neighbor too. The neighbor paid him in whiskey.
 
 I'm not telling you that to gross you out. I'm telling you because he's *clever.* He's got a problem and no money and he modified a tool. If he'd done that in a garage in California then somebody'd have given him a million dollars.
 

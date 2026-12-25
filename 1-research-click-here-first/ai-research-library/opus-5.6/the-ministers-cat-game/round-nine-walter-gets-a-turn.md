@@ -38,7 +38,7 @@ The gravedigger had gone white and he'd used that very word and he'd meant somet
 
 "I'm early" said Walter. "I was told seven. I got here at ten to five because of the bus and I thought I'd sit out there on that crate and not bother anybody. There's a *piano* isn't there? He said that you'd got a piano that wants doing."
 
-Nobody could think where to look and it turned out to be the Minister and he was on the stairs and he'd rung a fellow up in the week about the middle C and he'd completely forgotten that it was tonight.
+Nobody could think where to look and it turned out to be the Minister and he was on the stairs and he'd called a fellow up in the week about the middle C and he'd completely forgotten that it was tonight.
 
 "I did wonder" said Walter. "There was a whole row of you at the window."
 

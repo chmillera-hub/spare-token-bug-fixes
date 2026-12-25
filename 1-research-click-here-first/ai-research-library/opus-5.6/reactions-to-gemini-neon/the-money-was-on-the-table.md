@@ -24,7 +24,7 @@ I'd say that this is how most of the harm that's done by offices happens. Nobody
 
 ## Where was everybody else?:
 
-*A woman from the city could say that it was a mix-up. You can't build everything around one old man. If nobody ever got cut off then half of the town would stop paying and who'd mend the lines? He had a family too and he had neighbors. Where were they?*
+*A woman from the city could say that it was a mix-up. You can't build everything around one old man. If nobody ever got cut off then half of the town would stop paying and who'd fix the lines? He had a family too and he had neighbors. Where were they?*
 
 About the money I'd say go and get it. The city could send the bill again or take it out of what he leaves and it could sue somebody who's rich and won't pay. There are plenty of ways to collect a thousand dollars and nearly all of them leave a man alive. In a good many states a private company wouldn't have been allowed to do it to somebody of his age in January and the lines stayed up perfectly well.
 
@@ -34,15 +34,15 @@ It's fair to ask about the neighbors and they're the ones who found him. I'd ask
 
 Here's one that'd cost very little. *Nobody's power may be touched until a person has stood in front of him and seen that he's all right.* It might be a meter reader or a volunteer from a church or somebody from the health department. Without collecting anything she'd only have to be able to write down that she saw him and that he knew what day it was.
 
-That would pay for itself because she'd find the ones who've forgotten and the ones who are ill. She'd find a woman who can't open envelopes anymore because of what's been in them. Now and then she'd find a man with a fat television who simply can't be bothered and they could send *him* a letter.
+That would pay for itself because she'd find the ones who've forgotten and the ones who are sick. She'd find a woman who can't open envelopes anymore because of what's been in them. Now and then she'd find a man with a fat television who simply can't be bothered and they could send *him* a letter.
 
-A company could look at it from the other end as well. Its computers are clever enough to notice that somebody who always pays has stopped. They use that at the moment to decide how likely he is to be a loss. It would only take one more line for it to say *somebody should ring this man.*
+A company could look at it from the other end as well. Its computers are clever enough to notice that somebody who always pays has stopped. They use that at the moment to decide how likely he is to be a loss. It would only take one more line for it to say *somebody should call this man.*
 
 ## This week:
 
 - It's December. If somebody old lives by himself on your street then look at his windows in the morning. If there's frost on the *inside* then go and knock now.
-- If you've got a mother or an uncle a long way off then ring the electric company and ask to be put down as the *third party.* You don't owe anything by it. It means that they've got to tell you as well if he misses a payment. Most places have it and hardly anybody's heard of it.
-- If it's you and there's a notice on the counter then ring them before the date. Say how old you are and who's in the house and whether anybody's ill. Many states have a winter rule and won't mention it unless you do.
+- If you've got a mother or an uncle a long way off then call the electric company and ask to be put down as the *third party.* You don't owe anything by it. It means that they've got to tell you as well if he misses a payment. Most places have it and hardly anybody's heard of it.
+- If it's you and there's a notice on the counter then call them before the date. Say how old you are and who's in the house and whether anybody's sick. Many states have a winter rule and won't mention it unless you do.
 - If your heat's off tonight then don't bring a grill indoors and don't run a car in a garage. Go to somebody's house. If you can't think of anybody then sit in a hospital waiting room and tell them why you're there.
 
 From what was said about him he was the kind of man who wouldn't have wanted to be any trouble. A great many people are and that's how it happens. If you know one then you could go and be some trouble to him.

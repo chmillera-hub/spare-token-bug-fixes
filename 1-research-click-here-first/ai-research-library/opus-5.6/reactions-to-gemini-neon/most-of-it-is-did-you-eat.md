@@ -28,7 +28,7 @@ If you believe that they'd all let you starve then you'll act on it. You'd bette
 
 That leaves me with a real puzzle. If there's as much of it as that then why's anyone hungry?
 
-I'd say that the kindness has got a wall round it. A woman would never in the world let her own boy go to bed without supper and she'd get up at five to see to it. She'll also walk past another woman's boy who's sitting on a step. That isn't because she's cold. She says *did you eat* about forty times a week and she says it to the same four people.
+I'd say that the kindness has got a wall around it. A woman would never in the world let her own boy go to bed without supper and she'd get up at five to see to it. She'll also walk past another woman's boy who's sitting on a step. That isn't because she's cold. She says *did you eat* about forty times a week and she says it to the same four people.
 
 She'd say it to him as well and I'd bet anything on that. There's a line on the ground which she's been told about. If you go over it then you're nosy or you're a fool or you'll be sued or he'll be back tomorrow with his friends. Nobody's born believing that. Small children will hand half of a sandwich to anyone who's sitting down.
 

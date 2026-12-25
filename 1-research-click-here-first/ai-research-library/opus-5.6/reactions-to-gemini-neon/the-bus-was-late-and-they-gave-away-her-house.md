@@ -14,7 +14,7 @@ So your name's read and you aren't there and that's it. Nobody looks to see whet
 
 When it was looked into there more than half of the people who'd legally lost their homes had lost them like that. Nobody had decided that they were wrong because all that had happened is that they weren't in the *chair.*
 
-## It's got a bus timetable in it:
+## It's got a bus schedule in it:
 
 Then two people did a clever thing. They looked up where everybody lived and how long it takes to get from there to the courthouse by public transport and put the two next to each other.
 
@@ -26,7 +26,7 @@ You could say that they should have left earlier. So let's do it. She's got to g
 
 The landlord isn't late because he isn't *there.* He's sent a lawyer who's got forty of these this morning and a coffee.
 
-When it's the other way round nobody brings down a gavel. If he said that he'd mend the heat by the first and it's the twentieth then he's *working on it.* If the court's own computer goes down then everybody's given a new date. If the judge is stuck in traffic then you can be sure that they'll wait.
+When it's the other way around nobody brings down a gavel. If he said that he'd fix the heat by the first and it's the twentieth then he's *working on it.* If the court's own computer goes down then everybody's given a new date. If the judge is stuck in traffic then you can be sure that they'll wait.
 
 So it isn't that they can't wait because they're very good at it and they've got a list of whom it's for.
 
@@ -34,23 +34,23 @@ So it isn't that they can't wait because they're very good at it and they've got
 
 I like clocks because if you've got a train to run then you need for everybody to mean the same thing by *nine.*
 
-A clock's supposed to help people *meet* though. You say nine and I say nine and in that way each finds the other. In that room it's been turned round and it's used to make sure that they *don't.* She was in the hallway forty feet away with the receipts in her hand.
+A clock's supposed to help people *meet* though. You say nine and I say nine and in that way each finds the other. In that room it's been turned around and it's used to make sure that they *don't.* She was in the hallway forty feet away with the receipts in her hand.
 
-If you'd got people round to supper and it was ten past and you could see her out of the window running then what would you do? You'd open the door and shout that she's fine and you haven't started. Nobody ever had to teach you that. You'd have to be *trained* to look at her through the glass and lock it.
+If you'd got people around to supper and it was ten past and you could see her out of the window running then what would you do? You'd open the door and shout that she's fine and you haven't started. Nobody ever had to teach you that. You'd have to be *trained* to look at her through the glass and lock it.
 
 *A man who works there might say that there are sixty cases on that list. If he waits for everybody then they'll be there until midnight and many of them don't turn up because they know that they owe it.*
 
 Some of them do know it and some decided that there was no use. If you'd been shown for the whole of your life that a room like that wasn't for you then you might stay at home too.
 
-Who put sixty families on one man's morning though? If you've only got two minutes for somebody's house then you haven't got a court because you've got a stamp. What follows from the stamp is an armed officer on her step and a bed on the pavement and then a night outdoors with two children. If it takes until midnight to be sure about that then it takes until midnight.
+Who put sixty families on one man's morning though? If you've only got two minutes for somebody's house then you haven't got a court because you've got a stamp. What follows from the stamp is an armed officer on her step and a bed on the sidewalk and then a night outdoors with two children. If it takes until midnight to be sure about that then it takes until midnight.
 
 ## A plate on the back of the stove:
 
-They could mend a good deal of it before lunch.
+They could fix a good deal of it before lunch.
 
 They could read the name again at eleven. In Houston a program was started so that an empty chair wouldn't simply lose by itself. Nearly a third of the cases there had been ending like that and it went down to nineteen percent. In Maine it was found that letting people ring in made a large difference. You could have a rule that nobody loses a house until a person's knocked at the door and talked to her. It'd take somebody in a robe who looked at an empty chair and wondered where she was.
 
-- If you've got a court date then ring the clerk today and ask whether you can appear by phone or video and what happens if you're late and whom you'd ring. Write down the name of whoever tells you and do the bus ride once beforehand if you can and get there early with something to eat.
+- If you've got a court date then call the clerk today and ask whether you can appear by phone or video and what happens if you're late and whom you'd call. Write down the name of whoever tells you and do the bus ride once beforehand if you can and get there early with something to eat.
 - If it's already happened then don't pack yet. In most places you can ask for it to be opened again and it's often called a *motion to vacate.* You've got to be quick because in some places there's only a week or two. *The bus was late* is a reason. Say what you'd have shown them. Legal aid does these all the time.
 - If you've got a car and a free Thursday then somebody on your street may need to be downtown first thing in the morning. You'd never think that a ride could be worth a whole house.
 - If you read out the names then read them twice.

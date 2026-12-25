@@ -20,7 +20,7 @@ And it doesn't stay there and it gets averaged in with some other pictures of pe
 
 I've known of people who are sixty and who'll tell you that they're no good at math and they were eleven and it was a Tuesday and if you looked into it you'd very often find that they'd understood it perfectly well by the end of the hour.
 
-It's the same with a good many other lists. A man did something when he was nineteen and what he did about it afterward took thirty years and only the first part's on the card and somebody missed two payments in the winter that his wife was ill and there's a number and it says that he's a risk. They always seem to shut the notebook right at the bottom.
+It's the same with a good many other lists. A man did something when he was nineteen and what he did about it afterward took thirty years and only the first part's on the card and somebody missed two payments in the winter that his wife was sick and there's a number and it says that he's a risk. They always seem to shut the notebook right at the bottom.
 
 It does something to the ones at the other end as well. A boy who's had an A since he was six finds out that not knowing a thing is dangerous and so he'll quit going anywhere near what he can't do. He'll never get to have the click either. So the notebook that shuts too early has robbed the both of them and it's only the one with the four who's ever told about it.
 

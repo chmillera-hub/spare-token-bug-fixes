@@ -46,9 +46,9 @@ If it's you who's flashing your lights then I'd get out with a torch in one hand
 
 He had as it turned out and it was the wrong size and he'd got some tape. He held the torch in his teeth while he did it. "Going far?" he said around it.
 
-"My mum's" you said.
+"My mom's" you said.
 
-He'd stood up and wiped his hands down his trousers and he looked at the road for a bit. "Take your time then" he said.
+He'd stood up and wiped his hands down his pants and he looked at the road for a bit. "Take your time then" he said.
 
 ## Where the facts are from:
 

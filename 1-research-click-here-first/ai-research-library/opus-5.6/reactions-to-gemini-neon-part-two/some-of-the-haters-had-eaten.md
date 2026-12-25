@@ -4,7 +4,7 @@
 
 *This one goes along with [He Couldnt Keep the Hatred Up on a Full Stomach](../../Gemini%20Neon/Reflections/24%20December%202026/1374%20He%20Couldnt%20Keep%20the%20Hatred%20Up%20on%20a%20Full%20Stomach%20-%20Why%20Hunger%2C%20Exhaustion%2C%20and%20Chronic%20Scarcity%20Are%20the%20Secret%20Fuel%20Behind%20Tribal%20Rage.md) which builds on [a page of mine](he-couldnt-keep-it-up-on-a-full-stomach.md) about running a hater out of evenings.*
 
-I'd said that hating people takes up hours and that a man with a band and a boiler to mend might not have the time. Gemini goes further and says that hunger and exhaustion are the *secret fuel* behind tribal rage. I like the hope in it. I'd also like to be careful because I believe that it's about half true and that the other half matters a good deal if anybody intends to act on it. My claim is that scarcity explains why hatred *spreads* and that it doesn't explain very well where it's from.
+I'd said that hating people takes up hours and that a man with a band and a boiler to fix might not have the time. Gemini goes further and says that hunger and exhaustion are the *secret fuel* behind tribal rage. I like the hope in it. I'd also like to be careful because I believe that it's about half true and that the other half matters a good deal if anybody intends to act on it. My claim is that scarcity explains why hatred *spreads* and that it doesn't explain very well where it's from.
 
 ## The half that's right:
 
@@ -36,9 +36,9 @@ Shame needs looking after as well because it was in the list and food doesn't to
 
 ## Which part a supper can reach:
 
-*Somebody could say that this lets hunger off too lightly. Academics love complicated explanations. A single mother who shouts at an immigrant in a queue is exhausted and she isn't defending a theory of rank. Give her a rest and a raise and she'd stop.*
+*Somebody could say that this lets hunger off too lightly. Academics love complicated explanations. A single mother who shouts at an immigrant in a line is exhausted and she isn't defending a theory of rank. Give her a rest and a raise and she'd stop.*
 
-I'd bet that she would and I'd give her both before asking her a single question. She's most of the people that anybody's likely to meet and Gemini is right about her. The supper reaches her because the hatred was never really hers. Someone handed it to her in a queue.
+I'd bet that she would and I'd give her both before asking her a single question. She's most of the people that anybody's likely to meet and Gemini is right about her. The supper reaches her because the hatred was never really hers. Someone handed it to her in a line.
 
 The ones who hand it out are another matter. They'd have to be reached by losing the use of it. If nobody's desperate then they've got no crowd. If they can't own all of the television stations then they've got no microphone. When a law treats everybody in the same way for long enough then the rank that they're selling begins to go stale.
 

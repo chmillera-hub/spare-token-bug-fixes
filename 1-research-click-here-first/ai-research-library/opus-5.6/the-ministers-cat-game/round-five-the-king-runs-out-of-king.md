@@ -48,7 +48,7 @@ The sand was about gone. *She's a fed cat* he said and then he said "no. I mean 
 
 They'd let him off by then and the night nurse had said that it was all right and he could get down and he'd stayed where he was.
 
-The cat had walked in and she'd been in the coal. She got up on his knee in front of everybody and turned around twice on his good trousers and she lay down in a way that meant she'd be there for some time. He held both of his hands up in the air as if somebody'd pointed something at him and he didn't know where you put them.
+The cat had walked in and she'd been in the coal. She got up on his knee in front of everybody and turned around twice on his good pants and she lay down in a way that meant she'd be there for some time. He held both of his hands up in the air as if somebody'd pointed something at him and he didn't know where you put them.
 
 "On her" said the child.
 

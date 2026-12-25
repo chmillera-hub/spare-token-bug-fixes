@@ -48,7 +48,7 @@ It's got something to do with him too. You can have so much that you need a guar
 
 ## Walking her to her car:
 
-- You needn't be big because it's mostly that there are two of you. If somebody at work has got a man who waits out there then ask what time she finishes. "I'm parked over that way too" you could tell her and you aren't and she'll know. If he's dangerous then don't go up and speak to him. Get her back inside and ring for help.
+- You needn't be big because it's mostly that there are two of you. If somebody at work has got a man who waits out there then ask what time she finishes. "I'm parked over that way too" you could tell her and you aren't and she'll know. If he's dangerous then don't go up and speak to him. Get her back inside and call for help.
 - If it's you then tell somebody at the job and give them his picture and ask whether you could change your hours or park by the door. In some states they've got to allow it.
 - The National Domestic Violence Hotline in the United States is at 1-800-799-7233 and they'll help you to make a plan. If there isn't any room tonight then ask who's next on their list and get another number. It isn't right that you've got to do that.
 - If somebody's got something to say and she's frightened of saying it then you could go and stand behind her because you don't need to open your mouth. Fold your arms and be about as wide as you can.

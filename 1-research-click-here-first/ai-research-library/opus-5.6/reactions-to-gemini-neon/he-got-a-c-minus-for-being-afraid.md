@@ -30,7 +30,7 @@ I don't want to be unkind to fifty people who I've never met and I can only say 
 
 Another one did well at school and it's the one place where he always knew what to do and somebody said something enormous and awful on a Tuesday night and he felt his stomach go. So he went and stood where he knows the rules. He found a mistake. *There.* It's a tiny bit of ground that'll hold him up and I think that a lot of correcting's like that. It's somebody who's hanging on to a railing.
 
-If you'd rung either of them up on the phone and said "I'm scared about how I'm going to feed my kids" then I'd bet anything that neither one would've said a word about your phrasing. It takes a screen.
+If you'd called either of them up on the phone and said "I'm scared about how I'm going to feed my kids" then I'd bet anything that neither one would've said a word about your phrasing. It takes a screen.
 
 *People have a right to call out AI writing though. It's deceptive when someone presents machine text as his own feelings. If he'd just written it himself then people would have answered him. Quality matters and lazy posts deserve pushback.*
 

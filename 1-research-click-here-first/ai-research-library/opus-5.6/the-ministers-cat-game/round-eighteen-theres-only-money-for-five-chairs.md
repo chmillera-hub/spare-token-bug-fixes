@@ -38,7 +38,7 @@ It took about four minutes for ten people who were fond of each other to start s
 
 What did they do instead? They began to be *useful.* The nurse offered to do two jobs. The child said that he'd be quicker. The landlord made a chart since that's what he does when he's frightened and I'd never seen until tonight that he was. Every single one of them had accepted that there were five chairs and had only started to think about how to deserve one.
 
-I believe that this is what such a letter's for. It turns everybody round so that they're looking at each other. For as long as they're working out who overlaps with whom there's nobody looking up to ask why there's only money for five or who's got the rest of it.
+I believe that this is what such a letter's for. It turns everybody around so that they're looking at each other. For as long as they're working out who overlaps with whom there's nobody looking up to ask why there's only money for five or who's got the rest of it.
 
 ## Who gets up first:
 
@@ -58,7 +58,7 @@ You couldn't have put that on the back of an envelope. When the nurse says that 
 
 There's something else that can't be charted which is that they'd begun to listen to each other. The king had learned to ask. That was *made* there out of ten people and sixteen evenings and it hasn't got a chair of its own. So no one would've counted it as a loss.
 
-*Somebody who's had to do it might say that it's all very nice when you can burn the letter. In a real place the money's truly gone. She had to choose five out of ten and she was ill for a week. If she hadn't then all ten would've been out by the spring.*
+*Somebody who's had to do it might say that it's all very nice when you can burn the letter. In a real place the money's truly gone. She had to choose five out of ten and she was sick for a week. If she hadn't then all ten would've been out by the spring.*
 
 I believe her about the week and there are times when a place really hasn't got it. I'd ask her two things. Did anybody show her the whole of the money or only the part that was meant for chairs? Did she tell the ten of them before she'd chosen?
 

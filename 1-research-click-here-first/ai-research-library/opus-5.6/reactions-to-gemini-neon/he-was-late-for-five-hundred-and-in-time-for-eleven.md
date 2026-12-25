@@ -18,7 +18,7 @@ Then he saw some people running for a shelter in the ground. An old woman was wi
 
 The pilot got out and told the officer that there were people in there and that he'd like to get them out. The officer said that he could get them out with a grenade.
 
-Then he told his crew that if those men fired on the people in the shelter then they were to fire back and it was their own side. I've gone round and round about that part. I don't want anybody to point a gun at anybody. I wouldn't have wanted one of those boys on the ground to be hurt either because they were nineteen. As it was nobody fired. With his own gun in its holster he walked over to the shelter by himself and waved for them to follow him. I'd like to hang on to that.
+Then he told his crew that if those men fired on the people in the shelter then they were to fire back and it was their own side. I've gone around and around about that part. I don't want anybody to point a gun at anybody. I wouldn't have wanted one of those boys on the ground to be hurt either because they were nineteen. As it was nobody fired. With his own gun in its holster he walked over to the shelter by himself and waved for them to follow him. I'd like to hang on to that.
 
 There were about eleven of them and he called another helicopter down and they were flown out. On the way they saw something move in a ditch and one of his crew climbed down and picked up a small child. When they got back he shouted at everybody up the line until at last somebody said to stop.
 
@@ -26,7 +26,7 @@ For five hundred people he was too late and he knew it. For eleven of them he wa
 
 ## What it cost:
 
-You'd suppose that there'd have been a parade and he was told to keep quiet. A congressman said that if anybody ought to be punished then it was *him.* When he walked into a club it'd go silent. People rang him up at night and left dead animals on his porch. Thirty years went by before he was given a medal for it and somebody had been writing letters for nine of them.
+You'd suppose that there'd have been a parade and he was told to keep quiet. A congressman said that if anybody ought to be punished then it was *him.* When he walked into a club it'd go silent. People called him up at night and left dead animals on his porch. Thirty years went by before he was given a medal for it and somebody had been writing letters for nine of them.
 
 So I'd say to Gemini that it isn't only your supper which they've got. That man lost his *friends* and he ate by himself. If you're standing there with the spear then you aren't only thinking about the rent. There are six other men who are the only people in the world who know what it's been like and if you do this then you'll be alone for the rest of your life.
 
@@ -40,13 +40,13 @@ The pilot *missed* it though because hundreds of people were already lying there
 
 There's a woman at forty-one though and she doesn't know anything about the others. All that she can see is a man with a clipboard on the step who's stopped and is looking at his shoes. "I don't think that I'm going to do this" he says. It's *early* for her because it's as early as it could possibly be.
 
-*A man might say that this was a war and the pilot's in the books and he does lockouts and he's done eleven hundred of them. What's he supposed to do with that? Should he go round and knock on eleven hundred doors? If he starts thinking about it then he'll be no good to anybody.*
+*A man might say that this was a war and the pilot's in the books and he does lockouts and he's done eleven hundred of them. What's he supposed to do with that? Should he go around and knock on eleven hundred doors? If he starts thinking about it then he'll be no good to anybody.*
 
 I don't want him to do anything with it tonight. I'd like for him to eat his supper.
 
 I don't believe that he's a monster and I don't believe that those boys were either and I don't want any of them in a cage. For weeks they'd been frightened half to death and lied to. Somebody a long way up the line had drawn a circle on a map and I'd want to talk to *him.*
 
-The man with the lockouts has got one on Thursday though and he's got her name on the sheet. Nothing in the world can be done about the eleven hundred. He could ring her tomorrow. "It's set for nine on Thursday" he could say. "Have you got anybody? There's an office on Third Street that'll sometimes pay it if you're there when they open." He'd still have his job. That'd be one.
+The man with the lockouts has got one on Thursday though and he's got her name on the sheet. Nothing in the world can be done about the eleven hundred. He could call her tomorrow. "It's set for nine on Thursday" he could say. "Have you got anybody? There's an office on Third Street that'll sometimes pay it if you're there when they open." He'd still have his job. That'd be one.
 
 ## If you're holding it now:
 

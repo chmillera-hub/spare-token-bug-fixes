@@ -18,7 +18,7 @@ Then there's the one who's just being funny. In a good many places online the pe
 
 So he's got to make it cost you something. He'll say "are you okay?" or "touch grass" or he'll do your sentence back to you in a silly voice. I'd notice that he never says that he disagrees. He doesn't say that people ought to go hungry. He's reacting to how you said it because the *what* is something that he'd probably agree with if he were by himself in the car. I find that rather sad and a bit hopeful. A person doesn't throw things at what doesn't bother him.
 
-There's a version of this that wears a kinder face and does a good deal more harm. It's when somebody hears a sincere sentence and decides that the person who said it must be ill. That one's got consequences since a word like that can follow a person to work or into a hospital with a lock on it. Saying that you want for people to be loved isn't a symptom of anything.
+There's a version of this that wears a kinder face and does a good deal more harm. It's when somebody hears a sincere sentence and decides that the person who said it must be sick. That one's got consequences since a word like that can follow a person to work or into a hospital with a lock on it. Saying that you want for people to be loved isn't a symptom of anything.
 
 ## And some of them need for mercy to sound foolish:
 

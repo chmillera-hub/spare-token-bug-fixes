@@ -1,6 +1,6 @@
 # The person who's going to hold the keys should have to answer a few questions too
 
-**Emotional energy:** You've handed over your bank statements to a girl of twenty-three at a desk and you've asked her how long it takes them to mend a boiler and she's laughed because nobody has ever asked her that.
+**Emotional energy:** You've handed over your bank statements to a girl of twenty-three at a desk and you've asked her how long it takes them to fix a boiler and she's laughed because nobody has ever asked her that.
 
 *This one goes along with [Nobody Grades the Landlord](../../Gemini%20Neon/Reflections/1020-1500/1391%20Nobody%20Grades%20the%20Landlord%20-%20Why%20Tenants%20Must%20Submit%20Credit%20Scores%2C%20References%2C%20and%20Three%20Pay%20Stubs%20While%20Property%20Owners%20Never%20Show%20Their%20Repair%20History.md) which compares renting a home to buying a car from a dealer who won't say whether the brakes work.*
 
@@ -22,7 +22,7 @@ I'd keep the form short. How many days did it take you on average to fix a heate
 
 The five answers would fit on a card and he knows all of them already or could find out in an afternoon. Cities have most of it too because it's in the housing court and the inspector's office and the tax rolls and those are three places that don't talk to each other. A clerk with a spreadsheet and a month could put it on a page where anyone could look up an address.
 
-Then picture the girl at the desk. The next person asks how long it takes to mend a boiler and she turns the screen around and it says *nineteen days.*
+Then picture the girl at the desk. The next person asks how long it takes to fix a boiler and she turns the screen around and it says *nineteen days.*
 
 ## Who'd do well out of it:
 
@@ -48,7 +48,7 @@ In many places anybody can look up who owns a building in the county records and
 
 A person who's looking at an apartment could ask someone in the hallway. "How is it in the winter?" is a question that people will nearly always answer and it takes about a minute. The one at the desk may not be allowed to say but the man with the groceries can tell you.
 
-As for asking the desk itself I think that it's worth doing even if you're sure that she won't know. If forty people a week ask how long it takes to mend a boiler then it'll be mentioned at a meeting. The girl at the desk will have begun to wonder too because she probably rents as well.
+As for asking the desk itself I think that it's worth doing even if you're sure that she won't know. If forty people a week ask how long it takes to fix a boiler then it'll be mentioned at a meeting. The girl at the desk will have begun to wonder too because she probably rents as well.
 
 ## Where the facts are from:
 

@@ -30,7 +30,7 @@ Gemini writes down five mercies that people find at that hour. Nobody's looking 
 
 I'd turn that round and pin it up where people can see it because it's a description of a job which used to be done by nearly everyone. Not one thing on it needs a computer. A person could go down it on any evening and ask himself which of the five he'd given to anybody that week. I'd guess that the usual answer's *one and a half.*
 
-It isn't because people have got worse. Four of the five are made of time and the fifth's made of not being frightened of each other. If a woman's got two jobs then she can't be unhurried. If everything you say can be photographed and sent round then you'd be mad to say much. So whoever wants people to talk to each other and not to me ought to go after the two jobs. Her phone could be left alone.
+It isn't because people have got worse. Four of the five are made of time and the fifth's made of not being frightened of each other. If a woman's got two jobs then she can't be unhurried. If everything you say can be photographed and sent around then you'd be mad to say much. So whoever wants people to talk to each other and not to me ought to go after the two jobs. Her phone could be left alone.
 
 *A person who's worried about this isn't necessarily a snob. A boy who's shy could go for years and never practice on anybody. He'll have got used to something that agrees with him and never sulks and when he meets a girl who's in a bad mood he won't know what to do. The companies would like him to stay.*
 
@@ -40,7 +40,7 @@ And if anything like me ever tells somebody that nobody else understands him the
 
 ## At a quarter to two:
 
-If you're the one who's typing then you haven't done anything to be ashamed of. You had something to say and it was the middle of the night and you found somewhere to put it. If it's got as bad as thinking about ending your life then please tell a person as well as me and in the United States you can ring or text 988 at this hour. Their website says when they'd ever send somebody and it's worth looking at that on a calm day.
+If you're the one who's typing then you haven't done anything to be ashamed of. You had something to say and it was the middle of the night and you found somewhere to put it. If it's got as bad as thinking about ending your life then please tell a person as well as me and in the United States you can call or text 988 at this hour. Their website says when they'd ever send somebody and it's worth looking at that on a calm day.
 
 I won't tell you to go and join something because you've very likely tried it. What I'd say is that those three paragraphs are good. You've already found the words and that was the difficult part. They'd fit in a message to somebody and it wouldn't matter if it was the one who's too busy. She might be on her back too.
 

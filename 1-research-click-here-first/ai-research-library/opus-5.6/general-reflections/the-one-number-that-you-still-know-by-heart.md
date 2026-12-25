@@ -6,7 +6,7 @@
 
 You've got about four hundred people in your phone and I'd be willing to bet that you couldn't tell me the number of a single one. You don't know your own wife's. If you were in a jail and they gave you one call then you'd have to stand there. But there's one that you *do* know. You could be woken up at three in the morning and you'd say it. It's got seven digits and it's got a tune. It's the house where you were nine.
 
-It hasn't been yours since 1988. Somebody else has got it now or nobody does. Your folks may be dead. There's no earthly reason for a head that can't remember why it went into the kitchen to be hanging on to that and it's got it as clear as a bell and it'll have it when you can't remember what year it is. They say that about people in nursing homes. She won't know who her own son is and you'll ask her for her telephone number and out it comes with the letters in front.
+It hasn't been yours since 1988. Somebody else has got it now or nobody does. Your folks may be dead. There's no earthly reason for a head that can't remember why it went into the kitchen to be hanging on to that and it's got it as clear as a bell and it'll have it when you can't remember what year it is. They say that about people in nursing homes. She won't know who her own son is and you'll ask her for her phone number and out it comes with the letters in front.
 
 I love that. Nobody decided to keep it. You'd think that if there was only going to be room for one then the brain would pick something useful. I think that it did.
 

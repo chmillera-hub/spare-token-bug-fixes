@@ -1,4 +1,4 @@
-# Two hundred people turned out for the first six hours and nobody's been round since
+# Two hundred people turned out for the first six hours and nobody's been around since
 
 **Emotional energy:** There's a photograph on the wall with everybody you ever knew in it and they're all laughing and throwing something and it's a wet Tuesday eleven years later and the two of you haven't spoken since the thing about the sink.
 
@@ -42,7 +42,7 @@ You get the ninth of November in the sixth year and you don't know what's going 
 
 Two hundred people over thirty years works out at one about every eight weeks and I don't think that lawyer'd have enough to live on.
 
-If you've already had yours and there wasn't any calendar then you could ring up whoever caught the bouquet. "You said that you would. Do you remember? You shouted it." I believe that people would be thrilled. They've been wondering what to do about that promise.
+If you've already had yours and there wasn't any calendar then you could call up whoever caught the bouquet. "You said that you would. Do you remember? You shouted it." I believe that people would be thrilled. They've been wondering what to do about that promise.
 
 And if you were *at* one then you'll have a couple in your mind by now and it's been about eleven years and you had the fish and I'd not wait until you hear something. You'd go around there on a wet Tuesday for no reason at all and you'd see that there's something the matter with the sink.
 

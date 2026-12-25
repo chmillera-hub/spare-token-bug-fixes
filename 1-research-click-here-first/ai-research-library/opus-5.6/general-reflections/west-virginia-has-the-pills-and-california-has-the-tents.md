@@ -30,7 +30,7 @@ And it does something cruel to him that I'd like people to be able to feel. He's
 
 *I walk past people every day who are obviously high or talking to themselves. You can't tell me that it's about rent.*
 
-I believe that you've seen exactly that because those are the ones that a person sees. Most of the people who haven't got a home aren't the ones who are yelling at a mailbox. They're in a car behind a store or on a cousin's floor or at work. The woman who rang up your groceries might be one of them and you'd never know because she's washed up in the bathroom at the back. If you only count the ones who can't hide it then you'll get the wrong idea about the rest.
+I believe that you've seen exactly that because those are the ones that a person sees. Most of the people who haven't got a home aren't the ones who are yelling at a mailbox. They're in a car behind a store or on a cousin's floor or at work. The woman who called up your groceries might be one of them and you'd never know because she's washed up in the bathroom at the back. If you only count the ones who can't hide it then you'll get the wrong idea about the rest.
 
 And I'd never say that the ones who are yelling don't need a doctor because they do and right away. I'd say that a doctor's going to have a much better chance with somebody who's slept. When cities have put people who were using and sick straight into an apartment with no conditions on it then around four out of five of them were in it a year or two later and nobody had to be fixed first. It works in reverse nearly every time that it's tried since a person can't get well in a place that's making him sick.
 

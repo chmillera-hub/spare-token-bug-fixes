@@ -10,7 +10,7 @@ In the first act Friday's something that they stumble across half dead. There's 
 
 I'd expect the man with the forklift to have slept. At a quarter to six he'd have woken up because his body doesn't know about the law and he'd have lain there with his heart going. Then he'd sleep until eleven and feel guilty and eat some cereal standing up and lie down again.
 
-Sleeping like that could go on for three or four weeks. People who stop after a long stretch of it very often get ill as well. A cold's been waiting its turn since last March. So he'll say to his wife that he doesn't know what's wrong with him because he's got a day off and he's never felt worse.
+Sleeping like that could go on for three or four weeks. People who stop after a long stretch of it very often get sick as well. A cold's been waiting its turn since last March. So he'll say to his wife that he doesn't know what's wrong with him because he's got a day off and he's never felt worse.
 
 Nothing's wrong with him. If you've been holding a heavy box out in front of you for nine years and somebody takes it then your arms don't feel light because they shake.
 
@@ -18,7 +18,7 @@ A man on the radio had said that if you gave working people a Friday then they'd
 
 ## Then the drawer:
 
-After the sleeping there'd be the chores and I think that this is the second stage. Most houses have a drawer with the things in it that nobody's had time for. Somebody would ring the dentist and find the form for the school and get the car looked at. The tap that's been dripping since the summer before last gets a washer that costs forty cents.
+After the sleeping there'd be the chores and I think that this is the second stage. Most houses have a drawer with the things in it that nobody's had time for. Somebody would call the dentist and find the form for the school and get the car looked at. The faucet that's been dripping since the summer before last gets a washer that costs forty cents.
 
 The chores don't look like flourishing either because they'd be a few weeks of standing in line. Yet every one of those things had been humming at the back of his mind like a refrigerator. People don't notice how loud that was until it stops. When he sits down on the seventh or eighth Friday there isn't anything that he ought to be doing and he hasn't felt that since he was about eleven.
 

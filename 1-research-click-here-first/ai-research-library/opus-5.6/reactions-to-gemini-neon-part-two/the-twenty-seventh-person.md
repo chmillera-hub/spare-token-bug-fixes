@@ -1,6 +1,6 @@
 # Twenty-six people borrowed it and then somebody had told it to stop
 
-**Emotional energy:** You've been in the queue for eleven weeks and your hands are too bad to hold a hardback and you've pressed the button and it says that it's no longer in the collection.
+**Emotional energy:** You've been in the line for eleven weeks and your hands are too bad to hold a hardback and you've pressed the button and it says that it's no longer in the collection.
 
 *This one goes along with [Why Public Libraries Pay Five Times More Than You Do for an E-Book That Self-Destructs After Twenty-Six Checkouts](../../Gemini%20Neon/Reflections/1020-1500/1443%20Why%20Public%20Libraries%20Pay%20Five%20Times%20More%20Than%20You%20Do%20for%20an%20E-Book%20That%20Self-Destructs%20After%20Twenty-Six%20Checkouts%20-%20How%20Corporate%20Publishing%20Encloses%20the%20Digital%20Commons.md) which puts a paper book and a digital one side by side on the counter.*
 
@@ -20,7 +20,7 @@ A file doesn't have a spine so the twenty-sixth person can read it in the bath a
 
 Suppose that she's seventy-four and she's got arthritis so she can't hold anything that weighs more than a cup. With a screen she can make the letters large and turn the page with a knuckle. The book's the third about a family in a fishing village and she's read the other two and she put her name down in September.
 
-Nothing on the screen explains that the library ran out of money to rent it again so she thinks that she's pressed the wrong thing. She rings up on Monday and a young man's very nice about it and he says that they've had to choose this year between renewing the popular ones and buying anything new and that he's sorry.
+Nothing on the screen explains that the library ran out of money to rent it again so she thinks that she's pressed the wrong thing. She calls up on Monday and a young man's very nice about it and he says that they've had to choose this year between renewing the popular ones and buying anything new and that he's sorry.
 
 The young man *is* sorry since he got into this job because he likes handing people things.
 
@@ -30,7 +30,7 @@ She'd have been a good reader for that writer too. A teacher of seventy-four who
 
 ## Doesn't somebody have to be paid?:
 
-*The writer's got to eat. If one copy could go round forever to everybody in the state then who'd ever buy one? She may have spent four years on that book and people who go on about free knowledge have generally got a salary.*
+*The writer's got to eat. If one copy could go around forever to everybody in the state then who'd ever buy one? She may have spent four years on that book and people who go on about free knowledge have generally got a salary.*
 
 I'd want her to be paid and well. It's worth asking whether this pays her. When a library rents a book for sixty dollars then her share's a small part of it and a lot of authors have said in public that they'd be very glad to see their books lent. The firm keeps the rest.
 

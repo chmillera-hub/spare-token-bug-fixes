@@ -10,7 +10,7 @@ He'd said that he didn't think he'd got the attention span for it. Then a couple
 
 There was a woman in Massachusetts in the nineteenth century who mostly stayed at home. Because she used to bake the neighbors knew her as somebody a bit odd who let gingerbread down out of her window in a basket for the children.
 
-What she wrote on was whatever there was such as the back of a shopping list and once a candy wrapper. A good many were on *envelopes.* She'd open one out flat and it'd be about the shape of a small house and she'd write in there and go up round the corner where the flap was and let the shape tell her where to stop.
+What she wrote on was whatever there was such as the back of a shopping list and once a candy wrapper. A good many were on *envelopes.* She'd open one out flat and it'd be about the shape of a small house and she'd write in there and go up around the corner where the flap was and let the shape tell her where to stop.
 
 About ten were printed while she was alive and somebody had tidied up the punctuation. If you'd asked in that town whether she was a writer then they'd have said "the one with the gingerbread?"
 

@@ -48,7 +48,7 @@ Ask him to put her name on the lease in writing before a dollar moves. If you're
 
 People who write those rules could do it in one line. *When somebody moves out you've got to give him back what's his within so many days and it's you who's got to do it.* Nobody'd have to be a friend with an envelope again.
 
-And if you've got one of those already and you're not speaking then I'd ring him. "I've been thinking about that carpet. I don't think that it was ever about you and me. There was a third man in that room and he got lunch." You might get your Sundays back.
+And if you've got one of those already and you're not speaking then I'd call him. "I've been thinking about that carpet. I don't think that it was ever about you and me. There was a third man in that room and he got lunch." You might get your Sundays back.
 
 ## Where the facts are from:
 

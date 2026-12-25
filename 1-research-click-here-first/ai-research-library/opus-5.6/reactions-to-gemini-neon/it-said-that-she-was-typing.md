@@ -10,13 +10,13 @@ In that scene the man says that he needs money and asks for some and it's about 
 
 By the time that he sees the dots he's already done the frightening part. *Hey are you up* he wrote and he sent it before he could think. Now the message is out there and can't be got back.
 
-So he goes through it all. Perhaps she's asleep or perhaps she's awake and looking at it and wondering what he's after since they haven't spoken since August and he never rang her back about her mother. If she asks what's wrong then he'll have to say it. He could tell her that he meant to write to somebody else.
+So he goes through it all. Perhaps she's asleep or perhaps she's awake and looking at it and wondering what he's after since they haven't spoken since August and he never called her back about her mother. If she asks what's wrong then he'll have to say it. He could tell her that he meant to write to somebody else.
 
 Then there are dots. You wouldn't think that anybody could love three dots. What dots mean is that there's a living person with her thumbs on the glass and it's the nearest that a phone can get to the sound of a chair scraping back. When they stop there isn't anything in the space at all and he fills it with everything that he's afraid of. By the time that they start again he's lost the apartment and he's lost her and he's about eleven years old.
 
 ## From her end:
 
-She was up because she's always up. There's laundry all over the bed that she was going to fold at nine. When she saw his name her heart turned over and it wasn't because she was cross with him. The truth is that she'd never rung *him* either. She'd been meaning to since the summer and it had been so long that she was embarrassed.
+She was up because she's always up. There's laundry all over the bed that she was going to fold at nine. When she saw his name her heart turned over and it wasn't because she was cross with him. The truth is that she'd never called *him* either. She'd been meaning to since the summer and it had been so long that she was embarrassed.
 
 So she wrote something cheerful and it looked like the top of a cake and she took it out. Then she asked whether everything was all right and thought that it'd scare him and took that out too. Next she wrote that she'd just been thinking about him and it was true and it sounded as if she'd made it up.
 
@@ -41,10 +41,10 @@ I'd only hate that to be the last one that he ever sends since there's somebody 
 ## If you see the dots:
 
 - When somebody writes to you at one in the morning then don't try to get it right. Send the first thing. *I'm here* is enough and you can spell it wrong. *I'm writing something so hang on* is good as well because then he can breathe.
-- If you've been meaning to ring a person since August then you don't have to explain August. *I've been a bad friend and I miss you* covers it and he'll hardly read the first half.
+- If you've been meaning to call a person since August then you don't have to explain August. *I've been a bad friend and I miss you* covers it and he'll hardly read the first half.
 - If you're the one lying there then you could say the thing itself in the first message so that she hasn't got to guess. You could put that you're scared about the rent and didn't want to be on your own with it. She'll know what to do with that because even if she hasn't got the money she's got a couch and a cousin at the county.
 - Before you go near a place with a yellow sign try 211 or a credit union or six people for a little each.
-- If what you're awake with is bigger than rent and you're thinking about dying then tell her that in plain words. In the United States you can also ring or text 988 at any hour and it's worth looking at their website beforehand to see when they'd ever send somebody.
+- If what you're awake with is bigger than rent and you're thinking about dying then tell her that in plain words. In the United States you can also call or text 988 at any hour and it's worth looking at their website beforehand to see when they'd ever send somebody.
 
 I imagine the dots starting up again and going on for a long time. He's got up on one elbow. What finally arrives is *do you want me to drive over* without a question mark. She'd left it off because she was already looking for her shoes.
 

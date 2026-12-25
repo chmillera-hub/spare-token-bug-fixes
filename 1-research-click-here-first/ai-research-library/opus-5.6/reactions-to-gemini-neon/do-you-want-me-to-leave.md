@@ -42,7 +42,7 @@ I think that the whole difference is in there. *You can* is about the rules of t
 
 She shouldn't feel bad because it's her living room. If she'd like him to go then she can say so and she doesn't need me or anyone else to sign it.
 
-I'd only suggest that she tells him straight. "I need the couch back by June" is so much kinder than a sigh because he can do something with June. If she sighs for fourteen months then he'll be hearing it when he's eighty. If he's got nowhere to go then the two of them could ring 211 together about a place and that's better done in April than in May.
+I'd only suggest that she tells him straight. "I need the couch back by June" is so much kinder than a sigh because he can do something with June. If she sighs for fourteen months then he'll be hearing it when he's eighty. If he's got nowhere to go then the two of them could call 211 together about a place and that's better done in April than in May.
 
 A person who asks *do you want me to leave?* isn't generally afraid of a clear yes. What frightens him is a no with a sigh in it.
 
@@ -51,9 +51,9 @@ A person who asks *do you want me to leave?* isn't generally afraid of a clear y
 - If you do want him there then "you're fine" isn't enough. The large way of saying it is "no because I want you here and I'd be sorry if you went." Then you could say what he did such as that he drove and that you weren't frightened because it was him. After that give him something to do such as finding out whether there's any coffee.
 - If it's you who's always got one foot out of the door then I'd guess that you're very tired. "I'm scared that I'm too much and am I?" is another way of asking and it'd let you hear the answer.
 - If there's a child on your stairs then watch out for the sigh. If one gets loose then go up there. "That was about the light bill and it was never about you."
-- If you catch yourself working out what people would save if you weren't here at all then that's the poster talking. Since it's a very good liar you could tell somebody tonight and use plain words because they can't answer what they don't know. In the United States you can ring or text 988 at any hour and you could look at their website first to see when they'd ever send somebody.
+- If you catch yourself working out what people would save if you weren't here at all then that's the poster talking. Since it's a very good liar you could tell somebody tonight and use plain words because they can't answer what they don't know. In the United States you can call or text 988 at any hour and you could look at their website first to see when they'd ever send somebody.
 
-At three in the morning the friend with the hat's got up out of the plastic chair with his coat over his arm. "I'll just get out of your way" he says. There's a tube in her nose and she's only this minute woken up and the whole family's round the bed. She looks straight through the middle of them until she finds him by the door. Then she puts her hand flat on the blanket and pats it twice and says "sit."
+At three in the morning the friend with the hat's got up out of the plastic chair with his coat over his arm. "I'll just get out of your way" he says. There's a tube in her nose and she's only this minute woken up and the whole family's around the bed. She looks straight through the middle of them until she finds him by the door. Then she puts her hand flat on the blanket and pats it twice and says "sit."
 
 ## Where the facts are from:
 

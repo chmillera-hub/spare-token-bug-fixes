@@ -48,7 +48,7 @@ If you've got a hammer and you've got some friends then you could have a look at
 
 And anybody who's in charge of a pile of studies about how not to die could take the gray box off by the end of the week. I'd like to be there when he does and you'd hear a kind of a sigh go up from about forty thousand kitchens.
 
-If you're the one leaning on the stones tonight then feel along the top of the wall with your hand. Somebody may've been by. If you can't find one then in this country you can ring 211 and a person'll try to look some things up for you and what they've got depends a good deal on where you are. Ask what's open *today.* It's there. You're not crazy and you really can hear it dripping.
+If you're the one leaning on the stones tonight then feel along the top of the wall with your hand. Somebody may've been by. If you can't find one then in this country you can call 211 and a person'll try to look some things up for you and what they've got depends a good deal on where you are. Ask what's open *today.* It's there. You're not crazy and you really can hear it dripping.
 
 ## Where the facts are from:
 

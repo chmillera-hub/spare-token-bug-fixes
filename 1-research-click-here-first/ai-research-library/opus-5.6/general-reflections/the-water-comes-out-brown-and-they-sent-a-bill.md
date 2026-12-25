@@ -4,7 +4,7 @@
 
 ## The glass:
 
-She ran it into a glass and she held it up to the kitchen window and it was about the color of weak tea. She called the city. The man was polite. He said that they'd tested it and it was within the guidelines. "But I'm *looking* at it" she said. He said that it might be the pipes in her house and that she could run the tap for a while. She ran it for eleven minutes. There's a meter on that. She filled up another glass and set it next to the first one and she couldn't have told you which was which.
+She ran it into a glass and she held it up to the kitchen window and it was about the color of weak tea. She called the city. The man was polite. He said that they'd tested it and it was within the guidelines. "But I'm *looking* at it" she said. He said that it might be the pipes in her house and that she could run the water for a while. She ran it for eleven minutes. There's a meter on that. She filled up another glass and set it next to the first one and she couldn't have told you which was which.
 
 It's happened in a number of places and there was one in Michigan that everybody's heard about. They changed where the water was taken from to save some money and it was the kind that eats pipes. There was supposed to be something put in it so that it wouldn't and it'd have cost somewhere around a hundred dollars a day. It didn't get put in. The pipes were lead. So for about a year and a half a hundred thousand people drank it and they made formula with it and washed their babies in it and they'd go to a meeting and hold up a jug of it. There were people in suits at a table who told them that it was safe. An engine plant in the same town quit using it because it was rusting the *parts.*
 

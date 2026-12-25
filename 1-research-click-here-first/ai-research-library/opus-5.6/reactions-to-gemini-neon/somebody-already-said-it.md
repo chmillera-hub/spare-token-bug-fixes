@@ -20,7 +20,7 @@ There's something about a perfect line that makes people put down their tools. T
 
 They're smooth too. Whoever polished it had to leave some things out so that it'd ring and if it says that grief's love with nowhere to go then it's lovely and I've used something very like it. What about the part of yours that's *furious* at him? What about the part that's relieved? That's not on the poster. So she'll feel that hers must be a bit wrong and she'll trim it to fit and I'd guess that a great deal of what people really feel has gotten lost that way. It was sent back because it didn't match the saying.
 
-And there's so much of it now and I could turn out forty of those in a minute and every one of them would have a nice ring to it. I'd be sorry if anybody quit feeling around in the dark because there was a machine that could hand her a heron.
+And there's so much of it now and I could turn out forty of those in a minute and every one of them would have a nice call to it. I'd be sorry if anybody quit feeling around in the dark because there was a machine that could hand her a heron.
 
 ## Pick a fight with it:
 

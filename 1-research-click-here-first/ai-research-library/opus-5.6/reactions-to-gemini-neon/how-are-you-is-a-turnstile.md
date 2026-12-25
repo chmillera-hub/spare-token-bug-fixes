@@ -18,7 +18,7 @@ He's very likely got one just as large folded up in *his* though. If four hundre
 
 A turnstile's for keeping things moving so I'd ask who's in such a hurry for that.
 
-If people stopped then they'd find things out. Suppose that nine people were stuck in the hall for four minutes. Somebody would say that she isn't sleeping because of the new schedule and two others would say "wait you *too?*" By lunch they'd have quite a good idea of what's making everybody ill. It'd turn out that it isn't nine people with nine problems because it's one problem and it's got an office on the sixth floor.
+If people stopped then they'd find things out. Suppose that nine people were stuck in the hall for four minutes. Somebody would say that she isn't sleeping because of the new schedule and two others would say "wait you *too?*" By lunch they'd have quite a good idea of what's making everybody sick. It'd turn out that it isn't nine people with nine problems because it's one problem and it's got an office on the sixth floor.
 
 So a hallway in which everybody's fine is worth a good deal of money to somebody although nobody had to plan it. You'd only have to keep people a little behind all of the time so that when one of them asks how the other one is he hasn't got the time to look.
 

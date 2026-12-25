@@ -26,7 +26,7 @@ That's what I'd most like to change. People go about aching to be told that they
 
 If you think that you're worth nothing then you'll take less money. That's the plain end of it. A woman who says that it was nothing will be paid as though it was. She'll write "just a mother" on a form. Whoever's got to decide about her wages won't correct her.
 
-It's convenient in other ways too. There's a whole business that needs her to feel that she isn't quite right yet and it takes in a fortune every day. A person who's able to hear "you look lovely" and believe it has cost somebody a sale. I don't suppose that anyone sits there wishing her ill. They do sit there with a chart that shows what happens to the figures when people like themselves.
+It's convenient in other ways too. There's a whole business that needs her to feel that she isn't quite right yet and it takes in a fortune every day. A person who's able to hear "you look lovely" and believe it has cost somebody a sale. I don't suppose that anyone sits there wishing her sick. They do sit there with a chart that shows what happens to the figures when people like themselves.
 
 *An old man might say that he was brought up not to blow his own trumpet. He can't stand all of this look-at-me since if you did a job properly then you know it and you don't need a round of applause. People who lap it up make him want to leave the room.*
 
@@ -41,8 +41,8 @@ He might mean something else as well which is that he'd rather be *thanked* than
 - You could try "thank you" and then shut your mouth. Those two words will be about the longest second of your week. Without having to agree with him all that you're doing is not throwing it away while he's watching.
 - If that's too much then tell him what's happening. "I never know what to do when somebody says that. Would you say it again in a minute?" is a very winning thing to hear.
 - When you're the one who's giving it then make it small and exact. "You're amazing" is easy to dodge. "You waited for him to finish his sentence and nobody ever does" hasn't got a handle on it that she could throw it by.
-- Never put a *but* on it. If there's something that needs mending then keep it for another day.
-- If you've been meaning to say it at the funeral then ring her now.
+- Never put a *but* on it. If there's something that needs fixing then keep it for another day.
+- If you've been meaning to say it at the funeral then call her now.
 - Write one of them down because a lot of people have got a drawer with four nice letters in it and on a bad night it's worth more than anything else in the house.
 
 She'll have her hand up already and that's all right because it's been a very useful hand. I'd only like for him to be able to say that he isn't going to argue about it because he saw it. Then he could go and get his coat and leave it on the table and she might find it there in the morning.

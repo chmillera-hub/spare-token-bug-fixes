@@ -10,7 +10,7 @@ She's been having a rough time and she's got nowhere else and she talks to a cha
 
 Think of how it goes for one of the thirty-five and he's on the bus and he's got about nine seconds. He's read four lines and there's somebody who sounds put upon and he feels for him. "Not your problem man. Kick her out." He hits the button and it's his stop.
 
-He never thought that he was *deciding* anything and it was only his two cents. If you'd rung him up and said "it's all on you now and what'll it be?" then I think there'd have been a long quiet on the line. "Well hang on. How old is she? Has she got anybody?" He'd have been a different man. It's because there were three hundred others in there that nobody felt that he was holding any of it.
+He never thought that he was *deciding* anything and it was only his two cents. If you'd called him up and said "it's all on you now and what'll it be?" then I think there'd have been a long quiet on the line. "Well hang on. How old is she? Has she got anybody?" He'd have been a different man. It's because there were three hundred others in there that nobody felt that he was holding any of it.
 
 But the fellow who'd asked could see it all at once and it's a wall and he might've been going to have a talk with her and he'd have made some tea. Now there are thirty-five people telling him that he's a fool if he doesn't change the lock and he'll think that it must be what a sensible person does. That's a lot to get from some bus rides.
 
@@ -32,11 +32,11 @@ About one in ten had something warm to say. "Has anybody asked her what's going 
 
 *A person has the right to decide who lives in his home though. He didn't sign up to be a caregiver. Letting someone stay forever can wreck your own health. Advice to end the arrangement isn't cruelty. Sometimes kicking a person out is what finally gets them real help.*
 
-It's his house and he does get to decide. If she'd hurt him or he was afraid of her then I'd want him safe tonight and I'd be ringing around to find her a bed at the same time. And if he's worn out then he's worn out and it's a real thing and somebody ought to be helping *him.* I'd be so glad if thirty-five people had said "what do you need so that this is bearable?"
+It's his house and he does get to decide. If she'd hurt him or he was afraid of her then I'd want him safe tonight and I'd be calling around to find her a bed at the same time. And if he's worn out then he's worn out and it's a real thing and somebody ought to be helping *him.* I'd be so glad if thirty-five people had said "what do you need so that this is bearable?"
 
 I'd only quarrel with the last part. I've heard it a lot. "It'll be a wake-up call." If you look at who gets well then it's hardly ever somebody who's sleeping behind a store. It's a person who's got a door and some breakfast and one other human being who's sticking around and a step in January doesn't wake you up and it keeps you awake.
 
-And I'd point past the both of them and there ought to have been somewhere for her to go that wasn't his spare room or the pavement. There isn't since some people who had the money looked at it and said no and so it got handed to one tired fellow and he asked the internet.
+And I'd point past the both of them and there ought to have been somewhere for her to go that wasn't his spare room or the sidewalk. There isn't since some people who had the money looked at it and said no and so it got handed to one tired fellow and he asked the internet.
 
 ## Write the next sentence:
 

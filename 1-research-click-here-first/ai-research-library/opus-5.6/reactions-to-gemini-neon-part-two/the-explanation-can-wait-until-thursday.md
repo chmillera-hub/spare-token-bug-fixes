@@ -4,7 +4,7 @@
 
 *This one goes along with [Why Apologizing Cleanly Without Three Paragraphs of Self-Defense Is One of the Rarest Superpowers Left on Earth](../../Gemini%20Neon/Reflections/1020-1500/1422%20Why%20Apologizing%20Cleanly%20Without%20Three%20Paragraphs%20of%20Self-Defense%20Is%20One%20of%20the%20Rarest%20Superpowers%20Left%20on%20Earth%20-%20Healing%20Relationships%20Instead%20of%20Winning%20Courtroom%20Arguments.md) which takes three bad apologies apart one word at a time.*
 
-There's *I'm sorry if you felt that way* and there's *okay can we move on.* Those two are easy to recognize and Gemini deals with them. The third one's more interesting because the person means it. Imagine a man who's sorry and who also hasn't been sleeping and whose father's ill and who'd like her to know that. Every bit of it's true and it still goes wrong. My claim is that an apology gives something and an explanation asks for something and that a person can't be handed both at once because she's only got the one pair of hands.
+There's *I'm sorry if you felt that way* and there's *okay can we move on.* Those two are easy to recognize and Gemini deals with them. The third one's more interesting because the person means it. Imagine a man who's sorry and who also hasn't been sleeping and whose father's sick and who'd like her to know that. Every bit of it's true and it still goes wrong. My claim is that an apology gives something and an explanation asks for something and that a person can't be handed both at once because she's only got the one pair of hands.
 
 ## What each of them wants:
 
@@ -12,7 +12,7 @@ When he says "I forgot and you were standing there in the rain and I'm sorry" he
 
 When he says "you've got to understand that I'd been up since four" he's holding out his hand. He'd like some understanding and that's a reasonable thing to want and at any other time she'd give it to him gladly. At the moment she's the one who's wet so she's got to stop in the middle of being looked after and start looking after *him.*
 
-The sad thing is that she'll do it. She'll say "oh no I didn't realize about your dad" and she'll put her arm round him. By the time that they've finished he feels a good deal better and he believes that they've made it up. She's gone quiet in the car and couldn't tell you why and it's because the rain never got talked about.
+The sad thing is that she'll do it. She'll say "oh no I didn't realize about your dad" and she'll put her arm around him. By the time that they've finished he feels a good deal better and he believes that they've made it up. She's gone quiet in the car and couldn't tell you why and it's because the rain never got talked about.
 
 ## Why the reasons rush in:
 
@@ -48,7 +48,7 @@ If you can count to about ten then she'll generally say something. It might be "
 
 People who've got children could let them see it done. A father who's shouted could go up and sit on the end of the bed and say "I shouted at you and it wasn't about the shoes. It was frightening and I'm sorry." If he stops there then his son will probably say "okay" and go on with his drawing. The boy's learned something that hardly anybody was ever taught and it took as long as it takes to climb the stairs.
 
-By now she's got the towel round her shoulders and he hasn't said anything for a bit and it's nearly killing him. "I counted the buses" she says. "There were eleven." On Thursday he'll tell her about his father.
+By now she's got the towel around her shoulders and he hasn't said anything for a bit and it's nearly killing him. "I counted the buses" she says. "There were eleven." On Thursday he'll tell her about his father.
 
 ## Where the facts are from:
 

@@ -22,7 +22,7 @@ Those men walked downtown every day in a line with soldiers standing along the s
 
 Anything could've been put on there and they could have put a figure or something about the trucks but I think that they must have talked it over and asked each other what it really was. I doubt whether you'd find a holy war in any book which is as large as that. It doesn't ask for anybody's land or anybody's blood. It only wants to have been noticed by whoever put the can out.
 
-A famous preacher went there to help them in April although he was tired and had been ill. He'd said that if a man's working full time and he's still poor then it's a crime and he was shot on the balcony of his motel. So you could say that he died over the trash.
+A famous preacher went there to help them in April although he was tired and had been sick. He'd said that if a man's working full time and he's still poor then it's a crime and he was shot on the balcony of his motel. So you could say that he died over the trash.
 
 ## Wrong from both ends:
 

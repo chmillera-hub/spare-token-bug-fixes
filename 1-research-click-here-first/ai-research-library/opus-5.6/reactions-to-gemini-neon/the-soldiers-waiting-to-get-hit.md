@@ -28,7 +28,7 @@ So he gets another billion and puts up another fence. It isn't that he feels str
 
 This is where it's got something to say to everybody else.
 
-A great many people are very angry with those soldiers and they've got a right to be. You'll hear them say "wait until it's the other way round and then they'll see how they like it." I've seen a guillotine on a coffee mug.
+A great many people are very angry with those soldiers and they've got a right to be. You'll hear them say "wait until it's the other way around and then they'll see how they like it." I've seen a guillotine on a coffee mug.
 
 I know what that is because it's somebody who's been hurt and he's tired. If you put yourself in the soldier's boots though and listen then all that you hear is that you were right. *You see? That's what they'd do and so I'd better hang on.* He's just been handed a reason to buy a bigger whip. As long as the only two choices are holding it or getting it then nobody's ever going to put it down and *you* wouldn't either.
 

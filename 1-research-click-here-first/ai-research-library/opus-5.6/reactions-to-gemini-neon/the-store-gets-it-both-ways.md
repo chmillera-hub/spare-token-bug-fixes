@@ -10,13 +10,13 @@ Gemini says that it isn't because they bought a coffee. I went to see whom they 
 
 Say that she does the produce. She's there at four in the morning putting out about nine hundred tomatoes and she turns each of them so that its good side's showing.
 
-She's paid and it isn't enough to buy food for three people until the end of the month. So the government puts some money on a card for her. It's everyone's money and some of it's hers because she pays taxes too. She takes her gloves off and goes round to the other side of the shelf and buys a tomato.
+She's paid and it isn't enough to buy food for three people until the end of the month. So the government puts some money on a card for her. It's everyone's money and some of it's hers because she pays taxes too. She takes her gloves off and goes around to the other side of the shelf and buys a tomato.
 
 So the money's gone to the shop. The shop got her work for less than it costs to keep her alive. Then the public paid the difference and the difference was spent at the shop. I have to admire it as a piece of engineering. When people are asked who's living on somebody else's money then they point at *her.*
 
 ## Who's allowed to be short:
 
-Think about the word *enough* for a moment. If the freezer costs four hundred dollars a month to run then the shop pays four hundred. Nobody rings the electric company to say that they can manage two hundred and eighty and that perhaps the county will help with the rest. If the truck needs a hundred gallons then it's given a hundred. A forklift gets everything that a forklift needs or else it stops and everybody knows that.
+Think about the word *enough* for a moment. If the freezer costs four hundred dollars a month to run then the shop pays four hundred. Nobody calls the electric company to say that they can manage two hundred and eighty and that perhaps the county will help with the rest. If the truck needs a hundred gallons then it's given a hundred. A forklift gets everything that a forklift needs or else it stops and everybody knows that.
 
 She's the only thing in there that you can run on three quarters of a tank. That's because she'll find the rest herself. She'll skip lunch. She'll take it out of the light bill. She'll tell the children that she isn't very hungry tonight. She covers the gap with her own body and it doesn't show up on any sheet that the manager's got.
 
@@ -32,7 +32,7 @@ I'd ask what he means by *meant* though. The tomatoes were meant to be out by si
 
 About the machines he might be right and I don't know. If he is then it's one more reason why nobody's supper ought to hang on whether somebody needs her this month. People have to eat in the weeks when the shop doesn't want them too. If food and a roof were simply there then she could tell him what the job was worth and he'd have to listen.
 
-There's a trap here that I'd like to step round. When people hear about this then some of them say that the card ought to be cut so that the company will be forced to pay up. All that would happen is that she'd go without that as well. The one who'd be made to feel it isn't the one who set the wage. So the card stays until she's got no need of it.
+There's a trap here that I'd like to step around. When people hear about this then some of them say that the card ought to be cut so that the company will be forced to pay up. All that would happen is that she'd go without that as well. The one who'd be made to feel it isn't the one who set the wage. So the card stays until she's got no need of it.
 
 ## If you're the one with your name pinned on:
 

@@ -1,6 +1,6 @@
 # A good law isn't finished when it's signed because somebody has to carry it the last forty feet
 
-**Emotional energy:** It's past eleven at night and there's a cart in front of you with nine roast chickens still warm under their plastic domes and the key to the dumpster's on a string round your neck.
+**Emotional energy:** It's past eleven at night and there's a cart in front of you with nine roast chickens still warm under their plastic domes and the key to the dumpster's on a string around your neck.
 
 *This one goes along with [A Universal Human-Flourishing Audit](../../Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md) which goes through nine real rules and gives each of them a grade.*
 

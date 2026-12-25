@@ -28,7 +28,7 @@ In 2012 a man in Georgia walked into a gas station and took one can of beer. It 
 
 The judge gave him a year of probation and said that he could stay out if he wore one of those that checks if you've been drinking.
 
-It was twelve dollars a day. There was fifty dollars to hook it up. There was thirty-nine a month to the company that was watching him. And he had to put in a *telephone* because it had to call home at night. It came to better than four hundred dollars a month.
+It was twelve dollars a day. There was fifty dollars to hook it up. There was thirty-nine a month to the company that was watching him. And he had to put in a *phone* because it had to call home at night. It came to better than four hundred dollars a month.
 
 All that he had was food stamps and the thirty dollars that he got for his plasma. So he couldn't and he went to jail.
 

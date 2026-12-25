@@ -10,7 +10,7 @@ People talk a good deal about trust when it begins and there's a lovely moment w
 
 If I've got your key then I could walk in there at three in the morning. You know that. You've gone to bed every night for three years knowing it and you slept and so I haven't been holding a bit of brass. I've been holding a piece of your *sleep.* You cut some off and gave it to me.
 
-It didn't get there all at once either. First you let me take in your mail and then there was the cat and there was a time when you'd locked yourself out and rung me in tears at work. It got built up in very thin coats and by the time that you said "you should just have one" it'd been so for months.
+It didn't get there all at once either. First you let me take in your mail and then there was the cat and there was a time when you'd locked yourself out and called me in tears at work. It got built up in very thin coats and by the time that you said "you should just have one" it'd been so for months.
 
 That's why a key's such a good thing and a camera isn't and the camera's there because you don't know who might turn up and the key's there because you know exactly who.
 

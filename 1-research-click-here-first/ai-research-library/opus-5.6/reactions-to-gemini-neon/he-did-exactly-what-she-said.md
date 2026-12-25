@@ -24,7 +24,7 @@ I don't think that this manager's a schemer and she's got nine things going on a
 
 ## It'd help everybody:
 
-So what'd it take? "Count the shelves. If there are two or more people at the register then stop and ring them up. Then go back to the shelves." It's about four seconds longer. He'd have done it to the letter and he'd have done it better than anyone who she's ever had.
+So what'd it take? "Count the shelves. If there are two or more people at the register then stop and call them up. Then go back to the shelves." It's about four seconds longer. He'd have done it to the letter and he'd have done it better than anyone who she's ever had.
 
 And here's what I like. The other six would be better off as well. There's a girl who's been there for three weeks who's been scared the whole time that she's getting something wrong and she'd thought that everybody else had been told. There's a man who's half deaf in one ear and has been smiling and guessing for a year and when somebody puts a ramp in for a wheelchair then you'll see who else is on it. It's people with strollers and suitcases and bad knees. Plain talk's like that. The one who needed it the most is the one who asked for it out loud.
 

@@ -8,7 +8,7 @@ He meant it so well and he's fair and he's been brought up to think that there a
 
 ## It isn't a court:
 
-If she'd rung him up and said "I'm the judge and I've got to decide by five o'clock what's to be done with that woman" then he'd have been a great deal of use. You'd want for somebody to say that there might be more to it.
+If she'd called him up and said "I'm the judge and I've got to decide by five o'clock what's to be done with that woman" then he'd have been a great deal of use. You'd want for somebody to say that there might be more to it.
 
 She'd walked in and sat down on the step stool. She wasn't trying to get anyone *convicted.* Her hands were shaking. What she'd got was a burn and she was holding it out. If somebody shows you a burn then you don't say "you've got to see it from the stove's point of view."
 

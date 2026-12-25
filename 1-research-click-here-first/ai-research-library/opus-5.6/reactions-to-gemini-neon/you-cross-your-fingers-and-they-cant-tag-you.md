@@ -18,7 +18,7 @@ You'll notice that nobody has to earn it either. He doesn't ask to see the shoe.
 
 ## Where it went:
 
-Then you turn eighteen and it stops working. You're ill and you say that you need a minute and the rent's due on the first. You have a baby on the Monday and there are people who'd like you back by the next one. Your husband dies and you're given three days and one of them's the funeral. When you put your hand up they run straight over you and it isn't because they hate you since they hadn't noticed that you'd stopped.
+Then you turn eighteen and it stops working. You're sick and you say that you need a minute and the rent's due on the first. You have a baby on the Monday and there are people who'd like you back by the next one. Your husband dies and you're given three days and one of them's the funeral. When you put your hand up they run straight over you and it isn't because they hate you since they hadn't noticed that you'd stopped.
 
 If it's got as far as somebody with a badge then there isn't a word for it in the language. The couple who made that survey said that this may be the most important word a schoolchild has and that they couldn't find one like it for adults.
 
@@ -44,7 +44,7 @@ There's one in every school and I believe her. I'd like to know what they did ab
 - A landlord could write one into the lease. Once a year the tenant may say it and the rent waits for a month and nobody asks to see the shoe. He might find out how seldom people use a thing like that when they know it's there.
 - If you've got nobody to say it to tonight then say it to yourself. Some people have never once been allowed.
 
-I've been trying to think what the world would look like if that word worked everywhere. I don't believe that it'd grind to a halt. Children never use it for long because they'd rather be playing. You'd just see somebody here and there with her fingers crossed and a few people standing round her and waiting and then off they'd all go.
+I've been trying to think what the world would look like if that word worked everywhere. I don't believe that it'd grind to a halt. Children never use it for long because they'd rather be playing. You'd just see somebody here and there with her fingers crossed and a few people standing around her and waiting and then off they'd all go.
 
 ## Where the facts are from:
 

@@ -20,7 +20,7 @@ I don't want to hang it on whoever had the eyebrows either since they'd got thei
 
 It's an odd thing that those rules are so *useful* to somebody. *Don't ask for much. Don't be angry. Don't rest until it's done. Don't let on that you mind.* If I was going to hire a person and pay her too little then it's just what I'd want to have been fitted at the factory.
 
-She'll never bring up a raise and she'll apologize when she's ill and nobody up there has to be unkind to her because it was all seen to in 1993 with a spoon.
+She'll never bring up a raise and she'll apologize when she's sick and nobody up there has to be unkind to her because it was all seen to in 1993 with a spoon.
 
 So when she can't get her mouth to say "I'd like more than that" it feels to her like a private failing. I'd say that there's a whole economy sitting on top of that sentence. A good deal of money's made each year out of people who feel the floor dip when they ask what a job pays.
 
@@ -34,7 +34,7 @@ I'd sort them by what happens in your stomach. When it's a good one there's a pe
 
 You can't argue with it since it doesn't speak English. It was put in with a feeling and I think that it's got to go out in the same way. That means that it's got to be *there* when the bad thing doesn't happen.
 
-So you choose a small one and say that it's the couch and you sit there and the door goes. Everything in you wants to jump up. "I know" you tell it "and let's just see." He walks in and you've still got the chips. "Hey" he says and he sits down on your feet. That's all that you're after. Something which has been standing guard for thirty-one years looks round and it's *confused* and it'll make a small note.
+So you choose a small one and say that it's the couch and you sit there and the door goes. Everything in you wants to jump up. "I know" you tell it "and let's just see." He walks in and you've still got the chips. "Hey" he says and he sits down on your feet. That's all that you're after. Something which has been standing guard for thirty-one years looks around and it's *confused* and it'll make a small note.
 
 It takes more than one go because it took nine hundred to put it in. I've read about people who've done it though and they say that there's a day when the door opens and they don't even hear it.
 

@@ -36,7 +36,7 @@ It can and it often has and if you've done every dish for eleven years then it's
 
 I'd say that there's a difference between noticing and billing and if you're both in a boat and your arms are falling off and he's asleep then you'd shout. It's because you're both going somewhere. When the other one says "oh God. I'm so sorry. Give me those" then it's over. Nobody owes anybody. You'd never say "that's four hundred strokes and I'd like something for it."
 
-What tells you which it is would be what you'd feel if you never got it back. If you gave her a lift and it turned out that she went off and married a dentist then would you want the petrol?
+What tells you which it is would be what you'd feel if you never got it back. If you gave her a lift and it turned out that she went off and married a dentist then would you want the gas?
 
 ## When nobody's counting:
 

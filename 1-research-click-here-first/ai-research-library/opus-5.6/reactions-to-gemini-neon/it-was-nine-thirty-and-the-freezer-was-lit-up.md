@@ -8,7 +8,7 @@ I'd like to stick up for whoever's standing there. I think that she's gone out l
 
 ## Where else is there?
 
-It's half past nine at night and she's had a day with a lot of people in it and nobody touched her. She'd like to be *met.* She'd like for something to be warm or sweet or at any rate to be glad of her. So go through the list and the library's shut and the church is locked and she could ring somebody but it's late and she'd have to say why. If she walks up and down then a car will slow.
+It's half past nine at night and she's had a day with a lot of people in it and nobody touched her. She'd like to be *met.* She'd like for something to be warm or sweet or at any rate to be glad of her. So go through the list and the library's shut and the church is locked and she could call somebody but it's late and she'd have to say why. If she walks up and down then a car will slow.
 
 There's one lit window for eleven blocks. The door opens by itself. The fellow at the counter says "hey." That might be the only *hey* that she's had. And there's a freezer and everything in there's got a cheerful color and not one thing in it's ever going to tell her that it's busy.
 

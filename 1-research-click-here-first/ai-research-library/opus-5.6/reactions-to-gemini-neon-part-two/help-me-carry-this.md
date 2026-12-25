@@ -28,7 +28,7 @@ The drummer had also given up on names and I find that a very sensible thing for
 
 There's a freshman in there who stacks forty music stands after rehearsal without being asked and he likes the back row. He plays the low long notes that nobody goes home whistling. As he sees it he's a hundred percent part of the chord.
 
-Schools and offices and parties are mostly set up for people who can speak up. If a quiet boy sits at the edge of a cafeteria then well-meaning adults will try to get him to talk. A band has got a place for him just as he is because the music's been written with a line in it that needs somebody steady who doesn't want attention. Nobody's trying to cure him of anything and if he's away then the chord sounds thin and everyone will turn round to see why.
+Schools and offices and parties are mostly set up for people who can speak up. If a quiet boy sits at the edge of a cafeteria then well-meaning adults will try to get him to talk. A band has got a place for him just as he is because the music's been written with a line in it that needs somebody steady who doesn't want attention. Nobody's trying to cure him of anything and if he's away then the chord sounds thin and everyone will turn around to see why.
 
 I'd love it if more places could say that about their quiet people. A person who organizes anything could ask herself what the back row is in what she's running and whether somebody could spend a contented evening there without having to introduce himself.
 
@@ -46,7 +46,7 @@ So asking somebody to take the other handle costs nothing and having a drum and 
 
 Any person could try what the captain did. If there's somebody new at work or next door then he's probably been told already that he should let them know if he needs anything. He won't. It'd be better to need something from *him.* "Could you hold the other end of this?" is a good thing to say even if you could've managed it.
 
-It works for people who've been ill or out of work for a long time as well. Everyone has been doing things for them and they've begun to feel like a parcel. A neighbor who turns up and says that he can't get his shelf straight and would she mind having a look is doing something quite delicate.
+It works for people who've been sick or out of work for a long time as well. Everyone has been doing things for them and they've begun to feel like a package. A neighbor who turns up and says that he can't get his shelf straight and would she mind having a look is doing something quite delicate.
 
 I hope that the family who've moved three times get to stay in this town. The boy's learned some names since that afternoon and he's stopped counting weeks. If the rent goes up again in the spring then somebody at the other end of the drum will be standing on a field with one handle.
 

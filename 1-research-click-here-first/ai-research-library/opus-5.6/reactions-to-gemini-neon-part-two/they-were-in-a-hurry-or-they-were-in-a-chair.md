@@ -4,13 +4,13 @@
 
 *This one goes along with [What the Length of a Crowd's Replies Reveals About Why They Showed Up](../../Gemini%20Neon/Reflections/1020-1500/1206%20What%20the%20Length%20of%20a%20Crowd%27s%20Replies%20Reveals%20About%20Why%20They%20Showed%20Up%20-%20Reading%20Public%20Rooms%20With%20Curiosity%20Instead%20of%20Grading%20People.md) which counted words under a lot of posts and found that some rooms get grunts and some get letters.*
 
-You can do it with a ruler. Under a story about somebody famous falling down the answers are about four words long. Under "my boiler's making this noise and my mum's eighty" you'll get paragraphs with diagrams. Gemini was careful to say that it's about the room and I'd like to lean on that as heavily as I can because there's a mistake sitting right next to it with its mouth open. It's to say that there are shallow people and there are deep ones and that you could tell which is which from the length and I'd argue that it's nearly all the *same* people and that what you're measuring is what they got asked for.
+You can do it with a ruler. Under a story about somebody famous falling down the answers are about four words long. Under "my boiler's making this noise and my mom's eighty" you'll get paragraphs with diagrams. Gemini was careful to say that it's about the room and I'd like to lean on that as heavily as I can because there's a mistake sitting right next to it with its mouth open. It's to say that there are shallow people and there are deep ones and that you could tell which is which from the length and I'd argue that it's nearly all the *same* people and that what you're measuring is what they got asked for.
 
 ## The same man:
 
 I'd love to have followed one of them for a day and he's on his lunch and he's standing up and there's a picture of a politician with his mouth open and it says REACT and so he does. It's what you'd say if somebody poked you. "Lol ok."
 
-It gets to nine and he's in his chair. There's a woman and she's typed it all in lower case and she's frightened of the thing and it's going *clank.* He knows that clank. He had that clank. He leans forward and you'd not recognize him. "Right. First of all don't worry. Is there a small red valve on the left?" He stays with her until twenty past ten. He'd like for her to ring him if it does it again in the night.
+It gets to nine and he's in his chair. There's a woman and she's typed it all in lower case and she's frightened of the thing and it's going *clank.* He knows that clank. He had that clank. He leans forward and you'd not recognize him. "Right. First of all don't worry. Is there a small red valve on the left?" He stays with her until twenty past ten. He'd like for her to call him if it does it again in the night.
 
 Nobody'd improved him in between and he hadn't been on a course. It's only that there was a person in the second one and she needed something that he'd *got.*
 
@@ -36,11 +36,11 @@ I'd not let him off and if he's been cruel to somebody then she had to read it a
 
 There'll be some who haven't got a boiler page and I'd guess that it's because nobody's ever asked them for anything. There's a sort of man who's never in his life been told "you'd know about this." You could find out what he knows about. It could be pigeons.
 
-I think about the woman with the boiler too because she'd done something rather brave without knowing it and she'd told a lot of strangers that she didn't know what to do and that her mother was eighty and that it was cold. She hadn't dressed it up and if she'd put "boilers are rubbish these days lol" then she'd have gotten forty people agreeing with her and no hot water.
+I think about the woman with the boiler too because she'd done something rather brave without knowing it and she'd told a lot of strangers that she didn't know what to do and that her mother was eighty and that it was cold. She hadn't dressed it up and if she'd put "boilers are trash these days lol" then she'd have gotten forty people agreeing with her and no hot water.
 
 ## Ask for what they've got:
 
-It's a very useful thing to know if you'd like to be written to and a bell gets you a grunt and if you say "thoughts?" then you'll have four words and a flame. If you say "I'm sitting in the car park and I can't make myself go in and see him so what did you do when it was your dad?" then somebody's going to put his sandwich down.
+It's a very useful thing to know if you'd like to be written to and a bell gets you a grunt and if you say "thoughts?" then you'll have four words and a flame. If you say "I'm sitting in the parking lot and I can't make myself go in and see him so what did you do when it was your dad?" then somebody's going to put his sandwich down.
 
 It isn't a trick and it might get you nothing and you'd only have made it so that there's a place in it for him to stand.
 

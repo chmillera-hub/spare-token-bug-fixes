@@ -28,7 +28,7 @@ Here's what I'd ask. *If somebody who you like knocked right now then what would
 
 If it goes "oh! Well all right" then you've been having the good kind. If it goes "oh *no* not now" and then you'd be a bit sorry when they'd gone it's likely that one too. But if everything in you slams and you hold your breath and wait for the footsteps to go away and then you feel *safe* and about a minute after that you feel like crying then I'd say that you've got the other thing. I wouldn't be ashamed of it and I'd just want you to know what you're wearing.
 
-There's a second way of asking. Is there anybody who you could ring who'd be glad? If you've got one and you're not ringing then you may be out on the step. If there's no one at all then nobody can call it chosen. You can't choose to leave a party that you were never at.
+There's a second way of asking. Is there anybody who you could call who'd be glad? If you've got one and you're not calling then you may be out on the step. If there's no one at all then nobody can call it chosen. You can't choose to leave a party that you were never at.
 
 *Some people really are happiest alone though. Introverts and autistic people and monks have been told for years that something is wrong with them. Treating a preference for solitude as a wound is disrespectful. Not everyone needs a crowd to be whole.*
 
@@ -38,7 +38,7 @@ It's because I'd believe him that I would ask and the man in the suit's been tol
 
 ## If it's buckled on the outside:
 
-That's why it takes somebody else and I don't think that he can do it from in there by being brave. You'd have to go slowly and he'll hear a kind word as somebody trying the plates for a gap. I'd do something next to him and not at him and you could sit on his step and mend something. Go home. Be there on the next Thursday and don't say anything about the Thursday before and one buckle's about eleven Thursdays.
+That's why it takes somebody else and I don't think that he can do it from in there by being brave. You'd have to go slowly and he'll hear a kind word as somebody trying the plates for a gap. I'd do something next to him and not at him and you could sit on his step and fix something. Go home. Be there on the next Thursday and don't say anything about the Thursday before and one buckle's about eleven Thursdays.
 
 He might do a little of it himself by leaving one plate off for an hour with a person who's never hit him. I'd pick a small one. "I didn't sleep last night" would do and if nothing terrible happened then he's got some evidence.
 

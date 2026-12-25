@@ -1,6 +1,6 @@
 # One rule took her stove away and another one says that she's got to have a stove
 
-**Emotional energy:** You can smell it from the carts because it's turning round in there under the light and it's gold and you've got sixty dollars on the card and you're holding a raw one.
+**Emotional energy:** You can smell it from the carts because it's turning around in there under the light and it's gold and you've got sixty dollars on the card and you're holding a raw one.
 
 *This one goes along with [an essay about the apartment where the kitchen disappeared](../../Gemini%20Neon/Reflections/526%20The%20Disappearing%20Kitchen%20-%20How%20Designing%20Apartments%20Without%20Real%20Places%20to%20Cook%20Forces%20People%20Into%20Permanent%20Dependence.md).*
 

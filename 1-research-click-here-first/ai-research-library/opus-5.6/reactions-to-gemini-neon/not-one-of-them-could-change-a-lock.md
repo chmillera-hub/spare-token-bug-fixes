@@ -10,7 +10,7 @@ There's a company with ten thousand apartments and it's got a board and there ar
 
 Somebody typed up the notice and somebody drove over and taped it to the door. A clerk stamped something and there was a judge who had sixty of them before lunch. Then there's the morning itself. There's an armed officer and there's a man with a drill and there are two or three fellows with a truck who got hired for the day and who'll put a crib out on the curb.
 
-You could ask any one of them and he'd tell you that he isn't *doing* it. The clerk only stamps and the officer's only there to keep the peace and the fellow with the drill does locks and it could be anybody's lock. It's the oddest thing and there's a family on the pavement in December and there's nobody who did it.
+You could ask any one of them and he'd tell you that he isn't *doing* it. The clerk only stamps and the officer's only there to keep the peace and the fellow with the drill does locks and it could be anybody's lock. It's the oddest thing and there's a family on the sidewalk in December and there's nobody who did it.
 
 And I'd bet you that at least four out of the six pay rent. The man with the crib in his arms has got one at home. He's getting fourteen dollars an hour and he's two weeks behind himself and he knows exactly what he's looking at. The board's got it worked out so that the only thing between him and that curb is carrying somebody else out to it.
 
@@ -18,7 +18,7 @@ And I'd bet you that at least four out of the six pay rent. The man with the cri
 
 So suppose that he puts it down. He says "I can't do this one." They'll thank him for his time and there's another fellow by eleven o'clock. He's lost his day and the crib's on the curb anyhow. I'd never tell somebody that he's got to do that when it's his own kids who'd pay for it. It's a very brave thing and it's got a terrible price and it doesn't stop the truck.
 
-Now suppose that it's *all* of them. Everyone who does locks in that county met in the back of a restaurant on a Tuesday and said that from the first of December until the end of March they've got other work. You can't ring up another one and there isn't one. The nine people are still sitting around their table and they've still got their vote and not a thing in the world moves.
+Now suppose that it's *all* of them. Everyone who does locks in that county met in the back of a restaurant on a Tuesday and said that from the first of December until the end of March they've got other work. You can't call up another one and there isn't one. The nine people are still sitting around their table and they've still got their vote and not a thing in the world moves.
 
 I think that this is about the most important thing that a person could notice about power. It looks like it's in the room with the nice table. It isn't there at all since all that's in there is some paper. The whole of it's in the hands of people who think that they haven't got any. Nobody'd need to raise a fist or hurt a soul and they'd only have to be busy.
 

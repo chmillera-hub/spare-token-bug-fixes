@@ -10,7 +10,7 @@ They call it burnout and they tell her to take a bath and I'd like to say that i
 
 There are people who've gone for three days without sleep when there'd been a flood and they were filthy and they couldn't feel their feet. If you asked them about it ten years on then their eyes light up. "That was the best week of my life." It wasn't hours that they'd been short of.
 
-She does forty-one hours and she gets a lunch. She's had two weeks off and she slept through most of it and on the Sunday night she was sick in the sink. So it can't be that she needed rest. If you've got a nail in your foot and you lie down for a fortnight then you'll be a well rested person with a nail in your foot.
+She does forty-one hours and she gets a lunch. She's had two weeks off and she slept through most of it and on the Sunday night she was sick in the sink. So it can't be that she needed rest. If you've got a nail in your foot and you lie down for a couple of weeks then you'll be a well rested person with a nail in your foot.
 
 It matters what you call it since the word points at who's got to do something and if it's burnout then she's a candle and candles go out. It's sad and nobody did it and if it's an *injury* then there's a "by what?" that goes with it.
 

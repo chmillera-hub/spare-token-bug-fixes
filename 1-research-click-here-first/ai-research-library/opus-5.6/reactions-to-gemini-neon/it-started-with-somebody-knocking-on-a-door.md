@@ -8,15 +8,15 @@ If you go down to the office by yourself about the heat then somebody will nod a
 
 ## Two hundred and forty-seven days:
 
-There's a building outside of Kansas City that's eleven stories tall. The plumbing was finished and there were ceilings with holes in them. The tenants had rung and rung about it.
+There's a building outside of Kansas City that's eleven stories tall. The plumbing was finished and there were ceilings with holes in them. The tenants had called and called about it.
 
 So they began to knock on doors and there were sixty-some apartments with people in them and it took a good while. In October of 2024 a large number of them stopped paying the rent at the same time and they didn't spend it because they held on to it.
 
-Then it was Christmas and then it was February in Missouri. Every single month they had to decide it all over again. I imagine that somebody would get a letter with a seal on it and bring it downstairs with her hands shaking and they'd pass it round. By the end there was close to two hundred and ninety thousand dollars that nobody had handed over.
+Then it was Christmas and then it was February in Missouri. Every single month they had to decide it all over again. I imagine that somebody would get a letter with a seal on it and bring it downstairs with her hands shaking and they'd pass it around. By the end there was close to two hundred and ninety thousand dollars that nobody had handed over.
 
 It went on for eight months until in June the new owner signed and they got new leases and a limit on the rent and dates by which the pipes had to be done. Nobody could be punished for it and they didn't owe the back rent.
 
-A few miles off there was another building that had watched the whole thing and they tried it the next autumn and won in four.
+A few miles off there was another building that had watched the whole thing and they tried it the next fall and won in four.
 
 ## What it's like before that:
 
@@ -38,7 +38,7 @@ You'll read about how the rent went down and about the pipes but you won't often
 
 I don't think that you could have got it in any other way. You could've put up a flyer for a *get to know your neighbors night* and six people would've gone and stood by the chips. It takes a leak. A thing which is wrong for everybody is one of the best introductions that there is because you don't have to be interesting. You only have to be wet.
 
-*A landlord might say that it takes money to mend pipes and they stopped paying him and then they want to know why nothing's mended. He's got a mortgage on that place and if he goes under then the bank gets it and they can see how they like the bank.*
+*A landlord might say that it takes money to fix pipes and they stopped paying him and then they want to know why nothing's fixed. He's got a mortgage on that place and if he goes under then the bank gets it and they can see how they like the bank.*
 
 There are small landlords for whom that's true and I'd feel for them. If it's a widow with a fourplex then I'd go over there with a wrench before I'd go with a petition.
 
@@ -56,7 +56,7 @@ So nobody ought to begin with the rent. You begin with the door.
 - Look up *tenant union* and the name of your city. Find out what the law is in your state before you do anything with the rent and a legal aid office can tell you that.
 - If you're the one inside and somebody's out there with his fist up then turn the television down so that he can hear that you're at home.
 
-If none of that ever got the heat mended then you'd still know who's in 6A. He's been listening to your cough for two years as well.
+If none of that ever got the heat fixed then you'd still know who's in 6A. He's been listening to your cough for two years as well.
 
 ## Where the facts are from:
 

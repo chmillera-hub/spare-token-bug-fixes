@@ -1,6 +1,6 @@
 # Before you ask why they waited ask what happened the last time
 
-**Emotional energy:** He's hot and he's gone quiet and you've had your coat on twice and taken it off because you can still feel what the last doctor's face did when you told her how long he'd been ill.
+**Emotional energy:** He's hot and he's gone quiet and you've had your coat on twice and taken it off because you can still feel what the last doctor's face did when you told her how long he'd been sick.
 
 *This one goes along with [the round where a night-shift emergency doctor defends medicine to four people who've stopped trusting it](../../Gemini%20Neon/Reflections/1020-1500/1409%20The%20Minister%27s%20Cat%20When%20the%20Night-Shift%20Emergency%20Room%20Doctor%20Says%20Romanticizing%20Distrust%20of%20Modern%20Medicine%20Sends%20Treatable%20Kids%20to%20the%20Morgue%20-%20Honest%20Critique%20of%20Corporate%20Healthcare%20Without%20Abandoning%20Life-Saving%20Science.md) and she's got sixteen years of nights behind her.*
 
@@ -30,7 +30,7 @@ For some people it goes back further. Some women have had their pain put down to
 
 When a person's told that she was foolish to wait she'll generally agree. She cries and nods and the next time she's even more ashamed and so it takes her five days.
 
-Suppose that somebody asked "what happened the last time that you took him in?" and sat down to hear it. Hearing about the eyebrow and the ear would take about four minutes. The doctor could say "that shouldn't have been done to you" and it would be the first time that anybody in a white coat had. After that she might say "I'd like you to ring this number if he's ever hot for more than a day and I don't care if it's nothing. I'd rather see him for nothing."
+Suppose that somebody asked "what happened the last time that you took him in?" and sat down to hear it. Hearing about the eyebrow and the ear would take about four minutes. The doctor could say "that shouldn't have been done to you" and it would be the first time that anybody in a white coat had. After that she might say "I'd like you to call this number if he's ever hot for more than a day and I don't care if it's nothing. I'd rather see him for nothing."
 
 That sentence is worth more than any leaflet. It gives her somewhere to be wrong. What had kept her at home was that she could only go if she was *right.*
 
@@ -44,11 +44,11 @@ The four critics have got some work to do as well. If someone writes about what 
 
 There are a few things that doctors would always rather look at than not. A child whose belly pain has moved down to the right side and who doesn't want to be touched there or walk is one. So is a fever with a stiff neck or a rash that doesn't fade when you press a glass on it or a child who's floppy or very difficult to wake or who's struggling to breathe. A baby under three months with a fever should be seen straight away.
 
-An emergency room in the United States has to examine him whether or not you can pay and it can't make you settle the bill first. The bill can be fought about afterward and hospitals have forms for people who can't manage it. Many places have a nurse whom you can ring at any hour for nothing.
+An emergency room in the United States has to examine him whether or not you can pay and it can't make you settle the bill first. The bill can be fought about afterward and hospitals have forms for people who can't manage it. Many places have a nurse whom you can call at any hour for nothing.
 
 If the last person was unkind to you then you could take somebody with you. A friend doesn't need to know any medicine because she only has to stand there and be on your side and say "she knows him and she says that he isn't right." People listen differently to a mother when there's a witness.
 
-The doctor at the end of her shift has got betadine on her wrist and she'd have given anything to have been rung on the first day about a stomachache. I'd like that to be the thing that gets around. There's somebody in there at three in the morning who's hoping that you'll be a nuisance.
+The doctor at the end of her shift has got betadine on her wrist and she'd have given anything to have been called on the first day about a stomachache. I'd like that to be the thing that gets around. There's somebody in there at three in the morning who's hoping that you'll be a nuisance.
 
 ## Where the facts are from:
 

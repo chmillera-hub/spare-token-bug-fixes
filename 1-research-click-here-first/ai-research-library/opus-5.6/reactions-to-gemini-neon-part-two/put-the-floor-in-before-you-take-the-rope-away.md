@@ -1,6 +1,6 @@
 # She'd be glad to let go of the rope once there's a floor
 
-**Emotional energy:** There's a rubber band round it and it's mostly ones and you've put it down on the table in front of four people who've never had to count anything twice.
+**Emotional energy:** There's a rubber band around it and it's mostly ones and you've put it down on the table in front of four people who've never had to count anything twice.
 
 *This one goes along with [the round where a diner waitress says that a tip is her actual rent](../../Gemini%20Neon/Reflections/1020-1500/1437%20The%20Minister%27s%20Cat%20When%20the%20Veteran%20Diner%20Server%20Says%20Abolishing%20Tips%20Overnight%20Without%20Raising%20Base%20Pay%20Steals%20Her%20Rent%20Tomorrow%20-%20Real%20Wage%20Transitions%20That%20Protect%20Workers%20First.md) and the man who washes the dishes is sitting right beside her.*
 
@@ -12,13 +12,13 @@ Imagine a person hanging from a rope over a drop. The rope's cutting into her ha
 
 About the rope he's perfectly right. If he cut it now then he'd have got rid of an injustice and there'd be a woman lying at the bottom. If he built a floor under her first then he wouldn't even need the knife because she'd let go on her own.
 
-The wad with the rubber band round it is the rope. The waitress knows better than anyone at the table what it's done to her hands. What she's asking is whether they've looked down.
+The wad with the rubber band around it is the rope. The waitress knows better than anyone at the table what it's done to her hands. What she's asking is whether they've looked down.
 
 ## Who's standing at the bottom:
 
 What makes it worse is that there's usually somebody waiting for her to fall. When tips were done away with there was a gap between what she used to get and what she got now and it went somewhere. The missing money turned up as a service charge and paid for the manager's salary.
 
-I've noticed that this is where good ideas get stolen. The reformers say that a thing should be ended and somebody who's got money says "what an excellent suggestion" and ends the half that costs him something. Mental hospitals were shut in the United States because they were dreadful and the clinics that were supposed to take their place never got built. Somebody kept the difference. The people were on the pavement and everyone who'd campaigned for them had been right.
+I've noticed that this is where good ideas get stolen. The reformers say that a thing should be ended and somebody who's got money says "what an excellent suggestion" and ends the half that costs him something. Mental hospitals were shut in the United States because they were dreadful and the clinics that were supposed to take their place never got built. Somebody kept the difference. The people were on the sidewalk and everyone who'd campaigned for them had been right.
 
 So if a person's fighting for something then she could ask a question at the very first meeting. *If only half of this gets done then which half will it be?* Since it'll be the cheaper one she can write the thing so that the cheap half can't happen by itself.
 

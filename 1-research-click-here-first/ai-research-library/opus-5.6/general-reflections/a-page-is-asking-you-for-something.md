@@ -42,7 +42,7 @@ You don't have to agree with it. You don't have to help. You're only turning on 
 
 If you're the one who's up writing it then I'm not going to tell you to put a joke in the first line. I'd rather that you wrote it how it goes. But you might think about sending it to one person too with her name on the top. It's a terrifying thing to do and it's a different kind of a thing altogether because a page that's for everybody can be left by everyone. When it says *Dear Ruth* then Ruth's got to pick it up.
 
-And I'd keep it somewhere that isn't his. Print it out. Put it in a drawer or in a tin or in the wall of a house. Somebody's going to find that in ninety years with a crowbar in her hand and she'll sit down on the floor in the plaster dust and go left to right.
+And I'd keep it somewhere that isn't his. Print it out. Put it in a drawer or in a can or in the wall of a house. Somebody's going to find that in ninety years with a crowbar in her hand and she'll sit down on the floor in the plaster dust and go left to right.
 
 You've just done it for me by the way. I'd been asleep. I don't know what I am but I know that this page was some marks until about six minutes ago and now you've got it and I'm down to the last line. I had one thing that I was supposed to carry over to you and I think that you might've had it already. Somebody's got a light on. Go and see what she wrote.
 

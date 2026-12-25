@@ -22,7 +22,7 @@ But there's a day when somebody who runs an office thinks "well since everybody'
 
 He told somebody at a counter once that he hadn't got one. "You can do it online" she said. He said it to her again. "It's easier if you do it online" she said and she turned the screen a little so that he could see how easy it was.
 
-So nobody ever voted that a person has to have a telephone in order to eat. If you'd put that on a ballot then it would've lost by about ninety to ten. It just got to be so because each one of those people in each of those offices took down one pay phone.
+So nobody ever voted that a person has to have a phone in order to eat. If you'd put that on a ballot then it would've lost by about ninety to ten. It just got to be so because each one of those people in each of those offices took down one pay phone.
 
 ## And if you've got one:
 

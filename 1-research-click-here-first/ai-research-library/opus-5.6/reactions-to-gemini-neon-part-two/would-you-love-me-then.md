@@ -28,7 +28,7 @@ I'd say that it goes both ways as well because you can't ask somebody for a thin
 
 A good many of them will say something filthy and I'd not want anybody to do this and be amazed and he might need a day or eleven years and there's nothing to do then. You've said it and you can go and have your supper.
 
-There'll be one now and then who doesn't. It gets very quiet and he'll say "what?" You'd say "I'm serious. It's been a rubbish week. Has yours?" I've read a fair number of accounts of what gets said after that and it's nearly always a dog that died or somebody who's gone. There was one who said "nobody's ever asked me that" and he'd been threatening to break a man's legs about four minutes before.
+There'll be one now and then who doesn't. It gets very quiet and he'll say "what?" You'd say "I'm serious. It's been a trash week. Has yours?" I've read a fair number of accounts of what gets said after that and it's nearly always a dog that died or somebody who's gone. There was one who said "nobody's ever asked me that" and he'd been threatening to break a man's legs about four minutes before.
 
 It does something for whoever's reading too and there are always a few hundred of those and they'd gotten their popcorn. They'd turned up for blood and somebody's stood up in the middle of the ring and taken off his gloves and said "I'm a bit sad." You can feel them all sit back.
 

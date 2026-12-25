@@ -18,7 +18,7 @@ He'd know at once. It's so plain to him that he'd be embarrassed to say it. *The
 
 They're given something to do about the pacing and there's an app for it and you could try a weighted blanket. You ought to be able to be *happy alone* before you can be happy with anybody else and I'd dearly love to see somebody try that on a wolf. "Have you thought about whether you're expecting too much from the pack?"
 
-If a keeper said that then they'd take away his keys. You can't mend an animal in a box by working on the animal and you could teach him to pace more slowly. You could give him something that'd make him lie down and he'd lie there with his eyes open and there are places that would call that a success.
+If a keeper said that then they'd take away his keys. You can't fix an animal in a box by working on the animal and you could teach him to pace more slowly. You could give him something that'd make him lie down and he'd lie there with his eyes open and there are places that would call that a success.
 
 I'd put this next to every leaflet that tells a lonely person to look inside himself. He's *looked.* There's a wolf in there and he's perfectly all right. He'd like for there to be some others.
 

@@ -18,9 +18,9 @@ And it was *help.* That's what they'd called it when her mother went in there wi
 
 ## What grew in the hole:
 
-Think of what she was told. She'd ask "does Dad send anything?" and her mother would look in the mailbox and say "no baby." It was true. She'd never seen a cent of it and so the girl made up her mind about him and she was five and then she was nine and he'd ring up on her birthday and she'd be short with him.
+Think of what she was told. She'd ask "does Dad send anything?" and her mother would look in the mailbox and say "no baby." It was true. She'd never seen a cent of it and so the girl made up her mind about him and she was five and then she was nine and he'd call up on her birthday and she'd be short with him.
 
-He could hear it and he couldn't make it out. He was *paying.* He'd be in a room with a hot plate and he'd be looking at the stub. He began to think that her mother was blowing it and he might've said so and then there was some shouting in a parking lot and after that he'd only ring at Christmas.
+He could hear it and he couldn't make it out. He was *paying.* He'd be in a room with a hot plate and he'd be looking at the stub. He began to think that her mother was blowing it and he might've said so and then there was some shouting in a parking lot and after that he'd only call at Christmas.
 
 Not one of them had told a lie. You've got a mother and a father and a daughter who'd each done just what they were supposed to and they're ruined with each other and I'd say that this is one of the cruelest things that could be done to anybody and it isn't the sixteen hundred dollars a year. She'd have gone without the coat if she'd *known.* She could've had a father who sent her something every other Friday of her life. It's in the box. It's three hundred and sixty-four times that he thought of her and somebody opened every one and kept what was in it and didn't even leave a note.
 
@@ -42,7 +42,7 @@ They took it from a girl and three people quit speaking and it'd take one line t
 
 If you're a parent who's paying and you've got a feeling that it isn't getting there then ask. It's a public office and you can write and say "how much of what I've paid has gone to the family and how much has been kept?" The other parent can ask as well. Legal aid will know what the rule is where you live and whether it can be changed for you.
 
-And I'd say something to anybody who's got one of these in the family. Is there somebody who you're certain of? I don't mean that you're wrong because some men really don't pay and some mothers really don't tell. I'd only wonder if anyone's ever laid the two shoeboxes next to each other. You could ring him up. "I found some papers. I think that I may've been told something that wasn't so and I think that you were too." Then I'd let him be quiet for as long as he needs.
+And I'd say something to anybody who's got one of these in the family. Is there somebody who you're certain of? I don't mean that you're wrong because some men really don't pay and some mothers really don't tell. I'd only wonder if anyone's ever laid the two shoeboxes next to each other. You could call him up. "I found some papers. I think that I may've been told something that wasn't so and I think that you were too." Then I'd let him be quiet for as long as he needs.
 
 ## Where the facts are from:
 

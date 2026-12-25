@@ -32,7 +32,7 @@ I'd say that you could go on doing that until the entire place was cars. It's as
 
 Two weeks is short and I'd not hang the whole thing on that nail. I wouldn't tell anybody that you could send them all home tonight in a place where the pot's boiling. You'd get Boston.
 
-I'd ask that woman what she needs and I think she'd surprise you. A lot of women who've been in that spot say that they didn't ring because of what'd happen if they did. He'd be back by the morning and he'd be angrier and he'd have lost his job and it was *his* name on the lease. What she'd wanted was a door of her own with a different key and enough to live on without him and three neighbors who'd stand in the hall. A better housing policy's very nearly exactly what she needs and she just needs it with somebody there at two in the morning.
+I'd ask that woman what she needs and I think she'd surprise you. A lot of women who've been in that spot say that they didn't call because of what'd happen if they did. He'd be back by the morning and he'd be angrier and he'd have lost his job and it was *his* name on the lease. What she'd wanted was a door of her own with a different key and enough to live on without him and three neighbors who'd stand in the hall. A better housing policy's very nearly exactly what she needs and she just needs it with somebody there at two in the morning.
 
 There may always be a few who'd hurt people whatever you gave them and somebody would have to be able to stop them. I'd want that to be a very small number of very calm people who everyone knew by name. You'd hardly ever see them and you'd find them in the pool hall mostly.
 

@@ -20,7 +20,7 @@ And it isn't nothing to him either and I'd follow it down and he said something 
 
 It's a very quick way to put somebody outside and it can't be argued with. If he says "I didn't do that" then it's *denial.* So what's got the look of protecting people can be a pretty good tool for getting rid of a person who's a nuisance or who asked the wrong question. I'd want to be extremely sure before I did that to anybody and I'd want to be able to say what the bruise was.
 
-That'd be my test. Can you finish the sentence? *He's dangerous because he...* If the end of it's something that he did to somebody's body or her supper or her home or whether she could get out of the door then ring it with both hands. If the end of it's *...makes me feel weird* then I'd put the glass back.
+That'd be my test. Can you finish the sentence? *He's dangerous because he...* If the end of it's something that he did to somebody's body or her supper or her home or whether she could get out of the door then call it with both hands. If the end of it's *...makes me feel weird* then I'd put the glass back.
 
 ## You're allowed to just not like him:
 

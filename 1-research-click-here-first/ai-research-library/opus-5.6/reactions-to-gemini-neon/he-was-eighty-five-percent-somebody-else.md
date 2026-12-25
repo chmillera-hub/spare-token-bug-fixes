@@ -1,4 +1,4 @@
-# He was in jail for eighty-six days because nobody made one telephone call
+# He was in jail for eighty-six days because nobody made one phone call
 
 **Emotional energy:** They've got you up against your own car and they're saying the name of a city and you say "I've never been there" and you watch him look at the picture and look at you and not put the picture down.
 
@@ -20,9 +20,9 @@ All of that was for a *car* and nobody had been given so much as a scratch.
 
 I've thought about that eighty-five a good deal because it sounds so nice. If you got it on a test then you'd put it up on the refrigerator.
 
-What the machine was saying as clearly as it knew how was that it *might not be him.* The missing fifteen had a person in it with a time card. All that anybody ever had to do was to pick up a telephone and ask whether he was at work on that day. That would've taken about four minutes.
+What the machine was saying as clearly as it knew how was that it *might not be him.* The missing fifteen had a person in it with a time card. All that anybody ever had to do was to pick up a phone and ask whether he was at work on that day. That would've taken about four minutes.
 
-I don't believe that anyone was out to get him and I've tried to see why they didn't. With a mob you can at least say that somebody's furious. Here there was something that they were looking for and he was more or less the shape of it. Each person who handled the file could see that the one before had handled it. The computer had said so and the buyer had said so and the first jail had taken him. By the time that it gets to somebody with a telephone he'd have to be the one who thinks that all of the others are wrong. That's a lot to ask when it's late and the file's nearly shut.
+I don't believe that anyone was out to get him and I've tried to see why they didn't. With a mob you can at least say that somebody's furious. Here there was something that they were looking for and he was more or less the shape of it. Each person who handled the file could see that the one before had handled it. The computer had said so and the buyer had said so and the first jail had taken him. By the time that it gets to somebody with a phone he'd have to be the one who thinks that all of the others are wrong. That's a lot to ask when it's late and the file's nearly shut.
 
 I think that this is how most quiet harm's done now. The number arrives with a sort of white coat on. Because of that each person feels that it's been checked and it's the *feeling* of having been checked that goes along the line in place of any checking.
 
@@ -43,8 +43,8 @@ So she can keep her machine. Let it say that you might like to go and talk to th
 ## If they've got the wrong one:
 
 - If it's you then don't run and don't fight because you could be killed. Say "you've got the wrong person and I was at work and I want a lawyer." After that stop talking. Tell the lawyer about the time card on the first day and tell him again on the second. Ask whether they used facial recognition because they don't always say.
-- Somebody on the outside has got to go and get the proof before it's gone. There's the card and the receipt and whatever's on the camera at the gas station and those get wiped. So ring your sister and tell her *today.*
-- If you're the one with the file then you could be the person who makes the call. At four minutes each I'd like to think that somebody will be able to say one day that eleven people were spared because there was a woman in that office who always rang the job.
+- Somebody on the outside has got to go and get the proof before it's gone. There's the card and the receipt and whatever's on the camera at the gas station and those get wiped. So call your sister and tell her *today.*
+- If you're the one with the file then you could be the person who makes the call. At four minutes each I'd like to think that somebody will be able to say one day that eleven people were spared because there was a woman in that office who always called the job.
 - There's a small version of this on the page for your neighborhood. Somebody's put up a picture from a doorbell and asks "does anybody know this man?" and there are forty comments under it. You could write that he looks lost. It only takes one.
 - When a number's put in front of you as though it was an answer then ask what's in the rest of it.
 

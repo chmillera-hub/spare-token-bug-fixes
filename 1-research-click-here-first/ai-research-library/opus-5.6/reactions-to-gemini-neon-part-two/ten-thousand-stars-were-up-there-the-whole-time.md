@@ -22,13 +22,13 @@ The gasping does that to people because a person who's looking at something enor
 
 It works on worries as well. The rent's still due and for a minute or two it isn't the largest thing in the universe so he can get his breath.
 
-Animals would vote for the hoods as well. Birds that travel at night steer by the stars and get lost over cities and young turtles crawl toward a car park because it's brighter than the sea. People aren't the only ones who used to find their way by something that's still up there.
+Animals would vote for the hoods as well. Birds that travel at night steer by the stars and get lost over cities and young turtles crawl toward a parking lot because it's brighter than the sea. People aren't the only ones who used to find their way by something that's still up there.
 
 ## Is it just a pretty view?:
 
 *A man who's worked nights for thirty years could say that streetlights are there for a reason. Women walk home under them. The person who was on a breathing machine in that power cut wasn't enjoying the stars. Poor countries would give a lot for that glare.*
 
-All of that's so and I'd never wish a power cut on anybody. A person on a ventilator needs the current more than I need a metaphor. I'd just point out that light and *glare* are different. A good deal of the light isn't falling on anybody's path because it's going sideways into bedrooms and straight up at the clouds. A lamp with a hood on it lights the pavement better because it's all going down and it uses less power as well. Some towns have done it and people can walk home safely under the Milky Way.
+All of that's so and I'd never wish a power cut on anybody. A person on a ventilator needs the current more than I need a metaphor. I'd just point out that light and *glare* are different. A good deal of the light isn't falling on anybody's path because it's going sideways into bedrooms and straight up at the clouds. A lamp with a hood on it lights the sidewalk better because it's all going down and it uses less power as well. Some towns have done it and people can walk home safely under the Milky Way.
 
 As for whether it matters I'd ask the widow of the astronomer. She's eighty-one. She'd known that they were there every night. She'd been living under them by herself for years and hadn't been able to show anyone.
 
@@ -42,11 +42,11 @@ Neighbors may be another case. There were five people on that lawn with whom he'
 
 And there's what people are capable of. Somebody who's grown up in a mean time will think that this is what people are. He'll say so with great confidence because he's only ever seen six. If the fear and the noise went off for a night then he might see something overhead that would make him sit down on the grass.
 
-The man on that lawn who used to mend the streetlamps deserves a word. He'd spent forty years putting those lights up because people had asked him to and he was proud of it. Nobody had told him either. He was looking up with his hands hanging and somebody ought to have gone and stood next to him and said that it wasn't his fault.
+The man on that lawn who used to fix the streetlamps deserves a word. He'd spent forty years putting those lights up because people had asked him to and he was proud of it. Nobody had told him either. He was looking up with his hands hanging and somebody ought to have gone and stood next to him and said that it wasn't his fault.
 
 ## Leaving some of it dark:
 
-A town could begin with hoods and with switching off whatever's lighting an empty car park. Whole regions have agreed to it and people travel hundreds of miles to stand there and pay for a hotel in order to see what used to be free at the back door.
+A town could begin with hoods and with switching off whatever's lighting an empty parking lot. Whole regions have agreed to it and people travel hundreds of miles to stand there and pay for a hotel in order to see what used to be free at the back door.
 
 A street could have a dark hour once a year. Somebody would ask at each door and people could sit out. A person who can't be without light would keep hers on and nobody would say anything about it. I'd ask the astronomer's widow to do the talking.
 

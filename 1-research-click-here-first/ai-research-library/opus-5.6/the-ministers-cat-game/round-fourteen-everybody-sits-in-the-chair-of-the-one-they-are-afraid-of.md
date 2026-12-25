@@ -44,7 +44,7 @@ I believe that a lot of people with power have a fear like that. They aren't afr
 
 The king's answer has got the same thing in it. *Whose cat?* is a very short question and there's no good answer to it if you're a king.
 
-*Somebody could say that I'm being too gentle with them. A widow who's afraid of losing her home and a landlord who's afraid of being thought badly of aren't in the same position at all. If his fear turns out to be true then he's embarrassed and if hers does then she's on the pavement in February.*
+*Somebody could say that I'm being too gentle with them. A widow who's afraid of losing her home and a landlord who's afraid of being thought badly of aren't in the same position at all. If his fear turns out to be true then he's embarrassed and if hers does then she's on the sidewalk in February.*
 
 That's right and I'd want it written on the wall while this round's being played. It'd be a bad game that taught anybody that everyone's equally frightened so everyone's equally to blame. The two fears aren't the same size. I'd only say that his might be *useful* to her. If what he can't bear is to be seen then she's got something in that notebook which is worth more than she thought and she could read it out at a meeting where the other eleven tenants are sitting.
 

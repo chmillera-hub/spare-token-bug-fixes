@@ -38,7 +38,7 @@ So when somebody's work gets left out then people go hunting around inside of th
 
 But I'd turn the light around too. There were two men in that room. They thought that they knew what a whole country could stand to feel. They'd have sworn to you that folks want jokes and they can't sit still and they don't want to hear about God from a kid with a blanket. They weren't lying. They'd been saying it to each other for so long over lunch that it'd turned into a fact.
 
-What were *they* scared of? They were scared of a phone call. Somebody up the line might ring up and say *whose idea was this?* So they looked at a little boy telling people not to be afraid and what they saw was their own jobs.
+What were *they* scared of? They were scared of a phone call. Somebody up the line might call up and say *whose idea was this?* So they looked at a little boy telling people not to be afraid and what they saw was their own jobs.
 
 It's an awful thing to have a gate that's run by whoever's the most worried.
 

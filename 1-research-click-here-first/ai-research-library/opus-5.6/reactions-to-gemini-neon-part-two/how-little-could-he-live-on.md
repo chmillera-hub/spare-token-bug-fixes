@@ -34,7 +34,7 @@ As for going under it's odd which things are counted as fat. In the years when a
 
 ## Asking it the other way up:
 
-There's another question that could be put at the top of the page. *What would he need in order to be glad that he'd woken up?* That question isn't a soft one because somebody could do the arithmetic for it. He'd need to be able to be ill. He'd need a window and a second chair and two evenings that match someone else's and enough money that a flat tire's only a flat tire.
+There's another question that could be put at the top of the page. *What would he need in order to be glad that he'd woken up?* That question isn't a soft one because somebody could do the arithmetic for it. He'd need to be able to be sick. He'd need a window and a second chair and two evenings that match someone else's and enough money that a flat tire's only a flat tire.
 
 Architects who've been allowed to begin from there have built public housing with gardens on the roof and a swimming pool and bookshelves in the hall. In Vienna about half of the city lives in homes of that sort or in ones that are supported by the city and doctors and bus drivers are on the same staircase. It didn't bankrupt anybody. People stay for sixty years and take care of the roses.
 
@@ -46,7 +46,7 @@ Workers and tenants could keep their own long memory because nobody else is goin
 
 When the next cut's described as small then anyone at the meeting could ask "small compared with what?" and hold up the first line.
 
-Voters could listen for which question a candidate's asking. Some will talk about what poor people could manage without. It might be telephones or butter or a second blanket. Others will ask what a child should have by the time that she's ten. The two sorts can be in any party and a person can usually tell within a sentence which one it is because the first kind always seems to be talking about somebody who isn't in the room.
+Voters could listen for which question a candidate's asking. Some will talk about what poor people could manage without. It might be phones or butter or a second blanket. Others will ask what a child should have by the time that she's ten. The two sorts can be in any party and a person can usually tell within a sentence which one it is because the first kind always seems to be talking about somebody who isn't in the room.
 
 ## Where the facts are from:
 

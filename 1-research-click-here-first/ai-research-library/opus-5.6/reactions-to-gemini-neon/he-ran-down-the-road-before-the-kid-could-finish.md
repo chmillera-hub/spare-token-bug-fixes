@@ -28,7 +28,7 @@ There's another in which a man owes more than he could earn in a thousand years 
 
 *Somebody might say that forgiving isn't free because if you wreck my car and I let you off then I'm the one with no car and somebody always pays.*
 
-It's a good point and I wouldn't try to get round it. The father was out half of the farm.
+It's a good point and I wouldn't try to get around it. The father was out half of the farm.
 
 Look at who pays though. It's *him* and he's the one doing the forgiving. He doesn't go and find the good son and take it out of him so that the books will balance. If he did then somebody would send for help. Letting go cost him a great deal and he paid it by *not asking.*
 
@@ -40,7 +40,7 @@ I'd like to tell you what happens to a bill down here because it astonished me.
 
 A woman in South Carolina had a baby two months early and she was sent the bills for about thirteen years and she'd see an envelope and she couldn't breathe. By the end it was fourteen hundred dollars.
 
-When a hospital can't get the money out of somebody it'll often sell the debt. Somebody buys a whole stack of those and they go for about a dollar for every *hundred.* So that thing which had her by the throat for thirteen years might have been bought for around fourteen dollars. A stranger could have had it for that and yet nobody ever rang and offered it to *her* for fourteen. The man on the phone wanted all of it and people go without a prescription at this very moment because they're still paying for the last one.
+When a hospital can't get the money out of somebody it'll often sell the debt. Somebody buys a whole stack of those and they go for about a dollar for every *hundred.* So that thing which had her by the throat for thirteen years might have been bought for around fourteen dollars. A stranger could have had it for that and yet nobody ever called and offered it to *her* for fourteen. The man on the phone wanted all of it and people go without a prescription at this very moment because they're still paying for the last one.
 
 So a bill isn't a fact in the way that a rock is. It's somebody deciding every morning to go on asking.
 
@@ -50,12 +50,12 @@ Nobody bled. There wasn't a speech and no one had to say that she was sorry for 
 
 ## Opening the envelope:
 
-- If you've got one of those in a drawer then get it out and have somebody sit with you. Ring the hospital and ask "do you have financial assistance and can I still apply for it?" A lot of them have got to have it and mightn't mention it. Ask for every charge to be written out.
+- If you've got one of those in a drawer then get it out and have somebody sit with you. Call the hospital and ask "do you have financial assistance and can I still apply for it?" A lot of them have got to have it and mightn't mention it. Ask for every charge to be written out.
 - Ask what they'd take to call it finished since you know now what it goes for. Don't give a collector anything over the phone until you've seen it in writing because with a very old debt a payment can start the clock again.
 - If somebody owes *you* and it's forty dollars and he crosses the street when he sees you then you could catch him before he gets to the speech. You'd have to run.
 - If you were taught about the bill as a child and it still wakes you then you might read the fifteenth chapter of Luke again slowly. Count how many times the father mentions money.
 
-I think about what the neighbors saw because it'd have looked ridiculous. There was a respectable old man going down the road with his robe up round his knees and he was making a noise.
+I think about what the neighbors saw because it'd have looked ridiculous. There was a respectable old man going down the road with his robe up around his knees and he was making a noise.
 
 ## Where the facts are from:
 

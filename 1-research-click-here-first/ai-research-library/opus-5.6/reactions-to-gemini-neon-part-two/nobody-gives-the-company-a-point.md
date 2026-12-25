@@ -8,7 +8,7 @@ The cashier explains her word. If the bus is ten minutes late then a machine at 
 
 ## Two kinds of late:
 
-Think about a day in which a lot of people are late. The bus is late and the company that runs it puts up a sign that says *we apologize for any inconvenience.* A doctor is fifty minutes late and his patient is expected to understand. A landlord takes six weeks to mend a boiler. An employer pays on the fifth when he'd said the first. A senator arrives at a meeting after everybody's sat down and the meeting begins when he does.
+Think about a day in which a lot of people are late. The bus is late and the company that runs it puts up a sign that says *we apologize for any inconvenience.* A doctor is fifty minutes late and his patient is expected to understand. A landlord takes six weeks to fix a boiler. An employer pays on the fifth when he'd said the first. A senator arrives at a meeting after everybody's sat down and the meeting begins when he does.
 
 Now the cashier is late by ten minutes. A record is made automatically and there's no space on it for a reason. If her rent is late then a fee gets added on the sixth day. If she misses an appointment with the benefits office because of the same bus then her case can be closed and she'd have to begin again.
 
@@ -40,13 +40,13 @@ If the managers truly love impartial rules then they could apply this one to the
 
 ## A clock that runs both ways:
 
-Employers could begin with a grace period and a person to call. Fifteen minutes with no penalty when the transit agency's own data shows a delay would be trivial to set up since the buses report their positions all day. A company that can track a parcel to the minute can find out where the number 14 is.
+Employers could begin with a grace period and a person to call. Fifteen minutes with no penalty when the transit agency's own data shows a delay would be trivial to set up since the buses report their positions all day. A company that can track a package to the minute can find out where the number 14 is.
 
 Lawmakers could require pay for time that a worker is made to stay and could forbid firing over a delay that she can prove. They could fund the buses too and I'd put that first because nothing else on this list would help as many people. A bus every eight minutes means that missing one isn't a disaster.
 
 Riders can compare notes. Six people who all lost half a point on the same wet evening have a pattern and the start of a letter. They could send it to the store and the council on the same day with the time on it.
 
-People who are waited *for* could think about it too. A doctor who's running behind could have someone tell the room how long it'll be so that a man can step out and ring his boss. A friend who's always late to supper could ask himself whether he'd be late to a judge. If he wouldn't then he does know how to be on time and he's been deciding who's worth it.
+People who are waited *for* could think about it too. A doctor who's running behind could have someone tell the room how long it'll be so that a man can step out and call his boss. A friend who's always late to supper could ask himself whether he'd be late to a judge. If he wouldn't then he does know how to be on time and he's been deciding who's worth it.
 
 The lights of the 14 showed at the end of the avenue and all six of them stood up. The steelworker folded the receipt away. The cashier's word was still on it and she'd pressed so firmly that it had gone through to the other side.
 

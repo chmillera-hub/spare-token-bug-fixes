@@ -44,7 +44,7 @@ I'd only get out the screwdriver when somebody's being *told* something. If it's
 
 ## The one on your refrigerator:
 
-I'd bet that there's one in your house. Go and stand in front of it and pull the handle by asking *what would I do about that by suppertime?* If something turns then write it on a piece of paper and stick it over the top because "live laugh love" might turn out to be "ring Joan." If it doesn't then I'd not be cross with it and you could take it down and put up a picture of somebody.
+I'd bet that there's one in your house. Go and stand in front of it and pull the handle by asking *what would I do about that by suppertime?* If something turns then write it on a piece of paper and stick it over the top because "live laugh love" might turn out to be "call Joan." If it doesn't then I'd not be cross with it and you could take it down and put up a picture of somebody.
 
 If you're one of the ones on the stage then have somebody in the front row with a screwdriver. I'd pay her as much as you. Every time that you float off she'll say "so on *Tuesday* then?" and I think that people would walk out of there with something in their hands.
 

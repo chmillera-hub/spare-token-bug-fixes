@@ -30,7 +30,7 @@ I'd bet that somebody's already mad at her. *What kind of a mother?* I can hear 
 
 She's at a register. She was off at three. There were nine people in line and the girl who's supposed to come on hadn't come on. *Can you just stay until Tasha gets here?* said the manager. That wasn't a question. She's on her last write-up. She said *I've got to get my daughter* and he looked at the line. He looked at her. He didn't say a thing. He's got a kid too.
 
-She can't call. You've got to keep your phone in the locker. She's ringing up somebody's yogurt and she's looking at the clock over the door and there's a sound going in her head like a tea kettle. She's *at* that curb. She's so completely at that curb that she gave a man change for a fifty when he'd handed her a twenty. That's going to come out of her check.
+She can't call. You've got to keep your phone in the locker. She's calling up somebody's yogurt and she's looking at the clock over the door and there's a sound going in her head like a tea kettle. She's *at* that curb. She's so completely at that curb that she gave a man change for a fifty when he'd handed her a twenty. That's going to come out of her check.
 
 *You could smile* said the lady with the yogurt.
 
@@ -66,7 +66,7 @@ You could tell her something that isn't a question. *I'm waiting for somebody to
 
 If you live across the street and it's your curtain then you could find out who her mother is on some day when nobody's late. You could do it at the next school thing. *I'm the yellow house. I'm home from two on. If you ever get stuck then tell her to come and sit on my porch and you can call this number.* You'd have to let her decide if she trusts you. Let her come in and look at the place. Have your sister there. It might take her a year.
 
-And if you've got the schedule then you know which ones have a kid. You could look at the clock over the door at five to three. *Go* you could say. *I'll ring.* It's yogurt.
+And if you've got the schedule then you know which ones have a kid. You could look at the clock over the door at five to three. *Go* you could say. *I'll call.* It's yogurt.
 
 ## Four minutes:
 

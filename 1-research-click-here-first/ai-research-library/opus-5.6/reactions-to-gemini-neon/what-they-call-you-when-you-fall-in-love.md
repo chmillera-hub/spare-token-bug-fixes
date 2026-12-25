@@ -12,7 +12,7 @@ If a plumber fixes your sink then you'll quit calling him and he'll be fine with
 
 That's how they've got it set up when a person goes looking for somebody and she isn't paying to *meet* him and she's paying to look. Each month that she looks is another thirty dollars and each time that she opens it at midnight there's something on the screen that somebody bought. So the perfect customer from where they sit is a woman who's got just enough hope to open it again tomorrow and who never quite finds anyone.
 
-It isn't only dating and there's the feed that's got four hundred people in it who you used to know. If you rang one of them up and went over there for supper then you'd be gone for three hours and that's three hours when nobody could show you anything. What suits them is for you to look at a picture of her supper.
+It isn't only dating and there's the feed that's got four hundred people in it who you used to know. If you called one of them up and went over there for supper then you'd be gone for three hours and that's three hours when nobody could show you anything. What suits them is for you to look at a picture of her supper.
 
 ## Nobody has to be wicked:
 

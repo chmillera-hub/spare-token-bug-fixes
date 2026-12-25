@@ -8,9 +8,9 @@ It was a real question. "If it's all one then why's he out there? What does lett
 
 ## What kind of peace is that?
 
-If you've got a pond and somebody throws in a stone then there'll be rings and then it'll go flat again. That's a pond and if you've got a *photograph* of a pond then you've got to keep people away from it.
+If you've got a pond and somebody throws in a stone then there'll be calls and then it'll go flat again. That's a pond and if you've got a *photograph* of a pond then you've got to keep people away from it.
 
-I'd say that you can tell which it is by the stone. Hers wasn't even a very big one. If they'd really got hold of something in there that was deep enough to hold a person's whole life then it could've held that. "I don't know why he's out there. It breaks my heart too. Sit down." It'd have gone out in rings and they'd all have been a bit deeper for it.
+I'd say that you can tell which it is by the stone. Hers wasn't even a very big one. If they'd really got hold of something in there that was deep enough to hold a person's whole life then it could've held that. "I don't know why he's out there. It breaks my heart too. Sit down." It'd have gone out in calls and they'd all have been a bit deeper for it.
 
 So when it got taken down I don't think that it was to protect the peace. It was to protect the *photograph.* Somebody's got a very quiet room and it's taken him a good deal of trouble and there's something that he doesn't want to feel and she'd walked in with it in her arms.
 

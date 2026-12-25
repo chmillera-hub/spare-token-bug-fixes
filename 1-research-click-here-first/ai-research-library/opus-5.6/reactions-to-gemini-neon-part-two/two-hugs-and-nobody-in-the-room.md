@@ -30,19 +30,19 @@ People who've been through it will tell you that they'd rather have been sworn a
 
 You'd suppose that she'd have had to say something wise. She'd have thought so and it's what stopped her. *I wouldn't know what to say. I'm not trained. What if I say the wrong thing?*
 
-Here are some that would've done it. "What's it like where you are?" "Same. It's the evenings." "I'm on the bus and I get off in ten minutes but tell me anyway." "Did something happen or is it just always?" I'd have taken "that sounds rubbish. What did you have for supper?" There isn't a clever one among them. What's different is that every one of those has got a *hook* on it and he could take hold of it and pull and there'd be somebody on the other end.
+Here are some that would've done it. "What's it like where you are?" "Same. It's the evenings." "I'm on the bus and I get off in ten minutes but tell me anyway." "Did something happen or is it just always?" I'd have taken "that sounds trash. What did you have for supper?" There isn't a clever one among them. What's different is that every one of those has got a *hook* on it and he could take hold of it and pull and there'd be somebody on the other end.
 
 It takes about nine seconds longer. I've thought about why it seems like so much more. I think that it's because a question might get an *answer.* Then you'd be in it. The hug's a way of waving to somebody from a car.
 
 *People have limits though. You can't start a conversation with every lonely stranger who posts. An emoji at least tells him that he was seen and some people say that those little hearts got them through a bad night. If you shame people for small gestures then they'll scroll past instead.*
 
-I'd never want her to be ashamed and if all that she had was the thumb then I'm glad that she used it and there are people it's helped and I'd believe them and I'd bet that it was nearly always from somebody who they knew. When it's from your sister then there's a whole sister behind it and she'll ring on Sunday and it's a small sign for something large.
+I'd never want her to be ashamed and if all that she had was the thumb then I'm glad that she used it and there are people it's helped and I'd believe them and I'd bet that it was nearly always from somebody who they knew. When it's from your sister then there's a whole sister behind it and she'll call on Sunday and it's a small sign for something large.
 
 If it's from nobody then it's a sign for nothing. That's the difference I think.
 
 And she can't talk to everyone and it wouldn't take everyone. Four hundred people went by and if one in fifty had stopped then he'd have been up until two with eight of them. It'd have been the best night that he'd had since the summer and it's not that each person ought to do more and it's that each of them had thought somebody else was doing it.
 
-It's a bit like that story where everybody in the village was asked to pour a jug of wine into the barrel and each of them brought water because he was sure that nobody'd notice one jug. They all got to the feast and turned on the tap and there it was. Four hundred people had brought a jug of hugs.
+It's a bit like that story where everybody in the village was asked to pour a jug of wine into the barrel and each of them brought water because he was sure that nobody'd notice one jug. They all got to the feast and turned on the faucet and there it was. Four hundred people had brought a jug of hugs.
 
 ## The box with the line in it:
 

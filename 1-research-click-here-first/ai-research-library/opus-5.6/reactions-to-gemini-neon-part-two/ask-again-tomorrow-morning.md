@@ -16,7 +16,7 @@ So a one-time judgment has two hidden clocks in it. One of them is hers and one 
 
 ## Who already gets a second look:
 
-Second looks aren't a new or a strange idea because comfortable people receive them constantly. A manager who's known a worker for six years sees him snap at somebody and thinks *his father's ill.* A professor's child who fails a test gets a phone call and another chance. A senator who says something cruel on television can put out a statement in the morning explaining that he was tired.
+Second looks aren't a new or a strange idea because comfortable people receive them constantly. A manager who's known a worker for six years sees him snap at somebody and thinks *his father's sick.* A professor's child who fails a test gets a phone call and another chance. A senator who says something cruel on television can put out a statement in the morning explaining that he was tired.
 
 What protects each of them is that somebody powerful has met their other hours. A person who's new in town or poor or alone hasn't got a witness like that. She's as varied as the senator and nobody in the room can testify to it. Her worst hour gets treated as a discovery while his gets treated as an exception.
 

@@ -12,19 +12,19 @@ It was in Spain in about 2012. People had lost their jobs and the banks were tak
 
 There's something about it which you wouldn't think of. With a judge and a paper and the bank's man and the police it looks as though they've got everything. When they get up to the top of the stairs the door's *locked.*
 
-So they've got to have a locksmith and he's just a man with a van whom you'd ring if you'd left your keys in the sink. The bank would ring him out of the book and he'd drill it out and put in a new one and hand over the key. Then he'd go down the stairs past the people. It was a smallish town and he'd *know* them and in some of those doors he'd put the lock in himself.
+So they've got to have a locksmith and he's just a man with a van whom you'd call if you'd left your keys in the sink. The bank would ring him out of the book and he'd drill it out and put in a new one and hand over the key. Then he'd go down the stairs past the people. It was a smallish town and he'd *know* them and in some of those doors he'd put the lock in himself.
 
 People were dying over it and it was in the papers.
 
 ## About fifteen of them:
 
-One of them rang the others up. It was before Christmas and there were about a dozen or fifteen of those businesses in the whole town and they sat down in a room.
+One of them called the others up. It was before Christmas and there were about a dozen or fifteen of those businesses in the whole town and they sat down in a room.
 
 It didn't take long. I'd guess that somebody said "I don't want to do this any more" and that it was quiet for a bit and then another one said that neither did he. Each of them had probably thought that he was the only one.
 
 They decided that they wouldn't do it for any bank whatever it paid although it cost them something because it was steady work and there wasn't a lot else about.
 
-You can see how it depends on its being all of them. If one man says no then he's out one job and the bank rings the next name in the book. He's done a fine thing and the family's still on the pavement. *If I don't do it then somebody else will* is what you're supposed to think and it's true. It's true right up until the minute when you go and *ask* somebody else. As far as I can tell nobody had ever asked.
+You can see how it depends on its being all of them. If one man says no then he's out one job and the bank calls the next name in the book. He's done a fine thing and the family's still on the sidewalk. *If I don't do it then somebody else will* is what you're supposed to think and it's true. It's true right up until the minute when you go and *ask* somebody else. As far as I can tell nobody had ever asked.
 
 ## Then the firemen:
 
@@ -52,7 +52,7 @@ He could make a phone call though. He could buy somebody a beer and ask whether 
 
 If you *do* have your own van then you're the one whom he's waiting for.
 
-## Ringing the other one:
+## Calling the other one:
 
 - Think of the part of your job that you don't mention at supper because there's probably one. Then think of somebody who does the same thing down the hall or across town and ask him "do you ever hate that part?" After that let him talk.
 - If it's only the two of you then you've got a friend and that isn't nothing. When it's fifteen of you then you've got a *town.*

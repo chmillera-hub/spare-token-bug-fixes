@@ -12,7 +12,7 @@ He's nine and he lives on the third floor and he was bored and he'd got the five
 
 **The widower got the girl's.** *Left-out* it said. He put on his glasses. He'd thought that it was only when you got old. He'd seen her in the lift with her music in and he'd thought what a lot of friends she must have.
 
-**The girl got the coder's.** *Locked.* She'd been so sure that everybody else in the building was having people round.
+**The girl got the coder's.** *Locked.* She'd been so sure that everybody else in the building was having people around.
 
 **The coder got the mother's.** It said *lonely* and there was some jam on it. He could hear the toddler through the wall every day of the week. He'd put on headphones. It had never once crossed his mind that you could have somebody shouting your name from six in the morning and be that.
 

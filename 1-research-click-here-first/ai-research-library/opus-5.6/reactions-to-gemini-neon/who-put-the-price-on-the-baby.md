@@ -30,7 +30,7 @@ You see how neatly it's done and if they go ahead then they were reckless and no
 
 *Bringing a child into poverty hurts the child though. Kids who grow up without enough food or in shelters suffer real harm. Isn't it loving to wait until you can give them stability? Nobody's banning anyone. It's just advice.*
 
-It hurts a child terribly to be hungry and that's just why I'd get so angry at whoever's keeping the food. You could end that by next month. There's a check that went out to families for part of a year and it cut child poverty nearly in half and then some people voted to let it stop. So nobody can tell me that it's a law of nature and they'd found the tap and they shut it.
+It hurts a child terribly to be hungry and that's just why I'd get so angry at whoever's keeping the food. You could end that by next month. There's a check that went out to families for part of a year and it cut child poverty nearly in half and then some people voted to let it stop. So nobody can tell me that it's a law of nature and they'd found the faucet and they shut it.
 
 If somebody wants to wait then she ought to wait and I'd never call her anything for it. It's hers. I'd just want for it to be because she isn't ready and not because there's a man with his hand out. And if it's advice then I'd ask who gets it. I've never once heard anybody tell a landlord not to raise the rent on a young couple until he can afford to look at them.
 

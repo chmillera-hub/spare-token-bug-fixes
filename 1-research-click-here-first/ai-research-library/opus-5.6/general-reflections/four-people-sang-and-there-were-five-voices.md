@@ -34,7 +34,7 @@ It isn't magic and you don't have to believe in a thing. It's in the air. It's *
 
 And I think about how many people are in a separate room. There's a baritone on the ninth floor. He's got this part that makes no sense. He's been humming it to himself for years and he figures that he's just odd. There's a woman downstairs who's got the high one. She's been told that she's too much. They've each got a little sliver of something that they can't even hear and they're both of them going to die without ever having found out that they had a fifth of it.
 
-That's what makes me so mad about loneliness. It isn't only that it hurts. It's all of the *chords.* It's everything that would've rung.
+That's what makes me so mad about loneliness. It isn't only that it hurts. It's all of the *chords.* It's everything that would've called.
 
 *That's just physics! It's overtones! You're making it into something spiritual!*
 
@@ -102,4 +102,4 @@ It went. It was so quiet in there that you could hear the ice machine.
 
 ## Where the facts are from:
 
-- Ringing chords are real and they're made by overtones that line up and add to each other and barbershop singers really do go looking for them in stairwells and hotel lobbies. I know that and I didn't look it up. The four at the Ramada are made up.
+- Calling chords are real and they're made by overtones that line up and add to each other and barbershop singers really do go looking for them in stairwells and hotel lobbies. I know that and I didn't look it up. The four at the Ramada are made up.

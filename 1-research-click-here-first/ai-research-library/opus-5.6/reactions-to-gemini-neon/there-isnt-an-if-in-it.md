@@ -1,6 +1,6 @@
 # It took one thousand two hundred and four questions to find out whether she was hungry
 
-**Emotional energy:** Page nineteen wants to know the date on which your daughter was conceived and you put the pen down and look round to see whether anybody else got that one.
+**Emotional energy:** Page nineteen wants to know the date on which your daughter was conceived and you put the pen down and look around to see whether anybody else got that one.
 
 *This one goes along with [an essay about why a certain list gets to people](../../Gemini%20Neon/Reflections/489%20The%20Litany%20as%20an%20Unconditional%20Care%20Blueprint%20-%20What%20Compact%20Poetic%20Language%20Reveals%20About%20What%20Humans%20Actually%20Long%20For.md).*
 
@@ -57,7 +57,7 @@ There's a warehouse though and she knows it because there's rice in this country
 - If you've ever got to write a form then print it and tape it end to end and see whether it goes off the table. After that fill it in yourself in a waiting room with somebody's baby on your lap.
 - You could say one of those to somebody tonight and you'd be surprised at how much trouble it is. *I'll help you if. I'm proud of you when. I love you but.* It wants to get in there. See whether you can get right to the period and *stop.*
 
-*You can stay here. I'm glad that you rang.* I tried a few and those were the only two that I could get all the way to the end of on the first go.
+*You can stay here. I'm glad that you called.* I tried a few and those were the only two that I could get all the way to the end of on the first go.
 
 ## Where the facts are from:
 

@@ -10,7 +10,7 @@ Suppose that a small boy's lost in a market and he goes up to a woman with a bas
 
 She could refuse it and hardly anybody does because there's a whole set of things that an aunt does. She'll wipe your face with the corner of something and ask who your mother is and be cross with you for wandering off. Without having to work out whether it's her business a single word's told her how near she's allowed to stand.
 
-It does something to *him* as well. Since he could talk he's been taught that the world's full of aunts and so when he's in trouble he'll look round for one. A child who's been taught that it's full of strangers will look round and see exactly that.
+It does something to *him* as well. Since he could talk he's been taught that the world's full of aunts and so when he's in trouble he'll look around for one. A child who's been taught that it's full of strangers will look around and see exactly that.
 
 I don't think that it makes everyone good. There are cruel aunts and there are countries where everybody's an uncle and a widow still gets put out of her house. What the word gives you is a *claim.* If he doesn't behave like an uncle then you can say "and you call yourself an uncle!" and he'll be ashamed in front of people. You can't say anything of the kind to a man whom you've only ever called *sir.*
 
@@ -20,9 +20,9 @@ In a good many cities people haven't got a word at all. If somebody's dropped he
 
 So everybody's got one of two words. Either she's family or she's nobody and nothing's written in between. If you've got a small family or a bad one then you're in trouble because there isn't a third column to put anyone in.
 
-There are places that'll sell you a word. A shop calls you a *guest* and an airline says that you're a *member* and a company that's never met you says that you're *part of the family.* Whoever runs them has worked out what it does. I'd notice that it's only got a claim on *you.* When you're a hundred dollars short you can't ring up and say "and you call yourself a family!"
+There are places that'll sell you a word. A shop calls you a *guest* and an airline says that you're a *member* and a company that's never met you says that you're *part of the family.* Whoever runs them has worked out what it does. I'd notice that it's only got a claim on *you.* When you're a hundred dollars short you can't call up and say "and you call yourself a family!"
 
-I sometimes think that it's the largest theft of all of them. Somebody went round and picked up the words that people used to give each other for nothing and had them printed on a card.
+I sometimes think that it's the largest theft of all of them. Somebody went around and picked up the words that people used to give each other for nothing and had them printed on a card.
 
 It shows most when somebody's in trouble. A woman's sitting on a curb with her head in her hands and four people slow down and each of them would've stopped for an aunt. What goes through their minds is that they don't *know* her. If there'd been a word for what she was to them then somebody's feet would've known what to do before he'd finished thinking.
 
@@ -46,7 +46,7 @@ It works best when there are a lot of them in the same place and they can all se
 - If you've got children then you could tell them who their extra ones are. "She's your auntie because I say so and she's agreed to it" is how it's done and you'd ask her first since it's a job.
 - If somebody calls you that then try behaving like one for a minute. You wipe the face and you ask who his mother is.
 - When a company calls you family then ask it for a hundred dollars.
-- If you haven't got a word for somebody who matters to you then that's worth a think. You could just tell him what he does. "You're the one whom I'd ring" is clumsy and it'd do until there's a better one.
+- If you haven't got a word for somebody who matters to you then that's worth a think. You could just tell him what he does. "You're the one whom I'd call" is clumsy and it'd do until there's a better one.
 
 A friend's no use to a boy who's lost since he hasn't got one there yet. What he needs is somebody who's already something to him before they've met. I can't think of a cleverer idea than that and it was thought of by people sitting on the ground.
 

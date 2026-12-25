@@ -34,7 +34,7 @@ I'd say that this is what being safe feels like and it isn't having a wall that 
 
 If there's somebody who's hurt you or who says that he's going to then get the camera and the good lock and anything else that you'd like. I'd help you put it up and that's what it's for. Tell the woman with the nail what he looks like as well and that nobody gets that key whatever he says about it being a surprise for your birthday.
 
-And you don't have to pick the nearest one and you'd watch for a while. Does she talk about everybody else's business? Then not her. I'd look for somebody who gives things back. If there's nobody on the whole street who you'd trust with it then that's worth knowing and I'd be sad about that and I'd begin with something smaller than a key. You could ask somebody to take in a parcel.
+And you don't have to pick the nearest one and you'd watch for a while. Does she talk about everybody else's business? Then not her. I'd look for somebody who gives things back. If there's nobody on the whole street who you'd trust with it then that's worth knowing and I'd be sad about that and I'd begin with something smaller than a key. You could ask somebody to take in a package.
 
 ## Red yarn:
 
@@ -44,7 +44,7 @@ I'd like for people who make laws to say that nothing from anybody's doorbell ca
 
 And for you I'd ask who's got yours. If there's nobody then who'd you think of just now? She popped into your head right away I'd guess. You could take it over there tomorrow with something on a plate. "This is a bit odd but I live alone and I'd feel better if somebody had this. If you ever don't see my light then would you put your head in?" I'd keep your phone where you could reach it from the floor until then.
 
-If you're ever the one with somebody else's key and it's gone quiet over there then knock loudly and call out who you are and go in. If you're frightened of what you'll find then get another neighbor to go in with you. You can ring for an ambulance and tell them that it's a medical thing and that an old man might've fallen. Say his name while you're going down the hall and he's been lying there listening for it.
+If you're ever the one with somebody else's key and it's gone quiet over there then knock loudly and call out who you are and go in. If you're frightened of what you'll find then get another neighbor to go in with you. You can call for an ambulance and tell them that it's a medical thing and that an old man might've fallen. Say his name while you're going down the hall and he's been lying there listening for it.
 
 ## Where the facts are from:
 

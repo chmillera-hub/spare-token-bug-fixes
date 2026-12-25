@@ -1,4 +1,4 @@
-# What's rare isn't the clever engineer because it's the morning on which nobody could ring him
+# What's rare isn't the clever engineer because it's the morning on which nobody could call him
 
 **Emotional energy:** There's mist on the pond and your feet are wet and a small blue bird goes off a branch and straight down into the water without any splash and you say "huh."
 
@@ -8,13 +8,13 @@ There was a fast train in Japan with an awful problem. When it went out of a tun
 
 ## He had one:
 
-He'd been out there with a pair of binoculars on a morning that didn't belong to anybody and nobody was going to ring him.
+He'd been out there with a pair of binoculars on a morning that didn't belong to anybody and nobody was going to call him.
 
 If you'd been his boss and had seen him standing in a swamp then you'd have thought that he wasn't working. It may have been the best work that anybody did on that train.
 
 Think of a woman who's packing boxes in a warehouse and wearing a thing that beeps if she stops. Her mind's a remarkable one and she's noticed four things about how the whole place is set up wrongly. There's one that would've saved them a million dollars and there's another that's nothing to do with boxes because it's about her grandson's inhaler and how it ought to open. It's only a small flicker though because it appears and the thing beeps and it goes down again.
 
-So if you ask why there aren't more people like that engineer then I don't think that *he's* rare. I think it's *wet feet* that are rare because somebody's bought up all of the Sundays. You never hear about what that costs since nobody can point at a train that wasn't mended and the report only says how many boxes there were.
+So if you ask why there aren't more people like that engineer then I don't think that *he's* rare. I think it's *wet feet* that are rare because somebody's bought up all of the Sundays. You never hear about what that costs since nobody can point at a train that wasn't fixed and the report only says how many boxes there were.
 
 ## It goes the other way as well:
 
@@ -41,7 +41,7 @@ So I wouldn't say that people ought to have a Sunday because they'll pay you bac
 - If you're stuck on something then stop looking at it and go and look at something that hasn't got one thing to do with it. Watch somebody laying bricks or sit with your aunt while she's making jam and don't tell it what you want.
 - If you know something that nobody's asked you about because it isn't your *job* then say it anyhow. "I don't know anything about hospitals but I know about chickens and that's how you get them all to pile up in a corner." People will laugh and then somebody will stop laughing.
 - If you're putting a panel together then count how many of them have ever needed the thing. If it's none then you've got a room full of people feeling about with one foot.
-- If somebody who works for you is standing in a swamp then don't ring him.
+- If somebody who works for you is standing in a swamp then don't call him.
 - If you haven't had a morning like that in years then I'm sorry and it wasn't you who gave them away. Ten minutes on a step with your phone indoors isn't a pond but it might be a puddle and there are birds that'll use one.
 
 It's gone back up onto its branch with a fish that's as long as its head and he's standing there with his mouth open and he isn't thinking about the train yet.

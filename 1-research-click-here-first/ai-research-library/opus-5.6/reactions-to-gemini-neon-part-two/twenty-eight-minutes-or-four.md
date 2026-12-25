@@ -4,15 +4,15 @@
 
 *This one goes along with [The Bus Shelter With No Roof and No Bench and No Schedule](../../Gemini%20Neon/Reflections/1020-1500/1403%20The%20Bus%20Shelter%20With%20No%20Roof%2C%20No%20Bench%2C%20and%20No%20Schedule%20-%20How%20Cities%20Tell%20Working-Class%20Commuters%20Exactly%20Where%20They%20Rank%20in%20the%20Civic%20Hierarchy.md) which reads a city's opinion of its people off a steel pole in the mud.*
 
-Gemini lists everything that isn't there. The stop's got no roof and no bench and no pavement and at the end of the list there's a timetable that's peeled off. I'd like to start with that one because it's the cheapest and I think that it does the most harm. A woman from a hospital kitchen waits twenty-eight minutes for the 42. My claim is that twenty-eight minutes with a clock is a dull half hour and twenty-eight minutes without one is a small ordeal and that the difference between them is whether somebody thought that she was worth telling.
+Gemini lists everything that isn't there. The stop's got no roof and no bench and no sidewalk and at the end of the list there's a schedule that's peeled off. I'd like to start with that one because it's the cheapest and I think that it does the most harm. A woman from a hospital kitchen waits twenty-eight minutes for the 42. My claim is that twenty-eight minutes with a clock is a dull half hour and twenty-eight minutes without one is a small ordeal and that the difference between them is whether somebody thought that she was worth telling.
 
 ## What not knowing does:
 
-If she knew that it'd be twenty-eight minutes then she could put the bags down. She'd walk back to the lit doorway of the laundry and sit the child on a machine and perhaps ring her mother. It'd be her own half hour and she'd have spent it on something.
+If she knew that it'd be twenty-eight minutes then she could put the bags down. She'd walk back to the lit doorway of the laundry and sit the child on a machine and perhaps call her mother. It'd be her own half hour and she'd have spent it on something.
 
 Not knowing means that she can't do any of that because it might be in two minutes. If she goes to the doorway then she'll miss it and the next one's in an hour. So she has to stand exactly there and hold both bags since she'll need to move quickly and keep looking to the left. Every pair of headlights has to be checked. So it isn't one wait of twenty-eight minutes because it's a wait of two minutes fourteen times over.
 
-People who study this have found that a wait feels a great deal longer when nobody's told you how long it'll be. Anybody who's sat by a phone for a doctor to ring could have told them that.
+People who study this have found that a wait feels a great deal longer when nobody's told you how long it'll be. Anybody who's sat by a phone for a doctor to call could have told them that.
 
 By the end of it there's a question that she's started to ask herself. Has the bus been canceled or did it go early and is she a fool to be standing here? There isn't a single person whom she could put it to.
 
@@ -28,7 +28,7 @@ The child on her shoulder is learning something from it too. She'll wake up and 
 
 ## Is a sign really the answer?:
 
-*A driver or a union man might object that this is a distraction. A clock doesn't make the bus arrive. If one ran every eight minutes then nobody would need a timetable. Cities love putting up a clever screen because it's cheaper than hiring drivers.*
+*A driver or a union man might object that this is a distraction. A clock doesn't make the bus arrive. If one ran every eight minutes then nobody would need a schedule. Cities love putting up a clever screen because it's cheaper than hiring drivers.*
 
 He's right that a bus every eight minutes would be better than any sign and I'd put him in charge of the budget. If it's a choice between the two then buy the bus.
 

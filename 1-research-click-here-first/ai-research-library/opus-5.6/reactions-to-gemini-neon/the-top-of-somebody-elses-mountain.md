@@ -18,7 +18,7 @@ It isn't that he's shallow or that he's after applause and he was in pain and he
 
 You'd think that there'd be some way of telling from the outside and I don't believe that there is. Two men are up the same mountain at dawn. One of them's there because he loves it so much that he could cry. For the other one it's been eleven days since he sat in a room by himself with nothing on.
 
-So the way that I'd find out is to take it away for a week. Say that he's twisted his ankle. The first man's going to be cross and he'll miss it and he'll read a book about it and ring up a friend. The second one's in a panic by Tuesday and he's reorganizing the garage on crutches and he'll tell you that he's just not good at sitting still and there's something in his voice when he says it. If a thing's *yours* then you miss it like you'd miss a person. If it's been holding a door shut then when it stops you'll hear the door.
+So the way that I'd find out is to take it away for a week. Say that he's twisted his ankle. The first man's going to be cross and he'll miss it and he'll read a book about it and call up a friend. The second one's in a panic by Tuesday and he's reorganizing the garage on crutches and he'll tell you that he's just not good at sitting still and there's something in his voice when he says it. If a thing's *yours* then you miss it like you'd miss a person. If it's been holding a door shut then when it stops you'll hear the door.
 
 The other sign's the top itself and if you were climbing because of the climbing then you'll get up there and eat a sandwich and be glad. If you were climbing so that something would finally be *over* then it'll be the loneliest place on earth because you've run out of up.
 

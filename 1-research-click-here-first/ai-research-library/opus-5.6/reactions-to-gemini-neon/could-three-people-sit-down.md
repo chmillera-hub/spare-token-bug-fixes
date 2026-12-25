@@ -38,7 +38,7 @@ What I'm complaining about is when *I can't* gets dressed up as *it's not how th
 
 ## Adding it up:
 
-A quiet room gets taken for a full one and a kind voice does the refusing and it's all in order to look after an appearance. The mending of it would be so cheap that it's nearly embarrassing. Whoever runs a place like that could keep the forty-five minutes and put four small tables out afterward with something to eat and say from the front that they're for whatever didn't fit. They could ask for two people in thirty who like that kind of thing. There are always two. They could make it a rule that nobody who asks a real question goes home without having had somebody say "tell me what you mean."
+A quiet room gets taken for a full one and a kind voice does the refusing and it's all in order to look after an appearance. The fixing of it would be so cheap that it's nearly embarrassing. Whoever runs a place like that could keep the forty-five minutes and put four small tables out afterward with something to eat and say from the front that they're for whatever didn't fit. They could ask for two people in thirty who like that kind of thing. There are always two. They could make it a rule that nobody who asks a real question goes home without having had somebody say "tell me what you mean."
 
 It's the same for a town hall or a school or a company that's got listening sessions with two hundred folks in them. If whoever's in charge would like to find out what people think then he'd do better with three at a time and no slides.
 

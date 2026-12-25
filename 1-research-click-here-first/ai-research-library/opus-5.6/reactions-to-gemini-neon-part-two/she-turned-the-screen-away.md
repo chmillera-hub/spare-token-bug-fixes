@@ -10,7 +10,7 @@ Hospitals and schools and offices ask people how they're feeling far more often 
 
 Nobody has to be trained to hear the difference. A question that somebody means has a gap after it. The voice goes up and then there's a wait and the asker's face stays open because she doesn't know what's going to be said. A question that's being read has no gap since the next one is already loading so the person who's being asked learns to be quick.
 
-People respond to the gap more than to the words. "How's your mum?" from a neighbor who's put down her bags can make a grown man cry on a pavement. "Have you experienced a significant loss in the past six months?" from a person who's typing can be asked of the same man on the same day and he'll say no. His mother died in June. He isn't lying exactly because he's answering a different question. He's been asked whether he has something to put in a box and he's noticed that nothing in the room is ready to catch it.
+People respond to the gap more than to the words. "How's your mom?" from a neighbor who's put down her bags can make a grown man cry on a sidewalk. "Have you experienced a significant loss in the past six months?" from a person who's typing can be asked of the same man on the same day and he'll say no. His mother died in June. He isn't lying exactly because he's answering a different question. He's been asked whether he has something to put in a box and he's noticed that nothing in the room is ready to catch it.
 
 So the clinic records a man with no significant losses. Someone will add up ten thousand forms like his and report that patients are doing well.
 

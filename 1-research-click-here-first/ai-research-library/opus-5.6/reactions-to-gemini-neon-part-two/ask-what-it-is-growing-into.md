@@ -42,7 +42,7 @@ A useful question for anyone who's told to grow is *into what?* A tomato plant h
 
 If nobody can say what the thing is supposed to turn into then it's probably the chart that's asking. He's allowed to say no to the chart. *I'm staying this size* would be a perfectly good sentence for a bakery with six tables or for a choir. Quite a few owners have turned down offers to expand because they liked knowing the customers and I'd call them the oaks of the high street.
 
-Governments could count different things. Some countries have begun to publish figures on health and sleep and whether people have someone to call in a crisis alongside the usual one for money. A finance minister who had to stand up every spring and announce how many people have eaten supper alone all year would have a different sort of budget by the autumn.
+Governments could count different things. Some countries have begun to publish figures on health and sleep and whether people have someone to call in a crisis alongside the usual one for money. A finance minister who had to stand up every spring and announce how many people have eaten supper alone all year would have a different sort of budget by the fall.
 
 Schools might take the class to a compost bin. A child who's seen a cabbage turn into black earth and the earth turn into a cabbage has learned something about failure that no one could've told him.
 

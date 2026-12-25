@@ -18,7 +18,7 @@ They put a card in the window. It said *we are not removing.*
 
 I love that. It isn't rude. It doesn't say what they'll do to you. It's just a woman telling you where she's going to be.
 
-And then somebody thought about the stairs. There's only one way up in those buildings. So in every one of them they had a woman sit at the bottom with a *bell.* She could peel her potatoes. She could mind the baby. But if she saw a man with a paper then she'd ring it.
+And then somebody thought about the stairs. There's only one way up in those buildings. So in every one of them they had a woman sit at the bottom with a *bell.* She could peel her potatoes. She could mind the baby. But if she saw a man with a paper then she'd call it.
 
 And they'd all just drop what they had. They'd be running in from the back and down from the top and across from the next building with flour up to their elbows. They'd pack into that stairwell till you couldn't have got a cat through there. The man would be standing on the bottom step with his hat on. He had the law on his side. He had a stamp.
 
@@ -36,7 +36,7 @@ And there wasn't any leader who'd get up and make a speech so that you'd have so
 
 In November one of the owners took eighteen of them to court. A lot of them worked on the ships. So on the seventeenth the whole town went down there. They filled up the street outside. It was women with babies and it was men who'd put down their tools and walked out of the yard with their faces still black. The judge could hear it through the window.
 
-Somebody in there got on the telephone to London.
+Somebody in there got on the phone to London.
 
 They let them go. And about *ten days* later there was a law. All over the country the rent had to go back to what it was before the war. It couldn't go up.
 

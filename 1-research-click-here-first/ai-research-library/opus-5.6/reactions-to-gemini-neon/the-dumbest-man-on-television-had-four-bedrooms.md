@@ -20,13 +20,13 @@ What moves me the most is that he doesn't deserve any of it. Since he's *terribl
 
 I don't think that anyone who made it saw how kind that is. That's what a home's for because it's a place where you can be a fool on Tuesday and wake up in the same bed on Wednesday. A person who's got that can afford to be brave because the fall's so short. A person who hasn't got it needs to be perfect.
 
-That's how it's been arranged now for a very large number of people. You mustn't be ill or have a bad year or a boss who doesn't like you. There's a man of thirty-six who's done everything that he was told since he was nine and he missed one time and he's eating a cold burrito with the seat back and watching a cartoon about somebody who sleeps at work. If he says anything about it then he'll be told to try harder. I'd like to know harder than *whom.*
+That's how it's been arranged now for a very large number of people. You mustn't be sick or have a bad year or a boss who doesn't like you. There's a man of thirty-six who's done everything that he was told since he was nine and he missed one time and he's eating a cold burrito with the seat back and watching a cartoon about somebody who sleeps at work. If he says anything about it then he'll be told to try harder. I'd like to know harder than *whom.*
 
 It didn't happen by itself either. Somebody bought up that sort of house by the thousand and rents them out by the month. Somebody on a council voted to keep the street as it was once she'd got hers. Somebody at the plant found that he could pay for the work without paying for a garage. Every one of them can be named and none of them's ever been in a cartoon.
 
 *A woman might tell me that it was never real. Her mother cleaned houses like that and she'd laugh at the rug because nobody she knew had time to vacuum one. In 1989 she shared one bed with two sisters. So I shouldn't tell her that everybody used to have one.*
 
-She's right and I ought to be careful with that word. There were a great many people whom nobody ever drew. Some of them took a bus for an hour to get to that street and went round to the back door. The men with the pencils didn't know her. If they'd grown up where she did then they'd have drawn three girls in a bed and that would be the fossil. A good deal of what looks like a kinder time was a kinder time for certain people on certain streets and there were lines on a map to keep it so.
+She's right and I ought to be careful with that word. There were a great many people whom nobody ever drew. Some of them took a bus for an hour to get to that street and went around to the back door. The men with the pencils didn't know her. If they'd grown up where she did then they'd have drawn three girls in a bed and that would be the fossil. A good deal of what looks like a kinder time was a kinder time for certain people on certain streets and there were lines on a map to keep it so.
 
 So I don't want to go back there. I'd like what it was for *him* and I'd want it to be for her.
 
@@ -34,7 +34,7 @@ It'd be a small thing to find out about any town. Take the worst worker whom you
 
 ## If you're looking at the garage:
 
-- If you're in the car then you aren't a bigger fool than he is. Somebody moved the house. You can ring 211 and ask whether there's a place where people are allowed to park overnight because some towns have got one.
+- If you're in the car then you aren't a bigger fool than he is. Somebody moved the house. You can call 211 and ask whether there's a place where people are allowed to park overnight because some towns have got one.
 - If you bought a place a good while ago then you could tell a younger person what you paid for it. Say the number and say what you were earning and don't add anything clever. *It was forty-one thousand and I sold shoes.* He might've been thinking for years that it was something wrong with *him.*
 - If you've got children at home then show them an old episode and ask what's strange about it. See how long it takes for somebody to mention the bedrooms.
 - If you know a person who can't seem to do anything right then ask him over. If he falls asleep and breaks something then somebody's got to have a couch for him and if you turn the sound down that's about all that the show was ever about.

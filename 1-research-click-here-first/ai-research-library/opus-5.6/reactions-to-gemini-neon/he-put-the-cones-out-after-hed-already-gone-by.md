@@ -16,11 +16,11 @@ There were perhaps four hundred of them out on that lot on the same night and th
 
 ## Who's getting hurt:
 
-If it was only a game then I'd leave it alone. There's a lad of twenty-three with that book though and he's got it all underlined and he's up at half past four. His grandmother hasn't seen him since the autumn because the book says to cut out whoever isn't helping you to grow.
+If it was only a game then I'd leave it alone. There's a lad of twenty-three with that book though and he's got it all underlined and he's up at half past four. His grandmother hasn't seen him since the fall because the book says to cut out whoever isn't helping you to grow.
 
 He keeps on hitting the *wall* even though he does it just as the man says. The idea that somebody put it there never crosses his mind because what he thinks is *what's wrong with me?*
 
-It gets done to a great many people at once as well. Somebody in an office is looking at who's got a home and who hasn't. *They finished school and got married first and never missed a payment* he writes. He's walking along behind the ones who made it and putting out cones. Then he turns round and holds that up to a woman with two children and says that it's all she had to do.
+It gets done to a great many people at once as well. Somebody in an office is looking at who's got a home and who hasn't. *They finished school and got married first and never missed a payment* he writes. He's walking along behind the ones who made it and putting out cones. Then he turns around and holds that up to a woman with two children and says that it's all she had to do.
 
 Her road didn't go past there because there was a *truck* on it. I've seen that list used in speeches about why her food ought to be cut. So it isn't only that the book's silly. A person with a vote's holding it in his hand.
 

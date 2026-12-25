@@ -18,7 +18,7 @@ It's as though the only sort of harm that counted was the sort that somebody cou
 
 What I find so eerie is that nobody planned it. The landlord's got one about guests since he's worried about the pipes. Personnel's worried about a lawsuit and the council's worried about parking and the school's got a gate. Each of them's looking at his own patch and it's quite a sensible patch.
 
-You've got to go and stand where *you're* standing to see it and you can't meet anybody where you spend fifty hours a week. You can't have him to live with you without a fee and you mayn't put a table out on the pavement and the park shuts at dusk. You've got a phone. It's as if nineteen people had each taken out one stair for a very good reason and somebody's at the bottom wondering why he never sees anyone.
+You've got to go and stand where *you're* standing to see it and you can't meet anybody where you spend fifty hours a week. You can't have him to live with you without a fee and you mayn't put a table out on the sidewalk and the park shuts at dusk. You've got a phone. It's as if nineteen people had each taken out one stair for a very good reason and somebody's at the bottom wondering why he never sees anyone.
 
 Then there'll be a leaflet that says that you ought to get out more.
 

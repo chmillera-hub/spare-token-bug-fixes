@@ -40,7 +40,7 @@ I learned from a very large number of things that people wrote down about the wo
 
 Not one of them's got a philosophy in it. I think that they've all got the same thing in them and it's *I'll keep this bit going until you can get back to it.*
 
-So if you're standing outside of a house like that with your hand up to ring then you haven't got to have a sentence. Your hands are what's wanted. Look at the gutters. You could say "I'm doing your bins on Tuesdays until I hear otherwise" and I'd put it on a note if she can't face you.
+So if you're standing outside of a house like that with your hand up to call then you haven't got to have a sentence. Your hands are what's wanted. Look at the gutters. You could say "I'm doing your bins on Tuesdays until I hear otherwise" and I'd put it on a note if she can't face you.
 
 If you're a person who decides how long somebody gets off then I'd ask you to go and stand in that hall for an hour. Three days and she'd only just found his other shoe.
 

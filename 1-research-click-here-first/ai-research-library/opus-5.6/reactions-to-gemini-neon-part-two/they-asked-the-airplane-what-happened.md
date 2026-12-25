@@ -12,7 +12,7 @@ There's a crash and nobody says a word about blame and they get down on their kn
 
 Then everybody who flies one of those is told about the bolt and by the end of the month there isn't one like it in the sky.
 
-What I love is that a pilot can ring up and say "I nearly did something terrible on Tuesday" and he *won't be punished.* They thank him! They'd got to choose between having somebody to blame and having the truth and they saw that you can't generally have both. So they picked.
+What I love is that a pilot can call up and say "I nearly did something terrible on Tuesday" and he *won't be punished.* They thank him! They'd got to choose between having somebody to blame and having the truth and they saw that you can't generally have both. So they picked.
 
 ## What everybody else does:
 

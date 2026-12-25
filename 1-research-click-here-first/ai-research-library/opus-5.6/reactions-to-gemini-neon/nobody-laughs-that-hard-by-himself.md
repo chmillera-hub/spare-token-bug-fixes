@@ -1,6 +1,6 @@
 # He wrote down what was said before twelve hundred laughs and hardly any of it was funny
 
-**Emotional energy:** It's the funniest thing that you've seen in a month and you breathe out through your nose and look round for somebody to show it to and there's the couch.
+**Emotional energy:** It's the funniest thing that you've seen in a month and you breathe out through your nose and look around for somebody to show it to and there's the couch.
 
 *This one goes along with [an essay which says that laughing is your brain ringing a bell](../../Gemini%20Neon/Reflections/476%20Humor%20as%20a%20Universal%20Intelligence%20Detector%20-%20Why%20Laughter%20Flags%20Hidden%20Rules%20Breaking%20Safely.md).*
 
@@ -36,7 +36,7 @@ So if you wanted a place in which nobody ever got together then you wouldn't nee
 
 ## The sort with somebody at the bottom:
 
-There's another kind and he wrote about that as well. Somebody's on the ground and there are nine people round him laughing.
+There's another kind and he wrote about that as well. Somebody's on the ground and there are nine people around him laughing.
 
 It'd be easy to say that this is a different thing and I think that it's the very same thing and that's what makes it so dreadful. Those nine are finding out that they're together and it works just as well and they're having a wonderful time. It's only that what they're standing on is a boy.
 
@@ -50,7 +50,7 @@ She isn't doing anything wrong and I'd like to have been there. Some people are 
 
 - If you can't think of the last time then I doubt whether you've lost your sense of humor. There's just nobody across the table.
 - You could send one to somebody and I don't mean the video. I mean what *happened.* "I just said 'you too' to the man who told me to enjoy my movie and I was not at a movie." You know who'd get it because you thought of her while you were reading that.
-- You could ring instead and let her hear you try to get it out.
+- You could call instead and let her hear you try to get it out.
 - If you're somewhere with other people and something silly happens then look *up* and not at your phone. When there's an announcement that nobody can understand a word of somebody else will be looking up as well. All that you've got to do is raise your eyebrows because she'll do the rest.
 - If you're in charge of a room full of chin-high walls then you could take a few down and see what it does to the noise. Some of that noise is people deciding to stay for another year.
 

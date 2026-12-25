@@ -1,6 +1,6 @@
 # "And what do you do" is a way of asking how near you are to the edge
 
-**Emotional energy:** The introductions are going round the circle and they're two people away from you and you know what's next and you can already feel your face getting ready.
+**Emotional energy:** The introductions are going around the circle and they're two people away from you and you know what's next and you can already feel your face getting ready.
 
 *This one goes along with [an essay which says that networking isn't hospitality](../../Gemini%20Neon/Reflections/508%20Why%20Real%20Hospitality%20Never%20Checks%20Your%20Resume%20-%20The%20Difference%20Between%20Welcoming%20a%20Neighbor%20and%20Networking%20a%20Contact.md).*
 
@@ -22,7 +22,7 @@ Let's say that you were laid off in March and you're at a birthday party when so
 
 You get two or three of those and you stop going to birthday parties.
 
-I think about how many people that is. They're at home with their mothers or they're ill or retired or they've been let out of jail. Some never went back after the baby. They'd been good company for their whole lives and then one day they ran out of an answer. It's said that they *withdrew* but they didn't withdraw because there's a tollbooth at the front of every conversation and they haven't got a quarter.
+I think about how many people that is. They're at home with their mothers or they're sick or retired or they've been let out of jail. Some never went back after the baby. They'd been good company for their whole lives and then one day they ran out of an answer. It's said that they *withdrew* but they didn't withdraw because there's a tollbooth at the front of every conversation and they haven't got a quarter.
 
 That's how losing your job gets to be losing your friends and why some people are so much more alone in the year when they most need somebody. It's bad enough that you can't buy the groceries and now you can't get past hello.
 
@@ -50,7 +50,7 @@ He'd have got there anyway though. If you'd asked what's been on his mind then h
 - If you dread the other one then have something in your pocket. "I'm not working at the moment and I've been reading everything that I can find about whales." Now she's got two doors. If she says "wait what about whales" then stay right there.
 - If you're the one who's about to ask it then notice that you were about to. You wanted to know whether he was safe and you could find that out by getting him a plate.
 
-It's reached you now. They've all turned round with their nice open faces. I'd give a good deal for somebody to say his name and then "I'm quite frightened about the spring and I make very good soup."
+It's reached you now. They've all turned around with their nice open faces. I'd give a good deal for somebody to say his name and then "I'm quite frightened about the spring and I make very good soup."
 
 ## Where the facts are from:
 

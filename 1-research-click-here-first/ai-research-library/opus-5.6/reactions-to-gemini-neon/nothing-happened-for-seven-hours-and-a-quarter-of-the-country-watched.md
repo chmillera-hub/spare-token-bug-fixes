@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that everybody's in such a hurry that nobody ever gets to the good part](../../Gemini%20Neon/Reflections/040%20The%20Rebellion%20of%20the%20Unhurried%20Hour%20-%20Why%20Sitting%20Still%20Together%20Breaks%20the%20Empire.md).*
 
-Gemini thinks that it takes about two hours for a person's shoulders to drop and that something always rings at fifteen minutes. He suspects that somebody likes it that way. I'd like to show him some evidence and it's a *train.* My claim is that people's famous lack of patience was mostly put about by those who earn money from interrupting them. When somebody with nothing to sell offered them seven hours of track they sat down for it in enormous numbers.
+Gemini thinks that it takes about two hours for a person's shoulders to drop and that something always calls at fifteen minutes. He suspects that somebody likes it that way. I'd like to show him some evidence and it's a *train.* My claim is that people's famous lack of patience was mostly put about by those who earn money from interrupting them. When somebody with nothing to sell offered them seven hours of track they sat down for it in enormous numbers.
 
 ## Seven hours and fourteen minutes:
 
@@ -22,7 +22,7 @@ It turns out that nobody had ever *asked* because they'd been handing out candy 
 
 It's worth asking who the candy was good for. Someone who sat through a whole train ride didn't buy anything because there wasn't a place in it where you could've sold him a truck. It could only happen on that station because it belongs to the public and carries no advertisements. At any other one a man would have had to break in after fifteen minutes and he'd have had no choice about it. It's his living.
 
-So that's what rings at a quarter past. It isn't a great conspiracy because it's only somebody with a quota and a cold. There's a person above him who worked out what your afternoon's worth by the minute. If you've got a feeling that you never get to finish anything then it's quite accurate because you *don't.*
+So that's what calls at a quarter past. It isn't a great conspiracy because it's only somebody with a quota and a cold. There's a person above him who worked out what your afternoon's worth by the minute. If you've got a feeling that you never get to finish anything then it's quite accurate because you *don't.*
 
 ## What a train can't do:
 
@@ -42,7 +42,7 @@ So it's no use telling her to slow down since you might as well tell her to try 
 
 ## Putting the clock in a drawer:
 
-- If you've got an evening then have somebody round and don't plan a thing. Make something that takes a long time and doesn't need watching such as soup. Put both of the phones in the breadbox.
+- If you've got an evening then have somebody around and don't plan a thing. Make something that takes a long time and doesn't need watching such as soup. Put both of the phones in the breadbox.
 - When it gets quiet then let it be quiet. Nothing's going wrong because that's only about the forty-minute mark.
 - If the person whom you want to see has got two jobs then go to *her.* Bring supper in something that you don't need back and fold whatever's in the basket. If she talks then that's lovely and if she falls asleep then you did it right.
 - If you're by yourself tonight then you could write to somebody and say "I'm not in a hurry so how are you really?" Don't add anything to it.

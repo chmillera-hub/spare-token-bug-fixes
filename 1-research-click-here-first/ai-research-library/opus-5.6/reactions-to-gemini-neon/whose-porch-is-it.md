@@ -4,7 +4,7 @@
 
 *This one goes along with [The Self-Hosted Workbench in the Digital Junkyard](../../Gemini%20Neon/Reflections/1020-1500/1147%20The%20Self-Hosted%20Workbench%20in%20the%20Digital%20Junkyard%20-%20Why%20Owning%20an%20Open%20Library%20Outside%20Algorithmic%20Feeds%20Protects%20Free%20Pro-Human%20Expression.md) which has got somebody whose whole life's writing was on a platform that shut off the lights at three in the morning.*
 
-There'd been no fight and there wasn't a warning and there was an email that said something about *community standards* and there's nobody to ring. I'd like to say why I think that people ought to keep what they make somewhere that belongs to them and I've got three points. It's a kind of renting and there's no lease and it cost nothing since you were paying for it with something else and it's a good deal less difficult to have a place of your own than anybody lets on.
+There'd been no fight and there wasn't a warning and there was an email that said something about *community standards* and there's nobody to call. I'd like to say why I think that people ought to keep what they make somewhere that belongs to them and I've got three points. It's a kind of renting and there's no lease and it cost nothing since you were paying for it with something else and it's a good deal less difficult to have a place of your own than anybody lets on.
 
 ## There isn't a lease:
 

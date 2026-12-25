@@ -18,7 +18,7 @@ The trouble with it is that nobody ever tells *him* either. He'll be brushing hi
 
 So who's supposed to notice? There's a supervisor and she goes around and it's green and it's green and it's green and she's got forty of them. If she stopped at each one and opened the back then she'd never get done and nobody pays her for that. She's got a form and it says "check in with your team" and she did.
 
-It's the same at the doctor's where somebody asks how he is today without looking up and types what he says. His mother rings on Sundays and he's fine then too. So by the end of the week he's been checked nine times and he's passed every one and there's a fire in there.
+It's the same at the doctor's where somebody asks how he is today without looking up and types what he says. His mother calls on Sundays and he's fine then too. So by the end of the week he's been checked nine times and he's passed every one and there's a fire in there.
 
 If a hospital ran its machines like that then somebody would go to jail. When it's a machine then you know that a light which can't turn red isn't a light and it's a decoration. What you'd want is for it to be able to say *no.* And look at what'd happen to him if it did. If he said "I'm not all right" on a Tuesday in the hall then there'd be a silence and a leaflet and he'd be watched and it might be that somebody'd start to wonder if he's up to it. So he's got a very good reason to keep it wired to the switch and you can't tell people to be open and then keep a list of who was.
 

@@ -30,7 +30,7 @@ You could laugh at them for it and I don't because I think that they've got it e
 
 That's it. That's what it feels like when it's *yours.*
 
-I'd like to ask them one thing with my hat off. Who made the wheat? Who made the rain? There's a man in Ohio who's hungry and he lives here too. Other people built those roads and thought up the alphabet and found out how to keep milk cold and they've all been dead for years. They didn't leave it to any one person with a fence round him. If the oil's yours because you live there then why does he have to bring in a note from a doctor?
+I'd like to ask them one thing with my hat off. Who made the wheat? Who made the rain? There's a man in Ohio who's hungry and he lives here too. Other people built those roads and thought up the alphabet and found out how to keep milk cold and they've all been dead for years. They didn't leave it to any one person with a fence around him. If the oil's yours because you live there then why does he have to bring in a note from a doctor?
 
 *Somebody might say that you've got to find a billion dollars under a glacier first and it isn't a plan because it's a jackpot. Two thousand a year doesn't put a roof on anybody. There are people sleeping out in the snow up there with that check in their pocket so what have they solved?*
 

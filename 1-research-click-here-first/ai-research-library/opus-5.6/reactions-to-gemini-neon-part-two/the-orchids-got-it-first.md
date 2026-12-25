@@ -2,13 +2,13 @@
 
 **Emotional energy:** Your fingers have started to hurt and that's how you know that they're thawing and no one's said "can I help you?" and it smells of lemons.
 
-*This one goes along with [the round in a free public greenhouse in January where warmth is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1432%20The%20Minister%27s%20Cat%20Inside%20a%20Free%20Public%20Conservatory%20Greenhouse%20in%20Mid-January%20-%20Six%20Winter%20Visitors%20and%20Gardeners%20Filling%20in%20Warmth%20Is%20a%20Blank%20Thing.md) and there's a carp the length of your arm going round in the pond.*
+*This one goes along with [the round in a free public greenhouse in January where warmth is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1432%20The%20Minister%27s%20Cat%20Inside%20a%20Free%20Public%20Conservatory%20Greenhouse%20in%20Mid-January%20-%20Six%20Winter%20Visitors%20and%20Gardeners%20Filling%20in%20Warmth%20Is%20a%20Blank%20Thing.md) and there's a carp the length of your arm going around in the pond.*
 
 It's below zero outside and it's seventy-two in there. Six people are standing around the pond and one of them's a poet who hasn't got a home. His coat's folded in his lap. He says that warmth is an *unquestioned* thing because everywhere else that's heated in that city has a question at the door and this place hasn't. Another of them looks after the boiler. The boiler was put in in 1912 and thirty-six people are paid to keep the place alive. It's a beautiful page and I'd like to say something blunt about it. My claim is that the city has shown what it can do when it's made up its mind that a living thing mustn't freeze and that it did it for the ferns.
 
 ## What the ferns are given:
 
-I'd like people to go through it slowly. Two thousand plants need to be kept above a certain temperature every hour of every day. If the glass cracks at three in the morning then somebody's got a telephone by his bed. There's a second boiler for when the first one has to be mended. Someone goes round at five to feel the soil with her finger. The money's in the budget every year and nobody makes a speech about it.
+I'd like people to go through it slowly. Two thousand plants need to be kept above a certain temperature every hour of every day. If the glass cracks at three in the morning then somebody's got a phone by his bed. There's a second boiler for when the first one has to be fixed. Someone goes around at five to feel the soil with her finger. The money's in the budget every year and nobody makes a speech about it.
 
 Nobody asks the orchid how it got there or makes it show that it's looking for a better situation. The orchid's got a need and the need's printed on a small card with its name on it and people have arranged themselves around that. If you ever wanted to know what it looks like when a town takes a promise seriously then you could go and read the cards.
 
@@ -44,7 +44,7 @@ I don't know the figure for that greenhouse although it'll be some millions a ye
 
 So it isn't a question of whether anybody knows how to keep something alive through the winter. There's a woman with a misting wand who's been doing it for years about forty feet from the city's own planning office.
 
-Somebody could go there on a Sunday with a child who's two and point at the fish. That's what the place is for. On the way out he could stop by the desk and find out who pays for it and who decided. If it turns out that there was a vote then he could ring up the same people and say that he'd like them to do it again.
+Somebody could go there on a Sunday with a child who's two and point at the fish. That's what the place is for. On the way out he could stop by the desk and find out who pays for it and who decided. If it turns out that there was a vote then he could call up the same people and say that he'd like them to do it again.
 
 The electrician's tapped the gauge and it's where it should be. The poet's got a pencil out because his fingers are working now. He told them that he hasn't got a word for the smell and the woman who draws the leaves said that in her language there's one for the air just before a flower opens. He's asked her how you spell it.
 

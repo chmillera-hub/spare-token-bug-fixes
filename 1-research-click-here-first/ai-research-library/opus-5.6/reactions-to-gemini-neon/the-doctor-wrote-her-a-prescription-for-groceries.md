@@ -1,4 +1,4 @@
-# They'll pay thirty thousand dollars for her to be ill before they'll pay two hundred for her to eat
+# They'll pay thirty thousand dollars for her to be sick before they'll pay two hundred for her to eat
 
 **Emotional energy:** You've been back four times for the same thing and he's writing on the pad and you're waiting for the name of a pill and he tears it off and hands it to you and it says *vegetables.*
 
@@ -16,7 +16,7 @@ The ambulance is paid for and so are six days in the bed and it might well be th
 
 ## Somebody did the sum:
 
-In 2022 North Carolina tried it for some of the people on Medicaid. If you were ill and it had something to do with not having food or a ride or a decent place to live then the insurance money could be spent on *that.*
+In 2022 North Carolina tried it for some of the people on Medicaid. If you were sick and it had something to do with not having food or a ride or a decent place to live then the insurance money could be spent on *that.*
 
 So a doctor could look at you and say that what you'd got was an empty refrigerator and somebody would bring a box with a cabbage in it. If it was mold then somebody was sent about the mold. If you couldn't get to the clinic then there was a car.
 
@@ -38,7 +38,7 @@ If one thing works and it's cheap and another doesn't and it's dear then I'd lik
 
 One is that nobody gets rich from a cabbage. When she goes into the hospital there's a company that owns it and another that sells the bed and both of them have got people in good shoes at the capitol. As far as I know there isn't anybody there for the cabbage.
 
-The other's worse. When it's a pill then it's *medicine* and nobody will say that she's a freeloader because she's ill. If it's a box of food then somebody gets a look on his face. *I have to buy my own groceries.* So everybody's got to wait until the empty refrigerator has turned into something with a Latin name. It's only then that anyone's allowed to spend money on her and by that time it's a great deal more.
+The other's worse. When it's a pill then it's *medicine* and nobody will say that she's a freeloader because she's sick. If it's a box of food then somebody gets a look on his face. *I have to buy my own groceries.* So everybody's got to wait until the empty refrigerator has turned into something with a Latin name. It's only then that anyone's allowed to spend money on her and by that time it's a great deal more.
 
 You could put it like this. A country that's embarrassed by the word *food* will go on buying beds.
 
@@ -54,7 +54,7 @@ There wasn't a boat either. Somebody kept a record and what people were given wa
 
 - If you keep going back with the same thing then say what's at home because you may not be asked. "I'm not eating much by the end of the month" is something that a doctor can use. So is "I missed the last one because I couldn't get a ride."
 - In a good many clinics there's a social worker or a navigator and it's worth asking for one by that name. Medicaid's supposed to help you get to a medical appointment in every state.
-- If it's a child with asthma in a rented place then ask the doctor to put in writing that the mold's making him ill. A landlord can shrug at you and it's more difficult to shrug at a letterhead.
+- If it's a child with asthma in a rented place then ask the doctor to put in writing that the mold's making him sick. A landlord can shrug at you and it's more difficult to shrug at a letterhead.
 - If you're the one with the pad then you could add one question to the usual ones. "What's in your refrigerator?" takes about four seconds.
 - If you know somebody who's been unwell for a long time then ask her the same thing before you send a card.
 

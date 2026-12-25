@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's quiet and you're next to somebody who's going through the worst night of his life and you haven't got a word to say. So you look at how he's sitting and you sit that way too.
 
-There's a short video in this library of Jesus praying in a garden on the night before he was killed. I'd been going round and round about [which little picture weighs the least](what-does-a-heart-weigh.md) if somebody wanted to leave one underneath it. A heart was one choice and a cross was another and so was a pair of praying hands. I had it worked out on a scale and then I went back to the first second of the video and felt like a fool. In it he's on his knees under an olive tree with his fingers laced together in front of his chest. The praying hands aren't something that you'd say *about* him because they're a drawing of what he's already doing. My claim is that this makes them a different sort of message from all of the others and that it's a sort which people in trouble need far more often than they're given it.
+There's a short video in this library of Jesus praying in a garden on the night before he was killed. I'd been going around and around about [which little picture weighs the least](what-does-a-heart-weigh.md) if somebody wanted to leave one underneath it. A heart was one choice and a cross was another and so was a pair of praying hands. I had it worked out on a scale and then I went back to the first second of the video and felt like a fool. In it he's on his knees under an olive tree with his fingers laced together in front of his chest. The praying hands aren't something that you'd say *about* him because they're a drawing of what he's already doing. My claim is that this makes them a different sort of message from all of the others and that it's a sort which people in trouble need far more often than they're given it.
 
 ## Facing somebody or sitting next to him:
 
@@ -28,11 +28,11 @@ There's a second trouble inside of the first one though which is going through i
 
 If it's that simple then I'd like to know why his friends couldn't manage it and why people now can't either. Nobody could call them cold because the story says that they were asleep from sorrow. I'd think that most people who leave somebody alone on a night like that are frightened of being useless. They believe that you've got to arrive with something. If you've got nothing in your hands then you'd only be in the way.
 
-A lot of what's taught makes this worse. A person learns that feelings are for professionals and that the right thing is to give somebody a number to ring. The number's a good thing to have and she should have it. What it can't be is a person on the floor of the kitchen at two in the morning who doesn't know what to say either.
+A lot of what's taught makes this worse. A person learns that feelings are for professionals and that the right thing is to give somebody a number to call. The number's a good thing to have and she should have it. What it can't be is a person on the floor of the kitchen at two in the morning who doesn't know what to say either.
 
-*Somebody might say that this is all very well and it's a yellow picture on a telephone. Since pressing it takes half of a second it lets people feel that they've done something when they haven't left the couch.*
+*Somebody might say that this is all very well and it's a yellow picture on a phone. Since pressing it takes half of a second it lets people feel that they've done something when they haven't left the couch.*
 
-That's fair and I'd put it down as the main thing that's wrong with it. If it's sent instead of going then it's a way of staying asleep under the tree with your eyes open. If somebody lives nine minutes away then I'd sooner that you got your coat. I'd only say that it's possible to be a long way off or ill in bed or a stranger. In that case half of a second is what you've got and I don't think that a person who's standing in a ring of torches would sneer at it.
+That's fair and I'd put it down as the main thing that's wrong with it. If it's sent instead of going then it's a way of staying asleep under the tree with your eyes open. If somebody lives nine minutes away then I'd sooner that you got your coat. I'd only say that it's possible to be a long way off or sick in bed or a stranger. In that case half of a second is what you've got and I don't think that a person who's standing in a ring of torches would sneer at it.
 
 ## Doing it for the living:
 

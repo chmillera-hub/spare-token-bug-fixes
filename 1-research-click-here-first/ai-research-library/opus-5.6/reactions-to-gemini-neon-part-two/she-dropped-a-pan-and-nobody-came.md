@@ -1,6 +1,6 @@
 # Home is where you can drop a pan and somebody asks if you're all right
 
-**Emotional energy:** You've dropped a saucepan lid on the kitchen floor and it's gone round and round for about nine seconds and you've stood there with your shoulders up waiting to be shouted at and there's nobody in the apartment except you.
+**Emotional energy:** You've dropped a saucepan lid on the kitchen floor and it's gone around and around for about nine seconds and you've stood there with your shoulders up waiting to be shouted at and there's nobody in the apartment except you.
 
 *This one goes along with [the guessing round by the apartment mailboxes where home is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1428%20The%20Minister%27s%20Cat%20Guess-Your-Neighbor%20Round%20Waiting%20by%20the%20Apartment%20Mailboxes%20-%20Six%20Tenants%20Guessing%20Each%20Other%27s%20Word%20for%20Home%20and%20Discovering%20What%20Hides%20Behind%20Closed%20Doors.md) and six people who've shared a stairwell for two years are waiting for the rain to ease off.*
 
@@ -18,7 +18,7 @@ People who've never been afraid at home hardly notice that they've got this. The
 
 The man in 4A has all of that. Nobody's going to shout at him. He could drop every pan he owns and it wouldn't matter to a single person on earth and that's what's the matter with it.
 
-For thirty years he had pilots in his ears and every word that he said into a microphone was answered in about a second. When he first retired the quiet must have been like cool water. By the third year he'd found out that a sound needs somewhere to land. If you laugh at something on the radio and nobody says "what?" then the laugh stops about a foot in front of your face. If you fall in the bath then the sound goes round the tiles and out.
+For thirty years he had pilots in his ears and every word that he said into a microphone was answered in about a second. When he first retired the quiet must have been like cool water. By the third year he'd found out that a sound needs somewhere to land. If you laugh at something on the radio and nobody says "what?" then the laugh stops about a foot in front of your face. If you fall in the bath then the sound goes around the tiles and out.
 
 I think that's why his word was *echoing.* An echo is what you get when the only thing that answers you is a wall.
 
@@ -42,7 +42,7 @@ What was missing wasn't information. They'd all got some and nobody had known wh
 
 A building could settle that in advance and it wouldn't cost anything. The people on one stair could agree that a bang gets a knock. If you hear something fall then you go and say "was that you? Are you all right?" and if it was only a pan then you've had a conversation about a pan. Anyone who'd rather not be asked can say so at the start and be left alone with nobody minding. The man in 4A would put his name at the top of the list.
 
-By the mailboxes the rain has nearly stopped and nobody's gone up. The teacher's reading the bottom half of a note and laughing. She's got one of those laughs that go up at the end and it fills the entire hall and she hasn't looked round to see who heard it.
+By the mailboxes the rain has nearly stopped and nobody's gone up. The teacher's reading the bottom half of a note and laughing. She's got one of those laughs that go up at the end and it fills the entire hall and she hasn't looked around to see who heard it.
 
 ## Where the facts are from:
 

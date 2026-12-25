@@ -48,7 +48,7 @@ There are ways of getting around the one company. Farmers have built their own s
 
 Schools and hospitals buy an enormous amount and most of them take whatever's cheapest from far away. A county could decide that its children will drink milk from the county and sign for three years. That gives a farmer a thing which he's never had in his life and it's a number that he can rely on.
 
-During the spring of 2020 when milk was being poured away some people simply rang the farms and paid them and gave the milk to food banks. It showed that the road between the two could be very short. It had just never been anybody's job to build it.
+During the spring of 2020 when milk was being poured away some people simply called the farms and paid them and gave the milk to food banks. It showed that the road between the two could be very short. It had just never been anybody's job to build it.
 
 People who shop could ask for the ones with the mark. A person might say to whoever's stacking the shelves "have you got any ugly ones?" It'll make him laugh. If forty people ask then there'll be a box of them by the end of the month at half the price with a sign that somebody's drawn. I'd like it to say *hail on June 9. Sweeter for it.*
 

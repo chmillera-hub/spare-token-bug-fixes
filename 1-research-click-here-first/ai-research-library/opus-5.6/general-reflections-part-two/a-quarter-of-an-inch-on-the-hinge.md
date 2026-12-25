@@ -28,7 +28,7 @@ You'd think that a small change would get you a small result and it does if it's
 
 And there's something past the arithmetic. When somebody's fought with a door every day and then it *opens* then something happens to her face. She'd thought that it was just how things are and it had never crossed her mind that a person could kneel down and fix it. After that she starts looking around at everything else in the building. "What about that light?" I'd say that this is how most of the big changes that ever happened got their start. Somebody got one small thing moved and it went *tick* and they all looked at each other.
 
-It works between people as well. You've been saying "call me if you need anything" to her for a year. Change it to "I'll ring you on Sunday at six." It's four words' difference. I don't think that there's a grand gesture in the world that would've done as much.
+It works between people as well. You've been saying "call me if you need anything" to her for a year. Change it to "I'll call you on Sunday at six." It's four words' difference. I don't think that there's a grand gesture in the world that would've done as much.
 
 *Small fixes can be a trap though. Institutions love them because they relieve pressure without changing who has power. Making the food line more comfortable isn't the same as asking why there's a food line. A smoother door on a prison is still a prison.*
 

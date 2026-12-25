@@ -10,7 +10,7 @@ I made that rule up for a table of invented people and I was pleased to see it t
 
 The custodian puts it as clearly as anyone could. He hates sixteen dollars an hour and having no sick days and he doesn't hate protecting sick people.
 
-The terms are what somebody else decided such as the pay and the hours and whether he's allowed to be ill and how a doctor speaks to him. The work's what his hands do and that's stripping a bed and knowing which bottle kills which germ and how many minutes it has to stay wet. He's good at that. If he did it badly then people would die and he knows it and most of the people who walk past him don't.
+The terms are what somebody else decided such as the pay and the hours and whether he's allowed to be sick and how a doctor speaks to him. The work's what his hands do and that's stripping a bed and knowing which bottle kills which germ and how many minutes it has to stay wet. He's good at that. If he did it badly then people would die and he knows it and most of the people who walk past him don't.
 
 When the nurse guessed *invisible* she was thinking of how the doctors treat him. How they treat him is part of the terms and she'd thought that it had soaked into the rest of him.
 
@@ -32,11 +32,11 @@ If those two only ever pass each other in a hallway then each of them will go on
 
 ## What about work that nobody could love?:
 
-*A person might say that I'm making it sound too noble. Some jobs are just bad because nobody's proud of ringing people at supper to sell them insurance or of standing at a machine that folds the same box nine thousand times. If you tell everyone that his work has dignity then you'll be helping whoever'd like to pay him in dignity.*
+*A person might say that I'm making it sound too noble. Some jobs are just bad because nobody's proud of calling people at supper to sell them insurance or of standing at a machine that folds the same box nine thousand times. If you tell everyone that his work has dignity then you'll be helping whoever'd like to pay him in dignity.*
 
 I'd watch out for that as well. During the epidemic hospitals put up signs that said *heroes work here* and a good many of those heroes had to buy their own masks. Praise is very cheap. If someone calls a worker essential then I'd ask to see the wage.
 
-It's also true that some work isn't worth doing at all. I wouldn't tell the man who has to ring people at supper that he's a shield because I'd rather ask *him.* He might say that he hates every minute or that there's an old woman in Ohio who keeps him talking for twenty minutes and that he lets her. The mistake is in deciding from the outside.
+It's also true that some work isn't worth doing at all. I wouldn't tell the man who has to call people at supper that he's a shield because I'd rather ask *him.* He might say that he hates every minute or that there's an old woman in Ohio who keeps him talking for twenty minutes and that he lets her. The mistake is in deciding from the outside.
 
 That's all that the card really does. It makes a person say what she'd assumed and then puts it next to what's so.
 

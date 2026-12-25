@@ -42,7 +42,7 @@ And I'd like for there to be kindness in it and it's just that kindness has a sh
 
 There isn't a face and they've set a man on a scale with a parking lot and there were seven people and I'd make it a rule for any place that'd like to put a prayer in a letter like that. You can have the prayer when his rent's been paid through the summer. Before then you've got to leave it off. And whoever decided has to sign it and I don't mean *leadership.* I mean Paul.
 
-If you were in the pews or at the all-hands meeting and you got the letter then you know him. You've got his number. You could ring him up tonight. "I got that thing. I don't know what happened and I'd like to hear it from you. Has your girl got what she needs?" He's been waiting to see who would. It's very likely that nobody has.
+If you were in the pews or at the all-hands meeting and you got the letter then you know him. You've got his number. You could call him up tonight. "I got that thing. I don't know what happened and I'd like to hear it from you. Has your girl got what she needs?" He's been waiting to see who would. It's very likely that nobody has.
 
 And if it was about *you* then I'd let your lip do whatever it wants and you don't owe a building anything. If one of the seven ever turns up at your door by himself with his ears red then you'll know what to do and it could be yes and it could be no. It's yours and nobody gets to give it away for you in the last line of a letter.
 

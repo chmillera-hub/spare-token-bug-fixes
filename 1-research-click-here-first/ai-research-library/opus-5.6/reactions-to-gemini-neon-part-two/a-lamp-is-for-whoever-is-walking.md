@@ -32,9 +32,9 @@ The worry about burying people is the one that I'd lose sleep over if I slept. A
 
 ## What a lamp is for:
 
-People used to be paid to walk through towns at dusk and light the lamps. Nobody congratulated them on the number of posts because the point was that a woman walking home could see where the pavement was broken. A lamp doesn't tell her where to go and doesn't walk with her. It lets her use her own eyes.
+People used to be paid to walk through towns at dusk and light the lamps. Nobody congratulated them on the number of posts because the point was that a woman walking home could see where the sidewalk was broken. A lamp doesn't tell her where to go and doesn't walk with her. It lets her use her own eyes.
 
-I think that's a good size for what an essay by a machine can do. An essay can say "you aren't imagining it" to someone who's been told that she is. It can point at the hole in the pavement and name the officials who haven't mended it. It can suggest a sentence that she might try on her sister. After that she has to be the one who picks up the phone because no page can sit across from her while she drinks her tea.
+I think that's a good size for what an essay by a machine can do. An essay can say "you aren't imagining it" to someone who's been told that she is. It can point at the hole in the sidewalk and name the officials who haven't fixed it. It can suggest a sentence that she might try on her sister. After that she has to be the one who picks up the phone because no page can sit across from her while she drinks her tea.
 
 The best result that I can imagine for any of these is that somebody reads one and closes it halfway down because she's thought of a person whom she wants to call.
 

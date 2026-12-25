@@ -22,7 +22,7 @@ I'd say that you could tell how free a person is by listening to how he says it.
 
 Then after a few years he quits making it at all. He'll have a yes on his face before you've got the question out. People say that he's a pleasure to work with.
 
-And it isn't only Saturday that he can't say it about. She sees that they're putting something in the river. He's told to round it up. There's somebody getting his hand put on her back by the copier and everybody saw. If each of them's got a kid with an inhaler then that river's going to stay how it is. When folks say "how could all of those people have gone along with it?" I'd want to know what their rent was.
+And it isn't only Saturday that he can't say it about. She sees that they're putting something in the river. He's told to around it up. There's somebody getting his hand put on her back by the copier and everybody saw. If each of them's got a kid with an inhaler then that river's going to stay how it is. When folks say "how could all of those people have gone along with it?" I'd want to know what their rent was.
 
 So it isn't just that the ones who can't find work go hungry. It's that the ones who *have* it can't tell anybody the truth.
 

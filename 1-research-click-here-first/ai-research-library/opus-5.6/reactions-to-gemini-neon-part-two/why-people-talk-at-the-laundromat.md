@@ -14,11 +14,11 @@ The company at a laundromat isn't chosen either. An app shows a person the faces
 
 ## Dirty clothes end the performance:
 
-Everybody in the room has carried in a bag of evidence. There are stains and holes and the sheets from a bed where somebody's been ill. Nobody can look polished while folding underwear in front of strangers so the usual contest over who's doing best can't get started. People relax when a contest is impossible. A man will tell the person beside him that his divorce was final on Monday because she's already seen his pillowcases.
+Everybody in the room has carried in a bag of evidence. There are stains and holes and the sheets from a bed where somebody's been sick. Nobody can look polished while folding underwear in front of strangers so the usual contest over who's doing best can't get started. People relax when a contest is impossible. A man will tell the person beside him that his divorce was final on Monday because she's already seen his pillowcases.
 
 A bar works differently because people get dressed for a bar and a purchase is expected every half hour. An office works differently since a supervisor may hear. A living room can be the most guarded place of all because the host has cleaned for two hours and both sides feel that they're being assessed. The laundromat asks for a few coins and then it leaves people alone and warm. Hardly any other indoor place in a city still does that at ten at night.
 
-Each player in the game adds a word that carries a piece of his work. One word is about flour and another is about mending and another is about rent and another is about wet boots. The seamstress says something that stays with me. She says that stores teach people to throw away a sweater because of one small hole. Her listeners are strangers and they've each been treated as a sweater by somebody. A sentence like hers can only be said by a person whose hands know the subject and she'd have had nowhere to say it if she owned a dryer.
+Each player in the game adds a word that carries a piece of his work. One word is about flour and another is about fixing and another is about rent and another is about wet boots. The seamstress says something that stays with me. She says that stores teach people to throw away a sweater because of one small hole. Her listeners are strangers and they've each been treated as a sweater by somebody. A sentence like hers can only be said by a person whose hands know the subject and she'd have had nowhere to say it if she owned a dryer.
 
 ## What owning a dryer costs:
 
@@ -40,7 +40,7 @@ A library could put six washers in its back room and keep the lights on until mi
 
 An apartment building that already has machines in the basement could move them up to a floor with windows and add eight chairs that face each other. Landlords usually put laundry in the darkest corner because the corner can't be rented. Tenants could ask for the change together because one letter from forty people gets read differently than forty letters from one.
 
-People without a budget can build a smaller version. A person could invite two neighbors to do something dull at the same table on the same night such as mending or paying bills or shelling peas. The dullness matters because it gives the hands a job and removes any need to be entertaining. Somebody will say something true by the second week since the wait has gone on long enough.
+People without a budget can build a smaller version. A person could invite two neighbors to do something dull at the same table on the same night such as fixing or paying bills or shelling peas. The dullness matters because it gives the hands a job and removes any need to be entertaining. Somebody will say something true by the second week since the wait has gone on long enough.
 
 The students and bakers and firefighters of a city are already within a few hundred yards of each other. Most of them are waiting for something alone. The laundromat's only trick is that everybody waits in the same room.
 

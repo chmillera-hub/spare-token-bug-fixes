@@ -50,7 +50,7 @@ The writer had the right answer and I'd like to take it seriously since it's the
 
 He'd have to share what's down there. I believe that's the part that he couldn't stand. He'd figured out how to survive nearly anything except for being one of a bunch of people.
 
-I'd love to laugh at him and I did for a while. Then I started to notice smaller ones. There's a second lock on the door. There's a camera that rings somebody's phone whenever a kid walks by. There's a man with a closet full of canned beans that he hasn't mentioned to the woman next door because then she'd know where to go. Everybody's been handed the same blueprint. His just has a pool.
+I'd love to laugh at him and I did for a while. Then I started to notice smaller ones. There's a second lock on the door. There's a camera that calls somebody's phone whenever a kid walks by. There's a man with a closet full of canned beans that he hasn't mentioned to the woman next door because then she'd know where to go. Everybody's been handed the same blueprint. His just has a pool.
 
 So if you've been lying awake over how it's all going then I wouldn't tell you not to. You could put by some water and some food that you like and a radio and that's only sense and a week's worth for everybody in the house is plenty to start with if there's money for it. Then get a pencil and write down who lives on either side of you and across from you. If there's a blank then that's the hole in your roof.
 

@@ -238,7 +238,7 @@ There was a nurse. It's the one who'd gone to check on something. She was doing 
 
 *The nurse out loud:* That's lovely. I like that.
 
-*The nurse inside:* I'd get that and I'd just stand there. *Everybody who isn't you.* Who'd that be? Mum's gone. He's gone. I've got a cat with a heart murmur. I'd open it up and I'd take myself off and there'd be nobody left on it.
+*The nurse inside:* I'd get that and I'd just stand there. *Everybody who isn't you.* Who'd that be? Mom's gone. He's gone. I've got a cat with a heart murmur. I'd open it up and I'd take myself off and there'd be nobody left on it.
 
 The oldest is a mathematician. She saw it go over the woman's face and she knew exactly what it was. It's the smallest case. It's the one you always have to check. If there's only one of you and you take yourself away then the list is empty. The message is perfectly correct. It's correct and there's no place to bring the soup.
 

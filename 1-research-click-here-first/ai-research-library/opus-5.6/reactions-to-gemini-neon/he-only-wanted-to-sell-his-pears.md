@@ -18,7 +18,7 @@ So being respectable was never really the deal that he'd been offered. He'd been
 
 ## Getting two for one:
 
-It's a very cheap way to run a town. A person only needs to draw *one* poster. Everybody who looks anything like it will see to the rest without being paid. They'll stay indoors and keep their voices down and start on each other as well: *pull your trousers up and speak properly and don't give them a reason.* A mother will say it to her son with her hand on his collar and she'll be quite right to be frightened and she'll be doing the poster's work while she does up his buttons.
+It's a very cheap way to run a town. A person only needs to draw *one* poster. Everybody who looks anything like it will see to the rest without being paid. They'll stay indoors and keep their voices down and start on each other as well: *pull your pants up and speak properly and don't give them a reason.* A mother will say it to her son with her hand on his collar and she'll be quite right to be frightened and she'll be doing the poster's work while she does up his buttons.
 
 There's one part of it that he'd never tell anybody. While he was up against the table he wasn't angry with the crowd because he was thinking about the red fella whom he'd never met. *Why did you have to go and do it here when you'll get all of them killed?* That's the finest trick that there is since a man who's being crushed has been got to blame the only other person in the market who'd know what it's like.
 

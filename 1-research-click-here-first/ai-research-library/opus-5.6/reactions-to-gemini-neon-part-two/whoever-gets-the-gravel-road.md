@@ -1,16 +1,16 @@
 # If you take the easy ones then whoever's left with the rest will look bad at his job
 
-**Emotional energy:** It's half past five in the morning and there are eleven parcels on your dock that somebody else was paid to deliver and a man with a tablet wants to know why you're so slow.
+**Emotional energy:** It's half past five in the morning and there are eleven packages on your dock that somebody else was paid to deliver and a man with a tablet wants to know why you're so slow.
 
 *This one goes along with [the round where a rural mail carrier says that public service is a nobody-left-off-the-map thing](../../Gemini%20Neon/Reflections/1020-1500/1457%20The%20Minister%27s%20Cat%20When%20the%20Exhausted%20Rural%20Mail%20Carrier%20Says%20Letting%20Private%20Couriers%20Cherry-Pick%20Profitable%20Cities%20While%20Starving%20the%20Post%20Office%20Cuts%20Off%20Every%20Isolated%20Elder%20in%20America%20-%20Why%20Universal%20Public%20Delivery%20Matters.md) and there's sleet on the windshield of a truck that's done 210,000 miles.*
 
-I've written before about [why it's a fine idea that a stamp costs the same to anywhere](seventy-eight-cents-to-anywhere.md) so I'll leave the stamp out of it. Four people who like things to be efficient have been telling a carrier that he's a leftover. Private vans are ten times faster they say. He explains how it's done. A private firm will take two hundred packages to one tall building downtown in twelve minutes. When there's a pair of boots for an old man eleven miles down a dirt road they drop it on *his* dock and pay him a few cents to finish the job. My claim is that this is a trick which works on far more than parcels. Somebody picks out the easy ones and leaves the difficult ones to whoever isn't allowed to refuse and then he holds up the two results side by side.
+I've written before about [why it's a fine idea that a stamp costs the same to anywhere](seventy-eight-cents-to-anywhere.md) so I'll leave the stamp out of it. Four people who like things to be efficient have been telling a carrier that he's a leftover. Private vans are ten times faster they say. He explains how it's done. A private firm will take two hundred packages to one tall building downtown in twelve minutes. When there's a pair of boots for an old man eleven miles down a dirt road they drop it on *his* dock and pay him a few cents to finish the job. My claim is that this is a trick which works on far more than packages. Somebody picks out the easy ones and leaves the difficult ones to whoever isn't allowed to refuse and then he holds up the two results side by side.
 
 ## How the trick goes:
 
 Imagine that there are two boxers and one of them's allowed to choose all his opponents. By the end of the year he hasn't lost. The other one had to fight everyone who was left. If you only looked at the record then you'd know at once which of them to put your money on.
 
-The carrier goes up the hollow because he's got to. The law says that every address gets its mail. So his average has the hollow in it and the apartment blocks have been taken out of it. The van's average is nothing but apartment blocks. They're both telling the truth about how many parcels they do in an hour.
+The carrier goes up the hollow because he's got to. The law says that every address gets its mail. So his average has the hollow in it and the apartment blocks have been taken out of it. The van's average is nothing but apartment blocks. They're both telling the truth about how many packages they do in an hour.
 
 What makes it so neat is that the more of the easy ones the van takes the worse the carrier looks. Each year he's got a larger share of mud. A man with a chart can draw a line going down and say that the public service is failing and it'd be a very good chart. Nobody's lied in it anywhere.
 
@@ -26,7 +26,7 @@ In all of those there are people who put everything into the place with the good
 
 *The founder might reply that it really is a better service where it runs. A customer downtown gets his shoes in a day. Why should he put up with something worse because somebody else lives up a hill? If the hill needs a subsidy then give it one openly and let everyone see what it costs.*
 
-It's a clean answer and I've got some respect for it. I'd take him up on it. Let him pay what it costs to finish every parcel that he's left on that dock and write it on the bill. I think that he'd find that his own price had been resting on the carrier the entire time. It's easy to be cheap if somebody else is doing your last eleven miles.
+It's a clean answer and I've got some respect for it. I'd take him up on it. Let him pay what it costs to finish every package that he's left on that dock and write it on the bill. I think that he'd find that his own price had been resting on the carrier the entire time. It's easy to be cheap if somebody else is doing your last eleven miles.
 
 There's a second problem with paying for the hill by itself. As long as the apartment blocks and the hollow are in one sack then nobody has to argue about the hollow. When it's been taken out and given its own line in the budget then every year somebody will read that line and say "what's this?" He'll add up what it costs to get one old man his boots. It'll look like an awful lot and there won't be anything next to it.
 
@@ -34,7 +34,7 @@ There's a second problem with paying for the hill by itself. As long as the apar
 
 I thought about how it must feel. He knows that road in the dark and he's got chains for it and a shovel and he knows which dog. So he's extremely good at something that hardly anybody else can do at all. In the figures it shows up as slowness.
 
-A nurse on a ward where everyone's very ill has the same thing done to her and so does a teacher with the boy who throws chairs. They read about themselves in the paper. After enough of it a person can start to think that he's in fact not much good and then he'll leave and there's no one to take the hollow. If you know somebody who works in one of those places then you could say to him that you've noticed what he's been given.
+A nurse on a ward where everyone's very sick has the same thing done to her and so does a teacher with the boy who throws chairs. They read about themselves in the paper. After enough of it a person can start to think that he's in fact not much good and then he'll leave and there's no one to take the hollow. If you know somebody who works in one of those places then you could say to him that you've noticed what he's been given.
 
 ## Asking the right question:
 

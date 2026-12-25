@@ -10,7 +10,7 @@ There are nine bungalows and four of them have got a black box on the railing wi
 
 She didn't choose them as friends and the man on the left was a bit of a know-all. He had a key to hers and she'd got his. When her pipe froze it was he who shut the water off because he'd noticed that there was ice on the *outside* of the wall. The family on the right were noisy and their middle one used to feed her cat.
 
-I want to list what that was made of because nobody ever put it on a bill. Somebody would have known if she hadn't taken in her paper. There was a person to sign for a parcel and one to hold the ladder. She'd got two sets of people who could be asked for a cup of something at nine at night. If there'd been a stranger on her steps then three curtains would have moved.
+I want to list what that was made of because nobody ever put it on a bill. Somebody would have known if she hadn't taken in her paper. There was a person to sign for a package and one to hold the ladder. She'd got two sets of people who could be asked for a cup of something at nine at night. If there'd been a stranger on her steps then three curtains would have moved.
 
 None of them were being especially kind because it's just what happens if the same people walk past each other for eleven years. It grows up on its own like grass and it's worth a very great deal of money and you only find that out when you've got to start buying it.
 
@@ -18,7 +18,7 @@ None of them were being especially kind because it's just what happens if the sa
 
 On the left it's a different car every Friday. This week's guests are perfectly nice and they've got matching shirts on because somebody's getting married. At about ten they go out on the deck and she can hear every word and by Sunday noon they've gone and there's a van with sheets in it.
 
-For the first few months she waved and she's stopped because there's something a bit foolish about waving at people who'll never see you again. When their smoke alarm goes off at two in the morning she's the one who's got to go round. Without a key all that she can do is to ring the number in the window and it's answered by someone in another country who's very sorry.
+For the first few months she waved and she's stopped because there's something a bit foolish about waving at people who'll never see you again. When their smoke alarm goes off at two in the morning she's the one who's got to go around. Without a key all that she can do is to call the number in the window and it's answered by someone in another country who's very sorry.
 
 So she's become the caretaker of a small hotel without any wages. Since she knows which day the bins go out and *they* don't she puts them out. If a guest's locked out then he looks up and down and hers is the house with a light on.
 

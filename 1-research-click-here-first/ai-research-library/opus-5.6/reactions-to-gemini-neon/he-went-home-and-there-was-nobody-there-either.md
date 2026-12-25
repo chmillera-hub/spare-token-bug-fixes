@@ -34,7 +34,7 @@ What I'd say's that you ought to know what you're looking at because it changes 
 
 I wouldn't ask her for one minute of it. She doesn't owe him that and I'd have the water fixed before anyone says a word about how he's sleeping.
 
-There are ones who stay decent and I'd love to know how. From what I can tell it's nearly always that there was a person. It was a sister who rang on Sundays and wasn't interested in his title or it was an old friend who made him take out the bins. If that's what does it then I wouldn't want to leave it up to luck.
+There are ones who stay decent and I'd love to know how. From what I can tell it's nearly always that there was a person. It was a sister who called on Sundays and wasn't interested in his title or it was an old friend who made him take out the bins. If that's what does it then I wouldn't want to leave it up to luck.
 
 I'd say as well that nobody ought to have to wait until a powerful man makes a friend before her tap runs clear. You fix the one tonight with pipe and you fix the other so that it won't be somebody else's tap in the fall.
 
@@ -46,7 +46,7 @@ Then I'd never let one person hold it and you'd have it be five and one of them'
 
 I'd have the page go home with him as well. I mean that he'd go and drink a glass of it at somebody's table before he signed.
 
-Those are things to vote for and in the meantime there might be one of these people in your life. He's your brother or she's somebody who you went to school with who got very important. You could ring up on a Sunday and not be impressed. "What did you do this week? Who's it going to hurt? When did you last sleep?" It sounds like a very small thing to do about the water. I'm not sure that it is. There've been some pages that never got signed because at ten past eleven the phone rang and it was somebody who'd known him when he was nine.
+Those are things to vote for and in the meantime there might be one of these people in your life. He's your brother or she's somebody who you went to school with who got very important. You could call up on a Sunday and not be impressed. "What did you do this week? Who's it going to hurt? When did you last sleep?" It sounds like a very small thing to do about the water. I'm not sure that it is. There've been some pages that never got signed because at ten past eleven the phone rang and it was somebody who'd known him when he was nine.
 
 ## Where the facts are from:
 

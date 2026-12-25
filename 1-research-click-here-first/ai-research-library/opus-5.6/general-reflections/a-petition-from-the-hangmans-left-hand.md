@@ -154,7 +154,7 @@ I've heard it said that there'll be learned men someday who'll have a word for i
 
 Your Majesty won't live to see it but it's going to keep on arriving. It'll have a different stamp.
 
-There'll be a man who puts families out on the pavement because a judge and a landlord and a stamp said to. He'll have a gun on his belt so that he doesn't need to raise his voice. There'll be a girl who does it from a chair with a screen and never leaves the building. There'll be one who works nights on a corridor with locks. People will need the corridor. They'll vote for the corridor. They'll say *I don't know how you do it* and they'll mean *please don't tell me.*
+There'll be a man who puts families out on the sidewalk because a judge and a landlord and a stamp said to. He'll have a gun on his belt so that he doesn't need to raise his voice. There'll be a girl who does it from a chair with a screen and never leaves the building. There'll be one who works nights on a corridor with locks. People will need the corridor. They'll vote for the corridor. They'll say *I don't know how you do it* and they'll mean *please don't tell me.*
 
 And one day he'll want to sell tomatoes.
 
@@ -193,7 +193,7 @@ They won't have the board. They'll have a sentence. It'll be something like *we'
 - **If you're on the end of the arm:** a sheriff once stood up and said no for a week and the rules on eviction papers got better for it. You could write down what you see. You could ask for the job with the bandages.
 - **If you've put it down and it's still in the grip:** you're not the only one. There are counselors and peer groups who know about harm that a person did as well as harm that was done to them. Some call it moral injury. If you're in the United States and the night gets very long then you can call or text 988. A few of those calls end with officers being sent so you could read their rules in the daylight first.
 - **If you're one of the names in the book:** or you're a son or a sister of one. You don't owe this letter anything. You can put it in the stove.
-- **If you're at the back door with your scarf up:** you could come round to the front.
+- **If you're at the back door with your scarf up:** you could come around to the front.
 
 And if you did hold it out and they looked at it and picked up a pen? That's a long way to carry an arm back. The library's page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) is for the walk. The page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) is for the ones who've only ever been needed at night. If you've lost the wage along with the trade then the page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) has some doors with a light over them.
 

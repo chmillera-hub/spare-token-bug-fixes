@@ -1,6 +1,6 @@
 # A feeling's got a front and a back like a tunnel and most people were taught to stop halfway
 
-**Emotional energy:** She's flat on her back on the kitchen floor with her heels going because it was the blue cup and then all at once it stops and she sits up and looks round and says "cracker."
+**Emotional energy:** She's flat on her back on the kitchen floor with her heels going because it was the blue cup and then all at once it stops and she sits up and looks around and says "cracker."
 
 *This one goes along with [thirteen small sayings about feelings](../../Gemini%20Neon/Reflections/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md).*
 

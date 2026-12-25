@@ -14,7 +14,7 @@ I've wondered who'd ever put a thing like that in a person and I've got a guess.
 
 It was only ever supposed to last until suppertime. That's what's gone wrong. It was made for a place where somebody would see your face go red and they'd laugh and shove over and make room. It's got no way to turn itself off because it never needed one. Other people were the off switch.
 
-Now it goes off in an apartment on the third floor at eleven at night and there isn't anybody to shove over. So it'll go on ringing for thirty years.
+Now it goes off in an apartment on the third floor at eleven at night and there isn't anybody to shove over. So it'll go on calling for thirty years.
 
 ## Somebody found out where it lives:
 
@@ -46,7 +46,7 @@ You've got to pick who. It ought to be somebody who's been kind about something 
 
 If somebody tells *you* one then keep your face still and don't say that it's nothing because it's been running her life. *I'm so glad that you told me. I'm not going anywhere.* That's the other sentence. It's just as short as the first one and it's what the siren's been waiting to hear since about the Stone Age.
 
-If it's eleven at night on the third floor and yours is ringing then I can't climb up there. I can tell you something about the building though. There are about sixty people in it and nearly every one of them's got one going right now. You can't hear theirs because of yours.
+If it's eleven at night on the third floor and yours is calling then I can't climb up there. I can tell you something about the building though. There are about sixty people in it and nearly every one of them's got one going right now. You can't hear theirs because of yours.
 
 Somebody might open a door.
 

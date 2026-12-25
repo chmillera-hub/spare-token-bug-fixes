@@ -18,7 +18,7 @@ Children understand much more of this than adults like to think. She'll have not
 
 The round puts six people within ten feet of each other and each one has a different piece of the same strawberry. A farmhand picked it six days ago for a price per tray and he can't buy it. The cashier has seen a coworker written up for giving three stale loaves to an old man. A student has four packets of noodles. A woman with an overflowing cart feels guilty and couldn't tell you exactly why.
 
-I think that her guilt is worth being curious about because she's done nothing wrong by buying supper. She's noticed that the distance between her and the father is made of nothing that either one of them did. Guilt is supposed to point toward a repair and there isn't a repair within reach at a register so it just sits in her chest. If nobody tells her where it belongs then she'll turn it into irritation by the car park.
+I think that her guilt is worth being curious about because she's done nothing wrong by buying supper. She's noticed that the distance between her and the father is made of nothing that either one of them did. Guilt is supposed to point toward a repair and there isn't a repair within reach at a register so it just sits in her chest. If nobody tells her where it belongs then she'll turn it into irritation by the parking lot.
 
 The farmhand's part is the one that I find strangest of all. The person who stooped for every berry on that belt is the one for whom they're a luxury. The price went up by several times somewhere between his hand and the register because most of the money goes to people who never touched a leaf.
 

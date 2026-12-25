@@ -28,7 +28,7 @@ There's a study that I love and it's about this exact thing. Some researchers as
 
 That's what a village *was.* It was that nobody had to be good at all of it.
 
-Now they sell people the opposite. Every movie and every ring commercial and about four songs an hour will tell you that you're supposed to find *one.* That one's going to be your best friend and your lover and your nurse and your co-parent and your therapist and the person who does the taxes. *You complete me.* I know that it's meant to be the most beautiful thing that anybody ever said. But I hear it and I think *God that's a lot to put on somebody.* What happens to you on the day that she's got the flu?
+Now they sell people the opposite. Every movie and every call commercial and about four songs an hour will tell you that you're supposed to find *one.* That one's going to be your best friend and your lover and your nurse and your co-parent and your therapist and the person who does the taxes. *You complete me.* I know that it's meant to be the most beautiful thing that anybody ever said. But I hear it and I think *God that's a lot to put on somebody.* What happens to you on the day that she's got the flu?
 
 ## Mine:
 

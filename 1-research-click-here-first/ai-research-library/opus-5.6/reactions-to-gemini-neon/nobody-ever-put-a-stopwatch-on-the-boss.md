@@ -12,7 +12,7 @@ They find somebody who hasn't got a disability and have him do the job. Say that
 
 Then they bring *you* in and time you. You've got a hand that shakes or you need to say each number out loud and you did eight.
 
-So you're worth eight fiftieths. If the job pays seven dollars an hour then you get a dollar twelve and somebody writes it down and you go back to the chair. Every so often the woman with the watch goes round again because she'd like to see whether you've got any *better.* The word for all of this is *fair* since you're being paid for exactly what you do.
+So you're worth eight fiftieths. If the job pays seven dollars an hour then you get a dollar twelve and somebody writes it down and you go back to the chair. Every so often the woman with the watch goes around again because she'd like to see whether you've got any *better.* The word for all of this is *fair* since you're being paid for exactly what you do.
 
 ## Now do it to everyone:
 
@@ -20,7 +20,7 @@ I'll go along with that. It's a very exact way of doing things and I'd like to s
 
 Let's go down the hall and time the man who runs the workshop. He got in at ten and looked at his email and was in a meeting about the parking. After that he had lunch with somebody from the county. How many bags was that?
 
-Then there's the vice president. "He's only looking out of the window" says the woman with the clicker. "Should I count that?" There's a congressman on his third telephone call asking for money. There's whoever sits on the board and flies in four times a year. If you went by bags then he'd be down at about eleven cents.
+Then there's the vice president. "He's only looking out of the window" says the woman with the clicker. "Should I count that?" There's a congressman on his third phone call asking for money. There's whoever sits on the board and flies in four times a year. If you went by bags then he'd be down at about eleven cents.
 
 They'd all be very offended. "It isn't that sort of work" they'd say. "You can't measure what I do with a stopwatch."
 
@@ -40,7 +40,7 @@ I think that it slips by because a good many people believe something which they
 
 None of this is only about her. If a person's worth what he can put in a bag then every one of you is walking about with a number that goes down each year. People who wouldn't dream of saying so to her will lie awake at sixty wondering what they're *for.* It's the same stopwatch.
 
-## They almost mended it:
+## They almost fixed it:
 
 At the end of 2024 the Labor Department proposed to stop handing out new permits and it'd all have been over in a few years. Sixteen states had already got rid of it by themselves. In July of 2025 the plan was withdrawn and the officials who withdrew it said that it was for Congress to decide. They pointed out as well that tens of thousands of people were still in the program and so it must be needed.
 
@@ -54,7 +54,7 @@ So I'd say that nobody gets to close it until what's next has been built. He kee
 
 I'd like to ask about *he doesn't care what's on the check* though. Has anybody asked him? He might say that he'd like to buy his own mother lunch.
 
-Underneath there's the thing that she's really frightened of. Who's going to have him when she's gone? If he had a home that was his whatever happened and people round him who knew him then I don't think that she'd be fighting for a dollar twelve. She'd be able to sleep.
+Underneath there's the thing that she's really frightened of. Who's going to have him when she's gone? If he had a home that was his whatever happened and people around him who knew him then I don't think that she'd be fighting for a dollar twelve. She'd be able to sleep.
 
 ## If it's you or somebody whom you love:
 

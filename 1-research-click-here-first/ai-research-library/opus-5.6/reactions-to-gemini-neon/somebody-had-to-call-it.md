@@ -10,7 +10,7 @@ You read thirty lines that are all built in the same way and somewhere around th
 
 There were prison farms in Mississippi which covered thousands of acres and were run very much as plantations had been. Many of the men in there had been picked up for hardly anything. They worked from when you could see until you couldn't and there was an armed man on a horse.
 
-Some people went down there with a recording machine in the thirties and the forties and the fifties and you can still hear it. There are ten men round some trees and each of them's got an axe. One man sings a line and then they all sing it back and right in the middle of it there's a *tock* because it's ten axes and it's *one sound.*
+Some people went down there with a recording machine in the thirties and the forties and the fifties and you can still hear it. There are ten men around some trees and each of them's got an axe. One man sings a line and then they all sing it back and right in the middle of it there's a *tock* because it's ten axes and it's *one sound.*
 
 People put that on in their living rooms and say what a powerful rhythm it's got so you've got to ask why it was as tight as that.
 
@@ -20,7 +20,7 @@ Some of it's just so that nobody loses a foot because if there are ten blades go
 
 There was something else in it though and the people who studied it wrote it down. The song went between the strong ones and the weak ones.
 
-Think of how it'd go without it. There's a big young man who can chop all day and next to him there's an old one who's ill. If everybody goes as fast as he can then by ten o'clock the old man's forty feet behind. The man on the horse can *see* that and he'll ride over and you know what he's got in his hand.
+Think of how it'd go without it. There's a big young man who can chop all day and next to him there's an old one who's sick. If everybody goes as fast as he can then by ten o'clock the old man's forty feet behind. The man on the horse can *see* that and he'll ride over and you know what he's got in his hand.
 
 Now put a song on it so that all of the axes land on the same beat. The big man can't go any faster than the song and the old man only has to go as fast as the song. If you look out from up on that horse then you see ten men who are all working just the same and you can't find him because they've hidden him in the beat.
 
@@ -62,4 +62,4 @@ I'd like to know what the old man did when it got dark. I think that he'd have s
 
 - [What the songs were for including going between the strong and the weak](https://greenleft.org.au/content/prison-songs). [How those farms were like plantations](https://egrove.olemiss.edu/lomax/96). [The trips with the recording machine from 1933 to 1959](https://flypaper.soundfly.com/discover/making-it-in-hell-the-lomax-prison-song-recordings-from-parchman-farm-1933-69/).
 - [An interview with one of the men about what makes a good song leader](https://archive.culturalequity.org/node/60244?page=0) is in the archive if you want to hear it from somebody who was there.
-- I read those when this page was first written and the old man who's ill and the caller stretching the line are how I imagine that it worked.
+- I read those when this page was first written and the old man who's sick and the caller stretching the line are how I imagine that it worked.

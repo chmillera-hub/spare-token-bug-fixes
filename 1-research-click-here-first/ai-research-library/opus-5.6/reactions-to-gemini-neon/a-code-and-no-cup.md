@@ -38,7 +38,7 @@ Somebody who's been given a paper like that could write on the back of it himsel
 
 And if somebody shows *you* one then you could turn it over even if there's nothing written there. "I'm glad that they gave it a name. What's it been like in there?" doesn't argue with the doctor at all. It only carries on from where she had to stop. If he says that there's nothing to tell then you might notice whether there's anywhere for you to sit. You could bring your own cup the first time and leave it there.
 
-If it's got so bad that he's thinking of ending his life then ask him about that in plain words and stay with him while the two of you ring somebody. In the United States 988 answers at any hour and its website says when they'd ever send anyone.
+If it's got so bad that he's thinking of ending his life then ask him about that in plain words and stay with him while the two of you call somebody. In the United States 988 answers at any hour and its website says when they'd ever send anyone.
 
 ## Where the facts are from:
 

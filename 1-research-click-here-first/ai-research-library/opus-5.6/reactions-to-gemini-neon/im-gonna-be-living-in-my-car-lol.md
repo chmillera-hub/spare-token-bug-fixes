@@ -34,7 +34,7 @@ There's one in which two people have got the same trouble and they're howling. "
 
 There's another where the joke's got to do the job because nobody's going to. She's alone in there with it and it says *don't look too closely.* They're the very same words and you can't tell them apart on the screen. The only way of finding out which one you've got is to ask.
 
-*Somebody might say that everybody talks like that now because his little brother's literally dying forty times a day. If he rang him up every time then he'd be blocked. You'll turn every stupid text into a rescue and nobody will be able to joke with you.*
+*Somebody might say that everybody talks like that now because his little brother's literally dying forty times a day. If he called him up every time then he'd be blocked. You'll turn every stupid text into a rescue and nobody will be able to joke with you.*
 
 That's so and mostly it's only talk because if she says that she's starving at a quarter to twelve then she wants a sandwich.
 
@@ -45,7 +45,7 @@ It needn't be a rescue because it only takes one line. If you're wrong then you 
 ## What you can send back:
 
 - Answer the joke and then answer the thing. "Ha. Wait is that real though? The car part?" It lets her keep the joke and gives her a person holding the door.
-- Only ask it if you can bear to hear yes and you don't have to mend it. If you've got a couch to spare then say so and if you haven't then you could say "I can't do a couch but I can sit on the phone with you while you ring round."
+- Only ask it if you can bear to hear yes and you don't have to fix it. If you've got a couch to spare then say so and if you haven't then you could say "I can't do a couch but I can sit on the phone with you while you call around."
 - If you're the one who sent it then you could send one more. "I put lol but I'm not kidding. I've got till the first." It'll feel like standing in the yard with no clothes on. When it's been tested though people have expected to need to ask about half again as many others as they really did before somebody said yes.
 - You don't owe that to everybody because the boss can have the joke. Choose the one person who's seen your refrigerator.
 - If you're somebody whom others depend on for a wage or a room then don't write it down when they tell you. You're the reason that the three letters are there.

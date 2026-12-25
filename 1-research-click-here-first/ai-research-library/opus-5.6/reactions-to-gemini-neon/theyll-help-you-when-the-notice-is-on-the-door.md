@@ -1,6 +1,6 @@
-# She rang in March and was told to ring again when it was too late
+# She rang in March and was told to call again when it was too late
 
-**Emotional energy:** You did just what you're supposed to do and rang early and the woman on the phone's very sorry and she says that you aren't badly enough off yet.
+**Emotional energy:** You did just what you're supposed to do and called early and the woman on the phone's very sorry and she says that you aren't badly enough off yet.
 
 *This one goes along with [an essay which says that you ought to ask for help while it's still a leak](../../Gemini%20Neon/Reflections/513%20The%20Quiet%20Courage%20of%20Asking%20for%20Help%20Early%20-%20Breaking%20the%20Myth%20That%20Waiting%20Until%20Collapse%20Is%20Noble.md).*
 
@@ -14,7 +14,7 @@ So you do the grown-up thing and ring *in March.*
 
 This is roughly what the federal rules in the United States say about it. If a program wants to use that sort of money to keep you housed then you've generally got to be about to lose the house and they've got to see proof. Depending on the box they put you in you've got to be fourteen days from the street or twenty-one. The proof can be a court order or a written notice that says when you've got to be out. There are a few other boxes and some local money that'll go sooner. A good deal of the time though it goes like this.
 
-"Do you have an eviction notice?" No and that's why I'm ringing because I don't want one. "Well ring us when you get it."
+"Do you have an eviction notice?" No and that's why I'm calling because I don't want one. "Well call us when you get it."
 
 ## So now she's got to go and get one:
 
@@ -32,9 +32,9 @@ You go in with a sore tooth and you haven't got insurance. There isn't much that
 
 You tell somebody that you aren't doing so well and you'd like to talk to a person. It's four months. "Are you a danger to yourself?" No. "Then it's four months." What's he supposed to say?
 
-A mother rings the school in September because her son's beginning to fall behind and she's told that they'll test him when he's two years behind.
+A mother calls the school in September because her son's beginning to fall behind and she's told that they'll test him when he's two years behind.
 
-It's as if you rang the fire department to say that there's a wire sparking in your wall and they asked whether there was a fire.
+It's as if you called the fire department to say that there's a wire sparking in your wall and they asked whether there was a fire.
 
 I don't think that whoever wrote those rules was cruel because I'd guess that somebody handed them a bucket and it was too small. So they decided to save it for the worst ones and that sounds very fair. What it means is that every dollar's spent at the exact moment when it buys the least.
 
@@ -48,17 +48,17 @@ So what's being bought is the proof because four hundred of it's for the rent an
 
 I haven't got a good answer for her tonight although if there's one check and there's a marshal on the porch then it ought to go to the porch.
 
-She'll be on the phone in June though. It'll be the lady with the pencil and there'll be a marshal on *her* porch and it'll take seven times as much. So it was never that there was only so much. There was a little in March or there was a lot in June and the people who fill the bucket chose June. They choose it every year and by June it's somebody else's telephone.
+She'll be on the phone in June though. It'll be the lady with the pencil and there'll be a marshal on *her* porch and it'll take seven times as much. So it was never that there was only so much. There was a little in March or there was a lot in June and the people who fill the bucket chose June. They choose it every year and by June it's somebody else's phone.
 
 ## Tonight:
 
-- I'd still ring early. If you're asked whether you've got a notice then don't hang up. "What have you got for somebody who's a month behind and doesn't have one yet?"
+- I'd still call early. If you're asked whether you've got a notice then don't hang up. "What have you got for somebody who's a month behind and doesn't have one yet?"
 - Then ask who's got money that doesn't need a notice. It might be a church fund or the Salvation Army or a township office or your own union. Ask what sort of paper counts because in some places a letter from the landlord will do.
 - Try the landlord himself because some of them would sooner have three quarters of it in March than a lawyer in June. Get it in writing.
 - If you know somebody with a pencil then believe her. She isn't being dramatic because she can see June from here. If you've got something to spare then this is the cheapest that it's ever going to be.
 - If you write the rules then keep back one tenth of the bucket for people who ring in March. At the end of the year count what a kept home cost in each half.
 
-She's put the pencil down and she's looking at the calendar. I'd like for there to be a number that she could ring where somebody says "you've rung in good time and I'm so glad."
+She's put the pencil down and she's looking at the calendar. I'd like for there to be a number that she could call where somebody says "you've rung in good time and I'm so glad."
 
 ## Where the facts are from:
 

@@ -24,7 +24,7 @@ Then about forty people put a little heart on it. They meant it too. But they'd 
 
 ## Who picked the size of the box:
 
-I used to think that a limit like that must be there for a good reason and I believe that there was one a long time ago because it had to do with how much would go through on an old telephone. But phones quit needing that years ago and the box stayed small and so you've got to ask who it's working for now.
+I used to think that a limit like that must be there for a good reason and I believe that there was one a long time ago because it had to do with how much would go through on an old phone. But phones quit needing that years ago and the box stayed small and so you've got to ask who it's working for now.
 
 If you let people go on for as long as they needed to then they'd stop scrolling because you can't skim a person who's telling you about her mother's feet. You'd have to put down your sandwich. You might read only that one thing all night and then sit there and then go and call your own mother and that'd be about forty advertisements that you never saw. The people who run those places know this to the second because they measure it and it's what they get paid on. What they want is for you to have a small feeling and then another small feeling and to never have one so big that you'd have to go and do something about it. So they've built a box that's just about the size of a feeling that won't bother anybody.
 

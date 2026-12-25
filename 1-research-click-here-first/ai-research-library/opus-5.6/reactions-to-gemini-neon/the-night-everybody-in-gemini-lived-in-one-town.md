@@ -24,7 +24,7 @@ I didn't know how loud it had been. You don't. My jaw hurt.
 
 *The dispatcher out loud:* I believe so ma'am.
 
-I had eleven of those. People were ringing up to report the peace.
+I had eleven of those. People were calling up to report the peace.
 
 ## 9:15 p.m.:
 
@@ -36,7 +36,7 @@ I had eleven of those. People were ringing up to report the peace.
 
 It got to be every other call. They were frightened. I had a grown man crying.
 
-That's happened before. It was in 1994. There was an earthquake in Los Angeles at half past four in the morning and it knocked out nearly all of the power. People ran out into the street. And then the phone started ringing up at the observatory. *What's happened to the sky?* they said. They'd lived there their entire lives. Nobody'd ever turned the lights off before. It was the stars.
+That's happened before. It was in 1994. There was an earthquake in Los Angeles at half past four in the morning and it knocked out nearly all of the power. People ran out into the street. And then the phone started calling up at the observatory. *What's happened to the sky?* they said. They'd lived there their entire lives. Nobody'd ever turned the lights off before. It was the stars.
 
 *The dispatcher out loud:* Sir. I think that it's always been there.
 
@@ -62,13 +62,13 @@ It was [the fellow who takes tickets at the sunset](../../Gemini%20Neon/Reflecti
 
 ## 9:31 p.m.:
 
-[The tailor](../../Gemini%20Neon/Reflections/169%20The%20Tailor%20of%20Invisible%20Armor%20-%20Why%20Buying%20Status%20Symbols%20Never%20Protects%20You%20From%20Loneliness.md) rang. He does the invisible armor. It's very expensive.
+[The tailor](../../Gemini%20Neon/Reflections/169%20The%20Tailor%20of%20Invisible%20Armor%20-%20Why%20Buying%20Status%20Symbols%20Never%20Protects%20You%20From%20Loneliness.md) called. He does the invisible armor. It's very expensive.
 
 *The tailor out loud:* I've a gentleman who can't get out of his suit. It's got a clasp and the clasp's got a battery.
 
 *The gentleman in the background:* Tell them that I'm FINE.
 
-*The tailor whispering:* He isn't. I've got my tape around him. I've had it round him for eleven years. He's a forty-two chest and he's going like a rabbit.
+*The tailor whispering:* He isn't. I've got my tape around him. I've had it around him for eleven years. He's a forty-two chest and he's going like a rabbit.
 
 *The dispatcher:* Have you got any scissors?
 
@@ -190,7 +190,7 @@ It's the first half that gets the applause. I've thought about it since. You say
 
 ## 10:52 p.m.:
 
-I rang [the mapmaker](../../Gemini%20Neon/Reflections/168%20The%20Mapmaker%20Who%20Erased%20the%20Slums%20-%20Why%20Deleting%20Suffering%20From%20the%20Brochure%20Never%20Makes%20It%20Disappear.md).
+I called [the mapmaker](../../Gemini%20Neon/Reflections/168%20The%20Mapmaker%20Who%20Erased%20the%20Slums%20-%20Why%20Deleting%20Suffering%20From%20the%20Brochure%20Never%20Makes%20It%20Disappear.md).
 
 She'd done the visitors' guide. It's lovely. There's the waterfront and there's the stadium and there are three big patches of green down at the bottom with nothing on them.
 
@@ -364,7 +364,7 @@ There's a bag you can squeeze. It's like a football. [The nurse](../../Gemini%20
 
 I'd been waiting for this one. I'd got a feeling.
 
-[The lighthouse keeper](../../Gemini%20Neon/Reflections/163%20The%20Lighthouse%20Keeper%20Who%20Never%20Met%20a%20Sailor%20-%20Why%20Leaving%20Honest%20Trail%20Markers%20in%20the%20Dark%20Is%20Enough.md) doesn't call. He's been out there for thirty years on that rock and I don't think he's ever once rung us. I wasn't sure that he'd got a phone.
+[The lighthouse keeper](../../Gemini%20Neon/Reflections/163%20The%20Lighthouse%20Keeper%20Who%20Never%20Met%20a%20Sailor%20-%20Why%20Leaving%20Honest%20Trail%20Markers%20in%20the%20Dark%20Is%20Enough.md) doesn't call. He's been out there for thirty years on that rock and I don't think he's ever once called us. I wasn't sure that he'd got a phone.
 
 *The lighthouse keeper out loud:* The light's out. I've used up my fuel. I've got a boat.
 
@@ -466,7 +466,7 @@ I'm not going to tell you what it looked like. You'll have to turn off your ligh
 
 ## 5:30 a.m.:
 
-[The bell ringer](../../Gemini%20Neon/Reflections/176%20The%20Bell%20Ringer%20Who%20Stopped%20Calling%20People%20to%20Work%20-%20Why%20Rest%20Is%20Not%20a%20Reward%20You%20Earn%20After%20Breaking%20Your%20Back.md) goes up at half past five. It's to get everybody to work. He'd quit doing it. He'd tied a wool blanket round the clapper and he'd gone back to bed and I'd thought *good for you.*
+[The bell ringer](../../Gemini%20Neon/Reflections/176%20The%20Bell%20Ringer%20Who%20Stopped%20Calling%20People%20to%20Work%20-%20Why%20Rest%20Is%20Not%20a%20Reward%20You%20Earn%20After%20Breaking%20Your%20Back.md) goes up at half past five. It's to get everybody to work. He'd quit doing it. He'd tied a wool blanket around the clapper and he'd gone back to bed and I'd thought *good for you.*
 
 I sent somebody to wake him. I felt terrible.
 

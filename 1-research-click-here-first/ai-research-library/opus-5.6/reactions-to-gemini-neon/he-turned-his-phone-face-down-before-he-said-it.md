@@ -22,7 +22,7 @@ You'd think that it'd stay at work. He takes it home with him because it doesn't
 
 At his sister's somebody asks how he's doing and there's a tiny stop while he's checking the roof. "Can't complain" he says and she knows that it isn't so and he knows that she knows. The doctor asks whether there's any stress at home and he looks at the door. At two in the morning his wife asks what it is and he says "nothing." So he's lying in the dark next to a woman who's loved him for nineteen years and he's looking for the microphone.
 
-So when some poor man on a street corner says that they can hear him through his teeth then he's ill and I'd want him to have somebody kind and a good doctor. I don't believe that he's talking from another planet though. It seems to me that he's a bit farther down a road that nearly everybody's on.
+So when some poor man on a street corner says that they can hear him through his teeth then he's sick and I'd want him to have somebody kind and a good doctor. I don't believe that he's talking from another planet though. It seems to me that he's a bit farther down a road that nearly everybody's on.
 
 I notice as well who *isn't* on it. If you sit next to somebody with four houses then he'll say anything at all with his mouth full. A man like that has never looked at a roof in his life. The feeling of being watched gets handed out in much the same way as everything else is and those who've got the least money have got the most of it.
 
@@ -47,12 +47,12 @@ I'd only want her to know what it is when she does it. *There goes my neck* she 
 ## Turning yours over:
 
 - If you're at a table with somebody whom you trust then you could go first. "I'll tell you what they gave me if you'd like to tell me." Do it where it's safe to.
-- If you're ever punished for talking about pay then write down the day and who said what. In most jobs in the United States they aren't allowed to and there's a labor board that you could ring.
+- If you're ever punished for talking about pay then write down the day and who said what. In most jobs in the United States they aren't allowed to and there's a labor board that you could call.
 - When somebody turns his phone over in front of you then he's about to give you something. Turn yours over too and don't say anything for a minute.
 - If you catch yourself checking the roof in your own kitchen then tell whoever's there. "I just did the thing" is enough. For years she's been wondering what it was.
 - If a man on a corner tells you that they can hear him then you needn't argue and you needn't say that it's so. "That sounds awful and it must be very difficult to rest" is true. You could ask whether he's eaten.
 
-They had to go back in at one o'clock. He'd got about halfway to the door when he stopped and turned round and looked straight up at it. The camera's a small black dome and he waved at it. She laughed so much that she had to hold on to the rail.
+They had to go back in at one o'clock. He'd got about halfway to the door when he stopped and turned around and looked straight up at it. The camera's a small black dome and he waved at it. She laughed so much that she had to hold on to the rail.
 
 ## Where the facts are from:
 

@@ -12,7 +12,7 @@ A very large grocery chain in California brought it in during the 1990s. Everybo
 
 People were paid to go in and pretend to shop and they wrote it up if somebody didn't smile. About a hundred workers were sent to a class that lasted all day. The workers called it Smile School.
 
-So picture a woman stacking lettuce when a man walks round the end of the aisle. She's got to stop and turn and look straight into his eyes and light up. Now think about what he's going to suppose. It happened day after day. Men asked them out and made remarks about them. The next time that he was in she had to do it again because he was the *customer.* If she looked away then it'd be a mark against her.
+So picture a woman stacking lettuce when a man walks around the end of the aisle. She's got to stop and turn and look straight into his eyes and light up. Now think about what he's going to suppose. It happened day after day. Men asked them out and made remarks about them. The next time that he was in she had to do it again because he was the *customer.* If she looked away then it'd be a mark against her.
 
 A dozen or so of them finally went to the union. All that they asked for was to decide for themselves whom they'd smile at. In reply the company said that it wasn't changing the policy.
 
@@ -26,7 +26,7 @@ I find that a very strange thing to want to rent. Since they already had her fro
 
 ## The man with the apple:
 
-I'd like to say something for him because I don't believe that he was always a creep. Some of them were and there's one who's fifty-eight and his wife's gone and nobody's *looked* at him since April. He goes in for an apple and a woman turns round and lights up as if he was the best thing that's happened to her all day and says his *name.*
+I'd like to say something for him because I don't believe that he was always a creep. Some of them were and there's one who's fifty-eight and his wife's gone and nobody's *looked* at him since April. He goes in for an apple and a woman turns around and lights up as if he was the best thing that's happened to her all day and says his *name.*
 
 What she'd read it from was the card.
 

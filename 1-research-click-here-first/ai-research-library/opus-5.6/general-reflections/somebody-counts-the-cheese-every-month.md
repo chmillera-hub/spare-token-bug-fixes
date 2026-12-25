@@ -232,7 +232,7 @@ There's no name on that one. The tram doesn't go. It's a ladder.
 
 It was dark and it was so cold. I don't mean 58. It was a big room with one desk in it. There were thirty calendars on the wall in a row. There was a lamp.
 
-He was sitting there with a telephone. He's a thin man in a cardigan. He had a stack of forms and the top one was blank.
+He was sitting there with a phone. He's a thin man in a cardigan. He had a stack of forms and the top one was blank.
 
 *The man at the last desk out loud:* Hello. I'm calling from the Census. I've got just a few questions. Is this a good time?
 

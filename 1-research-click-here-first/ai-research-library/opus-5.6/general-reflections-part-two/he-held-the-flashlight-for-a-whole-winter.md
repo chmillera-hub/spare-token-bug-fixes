@@ -20,7 +20,7 @@ I've got another reason for liking it and it's that both of them are looking at 
 
 A great many people can't say a thing to your face. They'll say it to a pipe though. If you put two of them side by side with something to look at and a couple of hours to fill then sooner or later one of them's going to say that his own father never let him touch anything. Nobody's got to answer. "Left a bit" says the other one and he's heard.
 
-I think that people who are worried about boys and how lonely they are ought to spend less time asking them about their feelings across a table and more time under a sink. It isn't a trick for getting them to talk because the pipe really does need mending. It's only that most people have always done their talking while their hands were busy and then somebody took away the things that they were busy with.
+I think that people who are worried about boys and how lonely they are ought to spend less time asking them about their feelings across a table and more time under a sink. It isn't a trick for getting them to talk because the pipe really does need fixing. It's only that most people have always done their talking while their hands were busy and then somebody took away the things that they were busy with.
 
 ## Where it went:
 
@@ -38,10 +38,10 @@ His sister's the strongest argument that there is against going on about the old
 
 ## Holding it for somebody:
 
-- If you're about to mend something then ask whether there's anyone who'd like to hold the light. Ask the girl next door as well and tell her mother what you're doing. It'll take you twice as long and that's the point of it.
+- If you're about to fix something then ask whether there's anyone who'd like to hold the light. Ask the girl next door as well and tell her mother what you're doing. It'll take you twice as long and that's the point of it.
 - Say what you're thinking while you're doing it. "I don't know why that's leaking. I'd have thought that it was this." They can't learn it from the boots.
 - Swap places before you think that they're ready.
-- If you never got to hold it for anybody then you haven't missed your turn. Somebody of seventy near you can mend a chair and nobody's asked him about it in years. "Would you show me how you do that?" is about as good a present as he'll have this winter.
+- If you never got to hold it for anybody then you haven't missed your turn. Somebody of seventy near you can fix a chair and nobody's asked him about it in years. "Would you show me how you do that?" is about as good a present as he'll have this winter.
 - If you've got people under you at work then let two of them do one job once a week and don't write it down as waste.
 
 His arm did stop hurting after a while and it was February by then and he'd got the light just where it was wanted. "That's it" said the voice from under there. "Hold it like that." I think that some people have been trying to hear that again ever since.

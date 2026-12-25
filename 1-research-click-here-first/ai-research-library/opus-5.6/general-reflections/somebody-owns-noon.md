@@ -58,7 +58,7 @@ It's not going to be twelve on your phone. It might be 12:51 or it might be 1:20
 
 There were eleven of them on break out by the dumpsters. It was the warehouse. They had fourteen minutes. She'd got the thing on her wrist.
 
-There was a new one. He was an old man and he'd come from someplace with goats. He'd got a broom handle. He'd stuck it in a crack in the pavement. He was squatting there looking at it.
+There was a new one. He was an old man and he'd come from someplace with goats. He'd got a broom handle. He'd stuck it in a crack in the sidewalk. He was squatting there looking at it.
 
 *What's that for?* she said.
 

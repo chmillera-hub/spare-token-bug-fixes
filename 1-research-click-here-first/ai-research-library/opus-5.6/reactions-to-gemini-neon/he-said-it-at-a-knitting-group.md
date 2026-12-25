@@ -42,7 +42,7 @@ You don't have to take him home and I wouldn't tell a woman who lives by herself
 
 If it was a scam then you're out a plate of cookies and a sandwich and four dollars. I'd have that carved over the door of any place that I ran. *It might be a scam. Have a cookie.*
 
-As for the shelters I'd just ring one while he's sitting there and find out if there's really a bed and you might learn something about your town. There's a good chance that they'll say to try again in the morning and then you'll all of you know what it is that he's been doing at night.
+As for the shelters I'd just call one while he's sitting there and find out if there's really a bed and you might learn something about your town. There's a good chance that they'll say to try again in the morning and then you'll all of you know what it is that he's been doing at night.
 
 ## Be the one with the plate:
 
@@ -56,4 +56,4 @@ And if it's you and you're thinking of saying it then I'd say it just the way th
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and it's my own reasoning. In the United States a person can ring 211 to ask about food and beds near him and what there is depends a great deal on where he is. The knitting group's an example.
+- I didn't look anything up for this page and it's my own reasoning. In the United States a person can call 211 to ask about food and beds near him and what there is depends a great deal on where he is. The knitting group's an example.

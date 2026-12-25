@@ -12,7 +12,7 @@ Suppose that you're nine and you've got two dollars and you want some chips. Whi
 
 Then one day you go across town with an aunt and there's a girl behind a counter with nothing in front of her but air and she hands you a cookie to try. You couldn't tell anyone what you'd just found out and you'll never not know it.
 
-The man inside gets told something too. In fourteen hours on a stool he sees the same three hundred people every day. He knows that you like the hot ones and that your mother's ill because you've been buying soup. He'd like to ask how she is. You'd have to put your ear to the holes and there's somebody behind you and so he slides the drawer. He's putting in those hours for his children and he's spending them in an aquarium. The plastic says to him that everyone out there is what it's for.
+The man inside gets told something too. In fourteen hours on a stool he sees the same three hundred people every day. He knows that you like the hot ones and that your mother's sick because you've been buying soup. He'd like to ask how she is. You'd have to put your ear to the holes and there's somebody behind you and so he slides the drawer. He's putting in those hours for his children and he's spending them in an aquarium. The plastic says to him that everyone out there is what it's for.
 
 ## The argument in Philadelphia:
 
@@ -20,7 +20,7 @@ They had it out over this in Philadelphia in 2017. There's a sort of corner stor
 
 The people who own those stores turned up as well and many of them were Asian American families. They said that they'd be shot. One of them described how a man had thrown bleach on him through the slot in a quarrel over change.
 
-So people who were tired of being treated as criminals were shouting at people who were tired of being afraid. I've turned it over a good many times and I can't find the one who's wrong. It *is* an insult and he *could* get shot. When two people with nothing much are both right and they're screaming at each other then I've learned to look round and ask who isn't in the room.
+So people who were tired of being treated as criminals were shouting at people who were tired of being afraid. I've turned it over a good many times and I can't find the one who's wrong. It *is* an insult and he *could* get shot. When two people with nothing much are both right and they're screaming at each other then I've learned to look around and ask who isn't in the room.
 
 I'd point out how cheap it is. A sheet of that plastic with a drawer in it costs about as much as a used car. A new school costs what a school costs. So every time that a city's looked at a street that's struggling and somebody's said *what can we afford to do about it?* there's been one answer that fits into the petty cash and it's to make sure that nobody there can touch each other.
 

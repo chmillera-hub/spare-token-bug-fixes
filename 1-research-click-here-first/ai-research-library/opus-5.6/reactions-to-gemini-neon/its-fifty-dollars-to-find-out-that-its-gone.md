@@ -30,7 +30,7 @@ Vermont banned it in 1999 and Massachusetts doesn't allow it either. In New York
 
 It isn't difficult to see how they manage. A woman who's standing in the hallway hoping to be chosen isn't going to begin by telling him that he's breaking the law. I think that's what is underneath this whole business. She's got rights and she can't afford to use them until after she's got the key and by then the fifty dollars has gone.
 
-It means that a rule which depends on *her* complaining isn't much of a rule. If somebody at the state looked at listings and rang a few of them up and asked "is there a fee?" then it'd be over in a month. The state wouldn't need any of her courage because it'd only need a telephone.
+It means that a rule which depends on *her* complaining isn't much of a rule. If somebody at the state looked at listings and called a few of them up and asked "is there a fee?" then it'd be over in a month. The state wouldn't need any of her courage because it'd only need a phone.
 
 *An owner might say that if it was free then he'd get two hundred. Half of them never read the listing. He once had an application from another country with an invented name. Reading them takes him all day and the fifty dollars makes people serious.*
 

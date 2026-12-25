@@ -1,6 +1,6 @@
 # She spent four hours on a job that was never there
 
-**Emotional energy:** The house is asleep and you've typed in the same telephone number for the fourth time tonight and you've let yourself think about what you'd buy first.
+**Emotional energy:** The house is asleep and you've typed in the same phone number for the fourth time tonight and you've let yourself think about what you'd buy first.
 
 *This one goes along with [The Ghost Job Posting and the Four-Round Unpaid Interview Gauntlet](../../Gemini%20Neon/Reflections/1020-1500/1423%20The%20Ghost%20Job%20Posting%20and%20the%20Four-Round%20Unpaid%20Interview%20Gauntlet%20-%20How%20Corporate%20Hiring%20Platforms%20Waste%20Millions%20of%20Hours%20of%20Desperate%20Workers%20Lives.md) which adds up what it takes to apply for something that nobody's planning to fill.*
 

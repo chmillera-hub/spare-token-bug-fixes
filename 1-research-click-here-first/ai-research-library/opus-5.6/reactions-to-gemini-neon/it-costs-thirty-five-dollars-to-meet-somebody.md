@@ -20,7 +20,7 @@ Then there are the ones who do go. If it's two hundred a month then everybody at
 
 I think that this does something to a whole country. Somebody can be a kind person and an educated one and he'll say something so far off about poor people that your mouth falls open. He isn't lying. He's never had supper with one. Every door that he's been through since he was eighteen had a price on it and it was doing its work the whole time. When it's time to vote on a shelter he'll be thinking of a picture that somebody showed him.
 
-And it goes the other way. A woman who's never sat across from a doctor or a lawyer except when she was in trouble with one hasn't got anybody to ring up and ask "is this letter anything to worry about?" That one question's worth more than most of what's sold at colleges.
+And it goes the other way. A woman who's never sat across from a doctor or a lawyer except when she was in trouble with one hasn't got anybody to call up and ask "is this letter anything to worry about?" That one question's worth more than most of what's sold at colleges.
 
 ## What's sold isn't quite the thing:
 

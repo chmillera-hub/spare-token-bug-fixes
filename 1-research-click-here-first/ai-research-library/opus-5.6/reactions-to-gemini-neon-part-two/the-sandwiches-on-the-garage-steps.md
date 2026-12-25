@@ -12,7 +12,7 @@ I'm imagining this part. Suppose that you'd asked Ray at seventy what he'd done 
 
 The steps wouldn't have been mentioned because he'd have forgotten them by the weekend. There was half a pack of ham in the garage refrigerator and the boy looked awful so he moved a box and sat down. The entire thing took forty minutes on a Thursday.
 
-So he had his own life exactly the wrong way round. To him the large matter was the business and the sandwiches were nothing. One person on earth knew better and he was saving it for a special occasion.
+So he had his own life exactly the wrong way around. To him the large matter was the business and the sandwiches were nothing. One person on earth knew better and he was saving it for a special occasion.
 
 I find that worse than the silence because it's as if somebody had left the correct answers to your entire life in a drawer and mentioned it after the exam.
 
@@ -22,7 +22,7 @@ People get shy about saying these things because they think of them as praise an
 
 What the nephew had wasn't praise because it was news. *On such a day you did this and here's what happened next.* That's more like telling somebody that the tree which he planted by the road has got a swing on it. Ray doesn't have to agree that he's wonderful because he's only being told how something turned out.
 
-That may be a way round the awkwardness. A person doesn't have to say how he feels about Ray at all. "You know that time with the sandwiches? I'd been going to do something stupid that night and I didn't." He could say it while they're both looking at an engine.
+That may be a way around the awkwardness. A person doesn't have to say how he feels about Ray at all. "You know that time with the sandwiches? I'd been going to do something stupid that night and I didn't." He could say it while they're both looking at an engine.
 
 The woman with the night shift could have put a note through the door. Without even knowing his name she could've written "I've driven past your light at ten to seven for nine years. I'd be sorry if you ever turned it off." All those years he'd probably thought that he was wasting electricity.
 

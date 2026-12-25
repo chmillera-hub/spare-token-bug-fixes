@@ -76,7 +76,7 @@ We've got it so backwards that you can lose a house over punctuation.
 
 Some would. If it's the rent then I might too.
 
-But then sell it to her! Say it at the register. *You're fifteen dollars short. We'll cover you and it'll be thirty-five dollars. Do you want to?* It could ask you that. It'd take one line of code. They ask you if you'd like to round up for the puppies.
+But then sell it to her! Say it at the register. *You're fifteen dollars short. We'll cover you and it'll be thirty-five dollars. Do you want to?* It could ask you that. It'd take one line of code. They ask you if you'd like to around up for the puppies.
 
 They don't ask because they know what she'd say.
 

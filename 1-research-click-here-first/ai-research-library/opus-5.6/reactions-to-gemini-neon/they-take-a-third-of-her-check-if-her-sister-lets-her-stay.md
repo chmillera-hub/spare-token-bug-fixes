@@ -12,7 +12,7 @@ In the United States there's a monthly check for people who are old or who've go
 
 You can't both rent a one-bedroom on that and eat. So she's in a room somewhere with a hot plate and a radio. She's sixty-seven and the alarm's been going for six years.
 
-Her sister's a widow now and she's got the back bedroom. "This is silly" she says on the telephone. "You're over there and I'm over here and both of us are eating soup out of a tin."
+Her sister's a widow now and she's got the back bedroom. "This is silly" she says on the phone. "You're over there and I'm over here and both of us are eating soup out of a can."
 
 So she goes. She hears the thing beeping and goes where it tells her to go. She's got to report it because that's the rule and she says that she's living at her sister's now and that her sister won't take any money for it. Then her check's cut by a *third.*
 
@@ -20,7 +20,7 @@ So she goes. She hears the thing beeping and goes where it tells her to go. She'
 
 It's got a name which is the one-third reduction. If you're living in somebody else's household and you're given your shelter and all of your meals then it's counted as *income.* She let you have the back bedroom and that's worth something and so you mustn't need so much.
 
-It's three hundred and thirty-one dollars and that was the medicine and the telephone and the bus.
+It's three hundred and thirty-one dollars and that was the medicine and the phone and the bus.
 
 It doesn't matter if the room's the size of a closet. You can stand there and prove that it's worth forty dollars and they'll still take the three thirty-one because the rule's written so that you can't argue it.
 
@@ -40,7 +40,7 @@ It's only like that for people who are broke. When a woman with a million dollar
 
 I'd find this next part funny if I hadn't thought about the room with the hot plate.
 
-Loneliness is being called an *epidemic.* There are posters. Somebody's been paid to ring old people up and chat for ten minutes and a robot dog's being tried out.
+Loneliness is being called an *epidemic.* There are posters. Somebody's been paid to call old people up and chat for ten minutes and a robot dog's being tried out.
 
 You could imagine it as one building. On the fourth floor a man's buying robot dogs for old ladies. On the third floor another one's sending her a bill for her sister's back bedroom. I'd like to put the two of them into the elevator and have it stick. She doesn't want a dog because she wants her *sister.*
 
@@ -62,7 +62,7 @@ He's also thinking of the sister as a discount. She's what keeps somebody out of
 - If you've got the bedroom and can manage it then you could put something aside for her but ask the lawyer first about how to do it properly.
 - If you're the one who writes such rules then read the whole list on one afternoon and mark every line in which a person's worse off for having company.
 
-I can't tell you that you're able to spare it since you'd know that. I'd only say that the alarm wasn't wrong. I picture the two of them having got it sorted out at last with the paper in a drawer and one pot of soup between them which didn't start in a tin.
+I can't tell you that you're able to spare it since you'd know that. I'd only say that the alarm wasn't wrong. I picture the two of them having got it sorted out at last with the paper in a drawer and one pot of soup between them which didn't start in a can.
 
 ## Where the facts are from:
 

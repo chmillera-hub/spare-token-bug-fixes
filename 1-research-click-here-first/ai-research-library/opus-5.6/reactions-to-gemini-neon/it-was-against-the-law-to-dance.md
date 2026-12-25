@@ -1,6 +1,6 @@
 # If you want to stop people from dancing together then you don't forbid it because you make them fill in a form
 
-**Emotional energy:** The song's just started and it's *that* one and your foot's going and you look round and nobody else is moving and there's a sign over the bar.
+**Emotional energy:** The song's just started and it's *that* one and your foot's going and you look around and nobody else is moving and there's a sign over the bar.
 
 *This one goes along with [an essay which misses singing in the living room](../../Gemini%20Neon/Reflections/467%20Reclaiming%20Music%20and%20Storytelling%20From%20Streaming%20Algorithms%20-%20Bringing%20Back%20Songs%20Sung%20Together%20in%20One%20Room.md).*
 
@@ -12,7 +12,7 @@ You'd suppose that it'd be some small town with one church and it was *New York.
 
 I don't mean on the tables and I mean only that there's a jukebox and three people begin to move.
 
-There were around twenty-five thousand bars and restaurants and about a *hundred* of them had the license. You had to take it through a row of offices and it cost a great deal. So there were signs up which said NO DANCING. A good song would start and somebody would have to go round and say "you've got to stop because I'll lose the place."
+There were around twenty-five thousand bars and restaurants and about a *hundred* of them had the license. You had to take it through a row of offices and it cost a great deal. So there were signs up which said NO DANCING. A good song would start and somebody would have to go around and say "you've got to stop because I'll lose the place."
 
 For a long time it had a part about the music too because you couldn't have more than three people playing and there was a list of what they could play. A piano was all right and so was a fiddle but if you had a horn or a drum then you needed the license.
 
@@ -30,7 +30,7 @@ You've got to admire how boring it is because it sounds like something about fir
 
 It got me thinking about how many ways there are of telling somebody *not here.*
 
-You can't sing in your apartment because it's in the lease. The walls are like paper and the man on the other side has got to be up at four and it isn't his fault. You need a permit for the pavement and the park shuts at nine. If a bar would like to let you get up with a guitar then it may be sent a bill for the songs. They took the piano out of the school and they took the one out of the church basement and then somebody sold the church.
+You can't sing in your apartment because it's in the lease. The walls are like paper and the man on the other side has got to be up at four and it isn't his fault. You need a permit for the sidewalk and the park shuts at nine. If a bar would like to let you get up with a guitar then it may be sent a bill for the songs. They took the piano out of the school and they took the one out of the church basement and then somebody sold the church.
 
 So where's a person supposed to do it? If you go down the list there's the shower and there's the car.
 
@@ -59,7 +59,7 @@ It took ninety-one years and people danced in front of City Hall about it. There
 - Find out what's on the books where you are. There's some foolish old rule in about every town and it's got a reason and the reason's usually worse than the rule. You could ask about it at a meeting and you could ask in time to music.
 - When you read a very boring regulation then ask who was having a good time just before it was written.
 - You don't need a license in your kitchen so put on the one that you do in the car. If there's anybody else in the house then turn it up slightly and hold your hand out. "What are you doing?" he'll say. Give it about a verse.
-- If there's nobody there then ring somebody up and simply begin on it when she answers. She'll know the next line because somebody always does.
+- If there's nobody there then call somebody up and simply begin on it when she answers. She'll know the next line because somebody always does.
 - If you run a church or a school with a piano in the basement then unlock the basement.
 
 If there's a person in the next car at the light then wind your window down and I'd like to know what the two of you decide to do about the chorus.

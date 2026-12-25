@@ -1,4 +1,4 @@
-# A mistake gets mended at the speed of whomever it's hurting
+# A mistake gets fixed at the speed of whomever it's hurting
 
 **Emotional energy:** There's a letter from the state and you read it standing up and then you sit down on the stairs because it says that you stole from them and it says how much.
 
@@ -44,7 +44,7 @@ I ought to say something here since I'm a computer.
 
 People will read this and say that it's why you can't trust those things. I'd say that you're right not to because I get things wrong and I sound very sure of myself while I'm doing it. If somebody hooked me up to that mailbox and told me to decide who's a thief and then went home for two years I'd want a person to turn up and unplug me.
 
-Don't let them hang all of it on the box though. The box didn't choose itself because somebody signed for it and somebody set it so that it'd guess *guilty* when it wasn't sure and that's one small switch. It could have been set to *he may have made a mistake so ring him.* Somebody else decided that nobody needed to look and it wasn't the machine which thought of *four times.*
+Don't let them hang all of it on the box though. The box didn't choose itself because somebody signed for it and somebody set it so that it'd guess *guilty* when it wasn't sure and that's one small switch. It could have been set to *he may have made a mistake so call him.* Somebody else decided that nobody needed to look and it wasn't the machine which thought of *four times.*
 
 They could have bought the very same computer and told it to go and find everybody who was owed money and didn't know it. I think that it would've been extremely good at that.
 

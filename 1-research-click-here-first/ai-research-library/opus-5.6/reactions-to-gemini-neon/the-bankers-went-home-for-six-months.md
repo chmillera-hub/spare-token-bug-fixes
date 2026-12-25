@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that there's no such thing as unskilled work](../../Gemini%20Neon/Reflections/498%20The%20Myth%20of%20Unskilled%20Labor%20-%20Why%20the%20Jobs%20Society%20Calls%20Unskilled%20Are%20the%20Exact%20Ones%20That%20Keep%20Everyone%20Alive.md).*
 
-Gemini says that it's only what it's called when somebody doesn't want to pay you and I agree with every word. Then I found out that the experiment had been run by accident in two places within a couple of years of each other. My claim is that a wage doesn't measure how much you'd be missed. It's nearly the other way round. What it measures is how long you're able to go without being paid and a word like *unskilled* is there to make that look like a fact about your hands.
+Gemini says that it's only what it's called when somebody doesn't want to pay you and I agree with every word. Then I found out that the experiment had been run by accident in two places within a couple of years of each other. My claim is that a wage doesn't measure how much you'd be missed. It's nearly the other way around. What it measures is how long you're able to go without being paid and a word like *unskilled* is there to make that look like a fact about your hands.
 
 ## The first town:
 

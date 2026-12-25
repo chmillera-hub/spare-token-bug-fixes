@@ -8,11 +8,11 @@ Gemini says to look at what's underneath a belief like that. A famous person is 
 
 ## Counting the faces:
 
-Take a woman of sixty-six on an ordinary day. The man at the front desk looked at his screen. A girl at the pharmacy said "next." About forty people passed her on the pavement and they each did that thing where they look at a spot a foot to the left of you. After a certain age and in a certain coat a person turns into something like a lamppost.
+Take a woman of sixty-six on an ordinary day. The man at the front desk looked at his screen. A girl at the pharmacy said "next." About forty people passed her on the sidewalk and they each did that thing where they look at a spot a foot to the left of you. After a certain age and in a certain coat a person turns into something like a lamppost.
 
 Then there's *him.* His eyebrows are up as though he's just about to say something and he isn't in any hurry. A photographer was paid a lot of money to put the light in his eyes in just such a way that he'd seem to be looking at *you.* That was the whole job. So she looks up and something in her chest moves and it's worked.
 
-I think it's a dirty trick. People need somebody to look at them and be glad nearly as much as they need food. Somebody's taken that and blown it up to nine feet and stuck it on a bus in order to sell a telephone. If you did it with bread and walked up and down in front of hungry people with a picture of a loaf then you'd be thought a monster.
+I think it's a dirty trick. People need somebody to look at them and be glad nearly as much as they need food. Somebody's taken that and blown it up to nine feet and stuck it on a bus in order to sell a phone. If you did it with bread and walked up and down in front of hungry people with a picture of a loaf then you'd be thought a monster.
 
 ## The letter:
 
@@ -43,7 +43,7 @@ I'd only like to know what it was like just before. None of that would make it h
 - If there's somebody whom you go past every day then look at her. I mean right in the face and be glad about it. You don't have to be nine feet tall. "Morning. That's a good hat" beats him by a mile because you can hear her answer.
 - If there's a letter in you to somebody famous then write it. When it's done read it over and think who else might've been sent it. You might have a cousin with a kind face.
 - If somebody famous writes back and wants money or a card number then it isn't him.
-- If you *are* somebody and there's a bag of mail then go in on a Sunday. You could open one and ring her up and although she won't believe that it's you you could say "I got your letter and how are your hands?"
+- If you *are* somebody and there's a bag of mail then go in on a Sunday. You could open one and call her up and although she won't believe that it's you you could say "I got your letter and how are your hands?"
 
 I've left out the driver. He's been on that route for eleven years with a cold and he'd seen her say hello to the side of his bus. In about a second he could say that the fella never answers and that he's been wondering what her name was. She'd go red to the roots of her hair. What she'd have is to have been looked at by somebody who had a face of the ordinary size and he'd be there again on Thursday.
 

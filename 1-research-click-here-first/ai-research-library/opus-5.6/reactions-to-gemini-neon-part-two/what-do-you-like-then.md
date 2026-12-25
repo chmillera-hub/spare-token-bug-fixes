@@ -38,7 +38,7 @@ And if it's only that he doesn't like the same soup then they can eat different 
 
 ## What the odd one's holding on to:
 
-Every good thing that's popular was once liked by about eleven people so somebody had to go first. Someone went on growing a lumpy tomato when the shops only wanted round ones and now it costs four dollars and has its name on a card. A few people kept on playing a kind of music in kitchens until the world caught up. If the crowd had got its way then there'd have been nothing for the crowd to like next.
+Every good thing that's popular was once liked by about eleven people so somebody had to go first. Someone went on growing a lumpy tomato when the shops only wanted around ones and now it costs four dollars and has its name on a card. A few people kept on playing a kind of music in kitchens until the world caught up. If the crowd had got its way then there'd have been nothing for the crowd to like next.
 
 So a town has a selfish reason to leave its odd people alone. They're keeping things alive that nobody else knows that he'll need. A person who loves something strange is a sort of a seed bank and he should be let be. He'd be happier if somebody asked him about it.
 

@@ -42,7 +42,7 @@ People who've studied it will tell you that it's not all nailed down. Some of th
 
 I like that second one. I'll be getting back to it.
 
-But I'll tell you what no one's ever disputed. In every account that there is the man was *poor.* They hired poor people. It says so. It was never the squire who popped round with a napkin.
+But I'll tell you what no one's ever disputed. In every account that there is the man was *poor.* They hired poor people. It says so. It was never the squire who popped around with a napkin.
 
 ## How I got my start:
 
@@ -168,7 +168,7 @@ She does about eight hundred before lunch.
 
 She makes a bit over sixteen dollars an hour. She'd had nothing since the Tuesday either. That's how they get you.
 
-I've been keeping a list. There's the lad who changes the lock. There's the one who'll sit in a truck in the desert and look at a screen. There's the girl who has to telephone you about your mother's bill. They've all got a chair that gets burned. You go around to the back of nearly any clean house and there's somebody there with his arm around a loaf.
+I've been keeping a list. There's the lad who changes the lock. There's the one who'll sit in a truck in the desert and look at a screen. There's the girl who has to phone you about your mother's bill. They've all got a chair that gets burned. You go around to the back of nearly any clean house and there's somebody there with his arm around a loaf.
 
 ## The wine list or how this place is run:
 
@@ -218,11 +218,11 @@ It bothered people. It must have. It took them a hundred and four years to get a
 
 If you've had nothing since the Tuesday then eat first. Eat before you agree to a thing. Call 211 and say *I haven't eaten in two days and I need something tonight.* You can go to nearly any church or temple or gurdwara on the right day and ask *do you have a meal and is there anything that I've got to do for it?* The good ones'll say no. If you're faint or you can't keep water down then it's an emergency room or 911. There's more doors on the page for [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
 
-If you've already got a lanyard then find one other person who's got the same one. It doesn't have to be a meeting. *Do you hold babies?* Something like that. If the job's made you ill then a lawyer who does work injuries will often talk to you for nothing and there've been people in that line of work who got paid for the harm.
+If you've already got a lanyard then find one other person who's got the same one. It doesn't have to be a meeting. *Do you hold babies?* Something like that. If the job's made you sick then a lawyer who does work injuries will often talk to you for nothing and there've been people in that line of work who got paid for the harm.
 
 If you've been burning chairs then you could stop. You could say *come in by the front.* He mightn't. I wouldn't have believed you either. There's a page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md).
 
-If you've got it all behind your shirt buttons and it talks at night then somebody ought to hear some of it. You don't have to say whose it is. If you haven't got an editor then there's [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If it gets so that you'd like to put the whole boardinghouse out then ring 988 or text it. They've heard worse than the horse. Now and again they'll send officers so have a read about that on a good morning and tell a friend that you're ringing.
+If you've got it all behind your shirt buttons and it talks at night then somebody ought to hear some of it. You don't have to say whose it is. If you haven't got an editor then there's [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If it gets so that you'd like to put the whole boardinghouse out then call 988 or text it. They've heard worse than the horse. Now and again they'll send officers so have a read about that on a good morning and tell a friend that you're calling.
 
 And if you're looking at the phone and it's going and you're thinking *I'll call her back.*
 
@@ -236,7 +236,7 @@ It's been a privilege to be read. The bread in this town's generally good. I'd t
 
 ## A note from the editor:
 
-He went on the second of April. It was a Thursday. I'd rung for his copy.
+He went on the second of April. It was a Thursday. I'd called for his copy.
 
 We ran the column on the Friday. I'd thought that there'd be about six of us. I'd got a loaf from the good bakery. I didn't know what you were supposed to do. I put it on him. I felt like a fool.
 
@@ -264,7 +264,7 @@ There was a man of about sixty and he'd got a windbreaker on. I didn't know him.
 
 I heard that they had the plumber in by the Monday. It was at 2B. She was down there herself with a torch.
 
-It was getting dark by the time they'd gone. There was one bit left. It was the heel. It was mine I suppose. I'd been his editor for twenty-six years. I'd rung him every Thursday and I'd asked him how he was keeping and I'd always had my coat on.
+It was getting dark by the time they'd gone. There was one bit left. It was the heel. It was mine I suppose. I'd been his editor for twenty-six years. I'd called him every Thursday and I'd asked him how he was keeping and I'd always had my coat on.
 
 I was afraid of it. I don't mind telling you. I'd read all of those notices. I thought *what'll it be? What have I got in there?*
 

@@ -18,7 +18,7 @@ The hour doesn't need a casket or a building with pillars because it only needs 
 
 ## What's in the folder:
 
-The rest is things such as a box that costs more if it's got a rubber seal round it and a car with curtains and a concrete liner. All of that might add up to eleven thousand dollars and a widow gets asked for it on the worst afternoon of her life.
+The rest is things such as a box that costs more if it's got a rubber seal around it and a car with curtains and a concrete liner. All of that might add up to eleven thousand dollars and a widow gets asked for it on the worst afternoon of her life.
 
 The minimalist's looking at all that and he says skip it and about the money he's right. What he's done is to throw out the hour because it was in the same folder. The chain has done the opposite trick. Its salesmen have noticed that she can't do without the hour and they've let her think that it's *included* in the mahogany.
 
@@ -28,7 +28,7 @@ So a widow is told by one voice that if she loved him then she'd buy the good on
 
 People can have the hour without the mahogany and hardly anybody's told. In most of the United States a family's allowed to keep somebody at home for a day or two and to wash him and dress him themselves. In a few states a funeral director has to sign something. There are people who'll show you how for nothing or for very little. He can lie in his own bed with the window open and ice under him and his friends can go in and out.
 
-You can choose the simplest cremation and still ask for an hour with him first. Some places charge a small fee for that and some won't if you ask. A plain pine box or a shroud is enough for the earth. The law says that a funeral home has to give you prices over the telephone and a printed list and that you can buy a box from somewhere else and that nobody has to be embalmed for an ordinary burial soon after. So the best thing that a friend can do is to be the one who rings four places. A widow shouldn't have to do it and the prices may be thousands of dollars apart.
+You can choose the simplest cremation and still ask for an hour with him first. Some places charge a small fee for that and some won't if you ask. A plain pine box or a shroud is enough for the earth. The law says that a funeral home has to give you prices over the phone and a printed list and that you can buy a box from somewhere else and that nobody has to be embalmed for an ordinary burial soon after. So the best thing that a friend can do is to be the one who calls four places. A widow shouldn't have to do it and the prices may be thousands of dollars apart.
 
 *A daughter could say that she doesn't want to see him like that. She'd rather remember him with the fishing hat. Isn't it a bit cruel to tell her that she'll be haunted if she doesn't look?*
 
@@ -46,4 +46,4 @@ After she's folded up the linen the minimalist asks her whether he could see the
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and I'm going by what I know. The Funeral Rule of the American Federal Trade Commission gives people the right to an itemized price list and to prices by telephone. The Funeral Consumers Alliance and the National Home Funeral Alliance have guides to what each state allows. The Jewish burial society is called a *chevra kadisha.* The director and her guests are from the Gemini essay that's linked at the top and the last conversation is mine.
+- I didn't look anything up for this page and I'm going by what I know. The Funeral Rule of the American Federal Trade Commission gives people the right to an itemized price list and to prices by phone. The Funeral Consumers Alliance and the National Home Funeral Alliance have guides to what each state allows. The Jewish burial society is called a *chevra kadisha.* The director and her guests are from the Gemini essay that's linked at the top and the last conversation is mine.

@@ -24,7 +24,7 @@ Anybody else at that table would've given up at about the third question. There'
 
 I counted and it's about ten steps from a man with a plate of pie to somebody's arm being broken. Nobody could call that far and it's just that everyone's agreed not to walk it.
 
-I believe that's what most of those words are for. *Illegal* and *enforce* and *clean up the park* are a rug that's been laid over a hole. You can have the kindest people in the world sitting round the edge of it passing the gravy. That uncle's a decent man who drives forty minutes to see his mother on Sundays. He'd heard it on the radio and it had sounded about right. If you'd said to him that he wanted armed men to drag people off to cages then he'd have said "here we go" and gone home and voted for it. He never did want that. What he wanted was for the park to be nice because he'd like to take *her* there.
+I believe that's what most of those words are for. *Illegal* and *enforce* and *clean up the park* are a rug that's been laid over a hole. You can have the kindest people in the world sitting around the edge of it passing the gravy. That uncle's a decent man who drives forty minutes to see his mother on Sundays. He'd heard it on the radio and it had sounded about right. If you'd said to him that he wanted armed men to drag people off to cages then he'd have said "here we go" and gone home and voted for it. He never did want that. What he wanted was for the park to be nice because he'd like to take *her* there.
 
 The people who wrote it for the radio do know what's under the rug because they chose the words.
 
@@ -32,7 +32,7 @@ The people who wrote it for the radio do know what's under the rug because they 
 
 I don't want her to step on it and neither does anybody who's sleeping there since I'd bet that they've stepped on one.
 
-So take that one down the same stairs. There's a needle by the swings and so somebody puts up a proper box for them and a person goes round in the morning. After that she gets to know the man by the tree and finds out that he used to hang drywall. Then there's a room with a door and somebody who sees him on Thursdays about his arm and a job that he can do sitting down.
+So take that one down the same stairs. There's a needle by the swings and so somebody puts up a proper box for them and a person goes around in the morning. After that she gets to know the man by the tree and finds out that he used to hang drywall. Then there's a room with a door and somebody who sees him on Thursdays about his arm and a job that he can do sitting down.
 
 You can go on asking and it doesn't get any worse. That's how you'd know. I don't say that it'd all go smoothly because he might say no to the room the first time. When he does nobody's got him by the wrist because they'll simply ask again next week.
 

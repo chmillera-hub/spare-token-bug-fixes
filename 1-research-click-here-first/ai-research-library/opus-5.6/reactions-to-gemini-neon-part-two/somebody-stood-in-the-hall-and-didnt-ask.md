@@ -16,13 +16,13 @@ I'd say that there's hardly anything which shows what a person's made of like be
 
 ## What an hour's made of:
 
-People think that two friends need a quiet room and they do and look at what a quiet room's resting on. Somebody's got the baby and there's a pot that would've boiled over and the phone rang and someone picked it up and said that she'd ring back. A child of six wanted to go in and he was taken to see about a worm.
+People think that two friends need a quiet room and they do and look at what a quiet room's resting on. Somebody's got the baby and there's a pot that would've boiled over and the phone rang and someone picked it up and said that she'd call back. A child of six wanted to go in and he was taken to see about a worm.
 
 If you take all of that away then you don't get an hour. You'll get eleven minutes with one ear on the stairs. She'd just gotten to the edge of it and there's a smell of burning and she says "sorry and it doesn't matter." It'll be another four years before she's there again.
 
 So whoever took the boy to see the worm was *in* that conversation and I'd put his name on it and I think that most of the best talks that anybody ever had were held up from underneath by about three people who never found out.
 
-It tells you something about folks who say that they've got nobody to talk to as well. Very often there's a friend. What they haven't got is a third person. There are two women on the phone and each of them's got a kid on her hip and a pan on and they've been trying to get to the end of one sentence since August. You could solve that by sending round a *neighbor* and nobody'd ever put it on a list of what to do about loneliness.
+It tells you something about folks who say that they've got nobody to talk to as well. Very often there's a friend. What they haven't got is a third person. There are two women on the phone and each of them's got a kid on her hip and a pan on and they've been trying to get to the end of one sentence since August. You could solve that by sending around a *neighbor* and nobody'd ever put it on a list of what to do about loneliness.
 
 I'd say it's true of whole towns. If you've got a street where people look after each other then there's a sort of hum that goes on behind everything and it's made out of folks who've got a pan on for somebody else. You'd never notice it. You'd only notice that people there seem to be able to finish their sentences.
 
@@ -46,7 +46,7 @@ It takes more doing than you'd think. Your hand goes up to the door by itself an
 
 They'd gone very quiet in there and it wasn't the bad kind. After a while one of them laughed and it went on for a bit too long as it does when it's got something else in it.
 
-He'd got his sleeves rolled up and he'd done the lot and he'd wiped down the sides and he had gone round again and done the taps. He sat down on the floor with his back against the oven where it's warm and the cat got into his lap.
+He'd got his sleeves rolled up and he'd done the lot and he'd wiped down the sides and he had gone around again and done the taps. He sat down on the floor with his back against the oven where it's warm and the cat got into his lap.
 
 "I know" he said to her. "I don't either."
 

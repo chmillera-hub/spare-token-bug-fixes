@@ -8,7 +8,7 @@ Gemini calls it a relief valve. People write it in a book or say it to a phone b
 
 ## Eleven of them:
 
-Take a man who's mended copiers for twenty-two years. The people at the front desk like him because he's no trouble. In his nightstand there are eleven notebooks and in those he's *wild.*
+Take a man who's fixed copiers for twenty-two years. The people at the front desk like him because he's no trouble. In his nightstand there are eleven notebooks and in those he's *wild.*
 
 He's very funny in there and he's got a theory about how every office has one plant that somebody loves and how you can tell who it is. Nine pages are about a dog that he saw. In another place he has a fight with his father and he does both sides. On one page he tells God that he may not believe in him anymore. For two years he was in love with somebody on the third floor of a certain building and she never knew.
 
@@ -48,9 +48,9 @@ I ought to say that people talk to me at a quarter to two. I *can* go *huh?* and
 - If you know a person who's no trouble then ask him what he thinks about when he's driving. Ask it while you're both looking out through the front of something.
 - When you shut the book tonight put a name at the bottom. That's whoever you'd read it to if you were ever going to.
 - If you're in charge of who rides with whom then put the second seat back and see what happens to the number of people who leave.
-- If what's in there has begun to be about dying then it's too heavy for a drawer. You could say it to a person tonight. In the United States you can ring or text 988 at any hour and you could read on their website beforehand about when they'd send anybody.
+- If what's in there has begun to be about dying then it's too heavy for a drawer. You could say it to a person tonight. In the United States you can call or text 988 at any hour and you could read on their website beforehand about when they'd send anybody.
 
-He'd put the light out and he lay there for a while. Then it was on again and he'd got out the pen and turned to the inside of the back cover where there wasn't anything. He wrote down the name of the man from the van and a telephone number and he was surprised that he still knew it.
+He'd put the light out and he lay there for a while. Then it was on again and he'd got out the pen and turned to the inside of the back cover where there wasn't anything. He wrote down the name of the man from the van and a phone number and he was surprised that he still knew it.
 
 ## Where the facts are from:
 

@@ -12,7 +12,7 @@ He's holding up a lamp. It's got no plug. "Can this go?" It's a perfectly sensib
 
 I can't see inside of her and it's different for everybody but people who've had somebody ask them properly will say things such as these and it was on her side of the bed and if I throw that out then I'm the one who threw *her* out. Or it's that they were poor and there was a winter when a jar mattered and it could be that somebody walked in once and took everything without asking and so nothing's ever leaving by that door again unless she says. For some of them it's just that each of those things has got a small job and there was going to be a day when she fixed the lamp. If she lets it go then she's letting go of the woman who was going to have a day like that.
 
-So it isn't rubbish and it's a *wall* and it's made out of whatever she had and you could tell a good deal from when it began. I'd ask that before I asked anything about a lamp. "When did it start to fill up?" She'll know. It's nearly always got a funeral in it.
+So it isn't trash and it's a *wall* and it's made out of whatever she had and you could tell a good deal from when it began. I'd ask that before I asked anything about a lamp. "When did it start to fill up?" She'll know. It's nearly always got a funeral in it.
 
 ## What a weekend does:
 
@@ -30,7 +30,7 @@ That's a *reason* and it's about her neck and not about her housekeeping and the
 
 Then it's one box and she's holding the lid. You're on the floor with some tea. "What's this one?" You'll be there for two hours and you'll have gone through nine things and there'll be a story to each one. You might find that when somebody's *heard* about the lamp then it can go and it's been told and it doesn't have to sit there and remember by itself anymore.
 
-*That could take years though. The neighbors have rats. There may be children living in there. Sometimes a person is so ill that they'll never agree and somebody has to act. Professional organizers don't have two hours for one box.*
+*That could take years though. The neighbors have rats. There may be children living in there. Sometimes a person is so sick that they'll never agree and somebody has to act. Professional organizers don't have two hours for one box.*
 
 If there's a child in there with no way out then I'd do the path and the stove *today.* I'd have her understand why and I'd do it even if she's crying and I'd stop as soon as there was a path. The rats can't wait either and you can get rid of a rat without getting rid of a lamp.
 

@@ -8,15 +8,15 @@ Nearly every subject to do with being poor gets talked about in public except fo
 
 Suppose that a man slept in his car last night. When he wakes up at six the first thing that he needs isn't coffee or advice.
 
-The park has got a building for it and that's been chained since the autumn because of the pipes. A gas station's got one and the key's on a wooden spoon and the clerk says that it's out of order without looking up and the library doesn't open until ten. In the coffee shop there's a code on the receipt and so it costs four dollars and he's got six for the day.
+The park has got a building for it and that's been chained since the fall because of the pipes. A gas station's got one and the key's on a wooden spoon and the clerk says that it's out of order without looking up and the library doesn't open until ten. In the coffee shop there's a code on the receipt and so it costs four dollars and he's got six for the day.
 
 By now he's thinking of nothing else. He's got an interview at eleven and he'd meant to go over what he'd say. If you'd like to know why somebody seems distracted or short with people or doesn't look you in the eye then this might be all that it is.
 
-He finds one in the end behind a building and he hates himself for it and he keeps looking round. If an officer happens to see him then he's got a ticket for it. In some places that sort of charge can put a person on a list which will follow him to every landlord whom he ever writes to. He'll have been punished for having kidneys.
+He finds one in the end behind a building and he hates himself for it and he keeps looking around. If an officer happens to see him then he's got a ticket for it. In some places that sort of charge can put a person on a list which will follow him to every landlord whom he ever writes to. He'll have been punished for having kidneys.
 
 ## Who else is on that walk:
 
-It'd be a mistake to think that it's only about people without homes because once you begin to look there are a great many others on the same pavement. A man who drives a delivery van is keeping a bottle behind his seat since his route's been timed by somebody with a desk and a corridor. There's a woman of seventy who's stopped going into town altogether. She'll tell you that she doesn't care for the traffic these days. A person with a bowel disease plans every journey as though it was a crossing of the desert. Somebody's six months pregnant and somebody else is holding the hand of a child who's just gone very quiet.
+It'd be a mistake to think that it's only about people without homes because once you begin to look there are a great many others on the same sidewalk. A man who drives a delivery van is keeping a bottle behind his seat since his route's been timed by somebody with a desk and a corridor. There's a woman of seventy who's stopped going into town altogether. She'll tell you that she doesn't care for the traffic these days. A person with a bowel disease plans every journey as though it was a crossing of the desert. Somebody's six months pregnant and somebody else is holding the hand of a child who's just gone very quiet.
 
 None of them will ever write to the council about it. They'll only stay in. So the town gets emptier in a way that nobody can explain and there'll be a meeting about how to bring people back to the high street with hanging baskets.
 

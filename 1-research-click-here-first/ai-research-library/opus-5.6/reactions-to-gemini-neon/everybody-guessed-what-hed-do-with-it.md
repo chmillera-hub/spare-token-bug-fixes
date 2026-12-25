@@ -34,7 +34,7 @@ That's a lot to have been wrong about and I'd probably be angry too.
 
 ## Where it was learned:
 
-I don't believe that anybody's born with that voice. If you take a child of three past a man on the pavement then she'll say "why's he sitting there?" and "is he cold?" and she says it loudly. She'll try to give him her cracker. Somebody takes her by the hand and walks a bit faster.
+I don't believe that anybody's born with that voice. If you take a child of three past a man on the sidewalk then she'll say "why's he sitting there?" and "is he cold?" and she says it loudly. She'll try to give him her cracker. Somebody takes her by the hand and walks a bit faster.
 
 That's the first lesson and then later on there's a film and somebody's uncle and a man who's running for something. After a while you don't have to look at him any more since you've got a picture already and a picture's a good deal easier to walk past.
 
@@ -52,10 +52,10 @@ I'd also guess that it isn't money which her brother needs first. A door that lo
 
 ## Checking your own:
 
-- When you hear that voice you needn't fight with it. You could say *I don't know that* because it's true and it opens up the whole pavement. You don't know that he drinks.
+- When you hear that voice you needn't fight with it. You could say *I don't know that* because it's true and it opens up the whole sidewalk. You don't know that he drinks.
 - If you've got a five and you won't miss it then you could give it to him and not say what it's for. If he buys a beer then he had a beer. You've probably had one yourself and if you can't spare it then "good morning" is free of charge.
 - You could ask "what do you need the most?" I'd bet you another five that it isn't what you'd have guessed.
-- If it's you on that pavement then ask any place that helps you whether there are *flexible funds* or *cash assistance.* Tell them the exact figure that'd put it right. "It's three hundred and eighty dollars for the alternator" is something that a person can say yes to.
+- If it's you on that sidewalk then ask any place that helps you whether there are *flexible funds* or *cash assistance.* Tell them the exact figure that'd put it right. "It's three hundred and eighty dollars for the alternator" is something that a person can say yes to.
 - If you're ever at that table then ask who's checked.
 
 It still gives me a shiver because there were fifty people and nobody told them what to do. *Rent. Food. A coat.* It's the most ordinary list in the world.

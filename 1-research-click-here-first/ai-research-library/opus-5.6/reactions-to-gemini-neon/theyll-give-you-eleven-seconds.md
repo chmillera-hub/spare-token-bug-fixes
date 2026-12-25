@@ -8,11 +8,11 @@ Some people went and listened to recordings of a hundred and twelve visits to th
 
 ## The first thing isn't the thing:
 
-You'll know this from yourself and you ring up a friend about something that's gone wrong with the car and you talk about the car for a good while. You're about to hang up and you've got your hand on the thing and you say "oh and Dad fell." That's what you called about. You might not even have known it. The car was a way of finding out whether she had time.
+You'll know this from yourself and you call up a friend about something that's gone wrong with the car and you talk about the car for a good while. You're about to hang up and you've got your hand on the thing and you say "oh and Dad fell." That's what you called about. You might not even have known it. The car was a way of finding out whether she had time.
 
 Doctors have got a name for it. They'll tell you about the patient who's got one hand on the doorknob and says "I suppose it's nothing but there's been some blood." Everybody does this. You send in something small first and see what happens to it and if it's looked after then the next one goes in and it's a bit bigger. The real one's at the very back and it's the shyest and it's watching to see how the others got treated.
 
-So if you say to a person "what's going on?" and you answer the first thing that she says then you've mended the car.
+So if you say to a person "what's going on?" and you answer the first thing that she says then you've fixed the car.
 
 ## Nobody finds out what they missed:
 

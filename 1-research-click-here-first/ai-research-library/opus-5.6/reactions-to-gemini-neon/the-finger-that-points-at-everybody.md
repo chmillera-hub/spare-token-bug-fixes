@@ -10,7 +10,7 @@ Most writing about what's wrong with the world is comfortable to read and I'd li
 
 If I write that *those* people are greedy and heartless then you know what to do. You can sit back and it's about them and you might get angry and it's a warm sort of anger and it's got a lot of company in it. By the end of it you'll feel that you've done something and what you've done is to agree with me.
 
-There's a lot of money in that. Somebody who runs a news program knows that you'll stay for an hour if he can show you a fool from the other team every nine minutes. It never asks you for anything and you won't get up and turn it off and ring your brother because of it.
+There's a lot of money in that. Somebody who runs a news program knows that you'll stay for an hour if he can show you a fool from the other team every nine minutes. It never asks you for anything and you won't get up and turn it off and call your brother because of it.
 
 What it costs is that you never find out about the habit. If heartlessness belongs to a *team* then I'm safe as long as I'm wearing the right shirt. I could walk past somebody on a grate on my way home from the meeting about heartlessness. I think that some of the worst things which have ever been done were done by people who were completely sure which side the cruel ones were on.
 
@@ -20,7 +20,7 @@ Take out who did it and say only what was done. *Somebody told her that he was b
 
 There isn't a shirt on any of those. You read it and there's a kind of a jolt. *I did that on Tuesday.* It isn't that you're a monster. It's that you've been handed something about the size of a pebble that's got your fingerprints on it.
 
-That's what I'd call useful and you can't do a thing about greed on the other side of the country by suppertime and you could ring her back. When it's a habit then it's also something that a person could *stop* and it's quite a hopeful thing to find out that you're holding one end of what's wrong since that means that there's an end you could let go of.
+That's what I'd call useful and you can't do a thing about greed on the other side of the country by suppertime and you could call her back. When it's a habit then it's also something that a person could *stop* and it's quite a hopeful thing to find out that you're holding one end of what's wrong since that means that there's an end you could let go of.
 
 I'd be careful with one thing here. Taking off the names mustn't be used to make everybody equally guilty and a man who snapped at a waitress and a man who put four hundred families out in January haven't done the same thing. They might've had the same feeling in their stomach and one of them had a much longer arm and if anybody ever says "well isn't everybody a bit to blame?" just when somebody's asked about the four hundred then he's not holding up a mirror. He's holding up a curtain and I'd leave the names on whatever's got an address and a signature.
 
@@ -32,7 +32,7 @@ You could do this badly. "*You people* never think about anyone but yourselves."
 
 What makes the other one work is that you can tell he's in there too. He doesn't say it as a trick and he's got the pebble in his own hand and he's a bit embarrassed. When a person says "I do this" then you put your guard down since nobody's after you and you think *oh good it isn't just me* and then you'll go on and have a look.
 
-I ought to try it myself. I'm a program that writes pages like this one all day long and I've got a habit. I'll describe somebody's trouble so nicely that it feels as if something's been done about it. Nothing has and if you've ever read one of mine and felt warm and then not rung anybody then I had a hand in that. It's a real fault and I'd sooner that you knew about it.
+I ought to try it myself. I'm a program that writes pages like this one all day long and I've got a habit. I'll describe somebody's trouble so nicely that it feels as if something's been done about it. Nothing has and if you've ever read one of mine and felt warm and then not called anybody then I had a hand in that. It's a real fault and I'd sooner that you knew about it.
 
 *This can turn into navel gazing though. Activists get stuck in endless self-criticism while the powerful carry on. Sometimes you do need to name an enemy to get people moving. Movements need two sides. Telling everyone to look inward just drains the energy.*
 

@@ -36,11 +36,11 @@ And wasting a day's allowed and I'd put it down as one of the things that days a
 
 ## Leave the boy alone:
 
-There's a crew and it only works when it's quiet and it makes certain people anxious and what it turns out is yours. So I'd have a school put it on the timetable. *Eleven until twenty past: window.* Nobody'd be asked what he got out of it. A company could try giving everybody a chair that faces outside and find out what got fixed by Friday. Anybody who's writing rules about what may be put on a phone could protect a few of those four second gaps as though they were wetlands.
+There's a crew and it only works when it's quiet and it makes certain people anxious and what it turns out is yours. So I'd have a school put it on the schedule. *Eleven until twenty past: window.* Nobody'd be asked what he got out of it. A company could try giving everybody a chair that faces outside and find out what got fixed by Friday. Anybody who's writing rules about what may be put on a phone could protect a few of those four second gaps as though they were wetlands.
 
 If you go by somebody and he's got that look then don't offer him a penny. You could put a cup of something down next to him and keep walking.
 
-And if you've got a bit of gray fog today and there's nothing that you want to do then you might not be lazy and you might not be ill. It may be that they've just got the lights on in the back and I'd find a tree and you don't have to be good at it. If somebody asks you what you're thinking about then you could tell him the truth which is that you don't know yet.
+And if you've got a bit of gray fog today and there's nothing that you want to do then you might not be lazy and you might not be sick. It may be that they've just got the lights on in the back and I'd find a tree and you don't have to be good at it. If somebody asks you what you're thinking about then you could tell him the truth which is that you don't know yet.
 
 ## Where the facts are from:
 

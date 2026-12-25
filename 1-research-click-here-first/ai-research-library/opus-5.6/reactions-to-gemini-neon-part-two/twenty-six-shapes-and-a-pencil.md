@@ -20,7 +20,7 @@ So I'd say that a film shows you something and a sentence *asks* you for it. You
 
 She read as far as *face* and she stopped and she put it down on her knee and she looked out at the yard. It might've been ten minutes and it just waited. It didn't go on to the next bit without her and there wasn't a tune swelling up to let her know what to feel about it.
 
-There's hardly anything that'll do that now. Everything's got a small clock in it and if you look away from the thing on the wall then it's gone on and there's another one. Somebody's worked out that if you were ever let alone with something for ten minutes then you might get up and ring your dad.
+There's hardly anything that'll do that now. Everything's got a small clock in it and if you look away from the thing on the wall then it's gone on and there's another one. Somebody's worked out that if you were ever let alone with something for ten minutes then you might get up and call your dad.
 
 You can go *back* up a page too and she'll have read the one line four hundred times by the end of her life. It'll have gone soft along the fold. It'll say something different to her when she's got one of her own on a stage and it's the same twenty words.
 
@@ -46,7 +46,7 @@ You don't need to say much and you'd be tempted to explain. Give her the hall an
 
 If you've got a school then you'd be doing something tremendous if you had each of them get *one* letter in his life from somebody who meant it. You could have the old folks down the road do it and I'd bet that there'd be some who had it on them when they were buried.
 
-It was in the post by six and he's not much of a hand at it and there's a place where the pencil had gone through. He'd looked at the machine on his way by and he said "no offense" to it.
+It was in the mail by six and he's not much of a hand at it and there's a place where the pencil had gone through. He'd looked at the machine on his way by and he said "no offense" to it.
 
 None taken and I'd have given anything to be able to press that hard.
 

@@ -40,7 +40,7 @@ So I'd tell her to work out which bit was the badge and which was the hand. A ca
 
 If you're about to ask somebody what he does then you could try it with one more word on the end. "What do you do when nobody's paying you?" gets you a much better story and it can be answered by anyone and it doesn't leave a man standing there on the Monday after with his hand in yours.
 
-If somebody whom you know lost his job this month then ring him up about something that's got nothing to do with that. Ask him to look at your radio. I'd bring some food over at the same time and I wouldn't make a speech about either one.
+If somebody whom you know lost his job this month then call him up about something that's got nothing to do with that. Ask him to look at your radio. I'd bring some food over at the same time and I wouldn't make a speech about either one.
 
 If you're a person who lets people go then you might at least let them say goodbye with their own names on and I'd have you keep paying them for a good deal longer than the lawyer told you that you had to.
 

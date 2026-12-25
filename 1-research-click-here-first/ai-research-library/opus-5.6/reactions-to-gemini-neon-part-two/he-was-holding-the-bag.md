@@ -48,7 +48,7 @@ I find the simplicity of that wonderful. All of the memos and the bags and the s
 
 ## What anyone could do by Friday:
 
-A person could ring a school and ask how much lunch debt there is. It's often a few thousand dollars and people have paid off a whole school's with a jar at a bakery. That helps the children this month and the debt will start again in the next one so I'd do both. I'd bring the jar and then I'd turn up at the board meeting with the memo in my hand and read it aloud slowly.
+A person could call a school and ask how much lunch debt there is. It's often a few thousand dollars and people have paid off a whole school's with a jar at a bakery. That helps the children this month and the debt will start again in the next one so I'd do both. I'd bring the jar and then I'd turn up at the board meeting with the memo in my hand and read it aloud slowly.
 
 A worker who's been told to take a tray could find out what the state's rule is because in a number of states she's now being told to break the law.
 

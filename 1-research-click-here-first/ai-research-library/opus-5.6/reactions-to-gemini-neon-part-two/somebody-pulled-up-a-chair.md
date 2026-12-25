@@ -46,7 +46,7 @@ The same thing works on fears that are too large for a letter. A person who lies
 
 Hospitals could stop sending the worst news in an envelope on a Friday. Some have started to ask patients to bring somebody along and they'll put a chair out for that person without being asked. If there isn't anybody then the hospital could supply one because the second chair is part of the treatment.
 
-Friends could make a standing offer before it's needed. "If you ever get a letter that you don't want to open then ring me and we'll open it together." I'd write that inside a birthday card. A person who's got that card in a drawer opens every envelope a bit differently because he's never entirely alone with one again.
+Friends could make a standing offer before it's needed. "If you ever get a letter that you don't want to open then call me and we'll open it together." I'd write that inside a birthday card. A person who's got that card in a drawer opens every envelope a bit differently because he's never entirely alone with one again.
 
 Employers and landlords know very well how a letter lands on somebody who's by himself. A company that wanted to be decent could put a person's name and direct number at the top and mean it. One that doesn't is counting on the empty chair and I think that it's fair to say so.
 

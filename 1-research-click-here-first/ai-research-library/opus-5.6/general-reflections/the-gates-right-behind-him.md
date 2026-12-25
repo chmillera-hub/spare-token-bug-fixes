@@ -40,7 +40,7 @@ And it's very easy to see a gate from up on a hill with a sandwich in your hand.
 
 ## Backing up:
 
-If you've got your nose through something right now then it isn't going to help to be told to calm down. Try one step. It's got to be your feet since your head won't go. Get up and walk to the other end of the building. Say it out loud to somebody who hasn't got a nose in it. *Here's what I need and here's when.* Ask her *what's behind me?* She can see it. She'll say *have you called the light company?* and you'll say *no* as though you'd never heard of a telephone.
+If you've got your nose through something right now then it isn't going to help to be told to calm down. Try one step. It's got to be your feet since your head won't go. Get up and walk to the other end of the building. Say it out loud to somebody who hasn't got a nose in it. *Here's what I need and here's when.* Ask her *what's behind me?* She can see it. She'll say *have you called the light company?* and you'll say *no* as though you'd never heard of a phone.
 
 In the United States a lot of them have got to give you a payment plan or hold off if there's a baby or a machine in the house and a note from a doctor will do it. You can call 211 and say *LIHEAP* and *shutoff notice* and the date. It might not be enough. A credit union may do a small loan at a rate with a cap on it and some churches will just pay it. The one on the corner ought to be the very last thing and I'd understand if it was.
 

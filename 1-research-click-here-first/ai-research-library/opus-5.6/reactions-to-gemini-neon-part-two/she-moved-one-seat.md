@@ -34,7 +34,7 @@ People with a stutter or with a voice that shakes are often told to practice unt
 
 *A person who's been hurt may say that silence is what she remembers most. Whole crimes have happened while decent people kept quiet. If everybody can call himself strategic then nobody will ever stand up.*
 
-I'd never want that woman to be told that the silence around her was wisdom. Most silence isn't what the archivist is describing. The way to tell the difference is to ask what the quiet person did *next.* If she sat down beside the one who was hurt or wrote it all down with the time on it or rang somebody that evening then her silence was only the outside of something. If she got off at her stop and thought no more about it then it was simply silence.
+I'd never want that woman to be told that the silence around her was wisdom. Most silence isn't what the archivist is describing. The way to tell the difference is to ask what the quiet person did *next.* If she sat down beside the one who was hurt or wrote it all down with the time on it or called somebody that evening then her silence was only the outside of something. If she got off at her stop and thought no more about it then it was simply silence.
 
 The archivist is strict about this with herself. Her word has two halves and in the second half she says that sometimes it isn't strategy at all and she's just frozen. I trust her because a person who's looking for an excuse never mentions the second half.
 
@@ -46,7 +46,7 @@ Families could use the same idea because every family has one of her. She's the 
 
 If speaking is easy for someone then he could treat it as a tool that he happens to have. A tool can be lent. "Is there something that you'd like said?" gives a person who can't say it a way of getting it into the room. He should say whose it is if she wants that and keep quiet about it if she doesn't.
 
-People who run meetings could stop treating whoever talks most as whoever cares most. A question that's sent round on paper a day ahead will bring out things that never surface in a room full of voices. Some of the best sentences that a group ever gets are written at a kitchen table at eleven at night by a member who said nothing all evening.
+People who run meetings could stop treating whoever talks most as whoever cares most. A question that's sent around on paper a day ahead will bring out things that never surface in a room full of voices. Some of the best sentences that a group ever gets are written at a kitchen table at eleven at night by a member who said nothing all evening.
 
 Activists could check their own speeches as well. If a talk sorts everybody into heroes and sheep then the archivist will go home believing that she's a sheep and she may not send the next report. A campaign can't afford that.
 

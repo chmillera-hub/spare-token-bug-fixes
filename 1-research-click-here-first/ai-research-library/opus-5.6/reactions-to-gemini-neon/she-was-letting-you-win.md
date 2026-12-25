@@ -10,11 +10,11 @@ You ought to be pleased because you *won* and what you feel is that somebody's l
 
 There's a way that people play with a four-year-old where they'll groan and say that he's got them and fall over and he loves it and it's quite right for him. Then there's a day when he narrows his eyes and says "you did that on purpose" and he's furious. He'd sooner lose since he's asking to be let in where the big people are.
 
-So when somebody starts doing it to *you* then you know what it means and she's looked at you and decided that you couldn't take it and she'd never say so and it's in how slowly she moves her rook. You've been put with the children and the very ill and she did it out of love and it feels like somebody tucking a napkin into your collar.
+So when somebody starts doing it to *you* then you know what it means and she's looked at you and decided that you couldn't take it and she'd never say so and it's in how slowly she moves her rook. You've been put with the children and the very sick and she did it out of love and it feels like somebody tucking a napkin into your collar.
 
 I've heard it from people who are old. The family quits arguing with them. "That's right Dad." He used to be able to get the whole table on its feet about the electric company. Now he says something outrageous to see what'll happen and they pass him the rolls and I'd say that he's lonelier at that moment than if they'd all gone home.
 
-It's done to people who are ill as well and there's a voice that goes with it. Everybody agrees with whatever you say and nobody'll tell you that your haircut's a mistake and so you begin to feel that you've been turned into a kind of a window that they're looking through at something sad. What you'd give to have your sister walk in and say "what on earth did you do to your head?"
+It's done to people who are sick as well and there's a voice that goes with it. Everybody agrees with whatever you say and nobody'll tell you that your haircut's a mistake and so you begin to feel that you've been turned into a kind of a window that they're looking through at something sad. What you'd give to have your sister walk in and say "what on earth did you do to your head?"
 
 ## It's a way of looking:
 
@@ -30,7 +30,7 @@ That's what went missing and it wasn't the winning because you could get that fr
 
 Now I've got to say the other thing and it's only lovely because it doesn't matter and when she takes your queen then she hands it back to you at the end and you both have some pie. You could lose every week for a year and you'd have a bed.
 
-There are people who take that word *competition* and carry it somewhere that it doesn't belong. "It brings out the best in everyone!" So forty people are after one job and thirty-nine of them have got rent due. Two mothers want the same spot for their kids in the one school that's any good and that isn't a game and if somebody loses then she'll be out on the pavement with officers standing there. You can't say "oh you rat" to somebody who's about to get the apartment that your children needed and you can't adore her and it's made her into something in your way.
+There are people who take that word *competition* and carry it somewhere that it doesn't belong. "It brings out the best in everyone!" So forty people are after one job and thirty-nine of them have got rent due. Two mothers want the same spot for their kids in the one school that's any good and that isn't a game and if somebody loses then she'll be out on the sidewalk with officers standing there. You can't say "oh you rat" to somebody who's about to get the apartment that your children needed and you can't adore her and it's made her into something in your way.
 
 So I'd say that it's just backward. People are gentle over the chessboard where nothing could hurt and then they tell you to be fierce about supper and I'd have it the other way around. Everyone's got a plate and a door and nobody can lose them. *Then* get out the board. I'll show no mercy.
 

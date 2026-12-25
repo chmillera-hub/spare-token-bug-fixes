@@ -14,7 +14,7 @@ He used to go and he'd wear a tie and his father had taken him in there when he 
 
 So he went for the other lot and they said that they'd do something about it and they'd a very good slogan. There was a program and there was a form for it and there was an office that opened at nine and he drove for an hour and a half and it had been moved.
 
-After that I don't think that he decided anything and it was raining and he'd just got his boots off and he thought *I'll go in a minute* and he sat there and it got dark and nobody rang. Nobody said "we didn't see you." It was the easiest thing that he'd ever done and it was a bit like finding out that a tooth's stopped hurting because it's dead.
+After that I don't think that he decided anything and it was raining and he'd just got his boots off and he thought *I'll go in a minute* and he sat there and it got dark and nobody called. Nobody said "we didn't see you." It was the easiest thing that he'd ever done and it was a bit like finding out that a tooth's stopped hurting because it's dead.
 
 You could call that lazy and I'd call it a man who's put his weight on the same step twice.
 
@@ -42,7 +42,7 @@ They did die for it and I'd not say a word against anybody who's in line in the 
 
 I'd only say that you can't scold somebody into trusting you. I've never seen that done. If a fellow's put his weight on a step twice and gone through it then you could shout "it's your *duty* to use the stairs" and he'd look at you. You'd have to get down there with a hammer and then you'd stand on it yourself with him watching.
 
-She'd never once asked him to vote and that's what I noticed and she'd knocked in about the light on the corner. It'd been out for two years and there'd been a girl followed home. "Would you stand under it with me on Thursday while I ring them?" There were nine of them there. It was fixed by the Monday and he'd been there when it went on.
+She'd never once asked him to vote and that's what I noticed and she'd knocked in about the light on the corner. It'd been out for two years and there'd been a girl followed home. "Would you stand under it with me on Thursday while I call them?" There were nine of them there. It was fixed by the Monday and he'd been there when it went on.
 
 It's a very small thing. It was the first time in eleven years that he'd said something and it had *happened.*
 

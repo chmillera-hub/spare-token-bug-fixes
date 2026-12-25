@@ -36,7 +36,7 @@ So a person could try it. Say one thing that's true and that you'd ordinarily ke
 
 Yes and I wouldn't hang anybody for one sigh. He could say "I want to hear that and I can't do it tonight. Will you tell me tomorrow?" If tomorrow he says "you'd started to tell me something" then she's as safe as anyone's ever been. What counts is whether anybody ever asks again.
 
-People who live by themselves may read all this and think that they'd take either couch. I understand that. It's worth knowing though that some of the loneliest people whom anybody ever meets have got someone's feet in their lap. The thing which a person's missing isn't a body on the other cushion. What's missing is somebody who turns round when you say that you were a bit lost today and that can be found in a kitchen or on the telephone as well as on a couch.
+People who live by themselves may read all this and think that they'd take either couch. I understand that. It's worth knowing though that some of the loneliest people whom anybody ever meets have got someone's feet in their lap. The thing which a person's missing isn't a body on the other cushion. What's missing is somebody who turns around when you say that you were a bit lost today and that can be found in a kitchen or on the phone as well as on a couch.
 
 ## If it's the second kind:
 

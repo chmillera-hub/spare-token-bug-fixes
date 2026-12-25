@@ -36,7 +36,7 @@ An official who's got nothing to hide might even find it a relief to be asked. I
 
 A person can't inspect everything and that's why it matters so much that somebody does. When a mother buys milk she isn't taking the dairy's word for it because there's an inspector who's kicked the straps for her. Whenever a politician promises to get rid of inspectors because good businesses don't need them he's proposing that each mother should test the milk at home.
 
-As for the last sentence of that objection I'd put it the other way round. Trust that *can't be* checked isn't trust since it's either faith or a lack of options. Faith is a fine thing and people should be able to choose where to put it. Nobody ought to be made to have faith in an axle.
+As for the last sentence of that objection I'd put it the other way around. Trust that *can't be* checked isn't trust since it's either faith or a lack of options. Faith is a fine thing and people should be able to choose where to put it. Nobody ought to be made to have faith in an axle.
 
 ## Six people and one pot of coffee:
 

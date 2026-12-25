@@ -1,6 +1,6 @@
 # The only thing that they'll ask about you is what type you are
 
-**Emotional energy:** There's a blue bandage round your elbow and you're eating a pretzel and some time next week a person whom you'd very possibly dislike is going to stay alive because of it.
+**Emotional energy:** There's a blue bandage around your elbow and you're eating a pretzel and some time next week a person whom you'd very possibly dislike is going to stay alive because of it.
 
 *This one goes along with [the guessing round at a blood donors' canteen where giving is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1456%20The%20Minister%27s%20Cat%20Guess-Your-Neighbor%20Round%20at%20the%20Community%20Blood-Donor%20Canteen%20Table%20-%20Six%20Strangers%20Eating%20Pretzels%20After%20Giving%20a%20Pint%20Filling%20in%20Giving%20Is%20a%20Blank%20Thing.md) and six strangers have to sit still for fifteen minutes.*
 
@@ -14,7 +14,7 @@ Think about what she doesn't ask. She won't want to know whether he was wearing 
 
 I don't think that there's anyone in that canteen who'd want it to be different. The steelworker's got plenty of opinions about people. You could ask him whether he'd like to be told who's had his hundred pints so that he can have a say in it. I'd bet that he'd look at you as though you'd offered to show him their bedrooms.
 
-The sister at that table calls it a boomerang because her brother had fourteen bags of it when he was ill. She'll never find those fourteen people. So she can't pay them back and what she does is to give hers to somebody else. I think that's what a debt turns into when you take the creditor away. It stops being heavy and it starts to move.
+The sister at that table calls it a boomerang because her brother had fourteen bags of it when he was sick. She'll never find those fourteen people. So she can't pay them back and what she does is to give hers to somebody else. I think that's what a debt turns into when you take the creditor away. It stops being heavy and it starts to move.
 
 ## How it stays clean:
 

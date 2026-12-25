@@ -36,7 +36,7 @@ She does a tag for each. It says when it came in and it says where it was found.
 
 *Appetite. Found under the bed.*
 
-*House keys. Three hundred and eleven sets. All found on the same Tuesday. They weren't lost. He made them hand them over.* She doesn't know why those come to her. She called up about it. They said that there wasn't any other place to put them. She's got them on a big nail and when the trucks go by then they ring.
+*House keys. Three hundred and eleven sets. All found on the same Tuesday. They weren't lost. He made them hand them over.* She doesn't know why those come to her. She called up about it. They said that there wasn't any other place to put them. She's got them on a big nail and when the trucks go by then they call.
 
 *His mother's face. Found in the back of a dream. Slightly out of focus.*
 

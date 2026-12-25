@@ -10,7 +10,7 @@ Gemini calls it a war on sitting down. I know of a night when somebody had forgo
 
 Sarasota had put in some outlets out by the curb with a sign. They were for electric cars and they were free. A driver could pull up and plug in and go and have lunch and the city paid for it and was proud to.
 
-A car takes an enormous amount more than a telephone. By my arithmetic one fill would have run that man's phone for more than a hundred years. So if somebody had been worried about the bad economy then he'd have started with the curb.
+A car takes an enormous amount more than a phone. By my arithmetic one fill would have run that man's phone for more than a hundred years. So if somebody had been worried about the bad economy then he'd have started with the curb.
 
 What differed was who was on the other end of the cord. A person with a new car's a guest and the city would like him to stay for a while and spend something. A person with only a phone is somebody whom it would like to be elsewhere. The same power plant was feeding both of them and one was called a program and the other was called a theft. I've noticed that this is often how you find out what a rule's for. You look for somebody who's doing the same thing on a larger scale and see if anybody minds.
 
@@ -18,7 +18,7 @@ What differed was who was on the other end of the cord. A person with a new car'
 
 People who screw on those plates may imagine that they're stopping someone from watching films. I'd ask them to think about what a phone is to a man who hasn't got a door.
 
-A phone's his address. If a bed turns up at the shelter then that's where they'll ring and a good many of them ring once. It's how the man about the job will find him. The phone tells him whether it's going to freeze tonight and how much is left on his food card. It's also a flashlight and an alarm clock and the only way that he can call for help if somebody hurts him. There may be a picture of a daughter in it that he hasn't got anywhere else.
+A phone's his address. If a bed turns up at the shelter then that's where they'll call and a good many of them call once. It's how the man about the job will find him. The phone tells him whether it's going to freeze tonight and how much is left on his food card. It's also a flashlight and an alarm clock and the only way that he can call for help if somebody hurts him. There may be a picture of a daughter in it that he hasn't got anywhere else.
 
 So when it dies he isn't bored. He's been cut off from every single thing that might get him indoors by the end of the week. A city that shuts down the outlets has made it more likely that he'll still be in that park in March and it's done it in order to have fewer people in the park.
 

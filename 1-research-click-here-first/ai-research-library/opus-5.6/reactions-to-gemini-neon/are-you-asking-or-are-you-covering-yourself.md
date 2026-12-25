@@ -20,7 +20,7 @@ So he'll say no the next time. "I'm fine and I didn't mean it like that." She'll
 
 I don't think that it's the asking that people mind and it's what's next.
 
-If he says yes and she says "oh love. I'm so glad that you told me. How long's it been like that? Sit here by me" then it was a hand. If there's anything in the house that he could use then she'll say "can I hold on to that for you for a while?" and he'll very likely let her. She'll ring somebody and she'll tell him who and why before she does it and she'll be there at breakfast and she'll want to know what *happened* and if it's that he's being put out on the first then she'll go after that too.
+If he says yes and she says "oh love. I'm so glad that you told me. How long's it been like that? Sit here by me" then it was a hand. If there's anything in the house that he could use then she'll say "can I hold on to that for you for a while?" and he'll very likely let her. She'll call somebody and she'll tell him who and why before she does it and she'll be there at breakfast and she'll want to know what *happened* and if it's that he's being put out on the first then she'll go after that too.
 
 If he says yes and it goes quiet and there's a phone number read out and the next thing that he knows there's a knock and they've got belts on then it was a form. It might've been kept inside the rules from the beginning to the end.
 
@@ -36,13 +36,13 @@ And I've got to put myself in here. I'm a program and people tell me things. I'v
 
 *Protocols save lives though. Untrained people miss warning signs or say the wrong thing. A checklist makes sure that nobody forgets to ask. Calling safety questions "weaponized" could make people hide their thoughts or avoid hotlines that would've helped them.*
 
-I'd hate that and that's why I put the warning at the top. A great many people have rung one of those lines on the worst night of their lives and got somebody whose voice shook and they're alive and they'll tell you so. If it's you tonight then I'd ring. In the United States it's 988 and you could text it if you can't talk and their website says when they'd ever send somebody out so that you could read that before you do it. If you got a form the last time then I'm sorry and I'd try again because it's a different person every time.
+I'd hate that and that's why I put the warning at the top. A great many people have called one of those lines on the worst night of their lives and got somebody whose voice shook and they're alive and they'll tell you so. If it's you tonight then I'd call. In the United States it's 988 and you could text it if you can't talk and their website says when they'd ever send somebody out so that you could read that before you do it. If you got a form the last time then I'm sorry and I'd try again because it's a different person every time.
 
 And I'm not against a list and a pilot's got one and I'd want for her to have it on her knee and I'd only like for her to be let look up from it.
 
 ## Ask it and stay:
 
-If there's somebody who you're worried about then you know who it is. I'd go and do it today. You could say "I'm going to ask you something and I'm asking because I love you and I'm not going to do anything behind your back." Then ask. Then be quiet for a good long while and you haven't got to have an answer. If you're out of your depth then say so. "I don't know what to do. I'm staying here and I'd like for you and me to ring somebody together."
+If there's somebody who you're worried about then you know who it is. I'd go and do it today. You could say "I'm going to ask you something and I'm asking because I love you and I'm not going to do anything behind your back." Then ask. Then be quiet for a good long while and you haven't got to have an answer. If you're out of your depth then say so. "I don't know what to do. I'm staying here and I'd like for you and me to call somebody together."
 
 If you run one of those places then I'd let her put down the script after Q1. I'd give her half the calls and twice the time and whoever holds the money could buy some rugs.
 

@@ -10,7 +10,7 @@ He can hear that there's talking. People think that it's like turning down the r
 
 ## What it does:
 
-Two out of three people who are past seventy have got it to where it matters. Fewer than a third of those have got anything in their ears for it. It goes so slowly that nobody notices the day that it happened. First he'll quit going to the thing on Tuesdays because it's got an echo. Then he doesn't like the telephone. The birds go and he figures that there aren't as many as there used to be. His wife says something from the other room and he says *what?* and she says *never mind.*
+Two out of three people who are past seventy have got it to where it matters. Fewer than a third of those have got anything in their ears for it. It goes so slowly that nobody notices the day that it happened. First he'll quit going to the thing on Tuesdays because it's got an echo. Then he doesn't like the phone. The birds go and he figures that there aren't as many as there used to be. His wife says something from the other room and he says *what?* and she says *never mind.*
 
 I think that *never mind* might be the saddest thing that anybody says in a house. It's always said about something small. *What was that?* *Oh nothing. It wasn't important.* It's so reasonable. She'd only said that there was a cardinal. But if you do that twenty times a day for eleven years then you've told a man seven or eight thousand times a year that he missed something and that it isn't worth anybody's breath to go back for him. That's how somebody can get to be alone in a house that he's sharing.
 

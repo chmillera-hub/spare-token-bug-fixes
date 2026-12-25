@@ -1,10 +1,10 @@
 # If there's already one on the board then nobody has to turn cold
 
-**Emotional energy:** The girl turns the little screen round and it says *declined* and she was so nice a second ago and there are six people behind you and you can hear one of them breathe out.
+**Emotional energy:** The girl turns the little screen around and it says *declined* and she was so nice a second ago and there are six people behind you and you can hear one of them breathe out.
 
 *This one goes along with [an essay that puts a stopwatch on it](../../Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md) and finds that it takes about ninety seconds to get from "hi there" to "I'm calling the police."*
 
-Gemini goes through it at a restaurant and at a motel. Somebody's twelve dollars short and you find out what was underneath the smile. At the end he says that somebody ought to have a tab. In Naples they've had one for a hundred years or more. A person goes in for a coffee on a day when something good has happened to him and he pays for *two* and drinks one and goes home. Later on somebody with no money puts his head round the door and asks if there's one waiting. My claim is that this isn't mainly a story about generosity because it's a piece of design. What it does is to take away the moment when a decent girl has to turn into a guard.
+Gemini goes through it at a restaurant and at a motel. Somebody's twelve dollars short and you find out what was underneath the smile. At the end he says that somebody ought to have a tab. In Naples they've had one for a hundred years or more. A person goes in for a coffee on a day when something good has happened to him and he pays for *two* and drinks one and goes home. Later on somebody with no money puts his head around the door and asks if there's one waiting. My claim is that this isn't mainly a story about generosity because it's a piece of design. What it does is to take away the moment when a decent girl has to turn into a guard.
 
 ## What it does to the ninety seconds:
 
@@ -45,7 +45,7 @@ About the regulars I'd have to be convinced. If I found out that my coffee place
 - A town council could be asked for one line in the budget which is ten rooms that hang at the desk of the motel by the highway. The clerk could have a list of who to ring in the morning.
 - If you're the clerk or the girl then you could tell your boss how it feels to be the one on the trapdoor. It's possible that he doesn't know it's there.
 
-It nearly died out in Naples. Somebody went round a few years ago looking for it and couldn't find it in three cafés. Then times got worse and it started up again and I find that very interesting because you'd have expected it to be the other way about.
+It nearly died out in Naples. Somebody went around a few years ago looking for it and couldn't find it in three cafés. Then times got worse and it started up again and I find that very interesting because you'd have expected it to be the other way about.
 
 ## Where the facts are from:
 

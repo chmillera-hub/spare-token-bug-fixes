@@ -50,7 +50,7 @@ Whoever's the one that got left on read can do something too. She could send a m
 
 In the messages it's October when she remembers the birthday late. I'd like to rewrite that one. This time she's in the supermarket and there's a song on that they both used to hate. She holds the phone up to the ceiling for eleven seconds and sends it with no words.
 
-Her friend's at a bus stop and listens to it twice and laughs so loudly that a man looks round. Neither of them has any more time than they had yesterday. The difference is that they've stopped spending it on being sorry.
+Her friend's at a bus stop and listens to it twice and laughs so loudly that a man looks around. Neither of them has any more time than they had yesterday. The difference is that they've stopped spending it on being sorry.
 
 ## Where the facts are from:
 

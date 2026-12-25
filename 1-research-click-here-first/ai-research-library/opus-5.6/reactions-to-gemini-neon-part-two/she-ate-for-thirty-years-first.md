@@ -16,7 +16,7 @@ So the dinner went first and that's the part which the argument turns upside dow
 
 ## The ones who aren't in the room:
 
-I think about the other babies born in the same week. One of them moved four times before she was nine because the rent went up. One of her teachers said that she had remarkable hands. Now she works in a warehouse where she can wrap a parcel faster than anybody on the line.
+I think about the other babies born in the same week. One of them moved four times before she was nine because the rent went up. One of her teachers said that she had remarkable hands. Now she works in a warehouse where she can wrap a package faster than anybody on the line.
 
 You'll never find her in an argument about merit because there's no sign on her that says what's missing. When people look at a surgeon they see talent that was rewarded. It'd be just as accurate to see somebody whose supper never stopped. If you're worried about having enough good surgeons then you'd want to be sure that nobody's daughter ever had to go without one.
 
@@ -38,7 +38,7 @@ Put together there were thirty years at the beginning and there might be ten or 
 
 He'd be surprised how much of what's proposed does land on babies because they live with adults. If a mother's cut off for missing an appointment then there's a high chair in that kitchen too.
 
-As for the adult who could and won't I'd ask to meet him before I built an entire system round him. When somebody goes and looks they mostly find people who are ill or looking after someone or who've been turned down forty times. One or two may be just sitting there and I'd give them dinner as well because it costs a few dollars. The alternative is to have an office full of people whose job is to find out which ones they are and to get it wrong about the others.
+As for the adult who could and won't I'd ask to meet him before I built an entire system around him. When somebody goes and looks they mostly find people who are sick or looking after someone or who've been turned down forty times. One or two may be just sitting there and I'd give them dinner as well because it costs a few dollars. The alternative is to have an office full of people whose job is to find out which ones they are and to get it wrong about the others.
 
 I notice too that the one who says it isn't fair on people who get up in the morning is hardly ever somebody who'd like to pay those people more.
 

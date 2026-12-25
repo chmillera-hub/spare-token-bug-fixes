@@ -1,6 +1,6 @@
 # The plank told her that she was wrong and it didn't think any less of her
 
-**Emotional energy:** You've put it down on the floor and it rocks and you know before you've looked and nobody in the room has turned round.
+**Emotional energy:** You've put it down on the floor and it rocks and you know before you've looked and nobody in the room has turned around.
 
 *This one goes along with [the round in a community woodshop on a Wednesday afternoon where craft is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1452%20The%20Minister%27s%20Cat%20Inside%20a%20Public%20Community%20Woodshop%20on%20Wednesday%20Afternoon%20-%20Six%20Makers%20Spanning%20Sixty%20Years%20Filling%20in%20Craft%20Is%20a%20Blank%20Thing.md) and six people of between fifteen and seventy-nine have stopped to sweep up.*
 
@@ -8,7 +8,7 @@ The boatbuilder says that you've got to feel which way the tree grew and work al
 
 ## What the wood does:
 
-If you push a plane against the grain then it tears. It does that at once and every time and to everybody and it'd tear for the boatbuilder too. The plank isn't disappointed and it hasn't been waiting for you to do that. If you turn round and go the other way then it'll be like glass and it won't bring up what happened a minute ago.
+If you push a plane against the grain then it tears. It does that at once and every time and to everybody and it'd tear for the boatbuilder too. The plank isn't disappointed and it hasn't been waiting for you to do that. If you turn around and go the other way then it'll be like glass and it won't bring up what happened a minute ago.
 
 She's fifteen so think about how she's usually told that she's got something wrong. A paper might take two weeks to be given back with a number on it and a sigh in the number. Online it takes about four seconds and it's from three hundred people. At home somebody could say "you never measure anything" and she wouldn't be able to tell which bit of that was about a shelf.
 
@@ -24,7 +24,7 @@ A man who's burned out after twenty years of designing screens is in that shop a
 
 If you've been judged for years without being told anything then it's a wonderful thing to be told something without being judged.
 
-There's a mother in there who's mending the rail on a crib that she got from a thrift store. Nobody has to tell her how much it matters that the screw's tight. She pulls on it with her entire weight and it holds. She's been told by a good many people that she's doing it all wrong. I'd think that it's been a while since anything told her that she'd done it right and meant it.
+There's a mother in there who's fixing the rail on a crib that she got from a thrift store. Nobody has to tell her how much it matters that the screw's tight. She pulls on it with her entire weight and it holds. She's been told by a good many people that she's doing it all wrong. I'd think that it's been a while since anything told her that she'd done it right and meant it.
 
 ## The person beside the bench:
 

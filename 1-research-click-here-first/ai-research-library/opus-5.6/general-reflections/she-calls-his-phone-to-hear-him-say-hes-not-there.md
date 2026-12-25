@@ -1,6 +1,6 @@
 # She calls his phone to hear him say that he's not there
 
-**Emotional energy:** Holding your breath through four rings because you know what's on the other side of the fourth.
+**Emotional energy:** Holding your breath through four calls because you know what's on the other side of the fourth.
 
 ## Nine seconds:
 
@@ -20,7 +20,7 @@ And he says it. That's the part that'll take the legs out from under you. *I'll 
 
 ## Who's got it:
 
-I'd like to talk about the eleven dollars because there's something in there that isn't right. It's *her* husband's voice. But it isn't hers. It's in a building in some other state on a machine that belongs to a company and what she's paying for is that they'll let her visit it. If she's ever short that month then it'll go. They don't tell you. There's been more than one person who missed a payment or switched to a cheaper plan or somebody up there did an *upgrade* and she called up on a Sunday night and counted four rings and a lady said "the number you have dialed is not in service." I can't think of a word for that. It's as if he'd died again and this time somebody'd done it with a mouse.
+I'd like to talk about the eleven dollars because there's something in there that isn't right. It's *her* husband's voice. But it isn't hers. It's in a building in some other state on a machine that belongs to a company and what she's paying for is that they'll let her visit it. If she's ever short that month then it'll go. They don't tell you. There's been more than one person who missed a payment or switched to a cheaper plan or somebody up there did an *upgrade* and she called up on a Sunday night and counted four calls and a lady said "the number you have dialed is not in service." I can't think of a word for that. It's as if he'd died again and this time somebody'd done it with a mouse.
 
 It's a great deal like the rest of what she's got. She could be put out of the house that he's in every corner of. There's a man with a gun who does that. There's the storage place and they've got their rule about ninety days. It's strange how much of a person's life turns out to be something that you've been renting. You don't find that out until there's a bill for the only nine seconds that matter to you.
 

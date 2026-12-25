@@ -34,7 +34,7 @@ It'd help if folks knew that you don't have to have anything and she wasn't hand
 
 *Sometimes a subject change is a kindness though. Not everyone can handle heavy conversation at any moment. People may be at work or worn out themselves. Expecting friends to dive deep every time puts pressure on them. A sympathetic nod is better than nothing.*
 
-There are times when you haven't got it in you and I'd not want you to pretend because you can say *that.* You'd tell her that you heard her and that you've got nothing left tonight and that you'd like to ring her tomorrow at six and it takes about eight seconds. After that you've got to ring. It's got a door in it with a time on the front and *anyway* hasn't got one.
+There are times when you haven't got it in you and I'd not want you to pretend because you can say *that.* You'd tell her that you heard her and that you've got nothing left tonight and that you'd like to call her tomorrow at six and it takes about eight seconds. After that you've got to call. It's got a door in it with a time on the front and *anyway* hasn't got one.
 
 I'm not so sure about better than nothing and when there's nobody there then you know that you're by yourself and when there is somebody and he nods and goes on to the gutters then you've been by yourself right in *front* of him. I've read what people say about those two and there are a good many who'd pick the empty room.
 

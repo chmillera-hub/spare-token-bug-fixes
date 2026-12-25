@@ -26,11 +26,11 @@ Then the smart meters were put in. They've got real uses because they find fault
 
 ## The company's side:
 
-*A utility would say that it has to be paid. If nobody could be cut off then plenty of people who can afford it would stop paying and everybody else's bill would rise. The company offers payment plans and hardly anyone rings to ask for one. The letter really is meant to encourage people to call.*
+*A utility would say that it has to be paid. If nobody could be cut off then plenty of people who can afford it would stop paying and everybody else's bill would rise. The company offers payment plans and hardly anyone calls to ask for one. The letter really is meant to encourage people to call.*
 
 It does need money to keep the lines up. In a good many places the power company is owned by the town and it manages to be paid without a dividend on top. The ones that are owned by shareholders were generally allowed to be the only supplier because electricity's something that nobody can do without. It seems to me that a company which was given a town for that reason has lost the right to treat it as a shop.
 
-As for the plan that nobody rings about I'd suggest looking at the letter. The number is in small print under the couple with the mugs. If somebody wanted to be rung then he'd put it at the top in red and he'd say *we can't turn you off if you do this by Monday.*
+As for the plan that nobody calls about I'd suggest looking at the letter. The number is in small print under the couple with the mugs. If somebody wanted to be called then he'd put it at the top in red and he'd say *we can't turn you off if you do this by Monday.*
 
 Some countries and some states don't allow heat to be cut off in winter at all. People there mostly go on paying their bills. The ones who don't are for the most part the ones who can't.
 
@@ -40,7 +40,7 @@ A friend could sit down with her to do it. Two people can read the gray box toge
 
 Somebody who's got one of those letters in her hand might like to know a few things that aren't in it. In many states a doctor's note about a person in the home who's seriously ill will stop or delay a shutoff. Most states have some rule about extreme cold or about homes with a baby or an old person in them. There's a federal program called LIHEAP that helps with energy bills and has crisis money and it can run out so it's worth asking early. Calling 211 will often find it.
 
-She could ring the company before the day and say "I'd like a payment arrangement and I'd like the name of the person I'm talking to." If they won't then every state has a public commission that regulates the utility and takes complaints and a call from the commission gets answered quickly. It's worth writing down the time of each call.
+She could call the company before the day and say "I'd like a payment arrangement and I'd like the name of the person I'm talking to." If they won't then every state has a public commission that regulates the utility and takes complaints and a call from the commission gets answered quickly. It's worth writing down the time of each call.
 
 She should also know that she's got nothing to be ashamed of because about one household in six in that country is behind on a utility bill and the couple with the mugs are models.
 

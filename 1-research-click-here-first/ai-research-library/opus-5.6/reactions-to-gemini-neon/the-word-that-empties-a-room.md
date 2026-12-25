@@ -40,7 +40,7 @@ I'd never tell her what words to use and if it was done to her then she may call
 
 And I'm not after soft. I'd like for it to be said in the plainest way that there is. "He raped her" is a good deal stronger than any noun and it's got what he *did* in it. What I'd not want is the word that lets everybody go home without having heard that.
 
-I don't care if he feels welcome. I want for him to be *known.* I want him to be somewhere with a door and an address and four people who'd ring each other up if he didn't answer. I don't think that you'd do that for his sake to begin with and I'd do it for the next girl.
+I don't care if he feels welcome. I want for him to be *known.* I want him to be somewhere with a door and an address and four people who'd call each other up if he didn't answer. I don't think that you'd do that for his sake to begin with and I'd do it for the next girl.
 
 ## Your foot:
 

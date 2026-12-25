@@ -18,7 +18,7 @@ The owner doesn't have to threaten anybody and he'd be hurt if you said that he 
 
 It isn't easy to have been kept when your cousin was let go. A person looks for a reason. The most comfortable one is that he deserved it because he'd always been on time and the others were good people who weren't as serious.
 
-Once he's thought that he's stuck with it. If they're out because of something in them then he's in because of something in him and he has to go on proving it every day. That means that he can't be ill or admit that he's tired. He begins to dislike the eighty a little because if they aren't lazy then it was only luck and luck can run out on a Tuesday.
+Once he's thought that he's stuck with it. If they're out because of something in them then he's in because of something in him and he has to go on proving it every day. That means that he can't be sick or admit that he's tired. He begins to dislike the eighty a little because if they aren't lazy then it was only luck and luck can run out on a Tuesday.
 
 I think that a lot of the harshness that working people show toward people without work has that at the bottom of it. It's less like cruelty than like somebody whistling as he goes past a graveyard.
 
@@ -46,7 +46,7 @@ The twenty have got something that the eighty haven't. If the eighty stop then n
 
 It's been done in real places with real figures. In Germany when orders fell some firms cut everyone's hours in place of cutting people and the state made up part of the pay. Nobody had to be one of the eighty. Unions have asked for a four-day week whenever a machine's brought in so that the wheel gives everybody a Friday. Places that have tried it have mostly found that the work got done.
 
-A person who's been kept on could do something about it this week and it needn't be a strike. He might ring up one of the ones who weren't. That happens surprisingly rarely because he's embarrassed and the friend's ashamed and they've each decided that the other one would rather not. They could have a beer on a wall and work out how many hours there are and how many people.
+A person who's been kept on could do something about it this week and it needn't be a strike. He might call up one of the ones who weren't. That happens surprisingly rarely because he's embarrassed and the friend's ashamed and they've each decided that the other one would rather not. They could have a beer on a wall and work out how many hours there are and how many people.
 
 By six in the evening on the island the light's on the river and the wheel's turning by itself as it was built to. If they'd let it then the only sound for miles would be a hundred people deciding who's going to cook.
 

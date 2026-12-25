@@ -20,7 +20,7 @@ Then I had a think about that first word. She'd said *correct.* She's ten. Every
 
 You could say that she's been spoiled by it and I'd say look at how much work she's doing and she's got twenty-eight others and one tired woman who she adores and there's about four minutes a week when that woman looks right at her. It's when she's *correct.* So of course that's her word. It's got a face on it and it's the only way that she knows of to get somebody to be pleased with her and she's trying it on a stranger in a park.
 
-She's got something else as well that the other one hadn't and she can sit in a room with twenty-eight people whom she didn't choose and get along. She knows how to read a map of somewhere that she's never been and there's a boy in her class whose mum's gone and nobody's said so and she always gives him the blue pencil. He'll never put that in a report and nobody *asked* her.
+She's got something else as well that the other one hadn't and she can sit in a room with twenty-eight people whom she didn't choose and get along. She knows how to read a map of somewhere that she's never been and there's a boy in her class whose mom's gone and nobody's said so and she always gives him the blue pencil. He'll never put that in a report and nobody *asked* her.
 
 ## The duck:
 

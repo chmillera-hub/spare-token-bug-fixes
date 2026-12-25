@@ -16,7 +16,7 @@ I'd say that being called lazy hardly ever lands on lazy people and they don't m
 
 ## It's what the paper can do:
 
-There are people who open their mail standing up with one thumb while they're talking about something else and they aren't braver. What's the worst that it could be? It's a bill and they'll pay it. It's a mistake and they've got somebody who'll ring up about it. For them it's only paper.
+There are people who open their mail standing up with one thumb while they're talking about something else and they aren't braver. What's the worst that it could be? It's a bill and they'll pay it. It's a mistake and they've got somebody who'll call up about it. For them it's only paper.
 
 What could it be for him? It might say that he owes four hundred dollars by a date that was last week. It could be from the owner. It might be the hospital or it might be a court and if it's a court then there's a day on it and if you miss the day then you've lost and nobody even has to hear from you. He's had one of those and there was an armed man at the door with a folder and that all started out with something white and his hand isn't being silly and it's a hand that's touched that stove before.
 

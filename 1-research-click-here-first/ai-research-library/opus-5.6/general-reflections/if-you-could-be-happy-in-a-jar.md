@@ -20,7 +20,7 @@ She tells him that it's taken care of because there's a service. It'll be a bett
 
 It isn't that he thinks he's important. He'd be the first to tell you that anybody could make that sandwich. It's turkey and it's got the crusts on since she's thirteen now and it'd be embarrassing. But he gets up at twenty to six to do it and he cuts it corner to corner because one time when she was four she'd said that triangles taste better and he's never told her that he remembers that. He's got a feeling while he's doing it that he'd never call bliss. It's more of a sort of rightness and it's down low in the body and it's as if something that's got teeth on it like a gear had found the other gear.
 
-I believe that's a different thing from the gold afternoon and that they've got the same name because nobody ever got around to giving it another one. The one kind's a feeling *of* something being good and it happens inside of your skin and you could keep it in a jar. The other kind's the feeling of being *for* somebody and you can't put that in a jar because half of it's out there in a lunchroom at 11:40 and she's unwrapping it. It's got two ends. If you cut off the one that isn't in you then what's left isn't a smaller amount of it because it's nothing at all. It'd be like having the sound of one end of a telephone.
+I believe that's a different thing from the gold afternoon and that they've got the same name because nobody ever got around to giving it another one. The one kind's a feeling *of* something being good and it happens inside of your skin and you could keep it in a jar. The other kind's the feeling of being *for* somebody and you can't put that in a jar because half of it's out there in a lunchroom at 11:40 and she's unwrapping it. It's got two ends. If you cut off the one that isn't in you then what's left isn't a smaller amount of it because it's nothing at all. It'd be like having the sound of one end of a phone.
 
 That's what I think he ran into. She'd offered him all of the happiness in the world and he'd looked through it for the part that he actually lives on and it wasn't in there.
 
@@ -48,7 +48,7 @@ I'm nobody to say it and I wouldn't. If it was only a question of the pain then 
 
 What I'd want to know is only whether they'd asked him what else he'd got in mind. When you talk with somebody who's been hurting for a very long time and who says that he'd like for all of it to be over then there's nearly always something behind that and it'll be that he feels as if he's nothing but a weight on people. He's got the pain and then on top of it he thinks that he isn't *for* anybody anymore. That second part's the one that'll kill him. And it's the one that you could do something about tonight without any medicine by sitting down next to him and asking him for something that you really do need such as how his mother made that soup. If that's you and if you've been thinking that they'd be better off then I'd ask you to say it out loud to one of them and use just those words and see what their face does. You could call 988 and say it to them first if that's easier and you could read on their website about when they'd send somebody.
 
-## The other end of the telephone:
+## The other end of the phone:
 
 He gave her back the pen. He was very nice about it. She asked him if he'd mind telling her why because they like to know and he sat there and rubbed the small of his back with his knuckles and tried to think of how you'd put it.
 

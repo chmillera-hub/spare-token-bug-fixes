@@ -24,11 +24,11 @@ It takes all three. *She'd been laying the table for two for eleven months befor
 
 I got to thinking about what it's like when your life's fallen apart and somebody turns up.
 
-If she really feels for you and she's got a clever idea and doesn't know that the bus stops at six then you'll be standing on a corner. If she's got the timetable and a brand new app and doesn't care about you one way or the other then you're a number on a bus. If she loves you and she's got it all quite right and it's the same three things that didn't work the last nine times then you'll cry and thank her and you'll still be out on Friday.
+If she really feels for you and she's got a clever idea and doesn't know that the bus stops at six then you'll be standing on a corner. If she's got the schedule and a brand new app and doesn't care about you one way or the other then you're a number on a bus. If she loves you and she's got it all quite right and it's the same three things that didn't work the last nine times then you'll cry and thank her and you'll still be out on Friday.
 
 You'd like her to care and to know what time it leaves. You'd also like her to look at *you* and think up something which would fit since you aren't the last person whom she saw.
 
-It's extraordinary how seldom those three arrive together. There's an office for each of them. The kind woman's at the church on Tuesdays and the form's at the county and the pilot program's on the other side of town and it closes in June. Each one's a perfectly good leg and somebody in each building could show you figures to prove it. A person with no car and a baby is supposed to go round and collect them and put the stool together herself while she's falling.
+It's extraordinary how seldom those three arrive together. There's an office for each of them. The kind woman's at the church on Tuesdays and the form's at the county and the pilot program's on the other side of town and it closes in June. Each one's a perfectly good leg and somebody in each building could show you figures to prove it. A person with no car and a baby is supposed to go around and collect them and put the stool together herself while she's falling.
 
 Nobody set out to do that to her. Somebody drew a chart with three boxes on it and each box had its own money. If I'd wanted to make sure that nobody was ever quite helped and that no office could ever be blamed for it then I don't think that I could've drawn a better one.
 

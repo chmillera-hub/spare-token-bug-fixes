@@ -4,7 +4,7 @@
 
 *This one goes along with [the round beside the loose-screws bin where skill is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1372%20The%20Minister%27s%20Cat%20Beside%20the%20Loose-Screws%20Bin%20-%20Six%20Regulars%20Weighing%20Brass%20Washers%20Filling%20in%20Skill%20Is%20a%20Blank%20Thing.md) and six regulars are leaning on the counter of a hardware store.*
 
-A young renter has a leaking toilet. She doesn't know what the broken part is called. The clerk is seventy and he identifies the valve by sight and sells her a four-dollar piece of rubber and draws her a diagram. She goes home and mends it. I'd like to spend this page inside those three minutes. My claim is that what looks like a quick favor is the visible end of a very long piece of time and that towns have been getting rid of the long piece without noticing that the three minutes would go with it.
+A young renter has a leaking toilet. She doesn't know what the broken part is called. The clerk is seventy and he identifies the valve by sight and sells her a four-dollar piece of rubber and draws her a diagram. She goes home and fixes it. I'd like to spend this page inside those three minutes. My claim is that what looks like a quick favor is the visible end of a very long piece of time and that towns have been getting rid of the long piece without noticing that the three minutes would go with it.
 
 ## What was in drawer 114:
 
@@ -38,7 +38,7 @@ What the screen can't do is look at the bag. She'd have had to know what to type
 
 There's a shop teacher in the round who's fighting to keep woodwork open at his school. If he loses then the building will get another computer room. Children who are good with their hands will spend one more year being told that they're bad at things.
 
-Somebody decided some decades ago that clever children should go to college and that shop class was for the rest. It hurt both kinds. The clever ones can't mend a tap and are slightly ashamed of it. The others were told that what they could do was second best. In a lot of places now it's very difficult to find a plumber and nobody can think why.
+Somebody decided some decades ago that clever children should go to college and that shop class was for the rest. It hurt both kinds. The clever ones can't fix a faucet and are slightly ashamed of it. The others were told that what they could do was second best. In a lot of places now it's very difficult to find a plumber and nobody can think why.
 
 A country that wanted more people like the clerk would have to give them somewhere to stand for forty years. Apprentices would be paid. A person who's good at a trade could teach it for the last ten years of his working life on a full wage and not be put out at sixty when he knows the most. If a school could hire him two mornings a week with a box of old valves then I think there'd be a line at the door.
 

@@ -30,17 +30,17 @@ There's a sign on the beach and it's got a number on it and it says what to do. 
 
 What a lifeguard does is to go. She doesn't ask if he's sure. She brings something that floats and she holds it out in front of her since she knows that he might grab. She talks to him the entire time in a very ordinary voice. That's more or less it. "I'll be there in twenty minutes and I've got some soup and you don't have to talk."
 
-After that you'd ask him the plain question. "Are you thinking about killing yourself?" People are scared that they'd be putting it in his head and it's been looked at and you won't be. He's been holding that up on his own with both arms. You've just gotten under one side of it. If he says yes then you stay and you see to it that whatever he'd use isn't in the house and you ring somebody *with* him and you don't go home and leave him with a number.
+After that you'd ask him the plain question. "Are you thinking about killing yourself?" People are scared that they'd be putting it in his head and it's been looked at and you won't be. He's been holding that up on his own with both arms. You've just gotten under one side of it. If he says yes then you stay and you see to it that whatever he'd use isn't in the house and you call somebody *with* him and you don't go home and leave him with a number.
 
 *Most quiet people are fine though. If everybody watches everybody else for signs then you'll smother introverts and panic over nothing. Ordinary friends aren't lifeguards and they can get pulled under themselves. That's exactly why professionals exist.*
 
 Most of them are fine and what it'd cost you to find out is about eleven seconds and a cup of tea. "You've been a bit quiet and I wanted to see how you are." If he's all right then he's been told that somebody noticed him. I've never heard of anybody who was smothered by that.
 
-You can get pulled under and that's why she takes the float and you don't have to be the only one and I'd ring two other people from the hall. It takes about four to get somebody up a beach. If there's a person who does it for a living then I'd want him there by the evening and I'd want that to be free and I'd want for somebody to have *walked* there with him.
+You can get pulled under and that's why she takes the float and you don't have to be the only one and I'd call two other people from the hall. It takes about four to get somebody up a beach. If there's a person who does it for a living then I'd want him there by the evening and I'd want that to be free and I'd want for somebody to have *walked* there with him.
 
 ## More than one chair:
 
-A beach with one guard for nine miles isn't a beach where people don't care and it's one where somebody saved some money and there are schools with one counselor for six hundred kids. People ring up and there's a recording and it's got a flute on it and if anybody who sits on a budget's reading then I'd say go and count the chairs.
+A beach with one guard for nine miles isn't a beach where people don't care and it's one where somebody saved some money and there are schools with one counselor for six hundred kids. People call up and there's a recording and it's got a flute on it and if anybody who sits on a budget's reading then I'd say go and count the chairs.
 
 In the meantime there's you and you're twenty feet away from somebody most days of the week. I'd not go around in a state about it and you could just look at the water a bit more than you did. Count heads. If there's one that's been in the same place then you don't need a reason and you don't need to be right. You could always say that you'd felt like a swim.
 

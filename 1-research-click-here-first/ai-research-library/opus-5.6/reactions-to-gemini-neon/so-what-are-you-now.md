@@ -20,7 +20,7 @@ So when folks say that he's *taking it badly* I'd want to know how he's supposed
 
 ## The fright under the sadness:
 
-A job isn't only who he is. It's what's between him and the sidewalk. If a man loses his place at church or on a team then he'll be sad about it. When it's this then he's got maybe two months. The insurance is gone at the end of the month so he quits filling one of the prescriptions and doesn't mention it. There's a mortgage and there's a deputy with a gun on the far end of the mortgage. So he can't even sit down and *grieve* because he's got to be up at six and be cheerful on the telephone to people who are half his age.
+A job isn't only who he is. It's what's between him and the sidewalk. If a man loses his place at church or on a team then he'll be sad about it. When it's this then he's got maybe two months. The insurance is gone at the end of the month so he quits filling one of the prescriptions and doesn't mention it. There's a mortgage and there's a deputy with a gun on the far end of the mortgage. So he can't even sit down and *grieve* because he's got to be up at six and be cheerful on the phone to people who are half his age.
 
 It's a dirty trick to have tied those two together. If losing the badge only meant losing the badge then I think that a great many people would be sad for about a month and then find out that they'd always wanted to fix clocks. They can't find out because they're too scared to look around.
 

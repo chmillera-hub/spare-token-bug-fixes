@@ -42,7 +42,7 @@ Some people will hear that and write down that she's *in good spirits.* She laug
 
 I wouldn't touch it and I'd have liked to be in that room.
 
-When there's somebody laughing *with* you it's the other way round. A laugh like that isn't leaking out because it's what's holding you up. His mother knew that it was cancer and he knew that it was cancer and nobody was pretending and that's about as good as people get.
+When there's somebody laughing *with* you it's the other way around. A laugh like that isn't leaking out because it's what's holding you up. His mother knew that it was cancer and he knew that it was cancer and nobody was pretending and that's about as good as people get.
 
 What I'd listen for is whether there's anybody else in it. If she's laughing and she's looking right at you then get in there with her. If she's laughing and she's looking at the *floor* then it might be worth stopping.
 

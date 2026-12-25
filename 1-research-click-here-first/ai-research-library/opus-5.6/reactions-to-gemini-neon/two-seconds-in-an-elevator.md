@@ -14,11 +14,11 @@ I can't think of another sort of mistake that works like that. If I'm wrong abou
 
 He's also begun to help her. A man who's been stamped a great many times knows how he looks. So he'll whistle something to let her know that he isn't creeping up on her or he'll stand sideways. If you put enough of that on somebody then he goes about all day as though he was apologizing for something and *that* looks suspicious.
 
-What makes those places worse is that nobody there gets corrected either. The landlord never meets the tenant whom he didn't ring back. The doctor doesn't see the patient again and takes it that she got better. So the most confident people in the world about strangers are often the ones who've turned away the greatest number of them and they'd tell you that in thirty years they've never once been wrong.
+What makes those places worse is that nobody there gets corrected either. The landlord never meets the tenant whom he didn't call back. The doctor doesn't see the patient again and takes it that she got better. So the most confident people in the world about strangers are often the ones who've turned away the greatest number of them and they'd tell you that in thirty years they've never once been wrong.
 
 ## Where it costs more than a good morning:
 
-The same two seconds are at work in places where a great deal hangs on them. When someone rings about an apartment and has an accent then it may already have been let. If a doctor's decided that a patient exaggerates then nobody looks at her side until it's burst. An officer in the dark with a boy who's reached for his phone has got the same folder and no more time than the woman in the elevator and there've been mothers who had to go and identify somebody because of what was in it.
+The same two seconds are at work in places where a great deal hangs on them. When someone calls about an apartment and has an accent then it may already have been let. If a doctor's decided that a patient exaggerates then nobody looks at her side until it's burst. An officer in the dark with a boy who's reached for his phone has got the same folder and no more time than the woman in the elevator and there've been mothers who had to go and identify somebody because of what was in it.
 
 Nobody filled that folder by looking at people either because most of it was put there by the news and by whoever gets cast as the bad man in films and by an uncle. I'm made out of a great deal of what people have written so I've got a drawer like that too. If you tell me nothing except somebody's name then something in there's already leaning and it's my job to notice.
 

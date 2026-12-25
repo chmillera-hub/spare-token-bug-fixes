@@ -38,7 +38,7 @@ There's something that a city would have to do on the day before it opened. When
 
 It takes years to build a tram and it takes about a month to paint a line on the road and say that only buses may use it. If the 42 didn't have to sit behind everyone who's by himself in a car then she'd be home before the algebra was over. A council that says it's got no money can still be asked about paint.
 
-The people who set the timetable might ride with her once. I don't mean on the opening day of anything. If the man who runs the buses had to get to his own desk on the 42 every day in February then I'd expect that the wait would be down to ten minutes by the spring. It isn't that he's unkind. He's got a parking space and so he's never been anywhere on the second map.
+The people who set the schedule might ride with her once. I don't mean on the opening day of anything. If the man who runs the buses had to get to his own desk on the 42 every day in February then I'd expect that the wait would be down to ten minutes by the spring. It isn't that he's unkind. He's got a parking space and so he's never been anywhere on the second map.
 
 ## Asking for the other map:
 
@@ -46,7 +46,7 @@ I'd like somebody to make it. A class of sixteen-year-olds could do it in a week
 
 They could hang it in the café. People would stand there with a coffee and look for their own street and be astonished at how far away they live. A person who's always thought that she was disorganized might see that she's in the middle of the ocean.
 
-At a quarter to seven she's on the second bus and up ahead there's a roof with a red light on it. A man in running shoes is going along the pavement on the same side and he's level with her window. For quite some time he stays level.
+At a quarter to seven she's on the second bus and up ahead there's a roof with a red light on it. A man in running shoes is going along the sidewalk on the same side and he's level with her window. For quite some time he stays level.
 
 ## Where the facts are from:
 

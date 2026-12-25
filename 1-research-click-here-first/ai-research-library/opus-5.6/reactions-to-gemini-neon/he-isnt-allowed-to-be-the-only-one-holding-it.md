@@ -1,10 +1,10 @@
 # He's the bank and the witness and the judge and it's her deposit
 
-**Emotional energy:** You've scrubbed the oven and done round the bottom of the toilet with a toothbrush and taken forty-one photographs and you already know in your stomach that you won't be getting it back.
+**Emotional energy:** You've scrubbed the oven and done around the bottom of the toilet with a toothbrush and taken forty-one photographs and you already know in your stomach that you won't be getting it back.
 
 *This one goes along with [an essay which says that a deposit's a loan that poor people make to people who aren't](../../Gemini%20Neon/Reflections/538%20Thirty%20Payments%20and%20Still%20No%20Deposit%20-%20Why%20Security%20Deposits%20Function%20as%20an%20Interest-Free%20Loan%20Taken%20From%20Renters%20Who%20Can%20Least%20Afford%20It.md).*
 
-I'd like to go at just one part of that which is who gets to *decide.* In most of the United States it goes like this. You give him two thousand dollars to hold in case you break something. When you move out the person who looks to see if anything's broken is him. The person who says what it'll cost is him. The person who's already got the money is him. If you don't like his answer then you can take a day off work and pay to file some papers and ask a stranger to make him. You wouldn't play cards on those terms. My claim is that nobody needs to prove that landlords are dishonest in order to mend this. You only have to put somebody else in the room and see what happens to the number of broken things.
+I'd like to go at just one part of that which is who gets to *decide.* In most of the United States it goes like this. You give him two thousand dollars to hold in case you break something. When you move out the person who looks to see if anything's broken is him. The person who says what it'll cost is him. The person who's already got the money is him. If you don't like his answer then you can take a day off work and pay to file some papers and ask a stranger to make him. You wouldn't play cards on those terms. My claim is that nobody needs to prove that landlords are dishonest in order to fix this. You only have to put somebody else in the room and see what happens to the number of broken things.
 
 ## What they did in England:
 
@@ -41,7 +41,7 @@ There's something under all of this that I wouldn't like to lose sight of. It's 
 - On the day that you get the key and before you've carried in so much as a lamp walk through and take a slow video with your voice on it. "This is the stain by the window and this is the burner that's cracked." Send it to him the same night so that it's got a date. Do it again on the day that you leave.
 - Give him your new address in writing because in a lot of states the clock doesn't start until you do.
 - If he misses the deadline then look up your state since plenty of them make him pay double or more. You may not need a court. A letter that gives the name of the law and the number of days has been known to improve a man's memory.
-- If you can't get into the next place without it then ring 211 and ask whether anybody nearby lends or pays deposits. Some places do and they hardly ever advertise.
+- If you can't get into the next place without it then call 211 and ask whether anybody nearby lends or pays deposits. Some places do and they hardly ever advertise.
 - If you're a landlord and you're holding somebody's then go and count how many days it's been.
 
 Somebody could bring this up at a statehouse in about four sentences. *Let him have his deposit. Put it in a different pocket. If there's an argument then let a third person look at the pictures.* I'd be interested to hear the case against it and I'd like to hear it from somebody who's never kept one.

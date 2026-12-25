@@ -8,7 +8,7 @@ The film shows a gray cat on a brick step and a man in a winter coat who pauses 
 
 ## The picture was finished before he arrived:
 
-People tend to think that they see a stranger and then feel afraid. The three players show it happening in the other order. A siren raises the heartbeat and the raised heartbeat goes looking for a reason. Whoever happens to be on the pavement will do. The man in the coat didn't give them the feeling because he was only standing where the feeling landed.
+People tend to think that they see a stranger and then feel afraid. The three players show it happening in the other order. A siren raises the heartbeat and the raised heartbeat goes looking for a reason. Whoever happens to be on the sidewalk will do. The man in the coat didn't give them the feeling because he was only standing where the feeling landed.
 
 One player wrote the same word both times. In the first round *cautious* described the cat and in the second round it described the player. I find that very useful because a person can say the same sentence about a street for years without noticing that the subject has changed. "You've got to be careful around here" may begin as a remark about ice.
 

@@ -209,7 +209,7 @@ WE THOUGHT THAT MAYBE YOU'D GOT FURTHER.
 
 *In pencil:* *What did he do? (2A)*
 
-*In red:* He sat down on the edge. He got his trousers wet. He said take your time. I'm on till six.
+*In red:* He sat down on the edge. He got his pants wet. He said take your time. I'm on till six.
 
 ## How it scored:
 
@@ -249,7 +249,7 @@ Somebody's kid had done it on the back of the back. It's in crayon. It's from 1 
 
 You could put up a note. I'd use purple. *How do I get down?* They might read it and go on up. It could be eleven days. I don't know how you'd bear it. There's a page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) and it'd do for a landing.
 
-You can ring the fire department on the number that isn't 911 and say *I can't use stairs and I'm on the third floor. Can you put that in my file?* A lot of them will. Ask the management in writing for a chair that slides. In the United States a landlord's supposed to allow changes that a disabled tenant needs and a fair housing office can tell you who's got to pay for it. If the building's just not safe or you've been told to leave it then 211 can help you look and there's [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+You can call the fire department on the number that isn't 911 and say *I can't use stairs and I'm on the third floor. Can you put that in my file?* A lot of them will. Ask the management in writing for a chair that slides. In the United States a landlord's supposed to allow changes that a disabled tenant needs and a fair housing office can tell you who's got to pay for it. If the building's just not safe or you've been told to leave it then 211 can help you look and there's [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
 
 If you've got six locks then undo two. You don't have to do it for just anybody. Do it for the one who does three and then one.
 
@@ -257,7 +257,7 @@ If you went by it with your shopping then go back down. You can put *I can say s
 
 If you dropped somebody then you could tell it to the one you're holding. If there's nobody to hold then there's [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If you're in the tub and it's Saturday and you can reach a phone then it's 911 and never mind what you've got on. If it's the kind of a fall that nobody can see then it's 988 and there's somebody on till six there too. They do now and then send officers to a door so you might look that up ahead of time.
 
-If you see somebody going round and round then sit down on the edge.
+If you see somebody going around and around then sit down on the edge.
 
 ## The new notice:
 

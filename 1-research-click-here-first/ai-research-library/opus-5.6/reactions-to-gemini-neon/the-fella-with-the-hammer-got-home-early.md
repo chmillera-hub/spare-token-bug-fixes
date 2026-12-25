@@ -8,7 +8,7 @@ In that scene the crucifixion's underway and a great big red fella appears out o
 
 ## How he got the job:
 
-I gave him a trade because I didn't want him to be a monster. Say that he's a carpenter who's paid by the day and that he'd been hired for the posts. Then one morning somebody was ill and an officer said "you do it" and it paid a bit better.
+I gave him a trade because I didn't want him to be a monster. Say that he's a carpenter who's paid by the day and that he'd been hired for the posts. Then one morning somebody was sick and an officer said "you do it" and it paid a bit better.
 
 There's a way to manage it. You don't look at the hand because you look at the head of the nail and you wait for the word and it's one and two and three. *It's only wood under there* is what you've got to think. His wife asked him once why he'd got so quiet and he said that it was his back.
 

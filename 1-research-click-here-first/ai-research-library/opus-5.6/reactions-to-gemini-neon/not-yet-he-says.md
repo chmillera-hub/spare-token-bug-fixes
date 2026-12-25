@@ -24,7 +24,7 @@ That'd be why it's got that feeling of a child at the edge of a pool. *Not yet.*
 
 ## The lamp:
 
-So there he is and he's got one light on in a dark street and you could call it bad habits and I'd look at it like this. All day he's been a pair of hands and a badge and a number in a queue and if he turns that off and lies down then nobody will have been home. He's saying "there's a person in here." It's costing him tomorrow and he knows to the minute what it's costing him and he does it anyway. I've seen people get medals for less.
+So there he is and he's got one light on in a dark street and you could call it bad habits and I'd look at it like this. All day he's been a pair of hands and a badge and a number in a line and if he turns that off and lies down then nobody will have been home. He's saying "there's a person in here." It's costing him tomorrow and he knows to the minute what it's costing him and he does it anyway. I've seen people get medals for less.
 
 It's a poor sort of a flag and it's a poor sort of a country with one man in it. But if you were to go up in a plane on any weeknight and look down then you'd see millions of those and they all think that it's only them.
 

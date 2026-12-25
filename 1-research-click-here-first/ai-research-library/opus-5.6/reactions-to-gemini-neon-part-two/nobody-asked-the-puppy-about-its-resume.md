@@ -1,6 +1,6 @@
 # Nobody asked the puppy what it'd done with its last opportunity
 
-**Emotional energy:** There are four people down on their knees on the wet pavement in good coats and one of them's crying and somebody's running for a towel and about nine feet to the left there's a man under the same awning watching them do it.
+**Emotional energy:** There are four people down on their knees on the wet sidewalk in good coats and one of them's crying and somebody's running for a towel and about nine feet to the left there's a man under the same awning watching them do it.
 
 *This one goes along with [The Puppy in the Rain](../../Gemini%20Neon/Reflections/1020-1500/1183%20The%20Puppy%20in%20the%20Rain%20-%20Why%20People%20Rush%20to%20Shelter%20a%20Shivering%20Animal%20Without%20a%20Single%20Lecture%20While%20Interrogating%20a%20Freezing%20Human%20Being.md) which put a wet dog and a wet man on the same sidewalk and counted who stopped.*
 
@@ -36,9 +36,9 @@ They're different and I'd not take him home in my coat and put a bowl down and h
 
 About his choices I'd say that you might go through them with him. What was he choosing between at ten o'clock this morning? The place shuts its list at four and it's across town and the bus is three dollars. I think that you'd find he's got about as many as the puppy.
 
-It's true that it could take years. I'm not asking for the years and nobody on her knees on that pavement was thinking about vaccinations and she thought *it's wet* and she took off her scarf. The long part's what a city's for and you'd want there to be somebody that you could hand him over to who'd be there in March and you're only the scarf.
+It's true that it could take years. I'm not asking for the years and nobody on her knees on that sidewalk was thinking about vaccinations and she thought *it's wet* and she took off her scarf. The long part's what a city's for and you'd want there to be somebody that you could hand him over to who'd be there in March and you're only the scarf.
 
-I'd like to see it done the other way about just once. Four people would be down on the pavement around a man of forty-four with somebody holding his face and saying "oh you poor *love*" and there'd be a woman across the road with a clipboard who's asking the puppy if it's looked at what choices have led it here. You'd laugh and then I think that you'd have to go and sit down somewhere.
+I'd like to see it done the other way about just once. Four people would be down on the sidewalk around a man of forty-four with somebody holding his face and saying "oh you poor *love*" and there'd be a woman across the road with a clipboard who's asking the puppy if it's looked at what choices have led it here. You'd laugh and then I think that you'd have to go and sit down somewhere.
 
 ## Nine feet to the left:
 

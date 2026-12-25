@@ -40,7 +40,7 @@ If you've got to bend one then there's a good test and it's to ask whether it co
 
 ## Whoever's got the pen:
 
-There's a way to write them that'd help. You'd put the reason on the front of it in ordinary words. *Forms are due on the ninth so that nobody gets forgotten.* Then when she's standing there on the tenth with a hot baby whoever's at the counter can look up and read it and see that this is just what it was supposed to prevent. He'd have something to stand on. I'd put at the bottom of every single one of them "if this is hurting the person that it's for then stop and ring this number" and I'd have there be somebody on it who's allowed to say yes.
+There's a way to write them that'd help. You'd put the reason on the front of it in ordinary words. *Forms are due on the ninth so that nobody gets forgotten.* Then when she's standing there on the tenth with a hot baby whoever's at the counter can look up and read it and see that this is just what it was supposed to prevent. He'd have something to stand on. I'd put at the bottom of every single one of them "if this is hurting the person that it's for then stop and call this number" and I'd have there be somebody on it who's allowed to say yes.
 
 Anybody who works behind one of those counters knows the day when it'll be him and you needn't be a hero about it. You could find that the date stamp's stuck. "Oh look at that and it says the ninth." There've been whole families who got across a border on account of somebody whose stamp was stuck.
 

@@ -10,13 +10,13 @@ There's an app and a small screen on the shelf and you're given one price while 
 
 For most of the time that there've been shops there wasn't a price on anything so you had to ask and the man would have a look at you before he said.
 
-If you'd got a nice coat then it was more. If your child was ill and you had to have it tonight then he could hear that in your voice and it was a *lot* more. If you were his cousin then it was less and you'd go back and forth and whoever was more desperate lost. It'd take all morning to buy a pot and everybody supposed that it was simply how the world works and you'd no more complain about it than about the rain.
+If you'd got a nice coat then it was more. If your child was sick and you had to have it tonight then he could hear that in your voice and it was a *lot* more. If you were his cousin then it was less and you'd go back and forth and whoever was more desperate lost. It'd take all morning to buy a pot and everybody supposed that it was simply how the world works and you'd no more complain about it than about the rain.
 
 Then there were the Quakers. They were an odd lot who sat in a room without talking and they'd got it into their heads that everybody's got the same light in him. They took it seriously too. So one of them would be standing in his shop and he'd think *if she's worth as much as he is then how can I charge her more?* He couldn't do it. So he'd say one price and it was the same one for the next person.
 
 That's a good part of where it's from because it was somebody's *conscience.* The little sticker may be the most religious thing in the whole store and nobody knows it.
 
-By the 1870s the large stores were doing it as well. They'd got their own reasons since you could take on a boy and not have to teach him to haggle. For about a hundred and fifty years after that you could pick up a tin and it'd tell you the number without asking who you were.
+By the 1870s the large stores were doing it as well. They'd got their own reasons since you could take on a boy and not have to teach him to haggle. For about a hundred and fifty years after that you could pick up a can and it'd tell you the number without asking who you were.
 
 ## Scraping off the sticker:
 

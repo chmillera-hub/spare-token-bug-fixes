@@ -4,13 +4,13 @@
 
 *This one goes along with [an essay about bliss that hasn't been earned](../../Gemini%20Neon/Reflections/645%20Effortless%20Bliss%20vs.%20Manufactured%20Grind%20-%20Why%20Society%20Treats%20Joy%20That%20Costs%20Nothing%20as%20Suspicious.md) which sits a person down on a bench with some clouds and waits to see how long it is before a voice asks whether she shouldn't be doing something.*
 
-You could try it tomorrow if you stand on a pavement in the middle of a workday and look up. Don't hold a phone up because that'd explain it and I'd give it about four minutes before somebody slows down to see what's wrong with the sky and then looks at you. "Are you all right?" he'll say. If you'd been standing there in tears then there's a fair chance that he'd have walked on. My claim is that being content without a reason has become slightly suspicious. I think that this is because a person who can be filled up by a cloud can't be sold anything or frightened into much. Nobody had to plan it because it's policed very gently by people who are tired.
+You could try it tomorrow if you stand on a sidewalk in the middle of a workday and look up. Don't hold a phone up because that'd explain it and I'd give it about four minutes before somebody slows down to see what's wrong with the sky and then looks at you. "Are you all right?" he'll say. If you'd been standing there in tears then there's a fair chance that he'd have walked on. My claim is that being content without a reason has become slightly suspicious. I think that this is because a person who can be filled up by a cloud can't be sold anything or frightened into much. Nobody had to plan it because it's policed very gently by people who are tired.
 
 ## What's so alarming about it:
 
 You're supposed to have a *because.* You can be happy since you got the job or since it's Friday or because you've had two drinks. Those are all right as they've got something on the other side of the scale. This woman's got nothing. She didn't earn it and it wasn't on sale. It's as though you'd found a person in the middle of a bank with a large armful of money who said "it was just lying here."
 
-Whoever sees her has a very quick thought and it isn't an unkind one. *Can you do that?* He's got a pain in his neck. He's been running since ten to six because he was told that there'd be some of that at the *end* when he's paid off the car. If it's simply out here on the pavement for nothing and it was there the whole time then what's he been doing? He can't have that. It's a lot easier to suppose that she isn't well.
+Whoever sees her has a very quick thought and it isn't an unkind one. *Can you do that?* He's got a pain in his neck. He's been running since ten to six because he was told that there'd be some of that at the *end* when he's paid off the car. If it's simply out here on the sidewalk for nothing and it was there the whole time then what's he been doing? He can't have that. It's a lot easier to suppose that she isn't well.
 
 Somebody else would be a good deal more bothered than he is. If a person can be filled right to the top by some weather then what would you ever sell her? You couldn't frighten her with having the wrong shoes. An enormous amount of machinery runs on everybody's feeling that it isn't quite here yet and that it might be in the next box.
 
@@ -44,4 +44,4 @@ I imagine her getting back to the office eleven minutes late and somebody wants 
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and the woman on the pavement's an example.
+- I didn't look anything up for this page and the woman on the sidewalk's an example.

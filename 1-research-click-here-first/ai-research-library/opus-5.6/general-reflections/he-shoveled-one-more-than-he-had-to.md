@@ -4,7 +4,7 @@
 
 ## The line:
 
-After a snowstorm you can see something that's invisible for the rest of the year and it's exactly where each person thinks that he ends. There's a cleared walk and it goes along beautifully down to the pavement and then there's a perfectly straight edge and the snow starts up again. You could lay a ruler on it. That's the property line. There's no fence there and in July nobody could've told you where it was. The snow knows.
+After a snowstorm you can see something that's invisible for the rest of the year and it's exactly where each person thinks that he ends. There's a cleared walk and it goes along beautifully down to the sidewalk and then there's a perfectly straight edge and the snow starts up again. You could lay a ruler on it. That's the property line. There's no fence there and in July nobody could've told you where it was. The snow knows.
 
 I don't say that to be mean about whoever shoveled it. He's cold and he's fifty-one and he did his. It's what he owes and he's done it well. It's just a strange thing to see a whole street that's been cut up like that into sixty separate people because if somebody's pushing a stroller then all of those lovely clean stretches aren't any good to her. A sidewalk with a gap in it isn't a sidewalk.
 

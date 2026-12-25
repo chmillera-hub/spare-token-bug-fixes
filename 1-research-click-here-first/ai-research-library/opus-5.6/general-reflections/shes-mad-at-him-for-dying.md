@@ -14,7 +14,7 @@ I'd like for it to be allowed out of the shed.
 
 He said that he'd be there. That's about the size of it. It might've been in front of a priest or it might've just been in how he left his boots by the door every night for twenty-six years. Everything that she'd built had one end resting on him. She'd planned on being old with somebody who remembered the car with the bad door. Then he got up and left in the middle of it and he took his half of every story along.
 
-If a living person did that then everybody would say that she had every right. She'd have friends over. They'd call him names and drink his whiskey. Because he died she's got the very same empty chair and nobody to be mad at so it goes round and round in there like a bee in a jar. It lands on the cable company. It lands on a daughter who loaded the dishwasher wrong.
+If a living person did that then everybody would say that she had every right. She'd have friends over. They'd call him names and drink his whiskey. Because he died she's got the very same empty chair and nobody to be mad at so it goes around and around in there like a bee in a jar. It lands on the cable company. It lands on a daughter who loaded the dishwasher wrong.
 
 And sometimes there's more to it. He wouldn't go to the doctor. She'd *asked* him about that cough. He had a drink every night and he said that he'd cut down. He'd hidden a loan. She'll be going through a drawer and find it out and he's not there to yell at and I can't think of many things that are more maddening than to win an argument by a landslide with somebody who can't hear it.
 

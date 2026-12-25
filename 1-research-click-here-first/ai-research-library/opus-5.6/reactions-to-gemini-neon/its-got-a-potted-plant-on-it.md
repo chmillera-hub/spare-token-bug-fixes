@@ -2,7 +2,7 @@
 
 **Emotional energy:** It says *Welcome Home!* with a little fern and there's a number under the fern and you've been looking from the one to the other like somebody watching tennis.
 
-*This one goes along with [The Cradle Inside a Trap](../../Gemini%20Neon/Reflections/712%20The%20Cradle%20Inside%20a%20Trap%20-%20How%20Coercive%20Systems%20Wrap%20Debt%2C%20Rent%2C%20and%20Isolation%20in%20Cozy%20Branding.md) which opens up a rent website and finds round pastel buttons and a friendly greeting sitting right on top of an increase that's eaten a whole raise.*
+*This one goes along with [The Cradle Inside a Trap](../../Gemini%20Neon/Reflections/712%20The%20Cradle%20Inside%20a%20Trap%20-%20How%20Coercive%20Systems%20Wrap%20Debt%2C%20Rent%2C%20and%20Isolation%20in%20Cozy%20Branding.md) which opens up a rent website and finds around pastel buttons and a friendly greeting sitting right on top of an increase that's eaten a whole raise.*
 
 In the old days when somebody was squeezing you then at least he looked the part. There'd be a fellow at the door with a book and a hat and he'd say "where's my money?" and you could go inside afterward and call him a name and feel a good deal better. I think that something's gone missing there. If a man's got his hand around your throat and he's *smiling* at you and asking if you'd like to make life effortless then you can't get hold of your own anger because it keeps on sliding off of the fern.
 

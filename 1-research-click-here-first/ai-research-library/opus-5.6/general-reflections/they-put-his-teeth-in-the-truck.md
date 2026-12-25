@@ -60,7 +60,7 @@ Out of about ninety-five people who talked to them thirty had tried to get their
 
 So when an official says that there's a process then he's telling you the truth. There is one. A person who's got no phone and no car can call a line with short hours and make an appointment to go across town and haul nine bags home to a place that he hasn't got.
 
-## Round and round:
+## Round and around:
 
 So what do they do that night? They're cold. They get another blanket from somebody. They find a tarp. They go four blocks over because it's still the same town and it's still got the same number of rooms in it. And in a couple of weeks there's a notice.
 

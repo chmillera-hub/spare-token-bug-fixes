@@ -26,13 +26,13 @@ Who put it up? The officers did. Has anybody ever seen one of them *eat* any?
 
 He'll say that his door's open and that people should reach out although as far as anyone knows he's never reached out in his life. So everybody can see what it is because it's for the people below deck.
 
-If you wanted to mend that then you'd do it as the captain did. You'd have the most important man in the building stand up on a Tuesday. "I couldn't manage by myself this month" he'd say. "My brother's been sleeping on my couch and I don't know what I'm doing. Has anybody got an hour?" The important thing's that he'd say it as though it tasted good. I believe that you'd have a line out of the door.
+If you wanted to fix that then you'd do it as the captain did. You'd have the most important man in the building stand up on a Tuesday. "I couldn't manage by myself this month" he'd say. "My brother's been sleeping on my couch and I don't know what I'm doing. Has anybody got an hour?" The important thing's that he'd say it as though it tasted good. I believe that you'd have a line out of the door.
 
 ## They've been eating it up there the whole time:
 
 This is what makes me cross because they *do* eat it up there and they only call it something else.
 
-When a bank's in trouble it'll be on the news. Somebody says that eighty billion's needed by Monday and nobody calls him a beggar because it's a *facility.* A man with nine houses has got somebody who rings the tax office and asks for more time. If his daughter needs a job then he picks up the phone and that's asking for help and they do it all day long. It's a good part of how they got up there.
+When a bank's in trouble it'll be on the news. Somebody says that eighty billion's needed by Monday and nobody calls him a beggar because it's a *facility.* A man with nine houses has got somebody who calls the tax office and asks for more time. If his daughter needs a job then he picks up the phone and that's asking for help and they do it all day long. It's a good part of how they got up there.
 
 Nobody up there's ever let on that it's cabbage.
 
@@ -51,14 +51,14 @@ Speaking up in that meeting took more nerve than anything that he's ever done. I
 ## If you're at the good table:
 
 - If anybody looks up to you then ask for something out loud this week where they can see you. "I'm no good at this so would you show me?" is plenty. "I've been sad about my dad and I could use some company at lunch" is better. Say it as you'd say *pass the salt.*
-- If you've got children then let them hear you ring your sister and ask her for something and they'll be doing it by Thursday.
-- If you're below deck then look for one other person who isn't eating and split it with him. "I'll say one if you say one" is how it goes round when there isn't a captain.
+- If you've got children then let them hear you call your sister and ask her for something and they'll be doing it by Thursday.
+- If you're below deck then look for one other person who isn't eating and split it with him. "I'll say one if you say one" is how it goes around when there isn't a captain.
 - If somebody asks *you* then don't clap and don't tell him that he's brave because that turns it back into medicine. Just hand it over. "All right and what time?" is what makes it into food.
 - If you're the one who orders the posters then you could spend the money on lunch and sit down at it yourself.
 
 I'd like it to be ordinary in the end. There's a point on that voyage at which nobody could have told you any longer that cabbage was for the sick since it was only what people had with their supper. If asking got to be like that then a man would say "I'm short this month" in the tone in which he'd say that it looked like rain and somebody would hand him an umbrella.
 
-I keep thinking about the first man who got up and went over to that barrel. He'd been watching them up there all week and one of the officers had gone back for seconds. He'd have looked round to see whether anyone was looking and then he'd have picked up his plate.
+I keep thinking about the first man who got up and went over to that barrel. He'd been watching them up there all week and one of the officers had gone back for seconds. He'd have looked around to see whether anyone was looking and then he'd have picked up his plate.
 
 ## Where the facts are from:
 

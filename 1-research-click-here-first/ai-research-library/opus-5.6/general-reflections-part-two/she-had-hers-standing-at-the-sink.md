@@ -40,7 +40,7 @@ Then I'd leave her in peace and I wouldn't let anybody drag her to a chair. For 
 - "Sit and I'll get it" only works if you do get it and don't ask where it's kept. Go and find out where things are kept this afternoon.
 - Give everyone at the table one thing that he's in charge of. The nine-year-old's the salt.
 - If you noticed as a child that there was one plate short then you could tell her now. "I knew and I didn't know what to say" may be something that she's wondered about.
-- If you're at a counter tonight because there wasn't enough then ring 211 and ask about food. You're one of the people who needs to eat and if she was somebody else's mother then you'd tell her so.
+- If you're at a counter tonight because there wasn't enough then call 211 and ask about food. You're one of the people who needs to eat and if she was somebody else's mother then you'd tell her so.
 - When you're the guest then look for who isn't sitting. It's nearly always the most interesting person there.
 
 There's a picture that I can't get out of my mind. The children have grown and they've got her to the table at last and there's a cloth on it and somebody's doing the salt. She's sitting very upright on the edge of the chair with both hands ready. It takes her about twenty minutes to lean back.

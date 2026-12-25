@@ -8,7 +8,7 @@ If you wanted for a hundred people to not get to know each other then what would
 
 ## A room gives orders:
 
-Nobody has to say "face the front" once the chairs do. Think of a waiting room and they're all along the walls and they're bolted down in a line and so you'll get out your phone. Now think of a kitchen table that's round. You've sat down and somebody's looking right at you and he's got to say something. "Pass the butter" at the very least and it's the same two people and it was the furniture that did it.
+Nobody has to say "face the front" once the chairs do. Think of a waiting room and they're all along the walls and they're bolted down in a line and so you'll get out your phone. Now think of a kitchen table that's around. You've sat down and somebody's looking right at you and he's got to say something. "Pass the butter" at the very least and it's the same two people and it was the furniture that did it.
 
 So it's a sort of law and it's a good deal stronger than most of them because you'd never think to argue with it and if a teacher said "I don't want any of you to know one another by June" there'd be parents at the door. She'd be horrified herself and she's just got a room with thirty-one desks that have a shelf underneath and they only go one way.
 

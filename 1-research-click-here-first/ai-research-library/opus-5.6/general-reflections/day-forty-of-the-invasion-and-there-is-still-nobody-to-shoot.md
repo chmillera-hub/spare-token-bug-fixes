@@ -150,7 +150,7 @@ She made a sound. I'm not going to describe it. Then she got down. I mean that s
 
 *The bell ringer's wife:* You said yes. That was all right. That was the right thing to say.
 
-Somebody went up and rang them. They rang them badly. It was twenty past nine.
+Somebody went up and called them. They called them badly. It was twenty past nine.
 
 I'm requesting that the private be sent home. He can't hold a cup.
 

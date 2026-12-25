@@ -34,7 +34,7 @@ So he's got a bad needle and the one in the car's got a good one and it's the go
 
 I'd say that there's something further back as well and if everybody's frightened of you then it's a good deal easier to get them to do things. It's never written down like that. But I've noticed that when somebody says that perhaps they needn't have a gun on for a *tail light* there's always a very great fuss. In a lot of the world the fellow who gives you a ticket hasn't got one and he's got a pencil and people aren't nervous of him and it turns out that hardly any of them try to kill him.
 
-It might be said that there really are people who'd shoot and that an officer who's too relaxed is a dead one. It's happened and I'd never make light of it and it's a very small number of times out of an enormous number of cars. I'd not want to put him out there with a pencil by himself in the middle of the night in front of somebody who's armed. I'd just ask why it's him at all and you could send that fellow a picture of his tail light in the post.
+It might be said that there really are people who'd shoot and that an officer who's too relaxed is a dead one. It's happened and I'd never make light of it and it's a very small number of times out of an enormous number of cars. I'd not want to put him out there with a pencil by himself in the middle of the night in front of somebody who's armed. I'd just ask why it's him at all and you could send that fellow a picture of his tail light in the mail.
 
 ## Until it's put right:
 

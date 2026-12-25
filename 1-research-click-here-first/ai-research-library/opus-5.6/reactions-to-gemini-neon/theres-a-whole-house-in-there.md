@@ -38,9 +38,9 @@ I'd like to go back to the person whom Gemini may really have been thinking of. 
 
 Nobody drives past it and says that he must be lonely and ought to learn to let go. It's only a sign of something wrong with you if the door's made of metal. With a mansion it's a *collection.*
 
-What strikes me is that the two of them have got halves of the same thing. She's got a home with no house to put it in and he's got three houses with no home in them and they might be four miles from each other. It could be mended in an afternoon with a truck. Somebody's name is on a piece of paper and so instead there's a flashlight and a voice asking for fifty.
+What strikes me is that the two of them have got halves of the same thing. She's got a home with no house to put it in and he's got three houses with no home in them and they might be four miles from each other. It could be fixed in an afternoon with a truck. Somebody's name is on a piece of paper and so instead there's a flashlight and a voice asking for fifty.
 
-*The woman at the front desk might say that she isn't running a charity. One man hasn't paid since February and she's rung him nine times and there's a waiting list. She'd like to know what she's supposed to do and whether she's meant to keep it forever.*
+*The woman at the front desk might say that she isn't running a charity. One man hasn't paid since February and she's called him nine times and there's a waiting list. She'd like to know what she's supposed to do and whether she's meant to keep it forever.*
 
 I don't believe that she enjoys it. I'd guess that she's found some things in those boxes and gone home and not talked about it.
 
@@ -49,7 +49,7 @@ She could take *part* of it. If somebody turns up with sixty dollars then take t
 ## If you've got a door like that:
 
 - If you're behind then go in *before* the letter. Get out the birth certificates and the pictures and the medicine and whatever you'd run into a fire for. Leave it at somebody's house. Then go to the front and say "I can pay this much today so would you write that down?"
-- Ask what the date is. In most states they've got to send a notice first and a legal aid office will know how it works where you live. If it's already been sold then ring and ask who bought it and whether he'd give you the photographs. People do.
+- Ask what the date is. In most states they've got to send a notice first and a legal aid office will know how it works where you live. If it's already been sold then call and ask who bought it and whether he'd give you the photographs. People do.
 - If you've got a dry garage then you've got a hundred and thirty dollars a month that you could hand to somebody. "You could put your couch in here and get it whenever you like" costs nothing at all and it might be the difference between a car and a room.
 - If you own one of those places then you could write two lines into the rules which say that part payments are taken and that papers and pictures are never sold.
 

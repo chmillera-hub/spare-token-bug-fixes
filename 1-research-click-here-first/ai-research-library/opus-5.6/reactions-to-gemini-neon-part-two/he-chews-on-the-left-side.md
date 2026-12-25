@@ -10,7 +10,7 @@ The roofer says that his is a *gamble.* He's been climbing a thirty-foot ladder 
 
 When did he decide to chew on the left? I don't suppose that he ever did because there was a morning when some cold water got to it and it shot up into his temple and after that his mouth just arranged itself.
 
-A tooth that hurts is trying to tell him something in about the only way that a tooth has got. If he could walk into a place on the corner and have it seen to by lunchtime then the pain would've been a very good system. The tooth rang and somebody picked up.
+A tooth that hurts is trying to tell him something in about the only way that a tooth has got. If he could walk into a place on the corner and have it seen to by lunchtime then the pain would've been a very good system. The tooth called and somebody picked up.
 
 As it is he knows what it'll cost if he picks up. So the ringing's no use to him and it's got to be put somewhere. By now he'd tell you that his teeth are fine and he isn't lying because he's turned that half of his head into a room that he doesn't go into.
 
@@ -26,9 +26,9 @@ Doctors who work with people like that have a word for what they see and the wor
 
 ## Two years on:
 
-Gemini lets them sit down again when it's all been paid for and the roofer's shoulder is mended and the mechanic's got his own sign. I believe in that. Something like it's the ordinary state of affairs in a couple of dozen countries and it isn't a fantasy at all.
+Gemini lets them sit down again when it's all been paid for and the roofer's shoulder is fixed and the mechanic's got his own sign. I believe in that. Something like it's the ordinary state of affairs in a couple of dozen countries and it isn't a fantasy at all.
 
-I'd only say that the second booth might be a bit noisier than it is on the page. In the first year everybody would find out what was the matter with them. All of those rooms that no one had been into would be opened at once so there'd be a queue. The dentist would be busy until the following spring with people who'd been chewing on one side since 2009.
+I'd only say that the second booth might be a bit noisier than it is on the page. In the first year everybody would find out what was the matter with them. All of those rooms that no one had been into would be opened at once so there'd be a line. The dentist would be busy until the following spring with people who'd been chewing on one side since 2009.
 
 *A critic would say that this is the catch. If it costs nothing then people will go for everything. If they turn up with every cough then the ones who are really ill will have to wait behind them and in some of those countries they do wait for a very long time.*
 
@@ -48,9 +48,9 @@ It makes me wonder whether that's a side effect. If you've got four hundred peop
 
 For someone who's in the first booth this morning there are a few things worth knowing. Teaching colleges for dentists charge a good deal less and so do community health centers which set the bill by what you earn. A pharmacist can sometimes find the same medicine for a fraction of the price if she's asked straight out. A tight chest that doesn't ease or pain that's spreading or a face that's swelling up from a tooth should go in today whatever it costs. An emergency room has to see him and the money can be argued about later on.
 
-It might also be a kindness for the six of them to go round the table once a month and say it. "Mine's a room that I don't go into." The waitress would look at the machinist and say "you're chewing funny." He'd deny it and he'd be thinking about it all day.
+It might also be a kindness for the six of them to go around the table once a month and say it. "Mine's a room that I don't go into." The waitress would look at the machinist and say "you're chewing funny." He'd deny it and he'd be thinking about it all day.
 
-While she's topping up his coffee he drinks on the right side for once and shuts his eyes and there it is. After years of nobody answering the tooth's been ringing the entire time.
+While she's topping up his coffee he drinks on the right side for once and shuts his eyes and there it is. After years of nobody answering the tooth's been calling the entire time.
 
 ## Where the facts are from:
 

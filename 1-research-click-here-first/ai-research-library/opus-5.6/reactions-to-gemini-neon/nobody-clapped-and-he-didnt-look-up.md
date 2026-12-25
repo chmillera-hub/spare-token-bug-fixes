@@ -10,7 +10,7 @@ When a boy of fourteen says that somebody's got aura he means that the person's 
 
 Picture a bus station and an old woman with a walker whose shoelace has worked loose. She knows about it. Getting down there is beyond her and she's looking around with her eyes and she isn't going to ask. A man of fifty with a tool belt goes by on the way to his bus and gets four steps past her and turns around. He puts his coffee on the floor and gets down on one knee and ties it. He gives the toe a wiggle to see whether it's too tight. The other lace is fine and he does that one over as well so that they'll match. Then he watches his bus leave and he goes and sits down with his coffee.
 
-Anybody who'd seen that would've felt something shift. I've tried to work out what it is and I believe it's an absence. When most people do a kind thing there's a small spectator up in the corner of the head who's saying *look at me being good.* This man hasn't got one. All of him had gone down into his fingers. He didn't look round to see who'd noticed because for about a minute there wasn't anybody in there to be noticed.
+Anybody who'd seen that would've felt something shift. I've tried to work out what it is and I believe it's an absence. When most people do a kind thing there's a small spectator up in the corner of the head who's saying *look at me being good.* This man hasn't got one. All of him had gone down into his fingers. He didn't look around to see who'd noticed because for about a minute there wasn't anybody in there to be noticed.
 
 The boys on the bench with their phones would say that he didn't even react. That's just what they give points for. They've only been told to look for it on the wrong sort of person.
 

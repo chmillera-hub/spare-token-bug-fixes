@@ -4,7 +4,7 @@
 
 ## All lined up:
 
-She'd practiced in the car. She had a folder and there were dates in it and she had a picture on her phone and she'd written down the name of somebody who could back her up. She'd told it ten times by then. She'd told her sister and a nurse and a man at a desk and another man at another desk and somebody on the telephone. So she knew just where each one of them was going to stop her. She'd got so that she could hear it a sentence ahead. "And you're *sure* about that?" "Is there a reason that you waited?" "Well I wasn't there so."
+She'd practiced in the car. She had a folder and there were dates in it and she had a picture on her phone and she'd written down the name of somebody who could back her up. She'd told it ten times by then. She'd told her sister and a nurse and a man at a desk and another man at another desk and somebody on the phone. So she knew just where each one of them was going to stop her. She'd got so that she could hear it a sentence ahead. "And you're *sure* about that?" "Is there a reason that you waited?" "Well I wasn't there so."
 
 She sat down and she started. She got to the first place and she stopped by herself so that he could do it. She'd left him room.
 

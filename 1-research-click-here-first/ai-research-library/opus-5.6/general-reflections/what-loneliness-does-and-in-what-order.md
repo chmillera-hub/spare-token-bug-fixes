@@ -30,7 +30,7 @@ I don't know of anything that's quite as cruel as that because nobody's doing it
 
 ## Then it quits hurting:
 
-You'd think that'd be good news. After enough of it the pang goes away and people will tell you "I'm used to it. I like my own company. I don't really need people." Some folks do like it and they're all right and you can tell because they've got some color in their face. But there's another kind and it's the kind where somebody's taken off his coat in the snow. It was ringing for so long and nobody answered that something finally cut the wire. It's not peace. It's only quiet in there.
+You'd think that'd be good news. After enough of it the pang goes away and people will tell you "I'm used to it. I like my own company. I don't really need people." Some folks do like it and they're all right and you can tell because they've got some color in their face. But there's another kind and it's the kind where somebody's taken off his coat in the snow. It was calling for so long and nobody answered that something finally cut the wire. It's not peace. It's only quiet in there.
 
 What goes with it is that other things get quiet as well. Food doesn't taste like very much. She used to get excited about a bird. There's nobody to say "look!" to and it turns out that a good half of seeing a thing was that somebody else was going to. She'll quit telling herself what happened today because it's as though it didn't happen if there wasn't anybody who heard. Days will get stuck together. If you ask her how she's been then she'll say "fine. Same as always" and there isn't one bit of a lie in it.
 

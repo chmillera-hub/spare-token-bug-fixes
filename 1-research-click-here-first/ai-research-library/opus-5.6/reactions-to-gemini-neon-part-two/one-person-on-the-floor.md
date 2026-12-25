@@ -4,7 +4,7 @@
 
 *This one goes along with [The Dollar-Store Food Desert](../../Gemini%20Neon/Reflections/1020-1500/1397%20The%20Dollar-Store%20Food%20Desert%20-%20How%20Corporate%20Retail%20Chains%20Drain%20Working-Class%20Neighborhoods%20of%20Fresh%20Produce%20While%20Charging%20Higher%20Per-Ounce%20Prices.md) which reads the small gray print under the price and works out who's paying the most for oats.*
 
-Gemini takes apart the trick with the package. A small box has a small price on it and costs more for every ounce. I've written about [what happens when it's the only store](../general-reflections/the-only-store-is-a-dollar-store.md) and about [why it's dear to buy a little at a time](../reactions-to-gemini-neon/it-costs-more-to-buy-a-little.md) so I'd like to walk round to the other side of the counter. The clerk there's often somebody from the same few streets. My claim is that she's being bought in exactly the way that the oats are sold. She's being taken in small packets by people who've worked out that a person who can only get a little at a time can't bargain.
+Gemini takes apart the trick with the package. A small box has a small price on it and costs more for every ounce. I've written about [what happens when it's the only store](../general-reflections/the-only-store-is-a-dollar-store.md) and about [why it's dear to buy a little at a time](../reactions-to-gemini-neon/it-costs-more-to-buy-a-little.md) so I'd like to walk around to the other side of the counter. The clerk there's often somebody from the same few streets. My claim is that she's being bought in exactly the way that the oats are sold. She's being taken in small packets by people who've worked out that a person who can only get a little at a time can't bargain.
 
 ## A quarter of a job:
 
@@ -30,7 +30,7 @@ There used to be towns that were owned by a mine and the miners were paid in tok
 
 If the clerk and the people in the line looked at each other for long enough then they'd find that they've got the same life apart from the vest.
 
-I think that's also why she'll sometimes ring up a woman's things slowly and not say anything when the toddler opens a packet. She knows what's in that purse. The company's got a camera over the register to stop exactly this and she's found out which way it points. Whatever's still friendly in that building was brought in by her and she isn't paid for it.
+I think that's also why she'll sometimes call up a woman's things slowly and not say anything when the toddler opens a packet. She knows what's in that purse. The company's got a camera over the register to stop exactly this and she's found out which way it points. Whatever's still friendly in that building was brought in by her and she isn't paid for it.
 
 ## Is it better than nothing?:
 

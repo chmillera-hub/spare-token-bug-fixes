@@ -42,7 +42,7 @@ And she did ask because "do you ever think about them?" is a question and she wa
 
 ## Have her back:
 
-They could bear the boat and it was their own bruise and there's a third way to take it. If you were at the table and you felt the plate go around then you could ring her up and say "I do think about them and I didn't say anything and I'm sorry." You've no idea what that'd be like to get when you're sitting on the edge of the tub going over it.
+They could bear the boat and it was their own bruise and there's a third way to take it. If you were at the table and you felt the plate go around then you could call her up and say "I do think about them and I didn't say anything and I'm sorry." You've no idea what that'd be like to get when you're sitting on the edge of the tub going over it.
 
 If it's your table then I'd ask her again and I'd put her next to the woman on the end. You could say it yourself while you're handing around the potatoes. "It's down to eleven tonight. I keep thinking about it. Does anybody else?" It's a different thing when it's the one with the potatoes. There'll be somebody with a truck and somebody who's got blankets and the man with the boat's got a *heater* on it and I'd bet that nobody's ever asked him to do anything with that boat.
 

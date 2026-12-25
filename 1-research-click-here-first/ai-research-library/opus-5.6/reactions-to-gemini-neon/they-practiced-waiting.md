@@ -38,7 +38,7 @@ The federal government went in afterward and wrote a report of ninety pages abou
 
 So I'd say to Gemini that it isn't enough to teach somebody how to hear it. A man can become a wonderful listener and still be sent out with a battering ram because it matters who chose midnight. The ones who need the course the most are those who never leave the office and I've never read of one being held for them.
 
-I think that this is true a long way from the police because a nurse can be taught to listen and then be given eleven patients. A clerk's sent on a training day about kindness and the letters which she's got to post were written by somebody who wasn't there. When a place teaches gentleness to the bottom and leaves the timetable as it was then it isn't training them because it's giving them something to feel guilty about.
+I think that this is true a long way from the police because a nurse can be taught to listen and then be given eleven patients. A clerk's sent on a training day about kindness and the letters which she's got to post were written by somebody who wasn't there. When a place teaches gentleness to the bottom and leaves the schedule as it was then it isn't training them because it's giving them something to feel guilty about.
 
 *Somebody might say that you've never had to do it because you've never been in a stairwell with a person who's twice your size and out of his mind. Sometimes you haven't got time and he's got children. Do you want him to stand there and be stabbed so that you can have a nice number?*
 
@@ -51,7 +51,7 @@ I'd go further than the course did because many of those porches never needed an
 ## Practicing tonight:
 
 - If there's anybody who's got to do what you say then you've got some of this. The next time that one of them says *no* don't say anything for as long as it takes to breathe in and out and notice what your face wants to do. Then say "okay." Begin with something that doesn't matter such as peas.
-- It'll feel as if you'd lost. Give it a minute and look round the room because nobody's taken anything.
+- It'll feel as if you'd lost. Give it a minute and look around the room because nobody's taken anything.
 - If you make the plans then go through one and mark every place where a person could say no and be heard. If there isn't one then you haven't finished it.
 - If you're sent on a course about listening then ask politely who's going to teach it to the people who write the rota.
 - If you're the one who's got to say no to somebody who's never practiced then stand where you can get to the door. You don't have to teach him.

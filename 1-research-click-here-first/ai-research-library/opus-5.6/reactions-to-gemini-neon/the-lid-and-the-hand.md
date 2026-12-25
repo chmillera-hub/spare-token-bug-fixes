@@ -16,7 +16,7 @@ People get mixed up by that with bigger creatures as well. There'll be a brochur
 
 Suppose that he's the kindest man alive and he's got the food and the lamp and the lid. As long as he's in a good mood and in good health and doesn't get bored then it's all right. That's a great deal to hang on one man's Tuesday.
 
-It isn't about whether he's *good.* It's that nothing would stop him if he weren't. The little thing with the feet can't ring anybody. So its whole life's resting on something that it can't see and can't argue with and that might change if he gets a girlfriend who's allergic. That's a very different place to be from being loved by somebody who you could leave.
+It isn't about whether he's *good.* It's that nothing would stop him if he weren't. The little thing with the feet can't call anybody. So its whole life's resting on something that it can't see and can't argue with and that might change if he gets a girlfriend who's allergic. That's a very different place to be from being loved by somebody who you could leave.
 
 I'd put that in front of anybody who says "but I treat them so well." I'm sure that you do. There've been landlords who were as nice as pie and there've been bosses who knew everyone's birthday and when the building got sold then it turned out that being nice hadn't been written down anywhere. If somebody's supper hangs on your being kind then what she's got isn't your kindness. She's got your *permission* and she's got to keep an eye on your face.
 

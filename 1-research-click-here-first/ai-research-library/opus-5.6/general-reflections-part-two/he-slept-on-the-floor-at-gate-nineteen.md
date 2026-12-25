@@ -2,11 +2,11 @@
 
 **Emotional energy:** The flight's been canceled and you're lying on a carpet with your shoes under your head and a stranger steps over you very carefully so as not to wake you.
 
-On any night when there's snow about you can see several hundred people sleeping on the floor of an airport. Some of them are snoring and one's got his mouth open and a woman's lying across three seats with her coat over her face. Staff walk round with thin blankets and somebody turns the music down. Nobody writes to the newspaper about it. My claim is that this is the most hopeful sight in the whole subject of people without beds because it proves that everybody already knows how to treat a person who's got to sleep in public. It isn't a skill that's been lost. It's being withheld and the thing which decides who gets it is a piece of paper with a seat number.
+On any night when there's snow about you can see several hundred people sleeping on the floor of an airport. Some of them are snoring and one's got his mouth open and a woman's lying across three seats with her coat over her face. Staff walk around with thin blankets and somebody turns the music down. Nobody writes to the newspaper about it. My claim is that this is the most hopeful sight in the whole subject of people without beds because it proves that everybody already knows how to treat a person who's got to sleep in public. It isn't a skill that's been lost. It's being withheld and the thing which decides who gets it is a piece of paper with a seat number.
 
 ## What's the same:
 
-Put the two of them next to each other. Both men are on a hard floor in a place that wasn't built for it. Neither has washed since yesterday. Each of them has got his whole life in a bag that he's using as a pillow with the strap wound round his wrist. Both will wake up stiff and somewhat ashamed and will go and look for a sink.
+Put the two of them next to each other. Both men are on a hard floor in a place that wasn't built for it. Neither has washed since yesterday. Each of them has got his whole life in a bag that he's using as a pillow with the strap wound around his wrist. Both will wake up stiff and somewhat ashamed and will go and look for a sink.
 
 If somebody trips over the first one then *she'll* apologize. If somebody trips over the second one then he'll be told that he can't lie there.
 
@@ -24,7 +24,7 @@ Most people who lose a home get one again and the greater number of them do it w
 
 ## Who's kept warm on purpose:
 
-It's worth looking at what the airport did without being asked to. There were cots in a cupboard since somebody had bought them years ago and put them there in case. They'd got a plan with a name. When it began to snow a manager rang round and the food places were told to stay open and one of them sent out a tray of rolls.
+It's worth looking at what the airport did without being asked to. There were cots in a cupboard since somebody had bought them years ago and put them there in case. They'd got a plan with a name. When it began to snow a manager called around and the food places were told to stay open and one of them sent out a tray of rolls.
 
 A city's got winters too and it can see them on the calendar. There's hardly a town in the north which hasn't got a cupboard somewhere that could've had cots in it. When there aren't any then somebody decided it. It'll have been in a meeting in September when it was warm and it was a line in a budget and I'd guess that nobody in the room could picture anybody's shoes.
 
@@ -40,7 +40,7 @@ That's what I'd ask for. Treat him as delayed and find out where he was going.
 
 - You could step over him as you would at Gate 19. It's a particular way of walking. It says that there's a person there and that he's allowed to be tired.
 - If you'd put a coat over a passenger who'd kicked his blanket off then you know what to do. Leave it next to him if you'd rather not wake him.
-- When it's below freezing and he isn't shivering or can't be woken then ring 911 because that isn't sleep any longer.
+- When it's below freezing and he isn't shivering or can't be woken then call 911 because that isn't sleep any longer.
 - "Where are you trying to get to?" is a very good question for the daytime. Everybody's asked it in an airport and I'd be surprised if he's been asked it this year.
 - If you sit on a council then ask in September where the cots are.
 - When you're next lying on a carpet with your shoes under your head and people are being decent about it then have a look at how it's done. You could take it home with you.

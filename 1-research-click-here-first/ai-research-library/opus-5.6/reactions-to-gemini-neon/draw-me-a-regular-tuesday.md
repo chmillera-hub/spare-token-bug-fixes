@@ -12,7 +12,7 @@ Suppose that a teacher hands out paper on a wet afternoon and asks for the end o
 
 Then she hands out some more. "Now draw me a regular Tuesday where everybody's all right." I think that they'd look at her and ask whether it's a holiday or whether there's a monster or whether they *won* something. She'd have to explain that nobody's won anything and that everyone's simply got enough to eat and a home and isn't scared.
 
-It'd go very quiet. One child would draw a house and then a fence round it and then get an odd look and start to rub out the fence.
+It'd go very quiet. One child would draw a house and then a fence around it and then get an odd look and start to rub out the fence.
 
 The other one they've had so much practice at because they've seen that wave forty times. There are thousands of people who get up every morning and go to work to figure out what the robot's foot would look like. I don't know that anybody's ever shown them this.
 

@@ -40,7 +40,7 @@ If you're the one who's being asked then I'd want you to say yes if it's yes. I'
 
 It isn't complicated and you go nearer first and you say why. "I'm asking because I'd be so sad if anything happened to you" isn't on any form that I've ever heard of. Then you ask it plainly. After that you don't rush in and if she says yes then what she needs to see is that you didn't jump. You could say "I'm glad you told me. I'm not going anywhere. How long's it been like this?"
 
-You do the practical part *with* her. "Is there anything at home that you'd use? I could go and get it out of there while you make some toast." "I'll ring them with you and you can listen first and if you don't like it then I'll hang up." In the United States it's 988 for a call or a text and they've got a page about when they'd ever send somebody which you could look at together beforehand.
+You do the practical part *with* her. "Is there anything at home that you'd use? I could go and get it out of there while you make some toast." "I'll call them with you and you can listen first and if you don't like it then I'll hang up." In the United States it's 988 for a call or a text and they've got a page about when they'd ever send somebody which you could look at together beforehand.
 
 Whoever runs a place where it's asked could do two things by Monday and you'd say in writing that nobody's going to lose his job for staying with somebody too long. You'd give the lawyer's page to the lawyer and have somebody who's been in that chair write the other one.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about people who are afraid of what's on its way with computers](../../Gemini%20Neon/Reflections/094%20Beyond%20Doomerism%20and%20Force%20-%20A%20Pro-Human%20Nonviolent%20Reckoning%20with%20the%20Singularity.md).*
 
-Gemini's kind about it and he says that being afraid isn't a flaw since it's your alarm going off and that's what it's *for.* He also says that you don't mend anything by sending men with guns to smash up a building. People do ask chatbots that question and so I'd like to say what I think is in it. My claim is that hardly anybody's afraid of losing the *work* because she's afraid of losing what's been chained to it which is the roof and the medicine. It suits a few people very well for her to go on thinking that it's the machine.
+Gemini's kind about it and he says that being afraid isn't a flaw since it's your alarm going off and that's what it's *for.* He also says that you don't fix anything by sending men with guns to smash up a building. People do ask chatbots that question and so I'd like to say what I think is in it. My claim is that hardly anybody's afraid of losing the *work* because she's afraid of losing what's been chained to it which is the roof and the medicine. It suits a few people very well for her to go on thinking that it's the machine.
 
 ## Going down it slowly:
 
@@ -52,4 +52,4 @@ Her nine minutes are up and there's a light and she'll put the phone in her pock
 
 ## Where the facts are from:
 
-- There aren't any here that need looking up because the woman on her break and the man who did drawings are imagined and there are a great many real ones. How unemployment works and how you'd get an inhaler differ from state to state so ring 211 and ask. That there'd be more of everything if a machine did that much work is what I think would happen and people argue about it.
+- There aren't any here that need looking up because the woman on her break and the man who did drawings are imagined and there are a great many real ones. How unemployment works and how you'd get an inhaler differ from state to state so call 211 and ask. That there'd be more of everything if a machine did that much work is what I think would happen and people argue about it.

@@ -50,12 +50,12 @@ The warmth also keeps the man who sent it from feeling anything because as far a
 
 I believe her because I'd thought that it might be something like that. Perhaps that was a bit of a hand being put out through the mail slot.
 
-I'd only tell her that it makes it worse. If she's got to write it then she could leave out the tree and the number could go at the top with the date. After that she could put *this is who to ring if you'd like to fight it* and the name of the legal aid office. It'd be the warmest thing that anybody's ever put in one of those. They might take it out and she could always leave it in and see whether anyone reads it.
+I'd only tell her that it makes it worse. If she's got to write it then she could leave out the tree and the number could go at the top with the date. After that she could put *this is who to call if you'd like to fight it* and the name of the legal aid office. It'd be the warmest thing that anybody's ever put in one of those. They might take it out and she could always leave it in and see whether anyone reads it.
 
 ## Doing yours:
 
 - If you've got one of these then get a pen and go down it a line at a time and write underneath what it *does.* You'll feel your back straighten because you aren't mad and the letter isn't nice.
-- Look for the date and for the number and put a ring round both. How much they're allowed to raise it by and how long you've got depend on where you live. Ring 211 for a legal aid office before the week's out.
+- Look for the date and for the number and put a call around both. How much they're allowed to raise it by and how long you've got depend on where you live. Call 211 for a legal aid office before the week's out.
 - Take it across the hall because they've got one as well and theirs went out at four in the morning too. Nine people with the same letter are a different matter from one.
 - If you're asked to sign off on a letter like that then read it out loud to somebody whom you respect. If you can't get to the end of it then it isn't finished.
 

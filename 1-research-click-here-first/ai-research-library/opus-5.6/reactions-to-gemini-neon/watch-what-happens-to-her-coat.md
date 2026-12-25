@@ -32,7 +32,7 @@ If the door isn't quite open then nobody can ever know that again. She can't eit
 
 *Walking out in the middle of a conflict is a kind of power move too though. Some people use leaving as a punishment. They drop a bomb and then slam the door. Healthy relationships need people to stay and work it through. You can't just run every time.*
 
-I know that one and it's horrible to be left there with your mouth open. I'd say so to her afterward. "When you go in the middle I feel as if I'd been dropped. Could you tell me when you'll be back?" That's fair and she might do it. "I'm too worked up. I'll ring you tomorrow at ten" is about the best thing that anybody could say with a hand on a doorknob.
+I know that one and it's horrible to be left there with your mouth open. I'd say so to her afterward. "When you go in the middle I feel as if I'd been dropped. Could you tell me when you'll be back?" That's fair and she might do it. "I'm too worked up. I'll call you tomorrow at ten" is about the best thing that anybody could say with a hand on a doorknob.
 
 She's still got to be able to say nothing at all and go and I'd have it that way even if she's being a rat about it. If somebody walks out when he shouldn't then you've got a sad evening. If somebody *can't* walk out then you've got the other thing and I don't know of anything bad that didn't begin like that.
 
@@ -44,7 +44,7 @@ They're all nice while you stay and he's in the doorway and the going's what mak
 
 If you're the one with one more point to make then I'd go and get the coat. Hold it out and you can say it while she's doing the buttons and I'd bet that you'll never have been listened to so well in your life.
 
-Somebody who's in charge of a workplace or a home for people could write it down in one line and it ought to be up there next to *respect.* **Anybody can go at any time and nobody'll stand in the way and there'll be a bed.** The bed's got to be in there. If she'd be on the pavement then you may as well be standing in the door.
+Somebody who's in charge of a workplace or a home for people could write it down in one line and it ought to be up there next to *respect.* **Anybody can go at any time and nobody'll stand in the way and there'll be a bed.** The bed's got to be in there. If she'd be on the sidewalk then you may as well be standing in the door.
 
 And if you've gotten out and you're in the car with your hands shaking and you're going over what he said then I'd let that go for tonight. He might've had a point and you could think about it in the bath. What you found out is where he was standing while he made it.
 

@@ -4,11 +4,11 @@
 
 *This one goes along with [the round where a grocery manager says that theft can kill a neighborhood](../../Gemini%20Neon/Reflections/1020-1500/1417%20The%20Minister%27s%20Cat%20When%20the%20Exhausted%20Small-Town%20Grocery%20Manager%20Says%20Shoplifting%20Rings%20Aren%27t%20Robin%20Hood%20When%20They%20Force%20the%20Only%20Produce%20Store%20Within%20Ten%20Miles%20to%20Close%20-%20Honest%20Nuance%20Between%20Hunger%20and%20Organized%20Theft.md) and four people who'd like to cheer for shoplifters are sitting on his milk crates.*
 
-The manager runs the only full grocery in nine miles and he keeps less than two cents out of every dollar. He says that he'd never ring the police over a child with an apple and that there's a basket by the door for anybody who's short. Then there's a crew with duffel bags who take eight hundred dollars of meat and formula twice a week and sell it online. He asks his four guests not to use one word for both and I think he's completely right to ask. What interested me is the formula. My claim is that the mother and the crew aren't two separate stories because she's his customer and she's also *theirs* and that you can only put the crew out of business by looking after her.
+The manager runs the only full grocery in nine miles and he keeps less than two cents out of every dollar. He says that he'd never call the police over a child with an apple and that there's a basket by the door for anybody who's short. Then there's a crew with duffel bags who take eight hundred dollars of meat and formula twice a week and sell it online. He asks his four guests not to use one word for both and I think he's completely right to ask. What interested me is the formula. My claim is that the mother and the crew aren't two separate stories because she's his customer and she's also *theirs* and that you can only put the crew out of business by looking after her.
 
-## Following the tin:
+## Following the can:
 
-A tin of baby formula costs forty dollars or so and it weighs less than a bag of potatoes. It can't be watered down without harm and a mother can't do without it and it never goes out of fashion. If you wanted to design something for stealing then you couldn't improve on it.
+A can of baby formula costs forty dollars or so and it weighs less than a bag of potatoes. It can't be watered down without harm and a mother can't do without it and it never goes out of fashion. If you wanted to design something for stealing then you couldn't improve on it.
 
 So on Tuesday a man sweeps eleven of them into a bag. By Thursday they're in an apartment across town and there's a listing. On Friday a woman whose benefits ran out on the twenty-sixth sees that somebody's selling it for twenty-two and she doesn't ask where he got it. She's got a very good idea.
 
@@ -24,7 +24,7 @@ I'd like to say something about them because it's easy to make them into wolves.
 
 None of that makes it a rebellion. The podcaster says that it's redistribution and if it were then some of it would be getting distributed. As it is the money's going from nineteen cashiers and eight thousand neighbors to a man with a van.
 
-People who like the idea of Robin Hood could look at which way the tins are moving. In the story he didn't sell them back to the peasants.
+People who like the idea of Robin Hood could look at which way the cans are moving. In the story he didn't sell them back to the peasants.
 
 ## Who else is in the chain:
 
@@ -40,16 +40,16 @@ He could also tell the four of them what he needs. Since they've got an audience
 
 ## Taking away the Friday customer:
 
-It's the last step that interests me the most. That crew can only sell the tins because there are people who can't afford them in a shop. If every baby's formula was paid for then who'd buy it out of a trunk?
+It's the last step that interests me the most. That crew can only sell the cans because there are people who can't afford them in a shop. If every baby's formula was paid for then who'd buy it out of a trunk?
 
 A program in the United States does pay for it for a great many mothers and it's a good one. A mother has to apply and go to appointments and some months it doesn't stretch to the end. If it did stretch and if she didn't have to prove anything then on Friday the man would have eleven tins and nobody at the door. So he'd have to take up something else.
 
 So the mutual-aid blogger and the grocery manager want the same thing and I don't think that either of them had noticed. The blogger wants no mother to have to steal it and the manager wants no one to be able to resell it. Both of those happen on the day when it's free at his desk and somebody's paid him for it.
 
-Whoever's on a council near a store like that could ring him up before the spring. It might be cheaper to pay for the formula than it would be to pay for a bus.
+Whoever's on a council near a store like that could call him up before the spring. It might be cheaper to pay for the formula than it would be to pay for a bus.
 
 In the basket by the door there are some bananas with spots and a loaf. I'd like to think that on the little screen in the stockroom he's just watched a woman put one of the bananas back because she only needed two. She'd be what he had in mind when he said *neighborhood.*
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and I'm going by what I know. The INFORM Consumers Act took effect in the United States in June 2023 and covers large third-party sellers. A few companies make most American formula and a plant in Michigan closed for some months in 2022. WIC is the program that helps with formula. The manager and his guests are from the Gemini essay that's linked at the top and the tins and their prices are an example. Formula from an unknown seller may not have been stored safely.
+- I didn't look anything up for this page and I'm going by what I know. The INFORM Consumers Act took effect in the United States in June 2023 and covers large third-party sellers. A few companies make most American formula and a plant in Michigan closed for some months in 2022. WIC is the program that helps with formula. The manager and his guests are from the Gemini essay that's linked at the top and the cans and their prices are an example. Formula from an unknown seller may not have been stored safely.

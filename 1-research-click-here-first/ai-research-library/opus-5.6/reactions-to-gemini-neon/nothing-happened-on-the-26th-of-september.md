@@ -1,6 +1,6 @@
 # The biggest thing that anybody ever did looks like an ordinary Monday
 
-**Emotional energy:** There's a siren going right over your head and a red sign lit up on the wall and you've got a phone in one hand and everybody in the room has turned round to look at you.
+**Emotional energy:** There's a siren going right over your head and a red sign lit up on the wall and you've got a phone in one hand and everybody in the room has turned around to look at you.
 
 *This one goes along with [an essay which says that goodness doesn't need a funeral](../../Gemini%20Neon/Reflections/531%20Victory%20Without%20Bloodshed%20-%20Why%20Imagining%20a%20World%20Where%20Goodness%20Wins%20Alive%20Terrifies%20Systems%20Built%20on%20Sacrifice.md).*
 
@@ -22,7 +22,7 @@ Think about how large that was. Everybody whom you've ever met is in it and so i
 
 At first he was told that he'd be given an award. Then somebody looked at his logbook and found that he hadn't filled it in and he said that he'd had a phone in one hand and hadn't got a third arm. So he was given a reprimand. What had happened was embarrassing for the men who'd bought the machine.
 
-Later he retired and looked after his wife when she was ill and lived in an apartment outside the city. He died in May of 2017 and it was September before the newspapers knew. A friend in Germany had rung up to wish him a happy birthday.
+Later he retired and looked after his wife when she was sick and lived in an apartment outside the city. He died in May of 2017 and it was September before the newspapers knew. A friend in Germany had called up to wish him a happy birthday.
 
 ## Why there's no statue:
 
@@ -44,16 +44,16 @@ If somebody ran into the road and pushed your child out of the way of a truck th
 
 ## A holiday for nothing:
 
-- You could have one tonight. Go round the table and ask what *didn't* happen today. After a quiet minute somebody will say that he was nearly hit on the ramp and somebody else will say that she didn't have a drink. Some families could be there until midnight.
-- If there's a person who once kept something from happening to you then ring her. "I've been thinking that I'd probably not be here" would be a surprise since she won't have known that you noticed.
+- You could have one tonight. Go around the table and ask what *didn't* happen today. After a quiet minute somebody will say that he was nearly hit on the ramp and somebody else will say that she didn't have a drink. Some families could be there until midnight.
+- If there's a person who once kept something from happening to you then call her. "I've been thinking that I'd probably not be here" would be a surprise since she won't have known that you noticed.
 - If you're somebody who keeps things from happening then you've found out that nobody says anything. You put the bar in the bath and you sat with him until it passed. Now there's a young man of twenty-six with a job who hardly thinks about you. That's what it looks like to have won because it looks like he's busy.
-- When you hear a leader praised for how he handled a disaster you could ask who'd been saying for ten years that the wall needed mending.
+- When you hear a leader praised for how he handled a disaster you could ask who'd been saying for ten years that the wall needed fixing.
 - If everything's lit up red one day and people are all looking at you to do the terrible thing because it's what's meant to happen next then you could think about him. He had a feeling in his stomach and about twenty minutes and he said that he thought it was a mistake.
 
 The 26th was a Monday that year. The buses ran and children were late for school and a great many people were annoyed about something.
 
 ## Where the facts are from:
 
-- [The five missiles and the prize that never arrived and the reprimand and the four months](https://www.rferl.org/a/russia-petrov-son-recalls-soviet-officer-who-averted-nuclear-war/28745011.html). [The phone in one hand and even odds](https://www.pressreader.com/canada/toronto-star/20170923/282866551036676). [The legs like cotton and leaving work to look after his wife](https://www.sunjournal.com/?p=144940). [The sun on the clouds](https://pressreader.com/australia/the-guardian-australia/20170920/281822873975246). [The friend who rang to say happy birthday](https://migflug.com/jetflights/stanislav-petrov-1983-nuclear-false-alarm/).
+- [The five missiles and the prize that never arrived and the reprimand and the four months](https://www.rferl.org/a/russia-petrov-son-recalls-soviet-officer-who-averted-nuclear-war/28745011.html). [The phone in one hand and even odds](https://www.pressreader.com/canada/toronto-star/20170923/282866551036676). [The legs like cotton and leaving work to look after his wife](https://www.sunjournal.com/?p=144940). [The sun on the clouds](https://pressreader.com/australia/the-guardian-australia/20170920/281822873975246). [The friend who called to say happy birthday](https://migflug.com/jetflights/stanislav-petrov-1983-nuclear-false-alarm/).
 - [A group in Germany gave him a peace prize in 2013](https://www.upi.com/Top_News/World-News/2017/09/18/Russian-credited-with-saving-world-from-nuclear-war-in-1983-dies-at-77/2481505755019/) so a few people did say thank you. There were other officers and other checks and nobody knows what they'd have done if he'd said that it was real. I read those when this page was first written.
 - The woman who'd rather have the hill is imagined.

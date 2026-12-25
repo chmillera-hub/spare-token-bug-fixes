@@ -40,7 +40,7 @@ It was homework and the email's a hole and a date shows you which kind of thing 
 
 If you've got something that you need from somebody over you then you might go in with two lines on a sheet. The first one's what you're asking for. The second says *I'll have an answer by* and then a blank and you'd put it down in front of him and hand him the pen and smile. If he fills it in then you've got something. If he looks at the pen as though it were a snake then you've got something too and it only took a minute.
 
-And if you've been at a job where you thought that it was you who couldn't cope then I'd like to say that a person in a flood isn't bad at swimming. You ought to have been told that somebody'd left the tap on and I'd keep the stress ball and you could throw it at something.
+And if you've been at a job where you thought that it was you who couldn't cope then I'd like to say that a person in a flood isn't bad at swimming. You ought to have been told that somebody'd left the water on and I'd keep the stress ball and you could throw it at something.
 
 ## Where the facts are from:
 

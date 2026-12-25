@@ -20,7 +20,7 @@ Then she dies or the Medicaid's held up over a missing bank statement and somebo
 
 I had to think about why anybody would go on printing a thing that he can't enforce.
 
-The answer is that it *works.* If he sends out a hundred letters which say that you signed as the responsible party then most people don't ring a lawyer. They look at their own names at the bottom and feel sick and then they sell the car or put it on a card or they settle. One man wrote about being sued over his father's bill and he'd agreed to pay it since they'd said that it would be taken out of his wages if he didn't.
+The answer is that it *works.* If he sends out a hundred letters which say that you signed as the responsible party then most people don't call a lawyer. They look at their own names at the bottom and feel sick and then they sell the car or put it on a card or they settle. One man wrote about being sued over his father's bill and he'd agreed to pay it since they'd said that it would be taken out of his wages if he didn't.
 
 It never had to get in front of a judge and that's the beauty of it because a judge would've thrown it out. So it isn't a contract because it's a *scarecrow.* Somebody's stuffed an old coat and stood it up in the field and he knows that it can't grab hold of you. He's relying on your being too worn out to walk up to it and look.
 
@@ -45,7 +45,7 @@ If a place can't stay open without frightening people into paying what they don'
 - You can say "I'm signing for her and not for me." If she's able to sign her own name then let *her.* If you're doing it for her then write *as agent for* and then her name on the line every single time.
 - Cross out anything that says you'll pay it yourself and put your initials next to it. Ask for a copy before you let go of the pen.
 - If they say that they can't take her otherwise then "I was told that federal law says you can't require that" can be said quite pleasantly. Then wait. It's surprising how quickly it turns out to be optional. If she's already in there then they can't put her out because you won't sign.
-- If you've signed and there's a letter then don't pay it tonight and don't ignore it either since they'll win if nobody answers. Take it to legal aid or ring the long-term care ombudsman for your state and say that they're calling you the responsible party. They've heard it before.
+- If you've signed and there's a letter then don't pay it tonight and don't ignore it either since they'll win if nobody answers. Take it to legal aid or call the long-term care ombudsman for your state and say that they're calling you the responsible party. They've heard it before.
 - Send in that bank statement. I know that it's the ninth thing which they've asked for. It's what holds up the Medicaid and that's where the trouble gets in.
 - Take somebody with you if there's anyone at all. A scarecrow's a good deal less frightening when there are two of you in the field.
 

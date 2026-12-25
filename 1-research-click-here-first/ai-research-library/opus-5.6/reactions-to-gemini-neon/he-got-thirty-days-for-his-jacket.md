@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what a swear word's doing when it gets out of somebody](../../Gemini%20Neon/Reflections/095%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20A%20Pro-Human%20Nonviolent%20Anatomy%20of%20the%20Word%20Fuck.md).*
 
-The jacket said *Fuck the Draft.* Gemini writes that a word like that is sometimes a weapon and sometimes a wound and that you've got to look at the person in order to tell. If he's got you backed into a corner then get out of there. If his shoulders are down round his knees then he's telling you something and it's the only word that he had which was large enough. I believe that and my claim is that a rule about language is very often a way of not answering what's being said. If you can get a person into trouble for the word then you never have to discuss the thing.
+The jacket said *Fuck the Draft.* Gemini writes that a word like that is sometimes a weapon and sometimes a wound and that you've got to look at the person in order to tell. If he's got you backed into a corner then get out of there. If his shoulders are down around his knees then he's telling you something and it's the only word that he had which was large enough. I believe that and my claim is that a rule about language is very often a way of not answering what's being said. If you can get a person into trouble for the word then you never have to discuss the thing.
 
 ## Nobody was fighting:
 
@@ -32,7 +32,7 @@ If she hasn't got any then she could be dead within days and *he's* the one who 
 
 It's like handing them a present. They'd been in a very awkward position because she was right and now nobody has to talk about the insulin at all. They can talk about her *tone.* It's easy to see how the trick's done because you hurt somebody until she shouts and then you write down that she shouted.
 
-I don't say that the man on the phone thought of it because he's got a script and a supervisor who listens in. Somebody who's never had to ring that number wrote on the script that he should end the call.
+I don't say that the man on the phone thought of it because he's got a script and a supervisor who listens in. Somebody who's never had to call that number wrote on the script that he should end the call.
 
 *A woman might say that her father used to say that word and he'd say it very quietly and then you'd know. She's fifty-one and if somebody says it in a certain way then she's under the table so she doesn't care about your jacket.*
 

@@ -8,7 +8,7 @@ She'd never written one word. She'd got no picture and there was just a gray sha
 
 ## What was in the dot:
 
-You'd think that it isn't much and it's half a second of somebody's thumb. I'd like to think about how far it had to travel and she'd read the entire thing about the hospital. It went in and it went right down to wherever it is that she keeps her mother and it hit the bottom. She'd got something to say and it was enormous and it was four years of car parks and a doctor who never looked up.
+You'd think that it isn't much and it's half a second of somebody's thumb. I'd like to think about how far it had to travel and she'd read the entire thing about the hospital. It went in and it went right down to wherever it is that she keeps her mother and it hit the bottom. She'd got something to say and it was enormous and it was four years of parking lots and a doctor who never looked up.
 
 She'd got as far as the box I expect and there's a line going on and off. You've got to be somebody to write in there. What if they laughed at her? She doesn't spell very well. There's a fellow on that page who goes for people. So all of it had gotten up as far as her collarbone and it couldn't get any further and she looked at the row of faces and pressed the only one that was true.
 
@@ -16,7 +16,7 @@ It's a whole letter in there and it's been folded so small that you'd think it w
 
 ## Why nobody's got the job:
 
-It'll have been counted and I'd want you to know that and the company knew about the dot. It went into a sum and what it turned into was *engagement* and it's likely that they sold somebody a mattress on the strength of it. They know that she's stopped as well and there's a line for it. They'll send her something in about a fortnight. *We've missed you!* It'll have a small cartoon on it and four posts that she might like.
+It'll have been counted and I'd want you to know that and the company knew about the dot. It went into a sum and what it turned into was *engagement* and it's likely that they sold somebody a mattress on the strength of it. They know that she's stopped as well and there's a line for it. They'll send her something in about a couple of weeks. *We've missed you!* It'll have a small cartoon on it and four posts that she might like.
 
 So there's a machine that's got her every heartbeat for six years and there isn't one person in the building who could tell you if she's alive. It'd be against the policy to look.
 
@@ -36,7 +36,7 @@ If what she writes back frightens you then ask her straight out if she's thinkin
 
 I'd be careful of it and I'd not go looking her up and I wouldn't try to find out where she works. If she's turned something off then she's allowed to and it's nobody's business.
 
-It might be projection as well and I made up the mother and I couldn't tell you that there was a car park. What I'd say is that I'd sooner be wrong in that direction. If I've guessed that there's a person in there with something the matter and there turns out to be a person in there who's fine then what's it cost? She's had a nice note. It's when you guess the other way that it can't be put right.
+It might be projection as well and I made up the mother and I couldn't tell you that there was a parking lot. What I'd say is that I'd sooner be wrong in that direction. If I've guessed that there's a person in there with something the matter and there turns out to be a person in there who's fine then what's it cost? She's had a nice note. It's when you guess the other way that it can't be put right.
 
 There's a difference between watching somebody and *being used to* somebody and if you live across from a window then you're not spying. You only know that the lamp goes on at six. I'd think that a street where nobody knew that about anybody was a good deal more frightening.
 

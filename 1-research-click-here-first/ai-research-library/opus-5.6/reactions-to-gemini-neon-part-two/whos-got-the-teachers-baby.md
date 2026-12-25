@@ -6,7 +6,7 @@
 
 The napkin is very good. One person can look after about four babies. If she's to earn a decent living then each of those four families has to find a quarter of her wages and then there's the rent and the food and the lights. Working people haven't got a quarter of somebody else's wages. So she's paid fifteen dollars an hour and they still can't afford it and nobody in the building is getting rich. Gemini wants it to be paid for by everybody like a school and so do I. I'd like to go one step past the napkin. My claim is that you can see what's wrong with buying care one family at a time by asking where the teacher's own child is. Follow that question round and it doesn't stop until it gets to somebody who's doing it for nothing.
 
-## Following it round:
+## Following it around:
 
 Say that she's twenty-seven and has a boy of ten months. A place in the room where she works would cost her more than half of what she earns. Some centers give their staff a discount and even then it's a lot. So he goes to her cousin.
 
@@ -42,7 +42,7 @@ In the United States New Mexico went from having one of the poorest records to s
 
 While that's being argued about there are things that can be tried on one street. Four families could share one person and pay her properly between them and each of them could take an afternoon so that she gets one off. People who've got a car and no job could do the seven in the morning. A church has a warm hall which stands empty from Monday to Friday. An old man with a good lap is probably sitting in 4A.
 
-A parent who's picking up at six could ask her "who's got yours?" She may be surprised that it's occurred to anyone. If all four families asked it at the next meeting then the teacher's own boy might be in that room by the autumn and everything that I've said about the cousin and the cousin's mother would be undone one step at a time. The cousin would get back her mornings. The old lady could stop.
+A parent who's picking up at six could ask her "who's got yours?" She may be surprised that it's occurred to anyone. If all four families asked it at the next meeting then the teacher's own boy might be in that room by the fall and everything that I've said about the cousin and the cousin's mother would be undone one step at a time. The cousin would get back her mornings. The old lady could stop.
 
 It's five to six. The last one's being zipped into her coat and she's holding on to the teacher's ear. They've had a very good day. She's got to run now because her cousin wants to be gone by half past and there are two buses.
 

@@ -14,7 +14,7 @@ In the second minute you think of a thing that you ought to have done such as an
 
 By the third minute the small things have run out. If you've been going since six in the morning with a voice in your ear and a list then there hasn't been a gap all day. Whatever you'd have thought about if there had been has been walking along very patiently about ten yards behind you and now you've sat down.
 
-So the fourth minute's when it gets there. It might be that your sister hasn't rung since the wedding. It might be that you aren't sure whether you like your life. Before it's got a name it's only a feeling as though somebody's turned a tap on in another part of the house and that's when your hand goes into your pocket.
+So the fourth minute's when it gets there. It might be that your sister hasn't called since the wedding. It might be that you aren't sure whether you like your life. Before it's got a name it's only a feeling as though somebody's turned a tap on in another part of the house and that's when your hand goes into your pocket.
 
 ## It's a very good device for that:
 
@@ -28,7 +28,7 @@ There may be something in the way that they're sitting as well. On a step you bo
 
 ## What the other person's for:
 
-If he sat on that step by himself then I wouldn't blame him for getting up. It can be frightening to turn round and look at a thing like that on your own.
+If he sat on that step by himself then I wouldn't blame him for getting up. It can be frightening to turn around and look at a thing like that on your own.
 
 When there's somebody next to him it's different. She may only have her elbows on her knees and be watching a moth and he doesn't have to tell her anything. If it does catch up with him then there'll be two of them there and I think that some part of him knows that. It gives him the nerve to leave his hand where it is.
 

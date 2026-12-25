@@ -50,7 +50,7 @@ A person who's got a garage and feels safe about it could offer to hold somebody
 
 Ask at the free meal if there's a *day center* or a *drop-in* because lunch people know. In the United States you can call 211 and ask three things in a row: who's open during the day and who has storage and which shelter lets people stay around the clock. A lot of towns don't have any of those. In a town like that a hospital waiting room or a big courthouse lobby or a bus station might get you through the worst of a cold day and if a guard asks then *I'm waiting for an appointment* is usually true.
 
-If you've been sick or you just got out of a hospital then ask the hospital about *medical respite* because that's a bed for somebody who's too ill to be on the street. If somebody at a desk is short with you then you could ask her name and ask the same question again tomorrow because the next person might be kinder and the rule might be different from what the first one said.
+If you've been sick or you just got out of a hospital then ask the hospital about *medical respite* because that's a bed for somebody who's too sick to be on the street. If somebody at a desk is short with you then you could ask her name and ask the same question again tomorrow because the next person might be kinder and the rule might be different from what the first one said.
 
 You know more about that city than the mayor does. You know what opens when and who's kind and how a bread bag inside of a shoe can get a person to noon. Somebody's out there on a first day and doesn't know any of it yet.
 

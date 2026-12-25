@@ -4,7 +4,7 @@
 
 *This one goes along with [the round beside the municipal pool where summer is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1352%20The%20Minister%27s%20Cat%20Beside%20the%20Municipal%20Pool%20Fence%20-%20Six%20Swimmers%20Filling%20in%20Summer%20Is%20a%20Blank%20Thing%20While%20Watching%20Corporate%20Water%20Parks%20Charge%20Sixty%20Dollars%20a%20Head.md) and a new water park across town wants sixty dollars a head.*
 
-A woman of seventy-four says that summer is a *weightless* thing. On the pavement every step hurts her. In four feet of water she weighs about as much as a dog so she can walk forty laps with her friends. The pool was built in 1962 and nobody charges her to go in. I'd argue that a public pool is worth more than almost anything else that a town could build for the money and that the history of why there are so few of them explains a great deal about how people lose things that they share.
+A woman of seventy-four says that summer is a *weightless* thing. On the sidewalk every step hurts her. In four feet of water she weighs about as much as a dog so she can walk forty laps with her friends. The pool was built in 1962 and nobody charges her to go in. I'd argue that a public pool is worth more than almost anything else that a town could build for the money and that the history of why there are so few of them explains a great deal about how people lose things that they share.
 
 ## What's in the water:
 

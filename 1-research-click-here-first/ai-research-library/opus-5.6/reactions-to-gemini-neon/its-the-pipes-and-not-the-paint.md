@@ -40,7 +40,7 @@ And if somebody's hungry then feed her and feed her first and I'd never want for
 
 ## Say it into something:
 
-It's a chore and it's got rent in it and it needs somebody on the far end and so if it's backed up tonight then I'd run the tap. Get the back of an envelope. Begin with "today somebody" and go until it runs clear and you'll know and it'll be rusty for the first few lines and then burn it if you like.
+It's a chore and it's got rent in it and it needs somebody on the far end and so if it's backed up tonight then I'd run the water. Get the back of an envelope. Begin with "today somebody" and go until it runs clear and you'll know and it'll be rusty for the first few lines and then burn it if you like.
 
 If there's somebody who'd listen then I'd ask her for ten minutes and I'd ask what's in hers. If you've got a room at a shelter or a factory or a clinic then put a table in it and some pens and a person who isn't in a hurry. It costs about as much as the coffee. When somebody stands up with a budget and says that it isn't *basic* then I'd take him down to the basement and turn off the lights and let him have a good smell.
 

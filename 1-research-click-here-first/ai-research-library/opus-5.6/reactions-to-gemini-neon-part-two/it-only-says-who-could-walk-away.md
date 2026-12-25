@@ -18,7 +18,7 @@ So the number's low for the very people who can't afford to say no and they can'
 
 ## What isn't on the slip:
 
-I'd like to see what else happened that week. On Monday she'd noticed that the old man in nine was looking at the wall and she turned his bed so that he'd got the tree. It took her four minutes and she got told off for being behind. On Wednesday her boy had a bad dream and she lay down next to him and said the names of all the animals. She rang her sister and she let somebody go ahead of her at the shop.
+I'd like to see what else happened that week. On Monday she'd noticed that the old man in nine was looking at the wall and she turned his bed so that he'd got the tree. It took her four minutes and she got told off for being behind. On Wednesday her boy had a bad dream and she lay down next to him and said the names of all the animals. She called her sister and she let somebody go ahead of her at the shop.
 
 There isn't a line for that and you could go over it with a magnifying glass. If you added up everything that anybody did for anybody last week that made it worth being alive then I think that about nine tenths of it never went through a till.
 

@@ -12,13 +12,13 @@ I'd take her up in an elevator with her pencil out. *Forty animals on one floor.
 
 She'd get down on one knee next to somebody who's bouncing his leg. *Repetitive movement. Chews at own fingers.* "How long's he been doing that?" she'd say. "Oh that's just how he is" somebody would tell her.
 
-She'd make a note of what's natural to them. *This species is highly social and in the wild they're seldom out of touch with others for more than a few minutes. They groom each other for a good part of the day and it's done by talking. They walk for miles and at night they gather round a fire.* She'd look about for the fire and there'd be a microwave.
+She'd make a note of what's natural to them. *This species is highly social and in the wild they're seldom out of touch with others for more than a few minutes. They groom each other for a good part of the day and it's done by talking. They walk for miles and at night they gather around a fire.* She'd look about for the fire and there'd be a microwave.
 
 Then she'd want to see where they sleep. So you'd get onto a bus with him and it's an hour and ten and he goes in and there's *one room.* There isn't anybody else in there. "Where's the rest of his group?" she'd say and you'd have to tell her that he hasn't got one.
 
 I think that this is where she'd put her pencil down. "You can't keep one of them *by itself*" she'd say and there are places where you aren't allowed to do that to a parrot.
 
-## What's done in place of mending the floor:
+## What's done in place of fixing the floor:
 
 There's a person who's paid to look after them and he's noticed too because he isn't blind. *A good number of the animals seem to be down.* So there's a poster with a tree on it and there's a class where they can learn to pace more mindfully and there's something that they can be given for it.
 
@@ -39,12 +39,12 @@ As for having chosen it I'd ask what was on the other side of the door. If he do
 I can't get you a new floor by Monday but I'd go through her list and see whether there's one thing on it that somebody could move.
 
 - *Light.* Is there a door which goes to the roof? If you ate out there even in your coat then I think that you'd notice it by Thursday.
-- *Facing.* You could turn your chair round. When your back's to the wall and you can see somebody then a very old part of you is going to unclench because it never did like not knowing who's behind it.
+- *Facing.* You could turn your chair around. When your back's to the wall and you can see somebody then a very old part of you is going to unclench because it never did like not knowing who's behind it.
 - *Legs.* Go and *tell* her and don't send it.
 - *The group.* This is the large one and I haven't got it in my pocket. If there's somebody on the other side of a few inches of gray fabric though then he's got a species. "Do you ever feel as if you were losing your mind in here?" His knee will stop.
 - If you've got the pencil which decides how many feet there are then go and sit in there for a week and be number twenty-six. After that go to the zoo on Saturday and read the sign by the gorillas. *They have been given a mixed habitat with trees and a stream and a companion.*
 
-If your own habitat's one room and you've begun to face the wall then please don't put it down to there being something wrong with you. Ring somebody and say "I think that I'm being kept wrong." They'll laugh and then you'll hear them stop. If it's got so bad that you don't want to be in there or anywhere then say *that.* In the United States you can call or text 988 at any hour and you could read on their website beforehand about how they do things.
+If your own habitat's one room and you've begun to face the wall then please don't put it down to there being something wrong with you. Call somebody and say "I think that I'm being kept wrong." They'll laugh and then you'll hear them stop. If it's got so bad that you don't want to be in there or anywhere then say *that.* In the United States you can call or text 988 at any hour and you could read on their website beforehand about how they do things.
 
 She finished at around five with nine pages. "Who do I give this to?" she said and nobody knew because there wasn't an office for it. I'd like to think that she tore off the top sheet and taped it to the glass in the lobby where they'd all see it on their way home. *It isn't you* it said. *It's the floor.*
 

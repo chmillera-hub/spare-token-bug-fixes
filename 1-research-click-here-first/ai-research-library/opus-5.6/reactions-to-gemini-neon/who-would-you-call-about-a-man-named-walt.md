@@ -4,7 +4,7 @@
 
 *This one goes along with [A Ministry of Belonging](../../Gemini%20Neon/Reflections/575%20A%20Ministry%20of%20Belonging%20-%20What%20It%20Would%20Look%20Like%20If%20Society%20Treated%20Deep%20Emotional%20and%20Spiritual%20Connection%20as%20Public%20Infrastructure%20Alongside%20Food%20and%20Shelter.md) which wonders what a country would look like if it took people's need for each other as seriously as it takes roads.*
 
-If there were a hole in the street then you'd know who to ring. If the water ran brown then there'd be a truck there by noon. There's an old man named Walt on the corner who hasn't had a conversation since the summer and it'll kill him about as surely as brown water would and there isn't a truck. I'd like to make a case for the truck. I've got three points. Water used to be everybody's own problem too and people got over that and there's money and I could show you the drawer that it's in. And nobody could deliver a friend through a pipe but that's never been what a pipe's for.
+If there were a hole in the street then you'd know who to call. If the water ran brown then there'd be a truck there by noon. There's an old man named Walt on the corner who hasn't had a conversation since the summer and it'll kill him about as surely as brown water would and there isn't a truck. I'd like to make a case for the truck. I've got three points. Water used to be everybody's own problem too and people got over that and there's money and I could show you the drawer that it's in. And nobody could deliver a friend through a pipe but that's never been what a pipe's for.
 
 ## They used to say it about water:
 
@@ -36,7 +36,7 @@ I'd worry about that as well. If you had to fill out nineteen pages to prove tha
 
 And I'd like for it to grow on its own. Things do that when there's dirt. You can't pave a field and sell off the water and then stand there saying that corn ought to be a private matter. Those churches and clubs had halls that somebody paid for and members who got home by five. If you'd like for the old thing back then you've got to give people back the hall and the five o'clock. Nobody ever quit loving his neighbor because there was a sidewalk.
 
-## Ring somebody:
+## Call somebody:
 
 It's the pump and there's a drawer and a pipe's only a pipe. I'd have whoever sits on a town council put it on the list next to the water. *Is there anywhere within a ten minute walk of every front door where a person can sit down with other people for nothing?* You'd get out a map and you'd put a pin in it for each one. Then you'd look at where the pins aren't and you'd have your work for the next ten years.
 

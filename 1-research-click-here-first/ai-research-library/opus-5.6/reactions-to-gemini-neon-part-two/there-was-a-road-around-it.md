@@ -44,7 +44,7 @@ As for being made by what you went through on your own I'd believe anybody who t
 
 If you're on the ledge then I'd not say that it's been a waste. You've got very strong hands and they could use those and I'd only say have a look between your boots and you could be down there by dark. You won't have to tell them how high you got.
 
-I don't mean that there's a village at the bottom of every one and a lot of folks turn around and there's just a car park and somebody sold the valley. That's the actual trouble and I'd sooner say so than send you down there with your hopes up and if there isn't one then what you need isn't to go back up. It's to find two others with frostbite and a kettle.
+I don't mean that there's a village at the bottom of every one and a lot of folks turn around and there's just a parking lot and somebody sold the valley. That's the actual trouble and I'd sooner say so than send you down there with your hopes up and if there isn't one then what you need isn't to go back up. It's to find two others with frostbite and a kettle.
 
 And whoever's got the say about the valley could quit telling people that supper's on the summit and it's an odd sort of a country that's got all of those empty chairs and a poster of a mountain. You'd put the food at the bottom and you'd put a bed there and you'd put a lamp on. Then you'd say "it's lovely up there if you fancy it." I think that you'd be surprised at how many would.
 

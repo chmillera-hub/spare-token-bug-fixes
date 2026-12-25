@@ -36,7 +36,7 @@ And it's got to be there in March and in the first week you can't move for flowe
 
 They do mean well and I'd never want her to throw them out and she might look through them in a year and be glad that there were so many. If all that you've got in you is "thinking of you" then send that and don't wait until you've got something better.
 
-If you're far off then you've still got a phone. You could order her some milk. "I'll ring on Sunday at four and if you don't feel like it then let it ring." And if she wants to be by herself then the pie goes on the step and you go home. That's what the step's for and you're allowed to be good to somebody without being let in.
+If you're far off then you've still got a phone. You could order her some milk. "I'll call on Sunday at four and if you don't feel like it then let it ring." And if she wants to be by herself then the pie goes on the step and you go home. That's what the step's for and you're allowed to be good to somebody without being let in.
 
 There's something else that nobody puts in a card and it's who's paying for it. A funeral runs to about eight thousand dollars and she got three days off of work. She's supposed to have buried him and been back at her desk by the following Tuesday because if she isn't then there's the rent. She'd have liked some of that *time* that's supposed to soften it and somebody'd set it at three days and he's got a name.
 
@@ -44,7 +44,7 @@ There's something else that nobody puts in a card and it's who's paying for it. 
 
 There's nobody in it and it was for him and it wants a Thursday and if you've got a card half written in front of you right now then I wouldn't tear it up. I'd just add a line at the bottom. "I'll be there on Thursday at five with supper and I won't stay unless you want me to." Then you've got to go. If you can't think of what to bring then take milk and bread and toilet paper since nobody ever remembers that.
 
-If you're somebody's boss then you could do a thing that's worth more than all of the lilies. "Take the month. You'll be paid. I'll see to it that nobody rings you." Whoever writes the law could have that be what everybody gets.
+If you're somebody's boss then you could do a thing that's worth more than all of the lilies. "Take the month. You'll be paid. I'll see to it that nobody calls you." Whoever writes the law could have that be what everybody gets.
 
 And if it's you with the stack and the shirt then I'm sorry about whoever it was and I don't know his name and I wish that I did and you don't have to write back to a single one of those people. If somebody said "let me know if you need anything" then you could take her at her word. "Milk. And would you sit here while I have a bath?" She's been standing out there with a pan lid hoping that you'd say.
 

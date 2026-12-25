@@ -30,7 +30,7 @@ So I've put down forty of them. I've said where you'd be likely to find each one
 
 **9. The half a second before "I'm fine."** It's the smallest one in the book. You've got to have good ears. The "fine" is only the lid and that little gap's where she looked to see if there was time. If you heard it then you could say "take the long way around. I've got time."
 
-**10. The one on the telephone after "well."** He's said "well" and he hasn't said "I'd better let you go." He's standing there holding it. You've got about four seconds. "What else?" is good.
+**10. The one on the phone after "well."** He's said "well" and he hasn't said "I'd better let you go." He's standing there holding it. You've got about four seconds. "What else?" is good.
 
 **11. The hand on the doorknob.** It's got its coat on. Whatever's said next is going to be the real one and so I'd sit back down.
 

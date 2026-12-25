@@ -8,7 +8,7 @@ You'll have seen one. There's a name at the top and there are nine things under 
 
 ## Afraid of the wrong ones:
 
-Take two people and she cries when you go home and she'll ring you up twice to see if you're cross with her and he's charming and he's broken somebody's arm. If a list's got both of those on it then with the right five out of nine she's got the same word on her file that he's got on his.
+Take two people and she cries when you go home and she'll call you up twice to see if you're cross with her and he's charming and he's broken somebody's arm. If a list's got both of those on it then with the right five out of nine she's got the same word on her file that he's got on his.
 
 So you hear the word and you think of the arm and she's put it on a form or somebody found out and you could see the chairs move and nobody says anything. She's never so much as raised her voice to anyone and people have begun to keep a hand on their bag. She'd told somebody that she's terrified of being left and now they're leaving because of what it's *called.*
 

@@ -10,9 +10,9 @@ It was about a third as much as what they sold. For every three that went on the
 
 I don't want you to be mad at the farmer. I'll get to him. I want to tell you about a bell.
 
-## At eight in the morning somebody rang it:
+## At eight in the morning somebody called it:
 
-For I don't know how many hundred years there was a rule about what's left on the ground. It was in England and it was in France and it goes all the way back. When the farmer was finished then the poor got to go in. The women mostly went and they took the kids. You'd go along with your back curled over and pick up every stalk that got dropped. In some villages they rang the church bell at eight in the morning so that everybody got a fair start and they rang it again at seven at night to go home.
+For I don't know how many hundred years there was a rule about what's left on the ground. It was in England and it was in France and it goes all the way back. When the farmer was finished then the poor got to go in. The women mostly went and they took the kids. You'd go along with your back curled over and pick up every stalk that got dropped. In some villages they rang the church bell at eight in the morning so that everybody got a fair start and they called it again at seven at night to go home.
 
 It wasn't charity. You didn't have to say please. You had a *right* to it.
 

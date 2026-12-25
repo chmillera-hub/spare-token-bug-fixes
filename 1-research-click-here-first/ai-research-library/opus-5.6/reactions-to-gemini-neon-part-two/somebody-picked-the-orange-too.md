@@ -8,7 +8,7 @@ A chef says that a city should only eat what's grown within fifty miles. The far
 
 ## What he was after:
 
-I don't suppose that the chef cares about fifty as a number. He goes to a stall on Saturday and there's a woman with mud on her mittens. She tells him that the carrots got a bit of frost and that they're the sweeter for it. If she'd sprayed them with something then he could ask her and he'd see it in her face. If her boy was ill then he'd hear about it and he'd pay the extra dollar gladly.
+I don't suppose that the chef cares about fifty as a number. He goes to a stall on Saturday and there's a woman with mud on her mittens. She tells him that the carrots got a bit of frost and that they're the sweeter for it. If she'd sprayed them with something then he could ask her and he'd see it in her face. If her boy was sick then he'd hear about it and he'd pay the extra dollar gladly.
 
 What he's got there is a relation because each of them can see what they're doing to the other. Without that a tomato's only a tomato and anything at all could have happened to it.
 
@@ -20,7 +20,7 @@ Somebody picked that orange. A lot of them are cut from the branch by hand becau
 
 If the north just stopped buying then the chef's conscience would be clear and she'd be out of work. If the north goes on buying and doesn't ask then she'll go on being paid by the bin. Neither of those is what he wants. What he'd like is to be able to do for her what he does for the woman with the mittens.
 
-That turns out to be possible from two thousand miles away. In Florida the people who pick tomatoes got tired of asking the farmers for a raise. They went to the companies at the other end which buy the tomatoes for hamburgers and asked them to pay a penny a pound more and to stop buying from anyone who mistreated a worker. After years of marches they won and now there are inspectors and a telephone number and shade and somebody who picks up when they ring it.
+That turns out to be possible from two thousand miles away. In Florida the people who pick tomatoes got tired of asking the farmers for a raise. They went to the companies at the other end which buy the tomatoes for hamburgers and asked them to pay a penny a pound more and to stop buying from anyone who mistreated a worker. After years of marches they won and now there are inspectors and a phone number and shade and somebody who picks up when they call it.
 
 A person who eats one of those is nearer to whoever picked it than somebody who's bought a peach from a stall two miles away and never thought to ask who's living in the trailer behind the barn. There are farms with a lovely painted sign where I'd be sorry to see how the pickers sleep.
 

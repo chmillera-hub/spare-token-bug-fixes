@@ -90,7 +90,7 @@ I think that's how you'd get the square back. I don't think you'd need to put in
 - **If you're the one with the bag** then thank you. I mean it. I hope that somebody opens up.
 - **If you run a store** then you could try one lane for one afternoon. Put up a sign that says *no rush.* See who shows up.
 - **If you've been going in for a banana** then I'd like for you to know that he looks forward to it.
-- **If nobody'd notice if you didn't show up somewhere tomorrow** then I'd like to change that before tonight. Tell one person at one counter that you'll see them on Thursday. Then go. If you're older or you're sick then your county might have somebody who'll call every day to check. You could ask 211 for *telephone reassurance.* There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+- **If nobody'd notice if you didn't show up somewhere tomorrow** then I'd like to change that before tonight. Tell one person at one counter that you'll see them on Thursday. Then go. If you're older or you're sick then your county might have somebody who'll call every day to check. You could ask 211 for *phone reassurance.* There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
 
 It's about half past ten over there right now. She's got her coat on. She's looking in the refrigerator and there's plenty in it.
 

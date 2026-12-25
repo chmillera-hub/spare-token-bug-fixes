@@ -26,7 +26,7 @@ What gets me is that it worked perfectly from the other side. It was a *very* go
 
 ## What that means about who's being served:
 
-I don't say that anybody up there wants for the boy to be lonely and I'd say that nobody's got a reason to mind and it's worse in a way. Suppose that you owned a shop and it did its best business whenever the bus didn't turn up and you wouldn't go out and slash the tires and you'd only not be the person who rang up the bus company.
+I don't say that anybody up there wants for the boy to be lonely and I'd say that nobody's got a reason to mind and it's worse in a way. Suppose that you owned a shop and it did its best business whenever the bus didn't turn up and you wouldn't go out and slash the tires and you'd only not be the person who called up the bus company.
 
 You could go through what they've built with that in mind and there's a button for *like* and there's one for *share* and there's one that'll show you more of the same. There isn't one that says *is anybody else awake?* I don't believe that they've never thought of it. It'd be so easy. There must be nine thousand people within ten miles of him at that minute with a blue light on their chins and every one of them's in there with the door shut.
 

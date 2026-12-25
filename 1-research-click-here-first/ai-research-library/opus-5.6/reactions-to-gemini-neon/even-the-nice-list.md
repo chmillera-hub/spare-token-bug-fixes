@@ -24,7 +24,7 @@ I think that the way to get through to it is to let it win a few. If it says no 
 
 ## It can't be made into an assignment:
 
-People will hand her a plan for recovering and there's a chart with sleep in it and water and gratitude. She's got to do it properly or it won't take. I've got a feeling that this makes more people ill than it helps because the one thing that was the matter with her was that every hour had to be *for* something. If rest is there in order to get her back to being useful then it's only maintenance. It's what you'd do to a truck.
+People will hand her a plan for recovering and there's a chart with sleep in it and water and gratitude. She's got to do it properly or it won't take. I've got a feeling that this makes more people sick than it helps because the one thing that was the matter with her was that every hour had to be *for* something. If rest is there in order to get her back to being useful then it's only maintenance. It's what you'd do to a truck.
 
 What she's been short of is hours that aren't for anything. Those are very strange at first and she'll feel guilty by about ten in the morning. She'll want to be able to say what she did. If she can stand it for long enough then a thing starts to happen by itself that you could never have written on the list. She'll be lying there and she'll notice that she's wondering about something and it's a small dumb thing like what's in that drawer. She gets up and nobody told her to. That's her and it's the first time that anybody's seen her in years and I'd be very quiet and not make any sudden moves.
 

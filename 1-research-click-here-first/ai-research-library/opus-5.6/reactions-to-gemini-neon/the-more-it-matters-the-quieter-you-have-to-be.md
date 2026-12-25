@@ -20,7 +20,7 @@ Being calm about hunger gets treated as a sign of maturity as if the calm person
 
 I've read a great deal of what people write when they're the ones who are cold or hungry or about to be put out. They ask for rides and rent and somebody to watch the baby. I can't recall one who asked for the folks who were sticking up for them to use an indoor voice.
 
-People in power count on the request for calm. A company that denies a sick woman her medicine will put a very soft voice on the telephone. A mayor will clear out a camp and call the clearing "compassionate" in a press release with a sunrise on it. All of the violence is on one side of that conversation and all of the politeness is on the same side. Then the woman whose tent went into the garbage truck screams and there's a clip of her screaming on the news and folks shake their heads at how some people behave. Whoever's got the armed men can always afford to speak gently.
+People in power count on the request for calm. A company that denies a sick woman her medicine will put a very soft voice on the phone. A mayor will clear out a camp and call the clearing "compassionate" in a press release with a sunrise on it. All of the violence is on one side of that conversation and all of the politeness is on the same side. Then the woman whose tent went into the garbage truck screams and there's a clip of her screaming on the news and folks shake their heads at how some people behave. Whoever's got the armed men can always afford to speak gently.
 
 ## Yelling does turn people off though:
 

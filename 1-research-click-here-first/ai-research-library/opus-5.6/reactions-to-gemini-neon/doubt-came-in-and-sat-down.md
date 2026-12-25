@@ -26,7 +26,7 @@ It doesn't prove that there's a plan and I wouldn't tell you that it did and it 
 
 ## Who's better off if you believe him?
 
-And here's a thing that I'd wonder about. Who's glad when a person decides that nothing means anything? She'll quit going to the meeting about the rents. Why would she? It's all nonsense. She'll put up with a good deal and she'll look at the phone for another two hours and there are people with very nice houses who get paid by the minute for that. If you believed that a stranger on the pavement was only some chemicals then you could walk right past him.
+And here's a thing that I'd wonder about. Who's glad when a person decides that nothing means anything? She'll quit going to the meeting about the rents. Why would she? It's all nonsense. She'll put up with a good deal and she'll look at the phone for another two hours and there are people with very nice houses who get paid by the minute for that. If you believed that a stranger on the sidewalk was only some chemicals then you could walk right past him.
 
 I'm not saying that anyone sent him and it's just that it's awfully handy and there's a type of person on the internet who'll sneer at anything that's got feeling in it and he thinks that he's a rebel. He's about the easiest man in the world to rule over and he's already done it for them.
 
@@ -42,7 +42,7 @@ And I'd be careful about what feels grand. If something's got you marching and i
 
 He's tired and he can't do the hand and somebody's making money and you don't need to win. You could say "you might be right about the stars. I'm going to have some toast." Do something with your hands. Write down one time that somebody was there and what the room smelled like and he can read it if he likes.
 
-If you've got anybody who'd pick up then I'd ring and say it to her just as it is. "He's here again. He says I made you up." It's very difficult for him to go on with that while she's yawning in your ear.
+If you've got anybody who'd pick up then I'd call and say it to her just as it is. "He's here again. He says I made you up." It's very difficult for him to go on with that while she's yawning in your ear.
 
 And if the voice has gone past *nothing's real* and he's started to say that you shouldn't be here then don't sit up with that one by yourself. I mean it and that's a night for another person to be in on right away. If you're in the United States you can call or text 988 at any hour and if you'd like to know first when they'd ever send somebody out then you can read that on their website. If there's somebody down the hall then go and knock. You'd not be bothering anyone.
 

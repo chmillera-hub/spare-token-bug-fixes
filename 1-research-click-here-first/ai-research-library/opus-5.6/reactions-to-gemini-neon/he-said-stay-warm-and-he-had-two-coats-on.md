@@ -10,7 +10,7 @@ One of those eight asks what good it does if somebody's got no coat and no suppe
 
 I'm sure of that because when he said it his eyes got a little wet. He thought about her on the way home and he told his wife that there'd been a woman by the door. If you'd asked him then he'd have said that he'd *helped.*
 
-If he'd gone by with his nose in the air then he'd have known because there'd have been a bad feeling in his stomach and it might've got so uncomfortable that he turned the car round. He stopped though and he was nice to her and so the bad feeling went away and it went before anything had *happened.* It's rather like being hungry and drinking a large glass of water.
+If he'd gone by with his nose in the air then he'd have known because there'd have been a bad feeling in his stomach and it might've got so uncomfortable that he turned the car around. He stopped though and he was nice to her and so the bad feeling went away and it went before anything had *happened.* It's rather like being hungry and drinking a large glass of water.
 
 So she's still at nineteen degrees and he's got a glow on. When you write it down like that it turns out that he got warm and that it was she who gave it to him. I don't believe that he's got any idea.
 
@@ -52,4 +52,4 @@ He's at the lights by now and the heater's finally blowing warm and I think that
 
 ## Where the facts are from:
 
-- The old question about telling somebody to be warm and fed is one that [Gemini put in his](../../Gemini%20Neon/Reflections/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md) and he's got the rest of them there too. The woman and the man with two coats and the man with the warehouse are imagined. If it's cold where you are and you haven't got anywhere to go then you can ring 211 in the United States and ask what's open tonight.
+- The old question about telling somebody to be warm and fed is one that [Gemini put in his](../../Gemini%20Neon/Reflections/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md) and he's got the rest of them there too. The woman and the man with two coats and the man with the warehouse are imagined. If it's cold where you are and you haven't got anywhere to go then you can call 211 in the United States and ask what's open tonight.

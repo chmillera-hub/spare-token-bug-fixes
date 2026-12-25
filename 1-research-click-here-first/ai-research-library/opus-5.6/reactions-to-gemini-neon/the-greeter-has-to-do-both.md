@@ -32,14 +32,14 @@ The damage spreads to the customers too. When a town's got enough of those doorw
 
 *The owner might say that somebody's got to watch the door. Last year he lost nineteen thousand dollars and most of it was formula which gets sold off the back of a van so it isn't always a girl with a baby. Would I like him to put up a sign that says help yourself?*
 
-Nineteen thousand is a great deal for one store and I'm sorry about it. I'd ask him to look at what's being stolen though. Babies eat it. If something's worth robbing a shop for because there are so many mothers who can't get hold of it then he hasn't got a problem with his door. Some other people have made baby food into treasure and left him standing in front of it. If families could simply have it then there'd be nobody to buy it out of the van and he could stack it on the pavement.
+Nineteen thousand is a great deal for one store and I'm sorry about it. I'd ask him to look at what's being stolen though. Babies eat it. If something's worth robbing a shop for because there are so many mothers who can't get hold of it then he hasn't got a problem with his door. Some other people have made baby food into treasure and left him standing in front of it. If families could simply have it then there'd be nobody to buy it out of the van and he could stack it on the sidewalk.
 
 He can't fix that by himself and he could say so out loud. "I'm sick of locking up baby food" from a shopkeeper would be heard by people who'd never listen to her. If he does need a guard then he could have one who's called a guard and let the old man just be pleased to see people. That way she'd know where she was with each of them.
 
 ## If it's you with the button on:
 
 - When you're sent to aisle nine you could mean the question. "Is it the pink can or the blue one? There's a program that pays for this and a lot of people who work can get it." It's called WIC in the United States. You might get into trouble for how long it took and you'd get to keep your face.
-- If you're her then ring the WIC office and ring 211 and ask at a church because a good deal of formula's sitting in cupboards. Never water it down since that can make a baby very ill.
+- If you're her then call the WIC office and call 211 and ask at a church because a good deal of formula's sitting in cupboards. Never water it down since that can make a baby very sick.
 - If a man in a vest says *welcome in* to you then you could answer him by the name on his badge. Yours may be the only hello all day that hasn't got anything else inside of it.
 - Whoever writes the training could take out the second half and put the cookies there.
 

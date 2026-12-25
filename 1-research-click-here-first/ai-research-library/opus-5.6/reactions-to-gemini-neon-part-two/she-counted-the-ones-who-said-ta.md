@@ -8,7 +8,7 @@ I'd like to look at that second on the edge of the bed. Nobody's watching and th
 
 ## What the trader had:
 
-He'd won and he'd had a very clever idea at ten past nine and by noon it was eleven thousand. I'm not going to say that he's wicked and he'll have shouted and gotten up and walked around the room. There wasn't anybody to tell and he'd rung his brother and got the machine.
+He'd won and he'd had a very clever idea at ten past nine and by noon it was eleven thousand. I'm not going to say that he's wicked and he'll have shouted and gotten up and walked around the room. There wasn't anybody to tell and he'd called his brother and got the machine.
 
 By four it had begun to go off and that's a peculiar thing and I'd bet that he's never mentioned it to anyone. It was the same eleven thousand and it was right there but he'd started to look at what he'd have had if he'd held on to it until two. He'd gone from being a man who was up eleven to a man who'd missed fourteen and when he sat down on the side of the bed there wasn't anything in there and he looked. It was like putting your hand in your coat for something and finding the lining.
 
@@ -20,7 +20,7 @@ He gets up at five and does it again and you'd need to and it's like eating snow
 
 She'd been cut up twice. There'd been a diversion and somebody was sick on the top deck. If you'd asked her at two in the afternoon then she'd have told you exactly what she thought of Tuesday.
 
-She'd also waited. There was a man with a stick and he was making his way along the pavement at a sort of a run and she'd seen him in the mirror and she'd just had a bit of trouble with the door. It lasted for as long as it took and he got on and he couldn't speak and he put his hand up to her and that was all that it was.
+She'd also waited. There was a man with a stick and he was making his way along the sidewalk at a sort of a run and she'd seen him in the mirror and she'd just had a bit of trouble with the door. It lasted for as long as it took and he got on and he couldn't speak and he put his hand up to her and that was all that it was.
 
 It was sitting there when she got her shoes off and it hadn't gone down at all since two. You could've had a look at it from every side. *He got his bus.*
 
@@ -42,7 +42,7 @@ There's something that goes on in most places where people work and I'd call it 
 
 You can run a bus company like that and they do. After about eleven years of those conversations a person quits looking in the mirror and she'll be on time. She'll get home and sit on the side of the bed and there won't be anything in there and she'll think that it must be her age.
 
-I'd like for somebody who's in charge of a timetable to put in ten minutes that are for nothing. You wouldn't need to say what it was for and they'd know. You could even ask about it. "What did you use yours on?" You'd have such a list by the end of the week.
+I'd like for somebody who's in charge of a schedule to put in ten minutes that are for nothing. You wouldn't need to say what it was for and they'd know. You could even ask about it. "What did you use yours on?" You'd have such a list by the end of the week.
 
 Somebody might tell me that this is just the kind of thing that keeps bus drivers poor. You give them a warm feeling and you don't have to give them a raise. It's been done to nurses for a hundred years and I'd be sorry if I'd helped. She ought to have the warm feeling *and* his eleven thousand and I'd only point out who it was that couldn't sleep. If you paid her what she's worth then she'd have both and if you paid him ten times as much then he'd have the lining.
 

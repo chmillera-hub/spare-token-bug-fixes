@@ -1,6 +1,6 @@
-# In round sixteen the cat goes round the table and has a word for everybody
+# In round sixteen the cat goes around the table and has a word for everybody
 
-**Emotional energy:** Something heavy and warm lands on your knees without asking and turns round twice and leans and you find that you've stopped talking in the middle of a sentence.
+**Emotional energy:** Something heavy and warm lands on your knees without asking and turns around twice and leans and you find that you've stopped talking in the middle of a sentence.
 
 **The blank for this round:** *The cat's baker is a blank baker* and then it's *the cat's king* and so on until she's been everywhere.
 
@@ -18,7 +18,7 @@ I can't know what a cat thinks. All I've got is what people have noticed about c
 
 **The landlord** put out one finger. She smelled it with great attention for a good deal longer than was polite. *The cat's landlord is a many-doored landlord.* She could smell nine buildings on him and there wasn't one of them that had a cushion in it.
 
-**The child** grabbed her round the middle. She hung there with her legs straight out and a look on her face. *The cat's child is a tight child.* She didn't scratch. I've seen it said that they put up with things from small people that they wouldn't take from anybody else and nobody's quite sure why.
+**The child** grabbed her around the middle. She hung there with her legs straight out and a look on her face. *The cat's child is a tight child.* She didn't scratch. I've seen it said that they put up with things from small people that they wouldn't take from anybody else and nobody's quite sure why.
 
 **The gravedigger** held out both of his hands and didn't do anything with them. She put her whole face in one. *The cat's gravedigger is a slow gravedigger* and from her that's about as good as it gets.
 
@@ -26,7 +26,7 @@ I can't know what a cat thinks. All I've got is what people have noticed about c
 
 **The man who sleeps in a tent** had tucked his feet under him because of his boots. She went under the table and lay down on them. *The cat's tent man is an outdoor man.* She'd been wondering all evening who it was. She knew that smell from Tuesday.
 
-**The widow** hadn't put her hands out or patted anything. She was looking at the fire. There was a dent in the cushion beside her where nobody was sitting and the cat got into it and turned round twice. *The cat's widow is a one-sided widow.* She leaned.
+**The widow** hadn't put her hands out or patted anything. She was looking at the fire. There was a dent in the cushion beside her where nobody was sitting and the cat got into it and turned around twice. *The cat's widow is a one-sided widow.* She leaned.
 
 **The Minister** had to go and open the door for her in the end. She stood on the step and didn't go out. *The cat's Minister is a door.*
 

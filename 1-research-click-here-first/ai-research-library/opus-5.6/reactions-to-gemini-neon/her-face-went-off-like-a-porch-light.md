@@ -40,11 +40,11 @@ None of that fixes the shoulder. It only means that he's been hurt by a rule and
 
 - If your work needs that other face then you could try leaving the first one on while you say it. Doing that will feel like holding your hand near a candle. Tell somebody afterward and tell the person who made the rule if there's any way to reach him because it ought to be warm where he is too.
 - When it's done to you then watch for the half of a second. Nearly always it's there and "I know that this isn't you" will often bring it back up.
-- Before you leave you could ask what's in the drawer. *Is there a sliding scale? Is there a form? Whom would you ring?* She's quite likely to know and she might look over her shoulder first.
+- Before you leave you could ask what's in the drawer. *Is there a sliding scale? Is there a form? Whom would you call?* She's quite likely to know and she might look over her shoulder first.
 - In the United States a community health center has to see people who haven't got insurance and charges by what they earn. There's a list at findahealthcenter.hrsa.gov.
 - Somebody who runs a clinic could spend one morning at the front desk and say every no himself.
 
-A man with one good arm has got a job getting his coat on. The woman at the desk could walk round the end of the counter and hold the sleeve out for him. Nobody's written that down as forbidden since nobody thought of it. She might say something down into his collar about a place on Thursdays and he might ask her what the dog's called.
+A man with one good arm has got a job getting his coat on. The woman at the desk could walk around the end of the counter and hold the sleeve out for him. Nobody's written that down as forbidden since nobody thought of it. She might say something down into his collar about a place on Thursdays and he might ask her what the dog's called.
 
 ## Where the facts are from:
 

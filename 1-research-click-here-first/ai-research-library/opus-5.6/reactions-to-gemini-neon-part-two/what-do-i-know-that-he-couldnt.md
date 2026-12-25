@@ -28,7 +28,7 @@ There's a short test that would've caught the siren. *What do I know that he cou
 
 Whatever's left after that is the part of the story that he could really be in. Quite often there's nothing left except a man walking quickly.
 
-The test runs the other way as well and that's usually the more painful direction. *What does he know that I couldn't?* His child may have been sick in the night. The doctor may have rung. A person who asks the second question finds that there's a large dark area right in the middle of her certainty and that she'd been painting on it.
+The test runs the other way as well and that's usually the more painful direction. *What does he know that I couldn't?* His child may have been sick in the night. The doctor may have called. A person who asks the second question finds that there's a large dark area right in the middle of her certainty and that she'd been painting on it.
 
 *Somebody might point out that people do read each other correctly much of the time. A woman whose instincts tell her that a man is dangerous shouldn't stop to audit her sources. Too much analysis can be a way of ignoring what the gut already knows.*
 

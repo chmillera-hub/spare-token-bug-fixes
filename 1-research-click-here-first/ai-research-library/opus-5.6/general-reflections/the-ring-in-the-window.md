@@ -16,7 +16,7 @@ It was for a tank of propane or it was for the pills or it was the last forty of
 
 And they'll tell you something else and it's that most of them say the same thing at the counter. "I'll be back for it." She'd said it too. She had it all worked out. He writes you a ticket and you've got thirty or sixty days and if you bring the forty back with something on top of it then it's yours again. A great many of them do and they'll go around and around like that for years. It's the same guitar. He'd bring it in on the twenty-eighth and he'd get it back out on the fifth and what he's paying is about two hundred percent to be let to visit his own guitar.
 
-So that tray isn't rings that somebody sold. It's rings that somebody meant to get back.
+So that tray isn't calls that somebody sold. It's rings that somebody meant to get back.
 
 ## What it's worth:
 

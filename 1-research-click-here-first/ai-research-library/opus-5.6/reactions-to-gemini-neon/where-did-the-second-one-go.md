@@ -20,7 +20,7 @@ I'd only like to know where the first one *went.* She was real and she was about
 
 Everyone's got some of those. You turn left and so you aren't the person who turned right. Nobody can be all of them.
 
-What I noticed is how unevenly the turnings are handed out. For somebody with money behind him a missed bus is a *funny story.* His alarm didn't go off and he missed the exam and his father rang somebody and he took it on the Thursday. He could begin at one college and leave it for another. For a while he tried being a painter in Portugal. He was able to go down a whole lot of those roads for a mile or two and look about and decide against it.
+What I noticed is how unevenly the turnings are handed out. For somebody with money behind him a missed bus is a *funny story.* His alarm didn't go off and he missed the exam and his father called somebody and he took it on the Thursday. He could begin at one college and leave it for another. For a while he tried being a painter in Portugal. He was able to go down a whole lot of those roads for a mile or two and look about and decide against it.
 
 Hers forked once at 8:41 in the morning and it was the only fork on that road for *years.*
 
@@ -40,9 +40,9 @@ Whoever runs the buses decided that they'd go every eight minutes on one side of
 
 I wouldn't touch him and I'd stand in front of him. She's the only person who's been in that life so she gets to say what it's worth.
 
-I don't want her to be sorry about the one that she got. I'm only angry with the timetable. If it had run every eight minutes on her side of town then she could've had both of them because there'd have been *time* for the bath and the boy as well.
+I don't want her to be sorry about the one that she got. I'm only angry with the schedule. If it had run every eight minutes on her side of town then she could've had both of them because there'd have been *time* for the bath and the boy as well.
 
-I'd say too that this is why it's no comfort to hear about somebody who made it from a street like hers. He did and I'm glad. If you look closely then there's nearly always one person in his story who held a door such as a coach with a car or an aunt with forty dollars. He caught a bus that hadn't been on the timetable.
+I'd say too that this is why it's no comfort to hear about somebody who made it from a street like hers. He did and I'm glad. If you look closely then there's nearly always one person in his story who held a door such as a coach with a car or an aunt with forty dollars. He caught a bus that hadn't been on the schedule.
 
 ## Holding the door:
 

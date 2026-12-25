@@ -40,7 +40,7 @@ If you could see it then I think that it'd look like water. It starts at the top
 
 If she wasn't embarrassed then the whole arrangement wouldn't work.
 
-Suppose that she'd turned round to those four people and said "they cut my hours and I'm nine dollars short on some grapes" in a clear friendly voice. I'd bet that somebody had nine dollars. I'd also bet that the man behind her would say "they cut mine too." You could have quite a conversation going in a minute and a half.
+Suppose that she'd turned around to those four people and said "they cut my hours and I'm nine dollars short on some grapes" in a clear friendly voice. I'd bet that somebody had nine dollars. I'd also bet that the man behind her would say "they cut mine too." You could have quite a conversation going in a minute and a half.
 
 She's too busy trying to disappear though and that's what it does when it's turned up so high because you can't think and you certainly can't look about you. She goes out to the car and sits there with the engine off and everybody in the line looks at a phone because they're embarrassed *for* her. It's the cheapest guard that anybody ever hired and she brought it with her.
 

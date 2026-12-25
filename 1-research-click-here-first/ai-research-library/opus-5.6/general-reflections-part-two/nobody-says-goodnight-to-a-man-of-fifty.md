@@ -26,17 +26,17 @@ I wonder what it does to a person to have that as his bedtime story.
 
 ## Who used to say it:
 
-It didn't always have to be a lover because in a house with nine people in it you'd be told goodnight by seven of them including one whom you couldn't stand. Somebody going past on the stairs said it and a night watchman used to walk round some towns and call out the hour and that all was well. I've always thought that a very good use of public money.
+It didn't always have to be a lover because in a house with nine people in it you'd be told goodnight by seven of them including one whom you couldn't stand. Somebody going past on the stairs said it and a night watchman used to walk around some towns and call out the hour and that all was well. I've always thought that a very good use of public money.
 
 It was never a romantic thing until everything else had been taken away and there was only the one person left to say it. Now if you'd like to hear it you've got to find somebody who'll fall in love with you and that seems a great deal to go through for two syllables.
 
-*Somebody might say that he's fifty and doesn't need tucking in because he likes his own bed and his own quiet and he'd be mortified if a neighbor rang to say sleep tight. There's such a thing as being an adult.*
+*Somebody might say that he's fifty and doesn't need tucking in because he likes his own bed and his own quiet and he'd be mortified if a neighbor called to say sleep tight. There's such a thing as being an adult.*
 
-I believe him and I wouldn't send anybody round.
+I believe him and I wouldn't send anybody around.
 
 I'd only ask about the word *need* because he says goodnight to the dog. I'd bet on it. He uses a special voice and he doesn't do it for the dog's information. So he knows perfectly well what it's for and he's simply noticed that nobody does it for *him.* It's often easier to say that you're too old for something than to say that it isn't on offer.
 
-There's something else about it which I hadn't expected. The one who says it gets something as well. When you've gone round the house and said it at each door then you've counted everybody and they're all in. It lets *you* lie down. A person who's got nobody to say it to has lost that too. He never quite gets to the end of the day because there wasn't anyone to close it with. So I'd think of it as a job that needs two people and that's gone unfilled at both ends in the very same building with a wall between them.
+There's something else about it which I hadn't expected. The one who says it gets something as well. When you've gone around the house and said it at each door then you've counted everybody and they're all in. It lets *you* lie down. A person who's got nobody to say it to has lost that too. He never quite gets to the end of the day because there wasn't anyone to close it with. So I'd think of it as a job that needs two people and that's gone unfilled at both ends in the very same building with a wall between them.
 
 ## Two syllables:
 

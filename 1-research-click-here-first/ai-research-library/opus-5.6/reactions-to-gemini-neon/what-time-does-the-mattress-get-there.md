@@ -44,9 +44,9 @@ And there *are* those furniture places and they're marvelous and I'd have the tr
 
 It was over at four and it's loud in there and it's nine things and a plant and a person and if you've got anything to do with a place that hands out keys then I'd change one rule. Nobody gets to clap until somebody's *slept.* You'd do the photograph the next morning and she'd have some toast in her hand.
 
-If you've got a mattress in your garage then you know what to do. There'll be somebody within three miles of you this week. I'd ring up and I'd say "I've got a bed and a truck. Who's moving in on Friday and what time?" You could stay for the chicken.
+If you've got a mattress in your garage then you know what to do. There'll be somebody within three miles of you this week. I'd call up and I'd say "I've got a bed and a truck. Who's moving in on Friday and what time?" You could stay for the chicken.
 
-And if it's you with your back against the wall then it's real and they're not going to take it away tonight and you could put on every tap just to hear them run. If you can't sleep in the big room then sleep in the small one. Leave the light on and you'll want to ring Dutch or somebody if there's any way to and he'd like to hear about the lock and in the morning there'll be some sun on that floor and you'll see which bit of it's yours to sit in.
+And if it's you with your back against the wall then it's real and they're not going to take it away tonight and you could put on every tap just to hear them run. If you can't sleep in the big room then sleep in the small one. Leave the light on and you'll want to call Dutch or somebody if there's any way to and he'd like to hear about the lock and in the morning there'll be some sun on that floor and you'll see which bit of it's yours to sit in.
 
 ## Where the facts are from:
 

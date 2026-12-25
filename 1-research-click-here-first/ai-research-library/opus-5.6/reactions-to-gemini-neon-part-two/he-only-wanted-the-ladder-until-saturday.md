@@ -1,6 +1,6 @@
 # Three men were asked for the very same thing and only one of them lent him a ladder
 
-**Emotional energy:** You've walked past the gate twice and you've got your sentence ready and it's got three sorries in it and he's looked up from his roses and said "it's behind the shed and mind the third rung."
+**Emotional energy:** You've walked past the gate twice and you've got your sentence ready and it's got three sorries in it and he's looked up from his roses and said "it's behind the shed and mind the third called."
 
 *This one goes along with [the round with the debt collector and the pawnbroker and the neighbor who's got a spare ladder](../../Gemini%20Neon/Reflections/1020-1500/1229%20The%20Minister%27s%20Cat%20Self-Play%20Round%2017%20-%20The%20Debt%20Collector%2C%20the%20Corner%20Pawnbroker%2C%20and%20the%20Neighbor%20With%20a%20Spare%20Ladder%20Playing%20Letters%20B%2C%20L%2C%20and%20O.md) where the letters were B and L and O.*
 
@@ -24,17 +24,17 @@ What's changed between his place and the fellow with the roses is that you've go
 
 ## What the collector's got:
 
-He's got a telephone and a list and he's never met you. The money that you owe isn't owed to him and it isn't owed to whoever lent it to you either because they sold it. He bought it in a bundle for about four cents on the dollar and he's ringing to ask you for the dollar.
+He's got a phone and a list and he's never met you. The money that you owe isn't owed to him and it isn't owed to whoever lent it to you either because they sold it. He bought it in a bundle for about four cents on the dollar and he's calling to ask you for the dollar.
 
 I'd like for that to be known by more people than it is and you're lying there at night sick with shame over four hundred dollars. You feel as if there's a *person* on the other end whom you've let down and there isn't. There's a man in a room who paid sixteen for it and he's got a script and the script was written by somebody who found out just which words would keep you awake.
 
 That's what I mean about taking the friend out. If you owed the man with the roses four hundred then you'd feel it and it'd be right to. You'd see him over the fence and you might go and dig something. He'd say "leave it until you're straight." All of that good strong feeling which is supposed to run between two people who know each other has been dug up and moved and it's plugged into a machine. It's what makes it pay.
 
-And he'll have you thinking that it's about your *character.* I'd look at whose it is. The bank borrowed a very great deal of money one year and couldn't pay it back and there was a meeting and they were let off. I don't suppose that anybody rang them up at supper.
+And he'll have you thinking that it's about your *character.* I'd look at whose it is. The bank borrowed a very great deal of money one year and couldn't pay it back and there was a meeting and they were let off. I don't suppose that anybody called them up at supper.
 
 There are people who'd say that you can't run a country on ladders and that a stranger's got to be able to get a loan. He does and I'd have there be one. I'd have it be like a library where it's lent at what it cost and if you bring it back late with a bad reason then somebody looks at you over her glasses. What I can't see is why being short ought to cost *more* the shorter that you are. A man with a boat pays four percent. A woman with a dead refrigerator pays four hundred and she's told that it's because she's a risk. She'd be a good deal less of one if you'd let her have it at four.
 
-## On the third rung:
+## On the third called:
 
 If you've got a phone that rings at supper then there are a few things that I'd want you to have. In the United States you can tell them in writing to stop calling and they've got to. You can ask for it in writing that the debt's yours and how much it was and who it was with and a good many of them can't show you. Some are so old that they can't sue. You'd not want to pay five dollars on one of those or say that it's yours until you've talked to somebody at legal aid since in some places that wakes it up again. I'd take a friend to sit with you while you write the letter.
 

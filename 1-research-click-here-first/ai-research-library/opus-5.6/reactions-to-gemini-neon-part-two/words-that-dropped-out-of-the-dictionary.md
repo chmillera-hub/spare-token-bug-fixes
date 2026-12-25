@@ -32,7 +32,7 @@ People quit starting with *sorry* and you'd hear somebody ask if he could have s
 
 And there was a sort of a pause that had gone. It used to be that when somebody told you something dreadful there'd be a gap about a half second long while you worked out what it might cost you. The kids haven't got that and you'll say that you're not well and they've already gotten up and the ones who are over forty have got it in them and they know it and they'll tell you that it's like having a limp.
 
-There's a story they tell there about a man who'd been away at sea for the whole ten years and hadn't heard. He got off of the boat and went into a shop for some bread and he had his money out and his shoulders up and he was already saying sorry. The girl just looked at him and she thought that he must have been ill. It took them most of a month to get him to put his shoulders down and he went on patting his pocket every time that he went by a door because his hand hadn't been told.
+There's a story they tell there about a man who'd been away at sea for the whole ten years and hadn't heard. He got off of the boat and went into a shop for some bread and he had his money out and his shoulders up and he was already saying sorry. The girl just looked at him and she thought that he must have been sick. It took them most of a month to get him to put his shoulders down and he went on patting his pocket every time that he went by a door because his hand hadn't been told.
 
 ## And one or two that turned up:
 

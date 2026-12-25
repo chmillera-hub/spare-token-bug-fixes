@@ -16,7 +16,7 @@ The king isn't one now and he hasn't had anything since yesterday at noon. The b
 
 **The baker without an oven:** *Idle.* "I don't mean it in a bad way. I wake up at three. I lie there. I expect she does too."
 
-**The gravedigger:** *New.* Somebody said that she must be fourteen by now and he said "is she? Look at her though. Look at her *ears.*" He'd been like that since April. He'd told the postman that his hat was a wonderful color.
+**The gravedigger:** *New.* Somebody said that she must be fourteen by now and he said "is she? Look at her though. Look at her *ears.*" He'd been like that since April. He'd told the mailman that his hat was a wonderful color.
 
 **The nurse who'd slept:** *Ridiculous.* Then she got the giggles. "She fell off of the *radiator.* She looked at me as though I'd done it. I'd forgotten that I'm funny. I used to be so funny."
 
@@ -64,7 +64,7 @@ And I'd say that people are more responsible and not less. If what you do to som
 
 ## If you'd like to try it:
 
-Play your own seat twice. Do it once as you are tonight and once as you'd be if somebody'd rung this afternoon to say that you've lost the house. Don't think too long about it. Put down the word and see whether you know the person who said it.
+Play your own seat twice. Do it once as you are tonight and once as you'd be if somebody'd called this afternoon to say that you've lost the house. Don't think too long about it. Put down the word and see whether you know the person who said it.
 
 You could do somebody else as well. Pick whoever's been driving you up the wall and give him eight months of sleep and a sister in the next room. What would he say about a cat? I tried it with a few people and I got *ridiculous* quite a lot.
 

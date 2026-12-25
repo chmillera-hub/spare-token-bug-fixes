@@ -10,7 +10,7 @@ People who've lived through a good snow day will tell you about it for years. No
 
 Say that he's got Tuesdays. His wife's got Sundays and his best friend's on a rotation so that his days move over by one each week. On Tuesday he sleeps and goes to the store and sits in a quiet apartment. It isn't bad. By four in the afternoon there's an odd feeling and it's the feeling of having shown up for something on the wrong date. If he wanted to have four friends over for supper then he'd need for five calendars to line up and he's worked out that it'll be the second week of March.
 
-So each of them's got a day of rest and none of them's got any company. On paper it looks the same. An employer could truthfully say that everybody gets two days. But a day that nobody else has got can only be used for sleeping and errands. If you want to sing or bury somebody or play cards or teach your niece to fish then you need for other people to be loose at the same time. A free day's a bit like a telephone because one of them by itself isn't any use and it only turns into something when there are others for it to ring.
+So each of them's got a day of rest and none of them's got any company. On paper it looks the same. An employer could truthfully say that everybody gets two days. But a day that nobody else has got can only be used for sleeping and errands. If you want to sing or bury somebody or play cards or teach your niece to fish then you need for other people to be loose at the same time. A free day's a bit like a phone because one of them by itself isn't any use and it only turns into something when there are others for it to ring.
 
 ## It used to be guarded:
 

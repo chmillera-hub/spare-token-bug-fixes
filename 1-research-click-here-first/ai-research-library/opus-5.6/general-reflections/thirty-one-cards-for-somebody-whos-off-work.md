@@ -46,7 +46,7 @@ They won't fix it. If you're short on the rent then you need the rent and there 
 
 **17. Fix something that isn't yours.** There's a gate at the playground that's been hanging by one hinge since the spring. Everybody who goes by it thinks that it's somebody else's job. It's nobody's. It could be yours for about nine minutes.
 
-**18. Ask for help with the money.** I'd call 211 and I'd ask at two churches and I'd tell the landlord before he asks and I'd get it down in writing. I'd bring a friend who's not scared of the telephone. You're not begging. You've paid into every one of those your whole life in one way or another.
+**18. Ask for help with the money.** I'd call 211 and I'd ask at two churches and I'd tell the landlord before he asks and I'd get it down in writing. I'd bring a friend who's not scared of the phone. You're not begging. You've paid into every one of those your whole life in one way or another.
 
 **19. Go to a hearing.** Anybody can walk into a courtroom and sit down in the back. You could go on eviction day. Nobody ever watches. It changes how a man talks to an old lady when there's somebody sitting there with a pencil.
 

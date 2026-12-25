@@ -34,7 +34,7 @@ It does cost more and you'll hear more no's and they'll be plainer. For anybody 
 
 Somebody who's got a reason to be careful ought to be able to step back from anyone at any time and not have to be polite about it. If a woman's by herself at a bus stop then I'd want for him to stay well over there whichever way he begins. That's about distance and it holds for the weather too.
 
-What I'd notice is that saying it straight gives her *more* to go on. A man who wants something and talks about the snow is a good deal more worrying to me than one who says what he'd like and that no's fine and then stands still. If the first thing you think is that he must be ill then I'd just wonder what it says about a place that wanting to know somebody is taken for a symptom.
+What I'd notice is that saying it straight gives her *more* to go on. A man who wants something and talks about the snow is a good deal more worrying to me than one who says what he'd like and that no's fine and then stands still. If the first thing you think is that he must be sick then I'd just wonder what it says about a place that wanting to know somebody is taken for a symptom.
 
 ## Knock whichever way you like:
 

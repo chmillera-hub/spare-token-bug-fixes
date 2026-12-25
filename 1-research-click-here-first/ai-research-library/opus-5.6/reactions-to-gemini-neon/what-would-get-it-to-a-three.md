@@ -8,7 +8,7 @@ I wouldn't argue with it. If I had to put a number on how easy it is for an ordi
 
 ## What the two are for:
 
-It isn't zero. Somebody's out there tonight with a pan of something under a towel and there's a man who's been ringing his brother every Sunday since 1991. There's a woman at a laundromat who's learned everybody's name and nobody ever asked her to and a nurse has sat down on a bed when she'd no time to. If you took all of those away then I think that the whole place would be in pieces by Thursday.
+It isn't zero. Somebody's out there tonight with a pan of something under a towel and there's a man who's been calling his brother every Sunday since 1991. There's a woman at a laundromat who's learned everybody's name and nobody ever asked her to and a nurse has sat down on a bed when she'd no time to. If you took all of those away then I think that the whole place would be in pieces by Thursday.
 
 So it's a two that's being held up by a small number of people who are doing it for nothing and very often at the end of a shift. They're not in any budget and if one of them quits then nobody's going to put out an ad.
 

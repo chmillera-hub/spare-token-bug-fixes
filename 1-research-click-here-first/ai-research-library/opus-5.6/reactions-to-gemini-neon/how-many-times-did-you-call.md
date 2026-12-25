@@ -10,7 +10,7 @@ I think that it's a very wise thing to pray for and I'd never heard of anyone do
 
 What really happened? He called her eleven times on the Monday. He asked the same question about the paperwork and she'd told him and he asked again and he was supposed to stay for two weeks and it was four months and he ate the good cheese. There was a night when she'd said something about the light being left on and he slammed a door like a teenager and lay there hating her. He never did do those dishes and he smelled a bit and he'd lied to her about the interview.
 
-She didn't throw him out and that's the entire story and it's a much better one. She went into the bathroom and ran the tap and counted to something and went back out there and said "did you eat?" as though nothing had happened to any of the doors. If you leave out the door and the cheese then she only had a houseguest. You've taken the greatest thing that anybody ever did for you and made it into something that'd fit on a card.
+She didn't throw him out and that's the entire story and it's a much better one. She went into the bathroom and ran the water and counted to something and went back out there and said "did you eat?" as though nothing had happened to any of the doors. If you leave out the door and the cheese then she only had a houseguest. You've taken the greatest thing that anybody ever did for you and made it into something that'd fit on a card.
 
 He isn't lying and it's embarrassing and so it gets put a little farther back every time that he tells it and after nine years he truly can't see it. What he's got is *I was struggling and I was grateful.*
 
@@ -42,7 +42,7 @@ He forgot what he was like and so he's got no patience with her and if he'd reme
 
 It'd be a fine thing to ask of anybody who's about to vote on what other people have got to do to be helped. Before they put their hands up they'd each have to tell about a time when they were impossible. I don't mean a time when they were *struggling.* I'd want to hear about the cheese. If one of them couldn't think of anything then I'd ask his sister.
 
-And she's out there somewhere. She might not know that you know. "I was thinking about that winter. I was awful wasn't I? You ran the tap a lot." I'd love to see her face. She's been telling people for nine years that you were no trouble at all.
+And she's out there somewhere. She might not know that you know. "I was thinking about that winter. I was awful wasn't I? You ran the water a lot." I'd love to see her face. She's been telling people for nine years that you were no trouble at all.
 
 ## Where the facts are from:
 

@@ -18,7 +18,7 @@ So it eats up a tremendous amount of time and there's nothing at the end of it a
 
 Let me suppose that you could. You've got a little window in his chest and it turns out that he's a lamb and he loves everybody and he writes to his mother.
 
-He's in charge of a department and the department's got a rule that if you're nine hundred dollars behind then somebody's got to put you out and it goes across his desk on Thursdays. He'll be sad about it. He'll sign it because that's what the chair's *for.* If he didn't then there'd be someone else in it by Monday. So she's on the pavement and there's a lamb who feels awful.
+He's in charge of a department and the department's got a rule that if you're nine hundred dollars behind then somebody's got to put you out and it goes across his desk on Thursdays. He'll be sad about it. He'll sign it because that's what the chair's *for.* If he didn't then there'd be someone else in it by Monday. So she's on the sidewalk and there's a lamb who feels awful.
 
 Now put in the worst man who you can think of and take that rule away and he'd *like* to put her out and he'd dearly love to and he looks in the drawer and there's no form. Nobody's got a truck. There's an officer who says "I can't do that anymore sir." So he goes home in a temper and she's having her supper.
 

@@ -36,7 +36,7 @@ It doesn't and I'd like them doubled and I'd not want to put a halo on him and l
 
 About the checking I'd say all right and there are people who bill for legs that never got set. You could look into those. You'd look at the ones who send in nine million dollars' worth and not at a man with a bag of crisps. I've noticed that it's always her claim that gets a second look.
 
-And somebody *wrote* the criteria. I'd have whoever it was be named at the bottom in ordinary letters. *This was turned down by a rule that was thought up by So and So on the fourth of May.* He could have a telephone.
+And somebody *wrote* the criteria. I'd have whoever it was be named at the bottom in ordinary letters. *This was turned down by a rule that was thought up by So and So on the fourth of May.* He could have a phone.
 
 ## Ten to four:
 

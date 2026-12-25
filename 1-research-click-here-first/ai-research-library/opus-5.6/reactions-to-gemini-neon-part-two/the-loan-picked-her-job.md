@@ -18,7 +18,7 @@ I think of that as one of the quietest kinds of power there is. If a government 
 
 The philosophy student's uncle thinks that he's burning money. I'd put in a word for the student. If only people with rich fathers get to spend a few years asking what a good life is then they'll be the ones who decide it for the rest. He may very well be the one who stands up in twenty years and asks what a loan is *for.*
 
-## Going round the table:
+## Going around the table:
 
 If you take the other five then you can see who's been moved and off what. A nurse has got to do sixteen hours a week in a hospital for nothing and wait on tables for thirty-two to be allowed to become a nurse. That's in a country with a shortage of nurses. Another student would like to play a guitar to people who've had a stroke. A woman of thirty-four has been shown that if she teaches three-year-olds then she'll owe more every year until she dies.
 
@@ -40,7 +40,7 @@ This has been done already because California more or less gave it away for a lo
 
 ## If you've already got one:
 
-A good many people who are reading this will have it already and it's no use telling them that it shouldn't have happened. It's worth knowing that in the United States there are plans which set the payment by what you earn and that some jobs with a public or a charitable employer can wipe out what's left after ten years. The rules get altered quite often so go by the government's own page and not by somebody who rings you up. There are also some states and hospitals that'll pay it off for a nurse or a teacher who goes where they're needed.
+A good many people who are reading this will have it already and it's no use telling them that it shouldn't have happened. It's worth knowing that in the United States there are plans which set the payment by what you earn and that some jobs with a public or a charitable employer can wipe out what's left after ten years. The rules get altered quite often so go by the government's own page and not by somebody who calls you up. There are also some states and hospitals that'll pay it off for a nurse or a teacher who goes where they're needed.
 
 I'd say as well that you could keep a note of where you'd been going. A person who's had to take the other table might write it on a card. For her it'd only need to say *soil.* It's easy to forget in a nice office. If she can get it paid down then she'll know what it was for. There's many a person who's been able to give the right people a good deal of help from inside of the wrong building and one day the lights may go on again at the other end of the room.
 

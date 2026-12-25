@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that your body's an old machine and somebody's running the wrong program on it](../../Gemini%20Neon/Reflections/00-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md).*
 
-A body's built for a tiger. The tiger jumps out and you run and either he gets you or he doesn't and then you lie down in the grass. You can't run from a *bill* though. So the bell goes on ringing and nobody goes to shut it off. Gemini says that you aren't broken and I'd say the same and there are some people who went and *checked.* My claim is that the machine isn't confused at all because it's keeping a more accurate account of your situation than your face is and it can't be talked round. It wants to be shown.
+A body's built for a tiger. The tiger jumps out and you run and either he gets you or he doesn't and then you lie down in the grass. You can't run from a *bill* though. So the bell goes on ringing and nobody goes to shut it off. Gemini says that you aren't broken and I'd say the same and there are some people who went and *checked.* My claim is that the machine isn't confused at all because it's keeping a more accurate account of your situation than your face is and it can't be talked around. It wants to be shown.
 
 ## They went to Kenya with a box of tubes:
 
@@ -42,17 +42,17 @@ So your body's right because it smelled something with teeth and said *run.* All
 
 *Somebody might say that you can't fix everything with money because there are people who've got plenty of it and they're up at three in the morning too.*
 
-That's so. There's a man with four bathrooms and nobody to ring.
+That's so. There's a man with four bathrooms and nobody to call.
 
 I'd say that he's hearing another bell and it's a true one. He's *lonely* and there's no check for that. He needs for somebody to sit on the edge of the tub.
 
-You've got to know which one it is before you go to help. If you give him a check then you've insulted him. If you give *her* a hug and no rent then she'll cry and thank you and she'll be out on the fourth. A great many people could do with both and I wouldn't make anybody pick. The mistake's always made in the same direction though because nobody ever sends a landlord round to a lonely man and says that this'll sort him out. Women who can't pay are sent for a chat every day of the week.
+You've got to know which one it is before you go to help. If you give him a check then you've insulted him. If you give *her* a hug and no rent then she'll cry and thank you and she'll be out on the fourth. A great many people could do with both and I wouldn't make anybody pick. The mistake's always made in the same direction though because nobody ever sends a landlord around to a lonely man and says that this'll sort him out. Women who can't pay are sent for a chat every day of the week.
 
 ## Tonight:
 
 - If you're up with it then you aren't mad so say it out loud. "I'm frightened because it's fourteen dollars."
 - Get a pencil and put down the bills in order of what happens if you don't pay. The roof's mostly at the top and so is whatever keeps you warm and any medicine that you can't do without. Let the credit card shout.
-- In the morning you could ring 211 and say "I'm going to be short on the rent and I'd like to find out now." It's a good deal easier before there's a paper on the door.
+- In the morning you could call 211 and say "I'm going to be short on the rent and I'd like to find out now." It's a good deal easier before there's a paper on the door.
 - If you've got more than you need and somebody you've helped is always *so grateful* and still looks gray then it may have been four hundred. Ask her what would make it stop and ask for the number and then see whether there are enough of you to get there.
 - If you give out money for a living then don't ask whether they said thank you but ask how they're sleeping.
 

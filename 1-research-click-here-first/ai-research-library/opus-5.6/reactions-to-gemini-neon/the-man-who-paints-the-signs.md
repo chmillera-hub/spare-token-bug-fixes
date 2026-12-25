@@ -24,7 +24,7 @@ There's one on the door of a clinic which says that walk-ins are welcome. Undern
 
 You could take one round to each of those places and say "here you are because it means just what the other one means." I think that they'd call the police.
 
-It wouldn't be because the sign was wrong. It'd be because nobody could eat her *lunch* under it. The girl at the counter would have to look at it all day. Somebody would walk in and read it and turn round and go out again and he might be one of those with money.
+It wouldn't be because the sign was wrong. It'd be because nobody could eat her *lunch* under it. The girl at the counter would have to look at it all day. Somebody would walk in and read it and turn around and go out again and he might be one of those with money.
 
 So that's what the nice word's for because the man on the wall could've told you what *loitering* means and he didn't need it softened. It's been softened for whoever's going by with a coffee. When she sees two calm words in capital letters she thinks that there's some sort of rule about it. If it said what it does then she'd have to have an opinion.
 

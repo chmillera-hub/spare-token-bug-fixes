@@ -116,7 +116,7 @@ It came out of him by mistake. She looked at him like she might throw the mug.
 
 He sat down.
 
-I want this in the record. He didn't decide to. His knees quit. He went down on me on a Sunday morning in his good trousers right on the string and I had him. I had all of him. There was so much of him that had never been put down. He weighed about what a piano weighs.
+I want this in the record. He didn't decide to. His knees quit. He went down on me on a Sunday morning in his good pants right on the string and I had him. I had all of him. There was so much of him that had never been put down. He weighed about what a piano weighs.
 
 *The man at number 14:* My wife left in April. Six years. I didn't tell anybody. I told the committee that she was visiting her sister. I've been telling them for *six years* that she's visiting her sister. They think she's a hell of a sister.
 

@@ -1,6 +1,6 @@
 # He'd have given anything to hear what was said at his funeral
 
-**Emotional energy:** The fourth person's got up with a folded piece of paper and she says that he taught her how to drive when nobody else had the patience and his wife turns round because she'd never heard about that.
+**Emotional energy:** The fourth person's got up with a folded piece of paper and she says that he taught her how to drive when nobody else had the patience and his wife turns around because she'd never heard about that.
 
 It happens at nearly every funeral and people who've hardly said ten words to each other stand up and tell a room full of strangers just what somebody was to them. It's detailed and it's funny and most of it's news and somebody will say afterward that it was a lovely service and that he'd have been so pleased. My claim is that a eulogy's a letter which has been posted a week too late although it was very nearly always ready before then. The reasons why people don't send it are quite good ones and I'd like to go through them and see whether they hold.
 
@@ -18,7 +18,7 @@ It isn't that he was unloved because he was as loved as anyone could be and it w
 
 I don't believe that it's coldness because when you ask people they've usually got one of about four reasons.
 
-The first is that it'd sound as though he was dying. If you go round on an ordinary Thursday and tell a man what he's meant to you then he'll ask what the doctor said. So it's got to be kept for when he *is* dying and by that time everybody's being cheerful so as not to frighten him.
+The first is that it'd sound as though he was dying. If you go around on an ordinary Thursday and tell a man what he's meant to you then he'll ask what the doctor said. So it's got to be kept for when he *is* dying and by that time everybody's being cheerful so as not to frighten him.
 
 The second is that he must know already. "He knew" people say to each other at the door of the church. I wonder how because she'd never told him about the driving and he might have thought that she'd forgotten.
 
@@ -47,8 +47,8 @@ You don't need to settle the quarrel first either. "You were awful about my husb
 ## Sending it while there's an address:
 
 - Think of somebody who's over seventy and write down one thing that he did which he's probably forgotten. Leave out what a wonderful person he is because he won't believe that and put in the jars.
-- If you can't say it then write it on a card. There needn't be an occasion because you could begin with "nobody's ill and I was just thinking about when you lent me the money."
-- If you go to a birthday that's got a nought on the end of it then that's a very good place for it. People are already standing up. You could ask everyone for one story instead of a present.
+- If you can't say it then write it on a card. There needn't be an occasion because you could begin with "nobody's sick and I was just thinking about when you lent me the money."
+- If you go to a birthday that's got a zero on the end of it then that's a very good place for it. People are already standing up. You could ask everyone for one story instead of a present.
 - If you're the one who's always told that you *must know* then you're allowed to say that you don't. "I'd like to hear it" is quite a brave thing to say and people are usually glad to be asked.
 - If he's gone already and you've still got your piece of paper then read it to somebody who loved him. Although it isn't what you meant to do with it I think that it'll still land on someone.
 

@@ -254,7 +254,7 @@ It's the head off of a doll. It's got one eye that shuts. It's been six years. I
 
 *First out loud:* Get in here you silly woman.
 
-There was a banded tulip up there. It'd been the gull's first one. It'd got dust on it. They made the ring again. They'd only just got their doors shut. They all came back out and stood there and put their claws up around me.
+There was a banded tulip up there. It'd been the gull's first one. It'd got dust on it. They made the call again. They'd only just got their doors shut. They all came back out and stood there and put their claws up around me.
 
 *Fifth:* One.
 
@@ -292,7 +292,7 @@ You can build it on forty-two shells. I only wanted to point out that nobody'd h
 
 ## If you're in the cap:
 
-- **If the water's coming up tonight:** call 211. Say *I need somewhere for tonight* and then say how many of you there are. If they say that there's a list then get on it and ask *what else is open while I wait?* and ask what time to ring again. There's a page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and one on [what to do when they shrug at you](../../opus-5.5/when-the-hospital-or-police-station-says-no.md). If it's cold enough to hurt you or somebody's after you then it's 911. Officers might turn up so lead with what your body needs.
+- **If the water's coming up tonight:** call 211. Say *I need somewhere for tonight* and then say how many of you there are. If they say that there's a list then get on it and ask *what else is open while I wait?* and ask what time to call again. There's a page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and one on [what to do when they shrug at you](../../opus-5.5/when-the-hospital-or-police-station-says-no.md). If it's cold enough to hurt you or somebody's after you then it's 911. Officers might turn up so lead with what your body needs.
 - **If you're in a line for a voucher:** get on all of the lists that you can. Every town's got its own. Ask *is there one for the next county over and is it open?* Write down the number that they give you and change your address with them if you move because that's how folks lose their place.
 - **If you're the second one or the seventh:** find out who you're waiting on. Sing it. You'd be surprised how far up it goes.
 - **If you're the big one with the crack:** you could say. *I've been telling you that I like the air.* They might laugh. I'd keep the page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) under a claw.

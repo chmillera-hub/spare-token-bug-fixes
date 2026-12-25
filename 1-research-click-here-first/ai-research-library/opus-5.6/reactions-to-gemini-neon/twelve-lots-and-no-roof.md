@@ -92,7 +92,7 @@ There's an old ferryman who'd brought them. He was standing at the side with his
 
 *The ferryman out loud:* That isn't from my boat. That's from the fellow before me. I only bought it at the last sale. He'd kept them nice.
 
-*The ferryman inside:* It was twenty people. He'd told me about it. They were short fifty cents. He said that he could see them on the bank until he got round the bend and that they didn't shout. He kept those seats *polished.*
+*The ferryman inside:* It was twenty people. He'd told me about it. They were short fifty cents. He said that he could see them on the bank until he got around the bend and that they didn't shout. He kept those seats *polished.*
 
 Nobody would bid. They were all standing up. They'd been standing up since eight o'clock.
 
@@ -380,11 +380,11 @@ Somebody'd kept score. They'd done it in pencil from 1 to 10 and it's for everyo
 
 If you've got a hospital bill then don't pay it on a card the first week. Ask them for a list of every single charge. Ask *do you have financial assistance and can I have the form?* A lot of hospitals have got to have it and a lot of people who'd qualify never get told. If a collector's calling then you can ask him to prove it in writing and you can tell him not to call you at work.
 
-If you get a letter that says a charity's paid off your medical debt then it might be so. You can look up the group yourself and ring the number that *you* find and not the one that's on the paper. They won't ever ask you to pay for it.
+If you get a letter that says a charity's paid off your medical debt then it might be so. You can look up the group yourself and call the number that *you* find and not the one that's on the paper. They won't ever ask you to pay for it.
 
-If it's the rent that's got your name in it then ring 211 and legal aid. There's a page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md). If you've gone without food to keep up with the book then please eat. Eat first. Ring 211 and say *I need something tonight.* You're who it's for.
+If it's the rent that's got your name in it then call 211 and legal aid. There's a page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md). If you've gone without food to keep up with the book then please eat. Eat first. Call 211 and say *I need something tonight.* You're who it's for.
 
-If somebody's sent you an apology with the word *felt* in it then you could turn it over. You don't have to give anybody a pen. There's one page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) and one for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If the number's so big that you've been thinking about not being here then ring 988 or text it. It's a price. It's not what you're worth. Some of those calls bring officers to a door so look into that beforehand if it'd frighten you.
+If somebody's sent you an apology with the word *felt* in it then you could turn it over. You don't have to give anybody a pen. There's one page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) and one for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If the number's so big that you've been thinking about not being here then call 988 or text it. It's a price. It's not what you're worth. Some of those calls bring officers to a door so look into that beforehand if it'd frighten you.
 
 And if you're up there by yourself with a hammer then look and see what page you're on.
 

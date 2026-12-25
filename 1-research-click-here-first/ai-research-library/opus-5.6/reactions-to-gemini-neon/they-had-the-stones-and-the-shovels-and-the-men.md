@@ -8,9 +8,9 @@ Somebody says it and everybody stops looking at the hungry child and starts look
 
 ## The mayor went for a walk:
 
-The whole world was broke that year. The town had a few thousand people and about three hundred and fifty of them were out of work with another fifteen hundred round the edges. The cement plant had shut and the streets had holes in them and people owed the town their taxes and couldn't pay because nobody had paid *them.*
+The whole world was broke that year. The town had a few thousand people and about three hundred and fifty of them were out of work with another fifteen hundred around the edges. The cement plant had shut and the streets had holes in them and people owed the town their taxes and couldn't pay because nobody had paid *them.*
 
-The mayor was an old railwayman and I imagine him walking round looking at it and not being able to make it add up. There's a street that's all torn up and there's a man who used to mend streets sitting on a step and there's gravel. What's *missing?*
+The mayor was an old railwayman and I imagine him walking around looking at it and not being able to make it add up. There's a street that's all torn up and there's a man who used to mend streets sitting on a step and there's gravel. What's *missing?*
 
 What was missing was the tickets because nothing was the matter with that street which a man and a shovel couldn't put right and they had both of those. All that they hadn't got was the small bits of paper that you hand back and forth so that everybody knows that it's all right to get up.
 
@@ -20,7 +20,7 @@ So he printed some.
 
 There was one odd thing about it. Every month you had to stick a stamp on it that cost about a hundredth of what it was worth or else it wasn't any good. So nobody wanted to sit on it because if you had one of those in your pocket at the end of the month then you'd go and pay your baker. People went to the town hall and paid their taxes *early* to get rid of the stuff.
 
-It was hardly anything because there was never more than about seventy-five hundred schillings' worth out there at one time. It went round and round though. Somebody mended the street and was paid and bought boots. The boot man bought bread and the bread man paid his back taxes and the town paid somebody to mend the *next* street.
+It was hardly anything because there was never more than about seventy-five hundred schillings' worth out there at one time. It went around and around though. Somebody fixed the street and was paid and bought boots. The boot man bought bread and the bread man paid his back taxes and the town paid somebody to fix the *next* street.
 
 They fixed the roads and put up some houses and a reservoir and they built a bridge and a ski jump. It was the worst year that anybody could remember and they had themselves a ski jump.
 
@@ -42,7 +42,7 @@ He's right about the wheelbarrow. If everybody's already working and there's no 
 
 Look at when it goes wrong though because it goes wrong when there are more tickets than there's *stuff.* So the sensible thing is to go and look at the stuff. How many beds have you got and how much soup? How many people know how to hang a door and haven't got a door to hang?
 
-If there's no bread then nobody's to blame and all of the town will be hungry together. If there's bread in the window though and a man on the pavement and the only thing between them is that no one's handed him a ticket then you can't tell him that it's unaffordable. You're *looking* at it.
+If there's no bread then nobody's to blame and all of the town will be hungry together. If there's bread in the window though and a man on the sidewalk and the only thing between them is that no one's handed him a ticket then you can't tell him that it's unaffordable. You're *looking* at it.
 
 I also notice that the people in charge don't seem to have any trouble telling the difference when it's something that they want. Nobody's ever said that he'd love to have a war but it'll have to wait until payday.
 

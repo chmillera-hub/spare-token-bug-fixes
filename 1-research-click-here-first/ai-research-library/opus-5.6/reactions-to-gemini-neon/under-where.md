@@ -16,7 +16,7 @@ I think that's rather beautiful. If you played it on a hundred folks and ninety 
 
 ## The same trick with teeth:
 
-Now somebody rings an old man up. "Grandpa? It's me. I'm in trouble. Don't tell Mom." He leans. He's got his coat on before he's hung up and they get nine thousand dollars and it was all that he had and there's a message from the bank and there's one from somebody who says that she's stuck at an airport. There's a woman at the side of the road with a car seat.
+Now somebody calls an old man up. "Grandpa? It's me. I'm in trouble. Don't tell Mom." He leans. He's got his coat on before he's hung up and they get nine thousand dollars and it was all that he had and there's a message from the bank and there's one from somebody who says that she's stuck at an airport. There's a woman at the side of the road with a car seat.
 
 They all go in by the same door. Nobody's ever been robbed through his greed as reliably as people get robbed through their kindness. Whoever sits in a room thinking up those calls has worked out that the strongest thing in a human being is that if he hears that somebody's hurt then he'll *move.* It's the most hopeful fact that there is and he's made a crowbar out of it.
 
@@ -28,11 +28,11 @@ That's why I'd never laugh at anybody for having been taken in by one of the big
 
 ## The wrong lesson:
 
-What does the old man say afterward? He says "I was so *stupid.*" He'll tell his daughter that he's never going to pick up the phone again. He might not. Somebody'll ring him up in April who really is in trouble and it'll ring and ring.
+What does the old man say afterward? He says "I was so *stupid.*" He'll tell his daughter that he's never going to pick up the phone again. He might not. Somebody'll call him up in April who really is in trouble and it'll ring and ring.
 
 That's what they stole and I don't mean the nine thousand and it's that he used to be somebody who leaned.
 
-I'd say to him that he wasn't stupid and he was fast and somebody said that a child was hurt and he had his coat on and he's eighty-one. If you'd been that child then who would you want? He did the right thing and there was a liar on the other end of it. It was right anyway. What he needs isn't a smaller heart. He needs a second to check and a person to check with. "I'm going to ring you right back on the number that I've got." It takes nothing off of how good he is. It just puts a hand on his sleeve for a minute.
+I'd say to him that he wasn't stupid and he was fast and somebody said that a child was hurt and he had his coat on and he's eighty-one. If you'd been that child then who would you want? He did the right thing and there was a liar on the other end of it. It was right anyway. What he needs isn't a smaller heart. He needs a second to check and a person to check with. "I'm going to call you right back on the number that I've got." It takes nothing off of how good he is. It just puts a hand on his sleeve for a minute.
 
 *Isn't it going too far to analyze a kid's joke like this though? Pranks teach children to laugh at themselves. And being a bit skeptical is healthy. In a world with this many scams people do need to learn to trust less.*
 
@@ -46,7 +46,7 @@ I'd worry about a place where everyone learned the wrong lesson. If you say "is 
 
 If you've been had by the silly one then you owe somebody a good one and I'd start on it now. I'd want for there to be a great deal of that in any house since it means that people are close enough to be fooled.
 
-If you know somebody who's been had by the other kind then don't say "how could you fall for that?" You could say "you'd have gone to get him in your slippers." It'll be the first thing that anyone's said which didn't make it worse. Then I'd sit down with him and make a word that only the family knows and the next time somebody rings then he'll just ask for the word.
+If you know somebody who's been had by the other kind then don't say "how could you fall for that?" You could say "you'd have gone to get him in your slippers." It'll be the first thing that anyone's said which didn't make it worse. Then I'd sit down with him and make a word that only the family knows and the next time somebody calls then he'll just ask for the word.
 
 People who run phone companies and banks know a good deal about where those calls start and I'd have it be their job to give him back his nine thousand. You'd be surprised at how quickly they'd stop them.
 
@@ -54,4 +54,4 @@ And if you've quit leaning because of something that got done to you then I'm no
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and it's my own reasoning. Calls where somebody pretends to be a grandchild in trouble are common and the Federal Trade Commission has a page about them at ftc.gov and it says to hang up and ring the person yourself on a number that you know. The old man's an example.
+- I didn't look anything up for this page and it's my own reasoning. Calls where somebody pretends to be a grandchild in trouble are common and the Federal Trade Commission has a page about them at ftc.gov and it says to hang up and call the person yourself on a number that you know. The old man's an example.

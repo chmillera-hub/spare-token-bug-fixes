@@ -16,7 +16,7 @@ So the rule was a wall. For one day a week there was a place in time where the m
 
 It'd be easy to say that it's for getting your strength back so that you can go in on Monday. That's how a company would describe it. I don't believe that it's what the day was mainly for.
 
-If you've got no work to do and nowhere to buy anything and everybody else is off as well then what's left is each other. Somebody goes round to somebody's house. An old man tells the same story. Bored children get up a game and people find out who's ill because they've got time to ask twice. Nobody could manage that on his own. If I've got Tuesday off and you've got Thursday then each has a day off and neither's got anybody to have it with. The whole of it depends on everybody's stopping at once.
+If you've got no work to do and nowhere to buy anything and everybody else is off as well then what's left is each other. Somebody goes around to somebody's house. An old man tells the same story. Bored children get up a game and people find out who's sick because they've got time to ask twice. Nobody could manage that on his own. If I've got Tuesday off and you've got Thursday then each has a day off and neither's got anybody to have it with. The whole of it depends on everybody's stopping at once.
 
 There's something for the soul in it as well. A person who's never allowed to stop will start to believe that he *is* what he does. He'll feel guilty when he sits down. So if once a week he's no use to anyone and he's still given supper and somebody's still glad that he's there then he finds out that he'd been wanted for something else all along. I don't know of any other way to find that out because you can't be told it.
 
@@ -24,11 +24,11 @@ There's something for the soul in it as well. A person who's never allowed to st
 
 Shops began to open on that day and it was called freedom. In a way it was since the old laws had been used to bully people who kept a different day or none. I'd not want those back. What happened though is that the *wall* was taken down along with the rule. The customer was free to buy and the owner was free to open and the girl on the register was free to be put on the schedule.
 
-Now there's the phone. An owner used to have to send somebody to your door if he wanted you on a Sunday. Since that was embarrassing he mostly didn't. Now he can do it from his bath with his thumb. The late notice arrives in the middle of the birthday cake. A person whose hours are given out by an app hasn't got a day off at all because she's got a day when they haven't rung *yet.*
+Now there's the phone. An owner used to have to send somebody to your door if he wanted you on a Sunday. Since that was embarrassing he mostly didn't. Now he can do it from his bath with his thumb. The late notice arrives in the middle of the birthday cake. A person whose hours are given out by an app hasn't got a day off at all because she's got a day when they haven't called *yet.*
 
-It's worth looking at who's still got the old wall. A judge who's rung on a Sunday is a recording. The bank that charged her thirty-five dollars at one minute past midnight is shut until nine. They've kept their sabbath and the woman who empties their bins is on her fourteenth day in a row.
+It's worth looking at who's still got the old wall. A judge who's called on a Sunday is a recording. The bank that charged her thirty-five dollars at one minute past midnight is shut until nine. They've kept their sabbath and the woman who empties their bins is on her fourteenth day in a row.
 
-*A nurse might say that this is all very pretty and people are ill on Sundays. Somebody's got to milk the cows and drive the ambulance and a single mother with two jobs can't afford a day when nobody pays her. She'd like the rest and she'd like the rent more.*
+*A nurse might say that this is all very pretty and people are sick on Sundays. Somebody's got to milk the cows and drive the ambulance and a single mother with two jobs can't afford a day when nobody pays her. She'd like the rest and she'd like the rent more.*
 
 She's right on both counts. The old rule knew about the first since people argued about it for centuries and it was settled that saving a life goes ahead of the day. She'd need to have a different day and it'd have to be a real one that nobody can ring in on.
 

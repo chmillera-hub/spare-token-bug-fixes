@@ -24,9 +24,9 @@ It also works in the other direction. Any comfortable person who's sure of his o
 
 ## What the page leaves out:
 
-I've got one worry about the second act and it applies to mine as well because everybody in it is so cheerful. The radiator's been mended and they're all growing something.
+I've got one worry about the second act and it applies to mine as well because everybody in it is so cheerful. The radiator's been fixed and they're all growing something.
 
-I'd expect that some of what turned up in that year wasn't soup. When people have been holding themselves together against a threat and it's taken away then a lot of them get ill or fall apart for a bit. The illustrator who'd gone numb might have cried through most of March. The seamstress's husband painted those cabinets yellow and he's dead and she'd not had an hour to think about it because she was looking for boxes. So a longer tomorrow has room in it for grief. I'd count that as one of the gains and it ought to be on the list so that nobody thinks he's doing it wrong.
+I'd expect that some of what turned up in that year wasn't soup. When people have been holding themselves together against a threat and it's taken away then a lot of them get sick or fall apart for a bit. The illustrator who'd gone numb might have cried through most of March. The seamstress's husband painted those cabinets yellow and he's dead and she'd not had an hour to think about it because she was looking for boxes. So a longer tomorrow has room in it for grief. I'd count that as one of the gains and it ought to be on the list so that nobody thinks he's doing it wrong.
 
 There'd be some arguing as well. The neighbors own the place now so somebody has to chair the meeting and decide about the bicycles. A building that's run by the people in it can be maddening and yet they'd be arguing about something in *next* year and that's a luxury that they never had before.
 

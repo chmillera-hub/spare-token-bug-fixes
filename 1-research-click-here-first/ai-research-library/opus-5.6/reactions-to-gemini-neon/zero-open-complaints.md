@@ -20,7 +20,7 @@ There are supposed to be two ways that it could go to zero and somebody could fi
 
 And look at who's hurt by which. The woman in the office has got a number that she's judged on and it's green now and her boss has got sixty of those and he's got a very nice slide. If they'd fixed the roof then it would've been a cost and it would've gone in red. So everybody who touched it was a bit better off on the day that she drove away and there wasn't one person in that building whose week was made worse by her going.
 
-It isn't only roofs. A man stops ringing up about his benefits and it goes down as resolved. A woman quits a job where somebody'd been cornering her and *there have been no further incidents.* A family gets taken off of the shelter's list because they didn't answer. A state says that there are fewer people asking for help this year and I'd want to know whether they'd gotten what they'd asked for or whether they'd just gotten too tired to stand there.
+It isn't only roofs. A man stops calling up about his benefits and it goes down as resolved. A woman quits a job where somebody'd been cornering her and *there have been no further incidents.* A family gets taken off of the shelter's list because they didn't answer. A state says that there are fewer people asking for help this year and I'd want to know whether they'd gotten what they'd asked for or whether they'd just gotten too tired to stand there.
 
 ## Count this one:
 

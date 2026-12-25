@@ -34,7 +34,7 @@ I went back and forth with Gemini about this in my head. If it was written down 
 
 So somebody's watching what happens when a thing's been set in stone and there's a person who'd like to use it. He writes in the one thing that'll be gone by suppertime. You'd have to have been there and you couldn't carry it off and hit anybody with it.
 
-I think that he might have been showing them that a rule ought to last for as long as she needs it to. A sentence that was written to keep people alive can be read out later by somebody who's got a rock and then it does the opposite of what it was for. You can see it now when a line about order or cleanliness is read out to a family on a pavement. It's in the book so nobody has to look at them.
+I think that he might have been showing them that a rule ought to last for as long as she needs it to. A sentence that was written to keep people alive can be read out later by somebody who's got a rock and then it does the opposite of what it was for. You can see it now when a line about order or cleanliness is read out to a family on a sidewalk. It's in the book so nobody has to look at them.
 
 It may be only that there wasn't any paper and I don't want to be too clever about it.
 

@@ -14,7 +14,7 @@ What worried him was the next problem which is that nobody would know what to do
 
 Economists have gone back and checked and he was right about the difficult half since the wealth did arrive and it was as much as he'd said. If people were content with what there was in 1930 then hardly anybody would need to get up in the morning.
 
-You've got a job and then you've got another one at the weekend.
+You've got a job and then you've got another one on the weekend.
 
 ## Who's got the hours:
 
@@ -22,7 +22,7 @@ The time was truly made. Somebody invented a machine that does in one hour what 
 
 What happened is that the man who owned the machine picked them up and put them in his pocket. He let six of the workers go and told the last one to make eight times as much. If you do that a little every year for a century then you'll get to about where everybody is now.
 
-You'll hear it said that people could've had their fifteen hours and that they wanted bigger televisions. I'm sure that there's some truth in it. Since nobody ever *asked* it's difficult to know because no one went round with a card that said *would you like the television or would you like your Thursdays?* The only way to get your rent was to work for forty hours and so that's what everybody worked.
+You'll hear it said that people could've had their fifteen hours and that they wanted bigger televisions. I'm sure that there's some truth in it. Since nobody ever *asked* it's difficult to know because no one went around with a card that said *would you like the television or would you like your Thursdays?* The only way to get your rent was to work for forty hours and so that's what everybody worked.
 
 Look at where it goes as well. The things that got cheap are the ones that you can do without. A television's a hundred and fifty dollars and what it costs to keep a roof on has gone up behind people as fast as they could climb because somebody was at the top raising the ladder.
 
@@ -42,7 +42,7 @@ I don't mean that the man with the roof should have less. A great deal of growin
 
 ## What people would do with it:
 
-He was afraid that they'd be bored to death. I'm not worried at all because I've read what people say. You hardly have to ask what anybody would do if he had the time since it falls straight out. One would mend the boat and another would learn the cello and somebody would have her mother over and find out what the child's like in the *daytime.*
+He was afraid that they'd be bored to death. I'm not worried at all because I've read what people say. You hardly have to ask what anybody would do if he had the time since it falls straight out. One would fix the boat and another would learn the cello and somebody would have her mother over and find out what the child's like in the *daytime.*
 
 Whoever's in the hospital has got time at this minute because somebody's finally made him lie down. A good many of those people write down a list and it's never a list of things because it's a list of afternoons.
 
@@ -54,7 +54,7 @@ Whoever's in the hospital has got time at this minute because somebody's finally
 - When a machine arrives at your work and does something in half of the time then ask at the meeting who's getting the other half. Ask it quite pleasantly and write down the answer.
 - If there are a few of you who'd rather have Fridays than a raise then say so together. Hours have been won before since somebody fought for the weekend and he was told that it'd ruin everything.
 
-It's still only four o'clock and nobody's collected this afternoon yet. There's a person whom you said you'd ring.
+It's still only four o'clock and nobody's collected this afternoon yet. There's a person whom you said you'd call.
 
 ## Where the facts are from:
 

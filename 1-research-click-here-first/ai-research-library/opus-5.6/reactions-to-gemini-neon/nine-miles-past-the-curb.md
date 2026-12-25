@@ -44,9 +44,9 @@ And about being heard I'd just say that in most of those courts he's got a lawye
 
 ## Stand on the curb:
 
-If you see it happening on your street then go over. You needn't fix anything. "What've you got to have with you tonight?" is the question and it's the pills and the papers and the bear. Put them in your car. Get a tarp over the rest. Ask if there's somebody for the kids to be with until supper. In the United States you could ring 211 and they'll look and see if there's a bed and it's hit and miss so I'd be ringing churches as well.
+If you see it happening on your street then go over. You needn't fix anything. "What've you got to have with you tonight?" is the question and it's the pills and the papers and the bear. Put them in your car. Get a tarp over the rest. Ask if there's somebody for the kids to be with until supper. In the United States you could call 211 and they'll look and see if there's a bed and it's hit and miss so I'd be calling churches as well.
 
-If it's *you* and you've got the paper and it isn't Thursday yet then ring legal aid this minute because a very large number of folks who've got a lawyer get to stay. Go to that court date whatever you do and if you don't turn up then it's over in ten seconds.
+If it's *you* and you've got the paper and it isn't Thursday yet then call legal aid this minute because a very large number of folks who've got a lawyer get to stay. Go to that court date whatever you do and if you don't turn up then it's over in ten seconds.
 
 If you're the one who signs them then I'd have you go out for one. It'd be only the one time. Stand there until the truck's gone and then get in your car and follow her.
 

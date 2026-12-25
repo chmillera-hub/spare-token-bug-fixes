@@ -22,7 +22,7 @@ If it took about eight weeks to get straightened out then the ones with the stea
 
 I'd made it with four weeks also and it was better and it was still 86 weeks to 107.
 
-So look at who it was. It picked out the ones who were in the worst shape. It did that without anybody meaning it to. Somebody who's got a sister gets the key and somebody who's got nobody at all and who's been cleared out by a truck twice since August gets another two years. If you'd sat down and tried to think of a way to make sure that the ones who needed it the most would get it the *last* then I don't know that you could've done any better than a telephone.
+So look at who it was. It picked out the ones who were in the worst shape. It did that without anybody meaning it to. Somebody who's got a sister gets the key and somebody who's got nobody at all and who's been cleared out by a truck twice since August gets another two years. If you'd sat down and tried to think of a way to make sure that the ones who needed it the most would get it the *last* then I don't know that you could've done any better than a phone.
 
 And there's another thing in there that I hadn't seen until I had to type it in. Who took the phone? A good part of the time it was the *truck.* It was one part of the city that threw his phone in a landfill and it was another part of the same city that called it. They're about four blocks from each other. They might have lunch.
 
@@ -40,7 +40,7 @@ So I put in one more thing. I let there be a person with legs. When somebody doe
 
 It went to about 95 weeks and 102. The two halves were very nearly the same. And the one out of ten who'd been waiting for close to four years was at 98 weeks along with everyone else.
 
-I've got to tell you the rest of that though because it isn't free and I'd be fooling you if I left it out. The ones with the steady phones had been waiting for 73 weeks and now they were waiting for *95.* It's because there still weren't but three homes a week. Going and finding people didn't build one single bedroom. All that the telephone had been doing was to let one half cut in front of the other half and nobody in the line knew that it was going on. The lady with the coat stopped that. It made it fair and it didn't make it short.
+I've got to tell you the rest of that though because it isn't free and I'd be fooling you if I left it out. The ones with the steady phones had been waiting for 73 weeks and now they were waiting for *95.* It's because there still weren't but three homes a week. Going and finding people didn't build one single bedroom. All that the phone had been doing was to let one half cut in front of the other half and nobody in the line knew that it was going on. The lady with the coat stopped that. It made it fair and it didn't make it short.
 
 If you'd like for it to be *short* then you've got to have more homes. There isn't any way of calling people that'll do it.
 

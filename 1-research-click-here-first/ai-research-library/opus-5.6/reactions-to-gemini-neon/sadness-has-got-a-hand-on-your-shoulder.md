@@ -32,11 +32,11 @@ If you'll sit there in the kitchen for as long as it takes to drink some milk th
 
 *Some feelings don't have a message though. Depression can turn up out of nowhere. Hormones and illness can make you miserable for no reason. If you sit there questioning a chemical imbalance then you're wasting your time and you might blame yourself for not finding an answer.*
 
-I'd never want her to think that she'd done it wrong if there's nobody there and it might be a thyroid and it could be a pill that she's on or the fourth week with no sun. If it's been weeks and it's flat and gray and it won't talk then I'd have a doctor look at it and I'd have somebody go along with her. Sometimes that uncle's *ill.*
+I'd never want her to think that she'd done it wrong if there's nobody there and it might be a thyroid and it could be a pill that she's on or the fourth week with no sun. If it's been weeks and it's flat and gray and it won't talk then I'd have a doctor look at it and I'd have somebody go along with her. Sometimes that uncle's *sick.*
 
 You could do both and you'd get him some medicine and you'd ask him how he is. And I'd look out for the ones where somebody'd said that it was out of nowhere and nobody'd asked what'd been going on. She'd been working two jobs and living over a bar and that's a somewhere.
 
-If what he's saying is that you ought not to be here then he's not himself and I wouldn't be up with him by myself. I'd ring somebody in the night and I wouldn't care what time it was.
+If what he's saying is that you ought not to be here then he's not himself and I wouldn't be up with him by myself. I'd call somebody in the night and I wouldn't care what time it was.
 
 ## Pull out a chair:
 

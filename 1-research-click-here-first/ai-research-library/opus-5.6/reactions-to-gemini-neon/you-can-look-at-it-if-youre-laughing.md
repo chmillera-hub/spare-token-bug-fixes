@@ -4,7 +4,7 @@
 
 *This one goes along with [Gemini's look back at the first rescue scene](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md) which asks why something so silly can make people cry.*
 
-The scene in question has got a big red fella with a tail who turns up at the crucifixion and catches the nail. With his legs crossed in the dirt he says *not while I'm here.* It ought to be in terrible taste. People laugh and then something else happens to them and Gemini says that it gets in while your mouth's open. I think that he's right and I'd like to say more about why. My claim is that people put a pane of glass between themselves and anything that's too big to look at every day and that being solemn makes the glass thicker and a joke is one of the few things which gets round behind it.
+The scene in question has got a big red fella with a tail who turns up at the crucifixion and catches the nail. With his legs crossed in the dirt he says *not while I'm here.* It ought to be in terrible taste. People laugh and then something else happens to them and Gemini says that it gets in while your mouth's open. I think that he's right and I'd like to say more about why. My claim is that people put a pane of glass between themselves and anything that's too big to look at every day and that being solemn makes the glass thicker and a joke is one of the few things which gets around behind it.
 
 ## The glass:
 
@@ -12,7 +12,7 @@ Take a girl of nine in the third pew who's been looking up at the same carving f
 
 Nothing's the matter with her. What's hanging up over the flowers is a picture of a man being slowly killed. If somebody who'd never heard of it was to walk in off the street then he'd scream. Nobody who was looking at it properly could ever get to the end of a hymn. So something in her has very sensibly put a pane of glass over it so that she's able to stand there and after some years the glass is all that she sees.
 
-Everything of that size gets a pane like hers. Somebody was asleep on a grate and you went round him this morning. The news had a number in it with three zeros. You did see both of them because you could tell somebody about them tonight and they were just behind the glass. I don't believe that this means people are cold because it's how they got to work.
+Everything of that size gets a pane like hers. Somebody was asleep on a grate and you went around him this morning. The news had a number in it with three zeros. You did see both of them because you could tell somebody about them tonight and they were just behind the glass. I don't believe that this means people are cold because it's how they got to work.
 
 ## Why solemn doesn't reach it:
 
@@ -30,15 +30,15 @@ If a thing's been arranged so that everybody walks past the man on the grate and
 
 A child who asks "why didn't anybody *help* him?" out loud in church will generally be shushed. I've always thought that it was the best question that's ever been asked in there.
 
-*A woman whose son died slowly with people standing round might tell me that she'd have thrown a cartoon out of the window. Some things aren't funny and she doesn't need to be told to laugh at it.*
+*A woman whose son died slowly with people standing around might tell me that she'd have thrown a cartoon out of the window. Some things aren't funny and she doesn't need to be told to laugh at it.*
 
 She's right and I'd have opened the window for her. The joke isn't for her because she hasn't got any glass and she's never had one minute when she couldn't feel it. A joke's a way of opening a door for people who are shut and if you try it on somebody whose door was torn off then it's just the weather blowing in. So the first thing to know is whom you're talking to. If there's any chance that she's in the room then keep quiet and get her some water.
 
 I've wondered whether she might see something in that scene all the same if she ever stumbled over it on her own. I'd think that every person who's sat beside a bed like that has imagined that somebody enormous would walk in at the door and say no. It may be that the cartoon's only that wish with a tail on it.
 
-A joke can go wrong in one more way. One kind puts the glass *up.* If people laugh at the man on the grate then they'll have an easier time of it going round him tomorrow. You can tell them apart by who's in the picture when it's over. After a good one you can see him better.
+A joke can go wrong in one more way. One kind puts the glass *up.* If people laugh at the man on the grate then they'll have an easier time of it going around him tomorrow. You can tell them apart by who's in the picture when it's over. After a good one you can see him better.
 
-## Getting round behind it:
+## Getting around behind it:
 
 - When you've walked by something so often that you can't see it any longer then you could try the silly side of it. What if everyone on this street had to say good morning to him before they could have a coffee? What if he'd got a tail? That'll feel wrong for a moment and then you could go and look at him.
 - If you've got to tell people about something dreadful then don't begin with the number. Begin with what was in his pockets. If there was a rubber duck in there then leave it in.

@@ -1,6 +1,6 @@
 # When she was four they set a place for somebody whom nobody else could see and nobody thought that it was strange
 
-**Emotional energy:** You've sat down on the wrong chair and a small voice full of horror says "you're *on* him" and you get up straightaway and say that you're terribly sorry.
+**Emotional energy:** You've sat down on the wrong chair and a small voice full of horror says "you're *on* him" and you get up right away and say that you're terribly sorry.
 
 A very large number of children have had a friend who wasn't there. The friend will have a name and a good many opinions and a strong dislike of peas. He's got to have the window seat and if you shut the car door too soon then it's a catastrophe. What interests me is how well most grown people behave about it because a man who's never apologized to anyone in his life will apologize to a chair. My claim is that those families have understood something which is worth holding on to. If a person needs somebody to talk to then you don't begin by asking whether he's real because you begin by finding him a plate.
 
@@ -32,7 +32,7 @@ There's a difference though and I'd like to be plain about it. At four she did i
 
 I think that there are people who'd be quite pleased for it to end at the friend. It's a good deal cheaper to sell a lonely person something that talks than it is to give her an evening. You could have a whole city in which everybody's got a companion who's always kind and never there and it'd be extremely quiet and nobody would ever organize anything.
 
-*Somebody might say that it isn't the same because a child grows out of it. When a grown man's talking to people who aren't there then he may be very ill and it's no kindness to set a place for them.*
+*Somebody might say that it isn't the same because a child grows out of it. When a grown man's talking to people who aren't there then he may be very sick and it's no kindness to set a place for them.*
 
 That's so and I wouldn't want anybody to be left alone with voices that frighten him. If what he hears is telling him to hurt himself or that everyone's against him then he needs help from somebody who knows about it and he needs it soon.
 

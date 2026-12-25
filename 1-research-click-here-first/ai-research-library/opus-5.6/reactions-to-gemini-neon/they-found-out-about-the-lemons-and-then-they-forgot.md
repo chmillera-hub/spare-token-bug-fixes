@@ -30,9 +30,9 @@ I thought that was the end of it. I really did. I figured that once the whole na
 
 They switched to limes. Limes were easier to get and everybody thought that they'd be even better because they're so sour. They've got a lot less of the good stuff in them. And then it got squeezed and left in the light and run through copper pipes until there was nothing in it at all. But ships had gotten faster by then so nobody was at sea long enough to notice. They'd line up and drink their little cup of nothing. There was a *law* about it.
 
-And then some people went to the ends of the earth where it takes a long time. They took their lime juice like they were supposed to. And their gums went black. And the doctors said well *that's* odd. It must not be the fruit then. It must be bad meat in the tins. It must be that they're not getting enough exercise. It must be that they're *low.*
+And then some people went to the ends of the earth where it takes a long time. They took their lime juice like they were supposed to. And their gums went black. And the doctors said well *that's* odd. It must not be the fruit then. It must be bad meat in the cans. It must be that they're not getting enough exercise. It must be that they're *low.*
 
-So in the early 1900s with electric lights and the telephone there were men dying in the snow of a thing that a captain had figured out in *1601.* They had to find it all over again. It wasn't until 1932 that somebody worked out what it was that's *in* there.
+So in the early 1900s with electric lights and the phone there were men dying in the snow of a thing that a captain had figured out in *1601.* They had to find it all over again. It wasn't until 1932 that somebody worked out what it was that's *in* there.
 
 That's why I'm not worried about saying it too many times.
 
@@ -91,5 +91,5 @@ And I'd *still* want for somebody to keep a copy.
 
 ## Sources:
 
-- **The lemons:** [a history of scurvy](https://en.wikipedia.org/wiki/Scurvy) has the four ships and the doctor and the navy and the two million and the limes and the copper pipes and the tins and 1932.
+- **The lemons:** [a history of scurvy](https://en.wikipedia.org/wiki/Scurvy) has the four ships and the doctor and the navy and the two million and the limes and the copper pipes and the cans and 1932.
 - Exactly how sick the men on the other three ships got is told a little differently by different people. The towns that keep finding out about housing are a way of saying it. There've been a good many real ones and I didn't look any up for this. Why true things get lost is my own reading.

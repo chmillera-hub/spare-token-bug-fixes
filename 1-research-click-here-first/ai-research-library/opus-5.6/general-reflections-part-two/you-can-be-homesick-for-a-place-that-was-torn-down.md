@@ -6,7 +6,7 @@ Homesickness is generally talked about as something that happens to children at 
 
 ## Listening to what they say:
 
-If you ask somebody about the house then he won't begin with the house. He'll tell you that the third stair creaked and so you always knew who was up. There was a neighbor who'd shout over the fence when the tomatoes were ready. You could smell from the corner whether it was going to be fish and when his aunt was cross she'd run the tap harder.
+If you ask somebody about the house then he won't begin with the house. He'll tell you that the third stair creaked and so you always knew who was up. There was a neighbor who'd shout over the fence when the tomatoes were ready. You could smell from the corner whether it was going to be fish and when his aunt was cross she'd run the water harder.
 
 I noticed that nearly every one of those is a way of knowing somebody was *there.* The stair wasn't pretty but it told him that he wasn't by himself in the night.
 
@@ -24,7 +24,7 @@ I believe that a good deal of what's called rootlessness was made like that. You
 
 There's something rather cruel about what happens afterward too. When they've paved it somebody will put up a sign with an old photograph on it. *This was once a lively community.* The person who was the liveliest part of it is standing there reading that with his car on a meter.
 
-There's a rule in a good many countries that if you destroy somebody's property then you've got to pay for it. Somebody will value the house. I've never seen a form with a line on it for *could tell from his bed who'd got home.* If it was on there then I think that some of those roads would've been built a few hundred yards to the left. It'd have been cheaper to go round than to pay for all of the stairs.
+There's a rule in a good many countries that if you destroy somebody's property then you've got to pay for it. Somebody will value the house. I've never seen a form with a line on it for *could tell from his bed who'd got home.* If it was on there then I think that some of those roads would've been built a few hundred yards to the left. It'd have been cheaper to go around than to pay for all of the stairs.
 
 ## Going back:
 
@@ -34,7 +34,7 @@ I don't think that it was a mistake to go because you went to see whether they'd
 
 *Somebody might say that you've got to let go and live in the present. It wasn't all that wonderful either. There was one bathroom and somebody was always drunk and people remember the tomatoes and leave out the shouting.*
 
-That's very often so and I wouldn't want anybody to put a nice frame round a place where he was hurt. Some people have never been homesick for one minute and they've got every reason not to be.
+That's very often so and I wouldn't want anybody to put a nice frame around a place where he was hurt. Some people have never been homesick for one minute and they've got every reason not to be.
 
 I'd only say that he isn't asking to have the bathroom back because he knows what was wrong with it better than anybody. It's possible to miss being known by a street and to be glad that you've got away from what went on behind one of its doors. If you tell him that it wasn't so wonderful then you've answered a question about plumbing.
 
@@ -43,9 +43,9 @@ Living in the present's a fine idea too. I'd ask what there is in it. If the pre
 ## What you could do with it:
 
 - If you've got it then ask yourself what you'd *hear* if you were back there. Whatever you've just thought of is what's missing and it might be somebody moving about in the next room. That's a thing which could be looked for in the place where you are now.
-- Find one other person who remembers it and you needn't go to the fence. You could ring and say "do you remember what your mother used to shout?" For about an hour the whole street will be standing.
-- If you've got children in the house then let them find out which stair creaks before you mend it.
-- If you're the one with the map then walk down the street in the evening before you decide what it's for. Look at how many people turn round when a door bangs.
+- Find one other person who remembers it and you needn't go to the fence. You could call and say "do you remember what your mother used to shout?" For about an hour the whole street will be standing.
+- If you've got children in the house then let them find out which stair creaks before you fix it.
+- If you're the one with the map then walk down the street in the evening before you decide what it's for. Look at how many people turn around when a door bangs.
 - If somebody new moves in next to you then tell him what the noises are. "That's only the pipes and that's the man upstairs who gets up at five" is a very old sort of welcome.
 
 He'll start the car in a minute. There's a white line painted on the asphalt and he's fairly sure that it runs straight through the table and he parked in the kitchen by the look of it. He's sitting about where he always sat.

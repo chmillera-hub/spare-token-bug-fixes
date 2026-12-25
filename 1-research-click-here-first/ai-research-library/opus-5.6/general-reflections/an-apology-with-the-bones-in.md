@@ -72,7 +72,7 @@ And if you're the one who never got one and he's never going to or he's dead the
 
 ## The step:
 
-He'd rung it. He was wishing that he hadn't. He could hear somebody's feet.
+He'd called it. He was wishing that he hadn't. He could hear somebody's feet.
 
 She opened it up about four inches. She had on a robe. It'd been eleven years. She'd gotten their mother's neck.
 

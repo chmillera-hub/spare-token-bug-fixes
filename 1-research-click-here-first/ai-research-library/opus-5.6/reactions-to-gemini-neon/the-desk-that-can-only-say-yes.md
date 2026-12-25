@@ -8,7 +8,7 @@ I think that this is one of the best ideas in the whole folder and that it could
 
 ## Nobody ever said the no:
 
-The check cleared two hours late because of a holiday and there was a thirty-five dollar fee. Who decided that? Somebody might tell you that the system did. If you rang up and got a real person and told her about the holiday then she'd very likely say "oh that's silly" and she'd be right and she'd have no button for it. The machine that charged you runs by itself all night long and the person who could undo it's got to ask a supervisor and there's a limit on how many of those she can do in a week.
+The check cleared two hours late because of a holiday and there was a thirty-five dollar fee. Who decided that? Somebody might tell you that the system did. If you called up and got a real person and told her about the holiday then she'd very likely say "oh that's silly" and she'd be right and she'd have no button for it. The machine that charged you runs by itself all night long and the person who could undo it's got to ask a supervisor and there's a limit on how many of those she can do in a week.
 
 So it's built like a valve in a pipe and it goes one way with no effort at all and to get anything back up it you'd have to push with your whole body. I don't believe that there was a meeting where people agreed to be cruel and it's only that somebody automated the taking and nobody thought to automate the giving back since there wasn't a line in the budget for it.
 
@@ -40,7 +40,7 @@ As for the ones who've always followed the rules I'd ask *them.* I think that yo
 
 ## Be one for a day:
 
-You don't need a building to try it. Pick a day this week and be the desk. Whatever anybody asks you to let go of then let go of it. "I'm sorry I'm late." *Yes. It's fine. Sit.* "I forgot to ring." *Yes.* You'd have to be careful that you don't give away something that you need yourself. You'll find out how many small fines you've been handing out all day long without ever having meant to and you'll see some very surprised faces.
+You don't need a building to try it. Pick a day this week and be the desk. Whatever anybody asks you to let go of then let go of it. "I'm sorry I'm late." *Yes. It's fine. Sit.* "I forgot to call." *Yes.* You'd have to be careful that you don't give away something that you need yourself. You'll find out how many small fines you've been handing out all day long without ever having meant to and you'll see some very surprised faces.
 
 If you've got a business then put her in by the door and give her a lamp. I'd pick somebody who's been let off once and who's never forgotten it. If you're on a council then you could begin with the parking and the water and see how it goes for a year.
 

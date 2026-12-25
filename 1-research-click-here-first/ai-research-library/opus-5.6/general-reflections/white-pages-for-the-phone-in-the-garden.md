@@ -78,7 +78,7 @@ I got to wondering about that. The ones who've lost somebody can't stop talking.
 
 **HELLO.** *See* **SON.**
 
-**HOLDING.** There's a lady who comes just to hold it. She doesn't dial. She sits down on the floor of the booth with the phone in her lap and both of her arms around it. She's from the hospital. She does the desk where they've got to ring people up.
+**HOLDING.** There's a lady who comes just to hold it. She doesn't dial. She sits down on the floor of the booth with the phone in her lap and both of her arms around it. She's from the hospital. She does the desk where they've got to call people up.
 
 **HUSBAND.** Seventy-four. There's one who used to answer *city morgue* every time that his wife called him at work. She hated it. She'd told him a thousand times. She gets in there now and she says *go on. Do it. Do the thing.*
 
@@ -118,7 +118,7 @@ You can tell. They look over their shoulder before they go in. They dial fast. T
 
 It's about one in three. I went back through the book and I did it in red pencil. I had to put it down and go and stand in the beans.
 
-They're calling people that they could ring up. They could do it on the bus. They've got the number. It's right there in their coat. They've come six miles up a hill to a phone with no wire on it because that's the only one they're not frightened of.
+They're calling people that they could call up. They could do it on the bus. They've got the number. It's right there in their coat. They've come six miles up a hill to a phone with no wire on it because that's the only one they're not frightened of.
 
 *The gardener inside:* I thought I'd built it for the dead. It's a rehearsal room.
 
@@ -144,7 +144,7 @@ He's on the bench most Saturdays now. He's got a way with a flask.
 
 ## P:
 
-**PRANK.** I had some lads up here on a Friday with beer in them. They'd got one of them pushed in and they were holding the door. *Call your mum!* they were yelling. *Call your dead mum!* They were having a great time.
+**PRANK.** I had some lads up here on a Friday with beer in them. They'd got one of them pushed in and they were holding the door. *Call your mom!* they were yelling. *Call your dead mom!* They were having a great time.
 
 He'd picked it up. I think he was going to do a funny voice.
 
@@ -164,7 +164,7 @@ They fixed my gate. I never said a word. I came down in the morning and it was f
 
 *The gardener inside:* It's four foot square. It's a phone box. I made it for people's hearts and they're using it because it's *dry.*
 
-I've got a potting shed. It's got a stove. I put the kettle on. I'm not going to make a big thing of it. I rang 211 in the morning on the one in the house and I stayed on till we got somebody. I'd only say that you can't expect a person to have a word with his mother when he's holding up two bags.
+I've got a potting shed. It's got a stove. I put the kettle on. I'm not going to make a big thing of it. I called 211 in the morning on the one in the house and I stayed on till we got somebody. I'd only say that you can't expect a person to have a word with his mother when he's holding up two bags.
 
 ## S:
 
@@ -188,9 +188,9 @@ I looked at the paint. I thought about whose cap that was. I thought about the w
 
 I'm not a man who interferes. I grow beans. I'd got something in my hand that wasn't mine and I'd no right to it. You can't go to somebody and say *your father's been up here.* He came up that hill to be let alone. If I told him then I'd have been listening the whole time. There'd be nobody who'd ever trust that door again.
 
-*His inner evil genius:* Leave it. It's none of your affair. You'd only be meddling. If they'd wanted to ring then they'd have rung.
+*His inner evil genius:* Leave it. It's none of your affair. You'd only be meddling. If they'd wanted to call then they'd have called.
 
-*The gardener inside:* They *are* ringing. They've been ringing each other for seven months.
+*The gardener inside:* They *are* calling. They've been ringing each other for seven months.
 
 I didn't sleep. I thought about it for nine days. And what I did in the end was the only thing that I know how to do. I put up a sign. I said that the booth was going to be shut for a bit of painting. I said it'd be shut on Tuesday and it'd be shut on Thursday. I put *open Wednesday at two.*
 
@@ -256,11 +256,11 @@ Nobody touched it for five weeks. They'd come out of the glass one and they'd st
 
 I didn't say anything. I'd got leeks to see to.
 
-The first one was the nine hundred dollars. He'd been in the booth and he'd paid it back again. He came out and he sat on the bench. He said *what's the area code for Tulsa* to nobody in particular and the bin man said *nine one eight.*
+The first one was the nine hundred dollars. He'd been in the booth and he'd paid it back again. He came out and he sat on the bench. He said *what's the area code for Tulsa* to nobody in particular and the garbageman said *nine one eight.*
 
 It was twenty past eleven in the morning. He had it on his ear and he was looking at me with his eyes as big as plates.
 
-*The brother out loud:* It's *ringing.*
+*The brother out loud:* It's *calling.*
 
 He sounded as if he'd never heard of such a thing.
 
@@ -268,11 +268,11 @@ He sounded as if he'd never heard of such a thing.
 
 I was asked by a lady from the university if I kept any figures. I've only got the red pencil. I did it for the ones under **LIVING** and I did it from 1 to 10. Food was at 6 for most of them. Shelter was at 6. Deep and meaningful human connection that is emotionally and spiritually expansive was at 2. They'd got somebody. They'd got their *number.* It was 2.
 
-**It's Pride who has the first word.** He's got a stiff collar. *He knows where I am* he says. *It works both ways.* He's quite right. It does work both ways. It worked both ways for seven months on my hill. **What did for him was a Wednesday.** I didn't bring them round. I couldn't. All I did was put the two of them where the one could hear the other dial. There'd been two men each standing at his own end of it thinking that he was the only one who'd picked up. It went to 7. It was only a hello. But I'd call that a 7.
+**It's Pride who has the first word.** He's got a stiff collar. *He knows where I am* he says. *It works both ways.* He's quite right. It does work both ways. It worked both ways for seven months on my hill. **What did for him was a Wednesday.** I didn't bring them around. I couldn't. All I did was put the two of them where the one could hear the other dial. There'd been two men each standing at his own end of it thinking that he was the only one who'd picked up. It went to 7. It was only a hello. But I'd call that a 7.
 
 **Then it's Too Late.** She's very gentle. She's got a black dress on. *It's been so long* she says. *You'd only upset them. What would you even say?* She's the one who sends people up to me. She likes my phone. It's got no risk in it. **What did for her was that it's red.** I mean that it's four feet off. You've said it. You've just that minute said it out loud to the wind and you've still got it in your mouth and there's one right there that *works.* You don't have to go home first. Home's where you lose your nerve. It's been thirty-eight people since June.
 
-**The last one's the one that's right.** He doesn't have a name. He says *some of them won't pick up.* And they don't. I've stood there with my trowel and I've heard it ring and ring. I've heard somebody say *don't call here again.* She put it back so carefully. She went and stood in the glass one for an hour. **I've got no answer for that.** That's what the glass one's for. That's what the bench is for. The bin man had the flask out before she'd got the door open. He never said *at least you tried.* He moved up.
+**The last one's the one that's right.** He doesn't have a name. He says *some of them won't pick up.* And they don't. I've stood there with my trowel and I've heard it ring and ring. I've heard somebody say *don't call here again.* She put it back so carefully. She went and stood in the glass one for an hour. **I've got no answer for that.** That's what the glass one's for. That's what the bench is for. The garbageman had the flask out before she'd got the door open. He never said *at least you tried.* He moved up.
 
 **Where it stands:** It's a 5 I'd say. It's a 2 for some of them and it's an 8 for the brother. He's in Tulsa.
 
@@ -292,7 +292,7 @@ I've never been in that booth when it's open. I go down when they've all gone an
 
 ## V:
 
-**VOICEMAIL.** He'd kept paying her bill so that he could call it. *Hi you've reached me. I can't come to the phone.* It was six years. Then the company changed something over and it was gone. He'd rung them. They were very sorry. They gave him a month free.
+**VOICEMAIL.** He'd kept paying her bill so that he could call it. *Hi you've reached me. I can't come to the phone.* It was six years. Then the company changed something over and it was gone. He'd called them. They were very sorry. They gave him a month free.
 
 He does it himself now. He gets in there and he says it. He's got her voice just right. *Hi. You've reached me.*
 
@@ -324,7 +324,7 @@ If it's the one with no wire then the gate's never locked. You don't have to com
 
 If it's the other one then you could say *it's only me.* It's a perfectly good start. If they don't pick up or they do and it's no then there's a page on [after the door closes](../../opus-5.5/after-the-door-closes.md) and I'd sit down for it. If somebody hurt you then you don't owe them a call. You can say it to the wind and leave it there and that's you done.
 
-If you're like the bin man then dial anything. There's a page for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+If you're like the garbageman then dial anything. There's a page for [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
 
 I've stuck a card up by the red one. It's got 988 on it. It's for the ones who come up here and tell me that they don't want to go on. It's day and night. You can text it as well. I'd looked into it first. They mostly just talk to you. Sometimes they'll send someone out and that can be the police so it's a good idea to have read up on it. I sit with them if they'd like. I don't talk. I shell peas.
 
@@ -356,13 +356,13 @@ I sent a postcard. It was in August. It's got a picture of the harbor. I couldn'
 
 It's October. I'd about stopped listening for it.
 
-It was this afternoon. It was twenty to five. There was a line for the glass one and it'd come on to blow. The bin man was doing the flask. I was right down at the bottom with my back to them all. I'd got my arms full of bean poles.
+It was this afternoon. It was twenty to five. There was a line for the glass one and it'd come on to blow. The garbageman was doing the flask. I was right down at the bottom with my back to them all. I'd got my arms full of bean poles.
 
 And they'd all gone quiet.
 
 I thought *what have I done? Have I got my shirt out?*
 
-*The bin man out loud:* Mate.
+*The garbageman out loud:* Mate.
 
 He was pointing.
 

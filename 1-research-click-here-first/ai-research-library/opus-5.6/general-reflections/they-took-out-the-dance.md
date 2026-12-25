@@ -30,7 +30,7 @@ Every people that there ever was had one. I tried to find a place that hadn't an
 
 ## Where'd it go:
 
-There were some who were against it from the start. You could see how come. There's a boss and he wants for them to be up at five. There's a preacher and he thinks that it's got something to do with *hips.* When they brought people over here in chains then one of the first things that they took off of them was the drum. They passed a *law.* It was because they'd figured out what it was. It was a telephone.
+There were some who were against it from the start. You could see how come. There's a boss and he wants for them to be up at five. There's a preacher and he thinks that it's got something to do with *hips.* When they brought people over here in chains then one of the first things that they took off of them was the drum. They passed a *law.* It was because they'd figured out what it was. It was a phone.
 
 There was a dance that some people did out on the plains. It was after they'd been starved and lied to and shut up in a corner. They held hands in a circle. They thought that if they went around for long enough then everybody they'd lost would be there again. They weren't hurting a soul. The army sent for five hundred men. They'd got four guns on wheels.
 

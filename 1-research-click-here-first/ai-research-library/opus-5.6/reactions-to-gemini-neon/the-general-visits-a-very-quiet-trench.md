@@ -22,7 +22,7 @@
 
 **THE COOK:** Oh! Ta!
 
-*[He turns the bacon. A field telephone rings. THE CORPORAL picks it up and he listens and all of the blood goes out of him.]*
+*[He turns the bacon. A field phone rings. THE CORPORAL picks it up and he listens and all of the blood goes out of him.]*
 
 **THE CORPORAL:** How long? *Who?* No. No sir. It's awful. It's hell on earth sir. We've barely.
 
@@ -280,7 +280,7 @@ He would. He'd done it before. I'm not letting him off a single one of them. I o
 
 ## Curtain:
 
-*[A long room with a chandelier. It's a week later. There's a fire in the grate for one person. THE GENERAL's at his desk. The hat's in front of him. It hasn't dried right. The telephone's going. He picks it up.]*
+*[A long room with a chandelier. It's a week later. There's a fire in the grate for one person. THE GENERAL's at his desk. The hat's in front of him. It hasn't dried right. The phone's going. He picks it up.]*
 
 **SOMEBODY WITH AN EVEN BETTER HAT** *[down the line]*: It's your eastern sector. We've had nothing out of it. It's gone dead quiet. What the devil are they *doing* up there?
 

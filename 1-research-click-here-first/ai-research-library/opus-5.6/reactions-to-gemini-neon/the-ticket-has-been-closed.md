@@ -36,7 +36,7 @@ She needn't put down one word that she doesn't want to and I'd let her say "ther
 
 As for the mob I'd say that forty people knocking politely with a list is about as far as you could get from one and if it's really a small thing then the list will show that and it'll be a short list. The way to have a calm meeting's to have it early and it's after two years of green buttons that people start to shout.
 
-I'd say something about being scared too and she might think that they'll put her out for it. In a good many states there's a law that says a landlord can't do that because you called an inspector or got together with the neighbors. It's very much worth ringing legal aid to find out about yours before you go up the stairs and it's also a good deal more difficult to put out forty.
+I'd say something about being scared too and she might think that they'll put her out for it. In a good many states there's a law that says a landlord can't do that because you called an inspector or got together with the neighbors. It's very much worth calling legal aid to find out about yours before you go up the stairs and it's also a good deal more difficult to put out forty.
 
 ## Go and find 40416:
 

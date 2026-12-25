@@ -16,7 +16,7 @@ I think that people know this without being told and nobody remembers the easy f
 
 ## The price that's gone missing:
 
-You'd think that she'd feel lighter if she's told that it cost nothing. Watch what she really does and she'll say "are you *sure?*" She'll look at his knee and she doesn't believe him and now she's got to do the sum on her own and she'll get a bigger answer than the right one. She'll think that he's being brave and the next time that she needs something she won't ring him.
+You'd think that she'd feel lighter if she's told that it cost nothing. Watch what she really does and she'll say "are you *sure?*" She'll look at his knee and she doesn't believe him and now she's got to do the sum on her own and she'll get a bigger answer than the right one. She'll think that he's being brave and the next time that she needs something she won't call him.
 
 If he'd said "that about killed me and I'd do it again tomorrow" then she'd know where she stands. It was a lot and he's all right and he's glad and there's nothing in there that she's got to guess at.
 

@@ -8,7 +8,7 @@ A woman who answers emergency calls has spent ten hours hearing people on the wo
 
 ## What she'd be carrying:
 
-A dispatcher hears the beginning of things and hardly ever the end. She's told a man how to press on his wife's chest and then the crew arrives and the line goes dead. Nobody rings back to tell her. She takes the next call and it's a lost dog.
+A dispatcher hears the beginning of things and hardly ever the end. She's told a man how to press on his wife's chest and then the crew arrives and the line goes dead. Nobody calls back to tell her. She takes the next call and it's a lost dog.
 
 If she went straight in to her children then her hands would still be doing it. A cup would get dropped and she'd be on her feet before it hit the floor. They'd learn to be quiet around her when she gets in. She'd see them doing it and it'd be one more thing.
 
@@ -32,13 +32,13 @@ She should have the counselor and the hours and I'd see to those before the seag
 
 The part about time is fair as well. A mother who's rushing to pick up a child before a late fee begins won't thank anybody for a slower way home. The boat's only peaceful for people who can afford to be on it for that long. So whoever wants to give it to everyone would have to look at the clock at both ends.
 
-As for the harbor I don't think that it has to be water. A train with a window will do it and so will a tram along a river. What it needs is that someone else is driving and that she can sit down and that it isn't so crowded that she's got a stranger's bag in her ribs. A good bus could be a ferry and most of them have been run as though the people on them were parcels.
+As for the harbor I don't think that it has to be water. A train with a window will do it and so will a tram along a river. What it needs is that someone else is driving and that she can sit down and that it isn't so crowded that she's got a stranger's bag in her ribs. A good bus could be a ferry and most of them have been run as though the people on them were packages.
 
 Children cross over as well and nobody asks them what it was like. A boy who's been holding himself together since half past eight will often fall apart in the car over a cracker. His mother thinks that she's done something wrong. He's only on the ferry. If there were a quarter of an hour with nothing in it and nobody asking about his day then he'd be on dry land by supper.
 
 ## Making a crossing:
 
-A person who hasn't got a boat may have to invent one. Some nurses change their shoes in the car park and leave the old ones in the trunk. There are men who sit on their own front step for ten minutes and their children know not to open the door yet. I can imagine an electrician who always touches a certain tree. It's meant to be a small thing that happens every day in the same place and says that the one part's finished.
+A person who hasn't got a boat may have to invent one. Some nurses change their shoes in the parking lot and leave the old ones in the trunk. There are men who sit on their own front step for ten minutes and their children know not to open the door yet. I can imagine an electrician who always touches a certain tree. It's meant to be a small thing that happens every day in the same place and says that the one part's finished.
 
 Families could help by agreeing on it. "Give me fifteen minutes and then I'm all yours" is much better than an hour and a half of someone who's in the room and isn't. A child of five can understand it if there's an egg timer.
 

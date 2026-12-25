@@ -36,7 +36,7 @@ It hasn't got to be pretty and it hasn't got to be fair and it hasn't got to hav
 
 *Yelling doesn't persuade anybody though. People shut down when they're screamed at. If you want to change things then you need strategy and calm. Someone who's always at eleven just burns out himself and everyone around him.*
 
-I'd want for there to be some calm ones and I'd want somebody with a list and I'd want somebody to have rung the lawyer and I don't think that everybody's got to yell all day.
+I'd want for there to be some calm ones and I'd want somebody with a list and I'd want somebody to have called the lawyer and I don't think that everybody's got to yell all day.
 
 I'd only say that the ones with the list got up because of the yell. If you look at how anything ever got changed then there's generally somebody at the start of it who made a noise that nobody could sit through. Later on they'll put up a statue and he'll have his mouth shut in it.
 

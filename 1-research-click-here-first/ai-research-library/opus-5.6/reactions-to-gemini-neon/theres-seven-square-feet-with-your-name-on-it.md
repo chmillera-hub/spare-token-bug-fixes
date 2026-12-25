@@ -16,7 +16,7 @@ I'm not suggesting that anybody ought to be put in there. A unit hasn't got a wi
 
 ## Why a couch is easier to house:
 
-Put yourself in the place of a man who's got money to build with and can put up either kind. A couch won't ring him when the heat goes out. It hasn't got children who need a school. Nobody shouts about it at a meeting. If the rent stops then he can cut the lock and sell it and never have to look at its face. In some towns he'll get about as much for it by the square foot as he'd get for a person and it never once asks him for a window.
+Put yourself in the place of a man who's got money to build with and can put up either kind. A couch won't call him when the heat goes out. It hasn't got children who need a school. Nobody shouts about it at a meeting. If the rent stops then he can cut the lock and sell it and never have to look at its face. In some towns he'll get about as much for it by the square foot as he'd get for a person and it never once asks him for a window.
 
 A couch hasn't got any *rights.* So he looked at the two of them and picked the one that couldn't talk. I'd guess that he slept perfectly well. He isn't against anybody because he built what the town let him build.
 
@@ -36,7 +36,7 @@ I'd add that somebody's getting paid each month for that table. It's among the s
 
 ## From the car or from the meeting:
 
-- If you're paying for a unit and you've got no place yourself then ring them before you miss a payment because some of them would sooner give you time than hold an auction. Get your papers out first. The things to take are the birth certificates and the pills and the photographs and leave the couch.
+- If you're paying for a unit and you've got no place yourself then call them before you miss a payment because some of them would sooner give you time than hold an auction. Get your papers out first. The things to take are the birth certificates and the pills and the photographs and leave the couch.
 - If you're in the car then 211 can sometimes tell you where people are allowed to park for the night and where there's a warm building.
 - If you've got a home then there's probably a zoning meeting this month. Nine people will speak against the apartments and each of them will talk for three minutes about parking. You could stand up and say "I've got seven square feet over by the highway and I'd like to give mine to somebody."
 - You could ask the clerk for two dates which are when the storage building was applied for and when it was approved. Then ask for the same two dates for the last building that people were going to live in. No speech is needed since the paper does that.

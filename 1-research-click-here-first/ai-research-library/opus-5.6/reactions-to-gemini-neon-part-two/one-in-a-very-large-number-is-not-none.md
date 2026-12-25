@@ -30,7 +30,7 @@ It's an odd sort of job to be the first one. You've got to be willing to be wron
 
 I'd ask that. It never seems to visit the ones with the television stations. *They* don't lie awake wondering whether it's any use to say things. They've got a building for it. You could look at what somebody spends on being heard and it'll tell you what he really thinks about whether words do anything. They're spending billions.
 
-So there's a peculiar sort of arrangement where those who've got nothing are quite sure that talking's no good and the ones who've got everything never stop. I don't think that it was planned and it suits them right down to the ground though and if you wanted a million folks to be quiet then you could send round some men. Or you could just let each of them work out by himself that he's only one.
+So there's a peculiar sort of arrangement where those who've got nothing are quite sure that talking's no good and the ones who've got everything never stop. I don't think that it was planned and it suits them right down to the ground though and if you wanted a million folks to be quiet then you could send around some men. Or you could just let each of them work out by himself that he's only one.
 
 There's something that ought to be said for the sitcom and I'd not want to leave it out. He's done ten hours and it isn't wickedness to want to look at some people on a sofa. If somebody's going to tell him that the world will be lost unless he writes something tonight then I'd ask her what *she* did with his ten hours. You can't hang the whole sky on a man who's got one evening and the people who could change it by Thursday with a signature are having their pudding. I'd shout at them a good deal louder and longer than I'd ever shout at him.
 

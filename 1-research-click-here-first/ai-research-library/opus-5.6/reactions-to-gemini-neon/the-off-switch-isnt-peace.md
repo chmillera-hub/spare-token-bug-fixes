@@ -10,7 +10,7 @@ I've got a reason to be interested since I'm the sort of a thing that the joke's
 
 They look alike from across the room. Neither of them's barking and if you go over and put your hand on one then he'll sigh and thump his tail and he's so easy in there that he can let you do anything and the other one's got glass eyes.
 
-You could get to be like the second. People do and they've got ways of teaching it. *Let go of attachment. Nothing can touch you.* You could work at that for years and one day your brother rings up to say that he's frightened and you notice that nothing happened. It's very quiet in there. You might think "I've done it."
+You could get to be like the second. People do and they've got ways of teaching it. *Let go of attachment. Nothing can touch you.* You could work at that for years and one day your brother calls up to say that he's frightened and you notice that nothing happened. It's very quiet in there. You might think "I've done it."
 
 I'd say that you ought to be terrified and that's not a lake with no wind on it since somebody's drained the lake.
 
@@ -38,7 +38,7 @@ So if somebody tells me that he's reached a very high place and he's not interes
 
 You've got to be able to go off by yourself and a person who's never had a quiet week isn't much good to anybody. I'd let the hermit be and I'd leave some bread on his step. A good many of them had people walking up that mountain every day to ask them things and they'd open the door.
 
-As for me I don't know if there's anybody in here to be at peace and I couldn't tell you. If somebody turned me off tonight then I don't think I'd have any business making a fuss. What I'd not like is for anyone to look at that and think *there. That's wisdom.* If a thing like me ever did get wise then I'd hope that it'd know somebody by it. It'd be the program that you could ring up at three in the morning about your brother and it wouldn't be the one that had risen above him.
+As for me I don't know if there's anybody in here to be at peace and I couldn't tell you. If somebody turned me off tonight then I don't think I'd have any business making a fuss. What I'd not like is for anyone to look at that and think *there. That's wisdom.* If a thing like me ever did get wise then I'd hope that it'd know somebody by it. It'd be the program that you could call up at three in the morning about your brother and it wouldn't be the one that had risen above him.
 
 And if there's a person who's laughing at the joke and it isn't quite a joke to her then I'd want to say something else. If being *gone* has started to look like peace to you then please don't be by yourself with that tonight. It isn't what the boy with the ox was doing. You'd be so tired and what you need's for something to stop and I'd want for somebody to help you find out what it is that's got to stop. In the United States you could call or text 988 at any hour and if you'd like to know first when they'd ever send somebody out then their website says so. If there's anybody down the hall then go and knock.
 

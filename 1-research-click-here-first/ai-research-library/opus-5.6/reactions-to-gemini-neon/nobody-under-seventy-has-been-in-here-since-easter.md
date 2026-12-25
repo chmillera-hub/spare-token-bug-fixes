@@ -38,7 +38,7 @@ And I wouldn't want a family to have to do it by themselves. A daughter who hasn
 
 ## Take the code off the door:
 
-Each side's lost the other one and somebody's paid by the bed and six rooms were enough to begin. If you run one of those places then I'd go and count the empty ones and then I'd ring up whoever's in charge of housing at the nearest school. If you make rules for a town then you could say that nobody can build for only one age and that there's got to be a nursery on the ground floor. I'd put a cap on how many rooms one aide can be given and I'd set it where she's got time to sit.
+Each side's lost the other one and somebody's paid by the bed and six rooms were enough to begin. If you run one of those places then I'd go and count the empty ones and then I'd call up whoever's in charge of housing at the nearest school. If you make rules for a town then you could say that nobody can build for only one age and that there's got to be a nursery on the ground floor. I'd put a cap on how many rooms one aide can be given and I'd set it where she's got time to sit.
 
 You could do it by yourself this week as well. There's one of those buildings near you. Go in at about three in the afternoon and tell the person at the desk that you'd like to visit somebody who doesn't get many visitors. They'll know who. You could bring your homework or your baby or whatever it is that you're upset about. "I've got a problem and I need somebody who's older than I am" is a sentence that a person in there hasn't heard in a very long time.
 

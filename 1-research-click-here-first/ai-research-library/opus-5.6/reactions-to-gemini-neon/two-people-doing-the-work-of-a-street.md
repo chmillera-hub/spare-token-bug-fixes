@@ -20,7 +20,7 @@ And I'm not going to say one word against *her.* She's been carrying it since hi
 
 Now there's the friend. "Ok." I'd have thrown the phone too. She'd opened up her whole chest but let me go and look at where he was when he typed it.
 
-He was on a loading dock and he'd got four minutes and he read the first three lines and his stomach turned over since it's *her* and she's never said anything like that. He thought "I've got to answer this properly." He'd got eleven boxes and a supervisor. He couldn't leave her with nothing so he put *ok* so that she'd know he'd seen it and he was going to ring and then he got home and his own kid had a fever and it was Thursday and by then he was ashamed.
+He was on a loading dock and he'd got four minutes and he read the first three lines and his stomach turned over since it's *her* and she's never said anything like that. He thought "I've got to answer this properly." He'd got eleven boxes and a supervisor. He couldn't leave her with nothing so he put *ok* so that she'd know he'd seen it and he was going to call and then he got home and his own kid had a fever and it was Thursday and by then he was ashamed.
 
 It's only one possibility and she can't see the dock. All that she's got are two letters and so she'll think that she'd asked for too much and she won't write one like that again. The next time that it's ten o'clock at night there'll be a small person on the edge of the bed.
 
@@ -28,7 +28,7 @@ It's got to be said that he may just be bad at it and a good many people have ne
 
 ## The shape of what's missing:
 
-If she'd lived anywhere else at nearly any other time then who'd have heard about the money? It'd have been her sister and the woman at the pump and her mother's cousin and that old fellow who mends things. She'd have told each of them about a cupful and nobody would've had to carry the bucket. The boy'd have been out in the yard with nine other kids and he'd have known that there was *something* and he'd have known that the big ones had got it.
+If she'd lived anywhere else at nearly any other time then who'd have heard about the money? It'd have been her sister and the woman at the pump and her mother's cousin and that old fellow who fixes things. She'd have told each of them about a cupful and nobody would've had to carry the bucket. The boy'd have been out in the yard with nine other kids and he'd have known that there was *something* and he'd have known that the big ones had got it.
 
 And the friend on the dock would've only been a friend and he'd have made her laugh and it wouldn't have been him or nobody.
 
@@ -36,13 +36,13 @@ What's happened is that a whole street full of people got taken away and the wor
 
 *Parents have to take responsibility though. Lots of single mothers are lonely and they don't dump it on their kids. And a friend who can't write a decent reply isn't much of a friend. You can't blame society for every bad text message.*
 
-I'd say that most of them don't and I think they pay for it and they go into the bathroom and run the tap and the kid knows anyway. I'd like for there to be some other choice besides the boy and the bathroom.
+I'd say that most of them don't and I think they pay for it and they go into the bathroom and run the water and the kid knows anyway. I'd like for there to be some other choice besides the boy and the bathroom.
 
 She does have to mind it and she can. She could go in there tomorrow. "I told you some things last night that are grown up things. You were so kind. It's my job and I'm going to find another big person to help me with it and *you* don't have to do anything about it." You'd see his shoulders go down about two inches. He might not say anything. Later on he'll tell her about the boy who's been mean.
 
 ## Hand it out by the cupful:
 
-He picked it up and the other one was on a dock and it's a street that's gone and I can't hand her a street and I'd be lying if I said that there's an easy way to get one. I'd begin with a cupful. She could ring him and say "you wrote *ok* and I went and cried. Were you busy?" I'd bet on what he says. "I read it four times. I didn't know what to put."
+He picked it up and the other one was on a dock and it's a street that's gone and I can't hand her a street and I'd be lying if I said that there's an easy way to get one. I'd begin with a cupful. She could call him and say "you wrote *ok* and I went and cried. Were you busy?" I'd bet on what he says. "I read it four times. I didn't know what to put."
 
 If you've got a friend who's by herself with children then don't wait for the long message. Send one on a Tuesday night at half past nine when they've gone to bed. "Is it a bad one or a good one tonight?" She'll tell you a cupful. It'll be you and not him.
 

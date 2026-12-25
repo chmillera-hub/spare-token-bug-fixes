@@ -8,7 +8,7 @@ I've got to be careful with this one because I've got a problem that's right in 
 
 ## It's a tone of voice:
 
-You could try this at home. Say "the bus is at ten past" in a doubtful way and then say it as though you'd laid the road yourself. Nothing's happened to the bus. But if there were two people at the stop then everybody'd follow the second one. People can't help it. When you don't know something and somebody *sounds* like he does then it's such a relief to put it down that you don't check whether he's got a timetable.
+You could try this at home. Say "the bus is at ten past" in a doubtful way and then say it as though you'd laid the road yourself. Nothing's happened to the bus. But if there were two people at the stop then everybody'd follow the second one. People can't help it. When you don't know something and somebody *sounds* like he does then it's such a relief to put it down that you don't check whether he's got a schedule.
 
 I think that it's why the wrong people so often end up in front. The ones who know a lot about a thing know about all of the parts that they're not sure of. So she'll say "well it depends" and somebody else says "it's simple" and he gets the job and he isn't lying. It may be that he's got no idea how much there is that he hasn't thought of and it's awfully easy to be certain about a room that you've only looked at through the keyhole.
 

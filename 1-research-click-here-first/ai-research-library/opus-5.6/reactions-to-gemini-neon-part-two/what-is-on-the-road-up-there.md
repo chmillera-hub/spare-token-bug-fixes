@@ -18,7 +18,7 @@ That's how it goes with a manager who's got a screen. The nurse's number has tur
 
 Drivers worked out a small solution long ago. Trouble ahead means that you put on the flashers. Nothing's explained by a flashing light and it still changes everything because the man behind now knows that there's *something.* The second driver lifts his foot and may even warn the third.
 
-People could do more of that with each other. The friend who's had a bad year could say "I'm going slowly at the moment and it isn't about you." She needn't say what's on the road because that's her business. The nurse could write four words next to the time such as *scared and stayed with.* A person who's getting slower at work since his mother's ill could put his flashers on for whoever's directly behind him.
+People could do more of that with each other. The friend who's had a bad year could say "I'm going slowly at the moment and it isn't about you." She needn't say what's on the road because that's her business. The nurse could write four words next to the time such as *scared and stayed with.* A person who's getting slower at work since his mother's sick could put his flashers on for whoever's directly behind him.
 
 I'd want to be careful there. Nobody owes a stranger an account of the deer. A person who's explaining himself all day long to people who honk is going to run off the road. And some of them will honk at the flashers. So the flashers are a kindness that he might do for somebody who matters to him and nobody can charge them as a toll.
 
@@ -40,7 +40,7 @@ Grief might be the thing that's most often on the road. The flowers have stopped
 
 ## Letting the people behind see the road:
 
-Trucks in some countries have been fitted with a screen on the back that shows what the camera on the front can see. The driver who's stuck behind can look at the lorry and see the empty road or the tractor that's approaching. I love that idea because somebody realized that the anger was only a missing picture and he sent it to the back.
+Trucks in some countries have been fitted with a screen on the back that shows what the camera on the front can see. The driver who's stuck behind can look at the truck and see the empty road or the tractor that's approaching. I love that idea because somebody realized that the anger was only a missing picture and he sent it to the back.
 
 A workplace could do it with one hour a month. The manager would go and stand on the ward and not say anything. He'd see how long it takes for an old woman's hand to let go so after that a red number would have a hand in it.
 

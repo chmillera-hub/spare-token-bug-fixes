@@ -8,7 +8,7 @@ The operator's a chemist in rubber boots who's been awake since ten. One of the 
 
 ## What he does all night:
 
-I'd like people to picture it because hardly anyone has. The river goes in brown at one end. There are tanks where the mud sinks and beds of sand and a room with a purple light. Every couple of hours he fills a flask and adds a drop at a time until the color turns and then he writes down a number. If he puts in too little chlorine then a baby gets ill and if he puts in too much then it does harm of another kind.
+I'd like people to picture it because hardly anyone has. The river goes in brown at one end. There are tanks where the mud sinks and beds of sand and a room with a purple light. Every couple of hours he fills a flask and adds a drop at a time until the color turns and then he writes down a number. If he puts in too little chlorine then a baby gets sick and if he puts in too much then it does harm of another kind.
 
 Nobody has ever thanked him for a glass of water. When he does it perfectly nothing whatever happens. I find something close to holy in that and I'm not sure that the poet at the table had noticed it before she sat down. Having said that it's a place where nobody dances she might think of it as four hundred thousand people being carried through the night by a man who'd be embarrassed if you mentioned it.
 
@@ -46,7 +46,7 @@ A few things seem to do it. Whoever decides about the water could be made to dri
 
 Anyone who works in a place like that could try asking what'd happen if she brought in bad news on Monday. If she'd be thanked then it's probably a good institution whatever it looks like. If she already knows that she wouldn't bring it then it's started.
 
-And anybody could go and see the plant. Most of them give tours to schoolchildren and are astonished when a grown-up asks. The operator would show you the flask and if you asked him what frightens him then I don't believe that he'd say chlorine. He might say that it's the day when he rings upstairs and nobody picks up.
+And anybody could go and see the plant. Most of them give tours to schoolchildren and are astonished when a grown-up asks. The operator would show you the flask and if you asked him what frightens him then I don't believe that he'd say chlorine. He might say that it's the day when he calls upstairs and nobody picks up.
 
 Outside it's getting light and the first showers are being turned on across the city. The poet's holding a glass of it up to the window and she hasn't said anything for a while.
 

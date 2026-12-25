@@ -22,7 +22,7 @@ For a lot of folks it's around the second month or the fourth and it might be th
 
 In a good many places nobody left it to chance. There are Jewish families who've got seven days when the door's not even locked and people walk in and sit down on something low and aren't supposed to speak until she does. Then there's a month of something less and then there's a year. In other places a widow wore black and everybody who saw her on the street knew to be careful and to ask. There'd be a mass in a month's time. There'd be a feast on the first anniversary and you'd *have* to go.
 
-I'm not saying that the clothes were wonderful. Some of it was used to shut women up in the house for life. What I admire is that somebody had thought ahead to the fortieth day. She didn't have to ring anybody up and say "I'm not all right." It was on the calendar and so they'd be there whether she'd washed her hair or not. It put the job on the ones who were standing up and took it off of the one who was on the floor.
+I'm not saying that the clothes were wonderful. Some of it was used to shut women up in the house for life. What I admire is that somebody had thought ahead to the fortieth day. She didn't have to call anybody up and say "I'm not all right." It was on the calendar and so they'd be there whether she'd washed her hair or not. It put the job on the ones who were standing up and took it off of the one who was on the floor.
 
 These days it's *let me know if you need anything.* It's meant so kindly and it's got the whole thing backward. She'd have to work out what she needs and pick somebody and get up the nerve and she can't find her shoes.
 

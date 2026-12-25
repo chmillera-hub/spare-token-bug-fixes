@@ -10,11 +10,11 @@ The question's roughly this. You ask whether this thing that you're supposed to 
 
 Since nine o'clock he's been listening and he's seen the slide that says they did better than anybody had expected. After saying that he's glad for them he says that he's just got a question. "Is anybody eating better because of it?"
 
-The man on the stage has got very good teeth and a small microphone round his ear. He calls it a great question and says that the company's proud of its community partnerships and that it gives back.
+The man on the stage has got very good teeth and a small microphone around his ear. He calls it a great question and says that the company's proud of its community partnerships and that it gives back.
 
 "What did it take?" says the old man.
 
-He isn't being clever because he's mended buses for forty years and if somebody says that he's putting a thing back then he'd like to know what it was.
+He isn't being clever because he's fixed buses for forty years and if somebody says that he's putting a thing back then he'd like to know what it was.
 
 So he's told that sixty-two thousand people work there. That's good he says and can they pay their rent? When he's told that the wages are competitive he'd like to know who's in the competition. Then he says why he's asking. His niece works in one of their stores and she's on food stamps and he'd thought that it must be a mistake until he looked into it and there were a great many of them. "I thought that perhaps you hadn't been told" he says. "So I thought I'd stop by and tell you."
 

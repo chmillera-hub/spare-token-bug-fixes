@@ -20,7 +20,7 @@ I'd have thought that you'd need to do something about the shyness. You'd have t
 
 ## Who took the eggs:
 
-You can go down the last hundred years and it's nearly a list of reasons that got taken out. There was a pump and then everybody had a tap. There was one telephone at the store. You had to borrow somebody's boy to help with the hay. People sat out on the porch because it was too hot in the house and somebody sold them a machine for that. The mail used to be handed to you. The milkman knew who was sick. You can have a cake brought to your door now by a person who'll leave it on the mat and take a picture of it and be gone before you've gotten up.
+You can go down the last hundred years and it's nearly a list of reasons that got taken out. There was a pump and then everybody had a tap. There was one phone at the store. You had to borrow somebody's boy to help with the hay. People sat out on the porch because it was too hot in the house and somebody sold them a machine for that. The mail used to be handed to you. The milkman knew who was sick. You can have a cake brought to your door now by a person who'll leave it on the mat and take a picture of it and be gone before you've gotten up.
 
 Nobody meant anything by it and every one of those was sold as a way to make things easier and it was. But if you'd set out to be sure that two shy people on the same street would never in their lives find out that they'd have liked each other then you'd have done just that. You wouldn't have needed a wall. You'd only have to see to it that neither one ever ran *out* of anything.
 

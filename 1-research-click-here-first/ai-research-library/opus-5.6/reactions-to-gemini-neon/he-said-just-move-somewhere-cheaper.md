@@ -20,7 +20,7 @@ You could try tying some of it on top.
 
 Say that you go. It's four hundred miles off and the rent's three hundred dollars less and so you're ahead.
 
-With no woman across the street Thursday's sixty dollars and that's every Thursday. When the car makes a noise nobody will let it ride until Friday and it goes on the card. Your mother falls and it's a tank of gas each way and two days without pay and that happens four times before Christmas. You get ill and since no one's going to turn up with a pot of something you take the children to the drive-through with a fever.
+With no woman across the street Thursday's sixty dollars and that's every Thursday. When the car makes a noise nobody will let it ride until Friday and it goes on the card. Your mother falls and it's a tank of gas each way and two days without pay and that happens four times before Christmas. You get sick and since no one's going to turn up with a pot of something you take the children to the drive-through with a fever.
 
 So it didn't get cheaper because you used to be paid partly in people and now you've got to buy that.
 
@@ -46,12 +46,12 @@ Somebody had chased them onto that boat as well. In a good many cases it was a l
 
 If you *want* to go then go because there's a whole world out there. I only think that a person ought to be able to stay.
 
-There's something that happens to the street as well. When the woman with the key's gone there isn't anybody for the next family to be found by. The new people pay four hundred more and work longer hours to do it and so nobody's home on a Thursday. In ten years it's a street of people who all moved somewhere sensible and none of them could tell you who's ill.
+There's something that happens to the street as well. When the woman with the key's gone there isn't anybody for the next family to be found by. The new people pay four hundred more and work longer hours to do it and so nobody's home on a Thursday. In ten years it's a street of people who all moved somewhere sensible and none of them could tell you who's sick.
 
 ## If you're going or if you've just arrived:
 
-- If you've got to go then write down the names before you get the boxes. Think about whom you'd ring at two in the morning and who's got your key and tell each of them what he was to you. "I'll ring you on Thursdays" is worth saying and then worth doing.
-- If you're trying to stay then ask for help before you're behind. Ring 211 about rent and ask for the number of a legal aid office. Ask your neighbors whether they've had the same letter because if there are nine of you then it's a different sort of conversation.
+- If you've got to go then write down the names before you get the boxes. Think about whom you'd call at two in the morning and who's got your key and tell each of them what he was to you. "I'll call you on Thursdays" is worth saying and then worth doing.
+- If you're trying to stay then ask for help before you're behind. Call 211 about rent and ask for the number of a legal aid office. Ask your neighbors whether they've had the same letter because if there are nine of you then it's a different sort of conversation.
 - If a truck pulls in on *your* street then you know what she's left behind. What she's got is a lamp and no Thursday. You could walk over and say "I'm across the way and I'm usually home and this is my number and this is who fixed my car."
 - If you own a building then you could put the names of the people in it next to the figure before you change the figure.
 

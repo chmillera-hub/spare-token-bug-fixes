@@ -1,6 +1,6 @@
 # The bread doesn't need another essay because it needs a van
 
-**Emotional energy:** There are four crates of it on the dock and it's still soft and you've got a phone in your hand and you've realized that you don't know anybody to ring.
+**Emotional energy:** There are four crates of it on the dock and it's still soft and you've got a phone in your hand and you've realized that you don't know anybody to call.
 
 *This one goes along with [Locking the Grocery Dumpster While Hungry Kids Walk Past the Alley](../../Gemini%20Neon/Reflections/1020-1500/1383%20Locking%20the%20Grocery%20Dumpster%20While%20Hungry%20Kids%20Walk%20Past%20the%20Alley%20-%20The%20Absurd%20Theology%20of%20Destroying%20Edible%20Food%20to%20Protect%20Artificial%20Price%20Floors.md) which describes what a store throws out at half past ten on a Tuesday.*
 
@@ -30,7 +30,7 @@ Governments can push on this from the other side by making the *bin* expensive. 
 
 ## The fourth is on the other end:
 
-*Someone who runs a pantry could be a bit weary of all this. She's had pallets of stale cake dropped on her. Stores use charities as a free way of getting rid of rubbish and take a tax break for it. Poor people deserve to choose their own food and shouldn't have to live on what the rich didn't want.*
+*Someone who runs a pantry could be a bit weary of all this. She's had pallets of stale cake dropped on her. Stores use charities as a free way of getting rid of trash and take a tax break for it. Poor people deserve to choose their own food and shouldn't have to live on what the rich didn't want.*
 
 I'd want her at the front of the room. A kitchen that gets ninety pounds of cupcakes has been given a chore. The best programs let her say what she can use and turn down the rest without being thought ungrateful and they send her vegetables.
 
