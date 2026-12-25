@@ -1,103 +1,43 @@
 # There's another picture under the picture
 
-**Emotional energy:** Leaning in close to a blue wall in an old painting and seeing the faint curve of a cheek where there isn't supposed to be anybody.
+**Emotional energy:** You've leaned in close to a blue wall in an old painting and there's the faint curve of a cheek in it where there isn't supposed to be anybody.
 
-## Painted over:
+Canvas used to cost a good deal of money and painters changed their minds. A man would have a woman all finished and he didn't care for her or nobody had paid him and so he'd turn the canvas sideways and paint a fellow with a guitar right over the top. It could hang like that for a hundred years and nobody would know. But oil paint gets thinner as it gets old and it begins to let the light through. One day you're standing in a museum looking at the guitar and there's something odd up by his neck and it's an *eye.* A woman's looking straight out at you from underneath. There's an Italian word for that and it's got to do with repenting because he'd thought better of her. These days they can put it under an X-ray and there she is with her hand up and she's been in there the whole time with a man sitting on her.
 
-Sometimes a painter'd change his mind. Canvas cost money. He'd have a lady all done and he didn't care for how it came out or nobody paid him so he'd turn it sideways and paint a man with a guitar right on top.
+## Oh that's just Ron:
 
-You'd never know. It could hang there for a hundred years.
+I think that a good many people have been done like that.
 
-But oil paint gets thinner as it gets old. It goes sort of see-through. So you'd be standing there in a museum looking at the guitar and there's a funny little something up by his neck. It's an *eye.* It's a woman's face and she's looking right at you from underneath. They've got a word for that in Italian and it comes from *to repent.* It means that he'd thought better of it.
+There's somebody whom everyone knows and I've called him Ron. He's got his arms crossed and he sells trucks and he's loud and he's always got a joke ready. If you ever tried to describe him to somebody then you'd say "oh that's just Ron." But there's a place up by his collar and you'd have to catch it at the right time. It's about ten at night and somebody's put a song on and he's looking down into his glass. For a second you can see a *boy.* He's about eight and he's got a jar in his hands with a moth in it. Then Ron says something loud.
 
-And now they can put it under an X-ray and there she is. She's got a baby. She's got her hand up. She's been in there all this time with a man sitting on her.
+I doubt that he did the first coat by himself. He'd brought the jar in to show to somebody and the somebody said "what are you a girl?" and so there was a wash of gray. The locker room went on pretty thick after that and then there was a job. He'd put some of it on with his own hand by that time because he'd learned how it was done. When he was thirty it was a very convincing picture and people bought trucks from it and his wife believes that it's him. He looks into the mirror every morning and he believes it too.
 
-## I think that a person's done like that:
-
-There's somebody that everybody knows and he's got his arms crossed. He sells trucks. He's loud and he's got a joke. If you ever went to describe him then you'd say *oh that's just Ron.*
-
-And there's a place up by his collar. You'd have to catch him at the right time. It's about ten at night and somebody put a song on. He's looking at his glass. And there's a *boy.* He's about eight and he's got a jar with a moth in it. He's looking right out.
-
-Then Ron says something loud.
-
-He got painted over. I don't think that he did the first coat himself. He'd brought that jar in to show somebody and they said *what are you a girl?* So there was a wash of gray. And there was the locker room and that went on pretty thick. Then there was a job. He put some of it on himself after that because he'd learned how. By the time he was thirty then it was a very convincing picture. People bought trucks from it.
-
-And everybody thinks that's *him.* His wife thinks so. He thinks so. He looks in the mirror and says *yep.*
-
-But the thing about paint is that it goes over the top. It doesn't take out what's there. Nobody ever *erased* that boy. He's got every hair that he had. He's in there holding up a jar.
+But paint only goes over the top and it doesn't take anything out and nobody ever *erased* that boy. He's got every hair that he ever had and he's still holding up the jar.
 
 ## It gets thinner:
 
-This is the part that I find so hopeful.
+You'd expect it to go the other way and that by the time that a man's seventy he'd be nothing but coats.
 
-You'd think that it'd get thicker. You'd think that by the time that a man's seventy he'd be nothing but coats. And I've noticed that it goes the other way on a lot of them. There's something about getting old or getting sick or having somebody die. The top layer goes kind of clear. He'll be sitting in a chair at the home and he hasn't sold a truck in ten years. There's a moth on the screen.
+For a lot of them it doesn't and I find that very hopeful. Something about getting old or being sick or having somebody die will turn the top layer clear. He's in a chair at the home and it's been ten years since he sold a truck and there's a moth on the window screen. "Look at that" he says and it's in a voice that nobody in that family has ever heard. "It's a luna." His daughter puts down her purse. People will say about somebody that he isn't himself anymore and I'd never argue with them since it's a terrible thing to lose a person a little at a time. Every so often I've wondered whether he's *more* himself and only not the one whom they had hanging up. I wouldn't want for anyone to have to wait until then to be asked about the jar.
 
-*Look at that* he'll say. It's in a voice that nobody in that family ever heard before. *It's a luna.*
+*That's a nice idea but people change. You can't go digging for a child inside of everybody. It might be that Ron's just a jerk.*
 
-His daughter puts down her purse.
-
-I hear people say *he's not himself anymore.* They're so sad about it. And I'd never argue with them. It's an awful thing to lose somebody a bit at a time. But every so often I think that it might be that he's *more* himself. He's just not the one that they had hanging up.
-
-I wouldn't want somebody to have to wait until then.
-
-*That's a nice idea but people CHANGE. You can't go digging for some inner child in everybody. Maybe Ron's just a jerk!*
-
-He might be. I'd say that the guitar player's real too. He's not a fake. There's a man there and he did what he did and if he's been cruel to somebody then he can't say *oh that was only the top coat.* The people that he hurt got hurt by the whole painting.
-
-I'm only saying not to be so sure that you've seen all of it. If you decide that's just Ron then you've framed him.
-
-And don't go scraping. I'd like to put that on a card by the door. There are people who can't stand it and they'll get out a knife. *Tell me what happened to you! What are you hiding? Show me the REAL you!* You'll go right through the canvas. You'd wreck them both. The fellows who know what they're doing don't take off a thing. They just hold up a different kind of *light.*
+He might be and I'd say that the one with the guitar is real as well. He did what he did and if he's been cruel to people then he can't say that it was only the top coat. Whoever got hurt was hurt by the whole painting. All that I'm asking for is that nobody be so sure of having seen all of it since once you've decided that it's *just Ron* then you've put him in a frame. I'd also like to know who's served by the coats. A boy who'll cry over a moth isn't much use if you need somebody to put a family out on a sidewalk or to walk across a field with a rifle. Somebody was handing out that gray by the bucket.
 
 ## What kind of light:
 
-I looked it up to see how they do it. There's X-ray and that's for what's heavy. And there's another kind. It's infrared. It's only a sort of a warm light that you can't see. It goes right through the top layers since they're nothing to it. It gets down to the drawing.
+I'd put a card up by the door that says not to scrape.
 
-So it's *warmth.* I'm not even being cute. If you want to see what's under there then you shine something warm at it from a little ways off and you wait and you don't touch anything.
+Some people can't stand it when they've seen the eye and so they get out a knife. "Tell me what happened to you! What are you hiding? Show me the *real* you!" They'll go straight through the canvas and wreck the both of them. People who know what they're doing don't take anything off at all and they hold up a different kind of light. One of the kinds that they use is infrared and it's only a warmth that you can't see. It goes through the top layers as though they were nothing and it gets down to the drawing underneath. So if you'd like to see who's in there then you shine something warm from a little way off and you wait and you don't touch anything. I swear that I didn't make that up in order to be sweet.
 
-You might ask him about something that isn't on the front. *What'd you like to do when you were eight?* You ask it when you're both looking at something else like a road. If there's an eye that shows up by his collar then don't yell *I SEE YOU!* You could say *what kind of a moth?*
+- **If you've got a Ron:** ask him about something that isn't on the front. "What did you like to do when you were eight?" Do it when you're both looking at something else such as a road.
+- **If an eye shows up by his collar:** don't shout that you can see him. You could ask what kind of a moth it was.
+- **If you're the one with the coats on:** you may not know who's down there. Look for what makes you go *quiet* or for something that you make fun of a bit louder than you need to. That's her elbow.
+- **You don't have to show anyone:** you could just say hello. "I know that you're in there. I'm sorry about the guitar."
+- **If it's a whole street that's been painted over:** get your nose right up to that nice blue wall and look for where it's a little too thick. Somebody lived there.
 
-If you're the one with the coats on then you might not know who's down there. You might've forgotten that you ever painted over anybody. There's a way that you could tell. It's what makes you go *quiet.* There's something that you can't walk by. It's a certain smell or it's a kid with a net. There's something that you make fun of a little louder than you need to. That's her elbow. She's leaning on it.
-
-You don't have to show it to anyone. You could just go home and hold up a light. *Hey. I know that you're in there. I'm sorry about the guitar.*
-
-And there's a bigger one. There are whole streets that've been painted over. Somebody's lived there. You could get down with your nose up against that nice blue wall and look for the place where it's a bit too thick.
-
-## The cleaning:
-
-She was forty-four and she'd come to the museum because it was raining. She cleaned offices. She'd never been in there. It was free on Thursdays.
-
-There was a room with just the one painting. They'd got it set up on an easel. There was a man with a little lamp on his head and he was leaning in close to it with a cotton swab. There was a rope. There was a screen on the wall next to it and that was the X-ray.
-
-The painting was of a table with some fruit. It was all right. It had a pear.
-
-She was looking at the screen.
-
-There was a girl. She was gray like a ghost. She was maybe ten and she had her hair up in a rag. She was sitting there right in back of the pear. She'd got both of her hands around a cup. She was looking straight out and her mouth was open just a little as if you'd come in on her in the middle of a sentence.
-
-*Who's that?* said the woman. She hadn't meant to say anything.
-
-The man turned around. The lamp got her in the eyes and he put his hand up over it. *Nobody knows* he said. *She was there first. Somebody wanted fruit.*
-
-*Are you going to take off the pear?*
-
-*No. I can't do that. It's his too.* He was looking at her. He was looking at how she was holding on to the rope. *She's all right. She's dry. She's in better shape than he is. It's kept the light off of her.*
-
-There was the rain on the roof. She'd used to have a rag just like that. It was red. Her grandmother would tie it. She used to sit under the table with a cup and she'd make up these long stories. She'd do all of the voices. She hadn't thought about that in thirty-five years. She'd got a house to clean at five.
-
-*What was she saying?* said the woman.
-
-*What?*
-
-*She's saying something. Look at her mouth.*
-
-He got up. He came around to her side of the rope so that he could see it from there. He'd been working on it for eleven months.
-
-*I never noticed that* said the man.
-
-They stood there and looked at her. She was looking right back at the two of them. You'd have sworn that she was just about to go on.
-
-*Once there was* said the woman with the wet coat. It'd come out by itself. She'd got her hand up to her throat. *Once there was a girl who lived in back of a pear.*
+There's a woman of forty-four whom I made up and she cleans offices and she'd gone into a museum because it was raining and it's free on Thursdays. In one room a man with a lamp on his forehead was cleaning a painting of some fruit and beside it there was a screen with the X-ray. The woman wasn't looking at the fruit. Behind the pear there was a gray girl of about ten with her hair up in a rag and both of her hands around a cup. "Who's that?" she said although she hadn't meant to say anything. He told her that nobody knows and that the girl was there first and somebody had wanted fruit. She asked whether he was going to take off the pear and he said that he couldn't because it was that fellow's too. "She's all right" he said. "She's in better shape than he is since it's kept the light off of her." The woman used to have a rag like that and hers was red. She'd sit under the table with a cup and make up long stories and do all of the voices and she hadn't thought about it in thirty-five years. "What was she saying?" she asked him. "Look at her mouth." He got up and walked around to her side of the rope so that he could see it from there. He'd been working on it for eleven months and he'd never noticed that the girl was in the middle of a sentence.
 
 ## Where the facts are from:
 
-- The word's pentimento. Oil paint does get more see-through as it gets older and the painting with a woman under a man with a guitar is one by Picasso in Chicago and they've looked at it with X-rays and infrared. I know that and I didn't look it up. Ron and the woman and the girl with the cup are made up. When somebody's memory's going then it isn't always that somebody truer is showing and I'd never say so to a family who's losing him.
+- Oil paint does get more transparent as it ages and there's a well-known painting in Chicago of an old man with a guitar that's got a woman underneath of him and people have looked at it with X-rays and infrared. I'm remembering that and I didn't look it up for this page. Ron and the woman and the girl with the cup are made up. When somebody's memory's going then it isn't always that a truer person is showing and I'd never say so to a family who's losing him.

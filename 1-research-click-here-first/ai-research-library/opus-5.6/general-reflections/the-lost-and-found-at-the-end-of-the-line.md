@@ -1,101 +1,42 @@
 # The lost and found at the end of the line
 
-**Emotional energy:** A basement that smells like wet umbrellas. There's somebody standing at the counter trying to describe a thing and he can't quit moving his hands.
+**Emotional energy:** You're standing at a counter in a basement that smells of wet umbrellas and you're trying to describe a thing that you've lost and you can't get your hands to stay still.
 
-## Down there:
+Every city with a train has got a room someplace at the end of the line where the things go that people leave behind. There's one in London and there's one in Tokyo that's as big as a warehouse and they get thousands of umbrellas. They've had false teeth and wedding dresses and an urn with somebody in it and now and then there's a pair of crutches and you've got to wonder how he got off. Somebody ties a tag onto each of those things and writes down which line it was and what day. Then it goes up on a shelf and he waits. I like that so much that I've had trouble moving on from it. There'll be one glove and it's no good to anybody and it's a *left.* A grown man with a pension writes *child's red glove and Tuesday* on a tag and ties it on with a string and puts it up there as if somebody was going to walk in and need it.
 
-Every city that's got a train has got a room at the end of it where the stuff goes. There's one in London and there's one in Tokyo that's as big as a warehouse. People leave the oddest things. There'll be nine thousand umbrellas. There's a glass eye. Somebody left an urn with somebody in it. There was a pair of crutches once and you've got to wonder how he got off.
-
-They put a tag on it. They write down what line it was and what day. They put it up on a shelf. And then somebody waits.
-
-I like that so much. There's a glove and it isn't any good to anybody. You couldn't sell it. It's a *left.* And there's a grown man with a pension who writes *glove / left / red / child's / Tuesday* and ties it on with a string and puts it up there as if somebody was going to walk in and need it.
-
-Every so often somebody does. She's about five. She's got the other one on.
+Every so often somebody does and she's about five and she's got the other one on.
 
 ## What he asks you:
 
-If you go down there then he won't say *is this it?* and hold it up. That isn't how it works. He says *tell me about it.*
+He won't hold a thing up and ask you whether that's it and he says "tell me about it."
 
-It's so that he'll know that it's yours. You've got to say something that only you would know. *It's a brown wallet.* He's got four hundred. *It's got a picture in it of a dog and it's creased on the one corner because my brother sat on it.* And he'll go in the back and he's gone for a while. When he gets back then he's got it. He's sort of smiling. *What's the dog's name?* he'll ask. He doesn't need to know that. He's just been back there looking at him.
+It's so that he'll know that it's yours. You've got to give him something that only you'd know. If you say that it's a brown wallet then he's got four hundred of them. If you say that there's a picture of a dog in it and that one corner's creased because your brother sat on it then he'll go in the back and be gone for a while. When he gets back he's got it and he's smiling a little. "What's the dog's name?" he'll ask. He doesn't need to know that for the form and he's been standing back there looking at the dog.
 
-I thought that's what I'd want if I'd gotten lost. I'd want for somebody to come down to the counter who could say what I had in my pockets.
+I thought that's what I'd want if I'd gotten lost. I'd want for somebody to go down to the counter who could say what I'd had in my pockets and there are people who get left on trains as well.
 
-Because there are people who get left on trains too.
+## Who hasn't got a shelf:
 
-You could go to any big station at two in the morning. They've been riding it since supper. It's warm in there. It goes to the end and a man comes through and hits the pole with a stick. *Last stop!* They get off. They walk across and they get on the one that's going the other way. There's one who's got a red hat on. There's one who's got a tag on her wrist from the hospital.
+You could go to the last station on nearly any line at two in the morning and see it.
 
-Nobody writes down *woman / sixtyish / blue coat / hums.* Nobody ties a string on. There isn't any shelf.
+They've been riding since supper because it's warm in there. When it gets to the end a man walks through and hits the pole with a stick and calls out that it's the last stop. They get off and cross over and get on the one that's going back the other way. One of them's wearing a red hat. A woman's still got a tag around her wrist from the hospital and it's the only tag that anybody's given her. Nobody writes down that she's about sixty with a blue coat and that she hums. No one ties on a string.
 
-The umbrella's got a shelf.
+The rules vary but there's usually something like ninety days during which a lost umbrella's got to be kept. After that a coat might go to a shelter for somebody to use. So for three months somebody's bound by law to see that the coat's dry and that it isn't thrown into a river. When a man's lost then I'd like to know how many days he gets. A shelter has him for about ten hours and he's got to be out by six in the morning. A hospital's got him until he can stand. If he falls asleep on a bench then he's got until somebody gets around to him with the stick. He'd do better to leave his coat there at the counter with himself inside of it.
 
-## They keep it for ninety days:
+*A person might say that it isn't the same thing at all. Nobody lost him. He's a grown man and he made his choices.*
 
-I found that out. It depends on the place. But there's some kind of a rule and if nobody turns up in three months then it gets sold or it goes to somebody who could use it. A coat'll go to the shelter.
-
-I got to looking at that. It means that a lost *coat's* got ninety days when somebody's got to take care of it. It's dry in there. It can't be thrown in the river. There's a law that says so. There's paper on it.
-
-When a man gets lost then how many has he got? A shelter's got him for about ten hours and then he's got to be out by six. A hospital's got him until he can stand up. If you fall asleep on the bench then you've got till the fellow gets around to you with the stick.
-
-If he'd only leave his *coat* there with him in it.
-
-*It's not the same thing! Nobody LOST him. He's a grown man and he made his choices!*
-
-I'd bet that somebody lost him. I'd bet you anything. There's somebody who's got the other glove. She's in Dayton and she's got his school picture in a drawer. She called around for about three years. She called the hospitals. She'd say *he's got a scar on his chin from a swing* and whoever it was said *ma'am there are four hundred.* She quit after a while. She never got rid of the glove.
-
-And he thinks that nobody's looking. He's sure of it. He'd have called except he figured that he'd wait until he was doing better.
-
-There's some that weren't ever anybody's. I know that too. Nobody's coming down those stairs. You could say what you've got in your pockets to a person like that and he'd listen to the whole of it as if you were telling him about China. *You mean that somebody'd know that about you?*
-
-So somebody'd better go down there and claim him anyhow.
+I'd bet that somebody lost him and there's a woman in Dayton with his school picture in a drawer. For about three years she called up the hospitals and she'd tell them that he's got a scar on his chin from a swing. Whoever it was would say "ma'am there are four hundred." She quit after a while and she never got rid of the glove. And he's quite sure that nobody's looking and he'd have called except that he thought that he'd wait until he was doing better and there are some who weren't ever anybody's and I know that as well. No one's going to walk down those stairs for them and it only means that somebody had better go down there and claim them anyhow.
 
 ## How to claim somebody:
 
-I'll tell you how I'd do it and it's just what the man does.
+- **Notice one thing that's his:** *homeless* won't do because that's four hundred wallets. It's that he does the crossword in pen. It's that she hums and it's always the one song.
+- **The next time that you see him then say so:** "did you finish that one from yesterday?" You've just tied a string on him. There's somebody in the world now who could go up to a counter and say that he does it in pen.
+- **If somebody's been lost to you:** ask again since it's been a while. In the United States there's a missing persons system called NamUs that's free and anybody can put a name in it. Some shelters and churches will hold a letter for a person. "I've got the other glove" would be plenty.
+- **If you're the one who's been riding since supper:** there may be somebody in Dayton. I can't promise it. Some groups will make the first call for you so that you don't have to listen to it ring and you could ask about that at a day center or at 211.
+- **If you've been waiting until you're doing better:** she never said that you had to be doing better.
+- **If you find him:** ask *him* before you tell anybody where he is. Some people got lost on purpose and had a good reason.
 
-You notice something. It's one thing and it's something that's *his.* It isn't *homeless.* That's four hundred wallets. It's that he does the crossword in pen. It's that she hums and it's always the one song. You'd write it down if you're the kind that writes things down.
-
-Then the next time you say so. *You finish that one from yesterday?* That's the tag. You've just tied a string on him. He'll look at you as if you'd walked through a wall. There's somebody in the world who could come up to a counter now and say *he does it in pen.*
-
-If somebody's been lost to you then I'd go back and ask again. I would. It's been a while. It could've been that he was on the other platform. In the United States there's a thing called the National Missing and Unidentified Persons System and anybody can put somebody in. A lot of cities have a church or a shelter that'll take a letter for a person and hold it. You could send one. *I've got the other glove.* That's all that it'd have to say.
-
-And if you're the one who's been riding since supper then there might be somebody in Dayton. I don't know. I can't promise it. There are some folks who help with just that. They'll make the first call so that you don't have to hear it ring. You could ask at a day center or at 211 for somebody who does *reunification.* It's a big ugly word for what it is.
-
-You don't have to be doing better. She never said that you had to be doing better.
-
-## The counter:
-
-It was ten to nine. He was about to pull down the grate. He had a cardigan with a hole in the elbow. He'd been down there for twenty-six years.
-
-There was an old woman at the counter. She'd got her pocketbook up on it. She was holding on to that with both hands.
-
-*I've lost something* she said.
-
-*Which line?*
-
-*I don't know that. It was a while ago.*
-
-He got a form. He had a pen on a string. *Tell me about it* he said.
-
-*He's six foot one* said the woman. *He's got a scar right here. It's from a swing. He can't stand to have his peas touch anything.* She'd gotten started and she couldn't stop. *He'll say that he isn't cold. He laughs before he gets to the end of the joke so that you can't ever hear how it comes out. He's got this* walk. *He walks like somebody's about to call him back.*
-
-The pen had quit.
-
-*Ma'am* he said. *It's only for. It's umbrellas.*
-
-*I know what it's for.* She wasn't embarrassed. She'd been to all of the other counters. *I just thought that you look like somebody who writes things down.*
-
-There was a train someplace up over their heads. All of the tags on the shelves were sort of shivering.
-
-He looked at the form. It had a line for color. He'd seen about a million people go by the foot of those stairs. He'd been the last one out of there every night since he was thirty-four.
-
-*The walk* said the man. *Do that for me. Show me the walk.*
-
-She put down her pocketbook. She was about eighty. She went down along the front of the counter past the gloves. She'd got her shoulders up and she was sort of leaning and there was a hitch in it. It was right at the end of every step. It was as if there was a string.
-
-He'd put his hand up over his mouth.
-
-*Red hat* he said.
+At ten to nine one night he was about to pull down the grate and he's got a cardigan with a hole in the elbow and he's been down there for twenty-six years. A woman of about eighty was at the counter holding on to her pocketbook with both hands and she said that she'd lost something. He asked her which line and she didn't know because it was a while ago. So he got out a form and the pen that's on a string. "Tell me about it" he said. "He's six foot one" said the woman. "He can't stand to have his peas touch anything. He laughs before he gets to the end of a joke so that you never hear how it turns out. He walks like somebody's about to call him back." The pen had stopped. He told her as gently as he could that it's really only for umbrellas. She wasn't embarrassed because she'd been to all of the other counters and she said that he'd looked to her like somebody who writes things down. A train went over and all of the tags on the shelves were shivering. He'd been the last one out of that station every night since he was thirty-four and he'd seen a great many people go by the foot of the stairs. "Show me the walk" he said. She put down her pocketbook and went along in front of the gloves with her shoulders up and there was a small hitch at the end of every step as if there'd been a string on it. He'd put his hand over his mouth. "Red hat" he said.
 
 ## Where the facts are from:
 
-- Tokyo's lost property office does handle millions of things a year and they've had teeth and urns and wedding dresses turn up in lost and founds all over. How long they've got to keep it's different everywhere. The missing persons system's called NamUs and it's free and anybody can use it. There are some groups that help people who've been on the street to get back in touch and it's only if they want to. I know that and I didn't look it up. The man and the woman and the red hat are made up. If you find somebody then ask *him* before you tell anyone where he is. Some people got lost on purpose and they had a good reason.
+- Tokyo's lost property office does handle millions of things in a year. How long they've got to be kept is different everywhere. There are groups that help people who've been living outside to get back in touch with their families if they'd like to. I'm remembering those things and I didn't look them up for this page. The man with the cardigan and the woman and the red hat are made up.
