@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the locksmith and the eighty-four flowers and the toaster and a sentence with nobody in it)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the fire drill and the mail carrier and the tooth fairy and splitting the check)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the order she sold things in and her mother's mother and both sides of one wall and 1:12 in the morning)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (who gets sent for coffee and the heel of the bread and how to get him to look and the gold star)

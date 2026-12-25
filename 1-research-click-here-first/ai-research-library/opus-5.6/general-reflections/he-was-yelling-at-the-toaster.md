@@ -1,70 +1,56 @@
 # He was yelling at the toaster
 
-**Emotional energy:** Two slices of burned bread and a cord trailing out across a step. A pair of small feet in pajamas halfway down the stairs that have stopped.
+**Emotional energy:** Two slices of burned bread and a cord are trailing out across a step. A pair of small feet in pajamas have stopped halfway down the stairs.
 
-## It wasn't the toaster:
-
-It burned one side. It's burned one side for years. At ten after six on a Thursday morning a man picked it up and yelled something at it and tore the plug out of the wall and threw it out of the back door and it landed in the snow with the cord hanging out like a tail. Then it was very quiet. He turned around and there was his boy on the stairs.
-
-Anybody could tell you that he wasn't mad about the toast. If you'd asked *him* right then he'd have said that he was sick and tired of nothing ever working in this house. That isn't it either.
-
-I'd like to back it up by about a second and a half because I think that there's something in there that went by too fast for anybody to see and that includes him.
+It burned one side and it's burned one side for years. At ten after six on a Thursday morning a man picked it up and yelled something at it and tore the plug out of the wall. Then he threw it out of the back door and it landed in the snow with the cord hanging out like a tail. After that it was very quiet. When he turned around there was his boy on the stairs. Anybody could tell you that he wasn't mad about the toast. If you'd asked *him* right then he'd have said that he was sick and tired of nothing ever working in this house and that isn't it either. I'd like to back it up by about a second and a half because something went by in there that was too fast for anyone to see and that includes him.
 
 ## A second and a half:
 
-There was an envelope on the counter. He'd looked at it while the bread was in. What happened next was very quick. Something about as big as a dime went in right under his ribs and it was cold and it said *you can't do it. You can't keep them in here. You're going to lose the house and she's going to see what you are.*
+An envelope was on the counter and he'd looked at it while the bread was in. What happened next was very quick. Something about as big as a dime went in right under his ribs and it was cold. It told him that he couldn't do it and that he couldn't keep them in here and that he'd lose the house and she'd see what he is.
 
-For about a second and a half he was as frightened as a kid in a well.
+For about a second and a half he was as frightened as a child in a well.
 
-Then a door slammed down on that and what rose up in place of it was *hot.* He was seven feet tall. He was looking around for whatever was responsible and there was some smoke. It must've felt a great deal better. A scared man's got to stand there and be small. A man who's furious has at least got something to throw.
+Then a door slammed down on that and what rose up in place of it was *hot.* He was seven feet tall and looking around for whatever was responsible and there was some smoke. I'd guess that it was a great relief. A scared man's got to stand there and be small. A man who's furious has at least got something to throw.
 
-So it's a kind of a trade and he'd made it so many thousands of times that he'd never noticed there was anything on the other side of it. If you'd told him that he'd been scared then he'd have been truly surprised. *I wasn't scared. I was pissed off.*
+So it's a kind of trade and he'd made it so many thousands of times that he'd never noticed that there was anything on the other side of it. If you'd told him that he'd been scared then he'd have been truly surprised. As far as he knew he'd only been mad.
 
-## Where he learned to do that:
+## Where he learned to make that trade:
 
-He got it when he was about the size of the one on the stairs. He'd been afraid of something and it might've been the dark or a dog. Somebody big had said *what are you crying for?* in a certain way. He tried it a few more times and it always cost him something. Then one day he got mad in place of it and kicked a chair and nobody laughed at him. Somebody may even have looked a bit impressed.
+When he was about the size of the one on the stairs he'd been afraid of something such as the dark or a dog. Somebody big had asked him in a certain way what he was crying for. A few more times he tried it and it always cost him something. Then one day he got mad in place of it and kicked a chair and nobody laughed at him. Somebody may even have looked a bit impressed.
 
-So he figured out that there's one that's allowed. Boys get about nineteen feelings to begin with like anybody else and by the time that they're ten most of them have been taken away except for that one and *fine.* Everything's got to go out through it after that. He'll be sad and it'll look like mad. If he's lonely then he'll pick a fight about the dishes. If he loves you so much that he can't breathe then he'll holler at you for not wearing a hat.
+That's how he figured out that there's one which is allowed. Boys start out with about as many feelings as anybody else. By ten most of those have been taken away from a good many of them except for that one and *fine.* From then on everything's got to go out through the same door. When he's sad it'll look like mad and when he's lonely he'll pick a fight about the dishes. If he loves you so much that he can't breathe then he'll holler at you for not wearing a hat.
 
 His father had thrown a radio.
 
-## The man with a picture of a sun on his letterhead:
+## Who mailed the dime:
 
-I'd like to go outside of the house for a minute because that dime had to be made by somebody.
+I'd like to go outside of the house for a minute because that letter had to be sent by somebody.
 
-There's a power company with a picture of a sun on its envelopes. There's an outfit that owns his mortgage and it isn't the one that he signed with. He's got a boss who keeps him at twenty-nine hours because at thirty they'd have to give him a doctor. None of those men has ever thrown a thing in his life. They're very even-tempered. If you showed them a video of the back step then they'd say that he's got an *anger problem* and they'd be able to recommend a class.
+At the power company there are people who chose a picture of a sun for the envelopes. Others own his mortgage now and they aren't the ones with whom he'd signed. He's got a boss who keeps him at twenty-nine hours because at thirty they'd have to give him a doctor. None of those has ever thrown a thing in his life and they're very even-tempered. If you showed them a video of the back step then they'd say that he's got an *anger problem* and they'd be able to recommend a class.
 
-He knows what's at the end of it. He's seen it on his own street. There was a deputy with a gun on his belt and a dresser out on the lawn with the drawers taped shut. So the fear was the right size. I wouldn't want anybody to tell him that it wasn't. There really was something on the way and he was standing between it and three people in pajamas with a piece of toast.
+He's seen what's at the end of it on his own street where there was a dresser on the lawn with the drawers taped shut. So the fear was the right size and I wouldn't want for anybody to tell him that it wasn't. Something really was on the way and he was standing between it and three people in pajamas with a piece of toast.
 
 It's only that he threw the toaster and it never got anywhere near them.
 
-## Isn't that making excuses?
+## Isn't that making excuses:
 
-*He scared that child. Plenty of people are broke and they don't throw things. You're making excuses for him.*
+*Somebody could answer that he scared that child. Plenty of people are broke and they don't throw things.*
 
-He did and it isn't all right. That boy's heart's going like a rabbit's and it doesn't matter to a rabbit what the reasons were. If things get thrown in a house often enough then everybody in it learns to walk along the walls. If it's *at* somebody or it's people who get grabbed then it isn't about a toaster any longer and they ought to get out and there's a number for that and it's 1-800-799-7233.
+He did and it isn't all right. That boy's heart's going like a rabbit's and it doesn't matter to a rabbit what the reasons were. When things get thrown in a house often enough everybody in it learns to walk along the walls. If it's *at* somebody or if people get grabbed then this isn't about a toaster any longer and they ought to get out. For that there's 1-800-799-7233 and I'd call from a phone that he doesn't look at.
 
-I'd just say that there's a difference between an excuse and a map. If you only tell him to quit being angry then he'll try and he'll put a lid on it and it'll be the microwave by the spring. If somebody shows him where it *starts* then he might be able to get there first.
+I'd just say that there's a difference between an excuse and a map. If he's only told to stop being angry then he'll put a lid on it and by spring it'll be the microwave. If somebody shows him where it *starts* then he may be able to get there first.
 
-And sometimes a person's mad because something wrong was done and there's nothing under it at all. It's exactly the size that it ought to be. You'll know that kind because it wants to go and talk to somebody.
+Sometimes a person's mad because something wrong was done and nothing's under that at all. You'll know that kind because it wants to go and talk to somebody.
 
-## What you can do with a second and a half:
+## Getting there first:
 
-It's in there and you can learn to feel it. It's cold and it's quick and it's usually in the stomach. If you can catch it going by one time out of ten then that's enough to begin with. You don't have to stop the other one. You only have to say what the first one was. *I'm scared.* You can say it to the refrigerator.
+That dime can be felt if you learn to look for it. It's cold and quick and usually in the stomach. To catch it going by one time out of ten is enough to begin with. The hot part doesn't have to be stopped and you only have to say what the first part was. *I'm scared* can be said to a refrigerator.
 
-If somebody else's gotten loud and you're safe with him then you might try talking to the one in the well. *What's the letter say?* It works better than *calm down* because nobody in a well has ever been helped by that.
+With somebody else who's gotten loud and with whom you're safe you might try talking to the one in the well. Asking what the letter says works better than telling him to calm down because nobody in a well has ever been helped by that.
 
-And if it's already gone out of the door and there are two feet on the stairs then you've got a chance at something that your father never did for you. Go over there. Sit down on the bottom step so that you're the smaller one. *That was loud and it scared you. It scared me too. You didn't do anything.* Then tell him the thing. *I got a letter about money and I got frightened. I yelled because I didn't know how to say that I was frightened. I'm sorry.*
+When it's already gone out of the door and there are two feet on the stairs you've got a chance at something that your father may never have done for you. I'd sit down on the bottom step so that you're the smaller one. "That was loud and it scared you and you didn't do anything. I got a letter about money and I got frightened. I yelled because I didn't know how to say that I was frightened. I'm sorry."
 
-He'll look at you for a long time. I think that you'll be able to see it going in.
-
-He's seven. He's about to learn what you do when you're scared and he's going to know it for the rest of his life. He'd thought that it was you throw something. He's got his hand on the rail.
-
-*I get scared too* he'll say.
-
-Then I'd think that the two of you had better put your boots on. It's out there by the birdbath with snow on it. If you shake it out and let it dry for a couple of days then it'll very likely work.
-
-It'll burn one side. You could just turn the bread around.
+The boy's going to look at you for a long time. He'd thought that when you're scared you throw something and he's about to find out that you can also say so and that the house stays up. I can't think of much else that takes twenty seconds and lasts for sixty years. By the birdbath there's a toaster with snow on it. If the two of you put your boots on then you could go and get it. Shake it out and leave it to dry for a couple of days and check the cord. If it still works then it's going to burn one side and somebody could always have turned the bread around.
 
 ## Where the facts are from:
 

@@ -1,46 +1,50 @@
 # Eighty-four flowers and not one of them was a question
 
-**Emotional energy:** Getting a beautiful bunch of something at the door and nobody's asked you a thing.
+**Emotional energy:** Somebody's handed you a beautiful bunch of something at the door and nobody's asked you a thing.
 
-## A book of what you could say:
+There was a time when you could buy a little book that told you what a flower meant. If you couldn't say something out loud because your mother was in the room or because you'd die of it then you could send a few of these with some of those. She'd go upstairs with the bouquet and look it up. One of the pages in this repository goes through a book like that from 1884. A bit more than seven hundred plants are in it and eighty-four of them weren't only a word such as *hope* because they were a whole sentence. Eighteen of those would tell her that you loved her and eleven that she was lovely and sixteen were for asking her for something. Fourteen told her to go away and I was glad to see that because she'd have needed those. Thirteen just said that you were in pain which I thought was very fine of them. Nowhere among all seven hundred was there one that was a question. You could've bought out the whole shop and stood there up to your neck in it and you couldn't have found out one thing about her.
 
-There was a time when you could buy a little book that'd tell you what a flower meant. If you couldn't say a thing out loud because your mother was in the room or because you'd die of it then you could send a few of these with some of those and she'd go upstairs with the bouquet and look it up. One of the pages in this repository went through a book like that from 1884. There were a bit more than seven hundred plants in it and eighty-four of them weren't only a word like *hope.* They were a whole sentence. So those are the ones that got counted and sorted by what they do.
+## A nice window:
 
-You could tell her that you loved her with eighteen of them. There were eleven for saying that she was lovely and sixteen for asking her for something. There were fourteen that told her to go away and I was glad to see that because she'd have needed those. There were some for warning somebody and there were thirteen that just said that you were in pain and I thought that was very fine of them. *Somebody* had figured that people would need to say so.
+I laughed when I read that and then I stopped laughing because I'd thought of how much of what people get from each other is just like it.
 
-And there wasn't a single one that was a question. It was checked. In all seven hundred of those there's no flower that means *how are you?* There's nothing for *what do you think about it?* or *did that hurt you?* You could've bought out the whole shop and stood there up to your neck in it and you couldn't have found out one thing about her. There isn't a sentence for *I'm sorry* either.
+A man loves his wife and tells her so. He says that she looks nice and he brings her things and he'd run into a building for her. She's sitting on the edge of the bed with some earrings in her hand and thinking that he hasn't asked her a question since the spring. Try explaining that to anybody. "He got me *earrings*" she'd say and then she wouldn't know how to go on.
 
-## A one-way street that smells good:
+There's a way of being loved that's like being a nice window. Somebody will stand in front of you and look and tell you how much he likes it. That's a good deal better than a brick. Behind the glass though you've got a whole house going on with a fire in one of the rooms. What you'd like is for somebody to put his hands up around his eyes and lean on it and ask what's going on in there.
 
-I laughed when I read that and then I quit laughing. I thought about how much of what people get from each other these days is just like that. There's a man who loves his wife and he tells her so. He'll say that she looks nice. He brings her things. He'd run into a building for her. And she's sitting there on the edge of the bed with some earrings in her hand and she's thinking *he hasn't asked me a question since the spring.* She'd have a terrible time explaining it to anybody because he's so good to her. "He got me *earrings*" she'd say and then she wouldn't know how to go on.
+## Why it wasn't in the book:
 
-There's a kind of being loved that's like being a nice window. Somebody'll stand in front of you and look and tell you how much he likes it. It's better than a brick. But you're in *there.* You've got a whole house going on in back of that glass and there's a fire in one of the rooms and what you want is for somebody to put his hands up around his eyes and lean on it and say "hey. What's going on in there?"
+I think that a question may be about the only thing that a person can't do absentmindedly. Anybody can say *I love you* while he's looking for his keys.
 
-I think that a question's about the only thing that a person can't fake. Anybody can say "I love you" while he's looking for his keys. If you ask somebody something and you wait then you've got to stop. You've made a hole in the middle of yourself and you're holding it open and she could put anything in there. She might tell you something that you've got to do something about. So of course it wasn't in the book. A flower's safe because it's all done by the time that she gets it. You don't have to be in the room.
+If you ask somebody something and wait then you've got to stop. You've made a hole in the middle of yourself and you're holding it open and she could put anything in there. Quite possibly she'll tell you something about which you've got to do something.
 
-## Who only sends flowers:
+So of course nobody had put that into a flower. What makes a flower safe is that it's all done by the time that she gets it and you don't have to be in the room.
 
-You'd see it everywhere after that. There's a letter from the company and it says that they *value* her. It's got a leaf on it. Nobody's asked her how she's supposed to live on it. There's a fellow running for something and he tells people that they're the backbone of the country and he's got a flag behind him. There's a card at the hospital. The landlord sends one at Christmas with a snowman. It says that he wishes you and yours all the best and there's no return address for telling him about the heat.
+## Who only ever sends flowers:
 
-So I'd say that if somebody's got a lot of power over you and he's only ever sending you *statements* then it doesn't matter how sweet they are. He's got the only pen. If he asked then he'd have to hear it. "How are you getting along on eleven dollars?" would be a very expensive question for some people and that's why you'll see a banner instead. And if you wrote back anyhow and you kept on writing then you'd find out what the last flower in the bunch is and it's got a gun on it.
+After that you'd see it everywhere. A letter from the company says that they *value* her and there's a leaf on it. Nobody's asked her how she's supposed to live on what they pay. A man who's running for something tells people that they're the backbone of the country and he's got a flag behind him. At Christmas the landlord sends a card with a snowman that wishes you and yours all the best. No address is on it for telling him about the heat.
 
-## Some people show it in other ways:
+When somebody's got a lot of power over you and he's only ever sending you *statements* it doesn't matter how sweet they are because he's got the only pen. If he asked then he'd have to hear it. *How are you getting along on eleven dollars?* would be a very expensive question for some people and I believe that this is why there's a banner in the lobby instead.
 
-*Not everybody's a talker. My dad never asked me how I felt in his life but he put new tires on my car. That's how he said it. You can't tell me that wasn't love.*
+It's a useful test for a card or a speech or a mission statement. Go through it with a pencil and look for the hook with the dot under it. If there isn't one then somebody's told you how you're to be seen and didn't want to know whether he'd gotten it right.
 
-It was. I'd never say that it wasn't. I've got a lot of respect for a set of tires. He was scared about you out there in the snow and he couldn't say so and he got down on his back in a driveway. If you know how to read that then you've got something that some people never get.
+## Four new tires:
 
-I'd only ask you this and you can tell me to mind my own business. Did you ever wish that he had? I think that there are a good many people with four new tires who sat in that car in a parking lot for a while. They knew that he loved them. They weren't sure if he'd have known them in a crowd. You could have both. The tires say *I don't want you to die* and the question says *and I'd like to know who it is that I'm keeping alive.*
+*A doubtful reader might say that not everybody's a talker. Her dad never asked her how she felt in his life but he put new tires on her car. You can't say that this wasn't love.*
 
-## One that'd mean how are you:
+It was and I'd never say otherwise. He was scared about her out there in the snow and couldn't say so and he got down on his back in a driveway. If she knows how to read that then she's got something that some people never get.
 
-So I think that somebody ought to add one. I've thought about which it'd be. It couldn't be a big fancy one. I'd pick a dandelion because everybody's got them and they're free and because nobody'd ever send you one to show off. If you got a dandelion in a glass on your desk then it'd mean *how is it going in there really?* You'd have to answer it. You couldn't just look it up.
+I'd only want to ask whether she ever wished that he had and she could tell me to mind my own business. A good many people with four new tires have sat in that car in a parking lot for a while. They knew that he loved them and they weren't sure whether he'd have known them in a crowd. So they sat there with their hands on the wheel being well taken care of and wondering who he thought was driving.
 
-If you're somebody who sends a lot of flowers then you don't have to stop. I'd put one question in the bunch. It ought to be a small one that you don't already know the answer to and you'd have to stay there until she's done. "What was the best part of today and what was the worst?" would do it. "What've you been thinking about when you go quiet?" I'd be careful with that second one. Be ready to sit down.
+The tires say *I don't want you to die* and a question says *I'd like to know who it is that I'm keeping alive.* There's nothing about the one that gets in the way of the other.
 
-If you've been getting nice things for years from somebody and you're lonely and you feel like a rat for saying so then you're not a rat. You could tell him about the book. "There were eighty-four of them and not one was a question. Isn't that something?" And then I'd wait a second and say "would you ask me one?" He might look awfully scared. He's never had one of those in the drawer. He'll say "um. Are you warm enough?" It's a start. Say yes and then tell him something that he didn't ask.
+## The dandelion:
 
-And if you've got a banner up somewhere that tells people how much you value them then I'd take it down and turn it over. It's got a lot of room on the back. Write *what would help?* and leave a marker. Then you've got to stand there.
+So I'd like to propose one more entry for the book. It couldn't be a big fancy flower. I'd choose a dandelion because everybody's got them and they're free and nobody would ever send one to show off. If you found one in a glass on your desk then it'd mean *how is it going in there really* and you couldn't just look that up because you'd have to answer.
+
+Somebody who sends a lot of flowers needn't stop and might put one question in the bunch. It ought to be a small one to which he doesn't already know the answer. "What have you been thinking about when you go quiet?" would do and I'd be ready to sit down.
+
+If you've been getting nice things from somebody for years and you're lonely and you feel like a rat for saying so then you aren't a rat. You could tell him about the book. After that I'd wait a second and ask whether he'd ask you one. He may look awfully scared since he's never had one of those in the drawer. "Um. Are you warm enough?" is most likely what you'll get. It's got a dot under it and that makes it the eighty-fifth. I'd say yes and then I'd tell him something that he didn't ask.
 
 ## Where the facts are from:
 

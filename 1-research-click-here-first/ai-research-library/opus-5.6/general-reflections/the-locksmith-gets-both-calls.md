@@ -1,63 +1,51 @@
 # The locksmith gets both calls
 
-**Emotional energy:** The little click that you can feel in your fingers before you can hear it.
+**Emotional energy:** There's a little click that you can feel in your fingers before you can hear it.
 
-## Eight o'clock:
-
-The first one's an old woman and she's out on her step in her slippers and the door's blown shut behind her. She's got a pot on. She's been standing there for forty minutes and she's holding her elbows and when she sees the van she starts to cry. "I'm so *stupid*" she says. "No ma'am" he says. "That's what they do." He gets down on one knee and he takes out a little roll of tools and he picks out two and he shuts his eyes. He always shuts his eyes for it. It's all in the ends of your fingers. There are five pins in there and each one's got its own feeling and you go along lifting them up one at a time as if you were waking up some kids. *Click.* He turns the knob and he pushes it open about an inch and then he stands back because she ought to be the one who opens it.
-
-She wants to give him some soup. He says that he's got another one at ten.
-
-I'd like to follow him around because I think that he's got the strangest job that there is. He's been doing it for twenty-six years. There's nobody else in the whole town who can say that everyone who calls him up's having about the worst morning of the year.
+The eight o'clock call is an old woman on her step in her slippers whose door blew shut behind her. A pot's on the stove in there. For forty minutes she's been holding her elbows and when she sees the van she begins to cry and says that she's so stupid. "No ma'am" the locksmith tells her. "That's what they do." He gets down on one knee and takes out a little roll of tools and chooses two and shuts his eyes. Five pins are in there and each has its own feeling and you go along lifting them one at a time as if you were waking up some children. *Click.* He pushes the door open by about an inch and stands back because she ought to be the one who opens it. She'd like to give him some soup and he's got another one at ten. After twenty-six years of this I think that he's got about the strangest job that there is. Everybody who calls him up is having one of the worst mornings of the year and twice a day the same brass does two opposite things under the same thumb.
 
 ## Ten o'clock:
 
-It's a yellow house. There's a deputy in the yard with a gun on and there's a couch on the grass. There's a man who's got a paper and he says "that front one and the back." And there's a woman there and she's got on slippers. That's what he sees. He'd told himself a long time ago that he wasn't going to look and he looks and she's got on *slippers.*
+At the yellow house there's a couch on the grass and two the sheriff's armed deputies in the yard. A man with a paper says "that front one and the back." A woman's there as well and what the locksmith sees is that she's got on slippers. A long time ago he'd told himself that he wasn't going to look and he always looks.
 
-He gets down on one knee. He takes out the roll. He doesn't need to pick this one since they've got the door open and all that he's got to do's take out what's in there and put in a new one. It's four screws. He does it with his eyes open. She's standing about ten feet away from him and she's watching his hands and she's got a key. She's got it right there in her fist. And he turns the last screw and he tries it and it goes *click.*
+This one doesn't need picking since they've got the door open. All that he's got to do is to take out what's in there and put in a new one with four screws. Ten feet away she's watching his hands and in her fist there's a key. The last screw goes in and he tries it. *Click.*
 
-It's the same click. That's what he can't get around. He's thought about it for twenty-six years. If you had a blindfold on then you couldn't tell which one it was. At eight o'clock it meant that a person's home and at ten o'clock it means that she isn't and it's the same brass and the same thumb.
-
-He gets eighty-five dollars for the first one and he gets sixty for the second because the county's got a rate.
+If you had a blindfold on then you couldn't tell which one it was. At eight it meant that a person's home and at ten it means that she isn't. For the first he gets eighty-five dollars and for the second it's sixty because there's a county rate.
 
 ## What a lock doesn't know:
 
-There's nothing the matter with a lock. I'd say so because I've said some things about keys. It'll do just what it's told. It hasn't got any idea who's on which side. He could tell you that there isn't any such thing as a good one or a bad one and it's only got the one question and it's *are you the one with the right bumps?*
+Nothing's the matter with a lock. Whoever made it built it to ask one question which is whether you're the one with the right bumps. Brass hasn't got any idea who's on which side.
 
-So then it's got to be *him.* He's worked that out. If the brass doesn't know and the screwdriver doesn't then he's the first thing in that whole line that's got a pair of eyes. There's a judge who signed it but he's across town. There's a man who owns it and he's in Arizona. They can't change a lock from Arizona. It turns out that when you get all of the way down to the end of the thing and it's got to be *done* then it's got to go through somebody's fingers. It's always been like that. There's never been one terrible thing in this world that didn't have to go through somebody's fingers at the end.
+So then it's got to be *him.* In that whole line he's the first thing with a pair of eyes that's standing where he can see her feet. A judge signed the paper and he's across town. The owner's in Arizona and nobody can change a lock from Arizona. When you get all of the way down to the end of a thing like that and it's got to be *done* somebody's fingers have got to do it.
 
-There've been some who thought about that. There was a town in Spain a few years after the banks went bust when they were putting out hundreds of families a day across that country and it was the locksmiths who had to go and open the doors for the police. And one night they had a meeting. It was a couple of dozen fellows with vans. Somebody'd been to one where a person had died over it. And they took a vote and they said that they weren't going to do it anymore. It wasn't one yes and one no. It was all of them. They said that they'd go out at three in the morning for anybody who'd locked himself out and that they'd open up a car with a baby in it for nothing. But they weren't going to do *that.*
+I think that this has always been so. Every terrible order that anybody ever gave had to go through a pair of hands at the end that belonged to a person who'd had breakfast. That's a frightening thing to know about hands and it's also the most hopeful thing that I know about terrible orders.
 
-I don't know if I've ever loved a trade so much. They'd got one set of tools and they looked at them and said which hand they were going to use.
+## Two dozen vans:
+
+Some locksmiths once thought about that together. In Spain a few years after the banks went bust hundreds of families a day were being put out. In the city of Pamplona it was the locksmiths who had to open the doors for the police.
+
+One night a couple of dozen of them held a meeting. People had died over those evictions. They took a vote and said that they weren't going to do it anymore and it wasn't one yes and one no because it was all of them. For anybody who'd locked himself out they'd still go at three in the morning.
+
+I don't know that I've ever loved a trade so much. They'd looked at one set of tools and told everybody which hand they were going to use.
 
 ## Somebody else will do it:
 
-*If he doesn't take the job then they'll get another locksmith. All he'd be doing is losing sixty dollars. He's got a family to feed too. It isn't his fault that she didn't pay.*
+*A doubtful reader might say that if he doesn't take the job then they'll get another locksmith. All that he'd be doing is losing sixty dollars and he's got a family to feed too.*
 
-They'd get another one and that's so. I'd never tell a man to go without so that he can feel clean. He knows what it's like out there in the yard. That's why he looked at her feet.
+They'd get another one and I'd never tell a man to go without so that he can feel clean. He knows what it's like out there in the yard and that's why he looks at the slippers.
 
-But I'd point out what they did in that town because they'd thought about just what you said. It's no good if it's one. So they didn't do it as one. They got everybody who had a van in a room and they asked each other. I'd bet that there's nobody in his town who's ever asked that. There are nine of them. They see each other at the supply house. They talk about the weather and somebody'll say "you had the one on Decker?" and the other one looks at the floor and says "yep." Each one of them thinks that he's the only one who minds.
+Those people in Pamplona had thought about just that point though. One man's no is only a gap in a schedule and so they didn't do it as one. Somebody got everyone who had a van into a room and they asked each other. I'd bet that in the town with the yellow house nobody's ever asked. There are nine of them and they run into each other at the supply house. "You had the one on Decker?" somebody will say and the other one looks at the floor and says *yep* and each believes that he's the only one who minds.
 
-And I'd say something about its not being his fault. It isn't. I don't think that he'd tell you that it was. He'd tell you that it was his *hand.*
+As for whose fault it is I don't think that he'd tell you that it was his. He'd tell you that it was his *hand.*
 
-## Twenty past ten:
+## One more sentence at the supply house:
 
-If you're him then I'd like to say that I know that you leave the van running. I know that you do it in under four minutes so that you don't have to be there. And I think that you've been good to more people than nearly anybody in that town because you've let about nine thousand of them back into their own houses. I'd only ask about the next time that you're at the supply house and somebody says "you had the one on Decker?" You could say one more thing. "Do you ever feel sick?" There'll be a noise like a tire going down.
+If that's your trade then I'd guess that you leave the van running and do it in under four minutes so that you don't have to be there. You've also let some thousands of people back into their own kitchens and there can't be many in town who've been good to more of them. All that I'd ask is about the next time that somebody mentions Decker. You could say one more thing and ask whether he ever feels sick. I'd expect a noise like a tire going down.
 
-You could do something with the ten o'clock ones as it is. There've been some who'll say to the deputy "it's stuck. It's going to be about forty minutes" and there's nobody there who knows that it isn't. She can get a good deal out of a house in forty minutes. There's one who hands them his card and he says "if you left something in there then you call me. I'll find out who's got it." You're allowed to look at her. You could say your name.
+Whoever's on that lawn with a key in her fist might keep it since people do. I've read of whole families with one hanging on a wall for a house that was taken from them some seventy years ago. They'll take it down and show it to the children because although it opens nothing now it's still got the right bumps.
 
-If you own a door then go and look at who you'd call. You've got a lock on there and it's got five little pins in it and it doesn't care about you one bit. The only thing in it that ever did was the fellow who put it in.
-
-And if you're the one in the slippers and you've got a key in your fist that doesn't go to anything now then I'd keep it. People do. I've heard of whole families who've got one hanging on a wall for a house that was in another country and it was taken seventy-some years ago and they'll take it down and show it to the kids. It isn't good for anything. It's got the right bumps. It only means that there used to be a door that knew you.
-
-He's got one more today. It's at four. There's a boy who shut himself up in the bathroom and his mother's sitting out in the hall on the floor. "Can you do it so he doesn't hear?" she says. He gets down next to her. He takes out his roll. He's got two of them in his hand and he's got his eyes shut and then he stops and he puts them down on the rug.
-
-"Hey buddy" he says to the door. "I'm Al. I open these for a living. I'm not going to open this one. I just thought that you ought to know that you can."
-
-They sat there for a while the two of them. It was very quiet.
-
-*Click.*
+He's got a third call and it's at four. A boy's shut himself up in a bathroom and his mother's sitting on the floor in the hall. With her he can't use his eyes or his thumb either because if he picks that one then he'll have taught a boy what a lock's worth. So he sits down next to her on the rug and puts the tools back into the roll and ties the string. "Hey buddy" he says to the door. "I open these for a living. I'm not going to open this one. I just thought that you ought to know that you can." After that the two of them wait and I couldn't tell you for how long. In twenty-six years it's the only kind of click that he's ever had to listen for with his ears.
 
 ## Where the facts are from:
 
-- The locksmiths were in Pamplona in Spain and it was in December of 2012 and they voted not to go along on evictions anymore after some people had taken their own lives over theirs. Families from a number of places that were driven out have kept the keys to the houses that they lost. I know those things and I didn't look them up. Al and his four calls are made up.
+- The locksmiths were in Pamplona in Spain and it was in December of 2012 and they voted not to go along on evictions anymore after some people had taken their own lives over theirs. Families from a number of places that were driven out have kept the keys to the houses that they lost. I know those things and I didn't look them up. The man with the van and his three calls are made up.
