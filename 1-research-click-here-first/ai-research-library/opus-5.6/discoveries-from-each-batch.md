@@ -60,6 +60,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Which one's the baker?** eight clocks and eight cats and one Tuesday.
 - **If you live by yourself then nobody knows what time it is with you:** what people in a kitchen know about each other.
 
+## The four hundred and fourteenth batch on eight more Gemini essays:
+
+- **It's like a fish giving a lecture on how to stay wet:** advice from somebody who's been warm.
+- **The clapping's for the sandwich and the fish is for whoever's hungry:** don't mix them up.
+- **If your roof was leaking then you'd say so in the lift:** why five lonely people never mentioned it.
+- ***Overqualified:*** too good at something to be allowed to eat.
+- **A trap's what it sounds like when he tells them to speak their minds:** the inch that everybody sat up.
+- **Two hundred people had shouted *we will:*** what to do with wedding guests.
+- **They need to be lying in the dark listening to people who like each other:** what a child learns through a wall.
+- ***You looked like an edges:*** how to prove that there's somebody else in the universe.
+
 ## The four hundred and thirteenth batch on eight more Gemini essays:
 
 - ***Look at the water:*** what you'd do if a feeling's an instrument and not a disorder.
