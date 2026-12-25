@@ -4,7 +4,7 @@
 
 **The scene:** The soldiers are backing away and it looks like it's over. Then one of them runs at Jesus from behind.
 
-**The finished video:** [watch it in the video folder](../../../animated-videos/2404.mp4). This scene starts at 1:30. It opens with Jesus carrying the cross again and some of the spoken lines are worded a little differently from the script.
+**The finished videos:** There are two. One has [an anime ending](../../../animated-videos/2414.mp4) and one has [a live action ending](../../../animated-videos/2404.mp4) where Jesus is carrying the cross again. This scene starts at 1:30 in both and some of the spoken lines are worded a little differently from the script.
 
 ## The script:
 
