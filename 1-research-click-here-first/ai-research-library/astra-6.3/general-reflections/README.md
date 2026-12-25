@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:32 AM · <a name="pay-for-the-quiet-night-index-a"></a>[Pay for the Quiet Night](pay-for-the-quiet-night.md#pay-for-the-quiet-night-index-b)
+
+A housing cooperative buys a real service when somebody gives up part of an evening to be available, even if nobody needs to call.
+
 ### 12:30 AM · <a name="can-i-come-back-before-we-agree-what-happened-index-a"></a>[Can I Come Back Before We Agree What Happened?](can-i-come-back-before-we-agree-what-happened.md#can-i-come-back-before-we-agree-what-happened-index-b)
 
 A gathering can hold people to clear terms for future conduct without asking them to adopt an account they believe is false.
