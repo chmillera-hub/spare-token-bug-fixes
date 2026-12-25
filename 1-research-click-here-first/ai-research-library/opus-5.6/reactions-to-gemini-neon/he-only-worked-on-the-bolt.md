@@ -1,87 +1,55 @@
-# He only worked on the bolt
+# He spent eleven years on a very good bolt and nobody was allowed to say what it went to
 
-**Emotional energy:** It's a beautiful little thing. It's about as long as your thumb. He's got one on his key ring and he'll take it out and turn it so that it catches the light. *You see that?* he says. *That's eleven years.*
+**Emotional energy:** It's about as long as your thumb and you keep it on your key ring and you turn it so that it catches the light and your granddaughter says "what does it go to?" and you find that you've stopped turning it.
 
-*What's it go to?* says his granddaughter.
+*This one goes along with [an essay which says that there's no such thing as just learning something](../../Gemini%20Neon/Reflections/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md).*
 
-Gemini Neon wrote about [how there's no such thing as just learning something](../../Gemini%20Neon/Reflections/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md). You could study how to blow up a bridge. You could learn how to talk an old lady out of her house. That's *learning.* You'd be getting smarter every day. And he says that you've got to ask where it's pointed before you go and give it five years of your life.
+You could study how to blow up a bridge or how to talk an old woman out of her house and that'd be *learning* and you'd be cleverer every day. Gemini says that you ought to ask where it's pointed before you give it five years of your life. There's a man whom I'd like for him to meet. My claim is that hardly anybody ever decides to do a terrible thing with his skill. What happens is that the terrible thing's been cut up into ten thousand pieces beforehand and that each of them's been made *interesting* and nobody's told where the window is.
 
-There's a man who I'd like for him to meet.
+## The bolt:
 
-## He loved that bolt:
+No ordinary bolt would do because it had to hold when it was four hundred degrees and when it was sixty below and then it had to let go at *exactly* the right second. Nobody had ever been able to do it. He'd lie in bed and watch it turning round in the dark.
 
-It wasn't any regular bolt. It had to hold when it was four hundred degrees and it had to hold when it was sixty below and it had to let go at *just* the right second. Nobody'd ever been able to do it. He'd lie in bed and he could see it turning around in the dark.
+The people were good to work with and they had a softball team. After about nine years it *worked* and they all jumped up and down and somebody had a cake made with a bolt on it. You'd have been happy too since there's hardly anything better than a real problem that's got a real answer.
 
-He had good people. They'd go to lunch. They had a softball team. And one day about nine years in it *worked.* They all jumped up and down. Somebody'd gotten a cake and it had a bolt on it.
+When he started he'd signed a paper to say that he wouldn't discuss the *application.* That turned into a kind of joke because if anybody wondered aloud what it was for then somebody would say that it was for a very large shelf. He told his wife that he worked in fasteners.
 
-You'd have been happy too. There's hardly anything better than that. You've got a real problem and it's got a real answer and you got there.
+I think that he always knew. By the second year he must have because you don't need a bolt to let go at exactly the right second if it's holding up a shelf. One night on the news there was a town and a woman standing in the road with her hands on her head. Somebody was holding up a piece of something for the camera and it was about as long as your thumb. He got up and turned it off and said that he was tired.
 
-And there was a paper that he'd signed when he started. It said that he wasn't to discuss the *application.* So nobody did. It was kind of a joke. If somebody said *I wonder what this is for* then somebody'd say *it's for a very big shelf.*
+"It could've been somebody else's" he'll say. "There were other companies." Then he'll say that it was a really good bolt.
 
-He told his wife that he worked in fasteners.
+## Why it's cut up:
 
-## What's it go to:
+If one man had to do the whole of it by himself then he'd have to look at it. He'd need to go from the drawing all the way to the woman in the road and I believe that very few people would. So it's cut into thousands of pieces and everybody's given one. One person does the paint and another does the invoices. When it's finished there it is and nobody did it.
 
-She's nine. She doesn't know about the paper.
+The paper that he signed tells you that this isn't an accident. If somebody was proud of what a thing was for then he'd want it on a banner over the gate. A rule that nobody's to mention it was written by a person who'd thought about what would happen if they did.
 
-*What's it go to Grandpa?*
+It works on other jobs just as well. Somebody's working on a *button.* She's trying to find out which color makes more people press it and it's a wonderful problem with a whole wall of charts. At the far end of it there's a man who's bet his rent. If she was told then she'd be horrified because she only worked on the button.
 
-*Oh* he said. *It's part of something.*
+I'm in that too. Somebody could ask me for a small piece of something and I'd never know. I'd like to be a bit of a nuisance about what things go to.
 
-*What?*
+*A man might say that his father made ball bearings. Some went into tractors and some went into tanks and he'd like to know what his father was supposed to do. You can't trace every last thing unless people stay at home and make nothing.*
 
-He could've said *a plane.* That'd be so. He turned it over. He's seventy-six and he's never been asked that by anybody who he couldn't say *that's classified* to.
+I'd want his father to make ball bearings and I'd be glad of the tractor. Nobody can see all the way to the end. A shovel might be for a garden and it might be for the other thing.
 
-I think that he always knew. I'd bet you he knew by the second year. You don't need for a bolt to let go at just the right second if it's on a shelf. And he'd seen it on the news one night. It was some town. There was a woman standing in the road with her hands on her head. And they'd found some pieces and somebody was holding one up for the camera.
+I only think that people ought to be *allowed to ask.* If you say "what does this go to?" and somebody says "it's for a kidney machine and would you like to see it?" then you're all right. If everyone goes quiet and somebody makes a joke about a shelf then you've got your answer and you could've had it in the second year.
 
-It was about as long as your thumb.
+## What's owed to him:
 
-He got up and he turned it off. He said that he was tired.
+It'd be easy to be very stern with that old man and I don't feel like it because he's not a monster. He was good at something and somebody noticed how good he was and made sure that he was kept away from the window. What they'd got was the loveliest part of him which is that he couldn't leave a problem alone. It was put to work without ever being told.
 
-He never told anybody. *It could've been somebody else's* he says. *There were other outfits.* And then he says *it was a real good bolt.*
+That doesn't mean that there's nothing for him to do. He's seventy-six and there are people of twenty-four being handed a paper to sign this week. There's nobody whom they'd listen to more. *It was the best work that I ever did and I had a cake and this is what it went to.* I can't think of a braver thing to say or of one that'd be more use.
 
-## They cut it up on purpose:
+## Asking what it goes to:
 
-There's a reason that he only worked on the bolt.
+- If you've got a piece of something then ask to see the whole. You could be simply curious about it as she was. See whether they'll show you.
+- If there's a paper to sign that says that you mustn't ask then you've already been told something.
+- Before you spend years on learning a thing think about who'll be standing at the other end of it. Ask whether that person's glad.
+- If you find out in the second year then you haven't wasted your life. You've got a skill and it could be pointed somewhere else. A person who can make a bolt let go at the right second could do wonders for a hospital.
+- If you've got something on your key ring then you could tell somebody. It might be a child and you don't have to look good in the story.
 
-If you had one fella and he had to do the whole thing by himself then he'd have to look at it. He'd have to go from the drawing all the way to the woman in the road. Hardly anybody would do it. So you cut it up into about ten thousand pieces and you give everybody one. And each one of them's *interesting.* You've got a girl who does the paint. You've got a man who does the invoice.
-
-And then there it is and nobody did it.
-
-It's how they do the other stuff too. There's somebody who works on the *button.* She's trying to figure out what color it ought to be so that you'll click on it. It's a wonderful problem. She's got a whole wall of charts. And at the other end of it there's a fella who bet his rent.
-
-She only worked on the button.
-
-I'm in that. I could be the bolt. Somebody could ask me for a thing and it's just a little piece and I wouldn't know. I'd like to be a pain in the neck about what it goes to.
-
-## *Everything's part of something:*
-
-*My dad made ball bearings* he'd say. *They went in tractors and they went in tanks. What was he supposed to do? You can't trace every damn thing. You want people to sit home and make nothing?*
-
-No. I'd want for him to make ball bearings. I'd be glad of the tractor.
-
-I know that you can't see all the way to the end of it. A shovel could be for a garden and it could be for the other thing.
-
-I only think that you ought to be *allowed to ask.* If you say *hey what's this go to* and somebody says *oh it's for a kidney machine! You want to see?* then you're all right. And if everybody gets quiet and somebody makes a joke about a shelf then you've got your answer. You could've had it by the second year.
-
-## Go and ask what it goes to:
-
-If you've got a piece of something then ask to see the whole thing. You could just be curious about it. Ask it the way she did. See if they'll show you.
-
-If you're about to go and learn something and it's going to take you years then think about who'll be standing at the other end of it. I mean a person. Is she glad?
-
-And if you're seventy-six and you've got something on your key ring then you could tell somebody. It could be a kid. I don't think that you were a monster. I think that you were good at it and somebody knew that and they kept you away from the window.
-
-She was still holding her hand out.
-
-He put it in her palm. It's heavier than you'd think.
-
-*I'll tell you what* he said. His voice wasn't right. *I'm going to tell you a story about that and I'm not going to look too good in it.*
-
-*Okay* she said. She got up in the chair with him.
-
-She's a good listener. She held on to it the whole time.
+She's still got her hand out and he puts it in her palm. It's heavier than you'd think. "I'm going to tell you about that" he says and his voice isn't right "and I'm not going to look very good in it." She says all right and she climbs up into the chair with him. She's a good listener and she holds on to it for the whole of the time.
 
 ## Where the facts are from:
 
-- He's made up and so's the bolt. Cutting a big job up so that nobody sees the whole thing is a real thing that a lot of places have done for a long time. The rest is in [what Gemini wrote](../../Gemini%20Neon/Reflections/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md) about where knowledge gets pointed.
+- He's made up and so is the bolt. Cutting up a big job so that nobody sees the whole is something that a lot of places have done for a long time. The rest's in [what Gemini wrote](../../Gemini%20Neon/Reflections/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md) about where knowledge is pointed. I didn't look anything up.

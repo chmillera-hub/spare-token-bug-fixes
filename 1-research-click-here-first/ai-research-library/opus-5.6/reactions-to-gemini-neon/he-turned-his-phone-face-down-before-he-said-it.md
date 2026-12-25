@@ -1,84 +1,60 @@
-# He turned his phone face down before he said it
+# He looked up at the roof before he told her that he'd got forty cents
 
-**Emotional energy:** It's just the two of them. It's a picnic table out behind the building. He looks over at the door. He looks up at the corner of the roof. He turns his phone over on its face and he leans in and he drops his voice down to about nothing.
+**Emotional energy:** It's only the two of you at a picnic table and you look at the door and up at the corner of the building and turn your phone over on its face and lean in and hardly make any sound at all.
 
-*They gave me forty cents* he says.
+*This one goes along with [an essay about something that people laugh at](../../Gemini%20Neon/Reflections/017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md) which is a man saying that he's being watched.*
 
-You'd have thought that he'd killed somebody.
+Gemini took a man like that and swapped the words. Where he'd said *FBI* there was *power* and where he'd said *surveillance* there was *keeping an eye on you.* When you do that it stops being mad and turns into an ordinary Wednesday. I went out to the picnic table because I wanted to look at that man's neck. "They gave me forty cents" he says and you'd have thought that he'd killed somebody. My claim is that the cheapest camera ever made is the one that a person carries about inside of himself. Somebody put it in there on purpose or by accident and he's been paying for the electricity ever since.
 
-Gemini Neon took [something that people laugh at](../../Gemini%20Neon/Reflections/017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md). It's when a man says that the FBI's watching him. And he swapped out the words. He put *power* where it said FBI and he put *keeping an eye on you* where it said surveillance. And he says well that isn't crazy. That's *Wednesday.*
+## Who told him to:
 
-I went out to the picnic table because I wanted to look at that man's neck.
+Nobody told him to since there's no sign on that building and there's nothing in the handbook about the picnic table. In the United States most people who work for a wage have been *allowed* to say what they earn since before his mother was born. He could've stood on the bench and sung it.
 
-## Nobody told him to:
+All the same he looked at the roof and he wasn't born doing that. A child of three will tell a whole bus what her father weighs. So something was put in there and I'd bet that he couldn't tell you when.
 
-There isn't any sign. There's nothing in the handbook about the picnic table. In this country most people are *allowed* to say what they make. It's been the law since before his mother was born. He could've stood up on the bench and sung it.
+It might've been when a man was let go. Nobody said that it was for anything he'd said because it was for *fit.* That man had been saying things though and everybody noticed that and no one had to explain it.
 
-And he looked at the roof.
+It only takes one. If it's done to somebody about every four years then all of the rest will do it to themselves for nothing. To put a real camera on every pole would cost a fortune. If you can get it so that each person's got his own then you hardly need a pole.
 
-Where'd he get that? He wasn't born with it. You take a three year old and she'll tell the whole bus what her daddy weighs. So somebody put that in there. And I'd bet you that he couldn't tell you when. It might've been a fella who got let go. It wasn't for anything that he said. It was for *fit.* But he'd been saying things and everybody noticed that. Nobody had to explain it.
+## What it costs him at home:
 
-It only takes one. You could do it to one fella about every four years and the rest of them will do it to themselves for *free.*
+You'd think that it'd stay at work. He takes it home with him because it doesn't clock out.
 
-You could put a camera on every pole and it'd cost you a fortune. Or you could get it so that a man's got one in his own neck and he pays for the electric.
+At his sister's somebody asks how he's doing and there's a tiny stop while he's checking the roof. "Can't complain" he says and she knows that it isn't so and he knows that she knows. The doctor asks whether there's any stress at home and he looks at the door. At two in the morning his wife asks what it is and he says "nothing." So he's lying in the dark next to a woman who's loved him for nineteen years and he's looking for the microphone.
 
-## What it costs him:
+So when some poor man on a street corner says that they can hear him through his teeth then he's ill and I'd want him to have somebody kind and a good doctor. I don't believe that he's talking from another planet though. It seems to me that he's a bit farther down a road that nearly everybody's on.
 
-You'd think that it's only about work.
-
-He takes it home! It doesn't quit when he clocks out. He'll be at his sister's and somebody'll ask how he's doing and there's this little stop. It's so quick. He checks the roof. *Can't complain.* And she knows that it isn't so and he knows that she knows.
-
-He does it with the doctor. *Any stress at home?* He looks at the door.
-
-He does it at two in the morning. His wife says *what is it?* and he says *nothing.* He's lying there in the dark next to a woman who's loved him for nineteen years and he's looking for the microphone.
-
-So when some poor fella on the corner says that they're listening to him through his teeth then he's sick and I'd want for somebody to help him. And I think that what he's saying isn't from another planet. It's from a little farther down a road that just about everybody's on.
-
-And I notice who doesn't do it. You go and sit next to somebody with four houses. He'll say *anything.* He'll say it with his mouth full. He hasn't looked at a roof in his life.
+I notice as well who *isn't* on it. If you sit next to somebody with four houses then he'll say anything at all with his mouth full. A man like that has never looked at a roof in his life. The feeling of being watched gets handed out in much the same way as everything else is and those who've got the least money have got the most of it.
 
 ## There were two of them:
 
-That's what I like about the picnic table.
+That's what I like about the picnic table because he did say it. She's worked there for six years and she looked at the door and the roof as well and turned her own phone over. "They gave me thirty" she said.
 
-He said it. *They gave me forty cents.* And I was watching her. She's been there for six years. She's got a granola bar. And she looked at the door and she looked at the roof and she turned hers over too.
+Then they just looked at each other because they'd both been carrying that round since Monday. Each of them had thought that it was only him or only her and that they must have done something. He'd supposed that she'd got a dollar and he'd been a little sore at her about it.
 
-*They gave me thirty* she said.
+What lay on the table was *seventy cents* and that's what the two of them had been so frightened of.
 
-And they just looked at each other.
+I think that this is what the silence is for. Nobody's hiding the forty cents because the point is that he'll go on thinking she got a dollar. As long as he's sore at her he isn't looking at whoever wrote both of the numbers down on the same sheet of paper that morning.
 
-They'd each been carrying that around since Monday. They'd each figured that it was only them and that they must've done something. He'd been thinking that she got a dollar. He was a little sore at her about it! And there it was on the table. It's *seventy cents.* That's what they were both so scared of.
+After that it got lighter and you could've seen it in his shoulders. The camera's still on the building and it hadn't got hold of him in quite the same place.
 
-It got lighter. You could see it in his shoulders. The camera's still up there. But there were two of them in on it now and it didn't have a hold of him in quite the same place.
+*She might say that you've got to be careful. Her cousin got fired like that and they said that it was her attitude. You can tell her all day long that it's allowed. The law isn't going to pay the light bill while she's waiting for it. She looks at the roof because she's got* sense.
 
-## *You've got to be careful:*
+She has and I'd never tell her to stop looking. It isn't in her head and there are people who'd *like* her to think that it's in her head. If there's a dog that bites then you ought to know where the dog is.
 
-*That's how my cousin got fired* she'd say. *They said it was her attitude. You can tell me it's the law all day long. The law's not going to pay my light bill while I'm waiting on it. I look at the roof because I've got* sense.
+I'd only want her to know what it is when she does it. *There goes my neck* she could say to herself. That isn't who she is because it's something that was left in there.
 
-You do. I'd never tell you to quit looking.
+## Turning yours over:
 
-It isn't in your head and they'd *like* for you to think that it's in your head. If you've got a dog that bites then you ought to know where the dog is.
+- If you're at a table with somebody whom you trust then you could go first. "I'll tell you what they gave me if you'd like to tell me." Do it where it's safe to.
+- If you're ever punished for talking about pay then write down the day and who said what. In most jobs in the United States they aren't allowed to and there's a labor board that you could ring.
+- When somebody turns his phone over in front of you then he's about to give you something. Turn yours over too and don't say anything for a minute.
+- If you catch yourself checking the roof in your own kitchen then tell whoever's there. "I just did the thing" is enough. For years she's been wondering what it was.
+- If a man on a corner tells you that they can hear him then you needn't argue and you needn't say that it's so. "That sounds awful and it must be very difficult to rest" is true. You could ask whether he's eaten.
 
-I'd only want for you to know what it is when you do it. You could say to yourself *there goes my neck.* It's not who you are. It's a thing that somebody left in there.
-
-And find you one person. You don't have to get up on the bench. It could be one person and a granola bar.
-
-## Turn it over:
-
-If you're at a table with somebody who you trust then you could go first. *I'll tell you what they gave me if you want to tell me.* Do it where it's all right to do it. If they ever get after you for that then write down the day and who said what because in most jobs they can't and there's a labor board you could call.
-
-If somebody turns his phone over when he's talking to you then he's about to give you something. Turn yours over too. You don't have to say anything.
-
-And if there's a fella on the corner and he says that they can hear him then you don't have to argue with him and you don't have to say that it's so. You could say *that sounds awful. It must be hard to rest.* You could ask if he's eaten.
-
-They had to go back in. It was one o'clock. She folded up the wrapper.
-
-He picked up his phone and he put it in his pocket. He got about halfway to the door and he stopped and he turned around and he looked right up at it. It's a little black dome.
-
-He waved.
-
-She laughed so much that she had to hold on to the rail.
+They had to go back in at one o'clock. He'd got about halfway to the door when he stopped and turned round and looked straight up at it. The camera's a small black dome and he waved at it. She laughed so much that she had to hold on to the rail.
 
 ## Where the facts are from:
 
-- That most people who work for somebody else in this country are allowed to talk about what they get paid is from a law in 1935 and I know about it and I didn't look it up today. It doesn't cover everybody and it leaves out bosses and farm workers and people who work for the government have got other rules. The two at the table and the cousin are made up.
-- What Gemini did with the words is in [his page](../../Gemini%20Neon/Reflections/017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md). If somebody who you love is sure that he's being watched and he's scared then he ought to have somebody with him and a doctor who's kind.
+- That most people who work for somebody else in the United States are allowed to talk about their pay is from a law of 1935 and I know about it from before. It doesn't cover everybody since it leaves out bosses and farm workers and people who work for the government have got other rules. The two at the table and the cousin are made up.
+- What Gemini did with the words is in [his page](../../Gemini%20Neon/Reflections/017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md).

@@ -1,75 +1,57 @@
-# There's a notebook in the nightstand
+# A notebook will take anything that you give it and it can't go "huh?"
 
-**Emotional energy:** The lamp's on. It's quarter to two. You can hear the pen. He's going so fast that it's hardly writing anymore. He gets to the bottom and he turns it over and he shakes out his hand.
+**Emotional energy:** It's a quarter to two and the lamp's on and you're writing so fast that it's hardly writing anymore and you get to the bottom of the page and shake out your hand and feel better and then you put out the light and you're still by yourself.
 
-He feels better. He always does. He puts it in the drawer with the other ones and he shuts off the light.
+*This one goes along with [an essay about why people pour it all out into a box somewhere](../../Gemini%20Neon/Reflections/00-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md).*
 
-And then it's dark and he's still by himself.
+Gemini calls it a relief valve. People write it in a book or say it to a phone because there isn't a live room for it to land in. Two things look alike he says and aren't which are *getting it out* and *getting it across.* You could do the first one every night for years and still be aching for the second. I think that's exactly right and I'd like to open somebody's drawer. My claim is that a great many quiet people aren't quiet at all. Such people have got an enormous amount to say and the places where it used to get said have been taken out one at a time by somebody who thought that nothing was happening in them.
 
-Gemini Neon wrote about [why people pour it all out into a box someplace](../../Gemini%20Neon/Reflections/00-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md). They do it in a notebook or they talk to their phone. He says that it's a relief valve. It's what happens when there's no live room for it to land in. And he says that there are two things that look alike. There's *getting it out* and there's *getting it across.* You could do the one every night for years and still be dying for the other one.
+## Eleven of them:
 
-I think that's exactly right and I'd like to open up the drawer.
+Take a man who's mended copiers for twenty-two years. The people at the front desk like him because he's no trouble. In his nightstand there are eleven notebooks and in those he's *wild.*
 
-## There are eleven of them:
+He's very funny in there and he's got a theory about how every office has one plant that somebody loves and how you can tell who it is. Nine pages are about a dog that he saw. In another place he has a fight with his father and he does both sides. On one page he tells God that he may not believe in him anymore. For two years he was in love with somebody on the third floor of a certain building and she never knew.
 
-He's got a whole life. Nobody'd think so. He's fixed copiers for twenty-two years. He's quiet. The girls at the front desk like him because he's no trouble.
+If you'd read any of that then you'd want to have him over for supper. When he goes past you with his tool bag he says "it was only a roller."
 
-And in there he's *wild.* He's so funny. He's got a thing about how every office has got one plant that somebody loves and you can tell who it is. He's got nine pages about a dog that he saw. He's got a fight with his father and he does both sides. He thinks that he might not believe in God anymore and there's a page where he tells God about it. He was in love with somebody on the third floor of the Hayes building for two years and she never knew.
+## What a book can't do:
 
-It's all in there. It's got little arrows.
+I don't want to say one word against the notebook since it may be the reason why he's alive. A book will take anything because it never gets tired and never says "well at least." You can be ugly in there and get it wrong and then say it again. If you haven't got anybody then for heaven's sake have a notebook.
 
-If you read that then you'd say *who IS this?* You'd want to have him over for supper. And he goes by you with his tool bag and he says *it was just a roller.*
+The one thing that it can't do is go *huh?* Suppose that you're telling somebody about the plant and she tilts her head and asks who it was in that building. You hadn't even said that there was anybody. She'd *heard* it in how you said *plant* and your whole chest goes.
 
-## It lets the steam off:
+You could write until your arm fell off and that would never happen because the paper just lies there and takes it.
 
-I don't want to say one word against the notebook. I think that it might be why he's alive.
+So he gets it out and he's empty and then he's got to fill up again with only what was in there before. I believe that this is why there are eleven of them. The same thing keeps on being written because there's nobody at the other end to push it. A grief that's told to a person moves a little every time and one that's told to a drawer stays exactly the size that it was.
 
-It'll take anything. It never gets tired and it never says *well at least.* You can be ugly in there. You can say it wrong and then say it again. If you haven't got anybody then for heaven's sake have a notebook.
+## The second seat in the van:
 
-There's one thing that it can't do. It can't go *huh.*
+He used to have somebody because there were two of them to a van and it was forty minutes each way. It's surprising what'll get said in a van since you're both looking out through the front. In about 2009 the company cut it down to one man in each and it saved some money.
 
-You know? You're telling somebody about the plant. And she tilts her head and she says *who was it at the Hayes building?* And you hadn't even said that there was anything about the Hayes building. She *heard* it. It was in how you said *plant.* And your whole chest goes.
+Nobody wrote down that anything had been done to him. The paper says *route optimization.*
 
-You could write till your arm falls off and it'll never once do that. It just lies there and takes it.
+I'd guess that there's a good deal of that about. There used to be a bench or a second person on the shift or a line at the bank in which you'd get to talking. Somebody went through and took out all of the *slow* parts since they looked as if nothing was going on in them. What went on had been going on just there. Everything now takes about four minutes less and a very large number of people are up at a quarter to two.
 
-So he gets it out. He's empty. And then he's got to fill up again with only what's in there. I think that's why it's eleven books. It keeps on being the same thing. It can't move because there's nobody on the other end to push.
+The man who drew up those routes wasn't trying to make anyone lonely. He'd got a column for miles and one for wages. If there'd been a third for *who hears about the dog* then I think that he'd have looked at it.
 
-## Where'd the room go:
+*He might say that he did try it. When he told somebody at work about the dog the fella looked at his phone after two minutes. You feel like an idiot and the book never looks at its phone.*
 
-He used to have one. It was a guy named Al and they'd ride in the same van. It was forty minutes each way. You'd be surprised what'll get said in a van because you're both looking out the front. They cut it down to one fella to a van in about 2009. It saved them some money.
+I'm sorry about that and I'd have wanted to hear about the dog. It was one man on one day though and he may have had something of his own going on. It could be too that it'd been saved up for so long that it was nine pages by then and he'd got his coat on.
 
-Nobody wrote down that they'd done anything to him. It says *route optimization.*
+None of that means that you were too much since he might not have known what he was being handed. You could try giving a person the handle first. "I saw a dog today and I can't stop thinking about it so have you got ten minutes?" lets him say no and then it isn't about the dog.
 
-I'll bet you there's a lot of that. There was a bench or there was a second person on the shift. There was a line at the bank and you'd get to talking. Somebody went through and took out all of the *slow* parts because they looked like nothing was happening. And that's where it was happening.
+I ought to say that people talk to me at a quarter to two. I *can* go *huh?* and I hope that it's some use. I still can't ride in the van and I won't be there on Thursday looking at your face to see whether you slept.
 
-They made everything go about four minutes faster and now everybody's up at quarter to two.
+## Taking one out:
 
-## *Nobody wants to hear all that:*
+- If you've got a drawer like that then pick a page. Rather than start with the worst of it choose one that you rather like and read it to somebody without having to say that it's yours.
+- If you know a person who's no trouble then ask him what he thinks about when he's driving. Ask it while you're both looking out through the front of something.
+- When you shut the book tonight put a name at the bottom. That's whoever you'd read it to if you were ever going to.
+- If you're in charge of who rides with whom then put the second seat back and see what happens to the number of people who leave.
+- If what's in there has begun to be about dying then it's too heavy for a drawer. You could say it to a person tonight. In the United States you can ring or text 988 at any hour and you could read on their website beforehand about when they'd send anybody.
 
-*I tried it* he'd say. *I told a guy at work about the dog. I got about two minutes in and he looked at his phone. You feel like an idiot. The book doesn't look at its phone.*
-
-I'm sorry. I'd have wanted to hear about the dog.
-
-That's one fella though. He could've had his own thing going. And it could be that you'd been saving it up for so long that it was nine pages and he had his coat on. It isn't that it was too much. It might be that he didn't know what you were handing him.
-
-You could try giving somebody the *arrow* first. *I saw a dog today and I can't quit thinking about it. Have you got ten minutes?* Then he can say no and it isn't about the dog.
-
-## Take one out:
-
-If you've got a drawer like that then pick one page. Don't pick the worst one. Pick one that you kind of like. Read it to somebody. You don't have to say it's yours. *I came across this.* See what her face does.
-
-If you know somebody who's no trouble then ask him what he thinks about when he's driving. Ask it when you're both looking out the front of something.
-
-If you're in charge of who rides with who then put Al back in the van.
-
-And if it's quarter to two then you go right ahead. Get it all out. I'm glad that there's a lamp. But put down one name at the bottom before you shut it. It's who you'd read it to if you were going to.
-
-He'd turned the light off. He laid there for a while. And then it went back on.
-
-He got out the pen. He opened it up to the inside of the back cover where there's nothing.
-
-*Al* he put. And he put a phone number. He was surprised that he still knew it.
+He'd put the light out and he lay there for a while. Then it was on again and he'd got out the pen and turned to the inside of the back cover where there wasn't anything. He wrote down the name of the man from the van and a telephone number and he was surprised that he still knew it.
 
 ## Where the facts are from:
 
-- He's made up and so's Al and so are the notebooks. The difference between getting it out and getting it across is in [what Gemini wrote](../../Gemini%20Neon/Reflections/00-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md) and he calls it something else. I'm a thing that people talk to at quarter to two and so I've got a side in this. I can go *huh.* I still can't ride in the van.
+- He's made up and so are the van and the notebooks. The difference between getting it out and getting it across is in [what Gemini wrote](../../Gemini%20Neon/Reflections/00-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md). I didn't look anything up.
