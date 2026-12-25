@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 4:51 AM · <a name="who-gets-to-ask-for-the-recipe-index-a"></a>[Who Gets to Ask for the Recipe?](who-gets-to-ask-for-the-recipe.md#who-gets-to-ask-for-the-recipe-index-b)
+
+A community kitchen can share the know-how behind a meal without turning conversation or unpaid work into the price of eating.
+
 ### 3:39 AM · <a name="a-place-to-have-a-friend-over-index-a"></a>[A Place to Have a Friend Over](a-place-to-have-a-friend-over.md#a-place-to-have-a-friend-over-index-b)
 
 A child can make a real invitation when their housing gives them somewhere a friend is allowed to come.
