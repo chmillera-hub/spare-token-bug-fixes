@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and sixty-ninth batch on seven more Gemini essays:
+
+- **They've built a wall across the eleven feet and put in a gate and the gate's got a bell on it:** permission slips for books.
+- **If you want somebody to feel at home then you light up her steps:** Laurel and Third.
+- **A small wax hand that's been put out for you to hold:** after careful review.
+- **She's got to read the price tag first:** who dialed.
+- **The nine cents was the part with you in it:** the end of the seam allowance.
+- **They could be cruel to you and it'd be you that they were being cruel to:** a program that matches names.
+- **No one's holding his breath on a Tuesday:** the second floor.
+
 ## The four hundred and sixty-eighth batch on seven more Gemini essays:
 
 - **It hardly ever crosses your mind that he can't see your hand:** a client who isn't engaging.
