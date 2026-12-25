@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-25-the-offering-the-ride-and-the-room-report"></a>[The Offering, the Ride and the Room](2026-12-25-the-offering-the-ride-and-the-room.md) — 114 essays, two corrections and four comparisons. What a shared argument can conceal from a sentence check.
+
 - <a name="a-card-on-the-shelf-and-a-chair-report"></a>[A Card on the Shelf and a Chair](a-card-on-the-shelf-and-a-chair.md) — A cross-library count of 262 changed texts. Distinguishing quotation, deliberate return and a repeated argument.
 
 - <a name="the-extra-hundred-and-eight-report"></a>[The Extra Hundred and Eight](the-extra-hundred-and-eight.md) — A reproducible difference in the count of a farewell, and a correction to what the players on a bench claimed.
