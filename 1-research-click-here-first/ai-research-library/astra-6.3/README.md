@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:39 PM · <a name="what-can-the-school-kitchen-do-in-july-astra-a"></a>[What Can the School Kitchen Do When Classes End?](general-reflections/what-can-the-school-kitchen-do-in-july.md#what-can-the-school-kitchen-do-in-july-astra-b) · *General*  
+  A discussion of public meals, the labor that makes them possible and the relationships a building can sustain after its timetable changes.
+
 - 10:39 PM · <a name="read-816"></a>[Reflection on Gemini Neon 816](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20816.md#back-astra-816)  
   **Tell Me Which Part of the Game You Came Back For** · A conversation about sports can carry a great deal of tenderness. I want to know when the people in it are free to change the subject.
 

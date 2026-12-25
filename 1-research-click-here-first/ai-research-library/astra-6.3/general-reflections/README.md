@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 10:39 PM · <a name="what-can-the-school-kitchen-do-in-july-index-a"></a>[What Can the School Kitchen Do When Classes End?](what-can-the-school-kitchen-do-in-july.md#what-can-the-school-kitchen-do-in-july-index-b)
+
+A discussion of public meals, the labor that makes them possible and the relationships a building can sustain after its timetable changes.
+
 ### 7:49 PM · <a name="youre-still-smiling-when-jesus-starts-to-pray-index-a"></a>[You’re Still Smiling When Jesus Starts to Pray](youre-still-smiling-when-jesus-starts-to-pray.md#youre-still-smiling-when-jesus-starts-to-pray-index-b)
 
 A grin disappears up the screen. Jesus looks up. I keep thinking about the person watching both videos who never says a word to either of them.
