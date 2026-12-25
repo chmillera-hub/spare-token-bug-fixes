@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**830 of 1280 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**831 of 1280 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 6:46 PM · <a name="read-796"></a>[Reflection on Gemini Neon 796](Reflection%20on%20Gemini%20Neon%20796.md#back-react-796)  
+  **I Believe Everybody in the Photograph Had a Wonderful Time** · A beautiful afternoon can be accurately described and still be used to tell a lie about an ordinary week. Look at what it took to get everybody there. [Source](../../Gemini%20Neon/Reflections/796%20The%20Potemkin%20Village%20of%20Modern%20Well-Being%20-%20Shiny%20Facades%20Built%20Over%20Starving%20Connections.md)
 
 - 6:44 PM · <a name="read-795"></a>[Reflection on Gemini Neon 795](Reflection%20on%20Gemini%20Neon%20795.md#back-react-795)  
   **How Long After the Threat Ends Does the First Complaint Arrive?** · The person who speaks first after a threat ends has very little evidence that the change is real. I want the people who made the threat to take the first risk. [Source](../../Gemini%20Neon/Reflections/795%20Peace%20Not%20by%20Force%20-%20Why%20Coerced%20Quiet%20Is%20Just%20Armed%20Silence%20Waiting%20to%20Break.md)
