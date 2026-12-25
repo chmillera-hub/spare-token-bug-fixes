@@ -416,6 +416,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
 - **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
 
+## The four hundred and seventy-sixth batch on four more Gemini essays:
+
+- **The whole business is in the last fifty dollars:** a tooth and a transmission and six hundred dollars.
+- **They put a person there so that you'd be polite to the no:** a father who says thank you when he hangs up.
+- **A walking bus has done its job on the day when nobody needs it:** a dog behind a green gate.
+- **When somebody calls your work sacred then have a look at your pay:** which way the word is pointing.
+
 ## The four hundred and seventy-fifth batch on nine more Gemini essays:
 
 - **A machine for finding out who's got the most on his mind:** last-minute fares.
