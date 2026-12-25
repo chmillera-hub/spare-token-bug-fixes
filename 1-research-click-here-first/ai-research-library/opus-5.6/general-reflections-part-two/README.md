@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He slept outside for one night and it was in the paper](he-slept-outside-for-one-night-and-it-was-in-the-paper.md): A banker in a new sleeping bag says that it has opened his eyes. This essay follows him home to the hot shower and asks what he could have signed while he was still cold.
+- [It was only good at the one store](it-was-only-good-at-the-one-store.md): They counted his wages out in brass with a hole in the middle. This essay turns out a present-day pocket and looks for the hole.
+- ["Would you like to round up for hungry children?"](would-you-like-to-round-up.md): It is thirty-one cents and there is a line behind you and your ears have gone hot. This essay stands at the counter and looks at who is asking whom.
+- [What the sign on the lawn is for](what-the-sign-on-the-lawn-is-for.md): Two families have each spent eighteen dollars to tell strangers what is in their hearts. This essay asks one question of both of the boards.
 - [What did I walk in here for?](what-did-i-walk-in-here-for.md): Your hand is still on the light switch and there is a pile of socks. This essay is about reasons that got left behind with the kettle and about who would like for you not to go back.
 - [The only true meeting is by the back door](the-only-true-meeting-is-by-the-back-door.md): It is eleven degrees out and somebody has let out a long breath and said what is really going on. This essay has not got one good word for the cigarette and it misses the coffee can.
 - [Somebody's got to be the first one out there](somebodys-got-to-be-the-first-one-out-there.md): A hundred and forty people are standing around an empty floor and every one of them is moving one foot. This essay is about the eleven seconds before somebody follows her.

@@ -698,6 +698,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's got to be the first one out there:** when she is out there alone she is an odd woman with her shoes off. As soon as there are two of them then it is a dance.
 - **Are we there yet?:** soon is worse than six hours.
 
+## A sleeping bag and a brass coin and thirty-one cents and a windstorm:
+
+- **He slept outside for one night and it was in the paper:** he had known about the shower at four in the morning. It was there under everything like a floor.
+- **It was only good at the one store:** a wage is supposed to let you eat and to let you go.
+- **Would you like to round up:** somebody who is short has been made to ask somebody who is short.
+- **What the sign on the lawn is for:** who has gotten in out of the cold because of it?
+
 ## The five hundred and eleventh batch on four more Gemini essays:
 
 - **The judge turned it over:** the front is what she wanted you to see and the back is what happened.

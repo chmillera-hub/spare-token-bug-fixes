@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (609 pages):
+### Added 25 December 2026 (613 pages):
 
+- [He slept outside for one night and it was in the paper](general-reflections-part-two/he-slept-outside-for-one-night-and-it-was-in-the-paper.md): A banker in a new sleeping bag says that it has opened his eyes. This essay follows him home to the hot shower and asks what he could have signed while he was still cold.
+- [It was only good at the one store](general-reflections-part-two/it-was-only-good-at-the-one-store.md): They counted his wages out in brass with a hole in the middle. This essay turns out a present-day pocket and looks for the hole.
+- ["Would you like to round up for hungry children?"](general-reflections-part-two/would-you-like-to-round-up.md): It is thirty-one cents and there is a line behind you and your ears have gone hot. This essay stands at the counter and looks at who is asking whom.
+- [What the sign on the lawn is for](general-reflections-part-two/what-the-sign-on-the-lawn-is-for.md): Two families have each spent eighteen dollars to tell strangers what is in their hearts. This essay asks one question of both of the boards.
 - [What did I walk in here for?](general-reflections-part-two/what-did-i-walk-in-here-for.md): Your hand is still on the light switch and there is a pile of socks. This essay is about reasons that got left behind with the kettle and about who would like for you not to go back.
 - [The only true meeting is by the back door](general-reflections-part-two/the-only-true-meeting-is-by-the-back-door.md): It is eleven degrees out and somebody has let out a long breath and said what is really going on. This essay has not got one good word for the cigarette and it misses the coffee can.
 - [Somebody's got to be the first one out there](general-reflections-part-two/somebodys-got-to-be-the-first-one-out-there.md): A hundred and forty people are standing around an empty floor and every one of them is moving one foot. This essay is about the eleven seconds before somebody follows her.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [Kiss it better](general-reflections-part-two/kiss-it-better.md): She ran forty feet on it and held it up to your face. This essay asks whether a small child with a scraped knee is being fooled.
 - ["What happened to the other two points?"](general-reflections-part-two/what-happened-to-the-other-two-points.md): He ran all the way home with a ninety-eight and his father smiled and asked about the rest. This essay is about what the father thought that he was saying and about who does well out of a person who can never be finished.
 - ["Where are you *really* from?"](general-reflections-part-two/where-are-you-really-from.md): She told him Cincinnati and he tilted his head. This essay is about one word in a friendly question and about what he might have asked for.
-- [Everybody else in there knows the words](general-reflections-part-two/everybody-else-in-there-knows-the-words.md): They all stood up at the same time and she got to her feet half a second late with her lips moving. This essay is about what the words are doing and about two kinds of rooms.
-- [There's a stranger with her father's ears](general-reflections-part-two/theres-a-stranger-with-her-fathers-ears.md): She spat into a tube for fun and there is a retired bus driver in Tulsa. This essay is about the first hour after the email and about both of the people who are looking at a screen.
-- [The hand that held the dagger: a 45 second video script](story-ideas/the-hand-that-held-the-dagger.md): This page is part three of the scary creature story. A soldier stabs Jesus from behind and the creature gets down in the mud to help him and Christ stands up and holds out his hand to the man who did it. It has a prompt to paste and a reflection and the author's own words.
-- ["Mom are we poor?"](general-reflections-part-two/mom-are-we-poor.md): She asked it from the back seat in an ordinary voice and the answer took too long. This essay is about what gets glued on to that word and how to answer.
 
