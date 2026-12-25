@@ -8,6 +8,7 @@ This folder keeps story ideas by the author of this repository in one place so t
 
 ## Ideas waiting to be written:
 
+- [The one who lifted the cross: the full three-part script](the-one-who-lifted-the-cross-three-part-script.md) has the prompts for all three parts of the scary creature story in one place in the order that they go in.
 - [The hand that held the dagger: a 45 second video script](the-hand-that-held-the-dagger.md) is part three of the scary creature story. A soldier stabs Jesus from behind and the creature gets down in the mud to help him and Christ stands up and holds out his hand to the man who did it. It has a prompt to paste and a reflection and the author's own words.
 - [The fist that couldn't land: a 45 second video script](the-fist-that-couldnt-land.md) is the next part of the scene where the scary creature lifts the cross. Jesus asks the villagers what they came for and the soldiers laugh at him and the creature throws a fist that stops one inch short. It has a prompt to paste and a deep dive on who the wall was for and the author's own words.
 - [Packers and Bears and Christ on Christmas Day: three 45 second video scripts](christmas-game-three-video-scripts.md) has a lineman who knows the month and still isn't all right and two rival fans with an empty seat between them and a stadium where the microphone gets left on.

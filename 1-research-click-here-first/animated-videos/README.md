@@ -57,6 +57,8 @@ Part one looks like 1990s hand-drawn anime and part two looks like a live action
 
 The subtitles are part of both videos.
 
+The prompts for all three parts are on one page at [the full three-part script](../ai-research-library/opus-5.6/story-ideas/the-one-who-lifted-the-cross-three-part-script.md).
+
 The scene is the author's and the script is [Venom lifts the cross](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-script.md). There is also [a shot by shot anime version with a deep dive](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-1990s-anime-version.md). The script for part two is [The fist that couldn't land](../ai-research-library/opus-5.6/story-ideas/the-fist-that-couldnt-land.md) and it has a deep dive on who the invisible wall was for. The script for part three is [The hand that held the dagger](../ai-research-library/opus-5.6/story-ideas/the-hand-that-held-the-dagger.md).
 
 ### The spoken words:

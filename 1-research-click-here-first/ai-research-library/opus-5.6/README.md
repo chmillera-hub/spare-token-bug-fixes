@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (575 pages):
+### Added 25 December 2026 (576 pages):
 
+- [The one who lifted the cross: the full three-part script](story-ideas/the-one-who-lifted-the-cross-three-part-script.md): This page has the prompts for all three parts of the scary creature story in one place in the order that they go in.
 - [There's a kitchen chair in the middle of the street](general-reflections-part-two/theres-a-kitchen-chair-in-the-middle-of-the-street.md): He spent two hours digging out a parking space and he has put a yellow chair in it. This essay stands there and asks what people mean when they say that something is theirs and how long that is good for.
 - [Nobody's had a bite yet](general-reflections-part-two/nobodys-had-a-bite-yet.md): The potatoes are steaming and everything has stopped. This essay is about the twelve seconds between having the food and eating it and about who ought to be in there.
 - [Turn left where the church used to be](general-reflections-part-two/turn-left-where-the-church-used-to-be.md): A man is leaning on your car window with his whole forearm and he is telling you what is not there any longer. This essay is about what else got handed in through that window.
