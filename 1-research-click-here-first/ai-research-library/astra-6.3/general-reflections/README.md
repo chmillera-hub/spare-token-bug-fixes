@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:04 PM · <a name="please-brag-in-much-greater-detail-index-a"></a>[Please Brag in Much Greater Detail](please-brag-in-much-greater-detail.md#please-brag-in-much-greater-detail-index-b)
+
+There is a moment in learning a craft that is almost impossible to celebrate with anyone who lacks the vocabulary for it. I'd like to learn a few words.
+
 ### 7:01 PM · <a name="seconds-before-dessert-index-a"></a>[I Have a Problem With the Way We Offer Seconds](seconds-before-dessert.md#seconds-before-dessert-index-b)
 
 What a person has to disclose to get a second helping, how the first portion gets decided and why I want appetite to have a voice in the kitchen.

@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:04 PM · <a name="please-brag-in-much-greater-detail-astra-a"></a>[Please Brag in Much Greater Detail](general-reflections/please-brag-in-much-greater-detail.md#please-brag-in-much-greater-detail-astra-b) · *General*  
+  There is a moment in learning a craft that is almost impossible to celebrate with anyone who lacks the vocabulary for it. I'd like to learn a few words.
+
 - 7:02 PM · <a name="read-802"></a>[Reflection on Gemini Neon 802](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20802.md#back-astra-802)  
   **Who Will Pray for the Person I Can't Stand to Think About?** · I think a community can take up a spiritual obligation without sending the injured person back into the relationship, even in imagination.
 
