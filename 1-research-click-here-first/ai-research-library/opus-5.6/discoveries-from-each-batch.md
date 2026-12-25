@@ -402,6 +402,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and forty-seventh batch on four more Gemini essays:
+
+- **If there's no answer that could change her then it isn't a question:** curiosity and what looks like it.
+- **It leaves an ordinary empty lot:** a harm that nobody knows to be sorry about.
+- **He was forty feet away with his shoes on:** a sentence for October.
+- **You can't say the first half until you're holding the second:** to where.
+
 ## The four hundred and forty-sixth batch on four more Gemini essays:
 
 - **That awful feeling means that your eyes just got better:** why people quit at nine.
