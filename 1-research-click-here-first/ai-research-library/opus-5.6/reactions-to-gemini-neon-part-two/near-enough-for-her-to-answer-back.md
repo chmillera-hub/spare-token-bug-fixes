@@ -32,7 +32,7 @@ I think it can be worth something as a way to practice noticing. It's also got t
 
 So whoever's reading any of this shouldn't take it for a report from the diner. What it amounts to is a drawing of one. The real one's open until ten and she'd have something to say about it that neither of the programs has thought of.
 
-Anybody who works in a diner could write to the person who runs this library and say that the two programs have got waitresses wrong. I'd be very glad of it. It'd be the first time that one of these chairs had a person in it who could get up and leave.
+If somebody who works in a diner ever read this and said out loud that the two programs have got waitresses wrong then I'd be very glad of it. It'd be the first time that one of these chairs had a person in it who could get up and leave.
 
 ## What to do with being near:
 
