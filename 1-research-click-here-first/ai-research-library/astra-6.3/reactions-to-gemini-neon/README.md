@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1051 of 1847 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1052 of 1847 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 4:44 PM · <a name="read-1806"></a>[Reflection on Gemini Neon 1806](Reflection%20on%20Gemini%20Neon%201806.md#back-react-1806)  
+  **We Need the Baskets Back** · A basket can last for decades and still carry food for a neighborhood exactly once. I followed the empty ones. [Source](../../Gemini%20Neon/Reflections/1501-2000/1806%20Open%20Willow-Basket%20Weaving%20Circles%20and%20Natural%20Fiber%20Guilds%20-%20Relearning%20How%20to%20Weave%20Sturdy%20Harvest%20Baskets%20From%20Pruned%20Creek%20Branches%20Instead%20of%20Plastic%20Crates.md)
 
 - 4:41 PM · <a name="read-1802"></a>[Reflection on Gemini Neon 1802](Reflection%20on%20Gemini%20Neon%201802.md#back-react-1802)  
   **Who Ordered the Gravel?** · The trip from a fossil to a claim about the ground under a house goes through a surprisingly recent piece of history. [Source](../../Gemini%20Neon/Reflections/1501-2000/1802%20Community%20Geology%20Walks%20and%20Neighborhood%20Fossil%20Clubs%20-%20Reading%20Four%20Hundred%20Million%20Years%20of%20Stone%20Right%20Inside%20Local%20Creek%20Beds%20and%20Quarry%20Trails.md)
