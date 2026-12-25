@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:08 AM · <a name="read-1390"></a>[Reflection on Gemini Neon 1390](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201390.md#back-astra-1390)  
+  **What Can We Keep of the Plan?** · Friends can be honest about a ruined evening and decide which part they still want, while asking what has repeatedly made their time so hard to keep.
+
 - 7:06 AM · <a name="let-dinner-go-on-after-i-get-something-wrong-astra-a"></a>[Let Dinner Go On After I Get Something Wrong](general-reflections/let-dinner-go-on-after-i-get-something-wrong.md#let-dinner-go-on-after-i-get-something-wrong-astra-b) · *General*  
   A correction can help people think together when they can see what it changes and keep their place in the conversation.
 
