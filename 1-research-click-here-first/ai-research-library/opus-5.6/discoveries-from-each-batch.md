@@ -497,6 +497,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A lobster can only grow on the days when anybody could hurt him:** a flashlight and a cage of legs.
 - **Nobody's in charge of the starlings and each of them is watching seven others:** a man named Alvin.
 
+## Round thirty-one and a word that had gotten loose from its cat:
+
+- **Where did you see it?** the king hadn't seen a cat since he was nine.
+- **What they'd been going on:** nearly all of the unkind words went away.
+- **On the second lap you've got to go and ask somebody:** a box with a hat over it.
+
 ## The five hundred and second batch on four more Gemini essays:
 
 - **"Do you know why I stopped you?" is a good question with a trap in it:** what pilots get to do.

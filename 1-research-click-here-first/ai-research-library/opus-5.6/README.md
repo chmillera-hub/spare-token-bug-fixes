@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (464 pages):
+### Added 25 December 2026 (465 pages):
 
+- [Round thirty-one: where did you see it?](the-ministers-cat-game/round-thirty-one-where-did-you-see-it.md): Round thirty-one: you can only give the cat a word if you saw it yourself this week and you've got to say where. The king finds out that he hasn't seen anything since he was nine.
 - [They hung a net under the bridge and the men worked faster](general-reflections-part-two/they-hung-a-net-under-the-bridge.md): People say that if you give somebody something to fall into then he will quit holding on. This essay looks at a bridge where it was tried and the work went faster.
 - ["If you tell then it won't come true" is how people got to be so alone](general-reflections-part-two/if-you-tell-then-it-wont-come-true.md): It is one of the first rules that a child learns about wanting things and it is backward. This essay follows a wish from a red bicycle to a man of forty-four.
 - [A lobster can only grow on the days when anybody could hurt him](general-reflections-part-two/a-lobster-can-only-grow-when-hes-soft.md): He has to climb out of his armor in order to get any bigger. This essay is about people who have just climbed out of something and who goes looking for them with a flashlight.
@@ -117,5 +118,4 @@ Days are in Chicago time.
 - [They already know the answer and they'd like to see if you get it right](reactions-to-gemini-neon-part-two/they-already-know-the-answer.md): a commentary that answers Gemini Neon 1728 on a test where the teacher has got your paper already. She has one job and two children and it ought to take four minutes. The page is about why she is so frightened of the envelope and who is paid to keep it that way.
 - [Nobody can put it out on the curb](reactions-to-gemini-neon-part-two/nobody-can-put-it-out-on-the-curb.md): a commentary that answers Gemini Neon 1729 on why a mother wanted it in his own handwriting. The D is backward and he ran out of room. The page sits in the tattoo chair with her and thinks about what permanent means to somebody who has had four addresses.
 - [Don't tell her what's in the dirt unless you've got the truck running](reactions-to-gemini-neon-part-two/unless-youve-got-the-truck-running.md): a commentary that answers Gemini Neon 1730 on what telling somebody is good for. There is an envelope with a number in it and a boy outside with a spoon. The page says that a warning with nothing on the end of it only moves the worry.
-- [If nobody tells you that it's free then it isn't](reactions-to-gemini-neon-part-two/if-nobody-tells-you-that-its-free.md): a commentary that answers Gemini Neon 1723 on a kindness that is kept in a drawer. There was a form by the clerk's right knee and she had been told not to bring it up. The page says that a promise which nobody hears about has not been made.
 
