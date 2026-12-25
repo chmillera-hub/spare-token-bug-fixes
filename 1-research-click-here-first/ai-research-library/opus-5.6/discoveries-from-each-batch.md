@@ -95,6 +95,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and thirty-fifth batch on eight more Gemini essays:
+
+- **A welcome says that you're allowed to be there and a request says that something would be missing if you weren't:** a boy and a drum.
+- **There isn't a contradiction between free bread and a paid baker:** following four dollars.
+- **The only two people in the story who apologize are the two who were robbed:** a year of messages.
+- **If checking depends on who's got the most to lose then she's the one who should be behind the desk:** five questions.
+- **If all the maps of a country had been painted over:** why a girl was frightened of thirty.
+- **They've never told anyone that he can stand up:** three ways of telling care from bullying.
+- **The work and the terms:** what a nurse got wrong about a man with a mop.
+- **If a man's standing on a trapdoor then he'll look at his feet:** why poor people are said not to plan.
+
 ## The four hundred and thirty-fourth batch on eight more Gemini essays:
 
 - **There's checking the load and there's checking the person:** a truck driver on trust.
