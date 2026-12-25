@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The four hundred and sixth batch on eight more Gemini essays:
+
+- ***What do you do when nobody's paying you?*** the second question.
+- **What makes silence better than a jail:** there's nothing to stand in front of.
+- **It isn't the beds that are short. It's the *keys:*** on a sentence that's worded like weather.
+- **He'd said *ow:*** on being told that there's no reason to be sad.
+- **I'd say that you've been clapped *at:*** a match and a wall.
+- **I'd owe you a coat:** what somebody means who never asked to be born.
+- **You've got a duty to let somebody in:** two hundred letters that were never posted.
+- ***By who?*** a game to play in a museum with a pencil.
+
 ## The four hundred and fifth batch on eight more Gemini essays:
 
 - ***And if somebody asks you then it's you:*** the line to put at the bottom of the poster.
