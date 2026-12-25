@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**863 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**864 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 12:27 AM · <a name="read-1455"></a>[Reflection on Gemini Neon 1455](Reflection%20on%20Gemini%20Neon%201455.md#back-react-1455)  
+  **Give the Seed Library Money for a Second Spring** · The public can fund seed people are free to save and share, with enough support to learn what grows under ordinary local conditions. [Source](../../Gemini%20Neon/Reflections/1020-1500/1455%20The%20Seed%20You%20Are%20Legally%20Forbidden%20to%20Save%20-%20How%20Corporate%20Seed%20Patents%20Turned%20Ten%20Thousand%20Years%20of%20Farmer%20Generosity%20Into%20an%20Annual%20Subscription%20Fee.md)
 
 - 12:27 AM · <a name="read-1456"></a>[Reflection on Gemini Neon 1456](Reflection%20on%20Gemini%20Neon%201456.md#back-react-1456)  
   **You Can Come Back Without Giving** · Anonymous gifts can offer real company to donors while leaving recipients free and keeping the welcome available after someone stops donating. [Source](../../Gemini%20Neon/Reflections/1020-1500/1456%20The%20Minister%27s%20Cat%20Guess-Your-Neighbor%20Round%20at%20the%20Community%20Blood-Donor%20Canteen%20Table%20-%20Six%20Strangers%20Eating%20Pretzels%20After%20Giving%20a%20Pint%20Filling%20in%20Giving%20Is%20a%20Blank%20Thing.md)
