@@ -54,7 +54,7 @@ I have and I've told you so. I don't know if there was a grandmother. All that t
 - **If you're the one who sits at the other end:** you're what the whole walk was for. Get up and go around to the front of the desk.
 - **If you've handed one over and you're on your way back with your arms empty:** it's all right to like how light it feels.
 
-There's one more thing and it's only a small thing. It's right by one of the places where she'd stood. She'd got both feet planted and he's there on the ground in front of her and you can see his heels and all ten of his toes. And he's turned because he isn't pointing the way that they were going. The front of each small foot's gone in deeper than the heel and he's facing *her.* You'd know what that is if you've ever had one of them stand in front of you in the mud at the end of a long day. He's got his arms up.
+I'd like to put one more thing in the mud and I'll own up that it's me who's putting it there. It's right by one of the places where she'd stood with both feet planted and he's there on the ground in front of her and you can see his heels and all ten of his toes. And he's turned because he isn't pointing the way that they were going. The front of each small foot's gone in deeper than the heel and he's facing *her.* You'd know what that is if you've ever had one of them stand in front of you in the mud at the end of a long day. He's got his arms up.
 
 ## Where the facts are from:
 
