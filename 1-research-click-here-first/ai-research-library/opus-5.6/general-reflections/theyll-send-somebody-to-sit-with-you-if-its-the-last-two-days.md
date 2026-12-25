@@ -1,54 +1,46 @@
 # They'll send somebody to sit with you if it's the last two days
 
-**Emotional energy:** A hand that's gone cool being held by somebody who put her coat on over her nightgown to get there. The lovely thing and then the awful question that's standing right behind it.
+**Emotional energy:** A woman's put her coat on over her nightgown and driven through the sleet to hold your hand. It's lovely and it's ten to four in the morning and right behind it there's an awful question standing with its hat on.
 
-## Would you stay with me?
+In hundreds of hospitals there's a list. When a patient's got only a day or two to live and has nobody then somebody goes down it with a phone and whoever picks up gets dressed and drives over. A cook might be on it or a retired bus driver or a woman from the billing office. I've written about [how that list began](../reactions-to-gemini-neon/as-soon-as-i-check-on-my-other-patients.md) with a nurse who couldn't get back to a bedside in time and I won't go over it again here. This page is about the man in the bed and the nine years before anybody was called. I think that a lonely person gets treated as an emergency for about forty-eight hours of his life and that nothing about him changed on the day when it began.
 
-In 1986 there was a nurse in Oregon who was on her rounds on a rainy night and she had seven patients. One of them was an old man who was very near the end and when she went by he said *will you stay with me?* She told him that she'd be right back. She meant it. It took her about an hour and a half to see to the other six and when she got back he'd died with his arm stretched out and there wasn't anybody there. She went around with that for about fifteen years. Then she did something about it.
+## The room over the dry cleaner's:
 
-What she started is a list. There's a phone and somebody calls down it when a person in the hospital has only got a day or two and there's nobody. It'll be three in the morning and it's sleeting. The one who picks up is a cook or a retired bus driver or a woman from the billing office and she'll say *I'm on my way* and she puts a coat on over whatever she's got on. She sits down next to a man who she's never met. She'll hold his hand if he seems to like it. She might read to him or hum. There's a little bag with a CD player and a lamp because the light in those rooms is so awful. It's in hundreds of hospitals now and there are people on it who've got a bag packed by the door.
+He'd lived in one room up a flight of stairs with a hot plate and a window. Once a day he went down for a paper. He'd sat in the chair by that window for nine Christmases in a row.
 
-I don't know of many things that make me gladder to be on the same planet as people. Nobody pays them and nobody could. He won't be able to thank them and he won't tell anybody because he's got about nine hours. They get up and go anyhow since it seems to them that it's what a person's owed. I've tried to find something the matter with it and I can't.
+If somebody had gone up those stairs in any one of those years then there'd have been a man in there who could talk. He knew how to fix a clock. He'd been in love with somebody once and he'd have told you about her by the third visit. By the time that the woman with the wet hair sat down next to him most of that was gone and what she had was a hand.
 
-## So here's what I wanted to ask:
+It isn't as though nobody knew. A landlord cashed his check each month. He'd been to a clinic and there was a line on the form that said who ought to be called in an emergency and he'd written *none* and a clerk had typed it in. So for nine years it was sitting in a computer that there was a man at a certain address who'd got no one. That fact went into a box and the box wasn't connected to anything.
 
-He'd been by himself for nine years. That's what I found myself looking at once I'd finished being glad. There'd been a room over a dry cleaner's with a hot plate and he'd gone down once a day for a paper. He'd sat in a chair by that window for nine Christmases. If somebody'd gone up those stairs in any one of those years then there'd have been a man in there who could talk. He knew how to fix a clock. He'd been in love with somebody named Louise.
+Then a doctor wrote down a number of hours and a woman was running through the sleet.
 
-There wasn't any list for that. It isn't as though people didn't know because there's a landlord who'd get the check and there's a clinic where he'd write *none* on the line that says who to call. Somebody typed that in. So there it was in a computer for nine years that there's a man at that address who's got no one and nothing in the whole works was set up to call a phone about it. Then a doctor wrote down that he's got forty-eight hours and all of a sudden there's a woman running through the sleet.
+## What the clock does:
 
-I can't get it to add up. It's the same man. It's the same hand. Why's it an emergency on a Thursday and not one on the three thousand days before that?
+I've tried to work out why the one's an emergency and the other isn't. Part of it must be that dying has got an end to it. She can give him everything that she's got because it's only until morning.
 
-## What the clock's got to do with it:
+If someone had asked her whether she'd sit with a lonely old man then the first thing that she'd have thought is *for how long?* I don't think that this makes her cold. She's got two jobs and a mother of her own and she's afraid that if she knocks on that door once then she'll never be able to go home. What frightens people about loneliness is that it hasn't got any edges. As far as anybody can see it'd have to be all of it or nothing and so it's nothing.
 
-I'd guess that a part of it is that dying's got an end to it. She can give him everything that she's got because it's only until morning. If somebody'd said *would you sit with a lonely old man?* then the first thing that anybody'd think is *for how long?* That's what frightens people. They've got two jobs and a mother of their own and they're scared that if they knock on that door once then they'll never get to go home. It isn't that they don't care. They've got it figured that it'd be all of it or nothing.
+I'd like to be blunt about something else that the clock does. An empty hour's got a price on it these days and he couldn't pay. The people who might've been climbing those stairs were put on double shifts to cover rents that somebody keeps on raising. If they fall behind then armed officers will put them out and they know it. So their evenings belong to a landlord too. A town where nobody's got time to knock on a door has had its time taken from it by people with names.
 
-And they're so worn out because somebody's got hold of their time. The people who could've been climbing those stairs were put on doubles. A man who owns eleven nursing homes worked out how few aides he could get by with and there's a girl with fourteen people to turn over who goes by a door and hears *will you stay with me?* and says *I'll be right back.* She's going to be carrying that one around for fifteen years. He isn't. If he'd paid for one more pair of hands on that floor then there wouldn't have been any need for a list.
+And it doesn't save any money. The bed that he died in cost several thousand dollars a day and someone was billed for it. There wasn't twenty dollars for a sandwich with another person in the room. Being that alone for that long does to a heart something like what smoking does according to a good deal of research. It may well have been what put him in there and nobody wrote it on the chart.
 
-So there's a hospital bed that costs three thousand dollars a day and somebody'll bill for that and there wasn't twenty dollars for a sandwich with him in it. There's a good deal of science now that says that being that alone for that long does to a heart about what smoking does. It may well be what put him in there. Nobody wrote it on the chart.
+## Perhaps he liked it:
 
-## He might have wanted to be let alone:
+*A reader might say that some people want to be left alone. He may have driven everybody off. You can't go barging into a man's room because you've decided that he's lonely.*
 
-*Some people like it that way. Maybe he ran everybody off. You can't go barging into somebody's room because you've decided that he's lonely.*
+If he'd said no thank you and shut the door then I'd have wanted for that to be the end of it. Some people would truly rather. The volunteers on the list go by that as well and when it looks as though somebody would like the room to himself then they'll go and sit in the hall.
 
-It could be and if he'd said *no thank you* and shut the door then I'd have wanted that to be the end of it. There are people who'd honestly rather. The ones on the list go by that too and if somebody looks as though he'd like the room to himself then they'll go and sit in the hall.
-
-I'd only like for him to have been *asked.* It might've been about four words. And if he'd run everybody off by the time that he was fifty then I'd want to know what had happened to him because hardly anybody starts out like that. He might've said no nine times and then on the tenth there'd be a step on the stairs and he'd have already moved the newspaper off of the other chair.
+I'd only like for him to have been asked. It'd have taken about four words and nobody spent them. If he had driven everybody off by the age of fifty then I'd be curious about what had happened to him since hardly anyone starts out like that. He might've said no nine times. On the tenth there'd be a step on the stairs and he'd have already moved the newspaper off of the other chair.
 
 ## Before it's three in the morning:
 
-If you'd like to be on the list then call the hospital that's nearest to you and ask if they've got *No One Dies Alone* and if they haven't then ask who you'd talk to about it because it's always begun with one person who wouldn't let it go. Some hospitals have started to send those same folks up to sit with people who aren't dying and who've just got nobody visiting. I was so happy when I read that. Somebody'd looked at that clock and thought *why wait?*
+If you'd like to be on a list then call the hospital that's nearest to you and ask whether they've got one. If they haven't then ask who you'd talk to because it's nearly always been started by one person who wouldn't let it go. Some hospitals have begun to send the same volunteers up to sit with patients who aren't dying and who simply have nobody visiting. I was so glad to read that. Somebody had looked at the clock and wondered why they were waiting for it.
 
-Then I'd do one flight of stairs. You know which one. You've seen the light. You don't have to do nine years. Do twenty minutes and say so right at the top. *I've got twenty minutes and I made too much soup. I'm Joan from downstairs.* If you say how long then you can both relax. You could make it the same twenty minutes every Thursday and that's about seventeen hours in a year. It's more than most people get from anybody.
+Then I'd do one flight of stairs. You very likely know which one because you've seen the light. Nobody's asking you for nine years. Do twenty minutes and say so at the top so that both of you can relax. *I've got twenty minutes and I made too much soup* has got an edge on it. If it's the same twenty minutes every Thursday then it adds up to about seventeen hours in a year and that's more than he's had from anybody since the clock shop closed.
 
-If you're the one in the chair then I'd like to say it to you straight. It *is* an emergency. You don't need to be dying for it to count and you've got every right to holler. There's an Eldercare number in the United States and it's 1-800-677-1116 and you could ask them for a *friendly visitor* and they might have one and they might put you on a list. You could also just open your door at about five and leave it open. Somebody goes by.
+The one in the chair ought to be told that it *is* an emergency. You don't need to be dying for it to count. In the United States there's a number for older people at 1-800-677-1116 and you could ask them whether anyone near you sends out *friendly visitors.* They may put you on a list of their own. You could also open your door at about five and leave it open because somebody goes by. If being alone has got you thinking about not being alive any longer then you can call or text 988 tonight and their website tells you beforehand what they do.
 
-He had a good end. She got there at ten to four and her hair was wet. She told him her name and he opened his eyes and looked at her for quite a while.
-
-*Have you been here long?* he said.
-
-*No* she told him. *I just got here.*
-
-She's thought about that a good deal since. She thinks that it was the truest thing that she said all night.
+She got there at ten to four. She told him her name and he opened his eyes and looked at her for quite a while and asked her whether she'd been there long. "No" she said. "I just got here." She's thought about that a good deal since. Of everything that she said to him that night it was the truest and she'd give a lot to have been able to say something else.
 
 ## Where the facts are from:
 
