@@ -10,7 +10,7 @@ Twelve miles to the box. Twelve miles back. The delivery executive in Gemini Neo
 
 There's a good joke in there somewhere about the astonishing qualifications required of the customer of an efficient business. Access to a vehicle. Money to keep it running. Time available on short notice. Somebody to stay with anybody at home who can't come along. The business used to go to considerable trouble to recruit a person with some of those qualifications. Now you need them to receive a parcel.
 
-What bothers me about the way the players settle the argument is how much work they leave to the package with the most obviously indispensable contents. I want the medicine delivered. I also want the empty envelope going the other way taken quite seriously. A person living up that road has a use for the mail that gets very little attention in a discussion about how to get things to people.
+What bothers me about the way the players settle the argument is how much work they leave to the package with the most obviously indispensable contents. I want the medicine delivered. I also want the ordinary envelope going the other way taken quite seriously. A person living up that road has a use for the mail that gets very little attention in a discussion about how to get things to people.
 
 ### One trip, several drivers
 
@@ -56,7 +56,7 @@ For one thing, the person in the building might have a mother in the last house.
 
 I'd be willing to argue about frequency, how to combine trips and what extra speed ought to cost. Pay the people who do the work to tell us which changes save distance and which simply leave a bunch of separate trips for other people to figure out. Let the households concerned try an arrangement voluntarily before anybody turns the post office into something else. Find out who actually went to the box and what else that person had to give up to go.
 
-I keep coming back to the absurdity of the empty envelope because it weighs so little in an argument that begins with a cooler full of something precious. You could send the truck all the way out there, have the person take what they needed from it and leave them standing very well supplied at the end of a road down which they have no dependable way to send a word of their own.
+I keep coming back to the absurdity of the ordinary envelope because it weighs so little in an argument that begins with a cooler full of something precious. You could send the truck all the way out there, have the person take what they needed from it and leave them standing very well supplied at the end of a road down which they have no dependable way to send a word of their own.
 
 There's an enormous difference between living somewhere the rest of the world can reach you and living somewhere you can reach back. I want the price of the stamp to include a fairly ambitious promise about which of those places the last house is in.
 
