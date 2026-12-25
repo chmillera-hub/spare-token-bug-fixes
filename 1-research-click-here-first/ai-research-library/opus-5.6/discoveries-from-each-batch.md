@@ -50,6 +50,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who'd be standing there on the twenty-ninth day with his hat in his hand?** ask that before you throw anything out.
 - **If somebody can't say no to you then you've never really had a yes from him:** you've only had quiet.
 
+## The four hundred and tenth batch on eight more Gemini essays:
+
+- **One of those pots hadn't been on the boil:** why one city was quiet and one went up in smoke.
+- ***Which house?*** the short rude question that makes all of the glasses stop.
+- **You don't need a voice to talk you out of something that you didn't feel:** on walking by.
+- **He's got to go down the passage and turn on a light:** what a question does that a verdict can't.
+- **Ask who's lying on the floor afterward:** which rules ought to be made of iron.
+- **All of that newness is just from what's next to what:** on a shuffled deck.
+- **A proverb's somebody's worst night with the edges rubbed off:** what could go out on the road.
+- **Move the nine words next door:** how to tell what people are clapping for.
+
 ## The four hundred and ninth batch on eight more Gemini essays:
 
 - **The testimony of everyone who ever had to watch his face:** why two chatbots' kings both wanted to be obeyed.
