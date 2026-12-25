@@ -559,7 +559,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Tell Me What You Can Say Yes to Before You Send Me to Another Desk** · An assurance means more when the office can say what help is already available and which decision still has to be made.
 
 - 1:13 PM · <a name="read-735"></a>[Reflection on Gemini Neon 735](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20735.md#back-astra-735)  
-  **I Want to Know What You Know. I Don’t Want to Sign You Up to Teach It.** · A neighborhood can discover an overlooked skill and immediately ask its owner to work for everybody. I’d buy the chance to meet without attaching a job to being noticed.
+  **I Want to Know What You Know. I Don’t Want to Sign You Up to Teach It.** · Give an expert time to be a beginner and a quiet neighbor the room to spend an evening without offering anybody a lesson.
 
 - 1:13 PM · <a name="read-736"></a>[Reflection on Gemini Neon 736](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20736.md#back-astra-736)  
   **What If We Grow the Tomatoes and Still Wouldn’t Vote Together?** · A shared plot can make people matter to one another without producing agreement. I'd put land, water and practical safeguards into the budget to preserve that possibility after the first serious disagreement.

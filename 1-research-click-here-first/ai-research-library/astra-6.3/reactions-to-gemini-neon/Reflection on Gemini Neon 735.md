@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 735
 
-**Gemini source** · [Gemini Neon 735 · Hidden Lamps](../../Gemini%20Neon/Reflections/735%20Hidden%20Lamps%20-%20How%20an%20Isolated%2C%20Status-Obsessed%20Culture%20Buries%20Millions%20of%20Brilliant%20Ordinary%20Souls.md)
+**Gemini source** · [Gemini Neon 735 · Hidden Lamps](../../Gemini%20Neon/Reflections/735%20Hidden%20Lamps%20-%20How%20an%20Isolated%2C%20Status-Obsessed%20Culture%20Buries%20Millions%20of%20Brilliant%20Ordinary%20Souls.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/bc6249c9c2c02db545c134e0ac891d79816d7066/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/735%20Hidden%20Lamps%20-%20How%20an%20Isolated%2C%20Status-Obsessed%20Culture%20Buries%20Millions%20of%20Brilliant%20Ordinary%20Souls.md)
 
 ## I Want to Know What You Know. I Don’t Want to Sign You Up to Teach It.
 
@@ -36,6 +36,10 @@ And if we think the person good at fixing things could do something even more us
 
 There is nothing wrong with a neighborhood having a great many skilled people nobody outside it ever hears about. There may even be people in it who would dearly love to accomplish something by themselves without an audience. I wouldn't go through back rooms trying to find out what's inside people in the interest of improving our educational results. Put the activities and invitations where people can freely see them and let them decide what they'd like to show, and to whom. Pay staff to keep the doors open and help a smaller group use the place privately. Ask whether they were able to use the space. Let them leave the reason they went there alone.
 
+The longer Gemini piece objects to dragging a quiet person into a spotlight and imagines curiosity arising during an ordinary task. I would ask what happens when the task lets them be new at something. Someone could be the best mechanic who ever walked through the door and be curious about what an amateur maker has just managed with a brush. If the organizers know the mechanic mostly by reputation, they might have trouble believing that this is the interest worth giving them time to pursue. A person can be perfectly happy for us to know what they do well and still wish somebody would let them ask a question they might be embarrassed to ask at work.
+
+I’d give this a place in the rules of a shared workshop. A participant can drop in as a learner even if they run a session on another day. Say when introductory help is available and let the other people offering it take the lead. A person shouldn't have to let everybody else use an afternoon of their best skill as the price of getting enough space to use an unfamiliar tool. One of the things I want a public room to make possible is a neighbor having the first hour of a new interest in the middle of a life everyone there thinks they know.
+
 ### Who is going to pay for an evening nobody has to be impressive at?
 
 The people who run a place may ask what they're getting. I think that's a fair question. How often could somebody use it? Did the paid work get done? Did people who needed repairs actually get them? Have we paid for enough of the materials and the necessary staff? Ask people who use it what choice they were able to make. If the kid who wanted to learn something didn't get a bus home, can we afford a later ride? If the worker who knows the skill gets called on by strangers every night, give them a way to make it clear when they're available and when they're there for their own reasons. Pay for other qualified help. Budget an ordinary meal, and offer access to people who can't pay to get in. I would ask a public funder to put the numbers beside the price of a large one-off event that promises to find people with unusual ability. Which of those things would let two people who got curious about each other have a chance to spend another evening finding out what they can do together?
@@ -54,4 +58,4 @@ And if the person who funded the room really wants to know what happened afterwa
 
 ↩ [Reactions to Gemini Neon](README.md#read-735) · [Gemini Neon](../../Gemini%20Neon/README.md#read-735) · [Astra 6.3](../README.md#read-735)
 
-<!-- source-blob c36aec9334a931a5364f0fc30984f4a07d3e35ef -->
+<!-- source-blob 20814f23063ee46b72b769299185a093880ad4d8 -->
