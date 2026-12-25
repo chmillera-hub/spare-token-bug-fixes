@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [You could tell who was home by the line](you-could-tell-who-was-home-by-the-line.md): A clothesline used to tell a whole street who had a baby and who was sick and who'd left. This essay's about what went when the washing went indoors and about the places that won't let anybody hang it out.
+- [There's a bar across your lap](theres-a-bar-across-your-lap.md): People will stand in line for an hour to be terrified for ninety seconds. This essay asks what's on a roller coaster that isn't on the kind of fear that nobody paid for.
+- [You've got to run with your hand behind you](youve-got-to-run-with-your-hand-behind-you.md): In a relay the one who's leaving starts to run before he's got the stick and he can't look. This essay's about what it takes to hand something on and about why it nearly always gets dropped in the same place.
+- [Somebody under the stage has got your line](somebody-under-the-stage-has-got-your-line.md): Old theaters had a person in a little box under the stage who whispered when an actor went blank. This essay's about what to do when somebody you love can't find the next word.
 - [It's always snowing in there and nobody has to shovel](its-always-snowing-in-there-and-nobody-has-to-shovel.md): There's a tiny town in a glass ball and if you shake it then it snows. This essay looks at why people love a place that they can hold in one hand and about the one who can see out.
 - [Watch the other one's mouth](watch-the-other-ones-mouth.md): A ventriloquist sits there with his lips shut and everybody looks at the doll. This essay's about who's talking when a company regrets something and how to keep your eyes on the one in the chair.
 - [They tied their hands so that they'd learn to talk](they-tied-their-hands-so-that-theyd-learn-to-talk.md): For about a hundred years a lot of schools for deaf children wouldn't let them sign. This essay looks at what it is to be told that the way you've got of reaching somebody doesn't count as talking.

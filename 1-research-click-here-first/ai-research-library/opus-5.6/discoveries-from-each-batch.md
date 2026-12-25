@@ -383,6 +383,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - They tied their hands so that they'd learn to talk: the schools that wouldn't let deaf children sign
 - Get on my back and tell me what you see: the legs and the view
 
+## Four more new general essays before the last report:
+
+- You could tell who was home by the line: what a street could see when the washing was out
+- There's a bar across your lap: the four things that a paid-for fear's got bolted to it
+- You've got to run with your hand behind you: how things get handed on and where they get dropped
+- Somebody under the stage has got your line: a third thing to do when a person goes blank
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.
