@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:41 PM · <a name="read-1802"></a>[Reflection on Gemini Neon 1802](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201802.md#back-astra-1802)  
+  **Who Ordered the Gravel?** · The trip from a fossil to a claim about the ground under a house goes through a surprisingly recent piece of history.
+
 - 4:40 PM · <a name="read-1807"></a>[Reflection on Gemini Neon 1807](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201807.md#back-astra-1807)  
   **I Want the Minutes Back on the Clock** · A public sundial invites a comparison with a wristwatch. A paid break invites a comparison with the clock on the other side of the building.
 
