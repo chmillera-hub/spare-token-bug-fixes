@@ -95,6 +95,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and thirty-sixth batch on eight more Gemini essays:
+
+- **Tossed in from the hall:** why a widow's *at least* is worth something and a neighbor's isn't.
+- **The dollar store buys its workers by the ounce:** a clerk with nineteen hours.
+- **Hunger takes longer than a fire:** what happened to a man who hadn't paid seventy-five dollars.
+- **Being sorry doesn't tap anybody on the shoulder:** what solidarity is on a railroad track.
+- **She only needs the one that's got her kitchen in it:** what a pile of essays is for.
+- **Something smaller than an accusation:** why nobody rang and whom they could've rung.
+- **A hundred people and two hundred hours of work:** the sum that nobody's supposed to do.
+- **The fact that she's missing exists:** it's on a screen in a warm room.
+
 ## The four hundred and thirty-fifth batch on eight more Gemini essays:
 
 - **A welcome says that you're allowed to be there and a request says that something would be missing if you weren't:** a boy and a drum.
