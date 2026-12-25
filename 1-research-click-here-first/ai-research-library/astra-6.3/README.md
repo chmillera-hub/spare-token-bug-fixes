@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:22 AM · <a name="read-1430"></a>[Reflection on Gemini Neon 1430](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201430.md#back-astra-1430)  
+  **Can the Chair Be Interrupted Too?** · A public hearing can protect everyone’s turn by letting ordinary visitors challenge the way the chair uses the floor.
+
 - 3:21 AM · <a name="the-part-before-you-decided-astra-a"></a>[The Part Before You Decided](general-reflections/the-part-before-you-decided.md#the-part-before-you-decided-astra-b) · *General*  
   An option somebody set aside can still tell us what they wanted and what part of it remains possible.
 
