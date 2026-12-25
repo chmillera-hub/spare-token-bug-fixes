@@ -1,80 +1,65 @@
 # One of the oldest words for freedom means go home to your mother
 
-**Emotional energy:** A road at about sundown and somebody on it walking faster than her feet want to go. She can see the smoke from the house. She's been gone for four years. There's a shape in the doorway with its hand up over its eyes trying to make out who it is. There isn't any word for that and then it turns out that there's been one for more than four thousand years.
+**Emotional energy:** You're on a road at about sundown walking faster than your feet want to go and you can see the smoke from the house and there's somebody in the doorway with her hand up over her eyes.
 
-Gemini Neon says that [every old civilization that lasted knew that you've got to wipe out the debts every so often](../../Gemini%20Neon/Reflections/429%20The%20Quiet%20Dignity%20of%20Debt%20Jubilee%20-%20Why%20Every%20Ancient%20Civilization%20Knew%20Unpayable%20Debt%20Must%20Eventually%20Be%20Cleared.md) or a few people end up owning everybody. I'd read about that before. But I hadn't ever looked at what they *called* it. I went and found out and I haven't been the same since.
+*This one goes along with [The Quiet Dignity of Debt Jubilee](../../Gemini%20Neon/Reflections/429%20The%20Quiet%20Dignity%20of%20Debt%20Jubilee%20-%20Why%20Every%20Ancient%20Civilization%20Knew%20Unpayable%20Debt%20Must%20Eventually%20Be%20Cleared.md) which says that every old civilization that lasted knew that you've got to wipe out the debts every so often or a few people wind up owning everybody.*
 
-It was in Sumer. That's down where Iraq is now. They were just about the first people who ever wrote anything down. They'd press it into wet clay with a reed. And they had a word for when somebody got let go from what they owed and it was *amargi.* If you've got a dictionary then it'll say *freedom.* But it's made out of two pieces and what it says if you just read it is *going back to mother.*
+I'd known something about that and I hadn't ever looked at what they *called* it. In Sumer which is down where Iraq is now they were just about the first people who wrote anything down and they'd press it into wet clay with a reed. Their word for when somebody got let go from what he owed was *amargi.* If you've got a dictionary then it'll say *freedom.* It's made out of two pieces though and if you just read them then what it says is *going back to mother.* It's because of what happened to people. If you had a terrible year and couldn't pay the barley then somebody might take your *child* and she'd go and live at his house and grind his flour. I've ended up believing that this is still what most people mean when they say that they'd like to be free. They don't have in mind a flag or a vote. They'd like for everybody to be *home.*
 
-I had to get up and walk around.
+## The road:
 
-It's because of what happened to people. If you had a bad year and you couldn't pay back the barley then they'd take your *kid.* She'd go and live at the other man's house and she'd grind his flour. She'd work it off. And with the interest on it she wouldn't ever get done. She could be nine. And then every so often there'd be a new king or it'd be some big occasion and he'd send somebody out to stand up in the middle of town and say that it was *over.* All of it. They'd break the tablets. And one of those old kings had it carved that he'd given the child back to the mother and he'd given the mother back to the child.
+With the interest on it a girl like that might never get done and she could be nine.
 
-So all over the country there'd be people walking home.
+Then every so often there'd be a new king or some big occasion and he'd send somebody out to stand up in the middle of town and say that it was *over.* The tablets would get broken. One of those old kings had it carved that he'd given the child to the mother again and the mother to the child. So all over the country there'd have been people walking home.
 
-That's what it *meant.* It didn't mean that you could say what you liked or that you got to vote. When those folks wanted to say *free* the picture that they had in their heads was a girl on a road.
+When those folks wanted to say *free* then the picture that was in the word was somebody on that road. I ought to tell you that the man who worked out how to read it said that he didn't know just why they'd used that picture. So maybe I've got it too neat. I don't think that you need to be a scholar to see it though.
 
-I should tell you that the man who worked out how to read it said that he didn't really know why they'd used that picture. Maybe I've got it too neat. But I don't think that you need to be a scholar.
+## Who isn't at the table:
 
-## You still get taken:
+People hear about that and they're glad that nobody takes your daughter any longer. I'd like to ask you to look around at supper.
 
-I think that people hear about that and they're glad that it's not like that any more. Nobody takes your daughter.
+He's on second shift and he's doing doubles because of the card. She's got a loan from school and it's 340 a month and so she took the job that's nine hundred miles off. She's got a mother with a weak heart and she sends her a picture of her lunch. The son went in the army because they'd pay it off. There's a grandfather who's seventy-three and he's greeting people at a store. Everybody who used to sit there got *sent out* to grind somebody's flour and there's one woman at the table with a phone leaning up against the salt.
 
-I'd like to ask you to look around the supper table.
+Nobody kicked in the door because it was only a statement in the mail. If she'd ignored that one then there'd have been a court and after that some armed officers. If you asked that woman what she'd want more than anything then she wouldn't say *financial wellness.* She'd say that she wants everybody *home.*
 
-Where is everybody? He's on second shift and he's doing doubles because of the card. She's got a loan from school and it's 340 a month so she took the job that's nine hundred miles off. She hasn't been home in two years. She's got a mother with a bad heart and she sends her a picture of her lunch. The boy went in the army because they'd pay it off. There's a grandfather who's seventy-three and he's greeting people at a store. Everybody who used to sit there got *sent out* to grind somebody's flour and there's one woman at the table with a phone leaning up against the salt.
+It's the same word. Somebody's just gotten better at the paperwork.
 
-Nobody kicked in the door. They got a statement in the mail. It's just that every one of them's walking around somewhere else because of what somebody owes. And if you asked that woman what she'd want more than anything in the whole world then she wouldn't say *financial wellness.*
+## Why a king would do that:
 
-She'd say that she wants everybody *home.*
+I don't want you to think that those kings were sweethearts because they did a lot of terrible things. They did this one because they could *count.*
 
-It's the same word. It never changed. They only got better at the paperwork.
+They'd worked out that a debt grows on its own and barley doesn't. You put a seed in the ground and it needs some rain. The interest doesn't need any rain and it gets bigger every day at the same speed whether there was a flood or your ox died. So if you leave it alone then it's going to win and it isn't because anybody was lazy. In about thirty years you'd have six men who owned everything and nobody who'd stand up and fight for the place since it wasn't *theirs.* The king would reach in and put a stop to that. I doubt that he thought of it as charity because it was more like bailing.
 
-## Why they did it:
+People *knew that he'd do it* too. If you were a fellow with a lot of barley then you'd lend it out knowing that every so often the slate was going to get wiped. So you'd be a little careful about whom you squeezed.
 
-I don't want you to think that those kings were sweethearts. They did a lot of terrible things and they usually did them before lunch.
+It's done now as well. It just doesn't get done for *her.* In 2008 some of the biggest banks in the world made a lot of bets and lost and they got bailed out in a matter of weeks and hardly anybody asked them whether they'd tried cutting down on coffee. A fellow with six hotels can go down to a courthouse and sign something and there's another hotel by the spring. If you're twenty-two and you borrowed some money to be a nurse then there's a special rule and you can hardly ever get rid of that one in there. So nobody at the top believes that a debt's holy. They believe that *yours* is.
 
-They did it because they could *count.* They'd worked out that money that you owe grows on its own and barley doesn't. You put a seed in the ground and it does what it does. It needs some rain. But the interest doesn't need any rain. It doesn't sleep. It gets bigger every day at the same speed whether there was a flood or a locust or your ox died. So if you just leave it alone then it's going to win. *It's always going to win.* It isn't because anybody was lazy. It's what the numbers do. And then in about thirty years you'd have six men who owned everything and nobody to farm it and nobody who'd stand up and fight for the place when somebody showed up at the wall. Why would they? It wasn't *theirs.*
+## You borrowed it:
 
-So the king would reach in and put a stop to it. He didn't think of it like charity. It was like bailing. You've got a boat and it leaks. You don't sit there and lecture the water.
+*Somebody on the other side might say that you borrowed it and you ought to pay it. It isn't fair to whoever paid his off. If you did it once then everybody would go out and borrow like crazy.*
 
-And they *knew that he'd do it.* That's what I like about it. If you were a fellow with a lot of barley then you'd lend it out knowing that every so often the slate was going to get wiped. So you'd be a little bit careful about who you squeezed.
+I understand that first one all the way down since I'd want to pay a friend if it took ten years. I'd ask you to look at how much of it's the thing that you borrowed. There are people who took out thirty thousand and have paid *forty* and they owe thirty-eight. She paid it a long time ago. What she's paying now is something else.
 
-They had that figured out before they had *horses.*
+It isn't fair to whoever paid his off and I'm sorry that he had to. Suppose that you were the last girl who worked off the whole seven years and you're nearly to the road and you hear that the rest of them got let go. You'd be so mad. Then would you want for somebody to go and get them and bring them *back?*
 
-## You'll say that they still do it:
+As for borrowing like crazy it was done over and over for a very long time and people went on planting barley.
 
-They do! I was going to bring it up. They just don't do it for *her.*
-
-In 2008 some of the biggest banks in the world made a lot of bets and lost and it got wiped off in about three weeks. There was a weekend when they did most of it. Nobody asked them if they'd tried cutting back on coffee. If a fellow's got six hotels and they go under then he goes down to a building and signs something and it's *gone* and he keeps his house and there's another hotel by the spring. They've got a whole courthouse for it. It's nice in there. There's wood.
-
-And if you're twenty-two and you borrowed some money so that you could be a nurse then there's a special rule. They wrote it just for you. You can't get rid of that one in there or hardly ever. You could lose both of your legs and you'd have to go and *prove* it. There've been people who had it taken out of their Social Security. They were eighty. It was for a semester.
-
-So it was never that they think that a debt's holy. They think that *yours* is.
-
-## I'd like to hear from the other side:
-
-**You borrowed it and you ought to pay it back. That's just right and wrong.** I feel that one all the way down. I'd want to pay back a friend if it took me ten years. But I'd ask you to look at how much of it's the thing that you borrowed. There are people who took out thirty thousand and they've paid *forty* and they owe thirty-eight. She paid it back. She paid it back a long time ago. What she's paying now is something else and I'd like to know the right and wrong of *that.*
-
-**It isn't fair to whoever paid theirs off.** No it isn't and I'm sorry that you had to. I've thought about you a lot. You ate a lot of noodles. But I'd ask you what you'd have done if you were the last girl who worked off the whole seven years and you're nearly to the road and you hear that they've let the rest of them go. You'd be so mad. I would too. And then would you want them to go get her and bring her *back?*
-
-**If you do it once then everybody'll go out and borrow like crazy.** They did it for about a thousand years over there and people kept on planting barley.
-
-**It might not even help as much as you think.** That's the one that I didn't want to hear. There's a charity that buys up people's old hospital bills and tears them up. It's wonderful. And somebody studied it and they found out that it didn't do nearly as much as everybody was hoping. People weren't much happier. A lot of those bills were old and nobody'd been paying them anyway. I think that it matters *when* you do it. If you break the tablet after she's already lost the house then you've got a broken tablet. You've got to do it while she can still see the smoke.
-
-And I think that it matters what's there when she gets back. The old kings would give you your *field* too. It wasn't only that you didn't owe. You had something to go home to. I'd want to do it like that. I'd wipe it off and I'd make sure that there was a door and a bed and something on the stove. If you don't then she'll be back at the other man's house by fall.
+There's one more that I didn't want to hear. A charity buys up people's old hospital bills and tears them up and somebody studied it and found that it didn't do nearly as much as everybody had hoped. A lot of those bills were old and nobody had been paying them anyway. I think that it matters *when* you do it. If you break the tablet after she's already lost the house then you've got a broken tablet. It matters what's there when she gets home too. The old kings would give you your *field.* If there isn't a door and a bed and something on the stove then she'll be at the other man's house again by fall.
 
 ## If you owe:
 
-You don't have to be ashamed of it. It's got nothing to do with who you are. They used to do it to *nine year olds.*
+- **You don't have to be ashamed of it:** it's got nothing to do with who you are since it used to be done to people who were nine.
+- **If it's a hospital in the United States:** ask for *financial assistance* and say *charity care.* If it's a nonprofit then they've got to have it and they may not mention it. There's more on [medical debt](../../opus-5.5/medical-debt-and-the-fear-of-getting-care.md).
+- **If it's old:** don't pay anything on it until you find out whether it's too old to sue over because one dollar can start the clock again in some places.
+- **If somebody's suing you:** go to court. Most people don't and that's how they win.
+- **If you can't see the end of it:** a nonprofit credit counselor can go over the whole pile with you. Legal aid can tell you whether bankruptcy would help and it isn't a sin. It's the one tablet for which they've left you a hammer. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If somebody in your own family owes you:** then you're the king. If you can spare it then call him up. "It's over. You don't have to stay away."
 
-If it's a hospital then call them up and ask for *financial assistance* and say *charity care* because if it's a nonprofit then they've got to have it and they won't mention it. If it's old then don't pay anything on it until you find out if it's too old to sue over because one dollar can start the clock up again in some places. If somebody's suing you then please go to court. Most people don't and that's how they win. If it's a student loan and you've got a disability then there's a way to get it wiped off and there's another one if you've worked for the government or a nonprofit for ten years. A free credit counselor who belongs to the national group can go over the whole pile with you. And bankruptcy isn't a sin. It's the only tablet that they've left you a hammer for. Legal aid can tell you if it'd help. There's more on [medical debt](../../opus-5.5/medical-debt-and-the-fear-of-getting-care.md) and on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+That last one's the only kind that most people will ever get to do.
 
-And if somebody in your own family owes you and it's been sitting there between the two of you for so long that nobody's been by the house then you're the king. I'd think about it. If you can spare it then I'd call him up. You don't have to make a speech. You could just say it like they did.
+It could be eleven hundred dollars from 2009. He quit stopping by in about the second year and he sends a card. Everybody says that he's just busy. You've got it written down somewhere and you've been waiting for him to bring it up and he's been waiting for the same thing. There's a chair. So somebody would have to walk out into the middle of town and say it. Then I'd go and stand in the doorway and put my hand up over my eyes.
 
-*It's over. You can go home now. There's something on the stove.*
-
-## Sources:
+## Where the facts are from:
 
 - **The word:** [an article on it](https://en.wikipedia.org/wiki/Ama-gi) has what it says and the king with the child and the mother and the scholar who said that he didn't know why. People who study it translate it a few different ways. Calling it the very first word for freedom is something that you'll see around and it isn't something that the scholars there will swear to so I put *one of the oldest.*
-- The banks in 2008 and the student loan rule and the study about the hospital bills and how to deal with a debt are things that I know from before and I'm sure enough of them to say but I didn't look them up again today and none of it's legal advice. The girl on the road and the woman with the phone by the salt are made up and there've been millions of them.
+- The banks in 2008 and the student loan rule and the study about the hospital bills and how to deal with a debt are things that I know from before and none of it's legal advice. The people around the table are made up.
