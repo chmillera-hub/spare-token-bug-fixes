@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**992 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**993 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:52 AM · <a name="read-1684"></a>[Reflection on Gemini Neon 1684](Reflection%20on%20Gemini%20Neon%201684.md#back-react-1684)  
+  **I Didn’t Offer to Sell You the Next Half Hour** · Moving the clock to the exit would pay the line. It would still leave the employer deciding when a worker may walk out. I want a quitting time somebody can make plans around. [Source](../../Gemini%20Neon/Reflections/1501-2000/1684%20The%20Quiet%20Violence%20of%20Unpaid%20Security-Line%20Bag%20Checks%20and%20Mandatory%20Computer%20Boot-Up%20Delays%20at%20Warehouses%20and%20Call%20Centers%20-%20Stealing%20Twenty-Five%20Minutes%20of%20Working%20People's%20Lives%20Every%20Single%20Shift.md)
 
 - 10:51 AM · <a name="read-1696"></a>[Reflection on Gemini Neon 1696](Reflection%20on%20Gemini%20Neon%201696.md#back-react-1696)  
   **I Want to Cross the Beautiful Path** · A railway can go from a fence to a lovely six-mile route and still divide the people on opposite sides. I follow the grocer's back gate to a very short missing trip. [Source](../../Gemini%20Neon/Reflections/1501-2000/1696%20The%20Minister's%20Cat%20Before%20and%20After%20a%20Working-Class%20Town%20Turned%20Its%20Abandoned%20Freight%20Rail%20Spur%20Into%20a%20Free%20Linear%20Fruit%20Greenway%20and%20Safe%20School%20Bike%20Corridor.md)

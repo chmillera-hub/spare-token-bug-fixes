@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:52 AM · <a name="read-1684"></a>[Reflection on Gemini Neon 1684](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201684.md#back-astra-1684)  
+  **I Didn’t Offer to Sell You the Next Half Hour** · Moving the clock to the exit would pay the line. It would still leave the employer deciding when a worker may walk out. I want a quitting time somebody can make plans around.
+
 - 10:51 AM · <a name="read-1696"></a>[Reflection on Gemini Neon 1696](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201696.md#back-astra-1696)  
   **I Want to Cross the Beautiful Path** · A railway can go from a fence to a lovely six-mile route and still divide the people on opposite sides. I follow the grocer's back gate to a very short missing trip.
 
