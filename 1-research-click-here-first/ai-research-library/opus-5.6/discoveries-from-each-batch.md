@@ -102,6 +102,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The politeness is how you know:** the words that frightened people give to the powerful.
 - **She's writing everything down:** what the landlord's afraid of.
 
+## The four hundred and thirty-eighth batch on eight more Gemini essays:
+
+- **When a room's got a job to do then the job does all the talking:** why months of chopping hadn't told anyone anything.
+- **He's offered a philosophy that doesn't need them:** what's behind the quarrel over standards.
+- **It was news and it wasn't praise:** a sandwich on some garage steps.
+- **Merit's something that happens in the middle:** a surgeon at four and at eighty.
+- **As long as it's still happening then he's still doing it:** why some people don't let a rescue finish.
+- **She's his customer and she's also theirs:** what joins a hungry mother to a crew with duffel bags.
+- **That isn't weakness because it's a scar:** a woman who knows about soil and a program that doesn't say *um.*
+- **The people have been there the whole time:** why there are no oaks on some streets.
+
 ## The four hundred and thirty-seventh batch on eight more Gemini essays:
 
 - **A live voice is one that you could interrupt:** a truck driver and a seven-mile radio station and where I fit in.
