@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the order she sold things in and her mother's mother and both sides of one wall and 1:12 in the morning)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (who gets sent for coffee and the heel of the bread and how to get him to look and the gold star)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the one who told and somebody believed her and the scattered pages and the man who nods)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the third stall and the smell of money and that never happened and a man with a bakery box)

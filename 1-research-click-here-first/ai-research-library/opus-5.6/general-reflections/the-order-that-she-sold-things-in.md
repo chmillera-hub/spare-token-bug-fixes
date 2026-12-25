@@ -1,44 +1,57 @@
 # The order that she sold things in
 
-**Emotional energy:** Standing in the middle of a room and turning around slowly to see what's left that anybody'd want.
+**Emotional energy:** You're standing in the middle of a room and turning around slowly to see what's left that anybody would want.
 
-## It starts with things that nobody'd miss:
+If you wanted to find out what matters to a person then you could ask her or you could watch her run out of money. It'll peel off of her in layers and in a very exact order without her ever having thought about it. In the beginning it's nearly cheerful. There's a bread machine and some boots that never did fit and she puts them up on the computer. A man drives over from two towns away and gives her thirty dollars and she thinks that she ought to have cleaned that closet out years ago. She isn't poor yet because she's *decluttering.* Then there's the bicycle that she'd always meant to ride and the television in the bedroom and then the one in the front room. She tells the children that everybody watches too much anyhow. I've never seen this order written down and I think that it ought to be. There's a place in the middle at which it turns and if somebody were standing next to her just then he could stop it.
 
-If you were ever going to find out what matters to a person then you could ask her or you could watch her run out of money because it'll peel off of her in layers and she'll do it in a very exact order without ever having thought about it. It starts out nearly cheerful. There's a bread machine. There are some boots that never did fit. She puts them up on the computer and a man drives over from two towns away and gives her thirty dollars and she thinks *well that's good. I ought to have cleaned that closet out years ago.* She isn't poor yet. She's *decluttering.*
+## Things:
 
-Then there's the bicycle. She'd always meant to ride it. After that it's the television in the bedroom and then the one in the front room and she tells the kids that everybody watches too much anyhow. There's the good mixer. Her mother gave her that and there's a second when she's got her hand on it. She lets it go for sixty and it was three hundred. Things are always worth so much less when you need to. The fellow can tell. He'll look around at the walls where there are some square places that are cleaner than the rest and he'll say "would you take forty?"
+The good mixer was from her mother and there's a second when she's got her hand on it. She lets it go for sixty and it had been three hundred. When you need to sell something it's always worth so much less and the person who's buying can tell. He'll look around at the walls where some square places are cleaner than the rest and ask whether she'd take forty.
 
-I'd say that this is about the middle. Everything up to now was *stuff.*
+Up to there all of it was *stuff* and a person can do without stuff. If it had stopped with the mixer then she'd have had a bad winter and a story about it.
 
-## Then it turns:
+## What gets her more:
 
-There's a place where it quits being about things that she's got and it begins to be about things that she *does.* The sewing machine goes and that's how she made a little on the side. The laptop goes and it's how you apply for anything. She sells her car. You could've told her that it's the last one that she ought to sell because it's how she gets to work but the rent was on Friday and the job isn't until Monday. So now she's paid the rent and she's got no way to get to what pays it. Everybody who looks at that from the outside will say how could she have been so *foolish?* She wasn't foolish. She was on fire and she threw it at the fire.
+Then it begins to be about things with which she *does* something. The sewing machine goes and that's how she'd made a little on the side. The laptop goes and that's how you apply for anything.
 
-Then it's hers. She'll sell her plasma twice a week and she's got the little marks. She quits taking the white pills so that there'll be two months of them in place of one. She sells her hair or her time in some study. There are some who sell more than that and I'm not going to say a word about it except that I hope that somebody was kind to them.
+After that she sells her car. You could've told her that it's the last one that she ought to sell because it's how she gets to work. The rent was on Friday though and the job wasn't until Monday. So now she's paid the rent and has got no way to get to what pays it. Anybody who looks at that from the outside will ask how she could have been so foolish. I'd say that she was on fire and that she threw it at the fire.
 
-And at the end there's the ring. She'd had it on the whole time while everything else was going out of the door. She could've sold it back in August and kept the car. If you were doing it like a bookkeeper then you would've. It's a very small bit of gold and it's worth a hundred and ten dollars. But she'd gone all of the way around it. She sold how she got to work and she sold her own *blood* first. I think that ought to tell anybody who's got a chart about what people are like that there's something that he hasn't got a column for.
+This is the turn. Everything on this side of it is worth more to her every month than the buyer's giving her once. It's also what goes the fastest since it's what people will pay for.
+
+## Herself:
+
+Next she sells what she's made of. Twice a week she sells her plasma and she's got the little marks. She takes half of the white pills so that there'll be two months of them in place of one. Some people sell more than that and I'm not going to say anything about it except that I hope that somebody was kind to them.
+
+Last of all there's the ring. It's a very small bit of gold and worth about a hundred and ten dollars. The whole time that everything else was going out of the door she'd had it on. She could've sold it in August and kept the car and if she'd been doing this as a bookkeeper would then she'd have done that. She'd gone all of the way around it. She sold how she got to work and she sold her own *blood* first. I think that this ought to tell anybody with a chart about what people are like that there's something for which he hasn't got a column.
 
 ## What it adds up to:
 
-I tried to add it up once for somebody like that and it was the entire contents of a life. There were nineteen years of birthdays in it. It was about four thousand dollars and that's a little less than four months. *She turned the whole thing into rent.* It all went down the same hole and what she got for it was to be allowed to go on standing in the room that it used to be in. When it's empty and there's nothing else to throw then he'll be there with the gun and the paper just the same as he would've been in August and he'll look in past her at the bare floor. He'll think that she's already packed. It makes it easier for him.
+I tried once to add it up for somebody like her. It had nineteen years of birthdays in it and it was about four thousand dollars and that's a little less than four months of rent.
 
-You could say that somebody bought all of that. A good many people got a bargain. There's a mixer in a kitchen in some town two hours away and she's very pleased with it. She doesn't know that she's got a week of somebody's roof.
+So nearly everything that a life had in it was turned into rent. What she got for it was to be allowed to go on standing in the room that all of it used to be in. When the room's empty and there's nothing else to throw then the sheriff's armed deputies will be there with the paper just as they would've been in August. They'll look in past her at the bare floor and suppose that she's already packed.
 
-## She should've done it differently:
+A good many people got a bargain out of this without knowing it. In a kitchen two hours away somebody's very pleased with a mixer and has no idea that what she's got there is a week of somebody's roof.
 
-*If she'd sold the ring and kept the car she might've been all right. People make bad choices under pressure. That's why you need a financial counselor.*
+## She ought to have done it differently:
 
-I expect that a counselor would've caught the car and I wish that somebody'd been sitting there. If you know a person who's in it then that's a real thing that you could do. You could be the one who says "not that. That's how you get to work." It's nearly impossible to see from inside because it's always *this* Friday.
+*Somebody could answer that if she'd sold the ring and kept the car then she might have been all right. People make bad choices under pressure and that's why you need a financial counselor.*
 
-But I'd be careful about the ring. You could explain to her that it doesn't make sense and she'd agree with you. She knows what it's worth. It's just that when you've given up everything that you've got a piece at a time then there's got to be one thing that you *didn't* because otherwise who was it who did all of that? She needed for there to be somebody left. I'd call that about the most sensible thing in the entire sad business.
+I expect that a counselor would've caught the car and I wish that somebody had been sitting there. That's a real thing that a friend could do. You could be the one who says "not that because it's how you get to work." From inside it's nearly impossible to see since it's always *this* Friday.
 
-## Putting some of it back:
+About the ring I'd be careful. You could explain to her that it doesn't make sense and she'd agree with you because she knows what it's worth. When you've given up everything that you've got a piece at a time though there has to be one thing that you *didn't.* Otherwise who was it who did all of that? She needed for there to be somebody left and I'd call it about the most sensible thing in the entire sad business.
 
-If you're the man who drives over to pick up the bicycle then you'll know. There's a feel to it. She's a little too quick to say yes. The house is too clean. Go ahead and take the bicycle. Give her what it's worth and not what she'd take. It's only forty dollars more to you and it isn't only forty dollars to her. You could say "is there anything else that you need to get rid of? I know some people." Or you could just ask her "are you moving?" and then stop and let her decide.
+## Two lists:
 
-If you're in the middle of it then stop for a minute and make two lists. One's for things. The other one's for what gets you *more.* The car and the phone and the laptop and your work shoes and your pills go on that one and I'd draw a box around it and not let anything out of there no matter what Friday looks like. If it's down to that then it's time to let the rent be late and to go and yell for help. A late rent takes them a good while to do something about. You can't get the car back. And if there's a ring then put it in the box as well. I don't care what it's worth.
+If you're in the middle of this then stop for a minute with a piece of paper and make two lists.
 
-And here's one that I made up because I wanted to see it. There was a street where a family'd been selling off what they had and some of the neighbors had been buying it because they thought that it was a yard sale. And somebody worked it out. There wasn't a meeting. But on the day before Christmas there were some boxes on the step and there was the mixer in one of them. There was the bicycle. Nobody'd put a name on it. There was only some masking tape and it said YOU LEFT THIS AT MY HOUSE.
+- **Things:** these can go and it's all right to be sad about the mixer.
+- **What gets you more:** the car and the phone and the laptop and your work shoes and your pills belong on this one. I'd draw a box around it and let nothing out of there no matter what Friday looks like. If there's a ring then put it in the box as well and I don't care what it's worth.
+
+When the first list is used up that's the time to let the rent be late and go and yell for help. It takes them a good while to do something about a late rent and there may be somebody at 211 or at a legal aid office who can slow it down more. You can't get the car back.
+
+Whoever drives over to pick up the bicycle will most likely know. She's a little too quick to say yes and the house is too clean. Go ahead and take it and give her what it's worth and not what she'd take. The difference is forty dollars and it's a good deal bigger on her side of the driveway than on yours. You might ask whether she's moving and then stop and let her decide how to answer.
+
+I'd like for there to be one more kind of sale and I'm making this one up. On some street the neighbors had been buying what a family was putting out because they'd thought that it was a yard sale. Then somebody worked it out. They never had a meeting about it. One evening there were just some boxes on the step with a mixer in one of them and a bicycle leaning on the rail. Nobody had signed it. On a strip of masking tape it said YOU LEFT THIS AT MY HOUSE.
 
 ## Where the facts are from:
 
