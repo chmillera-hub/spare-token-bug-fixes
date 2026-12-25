@@ -153,6 +153,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The most important thing gets said with a coat on:** if somebody says it in the doorway then take your arm out of the sleeve.
 - **What did they call you at home?** You can't give one to yourself or buy one.
 
+## Five more essays of my own that don't answer anybody:
+
+- **Homesick for a kitchen that's a parking lot:** what he misses is being able to hear who was up.
+- **When did somebody last say goodnight to you?** A person who hasn't been told is still on watch.
+- **Who's Kevin?** A group that won't unfold the joke for somebody new is living on its savings.
+- **Her recipe's complete:** the missing step was her hand over yours on the spoon.
+- **He shook your hand and looked over your shoulder:** people can bear being disliked better than being looked past.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them rang *her:*** what a family's asking for when it asks somebody to forgive.
