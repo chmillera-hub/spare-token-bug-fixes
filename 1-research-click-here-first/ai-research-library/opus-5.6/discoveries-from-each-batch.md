@@ -95,6 +95,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## Rounds thirteen and fourteen of the Minister's cat:
+
+- **When she's gone you notice what she was holding up:** what happens to describing words when somebody's missing.
+- **The person who's been outside the longest knows the most about where lost things go:** why somebody should've asked the man in the tent.
+- **The politeness is how you know:** the words that frightened people give to the powerful.
+- **She's writing everything down:** what the landlord's afraid of.
+
 ## The four hundred and thirty-sixth batch on eight more Gemini essays:
 
 - **Tossed in from the hall:** why a widow's *at least* is worth something and a neighbor's isn't.

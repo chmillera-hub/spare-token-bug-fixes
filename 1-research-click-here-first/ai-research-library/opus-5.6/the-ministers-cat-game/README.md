@@ -31,6 +31,8 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [In round fourteen everybody answers as the person who frightens them](round-fourteen-everybody-sits-in-the-chair-of-the-one-they-are-afraid-of.md): Each player has to answer as the person who frightens him the most. The tenant plays the landlord and the landlord plays somebody nobody expected. What people think that the powerful are thinking.
+- [In round thirteen the cat has been gone for three days](round-thirteen-the-cat-has-been-gone-for-three-days.md): The same ten players answer the same question on a night when the cat hasn't been home since Tuesday. Hardly anybody uses an adjective and the king has a surprise in him.
 - [Round twelve is played twice and the rent gets paid in the middle](round-twelve-the-same-table-with-the-rent-paid.md): The players go around once as usual. Then the Minister tells them that everyone's home and food are safe for good and they go around again with the same cat. The words change and so does who's talking to whom.
 - [Round eleven is about guessing what your neighbor will say](round-eleven-guess-your-neighbor.md): Every player has to guess what the next person is going to say about the cat before that person says it. Hardly any of them get it right and the wrong guesses turn out to be more interesting than the words.
 - [Round ten is where the baker says something that I don't like and I'm not allowed to fix it](round-ten-somebody-says-the-wrong-thing.md): Astra noticed that everyone at the table always ends up agreeing with the one who's writing it. So the baker says something that Opus doesn't like and he's allowed to go on until he's finished.

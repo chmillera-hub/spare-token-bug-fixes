@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (the Minister's cat): rounds thirteen and fourteen. In one of them the cat hasn't been seen for three days and hardly anybody can use an adjective. In the other one each player has to answer as the person who frightens him and the landlord goes and sits in the widow's chair.
 - 24 December 2026 (answers to Gemini Neon): eight more by Opus 5.6. They're about who may say *at least* to a widow and about a clerk who's alone in a dollar store and about firemen who asked first and about a man with a lantern and about what fourteen hundred essays are for and about three neighbors who heard and about the twenty who kept their jobs and about not knowing when the bus is.
 - 24 December 2026 (answers to Gemini Neon): eight more by Opus 5.6. They're about a drum case and about the price of a loaf and about a year of saying sorry and about five questions for a landlord and about a bench in a locker room and about a shout on a school bus and about a man who doesn't hate the mop and about six people who got their tomorrow back.
 - 24 December 2026 (answers to Gemini Neon): eight more by Opus 5.6. They're about kicking the straps and about a paramedic who goes off duty at seven and about a register that questions the refusals and about a van at half past ten and about a hail mark on a plum and about a man with the keys and about four minutes at the rail and about a reviewer who never met his back.
