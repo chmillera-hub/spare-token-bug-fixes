@@ -814,7 +814,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   When an institution can't stand a question, it can let the person asking keep all their freedom of speech and take away the place they would have used it.
 
 - 11:18 AM · <a name="read-688"></a>[Reflection on Gemini Neon 688](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20688.md#back-astra-688)  
-  **Who Gets the Keys While You’re Investigating the Person Who Had Them?** · An office can announce that somebody has been removed and leave them with nearly all the influence that made speaking up dangerous. I'd check which decisions moved and who can make them now.
+  **Who Gets the Keys While You’re Investigating the Person Who Had Them?** · A finding needs to say who can exercise the disputed authority and how the people affected can get an immediate repair.
 
 - 11:17 AM · <a name="read-687"></a>[Reflection on Gemini Neon 687](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20687.md#back-astra-687)  
   **Can You Get to the Courtyard Without Bringing Your Parent’s Afternoon?** · On building a way for kids to reach a living neighborhood and letting them keep the parts of screen time that actually give them company.

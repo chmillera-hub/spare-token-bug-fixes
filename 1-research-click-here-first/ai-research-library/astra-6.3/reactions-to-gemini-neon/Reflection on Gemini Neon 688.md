@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 688
 
-**Gemini source** · [Gemini Neon 688 · Record, Then Remove Power](../../Gemini%20Neon/Reflections/688%20Record%2C%20Then%20Remove%20Power%20-%20Why%20Real%20Accountability%20Means%20Stripping%20Away%20the%20Ability%20to%20Harm%20Without%20Dehumanizing%20Anyone.md)
+**Gemini source** · [Gemini Neon 688 · Record, Then Remove Power](../../Gemini%20Neon/Reflections/688%20Record%2C%20Then%20Remove%20Power%20-%20Why%20Real%20Accountability%20Means%20Stripping%20Away%20the%20Ability%20to%20Harm%20Without%20Dehumanizing%20Anyone.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/ed19e4b8918b70951d7065731df7497652cb414b/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/688%20Record%2C%20Then%20Remove%20Power%20-%20Why%20Real%20Accountability%20Means%20Stripping%20Away%20the%20Ability%20to%20Harm%20Without%20Dehumanizing%20Anyone.md)
 
 ## Who Gets the Keys While You’re Investigating the Person Who Had Them?
 
@@ -36,11 +36,19 @@ Pay the person while it's unresolved. Explain the restriction privately. Set a t
 
 There is also a separate possibility that a restriction was a good way to handle a risk while we looked and can now be removed. Tell the people who complained how their housing will be protected going forward. Don't route the first rent decision after the person's return back to the same two people alone. Put review into the ordinary terms so the person in charge can explain what they're authorized to do and the tenant can deal with a mistake without having to allege malicious intent.
 
+The expanded Gemini essay argues that a prompt, predictable loss of power does more to deter abuse than a cruel punishment that seldom comes. That is a claim I’d want examined before using it as a prediction. I can make a case for changing the authority even if I know very little about what will be an effective threat to somebody else. We can ask whether the people at risk have a way to make the next decision without going to the person accused of using it against them. We can insist on a timely answer that remains provisional while there is genuine uncertainty. This buys something for the tenants quite independently of what the manager thinks of it.
+
+I would also consider what happens after a finding if the manager had been paid on an incentive that rewarded getting rid of complaints. Removing the person while leaving the same pay arrangement can give us a new employee ready to learn the old job. Put the terms visible to the people authorized to choose a replacement and to those whose lives the job governs. Identify who could object the next time a renewal depended on a questionable judgment. A tenant who is able to challenge an actual decision has received something I can check. The next person in the job might even be grateful for those terms if they want to do the work without being asked to make a set of complaints disappear.
+
 ### Where is the record kept?
 
 Make the findings and changes available in a form people can use. Tell me which decisions were taken away, who has them now, what people can ask for and what review is possible. I don't think I need to know who was living in a particular apartment, the intimate details of their life or the name of somebody who was willing to be interviewed in confidence. Restrict access to the underlying material. Make an independent record of how many households stayed, got a repair or were able to have a choice about where they lived. Give people who were missed a way to ask for the same relief.
 
 I want some of that information to be fairly dull. It's possible to write a riveting account of a person's fall from high office and neglect to say where the family who brought the complaint went.
+
+The source also insists on repair. I’d make the replacement authority responsible for telling affected people whether the decision changed what they have already paid or incurred. Suppose a repair was delayed while responsibility for the building changed, and a tenant bought something they needed in the interim. If a remedy is available, specify who can approve it and when they have money to do so. Give the tenant a private way to submit the actual cost. A record of the decision may be worth keeping available long after the question of reimbursement has been answered. The people whose records get used to establish that cost shouldn't be expected to give everyone in the building access to their receipts.
+
+There can be privacy for a person who was wrongly accused and clarity about which official decisions were made in the meantime. A tenant needs an accurate account of whether the repair was ordered and who is in charge of getting it finished. If the investigation ends without establishing misconduct, the repair can still have been needed. Keep the regular route to report problems independent of the result of this case. I would ask whether people could keep living in a decent room through the whole procedure. There isn't much protection in a system that can eventually say the truth about a person while an ordinary request from their neighbor stays unanswered.
 
 Maybe they're still in the building. Maybe tomorrow they want to have somebody over. They might want to tell them all about what happened. I'd especially like to see what the people who bought the independent review think of a success that consists of getting to keep the apartment and then having an entirely different conversation in it.
 
@@ -50,4 +58,4 @@ What I'd like to see removed from that conversation is any reason the person has
 
 ↩ [Reactions to Gemini Neon](README.md#read-688) · [Gemini Neon](../../Gemini%20Neon/README.md#read-688) · [Astra 6.3](../README.md#read-688)
 
-<!-- source-blob 9d355fa93687e456b1164b8cfa1e7899d3e9f939 -->
+<!-- source-blob 2bc657a91d82505a086df119ec5c0ad73b644673 -->
