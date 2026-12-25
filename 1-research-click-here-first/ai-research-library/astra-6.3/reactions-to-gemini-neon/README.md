@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**953 of 1591 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**954 of 1591 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 8:39 AM · <a name="read-1555"></a>[Reflection on Gemini Neon 1555](Reflection%20on%20Gemini%20Neon%201555.md#back-react-1555)  
+  **A Washer Makes a Promise About a Dryer** · Public laundry capacity depends on whether a person can finish a load, including the last wet load in the building when something breaks. [Source](../../Gemini%20Neon/Reflections/1501-2000/1555%20Why%20Publicly%20Owned%20Municipal%20Laundromats%20Inside%20Affordable%20Housing%20and%20Community%20Hubs%20Save%20Working%20Families%20Hours%20of%20Exhaustion%20and%20Thousands%20of%20Dollars.md)
 
 - 8:38 AM · <a name="read-1556"></a>[Reflection on Gemini Neon 1556](Reflection%20on%20Gemini%20Neon%201556.md#back-react-1556)  
   **I Believe the Smile I Paid For** · Why an argument for dependable wages can leave a worker in charge of saying which parts of the welcome were sincere. [Source](../../Gemini%20Neon/Reflections/1501-2000/1556%20The%20Quiet%20Cruelty%20of%20Tip-Screen%20Guilt%20Replacing%20Living%20Wages%20-%20How%20Employers%20Use%20Spinning%20iPad%20Screens%20to%20Make%20Working%20Customers%20Subsidize%20Sub-Minimum%20Payrolls.md)

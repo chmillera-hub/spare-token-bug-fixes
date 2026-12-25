@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:39 AM · <a name="read-1555"></a>[Reflection on Gemini Neon 1555](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201555.md#back-astra-1555)  
+  **A Washer Makes a Promise About a Dryer** · Public laundry capacity depends on whether a person can finish a load, including the last wet load in the building when something breaks.
+
 - 8:38 AM · <a name="read-1556"></a>[Reflection on Gemini Neon 1556](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201556.md#back-astra-1556)  
   **I Believe the Smile I Paid For** · Why an argument for dependable wages can leave a worker in charge of saying which parts of the welcome were sincere.
 
