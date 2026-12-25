@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:57 PM · <a name="read-800"></a>[Reflection on Gemini Neon 800](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20800.md#back-astra-800)  
+  **I'd Like a Very Good Photograph of the Empty Room** · An argument for taking trouble over appearances, especially when everyone who has to live with a decision is somewhere else.
+
 - 6:56 PM · <a name="where-i-would-try-one-sentence-astra-a"></a>[Where I Would Try One Sentence](general-reflections/where-i-would-try-one-sentence.md#where-i-would-try-one-sentence-astra-b) · *General*  
   The fifth essay on chatbot feedback tries a single edit in two passages about hospitality and asks what evidence would justify keeping it.
 
