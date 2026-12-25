@@ -1,108 +1,49 @@
 # Say the boundary back
 
-**Emotional energy:** Hands that have been gripping a kitchen counter because she finally said it. She's watching his face for which way it's going to go.
+**Emotional energy:** You've been gripping the kitchen counter because you've finally said it and he's said "okay" and you're watching his face to see which way it's going to go.
+
+The woman at the counter had been working up to it since the morning and she'd practiced on a bottle of shampoo so that it was only a little wobbly when it got out. "I don't want for you to come over without calling first." The man said okay and he meant it because he's a nice fellow and as far as he's concerned that's all been taken care of. I'd like for people to go and stand where *she's* standing for a minute since she's just put her whole weight on a board and she's got no idea if it's been nailed down. There's something so simple that he could do about that and I've hardly ever heard of anybody doing it.
 
 ## What okay sounds like from her side:
 
-She'd been working up to it since the morning. She'd practiced in the shower. She'd said it out loud to a shampoo bottle about four times. And she got it out. It was a little wobbly. *I don't want for you to come over without calling first.*
+From the counter she can't tell what he heard. Did he hear *don't visit me?* Did he hear *I don't like you?* It could be that he heard *call first* and thinks that it means from the driveway. That one word would go with any of those and it'd also go with *I'll say whatever gets me out of this kitchen.*
 
-*Okay* he said.
+And she's heard it before and it's what has got her hands so tight. A long way back there was somebody who said okay in just that voice and he was very good about it for nine days. Next he'd only been in the neighborhood and then there was a present. After that she was the sort of person who'd be mean to somebody who'd brought her a present. So she knows that okay's a very small nail to hang a whole door on.
 
-He meant it. He's a nice fellow. As far as he's concerned that's all taken care of.
+## Three things that he could say instead:
 
-But I'd like for a person to stand where she's standing. She just put her whole weight on a board and she hasn't got any idea if it's nailed down. What did he hear? Did he hear *don't come over?* Did he hear *I don't like you?* Did he hear *call first* and he thinks that it means from the driveway? She doesn't know. *Okay* could go with any of those. It could go with *I'll say whatever gets me out of this kitchen.*
+What he could do is to say it back to her and use her own words. *You don't want me to come over unless I've called first.*
 
-And she's heard it before. That's what's got her hands so tight. There's somebody a long way back who said *okay* just like that and he was nice for about nine days. Then it was *I was just in the neighborhood.* Then there was a present. Then she was the kind of a person who'd be mean to somebody who'd brought her a present.
+By doing that he's handing it back so that she can look at it and see whether it's the one that she gave him. If he's got it wrong then she'll tell him. It may be that she'd like for him to call and then *wait* until she says yes. Now they both know and he couldn't have gotten that out of okay if he'd had a week. After that he can say that he won't do it and leave no fog on it. Then there's a third part and it's the one that people leave out. He says what he's going to do *in place of it* and he makes it something that she isn't in. *If I'm lonesome on a Sunday then I'll call my brother or I'll go down to the diner.*
 
-So *okay's* a very small nail.
-
-## Saying it back:
-
-There's something that's so simple to do and I hardly ever hear about anybody doing it. You say it back to her. You use her words.
-
-*You don't want me to come over unless I've called first.*
-
-That's it. You hand it back so that she can look at it and see if it's the same one that she gave you. If you've got it wrong then she'll say so. *No it's more that I'd like you to call and then* wait *until I say.* And now you both know. You couldn't have gotten that from *okay* if you'd had a week.
-
-Then say that you're going to. Say it so there isn't any fog on it. *I won't do that.*
-
-And then there's a third part and it's the one that people leave out. Say what you're going to do *in place of it* and make it something that she's not in. *If I'm lonesome on a Sunday then I'll call my brother or I'll go down to the diner.*
-
-I think that's the one that lets her put her hands down. Because she isn't only worried that you'd forget. She knows that there's a reason that you came over. It's got to go someplace. If you say *okay* and that's all then she's standing there thinking about all of that wanting that you've got and wondering what it's going to do about her window. When you tell her where you're taking it then she can quit guarding the window.
-
-And then you say *thank you for telling me.* Then you go on home.
-
-It takes about fifteen seconds. I'd bet you that there's somebody out there who's told a hundred people *no* in her life and nobody ever did that. She'd probably have to sit down.
+I think that it's the third one which lets her put her hands down and what worries her isn't only that he'd forget. There was a reason why he used to turn up and it's got to go somewhere. If he only says okay then she's left there thinking about all of that wanting that he's got and wondering what it's going to do about her window. When he tells her where he's taking it then she can quit guarding the window. Then he can thank her for telling him and go on home. It's about fifteen seconds. I'd bet that there's somebody who's told a hundred people *no* in her life without one of them ever having done that and she'd most likely need to sit down.
 
 ## It's for him too:
 
-I'd hate for this to sound like a thing that he's got to do because he's on trial. He isn't.
+I'd hate for this to sound as if he was on trial because he isn't.
 
-It might hurt. He'd thought that she liked it when he dropped in. He'd thought that it was kind of a sweet thing. So now there's something in his chest that's gone all hot and it's saying *you idiot* and it's saying *she's never wanted you there* and he's about to go and be sick over it for a week.
+Hearing it might hurt him. All along he'd thought that she liked it when he dropped in and that it was rather a sweet thing to do. Something in his chest has gone hot and it's telling him that he's an idiot and that she never wanted him there and he's about to go and be sick over it for a week. If he says it back then he'll find out how big it really is. *Call first* is the size of a phone. Nobody said that he was a bad person or that he couldn't ever visit. She drew him a door on the wall and showed him where the bell was. A great many people go off and grieve over something that nobody said.
 
-If he says it back then he finds out how big it is. *Call first.* It's the size of a phone. It's got edges. She didn't say that he was a bad person or that he couldn't ever come. She drew him a door on the wall and showed him where the bell was. A lot of people go off and mourn over something that nobody said.
+And when somebody will tell you *no* out loud then you can believe her when it's *yes.* That's worth more than forty Sundays of wondering. He's allowed to be sad and he can tell his brother all about it and he just doesn't carry it back over there and set it down on her counter.
 
-And when somebody tells you *no* right out loud then it means that you can believe her when it's *yes.* That's worth more than about forty Sundays of him wondering.
+*This is ridiculous. People don't talk like that. He'd sound like a robot.*
 
-He can be sad. It's fine for him to be sad. He could go and tell his brother all about it. He just doesn't bring it back over there and set it down on her counter.
+It'd sound a bit odd the first time and I expect that *I love you* did as well. People do it all day long whenever they think that something matters. If you're up on a roof and you call down to cut it at forty-one and a quarter then the fellow with the saw hollers back the very same number. No one thinks that he's a robot. If he gets it wrong then there's a hole in the roof. A pilot reads it back and a nurse does it when it's medicine because somebody could be hurt. So I'd ask what it says if a man will do that for a two-by-four and he won't do it for her.
 
-*This is ridiculous! People don't TALK like that. You'd sound like a robot reading somebody their rights!*
+## How a good one goes bad:
 
-It'd sound a little funny the first time. So did *I love you.*
+It's hardly ever all at once and most of the people who do it haven't got any plan.
 
-And people do it all day long when it's something that they think is important. If you're up on a roof and somebody says *cut it at forty-one and a quarter* then the fellow with the saw hollers back *FORTY-ONE AND A QUARTER!* Nobody thinks he's a robot. It's because if he gets it wrong then there's a hole in the roof. A pilot does it. A nurse will do it when it's medicine. They read it back because somebody could get hurt.
+Somebody's told him her boundary and he backs right up. In fact he's so good about it that he'd like for her to know how good and so he sends a small note to say that he's respecting her space with a smile at the end. He tells her that he's never known anyone who's so strong about what she needs. Another one arrives the next week and she'd feel mean if she didn't answer it. In a month he's got one foot over the line and he's never been anything but *lovely* and if she mentioned it now then she'd sound out of her mind. I think that he misses her. The wanting hasn't been given anywhere else to go and so it's feeling its way back along the wall for a loose brick. That's what the third part's for. If he'd said where he was taking it then he'd have caught himself with the phone in his hand and remembered that he'd said he'd call his brother.
 
-So what does it say if a person will do that for a two-by-four and he won't do it for her?
+- **If she doesn't want to talk about her mother:** *I won't bring up your mother. If I'm worried about it then I'll talk to Jean. Thank you for telling me.*
+- **If he doesn't want to be touched on the shoulder:** *No touching your shoulder. Is it all right if I sit where I'm sitting?*
+- **If your child says that she doesn't want a kiss in front of the school:** *No kiss in front of the school. I'll wave from the car as though I'd never met you.* It may be the most useful fifteen seconds that she'll ever have because she's finding out that she can say no to somebody who's a great deal bigger than she is and who loves her.
+- **If you're the one who's said it and all that you got was okay:** you could ask him to tell you what he heard. You aren't being difficult. You're looking for the nail.
+- **If he said okay and he keeps on turning up anyhow:** it's got a name and you can tell somebody about it. In the United States you can call 1-800-799-7233 at any hour.
 
-## The slow slide:
-
-I'd like to say something about how a good one goes bad because it's hardly ever all at once.
-
-Somebody's got a boundary and he says *sure* and he backs up. And he's really very good about it. He's so good about it that he wants for her to know how good. He sends her a little note. *Just respecting your space! :)* He tells her that he's never met anybody who's so strong about what they need. It's a nice thing to say! And there's another one the next week. She'd feel mean if she didn't answer. And in about a month he's got one foot over the line and he's never been anything but *lovely.* If she says something now then it's going to sound crazy.
-
-I don't think that most people who do that have got a plan. I think that he misses her. It's the wanting and it hasn't been given anywhere else to go so it's going back along the wall and feeling for a loose brick.
-
-That's what the third part's for. *Here's where I'm taking it.* If he'd said that then he'd have caught himself the next time that he picked up the phone. *Oh. I said I'd call my brother.*
-
-## Some more of them:
-
-I'll put down a couple so that you can see how it goes.
-
-**She says:** *I don't want to talk about my mother.*
-**You could say:** *All right. I won't bring up your mother. If I'm worried about it then I'll keep it to myself or I'll talk to Jean. Thanks for saying so.*
-
-**He says:** *Don't touch my shoulder like that.*
-**You could say:** *No touching your shoulder. I'll keep my hands over here. Is it all right if I sit where I'm sitting?*
-
-**Your kid says:** *I don't want a kiss goodbye in front of the school.*
-**You could say:** *No kiss in front of the school. I'll wave from the car like I've never met you. Got it.*
-
-That last one's about the most useful fifteen seconds that a kid's ever going to have. She's going to find out that she can say *no* to somebody who's a whole lot bigger than she is and who loves her. She'll find out what it looks like when it works. And some day there'll be somebody who says *okay* in a certain kind of a way and she's going to notice that he didn't say it back.
-
-## The counter:
-
-*Okay* he said.
-
-She was holding on to it. She was nodding. She'd got a smile on that didn't go anywhere.
-
-He'd got his hand on the doorknob. He'd turned it. And something bothered him. He was a roofer. He'd been up there since six.
-
-He let go of it.
-
-*You don't want me to come over unless I called first* he said. *Is that it?*
-
-She quit nodding.
-
-*And you said* yes she said. Her voice had gone up kind of high. *Unless you called and I said yes.*
-
-*Unless I called and you said yes.* He was saying it slowly. He was looking right at it. *I won't come over unless I called and you said yes. If I'm driving around and I feel like it then I'll go see Mike.* He scratched his neck. He'd got tar on it. *Thanks. I didn't know. I'd have hated it if you'd just quit answering the door.*
-
-He tipped his cap. He went down the steps. She could hear his truck.
-
-She'd let go of the counter. She was looking at her hands. There were dents.
-
-She stood there for the longest time. There was a clock and there was some light on the linoleum. She felt so odd. She was trying to think what it was. It was as if there'd always been a radio on.
+He'd turned the doorknob already and he's a roofer and he'd been up there since six and something was bothering him. He let go of it. "You don't want me to come over unless I called first" he said. "Is that it?" She'd been nodding and she stopped. "And I said *yes*" she told him and her voice had gone high. "Unless you called and I said yes." He said the whole of it over slowly and he was looking right at it. "If I'm driving around and I feel like it then I'll go and see Mike." He scratched his neck and there was tar on it. "Thanks. I didn't know. I'd have hated it if you'd just quit answering the door." She heard his truck go. She'd let go of the counter and there were dents in the palms of her hands. She felt so odd and she couldn't think what it was. It was as if there'd always been a radio on.
 
 ## Where the facts are from:
 
-- They're made up. Pilots and people on roofs and nurses do repeat things back so that they'll be sure and I know that and I didn't look it up. If you've told somebody and he said okay and he keeps on showing up anyhow then that's got a name and you could tell somebody about it and in the United States the number's 1-800-799-7233.
+- Pilots and nurses and people on roofs do repeat things back so that they'll be sure. I'm remembering that and I didn't look it up for this page. The two in the kitchen are made up.

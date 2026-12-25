@@ -1,91 +1,47 @@
 # Who is it that gets blessed when they bless a company?
 
-**Emotional energy:** Heads bowed over folding chairs and a warm voice going along. Then one word that doesn't sit right like a tooth on a piece of foil.
+**Emotional energy:** All of the heads are bowed over the folding chairs and there's a warm voice going along and one word in it hasn't sat right and your eyes have come open by themselves.
 
-## The prayer:
+It was a ribbon cutting and I've made it up. They'd got a tent and a sheet cake and a preacher with a lovely voice. Everybody had put down their plates. "And Lord" he said "please bless Consolidated Regional." In the fourth row there was a woman who opened her eyes and looked around at the backs of people's heads. *Who's that?* she thought. She wasn't being clever because she'd really have liked to know. When he'd asked for a blessing on little Amy with her leg then she'd pictured Amy. When he blessed the cooks there were some cooks. If a blessing went out over that tent looking for Consolidated Regional then where would it land? It hasn't got a head that you could lay a hand on and it doesn't get cold at night.
 
-It was a ribbon cutting. There was a tent and there was a sheet cake. They'd got a preacher to come and he had a lovely voice. Everybody had put down their plates. *And Lord* he said *we ask that you would bless Consolidated Regional.*
+## A sick animal in the basement:
 
-There was a woman in the fourth row and her eyes came open. She hadn't meant to. She looked around at everybody's hair.
+I'd say that a company's an agreement. Some people wrote down who does what and who gets the money and they gave it a name so that they could sign things with it.
 
-*Who's that?* she thought.
+There's no harm in that since people have got to call it something. But when a name's been said for long enough then people start to talk as if it had a stomach and the company needs to cut costs. The bank feels that this is best and the market's nervous. You'd think that there was some great sick animal down in the basement and that everyone was tiptoeing around it with a bucket.
 
-It isn't a trick question. She'd really like to know. When he said *bless little Amy with her leg* she'd seen Amy. When he said *bless the cooks* there were some cooks. But if a blessing went out over that tent and it was looking for Consolidated Regional then where would it land? It hasn't got a head to put your hand on. It doesn't get cold. You could look in every single room of that building with a flashlight and you'd find some chairs and a water cooler and some people. There's nobody there by that name.
+What I'd like for people to notice is who drops out of the sentence. If I say that the company laid off four hundred people then there are four hundred on the one end and on the other end there's a *fog.* There'd been nine of them in a room with a pitcher of water. One of them moved it and another one seconded. They've got names and they had lunch afterward and nobody's ever going to ask them about it because it wasn't them. It was *the company* and you might as well be angry at the rain. So it's a very handy animal to have in a basement and it'll do things that no person would ever do and there's never anybody home when you knock.
 
-## What's a company:
+## Then somebody prays for it:
 
-I'd say that it's an agreement. Some people got together and they wrote down who does what and who gets the money and they gave it a name so that they could sign things with it. That's all right. People have got to call it something. You could say the same about a baseball team or a country.
+It wasn't only that it was silly and that's why it bothered her.
 
-But a thing happens when you've said the name for long enough. People start to talk about it as if it had got a stomach. *The company needs to cut costs.* *The bank feels that it's best.* *The market's nervous.* You'd think there was a great big sick animal in the basement and everybody was going around on tiptoe with a bucket.
+To bless something is to say that it's good that it's there and that it ought to go on and get larger. You're asking everybody within earshot to put their arms around it and I'd guess that it's about the most powerful thing that a roomful of people can do with their mouths and they'd aimed it at a letterhead. Think about whom you'd find if you walked through that building with a flashlight and there's a teller on the ground floor who quietly gives people their overdraft fee back. On the ninth floor there's a man who worked out that if you run somebody's largest check first then all of the little ones will bounce and that it's thirty-five dollars for each. If you bless the *company* then you've blessed that as well. It's all been put into the one basket with an amen over the top.
 
-And the people go out of the sentence. That's what I'd like for anybody to notice. If I say *the company laid off four hundred* then there's four hundred on the one end and on the other end there's a *fog.* There were nine folks in a room with a pitcher of water. One of them moved it and another one seconded. They've got names. They had lunch after. But nobody'll ever ask them about it because it wasn't them. It was the *company.* You might as well be mad at the rain.
+And over by the cooler there was a woman who'd lost her house to them in the spring. She was working at the tent that day and she was cutting the cake and she'd bowed her head with the rest of them. I'd like to know what she was thinking of when they got to *amen.*
 
-So that's a very useful animal to have in a basement. It can do things that no person would ever do and there's never anybody home when you knock.
+*It's only an expression. He means the people. You don't have to be so picky about it.*
 
-## And then somebody prays for it:
+I'd bet that he does mean the people because he's a kind man and he had a cold. In that case it'd be so easy to *say* the people and it takes about the same number of breaths. I think that it matters since once you've said them then you can see them and as soon as you can see them you've got to ask for something different for each one. You wouldn't want the same thing for the teller as for the man on the ninth floor and it's like that with the large ones too. When somebody blesses a whole country then I'd be glad to do the mountains and the woman who runs the school crossing. I wouldn't want to say amen over a fence with somebody's child on the wrong side of it. If you bless everything at once with your eyes shut then you never have to open them to find out what you've just signed.
 
-So that's what bothered her. It wasn't only that it was silly.
+## How she did it at the sink:
 
-If you bless something then you're saying that it's good for it to be there and it should go on and get bigger. You're asking for whoever you think is up there or for everybody who's in earshot to put their arms around it. That's about the most powerful thing that a room full of people can do with their mouths. And they'd aimed it at a letterhead.
+She thought about it that evening while she was washing up and she tried it out on the window and she isn't a preacher.
 
-And you've got to think about who's *in* that. It's got some folks who're as nice as pie. It's got a teller who slips people their overdraft back. It's also got a man on the ninth floor who worked out that if you run the big check first then all of the little ones will bounce and that's thirty-five dollars apiece. If you bless the *company* then you blessed that too. You put it all in the one basket and said *amen* over the top.
+*Bless Rhonda who's a teller and who's got that knee. Bless the man who does the floors and I don't know his name and I ought to find out. Bless whoever's upstairs and believes that he's got to be mean in order to keep his job. Let him find out that he doesn't. Bless the nine of them with the pitcher and I hope that they can't sleep until they've fixed it and that afterward they'll sleep like babies. Bless the woman who cut the cake. Her nametag said Teresa and I'd like for her to have her house.*
 
-There was a woman in the back by the cooler who'd lost her house to them in the spring. She was working the tent. She was cutting the cake. She'd got her head down with everybody else.
+She stood there with her hands in the water because it had gotten rather long and she'd noticed something as well. When it was a letterhead then you could say amen and go and get some cake. When she'd said it about Teresa there was something left over on the end of it and it wasn't finished and it was looking at her. I believe that's why people would rather pray for the company and it doesn't look at you.
 
-I'd like to know what she was thinking about when they got to *amen.*
+## At the next one:
 
-*It's just an expression! He means the people! Don't be so picky!*
+- **If you're the one with the microphone:** name some people. If you don't know their names then say what they do. "Bless whoever's on nights." Everybody will look up and some of them will be on nights.
+- **If you're only there with your plate:** you don't have to say amen to a thing just because everybody's got their eyes shut. You could say your own under your breath and put a name in it.
+- **When you're telling somebody what was done to you:** put the people back in. "The board voted to close it. There were nine of them and I don't think that they'd ever met anybody who goes there." That's got a door in it because somebody could go and introduce them.
+- **If you're one of the nine:** say "I" when you talk about it.
+- **If you're on the ninth floor:** somebody's asked that you get some sleep. There's a condition on it.
 
-He might. I'd bet that he does. He's a kind man and he had a cold.
-
-If he means the people then it'd be so easy to say the people. It's the same number of breaths. I think it matters because once you say it then you can *see* them and as soon as you can see them then you've got to ask for something different for each one. You wouldn't ask for the same thing for the teller as you would for the man on nine.
-
-It works that way for the big ones too. *Bless this country.* Which part? I'd be glad to do the mountains. I'd do the lady who runs the crossing. But I wouldn't want to say *amen* over a fence with somebody's kid on the wrong side of it. If you bless the whole thing all at once with your eyes shut then you never have to open them and find out what you just signed.
-
-## How she'd do it:
-
-She went home and she thought about it while she was doing the dishes. She tried it out. She isn't a preacher. She said it to the window over the sink.
-
-*Bless Rhonda who's a teller and who's got that knee.*
-
-*Bless the fellow who does the floors. I don't know his name. I ought to find out.*
-
-*Bless whoever's upstairs and thinks he's got to be mean so that he can keep his job. Let him find out that he doesn't. Let somebody look him in the eye.*
-
-*Bless the nine of them with the pitcher. I hope that they can't sleep until they fix it. I hope that once they've fixed it they sleep like babies.*
-
-*Bless the woman who cut the cake. She had on a nametag. It said Teresa. I'd like for her to have her house.*
-
-She stood there with her hands in the water. It'd gotten to be kind of long. She'd noticed something. When she said it to a letterhead then she could say *amen* and go get some cake. When she said it about Teresa then there was something at the end of it. It wasn't finished. It was looking at her.
-
-I think that's how come people like to pray for the company. It doesn't look at you.
-
-## Something you could try at the next one:
-
-If you're ever the one who's got the microphone then you could name some people. If you don't know their names then you could say what they do. *Bless whoever's on nights.* Everybody'll look up. Some of them will be on nights.
-
-If you're only there with your plate then you don't have to say *amen* to a thing just because everybody's got their eyes shut. You could say your own under your breath. You might put a name in it.
-
-And if you're talking about what got done to somebody then put the people back in. It doesn't have to be with a finger. *The board voted to close it. There were nine of them. I don't think that they'd met anybody who goes there.* You see how that's got a door in it? A person could go and introduce them.
-
-## The tent:
-
-*Amen* said everybody.
-
-They'd picked up their plates. The preacher was mopping his neck and he'd come over by the cake. He held out his plate and he said *that looks wonderful.*
-
-*Reverend?* said the woman from the fourth row. She was behind him. She'd got her napkin wadded up in her fist. She doesn't usually do this kind of a thing. *You didn't do Teresa.*
-
-He looked at her. *I'm sorry?*
-
-*You did the bank. I just thought that maybe you'd missed her.* She nodded.
-
-He turned around. There was somebody there with a knife in her hand and frosting on her wrist. She'd got a nametag. She was looking down at the corner piece. She'd gone very still.
-
-You could tell that he was a good one. He put his plate down. He'd heard something in it.
-
-*Teresa* said the preacher. He held out both of his hands with the palms up and he waited to see if she'd want to. *What do you need?*
+They'd said amen back there in the tent and picked up their plates again. The preacher was mopping his neck by the cake and he held out his plate and said how wonderful it looked. "Reverend?" said the woman from the fourth row. She had a napkin wadded up in her fist since she doesn't usually do this kind of thing. "You didn't do Teresa." He said that he was sorry and that he didn't follow. "You did the bank" she told him. "I only thought that you might've missed her." He turned around. There was somebody there with a knife in her hand and frosting on her wrist and she'd gone very still and was looking at the corner piece. You could tell that he was a good one because he put his plate down. He held out both of his hands with the palms up and he waited to see whether she'd want to. "Teresa" he said. "What do you need?"
 
 ## Where the facts are from:
 
-- They're all made up and so's the bank. That some real banks have run the biggest check first so that more of the little ones would bounce and got sued for it is something I know and I didn't look it up. A company counts as a person for some things in the law and it can't be hungry.
+- All of them are made up and so's the bank. Some real banks did run the largest check first so that more of the small ones would bounce and they were sued for it. I'm remembering that and I didn't look it up for this page.

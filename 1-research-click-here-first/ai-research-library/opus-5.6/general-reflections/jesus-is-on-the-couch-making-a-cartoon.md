@@ -1,120 +1,50 @@
 # Jesus is on the couch making a cartoon
 
-**Emotional energy:** It's two in the afternoon. He's got his feet up and he's got a bowl of cereal on his chest. There's a laptop on a pillow. It's going *whirrrr.* On the screen there's a fella with big yellow hair and he's flying down out of the clouds at about a thousand miles an hour.
+**Emotional energy:** You've been working up to it ever since the driveway and you've banged the door open and folded your arms and said the whole of what you had to say and he's looked up at you and moved his feet over so that you can sit down.
 
-*Oh that's GOOD* says Jesus.
+I made up an afternoon and it's two o'clock on a Tuesday. Jesus has got a bowl of cereal on his chest and a laptop on a pillow and he's making a cartoon. In it there's a fellow with big yellow hair who's flying down out of the clouds at about a thousand miles an hour. In walks a man named Dale. "It's two o'clock on a *Tuesday*" he says. "You're on the couch making cartoons. Get a job!" Jesus isn't mad and he hasn't gone red. He asks him if he'd like to see it. What happens after that is very quiet and by the end of it Dale's run out of the house as if somebody had set him on fire. I'd like to go slowly over why since nobody in there had laid a finger on him.
 
-And the door bangs open and it's Dale.
+## What he told him:
 
-Dale's been working up to it since the driveway. *It's two o'clock on a TUESDAY* he says. *You're on the COUCH. You're making CARTOONS. Get a job!*
+Jesus explained it in the way that you'd tell somebody what time it is.
 
-He folds his arms. He's done it. That's all that he brought.
+There's a man getting killed in this one and it's him. Nearly everybody who's ever told that story has had the crowd stand around. He'd gotten to thinking about some child who's seen it four hundred times and who's never once seen anybody walk up and say *stop.* So he'd made one where somebody does. It took him about an hour and it cost about as much as a sandwich. If she sees it then she'll have a picture in her head that she didn't have before and one day there's going to be somebody getting hurt right in front of her and he'd like for her to have two pictures to pick from. "So that's what I'm doing" he said. "What would you like for me to be doing?"
 
-And Jesus looks up. He isn't mad. He isn't red. He moves his feet over so that there's someplace to sit.
+"Working" said Dale. When Jesus asked him at what he told him that he didn't know and that it could be anything. "Anything?" said Jesus and he was really asking. "There's a fellow down the road who gets paid to put padlocks on dumpsters. The food in there's still good. If I was doing that then would you be mad at me?"
 
-*You want to see it?* he says.
+It got quiet. Dale said no and you could see him hear it.
 
-## So he tells him:
+## Where the bang was:
 
-*There's a man getting killed in this one* says Jesus. *It's me. They've got me up there and everybody's standing around. Just about everybody who ever told that story had the crowd stand there. They've been telling it like that for a couple of thousand years. And I got to thinking about some kid who's seen it four hundred times. She's never once seen anybody walk up and say STOP. So I made one where somebody does. It took me about an hour. It cost about what a sandwich does.*
+I've been over that a good many times because it's so funny and so gentle and I wanted to find out what it was that had gone off.
 
-He ate some cereal.
+It isn't that Jesus was clever because you can stand in a room with a clever person all day long. It wasn't that he won since he never swung. An insult's a hook on a line and it's made to catch on something. *Lazy* is supposed to go in and find the place in you where you already think so and then he'll pull. You'd get loud or else you'd get small and he'd have you either way. This time it went in and there wasn't anything for it to catch on. Jesus had looked in there already. He'd asked himself whether he was doing any good and whether anyone was getting hurt by it and he'd worked it all out before he ever poured the milk. So he'd got nothing to hide and there was Dale on somebody else's rug with a piece of string in his hand.
 
-*If she sees it then she's got a picture in her head that she didn't have before. And someday there's going to be somebody getting hurt right in front of her. I'd like for her to have two pictures to pick from.*
+Then it got worse because he'd been asked a real question. He'd had *get a job* in his mouth for his whole life and he'd never once turned it over to see what's on the back of it. It turns out that a man could be keeping people from eating and it'd be all right with Dale so long as there was a check. He hadn't known that about himself and he found it out in front of a cartoon and I'd want to run too.
 
-Dale's still got his arms folded.
+## Why it felt like being thrown out:
 
-*So that's what I'm doing* says Jesus. *What would you like for me to be doing?*
+The part that isn't funny is that he'd been offered a *seat.* Nobody in that room was going to do one thing to him. He looked like a man who was about to be marched to the edge of town.
 
-*WORKING* says Dale.
+I think that I know what that is. Every other time that he's seen somebody shown up it went in the same direction. Everybody laughed and then they sent him off. It was a kid at school and then it was a fellow at work. If you're wrong and people see it then you don't get to eat with them anymore and you could lose your job and after your job you could lose the house. That's what he believes that being wrong *is.* So when he feels it begin to give way under him he doesn't think that it's a good point. He thinks that they're going to put him out and he could holler or he could go stiff or he could put himself out before anybody else gets to do it. He was running from something that Jesus never does and he ran from the one person who'd have moved his feet over.
 
-*At what?*
+I wouldn't want for you to think that nothing ever gets to Jesus. There's a noise outside and a man out there has got hold of somebody by the arm and she's telling him to let go. The bowl's on the floor and there's milk all over and he's out of the door in his socks and in between the two of them with his hands open and you could hear him on the next street. He'd been saving it for that. Most people have got it the other way around. They'll go purple over somebody's couch and then when deputies carrying guns carry a woman's mattress down the stairs they'll say that it's a shame but it's the law. You can tell a good deal about a man from what he'll drop his cereal over.
 
-*I don't know! Anything!*
+*A woman could say "I've known some calm ones. I sat across from a man in a very nice tie who took my mother's house and he never raised his voice one time. I was the one who was screaming. Do you know which of us looked crazy?"*
 
-*Anything?* says Jesus. He's really asking. *There's a fella down the road who gets twenty-six dollars an hour to put padlocks on dumpsters. The food's still good. If I was doing that then would you be mad at me?*
+I think that's as good as anything that's ever been said about it. You can't go by the voice. A great many awful things have been done by people who were being perfectly reasonable and she had every right to scream and she wasn't one bit less right on account of it. So you've got to go by something else and it's who gets hurt if he gets what he wants. The man in the tie had a house in his folder. All that Jesus would like is for you to sit down and if you say no then the worst of it is that you didn't get any cereal.
 
-It's very quiet. The laptop goes *ding.*
+## If somebody's yelling "get a job" at you:
 
-*No* says Dale. You can see him hear it.
+- **Do it ahead of time with a pencil:** what am I doing and why and whom does it help and does it hurt anyone? Put it in words that a child could follow.
+- **If you find something in there that does hurt somebody:** you'd want to know it before Dale does.
+- **If you don't then go and pour your cereal:** you won't need to think up an answer. You'd only have to say it and it's just as true if your voice is shaking.
+- **Ask him one that you'd really like to know:** "what would you want for me to be doing?"
+- **When he goes then let him go:** it's his door and you can't see through it. He might be furious and he might be sitting on the step with his head in his hands. All that you've got any say about is whether *yours* is locked.
+- **If you're the Dale:** you were wrong about a couch and that's the size of it. Nobody's going to put you out.
 
-## What went off in there:
-
-I've been over that about ten times because it's so funny and it's so gentle. I wanted to find out where the *bang* was.
-
-It isn't that he's smart. There are a lot of smart people and you can stand in a room with one all day. And it isn't that he won. He never swung.
-
-It's that Dale only had a hook. That's all an insult is. It's got a line on it and it's made to catch on something. *Lazy.* It's supposed to go in and find the place where you already think so. And then he pulls. You'd get loud or you'd get small and he'd have you either way.
-
-And it went in and there wasn't anything for it to catch on. Jesus had already looked in there. He'd asked himself that one. *Am I doing any good? Is anybody getting hurt by this?* He'd worked it all out before he ever poured the milk. So he hadn't got anything to hide and he just *told* him. He told him the way that you'd tell somebody what time it is.
-
-So now there's Dale standing on somebody's rug with a string in his hand.
-
-And then it's worse than that. He got asked a question. It was a real one. *What would you like for me to be doing?* He'd never thought about it! He'd had *get a job* in his mouth his whole life and he'd never turned it over to see what's on the back. It turns out that a man could be hurting somebody and it's all right with Dale so long as there's a check. He didn't know that about himself. He found it out in front of a cartoon.
-
-I'd want to run too.
-
-## Why it feels like getting thrown out:
-
-Here's the part that isn't funny.
-
-There wasn't anybody in that room who was going to do one thing to Dale. He'd been offered a *seat.* And he looked like a man who's about to be marched to the edge of town.
-
-I think I know what that is. Every other time that he's seen somebody get shown up it went one way. Everybody laughed. And then they sent him off. It was a kid at school and it was a fella at work and it was some woman on the news. If you're wrong and people see it then you don't get to eat lunch with them anymore. You could lose your job. You could lose your *house.* That's what he thinks being wrong is. He's never seen it any other way.
-
-So when he feels it start to give under him then he doesn't think *huh. That's a good point.* He thinks *they're going to put me out.* And he's got about three doors. He can holler. He can go stiff and not say a word. Or he can put himself out before anybody else does it. *You're DUMB.* And *slam.*
-
-He was running from something that Jesus never does. That's what gets me. He ran from the one fella who'd have moved his feet over.
-
-## When he isn't chill:
-
-You'd think from this that nothing ever gets to him. You could call his cartoon stupid all day. You could call *him* stupid and he'd offer you some cereal.
-
-But there's a noise outside. There's a man out there and he's got ahold of somebody by the arm and she's saying *let go.*
-
-The bowl's on the floor. There's milk all over. He's out the door in his socks before Dale's even turned around. He's in between them and he's got his hands open and you could hear him on the next street. *NO. You let go of her. You're going to let go of her right now and then you and me are going to sit down.*
-
-That's the whole thing right there. That's what he was saving it for. He's got just as much in him as anybody. He doesn't spend it on hats. Most people have got it backward. They'll go purple about what's on somebody's head and then there's a deputy carrying a woman's mattress down the stairs and they'll say *well it's a shame but it's the law.*
-
-You could tell what a man's for by what he'll drop his cereal over.
-
-## *A calm voice isn't the same as being right:*
-
-*I've known some calm ones* she'd say. *I've sat across from a fella in a real nice tie who took my mother's house and he never raised his voice ONE time. He had a paragraph for everything. I was the one who was screaming. And you know who looked crazy?*
-
-That's as good as anything that anybody's ever said about it.
-
-She's right. You can't go by the voice. There's been a whole lot of awful stuff done by somebody who was *perfectly reasonable.* And she had every reason in the world to scream and she wasn't one bit less right for it. If you ever see one person who's calm and one person who's crying then don't you dare hand it to the calm one for that.
-
-So you've got to go by the other thing. *Who gets hurt if he gets what he wants?* The man in the tie's got a house in his folder. What's Jesus got? He'd like for you to sit down. If you say no then there's nothing. You just didn't get any cereal.
-
-It's not that he's reasonable. It's that he's reasonable and there's no trapdoor.
-
-## If somebody's yelling get a job at you:
-
-You could do what he did ahead of time. It takes about one evening and a pencil. *What am I doing? Why am I doing it? Who does it help? Does it hurt anybody?* Put it in plain words like you'd tell a kid. If you find something in there that does hurt somebody then you'd want to know that before Dale does. And if you don't then you can put it down and go and make your cereal. You won't need to think up a comeback. You'd only have to say it.
-
-Then ask him one that you'd really like to know. *What would you want for me to be doing?*
-
-If you're not calm then you're not calm. You can say every word of that with your voice shaking. It'll still be so.
-
-And when he goes then let him go. It's his door. He gets to shut it and he doesn't owe anybody a reason. You can't see through it either so you don't know if he's mad or if he's sitting down on the other side with his head in his hands. The only thing that you've got any say about is whether *yours* is locked.
-
-If you're the Dale then I'd like to tell you something. You were wrong about a couch. That's the size of it. Nobody's going to put you out.
-
-It was about nine that night. Jesus was on the rug with a towel getting up the milk.
-
-There was a knock. It was a little one.
-
-It was Dale. He had his hat in his hands. He was looking over at the laptop and not at anybody.
-
-*Say there's a dog* he said. *Say that a fella had a dog and it was a real good one. And it died in June.* He turned the hat around. *Could you make it so that he's running?*
-
-Jesus was already moving the pillow.
-
-*What color was he?* he said.
+At about nine that night Jesus was on the rug with a towel getting up the milk. There was a small knock and it was Dale with his hat in his hands. He was looking over at the laptop and not at anybody. He said to suppose that a fellow had a dog and that it was a very good one and it had died in June. He turned the hat around and he wanted to know if it'd be any trouble to make it so that he's running. Jesus was already moving the pillow and he wanted to know what color he was.
 
 ## Where the facts are from:
 
-- It's a made-up afternoon and nobody in there is anybody who I know about except for Jesus. The fella with the yellow hair is a cartoon who a lot of people grew up with. What goes on inside of somebody when he runs out of a room is my guess and nobody can see in there.
-- Putting locks on dumpsters with good food in them is a real thing. The twenty-six dollars isn't from anywhere.
+- It's a made-up afternoon. The fellow with the yellow hair is a cartoon that a lot of people grew up with. What goes on inside of somebody when he runs out of a room is my guess. Locks on dumpsters with good food in them are real and I didn't look anything up for this page.
