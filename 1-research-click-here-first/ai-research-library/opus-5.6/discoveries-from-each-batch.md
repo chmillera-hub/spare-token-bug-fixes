@@ -60,6 +60,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Which one's the baker?** eight clocks and eight cats and one Tuesday.
 - **If you live by yourself then nobody knows what time it is with you:** what people in a kitchen know about each other.
 
+## The four hundred and fifteenth batch on eight more Gemini essays:
+
+- **Somebody worked out how to take the friend out and keep the debt:** a ladder and a pawn shop and a telephone.
+- **I'll keep this bit going until you can get back to it:** what the man with the hot dish knew.
+- **A number hasn't got any hooks on it:** why one good day stays overnight and another one doesn't.
+- **One who keeps things and one who makes them and one who holds them up:** whose wall it is.
+- **Whoever took the boy to see the worm was in that conversation:** the love that goes on in the hall.
+- ***You've got to be awake because of me:*** what the officer found when he had to take the boy's word.
+- **It's two cents:** what's in an eighteen dollar plate of strawberries.
+- **It isn't light and it's *held:*** three hinges for a heavy door.
+
 ## The four hundred and fourteenth batch on eight more Gemini essays:
 
 - **It's like a fish giving a lecture on how to stay wet:** advice from somebody who's been warm.
