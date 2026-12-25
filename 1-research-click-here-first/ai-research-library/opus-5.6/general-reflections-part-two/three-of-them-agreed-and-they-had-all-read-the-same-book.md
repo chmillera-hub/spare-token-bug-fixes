@@ -34,6 +34,14 @@ It's a good test for any group. Does somebody get thanked in there for saying th
 
 It's true that you can use it to fool yourself and so I'd point it the other way as well. If three people have told you that you were cruel to your sister and every one of them was in a different room and saw a different time then I'd not go around looking for who told whom. I'd sit down and that's three noses.
 
+## Why it feels so much like being cold:
+
+There's a reason that three voices go through a person like that and it isn't that she's weak. For nearly all of the time that there've been people you couldn't live by yourself. If everybody in the camp had turned their backs on you then you'd be dead by the end of the week. So there's something very old in there that counts faces. When it gets to three and none of them are smiling then it rings a bell and what it's saying is *you're going to be put outside.*
+
+It'll make you agree to nearly anything. People have looked at a short line and sworn that it was long because of that bell. They'll sign things. I'd want for somebody who's sitting in that meeting with her hands under the table to know what it is that she's feeling. It isn't proof that they're right. It's your body telling you that you'd hate to be alone and it'd be ringing just as loudly if they were wrong.
+
+What turns it down is having one. It only needs to be one person who's on your side of the table and who says "I don't see it like that." So if you're ever in a room like that and it's happening to somebody else then you've got something in your mouth that's worth more than all three of theirs. And a person who's got a home that can't be taken away and enough to eat can stand up to a much bigger crowd because the bell hasn't got anything behind it. When folks are frightened of being put outdoors for real then they'll believe whatever the room believes and people who like obedient rooms have always known that.
+
 ## When it's you against the room:
 
 You could write each one down with a line under it. *Where did she get it?* I've never known that to take more than about ten minutes and it's remarkable how a wall of people turns into one man and some echoes. Then you've only got him to think about and he might even be right and he's just one again and you can look at him.

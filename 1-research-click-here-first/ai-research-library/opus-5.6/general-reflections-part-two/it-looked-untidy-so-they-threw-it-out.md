@@ -36,6 +36,14 @@ You can tell them apart by asking who'd turn up. If you put a sign on it that sa
 
 Pruning's a good word for it as well. People who really know how to prune will walk around a tree for half an hour first and they take off less than you'd think. The ones who'd like to be seen with a chainsaw don't walk around it at all.
 
+## It's hardly ever put back:
+
+People will say that if it turns out to have been a mistake then you could always bring it back. I'd look at how often that's happened. It takes a man and a truck about twenty minutes to get rid of a bench. If you wanted one put *in* then there'd be a request and a survey and somebody who's worried about who it'd attract. The library cut its evenings in one meeting and it's been eleven years. They shut the ward for the summer. It isn't that anybody's wicked. A thing that's there has got its own weight and a thing that's gone has got to argue its way back in from nothing and the folks who'd do the arguing have been scattered.
+
+And there's what goes with it that you couldn't order again whatever you paid. You can buy a bench. You can't buy twenty-seven years of the same four men on it. When a neighborhood gets knocked down then they might give everybody a check and I've read what people said who'd had one. They'd lost the woman who knew which of the kids had asthma. There isn't a form for that because it had never belonged to anyone and it had only been *between* them.
+
+So I'd have it cost the same in both directions. If it takes two years and nine signatures to put something up for people who've got nothing then I'd have it take two years and nine signatures to take it away from them.
+
 ## Thirty days and a chair:
 
 So if somebody tells you to throw it out then I'd say "all right. Who uses it?" If he doesn't know then neither of you's ready. You could sit on it for an afternoon and see who walks up.

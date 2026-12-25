@@ -36,6 +36,14 @@ That's a very good point and I'd not want to be somebody who can only see chairs
 
 You'll notice what sort of big change that is though and it's *more* supper and *more* doors open and if he's wrong about it then the worst that'd happen is that somebody got fed who wasn't hungry. The other sort says "shut it down first and trust me." So it isn't the size on its own that I'd look at. I'd look at which way the danger points. Be as bold as you please with your own neck and with the money of people who've got nine houses. If it's somebody else's blanket then go slowly and ask *him.*
 
+## What advice does to somebody who's already worn out:
+
+I'd like to say something about when it lands because the same sentence does different things on different days. If a person's rested and has got money in the bank then a wild suggestion's a bit of fun. He'll chew on it over his supper. If she's been up since four and she's the only one who does the Wednesdays then "it ought to be three times bigger" goes in like a nail. What she hears is that all of that wasn't enough and that she isn't either.
+
+So a person who's giving advice ought to look at who's in front of him first. It might be that what she needs is somebody to say "you fed two hundred people" and to mean it and to take the end of a table. You'd be surprised at how much better the ideas get after that because she'll tell you herself what's wrong with the place. She's known for years. Nobody'd ever stood there for long enough with a dishcloth to be told.
+
+It goes for people who get advice about being poor more than for anybody. They're given it all day by folks who've never missed a meal. *Cut out the coffee. Have you thought about a roommate? You ought to get up earlier.* Not one of those was ever weighed by whoever said it. He's never once asked what it'd cost her or if she'd tried that in the spring. If you want to find out whether somebody's advice is any good then watch whether it's got a question in front of it.
+
 ## What to say to the man in the suit:
 
 You don't have to have a fight about it. "Thank you. What did you see that made you think of that?" He'll either have seen something or he won't. If he did then you've got what you wanted out of it and it's usually a good deal smaller than what he'd said. He might say "well I couldn't find the way in." So you'd put up a sign. He'd told you to triple the place and what he'd *needed* was an arrow.

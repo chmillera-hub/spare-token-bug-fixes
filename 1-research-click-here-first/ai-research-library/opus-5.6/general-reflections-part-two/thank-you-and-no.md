@@ -38,6 +38,16 @@ That's a very good reason for looking at who *can* say no around here. If a pers
 
 So whoever's got the power goes first. He could say "tell me no about something this week and I'd like to see if I can take it." And then he's got to *take* it with everybody watching.
 
+## How to take a no:
+
+There's the other end of it as well and I don't think that anybody gets taught this. You gave somebody the best thing that you had. You'd thought about it in the car. She's said thank you and she isn't going to. What do you do with your face?
+
+Most people go a bit cold. They'll say "well it's up to *you*" and it's got frost on it. Or they'll keep on pushing it across the table. It's because it feels as if it were you that got handed back. I'd try to remember what it was *for.* If you'd told her because you love her then she's still got that. If you'd told her so that she'd do as you say then you've found out something about yourself that's worth knowing.
+
+I like to think about what it'd be like if you said "all right. I'd love to hear how it goes." You've put it down. You haven't taken anything back. She'll walk off feeling about a foot taller because somebody who disagreed with her thinks that she can work it out. If it does go wrong then you're the first one who she'll ring. Whoever said "I told you so" won't hear about the next one until it's in the newspaper.
+
+And there are times when she'd have been right all along and you'll only see it in about nine years. I'd want to be the kind of person who drives over there to say so.
+
 ## Fourteen years over a fence:
 
 There's an old fellow who gives a neighbor of his advice about her tomatoes over the fence and he's been doing it for about fourteen years and she's told him no on nearly all of it. She took the one about the eggshells. He thinks that she's wrong about the stakes and he'll tell her so in April and she'll say "thank you. No." and hand him a bag of them in August.

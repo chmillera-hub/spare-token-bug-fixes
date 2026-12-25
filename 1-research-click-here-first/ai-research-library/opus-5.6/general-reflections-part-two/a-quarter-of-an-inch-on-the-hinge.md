@@ -36,6 +36,14 @@ It is and I'd carry that around with me in the same pocket as the screwdriver. I
 
 I'd do the hinge and I'd say while I was down there "why's there a door on this at all?" I don't see that you've got to choose between them. The people who fixed the step for the old man are the same ones who went to the council in March and shouted about the rent. I'd be a bit suspicious of anybody who'd do only one and the fellow who'll only fix hinges has made his peace with something. The one who'll only talk about the revolution has stepped over a man to get to the microphone.
 
+## The smallest ones are in how people talk:
+
+I've been going on about doors and I think that there's more of it in the way that folks speak to one another. A counselor at a job center used to say "why haven't you applied for these?" He changed it to "what got in the way?" and he said that it was like having a different set of people walk in. They'd *tell* him. It was the bus and it was a tooth and one of them couldn't read. He'd had all of those same people for six years and had thought that they were lazy.
+
+There's "do you have any questions?" and there's "what questions have you got?" With the first one everybody shakes his head. There's saying "sorry I'm crying" and there's a friend who says "don't be sorry" and there's one who says "I'm glad that it's here and not in your car." You could go through an ordinary day and find about forty of those hinges. Nobody'd have to pass a law. I'd say that the entire difference between a place where people can say what's wrong and one where they can't might be about eleven words wide.
+
+It doesn't cost anything and that's rather the trouble with it. If something's free then nobody's going to turn up at your office with a brochure about it. You've got to notice it yourself and you've got to be close enough to hear.
+
 ## Get down where it sticks:
 
 You could do this today with whatever you've got a hand in. Go through your own front door as if you'd never been there. Or have somebody who hasn't do it and don't say a word while you watch her. There'll be a place where she stops and it'll be something so silly that you'd be embarrassed to tell anybody about it.
