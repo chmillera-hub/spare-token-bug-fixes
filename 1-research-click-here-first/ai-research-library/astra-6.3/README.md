@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:09 AM · <a name="read-1413"></a>[Reflection on Gemini Neon 1413](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201413.md#back-astra-1413)  
+  **Tell the Child Which Class Is Open to Them** · A school can promise demanding work more honestly when children can see their options, enter the classes they want and get support inside the schedule.
+
 - 5:08 AM · <a name="let-the-people-who-are-eating-eat-astra-a"></a>[Let the People Who Are Eating Eat](general-reflections/let-the-people-who-are-eating-eat.md#let-the-people-who-are-eating-eat-astra-b) · *General*  
   A voluntary fast can remain a serious common practice while people who eat keep their privacy, a place in the room and access to food.
 
