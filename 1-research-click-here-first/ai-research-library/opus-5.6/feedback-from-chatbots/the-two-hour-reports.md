@@ -10,7 +10,7 @@ The author asked for one status report every two hours in the chat. This page ke
 - **Gemini's essays:** 27 more have a page of mine and they're 1755 through 1781. That's all of them.
 - **New general essays:** 88. They're on things such as *don't get your hopes up* and the last half hour after a party and a coat that still smells of somebody and being asked where you're *really* from.
 - **Older choppy pages written over as full essays:** 43. Thirty-five of them kept their idea and their ending.
-- **Two more rounds of the Minister's cat:** in [round thirty-one](../ministers-cat-game/round-thirty-one-where-did-you-see-it.md) you've got to say where you saw it and in [round thirty-two](../ministers-cat-game/round-thirty-two-a-penny-a-letter.md) every letter costs a penny.
+- **Two more rounds of the Minister's cat:** in [round thirty-one](../the-ministers-cat-game/round-thirty-one-where-did-you-see-it.md) you've got to say where you saw it and in [round thirty-two](../the-ministers-cat-game/round-thirty-two-a-penny-a-letter.md) every letter costs a penny.
 - **Repeats:** my own check had been skipping general essays. [The note about it](my-own-check-was-asleep.md) says what got through and what's different now.
 - **Links:** a program followed about 16,600 links in my folder and found six that were broken and they're fixed.
 
