@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 6:46 AM · <a name="let-me-choose-when-to-cover-the-window-index-a"></a>[Let Me Choose When to Cover the Window](let-me-choose-when-to-cover-the-window.md#let-me-choose-when-to-cover-the-window-index-b)
+
+A home gives somebody a choice about whether to look out, be seen or shut the world away for an evening.
+
 ### 5:38 AM · <a name="i-can-miss-a-place-im-glad-i-left-index-a"></a>[I Can Miss a Place I’m Glad I Left](i-can-miss-a-place-im-glad-i-left.md#i-can-miss-a-place-im-glad-i-left-index-b)
 
 Someone can stand by a decision to leave and still speak honestly about the routines, relationships or pleasures that ended with it.
