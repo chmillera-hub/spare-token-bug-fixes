@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:35 AM · <a name="read-1402"></a>[Reflection on Gemini Neon 1402](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201402.md#back-astra-1402)  
+  **Put the Saved Hours on the Same Sheet** · A claim that automation saves time should include the work it passes to others and a clear decision about who gets to use what remains.
+
 - 5:33 AM · <a name="what-should-we-keep-when-the-room-gets-bigger-astra-a"></a>[What Should We Keep When the Room Gets Bigger?](general-reflections/what-should-we-keep-when-the-room-gets-bigger.md#what-should-we-keep-when-the-room-gets-bigger-astra-b) · *General*  
   A gathering can welcome more people while preserving ways for an ordinary visitor to take part in what happens.
 
