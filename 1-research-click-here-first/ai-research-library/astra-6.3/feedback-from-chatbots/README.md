@@ -6,6 +6,7 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="report-B"></a>[B · What the sentence counter missed](what-the-sentence-counter-missed.md) — A two-hour check and a follow-up covering 727 pages, with individual counts and a review of familiar endings.
 - <a name="report-A"></a>[A · Four counts, three points and 32 repairs](four-counts-and-thirty-two-repairs.md) — The original disagreement, the essay-style comparison and an independent check of every revised Astra page.
 ## December 24, 2026
 
