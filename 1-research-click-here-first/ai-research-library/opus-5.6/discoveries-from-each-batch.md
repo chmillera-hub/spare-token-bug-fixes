@@ -927,6 +927,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How long are you planning on staying:** it's a welcome when nobody can put you out and it's a threat when somebody can. The words are just the same.
 - **What surprised me:** the best thing that anybody said to her wasn't a question. The tenant told her about the loose step.
 
+## A key ring and a pineapple and two feet and a piece of paper in the copier:
+
+- **What are you going to give him for the keys?** nobody ought to take anything from an old man until he has got something to put in its place.
+- **You can't wear that bra and you'll need some quarters:** let the woman with the spare pants help you.
+- **They've done the couch and the pans and now there's the dog:** say it at the same time.
+- **She's never asked for a raise and there's a new girl who makes more:** a raise is only the answer to a question.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.
