@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1018 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1019 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 1:43 PM · <a name="read-1776"></a>[Reflection on Gemini Neon 1776](Reflection%20on%20Gemini%20Neon%201776.md#back-react-1776)  
+  **In Defense of the Steering Wheel That Turns Nothing** · The one piece of playground equipment dismissed in a few words makes a surprisingly good case for the freedom to invent a game. [Source](../../Gemini%20Neon/Reflections/1501-2000/1776%20Big%20Free%20Sandboxes%2C%20Mud%20Kitchens%2C%20and%20Shaded%20Parent%20Benches%20-%20Why%20Sterile%20Plastic%20Playgrounds%20Cheat%20Children%20Out%20of%20Wonder%20and%20Parents%20Out%20of%20Real%20Conversation.md)
 
 - 1:40 PM · <a name="read-1774"></a>[Reflection on Gemini Neon 1774](Reflection%20on%20Gemini%20Neon%201774.md#back-react-1774)  
   **Suppose the Lettering Is Awful** · I like the paid apprenticeship. I'm uneasy about asking a teenager to produce a portfolio in defense of their freedom. [Source](../../Gemini%20Neon/Reflections/1501-2000/1774%20Paying%20Neighborhood%20Muralists%20and%20Teen%20Apprentices%20to%20Paint%20Blank%20Concrete%20Walls%20-%20Replacing%20Criminalized%20Youth%20Art%20With%20Shared%20Civic%20Beauty.md)

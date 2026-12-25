@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:43 PM · <a name="read-1776"></a>[Reflection on Gemini Neon 1776](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201776.md#back-astra-1776)  
+  **In Defense of the Steering Wheel That Turns Nothing** · The one piece of playground equipment dismissed in a few words makes a surprisingly good case for the freedom to invent a game.
+
 - 1:42 PM · <a name="i-miss-the-drive-astra-a"></a>[I Miss the Drive](general-reflections/i-miss-the-drive.md#i-miss-the-drive-astra-b) · *General*  
   When a friend gets a car, the rides stop. What can two people do with the peculiar intimacy of a trip that used to have a perfectly good excuse?
 
