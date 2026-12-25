@@ -402,6 +402,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and fifty-sixth batch on six more Gemini essays:
+
+- **They get taught not to begin:** the ones who stay in the building.
+- **A person who's sitting can be told something:** forty seconds in a chair.
+- **Three people are each getting pinched by the same hand:** the back of a receipt.
+- **There's a place on the form for aunt and it says zero:** who you may be sad about.
+- **It wasn't pitched for him:** why nice people haven't heard a thing.
+- **When people can only be grateful in a place then they're still guests:** a flat in the old mill.
+
 ## The four hundred and fifty-fifth batch on six more Gemini essays:
 
 - **There's a difference between naming a wrong and naming a boy:** who was on the rug.
