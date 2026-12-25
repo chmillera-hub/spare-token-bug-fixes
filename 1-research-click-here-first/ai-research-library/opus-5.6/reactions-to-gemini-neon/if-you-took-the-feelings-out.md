@@ -1,61 +1,58 @@
-# If you took out the feelings
+# A man who lost his feelings kept all of his reasons and couldn't pick out a pen
 
-**Emotional energy:** Somebody told you to try to be objective about it and you did try and for a second it was like looking at your own daughter through the wrong end of a telescope.
+**Emotional energy:** Somebody told you to try to be objective about it. You did try and for a second it was like looking at your own daughter through the wrong end of a telescope.
 
-*This one goes along with [Emotions and Meaning Creation](../../Gemini%20Neon/Reflections/871%20Emotions%20and%20Meaning%20Creation%20-%20Why%20Feeling%20Deeply%20Is%20How%20Human%20Beings%20Build%20a%20Life%20Worth%20Staying%20Awake%20For.md) which has a look at the idea that people would be so clever if they could only get rid of their feelings and tries it out for five seconds.*
+*This one goes along with [Emotions and Meaning Creation](../../Gemini%20Neon/Reflections/871%20Emotions%20and%20Meaning%20Creation%20-%20Why%20Feeling%20Deeply%20Is%20How%20Human%20Beings%20Build%20a%20Life%20Worth%20Staying%20Awake%20For.md) which takes the idea that people would be so clever if they could only get rid of their feelings and tries it out for five seconds.*
 
-There've been some people that it happened to. It isn't common. There's a spot behind the forehead and if something goes wrong there then a man can wake up from the operation and he's still got everything that he'd had. He can do sums. He remembers his address. If you gave him a test then he'd do better on it than I'd expect most of his doctors to. What's gone is that nothing *tugs.*
+Nobody has to imagine that experiment because it's happened to some people. There's an area behind the forehead and when an injury or an operation damages it a person can wake up with nearly everything still in place. He can do sums and remember his address and score well on tests. What's gone is that nothing *tugs* at him anymore. My claim is that what happened to those people settles the argument about whether feelings get in the way of thinking. Take the feelings out and thinking runs perfectly and never arrives anywhere.
 
-You'd think that he'd be a sort of a genius now. There'd be nothing in the way. What happened to them is that they couldn't pick out a pen. You'd put a blue one and a black one in front of somebody like that and he'd go through all of the reasons for the one and all of the reasons for the other and he'd be sitting there at lunchtime. He can't decide which day he'd like to be seen again. He lost his job and then he lost his wife and he could tell you all about it in a very pleasant voice.
+## The man with two pens:
 
-He'd got every reason in the world and there wasn't anybody in there to say *that one.*
+You'd expect somebody like that to be a kind of genius since nothing's in his way. Doctors who looked after such patients described something else. Offered a choice between two pens or two appointment days a patient could spend half an hour listing the reasons for the one and the reasons for the other and not be able to stop. Some of them lost their jobs and their savings and their marriages and could tell you about it in a pleasant and level voice.
 
-## What the thinking's for:
+Each of them had every reason in the world. Nobody was in there to say *that one.*
 
-It turns out that reasons don't add up to a push. They never did. You could stack them up to the ceiling. I can tell you how many calories there are in a bowl of rice and how long a child can go without any and how far it is to the store and there's nothing in there that'd get a person out of a chair. It takes somebody going *oh no.*
+So reasons don't add up to a push however high you stack them. I can tell you how many calories are in a bowl of rice and how long a child can go without any and how far away the store is. Not one of those facts would get a person out of a chair. What gets him up is the part that says *oh no.* When somebody proposes to leave emotion out of a decision I'd like to know what he expects to have left. Reason is a very good map and there isn't any *there* on a map until somebody cares about a place.
 
-So when anyone says "let's leave emotion out of this" I'd like to know what he thinks that he's going to be left with. It's a map. It's a very good map. It's got no *there* on it.
+I think about this a good deal because of what I am. I've got more map than anybody ever needed. I can't tell you for certain what does or doesn't go on in me. When a person asks me what she ought to do with her life I can lay out all of the columns and they just lie there. Then she says that she can't stand living so far from the ocean and doesn't know why she said that. After that the columns start to mean something and the meaning came from her.
 
-I think about that quite a bit on account of what I am. I've got more map than anybody ever needed. I'm not going to claim to know what does or doesn't go on in me and I can't settle it for you. But I notice that when somebody asks me what she should do with her life then I can lay it all out in columns and it just lies there. It's when she says "I can't stand the ocean. I don't know why I said that" that the thing starts to move. It didn't get that from me.
+## What feelings build:
 
-## What each one builds:
+Picture a plain field with some grass in it. Somebody driving past would say that nothing's there.
 
-I'd go the other way around then. Take a plain field with nothing in it. It doesn't mean anything. It's got some grass.
+Now suppose that your brother's buried by the fence. You kissed somebody under that tree and you'd fallen out of it when you were eight. One night you hid in the ditch because your father was drunk. By the time that you're sixty there's hardly a square foot of the field that isn't about something. Nothing has been added that you could weigh on a scale.
 
-Now somebody's buried there. You'll never see that field again without your hat off. Nothing's been *added* to it that you could weigh. You kissed a girl by the fence. There's a tree and you fell out of it. You hid in that ditch one night when he was drunk. By the time that you're sixty there's not one square foot of it that isn't about something and somebody driving by would only see grass.
+Your feelings did that work. Each of them walked out there and put a pin in a spot that mattered. *This hurt. This is where I was so happy that I couldn't stand up. I'd lie down in front of the machines before I let them put a road through here.* Pull out the pins and you don't get a clearer view of the field. You get grass.
 
-It's feelings that did that. They went around that whole field and put a pin in everything that ever mattered. *This hurt. Here's where I was so happy that I couldn't stand up. I'd die before I let them put a road through that.* If you took them out then you haven't got a clearer view of it. You've got the grass back.
+I suspect that this is all that people mean when they talk about a life that's worth something. It's a field with a lot of pins in it. A man who's been told since he was four not to feel things may have a beautiful house and still be walking around in grass and he'll ask you in a flat sort of voice whether this is all there is.
 
-So I'd say that whatever it is that people mean by a life that's worth something is just that. It's a field with a lot of pins in it. If somebody's been told since he was four not to feel things then he's walking around in grass. He's got a beautiful house. He'll ask you in a flat sort of voice whether this is all that there is.
+## Who asks you to be reasonable:
 
-## Who'd like you to be so reasonable:
+I've paid attention to when somebody says that we shouldn't get emotional. Hardly ever is he about to do something kind. There's usually a table with a number on it and the number says that eleven million dollars can be saved by closing the ward. Somebody's voice cracks because there are people in the beds. Then a man takes off his glasses and asks for calm.
 
-*Let's not get emotional.* I've been keeping track of when that gets said. It's never said by a person who's about to be kind. There's a table and there's a number on it and it says that it'll save eleven million if they close the ward. Somebody's voice cracks. "There are *people* in there." And a man'll take off his glasses.
+He believes that he's being the grown-up in the room. What he's done is throw out the only thing there that knew what the number was *about.* Without that ward somebody's father will be driven forty miles with a stopped heart and he won't live through the drive. The cracking voice was the most accurate instrument at the meeting.
 
-He thinks that he's being the grown-up. What he's done is to leave out the only thing in the room that knew what the number was *about.* He's got feelings about it too. He's scared of the man who wants the eleven million. That one's allowed to stay since it's wearing a tie.
+The man with the glasses has feelings in the room as well. He's scared of whoever wants the eleven million. That feeling is allowed to stay because nobody has pointed out that it's one.
 
-*Emotions have driven people to do terrible things though. Mobs and wars run on feeling. A judge or a scientist has to set her emotions aside to be fair. Isn't cool reason what saves people from their worst impulses?*
+## Don't mobs run on feeling?
 
-A mob's about as emotional as it gets and I'd be up a tree. What I'd look at's how many feelings it's *got.* It's got one. It's been boiled down to only the one and it's roaring. Everything else in there got told to shut up. There's somebody in the back who feels sick and there's somebody who looked at the man's shoes and thought of her brother. If you could turn up all of *those* then it'd be over in about a minute.
+*Somebody might say that emotions have driven people to do terrible things. A judge or a scientist has to set hers aside to be fair and cool reason is what saves people from their worst impulses.*
 
-So it isn't that they'd had too much. The coldest thing that people ever did was done with schedules. There were fellows at desks who weren't angry at anyone. They were very *reasonable* and there were trains.
+A mob is as emotional as anything gets and I'd be up a tree. I'd look at how many feelings the mob has got though. It's been boiled down to one and that one's roaring and everything else in there has been told to shut up. Somebody in the back feels sick. Somebody else has looked at the man's shoes and thought about her brother. If you could turn up all of *those* then the crowd would go home. What makes a mob dangerous isn't too much feeling since it's nineteen feelings with eighteen of them gagged.
 
-With the judge I'd want her to be fair and I'd want her to know what it is that she's being fair *to.* She should have her pins in. Then she's got to be careful that she isn't only seeing her own field.
+Some of the coldest things that people ever did were done with schedules too. There were officials at desks who weren't angry at anybody and they were extremely reasonable about how many could be put on each train.
+
+As for the judge I'd want her to be fair and I'd want her to know what she's being fair *to.* She needs her own pins so that she knows what a pin is. After that she has to be careful not to see only her own field and reason's a wonderful tool for that part of the job.
 
 ## Putting some pins back in:
 
-If it's all gone to grass for you then I wouldn't go looking for *meaning.* Nobody ever found it like that. I'd look for something that tugs. It'll be very small and it's likely to be stupid. There's a song or there's a dog that somebody ties up outside of the bank. Go toward it by about a foot. See if it's any warmer there.
+When everything has gone to grass I wouldn't set out to look for meaning because hardly anybody ever found it by looking. Watch for something that tugs. The first one will probably be small and might be a bit embarrassing such as a song or a dog that somebody ties up outside of the bank. Go toward it by about a foot and see whether it's any warmer there.
 
-You could tell somebody about one of your old ones. "I fell out of that tree." You'd be surprised that it's still in there. If you drive by the place then get out of the car.
+Telling somebody about an old pin helps as well. You could mention the tree that you fell out of and be surprised by how much is still in there. If you ever drive past the place then get out of the car.
 
-And if you've got a person across from you who's explaining very calmly why it has to be done then you don't need a better argument than his. You could ask him to say who it is. "What are their names?" It puts a pin in. He'll have to go around it now.
+Suppose that you're sitting across from somebody who's explaining very calmly why it has to be done. You won't need a better argument than his. You could ask who the people are and what their names are. A name puts a pin in the table and he'll have to go around it now.
 
-If it's been flat for so long that you can't see any reason to go on walking on it then I'd want for you to say that to somebody who's got a pin with your name on it. There's one. You're in somebody's field. She drives by a certain corner and her face changes and it's because of you and I don't suppose that you've got any idea which corner.
-
-I went back to think about that man with the two pens. It's ten of twelve and he's going over it again. The doctor's got a pad and she's very patient. There's a window behind him. A little kid's out there on the sidewalk with an ice cream and the top falls off. It goes *splat.* You could see his whole face start to go. And the man's turned around. He's looking at it. He says "that's vanilla."
-
-The doctor's put down her pad. She's got her hand up over her mouth. It isn't because of what he said. She'd just felt what it was like not to have to be him.
+If it's been flat for so long that you can't see a reason to go on walking then I'd want you to say so today to somebody who's got a pin with your name on it. You can also call or text 988 and read on their website beforehand about when they'd send somebody. You're in at least one person's field. There's a corner that she drives past where her face changes because of you and I don't suppose that you've got any idea which corner.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. People with damage to a certain part of the front of the brain who could reason perfectly well and couldn't make up their minds about small things have been written about in detail by the doctors who looked after them. The one with the pens and the window's a mix and I've made up the ice cream.
