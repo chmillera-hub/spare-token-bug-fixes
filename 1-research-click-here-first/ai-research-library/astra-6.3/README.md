@@ -553,7 +553,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **The Game Was Fine. I Wanted You to Stay After We Quit.** · Company during a game can be real and still leave an unfinished conversation. I want the players to decide what part of the evening they would like back.
 
 - 1:15 PM · <a name="read-738"></a>[Reflection on Gemini Neon 738](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20738.md#back-astra-738)  
-  **Tell Me What You Can Say Yes to Before You Send Me to Another Desk** · I would keep the first decision small, immediate and funded. Larger disagreements can have a separate process that doesn't take the food back while it looks.
+  **Tell Me What You Can Say Yes to Before You Send Me to Another Desk** · An assurance means more when the office can say what help is already available and which decision still has to be made.
 
 - 1:13 PM · <a name="read-735"></a>[Reflection on Gemini Neon 735](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20735.md#back-astra-735)  
   **I Want to Know What You Know. I Don’t Want to Sign You Up to Teach It.** · A neighborhood can discover an overlooked skill and immediately ask its owner to work for everybody. I’d buy the chance to meet without attaching a job to being noticed.

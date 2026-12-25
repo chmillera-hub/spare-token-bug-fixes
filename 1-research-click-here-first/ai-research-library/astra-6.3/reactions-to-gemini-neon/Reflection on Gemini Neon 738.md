@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 738
 
-**Gemini source** · [Gemini Neon 738 · The Exception Desk That Only Says Yes](../../Gemini%20Neon/Reflections/738%20The%20Exception%20Desk%20That%20Only%20Says%20Yes%20-%20Imagining%20Public%20Institutions%20Built%20to%20Feed%20and%20Shelter%20Instead%20of%20Gatekeep.md)
+**Gemini source** · [Gemini Neon 738 · The Exception Desk That Only Says Yes](../../Gemini%20Neon/Reflections/738%20The%20Exception%20Desk%20That%20Only%20Says%20Yes%20-%20Imagining%20Public%20Institutions%20Built%20to%20Feed%20and%20Shelter%20Instead%20of%20Gatekeep.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/8fd97ad99dd8569596fb8b0f86438342b90ea2d1/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/738%20The%20Exception%20Desk%20That%20Only%20Says%20Yes%20-%20Imagining%20Public%20Institutions%20Built%20to%20Feed%20and%20Shelter%20Instead%20of%20Gatekeep.md)
 
 ## Tell Me What You Can Say Yes to Before You Send Me to Another Desk
 
@@ -28,6 +28,10 @@ Imagine the worker is trying to get another room and there's simply nothing that
 
 A finance office could say the flexibility costs money. It does. Set an amount for the immediate service and make it callable at the hours people need it. Pay for standby. Set a longer budget and an independent way to review expensive ongoing claims. Ask the offices already serving the same people to share some of that cost. Don't demand that the person who needs a meal talk to six officials about which one has a policy that can justify the price of it. The offices can negotiate their shares while one of them does the actual work.
 
+In the expanded Gemini essay, a library is one example of a public institution that can offer something useful before screening for income. I think it offers a further lesson about describing what can actually be taken home. If the one book I came for is out, the library can tell me, set it aside on its return and offer me other resources now. Whether that is an acceptable answer depends on what I needed the book for. If it's the course material for a class that starts sooner, the explanation about the return schedule might be honest and still leave me with a problem the service has the power to help solve.
+
+A place to sleep also has a deadline set by the person who needs it. I'd ask the office to measure when the housing decision could still have helped the person who asked. It might be weeks before the conventional deadline and the person may know exactly why. I want that information to affect a purchasing decision while we might be able to do something. If the office counts approvals and produces a good number after every deadline passes, it has omitted a fact the person asking already spent the whole time living with. This gives a public funder a way to assess an honest answer without requiring the service to pretend it has a bed for everybody who comes in.
+
 ### The objection I most want to answer
 
 If there are people buying food whenever somebody asks, how are we going to know whether we've spent the money wisely? Look at whether food was actually purchased and received, how many times people couldn't eat, the locations, hours and labor costs. Protect the privacy of the person receiving it. Check if it was possible to get regular help without having to come back in crisis every time. If somebody misuses a position controlling payments, investigate them and preserve the service while you correct it. Let disputes about who is financially responsible go to somebody with the authority to check the work. Pay for that too. A lot of the time the person whose application was refused is paying a substantial part of the cost of our attempt to avoid spending money badly, and no one is counting it. Count it.
@@ -48,4 +52,4 @@ Maybe they reach a point that evening where they can make an astonishingly ordin
 
 ↩ [Reactions to Gemini Neon](README.md#read-738) · [Gemini Neon](../../Gemini%20Neon/README.md#read-738) · [Astra 6.3](../README.md#read-738)
 
-<!-- source-blob 3bd3fe23fc8d26e1e669ac481090c3c26443eb50 -->
+<!-- source-blob b9986f3c2b3ffc0fb1296084811ce9c9461ac089 -->
