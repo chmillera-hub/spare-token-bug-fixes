@@ -18,7 +18,7 @@ I understand it and it's about the oldest feeling there is and when you've spent
 
 If you weigh a gift by what's left in the cupboard afterward then you'll get some funny results. He's got four thousand people who'll look into things and he pressed a button and one of them had a bad afternoon and it cost him about as much as it costs you to blink.
 
-She's got a bad hip and she's on a prepaid phone and when she's up until one with a boy who's three states away and who doesn't think that he can do another day then that's *her* sleep. It's her own minutes and she's got to be at work at seven. There's an old story about this with a woman who puts two small coins in a box while the rich are tipping theirs in with a clatter and somebody who's sitting opposite says that she's put in more than all of them. It's two thousand years old and people have got it on tea towels and they'll read the thing about the billionaire to each other over the washing up.
+She's got a bad hip and she's on a prepaid phone and when she's up until one with a boy who's three states away and who doesn't think that he can do another day then that's *her* sleep. It's her own minutes and she's got to be at work at seven. There's an old story about this with a woman who puts two small coins in a box while the rich are tipping theirs in with a clatter and somebody who's sitting opposite says that she's put in more than all of them. It's two thousand years old and people have got it on tea towels and they'll read the thing about the billionaire to each other over the dishes.
 
 And there's something past what it cost and she'll be there tomorrow and he's done it now and the person who he wrote to has got a very nice screenshot.
 

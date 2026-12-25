@@ -6,7 +6,7 @@
 
 If you wanted to know how many laws there are against stealing then you'd get told that there's just the one and it's carved in the front of the building and it goes for everybody. So I'd like to follow two people through it on the same Tuesday because I think that you learn more from their *afternoons* than you do from the marble.
 
-The one's got a loaf and some milk and a thing of lunch meat in his coat. It's about twenty dollars. The other's in a conference room on the ninth floor and she's found out that if the clocks around down by seven minutes at each end then it's worth two million a year to them across three thousand people. She hasn't touched anybody. It's a checkbox.
+The one's got a loaf and some milk and a thing of lunch meat in his coat. It's about twenty dollars. The other's in a conference room on the ninth floor and she's found out that if the clocks round down by seven minutes at each end then it's worth two million a year to them across three thousand people. She hasn't touched anybody. It's a checkbox.
 
 They've each taken something that wasn't theirs from somebody who hadn't said that they could. I can't find any other difference that'd matter to a kid. His was from a company that'll never notice and hers was from a woman named Rosa who was wondering why it never seems to add up.
 

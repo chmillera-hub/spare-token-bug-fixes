@@ -48,7 +48,7 @@ If you're the one who's handing it out then be plain and be exact. *You're great
 
 And if somebody's nice to you and it always turns out that he's after something then you're not being cold. You don't have to say thank you to that one. Your door's working just fine.
 
-She'll be washing up tonight. She'll have her hands in the water and she'll stop. *Like something in a church?* she'll think. *What a funny thing to say.*
+She'll be washing the dishes tonight. She'll have her hands in the water and she'll stop. *Like something in a church?* she'll think. *What a funny thing to say.*
 
 She'll dry them off a little slower than she usually does.
 

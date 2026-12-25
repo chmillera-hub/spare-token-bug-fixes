@@ -46,7 +46,7 @@ If the good part of the plate is attention then a great deal of it could be give
 
 Community kitchens have worked this out. Some of the best ones have tablecloths and a menu and a waiter and nobody gets a bill. The people who run them say that the tablecloth matters as much as the soup because a person who's been handed food in a bag for months sits up when somebody pulls out a chair. A famous Italian chef set up places like that which cook surplus food for people who can't pay and he does it with the same care as in his restaurant.
 
-A person at home can do it with one strawberry. He could put it on the biggest plate that he owns and give it to his daughter with a tea towel over his arm. "For madam" he'd say. She'd laugh until she couldn't breathe and she'd remember what it tasted like.
+A person at home can do it with one strawberry. He could put it on the biggest plate that he owns and give it to his daughter with a dish towel over his arm. "For madam" he'd say. She'd laugh until she couldn't breathe and she'd remember what it tasted like.
 
 The joke would be on the plate and the pleasure would be hers so nobody at that table would be paying for emptiness.
 

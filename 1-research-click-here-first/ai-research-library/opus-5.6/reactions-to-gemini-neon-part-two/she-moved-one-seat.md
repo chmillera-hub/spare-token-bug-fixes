@@ -40,7 +40,7 @@ The archivist is strict about this with herself. Her word has two halves and in 
 
 I've written about [what somebody who froze can do on the Thursday](the-walk-home-of-the-other-thirty-nine.md) and she'd be good at it.
 
-Families could use the same idea because every family has one of her. She's the sister who says nothing during the argument about the will and is found afterward washing up with the one who cried. If anybody asked who holds that family together then most people would name the uncle who makes the speeches. They'd change their minds in the first year without her.
+Families could use the same idea because every family has one of her. She's the sister who says nothing during the argument about the will and is found afterward washing the dishes with the one who cried. If anybody asked who holds that family together then most people would name the uncle who makes the speeches. They'd change their minds in the first year without her.
 
 ## What loud people owe to quiet ones:
 

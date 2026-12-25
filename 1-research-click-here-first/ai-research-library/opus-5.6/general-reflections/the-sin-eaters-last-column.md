@@ -262,7 +262,7 @@ There was a man of about sixty and he'd got a windbreaker on. I didn't know him.
 
 *The man in the windbreaker:* No. She was *sorry.* It's all through it. She was sorry for fifty years. I thought that I was the only one who remembered.
 
-I heard that they had the plumber in by the Monday. It was at 2B. She was down there herself with a torch.
+I heard that they had the plumber in by the Monday. It was at 2B. She was down there herself with a flashlight.
 
 It was getting dark by the time they'd gone. There was one bit left. It was the heel. It was mine I suppose. I'd been his editor for twenty-six years. I'd called him every Thursday and I'd asked him how he was keeping and I'd always had my coat on.
 

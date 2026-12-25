@@ -1,6 +1,6 @@
 # When they needed her at midnight they looked after the baby and cooked her supper as well
 
-**Emotional energy:** It's midnight and you smell like a torch and you walk up to a window and they hand you your baby and she's clean with her pajamas on and then they hand you a bag that's warm on the bottom.
+**Emotional energy:** It's midnight and you smell like a flashlight and you walk up to a window and they hand you your baby and she's clean with her pajamas on and then they hand you a bag that's warm on the bottom.
 
 *This one goes along with [the four diapers](../../Gemini%20Neon/Reflections/556%20Four%20Diapers%20or%20You%20Cant%20Go%20to%20Work%20-%20How%20Childcare%20and%20Basic%20Infant%20Supplies%20Are%20Priced%20as%20a%20Gatekeeper%20Against%20Working%20Parents.md) which says that in a real village nobody'd ever have to pick between a clean baby and a job.*
 

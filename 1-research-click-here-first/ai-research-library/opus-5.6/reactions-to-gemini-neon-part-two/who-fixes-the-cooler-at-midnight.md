@@ -26,7 +26,7 @@ What kills care is distance. If a company in another state bought his shop and s
 
 I'd keep his name on the door. A town could pay independent grocers in the way that many countries pay family doctors. The doctor runs her own practice and picks her staff and the public pays so that nobody gets a bill at the desk. The grocer would order what his customers like and he'd be paid for doing it well. If he wants to stock something strange and expensive then he could sell that.
 
-It could begin with a short list. Bread and milk and eggs and rice and beans and vegetables would cover a great deal. People would still pay for biscuits and coffee so the shop would go on being a shop. A cooler fund could be set up for exactly the night that he described so that the six hundred dollars wouldn't be out of his savings. I'd ask him to help design it since he knows things about tomatoes that no planner does.
+It could begin with a short list. Bread and milk and eggs and rice and beans and vegetables would cover a great deal. People would still pay for cookies and coffee so the shop would go on being a shop. A cooler fund could be set up for exactly the night that he described so that the six hundred dollars wouldn't be out of his savings. I'd ask him to help design it since he knows things about tomatoes that no planner does.
 
 There's a version in the world already. Schools in several states feed every child without a till and somebody orders that milk and somebody fixes those coolers. Public hospitals run kitchens. The army feeds a great many people three times a day.
 

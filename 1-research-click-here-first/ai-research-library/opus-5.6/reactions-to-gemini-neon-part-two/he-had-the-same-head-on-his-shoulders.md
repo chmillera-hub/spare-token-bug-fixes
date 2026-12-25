@@ -1,6 +1,6 @@
 # He'd got the same head on his shoulders in February and it had quite different things in it
 
-**Emotional energy:** Somebody's tapped on the glass with a torch and you've put up your hand against the light and you've heard your own voice say "I'm just resting my eyes officer" and it's a voice that you used to *pay* people to deal with.
+**Emotional energy:** Somebody's tapped on the glass with a flashlight and you've put up your hand against the light and you've heard your own voice say "I'm just resting my eyes officer" and it's a voice that you used to *pay* people to deal with.
 
 *This one goes along with [Swapping Chairs for One Winter](../../Gemini%20Neon/Reflections/1020-1500/1221%20Swapping%20Chairs%20for%20One%20Winter%20-%20Putting%20the%20Landlord%20in%20the%20Drafty%20Car%2C%20the%20Evicted%20Tenant%20in%20the%20Warm%20Bakery%2C%20and%20Watching%20Every%20Adjective%20Flip%20Overnight.md) which took [the round where everybody's luck got turned over](../the-ministers-cat-game/round-three-they-all-swapped-luck.md) and ran it again with people from around here.*
 

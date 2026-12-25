@@ -40,7 +40,7 @@ Work would be better for it too. A young engineer who's noticed that the bolts a
 
 It might be worth saying the second half first to a person who's been thrown out before. "I'm not going anywhere and I think that this is a bad plan." The words feel clumsy to say aloud and he may laugh. They still work because he can stop listening for the door and go on to the rest of the sentence.
 
-Then keep it about the plan. "I'm scared that you'll have nowhere to go in March" can be argued with and "you always do this" can't. When he's heard you then drop it because it's his lease. A friend gets to say it properly once and maybe a second time over the washing up. After that it turns into something else.
+Then keep it about the plan. "I'm scared that you'll have nowhere to go in March" can be argued with and "you always do this" can't. When he's heard you then drop it because it's his lease. A friend gets to say it properly once and maybe a second time over the dishes. After that it turns into something else.
 
 If he does go ahead then load the van because that's the third part of the sentence and it isn't in the title. *It's a terrible idea and have some more soup and what time do you want me on Saturday.* Anybody who's had a friend like that knows that she'll be listened to the next time.
 

@@ -1,4 +1,4 @@
-# The door's shut and there are two of them in there and somebody ought to do the washing up
+# The door's shut and there are two of them in there and somebody ought to do the dishes
 
 **Emotional energy:** You're in the hall with a tray and you can hear that one of them's crying and the other one's saying something very low and every bit of you wants to go in and *help* and there's a cat looking at you as if you were an idiot.
 

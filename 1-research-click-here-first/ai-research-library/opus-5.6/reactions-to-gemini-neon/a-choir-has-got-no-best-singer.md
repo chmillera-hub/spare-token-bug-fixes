@@ -38,7 +38,7 @@ There are a small number of folks whose ears truly don't sort out the notes. It'
 
 ## What to do about it:
 
-The next time that there are more than three people in your house I'd have somebody start one that everybody half knows. Do it while you're washing up because nobody feels looked at with a plate in her hand. Put the phones in a drawer first. If somebody says "I can't" then you could say "good because I can't either and it takes two."
+The next time that there are more than three people in your house I'd have somebody start one that everybody half knows. Do it while you're washing the dishes because nobody feels looked at with a plate in her hand. Put the phones in a drawer first. If somebody says "I can't" then you could say "good because I can't either and it takes two."
 
 A school could decide that nobody gets marked on singing until she's old enough to ask to be. A town could unlock a room for it on one night of the week and call it *the bad choir* and I believe that they'd run out of chairs. It'd do more against loneliness than a leaflet would and it doesn't cost anything apart from the heat.
 

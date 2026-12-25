@@ -120,7 +120,7 @@ If it's yours then you can turn on anything that's got a person in it who's live
 
 ## The bottom kind:
 
-**Where you'll see it:** You can't go looking for it. It turns up. It might be in a field or when you're washing up. Once in a while it's right in the middle of something awful.
+**Where you'll see it:** You can't go looking for it. It turns up. It might be in a field or when you're washing the dishes. Once in a while it's right in the middle of something awful.
 
 **Markings:** It isn't that there's no noise. There could be a jackhammer. It's that whatever it was in you that never shuts up has shut up.
 

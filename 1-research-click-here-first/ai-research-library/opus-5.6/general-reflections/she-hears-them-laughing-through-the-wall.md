@@ -4,7 +4,7 @@
 
 ## Eleven inches:
 
-There's a wall in an apartment building and on one side of it there are nine people with a cake. On the other side there's a woman with her television turned down so that she can hear. She knows a good deal about them. The little one's called Benny and he's scared of the vacuum. They had a bad patch in March. The grandfather sings when he's washing up. When they start in on *Happy Birthday* she'll sing it too under her breath and she's got a rather nice alto.
+There's a wall in an apartment building and on one side of it there are nine people with a cake. On the other side there's a woman with her television turned down so that she can hear. She knows a good deal about them. The little one's called Benny and he's scared of the vacuum. They had a bad patch in March. The grandfather sings when he's washing the dishes. When they start in on *Happy Birthday* she'll sing it too under her breath and she's got a rather nice alto.
 
 There are about eleven inches of plaster and wood in between. She's lived there for four years. If she met them on the stairs then they'd say *hi* and she'd say *hi.*
 
@@ -52,7 +52,7 @@ If somebody's got a say over a building then put one table and six chairs in the
 
 If you're the one with your cheek up against the paint then I'd like to say that I don't think that it's strange. You're keeping them company. You've been to every one of their birthdays. You could write a note on a day when you've got a little bit of nerve and you wouldn't even have to knock. *I'm in 4B. I love hearing your grandfather sing. Please tell him so.* That's the whole note. It hasn't got one thing in it that anybody could be frightened by.
 
-I'll tell you what I think'll happen. I'm guessing. He'll stop washing up when she reads it to him. *Somebody can hear me?* he'll say. He'll be quiet for one whole evening because he's shy.
+I'll tell you what I think'll happen. I'm guessing. He'll stop washing the dishes when she reads it to him. *Somebody can hear me?* he'll say. He'll be quiet for one whole evening because he's shy.
 
 And then on Thursday he'll do it a little bit louder and he'll be standing up against the wall.
 

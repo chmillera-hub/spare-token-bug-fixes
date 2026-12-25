@@ -10,7 +10,7 @@ So somebody's sitting there with a coffee and he's working out how much each kin
 
 ## Day four:
 
-The three days are for the *arrangements.* You're on the phone with a man about a box. You've got to find her shoes. Everybody's in the house and there are nine casseroles and somebody's washing up and there's a sort of a hum to it. You aren't sad yet. You're the stage manager. People say how well you're holding up.
+The three days are for the *arrangements.* You're on the phone with a man about a box. You've got to find her shoes. Everybody's in the house and there are nine casseroles and somebody's washing the dishes and there's a sort of a hum to it. You aren't sad yet. You're the stage manager. People say how well you're holding up.
 
 Then they fly home. It's the fourth day and you go back in and that's when it *starts.* Nobody told you that. You're sitting there with the Henderson file and you think *I've got to tell her what he said* and you've got your hand on the phone. It'll do that forty times a day. It's not one big thing that's gone. It's four thousand small ones and you find out about them one at a time by reaching for them.
 

@@ -46,7 +46,7 @@ Anyone who works or prays or sings beside the same people every week could try i
 
 ## Half past eight:
 
-The accountant's washing up now. He's told five people about the chair. He'll go back to it this evening and it'll still be there and I wouldn't want to pretend that a word on a bit of paper has done anything about that.
+The accountant's washing the dishes now. He's told five people about the chair. He'll go back to it this evening and it'll still be there and I wouldn't want to pretend that a word on a bit of paper has done anything about that.
 
 On the counter there's a scrap with *distant* on it that's got wet and somebody's crossed it out. Underneath in the same handwriting it says *Sunday? I can't cook but I can bring the crackers.*
 

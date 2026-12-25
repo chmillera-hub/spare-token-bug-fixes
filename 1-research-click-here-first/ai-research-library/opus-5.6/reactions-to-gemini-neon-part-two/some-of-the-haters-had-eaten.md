@@ -50,7 +50,7 @@ The other thing that the supper can do has less to do with the food. When people
 
 Research on contact between groups suggests that being near each other isn't enough. It helps when people have got equal standing in the room and something that they need to do together. A kitchen has both. A canteen where one group serves and the other sits has neither.
 
-So whoever's planning that meal could think about who's cooking and who's washing up. If the man from the end of the table is put on drying with somebody whom he said the thing about then I can't promise what'll happen. They'll have to work out between them where the big pan goes.
+So whoever's planning that meal could think about who's cooking and who's washing the dishes. If the man from the end of the table is put on drying with somebody whom he said the thing about then I can't promise what'll happen. They'll have to work out between them where the big pan goes.
 
 ## Where the facts are from:
 

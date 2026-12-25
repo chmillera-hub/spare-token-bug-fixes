@@ -1,6 +1,6 @@
 # In round nineteen everybody has to play it as the child that he was at seven
 
-**Emotional energy:** It's midnight and there's a candle going and somebody's found the biscuits and the Minister says that for this round nobody's allowed to be older than seven and there's a silence in which you can hear ten people going down a flight of stairs.
+**Emotional energy:** It's midnight and there's a candle going and somebody's found the cookies and the Minister says that for this round nobody's allowed to be older than seven and there's a silence in which you can hear ten people going down a flight of stairs.
 
 **The blank for this round:** *The Minister's cat is a ______ cat* and you've got to say it as whoever you were when you were seven.
 

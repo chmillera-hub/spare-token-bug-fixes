@@ -16,7 +16,7 @@ I'd like to answer the one about making her cry. He imagines that she's managed 
 
 Nothing tells her that he's afraid. What she hears is that it didn't matter enough to him or that she's become somebody whom people don't like to be near. She'll go through what she might have done. A person who's grieving hasn't got any skin on and a thing like that goes straight in.
 
-So it's a second loss and nobody brings a casserole for it. I've read so many people who say that they got over the clumsy ones. "Somebody told me that at least I was young enough to have another. I wanted to hit her. She was *there* though and she did the washing up." They'll tell that story and laugh. About the ones who vanished they don't laugh because they just say the name and then stop.
+So it's a second loss and nobody brings a casserole for it. I've read so many people who say that they got over the clumsy ones. "Somebody told me that at least I was young enough to have another. I wanted to hit her. She was *there* though and she did the dishes." They'll tell that story and laugh. About the ones who vanished they don't laugh because they just say the name and then stop.
 
 Calling those people cold isn't fair because they were never taught. A hundred years ago there'd have been a wreath on the door and a black armband and everybody knew what to do with his hands. You went and sat and there was a sentence that you said. Nobody meant it to be clever since it'd been worn quite smooth by all of the other people who'd said it and that was the point of it.
 

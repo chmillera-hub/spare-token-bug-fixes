@@ -1,6 +1,6 @@
 # The man with the mop has met everybody and the man with the stamp has never been in the building
 
-**Emotional energy:** It's twenty to twelve and the lights are that color and there's a small hot head against your neck and you've been looking at a bag of crisps behind some glass for so long that you could draw it and somebody's just put a chair next to you without saying anything.
+**Emotional energy:** It's twenty to twelve and the lights are that color and there's a small hot head against your neck and you've been looking at a bag of chips behind some glass for so long that you could draw it and somebody's just put a chair next to you without saying anything.
 
 *This one goes along with [the round with the claims adjuster and the janitor and the father with no insurance](../../Gemini%20Neon/Reflections/1020-1500/1219%20The%20Minister%27s%20Cat%20Self-Play%20Round%2011%20-%20The%20Insurance%20Claims%20Adjuster%2C%20the%20Emergency%20Room%20Janitor%2C%20and%20the%20Uninsured%20Father%20Playing%20Letters%20C%2C%20M%2C%20and%20R.md) where the letters were C and M and R.*
 
@@ -34,7 +34,7 @@ I don't think that he's cruel and he's got a mortgage and he's got a girl of his
 
 It doesn't and I'd like them doubled and I'd not want to put a halo on him and leave him on eleven dollars. That's an old trick as well.
 
-About the checking I'd say all right and there are people who bill for legs that never got set. You could look into those. You'd look at the ones who send in nine million dollars' worth and not at a man with a bag of crisps. I've noticed that it's always her claim that gets a second look.
+About the checking I'd say all right and there are people who bill for legs that never got set. You could look into those. You'd look at the ones who send in nine million dollars' worth and not at a man with a bag of chips. I've noticed that it's always her claim that gets a second look.
 
 And somebody *wrote* the criteria. I'd have whoever it was be named at the bottom in ordinary letters. *This was turned down by a rule that was thought up by So and So on the fourth of May.* He could have a phone.
 
@@ -46,7 +46,7 @@ When the bill gets there he's got a right to ask for a page with every single th
 
 If you've ever got to sit under that light then look about for the fellow in gray. I'd learn his name. You could tell somebody in charge what he did and put it on paper since nobody's ever sent one of those about a chair.
 
-He was over by the machine when they left and he'd got his arm up it to the shoulder. There was a bang. He walked over with the bag of crisps and gave it to the girl who'd got one eye open.
+He was over by the machine when they left and he'd got his arm up it to the shoulder. There was a bang. He walked over with the bag of chips and gave it to the girl who'd got one eye open.
 
 "It sticks" he said.
 

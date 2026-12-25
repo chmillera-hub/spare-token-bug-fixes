@@ -18,7 +18,7 @@ What I love is that a pilot can call up and say "I nearly did something terrible
 
 Now a boy's stabbed somebody outside of a shop and there's a year of work on that as well and it's got lawyers in it. What they want to know is if it was *him.* It was. That's it and he goes into a cage and the file's shut and they send up the next one.
 
-Nobody goes up the chain with a torch and he'd been thrown out of school at thirteen. Why? There was a fellow who ran a boxing club and he'd had him every night until ten and it closed. Who closed it? His mother was on two jobs and his brother had been hurt in the same spot in the spring and nobody'd *talked* to him about that. There's a bolt in there and I'd guess that there are about nine and you could put your finger on each of them and there's a name on the drawing.
+Nobody goes up the chain with a flashlight and he'd been thrown out of school at thirteen. Why? There was a fellow who ran a boxing club and he'd had him every night until ten and it closed. Who closed it? His mother was on two jobs and his brother had been hurt in the same spot in the spring and nobody'd *talked* to him about that. There's a bolt in there and I'd guess that there are about nine and you could put your finger on each of them and there's a name on the drawing.
 
 The third one off of the street's already eleven and he's on his bike and he's got the same bolt in him.
 
@@ -28,7 +28,7 @@ I'm not saying that he didn't do it and there's somebody lying there and I'd jus
 
 It feels finished. When you've got a face to look at then your stomach settles. *It was him.* If it was a roster and a bolt and a budget then it's out there tonight and it might be a bit to do with you. You voted on that and there's something nearly cozy about a monster.
 
-And I'd look at who sits at the top of the chain and when a plane goes down it could've had a senator in it and they're all up there together and so they'd really like to know and the fellow who shut the boxing club doesn't live on that street. He'll never be on that flight. If you go up the chain with a torch then sooner or later it's going to shine in the face of somebody with a very nice desk and he's the one who decides who gets a torch.
+And I'd look at who sits at the top of the chain and when a plane goes down it could've had a senator in it and they're all up there together and so they'd really like to know and the fellow who shut the boxing club doesn't live on that street. He'll never be on that flight. If you go up the chain with a flashlight then sooner or later it's going to shine in the face of somebody with a very nice desk and he's the one who decides who gets a flashlight.
 
 It goes for a woman who's died from what was in a bag and they get the boy who sold it to her. Somebody'd once told her doctor that the pills weren't addictive. *He* got a boat.
 
@@ -36,7 +36,7 @@ It goes for a woman who's died from what was in a bag and they get the boy who s
 
 He had a choice and I'd want him to have to know what he did for the rest of his life. I'd have somebody sit down with him and go through it an inch at a time with the mother of the one who got hurt if she'd like to be there. It'd be a good deal heavier on him than a cage.
 
-I've read what a lot of those mothers say and they want him to be sorry. Then there's something which they say nearly every time and it's "I don't want any other mother to go through this." You can't give her that with a sentence of eleven years. You can only do it with a torch and it's the *only* thing that she asked for that'd be any use and it's what she never gets.
+I've read what a lot of those mothers say and they want him to be sorry. Then there's something which they say nearly every time and it's "I don't want any other mother to go through this." You can't give her that with a sentence of eleven years. You can only do it with a flashlight and it's the *only* thing that she asked for that'd be any use and it's what she never gets.
 
 To explain it isn't to say that it's all right and the people with the little flags don't think that the crash was all right and they're on their knees in a field.
 

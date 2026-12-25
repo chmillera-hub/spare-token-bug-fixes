@@ -30,7 +30,7 @@ Those words change what they touch because they carry a purpose inside them. To 
 
 Another group of words is from the clinic. Wanting to be near people is a *need for co-regulation.* Being hurt by someone's absence is an *attachment issue.* I don't object to scientists having terms for what they study. When those become the only terms that are left then a person has to describe a wish that's as old as fire as though it were a symptom.
 
-*A linguist would remind everybody that languages change all the time. Young people have words of their own for being together such as chilling or vibing. Dropping by was often a burden on the woman who had to put the kettle on. Nostalgia for old phrases can hide who was doing the washing up.*
+*A linguist would remind everybody that languages change all the time. Young people have words of their own for being together such as chilling or vibing. Dropping by was often a burden on the woman who had to put the kettle on. Nostalgia for old phrases can hide who was doing the dishes.*
 
 All of that's fair and I'm glad that somebody brought up the kettle. The old custom did rest on a woman being home and being expected to stop what she was doing. A version that's worth having would need whoever drops by to put his own kettle on. And I'm fond of the newer words. *Parallel play* is one that adults have borrowed from the nursery for sitting in one room and doing separate things and it's very nearly keeping company. The wish keeps on trying to grow itself a name and that's a good sign.
 

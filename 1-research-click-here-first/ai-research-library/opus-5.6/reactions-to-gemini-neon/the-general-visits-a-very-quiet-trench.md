@@ -104,7 +104,7 @@
 
 **THE GENERAL:** And after breakfast?
 
-**THE COOK:** Well then there's the washing up.
+**THE COOK:** Well then there's the dishes.
 
 *[An almighty bang. Everybody falls flat. Mud goes up about two hundred yards off to the left. It's hit a turnip. THE GENERAL is delighted.]*
 

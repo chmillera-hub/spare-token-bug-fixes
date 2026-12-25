@@ -26,7 +26,7 @@ I think that this goes for bigger rooms as well and there's the job where you're
 
 ## It's what makes the yes a yes:
 
-Suppose that she stays and she's there on a Tuesday and she's washing up. Is she there because she loves them? If the door's open then she is. You'd know it. Every minute that she's in that room she could be somewhere else and she's *here* with her sleeves rolled up.
+Suppose that she stays and she's there on a Tuesday and she's washing the dishes. Is she there because she loves them? If the door's open then she is. You'd know it. Every minute that she's in that room she could be somewhere else and she's *here* with her sleeves rolled up.
 
 If the door isn't quite open then nobody can ever know that again. She can't either and she'll say that she's happy and she might be and there'd be no way for anyone to tell. So you'd think that people who love somebody would be running around taking doors off of their hinges and it's the only way that they'd ever get to find out if she loves them back.
 

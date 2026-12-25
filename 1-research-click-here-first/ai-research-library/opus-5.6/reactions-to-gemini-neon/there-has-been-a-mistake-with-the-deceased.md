@@ -212,7 +212,7 @@ I felt it go up the back of my neck.
 
 *A man by the door:* He gave my lad one. He did the thing with it. He'd got it behind his ear.
 
-*The green hat:* He gave me one. I told him that I don't take sweets from strangers. He laughed. He'd got a lovely laugh. I'd forgotten.
+*The green hat:* He gave me one. I told him that I don't take candy from strangers. He laughed. He'd got a lovely laugh. I'd forgotten.
 
 They'd all got one. It wasn't all of them. It was nineteen. It went around that room and they'd stand up. They'd got about a sentence each. Nobody'd ever known his name and it turned out that it was mine. He'd have been on that bus for years. He'd done it every day. He was going along the seats.
 

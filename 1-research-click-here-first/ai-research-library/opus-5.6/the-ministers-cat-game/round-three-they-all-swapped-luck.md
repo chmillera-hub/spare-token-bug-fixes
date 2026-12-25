@@ -1,6 +1,6 @@
 # Round three turns everybody's luck over and the words go with the luck
 
-**Emotional energy:** It's the same lamp and the same ten chairs and the king's got on somebody else's coat and he's looking at the plate of biscuits as though it might be moved.
+**Emotional energy:** It's the same lamp and the same ten chairs and the king's got on somebody else's coat and he's looking at the plate of cookies as though it might be moved.
 
 **The blank for this round:** *The Minister's cat is a blank cat.* It's the same as the first time. It's just that a year's gone by.
 

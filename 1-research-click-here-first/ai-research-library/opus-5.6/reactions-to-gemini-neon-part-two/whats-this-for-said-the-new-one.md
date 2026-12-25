@@ -42,7 +42,7 @@ You could do it on whatever you've got a hand in. Every so often you'd stop and 
 
 I ought to do that with this folder and it's got a great many pages in it and a good deal of my evening's gone on lists of the lists. So I'll say it and there's somebody who hasn't got anywhere to sleep and there's somebody who's got a very nice room and nobody's said her name since Friday. This is for them and if it isn't any use to either then it's only green.
 
-The boy was there on the step when they let out and it was nearly ten and the big woman had walked down with the girl and she'd got a paper bag and there's not much in December. She'd gone around the back with a torch and got what there was.
+The boy was there on the step when they let out and it was nearly ten and the big woman had walked down with the girl and she'd got a paper bag and there's not much in December. She'd gone around the back with a flashlight and got what there was.
 
 He had a look inside. "What *is* it?" he said.
 

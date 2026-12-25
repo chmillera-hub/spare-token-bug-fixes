@@ -8,7 +8,7 @@ Gemini compares a scrubbed table with a grandmother's table that still has bread
 
 ## What the latecomer knows about himself:
 
-A person who's always late because of his work gets used to a certain feeling. He arrives when the thing's over. People are washing up and they say "oh you just missed it." Nobody's being unkind so he can't be angry about it. He stands there in his coat and tries to look as though he'd eaten.
+A person who's always late because of his work gets used to a certain feeling. He arrives when the thing's over. People are washing the dishes and they say "oh you just missed it." Nobody's being unkind so he can't be angry about it. He stands there in his coat and tries to look as though he'd eaten.
 
 After a year or so he starts to think of himself as extra because everything happens without him. Birthdays are on the wrong nights and the clinic shuts at five and the meeting about the bus route is held while he's driving the bus. No one ever said that he doesn't count. The clocks have said it for them because every one of them was set by somebody who's home by six.
 

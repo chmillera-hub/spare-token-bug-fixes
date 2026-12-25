@@ -220,7 +220,7 @@ He'd got his slippers on and a coat over his pajamas. He took the stairs. He'd t
 
 There was somebody on the third floor landing with a saucepan. She was 10C. *I'd ordered two* she said.
 
-There was somebody on the next one with a torch.
+There was somebody on the next one with a flashlight.
 
 *A locksmith out loud:* It's only me. It's 3F. I'm the one with the van. You don't have to open it. I've got a couple of people with me and they'll go down again if you'd like. If you're all right and you want us to clear off then knock one time.
 
@@ -256,7 +256,7 @@ There was a sort of a sigh down the stairs. 10C looked at her saucepan. He'd sta
 
 *2A is typing…*
 
-**2A** *[not sent]:* I made this group. I set it up in March. I thought that it would be nice. I put the little spanner on. And nobody wrote anything except about bins so I thought well I'd better be the one who
+**2A** *[not sent]:* I made this group. I set it up in March. I thought that it would be nice. I put the little wrench on. And nobody wrote anything except about bins so I thought well I'd better be the one who
 
 *2A has stopped typing*
 
@@ -402,7 +402,7 @@ If it's worse than lonely and it's got a plan in it then call 988 or text it. It
 
 If you've seen one of those before it was deleted then you've *seen* it. You could say so. You don't need to be any good at it. Capital letters are fine.
 
-And if you're the one with the spanner then I think you ought to know that they were all on there because you made it.
+And if you're the one with the wrench then I think you ought to know that they were all on there because you made it.
 
 ## Friday:
 

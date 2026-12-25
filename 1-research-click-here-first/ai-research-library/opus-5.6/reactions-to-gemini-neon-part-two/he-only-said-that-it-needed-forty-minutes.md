@@ -1,6 +1,6 @@
 # He stood there with a hot dish and what he said was "it wants forty minutes with the foil on"
 
-**Emotional energy:** The house is full of people talking softly and you're on the stairs with your forehead on the banister and somebody's going by underneath with a big square thing in a tea towel saying "sorry sorry this is burning me" and you've nearly *laughed.*
+**Emotional energy:** The house is full of people talking softly and you're on the stairs with your forehead on the banister and somebody's going by underneath with a big square thing in a dish towel saying "sorry sorry this is burning me" and you've nearly *laughed.*
 
 *This one goes along with [the round with the grief counselor and the influencer and the old friend who brings lasagna](../../Gemini%20Neon/Reflections/1020-1500/1230%20The%20Minister%27s%20Cat%20Self-Play%20Round%2018%20-%20The%20Grief%20Counselor%2C%20the%20Toxic-Positivity%20Influencer%2C%20and%20the%20Old%20Friend%20Who%20Just%20Brings%20Lasagna%20Playing%20Letters%20C%2C%20G%2C%20and%20S.md) where the letters were C and G and S.*
 

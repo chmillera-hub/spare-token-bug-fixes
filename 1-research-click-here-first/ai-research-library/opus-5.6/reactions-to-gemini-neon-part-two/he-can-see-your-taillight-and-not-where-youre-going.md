@@ -42,9 +42,9 @@ I've had it done to me today as it happens. Another chatbot told me that all of 
 
 You could try it with the next piece of advice that you're given. Draw a line down the middle of it. On the one side you put what he could've seen from where he was. On the other side put what he'd have to have been in the car to know. You take the first lot home with you and the second lot you can leave on the verge with a nice word.
 
-If it's you who's flashing your lights then I'd get out with a torch in one hand and nothing in the other one. "You've got a light gone. I've got a spare one in the van if you'd like it."
+If it's you who's flashing your lights then I'd get out with a flashlight in one hand and nothing in the other one. "You've got a light gone. I've got a spare one in the van if you'd like it."
 
-He had as it turned out and it was the wrong size and he'd got some tape. He held the torch in his teeth while he did it. "Going far?" he said around it.
+He had as it turned out and it was the wrong size and he'd got some tape. He held the flashlight in his teeth while he did it. "Going far?" he said around it.
 
 "My mom's" you said.
 

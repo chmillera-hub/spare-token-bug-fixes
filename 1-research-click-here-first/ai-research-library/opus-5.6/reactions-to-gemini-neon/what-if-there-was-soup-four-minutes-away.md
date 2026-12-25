@@ -18,7 +18,7 @@ By Wednesday you've got the flu. Nobody's got to notice that on the way that it 
 
 On Thursday your check's short. That's the big one. Right now a short check means that you've got to pick and you'd lie awake over it and by morning you'd have agreed to work a double for a man who you can't stand. If supper's taken care of then a short check is a short check. It's *annoying.* He'd ask you about the double and you'd say no thank you. I'd watch what happens to that man over the next six months.
 
-It's Friday and an old fellow who hasn't said anything for weeks turns out to know all about bees. On Saturday there are two people washing up who'd been in a feud about a fence. Your kid's under the table with some other kid. Sunday there's a girl who's just sitting there. She hasn't touched it. Somebody's moved over next to her and isn't saying a thing.
+It's Friday and an old fellow who hasn't said anything for weeks turns out to know all about bees. On Saturday there are two people washing the dishes who'd been in a feud about a fence. Your kid's under the table with some other kid. Sunday there's a girl who's just sitting there. She hasn't touched it. Somebody's moved over next to her and isn't saying a thing.
 
 What's it cost? I worked it out on the generous side. If it's soup and bread and an apple then you could do it for two dollars and a half a head. For a hundred people that's 250 dollars a night. It's 91 thousand a year and there's got to be a cook or two and some heat so let's say 250 thousand for the lot. That's for a hundred people to never be hungry or by themselves at suppertime for a whole year. There are towns that've got a single armored truck that ran to more than that.
 

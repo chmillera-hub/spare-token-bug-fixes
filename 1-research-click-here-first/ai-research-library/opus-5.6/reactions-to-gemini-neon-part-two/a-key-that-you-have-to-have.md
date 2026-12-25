@@ -40,7 +40,7 @@ Buses are slow and empty where there's only one an hour. In cities that run them
 
 ## Two ends of one street:
 
-The things that would help the girl are the same things that would help the grandmother. A sidewalk would do it to begin with and a bench halfway. A corner shop could be made legal again. A small bus that goes past the library and the job and the river could run until eleven at night. Towns that have done these things for people in wheelchairs found that everyone with a pram or a suitcase was delighted.
+The things that would help the girl are the same things that would help the grandmother. A sidewalk would do it to begin with and a bench halfway. A corner shop could be made legal again. A small bus that goes past the library and the job and the river could run until eleven at night. Towns that have done these things for people in wheelchairs found that everyone with a stroller or a suitcase was delighted.
 
 A person who drives could offer the river. She'd have to say it in the right way because "do you need anything?" will only ever get an answer about the pharmacy. "I'm going down to look at the river on Sunday and I'd like company" doesn't cost the old woman anything to accept.
 

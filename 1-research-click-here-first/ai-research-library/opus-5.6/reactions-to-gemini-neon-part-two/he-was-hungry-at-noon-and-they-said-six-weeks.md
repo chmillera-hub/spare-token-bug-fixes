@@ -26,7 +26,7 @@ That's forty suppers a night that nobody's got to pay for. There's a phrase that
 
 He doesn't sit in a chair for it and I'd like for somebody to put that in the report. He sells the drill and that's what he worked with and he doesn't pay the phone and so now they can't call him. He'll borrow a hundred from a man who'd like a hundred and forty. His girl's quit putting her hand up in class.
 
-By the time that it's gone through he needs four times as much of it as he did on that Monday. It'd have cost you a bag of groceries. Now it's groceries and a drill and a phone and a dentist. It's like a fire brigade that goes to look at a chip pan and says "somebody'll be back on the ninth of next month" and then sends the bill for the house.
+By the time that it's gone through he needs four times as much of it as he did on that Monday. It'd have cost you a bag of groceries. Now it's groceries and a drill and a phone and a dentist. It's like a fire department that goes to look at a chip pan and says "somebody'll be back on the ninth of next month" and then sends the bill for the house.
 
 You'd never have it from the fire brigade and that's what I find so odd. There are some things where everyone can see that the clock belongs to whoever's in trouble. If you call up and say that you can't breathe then nobody posts you a mask.
 

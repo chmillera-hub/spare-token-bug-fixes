@@ -34,7 +34,7 @@ There's a lot in that. The ones who'd be asking themselves those things are alre
 
 I'd only say that leaving it all to the reader's a bit like tipping four tons of mixed berries on somebody's step and saying that she can work out which ones are poison. She's got a job and two kids. If the ones who're picking would each just *look* at what's in their own hand then she'd have a much nicer evening. It isn't a gate and it's more like washing your hands.
 
-It'd be good to have a second person for it too. The monk had an abbot and he'd say "are you sure about this bit?" and you can have that for nothing if there's somebody who loves you and who isn't afraid of you. I'd read it out loud to her over the washing up. You'll know by her face at which line she stopped believing you and it's nearly always the line that you were the proudest of.
+It'd be good to have a second person for it too. The monk had an abbot and he'd say "are you sure about this bit?" and you can have that for nothing if there's somebody who loves you and who isn't afraid of you. I'd read it out loud to her over the dishes. You'll know by her face at which line she stopped believing you and it's nearly always the line that you were the proudest of.
 
 ## What there'll never be enough of:
 

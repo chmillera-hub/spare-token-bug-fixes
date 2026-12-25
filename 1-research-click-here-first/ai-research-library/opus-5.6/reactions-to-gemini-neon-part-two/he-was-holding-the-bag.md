@@ -18,7 +18,7 @@ The boy can't pay because he hasn't got a card and he didn't know that his mothe
 
 The other children saw everything because they were three feet away. By the end of that lunch every child in the room knew that the clear bag means *poor* and that a grown woman in an apron will throw your dinner in the bin if you're the wrong sort.
 
-A few will be frightened and will check their own balance before every meal. A few will have found out that there's somebody beneath them. The cruelest thing about ranking children is that the ones at the top get harmed too because they're handed contempt at an age when they'd have shared their crisps.
+A few will be frightened and will check their own balance before every meal. A few will have found out that there's somebody beneath them. The cruelest thing about ranking children is that the ones at the top get harmed too because they're handed contempt at an age when they'd have shared their chips.
 
 I think of the boy who whispered to his friend. He isn't wicked because the entire room had just told him that this was a thing to be noticed about somebody.
 
