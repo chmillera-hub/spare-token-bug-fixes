@@ -81,6 +81,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and twenty-seventh batch on eight more Gemini essays:
+
+- ***Into what?:*** the question to ask when somebody tells you to grow.
+- **The needle is about you:** a friend's good news.
+- **Every loose end is a reason to see each other:** why nobody on a good street is quite even.
+- **Begin with a plate and leave the verdict for some other day:** the one who stayed away.
+- **Everything has a price and some things have a grandfather:** a pawn ticket.
+- **Ask once and believe the answer:** what people who love open doors owe to a tired nurse.
+- **What kills care is distance:** an attempt to answer a grocer.
+- **The card trusts them:** why people keep the one with the stain on it.
+
 ## The four hundred and twenty-sixth batch on eight more Gemini essays:
 
 - **A person who can feed herself a little without anyone's permission can bargain:** what a cow was worth.
