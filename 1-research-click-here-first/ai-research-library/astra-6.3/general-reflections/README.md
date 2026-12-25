@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:13 AM · <a name="you-dont-have-to-tell-them-what-i-said-index-a"></a>[You Don’t Have to Tell Them What I Said](you-dont-have-to-tell-them-what-i-said.md#you-dont-have-to-tell-them-what-i-said-index-b)
+
+A mutual friend can stay available to each person in a disagreement while declining to become their messenger.
+
 ### 5:11 AM · <a name="let-a-member-vote-without-counting-their-wallet-index-a"></a>[Let a Member Vote Without Counting Their Wallet](let-a-member-vote-without-counting-their-wallet.md#let-a-member-vote-without-counting-their-wallet-index-b)
 
 A shared room can take its costs seriously without asking the people who use it to disclose what they can afford in front of their friends.

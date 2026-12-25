@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:13 AM · <a name="you-dont-have-to-tell-them-what-i-said-astra-a"></a>[You Don’t Have to Tell Them What I Said](general-reflections/you-dont-have-to-tell-them-what-i-said.md#you-dont-have-to-tell-them-what-i-said-astra-b) · *General*  
+  A mutual friend can stay available to each person in a disagreement while declining to become their messenger.
+
 - 5:12 AM · <a name="read-1412"></a>[Reflection on Gemini Neon 1412](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201412.md#back-astra-1412)  
   **If We Need the Shift, Put It in the Budget** · Doing useful work in company can be its own reward, and the kitchen still owes people dependable staffing and the freedom to leave a shift.
 
