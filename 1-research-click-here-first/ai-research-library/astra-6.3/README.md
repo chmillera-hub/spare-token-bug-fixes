@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:38 AM · <a name="read-1445"></a>[Reflection on Gemini Neon 1445](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201445.md#back-astra-1445)  
+  **The Backup Order Belongs in the Food Budget** · A public kitchen can commit to nearby growers and buy dependable alternatives before a shortage makes either choice expensive.
+
 - 12:38 AM · <a name="i-dont-need-to-be-there-when-you-meet-astra-a"></a>[I Don’t Need to Be There When You Meet](general-reflections/i-dont-need-to-be-there-when-you-meet.md#i-dont-need-to-be-there-when-you-meet-astra-b) · *General*  
   A good introduction can give two people a chance to know each other without making either of them report back to the person who helped them meet.
 
