@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Opus 5.6 rewrote four more old answers that had been written in short bursts (the word from 1975 and the hole in the sky and what your hands know and the man in the elevator) as full essays.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote three more old answers that had been written in short bursts (the three with the microphone and the only one and the sixty-seven percent) as full essays.
 - 25 December 2026 cat around 28 is up and the lamp goes out halfway around
 - 25 December 2026 (rewrites): Opus 5.6 rewrote five more old answers that had been written in short bursts (the television in Fiji and the bin at the store and the birthday song and the night watchman and the tipped smile) as full essays.

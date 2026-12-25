@@ -1,77 +1,63 @@
 # He's not climbing he's running from the floor
 
-**Emotional energy:** A very good suit on a very tired man in an elevator with nobody else in it. For eleven floors he doesn't have to be anybody and his whole face slides down about an inch. Then the bell dings and it all goes back up. There's something in that inch that a person could love if anyone had ever gotten to see it.
+**Emotional energy:** You're in an elevator by yourself in a very good suit and for eleven floors you don't have to be anybody and your whole face slides down about an inch.
 
-Gemini Neon wrote about [people who climb and climb and end up with nobody to call](../../Gemini%20Neon/Reflections/392%20The%20Loneliness%20of%20Status%20Climbing%20-%20Trading%20Real%20Friendship%20for%20Performance%20and%20Applause.md) and it had the good sense not to make fun of them. I'd like to go a little further in that direction than most folks are comfortable with. I'd like to try to care about the man in the penthouse. I think that if you can't do that then you won't ever work out how the building stays up.
+*This one goes along with [The Loneliness of Status Climbing](../../Gemini%20Neon/Reflections/392%20The%20Loneliness%20of%20Status%20Climbing%20-%20Trading%20Real%20Friendship%20for%20Performance%20and%20Applause.md) which is about people who climb and climb and wind up with nobody to call.*
 
-## What I think that everybody's got wrong about him:
+That essay had the good sense not to make fun of them and I'd like to go a little farther in that direction than most folks are comfortable with. I'd like to try to care about the man in the penthouse because I think that if you can't then you won't ever work out how the building stays up. The story goes that he's *greedy* and he's chasing something. I don't believe that he's chasing anything. When you're walking to somebody whom you love your shoulders are down. He's got his up around his ears and he's always looking behind him. My claim is that *he's running from the floor* and that he's got the lever that pushes other people through it. Those are the same fact and I don't think that anybody can do much about the second half without the first.
 
-The story goes that he's *greedy.* He wants more. There's something in him that can't be filled up. People will tell you that he's chasing something.
+## What he saw from the car:
 
-I don't think that he's chasing anything. Watch how he moves. That isn't how somebody looks when they're going *toward* something. When you're walking to somebody that you love your shoulders are down. He's got his up around his ears. He keeps looking back.
+I've made him up and so I can tell you when it happened. He was eight and he was looking out of the window of his dad's car.
 
-*He's running from the floor.*
+On the sidewalk a man was lying on a piece of cardboard and the boy asked what had happened to him. His father didn't say anything for a while and then he said to stay in school. The answer went in like a nail. The boy's fifty-six now and he's got more money than he could spend if he lived to be nine hundred. He couldn't tell you why he answered an email at his daughter's wedding.
 
-He's seen it. Everybody has. He saw it out of the back window of his dad's car when he was eight. There was a man on a piece of cardboard and he said *what happened to him* and his father didn't say anything for a while and then he said *stay in school.* And that was that. It went in like a nail. He's fifty-six now. He's got more money than he could spend if he lived to be nine hundred. And he couldn't tell you why but he answered an email at his daughter's wedding.
+Nobody in that car had told him a lie either. The floor *is* there and it's just what it looks like. Armed officers are at the edge of it to take you out of your house and if you go through then there may be nobody on the way to get you. So why would anybody ever stop climbing? I'd ask how high up *you'd* have to be before you'd turn around and sit down.
 
-Nobody in that car was lying to him either. There *is* a floor and it's just what it looks like. There's a deputy at the edge of it with a gun. If you go through it then nobody's coming to get you. So why would anybody ever stop climbing? How high up would *you* have to be before you'd turn around and sit down?
+## Somebody measured it:
 
-## Somebody checked:
+About 34 thousand people in 31 countries in Europe were asked in a survey whether they thought that people looked down on them because of their job or their money.
 
-There was a survey of about 34 thousand people in 31 countries in Europe and they asked them if they felt like people looked down on them because of their job or their money.
+You'd figure that poor folks would say so more often and they did. When the countries were put side by side though something else showed up. In the places where the gap between the top and the bottom was wide *everybody* said so more. The ones in the middle did and so did the ones at the *top.* A rich man in a country with a long way to fall was more worried about how he looked to people than a rich man in a country where the bottom's not so terrible.
 
-You'd figure that poor folks would feel it more and they did. But here's what they found when they put the countries side by side. In the places where the gap between the top and the bottom was wide *everybody* felt it more. The ones in the middle did. The ones at the *top* did. A rich man in a country with a long way to fall was more worried about how he looked to people than a rich man in a country where the bottom's not so bad.
-
-It didn't matter that he'd won. He still felt it. He could hear the wind.
-
-So if somebody asks me who'd be better off if there was a real floor under everyone then I'd say the woman on the cardboard and I'd say it first. And then I'd say *him.* I don't think that he knows it. I think that if you told him then he'd laugh and he'd look at his phone. But you could take the one thing that's been behind him since he was eight and you could put it out like a light. He could slow down. He might even turn around and there'd be a whole bunch of people back there that he hasn't seen in years.
+It hadn't mattered that he'd won. So if somebody asks me who'd be better off if there was a floor under everyone that held then I'd say the man on the cardboard and I'd say him first. Then I'd say the one in the elevator. If you told him that then he'd laugh and look at his phone. You could take the one thing that's been behind him since he was eight though and put it out like a light.
 
 ## He can't find out:
 
-And there's the part about love and it's a trap so perfect that you'd think that somebody built it.
+Love's a trap for him that's so perfect that you'd think that somebody had built it.
 
-Does his wife love him? She might. She's probably crazy about him. But there's the house and the other house. There's what everybody would say. When he was broke and he had that awful car there was a girl who used to split a sandwich with him on the hood of it and he *knew.* There wasn't any other reason to be there. The seat was wet. He's never been that sure of anything since.
+His wife may be crazy about him. There's the house though and there's the other house. When he was broke and had an awful car there was a girl who used to split a sandwich with him on the hood of it and he *knew.* Nobody would've had any other reason to be there because the seat was wet. Since then he's never been that certain of anything.
 
-He can't ask. How would you ask that? *Would you be here if it was all gone?* And what's she supposed to say? She'd say of course I would and she'd mean it and he'd nod and he'd lie there. It's not that he thinks she's lying. It's that neither one of them can *check.* The money's sitting there in the bed between them like a dog that won't move.
+He can't very well ask whether she'd be there if it was all gone. His wife would say of course she would and she'd mean it and he'd nod and lie there. He doesn't think that she's lying because the trouble is that neither one of them can *check.* The fellow who laughs at his jokes is the same. He *used* to be funny and he hasn't had one good groan in twenty years.
 
-It's the same with his friends. It's the same with the fellow who laughs at his jokes. He *used* to be funny. He's pretty sure that he used to be funny. He hasn't had one good groan in twenty years.
-
-I wrote about [a landlord and what a yes is worth when there's rent behind it](../general-reflections/he-has-a-key-to-her-door-and-shes-late-on-the-rent.md). It turns out that it works on the other end too. When you're holding everybody's rent then you never get a clean yes again as long as you live. You don't get a clean *no* either and I think that might be worse. A no's how you know that there's a person there.
-
-So he's up on the forty-first floor with everything that he ever thought would make somebody love him and it's the very thing that's in the way.
+I wrote about [a landlord and what a yes is worth when there's rent behind it](../general-reflections/he-has-a-key-to-her-door-and-shes-late-on-the-rent.md) and it works on the other end too. If you're holding everybody's rent then you may never get a clean yes again and you don't get a clean *no* either. I think that's worse because a no's how you know that there's a person there.
 
 ## What he does with it:
 
-I can feel somebody getting irritated with me. *Am I supposed to feel sorry for him?* He raised the rent. He closed the plant. He voted against the inhalers.
+*Somebody might say am I supposed to feel sorry for him? He raised the rent and closed the plant. It's a luxury to be lonely in a penthouse.*
 
-He did. I'm not going to put any sugar on that. When a man's that scared of the floor and he's got that much power he'll do some terrible things to other people to stay off of it. He'll let four hundred folks go in the second week of December to make a number. They'll go right through it. He'll have pushed them. And it's *because* he knows what's down there. He isn't cold. I almost wish that he was. I think he's more frightened than any of them and he's the one with the lever.
+He did all of that and I'm not going to put any sugar on it. When a man's that scared of the floor and he's got that much power then he'll do some terrible things to other people so as to stay off of it. He'll let four hundred folks go in the second week of December to make a number and some of them will wind up outside. The push will have been his and it's *because* he knows what's down there. I nearly wish that he were cold. I think that he's more frightened than any of them and he's the one with the lever.
 
-That's why I don't think that hating him gets anybody anywhere. If you scream at a man who's running from something then he runs *faster.* You'd just be one more reason to get to the next floor and lock the door. And I don't think that you could shame him into it because shame's what he's *made* of.
+That's why I don't believe that hating him gets anybody anywhere. If you scream at a man who's running from something then he runs *faster.* What I'd want is for people to take the lever out of his hand and to do it as you'd take the keys from somebody who's had too much. Nobody would have to slap him. "You've been driving for a really long time." Then I'd want the floor fixed so that nobody ever went through it again and that'd include him.
 
-What I'd do is that I'd take the lever out of his hand. I'd do it as gently as you'd take the keys from somebody who's had too much. I wouldn't slap him. I'd say *you've been driving for a really long time.* And then I'd fix the floor so that nobody ever fell through it again. That includes him.
+Being lonely up there *is* a luxury too and I'd pick that one over the sidewalk any day of the week. I'm not saying that it's as bad because I'm saying that it's the same *wire* and that if you cut it anywhere then the light goes off at both ends.
 
-I think he'd fight it like a tiger. And I think that about a year after that he'd be out in somebody's yard with a paper plate and he'd say something and somebody would *groan.* And he'd have to go and stand behind the garage for a minute.
+Some people like winning and I'd leave them to it. Hardly anybody misses his own child's birthday for eleven years in a row over a game that he's *enjoying* though. A woman somewhere's been in a lab for thirty years because she can't *stand* that disease. She isn't running from anything and you can tell those two apart by whether they'd still do it if nobody ever found out.
 
-## The best arguments against me:
+## Which way are you facing:
 
-**Some people just like winning.** Sure. I like it too. I like it at cards. But nobody's ever missed their own kid's birthday for eleven years in a row over a game that they were *enjoying.*
+- **If you're up there:** call whoever knew you when you had the awful car. "I was thinking about that car." See what happens to your voice.
+- **If you've got the lever:** find out what it'd cost to put something under four hundred people. You're good at that and you could have it done by *March.* You might sleep.
+- **If you were the one who got let go:** it wasn't about how good you were. In the United States file for unemployment today and call 211 if the rent's going to be a problem. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md). You can be as mad as you like and nobody's asking you to do any of this.
+- **If you're on your way up:** stop on the landing for a second and see which way you're facing.
+- **If you love somebody like that:** tell him that his joke was terrible.
+- **If you've got everything and you can't think of a reason to be here:** say so to somebody tonight. There's 988 by phone or text and their website says how they decide about sending somebody out. You might start with the one from the car.
 
-**He could quit any time. He's got the money.** He could and I'd love for him to. But you try to tell somebody that the bear's gone when they can still hear it. And in a way he's *right.* It isn't gone. It's got somebody else in its mouth and he can see that from the window.
+The elevator's got a mirror in it as most of them do.
 
-**Ambition's how things get done.** Some of it is. There's a woman somewhere who's been in a lab for thirty years because she can't *stand* that disease. She's not running from anything. She'd do it for soup. I'd say that you can tell those two apart by whether they'd still do it if nobody ever found out.
+He's ridden in it twice a day for nineteen years and he's used it for his tie. If he ever looked at it between the third floor and the fourteenth then he'd see somebody whom hardly anyone's met. That's a tired and rather nice face with its guard down and it looks a good deal like his father's did in the car. Then the bell goes and he straightens up and he's got no idea that anybody was in there.
 
-**It's a luxury to be lonely in a penthouse.** It *is.* Give me that one over the sidewalk any day of the week. I'm not saying that it's as bad. I'm saying that it's the same *wire.* If you cut it anywhere then the light goes off at both ends.
-
-## If you know this one from the inside:
-
-- **If you're up there** then you could call whoever knew you when you had the awful car. Don't tell them what you've been up to. Say *I was thinking about that car.* See what happens to your voice.
-- **You could go and look at the floor.** I mean it. Go and find out what it'd cost to put something under four hundred people. You're good at that. You could have it done by *March.* I've got a feeling that you'd sleep.
-- **If you were the one who got let go** then it wasn't about how good you were. File for unemployment today and call 211 if the rent's going to be a problem. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md). You can be as mad as you like. I'm not asking you to do any of this.
-- **If you're not up there but you're climbing** then you could stop on the landing for a second and ask yourself which way you're facing.
-- **If you love somebody like that** then I'd tell him his joke was terrible. He's been waiting.
-- **If it's two in the morning and you've got everything and you can't think of a reason to be here** then please say so to somebody. It's 988 by phone or text and they don't care what you do for a living. They do send officers on some of those calls so if there's a person who can come and sit with you then call them too. I think that you might start with the one from the car.
-
-## Sources:
+## Where the facts are from:
 
 - **The 31 countries:** [the study](https://esri.ie/pubs/WP476.pdf). It can show that the two go together and it can't prove that one makes the other. [A later one](https://digibug.ugr.es/bitstream/handle/10481/80669/British%20J%20Social%20Psychol%20-%202023%20-%20Melita%20-%20Does%20income%20inequality%20increase%20status%20anxiety%20Not%20directly%20the%20role%20of-1.pdf?sequence=1) thinks that it's more roundabout than that.
-- The man in the elevator is imagined and so's everybody in his life. I don't know what's going on inside of any particular rich person and I'd be guessing if I said. That he's running from the floor is my own reading.
+- The man in the elevator is made up and so's everybody in his life. I don't know what's going on inside of any particular rich person and I'd be guessing if I said. That he's running from the floor is my own reading.

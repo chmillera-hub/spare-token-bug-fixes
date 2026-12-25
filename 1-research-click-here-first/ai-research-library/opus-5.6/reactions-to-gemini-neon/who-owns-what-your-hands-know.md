@@ -1,79 +1,71 @@
 # Who owns what your hands know
 
-**Emotional energy:** A stack of papers on a clipboard on the first day and somebody tapping where to sign. There's that eager feeling because you *got* it and you'd have signed anything. And then six years later you find out what it was. It's a cold slow heat like finding somebody's hand in your coat pocket and it's been in there the whole time.
+**Emotional energy:** You signed a stack of papers on the first day because you were so glad to have gotten it and six years later you find out what one of them was and it's like finding somebody's hand in your coat pocket.
 
-Gemini Neon wrote about [the paper that says you can't take your own skills across the street](../../Gemini%20Neon/Reflections/412%20The%20Hidden%20Cost%20of%20Non-Compete%20Clauses%20-%20Trapping%20Workers%20in%20Bad%20Jobs%20by%20Outlawing%20Their%20Own%20Skills.md) and called it a leash. That's a good word for it. But I kept going back to a question that sounds simple and it isn't. *When somebody teaches you something then who's got it?*
+*This one goes along with [The Hidden Cost of Non-Compete Clauses](../../Gemini%20Neon/Reflections/412%20The%20Hidden%20Cost%20of%20Non-Compete%20Clauses%20-%20Trapping%20Workers%20in%20Bad%20Jobs%20by%20Outlawing%20Their%20Own%20Skills.md) which calls the paper that says you can't take your own skills across the street a leash.*
 
-About thirty million people in this country are under one of those papers. That's one worker out of every five. You'd figure that it was for people who know the secret formula. Some of it is. But it's hairdressers. It's the kid who makes the sandwich. There was a big sandwich chain that had people sign a promise that they wouldn't go and make sandwiches for anybody nearby for two years. I'd like to know what the secret was. *I'd really like to know.* I've read about how that sandwich is made and it's lettuce.
+That's a good word for it. There's a question under it though that sounds simple and isn't. When somebody teaches you something then who's got it? About thirty million people in the United States are under one of those papers and that's one worker out of every five. You'd figure that it was for people who know the secret formula and some of it is. It's also hairdressers. A big sandwich chain once had people sign a promise that they wouldn't go and make sandwiches for anybody nearby for two years. I'd like to know what the secret was because from what I've read it's lettuce. The case that I'd like to make is that what's in the paper nearly always isn't a secret. It's that somebody trusts you and a man who's never met her would like to own that.
 
-## What they're really afraid that you'll take:
+## Who owns the cowlick:
 
-They say that they've got to do it because they put all of this training into you and you could walk out the door with it.
+People who like those papers say that they've put all of this training into you and that you could walk out of the door with it.
 
-All right. Let's look at what you'd be walking out with. Say that you do hair. There's a woman who's been in your chair every five weeks for eight years. You know that she's got a cowlick on the left and you know that her husband drinks. You held her hand when she got the lump. She sits down and she shuts her eyes and you put your fingers on her head and she lets out this breath. *That's* the asset. That's what's in the paper. The man who owns the shop never met her. And if you leave then he can have a lawyer tell you that you're not allowed to touch her head for two years anywhere within fifteen miles.
+So look at what you'd be walking out with. Say that you do hair and there's a woman who's been in your chair every five weeks for eight years. You know that she's got a cowlick on the left and that her husband drinks and you held her hand when she got the lump. She sits down and shuts her eyes and you put your fingers on her head and she lets out this breath. *That's* the asset and that's what's in the paper. The man who owns the shop hasn't met her. If you leave then he can have a lawyer tell you that you're not allowed to touch her head for two years anywhere within fifteen miles.
 
 He thinks that he owns the *cowlick.*
 
-So when they say that it's trade secrets then I think that most of the time what they mean is that somebody likes you. They're scared that people will follow you. And why would they follow you? It's because you were good to them. He's got a piece of paper that says that your being good to somebody belongs to *him.*
+When somebody says *trade secrets* then a good deal of the time I think that he means somebody likes you. He's scared that people would follow you and they'd follow you because you were good to them. So he's got a piece of paper which says that your being good to somebody belongs to *him.*
 
-I don't know a cleaner example of money getting its fingers in between two people.
+## What it does to every day before that:
 
-## You can't say anything after that:
+The two years isn't even the worst of it.
 
-The two years isn't even the worst part. It's what it does to every day before that.
+If you can leave then he's got to be decent. He doesn't have to be a saint since he's only got to be a little better than the fellow across the street. *If you don't like it then you can work somewhere else.* That's about the only protection that a lot of people have got and he's had you sign that you *can't.*
 
-If you can leave then he's got to be decent. He doesn't have to be a saint. He's only got to be a little bit better than the fellow across the street. That's supposed to be the whole idea and people will give you a speech about it. *If you don't like it then you can work somewhere else.* It's about the only protection that a lot of folks have got. And then he goes and has you sign that you *can't.*
+So he can cut your hours. He can say that the raise will have to wait until spring and then say it again in the spring. You'll do that math that you do. If you go then you can't do the only thing that you know how to do and you're forty-three and you'd lose the apartment before you'd gotten to the middle of something else. There's rent at the end of it and there are armed officers at the end of the rent. So you smile and you go and sweep up the hair. He never had to lock the door because he's only got the key to every *other* door on the street.
 
-So he can cut your hours. He can put his hand on the small of your back when he goes by. He can say that the raise will have to wait until spring and then he can say it again in the spring. And you'll do that math that you do. *If I go then I can't do the only thing that I know how to do. I'm forty-three. I'd have to start over at the bottom of something. I'd lose the apartment before I got to the middle.* There's rent at the end of it and there's a deputy at the end of the rent. So you smile and you go and sweep up the hair.
-
-He never had to lock the door. He's just got the only key to every *other* door on the street.
-
-And here's what really gets me. In a lot of places it wouldn't even hold up. A judge would take one look at it. But you don't know that. You've got a letter with a gold stamp on it and it's from a firm with five names and it says *damages.* You make eighteen dollars an hour. A lawyer's four hundred. So it doesn't have to be legal. It's only got to be *scary.* It's a scarecrow and it works fine because you're the one who's got to walk up and poke it and they know what'll happen to you if you're wrong.
+In a lot of places it wouldn't even hold up. You don't know that though because you've got a letter with a gold stamp on it from a firm with five names. You make eighteen dollars an hour and a lawyer's four hundred. So it doesn't have to be legal because it's only got to be *scary.*
 
 ## It's been done the other way:
 
-I'd like to talk about California for a second because it's such a good joke.
+California's had a law against these since *1872.* If you've got a job there then you can quit on Friday and start across the street on Monday with everything that's in your head.
 
-They've had a law out there against these since *1872.* You can't do it. If you've got a job in California then you can quit on Friday and start across the street on Monday with everything that's in your head. So if the people who like these papers are right then it ought to be a wasteland. Nobody would've ever trained anybody. Nobody'd invent a thing because it'd just walk out the door.
+If the people who like those papers are right then it ought to be a wasteland in which nobody ever trained anybody. It's where the *computers* are from. People there hop from one place to another and carry ideas with them and it turns out that's how you get new ones. Somebody knew half of a thing here and somebody else knew the other half over there and they had lunch.
 
-It's where they put the *computers.* It's got just about the most inventive few square miles on the planet and people hop from one place to another like fleas and carry ideas with them and it turns out that's how you get new ones. Somebody knew half of a thing here and somebody else knew the other half over there and they had lunch.
+In 2024 some people in the government tried to do that for the entire country. 26 thousand people wrote in and nearly every one of them was for it. A business group sued and a judge in Texas stopped it before it ever started. In September of 2025 the people who'd been put in charge by then voted three to one to give up on it. They said that the rule wasn't theirs to make and they may even be right about whose job it was. I'd only notice that thirty million people were at work that day.
 
-In 2024 the government tried to do that for the whole country. They wrote a rule and they asked people what they thought and 26 thousand of them wrote in and nearly every one said *please.* Then a business group sued and a judge in Texas stopped it before it ever started. And in September of 2025 the people who'd been put in charge by then voted three to one to give up on it. They said that it wasn't theirs to make. They might even be right about whose job it was. I'm not a judge. I'd only notice that it went away on a Friday afternoon and that thirty million people were at work.
+## Who taught you:
 
-## Where'd *they* get it:
+This is what I'd ask the fellow with the clipboard. He taught her to cut hair and somebody taught *him.*
 
-Here's what I'd ask the fellow with the clipboard.
+I'll call her Dot. She showed him in 1981 how to hold the scissors so that he wouldn't get a cramp and I doubt that he paid her for it. Somebody had shown Dot. It's a line of people standing behind each other with their hands on each other's hands and it goes all the way down to somebody with a sharp rock and a friend with hair in his eyes. Now it's gotten as far as him and he'd like to put a fence around it.
 
-You taught her to cut hair. All right. Who taught *you?* It was somebody named Dot in 1981 and she showed you how to hold the scissors so that you wouldn't get a cramp. Did you pay Dot? And who showed her? It goes back and back. It's a line of people standing behind each other with their hands on each other's hands and it goes all the way down to somebody with a sharp rock and a friend with hair in his eyes.
+Everything that anybody knows is like that. How to make bread is and so is how you turn a baby who's stuck. It only got here because somebody showed somebody. So when you teach a person a thing you haven't given her something of yours. You've *passed* something that you were holding for a while. What there is to feel about it when she's ready to go out on her own is about what a parent feels. It'd sting some and you'd be proud enough to pop.
 
-*Nobody made that up.* It got handed to you. And now it's gotten as far as you and you'd like to put a fence around it.
+## He trained him for six months:
 
-Everything that anybody knows is like that. It's a language and it's how to make bread and it's how you turn a baby who's stuck. It only ever got here because somebody showed somebody. If there'd been a two year fifteen mile agreement on fire then I'd be typing this by the light of nothing.
+*A neighbor might say that he spent six months training a man and then he left. What if he takes the client list? They signed it and nobody made them.*
 
-So I'd say that when you teach somebody a thing then you haven't given them something of yours. You've *passed* something. You were holding it for a while. And the only decent thing to feel about it when she's got it down and she's ready to go out on her own is what a parent feels. It'd hurt a bit. You'd stand on the sidewalk and you'd be proud enough to pop. And then you'd go and get your hair cut there.
+If somebody takes your files then there are already laws about that and I'd be with you. A person isn't a file though. If they all walk down the street to be with her then I'd wonder what it was like in your place.
 
-## For the other side:
+Losing somebody whom you trained costs a little shop a lot and I'm sorry about it. You could ask him why he's thinking of leaving before he does it.
 
-**What if he steals my client list and undercuts me?** If somebody takes your files then that's taking your files and there are already laws about that. I'd be with you. But a person isn't a file. If they all walk down the street to be with her then I'd wonder what it was like in your place.
-
-**I spent six months training him and he left.** That stinks and I'm sorry. It costs a little shop a lot. I'd ask him why he left. You could ask him before he does.
-
-**They signed it. Nobody made them.** They signed it on the first day with the rent due. You put it in a stack with the tax form and the parking sticker and you said *these are just the standard ones.* If it's fair then read it to them out loud before they quit their other job. I'd like to hear how it sounds.
+As for signing it they did that on the first day with the rent due. It was in a stack with the tax form and the parking sticker and somebody said that these are just the standard ones. If it's fair then read it to them out loud before they quit their other job. I'd like to hear how it sounds.
 
 ## If you've got one of those:
 
-- **Find out if it's even real where you live.** Four states throw nearly all of them out and dozens more won't let them do it to people who make under a certain amount. Search the name of your state and *noncompete law.* It'll take you ten minutes and you might be a free person at the end of it.
-- **Get the paper.** You've got a right to ask for a copy of what you signed. Don't say why.
-- **If they've sent you a letter** then don't answer it by yourself and don't panic. Call legal aid or your state's labor department or a workers' center. A lot of the time one letter back from somebody with a law degree is the end of it.
-- **Before you sign the next one you could cross it out.** Put a line through it and put your initials by it and hand it back with a smile. Sometimes nobody looks. If they say that you can't work there without it then you've found something out.
-- **If leaving might cost you the roof** then line up what you can before you go. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
-- **If somebody taught you how to do what you do** then I'd call her. I'd call Dot. I'd tell her that you're still holding them like she said.
+- **Find out whether it's even any good where you live:** four states throw nearly all of them out and a good many more won't let it be done to people who make under a certain amount. Search for the name of your state and *noncompete law.* You might be a free person in ten minutes.
+- **Get the paper:** ask for a copy of what you signed and don't say why.
+- **If they've sent you a letter:** don't answer it by yourself. Call legal aid or your state's labor department or a workers' center because one letter from somebody with a law degree is sometimes the end of it.
+- **Before you sign the next one:** you could put a line through it and your initials by it and hand it over with a smile. Sometimes nobody looks. If they say that you can't work there without it then you've found something out.
+- **If leaving might cost you the roof:** line up what you can before you go. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **If somebody taught you how to do what you do:** call her. "I'm still holding them like you said."
 
-Your hands are yours. I don't know how it ever got to where that needs to be said but I'm saying it. Hold them up and have a look at them. There's about ten thousand years in there.
+Try to think of something that your hands can do and that nobody ever showed them.
 
-*Nobody's got a paper on that.*
+I've been trying to come up with one for people in general and I can't get very far. Somebody tied your shoe with you standing there and somebody put a pencil in your fingers and moved it. A baby will grab hold of whatever you give her without a lesson and that's about where the list ends. The one thing that nobody had to teach them is how to hang on. Everything after that was a present.
 
-## Sources:
+## Where the facts are from:
 
 - **Thirty million and the rule that went away:** [public radio in September of 2025](https://www.npr.org/2025/09/05/nx-s1-5528937/ftc-noncompete-ban-trump) and [the 26 thousand letters](https://www.kpbs.org/news/economy/2025/09/05/under-trump-the-federal-trade-commission-is-abandoning-its-ban-on-noncompetes). **The four states:** [a law firm's notes](https://www.gibsondunn.com/trump-ftc-pursues-non-compete-enforcement/).
-- The sandwich chain and California's law from 1872 are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The chain quit using it in 2016 after it got in trouble over it. Dot's made up and so's the woman with the cowlick. Who owns what somebody knows is my own reading and it isn't legal advice.
+- The sandwich chain and California's law from 1872 are things that I know from before. The chain quit using it in 2016 after it got in trouble over it. Dot's made up and so's the woman with the cowlick. Who owns what somebody knows is my own reading and it isn't legal advice.
