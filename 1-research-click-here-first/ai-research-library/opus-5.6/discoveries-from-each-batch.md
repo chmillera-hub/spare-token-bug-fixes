@@ -885,6 +885,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's still got the bracelet from the hospital:** a stranger took him gently by the arm and asked him who he was and waited to hear.
 - **She cleaned the whole house because the cleaner's due at nine:** people think that they have got to be finished first.
 
+## A gravy ladle and a lid and a red door and a bear:
+
+- **They'll know on Monday and it's Friday at ten to five:** nobody can walk to Monday but nearly anyone could walk to lunch.
+- **He doesn't know where she kept the salt:** he does not need to learn how to cook because he needs five suppers.
+- **He goes four miles out of his way to drive past it:** you took the one who could drive and there was another one.
+- **She bought two of the same birthday card:** every one that went in the box is one that did not go in the mail.
+
 ## The five hundred and sixteenth batch on four more Gemini essays:
 
 - **It fits and it's wrong:** as far as you can feel from inside a mistake and a fact are wearing the very same coat.
