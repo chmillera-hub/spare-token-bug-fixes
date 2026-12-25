@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 10:49 AM · <a name="what-did-you-underline-it-for-index-a"></a>[What Did You Underline It For?](what-did-you-underline-it-for.md#what-did-you-underline-it-for-index-b)
+
+A heavily marked Bible can leave a family with an intensely personal trace of attention. How much can we honestly say about what the reader believed?
+
 ### 10:45 AM · <a name="somebody-in-this-room-knows-index-a"></a>[Somebody in This Room Knows](somebody-in-this-room-knows.md#somebody-in-this-room-knows-index-b)
 
 Keeping a whole group after a meeting until someone supplies a name gives the angriest people in the room a job. I think we ought to look closely at what we've hired them to do.
