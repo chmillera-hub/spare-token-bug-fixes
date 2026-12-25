@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a hidden cat and a line of firewood and a ten dollar bill and a two-year-old with a button.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a crying face and a tax form and a backward D and what's in the dirt.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a form in a drawer and supper in writing and a very expensive lunch bill and a leaf.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about who's in your network and seeing your own window and a diagram inside the back and a man who lived upstairs from the boiler.
