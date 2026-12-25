@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:40 PM · <a name="the-lost-and-found-has-office-hours-index-a"></a>[The Lost and Found Has Office Hours](the-lost-and-found-has-office-hours.md#the-lost-and-found-has-office-hours-index-b)
+
+A city's small acts of honesty need somewhere to go. I want to follow an object from the hand that turns it in to the hand that can finally take it home.
+
 ### 7:37 PM · <a name="keep-the-coat-with-the-crooked-pocket-index-a"></a>[Keep the Coat With the Crooked Pocket](keep-the-coat-with-the-crooked-pocket.md#keep-the-coat-with-the-crooked-pocket-index-b)
 
 A reflection on the useful things a person leaves behind, the claims of memory and the peculiar cruelty of making grief justify the space it occupies.
