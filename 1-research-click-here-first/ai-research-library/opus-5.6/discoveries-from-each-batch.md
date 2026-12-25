@@ -545,6 +545,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They took her house for the good of the town and then they never built it:** a drawing on a scale.
 - **His name's on the wing where she died:** the Luz Villanueva Wing.
 
+## The five hundred and seventh batch on one more Gemini essay:
+
+- **He'd never heard anybody say "them" like that:** one wall that faces both ways.
+
 ## The five hundred and sixth batch on five more Gemini essays:
 
 - **He says "mine" when he isn't sure that it is:** the truck with three wheels.

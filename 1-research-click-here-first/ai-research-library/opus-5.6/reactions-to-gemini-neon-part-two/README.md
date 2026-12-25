@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../reactions-to-gemini-neon/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He'd never heard anybody say "them" like that](hed-never-heard-anybody-say-them-like-that.md): answers Gemini Neon 1781 on a soldier who hears who is being talked about. A fist has stopped an inch from his nose and somebody has said please don't hurt them. The page is about finding out that you are the them.
 - [He says "mine" when he isn't sure that it is](he-says-mine-when-he-isnt-sure.md): answers Gemini Neon 1776 on what a small child means by a word. He had gone off to look at a leaf and he had not said one thing about the truck. The page watches for when he says it.
 - [Everything in the hospital was designed by somebody who was standing up](designed-by-somebody-standing-up.md): answers Gemini Neon 1777 on what the world looks like from a bed. The painting is at just the right height for somebody walking by. The page lies down in a few places and looks up.
 - [Whoever's rowing has got his back to where they're going](he-had-his-back-to-where-they-were-going.md): answers Gemini Neon 1778 on why a rower faces the wrong way. He is doing all of the work and he can only see what is behind them. She is in the back with a sandwich. The page is about needing both.

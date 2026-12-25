@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (512 pages):
+### Added 25 December 2026 (513 pages):
 
+- [He'd never heard anybody say "them" like that](reactions-to-gemini-neon-part-two/hed-never-heard-anybody-say-them-like-that.md): a commentary that answers Gemini Neon 1781 on a soldier who hears who is being talked about. A fist has stopped an inch from his nose and somebody has said please don't hurt them. The page is about finding out that you are the them.
 - [He bought her broken leg for four cents on the dollar](general-reflections-part-two/he-bought-her-broken-leg.md): A man on the phone says that she owes him nine hundred dollars and he paid thirty-seven for it. This essay follows a hospital bill through five pairs of hands.
 - [They paid her forty thousand dollars and what they were buying was the next girl](general-reflections-part-two/what-they-were-buying-was-the-next-girl.md): There is a check on the table and a page about what she can never say. This essay looks at the empty chair in the room.
 - [They took her house for the good of the town and then they never built it](general-reflections-part-two/they-took-her-house-and-never-built-it.md): A town took seven homes for something better and it stayed a field with some cats in it. This essay asks who gets left out of the public.
@@ -117,5 +118,4 @@ Days are in Chicago time.
 - ["So tell me about yourself" and nobody's ever told anybody](general-reflections-part-two/nobodys-ever-told-anybody.md): It is about the best thing that one person can say to another and people dread it. This essay asks how "tell me about yourself" got to be a question that you answer by leaving yourself out.
 - [There's a woman hauling water in the first world](general-reflections-part-two/hauling-water-in-the-first-world.md): People say it when the wifi is down. This essay goes looking for the line around the first world and finds that it runs down the middle of streets.
 - ["Blood is thicker than water" is said to the person who's leaving the table](general-reflections-part-two/blood-is-thicker-than-water.md): It gets said to the person who has got her coat on. This essay finds a promise in there and a leash and says how to tell the two apart.
-- [Look under the table and see who's really eating for free](general-reflections-part-two/look-under-the-table.md): Somebody in the kitchen said the word freeloader. This essay takes a flashlight and starts with the man on the couch and does not find what it was told to look for.
 

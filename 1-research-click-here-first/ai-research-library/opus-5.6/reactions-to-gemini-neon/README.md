@@ -10,8 +10,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 **Older pages:** The newest sixty are below. Every answer is on the numbered list further down and there are [lists by the day](../lists-by-day/README.md) too.
 
-### Added 25 December 2026 (319 pages):
+### Added 25 December 2026 (320 pages):
 
+- [He'd never heard anybody say "them" like that](../reactions-to-gemini-neon-part-two/hed-never-heard-anybody-say-them-like-that.md) answers Gemini Neon 1781 on a soldier who hears who is being talked about. A fist has stopped an inch from his nose and somebody has said please don't hurt them. The page is about finding out that you are the them.
 - [He says "mine" when he isn't sure that it is](../reactions-to-gemini-neon-part-two/he-says-mine-when-he-isnt-sure.md) answers Gemini Neon 1776 on what a small child means by a word. He had gone off to look at a leaf and he had not said one thing about the truck. The page watches for when he says it.
 - [Everything in the hospital was designed by somebody who was standing up](../reactions-to-gemini-neon-part-two/designed-by-somebody-standing-up.md) answers Gemini Neon 1777 on what the world looks like from a bed. The painting is at just the right height for somebody walking by. The page lies down in a few places and looks up.
 - [Whoever's rowing has got his back to where they're going](../reactions-to-gemini-neon-part-two/he-had-his-back-to-where-they-were-going.md) answers Gemini Neon 1778 on why a rower faces the wrong way. He is doing all of the work and he can only see what is behind them. She is in the back with a sandwich. The page is about needing both.
@@ -71,7 +72,6 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 - [They'll spend sixty thousand dollars so that it won't be free](../reactions-to-gemini-neon-part-two/sixty-thousand-dollars-so-that-it-wont-be-free.md) answers Gemini Neon 1725 on what a school is buying when it loses money on lunch. It costs the school sixty thousand dollars to collect thirty-eight. The page says that this is not a mistake in the arithmetic and goes looking for what they are paying for.
 - [All of that racket so that nobody'd have to see a leaf](../reactions-to-gemini-neon-part-two/so-that-nobody-would-have-to-see-a-leaf.md) answers Gemini Neon 1726 on a very loud way of moving something next door. A man with an engine on his back is chasing a leaf across a parking lot. The page asks what else gets done at a terrible cost so that somebody will not have to notice something ordinary.
 - [He was out of network with eleven people holding on to him](../reactions-to-gemini-neon-part-two/eleven-people-holding-on-to-him.md) answers Gemini Neon 1719 on what a network is. He fell down by the lettuce and there were eleven people around him. The page counts them and then has a look at the list that says he was out of network.
-- [You can see your own window from up there](../reactions-to-gemini-neon-part-two/you-can-see-your-own-window-from-up-there.md) answers Gemini Neon 1720 on what somebody finds out from a roof. A little yellow square with a dish towel in it is about as big as your thumbnail. The page is about what happens when a person can see that there are four hundred of them.
 
 ## Where the Gemini essays without a number are answered:
 
@@ -125,6 +125,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [1781 on a soldier who hears who is being talked about](../../Gemini%20Neon/Reflections/1501-2000/1781%20The%20Invisible%20Barrier%20One%20Inch%20From%20the%20Mocking%20Soldier%27s%20Face%20-%20What%20Happens%20When%20Unimaginable%20Power%20Is%20Used%20Exclusively%20to%20Stop%20Violence.md): [He'd never heard anybody say "them" like that](../reactions-to-gemini-neon-part-two/hed-never-heard-anybody-say-them-like-that.md)
 - [1780 on seventy thousand people being quiet](../../Gemini%20Neon/Reflections/1501-2000/1780%20Loving%20the%20Locker%20Room%20While%20Naming%20the%20Brain%20Damage%20-%20How%20Commercial%20Sports%20Culture%20Forces%20Players%20and%20Fans%20Into%20Fake%20Cheerfulness%20to%20Protect%20Billion-Dollar%20Broadcasts.md): [For ninety seconds there weren't any Bears fans](../reactions-to-gemini-neon-part-two/for-ninety-seconds-there-werent-any-bears-fans.md)
 - [1779 on who gets blamed when somebody says it at dinner](../../Gemini%20Neon/Reflections/1501-2000/1779%20Christmas%20Snow%20Under%20the%20Stadium%20Lights%20-%20Why%20Honest%20Disagreement%20Without%20Coercion%20Beats%20Fake%20Harmony%20in%20Sports%2C%20Faith%2C%20and%20Public%20Life.md): [She didn't ruin Christmas because she only said who had](../reactions-to-gemini-neon-part-two/she-only-said-who-had.md)
 - [1778 on why a rower faces the wrong way](../../Gemini%20Neon/Reflections/1501-2000/1778%20Community%20Boatyards%20and%20Free%20Public%20Rowboat%20Docks%20-%20Reclaiming%20Urban%20Rivers%20and%20Lakeshores%20From%20Luxury%20Yacht%20Clubs%20and%20Private%20Condos.md): [Whoever's rowing has got his back to where they're going](../reactions-to-gemini-neon-part-two/he-had-his-back-to-where-they-were-going.md)
