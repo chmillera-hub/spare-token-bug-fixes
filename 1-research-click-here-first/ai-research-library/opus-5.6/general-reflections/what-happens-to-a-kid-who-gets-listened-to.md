@@ -1,58 +1,52 @@
 # What happens to a kid who gets listened to
 
-**Emotional energy:** Somebody turning off the water so that she can hear the end of what you were saying about a bug.
+**Emotional energy:** Somebody's turning off the water so that she can hear the end of what you were saying about a bug.
 
-## The bug:
+A boy of about four has just run in from outside with something in his hand. There's a woman at a sink with her back to him and her arms are wet up to the elbow. "Mama I found a bug and he's got a *hurt leg* and he was walking like *this*" he says and he's showing her how it walked and she can't see. In one version of this she says "that's nice honey. Put it outside." That isn't a bad mother since she's got supper to get and has been on her feet since six. The boy stands there for a second with it and then he goes back out. In the other she turns off the water and it gets quiet and she gets her face down there with her hands dripping and tells him to *show* her. So the walk gets done again. "What do you think happened to him?" she asks and you ought to see that boy think. "I think that he was running to see his friend" he says. It took about forty seconds and supper was forty seconds late. I'd like to follow each of them for about forty years.
 
-There's a boy of about four and he's just run in from outside with something in his hand and there's a woman at a sink with her back to him and her arms are wet up to the elbow. "Mama" he says. She says "mm-hm." "Mama I found a bug and he's got a *hurt leg* and he was walking like *this*" and he's showing her how it walked and she can't see it. So there are two ways that it could go from there and I'd like to follow each of them for about forty years.
+## The one who got asked:
 
-In the one she says "that's nice honey. Put it outside." She's not a bad mother. She's got supper to get and she's been on her feet since six. He stands there for a second with it. He goes back out.
+I don't believe that a child's born knowing that he's got an inside. A lot of weather's going on in there and it's all just *happening* to him. Then one day somebody turns around with her face wide open and waits to hear. So he goes in to see what he's got and carries something out and she takes it. Doing so teaches him that there's a *there.* I'd compare it to putting your hand up in front of a flashlight and finding a rabbit on the wall.
 
-In the other one she turns off the water. It gets quiet. She's got her hands up in the air dripping and she turns all the way around and she gets her face down there and she says "*show* me." And he does the walk. "Oh the poor *thing*" she says. "What do you think happened to him?" And you ought to see that boy think. Nobody'd ever asked him. He's got his whole forehead going. "I think that he was running to see his friend" he says.
+When that's happened a good many times there are about four things that he's got by six and nobody ever sat him down to teach them. Words are the first since she'd kept on asking which kind of mad it was. The second is knowing that whatever's in there can be said and that nothing falls down. Third is that he can be wrong and that she'll only ask what makes him think so. The biggest is that when something hurts he'll go *toward* somebody and it's in his legs so that he won't even think about it.
 
-It took about forty seconds and supper was forty seconds late.
+You can always tell those children later on because they'll do it to you. A girl of nine whom you've never met puts down what she's got and *looks* at you and asks what happened next. Somebody turned off the water for her.
 
-## What got built:
+## The other one:
 
-I don't believe that a kid's born knowing that he's got an inside. I think that he finds it out. There's a lot of weather going on in there and it's all just *happening* to him and then one day somebody turns around and looks at him with her face wide open and waits to hear and he goes in to see what he's got. He goes in and he gets something and he carries it out and she takes it. That's how he learns that there's a *there.* It's like when you put your hand up in front of a flashlight and there's a rabbit on the wall. He'd never have known that he could make one.
+Nothing much would strike you about the other boy and he's very good about not bothering people.
 
-So if that happens to him a good many times then there are about four things that he's got by the time that he's six and nobody ever sat him down and taught them to him. He's got words for it since she'd kept on asking which kind of mad it was. He knows that whatever's in there can be said and that nothing falls down. He's found out that he can be wrong about a thing and she'll only say "huh. What makes you think so?" And the biggest one's that when something hurts then he'll go *toward* somebody. It's in his legs. He won't even think about it.
+At thirty-five he's married and his wife asks him what he's *feeling* and he doesn't know. Nothing's being hidden because it's as if she'd asked him what's in his spleen. When she says that he's cold he goes out to the garage and stands there.
 
-And here's what I like about it the best. You can always tell those kids later on because they'll do it to you. You'd be standing there and there's a girl of nine who you've never met and you say something and she puts down what she's got and *looks* at you. "Then what happened?" she says. Somebody turned off the water for her.
+One bug didn't do that and it'd be more like nine thousand. Every time that he brought something out there wasn't a hand to put it in and after a while he stopped going in to look. I'd say that he's got them all yet and that there's a whole basement down there full of bugs with hurt legs.
 
-## The other boy:
+I sometimes think that you can see it in those who end up running things. Whoever signs a paper that will put nine hundred families out had to learn somewhere that you could see something with a hurt leg and go on with what you were doing. I can't prove that. I'd only like to have been in his kitchen.
 
-He's all right too. You wouldn't notice anything. He's very good about not bothering people. He's got a sort of a flat look when you ask him how he is and he'll say "good" because he goes in there to see and there's nobody ever put a light on. He's thirty-five and he's married and she says "talk to me. What are you *feeling?*" and he honestly doesn't know. He isn't hiding it. It's as if she'd asked him what's in his spleen. She'll say that he's cold and he goes out to the garage and stands there.
+## Who's got her forty seconds:
 
-It isn't one bug that did that. It's about nine thousand. It's that every time that he brought something out there wasn't a hand to put it in and after a while he quit going in to look. I'd say that he's got it all yet. There's a whole basement full of bugs with hurt legs.
+I'm not going to say one word against the woman who didn't turn around. Her back's to him because there's a bus at 5:40. Behind her are nine hours of asking people whether they'd found everything all right and there's another shift. The thing is that she *heard* him. Tonight she's going to lie there and hear it again and think *what bug?* If she had any idea of how to get back to that kitchen then she'd crawl.
 
-And I think that you could look at a good many of the ones who end up running things and see it. I'd bet that there's hardly a man anywhere who could sign a paper to put nine hundred families out if somebody'd ever turned around and asked him what he thought happened to the bug. I couldn't prove that. But he had to learn somewhere that you could see something with a hurt leg and go on with what you were doing.
+So I'd want to know where the forty seconds went since they didn't just get used up. Somebody bought them and he got them for about fifteen cents. Whoever bought them has worked out how few people he can have in that store and how late he can keep her. If she says that she'd like to be home at four when the bus gets in then somebody else will take the hours and after that it's the rent. He'd be quite shocked if you told him that he'd taken something from a four-year-old because he likes children and has got a foundation.
 
-## Who's got forty seconds:
-
-I'm not going to say one word against the woman who didn't turn around and I'd like to be very plain about that. She's got her back to him because there's a bus at 5:40. She had nine hours of saying "did you find everything all right?" and there's another shift. She *heard* him. She's going to lie there tonight and she'll hear it again and she'll think "what bug?" If she had any idea of how to get back to that kitchen then she'd crawl.
-
-So I'd want to know who's got her forty seconds. They didn't just get used up. Somebody bought them and he got them for about fifteen cents. There's a man who's worked out how few people he can have in that store and how late he can keep her and if she says that she'd like to be home at four when the boy gets off of the bus then there's somebody else who'll take the hours and after that it's the rent and a deputy with a gun. He'd be quite shocked if you told him that he'd taken something from a four-year-old. He *likes* children. He's got a foundation.
-
-If you want to know what a country's going to be like in thirty years then I wouldn't look at the test scores. I'd go around at suppertime and I'd listen for the water.
+If you want to know what a country's going to be like in thirty years then I wouldn't look at the test scores. I'd go around at suppertime and listen for the water.
 
 ## You can't stop for everything:
 
-*If you dropped everything whenever a kid wanted your attention then you'd never get anything done and you'd raise a brat who thinks that the world revolves around him. Kids need to learn to wait.*
+*A reader might say that if you dropped everything whenever a child wanted your attention then you'd raise a brat who thinks that the world revolves around him. They need to learn to wait.*
 
-They do and he can. "I want to hear about that and I've got to drain this first. Hold on to him for me." That's fine. He'll stand there on one foot. It isn't the waiting that does the damage. It's when you wait and then there isn't anything at the end of it. People who've looked into this will tell you that even the good ones only get it right about a third of the time and that it's plenty so long as they go back. You miss it and you say "wait. I wasn't listening. Tell me that again." I think that might be worth more than getting it the first time. He finds out that a thing can break and get fixed.
+Waiting's something that he can do. "I want to hear about that and I've got to drain this first. Hold on to him for me" is fine and he'll stand there on one foot. What does the damage isn't the waiting. It's when he's waited and there isn't anything at the end of it.
 
-And as for his thinking that the world goes around him I've noticed that it's the other ones who end up like that. It's the kid who never got looked at who's got to have his name on the side of a building. If you've had enough of something then you quit grabbing. He'd got asked about his bug and the next thing that he wanted to know about was the *bug's friend.*
+People who've looked into this say that even the good ones are only in step with a baby about a third of the time and that it's plenty so long as they go back. You miss it and you tell him that you weren't listening and ask to hear that again. Going back may be worth more than getting it the first time because he finds out that a thing can break and be fixed.
 
-## Turning off the water:
+As for believing that the world goes around him I've noticed that it's the other ones who end up like that. Somebody who never got looked at is the one who has to have his name on the side of a building. The boy who'd been asked about his bug wanted to know next about the *bug's friend.*
 
-If there's a kid in your house then I'd do it one time today. You don't have to do it all day long. Pick a dumb thing and not a big one. When you hear "guess *what*" then I'd turn the water off with my wrist and I'd turn all the way around. Then I'd only ask one thing and it'd be something that you don't know. "What do you think happened to him?"
+## With your wrist:
 
-If they're grown and they've moved out then it isn't too late. I'd call one up. "I was thinking about when you were little and you used to bring me things. I don't think that I always turned around. What did I miss?" You might get a long quiet. Then you'll hear about something that he's been holding in his hand for thirty-one years.
+If there's a child in your house then I'd do it one time today and for a small thing and not a big one. When you hear "guess *what*" turn the water off with your wrist and turn all the way around and ask one question to which you don't know the answer.
 
-If you're the one who never got the hand then I'd like to say that there's nothing wrong with you. You've got an inside. It's just that nobody ever went in there with you. You could start very small. When somebody asks you how you are then don't say good. Go in and see. It'll be dark and you'll most likely end up with something funny in your hand. "My chest's sort of tight and I keep thinking about my dad's truck." That's it. That's a bug. I'd find somebody who turns around. You can tell who they are because they'll put down whatever they're holding.
+If they're grown and they've moved out then it isn't too late to call one up. You could say that you were thinking about how they used to bring you things and that you don't think that you always turned around and that you'd like to know what you missed. A long quiet may follow. Then you might hear about something that he's been holding in his hand for thirty-one years.
 
-And if you're somebody who's got a store or a budget then I'd ask you to go to a kitchen at about five o'clock. Stand there by the door. You'll hear a kid run in. He's got something cupped in his hands. I'd like for you to watch her back and see if she's got time to turn around. You're the only one in there who could give it to her.
+Perhaps you're the one who never got the hand. Nothing's wrong with you and you've got an inside. It's only that nobody ever went in there with you. The next time that somebody asks how you are don't say *good* and go in and see. The basement will be dark and you'll most likely end up with something odd such as "my chest's sort of tight and I keep thinking about my dad's truck." That's a bug. I'd carry it out just as it is with both hands around it and look for a person who's putting down whatever she was holding.
 
 ## Where the facts are from:
 

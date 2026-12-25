@@ -1,71 +1,65 @@
 # How to say the first true sentence
 
-**Emotional energy:** Taking a breath in front of somebody who you've only just met because you've decided to go ahead and say it.
+**Emotional energy:** You're taking a breath in front of somebody whom you've only just met because you've decided to go ahead and say it.
 
-## What small talk's for and what it can't do:
+Nearly everybody will tell you that you've got to start small. You say something about the parking and he says something about the parking and after about eleven visits of that one of you may say something true. For some people it works. What I see when I look at it is that for a great many it never gets there and that they've been talking about the parking since 2014. It's like a dock that goes out and out into the lake and nobody ever gets in the water. If you can't live on that then you'll have spent a good part of your life standing on a dock with a drink in your hand and going home with your chest hurting. I think that there's another way to go about it. It isn't rude and it isn't a trick because all that it amounts to is saying what you're there for.
 
-Nearly everybody'll tell you that you've got to start small. You say something about the parking and he says something about the parking back and you go on like that for about eleven visits and then someday one of you'll say something true. It works for some. But I've been keeping an eye on it and what I see is that for a great many people it never gets there. They've been talking about the parking since 2014. It's like a dock that goes out and out into the lake and nobody ever gets in the water. If you're a person who can't live on that then you'll have spent a good part of your life standing on a dock with a drink in your hand and going home with your chest hurting.
+## Ten seconds:
 
-So I think that somebody ought to write down how you'd go about it the other way because there *is* a way and it's not rude and it isn't a trick. You only say what you're there for.
+It's got about three parts to it and you could say the whole thing before anyone's put down a coat.
 
-## Say what you're there for:
+- **What you're like:** "I'm no good at small talk and I'd like to skip it if you're up for that."
+- **What you'd like:** "I'm looking for somebody to have deep conversations with about what people are going through because it's what I care about the most."
+- **A door:** "If that isn't your kind of thing then it's fine to say so."
 
-It's got about three parts and it'd take you ten seconds.
+All of it's out on the table then and he doesn't have to guess. When a stranger's intense people get nervous because they can't tell what it's *for.* They're waiting for him to sell them something or to invite them to a church. If you've told him right off what you want and that he can say no then most of what was frightening about it is gone. You'll also find out in about four seconds what would've taken you eleven visits.
 
-**What you're like.** "I'm no good at small talk and I'd like to skip it if you're up for that."
+## Something about the size of an egg:
 
-**What you'd like.** "I'm looking for somebody to have real conversations with about what people are going through. It's what I care about the most."
+Don't ask him for his yet. You go *first* since it was your idea.
 
-**A door.** "If that isn't your kind of a thing then it's fine to say so."
+It ought to be something that's true and about the size of an egg because if you hand somebody a piano then he'll drop it. "I lost my dad in the spring and I've noticed that nobody at my job ever says his name" is about right. So is "I've been thinking about how much of my life I've spent pretending to be less than I am." You'd feel it if he dropped either one but it wouldn't kill you.
 
-You see how it's all out on the table? He doesn't have to guess. The reason that people get nervous when a stranger's intense is that they don't know what it's *for.* They're waiting for him to sell them something or to ask them to a church. If you tell him right off what you want and that he can say no then most of what was frightening about it's gone. A person can relax around somebody who says what he's after.
+Then ask him something that he couldn't answer without going in to look and I'd keep a few of these in a pocket.
 
-And you'll find out in about four seconds. It'd have taken you eleven visits.
-
-## Then give him one:
-
-Don't ask him for his. You go *first* because you're the one who thought of it. And it ought to be something that's true and that's about the size of an egg. If you hand somebody a piano then he'll drop it. "I lost my dad in the spring and I've noticed that nobody at my job ever says his name" is about right. Or "I've been thinking about how much of my life I've spent pretending to be less than I am." It's got something in it that you'd really feel if he dropped it but it wouldn't kill you.
-
-Then ask him one that he couldn't answer without going in to look. I'd have a few of these in my pocket.
-
-- "What's something that you think about a lot that you never get to talk about?"
+- "What do you think about a lot and never get to talk about?"
 - "Who knew you the best and what did they know?"
 - "What do you wish that somebody would ask you?"
 - "When did you last cry and was anybody there?"
 
-And after you've asked it then hush. He's going to look up and to the left. It might be a long time. There's a lot of people who've never been asked one of those and he's got to go all of the way down to the basement and he's got to find the light. If you help him then he'll be right back up here with nothing.
+After that hush. He's going to look up and to the left and it may be a long time. Many people have never been asked one of those and he's got to go all of the way down to the basement and find the light. If you help him then he'll be right back up here with nothing.
 
-## What to do with what he gives you:
+## What to do with it:
 
-Say one thing that shows you had a hold of it. It'd be a word that he used. "You said that it was *quiet.* What kind of quiet?" That's worth more than anything smart that you could think of. You don't have to match it with one of yours. If he's told you that his brother won't speak to him then don't tell him about your brother yet.
+When he hands you something say one thing which shows that you had hold of it. The best is a word that he used himself. "You said that it was *quiet.* What kind of quiet?" is worth more than anything smart that you could think of. It needn't be matched with one of yours either. If he's told you that his brother won't speak to him then this isn't the minute for your brother.
 
-If he gets scared then you'll see it. He'll laugh or he'll look at his phone or he says "wow. I don't know why I told you that." I'd slow way down. "I'm glad that you did. You don't have to stay there." And you could talk about the parking for a minute. That's what it's good for. It's a very nice place to rest.
+If he gets scared then you'll see that because he'll laugh or look at his phone or tell you that he doesn't know why he said it. I'd slow way down and tell him that you're glad that he did and that he doesn't have to stay there. You could talk about the parking for a minute since that's what it's good for. It's a very nice place to rest.
 
 ## When it doesn't work:
 
-A lot of the time it won't and I'd want you to have some idea of that going in because I don't want for you to think that it's you. You could say it as well as anybody ever said it and there'll be seven or eight out of ten who'll get a look and go and see about a drink. That was going to happen anyhow. It'd only have taken you longer. I ran [a little program with forty people at a party](six-of-them-wanted-to-really-talk.md) and six of them were dying to have a real conversation and if none of them ever said so then they'd never find each other in a thousand parties. If one of them said it out loud to everybody who he met then he'd find somebody on about two nights out of three. So it isn't that you've got to be better at it. It's that you've got to go through some people.
+A lot of the time it won't and I'd rather that you knew that going in so that you don't think that it's you. You could say it as well as anybody ever said it and seven or eight out of ten may get a look and go and see about a drink. That was going to happen anyhow and it'd only have taken longer.
 
-What I'd do is to have something for when it's a no because it'll sting every time. "That's all right. Thanks for telling me." Say it and go and stand by a wall for a minute and breathe. You haven't been turned down. There was only ever a question about whether that fellow was one of the six.
+I ran [a little program with forty people at a party](six-of-them-wanted-to-really-talk.md) in which six of them were dying to have a deep conversation. If none of those six ever said so then they'd never find each other in a thousand parties. If one of them said it out loud to everybody whom he met then he'd find somebody on about two nights out of three. So it may not be a matter of getting better at it so much as of going through some people.
 
-And there'll be some who look at you as if there was something the matter with you. I'd think about that look. I don't believe that it's about you being strange. You just opened up a door and he's got one of those himself and he's been leaning on it.
+I'd have something ready for the no because it'll sting every time. "That's all right. Thanks for telling me." Then go and stand by a wall for a minute and breathe. You haven't been turned down. What you've found out is that he isn't one of the six.
 
 ## That's a lot for a stranger:
 
-*You can't just walk up to people and ask when they last cried. It's oversharing. Normal people build up to it. You'll seem desperate or weird and you'll push everybody away.*
+*Someone who disagrees could say that you can't just walk up to people and ask when they last cried. Most people build up to it. You'll seem desperate and you'll push everybody away.*
 
-You'll put some off and I said so. I'd only ask what the other way costs because nobody ever counts that. If you spend ten years building up to it with people who were never going to go there then you've been *very* careful and you've been alone for ten years. And I'd say that the ones who it puts off weren't going to be who you needed at three in the morning.
+You'll put some off and I've said so. I'd only ask what the other way costs since nobody ever counts that. If you spend ten years building up to it with people who were never going to go there then you've been *very* careful and you've been alone for ten years. The ones whom it puts off weren't going to be who you needed at three in the morning.
 
-It isn't grabbing somebody by the collar either. You told him what you wanted and there's a door and he's standing right next to it. I can't think of a more polite thing than that. What I'd call pushy's the fellow who's been so *nice* to you for six months and then it turns out that he was after something.
+It isn't grabbing somebody by the collar either because you told him what you wanted and there's a door and he's standing right next to it. I can't think of anything more polite. What I'd call pushy is somebody who's been so *nice* to you for six months before it turns out that he was after something.
 
-And as for desperate I've got nothing against it. If you were thirsty and you asked somebody for a glass of water then I hope that nobody'd say that you were being too much.
+As for desperate I've got nothing against it. If you were thirsty and asked somebody for a glass of water then I'd hope that nobody would call you too much.
 
-## Tonight:
+## The one who's being asked:
 
-So I'd get your ten seconds worked out and I'd say it out loud in the kitchen until it doesn't make your ears hot. Write it the way that you talk. You could put it in a message to somebody who you've liked the look of or right up at the top of your page wherever it is that you've got one. I'd put it where the picture of the hike goes. "I don't do small talk. I want to know what you're scared of and what you love and I'll tell you mine."
+You could work out your ten seconds tonight and say them aloud in the kitchen until they don't make your ears hot. They'd also go at the top of your page wherever it is that you've got one in the spot where the picture of the hike goes.
 
-If you're somebody who gets one of those then you've got a chance to do something for a person that doesn't cost you anything. If it's not for you then say so and say it kindly and say it *fast.* Don't leave him standing there. "I'm not up for that but I'm glad that you asked." He'll remember that. He's been left on the dock by people who said that they'd *love* to.
+Somebody else is going to be on the receiving end of this. If it's you and it's not for you then say so kindly and say it *fast* because he's been left on the dock by people who told him that they'd love to. "I'm not up for that and I'm glad that you asked" would do.
 
-And if you got one of those and your heart jumped then I'd like for you to not wait and see. You're one of the six. You've been standing by the drinks for your whole life being ever so pleasant. He's about to go and look for his coat.
+It may also be that your heart jumped. You've been standing by the drinks for your whole life being ever so pleasant and somebody just walked up and said the thing. He's waited for about four seconds and he's starting to nod to himself. His coat's on the third hook from the end. I'd say something before he gets there and it doesn't have to be good.
 
 ## Where the facts are from:
 
