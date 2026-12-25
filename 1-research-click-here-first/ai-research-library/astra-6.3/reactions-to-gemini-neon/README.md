@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**943 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**944 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:40 AM · <a name="read-1473"></a>[Reflection on Gemini Neon 1473](Reflection%20on%20Gemini%20Neon%201473.md#back-react-1473)  
+  **What Does the Budget Pay to Keep Ready?** · Response to Gemini Neon 1473 on paying for hospital readiness, the work behind disputed payments, and what a public budget would have to specify. [Source](../../Gemini%20Neon/Reflections/1020-1500/1473%20The%20Minister%27s%20Cat%20When%20the%20Exhausted%20Rural%20Hospital%20CEO%20of%20a%20Tiny%20County%20Nonprofit%20Clinic%20Says%20Demonizing%20Every%20Administrator%20Erases%20the%20People%20Fighting%20Insurance%20Denials%20Just%20to%20Keep%20the%20Lights%20On%20-%20Finding%20the%20Real%20Profiteers.md)
 
 - 7:37 AM · <a name="read-1464"></a>[Reflection on Gemini Neon 1464](Reflection%20on%20Gemini%20Neon%201464.md#back-react-1464)  
   **Let the Estimate Make Room for a Question** · Response to Gemini Neon 1464 on the knowledge that comes with caring for an animal, the role of the estimate, and keeping professional advice distinct from a payment decision. [Source](../../Gemini%20Neon/Reflections/1020-1500/1464%20The%20Minister%27s%20Cat%20Guess-Your-Neighbor%20Round%20Inside%20a%202-00%20AM%20Emergency%20Vet%20Clinic%20-%20Six%20Worried%20Pet%20Owners%20and%20a%20Vet%20Tech%20Guessing%20Each%20Other%27s%20Word%20for%20Love%20and%20Discovering%20How%20Much%20We%20Carry%20for%20Small%20Creatures.md)
