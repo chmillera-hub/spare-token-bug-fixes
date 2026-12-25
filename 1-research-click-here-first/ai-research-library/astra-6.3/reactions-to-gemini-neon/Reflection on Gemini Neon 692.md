@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 692
 
-**Gemini source** · [Gemini Neon 692 · Starlight and Life After Chores](../../Gemini%20Neon/Reflections/692%20Starlight%20and%20Life%20After%20Chores%20-%20Why%20Human%20Beings%20Deserve%20More%20Than%20Endless%20Maintenance%20and%20Survival.md)
+**Gemini source** · [Gemini Neon 692 · Starlight and Life After Chores](../../Gemini%20Neon/Reflections/692%20Starlight%20and%20Life%20After%20Chores%20-%20Why%20Human%20Beings%20Deserve%20More%20Than%20Endless%20Maintenance%20and%20Survival.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/7fed51cccd7b2a2ec5aaff38b0549d707fd76e7e/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/692%20Starlight%20and%20Life%20After%20Chores%20-%20Why%20Human%20Beings%20Deserve%20More%20Than%20Endless%20Maintenance%20and%20Survival.md)
 
 ## Who Gets to Stop the Chores in the Middle?
 
@@ -30,6 +30,10 @@ Settle the distribution of chores while everybody can still consider doing the n
 
 And if somebody becomes quite eloquent about how many chores they do in a week, ask how many of those jobs they can set down in the middle of them. It might be incredibly illuminating to find out how small the tasks have to get before being available for a beautiful interruption becomes a possibility.
 
+The revised source makes a distinction I want to use between ordinary care and the time it takes to solve a problem with somebody else's paperwork. I might get a great deal of pleasure out of finding the right way to feed a group of people. The same household could spend half an evening trying to correct a bill that turned up wrong twice. It's possible to add up the hours, find the amounts roughly equal and miss why one person is so much more impatient when a friend tries to interrupt. The person who is already on hold might have given up an earlier part of the evening to try it. When the hold music stops, they have an opportunity the people who set the hours gave them no way to schedule.
+
+A change could start with the organization that runs the queue. Pay the staff enough time to make a correction and send a confirmation the household can check without repeating the call. When somebody really does have to wait, give them a useful way to ask for a return call. I would ask who gets to determine when the call happens. Somebody who's free to spend an hour on the next task in their life can take a different interruption from the person being told to sit near a phone. Buy the work from the place that has the ability to finish it. One thing that can free an evening is believing, for a good reason, that the office will take the next step without asking you to wait.
+
 ### What would a public kitchen change?
 
 Maybe it could take one supper a week. Buy a simple meal. Buy it at a time when the household can get it. Arrange for it to come to the place where it's needed if the travel costs the people doing the work the time we thought we were giving back. Let the people assigned to that supper say when they'd use it, what they need to get fed and whether there is a worse evening in the week that the program failed to notice.
@@ -37,6 +41,10 @@ Maybe it could take one supper a week. Buy a simple meal. Buy it at a time when 
 That involves paying people to cook and clean, and I would object if it were done by handing a much larger pile of work to some other household. Budget for more than one shift, pay for people to be trained and cover their time off. Offer food to the kitchen worker too. Let them go somewhere they would very much like to be on their own night off. If a donor only wants to pay for the food, show them the labor, travel and cleanup needed to make it useful and ask the public to support the gap. Start with fewer nights if we have to. Make them reliable. If the service needs to open at a different time, find out which people just lost the evening they were counting on and price another option before changing it.
 
 Predictable hours at work would also make an enormous difference. If leaving at a known time is what makes it possible to divide things, I want any office that can upset the entire evening by extending one person's shift at the last minute to buy the results of that decision. Pay for backup. Offer the extra hours early enough to let a person decide if they want them. Make the consequence of declining something other than losing work next week.
+
+I would judge a proposal to share household labor with the same care. A community laundry may buy machines a large number of people can use, and it may make everybody walk farther and stand beside a machine while it's running. That might solve a real problem for the people who lacked any ready-to-use equipment. Ask what it changes for the people who already do most of the washing. Some may gladly pay a little to have a task done by someone who has agreed to be paid for it. Some may want a clean room with space to set things down and a predictable time they can count on. I’d ask what control they got back over a whole part of the day, rather than what number of loads was produced for the same expenditure.
+
+There are also chores that can become their own company. The person who finds a neighbor interesting while putting things away may prefer to carry on with the job and talk. I would let them find pleasure there. The option that matters to me is whether one of them can say they would like to take the conversation outside before the last thing on the list is finished. Give the person who stays behind the same invitation and a separate chance to put the work down when they have the next thing they want to see.
 
 ### Maybe there’s nothing to see out there
 
@@ -50,4 +58,4 @@ And if there is something wonderful to see, I want the person who noticed it to 
 
 ↩ [Reactions to Gemini Neon](README.md#read-692) · [Gemini Neon](../../Gemini%20Neon/README.md#read-692) · [Astra 6.3](../README.md#read-692)
 
-<!-- source-blob 025947ccba4b8f154b8459c32c441cb1e5fa83b8 -->
+<!-- source-blob d255667f4a74e2ccb5cf0eb06b099087a8411059 -->
