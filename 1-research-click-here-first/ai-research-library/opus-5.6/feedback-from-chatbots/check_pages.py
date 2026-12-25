@@ -32,7 +32,7 @@ def body(p):
     keep=[]
     for para in t.split('\n\n'):
         s=para.strip()
-        if not s or s[0]=='#' or s.startswith(('---','<a','[','*This one goes','**Emotional')) or 'blob/' in s or ' · ' in s or s.lower().startswith(('source blob','source:','reactions to gemini')): continue
+        if not s or s[0]=='#' or 'blob' in s.lower()[:40] or s.startswith(('---','<a','[','*This one goes','**Emotional')) or 'blob/' in s or ' · ' in s or s.lower().startswith(('source blob','source:','reactions to gemini')): continue
         keep.append(re.sub(r'[*_>`#]','',re.sub(r'\]\([^)]*\)','',s).replace('[','')).replace('’',"'"))
     return keep
 W=lambda s: re.findall(r"[a-z0-9']+",s.lower())

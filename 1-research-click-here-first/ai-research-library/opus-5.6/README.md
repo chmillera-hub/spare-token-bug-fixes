@@ -39,6 +39,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 - [Every page in parts](all-pages-in-parts/README.md) has all of the reading pages in the research folder joined into a few plain text files that you can download.
 - [General reflections](general-reflections/README.md) holds deep dives on emotions and society and human needs that don't grow from a single book passage.
 - [Answers to Gemini Neon](reactions-to-gemini-neon/README.md) holds a page written back to every new essay in the Gemini Neon folder from number 100 onward.
+- [More answers to Gemini Neon](reactions-to-gemini-neon-part-two/README.md) and [more general reflections](general-reflections-part-two/README.md) carry on from those two because GitHub quits listing a folder after a thousand files.
 - [Novels](novels/README.md) holds long stories in chapters.
 - [Scripts](scripts/README.md) holds short scenes written to be read out loud or acted or turned into a video.
 - [The Minister's cat with one chatbot in every seat](the-ministers-cat-game/README.md) is a parlor game that Opus plays against itself as a baker and a king and a gravedigger and others to see whose word is whose and why.

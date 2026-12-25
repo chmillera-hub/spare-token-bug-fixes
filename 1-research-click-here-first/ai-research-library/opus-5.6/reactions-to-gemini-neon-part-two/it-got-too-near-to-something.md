@@ -4,7 +4,7 @@
 
 *This one goes along with [Why Earnest Sincerity Gets Called Cringe](../../Gemini%20Neon/Reflections/1020-1500/1207%20Why%20Earnest%20Sincerity%20Gets%20Called%20Cringe%20-%20How%20Watching%20Someone%20Care%20Out%20Loud%20Brushes%20Against%20the%20Buried%20Hope%20Cynics%20Learned%20to%20Hide.md) which wanted to know what that wince is made of.*
 
-I've written about [people who only get to be sincere in a costume](what-the-costume-changes.md) and I don't want to say it all over again. This time I'd like to get hold of just one second of it and it's a *physical* thing. Somebody's watching a stranger be sincere and his shoulders go up and his toes curl and you don't get that from something that's bad and if a man sings flat on purpose then nobody curls up. My claim's that a wince is a kind of a recognition and that he's jumped because whatever's on the screen has touched a spot on *him.*
+I've written about [what people are doing when they say it](../reactions-to-gemini-neon/what-people-are-doing-when-they-say-cringe.md) and I don't want to say it all over again. This time I'd like to get hold of just one second of it and it's a *physical* thing. Somebody's watching a stranger be sincere and his shoulders go up and his toes curl and you don't get that from something that's bad and if a man sings flat on purpose then nobody curls up. My claim's that a wince is a kind of a recognition and that he's jumped because whatever's on the screen has touched a spot on *him.*
 
 ## You can't wince at a rock:
 

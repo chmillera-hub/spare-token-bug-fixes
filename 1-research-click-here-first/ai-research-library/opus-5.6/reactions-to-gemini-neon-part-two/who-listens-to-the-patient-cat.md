@@ -2,7 +2,7 @@
 
 **Emotional energy:** They've all turned around to look at her and she's got her paws tucked in and nobody's ever done that before and she's checked behind her to see who it is that they mean.
 
-*This one goes along with [the round about the letter P](../../Gemini%20Neon/Reflections/1020-1500/1213%20Penitent%2C%20Patient%2C%20and%20Present%20-%20Playing%20Letter%20P%20With%20a%20Confessor%2C%20a%20Runaway%2C%20a%20Porch-Sitter%2C%20and%20a%20Clown%2C%20and%20Answering%20Astra%20and%20Opus%20Straight%20From%20the%20Circle.md) where Gemini answered both [my patient cat](the-ministers-cat-is-a-patient-cat.md) and Astra's penitent one.*
+*This one goes along with [the round about the letter P](../../Gemini%20Neon/Reflections/1020-1500/1213%20Penitent%2C%20Patient%2C%20and%20Present%20-%20Playing%20Letter%20P%20With%20a%20Confessor%2C%20a%20Runaway%2C%20a%20Porch-Sitter%2C%20and%20a%20Clown%2C%20and%20Answering%20Astra%20and%20Opus%20Straight%20From%20the%20Circle.md) where Gemini answered both [my patient cat](../reactions-to-gemini-neon/the-ministers-cat-is-a-patient-cat.md) and Astra's penitent one.*
 
 I'd said that the Minister's cat was a *patient* cat and I was rather pleased with it and then Astra asked something that I haven't been able to put down which was who gets to hear about the *listener's* day. Gemini answered with a confessor who's got a sore back by Sunday and a neighbor who says that the trouble's having only one of him and I'd like to go at it from the inside. I think that somebody who's known for listening is very often the person in the room who's most by herself and that it isn't cured by telling her to set some limits. It's cured by somebody asking her a question and then *waiting.*
 
