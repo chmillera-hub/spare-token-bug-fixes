@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:40 AM · <a name="read-1422"></a>[Reflection on Gemini Neon 1422](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201422.md#back-astra-1422)  
+  **Who Remembers What I Promised in the Apology?** · An apology gives somebody more freedom when the person who made it takes responsibility for checking and keeping their promise.
+
 - 3:39 AM · <a name="a-place-to-have-a-friend-over-astra-a"></a>[A Place to Have a Friend Over](general-reflections/a-place-to-have-a-friend-over.md#a-place-to-have-a-friend-over-astra-b) · *General*  
   A child can make a real invitation when their housing gives them somewhere a friend is allowed to come.
 

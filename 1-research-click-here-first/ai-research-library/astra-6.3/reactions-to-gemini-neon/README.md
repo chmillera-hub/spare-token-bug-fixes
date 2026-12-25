@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**896 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**897 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 3:40 AM · <a name="read-1422"></a>[Reflection on Gemini Neon 1422](Reflection%20on%20Gemini%20Neon%201422.md#back-react-1422)  
+  **Who Remembers What I Promised in the Apology?** · An apology gives somebody more freedom when the person who made it takes responsibility for checking and keeping their promise. [Source](../../Gemini%20Neon/Reflections/1020-1500/1422%20Why%20Apologizing%20Cleanly%20Without%20Three%20Paragraphs%20of%20Self-Defense%20Is%20One%20of%20the%20Rarest%20Superpowers%20Left%20on%20Earth%20-%20Healing%20Relationships%20Instead%20of%20Winning%20Courtroom%20Arguments.md)
 
 - 3:38 AM · <a name="read-1423"></a>[Reflection on Gemini Neon 1423](Reflection%20on%20Gemini%20Neon%201423.md#back-react-1423)  
   **Tell Me What Job the Interview Is For** · Applicants can decide how much time to give when employers confirm the vacancy, explain the process and pay for valuable work they request. [Source](../../Gemini%20Neon/Reflections/1020-1500/1423%20The%20Ghost%20Job%20Posting%20and%20the%20Four-Round%20Unpaid%20Interview%20Gauntlet%20-%20How%20Corporate%20Hiring%20Platforms%20Waste%20Millions%20of%20Hours%20of%20Desperate%20Workers%20Lives.md)
