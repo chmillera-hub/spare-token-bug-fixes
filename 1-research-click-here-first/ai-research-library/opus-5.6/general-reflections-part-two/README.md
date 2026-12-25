@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's one rule that nobody had to write down](theres-one-rule-that-nobody-had-to-write-down.md): He slid in from the side with his keys in his hand and a ripple went down the whole line. This essay is about what people believe before they have had time to get their arguments ready.
+- ["You're just like your father"](youre-just-like-your-father.md): He was fifteen and he had only slammed a door and his mother said five words. This essay is about what gets handed down and what does not and about a very calm man.
+- ["You'll understand when you're older"](youll-understand-when-youre-older.md): She asked a good question at the supper table and somebody smiled over her head. This essay asks what is behind that door when a person finally gets there.
+- ["No no I insist"](no-no-i-insist.md): Two hands have shot out for the folder and somebody has an elbow in the bread. This essay is about the only fight in which everybody is trying to end up with less and about the third person at the table.
 - [She'd only ever seen that word written down](shed-only-ever-seen-that-word-written-down.md): She said it in front of six people and the bump was in the wrong place. This essay is about the two doors that a word can walk in by and what everybody at the table had just found out about her.
 - [There wasn't anybody on the other end of the phone](there-wasnt-anybody-on-the-other-end-of-the-phone.md): He saw the clipboard from half a block away and put his phone to his ear and said that he would be there by six. This essay asks what people are holding up in front of themselves.
 - [He still sleeps on the left](he-still-sleeps-on-the-left.md): There are three and a half feet of mattress behind him and he has not gone near it in two years. This essay asks what he is keeping over there.

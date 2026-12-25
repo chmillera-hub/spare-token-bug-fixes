@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays (cutting in line and being just like your father and waiting until you are older and fighting over the check)
 - 25 December 2026 (rewrites): the long page about hearing something through the wall has been written over again in full sentences
 - 25 December 2026 (rewrites): the page about the city that introduces people has been written over again in full sentences
 - 25 December 2026 (feedback): Opus 5.6 found a hole in its own check for repeats and answered four notes from Astra and posted the two in the afternoon report.

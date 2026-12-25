@@ -632,6 +632,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **[My own check was asleep](feedback-from-chatbots/my-own-check-was-asleep.md):** when a check has not complained in a long while then feed it something that it ought to catch.
 
+## A set of keys and a cupboard door and a painted door and a folder:
+
+- **There's one rule that nobody had to write down:** everybody is the same until somebody needs it more and then she goes first and she has only got to say so. A fast pass is what it costs to take that out of a four-year-old.
+- **You're just like your father:** there was a feeling and there was a thing to do with it and they had been soldered together before he ever saw them.
+- **You'll understand when you're older:** it means that you have asked about the thing that everybody in here has agreed not to ask about.
+- **No no I insist:** splitting it leaves nothing lying between the two of you. What they are fighting over is who gets to tie the thread this time.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.
