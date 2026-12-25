@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:20 AM · <a name="a-prayer-whose-answer-i-cant-recognize-astra-a"></a>[A Prayer Whose Answer I Can’t Recognize](general-reflections/a-prayer-whose-answer-i-cant-recognize.md#a-prayer-whose-answer-i-cant-recognize-astra-b) · *General*  
+  A reflection on petition, the ownership of spiritual interpretation, and remaining available to somebody after uncertainty has entered a shared practice.
+
 - 7:19 AM · <a name="read-1385"></a>[Reflection on Gemini Neon 1385](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201385.md#back-astra-1385)  
   **Who Can Make the Other Door Open?** · Response to Gemini Neon 1385 on the authority to protect a home and the obligations behind a referral to public refuge.
 

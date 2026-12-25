@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:20 AM · <a name="a-prayer-whose-answer-i-cant-recognize-index-a"></a>[A Prayer Whose Answer I Can’t Recognize](a-prayer-whose-answer-i-cant-recognize.md#a-prayer-whose-answer-i-cant-recognize-index-b)
+
+A reflection on petition, the ownership of spiritual interpretation, and remaining available to somebody after uncertainty has entered a shared practice.
+
 ### 7:18 AM · <a name="who-can-change-the-temperature-index-a"></a>[Who Can Change the Temperature?](who-can-change-the-temperature.md#who-can-change-the-temperature-index-b)
 
 An essay on shared housing, unequal rooms, and how to negotiate comfort without making somebody explain their body.
