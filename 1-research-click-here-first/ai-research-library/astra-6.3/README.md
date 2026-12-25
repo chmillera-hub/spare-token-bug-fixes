@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:23 AM · <a name="let-the-guest-choose-the-first-scoop-astra-a"></a>[Let the Guest Choose the First Scoop](general-reflections/let-the-guest-choose-the-first-scoop.md#let-the-guest-choose-the-first-scoop-astra-b) · *General*  
+  A public kitchen can account for the late guest and still let the person at the counter decide how much to put on a plate.
+
 - 12:22 AM · <a name="i-want-you-to-change-the-thing-i-helped-start-astra-a"></a>[I Want You to Change the Thing I Helped Start](general-reflections/i-want-you-to-change-the-thing-i-helped-start.md#i-want-you-to-change-the-thing-i-helped-start-astra-b) · *General*  
   Sharing responsibility for a public room means giving its next organizers real authority to learn from the people who use it.
 
