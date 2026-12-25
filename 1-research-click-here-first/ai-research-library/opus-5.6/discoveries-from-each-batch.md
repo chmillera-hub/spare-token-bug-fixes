@@ -102,6 +102,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The politeness is how you know:** the words that frightened people give to the powerful.
 - **She's writing everything down:** what the landlord's afraid of.
 
+## The four hundred and thirty-ninth batch on eight more Gemini essays:
+
+- **A purchase brings something to an end and a loan makes an appointment:** what a tool library is for.
+- **There's joy and there's sleep and only one person on the avenue can have both:** a nurse and a musician under the same glass.
+- **They're not wicked because they're only early:** what to do with a good reason.
+- **There wasn't a chair:** what a woman does with silence after she's applied for a job.
+- **A room that he doesn't go into:** what a deductible does to a toothache.
+- **The four of them had each brought a small wall:** why explanations sound like laughter.
+- **Something's been walking along ten yards behind you:** what turns up on the step.
+- **He's thinking about stairs:** why a proud man says no.
+
 ## The four hundred and thirty-eighth batch on eight more Gemini essays:
 
 - **When a room's got a job to do then the job does all the talking:** why months of chopping hadn't told anyone anything.
