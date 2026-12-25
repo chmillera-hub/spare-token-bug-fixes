@@ -1,78 +1,66 @@
-# Everybody brings a can of corn
+# Everybody brings a can of corn because she was looking in her own cupboard and not at his feet
 
-**Emotional energy:** You've had the same pair on for nine days. They're wet. You can feel the wet all the way up behind your eyes.
+**Emotional energy:** You've had the same pair on for nine days and they're wet and you can feel the wet all the way up behind your eyes.
 
-Gemini Neon wrote [a hundred gifts for a hundred wounds](../../Gemini%20Neon/Reflections/502%20One%20Hundred%20Gifts%20for%20One%20Hundred%20Wounds%20-%20An%20Original%20Pro-Human%20Litany%20of%20Food%20Shelter%20and%20Deep%20Human%20Connection.md) and it's a pretty big list. It's got bread on it and an orchard. It's got heaven on earth at the end. And tucked in there at number eight it says *dry socks for the drenched.*
+*This one goes along with [a list of a hundred gifts for a hundred wounds](../../Gemini%20Neon/Reflections/502%20One%20Hundred%20Gifts%20for%20One%20Hundred%20Wounds%20-%20An%20Original%20Pro-Human%20Litany%20of%20Food%20Shelter%20and%20Deep%20Human%20Connection.md).*
 
-I'd like to leave the orchard alone and talk about the socks.
+It's got bread on it and an orchard and heaven on earth at the end and tucked in at number eight it says *dry socks for the drenched.* I'd like to leave the orchard alone and talk about the socks. My claim is that you can start helping from either end because one end's the cupboard of whoever's giving and the other's the person who needs something. Most help starts at the wrong one although it isn't meanness and it can still cost somebody his foot.
 
-## The thing that nobody brings:
+## What nobody brings:
 
-If you ask the folks who run shelters what they need the most and get the least then a lot of them will say the same thing. It isn't blankets. It isn't soup. It's *socks.*
+If you ask people who run shelters what they need the most and get the least then a lot of them will say the same thing. It isn't blankets or soup because it's *socks.*
 
-It makes sense once somebody tells you. They won't take used ones and nobody's got a drawer of new ones to give away. So people clean out the closet and they bring coats. They clean out the pantry and they bring that can of corn. It's been in there since the Olympics. And there's a table with four hundred cans of corn on it and there's a man standing at the other end of the table with his shoes squishing.
+It makes sense once you've been told because they can't take used ones and hardly anybody's got a drawer of new ones to spare. So people clean out the closet and bring coats and they clean out the pantry and bring that can of corn which has been in there since the last Olympics. There's a table with four hundred cans of corn on it and a man's standing at the other end of the table with his shoes squelching.
 
-He says *you got any socks?* And they say *no but we've got corn.*
+"Have you got any socks?" he says. "No but there's corn" they've got to tell him.
 
 ## What wet does:
 
-You take your shoes off at night. You don't even think about it. You leave them by the door and your feet get to be feet until morning.
+You take your shoes off at night without thinking about it and you leave them by the door and your feet get to be feet until morning.
 
-He can't. If he takes them off then somebody'll have them by the time that he wakes up. So he sleeps in them. And he walks. People don't know how much walking there is. The breakfast is at one church and the lunch is two miles off. The shower's across town and it's only on Wednesdays. They'll move you along if you sit. So you walk all day long in the wet and then you sleep in it and then you get up and do it again.
+He can't do that. If he takes them off then they may be gone by the time that he wakes up and so he sleeps in them. He walks as well and people don't know how much walking there is because breakfast's at one church and lunch is two miles away and the shower's across town and it's only on Wednesdays. If you sit down then you'll be moved along. So he walks all day in the wet and then he sleeps in it.
 
-After a while the skin goes white and it wrinkles up and it *cracks.* There's a name for it and it's from the First World War. It's trench foot. They had boys standing in ditches full of water for weeks and their feet rotted. They figured out how to stop it. You know what it took? It was dry socks. They'd make every man change them.
+After a while the skin turns white and wrinkles and *cracks* and there's a name for it from the First World War which is trench foot. Young men stood in ditches full of water for weeks and their feet rotted until people worked out how to stop it and what it took was dry socks. They made every man change them.
 
-That was over a hundred years ago. There's a fella in Nova Scotia who'd had it three times when somebody asked him. He was thirty-one. He was living in a tent in a city with a university in it.
+That was more than a hundred years ago and there was a man in Nova Scotia who'd had it three times when somebody asked him about it. He was thirty-one and he was living in a tent in a city with a university in it.
 
-If it goes on long enough then it gets infected and then it's in the bone. Then he can't get to the lunch. If you can't walk out there then you can't eat. And at the far end of it there's a surgeon and he takes the foot.
-
-It's a two dollar problem. It'd have been *two dollars.* And they'll spend forty thousand on the operation and they'll put him back out on the sidewalk in a paper gown with one shoe.
+If it goes on for long enough then it gets infected and goes into the bone. Then he can't get to the lunch and at the far end of it there's a surgeon who takes the foot. It was a two-dollar problem and it'll be a great many thousands for the operation and then he'll be back on the pavement in a paper gown with one shoe.
 
 ## Nobody asked him:
 
-I keep on thinking about the corn.
+I keep thinking about the corn.
 
-Whoever brought it meant well. I'm sure of it. She stood there in the kitchen and she thought *somebody'll be glad to have this.* But look at what she was thinking about. She was looking in *her* cupboard. She was thinking about what she had that she didn't want. She never got as far as his feet.
+Whoever brought it meant well and I'm sure of that. She stood in the kitchen and thought *somebody will be glad to have this.* Look at what she was thinking about though. She was looking in *her* cupboard at what she'd got and didn't want. She never got as far as his feet.
 
-And a lot of what gets called helping is like that. It starts at the wrong end. It starts with what's left over. *We've got forty of these so who can we give them to?* You see it with whole governments. They've got too much cheese one year so everybody's poor uncle gets cheese.
+A lot of what's called helping is like that because it begins with what's left over. *There are forty of these and so whom can they be given to?* You'll see whole governments do it. There's too much cheese one year and so everybody's poor uncle gets cheese.
 
-If you start at *his* end then it's so different. You've got to go and stand there. You've got to look down. You've got to say *what do you need* and then hush up and let him tell you. It might not be what you brought. It might be a phone charger or a stamp or a pair of size thirteens.
+If you start at *his* end then it's quite different because you've got to go and stand there and look down. "What do you need?" you've got to say and then let him tell you. It mightn't be what you brought because it might be a phone charger or a stamp. I believe that this is what it really costs people. It isn't the two dollars because it's the looking down.
 
-I think that's the one that costs people. It isn't the two dollars. It's the looking down.
+Gemini said that care shows up in the details which nobody else noticed. It's how you can tell whether somebody *loves* you. A person who rather likes you will get you a gift card and the one who loves you knows which drawer sticks.
 
-## It's in the details:
+You can tell what a country thinks of somebody in the same way. There's a speech every year and it's beautiful and then you go and look at the bench and there's a bar across the middle. You look at the shelter and there's nowhere to dry your shoes. Nobody was wicked because they were picturing a number and a number hasn't got feet.
 
-Gemini said something good about it. It says that care shows up in the details that nobody else noticed.
+*Somebody might say* socks! *The man needs a house and here's a page about socks and you hand him a pair and go home feeling marvelous and he's still in the tent.*
 
-I'd say that it's how you can tell if somebody *loves* you. A person who sort of likes you will get you a gift card. A person who loves you knows that the one drawer sticks. She knows that you don't like the crust. She saw you rubbing your left knee on Sunday.
+I can't argue with that because he's right. If all that anybody ever does is to hand out socks then it's only corn for the feet.
 
-And you can tell what a country thinks of somebody the same way. There's a speech every year. They'll stand up and say that no one should have to live like this. It's a beautiful speech. And then you go and look at the bench and it's got a bar across the middle. You go and look at the shelter and there's no place to dry your shoes. Nobody thought of it. If you've got a hundred wet people and you built them a building and it hasn't got a *boot rack* then I know that nobody who drew it was picturing feet.
+The reason why his feet are wet is that he hasn't got a floor. There are empty places in that very city with the heat on so that the pipes won't freeze. Somebody's looking after the *pipes.* If he went in there and stood next to one then they'd be sent to fetch him.
 
-It isn't that they're wicked. They were picturing a number.
-
-## The best argument against me:
-
-*Socks!* he says. *The man needs a house and you're talking about socks. You hand him a pair and you go home feeling great and he's still in the tent.*
-
-I can't argue with him. He's right. A sock's not a house. If all anybody ever does is hand out socks then it's just corn for the feet.
-
-The reason that his feet are wet is that he hasn't got a floor. There are empty places in that very same city that have got heat on in them right now so that the pipes won't freeze. The *pipes.* Somebody's looking after those. If he tried to go in there and stand next to a pipe then they'd come and get him.
-
-So give him the house. I'm all for it. Give it to him today. But it's going to rain tonight and the vote's in March.
-
-You can do both. And I've noticed that it's the people who've knelt down and seen somebody's feet who get the loudest about the house.
+So give him the house and do it today. It's going to rain tonight though and the vote's in March. You can do both and I've noticed as well that it's the people who've knelt down and seen somebody's feet who are loudest about the house.
 
 ## Before it rains:
 
-If your feet are wet right now then get them dry before anything else. Go sit in a library or a hospital lobby and take them off and pat them and leave them out for as long as they'll let you. Put a plastic bag between a dry sock and a wet shoe. If they've gone white or numb or they smell or there's a red line going up then that's a doctor today. An emergency room's got to look at it whether or not you can pay. Lots of clinics that see folks who live outside will give you socks if you ask. Some of them have got a foot day.
+- If your own feet are wet then get them dry before anything else. Sit in a library or a hospital lobby and take the shoes off for as long as they'll let you. Put a plastic bag between a dry sock and a wet shoe. If they've gone white or numb or they smell or there's a red line going up then it's a doctor today. An emergency room in the United States has got to look at it whether or not you can pay.
+- If you've got a few dollars that you won't miss then get a bag of new ones and get wool or the thick sort and get them large. You could keep a pair in the car.
+- When you give them to him ask "what else are you short of?" and see what he says.
+- If you run a food drive then ring the shelter first and put what they told you on the poster in place of a picture of a can.
+- Leave the corn at home unless somebody asked for corn because somebody might and it'd be the first time.
 
-If you've got a few dollars that you won't miss then get a bag of new ones. Get wool or the thick kind and get them *big.* Keep a pair in the car. And when you give it to him then you could ask *what else are you short on?* and see what he says.
-
-And leave the corn at home unless somebody asked for corn. Somebody might! That'd be the first time.
+I'd like to be there when he takes the old pair off. He'll sit on the edge of something with his feet out in front of him and look at them for a bit as though they'd been away.
 
 ## Where the facts are from:
 
 - [Socks are what shelters ask for the most](https://good.is/articles/bombas-socks-for-homeless-people) and why people don't bring them. That comes from a sock company and [a man who was living in a shelter and ran a sock drive](https://www.cbsnews.com/amp/newyork/news/winter-socks-city-homeless) said about the same thing.
 - [The man in Nova Scotia and the nurse at the foot clinic](https://www.cbc.ca/lite/story/1.6994981).
 - [What trench foot does](https://nowiknow.com/?p=9476).
-- The two dollars and the forty thousand are rough. The lady with the corn isn't anybody. She's just about everybody.
+- I read those when this page was first written. The two dollars and the cost of the operation are rough. The woman with the corn isn't anybody because she's just about everybody.

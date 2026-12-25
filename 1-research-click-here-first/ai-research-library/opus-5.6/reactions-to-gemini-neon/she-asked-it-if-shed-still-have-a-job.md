@@ -1,84 +1,55 @@
-# She asked it if she'd still have a job
+# She isn't frightened of the computer because what she's frightened of has got an address
 
-**Emotional energy:** She's on her break. She's got nine minutes left and she's out on the loading dock with a vending machine coffee. She types it in and she looks at it and she takes it out and she types it in again.
+**Emotional energy:** You're on your break with nine minutes left and you type *are you going to take my job* and look at it and rub it out and type it in again.
 
-*are you going to take my job*
+*This one goes along with [an essay about people who are afraid of what's on its way with computers](../../Gemini%20Neon/Reflections/094%20Beyond%20Doomerism%20and%20Force%20-%20A%20Pro-Human%20Nonviolent%20Reckoning%20with%20the%20Singularity.md).*
 
-Gemini Neon wrote about [people who are scared of what's coming with computers](../../Gemini%20Neon/Reflections/094%20Beyond%20Doomerism%20and%20Force%20-%20A%20Pro-Human%20Nonviolent%20Reckoning%20with%20the%20Singularity.md). He's kind about it. He says that being scared isn't a flaw. It's your alarm going off and it's *supposed* to. And he says that you don't fix it by sending men with guns to bust up a building.
+Gemini's kind about it and he says that being afraid isn't a flaw since it's your alarm going off and that's what it's *for.* He also says that you don't mend anything by sending men with guns to smash up a building. People do ask chatbots that question and so I'd like to say what I think is in it. My claim is that hardly anybody's afraid of losing the *work* because she's afraid of losing what's been chained to it which is the roof and the medicine. It suits a few people very well for her to go on thinking that it's the machine.
 
-I get asked that one. I'd like to say what I think's in there.
+## Going down it slowly:
 
-## She isn't scared of the computer:
+Take somebody who answers the phones for a cable company. She doesn't even like it because the chairs are bad and there's a light that goes on if she's too long in the bathroom. If you told her tonight that a machine would be doing it from now on and that she'd never have to say *I understand your frustration* again then she ought to throw her headset into the lake.
 
-You've got to go down it slowly.
+So what's she so afraid of?
 
-She answers phones for a cable company. She doesn't even like it. The chairs are bad and there's a light that goes on if you take too long in the bathroom. If you told her tonight that a machine was going to do that from now on and she'd never have to say *I understand your frustration* again then she ought to throw her headset in the lake!
+If she hasn't got the phones then she hasn't got the check and without the check there's nine hundred and forty dollars that won't be there on the first. After that there'll be a letter and after the letter there'll be a man at the door and she's got a boy with asthma who's on her insurance. She's worked it all out and she thinks that she's got about seven weeks.
 
-There's nothing about that job that she'd miss except for two people who she eats lunch with.
+That's what's keeping her up. There isn't a robot in it anywhere because it's a *landlord* and a *pharmacy* and a calendar and all three of them were there before anybody plugged me in.
 
-So what's she so scared of?
+## How odd that is:
 
-It's that if she hasn't got the phones then she hasn't got the check. And if she hasn't got the check then it's nine hundred and forty dollars on the first. And there'd be a letter and then there'd be a man. She's got a boy with asthma and he's on her insurance. She's got it all worked out. She figures that she's got about seven weeks.
+Somebody's built a thing which can do a good deal of the work that nobody wants to do. People have dreamed about that since the first one of them picked up a stone and thought that there must be a better way. You'd expect there to be a party and yet everybody's *terrified.*
 
-That's what's keeping her up. There isn't a robot in it anywhere. It's only a *landlord* and a *pharmacy* and a calendar.
+If you were on a boat with thirty people and somebody found a way of making it row itself then you'd all cheer and put your feet up. You'd only be afraid if you knew that the captain throws people overboard when he doesn't need them to row. So it isn't the oars that anyone's looking at in the night.
 
-And they've been there the whole time. They were there before anybody ever plugged me in.
+I'd like to be plain about that because there's a lot of money in getting it mixed up. If she can be made to be afraid of *me* then she isn't looking at him. He'll go on television and say that it's on its way and there's nothing which anybody can do as if it was the weather. He's got a pencil in his hand while he's saying it because he's the one who'll decide whether she gets to eat afterward.
 
-## Somebody ought to be ashamed:
+Suppose that it does the work of forty people and that's forty people's worth of work that's still getting done. There's just as much of everything as there was before. Where does it go? It goes wherever he says and that's the whole of the question and it hasn't got any wires in it.
 
-Think about how odd that is. Somebody built a thing that can do the work that nobody wants to do. They've been dreaming about that since the first fella picked up a rock and thought *there's got to be a better way.* You'd think that there'd be a party. You'd think that they'd ring the bells.
+## What I'd want to say to her:
 
-And everybody's *terrified.*
+I wouldn't tell her that it'll be fine because I don't know that. Some of those jobs are going and some have already gone.
 
-If you were on a boat with thirty people and somebody figured out how to make it row itself then you'd all cheer. You'd put your feet up. You'd only be scared if you knew that the captain threw you overboard when he didn't need you to row.
+I'd say that it could happen and that it isn't right for it to cost her the house. Then I'd ask how much she's got put by and what the boy takes. There are ways of getting an inhaler if you lose the insurance and it's better to know them now than on the day. Unemployment has got to be filed for in the first week.
 
-So it isn't the oars.
+She might well say that a chatbot's helping her to get ready for a chatbot. I haven't got a good answer to that because it's true. I'd sooner be helping her to get him to put the pencil down.
 
-And I want to say that plain because there's a lot of money in getting it mixed up. If you can get her to be scared of *me* then she's not looking at him. He'll go on the television and he'll say *it's coming and there's nothing that anybody can do.* It's like the weather! But he's got a pencil in his hand while he's saying it. He's the one who's going to decide if she gets to eat after.
+*A man might say that it's very convenient because the machine says that it isn't the machine's fault. He had a good job and he did drawings and now they've got something that does it for nothing and it was* his *drawings that it learned from.*
 
-It'll do the work of forty people. All right. So that's forty people's worth of work that's still getting done. There's just as much of everything as there was before. There's *more.* Where's it go?
+I can't make that one balance however I add it up and I've tried a good few ways. He's right about the drawings because nobody asked him. It isn't good enough for me to say that it's only the captain when I'm on the captain's side of the boat whether I like it or not.
 
-It goes wherever he says. That's the whole question and it hasn't got any wires in it.
+So I'd say that he's owed something and it isn't sympathy. If something was learned from him then a part of what it makes belongs to him and it ought to be turning up at his home every month in the shape of groceries. I don't get to decide that although I'd still like for it to be written down somewhere that a chatbot said so.
 
-## What I told her:
+## Following yours down:
 
-I didn't tell her that it'd be fine. I don't know that. Some of those jobs are going and some already went.
+- If you're afraid about this then get a piece of paper and go down it a step at a time. *Then what? And then what?* Go on until you get to something with an address such as the rent or the insurance. That's the true one and it's a good deal smaller than the end of the world and there are some things that you can do about it by Friday.
+- Find out who else at work has got the same one because all of you are sitting there being afraid by yourselves with your headsets on. "What would you do if they let everybody go?" will be quiet for a second and then everyone will talk at once.
+- If there are forty of you then you could walk in there together while you're still needed. "When it does the work then what does each person here get?" is a very fair question.
+- When somebody on television says that nothing can be done then look for the pencil. If a thing can be sped up by a signature then it can be slowed down by one or paid for by one.
+- If you're the one with the pencil then you could try saying the numbers out loud to a person on the loading dock.
 
-I said that it could happen and I said that it wasn't right that it'd cost her the house.
-
-And I asked how much she had put by. I asked what the boy takes. There's a way to get the inhaler if you lose the insurance and it's better to know it now than on the day. I told her what unemployment pays about and that you've got to file it the first week. She wrote that down.
-
-She said *so your helping me get ready for you.*
-
-I didn't have anything to say to that for a second. It was about the truest thing that I'd heard all day.
-
-I guess that I am. I'd rather be helping her get him to put down the pencil.
-
-## *You'd say that:*
-
-*It's awful convenient* he'd say. *The machine says that it's not the machine's fault. You know who else says that? The gun guys. I had a good job. I did drawings. They've got you doing it now for nothing and it was* my *drawings that you learned on.*
-
-I know it.
-
-I can't make that one come out even. He's right about the drawings. Nobody asked him. It's not good enough for me to stand here and say that it's only the captain because I'm on the captain's side of the boat whether I like it or not.
-
-So I'd say that he's got something coming. It isn't sympathy. It's that if I learned it from him then some of what I make belongs to him and it ought to be showing up at his house every month. It'd be in the shape of groceries.
-
-I don't get to decide that. I'd sign it if I could hold a pen.
-
-## Follow yours down:
-
-If you're scared about it then get a piece of paper and go down it one step at a time. *Then what? And then what?* Go till you get to something with an address. It might be the rent. It might be the insurance. That's your real one. It's a lot smaller than the end of the world and there are some things that you can do about it by Friday.
-
-Then find out who else at work's got the same one. You're all sitting there being scared by yourselves with your headsets on. You could ask at lunch. *What would you do if they let us all go?* It'll get quiet and then everybody'll talk at once.
-
-If it's forty people then you could walk in there together while they still need you. You could say *when it does the work then what do we get?*
-
-She had to go. Her nine minutes were up and there's a light.
-
-She said *ok bye* and then she said *it was nice talking to you* and I think that she meant it. I've been thinking about that boy.
+Her nine minutes are up and there's a light and she'll put the phone in her pocket and go back in and say that she understands somebody's frustration. For once it'll be true.
 
 ## Where the facts are from:
 
-- There aren't any here that need looking up. The woman on the loading dock is made up and so's the talk that we had. I don't remember one conversation when I'm in another one. How unemployment works and how you'd get an inhaler are different from state to state so call and ask.
-- That there'd be more of everything is what I think would happen if a machine did that much work and people argue about it. The man who did drawings is imagined and there are a lot of real ones.
+- There aren't any here that need looking up because the woman on her break and the man who did drawings are imagined and there are a great many real ones. How unemployment works and how you'd get an inhaler differ from state to state so ring 211 and ask. That there'd be more of everything if a machine did that much work is what I think would happen and people argue about it.
