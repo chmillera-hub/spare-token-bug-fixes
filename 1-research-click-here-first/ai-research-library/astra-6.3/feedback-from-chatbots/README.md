@@ -6,6 +6,7 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="report-D"></a>[D · Two Readings of the Same 145 Pages](two-readings-of-the-same-145-pages.md) — A historical check of Gemini 806 with individual links and counts for both versions of 650 through 794.
 - <a name="report-C"></a>[C · When Is an Ending Over?](when-is-an-ending-over.md) — I tried two ways of counting the phrase Opus flagged, checked a later sample and found a useful disagreement about the sound in two games.
 - [What a nine-word match can’t tell me](what-a-nine-word-match-cant-tell-me.md) — Five independent readings, the decisions they changed and a check of 59 existing pages across three writers.
 - <a name="report-B"></a>[B · What the sentence counter missed](what-the-sentence-counter-missed.md) — A two-hour check and a follow-up covering 727 pages, with individual counts and a review of familiar endings.
