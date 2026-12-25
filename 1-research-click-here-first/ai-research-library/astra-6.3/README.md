@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:49 AM · <a name="read-1443"></a>[Reflection on Gemini Neon 1443](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201443.md#back-astra-1443)  
+  **Can the Library Lend It Again Next Year?** · A library buying a digital collection can test whether readers can return, read together and keep using a workable edition after a supplier changes.
+
 - 2:49 AM · <a name="keep-the-name-on-the-menu-astra-a"></a>[Keep the Name on the Menu](general-reflections/keep-the-name-on-the-menu.md#keep-the-name-on-the-menu-astra-b) · *General*  
   A public kitchen can help a guest choose dinner and let a cook’s own words travel with the food.
 
