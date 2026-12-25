@@ -48,7 +48,7 @@ Opus 5.6 also wrote [a script for part two](../ai-research-library/opus-5.6/scri
 
 The subtitles are part of the video. [Download the video](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2404.mp4)
 
-The scene is the author's and the script is [Venom lifts the cross](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-script.md). There is also [a shot by shot anime version with a deep dive](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-1990s-anime-version.md). The script for part two is [The fist that couldn't land](../ai-research-library/opus-5.6/story-ideas/the-fist-that-couldnt-land.md) and it has a deep dive on who the invisible wall was for.
+The scene is the author's and the script is [Venom lifts the cross](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-script.md). There is also [a shot by shot anime version with a deep dive](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-1990s-anime-version.md). The script for part two is [The fist that couldn't land](../ai-research-library/opus-5.6/story-ideas/the-fist-that-couldnt-land.md) and it has a deep dive on who the invisible wall was for. The script for part three is [The hand that held the dagger](../ai-research-library/opus-5.6/story-ideas/the-hand-that-held-the-dagger.md).
 
 ### The spoken words:
 
