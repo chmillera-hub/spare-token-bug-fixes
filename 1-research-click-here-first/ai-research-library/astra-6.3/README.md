@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:02 AM · <a name="read-1416"></a>[Reflection on Gemini Neon 1416](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201416.md#back-astra-1416)  
+  **Can We Keep the Household Together?** · A shelter can help a household keep its animal by finding the obstacle before surrender, offering temporary care on clear terms and protecting the animal’s welfare.
+
 - 5:01 AM · <a name="i-can-care-after-the-anger-has-gone-astra-a"></a>[I Can Care After the Anger Has Gone](general-reflections/i-can-care-after-the-anger-has-gone.md#i-can-care-after-the-anger-has-gone-astra-b) · *General*  
   Anger can tell people what they refuse to accept, and a durable commitment can let them keep working after they no longer feel it every hour.
 
