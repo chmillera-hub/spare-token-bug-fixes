@@ -857,6 +857,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He gets out on Tuesday:** it is a distance that kills them and somebody with a car could close it.
 - **There's a room upstairs that nobody's in:** there is a very great distance between nobody and somebody forever.
 
+## Nine doors and a driveway on Tuesdays and a plant in a box and a pink sponge:
+
+- **The heat's gone out and it's going down to six:** a cold building has got nearly everything that it needs in nine different apartments.
+- **You're going to be living in the car for a while:** a car turns you into a secret and it is the secret that you have got to fight.
+- **They let you go at two o'clock and supper's at six:** there are two pieces of news in that box.
+- **What to do with your hands when somebody's dying:** take your coat off because that is about half of it.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

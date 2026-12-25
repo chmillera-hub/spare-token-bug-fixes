@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The heat's gone out and it's going down to six](the-heats-gone-out-and-its-going-down-to-six.md): It is twenty to eleven at night and the radiator is like a stone. This page goes through the next hour in a cold building and starts with what kills people and then goes and knocks on nine doors.
+- [You're going to be living in the car for a while](youre-going-to-be-living-in-the-car-for-a-while.md): You had a door until Thursday and you have got a job to be at in eight hours. This page goes through tonight and this week and the line that you have got to get into and the secret that you have got to fight.
+- [They let you go at two o'clock and supper's at six](they-let-you-go-at-two-oclock-and-suppers-at-six.md): There is a cardboard box on the seat next to you with a plant in it and you have driven around the block three times. This page has got the words for the car and for the table and for nine in the morning.
+- [What to do with your hands when somebody's dying](what-to-do-with-your-hands-when-somebodys-dying.md): You are on a plastic chair with your coat on and your two hands in your lap. This page says what there is to do in there and it is all small and nearly anybody can do it.
 - [He's just told you that he's lonely and you've got about ten minutes](hes-just-told-you-that-hes-lonely.md): The others have gone in to the game and he is drying the same glass for the third time. This page goes through the next ten minutes and says why there is nothing to fix in the first eight.
 - [I've never asked anybody for anything](ive-never-asked-anybody-for-anything.md): Your thumb is a quarter of an inch from the glass and your whole face is hot. This page has got the actual words for somebody who has always been the one whom other people call.
 - [He gets out on Tuesday](he-gets-out-on-tuesday.md): He is standing on the outside of a gate with a mesh bag and there is a bus stop. This is what he needs in the first two days and who could do it.
