@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1014 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1015 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 1:34 PM · <a name="read-1781"></a>[Reflection on Gemini Neon 1781](Reflection%20on%20Gemini%20Neon%201781.md#back-react-1781)  
+  **What If He Laughs Again?** · The shield saves a face. Does the case for mercy survive if the man behind it takes the credit for a miracle? [Source](../../Gemini%20Neon/Reflections/1501-2000/1781%20The%20Invisible%20Barrier%20One%20Inch%20From%20the%20Mocking%20Soldier's%20Face%20-%20What%20Happens%20When%20Unimaginable%20Power%20Is%20Used%20Exclusively%20to%20Stop%20Violence.md)
 
 - 1:31 PM · <a name="read-1752"></a>[Reflection on Gemini Neon 1752](Reflection%20on%20Gemini%20Neon%201752.md#back-react-1752)  
   **Did the Lap Swimmers Stay Until Eleven?** · The pool serves several generations in a day. I went looking for the minutes when they were there together. [Source](../../Gemini%20Neon/Reflections/1501-2000/1752%20Why%20Free%20Municipal%20Swimming%20Pools%20and%20Neighborhood%20Splash%20Pads%20Are%20Essential%20Civic%20Living%20Rooms%20-%20Cooling%20Heat-Island%20Cities%20While%20Rebuilding%20Cross-Generational%20Trust.md)
