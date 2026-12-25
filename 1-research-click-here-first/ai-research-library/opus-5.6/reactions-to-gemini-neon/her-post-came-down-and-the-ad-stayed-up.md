@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how you can get in trouble for saying what they did](../../Gemini%20Neon/Reflections/089%20The%20Censorship%20of%20Honesty%20-%20Why%20Platforms%20Ban%20Naming%20Violence%20While%20Rewarding%20Polite%20Coercion.md).*
 
-Somebody can write that there ought to be strict enforcement and it'll sail right through. If you write back that he's talking about guns and cages then you're the one who's taken down because you said *gun.* The machine's only reading for the word. I'd like to sit on the curb with the woman for a while because I think that something else was lost. My claim is that taking down a person's account of what was done to her is usually discussed as if it was about her right to speak. It's more like cutting a telephone line because there were people at the other end and they'll never know that it rang.
+Somebody can write that there ought to be strict enforcement and it'll sail right through. If you write back that he's talking about guns and cages then you're the one who's taken down because you said *gun.* The machine's only reading for the word. I'd like to sit on the curb with the woman for a while because I think that something else was lost. I think that taking down a person's account of what was done to her is usually discussed as if it was about her right to speak. It's more like cutting a telephone line because there were people at the other end and they'll never know that it rang.
 
 ## What she wrote:
 
@@ -40,7 +40,7 @@ I think that it does something to a person when she can't use the word. She'll b
 
 It never happens to him. *He* can write that a lawful removal was completed without incident and there's no star in it anywhere. The plain word's been taken from the person who was hurt and the smooth word's been left with the people who did it. After a few years of that the whole public record's in smooth words and a stranger who reads it would think that nothing had ever hurt.
 
-*Somebody might say that she used to do that job and she looked at it for nine hours a day and stopped eating. Her child's on there. Do you want her to just let it all through?*
+*A doubtful reader might say that she used to do that job and she looked at it for nine hours a day and stopped eating. Her child's on there. Do you want her to just let it all through?*
 
 I don't and I'm sorry that she had to look at that. I don't think that anybody ought to have to do it for eighteen dollars an hour with a timer on.
 

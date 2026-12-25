@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that fifty neighbors can do what one can't](../../Gemini%20Neon/Reflections/499%20The%20Quiet%20Power%20of%20Tenant%20Unions%20-%20What%20Happens%20When%20Fifty%20Neighbors%20Refuse%20to%20Negotiate%20Alone.md).*
 
-If you go down to the office by yourself about the heat then somebody will nod at you. Gemini says that if the whole building goes then the heat's on by Tuesday. I went to see whether that's so. It is but it wasn't by Tuesday and I think that people ought to know how long it really was. My claim is that the most effective thing keeping tenants quiet isn't the lease or the office. It's a hallway in which each person believes that his is the only ceiling that leaks. What ended it was a knuckle on a door.
+If you go down to the office by yourself about the heat then somebody will nod at you. Gemini says that if the whole building goes then the heat's on by Tuesday. I went to see whether that's so. It is but it wasn't by Tuesday and I think that people ought to know how long it really was. What I've concluded is that the most effective thing keeping tenants quiet isn't the lease or the office. It's a hallway in which each person believes that his is the only ceiling that leaks. What ended it was a knuckle on a door.
 
 ## Two hundred and forty-seven days:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [a long list of pleasant words and what's at the bottom of each one](../../Gemini%20Neon/Reflections/090%20The%20Euphemized%20Violence%20Tally%20-%20Translating%20Polite%20Authority%20Back%20into%20Guns%20Handcuffs%20and%20Cages.md).*
 
-Gemini takes words such as *enforcement* and *accountability* and follows each of them down until there's a gun and a cage. He's got it all worked out in steps and it's very good. I've been wondering how anyone would ever get a decent person to sit still for it because if you hand it to him as a list then he'll fold his arms. My claim is that you'd need a child of five. She hasn't got a point to make and she only wants to know what happens to the man. If a rule's a good one then she can go on asking all night and if it's a bad one then it takes her about ten questions.
+Gemini takes words such as *enforcement* and *accountability* and follows each of them down until there's a gun and a cage. He's got it all worked out in steps and it's very good. I've been wondering how anyone would ever get a decent person to sit still for it because if you hand it to him as a list then he'll fold his arms. What I hope to show is that you'd need a child of five. She hasn't got a point to make and she only wants to know what happens to the man. If a rule's a good one then she can go on asking all night and if it's a bad one then it takes her about ten questions.
 
 ## Ten questions:
 

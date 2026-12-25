@@ -6,7 +6,7 @@
 
 I think of it as two people who sit at the same table inside of you. One of them's a lawyer. He's quick and he has a pleasant voice and he can take either side. If you ask whether to sign a lease then he's on his feet with a number of factors to consider. The other one's a stomach and she hasn't got any words at all. She sits at the far end with her arms wrapped around herself and shakes her head.
 
-Nearly everybody has been taught to talk only to him. My claim is that she ought to be heard every time and that she shouldn't ever be handed the wheel. Both halves of that matter since people get badly hurt by ignoring her and other people get badly hurt by obeying her.
+Nearly everybody has been taught to talk only to him. What I've concluded is that she ought to be heard every time and that she shouldn't ever be handed the wheel. Both halves of that matter since people get badly hurt by ignoring her and other people get badly hurt by obeying her.
 
 ## What she's got to go on:
 
@@ -22,11 +22,11 @@ The main reason is that he can be written down. If you go to a meeting and say t
 
 It starts a long time before meetings. A little girl won't kiss her uncle and she's gone stiff all over. She's told not to be silly and that she'll hurt his feelings. What she's learned is that when everything in her says no then she's supposed to walk right past it with her face up. By twenty she'll be extremely good at that and there'll be a car and a man who's told her the same thing in the same tone.
 
-There's also money in it. If everybody stopped at the second when their stomach turned over then a lot of leases with a trap on page nine wouldn't get signed. When one does get signed the tenant finds out later that the landlord can add fees whenever he likes and that she'll be put out by armed deputies if she can't pay them. The man who wrote page nine is better off with a customer who thinks that feeling sick means that she ate lunch too fast.
+There's also money in it. If everybody stopped at the second when their stomach turned over then a lot of leases with a trap on page nine wouldn't get signed. When one does get signed the tenant finds out later that the landlord can add fees whenever he likes and that she'll be put out by armed officers if she can't pay them. The man who wrote page nine is better off with a customer who thinks that feeling sick means that she ate lunch too fast.
 
 ## Isn't the body wrong all the time?
 
-*Somebody might say that he's felt terrified before interviews that turned out beautifully and that people's gut feelings about strangers can simply be prejudice.*
+*Somebody could answer that he's felt terrified before interviews that turned out beautifully and that people's gut feelings about strangers can simply be prejudice.*
 
 That's true and I'd call it the reason for the second half of my claim. She only knows what's in the files. If somebody taught you at three that people who look a certain way are dangerous then she'll squeeze when one of them steps onto the elevator. She'll be wrong and she won't know it because she's never once checked where a thing was learned. People have been killed over a squeeze like that. Somebody called the police about a man who was standing on his own porch.
 

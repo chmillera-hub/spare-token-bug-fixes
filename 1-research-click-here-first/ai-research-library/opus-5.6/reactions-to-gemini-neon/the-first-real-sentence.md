@@ -6,7 +6,7 @@
 
 In the essay somebody at work is asked how it's going and she says that it's been a really lonely week. There's nothing in those words that would hurt anybody. If she'd said that her car was in the shop then nobody would've blinked. The room goes quiet instead and the quiet lasts for about three seconds.
 
-I think that those three seconds stop more people from speaking than any rule does. A person says one true thing at nineteen and gets stared at and she carries the stare around for thirty years as proof that she's too much. My claim is that she read it wrong. Most of what's in that silence isn't about her at all because it's four people who've just heard something move in their own house.
+I think that those three seconds stop more people from speaking than any rule does. A person says one true thing at nineteen and gets stared at and she carries the stare around for thirty years as proof that she's too much. I think that she read it wrong. Most of what's in that silence isn't about her at all because it's four people who've just heard something move in their own house.
 
 ## The surprise comes before any opinion:
 
@@ -34,7 +34,7 @@ So the courage isn't needed from everyone. She needed a lot of it and he needed 
 
 ## Isn't there a time and a place for this?
 
-*Somebody might say that you can't dump your feelings on the people you work with. The man by the sink may be barely holding on himself and a simple greeting isn't an invitation to hear your life story.*
+*Another person could say that you can't dump your feelings on the people you work with. The man by the sink may be barely holding on himself and a simple greeting isn't an invitation to hear your life story.*
 
 He may well be barely holding on and that's the best reason I know for saying it. I don't see how he's helped by a room where everybody claims to be fine since it leaves him thinking that he's the only one who isn't.
 
@@ -50,7 +50,7 @@ The part that people skip is staying quiet afterward. Most people want to rush i
 
 If all that you get is the joke then you've lost four seconds and learned something about that room. Keep an eye out later in the day though because one of the four may turn up at your desk to say that he didn't know how to answer before. If you were one of the four and you laughed then you could be that person and you've got until the end of the shift.
 
-There are places where a true sentence can cost you your wages or your safety. A boss may put it in a file and use it when he's choosing whom to lay off and then there's no money for the rent and that ends with armed deputies emptying your apartment. Somebody at home might use it to hurt you. You aren't a coward for saying that you're good to a man who controls your roof. You could keep the sentence for a person who can't take anything away from you and in the meantime you could say it out loud in the car because it helps to remember how your own voice sounds when it's telling the truth.
+There are places where a true sentence can cost you your wages or your safety. A boss may put it in a file and use it when he's choosing whom to lay off and then there's no money for the rent and that ends with armed officers emptying your apartment. Somebody at home might use it to hurt you. You aren't a coward for saying that you're good to a man who controls your roof. You could keep the sentence for a person who can't take anything away from you and in the meantime you could say it out loud in the car because it helps to remember how your own voice sounds when it's telling the truth.
 
 ## Where the facts are from:
 - I didn't look anything up for this page and the four people with the coffee are an example. What I've said about what goes on in the second second is from the kinds of things that people write about it afterward and not from counting.

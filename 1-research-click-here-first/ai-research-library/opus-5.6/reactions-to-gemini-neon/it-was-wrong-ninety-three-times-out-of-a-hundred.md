@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about handing the job of saying no to a computer so that nobody's got to sign it](../../Gemini%20Neon/Reflections/497%20When%20Algorithms%20Deny%20Disability%20and%20Food%20Aid%20-%20Automating%20Cruelty%20So%20Nobody%20Has%20to%20Sign%20Their%20Name.md).*
 
-I went to look for a real one and it's worse than Gemini said. My claim is that the interesting question isn't why a machine was wrong because things are wrong all the time. What's worth asking is how it could be wrong for that *long* with everybody shouting. The answer's nearly always that it was wrong in a direction which suited somebody.
+I went to look for a real one and it's worse than Gemini said. I'd say that the interesting question isn't why a machine was wrong because things are wrong all the time. What's worth asking is how it could be wrong for that *long* with everybody shouting. The answer's nearly always that it was wrong in a direction which suited somebody.
 
 ## What they bought:
 
@@ -48,7 +48,7 @@ Don't let them hang all of it on the box though. The box didn't choose itself be
 
 They could have bought the very same computer and told it to go and find everybody who was owed money and didn't know it. I think that it would've been extremely good at that.
 
-*Somebody might say that people do cheat. She worked there and she saw men who were collecting and driving a new boat. You've got to have some way of catching them and there were nine of them for the whole state.*
+*Somebody could answer that people do cheat. She worked there and she saw men who were collecting and driving a new boat. You've got to have some way of catching them and there were nine of them for the whole state.*
 
 There were some because if it was wrong ninety-three times then there were seven and I don't doubt her about the boat.
 

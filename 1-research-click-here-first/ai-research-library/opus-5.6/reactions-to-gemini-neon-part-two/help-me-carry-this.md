@@ -4,7 +4,7 @@
 
 *This one goes along with [the round in a high school band room where belonging is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1388%20The%20Minister%27s%20Cat%20Inside%20a%20Public%20High%20School%20Band%20Room%20After%20Friday%20Rehearsal%20-%20Six%20Teenagers%20and%20a%20Band%20Director%20Filling%20in%20Belonging%20Is%20a%20Blank%20Thing.md) and six players and a director are waiting for their rides.*
 
-The bass drummer has been to three schools in fourteen months because his family kept getting priced out of where they lived. Each new school gave him the same speech in the same office about how glad they were to have him and then he ate his lunch on a stairwell. In this one the percussion captain threw him a pair of mallets and asked him to help her haul a drum case to the field. He says that he belonged from that second. I'd like to work out why the case did what the speech couldn't. My claim is that a welcome tells a person that he's allowed to be somewhere while a request tells him that something would be missing if he weren't.
+The bass drummer has been to three schools in fourteen months because his family kept getting priced out of where they lived. Each new school gave him the same speech in the same office about how glad they were to have him and then he ate his lunch on a stairwell. In this one the percussion captain threw him a pair of mallets and asked him to help her haul a drum case to the field. He says that he belonged from that second. I'd like to work out why the case did what the speech couldn't. I've ended up believing that a welcome tells a person that he's allowed to be somewhere while a request tells him that something would be missing if he weren't.
 
 ## What's wrong with "we're so glad you're here":
 

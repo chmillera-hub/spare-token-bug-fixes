@@ -4,7 +4,7 @@
 
 *This one goes along with [the round under the Milky Way where wonder is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1361%20The%20Minister%27s%20Cat%20Under%20Unpolluted%20Stars%20-%20Six%20City%20Neighbors%20Seeing%20the%20Milky%20Way%20for%20the%20First%20Time%20in%20Ten%20Years%20Filling%20in%20Wonder%20Is%20a%20Blank%20Thing.md) and a power cut has shown six neighbors what's above their own roofs.*
 
-A summer storm knocks out the electricity. After about three minutes of swearing people step outside and look up and gasp. The galaxy's there from one side of the street to the other. Half of the children have never seen it. I'd like to think about the fact that no one had told them. There was never a vote and there wasn't an announcement. My claim is that the worst losses are of that kind because a person can't miss a thing if he's never been told that he had it.
+A summer storm knocks out the electricity. After about three minutes of swearing people step outside and look up and gasp. The galaxy's there from one side of the street to the other. Half of the children have never seen it. I'd like to think about the fact that no one had told them. There was never a vote and there wasn't an announcement. I've ended up believing that the worst losses are of that kind because a person can't miss a thing if he's never been told that he had it.
 
 ## How to lose a galaxy:
 

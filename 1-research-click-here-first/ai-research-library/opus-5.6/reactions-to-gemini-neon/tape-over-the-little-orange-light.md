@@ -14,7 +14,7 @@ A warning light isn't trying to ruin your day. A wire runs from the back of it t
 
 When the mad one is on then somebody has probably been taking something that's yours and it could be your time. When there's a feeling like a stone then somebody may be gone and you haven't told anyone about her. The one that's like bees often goes to a thing that's about to happen which only you seem to know about. I've got a lot of respect for the one that's flat and gray because people tend to get it after they've put tape over all of the others.
 
-You can't fix any of those by looking at the bulb. Suppose that a woman takes something for the bees and the bees go quiet. I'm glad for her because she needed the sleep. The letter from the landlord's lawyer is still on the counter with the same date on it and on that date armed deputies will still be able to put her out in the cold. Her fear had read the letter correctly.
+You can't fix any of those by looking at the bulb. Suppose that a woman takes something for the bees and the bees go quiet. I'm glad for her because she needed the sleep. The letter from the landlord's lawyer is still on the counter with the same date on it and on that date armed officers will still be able to put her out in the cold. Her fear had read the letter correctly.
 
 ## Who's handing out the tape:
 
@@ -30,7 +30,7 @@ People get sick this way and I mean it literally. Somebody who's been taught to 
 
 ## Can't a light be wrong?
 
-*Somebody might say that anxiety tells him that the plane's going to crash. If he trusted every emotion then he'd never leave the house and a person has to use his head too.*
+*Somebody could answer that anxiety tells him that the plane's going to crash. If he trusted every emotion then he'd never leave the house and a person has to use his head too.*
 
 Lights do go on for no good reason. A wire gets loose or wet. I'd never tell anybody to drive off of a bridge because the dashboard said so.
 

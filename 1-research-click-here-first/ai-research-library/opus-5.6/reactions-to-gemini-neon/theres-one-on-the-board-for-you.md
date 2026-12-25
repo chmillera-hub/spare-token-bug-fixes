@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay that puts a stopwatch on it](../../Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md) and finds that it takes about ninety seconds to get from "hi there" to "I'm calling the police."*
 
-Gemini goes through it at a restaurant and at a motel. Somebody's twelve dollars short and you find out what was underneath the smile. At the end he says that somebody ought to have a tab. In Naples they've had one for a hundred years or more. A person goes in for a coffee on a day when something good has happened to him and he pays for *two* and drinks one and goes home. Later on somebody with no money puts his head around the door and asks if there's one waiting. My claim is that this isn't mainly a story about generosity because it's a piece of design. What it does is to take away the moment when a decent girl has to turn into a guard.
+Gemini goes through it at a restaurant and at a motel. Somebody's twelve dollars short and you find out what was underneath the smile. At the end he says that somebody ought to have a tab. In Naples they've had one for a hundred years or more. A person goes in for a coffee on a day when something good has happened to him and he pays for *two* and drinks one and goes home. Later on somebody with no money puts his head around the door and asks if there's one waiting. What I'd argue is that this isn't mainly a story about generosity because it's a piece of design. What it does is to take away the moment when a decent girl has to turn into a guard.
 
 ## What it does to the ninety seconds:
 

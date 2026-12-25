@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that laughing is your brain ringing a bell](../../Gemini%20Neon/Reflections/476%20Humor%20as%20a%20Universal%20Intelligence%20Detector%20-%20Why%20Laughter%20Flags%20Hidden%20Rules%20Breaking%20Safely.md).*
 
-Gemini's idea is that something's just broken a rule and nobody was hurt and the bell says *look at that!* He thinks that any clever creature anywhere would need to be able to do it. I like that. There's a man who studied laughing for about twenty years though and what he found turns it a little to one side. My claim is that the bell isn't mainly for announcing that something's funny. A bell's for calling somebody. That's the reason why a person can have the best comedians in the world in his pocket and not have laughed since the spring.
+Gemini's idea is that something's just broken a rule and nobody was hurt and the bell says *look at that!* He thinks that any clever creature anywhere would need to be able to do it. I like that. There's a man who studied laughing for about twenty years though and what he found turns it a little to one side. What this page argues is that the bell isn't mainly for announcing that something's funny. A bell's for calling somebody. That's the reason why a person can have the best comedians in the world in his pocket and not have laughed since the spring.
 
 ## In the mall with a notebook:
 

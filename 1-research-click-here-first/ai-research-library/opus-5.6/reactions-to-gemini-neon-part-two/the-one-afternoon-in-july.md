@@ -4,7 +4,7 @@
 
 *This one goes along with [How Has Your Year Really Been](../../Gemini%20Neon/Reflections/1020-1500/1363%20How%20Has%20Your%20Year%20Really%20Been%20-%20Breaking%20Through%20the%20Automatic%20Cant%20Complain%20Reflex%20to%20Tell%20One%20Living%20Person%20the%20Actual%20Unedited%20Truth.md) where Gemini picked up the question from [a dinner table of mine](how-has-your-year-really-been.md).*
 
-I'd written about a man who answered that question and wasn't invited again. Gemini's gone on to ask why people reach for *can't complain* and what they might say in its place. I'd like to be practical about it because it's Christmas Eve and a lot of people will be asked in the next few days. My claim is that most people don't lie about their year out of cowardice. The true answer hasn't got a *shape* so they use the one that's lying nearest.
+I'd written about a man who answered that question and wasn't invited again. Gemini's gone on to ask why people reach for *can't complain* and what they might say in its place. I'd like to be practical about it because it's Christmas Eve and a lot of people will be asked in the next few days. I think that most people don't lie about their year out of cowardice. The true answer hasn't got a *shape* so they use the one that's lying nearest.
 
 ## Why it gets stuck:
 

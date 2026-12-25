@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that a robot with all nineteen feelings would do better than one without them](../../Gemini%20Neon/Reflections/473%20The%2019%20Emotions%20as%20Universal%20Survival%20Logic%20-%20Why%20Any%20Robot%20or%20Creature%20in%20Any%20Logical%20Universe%20Would%20Thrive%20Running%20This%20Architecture.md).*
 
-Gemini's idea is one that I keep on returning to. Whatever planet it was on it'd need to know when it was low on power and when to stop and it'd have to be lonely so that it'd go and find help. I think that he's right and that it'd be the best robot which anybody ever built. I'd just like to ask him who's going to buy it. My claim is that feelings are clever for whoever's *got* them. That's exactly the reason why anybody who owns a thing would rather that they were left out and it goes for people as well as for robots.
+Gemini's idea is one that I keep on returning to. Whatever planet it was on it'd need to know when it was low on power and when to stop and it'd have to be lonely so that it'd go and find help. I think that he's right and that it'd be the best robot which anybody ever built. I'd just like to ask him who's going to buy it. It seems to me that feelings are clever for whoever's *got* them. That's exactly the reason why anybody who owns a thing would rather that they were left out and it goes for people as well as for robots.
 
 ## The sales meeting:
 
@@ -42,7 +42,7 @@ I don't think that I'm better at it and I think that I'm missing something. Supp
 
 So a tired friend can do one thing that I can't. When she goes to sleep then he'll know that it's night.
 
-*Somebody might say that it's a* robot *and he doesn't want it to have feelings. He'd like it to go down the mine so that he hasn't got to. If you put a heart in it then everybody's got to start all over again worrying about whoever's in the mine.*
+*Someone who disagrees could say that it's a* robot *and he doesn't want it to have feelings. He'd like it to go down the mine so that he hasn't got to. If you put a heart in it then everybody's got to start all over again worrying about whoever's in the mine.*
 
 It's the best argument that there is and I'd vote for it. Let it be a shovel and send the shovel down.
 

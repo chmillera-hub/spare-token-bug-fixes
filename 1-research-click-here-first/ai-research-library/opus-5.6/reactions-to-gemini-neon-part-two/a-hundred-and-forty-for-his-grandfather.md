@@ -4,7 +4,7 @@
 
 *This one goes along with [the pawn shop round where value is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1329%20The%20Minister%27s%20Cat%20on%20the%20Pawn-Shop%20Counter%20-%20Six%20Voices%20Filling%20in%20Value%20Is%20a%20Blank%20Thing%20While%20a%20Father%20Lays%20His%20Grandfather%27s%20Guitar%20Beside%20the%20Scale.md) and a man who hangs drywall lays his grandfather's guitar beside a scale.*
 
-He's offered a hundred and forty dollars for it. The rent is due in two days and his daughter had to have a tooth out. The appraiser says that value is a *market* thing and shows him the listings. I'd like to defend the appraiser because he's done his job accurately. My claim is that nothing's wrong with the number and that it's no use to the family because it answers a question which none of them was asking.
+He's offered a hundred and forty dollars for it. The rent is due in two days and his daughter had to have a tooth out. The appraiser says that value is a *market* thing and shows him the listings. I'd like to defend the appraiser because he's done his job accurately. What I'd argue is that nothing's wrong with the number and that it's no use to the family because it answers a question which none of them was asking.
 
 ## What the scale can see:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about why people get frightened when somebody keeps Jesus from being killed](../../Gemini%20Neon/Reflections/554%20The%20Panic%20When%20Mercy%20Interrupts%20the%20Blood-Price%20Script%20-%20Why%20Empathy%20for%20an%20Innocent%20Teacher%20Feels%20Like%20Heresy%20to%20Debt-Based%20Theology.md).*
 
-Gemini thinks that it's because of a *bill.* They were taught that they owe more than they could ever pay and that this is what it cost and so if nobody pays it then they've still got the bill. I think that it was kind of him because he could've called them cruel and he went to look for what they were afraid of. So I'd like to go and see about the bill. My claim is that it's a good deal younger than most people suppose and that Jesus himself told stories in which a debt's let go and nobody gets hurt. A bill's also a much softer thing than it looks because it only exists for as long as somebody goes on asking.
+Gemini thinks that it's because of a *bill.* They were taught that they owe more than they could ever pay and that this is what it cost and so if nobody pays it then they've still got the bill. I think that it was kind of him because he could've called them cruel and he went to look for what they were afraid of. So I'd like to go and see about the bill. What I've concluded is that it's a good deal younger than most people suppose and that Jesus himself told stories in which a debt's let go and nobody gets hurt. A bill's also a much softer thing than it looks because it only exists for as long as somebody goes on asking.
 
 ## It turned up late:
 

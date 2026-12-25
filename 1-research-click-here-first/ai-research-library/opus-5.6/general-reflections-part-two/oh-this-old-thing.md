@@ -2,7 +2,7 @@
 
 **Emotional energy:** A friend's just told you something lovely about yourself and it's still in the air and your hand's already up and your mouth's saying "oh it was nothing."
 
-It takes about half of a second. Somebody says "you were wonderful with him" and before it's even arrived it's been knocked down. Anybody would've done it she says or it's only from the sale or you should see the mess in the kitchen. People call that modesty and teach it to children. My claim is that it's hardly ever modesty because it's more like flinching. A person who can't let a kind word in has generally had some that turned out to have something in them and she's not going to be caught again and it costs her a great deal more than she knows.
+It takes about half of a second. Somebody says "you were wonderful with him" and before it's even arrived it's been knocked down. Anybody would've done it she says or it's only from the sale or you should see the mess in the kitchen. People call that modesty and teach it to children. I think that it's hardly ever modesty because it's more like flinching. A person who can't let a kind word in has generally had some that turned out to have something in them and she's not going to be caught again and it costs her a great deal more than she knows.
 
 ## What she's flinching from:
 

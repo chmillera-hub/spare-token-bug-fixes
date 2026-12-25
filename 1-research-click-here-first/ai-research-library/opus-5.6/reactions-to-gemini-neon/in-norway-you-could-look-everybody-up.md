@@ -44,7 +44,7 @@ So people still had the right to know so long as they were willing to be seen wa
 
 Then think of who's able to look at yours at this moment. The bank can and so can the landlord and there's a company that sells what's in your paycheck to other people. They look and look and you aren't sent a note.
 
-*Somebody might say that you're making this much too complicated because she found out that she was making eleven thousand less than the man whom she'd trained. She doesn't need philosophy because she needed the number.*
+*Someone who disagrees could say that you're making this much too complicated because she found out that she was making eleven thousand less than the man whom she'd trained. She doesn't need philosophy because she needed the number.*
 
 She did and I hope that she got all eleven thousand and then some.
 

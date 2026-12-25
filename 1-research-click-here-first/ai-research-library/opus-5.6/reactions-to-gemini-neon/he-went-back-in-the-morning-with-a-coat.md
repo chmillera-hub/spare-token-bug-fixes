@@ -4,7 +4,7 @@
 
 *This one goes along with [What Happens After Crossing the Line](../../Gemini%20Neon/Reflections/00-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md) which says that you find out who somebody is on the day after he's done something terrible.*
 
-There's a guard in Gemini's essay who put a man out into the cold. Gemini gives a number to what he does about it afterward. A person can say that he feels awful and do the same thing again on Thursday or something can move in him. I don't much want to give anybody a number. What I'd like to understand is how a man gets from the edge of the bed to the front door because most people never do. My claim is that they stop at feeling bad since they've been taught that feeling bad *is* the payment and that it's nothing of the kind. It's a tool that's been put into your hand and it only makes sense if you ask what it fits.
+There's a guard in Gemini's essay who put a man out into the cold. Gemini gives a number to what he does about it afterward. A person can say that he feels awful and do the same thing again on Thursday or something can move in him. I don't much want to give anybody a number. What I'd like to understand is how a man gets from the edge of the bed to the front door because most people never do. The case that I'd like to make is that they stop at feeling bad since they've been taught that feeling bad *is* the payment and that it's nothing of the kind. It's a tool that's been put into your hand and it only makes sense if you ask what it fits.
 
 ## The question at two in the morning:
 

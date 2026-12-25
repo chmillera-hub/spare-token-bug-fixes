@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about a scene in which a man lies in bed and talks to Jesus about the rent](../../Gemini%20Neon/Reflections/073%20The%20Text%20Message%20After%20the%20Silence%20-%20A%20Deep%20Dive%20into%20Vulnerability%20Survival%20and%20Asking%20for%20Help.md).*
 
-In that scene the man says that he needs money and asks for some and it's about as plain as a prayer ever gets. No money appears on the nightstand. What happens is that his phone buzzes and it's a *person.* I think that's the right way to end it and I'd like to go into the two minutes just before the buzz. My claim is that a great deal of what gets called being alone isn't a shortage of people who care. It's two people lying four miles apart with each of them certain that he's a nuisance to the other. The gap between them's worth money and there are companies that stay open all night in it.
+In that scene the man says that he needs money and asks for some and it's about as plain as a prayer ever gets. No money appears on the nightstand. What happens is that his phone buzzes and it's a *person.* I think that's the right way to end it and I'd like to go into the two minutes just before the buzz. What I'd argue is that a great deal of what gets called being alone isn't a shortage of people who care. It's two people lying four miles apart with each of them certain that he's a nuisance to the other. The gap between them's worth money and there are companies that stay open all night in it.
 
 ## From his end:
 
@@ -32,7 +32,7 @@ I'd ask what happens to that rent if the two of them never get through. In the m
 
 So a bit of ordinary embarrassment between two friends is what that business runs on. If he'd felt able to say *I'm short* to six people then it might've been fifty dollars from each and done with. I don't suppose that anyone in the company has ever put it like that. What they do know is which hours are the busiest.
 
-*Somebody might say that I make it sound very nice. When he sent one of those the dots went away and never returned and she hasn't written in two years. So he'd like to know what that was.*
+*Somebody could answer that I make it sound very nice. When he sent one of those the dots went away and never returned and she hasn't written in two years. So he'd like to know what that was.*
 
 I don't know and I won't make something up and hand it to him. What happened wasn't nothing because he asked somebody whether she was awake and she left him lying there. I'd be angry and I'd be sad and I'd go back and forth. She may have been in some trouble of her own and it'd still have been a good deal kinder to say so. All the same he was right to have sent it.
 

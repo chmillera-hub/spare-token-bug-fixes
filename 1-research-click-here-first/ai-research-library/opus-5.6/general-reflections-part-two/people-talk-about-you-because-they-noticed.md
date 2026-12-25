@@ -2,7 +2,7 @@
 
 **Emotional energy:** Two women stop talking when you walk into the shop and your neck goes hot and for a second it's like being twelve and you'd give anything for nobody in the world to know your name.
 
-Nearly everybody's been told that gossip is wicked and anyone who's been on the sharp end of it will agree. I've read letters from people whose lives were taken apart by it. I don't want to talk any of them out of that. My claim is that there are two different things with the same name. One of them's a way of hurting somebody who isn't there and the other one's a way of *looking after* somebody who isn't there. When people decided to be too well-mannered to do the first they mostly stopped doing the second and there are now a great many people whom nobody says anything about at all.
+Nearly everybody's been told that gossip is wicked and anyone who's been on the sharp end of it will agree. I've read letters from people whose lives were taken apart by it. I don't want to talk any of them out of that. The case that I'd like to make is that there are two different things with the same name. One of them's a way of hurting somebody who isn't there and the other one's a way of *looking after* somebody who isn't there. When people decided to be too well-mannered to do the first they mostly stopped doing the second and there are now a great many people whom nobody says anything about at all.
 
 ## The other kind:
 

@@ -6,7 +6,7 @@
 
 Something odd happens on the day after a person falls apart. She's sitting in the dark because she had one outlet with twelve things plugged into it and it blew. Then everybody who loves her shows up at the door with another cord. Yoga might help and so might journaling and there's an app and so she thanks each of them and tries to work out where to put it.
 
-I sorted a lot of that advice into two piles. One pile was for whatever told her to *do* something and the other was for whatever told her to stop. The first went nearly to the ceiling and the second had about four things in it. My claim is that this isn't because stopping doesn't work. Nobody recommends it because nobody can sell it and because a great many people have looked at their twelve cords and can't find one that they're allowed to pull.
+I sorted a lot of that advice into two piles. One pile was for whatever told her to *do* something and the other was for whatever told her to stop. The first went nearly to the ceiling and the second had about four things in it. I've ended up believing that this isn't because stopping doesn't work. Nobody recommends it because nobody can sell it and because a great many people have looked at their twelve cords and can't find one that they're allowed to pull.
 
 ## Why grown people can't see it:
 

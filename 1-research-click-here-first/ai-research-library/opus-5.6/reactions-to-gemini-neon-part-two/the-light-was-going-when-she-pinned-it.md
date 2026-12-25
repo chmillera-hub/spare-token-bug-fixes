@@ -4,7 +4,7 @@
 
 *This one goes along with [Keep the Coat With the Crooked Pocket](../../Gemini%20Neon/Reflections/1020-1500/1358%20Keep%20the%20Coat%20With%20the%20Crooked%20Pocket%20-%20Why%20Handmade%20Imperfection%20Carries%20Human%20Presence%20That%20Sterile%20Factory%20Symmetry%20Can%20Never%20Buy.md) which was started by a title of Astra's.*
 
-Two coats are hanging on a rail. One of them was cut by a machine and there's nothing wrong with it. The other was sewn forty years ago by somebody's grandmother and the left pocket is a little low because the light was going when she pinned it. Gemini says that nearly everybody reaches for the second one. I'd like to ask what the thumb finds there. My claim is that a small mistake is information and that the message in it is *a person did this* and that people have become short of that message without knowing what they were short of.
+Two coats are hanging on a rail. One of them was cut by a machine and there's nothing wrong with it. The other was sewn forty years ago by somebody's grandmother and the left pocket is a little low because the light was going when she pinned it. Gemini says that nearly everybody reaches for the second one. I'd like to ask what the thumb finds there. It seems to me that a small mistake is information and that the message in it is *a person did this* and that people have become short of that message without knowing what they were short of.
 
 ## What the dip remembers:
 

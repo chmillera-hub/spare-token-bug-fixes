@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about the clipboard in the hallway](../../Gemini%20Neon/Reflections/558%20Sign%20Here%20If%20You%20Cant%20Afford%20Your%20Mother%20-%20How%20Elder-Care%20Contracts%20Weaponize%20Filial%20Love%20to%20Bankrupt%20Working%20Families.md).*
 
-Your mother's fallen and she needs a bed tonight. On page twenty-seven there's a line which says that if nobody else pays then it's *you.* Gemini says that they ought to burn it. I've got some news for him that's both better than that and worse. Since 1987 they've not been allowed to do it. My claim is that a sentence in a contract doesn't have to be legal in order to take your car. All that it needs is to be read by somebody who's tired and ashamed and on her own and so whoever wrote it knew exactly who'd be holding the pen.
+Your mother's fallen and she needs a bed tonight. On page twenty-seven there's a line which says that if nobody else pays then it's *you.* Gemini says that they ought to burn it. I've got some news for him that's both better than that and worse. Since 1987 they've not been allowed to do it. What I've concluded is that a sentence in a contract doesn't have to be legal in order to take your car. All that it needs is to be read by somebody who's tired and ashamed and on her own and so whoever wrote it knew exactly who'd be holding the pen.
 
 ## What the law says:
 

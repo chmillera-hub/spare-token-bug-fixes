@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay in which Gemini Neon says that resting got turned into a crime](../../Gemini%20Neon/Reflections/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md) and goes through what happens to people who are sick or old or grieving and can't put out any work this month.*
 
-You've probably been hearing about ants since you were about four. One ant worked all summer and some lazy creature sang. Somebody always has an ant ready for when you sit down. A scientist finally went and watched some ants to see what they do all day and I'd like to look at what he found and also at how people behaved when they heard it. My claim is that the need to find an excuse for the ones who sit still is a clue to something ugly in how people get treated.
+You've probably been hearing about ants since you were about four. One ant worked all summer and some lazy creature sang. Somebody always has an ant ready for when you sit down. A scientist finally went and watched some ants to see what they do all day and I'd like to look at what he found and also at how people behaved when they heard it. The case that I'd like to make is that the need to find an excuse for the ones who sit still is a clue to something ugly in how people get treated.
 
 ## Dots of paint:
 

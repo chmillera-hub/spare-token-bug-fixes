@@ -30,7 +30,7 @@ It didn't always have to be a lover because in a house with nine people in it yo
 
 It was never a romantic thing until everything else had been taken away and there was only the one person left to say it. Now if you'd like to hear it you've got to find somebody who'll fall in love with you and that seems a great deal to go through for two syllables.
 
-*Somebody might say that he's fifty and doesn't need tucking in because he likes his own bed and his own quiet and he'd be mortified if a neighbor called to say sleep tight. There's such a thing as being an adult.*
+*A person might answer that he's fifty and doesn't need tucking in because he likes his own bed and his own quiet and he'd be mortified if a neighbor called to say sleep tight. There's such a thing as being an adult.*
 
 I believe him and I wouldn't send anybody around.
 

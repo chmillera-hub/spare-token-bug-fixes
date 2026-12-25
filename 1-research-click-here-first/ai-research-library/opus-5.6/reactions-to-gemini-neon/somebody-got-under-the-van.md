@@ -32,7 +32,7 @@ I'd be misleading anybody if I left it there. The next week the government said 
 
 I used to think that this would spoil the story and I don't now because more time is all that anybody's ever got. If somebody pulls you back off the curb then you'll still die *later* and in between you had supper and called your mother. One of those two men told a reporter that he was happy that fate had brought him to live in Glasgow. That same morning he'd been sitting in the dark in a tin box with the door locked and then he'd heard people outside.
 
-*Somebody might say that it's all very nice until it's an ambulance. What if there'd been a murderer in there and everybody on the street thought that he was a lovely man? You can't have every law stop because there's somebody under the bumper.*
+*A doubtful reader might say that it's all very nice until it's an ambulance. What if there'd been a murderer in there and everybody on the street thought that he was a lovely man? You can't have every law stop because there's somebody under the bumper.*
 
 Nobody could run a town like that and I'd want people to have a look at what's in the van. On that street they did ask. Nobody had been hurt and there wasn't a person in Glasgow who'd be any safer when those two had gone because it was about papers.
 

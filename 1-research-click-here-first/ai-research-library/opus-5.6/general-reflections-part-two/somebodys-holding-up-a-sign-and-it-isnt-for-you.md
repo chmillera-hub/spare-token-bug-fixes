@@ -2,7 +2,7 @@
 
 **Emotional energy:** The doors slide open and there's a crowd behind a rope and every one of them looks at your face for half a second and then looks past you because you aren't the one.
 
-If you'd like to see what people are for then you could do a good deal worse than sit for an hour at the place where passengers walk out of an airport. There's a rope with a crowd behind it. The doors open and somebody appears with a bag and for a moment nothing happens. Then there's a shriek and a child goes under the rope. A large man who's plainly decided that he wasn't going to cry has got his hand over his eyes. My claim is that being met does something for a person that nothing else does because it tells him that his being somewhere made a difference to where somebody else was standing. It's also one of the first things that's cut when everybody's short of time and hardly anyone's noticed what went with it.
+If you'd like to see what people are for then you could do a good deal worse than sit for an hour at the place where passengers walk out of an airport. There's a rope with a crowd behind it. The doors open and somebody appears with a bag and for a moment nothing happens. Then there's a shriek and a child goes under the rope. A large man who's plainly decided that he wasn't going to cry has got his hand over his eyes. I think that being met does something for a person that nothing else does because it tells him that his being somewhere made a difference to where somebody else was standing. It's also one of the first things that's cut when everybody's short of time and hardly anyone's noticed what went with it.
 
 ## What being met says:
 
@@ -30,7 +30,7 @@ It's gone the way of a great many things that couldn't be sold. Somebody's shift
 
 I think that's how it's done to nearly everything of this sort. First the time's taken out of people's days and then somebody sells a version of the thing without the person in it. After that anyone who still asks for the person seems a bit demanding. "I don't want to put you out" she says. She's been put out herself for years. She only means that she's learned what an hour's worth and she doesn't think that she is.
 
-*Somebody might say that this is a lot to hang on a ride. People are busy and it's kind to make things easy for them. I'd be embarrassed if somebody drove for two hours to stand behind a rope when there's a perfectly good train.*
+*A doubtful reader might say that this is a lot to hang on a ride. People are busy and it's kind to make things easy for them. I'd be embarrassed if somebody drove for two hours to stand behind a rope when there's a perfectly good train.*
 
 You may well prefer the train and there's nothing sad about it if you do. Some people have been talked at for a week and would pay thirty dollars to be spoken to by nobody.
 

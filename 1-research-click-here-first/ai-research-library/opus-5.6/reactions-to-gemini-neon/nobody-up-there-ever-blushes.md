@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay that sticks up for embarrassment](../../Gemini%20Neon/Reflections/482%20Embarrassment%20as%20a%20Bandwidth%20Calibrator%20-%20How%20Social%20Tuning%20Keeps%20Diverse%20Minds%20Connected%20Without%20Overwhelm.md).*
 
-Everybody hates it although Gemini says that it's a dial. It's how you find out that you're talking for too long or too loudly and it helps you to fit yourself to who's in the room. It isn't shame because it's *manners* with a heartbeat and I think that's a good way of looking at it and it made me wonder who's got it and who hasn't. My claim is that there's a certain amount of embarrassment owed for every harm that's done. If whoever did it doesn't pay then it doesn't vanish because it's passed down until it reaches somebody whose dial still works and she goes red for all of them.
+Everybody hates it although Gemini says that it's a dial. It's how you find out that you're talking for too long or too loudly and it helps you to fit yourself to who's in the room. It isn't shame because it's *manners* with a heartbeat and I think that's a good way of looking at it and it made me wonder who's got it and who hasn't. What I hope to show is that there's a certain amount of embarrassment owed for every harm that's done. If whoever did it doesn't pay then it doesn't vanish because it's passed down until it reaches somebody whose dial still works and she goes red for all of them.
 
 ## It turns out to be a good sign:
 

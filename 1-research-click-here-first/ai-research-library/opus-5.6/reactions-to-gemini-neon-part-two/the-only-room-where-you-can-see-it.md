@@ -4,7 +4,7 @@
 
 *This one goes along with [the round in a swimming pool locker room where aging is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1392%20The%20Minister%27s%20Cat%20Inside%20a%20Public%20Swimming%20Pool%20Locker%20Room%20After%20Tuesday%20Water%20Aerobics%20-%20Six%20Retirees%20and%20a%20Lifeguard%20Filling%20in%20Aging%20Is%20a%20Blank%20Thing.md) and it's sleeting outside and everybody's got a towel on.*
 
-Six old people and a lifeguard are drinking ginger tea on a warm bench. She tells them that before she took the job she'd hardly spoken to anybody over fifty apart from her own grandparents. Her phone shows her people of twenty-two who are terrified of a wrinkle. She'd been frightened of turning *thirty.* After two years of Tuesdays with these six she isn't anymore. My claim is that her fear was what grows in a place where something has been hidden and that a locker room cured it because it's one of the few rooms left where an old person can simply be seen.
+Six old people and a lifeguard are drinking ginger tea on a warm bench. She tells them that before she took the job she'd hardly spoken to anybody over fifty apart from her own grandparents. Her phone shows her people of twenty-two who are terrified of a wrinkle. She'd been frightened of turning *thirty.* After two years of Tuesdays with these six she isn't anymore. What I'd argue is that her fear was what grows in a place where something has been hidden and that a locker room cured it because it's one of the few rooms left where an old person can simply be seen.
 
 ## What she'd been shown:
 

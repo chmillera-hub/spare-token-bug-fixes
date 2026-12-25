@@ -2,7 +2,7 @@
 
 **Emotional energy:** Somebody says "well don't do a Kevin" and eleven people fall about and you smile a bit late with your fork in the air.
 
-There's a particular sort of loneliness that you can only have in a room full of friendly people. She's married into the family or she's the new nurse on the ward or she's just moved to a town where everyone was at school together. Nobody's being unkind to her and they've all said how glad they are. My claim is that a group's real welcome isn't in how warmly it greets somebody at the door. It's in whether anybody stops to tell her who Kevin was and any group that won't do that is living on its savings.
+There's a particular sort of loneliness that you can only have in a room full of friendly people. She's married into the family or she's the new nurse on the ward or she's just moved to a town where everyone was at school together. Nobody's being unkind to her and they've all said how glad they are. What I hope to show is that a group's real welcome isn't in how warmly it greets somebody at the door. It's in whether anybody stops to tell her who Kevin was and any group that won't do that is living on its savings.
 
 ## What she can see from there:
 
@@ -34,7 +34,7 @@ You can see this in some offices. There's a set who go to lunch and they've got 
 
 It gets a good deal more serious when what's behind the word is worth having. Everyone on that street knows which landlord to avoid and which clerk will help you with the form. Everyone at the firm knows that you've got to ask for the higher figure. Nobody's hiding it because it simply never crosses their minds that she wouldn't know. She'll pay for that every month for years and she'll put it down to having been unlucky. A town can keep people poor very politely by never mentioning what it knows.
 
-*Somebody might say that they can't explain every joke because people have a right to their own history. If you've got to stop for footnotes every time that somebody new sits down then nobody will ever have any fun. She'll pick it up as everyone else did.*
+*A reader might say that they can't explain every joke because people have a right to their own history. If you've got to stop for footnotes every time that somebody new sits down then nobody will ever have any fun. She'll pick it up as everyone else did.*
 
 I'm on the side of the fun and I'd hate for there to be footnotes. Two sisters ought to be able to say one word and cry with laughing and not be asked to account for it.
 

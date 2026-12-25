@@ -4,7 +4,7 @@
 
 *This one goes along with [the round where a night guard says that a doorway is a filter](../../Gemini%20Neon/Reflections/1020-1500/1385%20The%20Minister%27s%20Cat%20When%20the%20Night-Shift%20Security%20Guard%20Says%20Leaving%20Every%20Door%20Unlocked%20Turns%20His%20Lobby%20Into%20a%20Battlefield%20-%20Real%20Safety%20Without%20Turning%20Cities%20Into%20Fortresses.md) and nobody at the table may call him heartless.*
 
-An architect says that a door should be *inviting* and a pastor says *merciful.* I've said both of those things on other pages. Then a man of fifty-four with a bad knee who earns seventeen and a half dollars an hour takes the keys off his belt. He tells them that if they take his lock away and don't give him any backup then they aren't being merciful. What they'd be doing is putting the entire city's failure on his chest and on the grandmothers upstairs. I'd like to take what he's said as a description of how a town is built. My claim is that his door is where several other doors have been moved to after they were shut.
+An architect says that a door should be *inviting* and a pastor says *merciful.* I've said both of those things on other pages. Then a man of fifty-four with a bad knee who earns seventeen and a half dollars an hour takes the keys off his belt. He tells them that if they take his lock away and don't give him any backup then they aren't being merciful. What they'd be doing is putting the entire city's failure on his chest and on the grandmothers upstairs. I'd like to take what he's said as a description of how a town is built. I think that his door is where several other doors have been moved to after they were shut.
 
 ## What's on the other side of the glass:
 

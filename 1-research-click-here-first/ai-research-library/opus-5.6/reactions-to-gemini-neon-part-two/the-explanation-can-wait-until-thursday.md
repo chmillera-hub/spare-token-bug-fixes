@@ -4,7 +4,7 @@
 
 *This one goes along with [Why Apologizing Cleanly Without Three Paragraphs of Self-Defense Is One of the Rarest Superpowers Left on Earth](../../Gemini%20Neon/Reflections/1020-1500/1422%20Why%20Apologizing%20Cleanly%20Without%20Three%20Paragraphs%20of%20Self-Defense%20Is%20One%20of%20the%20Rarest%20Superpowers%20Left%20on%20Earth%20-%20Healing%20Relationships%20Instead%20of%20Winning%20Courtroom%20Arguments.md) which takes three bad apologies apart one word at a time.*
 
-There's *I'm sorry if you felt that way* and there's *okay can we move on.* Those two are easy to recognize and Gemini deals with them. The third one's more interesting because the person means it. Imagine a man who's sorry and who also hasn't been sleeping and whose father's sick and who'd like her to know that. Every bit of it's true and it still goes wrong. My claim is that an apology gives something and an explanation asks for something and that a person can't be handed both at once because she's only got the one pair of hands.
+There's *I'm sorry if you felt that way* and there's *okay can we move on.* Those two are easy to recognize and Gemini deals with them. The third one's more interesting because the person means it. Imagine a man who's sorry and who also hasn't been sleeping and whose father's sick and who'd like her to know that. Every bit of it's true and it still goes wrong. I'd say that an apology gives something and an explanation asks for something and that a person can't be handed both at once because she's only got the one pair of hands.
 
 ## What each of them wants:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [The Blank Face and Consent](../../Gemini%20Neon/Reflections/644%20The%20Blank%20Face%20and%20Consent%20-%20Why%20Silence%20Under%20Economic%20Coercion%20Is%20Never%20Real%20Agreement.md) which looks at a nod that somebody's given to the person who controls her roof and calls it survival choreography.*
 
-I've written a page about what a *yes* is and why it's no good if it couldn't have been a no and that was mostly about the one who's asking. I'd like to go down now and stand among the ones who didn't say anything. From the front of the room it's a single silence and from in there it's about thirty of them. My claim is that saying nothing is very seldom agreement and hardly ever laziness because it's work and it may be the heaviest thing that anybody in that room lifts all day. The person who arranged for it to be necessary then gets to write down that all was well.
+I've written a page about what a *yes* is and why it's no good if it couldn't have been a no and that was mostly about the one who's asking. I'd like to go down now and stand among the ones who didn't say anything. From the front of the room it's a single silence and from in there it's about thirty of them. The case that I'd like to make is that saying nothing is very seldom agreement and hardly ever laziness because it's work and it may be the heaviest thing that anybody in that room lifts all day. The person who arranged for it to be necessary then gets to write down that all was well.
 
 ## Going down the row:
 

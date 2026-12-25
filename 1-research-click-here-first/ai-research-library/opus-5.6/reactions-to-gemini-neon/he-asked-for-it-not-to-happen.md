@@ -4,7 +4,7 @@
 
 *This one goes along with [Agony in the Garden](../../Gemini%20Neon/Reflections/866%20Agony%20in%20the%20Garden%20-%20Why%20Asking%20for%20Suffering%20to%20Pass%20Is%20Deeply%20Sane%2C%20Not%20a%20Lack%20of%20Faith.md) which says that people get pressured to smile while something's crushing them and that one of the bravest people anyone's ever heard of did nothing of the kind.*
 
-That night has been painted so many times with a nice light on it that people don't see what's happening. He's worked out that men with clubs will be there before morning. He has a few friends with him and he tells them that he's so sad that it could kill him and asks them to stay awake with him. Then he walks a little way off and gets down on the ground with his face in the dirt and says that if there's any other way then please could it not be this. My claim is that he wasn't having a weak moment before the brave part. The begging and the asking for company *were* brave and leaving them out of the story has gotten a lot of people hurt.
+That night has been painted so many times with a nice light on it that people don't see what's happening. He's worked out that men with clubs will be there before morning. He has a few friends with him and he tells them that he's so sad that it could kill him and asks them to stay awake with him. Then he walks a little way off and gets down on the ground with his face in the dirt and says that if there's any other way then please could it not be this. What I hope to show is that he wasn't having a weak moment before the brave part. The begging and the asking for company *were* brave and leaving them out of the story has gotten a lot of people hurt.
 
 ## What he was doing on the ground:
 
@@ -28,7 +28,7 @@ The one who believes it gets hurt twice since he's in pain and he's also alone. 
 
 ## Didn't he go through with it?
 
-*Somebody might say that he accepted it in the end and that this is the point. You bear suffering when it's for something greater and if everyone begged to be spared then nobody would ever do anything brave.*
+*A reader might say that he accepted it in the end and that this is the point. You bear suffering when it's for something greater and if everyone begged to be spared then nobody would ever do anything brave.*
 
 He did go and he'd gone there shaking. I'd say that nobody has ever done a brave thing any other way because if you aren't scared then it's only a walk.
 

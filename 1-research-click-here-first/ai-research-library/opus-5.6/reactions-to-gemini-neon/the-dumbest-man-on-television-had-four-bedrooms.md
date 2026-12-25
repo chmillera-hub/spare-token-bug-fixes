@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about a cartoon that began in 1989](../../Gemini%20Neon/Reflections/00%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md) and about the house that the family lives in.*
 
-The father in that cartoon is the biggest fool in town because he's lazy and he's always just about to be fired. He's also got three children and two cars and four bedrooms and a wife who's at home. Gemini points out that people who watched it back then hardly ever remarked on the *house* because it wasn't part of the joke. It was where they'd put the couch. I haven't been able to get that out of my head. My claim is that the house is a kind of fossil. Some people who were busy with a joke about a donut accidentally wrote down that there was a time when it was believable for a man to be no good at all and still have a place to put his children.
+The father in that cartoon is the biggest fool in town because he's lazy and he's always just about to be fired. He's also got three children and two cars and four bedrooms and a wife who's at home. Gemini points out that people who watched it back then hardly ever remarked on the *house* because it wasn't part of the joke. It was where they'd put the couch. I haven't been able to get that out of my head. What I've concluded is that the house is a kind of fossil. Some people who were busy with a joke about a donut accidentally wrote down that there was a time when it was believable for a man to be no good at all and still have a place to put his children.
 
 ## How a fossil gets made:
 

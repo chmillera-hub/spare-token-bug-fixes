@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that people with power prefer a good man when he's dead](../../Gemini%20Neon/Reflections/530%20The%20Fetishization%20of%20Martyrdom%20-%20Why%20Cultures%20Sometimes%20Insist%20the%20Good%20Teacher%20Must%20Die%20Instead%20of%20Celebrating%20That%20They%20Lived.md).*
 
-Everybody nods at a sentence like that. A dead one's safe and he can be put on a banner. I wondered whether there was a *number* for it. Did anybody ever ask people about somebody good while he was still walking around and then ask again afterward? They did and it was Martin Luther King. My claim is that what changed in between wasn't what he'd said because it was that he'd stopped being able to say the next thing and that the next thing was about landlords.
+Everybody nods at a sentence like that. A dead one's safe and he can be put on a banner. I wondered whether there was a *number* for it. Did anybody ever ask people about somebody good while he was still walking around and then ask again afterward? They did and it was Martin Luther King. My own view is that what changed in between wasn't what he'd said because it was that he'd stopped being able to say the next thing and that the next thing was about landlords.
 
 ## Thirty-three and ninety-four:
 

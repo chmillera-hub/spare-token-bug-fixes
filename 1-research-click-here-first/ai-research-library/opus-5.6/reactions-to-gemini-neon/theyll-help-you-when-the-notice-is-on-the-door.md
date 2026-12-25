@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that you ought to ask for help while it's still a leak](../../Gemini%20Neon/Reflections/513%20The%20Quiet%20Courage%20of%20Asking%20for%20Help%20Early%20-%20Breaking%20the%20Myth%20That%20Waiting%20Until%20Collapse%20Is%20Noble.md).*
 
-Gemini says that asking early is a gift to the person who's going to help you and not to wait until the ceiling falls in. I believe that. So let's follow somebody who does it. My claim is that a great deal of help's been arranged so that a person who can plan is turned away and a person who's been ruined is let in. Then the ones who arranged it will stand up in front of a room and say that these people always wait until the last minute.
+Gemini says that asking early is a gift to the person who's going to help you and not to wait until the ceiling falls in. I believe that. So let's follow somebody who does it. The case that I'd like to make is that a great deal of help's been arranged so that a person who can plan is turned away and a person who's been ruined is let in. Then the ones who arranged it will stand up in front of a room and say that these people always wait until the last minute.
 
 ## She rang in March:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about why it feels like dying when you lose a job](../../Gemini%20Neon/Reflections/029%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Nervous%20System%20Reads%20Getting%20Fired%20as%20Literal%20Danger.md).*
 
-Everybody would like you to be a good sport about it and your heart's going as though something had chased you. Gemini says that your heart's *right* because it's never heard of *restructuring.* Your heart's heard only that the food's been cut and the roof's in trouble and the people whom you see every day are gone. I believe all of that. I'd like to go back to the door though since something happens there before he even knows. My claim is that the way it's done costs him nearly all of his friends in a quarter of an hour and that it's been designed in such a manner that nobody has to notice.
+Everybody would like you to be a good sport about it and your heart's going as though something had chased you. Gemini says that your heart's *right* because it's never heard of *restructuring.* Your heart's heard only that the food's been cut and the roof's in trouble and the people whom you see every day are gone. I believe all of that. I'd like to go back to the door though since something happens there before he even knows. I've ended up believing that the way it's done costs him nearly all of his friends in a quarter of an hour and that it's been designed in such a manner that nobody has to notice.
 
 ## 9:04 to 9:21:
 

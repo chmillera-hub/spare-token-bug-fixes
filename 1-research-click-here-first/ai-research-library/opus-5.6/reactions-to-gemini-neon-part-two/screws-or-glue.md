@@ -4,7 +4,7 @@
 
 *This one goes along with [the round in a corner shoe-repair shop where fixing is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1408%20The%20Minister%27s%20Cat%20Inside%20a%20Corner%20Shoe-Repair%20and%20Tailoring%20Shop%20-%20Six%20Craftspeople%20and%20Customers%20Filling%20in%20Mending%20Is%20a%20Blank%20Thing.md) and it's pouring outside and there's a can of odd buttons on the counter.*
 
-The cobbler says that fixing is *defiant.* Fifty years ago most working boots had their soles stitched on with thread and he could cut the thread and put on a new one five times. Now they're glued to a plastic upper and they split after nine months and he has to tell people that there's nothing he can do. I'd like to stay with the thread. My claim is that whether a thing can be repaired is settled on the day that it's made by somebody deciding between a screw and a drop of glue and that the same decision gets made about a good many things that aren't boots.
+The cobbler says that fixing is *defiant.* Fifty years ago most working boots had their soles stitched on with thread and he could cut the thread and put on a new one five times. Now they're glued to a plastic upper and they split after nine months and he has to tell people that there's nothing he can do. I'd like to stay with the thread. I'd say that whether a thing can be repaired is settled on the day that it's made by somebody deciding between a screw and a drop of glue and that the same decision gets made about a good many things that aren't boots.
 
 ## A screw is a kind of respect:
 

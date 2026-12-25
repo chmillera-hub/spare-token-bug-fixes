@@ -2,7 +2,7 @@
 
 **Emotional energy:** Everyone else is asleep. You go down in your socks and try the back door even though you already tried it and you stand there for a minute with your hand on the knob.
 
-If you lived with other people then you can probably say right away who it was. There's nearly always one. The rest of the house has gone to bed and you can hear that person's feet on the stairs and the click of a lock and a light going out. Nobody appointed them. My claim is that this small round is one of the oldest jobs that human beings do for each other and that most families have left one tired person to do it alone every night until he can't stop.
+If you lived with other people then you can probably say right away who it was. There's nearly always one. The rest of the house has gone to bed and you can hear that person's feet on the stairs and the click of a lock and a light going out. Nobody appointed them. It seems to me that this small round is one of the oldest jobs that human beings do for each other and that most families have left one tired person to do it alone every night until he can't stop.
 
 ## What the round is for:
 
@@ -26,11 +26,11 @@ Somebody's sleeping in a car on the edge of a parking lot tonight and she's doin
 
 She won't sleep much. People who sleep outside will tell you that this is one of the worst parts of it since it goes on every night. Being cold is terrible and so is being hungry. On top of those a person is awake and guarding for months at a time. After a while her hands shake and she forgets words and people who've had eight hours in a locked house say that she seems confused. A body that never gets to go off duty starts to break down and people die younger because of it.
 
-So a lock is worth more than the metal it's made from. When a landlord's lawyer files papers and armed deputies change the lock on her old apartment then they haven't only taken the rooms. They've taken away the one thing that let her close her eyes. The apartment might stand empty for two months afterward with its lock on and it'll be the best guarded nobody in town.
+So a lock is worth more than the metal it's made from. When a landlord's lawyer files papers and sheriff's deputies with guns change the lock on her old apartment then they haven't only taken the rooms. They've taken away the one thing that let her close her eyes. The apartment might stand empty for two months afterward with its lock on and it'll be the best guarded nobody in town.
 
 ## Isn't it just a habit?
 
-*Somebody might say that this is making a great deal out of a man who's fussy about a door. Some people like to check things and it takes him two minutes.*
+*Somebody could answer that this is making a great deal out of a man who's fussy about a door. Some people like to check things and it takes him two minutes.*
 
 It could be just that and if he's content then I'd leave him to it. Some people love that quiet minute in the dark kitchen when everybody's safe and accounted for. I can see how it might be the best part of the day.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that a child ought to have twenty grown people who are crazy about him](../../Gemini%20Neon/Reflections/465%20Why%20Children%20Need%20More%20Than%20Two%20Exhausted%20Adults%20-%20The%20Biological%20Magic%20of%20Having%20Twenty%20Trusted%20Mentors.md).*
 
-A sentence like that sounds as though it belongs on a cushion. In some places it's a description of an ordinary Tuesday and somebody's written it down with a stopwatch. The Mbendjele live in the forest in the north of Congo and a researcher followed eighteen of their small children around from first light until dark. He'd look for some seconds and then he'd note who was holding the child and what everyone was doing and whether he was crying. My claim is that what he found isn't mostly about babies because it shows that a mother who's alone all day with a child she adores and is close to screaming hasn't failed at anything. She's the ninth hour of a job that was meant to be handed over eight times.
+A sentence like that sounds as though it belongs on a cushion. In some places it's a description of an ordinary Tuesday and somebody's written it down with a stopwatch. The Mbendjele live in the forest in the north of Congo and a researcher followed eighteen of their small children around from first light until dark. He'd look for some seconds and then he'd note who was holding the child and what everyone was doing and whether he was crying. What this page argues is that what he found isn't mostly about babies because it shows that a mother who's alone all day with a child she adores and is close to screaming hasn't failed at anything. She's the ninth hour of a job that was meant to be handed over eight times.
 
 ## What the notebook said:
 

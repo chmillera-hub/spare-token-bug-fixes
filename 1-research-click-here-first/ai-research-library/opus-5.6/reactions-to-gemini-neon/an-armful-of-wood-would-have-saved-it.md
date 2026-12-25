@@ -4,7 +4,7 @@
 
 *This one goes along with [The Jar in the Sand](../../Gemini%20Neon/Reflections/058%20The%20Jar%20in%20the%20Sand%20-%20How%20the%20Gospel%20of%20Thomas%20Mirrors%20Our%20Entire%20Archive.md) which is about some books that were dug up in Egypt in 1945 and what's in them.*
 
-One of them was a collection of sayings of Jesus that most people had never seen. Someone had hidden the jar about sixteen hundred years before because there were people who'd have destroyed it. Gemini tells the story with wonder and so it ought to be told. One person in it makes everyone angry and I'd like to go and sit with her. The man who found the jar brought it home and put the pages down by the oven with the straw. His mother said later that she'd burned some of them to get the fire going. My claim is that two fires were lit under those books and that people save their contempt for the wrong one.
+One of them was a collection of sayings of Jesus that most people had never seen. Someone had hidden the jar about sixteen hundred years before because there were people who'd have destroyed it. Gemini tells the story with wonder and so it ought to be told. One person in it makes everyone angry and I'd like to go and sit with her. The man who found the jar brought it home and put the pages down by the oven with the straw. His mother said later that she'd burned some of them to get the fire going. What I hope to show is that two fires were lit under those books and that people save their contempt for the wrong one.
 
 ## Her side of it:
 

@@ -6,7 +6,7 @@
 
 Say that there's a bridge with a good sized hole in it and that everybody has to cross it to get to the store. So there's a meeting. Some say that it's the fault of the ones who built it with cheap wood and others blame the ones who drove trucks on it. An old man warned them about it in 1998 and he'd like that to be put in the minutes. The young ones want to know why it was left to them. A woman is standing by the door with her coat on and a bag of groceries because she has to get home. She looks at the hole and she looks at them and asks whether anybody's got a board.
 
-My claim is that the room wasn't stupid and that it had thought of a board. Pointing was giving them something that a board couldn't and it helps to know what that is before you ask anybody to give it up.
+The case that I'd like to make is that the room wasn't stupid and that it had thought of a board. Pointing was giving them something that a board couldn't and it helps to know what that is before you ask anybody to give it up.
 
 ## What the pointing gets you:
 
@@ -26,11 +26,11 @@ There's a way of asking that has a board in its hand. *Who's doing it? How could
 
 You can check which kind you're doing with one question. Would you be glad or let down if the thing got fixed tomorrow by somebody whom you can't stand?
 
-This matters because people fall through while it's being discussed. Rents get argued about on every channel and tonight armed deputies put a family out who'd have been all right with one month's help. The people on both sides of the argument would agree that it's a shame. The family's in a car.
+This matters because people fall through while it's being discussed. Rents get argued about on every channel and tonight deputies with guns on their belts put a family out who'd have been all right with one month's help. The people on both sides of the argument would agree that it's a shame. The family's in a car.
 
 ## Doesn't patching it let them off the hook?
 
-*Somebody might say that if neighbors patch the bridge for free then the city will never do it. Sometimes you have to refuse to clean up somebody else's mess so that he's forced to deal with it.*
+*A person might answer that if neighbors patch the bridge for free then the city will never do it. Sometimes you have to refuse to clean up somebody else's mess so that he's forced to deal with it.*
 
 I've thought about that and I believe that it's a real trap. If she's out there every night with her own lumber then a councilman downtown may cut the bridge budget to nothing and give a speech about the *spirit* of these people. That's been done.
 

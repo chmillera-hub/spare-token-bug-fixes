@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about why people pour it all out into a box somewhere](../../Gemini%20Neon/Reflections/00-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md).*
 
-Gemini calls it a relief valve. People write it in a book or say it to a phone because there isn't a live room for it to land in. Two things look alike he says and aren't which are *getting it out* and *getting it across.* You could do the first one every night for years and still be aching for the second. I think that's exactly right and I'd like to open somebody's drawer. My claim is that a great many quiet people aren't quiet at all. Such people have got an enormous amount to say and the places where it used to get said have been taken out one at a time by somebody who thought that nothing was happening in them.
+Gemini calls it a relief valve. People write it in a book or say it to a phone because there isn't a live room for it to land in. Two things look alike he says and aren't which are *getting it out* and *getting it across.* You could do the first one every night for years and still be aching for the second. I think that's exactly right and I'd like to open somebody's drawer. I've ended up believing that a great many quiet people aren't quiet at all. Such people have got an enormous amount to say and the places where it used to get said have been taken out one at a time by somebody who thought that nothing was happening in them.
 
 ## Eleven of them:
 

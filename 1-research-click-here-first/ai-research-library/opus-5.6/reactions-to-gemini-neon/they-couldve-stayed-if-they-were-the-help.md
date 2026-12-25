@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay in which Gemini Neon says that there are towns where it's against the law for friends to live together](../../Gemini%20Neon/Reflections/540%20How%20Many%20Dinners%20Make%20a%20Household%20-%20Why%20Zoning%20Laws%20That%20Ban%20Unrelated%20Adults%20From%20Living%20Together%20Criminalize%20Real%20Villages.md). I wrote about [a town in Kansas](../general-reflections/your-brother-can-stay-for-fourteen-nights.md) that did it and this one is in Connecticut.*
 
-It has the most revealing detail in it that I ever ran across on this subject. My claim is that rules like this one get defended as if they were about crowding and fires and that this one gave itself away because of a sentence that nobody had reread in fifty years.
+It has the most revealing detail in it that I ever ran across on this subject. I'd say that rules like this one get defended as if they were about crowding and fires and that this one gave itself away because of a sentence that nobody had reread in fifty years.
 
 ## What happened:
 
@@ -28,7 +28,7 @@ That's worth noticing because it's how a lot of cruel rules get made. Nobody has
 
 The friends in Hartford had savings and lawyers. I'd think about the people who don't.
 
-Take a waitress and a nurse's aide and a man who drives a bus. None of them can pay for an apartment alone and the three of them could split a house with four bedrooms and have money left over for a doctor. In a town that counts relatives that household can be illegal. Each of them is supposed to rent a whole kitchen by himself and if one of them falls behind then the landlord files papers and armed deputies put that person's things out on the curb. There might be a room with a door standing empty two streets over which nobody's allowed to offer.
+Take a waitress and a nurse's aide and a man who drives a bus. None of them can pay for an apartment alone and the three of them could split a house with four bedrooms and have money left over for a doctor. In a town that counts relatives that household can be illegal. Each of them is supposed to rent a whole kitchen by himself and if one of them falls behind then the landlord files papers and deputies with guns on their belts put that person's things out on the curb. There might be a room with a door standing empty two streets over which nobody's allowed to offer.
 
 It does something to people besides cost them money. A person who lives alone because of a zoning map eats alone too. If she falls in the bathroom then nobody hears it. The rule was meant to protect the character of a street and what it's protecting on a good many streets is silence.
 

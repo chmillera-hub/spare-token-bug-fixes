@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what makes a thing funny](../../Gemini%20Neon/Reflections/079%20The%20Anatomy%20of%20Oh%20Haha%20-%20Why%20Humor%20as%20Surprise%20and%20Hidden%20Meaning%20Reveals%20the%20Soul.md).*
 
-Gemini was using a way of putting it that he'd been told in which there's a surprise on top and then there's something *underneath* it that means something. I've got one which hasn't got anything on top at all because it's all underneath. My claim is that a great deal of cruelty begins with an accurate report because somebody listens and hears nothing and writes down that there was nothing. After that anything may be done to whoever was in the cage.
+Gemini was using a way of putting it that he'd been told in which there's a surprise on top and then there's something *underneath* it that means something. I've got one which hasn't got anything on top at all because it's all underneath. My own view is that a great deal of cruelty begins with an accurate report because somebody listens and hears nothing and writes down that there was nothing. After that anything may be done to whoever was in the cage.
 
 ## It was too high:
 

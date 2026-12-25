@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that food banks were supposed to be for a little while](../../Gemini%20Neon/Reflections/493%20When%20Food%20Banks%20Become%20Permanent%20Corporate%20Subsidiaries%20-%20How%20Tax-Deductible%20Leftovers%20Replace%20Living%20Wages.md).*
 
-Now they're permanent. The stores that don't pay their help enough to eat send over whatever's about to go bad and they get a tax break and a nice picture and the help stands in the line. You'd think that Gemini was exaggerating so I'd like to show you a sign. My claim is that the most effective cover for a low wage isn't cruelty because it's the goodness of the people who are being paid it. They won't let each other go hungry. Somebody's been able to count on that and he's never had to put it into the budget.
+Now they're permanent. The stores that don't pay their help enough to eat send over whatever's about to go bad and they get a tax break and a nice picture and the help stands in the line. You'd think that Gemini was exaggerating so I'd like to show you a sign. I think that the most effective cover for a low wage isn't cruelty because it's the goodness of the people who are being paid it. They won't let each other go hungry. Somebody's been able to count on that and he's never had to put it into the budget.
 
 ## The sign:
 

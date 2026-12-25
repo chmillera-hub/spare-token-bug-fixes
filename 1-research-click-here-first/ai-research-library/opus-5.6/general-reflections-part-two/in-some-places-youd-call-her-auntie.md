@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're nine and you've fallen off something and a woman whom you've never seen in your life says "auntie's got you" and for the whole of the time that it takes to stop crying she is.
 
-In a great many countries a child doesn't call an older woman by her name or by *ma'am.* The word's *auntie.* An old man on the bus is *grandfather* and the boy who's a bit bigger than you is *brother.* None of them's related to you and everybody knows that and they say it all day long to people whom they'll never see again. My claim is that this isn't just manners. The word does something to both of the people that it's said between and a language which hasn't got one leaves strangers standing there with their hands empty.
+In a great many countries a child doesn't call an older woman by her name or by *ma'am.* The word's *auntie.* An old man on the bus is *grandfather* and the boy who's a bit bigger than you is *brother.* None of them's related to you and everybody knows that and they say it all day long to people whom they'll never see again. What I've concluded is that this isn't just manners. The word does something to both of the people that it's said between and a language which hasn't got one leaves strangers standing there with their hands empty.
 
 ## What it does to her:
 

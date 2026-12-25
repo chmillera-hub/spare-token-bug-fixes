@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how people fall apart when somebody holds up a phone](../../Gemini%20Neon/Reflections/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md).*
 
-They'll slap it out of his hand or call the police. Gemini says that whatever you think about it a camera isn't a *fist.* People have got so mixed up about what's violence and what's only uncomfortable that they'll use the real thing in order to stop the other and I'm with him on that. I'd like to stand in the parking lot for a while though because there's something odd going on there. My claim is that the man with the phone's being made to answer for all of the watching that nobody's allowed to argue with. He's the only one of the watchers who's within reach.
+They'll slap it out of his hand or call the police. Gemini says that whatever you think about it a camera isn't a *fist.* People have got so mixed up about what's violence and what's only uncomfortable that they'll use the real thing in order to stop the other and I'm with him on that. I'd like to stand in the parking lot for a while though because there's something odd going on there. The case that I'd like to make is that the man with the phone's being made to answer for all of the watching that nobody's allowed to argue with. He's the only one of the watchers who's within reach.
 
 ## Look up:
 

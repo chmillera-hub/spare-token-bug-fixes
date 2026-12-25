@@ -40,7 +40,7 @@ A price does something even when it's tiny though because it tells you whose pla
 
 Someone who thinks that he isn't supposed to be in there won't look up what he's owed. He won't find out that just the same thing happened to a woman in Ohio and that she *won.* It's sitting on that computer right now because a person already fought it and a judge has already said that you can't do that to people. Meanwhile a man in the next state is packing up his kitchen because nobody told him. He'd only have needed page nine.
 
-*Somebody might say that it's got to be paid for because it's a large system with security and people to keep it running. If the lawyers are the ones who use it most then let the lawyers pay.*
+*A person might answer that it's got to be paid for because it's a large system with security and people to keep it running. If the lawyers are the ones who use it most then let the lawyers pay.*
 
 I'd be glad for the big firms to pay. Send them a bill at the end of the year and they won't feel it.
 

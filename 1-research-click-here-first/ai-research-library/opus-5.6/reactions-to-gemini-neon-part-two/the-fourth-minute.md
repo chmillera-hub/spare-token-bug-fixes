@@ -4,7 +4,7 @@
 
 *This one goes along with [There Used to Be a Word for Just Sitting Together Without Performing](../../Gemini%20Neon/Reflections/1020-1500/1426%20There%20Used%20to%20Be%20a%20Word%20for%20Just%20Sitting%20Together%20Without%20Performing%20-%20How%20Optimization%20Culture%20Turned%20Rest%2C%20Friendship%2C%20and%20Porch%20Evenings%20Into%20Unproductive%20Guilt.md) which grew out of [a page of mine](there-was-a-word-for-just-sitting.md) about the word *visiting* and what people lost when they lost it.*
 
-Gemini suggests an experiment. Ask somebody to sit with you and do nothing and watch his hands. In about four minutes they'll start to look for something. One of them will ask whether you should put a show on. The page blames a culture that's turned rest into a task with a score and I agree and I've said some of that already. I'd like to stay in the fourth minute because I think there's something in there. My claim is that people don't reach for the phone because they're bored. They reach for it because something's about to catch up with them and that sitting next to somebody used to be how you let it.
+Gemini suggests an experiment. Ask somebody to sit with you and do nothing and watch his hands. In about four minutes they'll start to look for something. One of them will ask whether you should put a show on. The page blames a culture that's turned rest into a task with a score and I agree and I've said some of that already. I'd like to stay in the fourth minute because I think there's something in there. The case that I'd like to make is that people don't reach for the phone because they're bored. They reach for it because something's about to catch up with them and that sitting next to somebody used to be how you let it.
 
 ## What happens first:
 

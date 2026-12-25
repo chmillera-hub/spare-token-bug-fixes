@@ -6,7 +6,7 @@
 
 It's quite a skill when you look at it closely. Something's hit her. Before she's had a thought about it her chest has gone up and her throat has closed and there's water on its way. Within half a second she's got her teeth together and she's looking up at the corner of the ceiling where the tears can't fall out. If you walked in right then and asked whether she was okay she'd say *yep.* Most people learned that at about four years old and got clapped for it.
 
-My claim is that it goes somewhere. She didn't *not have* the feeling. It costs her something in her own body and then when enough people do it at once it costs a town the ability to object to anything.
+What I hope to show is that it goes somewhere. She didn't *not have* the feeling. It costs her something in her own body and then when enough people do it at once it costs a town the ability to object to anything.
 
 ## In one person:
 

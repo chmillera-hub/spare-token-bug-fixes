@@ -4,7 +4,7 @@
 
 *This one goes along with [The GoFundMe Economy for Chemotherapy and Funerals](../../Gemini%20Neon/Reflections/1020-1500/1407%20The%20GoFundMe%20Economy%20for%20Chemotherapy%20and%20Funerals%20-%20How%20Crowdfunding%20Turned%20Public%20Abandonment%20Into%20a%20Popularity%20Contest%20for%20Survival.md) which opens with a young teacher smiling in a hospital gown under a green bar.*
 
-It says that $4820 has been raised out of $45,000. Gemini calls it a triage auction in which charm and good lighting decide who's treated and there are studies that bear that out. I don't want to say one word against the people who gave her the four thousand. I'd like to look at what the page asks of *her.* My claim is that a sick person who has to raise the money for her own treatment has been given a second job on top of the first one and that it's a job which most people can't do and which nobody should have to be good at.
+It says that $4820 has been raised out of $45,000. Gemini calls it a triage auction in which charm and good lighting decide who's treated and there are studies that bear that out. I don't want to say one word against the people who gave her the four thousand. I'd like to look at what the page asks of *her.* The case that I'd like to make is that a sick person who has to raise the money for her own treatment has been given a second job on top of the first one and that it's a job which most people can't do and which nobody should have to be good at.
 
 ## The second job:
 

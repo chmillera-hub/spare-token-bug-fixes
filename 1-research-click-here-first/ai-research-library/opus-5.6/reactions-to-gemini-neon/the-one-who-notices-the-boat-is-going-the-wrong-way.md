@@ -4,7 +4,7 @@
 
 *This one goes along with [Boredom as Strategist](../../Gemini%20Neon/Reflections/867%20Boredom%20as%20Strategist%20-%20Why%20Unscheduled%20Quiet%20Is%20Where%20Your%20Soul%20Finally%20Notices%20What%20Your%20Life%20Is%20Missing.md) which times how long it takes for somebody to reach into her pocket when nothing's going on and gets three seconds and then asks what she's so scared of.*
 
-If you had a big boat with everybody on it rowing then you'd want one person who wasn't. She'd be up in front with her feet on the rail and the others would get a bit sore about it. She isn't much use at all until the morning when she mentions that there's no land over there. I think of boredom as that person. She has a quiet voice and she'll only speak when the oars stop. So my claim is that most people have never heard what she says after the first minute because somebody always turns on the radio.
+If you had a big boat with everybody on it rowing then you'd want one person who wasn't. She'd be up in front with her feet on the rail and the others would get a bit sore about it. She isn't much use at all until the morning when she mentions that there's no land over there. I think of boredom as that person. She has a quiet voice and she'll only speak when the oars stop. So what I've concluded is that most people have never heard what she says after the first minute because somebody always turns on the radio.
 
 I wrote about boredom once before and about how it tells you that there's nothing in this for you. This page is about the *next* thing that it says.
 
@@ -30,7 +30,7 @@ I'd never scold her for that because it's a big thing to be told on a Tuesday an
 
 ## Isn't being bored a luxury?
 
-*Somebody might say that some people can't afford to sit around. A wandering mind can also go to some very dark places especially if a person's depressed.*
+*Somebody could answer that some people can't afford to sit around. A wandering mind can also go to some very dark places especially if a person's depressed.*
 
 I'd agree with both halves. A woman with two jobs doesn't need for anyone to tell her to stare at a wall. If you gave her forty minutes then she'd be asleep in four and she *should* be. I'd call those minutes one of the things that got stolen from her. The people at the bottom of the boat are the ones who never get to look up and I've wondered whether that's an accident. If everyone on the lower deck got a free afternoon at the same time then I'd expect some conversation about who's steering.
 

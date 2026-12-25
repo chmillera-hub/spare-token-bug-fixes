@@ -4,7 +4,7 @@
 
 *This one goes along with [Trolling and Social Dynamics](../../Gemini%20Neon/Reflections/661%20Trolling%20and%20Social%20Dynamics%20-%20Why%20Online%20Cruelty%20Flourishes%20Whenever%20People%20Feel%20Powerless%20and%20Unseen%20Offline.md) which begins with the man who writes the nasty comment and not the woman who gets it and follows him home from a shift to a sink full of dishes.*
 
-I'd like to go back eleven hours before he typed it. At seven he was told that he was on register four and at nine that he was slow. A customer snapped her fingers at him. His back hurts and there's thirty-one dollars that has to last until Friday. He hasn't said one word today except to ask people whether they found everything all right. My claim is that a great many cruel comments are a clumsy way of asking to be seen and that they can't work because what gets seen isn't him. Knowing that doesn't make it any better for the woman who was singing and I'd like to hold on to both of them.
+I'd like to go back eleven hours before he typed it. At seven he was told that he was on register four and at nine that he was slow. A customer snapped her fingers at him. His back hurts and there's thirty-one dollars that has to last until Friday. He hasn't said one word today except to ask people whether they found everything all right. It seems to me that a great many cruel comments are a clumsy way of asking to be seen and that they can't work because what gets seen isn't him. Knowing that doesn't make it any better for the woman who was singing and I'd like to hold on to both of them.
 
 ## The walk outside:
 
@@ -24,13 +24,13 @@ I don't want to leave her standing there while I'm being so understanding about 
 
 She put that up because her sister's been telling her to for years and it took her four days to press the button. There are eleven kind comments under it. I could tell you which one she'll be lying awake with at two in the morning. By morning she'll have taken the video down and she'll hum in the car for a while and then she won't.
 
-She hadn't done a thing to him. If it had hit the person who sets his hours then you might at least see the line. The one it hit was a woman who works in a dentist's office. When somebody gets walked on he can hardly ever throw it *up* because he'd be fired and then he couldn't pay the rent and armed deputies would have him out by the end of the month. So it goes sideways through whichever window's closest and that's nearly always somebody who has about as much as he does.
+She hadn't done a thing to him. If it had hit the person who sets his hours then you might at least see the line. The one it hit was a woman who works in a dentist's office. When somebody gets walked on he can hardly ever throw it *up* because he'd be fired and then he couldn't pay the rent and deputies carrying guns would have him out by the end of the month. So it goes sideways through whichever window's closest and that's nearly always somebody who has about as much as he does.
 
 One other person was there that night. He owns the street. Every time that some glass breaks people run out in their slippers and stay for an hour shouting and he sells advertising the entire time. If he wanted it to stop then he could make it a great deal rarer. Somebody looked into that for him and it turns out that broken glass keeps people up later than singing does. So two people lost something and one made money and he's the only one of the three who never raised his voice.
 
 ## Don't some people simply enjoy it?
 
-*Somebody might say that not everybody who's cruel online had a bad day. Plenty of people have awful jobs and lonely lives and never do that to a stranger.*
+*A doubtful reader might say that not everybody who's cruel online had a bad day. Plenty of people have awful jobs and lonely lives and never do that to a stranger.*
 
 Most of them don't. Somewhere another man went home from register four with a sore back and wrote to her that she has a lovely voice. That man's the best argument that there is because he shows that it can be done.
 

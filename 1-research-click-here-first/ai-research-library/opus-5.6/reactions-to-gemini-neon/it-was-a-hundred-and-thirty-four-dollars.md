@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that a family can lose the whole house over a small amount of back tax](../../Gemini%20Neon/Reflections/536%20Selling%20a%20Whole%20Home%20Over%20Two%20Thousand%20Dollars%20-%20How%20Tax%20Liens%20and%20Foreclosure%20Auctions%20Turn%20Small%20Debts%20Into%20Life-Destroying%20Theft.md). I've already written about [one in Michigan](../general-reflections/they-sold-the-whole-house-to-get-two-thousand-dollars.md) that went all the way to the Supreme Court.*
 
-This one's about a man in Washington. He was seventy-six and he'd been a sergeant in the Marines. After his wife died he'd bought a small brick duplex with cash and he'd lived there for about twenty years. In 2006 he missed a tax bill for a hundred and thirty-four dollars because he was starting to forget things. The neighbors said that he'd been forgetting to buy *food.* My claim is that what happened next wasn't an office being careless. Somebody had made a business out of finding exactly that sort of person and the way to find him was to look for the bills that nobody'd answered.
+This one's about a man in Washington. He was seventy-six and he'd been a sergeant in the Marines. After his wife died he'd bought a small brick duplex with cash and he'd lived there for about twenty years. In 2006 he missed a tax bill for a hundred and thirty-four dollars because he was starting to forget things. The neighbors said that he'd been forgetting to buy *food.* The case that I'd like to make is that what happened next wasn't an office being careless. Somebody had made a business out of finding exactly that sort of person and the way to find him was to look for the bills that nobody'd answered.
 
 ## How it grew:
 

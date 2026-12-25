@@ -4,7 +4,7 @@
 
 *This one goes along with [The Other Side of the Counter](../../Gemini%20Neon/Reflections/522%20The%20Other%20Side%20of%20the%20Counter%20-%20Why%20Both%20the%20Exhausted%20Worker%20and%20the%20Desperate%20Customer%20Are%20Trapped%20in%20the%20Same%20Rigged%20Room.md) which says that the worker and the customer are stuck in the same rigged room and that neither of them built it.*
 
-I got to thinking about what's *on* the counter. If you drive across nearly any American city then you'll see it. In one part of town you can reach over and shake the man's hand. In another there's an inch of clear plastic between you. My claim is that the plastic tells both of the people who use it a lie about each other and that it's there because somebody decided that a sheet of plastic was cheaper than a neighborhood.
+I got to thinking about what's *on* the counter. If you drive across nearly any American city then you'll see it. In one part of town you can reach over and shake the man's hand. In another there's an inch of clear plastic between you. The case that I'd like to make is that the plastic tells both of the people who use it a lie about each other and that it's there because somebody decided that a sheet of plastic was cheaper than a neighborhood.
 
 ## What it says when nobody's talking:
 

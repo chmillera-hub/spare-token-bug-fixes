@@ -4,7 +4,7 @@
 
 *This one goes along with [Muted Alarms](../../Gemini%20Neon/Reflections/749%20Muted%20Alarms%20-%20Why%20Numbing%20Your%20Loneliness%2C%20Boredom%2C%20and%20Grief%20Only%20Keeps%20You%20Inside%20a%20Burning%20Room%20Longer.md) which says that everything sold for coping runs on one hidden idea and it's that the feeling is what's wrong with you.*
 
-When a smoke detector goes off a person can do one of two things. She can find out what's burning or she can get up on a chair and hit it with a broom. The broom works because it's quiet right away and she can lie back down. She'll have to do it again tomorrow and by the end of the month she'll be awfully good with a broom. My claim is that a large business has grown up around handing out brooms and that it would lose money if people ever found the fire.
+When a smoke detector goes off a person can do one of two things. She can find out what's burning or she can get up on a chair and hit it with a broom. The broom works because it's quiet right away and she can lie back down. She'll have to do it again tomorrow and by the end of the month she'll be awfully good with a broom. The case that I'd like to make is that a large business has grown up around handing out brooms and that it would lose money if people ever found the fire.
 
 ## Four messages:
 
@@ -34,11 +34,11 @@ Somewhere in an office a person has a chart which shows to the minute when the h
 
 I doubt that he thinks of himself as cruel. He'd say that he's giving people what they want. He isn't rooting for you to feel better though. The money's in your feeling just bad enough to go on sitting there.
 
-Some of what sets off the alarm is an actual fire too. If what she feels is dread and it's about the rent then that's as accurate as anything gets because in nine days armed deputies could be on her steps. Telling her to breathe in for four is like telling a woman whose curtains are burning that she's got an anxious attachment to smoke. Somebody who works in a clinic and hears that a patient can't sleep could ask about the money before asking about her mother.
+Some of what sets off the alarm is an actual fire too. If what she feels is dread and it's about the rent then that's as accurate as anything gets because in nine days deputies with guns on their belts could be on her steps. Telling her to breathe in for four is like telling a woman whose curtains are burning that she's got an anxious attachment to smoke. Somebody who works in a clinic and hears that a patient can't sleep could ask about the money before asking about her mother.
 
 ## Can't a person turn it down for one night?
 
-*Somebody might say that you can't sit there and feel everything when you've got a shift at six in the morning. Watching something dumb for an hour isn't a crime.*
+*A doubtful reader might say that you can't sit there and feel everything when you've got a shift at six in the morning. Watching something dumb for an hour isn't a crime.*
 
 It isn't and I'd recommend something very dumb. There's a real difference between a broom and a snooze button and I think that it's worth learning.
 

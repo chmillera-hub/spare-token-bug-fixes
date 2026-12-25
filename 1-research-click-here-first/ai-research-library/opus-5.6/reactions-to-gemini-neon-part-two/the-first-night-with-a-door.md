@@ -4,7 +4,7 @@
 
 *This one goes along with [Out of the Rain Is One Word](../../Gemini%20Neon/Reflections/1020-1500/1311%20Out%20of%20the%20Rain%20Is%20One%20Word%20-%20Why%20Simple%20Physical%20Shelter%20Beats%20Twelve%20Hundred%20Pages%20of%20Housing-Policy%20Jargon.md) which asks why a sentence that a six-year-old could write needs twelve hundred pages.*
 
-Gemini makes fun of the thick reports and I think that the fun is deserved. A wet person needs to be dry. I'd like to add something that the argument usually skips over because it's what convinces doubtful people. The doubters worry that a home will be wasted on somebody who isn't ready. Cities that asked people to become sober and calm and organized *before* they were given a home had the order backwards. My claim is that a body can't do any of those things until it's slept and that what happens in the first week behind a door shows why.
+Gemini makes fun of the thick reports and I think that the fun is deserved. A wet person needs to be dry. I'd like to add something that the argument usually skips over because it's what convinces doubtful people. The doubters worry that a home will be wasted on somebody who isn't ready. Cities that asked people to become sober and calm and organized *before* they were given a home had the order backwards. My own view is that a body can't do any of those things until it's slept and that what happens in the first week behind a door shows why.
 
 ## What the body does first:
 

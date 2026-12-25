@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about a storage place with orange doors](../../Gemini%20Neon/Reflections/466%20The%20Illusion%20of%20Control%20Through%20Hoarding%20-%20Why%20Accumulating%20Things%20Never%20Silences%20the%20Fear%20of%20Being%20Alone.md) which supposes that they're full of things that lonely people couldn't stop buying.*
 
-I'm sure that there's a jet ski in one of them that's never been wet. What I wanted to know was what's behind the rest of the doors and so I went to see what people say when they're asked. My claim is that a great many of those units aren't full of *stuff.* They've got a home in them that's been folded up and put away by somebody who fully means to go back. When a woman who's sleeping in her car pays a hundred and thirty dollars a month for one of them she's being called foolish for doing one of the bravest things that a person can do with a hundred and thirty dollars.
+I'm sure that there's a jet ski in one of them that's never been wet. What I wanted to know was what's behind the rest of the doors and so I went to see what people say when they're asked. I've ended up believing that a great many of those units aren't full of *stuff.* They've got a home in them that's been folded up and put away by somebody who fully means to go back. When a woman who's sleeping in her car pays a hundred and thirty dollars a month for one of them she's being called foolish for doing one of the bravest things that a person can do with a hundred and thirty dollars.
 
 ## What people say:
 

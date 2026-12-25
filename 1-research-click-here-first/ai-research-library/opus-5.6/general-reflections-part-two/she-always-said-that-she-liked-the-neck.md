@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're forty-one and there's a whole roast chicken on the counter and nobody else is home. You pick up the neck because it was her favorite and you take a bite and there's almost nothing on it.
 
-A great many people have this same discovery waiting for them. When they were small there was somebody at the table who always took the burnt toast or the heel of the bread or the piece with the most bone. She said that she liked it that way. It takes about thirty years for the child to buy his own chicken and work out that nobody likes it that way. My claim is that what she did was love and that it was also a cover story for something that shouldn't have been happening and that a person can hold on to both of those without giving up either one.
+A great many people have this same discovery waiting for them. When they were small there was somebody at the table who always took the burnt toast or the heel of the bread or the piece with the most bone. She said that she liked it that way. It takes about thirty years for the child to buy his own chicken and work out that nobody likes it that way. What I hope to show is that what she did was love and that it was also a cover story for something that shouldn't have been happening and that a person can hold on to both of those without giving up either one.
 
 ## How the trick was done:
 
@@ -24,7 +24,7 @@ She never meant to teach any of that. All that she was doing was trying to get t
 
 People tell this story with tears in their eyes and I've got no quarrel with the tears. The telling generally stops one step too soon though. Everybody admires her and nobody asks why there wasn't enough chicken.
 
-There was plenty of it. The chicken was in the store under a light and more of it was thrown away behind the store that same night. What was missing was money because somebody had decided what an hour of her work was worth and somebody else had decided what the rent would be. If she'd taken a second bird without paying then she'd have been arrested by people with guns and then the children would've had no mother at the table at all. If she'd spent the rent on groceries then armed deputies would've put all four of them out on the sidewalk by spring.
+There was plenty of it. The chicken was in the store under a light and more of it was thrown away behind the store that same night. What was missing was money because somebody had decided what an hour of her work was worth and somebody else had decided what the rent would be. If she'd taken a second bird without paying then she'd have been arrested by people with guns and then the children would've had no mother at the table at all. If she'd spent the rent on groceries then armed officers would've put all four of them out on the sidewalk by spring.
 
 So she stood between those two threats and the children and she did it with a joke about how sweet the neck was. I'd be careful about calling that heroic and leaving it there. When people make a statue out of a mother who went hungry then it starts to sound as though going hungry was the beautiful part. The men who set her wages would probably be glad to pay for the statue since it costs less than chicken.
 
@@ -32,7 +32,7 @@ A mother who doesn't eat gets sick. Her bones get thin and she catches whatever'
 
 ## Wasn't it her gift to give?
 
-*Somebody might say that you're spoiling it. She chose to do it and she was proud of it and it isn't kind to tell people that their mother's love was a symptom.*
+*A person might answer that you're spoiling it. She chose to do it and she was proud of it and it isn't kind to tell people that their mother's love was a symptom.*
 
 I'd never call it a symptom. The gift was hers and the proof is that she'd have done something else for them if there'd been plenty. Maybe she'd have taught them to dance or sat down for once. All that I'm saying is that there's a difference between what she gave and what was taken from her and the story mixes them together in one bowl.
 

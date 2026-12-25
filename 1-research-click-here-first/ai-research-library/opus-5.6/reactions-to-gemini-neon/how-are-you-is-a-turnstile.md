@@ -4,7 +4,7 @@
 
 *This one goes along with [The I'm Fine Signal](../../Gemini%20Neon/Reflections/720%20The%20Im%20Fine%20Signal%20-%20How%20Hurried%20Culture%20Trains%20Suffering%20Humans%20to%20Compress%20a%20Storm%20Into%20Two%20Harmless%20Words.md) which looks at the three lines that people say to each other in a hallway and says that it isn't a question and an answer because nobody's asking and nobody's telling.*
 
-If somebody from a long way off was writing down what people say to each other then he'd be very excited by that one. *They ask each other how they are and they do it dozens of times a day.* He'd suppose that he'd landed among the most loving people in the universe. Then he'd write down what they said back and there'd be the same word eleven hundred times in a row. I think that he'd decide it must be a password. It works like a turnstile because you're asked how you are and you put in your *fine* and the bar lets you through. My claim is that it does something else as well while you're going past because it hands each person a small piece of false evidence that everybody else is all right.
+If somebody from a long way off was writing down what people say to each other then he'd be very excited by that one. *They ask each other how they are and they do it dozens of times a day.* He'd suppose that he'd landed among the most loving people in the universe. Then he'd write down what they said back and there'd be the same word eleven hundred times in a row. I think that he'd decide it must be a password. It works like a turnstile because you're asked how you are and you put in your *fine* and the bar lets you through. It seems to me that it does something else as well while you're going past because it hands each person a small piece of false evidence that everybody else is all right.
 
 ## What's been packed into that word:
 
@@ -24,7 +24,7 @@ So a hallway in which everybody's fine is worth a good deal of money to somebody
 
 There've been places where it isn't like that because in some parts of the world people greet each other for a good while. They'll ask after your mother and the goats and how you slept and then you ask about theirs and nobody goes anywhere until it's been done. Travelers used to write home about how slow it was. I'd like to know how many people in a village like that had gone nine months without anybody noticing that they were falling to pieces.
 
-*Somebody might say that it's only a greeting. "How are you" means hello and he doesn't want to tell his troubles to the man at the front desk and he doesn't want to be told any.*
+*Somebody could answer that it's only a greeting. "How are you" means hello and he doesn't want to tell his troubles to the man at the front desk and he doesn't want to be told any.*
 
 Nobody should have to because if all that you've got to give him's a nod then a nod's plenty.
 

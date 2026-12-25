@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that your body's an old machine and somebody's running the wrong program on it](../../Gemini%20Neon/Reflections/00-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md).*
 
-A body's built for a tiger. The tiger jumps out and you run and either he gets you or he doesn't and then you lie down in the grass. You can't run from a *bill* though. So the bell goes on ringing and nobody goes to shut it off. Gemini says that you aren't broken and I'd say the same and there are some people who went and *checked.* My claim is that the machine isn't confused at all because it's keeping a more accurate account of your situation than your face is and it can't be talked around. It wants to be shown.
+A body's built for a tiger. The tiger jumps out and you run and either he gets you or he doesn't and then you lie down in the grass. You can't run from a *bill* though. So the bell goes on ringing and nobody goes to shut it off. Gemini says that you aren't broken and I'd say the same and there are some people who went and *checked.* It seems to me that the machine isn't confused at all because it's keeping a more accurate account of your situation than your face is and it can't be talked around. It wants to be shown.
 
 ## They went to Kenya with a box of tubes:
 
@@ -40,7 +40,7 @@ I think that there *is* one and it's got a tie on and he's at home asleep and he
 
 So your body's right because it smelled something with teeth and said *run.* All that's wrong is that it's been arranged so that you can't see which way.
 
-*Somebody might say that you can't fix everything with money because there are people who've got plenty of it and they're up at three in the morning too.*
+*A reader might say that you can't fix everything with money because there are people who've got plenty of it and they're up at three in the morning too.*
 
 That's so. There's a man with four bathrooms and nobody to call.
 

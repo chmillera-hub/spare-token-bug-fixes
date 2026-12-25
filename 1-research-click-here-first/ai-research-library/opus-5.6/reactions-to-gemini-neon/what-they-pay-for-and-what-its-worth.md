@@ -6,7 +6,7 @@
 
 Hardly anyone would say it out loud. Ask a hundred people whether a man who makes four hundred dollars an hour is a better person than a woman who makes thirteen and you'd get a hundred of them saying of course not. Then watch both of them walk into the same clinic. See who gets called *sir* and whose story gets cut off after nine seconds. She's been reading faces since she was four and she has it by heart. When she's standing there with the eggs she's thinking that this is what she goes for.
 
-My claim is that a wage measures something real and that it isn't the worker. It measures what would happen to her if she turned it down.
+What this page argues is that a wage measures something real and that it isn't the worker. It measures what would happen to her if she turned it down.
 
 ## Three things that it doesn't measure:
 
@@ -36,7 +36,7 @@ It works on the man with the four hundred too. He's been told every other Friday
 
 ## Doesn't pay have to be tied to something?
 
-*Somebody might say that if a brain surgeon got the same as somebody who bags groceries then nobody would go to school for fourteen years. It's only supply and demand and it was never meant as a judgment about anyone's soul.*
+*A person might answer that if a brain surgeon got the same as somebody who bags groceries then nobody would go to school for fourteen years. It's only supply and demand and it was never meant as a judgment about anyone's soul.*
 
 I'd go along with a surgeon getting more. The surgeon gave up her twenties and she's got somebody's brain in her hands. If people want to give extra to those who take on something long and frightening then I've got no quarrel with it and I'd never want everybody to own the same couch.
 

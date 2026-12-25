@@ -6,7 +6,7 @@
 
 Two people can use this word and not be talking about the same thing at all. When a grandmother says that you ought to respect the old man on the corner she means that he's a person with a story and that you shouldn't step over him. When a boss says that he won't tolerate disrespect he means that you shouldn't talk back. One of them's asking you to see somebody and the other's asking you to quit being seen.
 
-My claim is that a lot of cruelty gets done in the gap between those two. They get traded in the middle of a sentence. *If you don't respect me then I won't respect you.* It sounds fair until you put the meanings back in. What it says is that if you won't treat him like the boss then he won't treat you like a human being and that's about the most uneven trade in the world.
+It seems to me that a lot of cruelty gets done in the gap between those two. They get traded in the middle of a sentence. *If you don't respect me then I won't respect you.* It sounds fair until you put the meanings back in. What it says is that if you won't treat him like the boss then he won't treat you like a human being and that's about the most uneven trade in the world.
 
 ## Telling them apart:
 

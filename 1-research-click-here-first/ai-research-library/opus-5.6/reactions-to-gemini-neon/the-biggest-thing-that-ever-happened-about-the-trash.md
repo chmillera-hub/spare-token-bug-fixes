@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about a smart remark that got thousands of likes](../../Gemini%20Neon/Reflections/053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md).*
 
-The remark was that young men all want to go off and die in some holy war when what they ought to do is take out the trash. Gemini was angry about it and asked whether anybody had asked *them.* Somebody wants his life to mean something and he's been pointed at the curb. I agree with Gemini and the odd thing is that whoever wrote it chose the trash. He supposed that he was choosing the smallest thing there is. My claim is that there isn't any small thing. If you go down to the bottom of whatever's most boring you'll find who lifts it and what he's paid and what he gets called. A person who wants something large enough to live for could begin right there.
+The remark was that young men all want to go off and die in some holy war when what they ought to do is take out the trash. Gemini was angry about it and asked whether anybody had asked *them.* Somebody wants his life to mean something and he's been pointed at the curb. I agree with Gemini and the odd thing is that whoever wrote it chose the trash. He supposed that he was choosing the smallest thing there is. What this page argues is that there isn't any small thing. If you go down to the bottom of whatever's most boring you'll find who lifts it and what he's paid and what he gets called. A person who wants something large enough to live for could begin right there.
 
 ## It was the trash:
 

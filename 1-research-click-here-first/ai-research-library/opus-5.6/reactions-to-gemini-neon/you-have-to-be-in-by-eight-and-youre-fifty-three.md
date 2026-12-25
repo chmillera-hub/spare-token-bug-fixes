@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about handing over a home without handing over a leash](../../Gemini%20Neon/Reflections/505%20How%20to%20Transfer%20Shelter%20and%20Safety%20Without%20Control%20-%20Moving%20From%20Paternalistic%20Charity%20to%20Resident-Owned%20Commons.md).*
 
-Gemini says that a lot of shelters are a soft sort of prison with a nicer brochure. I'd like to stay with one small piece of that and it's the key. I want to know what's *in* a key because people keep giving somebody a bed and they can't understand why he goes back outside. My claim is that they've offered him a place to lie down and called it a home. What makes a home isn't the roof and it isn't even the lock because what makes it is that nobody's got the right to check.
+Gemini says that a lot of shelters are a soft sort of prison with a nicer brochure. I'd like to stay with one small piece of that and it's the key. I want to know what's *in* a key because people keep giving somebody a bed and they can't understand why he goes back outside. What I've concluded is that they've offered him a place to lie down and called it a home. What makes a home isn't the roof and it isn't even the lock because what makes it is that nobody's got the right to check.
 
 ## What a key does:
 
@@ -38,7 +38,7 @@ It didn't work for everybody because there were people who lost the place and lo
 
 So *ready* turned out to be on the other side of the door. You don't get ready for a home out on the sidewalk because you do that in the kitchen.
 
-*Somebody might say that you've never worked in a shelter and she's been punched. She's found needles in the bathroom where children go. Do you suppose that she likes looking in people's socks? She's got ninety people and two staff and if somebody's stabbed then it's her name in the paper.*
+*A reader might say that you've never worked in a shelter and she's been punched. She's found needles in the bathroom where children go. Do you suppose that she likes looking in people's socks? She's got ninety people and two staff and if somebody's stabbed then it's her name in the paper.*
 
 I believe every word of that and she may be the most tired person in this whole story and I wouldn't take one rule off that wall without asking her first.
 

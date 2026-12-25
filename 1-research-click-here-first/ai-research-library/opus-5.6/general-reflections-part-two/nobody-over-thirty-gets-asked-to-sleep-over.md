@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's ten to one and the light's been out for an hour and there's a voice from the other side of the dark that says "are you awake?" and you are.
 
-If you ask a child what she'd like the most then a sleepover's generally near the top. Pizza's not the reason. Every child who's had one knows that the good part starts after somebody's mother has told them twice to settle down. My claim is that what happens in that hour is one of the best tools that people have ever had for getting to know each other and that grown people threw it out at about the age of nineteen without noticing. A person can have lunch with somebody every month for twenty years and never once be told what he'd have said at ten to one.
+If you ask a child what she'd like the most then a sleepover's generally near the top. Pizza's not the reason. Every child who's had one knows that the good part starts after somebody's mother has told them twice to settle down. I've ended up believing that what happens in that hour is one of the best tools that people have ever had for getting to know each other and that grown people threw it out at about the age of nineteen without noticing. A person can have lunch with somebody every month for twenty years and never once be told what he'd have said at ten to one.
 
 ## Why it only works in the dark:
 

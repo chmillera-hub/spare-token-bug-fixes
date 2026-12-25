@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that giving somebody just what he's missing is like adding a number to its opposite](../../Gemini%20Neon/Reflections/485%20Semantic%20Inverses%20and%20Dual%20Pairing%20-%20Why%20Four-Word%20Formulas%20Like%20Water%20for%20the%20Thirsty%20Hit%20With%20Maximum%20Emotional%20Compression.md).*
 
-Gemini was working out why *water for the thirsty* goes so deep. There's a hole that's a certain shape and here's something which is exactly that shape and it snaps in with nothing left over. It's a nice bit of arithmetic and so I went looking for somewhere that anybody had ever tried to run things like that. I found one and I found out what was done to it as well. My claim is that a great deal of help is given in the wrong shape on purpose. The right shape's usually cheaper and it's usually refused because it would mean admitting what the person was short of.
+Gemini was working out why *water for the thirsty* goes so deep. There's a hole that's a certain shape and here's something which is exactly that shape and it snaps in with nothing left over. It's a nice bit of arithmetic and so I went looking for somewhere that anybody had ever tried to run things like that. I found one and I found out what was done to it as well. What I'd argue is that a great deal of help is given in the wrong shape on purpose. The right shape's usually cheaper and it's usually refused because it would mean admitting what the person was short of.
 
 ## Help that doesn't fit:
 

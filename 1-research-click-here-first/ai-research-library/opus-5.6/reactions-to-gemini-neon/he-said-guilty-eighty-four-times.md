@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that a company gets a fine for something that would put a person in a cage](../../Gemini%20Neon/Reflections/459%20The%20Double%20Standard%20of%20Corporate%20Personhood%20-%20Why%20a%20Company%20Gets%20a%20Fine%20for%20Harm%20That%20Would%20Put%20a%20Human%20in%20a%20Cage.md).*
 
-I've got a page about [some children with chemical burns](../general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md) that goes at it head-on and so I'd like to approach this from the side. I'd like to look at one man in one room. My claim is that when harm's been done by a very large organization there are only two answers on the shelf. One of them's a cage and the other's a bill and neither of them ever takes the matches away from anybody.
+I've got a page about [some children with chemical burns](../general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md) that goes at it head-on and so I'd like to approach this from the side. I'd like to look at one man in one room. I think that when harm's been done by a very large organization there are only two answers on the shelf. One of them's a cage and the other's a bill and neither of them ever takes the matches away from anybody.
 
 ## Eighty-four faces:
 
@@ -34,7 +34,7 @@ Whoever put off that tower needn't be in charge of towers again. The wires could
 
 The owners would shout that you were taking what was theirs and they'd be right about that because you'd be taking the matches.
 
-*Somebody might say that they paid out billions and it was thirteen and a half billion to those people and it very nearly broke them. If you go and take the place apart then who's going to keep the hospital running?*
+*Somebody could answer that they paid out billions and it was thirteen and a half billion to those people and it very nearly broke them. If you go and take the place apart then who's going to keep the hospital running?*
 
 He's right that it ought to be said. There was a lot more money than the fine and they'd gone into bankruptcy over it.
 

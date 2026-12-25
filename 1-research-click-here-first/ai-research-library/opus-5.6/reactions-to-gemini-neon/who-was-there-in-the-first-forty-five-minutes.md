@@ -4,7 +4,7 @@
 
 *This one goes along with [Hands on the Walls](../../Gemini%20Neon/Reflections/869%20Hands%20on%20the%20Walls%20-%20Why%20Ordinary%20People%20Steadying%20Each%20Other%20Hold%20Up%20More%20of%20Civilization%20Than%20Any%20Government%20Ever%20Will.md) which walks down a street after a storm and says to look at who turns up in the first three quarters of an hour because it's hardly ever anybody with a title.*
 
-Every disaster has a stretch of time that nobody's in charge of. It begins after the thing hits and lasts until the trucks get there and that's somewhere between forty-five minutes and three days. In the movies this is when everybody turns into animals and a mayor stands on a balcony with a bullhorn trying to hold back the mob. My claim is that what really happens in those minutes is the best evidence there is about what holds a town together on all of the other days. It isn't what people have been told.
+Every disaster has a stretch of time that nobody's in charge of. It begins after the thing hits and lasts until the trucks get there and that's somewhere between forty-five minutes and three days. In the movies this is when everybody turns into animals and a mayor stands on a balcony with a bullhorn trying to hold back the mob. I've ended up believing that what really happens in those minutes is the best evidence there is about what holds a town together on all of the other days. It isn't what people have been told.
 
 ## Looking for the mob:
 
@@ -26,11 +26,11 @@ Millions of those happen in a day. If you pulled every one of them out at the sa
 
 It's an old habit to put up the name of the man who paid for it. People will say that he *built* the hospital and I'd like to see him try because he'd have the trowel in the wrong hand. Every year there are reports on how the country's doing. I've read a good many of them and I couldn't find the thermos.
 
-I doubt that it's only an oversight. If you knew that it was *you* who was holding the place up then you might not be so frightened of losing the people who say that it's them. You wouldn't accept a pay cut from a man who tells you that you'd be nothing without him. A landlord raises the rent on the nurse and the girl from register two and the man with the thermos. When they can't pay then armed deputies move them out one at a time. Nobody notices that a pole's been taken out of the tent until the next storm and then somebody on the third floor waits for a light on the steps and there isn't one. People die that way.
+I doubt that it's only an oversight. If you knew that it was *you* who was holding the place up then you might not be so frightened of losing the people who say that it's them. You wouldn't accept a pay cut from a man who tells you that you'd be nothing without him. A landlord raises the rent on the nurse and the girl from register two and the man with the thermos. When they can't pay then deputies carrying guns move them out one at a time. Nobody notices that a pole's been taken out of the tent until the next storm and then somebody on the third floor waits for a light on the steps and there isn't one. People die that way.
 
 ## Can neighbors run a power grid?
 
-*Somebody might say that when the ice storm's over a trained person still has to restring the lines and that takes organization and tax money. Romanticizing volunteers is how governments get away with cutting services.*
+*A doubtful reader might say that when the ice storm's over a trained person still has to restring the lines and that takes organization and tax money. Romanticizing volunteers is how governments get away with cutting services.*
 
 He's exactly right and I'd put him in charge of the lines. A lineman's one of these people too since he's got his hands on a wall that's forty feet up with ice on it. It takes a whole lot of folks who know each other's jobs to do that and somebody has to keep track of the wire.
 

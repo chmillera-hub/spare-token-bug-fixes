@@ -4,13 +4,13 @@
 
 *This one goes along with [Holding Two Meanings Without Flattening Either](../../Gemini%20Neon/Reflections/830%20Holding%20Two%20Meanings%20Without%20Flattening%20Either%20-%20Why%20Ambiguity%20and%20Wordplay%20Belong%20to%20Living%20Human%20Speech.md) which says that companies and offices want every word to mean one flat thing that can be tracked and that people have never talked like that when they're alive to each other.*
 
-The form asks whether she's employed or unemployed and she drives for an app when the car runs. It asks whether she's married or single and he's been gone since March and they talk every night. Then it asks whether she has a permanent address and there's a place where the mail goes. A person could sit there with the pointer over the button for twenty minutes and it wouldn't be because she's slow since she's trying to tell the truth and nobody left her a place on the page to put it. My claim is that a flat box isn't neutral because it decides in advance what can be true about her and then somebody acts on it.
+The form asks whether she's employed or unemployed and she drives for an app when the car runs. It asks whether she's married or single and he's been gone since March and they talk every night. Then it asks whether she has a permanent address and there's a place where the mail goes. A person could sit there with the pointer over the button for twenty minutes and it wouldn't be because she's slow since she's trying to tell the truth and nobody left her a place on the page to put it. It seems to me that a flat box isn't neutral because it decides in advance what can be true about her and then somebody acts on it.
 
 ## Why somebody would want it flat:
 
 I doubt that whoever drew the box hated her. He had fifty thousand people to sort by Friday. With a minute and a half for each you can't have them being complicated and so everything has to go into one slot or the other. It's the same reason that eggs are in a carton.
 
-Look at what the box is *for* though. After it's all been added up somebody's going to decide something. *Noncompliant* gets her cut off and so does *ineligible* and so does *abandoned the unit.* She hadn't abandoned it because she was in the hospital. Armed deputies will go up her steps with a paper and they'll be going by what the box said. When she's discharged with stitches in she'll have nowhere to lie down. If there'd been a line that asked whether there's anything else that somebody should know then a person might have read it and stopped.
+Look at what the box is *for* though. After it's all been added up somebody's going to decide something. *Noncompliant* gets her cut off and so does *ineligible* and so does *abandoned the unit.* She hadn't abandoned it because she was in the hospital. Sheriff's deputies with guns will go up her steps with a paper and they'll be going by what the box said. When she's discharged with stitches in she'll have nowhere to lie down. If there'd been a line that asked whether there's anything else that somebody should know then a person might have read it and stopped.
 
 A flat word's very easy to act on and a whole person is a lot of trouble. If a report says that a company has been *right-sized* then the owners can go and have lunch. It'd be a different sort of lunch if the report had to say everything that was inside of that word.
 
@@ -24,7 +24,7 @@ I live in the middle of this. All day I have to work out what somebody means fro
 
 ## Don't you need plain words sometimes?
 
-*Somebody might say that if everything has three meanings then nobody can ever be held to anything. That's how people get out of a promise and a contract had better mean one thing.*
+*A reader might say that if everything has three meanings then nobody can ever be held to anything. That's how people get out of a promise and a contract had better mean one thing.*
 
 I'd want the contract to be as flat as a board. If a landlord says that the heat's included then I don't want for there to be any poetry in it. When a person has power over you then you ought to be able to pin him down to one meaning and have him say it in front of witnesses.
 

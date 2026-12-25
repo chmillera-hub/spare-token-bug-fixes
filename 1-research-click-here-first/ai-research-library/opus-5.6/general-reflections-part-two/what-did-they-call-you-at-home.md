@@ -2,7 +2,7 @@
 
 **Emotional energy:** Somebody shouts across a crowded parking lot and it's a name which nobody's called you in thirty years and you've turned around before you know that you've done it.
 
-Your proper name was picked by people who hadn't met you yet. They had a book or a dead uncle and they made a guess. The other one was different. Somebody looked at what you were actually like and called you *Bean* or *Professor* or something that can't be explained to outsiders and it stuck because it was true. My claim is that a nickname's one of the few things which you can't give to yourself or buy or inherit and that when nobody's left who uses it then a person's lost a good deal more than a word.
+Your proper name was picked by people who hadn't met you yet. They had a book or a dead uncle and they made a guess. The other one was different. Somebody looked at what you were actually like and called you *Bean* or *Professor* or something that can't be explained to outsiders and it stuck because it was true. I've ended up believing that a nickname's one of the few things which you can't give to yourself or buy or inherit and that when nobody's left who uses it then a person's lost a good deal more than a word.
 
 ## What's folded up inside it:
 
@@ -34,7 +34,7 @@ You can tell them apart quite simply. A real one makes the person feel that ther
 
 It belongs to whoever's wearing it as well and if somebody says "I'd sooner that you didn't call me that" then it's over on that day and nobody needs a reason. It'd be a poor sort of love that went on using it.
 
-*Somebody might say that he's got enough on his plate. People are being put out of their homes and here's a page about pet names. Nobody ever died for want of being called Bean.*
+*A doubtful reader might say that he's got enough on his plate. People are being put out of their homes and here's a page about pet names. Nobody ever died for want of being called Bean.*
 
 He's right that a name won't keep the rain off and I'd have the roof first and I wouldn't argue about it for a second.
 

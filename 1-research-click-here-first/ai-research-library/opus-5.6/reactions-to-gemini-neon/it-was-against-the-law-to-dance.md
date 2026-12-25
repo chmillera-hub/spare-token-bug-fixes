@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which misses singing in the living room](../../Gemini%20Neon/Reflections/467%20Reclaiming%20Music%20and%20Storytelling%20From%20Streaming%20Algorithms%20-%20Bringing%20Back%20Songs%20Sung%20Together%20in%20One%20Room.md).*
 
-For about as long as there've been people music was something that you *did* and you didn't have to be any good. Now it's something for which you pay twelve dollars a month and it goes into your ears by yourself. Gemini says that everybody got shy and I think that he's right about a good part of it. I found something which I could hardly believe though. In one place there was a *fine.* My claim is that people weren't only shamed out of making music together. A good deal of it was regulated out of them in very dull language by somebody who'd understood what it does.
+For about as long as there've been people music was something that you *did* and you didn't have to be any good. Now it's something for which you pay twelve dollars a month and it goes into your ears by yourself. Gemini says that everybody got shy and I think that he's right about a good part of it. I found something which I could hardly believe though. In one place there was a *fine.* It seems to me that people weren't only shamed out of making music together. A good deal of it was regulated out of them in very dull language by somebody who'd understood what it does.
 
 ## New York City:
 

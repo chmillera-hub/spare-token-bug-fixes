@@ -30,7 +30,7 @@ I think that this is why it's been turned into such a private business with cush
 
 If yours says something of that sort then it isn't broken and it isn't being dramatic. I'd thank it since it may be the only one in the building who's telling the truth. Then I'd get it some help because it's too large for the two of you.
 
-*Somebody might say that feelings aren't always right because sometimes anxiety's screaming about nothing. If he'd done what every feeling told him to then he'd have left six jobs and never gone out of the house.*
+*A doubtful reader might say that feelings aren't always right because sometimes anxiety's screaming about nothing. If he'd done what every feeling told him to then he'd have left six jobs and never gone out of the house.*
 
 He's right and I'd never do what it says straight off. If she's soaked and banging on the door and says that the *Martians* are after her then I wouldn't go looking for Martians. I'd still let her in and I'd still want to know what had happened because something did. She's wet.
 

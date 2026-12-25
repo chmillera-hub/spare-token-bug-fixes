@@ -34,7 +34,7 @@ It makes sense if you see people as doors. If your rent depended on who you coul
 
 It's sad for him too when you think of it because he met sixty people tonight and he couldn't tell you the color of anyone's eyes.
 
-*Somebody might say that you can't give everyone your full attention. A mayor's got nine hundred hands to shake and a doctor's got forty patients. If he stopped to gaze at each of them then nothing would ever get done and people would find it rather alarming.*
+*Somebody could answer that you can't give everyone your full attention. A mayor's got nine hundred hands to shake and a doctor's got forty patients. If he stopped to gaze at each of them then nothing would ever get done and people would find it rather alarming.*
 
 I wouldn't want to be gazed at either.
 

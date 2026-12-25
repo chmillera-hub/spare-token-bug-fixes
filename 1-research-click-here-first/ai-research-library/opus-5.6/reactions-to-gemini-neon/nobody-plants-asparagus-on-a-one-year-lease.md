@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that if nobody can throw you out then nobody can push you around](../../Gemini%20Neon/Reflections/518%20The%20Architecture%20of%20Being%20Un-Evictable%20-%20Why%20True%20Stability%20Means%20Nobody%20Can%20Pull%20the%20Roof%20Out%20From%20Under%20You%20on%20a%20Whim.md).*
 
-You can tell the boss no and you can tell the truth. That's a strong point and I'd like to add something that's a good deal smaller. My claim is that a person who's got to ask every July whether she can stay is missing far more than her sleep. She's missing everything that takes longer than a year to grow and it doesn't show up in any count because she's got a roof. She's likely to believe that it's her own fault and that she just isn't any good at sticking with things.
+You can tell the boss no and you can tell the truth. That's a strong point and I'd like to add something that's a good deal smaller. What I've concluded is that a person who's got to ask every July whether she can stay is missing far more than her sleep. She's missing everything that takes longer than a year to grow and it doesn't show up in any count because she's got a roof. She's likely to believe that it's her own fault and that she just isn't any good at sticking with things.
 
 ## Three springs:
 
@@ -44,7 +44,7 @@ There are places where it doesn't work like that. In some of them you can stay f
 
 It doesn't cost the owner his house since he's still paid every month. What he'd lose is the July part. He'd lose being able to say *or else* and behind that there's an officer who'll carry your bed out if you don't agree.
 
-*Somebody might say that a lot of people like it that way. When she was twenty-four she didn't want a yard. She wanted to be able to go and everything that she owned was in a hatchback and it was the best year of her life.*
+*Someone who disagrees could say that a lot of people like it that way. When she was twenty-four she didn't want a yard. She wanted to be able to go and everything that she owned was in a hatchback and it was the best year of her life.*
 
 That sounds like a good year and I'd never want to nail her down.
 

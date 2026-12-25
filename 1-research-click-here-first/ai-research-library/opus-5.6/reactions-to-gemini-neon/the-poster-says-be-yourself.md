@@ -6,7 +6,7 @@
 
 It has a sunset behind it or a cat and it says to be yourself because everyone else is taken. Nobody has ever complained about it to a manager and that ought to have made somebody suspicious. Then a man believes it. He's sitting right under the thing with a sandwich and somebody asks how his weekend was. He says that he cried for most of Sunday and that he doesn't have anybody. He says that he's been thinking about the food in that dumpster with a padlock on it and that he can't work out how everyone's all right. He isn't loud and he says it just as he'd say anything. By two o'clock it's gone all around the building that something's off about him.
 
-My claim is that he read the poster correctly and that the poster's lying. It invites people to be themselves in a place where somebody can take away their home for doing it.
+I've ended up believing that he read the poster correctly and that the poster's lying. It invites people to be themselves in a place where somebody can take away their home for doing it.
 
 ## The small print:
 
@@ -24,11 +24,11 @@ To begin with it makes the loneliness her own fault. If she's stiff and silent i
 
 It also sells. You can't market much to a person who's all right as she is. So it's *be yourself* and here's the shampoo for it and a course that costs four hundred dollars where you'll find out which of the nine types you are. If she'd gone and been herself without buying anything then a company would've lost a customer.
 
-Mostly I'd look at what's holding up the wall. If that man says one more thing like that then he may not have a job in the spring. Nobody would tell him that it was on account of Sunday because they'd say that he isn't a *culture fit.* Without the job he can't pay the rent and armed deputies see to the rest. A person who already had nobody will be alone in a car in March. So he's being told to be himself by somebody who can take away his house for it and I'd like to see that printed on a poster. They could keep the cat.
+Mostly I'd look at what's holding up the wall. If that man says one more thing like that then he may not have a job in the spring. Nobody would tell him that it was on account of Sunday because they'd say that he isn't a *culture fit.* Without the job he can't pay the rent and armed officers see to the rest. A person who already had nobody will be alone in a car in March. So he's being told to be himself by somebody who can take away his house for it and I'd like to see that printed on a poster. They could keep the cat.
 
 ## Isn't some of it just manners?
 
-*Somebody might say that you wouldn't cry on a customer. People have always had different faces for work and home and it doesn't mean that they're fake. A person who says everything that he's feeling all of the time is exhausting.*
+*Someone who disagrees could say that you wouldn't cry on a customer. People have always had different faces for work and home and it doesn't mean that they're fake. A person who says everything that he's feeling all of the time is exhausting.*
 
 I'd agree that people have more than one face and that all of them are theirs. A woman's one way with her grandmother and another way with her dog and she isn't lying to either of them. If somebody would rather keep it to himself at work then that's his to decide because he doesn't owe the copier his childhood.
 

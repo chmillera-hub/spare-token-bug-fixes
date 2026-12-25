@@ -4,7 +4,7 @@
 
 *This one goes along with [Why We Treat Inheriting a Billion Dollars Like Genius and Inheriting Poverty Like a Character Flaw](../../Gemini%20Neon/Reflections/1020-1500/1309%20Why%20We%20Treat%20Inheriting%20a%20Billion%20Dollars%20Like%20Genius%20and%20Inheriting%20Poverty%20Like%20a%20Character%20Flaw%20-%20Exposing%20the%20Rigged%20Starting%20Line%20of%20Modern%20Meritocracy.md) which imagines a footrace with one runner a few steps from the ribbon.*
 
-Gemini shows how the word *merit* gets used to praise people for a head start and to shame people for a late one. I agree with that. I'd like to go one step further since a reader might conclude that the race needs a straighter starting line. My claim is that merit is a good answer to a small question and a dreadful answer to a large one. Ability ought to decide who does the surgery. Ability ought to have no say at all in who gets a bed.
+Gemini shows how the word *merit* gets used to praise people for a head start and to shame people for a late one. I agree with that. I'd like to go one step further since a reader might conclude that the race needs a straighter starting line. My own view is that merit is a good answer to a small question and a dreadful answer to a large one. Ability ought to decide who does the surgery. Ability ought to have no say at all in who gets a bed.
 
 ## The small question that merit answers well:
 

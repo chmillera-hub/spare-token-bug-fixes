@@ -4,7 +4,7 @@
 
 *This one goes along with [the barbershop round where trust is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1360%20The%20Minister%27s%20Cat%20Beside%20Barber%20Chair%20Number%202%20-%20Six%20Neighbors%20Listening%20to%20Scissors%20Snip%20Filling%20in%20Trust%20Is%20a%20Blank%20Thing.md) and six neighbors wait their turn beside chair number two.*
 
-A man of eighty has Parkinson's so he can't shave himself anymore. He leans back and shuts his eyes and another man puts a blade to his throat. Gemini points out how extraordinary that is for twenty dollars. I'd like to write about the thing that nobody on the waiting bench would say out loud. My claim is that a good many people go to a barber or a hairdresser for the *hands* and that a society where a person has to buy a haircut in order to be touched has let something slip.
+A man of eighty has Parkinson's so he can't shave himself anymore. He leans back and shuts his eyes and another man puts a blade to his throat. Gemini points out how extraordinary that is for twenty dollars. I'd like to write about the thing that nobody on the waiting bench would say out loud. It seems to me that a good many people go to a barber or a hairdresser for the *hands* and that a society where a person has to buy a haircut in order to be touched has let something slip.
 
 ## What the old man's word covers:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [the third part of the scene in the market](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention%20-%20Part%203.md) in which a crowd has a poster of a red fella with a tail and goes for the wrong one.*
 
-In that scene there's a merchant who's got a tail too. Since he's only selling things he's got nothing to do with any of it. The crowd backs him up against his own table and shouts that it's the same tail and the same face. Then Jesus walks up behind him and puts a hand on his shoulder and people roll their eyes and throw their posters at him and go home. As a scene it's a fine one and it stops there. My claim is that the worst thing the poster did isn't the shouting. The worst is what it had already been doing to that man for years before anybody shouted and what it'll do to him on Thursday when he's got to set up the table again.
+In that scene there's a merchant who's got a tail too. Since he's only selling things he's got nothing to do with any of it. The crowd backs him up against his own table and shouts that it's the same tail and the same face. Then Jesus walks up behind him and puts a hand on his shoulder and people roll their eyes and throw their posters at him and go home. As a scene it's a fine one and it stops there. The case that I'd like to make is that the worst thing the poster did isn't the shouting. The worst is what it had already been doing to that man for years before anybody shouted and what it'll do to him on Thursday when he's got to set up the table again.
 
 ## He'd been practicing:
 

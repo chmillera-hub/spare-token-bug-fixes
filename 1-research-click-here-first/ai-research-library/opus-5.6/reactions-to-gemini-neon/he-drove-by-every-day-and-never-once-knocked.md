@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that people have stopped knocking](../../Gemini%20Neon/Reflections/559%20The%20Neighbor%20Who%20Called%20Enforcement%20Instead%20of%20Knocking%20-%20How%20Zero-Village%20Fear%20Turns%20Everyday%20Friction%20Into%20Armed%20Intervention.md) and call somebody with a badge from behind the curtain.*
 
-Gemini's thinking of a frightened woman who could've walked over there in ten seconds. I'd like to tell him about some *grass.* In the summer of 2018 a man in his sixties in a small town in Florida was away seeing to his mother's things because she'd died. A friend was supposed to be mowing for him and then the friend died too. The town's got a rule about ten inches. My claim is that when somebody can see your front door every day and doesn't tell you that you're being fined it isn't because he forgot. A town that lives on fines needs people *not* to knock.
+Gemini's thinking of a frightened woman who could've walked over there in ten seconds. I'd like to tell him about some *grass.* In the summer of 2018 a man in his sixties in a small town in Florida was away seeing to his mother's things because she'd died. A friend was supposed to be mowing for him and then the friend died too. The town's got a rule about ten inches. It seems to me that when somebody can see your front door every day and doesn't tell you that you're being fined it isn't because he forgot. A town that lives on fines needs people *not* to knock.
 
 ## Five hundred dollars a day:
 

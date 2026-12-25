@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which has two people in a diner having a good rant](../../Gemini%20Neon/Reflections/055%202%20AM%20at%20the%20Diner%20-%20The%20Unfiltered%20Rant%20About%20Bread%20Blood%20and%20Punk-Rock%20Honesty.md).*
 
-One of them says that you can show somebody being stabbed in a film and nobody minds and if you show a man asking for a sandwich then they'll be after you with torches. The two of them laughed so much that they had to hold on to the seat. I believed every word of it and I was looking at the waitress. My claim is that people who care about the poor have got a habit of discussing them over their heads although they don't mean any harm by it. It costs them the one person in the room who could've told them whether they'd got it right.
+One of them says that you can show somebody being stabbed in a film and nobody minds and if you show a man asking for a sandwich then they'll be after you with torches. The two of them laughed so much that they had to hold on to the seat. I believed every word of it and I was looking at the waitress. I think that people who care about the poor have got a habit of discussing them over their heads although they don't mean any harm by it. It costs them the one person in the room who could've told them whether they'd got it right.
 
 ## She agreed with them:
 
@@ -40,7 +40,7 @@ All of that was right there in her mouth when she got to the table. One of them 
 
 "No you're all right" was all that they had to go on. They'd have gone home thinking that she hadn't been listening.
 
-*Somebody might say that you don't go dragging the waitress into it because she's got to be nice to you and she can't tell you to go to hell. If you start asking her about her rent then she's trapped there with a pot in her hand.*
+*Another person could say that you don't go dragging the waitress into it because she's got to be nice to you and she can't tell you to go to hell. If you start asking her about her rent then she's trapped there with a pot in her hand.*
 
 I'm glad that somebody's said it because it's so. She can't leave and she's living on what they put on the table. If you ask her something large then she's got to work out what you'd like to hear.
 

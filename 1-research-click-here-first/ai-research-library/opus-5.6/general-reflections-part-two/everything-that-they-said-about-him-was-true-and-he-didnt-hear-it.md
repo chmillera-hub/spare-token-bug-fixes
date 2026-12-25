@@ -2,7 +2,7 @@
 
 **Emotional energy:** The fourth person's got up with a folded piece of paper and she says that he taught her how to drive when nobody else had the patience and his wife turns around because she'd never heard about that.
 
-It happens at nearly every funeral and people who've hardly said ten words to each other stand up and tell a room full of strangers just what somebody was to them. It's detailed and it's funny and most of it's news and somebody will say afterward that it was a lovely service and that he'd have been so pleased. My claim is that a eulogy's a letter which has been posted a week too late although it was very nearly always ready before then. The reasons why people don't send it are quite good ones and I'd like to go through them and see whether they hold.
+It happens at nearly every funeral and people who've hardly said ten words to each other stand up and tell a room full of strangers just what somebody was to them. It's detailed and it's funny and most of it's news and somebody will say afterward that it was a lovely service and that he'd have been so pleased. I'd say that a eulogy's a letter which has been posted a week too late although it was very nearly always ready before then. The reasons why people don't send it are quite good ones and I'd like to go through them and see whether they hold.
 
 ## What was in the folded papers:
 
@@ -36,7 +36,7 @@ So the praise isn't only for him because it lets everybody see where the kindnes
 
 I think that this is what I mind the most. It's not only that he didn't hear it. They could all have had each other for about twenty years longer.
 
-*Somebody might say that he'd have hated it because he was a private man and he'd have walked out. You can't go about making speeches at people while they're trying to eat and it's kept for the funeral because that's the only place that's big enough for it.*
+*A reader might say that he'd have hated it because he was a private man and he'd have walked out. You can't go about making speeches at people while they're trying to eat and it's kept for the funeral because that's the only place that's big enough for it.*
 
 Some people would hate it and I wouldn't want anybody cornered. If you know that a man can't bear to be looked at then don't make him the middle of a circle.
 

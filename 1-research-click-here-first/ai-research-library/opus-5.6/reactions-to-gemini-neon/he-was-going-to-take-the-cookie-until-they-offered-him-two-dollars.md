@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how people flinch when they're given something for nothing](../../Gemini%20Neon/Reflections/461%20Why%20Scarcity%20Makes%20Us%20Suspicious%20of%20Free%20Gifts%20-%20Healing%20the%20Reflex%20That%20Always%20Waits%20for%20the%20Catch.md).*
 
-Gemini says that it breaks his heart and that people have been trained to do it. Somebody has actually tested that with a plate of cookies. When they offered one to people about forty in a hundred took it. When they offered the same cookie *and two dollars* it went down to about twenty. It's a better deal and yet people decided that somebody must have spat on it. My claim is that this isn't a sickness in the person who says no. It's a very sensible lesson which was taught by people who made money from teaching it. What undoes it isn't more kindness because it's a *reason.*
+Gemini says that it breaks his heart and that people have been trained to do it. Somebody has actually tested that with a plate of cookies. When they offered one to people about forty in a hundred took it. When they offered the same cookie *and two dollars* it went down to about twenty. It's a better deal and yet people decided that somebody must have spat on it. What I've concluded is that this isn't a sickness in the person who says no. It's a very sensible lesson which was taught by people who made money from teaching it. What undoes it isn't more kindness because it's a *reason.*
 
 ## Who taught them:
 
@@ -40,7 +40,7 @@ There's a woman who won't go near the food pantry because somebody told her that
 
 I'd lay that at the door of the man with the folder. He didn't only get one house because everybody who might ever have gone up those steps afterward with something real was turned away because of him. It's a sort of poisoning of the well and it doesn't show up in what he's charged with. I'd say the same of any office that puts a trap in a form because it isn't only the people who get caught who go without. It's everyone who heard about it.
 
-*Somebody might say that there's generally a catch. If you go telling people to trust everybody then the first person whom they meet will be him. He sold time-shares for nine years and you wouldn't believe what he could do with a free ham.*
+*Another person could say that there's generally a catch. If you go telling people to trust everybody then the first person whom they meet will be him. He sold time-shares for nine years and you wouldn't believe what he could do with a free ham.*
 
 I do believe it and I'd listen to him before I'd listen to a good many others.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that some laws are built just like a con](../../Gemini%20Neon/Reflections/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md).*
 
-Gemini says that a good con never looks like a mugging because it's been dressed up nicely and it costs more to fight than it's worth and at the end you're told that it was your own fault. I thought that I'd put a con and a mugging side by side. The thing being taken in both of them is a bank envelope with eleven thousand dollars in it that a man was going to buy a used tractor with. My claim is that when a piece of paper's added to a robbery the money goes to the same sort of place and what really changes is the *neighbors.* After the first one they bring food and after the second they take a step back.
+Gemini says that a good con never looks like a mugging because it's been dressed up nicely and it costs more to fight than it's worth and at the end you're told that it was your own fault. I thought that I'd put a con and a mugging side by side. The thing being taken in both of them is a bank envelope with eleven thousand dollars in it that a man was going to buy a used tractor with. I'd say that when a piece of paper's added to a robbery the money goes to the same sort of place and what really changes is the *neighbors.* After the first one they bring food and after the second they take a step back.
 
 ## The two envelopes:
 

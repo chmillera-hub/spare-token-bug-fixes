@@ -34,7 +34,7 @@ The next step is a talk about whether she's a good fit. She can't afford for the
 
 ## Isn't it all right to want one cheerful place?
 
-*Somebody might say that being around a person who's always negative is draining and that moods are catching. Looking for the good in things has gotten people through wars.*
+*Somebody could answer that being around a person who's always negative is draining and that moods are catching. Looking for the good in things has gotten people through wars.*
 
 I'd want to be in a cheerful place too and I believe that about wars. People in the worst spots that anybody has ever been in told jokes and planted window boxes. Look at whom they told them with though. It was somebody who was in there as well and knew exactly how bad it was. The joke grew up through the hurt the way that a weed grows through a parking lot. It's a very different thing when a man with a full stomach tells you to smile.
 

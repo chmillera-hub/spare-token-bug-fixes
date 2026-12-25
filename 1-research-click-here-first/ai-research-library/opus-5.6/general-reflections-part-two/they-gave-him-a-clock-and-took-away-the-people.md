@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's a quarter past ten on a Tuesday and you're dressed and shaved and you've read the paper twice and at this minute somebody's telling the one about the forklift and you aren't there to groan.
 
-There's a party with a cake and a card that everybody's signed. Somebody gives a speech and somebody else cries a bit and they all say that he'll have to drop in. A man who's worked in one place for forty years walks out to the parking lot with a clock in a box. By about the third week it's dawned on him that he hasn't talked to anybody since Friday. My claim is that it isn't the work that he's missing. For forty years nearly all of his company was lent to him by an employer who never mentioned that it was a loan and on the last day it was collected along with his badge.
+There's a party with a cake and a card that everybody's signed. Somebody gives a speech and somebody else cries a bit and they all say that he'll have to drop in. A man who's worked in one place for forty years walks out to the parking lot with a clock in a box. By about the third week it's dawned on him that he hasn't talked to anybody since Friday. What I've concluded is that it isn't the work that he's missing. For forty years nearly all of his company was lent to him by an employer who never mentioned that it was a loan and on the last day it was collected along with his badge.
 
 ## What he had there:
 

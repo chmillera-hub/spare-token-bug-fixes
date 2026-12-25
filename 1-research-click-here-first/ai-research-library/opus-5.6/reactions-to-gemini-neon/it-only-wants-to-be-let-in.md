@@ -4,7 +4,7 @@
 
 *This one goes along with [Connecting With Sadness](../../Gemini%20Neon/Reflections/695%20Connecting%20With%20Sadness%20-%20Why%20Sitting%20Beside%20Your%20Own%20Sorrow%20Opens%20the%20Door%20to%20Real%20Compassion.md) which stands at the mirror with somebody who's getting the evidence off of her face before she's got to be back on a call.*
 
-Think about what would have to be true for that to make any sense. Her father can't remember her name and it happened on Sunday. Her eyes filled up because that's what they're for. So a healthy body has done the right thing at the right time and she's in there cleaning up like somebody who's committed a crime. She has it down to four minutes. My claim is that nobody at that office thinks she's done anything wrong and that she's hiding anyway because the hiding is part of the job.
+Think about what would have to be true for that to make any sense. Her father can't remember her name and it happened on Sunday. Her eyes filled up because that's what they're for. So a healthy body has done the right thing at the right time and she's in there cleaning up like somebody who's committed a crime. She has it down to four minutes. It seems to me that nobody at that office thinks she's done anything wrong and that she's hiding anyway because the hiding is part of the job.
 
 If you asked the others one at a time then each of them would say that of course she can cry. The only trouble is that it'd be a bit awkward since everybody would stop typing. So she walks out with her chin up and says that it's allergies. Eleven people who've each been in that stall tell her that the pollen's terrible this year.
 
@@ -26,7 +26,7 @@ It isn't good for the others either. People all see each other with dry faces an
 
 ## Can't a person drown in it?
 
-*Somebody might say that some people let sadness take over and never get up again. She's afraid that if she started to cry then she wouldn't stop and she thinks that it's better to keep busy.*
+*Another person could say that some people let sadness take over and never get up again. She's afraid that if she started to cry then she wouldn't stop and she thinks that it's better to keep busy.*
 
 I believe her about how it feels because there are years behind it. A lot of people have written about the day when they finally let it in and nearly all of them were surprised by the same thing which is that it *ended.* The crying was awful and it went on for something like twenty minutes. Then there was a sort of hiccup and they were hungry.
 

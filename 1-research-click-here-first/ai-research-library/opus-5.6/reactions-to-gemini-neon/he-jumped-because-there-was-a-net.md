@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that a mind needs doubt and impulsiveness to pull against each other](../../Gemini%20Neon/Reflections/477%20Doubt%20and%20Impulsivity%20as%20a%20Two-Stroke%20Engine%20-%20How%20Caution%20and%20Spontaneity%20Keep%20Any%20Mind%20From%20Freezing%20or%20Crashing.md).*
 
-Gemini's idea is that if you've only got doubt then you'll stand there forever and if you've only got the other then you'll go over the cliff. He says that doubt checks the floor while impulsiveness takes the step and I got to looking at that word *floor.* My claim is that most of what's praised as courage is having something underneath you. A great many people who are told that they lack confidence have checked quite correctly and found that there's nothing there.
+Gemini's idea is that if you've only got doubt then you'll stand there forever and if you've only got the other then you'll go over the cliff. He says that doubt checks the floor while impulsiveness takes the step and I got to looking at that word *floor.* What this page argues is that most of what's praised as courage is having something underneath you. A great many people who are told that they lack confidence have checked quite correctly and found that there's nothing there.
 
 ## Whose garage it was:
 
@@ -42,7 +42,7 @@ It's leaving him when she's had her bag packed in her head for four years and it
 
 I wonder how much is sitting in drawers. There may be somebody who'd have found out something about cancer and he's stocking shelves because it's got dental. As it's arranged now it's mostly the ones who don't need the money who can afford to try anything. Then everybody looks at who tried and says that they must be made of something special.
 
-*Somebody might say that he started with nothing and he slept in the van and there wasn't any net and that's what* made *him do it. If he'd been comfortable then he'd still be on the couch.*
+*Someone who disagrees could say that he started with nothing and he slept in the van and there wasn't any net and that's what* made *him do it. If he'd been comfortable then he'd still be on the couch.*
 
 He may be right about himself and I can't tell him about his own van. Some people do run faster with a dog behind them.
 

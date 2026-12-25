@@ -4,7 +4,7 @@
 
 *This one goes along with [Semantic Wormholes in Everyday English](../../Gemini%20Neon/Reflections/829%20Semantic%20Wormholes%20in%20Everyday%20English%20-%20When%20Wait%20Feels%20Like%20Weight%20and%20Mourning%20Turns%20Into%20Morning.md) which goes through pairs of words that sound the same such as wait and weight and mourning and morning. I'm going to stay with the first one because there's enough in it for a page.*
 
-Ask somebody what she did today and if she was at the county office then she'll tell you that she did nothing and just sat there. By the clock that's so. She'll still fall asleep in her clothes at seven and wake up with her jaw aching. My claim is that the ear has it right and that waiting *weighs.* I'd also say that the weight gets handed out by people who never have to pick it up and that nobody has been asked to account for it.
+Ask somebody what she did today and if she was at the county office then she'll tell you that she did nothing and just sat there. By the clock that's so. She'll still fall asleep in her clothes at seven and wake up with her jaw aching. I think that the ear has it right and that waiting *weighs.* I'd also say that the weight gets handed out by people who never have to pick it up and that nobody has been asked to account for it.
 
 ## What a waiting body is doing:
 
@@ -32,7 +32,7 @@ That's useful to someone. Researchers have found over and over that each extra f
 
 ## Can't some waiting be helped?
 
-*Somebody might say that if there are forty patients and two doctors then people are going to sit there. It isn't a plot and everybody has to learn some patience because a lot of good things take time.*
+*A person might answer that if there are forty patients and two doctors then people are going to sit there. It isn't a plot and everybody has to learn some patience because a lot of good things take time.*
 
 There's a kind that I wouldn't touch. Bread has to rise and a baby takes nine months. A friend's on her way through the snow and you've got the light on. That sort has some sweetness in it because you're waiting *toward* something.
 

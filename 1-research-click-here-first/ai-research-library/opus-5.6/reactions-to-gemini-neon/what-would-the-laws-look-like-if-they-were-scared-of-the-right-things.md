@@ -4,7 +4,7 @@
 
 *This one goes along with [Laws as Emotional Safeguards](../../Gemini%20Neon/Reflections/718%20Laws%20as%20Emotional%20Safeguards%20-%20What%20Rules%20Would%20Look%20Like%20If%20They%20Protected%20Human%20Peace%20Instead%20of%20Hoarded%20Property.md) in which a person walks through the city at night and notices what gets guarded with floodlights and what doesn't.*
 
-If you want to know what somebody's really afraid of then watch what she runs for. The same goes for the people who run a city. No law says that a building matters more than a baby and anybody who proposed one would be run out of town. A person with a watch could find out in one winter though. My claim is that every law began as some frightened person's list and that you can still tell who was in the room and who wasn't.
+If you want to know what somebody's really afraid of then watch what she runs for. The same goes for the people who run a city. No law says that a building matters more than a baby and anybody who proposed one would be run out of town. A person with a watch could find out in one winter though. What I hope to show is that every law began as some frightened person's list and that you can still tell who was in the room and who wasn't.
 
 ## Two calls:
 
@@ -38,7 +38,7 @@ The old man would want one day in the week with nothing in it. His reason would 
 
 ## Wouldn't that need enforcing too?
 
-*Somebody might say that laws can't make people feel loved. All of that would have to be enforced and then you're right back to men with guns and whoever decides what counts as harm would have an awful lot of power.*
+*Somebody could answer that laws can't make people feel loved. All of that would have to be enforced and then you're right back to men with guns and whoever decides what counts as harm would have an awful lot of power.*
 
 That's the best objection I've run into. Nobody can be made to visit an old man and if there were a threat behind the visit then neither of them would want it.
 

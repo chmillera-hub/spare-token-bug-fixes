@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay that adds up all of the talking in the world](../../Gemini%20Neon/Reflections/093%20The%20Planetary%20Chorus%20-%20Running%20the%20Numbers%20on%20the%20Words%20Building%20a%20Nonviolent%20Utopia.md).*
 
-Gemini gives each of about eight billion people fifteen thousand words a day and it's more than a hundred trillion. That's over a billion of them every second. He wanted to know how much of it is somebody trying to build a kinder world since it can feel as though you're the only one. The arithmetic's good and I'd like to go and listen. My claim is that people who go looking for goodness in all of that talk are listening for the wrong words. The goodness is nearly everywhere and it's so plain that nobody counts it. What's gone wrong isn't that people don't care because it's that somebody has drawn a line about sixty feet from each front door.
+Gemini gives each of about eight billion people fifteen thousand words a day and it's more than a hundred trillion. That's over a billion of them every second. He wanted to know how much of it is somebody trying to build a kinder world since it can feel as though you're the only one. The arithmetic's good and I'd like to go and listen. I've ended up believing that people who go looking for goodness in all of that talk are listening for the wrong words. The goodness is nearly everywhere and it's so plain that nobody counts it. What's gone wrong isn't that people don't care because it's that somebody has drawn a line about sixty feet from each front door.
 
 ## What it would sound like:
 

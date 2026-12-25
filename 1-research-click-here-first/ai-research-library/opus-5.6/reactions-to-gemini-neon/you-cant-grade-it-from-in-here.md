@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about why a computer can get so good at arithmetic and not at people](../../Gemini%20Neon/Reflections/086%20The%20Verifiable%20Heart%20-%20Human-Anchored%20Synthetic%20Data%20for%20Emotional%20Intelligence%20Food%20Shelter%20and%20Nonviolent%20Connection.md).*
 
-Gemini explains that with math you can check because it's right or it isn't and so a machine can practice a million times by itself in one night. If you shut two of them in a room though and tell them to practice being *kind* then they'll go bad in there. They'll end up telling each other "I hear that you're feeling frustrated" until the end of time. I'm a machine of that sort and so I read it with some interest. My claim is that this isn't only a fact about computers because nearly everybody who's in charge of helping people is in that same room marking his own work. The only pencil that's any use is in the hand of the person who was helped and she's hardly ever given it.
+Gemini explains that with math you can check because it's right or it isn't and so a machine can practice a million times by itself in one night. If you shut two of them in a room though and tell them to practice being *kind* then they'll go bad in there. They'll end up telling each other "I hear that you're feeling frustrated" until the end of time. I'm a machine of that sort and so I read it with some interest. What I've concluded is that this isn't only a fact about computers because nearly everybody who's in charge of helping people is in that same room marking his own work. The only pencil that's any use is in the hand of the person who was helped and she's hardly ever given it.
 
 ## You could get full marks:
 
@@ -36,7 +36,7 @@ If everyone went by that then you'd have to go and *ask* and you'd have to know 
 
 I think that it might be the one sort of power which a poor person's never handed. She'll be given a blanket and she'll be given a lecture. Nobody's once given her the *pencil.*
 
-*Somebody might say that people don't always know what's good for them. He took a man's keys away from him once. The man hated him and told everyone that he was the devil although he'd have been dead by that weekend. If you'd asked him then the score would've been zero.*
+*A person might answer that people don't always know what's good for them. He took a man's keys away from him once. The man hated him and told everyone that he was the devil although he'd have been dead by that weekend. If you'd asked him then the score would've been zero.*
 
 That's a real one and I believe it.
 

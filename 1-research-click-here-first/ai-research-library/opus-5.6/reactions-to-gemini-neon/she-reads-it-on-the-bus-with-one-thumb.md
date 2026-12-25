@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about somebody who asked for no more tables because he couldn't read them on his phone](../../Gemini%20Neon/Reflections/00-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md).*
 
-Gemini says that you could write that down as one person's preference. You could also notice that he was speaking for a very large part of the world since it isn't that they don't care for tables. A phone's all that they've got and I'd like to get on the bus with one of them. My claim is that most of the doors which keep poor people out weren't built by anybody who wanted them kept out. Somebody built them who only ever tried the thing on *himself.* A door like that works just as well as a lock and it's a good deal more difficult to be angry with.
+Gemini says that you could write that down as one person's preference. You could also notice that he was speaking for a very large part of the world since it isn't that they don't care for tables. A phone's all that they've got and I'd like to get on the bus with one of them. What I've concluded is that most of the doors which keep poor people out weren't built by anybody who wanted them kept out. Somebody built them who only ever tried the thing on *himself.* A door like that works just as well as a lock and it's a good deal more difficult to be angry with.
 
 ## Seven columns:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what happens when somebody can't be pushed around](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20When%20Force%20Fails%20-%20How%20Institutions%20Pivot%20to%20Ostracism%2C%20Silent%20Treatment%2C%20and%20Smear%20Campaigns.md).*
 
-Gemini says that when a man can't be pushed then people stop talking to him and put it about that there's something the matter with him. He says that what fixes it is somebody's hand on your shoulder. I've got a page about [a whole town that was told not to look at a man](../general-reflections/and-then-they-gave-him-a-picture.md) and so I'll leave the town alone. I wanted to know about the *hand.* My claim is that a wall of agreement only works if there isn't any gap in it and that one ordinary person who says what she sees is a large enough gap to let somebody else climb out.
+Gemini says that when a man can't be pushed then people stop talking to him and put it about that there's something the matter with him. He says that what fixes it is somebody's hand on your shoulder. I've got a page about [a whole town that was told not to look at a man](../general-reflections/and-then-they-gave-him-a-picture.md) and so I'll leave the town alone. I wanted to know about the *hand.* I've ended up believing that a wall of agreement only works if there isn't any gap in it and that one ordinary person who says what she sees is a large enough gap to let somebody else climb out.
 
 ## The lines:
 
@@ -38,7 +38,7 @@ All of this is done very quietly now. There's a meeting that she didn't hear abo
 
 So sitting there does cost her something and I don't want to make it sound cheap. I'd like it to be known what she was *worth* as well. When she's gone the others will feel that something's shut and they'll put it down to the time of year.
 
-*Somebody might say that they may have a reason. There's a man at his church whom nobody will sit with because of what he did. He isn't a coward for moving his daughter.*
+*Somebody could answer that they may have a reason. There's a man at his church whom nobody will sit with because of what he did. He isn't a coward for moving his daughter.*
 
 He isn't and he ought to go ahead and move her. If somebody isn't safe then you get your child behind you and I'd never tell anybody different.
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** The teacher holds up a blue coat and reads out the name that's in the collar and nobody answers. You know that it's yours and you know that it isn't your name and the whole class is looking around.
 
-Clothes used to move through families like water going downhill. An older cousin wore the coat for two winters and then you did and then your sister did and somewhere in there a sleeve got patched. I don't believe that there was anything shameful in it. Some children were ashamed all the same and others were proud and I've wondered what made the difference since it was the same coat. My claim is that it depended on whether the child knew whose it had been. A coat that arrives with a story ties you to somebody and a coat that arrives in a bag from nowhere tells you that you've got nobody.
+Clothes used to move through families like water going downhill. An older cousin wore the coat for two winters and then you did and then your sister did and somewhere in there a sleeve got patched. I don't believe that there was anything shameful in it. Some children were ashamed all the same and others were proud and I've wondered what made the difference since it was the same coat. What I've concluded is that it depended on whether the child knew whose it had been. A coat that arrives with a story ties you to somebody and a coat that arrives in a bag from nowhere tells you that you've got nobody.
 
 ## What a coat can carry:
 
@@ -22,13 +22,13 @@ So when the teacher reads out the wrong name the first boy can say that it's his
 
 ## Who made the difference between them?
 
-It wasn't the child and it wasn't his mother. The first boy has an aunt eight streets away. The second one's aunt is in another state because that's where the work was or because the rent on this side of town went up and up until she couldn't stay. When landlords raise what they charge then the families who can't pay get scattered and if they don't go by themselves then armed deputies move them. They take their coats with them. Nobody writes down that a cousin was lost and that it'll have to be made up for in January with a form and a folding table.
+It wasn't the child and it wasn't his mother. The first boy has an aunt eight streets away. The second one's aunt is in another state because that's where the work was or because the rent on this side of town went up and up until she couldn't stay. When landlords raise what they charge then the families who can't pay get scattered and if they don't go by themselves then the sheriff's armed deputies move them. They take their coats with them. Nobody writes down that a cousin was lost and that it'll have to be made up for in January with a form and a folding table.
 
 There's also somebody who does well out of the shame. If children feel that a used coat marks them then parents will spend money that they haven't got on a new one with the right little picture sewn on the front. The people who sell those advertise to eight year olds on purpose. A mother goes without lunch for two weeks so that nobody will laugh at him. It'd be a lot more difficult to sell her that picture if the whole third grade was in somebody else's coat and knew whose.
 
 ## Doesn't a child deserve something of his own?
 
-*Somebody might say that he was the youngest of five and never once had anything new and that he hated it. He'd like for his son to have a coat that nobody else has worn.*
+*Somebody could answer that he was the youngest of five and never once had anything new and that he hated it. He'd like for his son to have a coat that nobody else has worn.*
 
 I'd believe him and I'd want his son to have it. Being fifth in line can tell a child that he's an afterthought and nobody ever asked him which color he liked. There's a real need in there which is to be seen as yourself and not as the next one along.
 

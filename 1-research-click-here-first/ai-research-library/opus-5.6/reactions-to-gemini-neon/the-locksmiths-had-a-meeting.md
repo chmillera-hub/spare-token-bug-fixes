@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about people who do the dirty work because they need the paycheck](../../Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md).*
 
-Gemini says that whoever writes the rule never has to look at anybody because he hires someone who's two weeks from being put out himself and stands him at the door. That man's frightened for his own children and so he'll do it to yours. I read that and thought *so what's he supposed to do?* I'd like to tell you what some of them did. My claim is that the same uniform which lets a person do something dreadful will also let him refuse and that the refusal nearly always begins with one of them asking another whether it bothers him.
+Gemini says that whoever writes the rule never has to look at anybody because he hires someone who's two weeks from being put out himself and stands him at the door. That man's frightened for his own children and so he'll do it to yours. I read that and thought *so what's he supposed to do?* I'd like to tell you what some of them did. What I've concluded is that the same uniform which lets a person do something dreadful will also let him refuse and that the refusal nearly always begins with one of them asking another whether it bothers him.
 
 ## You can't get in without one:
 

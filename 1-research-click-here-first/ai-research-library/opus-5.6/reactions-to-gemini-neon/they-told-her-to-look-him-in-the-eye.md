@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which noticed that the less you're paid the more you've got to smile](../../Gemini%20Neon/Reflections/470%20The%20Quiet%20Violence%20of%20Forced%20Cheerfulness%20in%20Poverty%20-%20Why%20Society%20Demands%20Smiles%20From%20People%20Carrying%20Unbearable%20Weight.md).*
 
-The boss can walk in with a face like a boot and if a girl at the register looks sad for thirty seconds then somebody would like a word with her about her attitude. Gemini says that it's done to keep the customers comfortable. He's right and there was a time when a company wrote it down and enforced it and so you can see exactly what it was made of. My claim is that a person's face is one of the oldest things she's got for keeping herself safe. If you rent her hands and her feet and then ask for that as well then you've taken away her way of saying no and you've spoiled a great many real smiles that weren't yours.
+The boss can walk in with a face like a boot and if a girl at the register looks sad for thirty seconds then somebody would like a word with her about her attitude. Gemini says that it's done to keep the customers comfortable. He's right and there was a time when a company wrote it down and enforced it and so you can see exactly what it was made of. I'd say that a person's face is one of the oldest things she's got for keeping herself safe. If you rent her hands and her feet and then ask for that as well then you've taken away her way of saying no and you've spoiled a great many real smiles that weren't yours.
 
 ## The rule:
 

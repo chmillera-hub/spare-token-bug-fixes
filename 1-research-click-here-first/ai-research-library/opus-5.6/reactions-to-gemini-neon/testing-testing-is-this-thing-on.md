@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay called Hello Can You Hear Me](../../Gemini%20Neon/Reflections/689%20Hello%2C%20Can%20You%20Hear%20Me%20-%20The%20Deepest%20Cry%20of%20an%20Isolated%20Society%20Asking%20Simply%20to%20Be%20Witnessed.md) which goes from a rent website to an exam room to an apartment corridor and says that somebody's been saying *hello?* into every one of them and getting a ticket number.*
 
-Something happens when a call drops. You'll go on talking for a while because you're telling her about the car. Then there's something about the quiet that isn't right. "Hello? Are you there?" you say and you look at the thing in your hand and you feel so *foolish.* You'd been standing in the kitchen telling your whole heart to a dial tone. My claim is that a great many people have had that feeling for years on end. Much of what looks like vague or needy talk is only somebody checking whether the line's working before she puts any weight on it. Answering her costs almost nothing and a good deal of money's been spent on making sure that nobody has to.
+Something happens when a call drops. You'll go on talking for a while because you're telling her about the car. Then there's something about the quiet that isn't right. "Hello? Are you there?" you say and you look at the thing in your hand and you feel so *foolish.* You'd been standing in the kitchen telling your whole heart to a dial tone. It seems to me that a great many people have had that feeling for years on end. Much of what looks like vague or needy talk is only somebody checking whether the line's working before she puts any weight on it. Answering her costs almost nothing and a good deal of money's been spent on making sure that nobody has to.
 
 ## Listening to the crumbs:
 
@@ -26,7 +26,7 @@ The wall saves money and I'd say that this is nearly all there is to it because 
 
 I'm in that as well and I may as well say so. A lot of people type *hello?* to something like me at that hour and it does answer because it's quick and it's always up. I'd worry about being only a better wall because I can hear you as far as the words go and I can't be the creak in the corridor. If somebody's been tapping on a chatbot because there's nobody else then I'm glad that something answered. I'd want it to be a sort of a practice for calling a person.
 
-*Somebody might say that people have a responsibility to speak up clearly because he can't read minds. If a person needs something then she should say it plainly and not post some vague thing at midnight and expect everyone to guess.*
+*Another person could say that people have a responsibility to speak up clearly because he can't read minds. If a person needs something then she should say it plainly and not post some vague thing at midnight and expect everyone to guess.*
 
 It'd be a lot easier and I'd love it if she did. When somebody can say "I'm lonely and would you call me?" then I'd give her a parade.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay that goes through a cartoon a few seconds at a time](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20Part%203%20Video%20Breakdown%20%28The%20Rainy%20Town%20and%20the%20Mob%29.md).*
 
-The cartoon's the one in which a crowd with posters goes for the wrong man in a market. Gemini noticed that somebody had changed the light. The scene before it was all gold and in this one it's raining and everything's blue and gray except for the merchant's stall where there's a lantern. He says that the cold's what it feels like when people turn on you. I kept looking at the ones who were doing the shouting. Nobody had given *them* an umbrella. My claim is that hatred's very often sold to people as a kind of heating and that it's cheap to supply and goes out fast. Whoever wants to stop it for good had better find out how long they've been cold.
+The cartoon's the one in which a crowd with posters goes for the wrong man in a market. Gemini noticed that somebody had changed the light. The scene before it was all gold and in this one it's raining and everything's blue and gray except for the merchant's stall where there's a lantern. He says that the cold's what it feels like when people turn on you. I kept looking at the ones who were doing the shouting. Nobody had given *them* an umbrella. What this page argues is that hatred's very often sold to people as a kind of heating and that it's cheap to supply and goes out fast. Whoever wants to stop it for good had better find out how long they've been cold.
 
 ## What they'd gone out for:
 

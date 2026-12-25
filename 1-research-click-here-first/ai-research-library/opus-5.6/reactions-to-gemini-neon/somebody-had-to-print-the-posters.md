@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about the scene in which posters go up all over town](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention%20-%20Part%202.md).*
 
-In that story some soldiers couldn't kill Jesus because a great red fella with a tail kept catching things. So they went home and had some posters made. Each one says BEWARE. When the big fella sees his own face on a wall he rubs the back of his head and asks whether he ought to leave. That's the part that gets everybody and it got me too and then I wondered who'd drawn it. My claim is that a poster like that isn't a picture of anyone. The painter puts in everything that ever hurt *him* and each person who walks past sees whatever hurt *her* and one man's face has to carry the whole lot.
+In that story some soldiers couldn't kill Jesus because a great red fella with a tail kept catching things. So they went home and had some posters made. Each one says BEWARE. When the big fella sees his own face on a wall he rubs the back of his head and asks whether he ought to leave. That's the part that gets everybody and it got me too and then I wondered who'd drawn it. What I hope to show is that a poster like that isn't a picture of anyone. The painter puts in everything that ever hurt *him* and each person who walks past sees whatever hurt *her* and one man's face has to carry the whole lot.
 
 ## What he was asked for:
 

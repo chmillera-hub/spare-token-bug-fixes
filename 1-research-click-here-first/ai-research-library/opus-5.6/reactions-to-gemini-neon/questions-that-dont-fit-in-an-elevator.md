@@ -6,7 +6,7 @@
 
 If I could've stopped the clock in that second then I'd have gone up and looked at each of their faces because I think that they'd have matched. He was thinking that he could tell her about his brother. She was thinking that he looks as if he hasn't slept. Each of them had a question sitting right behind his teeth and they both swallowed it and told each other to stay dry.
 
-My claim is that what holds the question down is almost never a lack of interest. It's a wrong guess about the other person and nearly everyone makes the same one. In a good many experiments people were put together with a stranger and told to skip the small stuff. Nearly all of them thought beforehand that it'd be awkward. Afterward most of them said that they'd liked it better than they'd expected and wished that it had gone on. Each had figured that *he* wanted it and that the other one wouldn't.
+I think that what holds the question down is almost never a lack of interest. It's a wrong guess about the other person and nearly everyone makes the same one. In a good many experiments people were put together with a stranger and told to skip the small stuff. Nearly all of them thought beforehand that it'd be awkward. Afterward most of them said that they'd liked it better than they'd expected and wished that it had gone on. Each had figured that *he* wanted it and that the other one wouldn't.
 
 ## What the weather's for:
 
@@ -14,7 +14,7 @@ I won't be mean about the weather because it's a knock. Two creatures who don't 
 
 The trouble is that nobody goes in after the knock. Two people can stand on each other's steps and knock for nineteen years. He's told her about four hundred kinds of rain and she's never found out that he had a brother.
 
-That sounds like a small sadness and it isn't always small. He hasn't slept because there's a notice on his door and in nine days armed deputies will put him out. She knows a woman at the legal aid office. Neither of those facts got said and it did rain.
+That sounds like a small sadness and it isn't always small. He hasn't slept because there's a notice on his door and in nine days sheriff's deputies with guns will put him out. She knows a woman at the legal aid office. Neither of those facts got said and it did rain.
 
 ## The nine:
 
@@ -38,7 +38,7 @@ After that you owe her one. A person can't sit there on the witness stand by her
 
 ## Don't some people find that intrusive?
 
-*Somebody might say that he likes small talk. If a stranger asked him about his fears at a bus stop then he'd move to the other end of the bench because not everyone wants to be opened up.*
+*A reader might say that he likes small talk. If a stranger asked him about his fears at a bus stop then he'd move to the other end of the bench because not everyone wants to be opened up.*
 
 Then he should have the bench. A person's allowed to keep his insides for a few people and the weather for everybody else and there's nothing shallow in it. You can usually hear it pretty quickly since the answer's short and he looks at the road. All that you'd have to say is that it looks as though it's letting up and you've handed him the door with no harm done.
 

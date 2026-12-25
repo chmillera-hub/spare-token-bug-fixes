@@ -4,13 +4,13 @@
 
 *This one goes along with [The Jar and One Meal](../../Gemini%20Neon/Reflections/686%20The%20Jar%20and%20One%20Meal%20-%20Why%20Sharing%20What%20You%20Have%20Beats%20Hoarding%20for%20a%20Tomorrow%20That%20Never%20Feels%20Safe%20Enough.md) which walks down one hallway past a wilted bag of greens and four cans of soup and a pantry that's stacked to the ceiling and says that nobody behind any of those doors feels safe.*
 
-I'd like to go up to the fourth floor and look at the man with the pantry. By the cans he could go until June. He eats by himself with the television on and there's a knot in his chest that's been there for as long as he can remember and every time that he carries home another case of beans it lets up for about a day. If having enough were what fixed being scared then he'd be the calmest man in the building. My claim is that the knot isn't malfunctioning. It's telling him that something's missing and he keeps answering the wrong question.
+I'd like to go up to the fourth floor and look at the man with the pantry. By the cans he could go until June. He eats by himself with the television on and there's a knot in his chest that's been there for as long as he can remember and every time that he carries home another case of beans it lets up for about a day. If having enough were what fixed being scared then he'd be the calmest man in the building. What this page argues is that the knot isn't malfunctioning. It's telling him that something's missing and he keeps answering the wrong question.
 
 ## What he's really saving for:
 
 I don't laugh at him because there's usually a winter in there someplace. He was nine and they opened the cupboard and there was some vinegar and his mother told him that she'd already eaten. Somebody who's been through that will never walk past a sale on beans for as long as he lives. I think that his hands are doing something very loving because they're reaching back sixty years to put some cans in that cupboard.
 
-He isn't wrong about the present either. The power bill has gone up. If he fell behind then nobody would catch him and armed deputies would have him out on the sidewalk in the winter at sixty-nine. So he's built the only wall that he knows how to build.
+He isn't wrong about the present either. The power bill has gone up. If he fell behind then nobody would catch him and the sheriff's armed deputies would have him out on the sidewalk in the winter at sixty-nine. So he's built the only wall that he knows how to build.
 
 ## Going down his list:
 
@@ -32,7 +32,7 @@ You could put it as a sum. Say that each person has one chance in ten of a very 
 
 ## Isn't it just sensible to be prepared?
 
-*Somebody might say that if he gives away what he's saved and then something happens then nobody's going to help him. People love to share until it's their turn and he's been burned before.*
+*Somebody could answer that if he gives away what he's saved and then something happens then nobody's going to help him. People love to share until it's their turn and he's been burned before.*
 
 I'd never want anybody to give away what she needs. If you've got four cans until payday then those are your four cans and I'd like to see somebody bring you a fifth. If you've been burned then hang on to your shelf. Some people shared until they had nothing and then got sick and it was awfully quiet. That's a real thing and it's a rotten one.
 

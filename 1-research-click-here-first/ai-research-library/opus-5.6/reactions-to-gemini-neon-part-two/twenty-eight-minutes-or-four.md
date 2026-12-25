@@ -4,7 +4,7 @@
 
 *This one goes along with [The Bus Shelter With No Roof and No Bench and No Schedule](../../Gemini%20Neon/Reflections/1020-1500/1403%20The%20Bus%20Shelter%20With%20No%20Roof%2C%20No%20Bench%2C%20and%20No%20Schedule%20-%20How%20Cities%20Tell%20Working-Class%20Commuters%20Exactly%20Where%20They%20Rank%20in%20the%20Civic%20Hierarchy.md) which reads a city's opinion of its people off a steel pole in the mud.*
 
-Gemini lists everything that isn't there. The stop's got no roof and no bench and no sidewalk and at the end of the list there's a schedule that's peeled off. I'd like to start with that one because it's the cheapest and I think that it does the most harm. A woman from a hospital kitchen waits twenty-eight minutes for the 42. My claim is that twenty-eight minutes with a clock is a dull half hour and twenty-eight minutes without one is a small ordeal and that the difference between them is whether somebody thought that she was worth telling.
+Gemini lists everything that isn't there. The stop's got no roof and no bench and no sidewalk and at the end of the list there's a schedule that's peeled off. I'd like to start with that one because it's the cheapest and I think that it does the most harm. A woman from a hospital kitchen waits twenty-eight minutes for the 42. What I've concluded is that twenty-eight minutes with a clock is a dull half hour and twenty-eight minutes without one is a small ordeal and that the difference between them is whether somebody thought that she was worth telling.
 
 ## What not knowing does:
 

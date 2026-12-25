@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're nine and you've got the baby on your hip and you're stirring something and your friend's at the door with her bicycle and you say that you can't today.
 
-There's a joke that goes around about eldest daughters. She's the one who's got the spare key and the list of everybody's allergies and she'll call you to see if you've called your mother. People laugh because they know her and not many of them ask how she got like that. My claim is that a great many eldest children were hired at about the age of eight without anybody noticing and that it wasn't because their parents were careless. The house was two hands short and hers were the nearest.
+There's a joke that goes around about eldest daughters. She's the one who's got the spare key and the list of everybody's allergies and she'll call you to see if you've called your mother. People laugh because they know her and not many of them ask how she got like that. What I hope to show is that a great many eldest children were hired at about the age of eight without anybody noticing and that it wasn't because their parents were careless. The house was two hands short and hers were the nearest.
 
 ## How the job starts:
 
@@ -38,7 +38,7 @@ So it isn't the holding that was wrong. It's that there was nobody to hand him t
 
 I notice who gets the praise as well. "She's such a help" everybody says because it's cheaper than sending a second grown-up. If a town told the truth about it then it'd have to put down that it had been relying for years on the unpaid work of people who weren't tall enough to see over the counter.
 
-*Somebody might say that it did her no harm because it made her capable. Children used to do a good deal more than that and they were better for it. These days they can't boil an egg. She'd tell you herself that she wouldn't change it.*
+*A reader might say that it did her no harm because it made her capable. Children used to do a good deal more than that and they were better for it. These days they can't boil an egg. She'd tell you herself that she wouldn't change it.*
 
 She may well say so and I'd believe her because there's real good in being needed and I'd never want to take that away from a child. One who's got a job to do in the house generally walks a bit taller.
 

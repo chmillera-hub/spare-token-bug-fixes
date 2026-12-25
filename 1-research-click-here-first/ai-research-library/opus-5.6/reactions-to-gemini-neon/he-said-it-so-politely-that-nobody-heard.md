@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about the sentence "take what's useful and ignore the rest"](../../Gemini%20Neon/Reflections/469%20The%20Power%20of%20Take%20What%20Is%20Fruitful%20and%20Ignore%20the%20Rest%20-%20Turning%20Down%20the%20Temperature%20on%20Requests%20and%20Protecting%20Agency.md).*
 
-Gemini's in love with that sentence. He says that when you put it on the end of what you're asking then everybody's shoulders drop because it isn't an order and it's only a buffet. I like it too and I'd use it for nearly everything. My claim is that it depends which way it's traveling. When it's said by somebody with power then it gives the other person room. If it's said by somebody without any then it's often a way of telling people that they needn't listen.
+Gemini's in love with that sentence. He says that when you put it on the end of what you're asking then everybody's shoulders drop because it isn't an order and it's only a buffet. I like it too and I'd use it for nearly everything. The case that I'd like to make is that it depends which way it's traveling. When it's said by somebody with power then it gives the other person room. If it's said by somebody without any then it's often a way of telling people that they needn't listen.
 
 ## It was snowing:
 
@@ -44,7 +44,7 @@ You don't put *no worries if not* on those and people do it all the time. Somebo
 
 Whoever got it wrote back "aw hang in there!" She isn't cold because she took it for what it said that it was and it said that it was nothing.
 
-*Somebody might say that she grew up in a house where everything was an emergency. It was TEN DAYS all day long and if she says a thing firmly then she can hear her father. That little sentence is how she learned to ask for anything at all.*
+*A reader might say that she grew up in a house where everything was an emergency. It was TEN DAYS all day long and if she says a thing firmly then she can hear her father. That little sentence is how she learned to ask for anything at all.*
 
 I'd tell her to hang on to it and I wouldn't take it off her for the world. She found a way of talking that hadn't got his voice in it and it's about as difficult a thing as anybody ever does.
 

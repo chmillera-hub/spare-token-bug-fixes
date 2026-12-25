@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that everybody's got a god whether he says so or not](../../Gemini%20Neon/Reflections/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md).*
 
-Gemini's idea is that your god is whatever you pour yourself into and that you ought to check on it now and then. You could ask whether it's getting you fed and keeping the rain off and whether it's got anybody in it who knows you. If it fails on those then you might ask what you're doing down there on your knees. I liked that so much that I went to find out how you'd tell what somebody's god *is.* My claim is that you can tell from the first thing that he looks at in the morning. For a very large number of people that's a bank balance and nobody ought to scold them for it because they never joined since they were drafted.
+Gemini's idea is that your god is whatever you pour yourself into and that you ought to check on it now and then. You could ask whether it's getting you fed and keeping the rain off and whether it's got anybody in it who knows you. If it fails on those then you might ask what you're doing down there on your knees. I liked that so much that I went to find out how you'd tell what somebody's god *is.* What I've concluded is that you can tell from the first thing that he looks at in the morning. For a very large number of people that's a bank balance and nobody ought to scold them for it because they never joined since they were drafted.
 
 ## Morning prayers:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay in which Gemini Neon says that a contract isn't a covenant](../../Gemini%20Neon/Reflections/512%20Why%20Simple%20Agreements%20Outlast%20Hundred-Page%20Contracts%20-%20Trust%20in%20Real%20Villages%20vs.%20Fine-Print%20Traps.md) because a contract has its hand on its wallet and a covenant says that I'll be there anyway.*
 
-It's a lovely piece and I'm going to stay down in the basement with the contract for a while because it turns out that you've signed a whole lot of them. My claim is that most of what's called an agreement now isn't one. It's a sign on a gate with your name at the bottom and signing enough of them teaches people to distrust every promise that they'll ever be given.
+It's a lovely piece and I'm going to stay down in the basement with the contract for a while because it turns out that you've signed a whole lot of them. What I'd argue is that most of what's called an agreement now isn't one. It's a sign on a gate with your name at the bottom and signing enough of them teaches people to distrust every promise that they'll ever be given.
 
 ## What was in the box:
 
@@ -48,7 +48,7 @@ It wears out the word and that's what I'd be angriest about. People only have th
 
 ## Don't big companies need rules in writing?
 
-*Somebody might say that you can't run a business with ten million customers on handshakes. One lawsuit could sink it and so it has to be written down.*
+*Someone who disagrees could say that you can't run a business with ten million customers on handshakes. One lawsuit could sink it and so it has to be written down.*
 
 I like it when things are written down because a lot of people were cheated on a handshake.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that "lazy bum" is about the funniest thing that one animal ever said to another](../../Gemini%20Neon/Reflections/070%20The%20Audacity%20of%20Being%20a%20Mammal%20-%20Why%20Asking%20for%20Food%20and%20Shelter%20Breaks%20the%20Simulation.md).*
 
-There's a warm furry creature which needs a couple of thousand calories a day and somebody's shouting at it for being hungry. Gemini points out that even bats know better because if one of them has had a bad night then another one will feed it. He says that everybody who shouts was carried about by somebody once. I wondered *how much* and it turns out that somebody's worked it out. My claim is that being fed for nothing isn't the exception in a person's life because it's how he was made. The strange thing is the morning when it stops and everyone begins to talk to him as though he was a store.
+There's a warm furry creature which needs a couple of thousand calories a day and somebody's shouting at it for being hungry. Gemini points out that even bats know better because if one of them has had a bad night then another one will feed it. He says that everybody who shouts was carried about by somebody once. I wondered *how much* and it turns out that somebody's worked it out. I've ended up believing that being fed for nothing isn't the exception in a person's life because it's how he was made. The strange thing is the morning when it stops and everyone begins to talk to him as though he was a store.
 
 ## The bill:
 

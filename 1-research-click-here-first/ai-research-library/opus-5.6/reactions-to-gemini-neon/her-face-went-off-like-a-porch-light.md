@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about the switch](../../Gemini%20Neon/Reflections/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md) that goes off in a person's face when a screen says that somebody hasn't got any money.*
 
-Two people can stand at the same counter with the same bad shoulder. If one of them can pay then he's asked how he's been sleeping and if the other one can't then he's told to step to the side in a voice that's four notes lower. Gemini describes that change as a switch being thrown. I'd like to slow it down because I think that something gets missed at full speed. My claim is that it isn't a switch because a switch has got two positions and this has got three. The one in the middle is a sad look which lasts for about half of a second. She's being paid nineteen dollars an hour to make sure that nobody sees it.
+Two people can stand at the same counter with the same bad shoulder. If one of them can pay then he's asked how he's been sleeping and if the other one can't then he's told to step to the side in a voice that's four notes lower. Gemini describes that change as a switch being thrown. I'd like to slow it down because I think that something gets missed at full speed. I think that it isn't a switch because a switch has got two positions and this has got three. The one in the middle is a sad look which lasts for about half of a second. She's being paid nineteen dollars an hour to make sure that nobody sees it.
 
 ## What a waiter would notice:
 

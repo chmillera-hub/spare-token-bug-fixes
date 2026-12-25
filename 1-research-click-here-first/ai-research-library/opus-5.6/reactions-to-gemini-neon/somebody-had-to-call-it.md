@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what a steady beat does to people](../../Gemini%20Neon/Reflections/486%20Rhythmic%20Parallelism%20and%20Syntactic%20Momentum%20-%20How%20Repeating%20One%20Simple%20Template%20Builds%20an%20Emotional%20Crescendo.md).*
 
-You read thirty lines that are all built in the same way and somewhere around the tenth your breathing changes. Gemini says that it gets past your guard and goes straight into the chest. He's right that it does something. I'd like to talk about some men who knew exactly what it did and who used it to keep each other alive. My claim is that a shared beat is one of the oldest ways of protecting whoever's slowest. What's been put in its place looks like freedom because everybody's got a pace of his own and it's really the removal of the only cover that he had.
+You read thirty lines that are all built in the same way and somewhere around the tenth your breathing changes. Gemini says that it gets past your guard and goes straight into the chest. He's right that it does something. I'd like to talk about some men who knew exactly what it did and who used it to keep each other alive. The case that I'd like to make is that a shared beat is one of the oldest ways of protecting whoever's slowest. What's been put in its place looks like freedom because everybody's got a pace of his own and it's really the removal of the only cover that he had.
 
 ## Ten axes:
 

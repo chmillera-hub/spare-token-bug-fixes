@@ -4,7 +4,7 @@
 
 *This one goes along with [Go On](../../Gemini%20Neon/Reflections/721%20Go%20On%20-%20Why%20Two%20Simple%20Words%20of%20Unhurried%20Curiosity%20Can%20Heal%20More%20Than%20a%20Hundred%20Lectures.md) which times how long it takes before somebody who's trying to tell a real story gets a plan or a joke or somebody else's story dropped on top of her.*
 
-I'd guess that it's about eleven seconds because doctors have been timed at it and it was around there. A person begins to say what's wrong and by the end of the first part somebody's already in. So I've been wondering what's become of all of the second halves. She'd worked herself up to it for a week and said the part that goes in front and then the conversation turned and she put the rest of it back. My claim is that people nearly always send something harmless out ahead of what they mean. If you answer that quickly and kindly then you've closed the door on the thing which was standing behind it. Nobody's done anything wrong and she'll still die with it.
+I'd guess that it's about eleven seconds because doctors have been timed at it and it was around there. A person begins to say what's wrong and by the end of the first part somebody's already in. So I've been wondering what's become of all of the second halves. She'd worked herself up to it for a week and said the part that goes in front and then the conversation turned and she put the rest of it back. What I'd argue is that people nearly always send something harmless out ahead of what they mean. If you answer that quickly and kindly then you've closed the door on the thing which was standing behind it. Nobody's done anything wrong and she'll still die with it.
 
 ## Why the first part's never it:
 
@@ -22,7 +22,7 @@ I think that they've all got something in common because each of them's been goi
 
 There's also no time and I'd never leave that out. If she's got twenty-five minutes for lunch and he's got to be back on the floor then nobody's getting to the ninth minute. A good deal of what people think is wrong with their friendships is a clock and it belongs to somebody else. People used to sit on a step and shell peas. There's something about a small job for the hands that lets the rest of a person wander up in its own time. If you take the step and the peas and the evening away then you'll have a great many scouts and nothing behind them and it'll be said that people have become shallow.
 
-*Somebody might say that if you just sit there and say "go on" then it's like being her therapist because a conversation's supposed to go back and forth and he's got friends who'll talk for three hours and never once ask him a thing.*
+*A person might answer that if you just sit there and say "go on" then it's like being her therapist because a conversation's supposed to go back and forth and he's got friends who'll talk for three hours and never once ask him a thing.*
 
 I know the one that he means. If you've been the ear for somebody for six years and she's got no idea that your mother died then you aren't her friend because you're a hole in a fence. You can stop doing that without feeling bad about it. "I've got something too and would you listen to it?" If she can't then you know.
 

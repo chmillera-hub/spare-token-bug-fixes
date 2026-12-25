@@ -6,7 +6,7 @@
 
 You could look at yours right now. *Sorry to bug you. No rush at all. I know you're slammed. Totally okay if not.* Somebody who dug those up in a thousand years would think that friends were a sort of official and that you had to go before them with your hat in your hands. You've known him since you were nine. If he called you from a ditch at four in the morning then you'd be there in your pajamas and you'd be a bit pleased that it was you he'd called.
 
-My claim is that those openings aren't manners. Manners would be asking whether it's a good time. An opening like that does the other person's half of the conversation for him and the half that it does is the refusal.
+The case that I'd like to make is that those openings aren't manners. Manners would be asking whether it's a good time. An opening like that does the other person's half of the conversation for him and the half that it does is the refusal.
 
 ## What the apology is for:
 
@@ -18,7 +18,7 @@ Two people who'd each lie down in the road for the other can go from March to Oc
 
 ## Who's really busy?
 
-Plenty of people are and I'd never tell somebody with two jobs and a mother with a bad hip that she could make time if she cared. The rent takes both of the jobs. If she drops one then she can't pay it and armed deputies will put her and her mother out on the sidewalk and so she's got twenty minutes on Sunday and that's truly all.
+Plenty of people are and I'd never tell somebody with two jobs and a mother with a bad hip that she could make time if she cared. The rent takes both of the jobs. If she drops one then she can't pay it and armed officers will put her and her mother out on the sidewalk and so she's got twenty minutes on Sunday and that's truly all.
 
 Something else has grown on top of that. Being busy has turned into a kind of medal. Ask how somebody is and she'll say that it's crazy with a little shine in her voice because it means that somebody wants her. So a person with nothing going on feels that there must be something the matter with him and he won't admit it. All over town people are walking around behind a sign that says *in a meeting* and a good many of them are eating cereal alone and would give a great deal for the phone to ring.
 
@@ -26,7 +26,7 @@ I think that the habit was learned at work. A boss can see your calendar and boo
 
 ## Isn't it kind to take the pressure off?
 
-*Somebody might say that some people are overwhelmed and that she's grateful for a message that says she doesn't have to answer. If every text were a demand then she'd dread her phone.*
+*A reader might say that some people are overwhelmed and that she's grateful for a message that says she doesn't have to answer. If every text were a demand then she'd dread her phone.*
 
 I'd keep that kind of message because it's one of the best things you can send to somebody who's drowning. Put the two side by side and you can hear the difference.
 

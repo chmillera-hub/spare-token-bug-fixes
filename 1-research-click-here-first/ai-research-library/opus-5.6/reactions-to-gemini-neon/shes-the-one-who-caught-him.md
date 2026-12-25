@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about people who can't watch anybody help anybody without getting out a scoreboard](../../Gemini%20Neon/Reflections/552%20Strength%20Serving%20Love%20Is%20Not%20Dominance%20-%20Why%20Stepping%20In%20to%20Stop%20Violence%20Never%20Puts%20You%20Above%20the%20Person%20You%20Protect.md).*
 
-If A stopped the thing that was about to hit B then A must be on top and Gemini says that strength was supposed to be *for* somebody. I'd like to show him a pair of runners because they've got the whole subject tied to their hands. My claim is that when two people are truly holding on to the same cord then nobody can say who's helping whom because it changes with whichever of them's falling. The scoreboard isn't something that people are born with either because it's put there by whoever's in a position to charge you for catching somebody.
+If A stopped the thing that was about to hit B then A must be on top and Gemini says that strength was supposed to be *for* somebody. I'd like to show him a pair of runners because they've got the whole subject tied to their hands. What this page argues is that when two people are truly holding on to the same cord then nobody can say who's helping whom because it changes with whichever of them's falling. The scoreboard isn't something that people are born with either because it's put there by whoever's in a position to charge you for catching somebody.
 
 ## The cord:
 
@@ -38,7 +38,7 @@ I'd like to be able to say that it's only in races. A woman at a drugstore lets 
 
 If you lose the job then you'll lose the apartment. So everybody on that line has learned something and it wasn't about safety because they've learned to let him fall. *That's* the scoreboard and nobody's born with one. It gets put there by somebody who can take your supper away and after about ten years of it people will tell you that it's human nature.
 
-*Somebody might say that you can't run anything on everyone's good intentions because if each of them decides for himself when the rule applies then there isn't a rule. The next guide will say that he only pushed her because she was tired.*
+*Somebody could answer that you can't run anything on everyone's good intentions because if each of them decides for himself when the rule applies then there isn't a rule. The next guide will say that he only pushed her because she was tired.*
 
 That's a real difficulty and I wouldn't wave it away.
 

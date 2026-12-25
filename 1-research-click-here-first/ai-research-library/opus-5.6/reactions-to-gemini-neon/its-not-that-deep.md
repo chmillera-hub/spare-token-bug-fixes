@@ -4,7 +4,7 @@
 
 *This one goes along with [Empathy or Overanalysis](../../Gemini%20Neon/Reflections/651%20Empathy%20or%20Overanalysis%20-%20Why%20Society%20Mistakes%20Deep%20Emotional%20Curiosity%20for%20Overthinking.md) in which somebody sits at the kitchen table after a door's been slammed and tries to work out what's weighing on the person who slammed it and gets told that she's reading too much into it.*
 
-You don't put up a warning sign beside a puddle. If there's an old quarry full of black water then somebody will nail a board to a tree and he'll stand thirty feet back while he does it. I'd like to look at *it's not that deep* as that kind of a sign. My claim is that people hardly ever say it about something shallow because nobody bothers to. The words arrive when a person has leaned over the edge and started to describe what she sees.
+You don't put up a warning sign beside a puddle. If there's an old quarry full of black water then somebody will nail a board to a tree and he'll stand thirty feet back while he does it. I'd like to look at *it's not that deep* as that kind of a sign. What I hope to show is that people hardly ever say it about something shallow because nobody bothers to. The words arrive when a person has leaned over the edge and started to describe what she sees.
 
 ## What she was doing at the table:
 
@@ -18,13 +18,13 @@ A family that has somebody like that is lucky since she's the one who says that 
 
 If she's looking at one person like that then she's probably looked at the others too. Here's a guess about the one who patted her arm. He may have gotten along for a very long time by staying away from a certain subject and if there turns out to be something under these dishes then there might be something under his. I wouldn't be rough on him about it. People don't usually stand thirty feet back for no reason and he could have fallen in once when nobody was there to help.
 
-The sentence gets used for more than families though and that's where it does real harm. People say it about a cruel joke at work and about an ad that makes teenagers sick with shame about their stomachs. A landlord's agent says it when a tenant points out that every landlord on the street put the rent up in the same month. She's told that it's just business and that she's seeing patterns. If she believes that then she won't compare notes with her neighbors and so she won't find out that they've got the same letter from the same company. Then the new rent stands and whoever can't pay it is put out by armed deputies.
+The sentence gets used for more than families though and that's where it does real harm. People say it about a cruel joke at work and about an ad that makes teenagers sick with shame about their stomachs. A landlord's agent says it when a tenant points out that every landlord on the street put the rent up in the same month. She's told that it's just business and that she's seeing patterns. If she believes that then she won't compare notes with her neighbors and so she won't find out that they've got the same letter from the same company. Then the new rent stands and whoever can't pay it is put out by sheriff's deputies with guns.
 
 There's a good deal in this world that only keeps working for as long as nobody leans over. The people who profit from it don't need you to approve. All that's needed is for you to be embarrassed about looking.
 
 ## Don't some people make themselves miserable this way?
 
-*Somebody might say that he lies awake replaying every conversation and invents things that were never there and that not every bad mood has a hidden meaning.*
+*Another person could say that he lies awake replaying every conversation and invents things that were never there and that not every bad mood has a hidden meaning.*
 
 There's something in that and I think that two different things have been given one name. In the first a mind goes *around.* It's three in the morning and the question is why you said that thing and it's the same question at four. The question never arrives anywhere because it's really a fear about whether you're any good and a person with that fear needs company far more than a lecture.
 

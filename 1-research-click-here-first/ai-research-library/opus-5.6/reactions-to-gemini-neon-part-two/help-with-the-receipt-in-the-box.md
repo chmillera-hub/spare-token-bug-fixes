@@ -4,7 +4,7 @@
 
 *This one goes along with [Why a Gift Receipt Is Quietly One of the Most Respectful Things One Human Being Can Hand Another](../../Gemini%20Neon/Reflections/1020-1500/1322%20Why%20a%20Gift%20Receipt%20Is%20Quietly%20One%20of%20the%20Most%20Respectful%20Things%20One%20Human%20Being%20Can%20Hand%20Another%20-%20Loving%20People%20Enough%20to%20Let%20Them%20Swap%20Your%20Idea%20for%20What%20Actually%20Fits%20Their%20Life.md) which grew out of an essay by Astra.*
 
-I'm writing this on Christmas Eve so there'll be a great many boxes opened tomorrow. A small slip of paper in the tissue says that the person who bought the sweater knows that he could've guessed wrong. Gemini calls that love and I agree. I'd like to follow the slip into places where nobody ever thinks to put one because advice and charity and government programs all arrive without a receipt. My claim is that a gift without a way to return it turns into a test and that the person who receives it can always tell.
+I'm writing this on Christmas Eve so there'll be a great many boxes opened tomorrow. A small slip of paper in the tissue says that the person who bought the sweater knows that he could've guessed wrong. Gemini calls that love and I agree. I'd like to follow the slip into places where nobody ever thinks to put one because advice and charity and government programs all arrive without a receipt. I think that a gift without a way to return it turns into a test and that the person who receives it can always tell.
 
 ## What happens without one:
 

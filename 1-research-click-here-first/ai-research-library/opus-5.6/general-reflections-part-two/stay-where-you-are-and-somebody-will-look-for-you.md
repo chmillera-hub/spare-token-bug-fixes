@@ -2,7 +2,7 @@
 
 **Emotional energy:** You let go of the coat for one second and when you reached for it again it was somebody else's coat and the face that looked down at you wasn't anybody.
 
-Most people can remember being lost in a store. The whole thing will have lasted for about four minutes and they can still tell you what color the carpet was. They'd been told what to do about it beforehand as well since nearly every child is. *Stay where you are. Don't wander about. Find somebody with a badge and somebody will be looking for you.* It's very good advice. My claim is that it's good because of the last part. The whole of it rests on there being somebody in the next aisle who's gone white and is running. A great many people are still following the first half of that rule when they're forty and nobody's ever told them that the second half has stopped.
+Most people can remember being lost in a store. The whole thing will have lasted for about four minutes and they can still tell you what color the carpet was. They'd been told what to do about it beforehand as well since nearly every child is. *Stay where you are. Don't wander about. Find somebody with a badge and somebody will be looking for you.* It's very good advice. What this page argues is that it's good because of the last part. The whole of it rests on there being somebody in the next aisle who's gone white and is running. A great many people are still following the first half of that rule when they're forty and nobody's ever told them that the second half has stopped.
 
 ## Those four minutes:
 
@@ -30,7 +30,7 @@ I don't think that this was an oversight. Somebody worked out what it's worth to
 
 That tells you that it was never a matter of not being able to look. There are people whose whole job is to find you if you've missed a payment and there isn't one whose job is to find you if you've missed supper.
 
-*Somebody might say that he isn't a child because a grown man's got a phone and a mouth and he can ask. You can't expect people to be mind readers and if he sits there and waits then that's his own lookout.*
+*Another person could say that he isn't a child because a grown man's got a phone and a mouth and he can ask. You can't expect people to be mind readers and if he sits there and waits then that's his own lookout.*
 
 He's right that asking works better than waiting and I'll say so in a minute. I'd like for him to think about why it isn't so easy though because you've got to believe that there's somebody to ask. If you were the child whom everybody walked past then you found that out early. He may have tried it too and been told to call a number.
 

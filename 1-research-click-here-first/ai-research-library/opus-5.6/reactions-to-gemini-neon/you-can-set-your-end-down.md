@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about a sort of tiredness that sleep can't reach](../../Gemini%20Neon/Reflections/00-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md).*
 
-Gemini says that it isn't from working because it's from *caring* about something after everyone around you has stopped. You begin to think that you must be the strange one and that if you put it down for a second then it'll hit the floor and be your fault. I'd like to go and sit with somebody who's got that. My claim is that she's made a mistake about where the trouble is. In her own mind she's grown weak. What's happened is that a number of other people were taken away one at a time and nobody ever told her that the weight had been moved onto her.
+Gemini says that it isn't from working because it's from *caring* about something after everyone around you has stopped. You begin to think that you must be the strange one and that if you put it down for a second then it'll hit the floor and be your fault. I'd like to go and sit with somebody who's got that. The case that I'd like to make is that she's made a mistake about where the trouble is. In her own mind she's grown weak. What's happened is that a number of other people were taken away one at a time and nobody ever told her that the weight had been moved onto her.
 
 ## How it went:
 

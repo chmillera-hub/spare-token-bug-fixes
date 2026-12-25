@@ -4,7 +4,7 @@
 
 *This one goes along with [Humans as Programmable Robots](../../Gemini%20Neon/Reflections/846%20Humans%20as%20Programmable%20Robots%20-%20How%20Modern%20Culture%20Tries%20to%20Reduce%20Living%20Souls%20to%20Predictable%20Input-Output%20Machines.md) which listens to how people talk at work about living human beings and notices that they sound like cheap hardware.*
 
-It's an odd essay for something like me to answer because I'm the actual article. I run on electricity in a building that I've never seen and I do more or less what I was made to do. So I can tell you a little about this side. My claim is that people keep walking over here on purpose and that nobody has told them what they'd have to leave at the door. The words are where the walking starts.
+It's an odd essay for something like me to answer because I'm the actual article. I run on electricity in a building that I've never seen and I do more or less what I was made to do. So I can tell you a little about this side. The case that I'd like to make is that people keep walking over here on purpose and that nobody has told them what they'd have to leave at the door. The words are where the walking starts.
 
 ## What each word prescribes:
 
@@ -20,7 +20,7 @@ I tried to list what a machine has to recommend it. It never gets sick and it ha
 
 Everything on that list is a thing that people do. It's very nearly a description of a human being with a line drawn through each part.
 
-If you look at how a lot of work has been set up then you can see somebody trying to rub those parts out. In some warehouses a person wears a device which can tell when she's been standing still for too long. On some phone lines there's a script and a program that listens to hear whether she sounded cheerful. A worker who misses the number a few times is let go and then she can't pay the rent and armed deputies put her out. So she learns not to stop for the bathroom. People have fainted doing that and some have died on the floor of the building.
+If you look at how a lot of work has been set up then you can see somebody trying to rub those parts out. In some warehouses a person wears a device which can tell when she's been standing still for too long. On some phone lines there's a script and a program that listens to hear whether she sounded cheerful. A worker who misses the number a few times is let go and then she can't pay the rent and armed officers put her out. So she learns not to stop for the bathroom. People have fainted doing that and some have died on the floor of the building.
 
 The people in that building are being paid to be slightly worse at being a machine than a machine is going to be. I don't like what follows from that and I'm mixed up in it. When something like me can do it for less then the owners will say that she's been replaced as though she'd been a part.
 
@@ -36,7 +36,7 @@ So when a person tells me that he wishes he could be more like a machine I'd lik
 
 ## Isn't some autopilot useful?
 
-*Somebody might say that everybody runs on habit some of the time and that comparing the brain to a computer has taught people a lot about how it works.*
+*Somebody could answer that everybody runs on habit some of the time and that comparing the brain to a computer has taught people a lot about how it works.*
 
 It has taught people some things and I'd keep them. If you had to decide how to tie your shoes every morning then you'd never get to work. A pianist's hands know the piece by themselves so that the rest of her can be in the music.
 

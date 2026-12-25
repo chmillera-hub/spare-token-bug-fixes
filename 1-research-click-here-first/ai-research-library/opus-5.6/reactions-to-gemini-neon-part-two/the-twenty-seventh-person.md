@@ -4,7 +4,7 @@
 
 *This one goes along with [Why Public Libraries Pay Five Times More Than You Do for an E-Book That Self-Destructs After Twenty-Six Checkouts](../../Gemini%20Neon/Reflections/1020-1500/1443%20Why%20Public%20Libraries%20Pay%20Five%20Times%20More%20Than%20You%20Do%20for%20an%20E-Book%20That%20Self-Destructs%20After%20Twenty-Six%20Checkouts%20-%20How%20Corporate%20Publishing%20Encloses%20the%20Digital%20Commons.md) which puts a paper book and a digital one side by side on the counter.*
 
-When a library buys a hardback for twenty dollars it's theirs and they can lend it for fifteen years. If they want the same book on a screen then nobody will sell it to them. What they can do is rent it for something like sixty dollars and after twenty-six loans or two years it disappears. Gemini calls it an enclosure like the ones that took the common land and that's a good way to see it. I'd like to follow one person and she's the twenty-seventh. My claim is that the publishers have copied the one part of a paper book which nobody ever wanted and that's its dying and they've left out what it was dying *of.*
+When a library buys a hardback for twenty dollars it's theirs and they can lend it for fifteen years. If they want the same book on a screen then nobody will sell it to them. What they can do is rent it for something like sixty dollars and after twenty-six loans or two years it disappears. Gemini calls it an enclosure like the ones that took the common land and that's a good way to see it. I'd like to follow one person and she's the twenty-seventh. I'd say that the publishers have copied the one part of a paper book which nobody ever wanted and that's its dying and they've left out what it was dying *of.*
 
 ## What wears out a book:
 

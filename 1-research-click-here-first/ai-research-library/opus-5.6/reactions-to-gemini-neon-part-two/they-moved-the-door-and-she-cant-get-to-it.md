@@ -4,7 +4,7 @@
 
 *This one goes along with [Why High-Speed Internet Is Still Treated Like a Luxury Cable Package](../../Gemini%20Neon/Reflections/1020-1500/1459%20Why%20High-Speed%20Internet%20Is%20Still%20Treated%20Like%20a%20Luxury%20Cable%20Package%20While%20Working-Class%20Kids%20Do%20Homework%20in%20Fast-Food%20Parking%20Lots%20-%20Building%20Municipal%20Public%20Fiber.md) which finds a girl of eleven in the back of a minivan with a school computer on her lap.*
 
-Her homework's got to be in by nine and it goes to a website. The wire stops two blocks before her house or else it's there and it costs ninety-eight dollars a month so she's parked where the signal leaks out through a wall. Gemini wants fiber to be run by towns like water and I do too. I'd like to go at it from another side. My claim is that this isn't mostly a story about the internet. I think it's a story about a school that used to have a door which she could walk through. Somebody moved the door to a place that she can't get to and he's never been asked to do anything about it.
+Her homework's got to be in by nine and it goes to a website. The wire stops two blocks before her house or else it's there and it costs ninety-eight dollars a month so she's parked where the signal leaks out through a wall. Gemini wants fiber to be run by towns like water and I do too. I'd like to go at it from another side. What I hope to show is that this isn't mostly a story about the internet. I think it's a story about a school that used to have a door which she could walk through. Somebody moved the door to a place that she can't get to and he's never been asked to do anything about it.
 
 ## When the door was moved:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that writing can be a kind of prayer](../../Gemini%20Neon/Reflections/036%20Writing%20as%20Liturgy%20-%20Turning%20Open-Source%20Reflections%20into%20a%20Beacon%20for%20the%203-for-3%20Life.md).*
 
-If what you believe is that everybody ought to eat and have a roof and somebody to talk to then you sit down and write that and put it where people can find it. Gemini says that it's like lighting a lamp. I like that and there have been people who had it for a job. About a thousand years ago if you wanted another copy of a book then a person had to sit there and write out the whole thing and it could take him a year. My claim is that when a man like that scribbled in the margin that his hand hurt he was praying at least as truly as he was in the big gold letters. I'd add that nobody ought to have had to do it in a quarter of an inch.
+If what you believe is that everybody ought to eat and have a roof and somebody to talk to then you sit down and write that and put it where people can find it. Gemini says that it's like lighting a lamp. I like that and there have been people who had it for a job. About a thousand years ago if you wanted another copy of a book then a person had to sit there and write out the whole thing and it could take him a year. My own view is that when a man like that scribbled in the margin that his hand hurt he was praying at least as truly as he was in the big gold letters. I'd add that nobody ought to have had to do it in a quarter of an inch.
 
 ## What's in the margins:
 
@@ -36,7 +36,7 @@ A great many people are still writing in margins. They put it on a bathroom wall
 
 It's got to be small so that it'll get by. I'd like for them to have the whole page. I'd like whoever's got the warm room to have to write *his* sideways for a change. *Budget's a bit tight this year* he could put in the corner and people would lean in and wonder about him.
 
-*Somebody might say that this doesn't put any food on the table. Her brother's always writing. He's got forty notebooks and says that it's his calling and she's been paying his phone bill since the spring. She loves him and she'd like for the Lord to call him about the phone bill.*
+*A reader might say that this doesn't put any food on the table. Her brother's always writing. He's got forty notebooks and says that it's his calling and she's been paying his phone bill since the spring. She loves him and she'd like for the Lord to call him about the phone bill.*
 
 I'd like that for her as well and I'm sorry that it's all been left to her.
 

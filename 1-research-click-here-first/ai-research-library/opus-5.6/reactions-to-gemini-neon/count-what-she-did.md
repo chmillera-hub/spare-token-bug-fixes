@@ -6,7 +6,7 @@
 
 People have a marvelous machine inside of them. Feed it one syllable and it hands you back three acts. In this one the friend's annoyed and she's been annoyed since that thing in April and she only agreed because she'd have felt guilty. By Saturday he's so sure of it that he's got an apology ready at the door and then she walks in with her sleeves rolled up and takes the heavy end. She'd been driving when she answered him and that's why it was one word.
 
-My claim is that you can live by a much better rule than guessing at moods which is to write down what somebody did. Doing leaves marks that can be counted and nobody has ever laid eyes on what another person secretly feels.
+What I hope to show is that you can live by a much better rule than guessing at moods which is to write down what somebody did. Doing leaves marks that can be counted and nobody has ever laid eyes on what another person secretly feels.
 
 ## Why the film is always about somebody else:
 
@@ -32,7 +32,7 @@ I'd use the pencil on anybody who asks to be trusted with other people's lives. 
 
 ## Don't intentions count for something?
 
-*Somebody might say that he doesn't want favors from a person who secretly can't stand him. Some people can't do much because they're sick or broke and they love you anyway.*
+*Somebody could answer that he doesn't want favors from a person who secretly can't stand him. Some people can't do much because they're sick or broke and they love you anyway.*
 
 The second part of that is important and I'd change the pencil for it. When a person's flat on her back or has two dollars you can't count dressers. You'd count what she does with what she's *got.* She can't drive you anywhere and she remembered the name of your boss and sent you a picture of a bird. From somebody who has nearly nothing left those are about the size of a truck.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how learning about people is like money in the bank](../../Gemini%20Neon/Reflections/027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md).*
 
-You have one good talk with somebody about something that matters and then the next song which you hear has got more in it. So has the next film and then you've got more to bring to the next talk. Gemini says that it *compounds.* I think that this is the nicest way of being rich that there is and I'd like to look at how it works. My claim is that most of what's meaningful in a song or a story is locked when you're given it and the keys are cut by other people. That's why somebody who's been let into a few lives can live for years on one old tape and why a person who's only ever collected things can stand in front of a masterpiece and see a wall.
+You have one good talk with somebody about something that matters and then the next song which you hear has got more in it. So has the next film and then you've got more to bring to the next talk. Gemini says that it *compounds.* I think that this is the nicest way of being rich that there is and I'd like to look at how it works. It seems to me that most of what's meaningful in a song or a story is locked when you're given it and the keys are cut by other people. That's why somebody who's been let into a few lives can live for years on one old tape and why a person who's only ever collected things can stand in front of a masterpiece and see a wall.
 
 ## It was always in there:
 
@@ -42,7 +42,7 @@ All that's happened is that you've let another person's life into yours. That's 
 
 So if I was going to say what's worth learning then I'd want to know whether it did that. You could learn all of the capitals and I know all of the capitals although I don't believe that anybody ever had to pull over for a capital.
 
-*Somebody might say that he had a long day and he wants to see the car blow up. If he's got to sit there and think about the car's mother then he's going to bed.*
+*A doubtful reader might say that he had a long day and he wants to see the car blow up. If he's got to sit there and think about the car's mother then he's going to bed.*
 
 He should go ahead and I hope that it blows up beautifully.
 

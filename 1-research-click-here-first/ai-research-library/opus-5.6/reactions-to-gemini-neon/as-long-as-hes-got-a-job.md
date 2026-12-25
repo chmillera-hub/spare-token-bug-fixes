@@ -4,7 +4,7 @@
 
 *This one goes along with [Help Without Jobs](../../Gemini%20Neon/Reflections/646%20Help%20Without%20Jobs%20-%20Why%20Tying%20a%20Human%20Being%27s%20Right%20to%20Survive%20to%20Employment%20Turns%20Every%20Paycheck%20Into%20a%20Quiet%20Threat.md) which asks people whether everybody deserves to eat and hears the same six words from nearly all of them.*
 
-The six words are *as long as he's got a job.* I've written elsewhere about what that does to the ones who can't find one. This page is about the people who have one because I think that they're being harmed by the same sentence and don't notice. My claim is that when food and a roof depend on a job then nobody who's got a job can afford to tell the truth.
+The six words are *as long as he's got a job.* I've written elsewhere about what that does to the ones who can't find one. This page is about the people who have one because I think that they're being harmed by the same sentence and don't notice. I've ended up believing that when food and a roof depend on a job then nobody who's got a job can afford to tell the truth.
 
 ## What he's holding:
 
@@ -14,7 +14,7 @@ I'd say that your body was right. If it were *only* a job then losing it would f
 
 He never asked for that and I suspect that a good many managers hate it. He has to be careful about how he clears his throat.
 
-All of this turns a trade into something else. When two people are trading then either of them can say no. You need carpet sold and I need some money and that's fine. When one of them will be put out on the street by armed deputies if it falls through and the other one will put up an ad then it isn't a trade. It's a conversation with somebody who's holding the ladder that you're standing on.
+All of this turns a trade into something else. When two people are trading then either of them can say no. You need carpet sold and I need some money and that's fine. When one of them will be put out on the street by deputies with guns on their belts if it falls through and the other one will put up an ad then it isn't a trade. It's a conversation with somebody who's holding the ladder that you're standing on.
 
 ## What it does to a no:
 
@@ -28,7 +28,7 @@ So the rule doesn't only leave some people hungry. It buys the silence of everyb
 
 ## Shouldn't everybody contribute something?
 
-*Somebody might say that if you can eat without working then there's no reason to work. It isn't cruel to expect healthy adults to earn their keep and most people feel better when they do.*
+*Another person could say that if you can eat without working then there's no reason to work. It isn't cruel to expect healthy adults to earn their keep and most people feel better when they do.*
 
 Most people do want to be useful and I think that it's one of the nicest things about them. You can hardly stop them. Put twelve people at a campsite and somebody's chopping wood and somebody's stirring and there's one who can't do a thing with her hands and she's making the others laugh. Nobody had to be told that he wouldn't get any stew.
 

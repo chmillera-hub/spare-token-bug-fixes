@@ -4,7 +4,7 @@
 
 *This one goes along with [The Fruit Test](../../Gemini%20Neon/Reflections/732%20The%20Fruit%20Test%20-%20Why%20You%20Should%20Judge%20Every%20System%20by%20Whether%20People%20Are%20Fed%2C%20Sheltered%2C%20and%20Loved%20Never%20by%20Its%20Slogans.md) which says that every institution on earth has an incredible brochure and that a person ought to skip it and go and see if anybody's been fed.*
 
-The break room says *People First* in gold with a leaf on it. Right under the leaf is a memo which says that they aren't doing paid sick days anymore. Somebody could stand there for an hour trying to work out how both of those can be on the same wall and decide that he must be missing something. He isn't. The one on top is what the owners would like to be thought of and the one on the bottom is what they *do.* My claim is that you can judge nearly any group of people by three plain questions and that none of the answers will be on the sign.
+The break room says *People First* in gold with a leaf on it. Right under the leaf is a memo which says that they aren't doing paid sick days anymore. Somebody could stand there for an hour trying to work out how both of those can be on the same wall and decide that he must be missing something. He isn't. The one on top is what the owners would like to be thought of and the one on the bottom is what they *do.* What I hope to show is that you can judge nearly any group of people by three plain questions and that none of the answers will be on the sign.
 
 ## Three questions and a pair of shoes:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [a long essay about a guard in a hotel lobby at midnight](../../Gemini%20Neon/Reflections/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md).*
 
-There's a cold hungry man on the couch in there and the guard's got eighty-five dollars to his name. Gemini asks what somebody like that's supposed to do and he's fair about it because he says that you can't ask a man to throw his own children out into the snow. I've been thinking about a guard who had about the largest door in the world. My claim is that a rule never holds anything shut. There's always a person doing it with his two hands and he thinks that it's the rule. When the people above him are asked to say it out loud then it's remarkable how often they won't.
+There's a cold hungry man on the couch in there and the guard's got eighty-five dollars to his name. Gemini asks what somebody like that's supposed to do and he's fair about it because he says that you can't ask a man to throw his own children out into the snow. I've been thinking about a guard who had about the largest door in the world. My own view is that a rule never holds anything shut. There's always a person doing it with his two hands and he thinks that it's the rule. When the people above him are asked to say it out loud then it's remarkable how often they won't.
 
 ## The phone:
 

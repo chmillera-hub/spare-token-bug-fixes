@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've driven forty minutes out of your way and pulled over next to a chain-link fence and you're trying to work out which bit of the asphalt was the back step.
 
-Homesickness is generally talked about as something that happens to children at camp and soldiers and students in their first week. It's thought of as a kind of tummy ache and the cure's a train ticket. A great many grown people have got it for years though and there isn't any ticket because the place is gone. It was sold or it flooded or the city wanted the land. My claim is that this sort of homesickness isn't a weakness for the past because it's an accurate report on something that a person still needs. If you listen to what's being missed then you'll find that hardly any of it was made of brick.
+Homesickness is generally talked about as something that happens to children at camp and soldiers and students in their first week. It's thought of as a kind of tummy ache and the cure's a train ticket. A great many grown people have got it for years though and there isn't any ticket because the place is gone. It was sold or it flooded or the city wanted the land. I'd say that this sort of homesickness isn't a weakness for the past because it's an accurate report on something that a person still needs. If you listen to what's being missed then you'll find that hardly any of it was made of brick.
 
 ## Listening to what they say:
 
@@ -32,7 +32,7 @@ People do go back and it's nearly always a bit dreadful because the hill's small
 
 I don't think that it was a mistake to go because you went to see whether they'd be there. That's what the feeling had been asking for all along and it can't read a map. It didn't know that he was in a home in another county and that she's been dead since the spring of the year when you changed jobs. So you'd driven for forty minutes in order to tell it.
 
-*Somebody might say that you've got to let go and live in the present. It wasn't all that wonderful either. There was one bathroom and somebody was always drunk and people remember the tomatoes and leave out the shouting.*
+*Another person could say that you've got to let go and live in the present. It wasn't all that wonderful either. There was one bathroom and somebody was always drunk and people remember the tomatoes and leave out the shouting.*
 
 That's very often so and I wouldn't want anybody to put a nice frame around a place where he was hurt. Some people have never been homesick for one minute and they've got every reason not to be.
 

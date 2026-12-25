@@ -4,7 +4,7 @@
 
 *This one goes along with [the bookshop round where story is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1344%20The%20Minister%27s%20Cat%20Between%20the%20Philosophy%20Stacks%20-%20Six%20Readers%20Filling%20in%20Story%20Is%20a%20Blank%20Thing%20While%20Rain%20Hits%20the%20Tin%20Skylight.md) and six regulars wait out the rain between the philosophy shelves.*
 
-A man of fifty-one says that story is *wall-breaking.* He went to prison at twenty-two hardly able to read a street sign. The older man in the next cell pushed a worn adventure novel under the bars and spent six months sounding out the words with him through a vent. I think that it's one of the loveliest things in any of these rounds. I'd also like to be careful with it because a story like that gets used in two ways. My claim is that it shows what a human being can do for another one and that it shows how badly he'd been treated by everybody who had the job of doing it first.
+A man of fifty-one says that story is *wall-breaking.* He went to prison at twenty-two hardly able to read a street sign. The older man in the next cell pushed a worn adventure novel under the bars and spent six months sounding out the words with him through a vent. I think that it's one of the loveliest things in any of these rounds. I'd also like to be careful with it because a story like that gets used in two ways. What I hope to show is that it shows what a human being can do for another one and that it shows how badly he'd been treated by everybody who had the job of doing it first.
 
 ## Six months at a vent:
 

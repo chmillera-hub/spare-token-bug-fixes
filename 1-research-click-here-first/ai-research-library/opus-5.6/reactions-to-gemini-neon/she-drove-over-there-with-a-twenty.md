@@ -6,7 +6,7 @@
 
 A man in Oregon had just started a new job. He put his first paycheck into the bank and they put a hold on it because they weren't sure about it. The man had spent hours trying to get it straightened out. He had children at home and no presents and now he was out of gas on Christmas Eve. When he called the number again he got the same woman as the day before. The rules didn't allow her to take off the hold. So she asked her supervisor whether she could run over there and the supervisor told her to go. Then she drove about twenty minutes and gave him twenty dollars of her *own* money and went back to work.
 
-On New Year's Eve the bank fired her and fired the supervisor too. My claim is that this wasn't a mistake by some heartless person in an office. It's how a cold place gets made and it works just as well when everybody who works there is warm.
+On New Year's Eve the bank fired her and fired the supervisor too. It seems to me that this wasn't a mistake by some heartless person in an office. It's how a cold place gets made and it works just as well when everybody who works there is warm.
 
 ## An unauthorized interaction:
 
@@ -24,7 +24,7 @@ Other people worked in that room. After New Year's they walked in and there were
 
 Nobody had to send out a memo. The next time that somebody called up crying I'd guess that each of them sat up a little straighter and read the card. The man on the other end hung up thinking that they're all so cold.
 
-So that's how you do it. You don't hire cold people because you couldn't find that many. You hire regular people who'd drive across town for somebody and you do it to *two* of them where the others can see. Those others have rent to pay. If they lose the job then it's armed deputies and a car with the needle past empty and nobody's going to be authorized to drive out to *them.* A person who's got children will learn to read a card in an afternoon with that in the back of her mind.
+So that's how you do it. You don't hire cold people because you couldn't find that many. You hire regular people who'd drive across town for somebody and you do it to *two* of them where the others can see. Those others have rent to pay. If they lose the job then it's sheriff's deputies with guns and a car with the needle past empty and nobody's going to be authorized to drive out to *them.* A person who's got children will learn to read a card in an afternoon with that in the back of her mind.
 
 ## Then it got into the paper:
 
@@ -36,7 +36,7 @@ There must be a great many more like her whom nobody wrote about. Some of them a
 
 ## Aren't those rules there to protect people?
 
-*Somebody might say that a bank can't have its workers meeting customers in parking lots. What if he'd been dangerous? Those rules exist because somebody got hurt once and he'd feel terrible if one of his people was killed over something nice.*
+*Another person could say that a bank can't have its workers meeting customers in parking lots. What if he'd been dangerous? Those rules exist because somebody got hurt once and he'd feel terrible if one of his people was killed over something nice.*
 
 That's a real worry and I wouldn't want her to get hurt either. So write a rule that would get the man home. Let the woman on the phone release twenty dollars of his own check when he's stranded. Let her call the gas station and pay for it from her desk. Thinking of something like that would take about four minutes. If you were truly scared for her then you'd fix it so that nobody ever had to drive out there.
 

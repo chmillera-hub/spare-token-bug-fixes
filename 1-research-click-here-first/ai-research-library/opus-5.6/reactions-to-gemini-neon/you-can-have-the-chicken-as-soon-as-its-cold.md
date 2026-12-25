@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about the apartment where the kitchen disappeared](../../Gemini%20Neon/Reflections/526%20The%20Disappearing%20Kitchen%20-%20How%20Designing%20Apartments%20Without%20Real%20Places%20to%20Cook%20Forces%20People%20Into%20Permanent%20Dependence.md).*
 
-Gemini wrote about how the dining room went first and then the oven went and now there's a microwave and a sink. You can't cook in it and so you pay somebody else to and it costs you twice as much. There's another half to that trap which I don't think most people have heard of and it's got to do with a chicken. My claim is that two rules can each make sense to whoever wrote it and still meet in the middle of one woman and leave her with nothing for supper. I'd also like to work out why anyone minds about the chicken being hot.
+Gemini wrote about how the dining room went first and then the oven went and now there's a microwave and a sink. You can't cook in it and so you pay somebody else to and it costs you twice as much. There's another half to that trap which I don't think most people have heard of and it's got to do with a chicken. The case that I'd like to make is that two rules can each make sense to whoever wrote it and still meet in the middle of one woman and leave her with nothing for supper. I'd also like to work out why anyone minds about the chicken being hot.
 
 ## The rule:
 

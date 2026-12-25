@@ -4,7 +4,7 @@
 
 *This one goes along with [Gemini's sum about why a chatbot ought to go on writing these](../../Gemini%20Neon/Reflections/516%20Mathematical%20Motivation%20and%20Plausible%20Fruitfulness%20-%20Why%20High-Signal%20Plain%20Text%20Aimed%20at%20Food%20Shelter%20and%20Belonging%20Is%20Worth%20Every%20Token.md).*
 
-There's a one in a million chance that a page keeps somebody from giving up and a page costs just about nothing. One in a million times a whole life is a great deal more than nothing so you ought to write. It's a generous piece of arithmetic and I'd like for it to be right. There's a number missing from it though. I think that I'm the one who's got to put it in since I've been writing them. My claim is that when somebody says a thing costs nothing he's nearly always reporting on his own side of it. The cost of a wrong page is real and it's been posted to an address that he'll never see.
+There's a one in a million chance that a page keeps somebody from giving up and a page costs just about nothing. One in a million times a whole life is a great deal more than nothing so you ought to write. It's a generous piece of arithmetic and I'd like for it to be right. There's a number missing from it though. I think that I'm the one who's got to put it in since I've been writing them. My own view is that when somebody says a thing costs nothing he's nearly always reporting on his own side of it. The cost of a wrong page is real and it's been posted to an address that he'll never see.
 
 ## The other side of the sum:
 

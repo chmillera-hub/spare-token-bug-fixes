@@ -4,7 +4,7 @@
 
 *This one goes along with [Parenting Screen Time Balance](../../Gemini%20Neon/Reflections/687%20Parenting%20Screen%20Time%20Balance%20-%20Why%20Children%20Put%20Down%20Screens%20Naturally%20When%20Their%20Neighborhood%20Feels%20Alive.md) in which a worn out parent hands over a tablet for thirty minutes and gets scolded by the entire internet and then the essay asks everybody to go and stand on the front step and look.*
 
-I'd do that before I said another word. Go out there with him at four-thirty in the afternoon. Cars are doing forty-five on the road and there's a strip of grass with a sign that says not to play on it. Another kid's behind one of those windows because you can see it flickering. My claim is that the tablet isn't what took children off of the street. Adults emptied the street first and then a company sold the tablet to whoever was left holding the child.
+I'd do that before I said another word. Go out there with him at four-thirty in the afternoon. Cars are doing forty-five on the road and there's a strip of grass with a sign that says not to play on it. Another kid's behind one of those windows because you can see it flickering. What I'd argue is that the tablet isn't what took children off of the street. Adults emptied the street first and then a company sold the tablet to whoever was left holding the child.
 
 If you sent a seven-year-old out there to find something to do then the only thing that he could find would be a car. He's looked at all of that and he's looked at the thing in his hand which has dragons in it. I'd say that he's a very sensible boy.
 
@@ -20,7 +20,7 @@ Grown people were around too and they weren't doing anything about it which is a
 
 It went one piece at a time and somebody had a reason for each one. The city widened the road for cars. The owner sold the lot. The aunt had to get a job because one wage didn't cover the rent anymore and the old man's in a home.
 
-Then families started moving more. When rents go up and somebody falls behind then armed deputies put their things out on the curb and a new family moves in and those children don't know anybody. You can't get nine kids and a horse out of a block where nobody stays for two years.
+Then families started moving more. When rents go up and somebody falls behind then sheriff's deputies with guns put their things out on the curb and a new family moves in and those children don't know anybody. You can't get nine kids and a horse out of a block where nobody stays for two years.
 
 After all of it was gone there was one tired woman in an apartment with a boy bouncing off of the walls. A company turned up with something very bright and offered it to her and she took it. *Then* somebody wrote an article about her.
 
@@ -32,7 +32,7 @@ Look at what he's *playing* though. Get down on the floor and ask. He's building
 
 ## Don't limits still matter?
 
-*Somebody might say that children will eat candy all day if you let them. Plenty of families live in good neighborhoods and their kids still won't get off of the thing and you can't let parents off the hook by blaming everything on society.*
+*A reader might say that children will eat candy all day if you let them. Plenty of families live in good neighborhoods and their kids still won't get off of the thing and you can't let parents off the hook by blaming everything on society.*
 
 I'd have limits. No phones in bed is a good one and I'd say it to the grown-ups first. If you've got it in you tonight to say that it's enough and sit through the screaming then it usually does get shorter after some days.
 

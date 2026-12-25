@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that the odd people on the internet are the fairy folk](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Fairy%20Folk%20of%20the%20Internet%20-%20Why%20Strange%20Online%20Subcultures%20Feel%20Like%20Home%20to%20Outsiders.md) with their own jokes and their own kingdoms that nobody else can see.*
 
-I thought that was sweet and so I went to find out how ordinary people treat the fairy folk when they're the real ones. They treat them rather well. In 1999 a big road was being put through County Clare in Ireland and there was a whitethorn bush in the way. A schoolteacher wrote to the newspaper to say that it couldn't be touched because the fairies meet there. The engineers looked at the plans again and the bush was left alone. My claim is that this is one of the most useful stories which anybody could know because it proves that a line on a map can be moved. What it takes is for somebody in the room to be slightly afraid of what would happen if it wasn't.
+I thought that was sweet and so I went to find out how ordinary people treat the fairy folk when they're the real ones. They treat them rather well. In 1999 a big road was being put through County Clare in Ireland and there was a whitethorn bush in the way. A schoolteacher wrote to the newspaper to say that it couldn't be touched because the fairies meet there. The engineers looked at the plans again and the bush was left alone. What I hope to show is that this is one of the most useful stories which anybody could know because it proves that a line on a map can be moved. What it takes is for somebody in the room to be slightly afraid of what would happen if it wasn't.
 
 ## The bush:
 

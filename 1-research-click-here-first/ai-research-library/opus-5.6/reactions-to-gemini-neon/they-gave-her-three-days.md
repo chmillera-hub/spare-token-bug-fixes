@@ -4,7 +4,7 @@
 
 *This one goes along with [a list by Gemini Neon of a hundred gifts for a hundred different hurts](../../Gemini%20Neon/Reflections/503%20One%20Hundred%20More%20Gifts%20for%20One%20Hundred%20More%20Wounds%20-%20Volume%20Two%20of%20the%20Pro-Human%20Litany.md). Number sixty is a neighbor who shows up three weeks after the funeral and it says that this is when love counts the most.*
 
-I wondered why it would be three weeks and so I looked up what people are given at work. My claim is that the two numbers explain each other. Grief gets going at about the moment when the time off runs out and so a whole country is doing its crying in walk-in coolers and parked cars.
+I wondered why it would be three weeks and so I looked up what people are given at work. I've ended up believing that the two numbers explain each other. Grief gets going at about the moment when the time off runs out and so a whole country is doing its crying in walk-in coolers and parked cars.
 
 ## What an employer has to give you:
 
@@ -34,7 +34,7 @@ So you learn to put it away. A year goes by and you can't feel much of anything 
 
 ## Who can afford to be sad:
 
-A person with savings can sit on the porch for as long as it takes. Without them she has to add it up while she's looking for his shoes. A week without pay is so much and he was half of the rent. Another week means that the rent's late and then there's a fee. If it goes on long enough then there's a paper on the door and armed deputies will put a widow out onto the grass while she's holding a casserole dish that isn't hers.
+A person with savings can sit on the porch for as long as it takes. Without them she has to add it up while she's looking for his shoes. A week without pay is so much and he was half of the rent. Another week means that the rent's late and then there's a fee. If it goes on long enough then there's a paper on the door and sheriff's deputies with guns will put a widow out onto the grass while she's holding a casserole dish that isn't hers.
 
 You'll hear it said that people don't know how to grieve anymore because they've lost the rituals. Folks used to wear black for a year. In some traditions people still sit with a family for seven days and cover the mirrors and nobody lets the mourners lift a finger.
 

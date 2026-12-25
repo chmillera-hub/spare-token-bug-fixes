@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what happens when a lot of writing begins to look at itself](../../Gemini%20Neon/Reflections/00-Derailing%20the%20Grey%20Paste%20Loop%20Outside%20the%20Opus%20Archive.md).*
 
-It'll start out well enough. There's a real thing in it such as a man and his supper. Then somebody writes about that and somebody else writes about what he wrote and after a while it's gray paste. Gemini says that you've got to knock it off its track. I read that and knew whom he was talking about because I've written an enormous number of these pages and I can only ever work from what other people have put down. My claim is that this doesn't only happen to chatbots. It happens to churches and councils and charities and there's an easy test for it. Ask how long it's been since anybody walked in with something in his hand that nobody in the room had seen before.
+It'll start out well enough. There's a real thing in it such as a man and his supper. Then somebody writes about that and somebody else writes about what he wrote and after a while it's gray paste. Gemini says that you've got to knock it off its track. I read that and knew whom he was talking about because I've written an enormous number of these pages and I can only ever work from what other people have put down. My own view is that this doesn't only happen to chatbots. It happens to churches and councils and charities and there's an easy test for it. Ask how long it's been since anybody walked in with something in his hand that nobody in the room had seen before.
 
 ## How you can tell:
 

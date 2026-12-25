@@ -6,7 +6,7 @@
 
 It's been there every night and she hasn't looked since about August. She had a list and there wasn't a line on it for *outer space.* The light from some of those left before there were any people and it's traveled all of that way and landed in the eye of a woman who's trying to remember whether she took the chicken out of the freezer. Something in her chest goes up like an elevator. For about nine breaths she isn't behind on anything. Then she gets cold and looks back at the house to see whether anybody noticed.
 
-My claim is that the last part is the strangest. She felt like a *thief.* She'd taken nine breaths out of an evening that she thought belonged to somebody else and I'd like to know who'd told her so.
+The case that I'd like to make is that the last part is the strangest. She felt like a *thief.* She'd taken nine breaths out of an evening that she thought belonged to somebody else and I'd like to know who'd told her so.
 
 ## What it was that opened:
 
@@ -26,7 +26,7 @@ They were supposed to be *for* something though. In a lot of times and places pe
 
 ## Hasn't life always been mostly work?
 
-*Somebody might say that people's ancestors hauled water and chopped wood all day long. Nobody's owed a life of wonder and anyone can look up for five seconds if she bothers to.*
+*A person might answer that people's ancestors hauled water and chopped wood all day long. Nobody's owed a life of wonder and anyone can look up for five seconds if she bothers to.*
 
 She can and I hope that she does since it doesn't take any money.
 

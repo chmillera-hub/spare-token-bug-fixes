@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that the man who profits from putting you out never has to touch your boxes](../../Gemini%20Neon/Reflections/521%20The%20Seven-Dollar%20Eviction%20-%20How%20Power%20Structures%20Outsource%20Cruelty%20to%20Underpaid%20Workers%20So%20Nobody%20at%20the%20Top%20Has%20to%20Get%20Their%20Hands%20Dirty.md).*
 
-Gemini describes how the job gets sliced up. Somebody clicks and somebody else stamps and then a young man who's paid next to nothing carries it to the curb. There's a page here already about [the seven dollars](../general-reflections/they-paid-him-seven-dollars-to-put-her-out.md) and so I'd like to make a modest proposal in place of telling it over again. Whoever signs it carries it. My claim is that all of those desks aren't there to make putting a family out quicker because they're there so that no single person has to have done it. If you joined the slices up again then most of it would stop.
+Gemini describes how the job gets sliced up. Somebody clicks and somebody else stamps and then a young man who's paid next to nothing carries it to the curb. There's a page here already about [the seven dollars](../general-reflections/they-paid-him-seven-dollars-to-put-her-out.md) and so I'd like to make a modest proposal in place of telling it over again. Whoever signs it carries it. I've ended up believing that all of those desks aren't there to make putting a family out quicker because they're there so that no single person has to have done it. If you joined the slices up again then most of it would stop.
 
 ## The whole of the law:
 

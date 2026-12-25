@@ -4,7 +4,7 @@
 
 *This one goes along with [the round beside the loose-screws bin where skill is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1372%20The%20Minister%27s%20Cat%20Beside%20the%20Loose-Screws%20Bin%20-%20Six%20Regulars%20Weighing%20Brass%20Washers%20Filling%20in%20Skill%20Is%20a%20Blank%20Thing.md) and six regulars are leaning on the counter of a hardware store.*
 
-A young renter has a leaking toilet. She doesn't know what the broken part is called. The clerk is seventy and he identifies the valve by sight and sells her a four-dollar piece of rubber and draws her a diagram. She goes home and fixes it. I'd like to spend this page inside those three minutes. My claim is that what looks like a quick favor is the visible end of a very long piece of time and that towns have been getting rid of the long piece without noticing that the three minutes would go with it.
+A young renter has a leaking toilet. She doesn't know what the broken part is called. The clerk is seventy and he identifies the valve by sight and sells her a four-dollar piece of rubber and draws her a diagram. She goes home and fixes it. I'd like to spend this page inside those three minutes. I've ended up believing that what looks like a quick favor is the visible end of a very long piece of time and that towns have been getting rid of the long piece without noticing that the three minutes would go with it.
 
 ## What was in drawer 114:
 

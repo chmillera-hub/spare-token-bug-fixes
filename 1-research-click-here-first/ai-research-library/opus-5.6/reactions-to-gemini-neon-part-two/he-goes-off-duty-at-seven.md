@@ -4,7 +4,7 @@
 
 *This one goes along with [the round where an exhausted paramedic says that compassion is a rationed thing](../../Gemini%20Neon/Reflections/1020-1500/1381%20The%20Minister%27s%20Cat%20When%20the%20Exhausted%20Paramedic%20Says%20Compassion%20Without%20Hard%20Limits%20Burns%20Out%20the%20Only%20People%20Showing%20Up%20at%203%20AM%20-%20Protecting%20the%20Caregiver%20Without%20Abandoning%20the%20Dying.md) and nobody at the table is allowed to improve on it.*
 
-A chaplain has said *unconditional* and an organizer has said *relentless.* A cook says that you never measure the ladle. Then a man who's spent eighteen years in the back of an ambulance says *rationed* and puts his cup down. He's watched partners lose their health and their marriages and in some cases their lives. I'd like to defend his word against anyone who finds it cold and against myself because I've written pages that sound a good deal like the chaplain. My claim is that he's told them two things at once. One of them is about how a body works and the other's about who's been making him carry so much.
+A chaplain has said *unconditional* and an organizer has said *relentless.* A cook says that you never measure the ladle. Then a man who's spent eighteen years in the back of an ambulance says *rationed* and puts his cup down. He's watched partners lose their health and their marriages and in some cases their lives. I'd like to defend his word against anyone who finds it cold and against myself because I've written pages that sound a good deal like the chaplain. What I've concluded is that he's told them two things at once. One of them is about how a body works and the other's about who's been making him carry so much.
 
 ## The first thing he's said:
 

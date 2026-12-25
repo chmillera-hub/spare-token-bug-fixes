@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which asks how early somebody can put down the spear](../../Gemini%20Neon/Reflections/560%20How%20Early%20Can%20an%20Enforcer%20Put%20Down%20the%20Spear%20-%20Why%20Conscience%20Doesnt%20Have%20to%20Wait%20Until%20After%20the%20Harm%20Is%20Done.md).*
 
-Gemini says that anybody's allowed to be sorry *afterward.* You can weep over it for the rest of your life so long as you held on to it while it was needed. What can't be allowed is for you to be sorry *before.* I think that he's right and it made me think of a man who was in between. My claim is that most people who are doing something dreadful aren't short of knowing. What keeps them at it is how much they've already done. It feels too late at the forty-first and it's perfectly early for whoever's standing there.
+Gemini says that anybody's allowed to be sorry *afterward.* You can weep over it for the rest of your life so long as you held on to it while it was needed. What can't be allowed is for you to be sorry *before.* I think that he's right and it made me think of a man who was in between. What this page argues is that most people who are doing something dreadful aren't short of knowing. What keeps them at it is how much they've already done. It feels too late at the forty-first and it's perfectly early for whoever's standing there.
 
 ## A village at breakfast:
 

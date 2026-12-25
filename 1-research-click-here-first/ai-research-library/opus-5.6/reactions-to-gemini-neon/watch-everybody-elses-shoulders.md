@@ -6,7 +6,7 @@
 
 It's a very good trick and I'd like for more people to have it. The person himself won't tell you anything since he's got a firm handshake and says that he runs a tight ship. So when the door opens turn your head the other way. Look at the kids and the dog and the new girl. Somebody was in the middle of laughing and did she finish?
 
-My claim is that two completely different things both get called strength. One of them makes other people smaller and the other makes them bigger and most of the trouble in families and offices and governments starts when frightened people can't tell which is which.
+What I've concluded is that two completely different things both get called strength. One of them makes other people smaller and the other makes them bigger and most of the trouble in families and offices and governments starts when frightened people can't tell which is which.
 
 ## What shoulders do:
 
@@ -42,11 +42,11 @@ When people are frightened they take loud for strong. If there's thunder outside
 
 She never gets asked because nothing went wrong on her shift and so they'll say that she was lucky. When she retires it takes about six weeks for everything to go to pieces and nobody can work out what's changed.
 
-It costs lives when it happens in a big enough room. Under a boss who punishes bad news nobody will tell him that the scaffolding's loose. The new girl saw it. She looked at his shoulders and at hers and she kept her mouth shut because if she's let go then she can't pay the rent and armed deputies will put her out. Then somebody falls.
+It costs lives when it happens in a big enough room. Under a boss who punishes bad news nobody will tell him that the scaffolding's loose. The new girl saw it. She looked at his shoulders and at hers and she kept her mouth shut because if she's let go then she can't pay the rent and sheriff's deputies with guns will put her out. Then somebody falls.
 
 ## Don't you sometimes need somebody forceful?
 
-*Somebody might say that in a real emergency a soft voice isn't going to do it. Some gentle people are only passive and let everyone walk all over the ones they're supposed to be protecting.*
+*Someone who disagrees could say that in a real emergency a soft voice isn't going to do it. Some gentle people are only passive and let everyone walk all over the ones they're supposed to be protecting.*
 
 I'd agree about the ones who only look gentle. A mother says that you know how your father gets. A pleasant supervisor saw it all and was so sorry. They aren't loud and they aren't protecting anybody either and a child can feel the draft where somebody ought to have been standing. So being quiet isn't what I'm praising.
 

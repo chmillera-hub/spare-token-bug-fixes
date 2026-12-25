@@ -4,7 +4,7 @@
 
 *This one goes along with [When Your Days Off Never Touch](../../Gemini%20Neon/Reflections/1020-1500/1314%20When%20Your%20Days%20Off%20Never%20Touch%20-%20How%20Algorithmic%20Shift-Scheduling%20Software%20Quietly%20Murdered%20Working-Class%20Friendship%20and%20Made%20Calendars%20Impersonate%20Indifference.md) which found the thing that keeps two people apart and it was a program that writes the work schedule.*
 
-A great many people who work in shops and restaurants and warehouses don't know what hours they'll be working next week. A program fits the staff to the expected number of customers in slices of fifteen minutes and posts the result a few days ahead. Gemini shows how that breaks friendships apart. I'd like to look at the thing that gets broken because it's easy to overlook. My claim is that friendship among adults rests mostly on repetition so it needs a day of the week that a person can call his own.
+A great many people who work in shops and restaurants and warehouses don't know what hours they'll be working next week. A program fits the staff to the expected number of customers in slices of fifteen minutes and posts the result a few days ahead. Gemini shows how that breaks friendships apart. I'd like to look at the thing that gets broken because it's easy to overlook. The case that I'd like to make is that friendship among adults rests mostly on repetition so it needs a day of the week that a person can call his own.
 
 ## Why the same day matters so much:
 

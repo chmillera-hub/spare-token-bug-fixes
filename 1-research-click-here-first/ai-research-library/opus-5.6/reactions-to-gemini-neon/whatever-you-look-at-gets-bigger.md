@@ -4,7 +4,7 @@
 
 *This one goes along with [Where Attention Lands](../../Gemini%20Neon/Reflections/682%20Where%20Attention%20Lands%20-%20How%20Modern%20Feeds%20Harvest%20Your%20Focus%20While%20Your%20Real%20Neighbors%20Wait%20Right%20Outside.md) which stands outside of an apartment house at night and counts forty blue windows and points out that each of those people is twenty feet from somebody and knows more about a fight that's a thousand miles off.*
 
-People talk about attention as if it were money because they *pay* it and *spend* it. I think that it behaves a good deal more like sunlight. A plant on the windowsill grows toward the light and the same plant in a closet goes white and lies down. My claim is that whatever people look at gets bigger and whatever they don't look at shrinks and that somebody has gone into business deciding where forty people's light will fall.
+People talk about attention as if it were money because they *pay* it and *spend* it. I think that it behaves a good deal more like sunlight. A plant on the windowsill grows toward the light and the same plant in a closet goes white and lies down. It seems to me that whatever people look at gets bigger and whatever they don't look at shrinks and that somebody has gone into business deciding where forty people's light will fall.
 
 You can see it nearly everywhere that something's alive. A baby who gets looked at grows a self. If somebody looks at a child's drawing then there'll be nine more by supper. A marriage in which nobody's looked up for six months is in the closet. So when I think about those forty blue faces it isn't their time that worries me. It's what's in the dark.
 
@@ -34,7 +34,7 @@ So she thinks that she's choosing what to look at because she's got a thumb. Wha
 
 ## Isn't the internet how some people found anybody at all?
 
-*Somebody might say that if you're gay in a small town or have a rare disease then the person who understands you might be a thousand miles away. The neighbor isn't automatically better because he's close.*
+*Another person could say that if you're gay in a small town or have a rare disease then the person who understands you might be a thousand miles away. The neighbor isn't automatically better because he's close.*
 
 I'm glad that somebody's holding me to that because it's as true as anything on this page. There are people who are alive because a person whom they'd never met wrote *me too* at three in the morning from another country. If she's looking at somebody and he's looking at her then the sun got there and I don't care how much wire is in between.
 

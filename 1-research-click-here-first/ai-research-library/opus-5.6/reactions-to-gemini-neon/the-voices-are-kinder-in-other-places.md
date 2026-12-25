@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about why so many people who've never met will tell you the same frightening story](../../Gemini%20Neon/Reflections/018%20The%20Metaphor%20Substitution%20Table%20-%20Why%20Strangers%20Across%20America%20Report%20the%20Exact%20Same%20Themes.md).*
 
-They'll say that they're being watched. Some people will tell you that it's magic and others that it's only static and Gemini says that it's neither because they've all been living in the same *house.* If you're frightened out of your mind then you'll reach for whatever that house has got lying about to say it with. I found something that goes right along with that and I haven't been able to put it down. My claim is that an illness may be the same everywhere while what it *says* is partly made of what a place has been saying all along. If that's so then a town ought to be rather careful about what it says.
+They'll say that they're being watched. Some people will tell you that it's magic and others that it's only static and Gemini says that it's neither because they've all been living in the same *house.* If you're frightened out of your mind then you'll reach for whatever that house has got lying about to say it with. I found something that goes right along with that and I haven't been able to put it down. What I've concluded is that an illness may be the same everywhere while what it *says* is partly made of what a place has been saying all along. If that's so then a town ought to be rather careful about what it says.
 
 ## They went and asked:
 

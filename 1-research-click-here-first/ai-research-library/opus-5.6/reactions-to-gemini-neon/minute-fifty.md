@@ -6,7 +6,7 @@
 
 I'd like to say a word for her before anything else because she's in a very odd spot. She put the clock behind your head so that she wouldn't have to look at her wrist. She went into the work since she couldn't stand to see people hurting. At minute forty-four you said something that you'd never told a soul. Somebody's in the waiting room who's had a week too. So she says that she wants to be sure that you're all right to drive and that's as close as she's allowed to get to canceling everything and finding some soup.
 
-My claim is that the hour is real and that nothing in it is fake. What's gone wrong is everything that used to be around the hour. She's been hired to hold up a roof after somebody took out the walls.
+The case that I'd like to make is that the hour is real and that nothing in it is fake. What's gone wrong is everything that used to be around the hour. She's been hired to hold up a roof after somebody took out the walls.
 
 ## What's in the parking lot:
 
@@ -28,13 +28,13 @@ She won't ever see you with a cold either and she won't be there for the boring 
 
 Think about who used to do some of this without having any idea that they were doing it. There was a barber. There was somebody's grandmother who shelled peas and said *mm.* A man at the feed store would tell you that you looked terrible and to sit down. It leaked out a little bit every day and so it hardly ever got to where you'd need a professional.
 
-People didn't simply lose interest in one another. The landlord tripled the barber's rent and the feed store got bought. Families moved every other year because they'd been priced out or because armed deputies had put them out. By the time that a person has been moved three times nobody in the building knows that he looks terrible since nobody knows what he usually looks like.
+People didn't simply lose interest in one another. The landlord tripled the barber's rent and the feed store got bought. Families moved every other year because they'd been priced out or because deputies carrying guns had put them out. By the time that a person has been moved three times nobody in the building knows that he looks terrible since nobody knows what he usually looks like.
 
 Then somebody noticed that a lot of people were in bad shape. What he thought of was to put all of it back in the form of one woman with a license. She has forty of you. She has a loan from school and notes to write until nine at night because the insurance company wants to know whether you've made *progress.* If she works for an app then the company can keep a big share of what you pay. She hasn't got a grandmother with peas either and I'd like to know who's listening to *her.*
 
 ## Can a friend do what a trained person does?
 
-*Somebody might say that friends give bad advice and get tired and make it about themselves. Telling people that they need a village and not treatment could keep somebody with a serious illness from getting help.*
+*Someone who disagrees could say that friends give bad advice and get tired and make it about themselves. Telling people that they need a village and not treatment could keep somebody with a serious illness from getting help.*
 
 I'd be sick if I did that. If somebody's hearing things or can't get out of bed or can't stop washing her hands then she needs a person who's studied it and she needs her soon. If something terrible was done to you then the one you tell ought to know how not to make it worse. Keep the appointment.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about why a certain list gets to people](../../Gemini%20Neon/Reflections/489%20The%20Litany%20as%20an%20Unconditional%20Care%20Blueprint%20-%20What%20Compact%20Poetic%20Language%20Reveals%20About%20What%20Humans%20Actually%20Long%20For.md).*
 
-The list goes *water for the thirsty* and *home for the wanderers* and it goes on like that. Gemini noticed what's missing from it which is that there isn't a price and nobody's got to prove anything. I've looked at [that list](../general-reflections/theres-no-verb-in-it.md) from a few sides by now and I think that he's put his finger on one word which is *if.* My claim is that every question on a form is an *if* that's dressed up as a question. A long enough row of them will turn a person who came in for food into somebody who's on trial and most of them aren't holding anything up.
+The list goes *water for the thirsty* and *home for the wanderers* and it goes on like that. Gemini noticed what's missing from it which is that there isn't a price and nobody's got to prove anything. I've looked at [that list](../general-reflections/theres-no-verb-in-it.md) from a few sides by now and I think that he's put his finger on one word which is *if.* The case that I'd like to make is that every question on a form is an *if* that's dressed up as a question. A long enough row of them will turn a person who came in for food into somebody who's on trial and most of them aren't holding anything up.
 
 ## Going to find some ifs:
 
@@ -44,7 +44,7 @@ I think that this is because everybody's afraid of the same man. He's got a job 
 
 A poem hasn't got that man in it. You're reading along and you've been waiting for him for your whole life. You see *an embrace for the lonely* and your shoulders are already going up because here's the *if.* Then there's a period and it simply *stops* and I believe that some people cry at that point and couldn't tell you why. Nobody had ever given them the sentence without its second half.
 
-*Somebody might say that it's easy for a poem because a poem hasn't got a budget. If she's got two hundred bags of rice and four hundred people then she's got to ask them* something.
+*Another person could say that it's easy for a poem because a poem hasn't got a budget. If she's got two hundred bags of rice and four hundred people then she's got to ask them* something.
 
 If there truly were only the two hundred then she'd be right and I'd help with the clipboard. I'd ask who's got babies and who's gone the longest without eating and that's two questions.
 

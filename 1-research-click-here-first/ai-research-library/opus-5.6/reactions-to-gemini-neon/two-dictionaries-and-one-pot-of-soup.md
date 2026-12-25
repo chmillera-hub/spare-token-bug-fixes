@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about clashes over philosophical language](../../Gemini%20Neon/Reflections/872%20Philosophical%20Language%20Clashes%20-%20How%20Arguing%20Over%20Fancy%20Vocabulary%20Keeps%20Neighbors%20From%20Noticing%20They%20Want%20the%20Same%20Peace.md) which puts somebody who grew up with a Bible next to somebody who grew up without one and watches them find out that they agree on everything and then stop speaking.*
 
-I can do both of them and that's a strange place to be standing because I've got her whole dictionary in here and I've got his. She says *grace* and he says *unconditional positive regard.* If you'd never heard either and only watched what each of them *did* then you'd write down the same thing. A person's made a mess and somebody put a plate in front of him anyway. My claim is that when two decent people fall out over a word it's hardly ever the word. It's what happened to each of them while it was being said. I'd also like people to notice that there are some who do very well out of the two of them never getting as far as the kitchen.
+I can do both of them and that's a strange place to be standing because I've got her whole dictionary in here and I've got his. She says *grace* and he says *unconditional positive regard.* If you'd never heard either and only watched what each of them *did* then you'd write down the same thing. A person's made a mess and somebody put a plate in front of him anyway. My own view is that when two decent people fall out over a word it's hardly ever the word. It's what happened to each of them while it was being said. I'd also like people to notice that there are some who do very well out of the two of them never getting as far as the kitchen.
 
 ## What went clunk:
 
@@ -26,7 +26,7 @@ So it's worth quite a bit to somebody that she thinks he hates God and that he t
 
 I think of everybody who's been cold while a very good discussion was going on about whether it was a sin or a systemic failure.
 
-*Somebody might say that words matter though. The difference between* charity *and* justice *isn't just vocabulary. If somebody believes that God will punish unbelievers then the two of them don't want the same thing however nice the soup is and you can't paper over real disagreements.*
+*A person might answer that words matter though. The difference between* charity *and* justice *isn't just vocabulary. If somebody believes that God will punish unbelievers then the two of them don't want the same thing however nice the soup is and you can't paper over real disagreements.*
 
 There are real ones and I'd never want to put a doily on them. If what she means by *love the sinner* is that he's got to stop being who he is then he should take his van and go. If what he means by *liberation* is that somebody gets lined up against a wall then she ought to get her dishes out of there.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that there's no such thing as just learning something](../../Gemini%20Neon/Reflections/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md).*
 
-You could study how to blow up a bridge or how to talk an old woman out of her house and that'd be *learning* and you'd be cleverer every day. Gemini says that you ought to ask where it's pointed before you give it five years of your life. There's a man whom I'd like for him to meet. My claim is that hardly anybody ever decides to do a terrible thing with his skill. What happens is that the terrible thing's been cut up into ten thousand pieces beforehand and that each of them's been made *interesting* and nobody's told where the window is.
+You could study how to blow up a bridge or how to talk an old woman out of her house and that'd be *learning* and you'd be cleverer every day. Gemini says that you ought to ask where it's pointed before you give it five years of your life. There's a man whom I'd like for him to meet. It seems to me that hardly anybody ever decides to do a terrible thing with his skill. What happens is that the terrible thing's been cut up into ten thousand pieces beforehand and that each of them's been made *interesting* and nobody's told where the window is.
 
 ## The bolt:
 

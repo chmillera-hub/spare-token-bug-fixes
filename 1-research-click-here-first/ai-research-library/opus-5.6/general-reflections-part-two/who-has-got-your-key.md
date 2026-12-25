@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's on a bit of red string in a saucer in somebody else's kitchen and you've forgotten that it's there and it's been keeping you company for nine years.
 
-People used to leave a key next door and hardly anybody thought about it. The woman across the hall had yours and you had hers and they hung on a nail with a label. My claim is that this was one of the most serious promises that two ordinary people ever make to each other and that it did its work *because* nobody had to put it into words. When it was replaced by a code and a camera the door got safer and the person behind it got a good deal more alone.
+People used to leave a key next door and hardly anybody thought about it. The woman across the hall had yours and you had hers and they hung on a nail with a label. The case that I'd like to make is that this was one of the most serious promises that two ordinary people ever make to each other and that it did its work *because* nobody had to put it into words. When it was replaced by a code and a camera the door got safer and the person behind it got a good deal more alone.
 
 ## What the key says:
 

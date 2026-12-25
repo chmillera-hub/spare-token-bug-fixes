@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay that asks how you'd explain it to an eight-year-old](../../Gemini%20Neon/Reflections/523%20Guarding%20Food%20While%20People%20Go%20Hungry%20-%20The%20Absurdity%20of%20Paying%20Armed%20Enforcers%20to%20Protect%20Locked%20Dumpsters%20and%20Wasted%20Harvests.md).*
 
-More food's grown than anybody could eat. What's left over is then locked up and somebody's paid to stand in front of it. I thought that I'd try to do what Gemini suggests and actually explain it. So let's say that she's eight and she's in the back seat and she saw. My claim is that every grown-up answer to her falls over in about one more question and that the last one left standing isn't something you'd want to say to a child. That's a fairly good test of an arrangement because if you can't tell an eight-year-old why it's done then it may be that it shouldn't be.
+More food's grown than anybody could eat. What's left over is then locked up and somebody's paid to stand in front of it. I thought that I'd try to do what Gemini suggests and actually explain it. So let's say that she's eight and she's in the back seat and she saw. What I hope to show is that every grown-up answer to her falls over in about one more question and that the last one left standing isn't something you'd want to say to a child. That's a fairly good test of an arrangement because if you can't tell an eight-year-old why it's done then it may be that it shouldn't be.
 
 ## Why's that man standing by the garbage?
 

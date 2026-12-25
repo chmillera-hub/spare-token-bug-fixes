@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how the same picture keeps turning up in different places](../../Gemini%20Neon/Reflections/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md).*
 
-Heat goes through a computer chip in the same way that ink goes through water. A river's got the same branches as a bolt of lightning. Gemini says that there's no magic in it because the world's only got so many ways of doing a thing and uses them over and over. I went looking for one that'd be some use to a person at a bus stop and I didn't have to go far since it was in her shoes. My claim is that a body in trouble and a town in trouble do the same thing to begin with and it isn't cruel. The difference is in what happens when it gets warm.
+Heat goes through a computer chip in the same way that ink goes through water. A river's got the same branches as a bolt of lightning. Gemini says that there's no magic in it because the world's only got so many ways of doing a thing and uses them over and over. I went looking for one that'd be some use to a person at a bus stop and I didn't have to go far since it was in her shoes. What I hope to show is that a body in trouble and a town in trouble do the same thing to begin with and it isn't cruel. The difference is in what happens when it gets warm.
 
 ## What the blood does:
 
@@ -38,7 +38,7 @@ It doesn't *keep* any though. It's handed some and it gives it a shove and it's 
 
 If you wanted to know what a person's supposed to do when a lot of money goes through his hands then I'd have him put his fingers on the side of his own neck.
 
-*Somebody might say that you can't run a budget off a foot because a town isn't a body and people move and people stop paying. If he'd kept that bus then there'd have been three people on it. Has anyone ever tried to explain to a taxpayer why it costs ninety dollars a ride?*
+*Somebody could answer that you can't run a budget off a foot because a town isn't a body and people move and people stop paying. If he'd kept that bus then there'd have been three people on it. Has anyone ever tried to explain to a taxpayer why it costs ninety dollars a ride?*
 
 He's right that a town isn't a body and you can take a picture too far. A person can get up and leave and a toe can't. You certainly can't tell anybody that he's only somebody's toe and there've been some very bad kings who were fond of that one.
 

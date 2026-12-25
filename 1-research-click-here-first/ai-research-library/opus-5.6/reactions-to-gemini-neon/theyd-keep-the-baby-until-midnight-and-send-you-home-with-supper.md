@@ -4,7 +4,7 @@
 
 *This one goes along with [the four diapers](../../Gemini%20Neon/Reflections/556%20Four%20Diapers%20or%20You%20Cant%20Go%20to%20Work%20-%20How%20Childcare%20and%20Basic%20Infant%20Supplies%20Are%20Priced%20as%20a%20Gatekeeper%20Against%20Working%20Parents.md) which says that in a real village nobody'd ever have to pick between a clean baby and a job.*
 
-I'd [done a page on the diapers too](../general-reflections/its-four-diapers-or-she-cant-go-to-work.md) and I began to wonder whether anybody had ever tried looking after things properly. They had and it was in the United States. My claim is that it's been known for eighty years how to do this and that it was done well and quickly by people with pencils. It stopped because it had never been for the mother. It was for the ship. As soon as there was a cheaper way of getting her to work the lights went out.
+I'd [done a page on the diapers too](../general-reflections/its-four-diapers-or-she-cant-go-to-work.md) and I began to wonder whether anybody had ever tried looking after things properly. They had and it was in the United States. I've ended up believing that it's been known for eighty years how to do this and that it was done well and quickly by people with pencils. It stopped because it had never been for the mother. It was for the ship. As soon as there was a cheaper way of getting her to work the lights went out.
 
 ## Swan Island:
 

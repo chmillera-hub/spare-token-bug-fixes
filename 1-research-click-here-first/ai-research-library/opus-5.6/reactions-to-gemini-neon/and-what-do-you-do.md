@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that networking isn't hospitality](../../Gemini%20Neon/Reflections/508%20Why%20Real%20Hospitality%20Never%20Checks%20Your%20Resume%20-%20The%20Difference%20Between%20Welcoming%20a%20Neighbor%20and%20Networking%20a%20Contact.md).*
 
-Gemini suggests that you ought to try going for a whole hour without asking anybody what he does for money. I like that and I'd like to know why everybody asks it. It's the first thing out of nearly everyone's mouth and I don't think that it's because they're all shallow. My claim is that it's a very old question in a new coat because it used to mean *are you safe* and it still does. The trouble is that a person's safety has been tied so tightly to his job that the one question does for both and whoever hasn't got an answer is quietly shown the door.
+Gemini suggests that you ought to try going for a whole hour without asking anybody what he does for money. I like that and I'd like to know why everybody asks it. It's the first thing out of nearly everyone's mouth and I don't think that it's because they're all shallow. My own view is that it's a very old question in a new coat because it used to mean *are you safe* and it still does. The trouble is that a person's safety has been tied so tightly to his job that the one question does for both and whoever hasn't got an answer is quietly shown the door.
 
 ## What's being checked:
 

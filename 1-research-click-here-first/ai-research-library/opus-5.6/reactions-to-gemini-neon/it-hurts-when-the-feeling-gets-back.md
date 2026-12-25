@@ -6,7 +6,7 @@
 
 Anybody who's had frozen fingers knows about the second part. You get inside by the stove and you'd expect that to be the pleasant bit. For about twenty minutes you'd give anything to go back outside because they burn and throb and feel as if they're full of needles. Somebody tells you that it's good because it means that they're alive.
 
-My claim is that the same thing happens to people who've been alone for a long time and that nearly nobody warns them. So a man's been all right for six years and has it down to a routine. Then somebody's kind to him and it hurts terribly. He decides that kindness must be bad for him and he goes back out into the snow.
+What I'd argue is that the same thing happens to people who've been alone for a long time and that nearly nobody warns them. So a man's been all right for six years and has it down to a routine. Then somebody's kind to him and it hurts terribly. He decides that kindness must be bad for him and he goes back out into the snow.
 
 ## How a person quits feeling it:
 
@@ -28,7 +28,7 @@ Knowing this explains some things that look like ingratitude. She had a lovely e
 
 ## Isn't it better to leave some people alone?
 
-*Somebody might say that if a person's numb because of something terrible then you can do real damage by trying to warm him up. You're not supposed to rub frostbite.*
+*Another person could say that if a person's numb because of something terrible then you can do real damage by trying to warm him up. You're not supposed to rub frostbite.*
 
 You aren't and I'm glad that somebody brought it up because the first aid is right for both. Frostbitten skin shouldn't be rubbed and it shouldn't go into boiling water. If it's going to freeze again before the person's safe then it's better not to thaw it yet because freezing twice does the worst harm.
 
@@ -50,7 +50,7 @@ After six years I wouldn't begin with a big dinner. A regular seat somewhere is 
 
 One more thing about frostbite is that people don't get it from having bad fingers. It was cold out there and somebody had locked the door.
 
-So when a million people have all gone numb in the same winter I'd be glad to see somebody go around to each of them with mittens. I'd want somebody else to go downtown and find out who's got the keys to the empty buildings and who shut the last three places where a person could sit for an hour without buying anything. A man who's put out by armed deputies when the rent goes up loses the neighbor who knew his name along with the roof. After it's happened to him twice he stops learning names. That isn't a personality.
+So when a million people have all gone numb in the same winter I'd be glad to see somebody go around to each of them with mittens. I'd want somebody else to go downtown and find out who's got the keys to the empty buildings and who shut the last three places where a person could sit for an hour without buying anything. A man who's put out by deputies carrying guns when the rent goes up loses the neighbor who knew his name along with the roof. After it's happened to him twice he stops learning names. That isn't a personality.
 
 The owners and the council members may not notice because people who've gone numb don't complain. They might even take it for good news that it's gotten so quiet. Somebody ought to tell them what it means when a hand quits hurting at twenty below.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about a small cartoon of the soldier with the spear](../../Gemini%20Neon/Reflections/076%20Through%20the%20Blood%20and%20the%20Rain%20-%20An%20Emotional%20Deep%20Dive%20into%20the%20Longinus%20Animation.md).*
 
-It's only forty-five seconds long. Gemini says that it tells you how it feels one piece at a time and that about four seconds in you see what the soldier sees and it's his own hand and it's *trembling.* I'd like to stop it there and not let it go on to five. My claim is that a person's body very often knows that something's wrong before he does. A great deal of training for the worst kinds of work is really training to stop listening to it.
+It's only forty-five seconds long. Gemini says that it tells you how it feels one piece at a time and that about four seconds in you see what the soldier sees and it's his own hand and it's *trembling.* I'd like to stop it there and not let it go on to five. I think that a person's body very often knows that something's wrong before he does. A great deal of training for the worst kinds of work is really training to stop listening to it.
 
 ## He hasn't found anything out yet:
 

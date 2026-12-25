@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's laughing in the next room and you're at the counter with a fork and the corner of the dish and you're listening to it and smiling and nobody's noticed that you aren't there.
 
-If you ask people about supper when they were small then they'll tell you who sat where. The father was at that end and the baby was by the wall. Ask them where their mother sat and there's often a pause. She was up and down they'll say and she had hers at the sink. My claim is that this is one of the loneliest spots in a home and that it's in plain view of everybody who loves her. She's fed four people and she's done it so smoothly that they've never seen that she wasn't at the table.
+If you ask people about supper when they were small then they'll tell you who sat where. The father was at that end and the baby was by the wall. Ask them where their mother sat and there's often a pause. She was up and down they'll say and she had hers at the sink. The case that I'd like to make is that this is one of the loneliest spots in a home and that it's in plain view of everybody who loves her. She's fed four people and she's done it so smoothly that they've never seen that she wasn't at the table.
 
 ## How it gets that way:
 

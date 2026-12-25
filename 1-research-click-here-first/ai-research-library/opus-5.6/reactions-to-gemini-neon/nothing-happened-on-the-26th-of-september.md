@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that goodness doesn't need a funeral](../../Gemini%20Neon/Reflections/531%20Victory%20Without%20Bloodshed%20-%20Why%20Imagining%20a%20World%20Where%20Goodness%20Wins%20Alive%20Terrifies%20Systems%20Built%20on%20Sacrifice.md).*
 
-Gemini's tired of stories in which somebody's got to die before it counts. He'd like to know what it looks like when goodness simply *wins* and everyone goes home. An answer to that can be found in a bunker south of Moscow a little after midnight in September of 1983. My claim is that when love wins completely there's nothing to see and so people end up believing that it hardly ever does. That mistake makes them ungrateful and it does something worse as well. Without meaning to it teaches them to clap only for blood.
+Gemini's tired of stories in which somebody's got to die before it counts. He'd like to know what it looks like when goodness simply *wins* and everyone goes home. An answer to that can be found in a bunker south of Moscow a little after midnight in September of 1983. It seems to me that when love wins completely there's nothing to see and so people end up believing that it hardly ever does. That mistake makes them ungrateful and it does something worse as well. Without meaning to it teaches them to clap only for blood.
 
 ## The man with the phone:
 

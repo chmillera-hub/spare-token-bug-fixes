@@ -4,7 +4,7 @@
 
 *This one goes along with [Emotional Gaslighting Analysis](../../Gemini%20Neon/Reflections/848%20Emotional%20Gaslighting%20Analysis%20-%20How%20Power%20Convinces%20Hurting%20People%20That%20Their%20Own%20Eyes%20Are%20Lying%20to%20Them.md) which says that when somebody takes the bread off of your table then that's theft and that when he tells you afterward that there was never any bread then that's something else and it's worse.*
 
-On paper it shouldn't be worse because she's short one loaf either way. I'd like to work out what the extra harm is. My claim is that the second man took two things. He took the bread and he took her ability to tell anybody about it and the second theft is what makes the next ten possible.
+On paper it shouldn't be worse because she's short one loaf either way. I'd like to work out what the extra harm is. I think that the second man took two things. He took the bread and he took her ability to tell anybody about it and the second theft is what makes the next ten possible.
 
 ## Two thieves:
 
@@ -36,7 +36,7 @@ So people hand over their own eyes in order to be allowed to stay in the room. I
 
 ## Doesn't everybody throw this word around?
 
-*Somebody might say that disagreeing with a person or remembering something differently isn't an attack. Memory's unreliable and sometimes you really are overreacting.*
+*A reader might say that disagreeing with a person or remembering something differently isn't an attack. Memory's unreliable and sometimes you really are overreacting.*
 
 That belongs right next to the rest of this page. Two people can walk away from one supper with two different suppers in their heads and neither of them is lying. If every "I don't remember it like that" were called an attack then nobody could say anything.
 

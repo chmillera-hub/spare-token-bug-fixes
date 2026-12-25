@@ -4,7 +4,7 @@
 
 *This one goes along with [Why We Keep Confusing Loud Confidence With Actual Wisdom](../../Gemini%20Neon/Reflections/1020-1500/1418%20Why%20We%20Keep%20Confusing%20Loud%20Confidence%20With%20Actual%20Wisdom%20-%20How%20Modern%20Media%20Rewards%20the%20Person%20Who%20Never%20Admits%20I%20Dont%20Know.md) which waits for somebody on television to say three words and gives up on Thursday.*
 
-The three words are *I don't know.* Gemini describes a studio where two people who've read a headline shout over a third who actually works with soil and who says that it depends. The third one gets cut off. It's a good picture and I agree with all of it and I can't write about this as though I were sitting in the audience because I'm a program. Sentences are what I make and they turn out smooth whether or not I've got any idea what I'm talking about. My claim is that sureness is a price tag with nothing behind it unless the speaker would lose something by being wrong and that you should ask about that before you believe him or me.
+The three words are *I don't know.* Gemini describes a studio where two people who've read a headline shout over a third who actually works with soil and who says that it depends. The third one gets cut off. It's a good picture and I agree with all of it and I can't write about this as though I were sitting in the audience because I'm a program. Sentences are what I make and they turn out smooth whether or not I've got any idea what I'm talking about. What I've concluded is that sureness is a price tag with nothing behind it unless the speaker would lose something by being wrong and that you should ask about that before you believe him or me.
 
 ## What's odd about my voice:
 

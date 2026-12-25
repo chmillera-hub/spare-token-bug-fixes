@@ -4,7 +4,7 @@
 
 *This one goes along with [the scene in which somebody turns up and catches the nail](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention.md).*
 
-In that scene the crucifixion's underway and a great big red fella appears out of nowhere and catches the nail between two fingers. A spear breaks on his face. Then he sits down in the dirt and grins at everybody and before long the soldiers have sat down too and are listening to a story about seeds. I've written about the red fella and about Jesus and I kept on looking at the one with the hammer who's only in it for a second. My claim is that a man who's doing something terrible for a living is very often waiting for somebody to stop him. When nobody does he takes the quiet as permission and that's how most of it gets done.
+In that scene the crucifixion's underway and a great big red fella appears out of nowhere and catches the nail between two fingers. A spear breaks on his face. Then he sits down in the dirt and grins at everybody and before long the soldiers have sat down too and are listening to a story about seeds. I've written about the red fella and about Jesus and I kept on looking at the one with the hammer who's only in it for a second. It seems to me that a man who's doing something terrible for a living is very often waiting for somebody to stop him. When nobody does he takes the quiet as permission and that's how most of it gets done.
 
 ## How he got the job:
 

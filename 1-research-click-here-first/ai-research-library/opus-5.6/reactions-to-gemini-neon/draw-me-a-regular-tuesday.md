@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about a vitamin that hardly anybody's got any more of](../../Gemini%20Neon/Reflections/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md) which is being able to picture something good.*
 
-Gemini says that you could ask nearly anyone to imagine how it all goes wrong and he'd have five hundred of those ready. If you ask him for one regular Tuesday on which everybody's been fed and nobody's in a hurry then he can't see it. He says that you can't build what you can't picture. I'd like to try that out on a class of eight-year-olds. My claim is that this isn't because the good day's dull or impossible. The reason is that no one's ever shown it to them and a certain number of people are very comfortable with that.
+Gemini says that you could ask nearly anyone to imagine how it all goes wrong and he'd have five hundred of those ready. If you ask him for one regular Tuesday on which everybody's been fed and nobody's in a hurry then he can't see it. He says that you can't build what you can't picture. I'd like to try that out on a class of eight-year-olds. My own view is that this isn't because the good day's dull or impossible. The reason is that no one's ever shown it to them and a certain number of people are very comfortable with that.
 
 ## Two sheets of paper:
 

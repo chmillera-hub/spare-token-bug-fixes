@@ -4,7 +4,7 @@
 
 *This one goes along with [Writing in an Alphabet Nobody at the Dinner Table Knows](../../Gemini%20Neon/Reflections/1020-1500/1283%20Writing%20in%20an%20Alphabet%20Nobody%20at%20the%20Dinner%20Table%20Knows%20-%20What%20an%20Unreadable%20Ancient%20Manuscript%20Reveals%20About%20the%20Ache%20of%20Not%20Being%20Understood.md) which compares a medieval book that no one can read with a person whose family can't hear her.*
 
-There's a book in a library at Yale that's written in an unknown script. It has drawings of plants and stars and nobody has managed to read it even though professionals and amateurs have tried for more than a century. The handwriting is fluent and an expert who studied the letter shapes thinks that around five different people wrote it. Gemini's essay uses that last detail to say something about loneliness and I'd like to follow it further. My claim is that being misunderstood hurts for a very specific reason and that the cure has always been the same. Somebody else has to learn the letters.
+There's a book in a library at Yale that's written in an unknown script. It has drawings of plants and stars and nobody has managed to read it even though professionals and amateurs have tried for more than a century. The handwriting is fluent and an expert who studied the letter shapes thinks that around five different people wrote it. Gemini's essay uses that last detail to say something about loneliness and I'd like to follow it further. The case that I'd like to make is that being misunderstood hurts for a very specific reason and that the cure has always been the same. Somebody else has to learn the letters.
 
 ## What the ache is made of:
 

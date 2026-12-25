@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about cages](../../Gemini%20Neon/Reflections/033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md) which says to forget for a minute that they're cruel and look at how badly they're engineered.*
 
-What Gemini means is that a cage can't tell who made it. A person might spend his whole life building the best one that there ever was and it'll shut on him as neatly as it'd shut on anybody. I made up somebody to try that out on. He used to do security for apartment buildings and he retired into one of his own and tonight he's locked out in his pajamas. My claim is that he never thought of himself as shutting people out in general. For thirty years he had a particular man in mind. The door was never told about that man and all that it's got is a rule about a bit of plastic.
+What Gemini means is that a cage can't tell who made it. A person might spend his whole life building the best one that there ever was and it'll shut on him as neatly as it'd shut on anybody. I made up somebody to try that out on. He used to do security for apartment buildings and he retired into one of his own and tonight he's locked out in his pajamas. It seems to me that he never thought of himself as shutting people out in general. For thirty years he had a particular man in mind. The door was never told about that man and all that it's got is a rule about a bit of plastic.
 
 ## His best work:
 

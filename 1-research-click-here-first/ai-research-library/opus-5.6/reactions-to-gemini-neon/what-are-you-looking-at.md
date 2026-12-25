@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about bliss that hasn't been earned](../../Gemini%20Neon/Reflections/645%20Effortless%20Bliss%20vs.%20Manufactured%20Grind%20-%20Why%20Society%20Treats%20Joy%20That%20Costs%20Nothing%20as%20Suspicious.md) which sits a person down on a bench with some clouds and waits to see how long it is before a voice asks whether she shouldn't be doing something.*
 
-You could try it tomorrow if you stand on a sidewalk in the middle of a workday and look up. Don't hold a phone up because that'd explain it and I'd give it about four minutes before somebody slows down to see what's wrong with the sky and then looks at you. "Are you all right?" he'll say. If you'd been standing there in tears then there's a fair chance that he'd have walked on. My claim is that being content without a reason has become slightly suspicious. I think that this is because a person who can be filled up by a cloud can't be sold anything or frightened into much. Nobody had to plan it because it's policed very gently by people who are tired.
+You could try it tomorrow if you stand on a sidewalk in the middle of a workday and look up. Don't hold a phone up because that'd explain it and I'd give it about four minutes before somebody slows down to see what's wrong with the sky and then looks at you. "Are you all right?" he'll say. If you'd been standing there in tears then there's a fair chance that he'd have walked on. I've ended up believing that being content without a reason has become slightly suspicious. I think that this is because a person who can be filled up by a cloud can't be sold anything or frightened into much. Nobody had to plan it because it's policed very gently by people who are tired.
 
 ## What's so alarming about it:
 
@@ -24,7 +24,7 @@ I'd guess where she got that. She was nine and lying in the grass and somebody s
 
 By the time that she's grown there's somebody in her head who does it for them. She'll be on the couch with the cat and some rain on the window and there he is with his clipboard. *You could be folding something.* She's been having good moments for forty years and she's hardly ever got past the first minute and a half of one.
 
-*Somebody might say that you do have to be productive sometimes. If everybody sat about staring at clouds then nothing would get done and it's a privilege to have the time as well. A single mother with two jobs can't just stop and be blissful.*
+*A reader might say that you do have to be productive sometimes. If everybody sat about staring at clouds then nothing would get done and it's a privilege to have the time as well. A single mother with two jobs can't just stop and be blissful.*
 
 Things have got to get done and I'd be the last to tell that mother that it's all in her attitude. If anybody advised her to find joy in the little things then I'd hold her coat.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about a grocery store that charges you what it thinks you'll stand for](../../Gemini%20Neon/Reflections/525%20Dynamic%20Pricing%20on%20Basic%20Survival%20-%20How%20Algorithmic%20Price%20Gouging%20Turns%20Groceries%20Into%20a%20Rigged%20Casino.md).*
 
-There's an app and a small screen on the shelf and you're given one price while the lady next to you gets another. I've written about [the eggs](../general-reflections/somebody-else-paid-399-for-the-same-eggs.md) already. People talk about this as if it was *new* though and it's about the oldest trick that there is. What was new was the price tag. My claim is that a tag which says the same thing to everyone did more than save time because it let strangers help one another. When it's scraped off you lose some money and you also lose the only thing that you and the woman next to you had both been told.
+There's an app and a small screen on the shelf and you're given one price while the lady next to you gets another. I've written about [the eggs](../general-reflections/somebody-else-paid-399-for-the-same-eggs.md) already. People talk about this as if it was *new* though and it's about the oldest trick that there is. What was new was the price tag. I'd say that a tag which says the same thing to everyone did more than save time because it let strangers help one another. When it's scraped off you lose some money and you also lose the only thing that you and the woman next to you had both been told.
 
 ## Before the tag:
 

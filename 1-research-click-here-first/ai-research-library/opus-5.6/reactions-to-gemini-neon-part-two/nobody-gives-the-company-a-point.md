@@ -4,7 +4,7 @@
 
 *This one goes along with [the round of the cat game under a dripping bus shelter](../../Gemini%20Neon/Reflections/1020-1500/1316%20The%20Minister%27s%20Cat%20Waiting%20for%20the%20Delayed%20Number%2014%20Bus%20-%20Six%20Strangers%20Under%20One%20Dripping%20Awning%20Filling%20in%20Time%20Is%20a%20Blank%20Thing.md) where time is a blank thing and a pregnant cashier says that it's *docked.*
 
-The cashier explains her word. If the bus is ten minutes late then a machine at her store puts half a point on her record and three points will cost her the job. When the store keeps her for twenty minutes past the end of her shift nobody gives the company a point. I'd like to follow that sentence because it's got a whole political theory in it. My claim is that a society shows who matters by whose lateness it forgives. The clock looks like the most neutral thing in the world and it's been set to run in one direction.
+The cashier explains her word. If the bus is ten minutes late then a machine at her store puts half a point on her record and three points will cost her the job. When the store keeps her for twenty minutes past the end of her shift nobody gives the company a point. I'd like to follow that sentence because it's got a whole political theory in it. What this page argues is that a society shows who matters by whose lateness it forgives. The clock looks like the most neutral thing in the world and it's been set to run in one direction.
 
 ## Two kinds of late:
 

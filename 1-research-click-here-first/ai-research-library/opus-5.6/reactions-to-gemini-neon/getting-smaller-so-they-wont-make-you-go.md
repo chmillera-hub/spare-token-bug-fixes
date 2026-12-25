@@ -6,7 +6,7 @@
 
 If you saw a room full of people go along with something rotten then you'd suppose that they agreed with it. You'd be wrong about nearly all of them. Everyone at that table thought that it was a lousy joke. Each of them had half a second in which he looked around to see whether anybody else was going to say so. What he saw was a lot of people looking around. So they laughed and eleven decent people added up to one mean one.
 
-My claim is that this isn't a lack of spine. It's a very old fear that did its job well for a long time and it only turns into a disaster when somebody who really can put you outdoors learns how to lean on it.
+I'd say that this isn't a lack of spine. It's a very old fear that did its job well for a long time and it only turns into a disaster when somebody who really can put you outdoors learns how to lean on it.
 
 ## Where it's from:
 
@@ -26,7 +26,7 @@ It changes how she looks at herself as well. If you've got to be small in order 
 
 If it were only about dinner parties then I'd leave it there. Some people run things by leaning on that old fright and they know it.
 
-Take the leak. She could call about it for the third time because the law in most places says that he has to fix it. Her lease is up in April though and all that he'd have to do is not renew it. He can be perfectly pleasant about it and then she needs first and last month and a deposit and there's nothing within an hour of the school. If she stays past the date then armed deputies will carry out her daughter's bed. So she's put a pot under it. The mold's in the bedroom wall by now and the girl has started to wheeze. He's thinking that she's a wonderful tenant because he never hears a peep.
+Take the leak. She could call about it for the third time because the law in most places says that he has to fix it. Her lease is up in April though and all that he'd have to do is not renew it. He can be perfectly pleasant about it and then she needs first and last month and a deposit and there's nothing within an hour of the school. If she stays past the date then deputies with guns on their belts will carry out her daughter's bed. So she's put a pot under it. The mold's in the bedroom wall by now and the girl has started to wheeze. He's thinking that she's a wonderful tenant because he never hears a peep.
 
 Then there's the schedule. Nine people were in the break room and it was going to wreck the week for two of them and *all* of them knew it. Everybody said that it was no problem. Nobody had threatened anyone because he'd only been standing by the door when he announced it and every person in there has rent to pay.
 

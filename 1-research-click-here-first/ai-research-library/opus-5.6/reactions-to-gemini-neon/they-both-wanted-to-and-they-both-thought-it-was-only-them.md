@@ -4,7 +4,7 @@
 
 *This one goes along with [a long essay on how millions of people could want the same thing and never find each other](../../Gemini%20Neon/Reflections/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md).*
 
-Gemini says that there's a wall between them which is four inches thick and that somebody's jamming the signal. He means the phone and the rent and the way that homes are built and I think that he's right about all of those. One more jam's right in the middle of the room though and nobody makes any money from it. My claim is that most people are keeping their deepest questions to themselves in order to be *polite.* Each is protecting somebody else from the very thing that he'd love to have and it's been measured.
+Gemini says that there's a wall between them which is four inches thick and that somebody's jamming the signal. He means the phone and the rent and the way that homes are built and I think that he's right about all of those. One more jam's right in the middle of the room though and nobody makes any money from it. I think that most people are keeping their deepest questions to themselves in order to be *polite.* Each is protecting somebody else from the very thing that he'd love to have and it's been measured.
 
 ## Two chairs:
 

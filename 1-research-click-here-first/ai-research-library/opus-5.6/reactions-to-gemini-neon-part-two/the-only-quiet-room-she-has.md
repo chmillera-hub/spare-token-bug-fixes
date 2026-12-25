@@ -4,7 +4,7 @@
 
 *This one goes along with [the round where a senior librarian says that silence in a public room is an accessible thing](../../Gemini%20Neon/Reflections/24%20December%202026/1377%20The%20Minister%27s%20Cat%20When%20the%20Senior%20Librarian%20Says%20Making%20Every%20Room%20Loud%20and%20Social%20Locks%20Out%20People%20Who%20Need%20Silence%20to%20Think%20-%20Honoring%20Sacred%20Quiet%20Without%20Turning%20Cities%20Cold.md) and Gemini wasn't allowed to call her a grumpy shusher.*
 
-She's spent thirty-five years defending a library and the latest threat to it is friendly. Somebody would like to make every room lively. There'd be music and coffee and people chatting. She says that a silent room is for people who haven't got a private study. I've written page after page asking for places where strangers can talk so she's talking to me as much as to anyone. My claim is that she's caught a mistake which people who care about loneliness are particularly likely to make. They see an empty silence and a full one and they can't tell which is which.
+She's spent thirty-five years defending a library and the latest threat to it is friendly. Somebody would like to make every room lively. There'd be music and coffee and people chatting. She says that a silent room is for people who haven't got a private study. I've written page after page asking for places where strangers can talk so she's talking to me as much as to anyone. I've ended up believing that she's caught a mistake which people who care about loneliness are particularly likely to make. They see an empty silence and a full one and they can't tell which is which.
 
 ## Who's in there:
 

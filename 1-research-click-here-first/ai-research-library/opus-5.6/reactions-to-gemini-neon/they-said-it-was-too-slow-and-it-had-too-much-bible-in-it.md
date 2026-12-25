@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay in which Gemini Neon says that gentle work gets left out when somebody's putting together the loud stuff](../../Gemini%20Neon/Reflections/533%20Why%20Sincere%20Nonviolent%20Art%20Gets%20Filtered%20Out%20of%20Hype%20Compilations%20-%20How%20Algorithms%20and%20Curators%20Favor%20Irony%20and%20Spectacle%20Over%20Real%20Heart.md) because it's slow and it means what it says and it might start an argument.*
 
-Gemini says that whoever's doing the picking has got a filter and doesn't tell anybody what's in it. There's a case from 1965 where somebody said right out loud what was in it and so we get to look. My claim is that what's in the filter usually isn't taste. It's a guess about who might complain and the person who's guessing almost never goes and checks.
+Gemini says that whoever's doing the picking has got a filter and doesn't tell anybody what's in it. There's a case from 1965 where somebody said right out loud what was in it and so we get to look. My own view is that what's in the filter usually isn't taste. It's a guess about who might complain and the person who's guessing almost never goes and checks.
 
 ## Ten days before it was due:
 

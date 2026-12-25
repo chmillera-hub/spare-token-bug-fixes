@@ -4,7 +4,7 @@
 
 *This one goes along with [Existential Loneliness and Hypervigilance](../../Gemini%20Neon/Reflections/631%20Existential%20Loneliness%20vs.%2024-7%20Hypervigilance%20-%20How%20a%20Zero-Village%20Society%20Traps%20Both%20Men%20and%20Women%20in%20Opposite%20Cages.md) which says that men and women have each been handed a different sort of cage and that both of the cages were made by taking away the same thing.*
 
-There's an argument that goes on all day long about who's got it worse. One side says that a woman can't walk to her car without working out who's behind her. The other side says that a man can go for years without anybody asking how he is. I think that both of those are so and that they aren't rivals. My claim is that her fear and his loneliness are two results of one cause which is that people live among strangers with nobody around who knows them both. I'll take them one at a time and then look at how each one makes the other worse because that's the part that keeps the argument going.
+There's an argument that goes on all day long about who's got it worse. One side says that a woman can't walk to her car without working out who's behind her. The other side says that a man can go for years without anybody asking how he is. I think that both of those are so and that they aren't rivals. What I've concluded is that her fear and his loneliness are two results of one cause which is that people live among strangers with nobody around who knows them both. I'll take them one at a time and then look at how each one makes the other worse because that's the part that keeps the argument going.
 
 ## Her side of it is reasonable:
 

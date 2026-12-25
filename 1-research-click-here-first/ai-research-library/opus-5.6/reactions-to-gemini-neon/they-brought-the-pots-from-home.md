@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that when a guard quits he goes hungry and when a boss quits he goes to the lake](../../Gemini%20Neon/Reflections/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md).*
 
-So if somebody's got to give up his seat over something rotten then it ought to be the one who's got another seat. I think that's about as clearly as anybody's ever put it. That still leaves a question which is how you'd get him out of it without hurting him. My claim is that it can be done with kitchen things and a great deal of patience. What makes it possible is a fact that he'd prefer not to have noticed because he isn't being asked to give up anything that a person needs in order to live.
+So if somebody's got to give up his seat over something rotten then it ought to be the one who's got another seat. I think that's about as clearly as anybody's ever put it. That still leaves a question which is how you'd get him out of it without hurting him. I think that it can be done with kitchen things and a great deal of patience. What makes it possible is a fact that he'd prefer not to have noticed because he isn't being asked to give up anything that a person needs in order to live.
 
 ## One man and a microphone:
 
@@ -34,7 +34,7 @@ When a woman's told to be out by Friday then she's out by Friday although she's 
 
 I don't think that it's only greed because I'd guess that if you've been treated as important for long enough then you forget where you stop and where the chair begins. Everybody who speaks to you is speaking to it. So when it's taken away he feels something very like dying and he behaves accordingly. It'd be a kindness if somebody told him beforehand that he'd still be there in the morning and that his breakfast would taste just the same.
 
-*Somebody might say that it wasn't all pots and pans because they threw snowballs at a car and there was paint on the building and stones were thrown at the police one night. You start with a singer and you finish with a mob.*
+*A reader might say that it wasn't all pots and pans because they threw snowballs at a car and there was paint on the building and stones were thrown at the police one night. You start with a singer and you finish with a mob.*
 
 Some of that did happen and I don't like any of it because a policeman's got a mother. If you throw a stone then somebody may be badly hurt and you've also handed the person in the chair the one thing that he hadn't got which is a reason to be afraid of you. Some of the people with pots understood that and went and stood in front of the police to protect them.
 

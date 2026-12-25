@@ -4,7 +4,7 @@
 
 *This one goes along with [Why Nobody Plants an Orchard That Takes Seven Years to Bear Fruit Anymore](../../Gemini%20Neon/Reflections/1020-1500/1302%20Why%20Nobody%20Plants%20an%20Orchard%20That%20Takes%20Seven%20Years%20to%20Bear%20Fruit%20Anymore%20-%20How%20Quarterly-Earnings%20Time%20Destroys%20Real%20Friendship%2C%20Craft%2C%20and%20Neighborhood%20Roots.md) which compares the patience of a grower with the patience of a board of investors.*
 
-A person who plants an apple tree from seed or from a small sapling will wait several years for a proper crop. He doesn't conclude in the second year that the tree isn't a good match. Gemini says that investors' time has leaked into friendship so that people expect a harvest by Tuesday. I'd like to look at the second year itself because I think that people misunderstand what's going on in it. My claim is that the dull stretch in a new friendship is where it's being built and that people give up at exactly the point where the work has gone underground.
+A person who plants an apple tree from seed or from a small sapling will wait several years for a proper crop. He doesn't conclude in the second year that the tree isn't a good match. Gemini says that investors' time has leaked into friendship so that people expect a harvest by Tuesday. I'd like to look at the second year itself because I think that people misunderstand what's going on in it. I've ended up believing that the dull stretch in a new friendship is where it's being built and that people give up at exactly the point where the work has gone underground.
 
 ## What's happening while nothing's happening:
 

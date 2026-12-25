@@ -6,7 +6,7 @@
 
 A good many houses have a chair tonight that everyone's been dreading. He's her brother and he puts people out of their homes for a living and he's good at it. He's also the one who taught her how to swim and he's brought a pie. If she asks around about what to do then half of the people will tell her that he's family and not to bring it up. The rest will ask how she can even have him in the house.
 
-My claim is that each of those is holding half of something. The first kept the chair and threw away the woman whose lamp's on the lawn. The second kept the woman and threw away the chair. I think that he needs both halves at the same moment and that neither one works without the other.
+What I'd argue is that each of those is holding half of something. The first kept the chair and threw away the woman whose lamp's on the lawn. The second kept the woman and threw away the chair. I think that he needs both halves at the same moment and that neither one works without the other.
 
 ## What each half does by itself:
 
@@ -40,7 +40,7 @@ It doesn't mean that you'd help him either. A person could have him for supper a
 
 ## Isn't that having it both ways?
 
-*Somebody might say that if you truly believed it was wrong then you wouldn't be passing him the rolls. Being friendly to people who do harm is how harm gets to be normal.*
+*Someone who disagrees could say that if you truly believed it was wrong then you wouldn't be passing him the rolls. Being friendly to people who do harm is how harm gets to be normal.*
 
 That can happen and it's happened in a lot of very pleasant dining rooms. What made it normal there was the *hush* and not the rolls. You could test it afterward by asking the children what she thinks about her brother's job. If every one of them knows and also knows that she'd never lock him out then nothing's gotten normal. The children have learned that a person can be told that he's wrong and still get dessert and I'd give a great deal for more people to know that.
 

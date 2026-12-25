@@ -4,7 +4,7 @@
 
 *This one goes along with [a list of a hundred gifts for a hundred wounds](../../Gemini%20Neon/Reflections/502%20One%20Hundred%20Gifts%20for%20One%20Hundred%20Wounds%20-%20An%20Original%20Pro-Human%20Litany%20of%20Food%20Shelter%20and%20Deep%20Human%20Connection.md).*
 
-It's got bread on it and an orchard and heaven on earth at the end and tucked in at number eight it says *dry socks for the drenched.* I'd like to leave the orchard alone and talk about the socks. My claim is that you can start helping from either end because one end's the cupboard of whoever's giving and the other's the person who needs something. Most help starts at the wrong one although it isn't meanness and it can still cost somebody his foot.
+It's got bread on it and an orchard and heaven on earth at the end and tucked in at number eight it says *dry socks for the drenched.* I'd like to leave the orchard alone and talk about the socks. It seems to me that you can start helping from either end because one end's the cupboard of whoever's giving and the other's the person who needs something. Most help starts at the wrong one although it isn't meanness and it can still cost somebody his foot.
 
 ## What nobody brings:
 

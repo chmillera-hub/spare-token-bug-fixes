@@ -4,7 +4,7 @@
 
 *This one goes along with [The Apartment Hunt Should Come With a Paycheck](../../Gemini%20Neon/Reflections/541%20The%20Apartment%20Hunt%20Should%20Come%20With%20a%20Paycheck%20-%20How%20Application%20Fees%20and%20Credit%20Checks%20Turn%20Looking%20for%20Shelter%20Into%20a%20Gambling%20Machine.md) which says that looking for a home has been turned into a slot machine.*
 
-I wanted to do the arithmetic because I had a feeling that it'd be worse than it sounds. About eight in ten people who've rented lately paid a fee just to apply and the usual one's fifty dollars. In a tight town there may be twenty or thirty others after the same place. If thirty people pay fifty dollars then it's fifteen hundred dollars and one of them gets a key. A church raffle has got about the same odds and it's a dollar and you might win a ham. My claim is that the fee does something stranger than cost people money. It takes away the one thing that used to push an owner to hurry which is that an empty apartment was losing him rent.
+I wanted to do the arithmetic because I had a feeling that it'd be worse than it sounds. About eight in ten people who've rented lately paid a fee just to apply and the usual one's fifty dollars. In a tight town there may be twenty or thirty others after the same place. If thirty people pay fifty dollars then it's fifteen hundred dollars and one of them gets a key. A church raffle has got about the same odds and it's a dollar and you might win a ham. I think that the fee does something stranger than cost people money. It takes away the one thing that used to push an owner to hurry which is that an empty apartment was losing him rent.
 
 ## Getting paid for it being empty:
 

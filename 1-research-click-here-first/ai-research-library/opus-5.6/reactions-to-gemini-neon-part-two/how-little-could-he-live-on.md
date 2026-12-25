@@ -4,7 +4,7 @@
 
 *This one goes along with [What Can Be Taken Away and Still Leave Him Breathing](../../Gemini%20Neon/Reflections/1020-1500/1351%20What%20Can%20Be%20Taken%20Away%20and%20Still%20Leave%20Him%20Breathing%20-%20How%20Predatory%20Economics%20Measures%20the%20Bare%20Survival%20Floor%20Instead%20of%20Asking%20What%20Makes%20a%20Human%20Being%20Sing.md) which watches somebody subtract things from a life one at a time.*
 
-Engineers have a perfectly good habit of asking how much material can be taken out of a part before it fails. A lighter wing burns less fuel. Gemini's essay notices that the same question is asked about people. How many sick days can be cut and how small can an apartment get and how short can lunch be before somebody falls over? I'd like to explain why the question's so harmful even when each answer seems modest. My claim is that a person who's been designed down to the minimum has lost all of the things that made him able to cope and nobody finds out until something goes wrong.
+Engineers have a perfectly good habit of asking how much material can be taken out of a part before it fails. A lighter wing burns less fuel. Gemini's essay notices that the same question is asked about people. How many sick days can be cut and how small can an apartment get and how short can lunch be before somebody falls over? I'd like to explain why the question's so harmful even when each answer seems modest. What I've concluded is that a person who's been designed down to the minimum has lost all of the things that made him able to cope and nobody finds out until something goes wrong.
 
 ## One cut at a time:
 

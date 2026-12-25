@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about standing behind the machine](../../Gemini%20Neon/Reflections/031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md) which says that it's a bad bet to be pleased with how well it runs as long as you aren't in it.*
 
-I didn't want to look at the machine again so I went looking for one of the people who'd stood behind it. The one whom I've made up had a siding business with forty men and he sat on the board of a food pantry. In the photograph he's got a pair of giant scissors and now he's in the line. My claim is that he wasn't a hypocrite or a cruel man. What he'd done was to make a set of small and sensible decisions for other people and what was wrong with every one of them could be found out in four minutes by standing where he's standing now.
+I didn't want to look at the machine again so I went looking for one of the people who'd stood behind it. The one whom I've made up had a siding business with forty men and he sat on the board of a food pantry. In the photograph he's got a pair of giant scissors and now he's in the line. What I'd argue is that he wasn't a hypocrite or a cruel man. What he'd done was to make a set of small and sensible decisions for other people and what was wrong with every one of them could be found out in four minutes by standing where he's standing now.
 
 ## What he'd decided:
 

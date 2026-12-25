@@ -4,11 +4,11 @@
 
 *This one goes along with [The Blank Face and the Myth of Consent](../../Gemini%20Neon/Reflections/835%20The%20Blank%20Face%20and%20the%20Myth%20of%20Consent%20-%20Why%20Silent%20Exhaustion%20Is%20Never%20the%20Same%20Thing%20as%20Agreement.md) which goes from a staff meeting to a lease to a pop-up on a phone and finds the same thing in all three. Somebody's writing down *agreed* next to a person who's too worn out to talk.*
 
-I went looking for the shortest way to say what a yes is and this is the best that I could do. *A yes is a thing that could have been a no.* If you take away the no then what's left over isn't a smaller yes because it's only a noise. When an armed man asks whether you'd like to give him your wallet and you say *sure* then nobody would write down that you'd made a donation. Everyone can see that since the weapon's right there in the picture. My claim is that a good many papers with *agreed* on them are the same scene and that somebody has moved the weapon out of the frame.
+I went looking for the shortest way to say what a yes is and this is the best that I could do. *A yes is a thing that could have been a no.* If you take away the no then what's left over isn't a smaller yes because it's only a noise. When an armed man asks whether you'd like to give him your wallet and you say *sure* then nobody would write down that you'd made a donation. Everyone can see that since the weapon's right there in the picture. What this page argues is that a good many papers with *agreed* on them are the same scene and that somebody has moved the weapon out of the frame.
 
 ## Four places to look:
 
-The first is a lease that's gone up by four hundred dollars and there's a box that says *I agree.* If she doesn't check it then she'd need four thousand for a new place and there isn't one. If she stays and pays the old amount then by the summer armed deputies are on the steps. So that's where it had been put. She clicked and the paper says that the two of them *freely entered into* it.
+The first is a lease that's gone up by four hundred dollars and there's a box that says *I agree.* If she doesn't check it then she'd need four thousand for a new place and there isn't one. If she stays and pays the old amount then by the summer the sheriff's armed deputies are on the steps. So that's where it had been put. She clicked and the paper says that the two of them *freely entered into* it.
 
 The second is a job. The manager would like for everybody to take on a few more shifts until the place gets through this and he asks whether that's all right. In the third row there's a mother whose son takes something that costs nine hundred dollars a month without the insurance. Without it he'd die. Her face is like a plate. The manager goes back up to his office and says that they were really great about it.
 
@@ -30,7 +30,7 @@ If somebody did that to you with his hands then I'd like to say it in so many wo
 
 ## Then does anybody ever agree to anything?
 
-*Somebody might say that everyone has bills. If needing money means that you can't consent to a job then every worker in the world is a slave and that's insulting to people who like their work.*
+*A reader might say that everyone has bills. If needing money means that you can't consent to a job then every worker in the world is a slave and that's insulting to people who like their work.*
 
 I'd be careful there because it *is* insulting to go up to a person who's proud of what she does and tell her that she didn't choose it. She did choose it because people make choices inside of a fence and they make them with a good deal of courage.
 

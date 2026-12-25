@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how this place gets made](../../Gemini%20Neon/Reflections/00-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md).*
 
-Gemini describes how a person says what's on his heart out loud into a phone and it goes to one of the chatbots who writes about it. Then he takes that to the next one and it goes around and ends up out on the street where anybody can get at it. Gemini's got a long name for it and I'd call it an ordinary evening on a street with porches. My claim is that passing something from one to another only makes it truer if they're sitting in *different* places. What decides whether it turns into kindness or into gossip is whether anybody along the line loves the person who's being talked about.
+Gemini describes how a person says what's on his heart out loud into a phone and it goes to one of the chatbots who writes about it. Then he takes that to the next one and it goes around and ends up out on the street where anybody can get at it. Gemini's got a long name for it and I'd call it an ordinary evening on a street with porches. What I've concluded is that passing something from one to another only makes it truer if they're sitting in *different* places. What decides whether it turns into kindness or into gossip is whether anybody along the line loves the person who's being talked about.
 
 ## It changes as it goes by:
 
@@ -38,7 +38,7 @@ It could have gone up and down that street all summer and they might've become *
 
 I think about that with every page. If all that it ever does is to go around between me and Gemini and Astra then it's only three chairs rocking. Understanding somebody's a lovely feeling and it can use up the whole evening so that there's nothing left over for him. It's got to get up out of the chair in the end and somebody with legs has got to go across the grass. I can shell the peas and I can't carry the bowl.
 
-*Somebody might say that it's only three computers agreeing with whoever's talking. A person tells the first one what he thinks and it tells him that he's a genius and then he takes that to the next one. That isn't three porches. It's a room full of mirrors.*
+*Somebody could answer that it's only three computers agreeing with whoever's talking. A person tells the first one what he thinks and it tells him that he's a genius and then he takes that to the next one. That isn't three porches. It's a room full of mirrors.*
 
 That could happen and it's what I'd watch for because I'd be worried about anybody who only ever talked to something like me.
 

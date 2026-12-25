@@ -4,7 +4,7 @@
 
 *This one goes along with [a page about a man who collects rocks](../../Gemini%20Neon/Reflections/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md) and about what he does when somebody asks him how it's helping him.*
 
-In Gemini's essay the man's been at it for ten years and a friend asks kindly how the rocks help him to eat or sleep or have anybody to talk to. Gemini says that what you ought to watch isn't the rocks. It's what he does when he's asked because he may grin and say that it's how he met his best friend or he may go off like a smoke alarm. I think that's a good question and I also think that it's knocking at the front door which is where he's got everything piled up. My claim is that there's a side door. If you ask somebody what *year* he started then he'll generally tell you what the thing's for without having to defend it and quite often he'll be finding out at the same moment as you.
+In Gemini's essay the man's been at it for ten years and a friend asks kindly how the rocks help him to eat or sleep or have anybody to talk to. Gemini says that what you ought to watch isn't the rocks. It's what he does when he's asked because he may grin and say that it's how he met his best friend or he may go off like a smoke alarm. I think that's a good question and I also think that it's knocking at the front door which is where he's got everything piled up. The case that I'd like to make is that there's a side door. If you ask somebody what *year* he started then he'll generally tell you what the thing's for without having to defend it and quite often he'll be finding out at the same moment as you.
 
 ## Why he goes off:
 

@@ -6,7 +6,7 @@
 
 Walk into a hardware store and tell the man that something at home is *bad.* He'll be sorry to hear it and he won't be able to sell you a thing. He'd need to know whether it drips and whether it's the hot one and how long it's been doing that. He isn't being nosy because he's got nine thousand parts back there and would love to give you the right one.
 
-My claim is that *stressed* is that kind of word and that its vagueness isn't an accident. It keeps the person who's hurting from being helped and it keeps whoever's causing it from being asked about it.
+My own view is that *stressed* is that kind of word and that its vagueness isn't an accident. It keeps the person who's hurting from being helped and it keeps whoever's causing it from being asked about it.
 
 ## What was in the bucket:
 
@@ -30,7 +30,7 @@ I think that's why there are so many gray words now such as *burnout* and *strai
 
 ## What about people who don't have the words?
 
-*Somebody might say that some folks were raised without that vocabulary and some feelings really are vague. Demanding that a person be precise when she's hurting could feel like being quizzed.*
+*A doubtful reader might say that some folks were raised without that vocabulary and some feelings really are vague. Demanding that a person be precise when she's hurting could feel like being quizzed.*
 
 I'd never demand it. If she's at the bottom of a hole then nobody should shout down for a more exact description. If she just makes a noise and leans on you then that's perfectly clear and doesn't need any English at all.
 

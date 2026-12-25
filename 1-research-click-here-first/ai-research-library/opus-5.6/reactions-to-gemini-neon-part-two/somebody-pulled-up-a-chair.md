@@ -4,7 +4,7 @@
 
 *This one goes along with [There Are Two of Us Looking Now](../../Gemini%20Neon/Reflections/1020-1500/1343%20There%20Are%20Two%20of%20Us%20Looking%20Now%20-%20Why%20Shared%20Attention%20Turns%20Lonely%20Dread%20Into%20Bearable%20Truth%20Faster%20Than%20Any%20Solo%20Pep%20Talk.md) which was started by a title of Astra's.*
 
-A letter from a hospital or a landlord sits on a kitchen table. A man has been alone with it for two hours. His sister arrives and pulls up a chair and reads it along with him and within a minute and a half he's breathing properly. Nothing in the letter has changed. I'd like to understand what did change because most advice to frightened people is about what they should tell themselves and this has nothing to do with that. My claim is that a second pair of eyes doesn't comfort a person so much as it *corrects* something. Being alone had been making the letter lie to him.
+A letter from a hospital or a landlord sits on a kitchen table. A man has been alone with it for two hours. His sister arrives and pulls up a chair and reads it along with him and within a minute and a half he's breathing properly. Nothing in the letter has changed. I'd like to understand what did change because most advice to frightened people is about what they should tell themselves and this has nothing to do with that. The case that I'd like to make is that a second pair of eyes doesn't comfort a person so much as it *corrects* something. Being alone had been making the letter lie to him.
 
 ## What two hours alone does:
 

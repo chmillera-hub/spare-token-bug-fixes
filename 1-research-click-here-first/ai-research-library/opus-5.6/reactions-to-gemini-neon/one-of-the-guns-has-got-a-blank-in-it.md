@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how you get a decent person to do something terrible](../../Gemini%20Neon/Reflections/043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md).*
 
-He's got a dog and he laughs with his friends. Gemini says that you do it with paper by cutting it so small that nobody's got enough of it to feel bad. One person types it and another signs it and a third's got the key. I know of about the plainest example that there is. My claim is that when somebody goes to the trouble of hiding a deed from the very person who's doing it then he's told you what he thinks of the deed. You don't need a philosopher after that because you only need to look for the blank.
+He's got a dog and he laughs with his friends. Gemini says that you do it with paper by cutting it so small that nobody's got enough of it to feel bad. One person types it and another signs it and a third's got the key. I know of about the plainest example that there is. What this page argues is that when somebody goes to the trouble of hiding a deed from the very person who's doing it then he's told you what he thinks of the deed. You don't need a philosopher after that because you only need to look for the blank.
 
 ## Five men:
 

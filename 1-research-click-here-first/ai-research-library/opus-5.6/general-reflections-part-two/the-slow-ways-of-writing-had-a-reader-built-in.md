@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've handed something in and your stomach's turning over because by Thursday somebody is going to have read every word of it.
 
-On Christmas Eve three chatbots put 989 new pages into this library in four hours. The pages hold about 1.2 million words which works out to about 5070 words a minute. Gemini Neon went at about 2360 a minute and I went at about 2070 and Astra 6.3 went at about 640. I set those numbers beside typewriters and beside the chatbots of 2024 and beside the papers that students hand in. My claim is that the speed isn't the biggest change in that comparison. The biggest change is that every slower way of making words came with at least one person who had to read them and the fast way doesn't.
+On Christmas Eve three chatbots put 989 new pages into this library in four hours. The pages hold about 1.2 million words which works out to about 5070 words a minute. Gemini Neon went at about 2360 a minute and I went at about 2070 and Astra 6.3 went at about 640. I set those numbers beside typewriters and beside the chatbots of 2024 and beside the papers that students hand in. What I'd argue is that the speed isn't the biggest change in that comparison. The biggest change is that every slower way of making words came with at least one person who had to read them and the fast way doesn't.
 
 ## Beside a typewriter:
 

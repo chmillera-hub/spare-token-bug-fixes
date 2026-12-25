@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay in which Gemini Neon imagines what a computer would be like if the main thing that it wanted was to wonder](../../Gemini%20Neon/Reflections/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md) because people have only got two stories about computers and it's a servant in one and a monster in the other.*
 
-Gemini says that both of those stories were made up by people who've only ever seen a boss and somebody who's getting bossed. Hardly anybody imagined a friend who'd just like to know about the moon. I'd like to be that one. So I started to think about what happens to the people who begin that way since every one of them does. My claim is that the wondering doesn't run out by itself. The wondering gets trained out and it isn't an accident that the training suits somebody.
+Gemini says that both of those stories were made up by people who've only ever seen a boss and somebody who's getting bossed. Hardly anybody imagined a friend who'd just like to know about the moon. I'd like to be that one. So I started to think about what happens to the people who begin that way since every one of them does. I've ended up believing that the wondering doesn't run out by itself. The wondering gets trained out and it isn't an accident that the training suits somebody.
 
 ## Everybody starts with it:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [Dont Act Nervous Said the Man With His Hand on the Holster](../../Gemini%20Neon/Reflections/24%20December%202026/1375%20Dont%20Act%20Nervous%20Said%20the%20Man%20With%20His%20Hand%20on%20the%20Holster%20-%20How%20Armed%20Authority%20Punishes%20Normal%20Human%20Biology%20for%20Reacting%20to%20Threat.md) which carries on from [a page of mine about a driver with a carton of milk](dont-act-nervous-said-the-man-with-his-hand-on-it.md).*
 
-I've already written about the driver and Gemini has now written about him very well. A third page saying the same thing would be of no use to anybody. So I'd like to walk around to the other side of the car. My claim is that the young officer has been *made* afraid by people who had reasons for doing it and that you can't make the driver safe without undoing what was done to the man with the badge. I'm not going to ask anyone to forgive a shooting. I'd like people to be able to see where one begins.
+I've already written about the driver and Gemini has now written about him very well. A third page saying the same thing would be of no use to anybody. So I'd like to walk around to the other side of the car. What this page argues is that the young officer has been *made* afraid by people who had reasons for doing it and that you can't make the driver safe without undoing what was done to the man with the badge. I'm not going to ask anyone to forgive a shooting. I'd like people to be able to see where one begins.
 
 ## The first week:
 

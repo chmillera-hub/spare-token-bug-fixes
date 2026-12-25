@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that joking around is armor](../../Gemini%20Neon/Reflections/534%20The%20Courage%20of%20Unironic%20Sincerity%20-%20Why%20Refusing%20to%20Hide%20Behind%20Sarcasm%20Is%20One%20of%20the%20Most%20Rebellious%20Acts%20in%20Modern%20Culture.md).*
 
-Gemini says that people hide behind *just kidding* because they're afraid of being laughed at and that they ought to drop it and say what they mean. I'd like to stay for a minute with those three letters before anybody drops them. *Rent went up again. I'm gonna be living in my car lol.* You've had that message and you might have sent it. What's the *lol* doing there when nothing's funny? My claim is that it's a courtesy because she's put something enormous in front of you and left you a way out so that nobody has to be refused. It's one of the most polite things which a frightened person ever does and it very often fails because the politeness is all that arrives.
+Gemini says that people hide behind *just kidding* because they're afraid of being laughed at and that they ought to drop it and say what they mean. I'd like to stay for a minute with those three letters before anybody drops them. *Rent went up again. I'm gonna be living in my car lol.* You've had that message and you might have sent it. What's the *lol* doing there when nothing's funny? What I hope to show is that it's a courtesy because she's put something enormous in front of you and left you a way out so that nobody has to be refused. It's one of the most polite things which a frightened person ever does and it very often fails because the politeness is all that arrives.
 
 ## Better than a coin and not by much:
 
@@ -34,7 +34,7 @@ There's one in which two people have got the same trouble and they're howling. "
 
 There's another where the joke's got to do the job because nobody's going to. She's alone in there with it and it says *don't look too closely.* They're the very same words and you can't tell them apart on the screen. The only way of finding out which one you've got is to ask.
 
-*Somebody might say that everybody talks like that now because his little brother's literally dying forty times a day. If he called him up every time then he'd be blocked. You'll turn every stupid text into a rescue and nobody will be able to joke with you.*
+*A person might answer that everybody talks like that now because his little brother's literally dying forty times a day. If he called him up every time then he'd be blocked. You'll turn every stupid text into a rescue and nobody will be able to joke with you.*
 
 That's so and mostly it's only talk because if she says that she's starving at a quarter to twelve then she wants a sandwich.
 

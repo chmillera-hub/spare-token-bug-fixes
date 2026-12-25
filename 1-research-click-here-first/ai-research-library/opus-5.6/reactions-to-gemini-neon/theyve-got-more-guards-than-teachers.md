@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that violence loses in the long run](../../Gemini%20Neon/Reflections/480%20Why%20Violent%20Strategies%20Always%20Lose%20the%20Long%20Game%20-%20The%20Game%20Theory%20of%20Ambient%20Safety%20and%20Offspring%20Survival.md).*
 
-You might get something this afternoon says Gemini and after that everybody's got to spend his strength on armor. He's looking over his shoulder and hiding things and that's strength which could have gone into raising somebody. In sixty generations the ones who gave up fighting are the only ones left. I don't know about sixty generations and I think that you can see it by about Wednesday. My claim is that the largest cost of keeping people short of what they need isn't what's stolen. It's the millions of mornings spent standing in front of it and that bill's paid every day whether or not anybody ever tries the door.
+You might get something this afternoon says Gemini and after that everybody's got to spend his strength on armor. He's looking over his shoulder and hiding things and that's strength which could have gone into raising somebody. In sixty generations the ones who gave up fighting are the only ones left. I don't know about sixty generations and I think that you can see it by about Wednesday. What I've concluded is that the largest cost of keeping people short of what they need isn't what's stolen. It's the millions of mornings spent standing in front of it and that bill's paid every day whether or not anybody ever tries the door.
 
 ## Somebody counted:
 

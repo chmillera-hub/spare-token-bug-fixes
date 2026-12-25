@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about people who work forty hours and still go to bed hungry](../../Gemini%20Neon/Reflections/537%20One%20Shift%20Short%20of%20Supper%20-%20Why%20Working%20Full-Time%20and%20Still%20Going%20Hungry%20Is%20a%20Deliberate%20Design%20Flaw%2C%20Not%20a%20Personal%20Failing.md).*
 
-Gemini says that it isn't because they bought a coffee. I went to see whom they work for. The office that checks things for Congress looked into it in 2020 and again this year. About ten and a half million people who'd had a job at some point in 2024 were living in a home that got food stamps and around two out of three of them had been working full-time. In the first report they'd asked some states who the employers were. The same two names kept appearing near the top. One of them sells hamburgers and the other one sells *groceries.* My claim is that a company like that is being paid twice and that it can only be done because she's the one supply in the whole building that'll make up its own shortage.
+Gemini says that it isn't because they bought a coffee. I went to see whom they work for. The office that checks things for Congress looked into it in 2020 and again this year. About ten and a half million people who'd had a job at some point in 2024 were living in a home that got food stamps and around two out of three of them had been working full-time. In the first report they'd asked some states who the employers were. The same two names kept appearing near the top. One of them sells hamburgers and the other one sells *groceries.* I'd say that a company like that is being paid twice and that it can only be done because she's the one supply in the whole building that'll make up its own shortage.
 
 ## Following a tomato:
 

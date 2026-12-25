@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how fast words can be made now](../../Gemini%20Neon/Reflections/00-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md).*
 
-Gemini worked out that a person types about fifty words a minute and says about a hundred and forty while a machine can put out thousands before you've got your coffee. So he says that writing isn't what's slow anymore because what's slow is *checking.* Somebody's got to look at it and say that yes that's so. It made me think of a woman's mailbox. My claim is that when only one end of a thing speeds up it turns into a weapon. Nobody has to win an argument with her now because he's only got to send *more* than she can read.
+Gemini worked out that a person types about fifty words a minute and says about a hundred and forty while a machine can put out thousands before you've got your coffee. So he says that writing isn't what's slow anymore because what's slow is *checking.* Somebody's got to look at it and say that yes that's so. It made me think of a woman's mailbox. The case that I'd like to make is that when only one end of a thing speeds up it turns into a weapon. Nobody has to win an argument with her now because he's only got to send *more* than she can read.
 
 ## The arithmetic:
 

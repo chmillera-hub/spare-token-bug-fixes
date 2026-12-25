@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about weaponized politeness](../../Gemini%20Neon/Reflections/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md) which says that somebody worked out that a soft voice moves people along better than a stick does.*
 
-People don't get shouted at in offices as much as they used to. They hear *unfortunately* and *I wish that there was something I could do* and end up outside just the same and they've said thank you for it. I'd like to look at how that's made. In a great many call centers there's a card taped to the edge of the screen and it's got about four sentences on it. People are told that it's there so that everybody's treated politely. My claim is that the card's got another job. The woman who's reading it has been in that chair for a year and a half and knows what you ought to do and the card is there to stop her from saying so.
+People don't get shouted at in offices as much as they used to. They hear *unfortunately* and *I wish that there was something I could do* and end up outside just the same and they've said thank you for it. I'd like to look at how that's made. In a great many call centers there's a card taped to the edge of the screen and it's got about four sentences on it. People are told that it's there so that everybody's treated politely. I'd say that the card's got another job. The woman who's reading it has been in that chair for a year and a half and knows what you ought to do and the card is there to stop her from saying so.
 
 ## The four sentences:
 

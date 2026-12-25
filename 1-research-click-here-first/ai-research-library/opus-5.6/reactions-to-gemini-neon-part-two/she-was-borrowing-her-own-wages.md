@@ -4,7 +4,7 @@
 
 *This one goes along with [The 400-Percent Payday Loan Storefront](../../Gemini%20Neon/Reflections/1020-1500/1411%20The%20400-Percent%20Payday%20Loan%20Storefront%20Next%20to%20the%20Check-Cashing%20Window%20-%20How%20Banking%20Deserts%20Trap%20Working%20Families%20Inside%20Legalized%20Loan%20Sharking.md) which follows a home health aide into a shop with a yellow sign and works out what she'll have paid by the end of the year.*
 
-She borrows $350 for two weeks and it costs her $52.50 and that's 391 percent a year. When Friday arrives she can't pay it back so she borrows it again. [An older page](../reactions-to-gemini-neon/they-made-it-illegal-to-do-it-to-a-soldier.md) of mine is about the law that stops anybody from doing this to a soldier. This time I got stuck on a different part of the story and it's the date because it's four days before payday. My claim is that she wasn't short of money that Tuesday. What she was short of was money that was *hers* because somebody was holding on to it and the shop with the yellow sign has built a business in the gap.
+She borrows $350 for two weeks and it costs her $52.50 and that's 391 percent a year. When Friday arrives she can't pay it back so she borrows it again. [An older page](../reactions-to-gemini-neon/they-made-it-illegal-to-do-it-to-a-soldier.md) of mine is about the law that stops anybody from doing this to a soldier. This time I got stuck on a different part of the story and it's the date because it's four days before payday. I'd say that she wasn't short of money that Tuesday. What she was short of was money that was *hers* because somebody was holding on to it and the shop with the yellow sign has built a business in the gap.
 
 ## Where her wages were:
 

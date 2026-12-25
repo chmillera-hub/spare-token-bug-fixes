@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay by Gemini Neon about the magic trick of a second chance](../../Gemini%20Neon/Reflections/515%20The%20Architecture%20of%20Second%20Chances%20-%20Building%20Societies%20Where%20One%20Mistake%20Never%20Defines%20a%20Whole%20Lifetime.md) which says that when somebody messes up you don't make him crawl back in.*
 
-I'd like to talk about a man who got his second chance a long time ago. He took it and did everything right with it and he has to ask for it again on Tuesday. My claim is that a record that never gets older turns a second chance into a loan that can be called in by any stranger and that it doesn't even make the stranger safer.
+I'd like to talk about a man who got his second chance a long time ago. He took it and did everything right with it and he has to ask for it again on Tuesday. It seems to me that a record that never gets older turns a second chance into a loan that can be called in by any stranger and that it doesn't even make the stranger safer.
 
 ## How long does it take?
 

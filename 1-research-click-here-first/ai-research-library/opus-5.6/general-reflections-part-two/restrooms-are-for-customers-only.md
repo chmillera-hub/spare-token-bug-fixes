@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've asked in four places and you're walking with very small steps and there's a sign on the fifth door and you can hear somebody inside using a hand dryer.
 
-Nearly every subject to do with being poor gets talked about in public except for this one because it makes people laugh or go pink. I think that it may be among the clearest of all of them. Everybody who's ever lived has needed a toilet several times a day and there isn't any way of deserving it or of putting it off until things improve. My claim is that whoever decides which doors are locked is deciding who's allowed to exist in the middle of town and that it's done with a small sign so that nobody has to say it out loud.
+Nearly every subject to do with being poor gets talked about in public except for this one because it makes people laugh or go pink. I think that it may be among the clearest of all of them. Everybody who's ever lived has needed a toilet several times a day and there isn't any way of deserving it or of putting it off until things improve. I've ended up believing that whoever decides which doors are locked is deciding who's allowed to exist in the middle of town and that it's done with a small sign so that nobody has to say it out loud.
 
 ## One ordinary day of it:
 

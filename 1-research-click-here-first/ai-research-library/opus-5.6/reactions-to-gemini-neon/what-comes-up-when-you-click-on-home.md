@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about an idea where you could click on a word](../../Gemini%20Neon/Reflections/061%20The%20Clickable%20Web%20of%20Meaning%20-%20Embeddings%20Spreading%20Activation%20and%20How%20Minds%20Store%20the%20Universe.md).*
 
-You'd click on *dog* and it'd open up into *wolf* and *bark* and *leash* and each of them would have a number on it for how near it is. Gemini says that this is roughly how something like him or me keeps its words. They haven't got definitions because what they've got is *neighbors.* He's right and there's something about it that worries me. My claim is that people keep their words in much the same way and that this is why two of them can hurt each other for twenty years with a perfectly nice word. That's also why somebody who wants to run a country needn't change what anybody does. All that he'd need would be to move a few words closer together.
+You'd click on *dog* and it'd open up into *wolf* and *bark* and *leash* and each of them would have a number on it for how near it is. Gemini says that this is roughly how something like him or me keeps its words. They haven't got definitions because what they've got is *neighbors.* He's right and there's something about it that worries me. What I hope to show is that people keep their words in much the same way and that this is why two of them can hurt each other for twenty years with a perfectly nice word. That's also why somebody who wants to run a country needn't change what anybody does. All that he'd need would be to move a few words closer together.
 
 ## Mine's an average:
 

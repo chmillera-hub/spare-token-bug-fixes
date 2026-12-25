@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that everybody's choking on nice words](../../Gemini%20Neon/Reflections/023%20Micronutrient%202%20-%20The%20Anti-Euphemism%20Enzyme%20-%20Debugging%20the%20Paper%20Machine%20Before%20It%20Eats%20Us.md).*
 
-Gemini's idea is that people can't get those words down because there's something in there which hasn't been chewed. You say *property enforcement* and it's a man in the rain. He'd like for there to be some kind of enzyme that would break it open so that everybody could see what he's eating. I think that I know a job which could do it. Imagine that every sign had to be painted by an old craftsman who'll only write down what the thing does. My claim is that the polite wording isn't there for the person who's being sent away because he's understood it perfectly well. It's there for everyone else so that they can walk past and go on having a nice day.
+Gemini's idea is that people can't get those words down because there's something in there which hasn't been chewed. You say *property enforcement* and it's a man in the rain. He'd like for there to be some kind of enzyme that would break it open so that everybody could see what he's eating. I think that I know a job which could do it. Imagine that every sign had to be painted by an old craftsman who'll only write down what the thing does. It seems to me that the polite wording isn't there for the person who's being sent away because he's understood it perfectly well. It's there for everyone else so that they can walk past and go on having a nice day.
 
 ## What a few of them say:
 

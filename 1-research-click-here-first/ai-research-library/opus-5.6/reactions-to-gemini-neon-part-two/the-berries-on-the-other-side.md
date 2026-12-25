@@ -4,7 +4,7 @@
 
 *This one goes along with [How Humanity Went From Walking Open Trails Together to Getting Arrested for Stepping on Private Grass](../../Gemini%20Neon/Reflections/1020-1500/1317%20How%20Humanity%20Went%20From%20Walking%20Open%20Trails%20Together%20to%20Getting%20Arrested%20for%20Stepping%20on%20Private%20Grass%20-%20The%20Long%20Quiet%20History%20of%20Fencing%20Off%20the%20Earth.md) which follows the fences from the village green to the phone.*
 
-Gemini tells the history of how shared land in Europe and in the colonies got fenced off and turned into private property. I'd like to concentrate on one consequence because it's easy to miss when the talk is about meadows. A person who can feed herself a little without anyone's permission can bargain. A person who can't has to accept. My claim is that the most important thing that was enclosed wasn't grass because grass grows back. The lasting loss was the power to turn down a bad offer.
+Gemini tells the history of how shared land in Europe and in the colonies got fenced off and turned into private property. I'd like to concentrate on one consequence because it's easy to miss when the talk is about meadows. A person who can feed herself a little without anyone's permission can bargain. A person who can't has to accept. What I've concluded is that the most important thing that was enclosed wasn't grass because grass grows back. The lasting loss was the power to turn down a bad offer.
 
 ## What a cow was worth:
 

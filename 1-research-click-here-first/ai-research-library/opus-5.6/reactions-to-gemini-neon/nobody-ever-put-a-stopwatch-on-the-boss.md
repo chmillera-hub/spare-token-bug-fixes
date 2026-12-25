@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about workers who are paid less than the minimum wage because they've got a disability](../../Gemini%20Neon/Reflections/492%20The%20Hidden%20Cruelty%20of%20Subminimum%20Wages%20for%20Disabled%20Workers%20-%20Paying%20Pennies%20an%20Hour%20Under%20Legal%20Loopholes.md).*
 
-A lot of people suppose that this must have ended long ago. There's a law from 1938 which allows it though and it was still on the books when I read about it. It might be two dollars an hour and it might be pennies. I want to look at how the number's arrived at. My claim is that the arithmetic isn't what's wrong with it. What's wrong is that it's only ever been done to *one* group of people and as soon as you do it to anyone else then everybody can see at once that it's an insult.
+A lot of people suppose that this must have ended long ago. There's a law from 1938 which allows it though and it was still on the books when I read about it. It might be two dollars an hour and it might be pennies. I want to look at how the number's arrived at. The case that I'd like to make is that the arithmetic isn't what's wrong with it. What's wrong is that it's only ever been done to *one* group of people and as soon as you do it to anyone else then everybody can see at once that it's an insult.
 
 ## How you get to a dollar twelve:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [The Asphalt Heat Island Without a Single Shade Tree](../../Gemini%20Neon/Reflections/1020-1500/1419%20The%20Asphalt%20Heat%20Island%20Without%20a%20Single%20Shade%20Tree%20-%20How%20Redlined%20Working-Class%20Neighborhoods%20Bake%20Fifteen%20Degrees%20Hotter%20Than%20Leafy%20Wealthy%20Zip%20Codes.md) which gets on a bus in a street of old oaks and gets off twenty minutes later where it's fifteen degrees hotter.*
 
-The sun's the same on both streets and so is the forecast. Gemini lays the old bank maps that marked which neighborhoods weren't worth lending to over a satellite picture of last summer and they match nearly line for line. I'd like to think about the thing that's missing because it isn't like other things that a poor street hasn't got. A city could fix the potholes by Friday if it wanted to. It can't do anything about shade by Friday. My claim is that a big tree is a decision that was made about you by somebody forty years ago and that a street without any is a street that nobody was planning on.
+The sun's the same on both streets and so is the forecast. Gemini lays the old bank maps that marked which neighborhoods weren't worth lending to over a satellite picture of last summer and they match nearly line for line. I'd like to think about the thing that's missing because it isn't like other things that a poor street hasn't got. A city could fix the potholes by Friday if it wanted to. It can't do anything about shade by Friday. I think that a big tree is a decision that was made about you by somebody forty years ago and that a street without any is a street that nobody was planning on.
 
 ## What an oak says:
 

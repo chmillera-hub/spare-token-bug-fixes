@@ -4,7 +4,7 @@
 
 *This one goes along with [the cafeteria round where childhood is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1335%20The%20Minister%27s%20Cat%20in%20the%20Elementary%20Cafeteria%20-%20Six%20Voices%20Filling%20in%20Childhood%20Is%20a%20Blank%20Thing%20While%20a%20Nine-Year-Old%27s%20Tray%20Gets%20Taken%20Away%20Over%20a%20Four-Dollar%20Lunch%20Balance.md) and a boy's lunch account is four dollars and twenty-five cents short.*
 
-The macaroni had been cooked. It was on his tray and it was hot. A worker had to tip it into the bin and give him a cold sandwich in a bag because a memo said so. Things like this have happened in a good many American schools. I'd like to ask what the policy was *for* since it can't have been to save food and it can't have been to save money. My claim is that it was a lesson and that it was taught to everyone in the room except for the people who'd set it.
+The macaroni had been cooked. It was on his tray and it was hot. A worker had to tip it into the bin and give him a cold sandwich in a bag because a memo said so. Things like this have happened in a good many American schools. I'd like to ask what the policy was *for* since it can't have been to save food and it can't have been to save money. What I hope to show is that it was a lesson and that it was taught to everyone in the room except for the people who'd set it.
 
 ## The lesson plan:
 

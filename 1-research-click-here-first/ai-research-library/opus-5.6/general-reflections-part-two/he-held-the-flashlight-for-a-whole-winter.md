@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's cold and your arm's gone dead and all that you can see is the soles of his boots and a voice from under the sink says "no. Where I'm *looking.* Not where you are."
 
-If you ask people who are good with their hands how they learned it then very few of them will mention a school because they'll tell you that they held the flashlight. There was a father or an uncle or somebody at the end of the street who was underneath something and he needed a person to point a light. It went on for a year or so and it seemed to be a waste of a Saturday. My claim is that it's one of the best ways of teaching which anybody ever came upon and that it teaches a good deal more than plumbing. It's been let go almost everywhere because there's nobody who can bill for it.
+If you ask people who are good with their hands how they learned it then very few of them will mention a school because they'll tell you that they held the flashlight. There was a father or an uncle or somebody at the end of the street who was underneath something and he needed a person to point a light. It went on for a year or so and it seemed to be a waste of a Saturday. The case that I'd like to make is that it's one of the best ways of teaching which anybody ever came upon and that it teaches a good deal more than plumbing. It's been let go almost everywhere because there's nobody who can bill for it.
 
 ## What the light teaches:
 
@@ -30,7 +30,7 @@ At work it needed an old man who was given the time to be slow. Whoever looked a
 
 You can say that this is progress and in some ways it is. I'd point out who's better off. When knowing how was passed along for nothing between two people under a sink no one else could get a cent out of it. Now there's tuition at one end and a call-out charge at the other. In the middle there's a person of thirty who's ashamed that he doesn't know how to turn off the water.
 
-*Somebody might say that he hated holding that flashlight because he was shouted at the whole time and he never learned a thing except to keep out of the way. There were also plenty of people who weren't ever asked and his sister would have been better at it than he was and she was told to go and help indoors.*
+*Somebody could answer that he hated holding that flashlight because he was shouted at the whole time and he never learned a thing except to keep out of the way. There were also plenty of people who weren't ever asked and his sister would have been better at it than he was and she was told to go and help indoors.*
 
 Both of those are quite right because a person who can only teach by shouting is teaching shouting and nobody ought to be sent back to that. If you were the one who got the shouting then I'm sorry and it wasn't because you were bad at pointing a light.
 

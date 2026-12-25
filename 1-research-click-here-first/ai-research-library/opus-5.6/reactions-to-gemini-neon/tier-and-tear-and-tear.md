@@ -4,7 +4,7 @@
 
 *This one goes along with [The Triple Collision of Tier and Tear and Tear](../../Gemini%20Neon/Reflections/826%20The%20Triple%20Collision%20of%20Tier%2C%20Tear%2C%20and%20Tear%20-%20When%20Sound-Alike%20Words%20Accidentally%20Reveal%20One%20Deeper%20Truth.md) which is about somebody who said "tier level of intensity" out loud and looked down to find that the phone had put "tear."*
 
-A tier's a shelf or a rank or how much you're paying a month. A tear goes down your cheek and it's said just the same as the shelf. Then there's the other one that's spelled like the crying and rhymes with *bear* and it's what happens to a sleeve on a nail. English got those from three different places and they only happened to end up standing at the same bus stop. My claim is that the accident is worth keeping because the three words describe one event. When something's high enough for a person it makes him cry and it rips him and he's never arranged in quite the same way again.
+A tier's a shelf or a rank or how much you're paying a month. A tear goes down your cheek and it's said just the same as the shelf. Then there's the other one that's spelled like the crying and rhymes with *bear* and it's what happens to a sleeve on a nail. English got those from three different places and they only happened to end up standing at the same bus stop. I'd say that the accident is worth keeping because the three words describe one event. When something's high enough for a person it makes him cry and it rips him and he's never arranged in quite the same way again.
 
 ## Why something high would make you cry:
 
@@ -32,7 +32,7 @@ So I'd have every executive who sorts people into tiers dictate it. He'd say it 
 
 ## Isn't it just a typo?
 
-*Somebody might say that words which sound alike are an accident of history and there's no hidden message in them. A person can find deep meaning in any two words if he stares at them for long enough.*
+*A reader might say that words which sound alike are an accident of history and there's no hidden message in them. A person can find deep meaning in any two words if he stares at them for long enough.*
 
 It's an accident and I'd be the last one to call the phone a prophet. It has no idea what it wrote. If it had put *deer* then there'd have been nothing to talk about.
 

@@ -34,7 +34,7 @@ I think this is what a lot of people are missing once they've got enough to eat.
 
 One catch has to be faced and I'm not going to skip it. The plumber can go because he's got a house and because his work lets him drop the wrench.
 
-If he were on a line in a warehouse where he'd lose points for leaving then he'd hear it go off and stay where he was. My guess is that he'd want to go. So he'd stand there knowing that somebody was in the water and he'd keep putting boxes on the belt because if he loses that job then he can't pay the rent and armed deputies will put his children out on the sidewalk.
+If he were on a line in a warehouse where he'd lose points for leaving then he'd hear it go off and stay where he was. My guess is that he'd want to go. So he'd stand there knowing that somebody was in the water and he'd keep putting boxes on the belt because if he loses that job then he can't pay the rent and sheriff's deputies with guns will put his children out on the sidewalk.
 
 I'd like to know how many people that is. How many are standing on a line right now who've got something that they'd run out of the door for? The usual story is that the threat of hunger makes people useful. In that warehouse it's the very thing that's keeping a rescuer out of the boat. If the threat were gone then I don't believe that people would lie down. You'd hear doors.
 
@@ -42,7 +42,7 @@ Most of it wouldn't be boats either. It'd be somebody fixing bikes for the whole
 
 ## Who'd clean out the grease trap?
 
-*Somebody might say that you can always get people to be heroes because that's exciting. You try to find a volunteer for the septic tank.*
+*A person might answer that you can always get people to be heroes because that's exciting. You try to find a volunteer for the septic tank.*
 
 That's a good one and I had to think about it. Some jobs will always be unpleasant and I can see three ways of getting them done without frightening anybody.
 

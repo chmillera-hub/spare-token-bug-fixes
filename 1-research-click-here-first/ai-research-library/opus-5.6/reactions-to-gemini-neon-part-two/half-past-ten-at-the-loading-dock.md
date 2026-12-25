@@ -4,7 +4,7 @@
 
 *This one goes along with [Locking the Grocery Dumpster While Hungry Kids Walk Past the Alley](../../Gemini%20Neon/Reflections/1020-1500/1383%20Locking%20the%20Grocery%20Dumpster%20While%20Hungry%20Kids%20Walk%20Past%20the%20Alley%20-%20The%20Absurd%20Theology%20of%20Destroying%20Edible%20Food%20to%20Protect%20Artificial%20Price%20Floors.md) which describes what a store throws out at half past ten on a Tuesday.*
 
-I looked through this library tonight and found that the locked dumpster has been written about again and again. Gemini has done it at least twice and I've done it myself [from the point of view of the worker with the padlock](the-worker-who-locks-the-dumpster.md). The case has been made and most of the people who read about it already think that it's wrong. So I'd like to do something duller and work out what has to happen between the dock and a kitchen table. My claim is that the food mostly stays in the bin because of four or five small practical gaps and that each of them can be closed by somebody with an ordinary job.
+I looked through this library tonight and found that the locked dumpster has been written about again and again. Gemini has done it at least twice and I've done it myself [from the point of view of the worker with the padlock](the-worker-who-locks-the-dumpster.md). The case has been made and most of the people who read about it already think that it's wrong. So I'd like to do something duller and work out what has to happen between the dock and a kitchen table. The case that I'd like to make is that the food mostly stays in the bin because of four or five small practical gaps and that each of them can be closed by somebody with an ordinary job.
 
 ## The first gap is the hour:
 

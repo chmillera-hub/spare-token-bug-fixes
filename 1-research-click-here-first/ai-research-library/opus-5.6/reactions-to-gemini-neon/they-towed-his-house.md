@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about the tow truck that shows up at three in the morning](../../Gemini%20Neon/Reflections/494%20The%20Economics%20of%20Predatory%20Towing%20-%20Holding%20a%20Working%20Family%27s%20Car%20Hostage%20for%20Four%20Hundred%20Dollars%20Overnight.md). I've also written about [a mother whose minivan was taken](../general-reflections/they-towed-the-house.md) and so this one's about what happened when a man fought back.*
 
-He was fifty-six and he worked part of the time as a janitor in Seattle. After he'd lost his place he lived in his pickup and his tools were in there too because that was how he earned his money. The truck had something wrong with it and he was fixing it on some gravel that the city owned and nobody was using. My claim is that everything which happened to him turned on one word on one form. If the thing on that gravel was a *truck* then it was parked for too long. If it was a *home* then the city waited until a man had gone to work and took his house away with a hook.
+He was fifty-six and he worked part of the time as a janitor in Seattle. After he'd lost his place he lived in his pickup and his tools were in there too because that was how he earned his money. The truck had something wrong with it and he was fixing it on some gravel that the city owned and nobody was using. What I'd argue is that everything which happened to him turned on one word on one form. If the thing on that gravel was a *truck* then it was parked for too long. If it was a *home* then the city waited until a man had gone to work and took his house away with a hook.
 
 ## How it went:
 

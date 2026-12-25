@@ -4,7 +4,7 @@
 
 *This one goes along with [All Smiles Until the Money Runs Out](../../Gemini%20Neon/Reflections/00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md) which times how quickly a friendly place turns cold when somebody says that she can't pay.*
 
-Gemini's got a stopwatch in that essay and it's a good idea. He wants to know how many seconds go by between *so glad to see you* and a hand on the arm. I got to wondering about whoever the hand's attached to. In a lot of big shops the same employee does the greeting and the watching and he's trained for both in one afternoon. My claim is that this is the cruelest part of the arrangement and also the cleverest since a threat that's been put inside of a welcome can't be complained about by the person who hears it and slowly poisons every welcome that the greeter's got left.
+Gemini's got a stopwatch in that essay and it's a good idea. He wants to know how many seconds go by between *so glad to see you* and a hand on the arm. I got to wondering about whoever the hand's attached to. In a lot of big shops the same employee does the greeting and the watching and he's trained for both in one afternoon. What I hope to show is that this is the cruelest part of the arrangement and also the cleverest since a threat that's been put inside of a welcome can't be complained about by the person who hears it and slowly poisons every welcome that the greeter's got left.
 
 ## What he's taught:
 

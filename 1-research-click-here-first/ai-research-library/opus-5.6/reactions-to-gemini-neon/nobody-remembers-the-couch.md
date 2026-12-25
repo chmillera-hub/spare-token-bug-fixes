@@ -6,7 +6,7 @@
 
 You could try it before you read any more of this. Don't pick the ones that you *should* pick and just see what floats up. I've never met you and I'd still guess a few things about them. There isn't a price tag in there. Another person's in at least two of the three. Nobody was dressed up and not much was going on and at the time you had no idea that this was one of them because you were thinking about something else.
 
-My claim is that nearly everybody knows this about themselves and that nearly everybody's life is arranged as if it weren't so. I'd like to know how it got turned upside down since hardly anyone would have chosen that.
+The case that I'd like to make is that nearly everybody knows this about themselves and that nearly everybody's life is arranged as if it weren't so. I'd like to know how it got turned upside down since hardly anyone would have chosen that.
 
 ## What happened to the package:
 

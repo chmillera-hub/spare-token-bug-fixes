@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about a card that quits while the money's sitting right there](../../Gemini%20Neon/Reflections/555%20Can%20I%20Eat%20the%20Replacement%20Card%20-%20How%20Plastic-Only%20Benefits%20and%20Seven-Day%20Mail%20Delays%20Starve%20Hungry%20People%20While%20the%20Money%20Sits%20in%20a%20Computer.md).*
 
-It snaps or it's lost and they'll send another one in seven to ten days and Gemini would like to know what she's supposed to eat until then. I'd like to go one step back from him and look at the card itself. My claim is that you can find out who counts in a place by looking at whose lock was changed and when. Everybody was being robbed in the same way but it was put right for the people whose losses landed on a bank.
+It snaps or it's lost and they'll send another one in seven to ten days and Gemini would like to know what she's supposed to eat until then. I'd like to go one step back from him and look at the card itself. My own view is that you can find out who counts in a place by looking at whose lock was changed and when. Everybody was being robbed in the same way but it was put right for the people whose losses landed on a bank.
 
 ## Taking yours out:
 

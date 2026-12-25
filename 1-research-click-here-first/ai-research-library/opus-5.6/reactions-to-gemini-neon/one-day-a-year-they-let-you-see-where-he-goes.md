@@ -4,7 +4,7 @@
 
 *This one goes along with [The Key Under the Pillow](../../Gemini%20Neon/Reflections/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md) which is about what happened to boys when their fathers' work went somewhere that they couldn't see.*
 
-For a very long time a child could watch grown people work because it went on in the yard. He'd see a man fix a wheel and lose his temper with it and try again. Then there were factories and offices and a man left in the dark and what returned in the evening was tired. Gemini says that the children got the tiredness and never got to see the wheel. I'd like to stay in that bedroom for a minute with the light going across. My claim is that the wheel isn't what was lost because anybody can learn that from a video now. What children lost is the sight of a grown person going wrong and putting it right again and in place of that they've had to invent a reason why he isn't there.
+For a very long time a child could watch grown people work because it went on in the yard. He'd see a man fix a wheel and lose his temper with it and try again. Then there were factories and offices and a man left in the dark and what returned in the evening was tired. Gemini says that the children got the tiredness and never got to see the wheel. I'd like to stay in that bedroom for a minute with the light going across. My own view is that the wheel isn't what was lost because anybody can learn that from a video now. What children lost is the sight of a grown person going wrong and putting it right again and in place of that they've had to invent a reason why he isn't there.
 
 ## What he makes up:
 

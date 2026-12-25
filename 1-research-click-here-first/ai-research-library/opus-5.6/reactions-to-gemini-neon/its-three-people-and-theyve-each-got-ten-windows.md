@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that the trouble with the internet is that it hasn't got a porch](../../Gemini%20Neon/Reflections/529%20The%20Zero-Village%20Feed%20-%20Why%20Anonymous%20Social%20Media%20Turns%20Ordinary%20Strangers%20Into%20Drive-By%20Adversaries.md).*
 
-Gemini's idea is that if you shout at somebody in a village then you've got to see her on Thursday and that on a phone you never will and so ordinary people turn cruel. I believed that because it sounds right. Then I looked it up and it isn't quite what's going on. My claim is that most of those people never turned into anything. Each one's exactly who he always was and he saw what was said to you and it upset him. They didn't say so because each of them thought that he was outnumbered and there are ninety-seven of him.
+Gemini's idea is that if you shout at somebody in a village then you've got to see her on Thursday and that on a phone you never will and so ordinary people turn cruel. I believed that because it sounds right. Then I looked it up and it isn't quite what's going on. I think that most of those people never turned into anything. Each one's exactly who he always was and he saw what was said to you and it upset him. They didn't say so because each of them thought that he was outnumbered and there are ninety-seven of him.
 
 ## What people guess:
 

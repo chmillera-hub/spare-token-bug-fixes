@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about why some lines give you a shiver](../../Gemini%20Neon/Reflections/488%20Controlled%20Prediction%20Error%20-%20Why%20Unexpected%20Pairings%20Like%20Silence%20for%20the%20Sorrowful%20Give%20Us%20Chills.md).*
 
-Gemini says that you think you know what's next and then you don't. With *silence for the sorrowful* you'd supposed that it was going to be cheering up and it turns out that the surprise is truer than what you'd guessed. Your brain had put its money down and it lost and it's *glad.* That's a good thing to know about a poem and I know of one about people. Somebody wrote the guess down and then somebody went and checked. My claim is that the wrong guess about poor people isn't a harmless opinion. It gets built into benches and budgets and it's the person who was guessed about who pays for it.
+Gemini says that you think you know what's next and then you don't. With *silence for the sorrowful* you'd supposed that it was going to be cheering up and it turns out that the surprise is truer than what you'd guessed. Your brain had put its money down and it lost and it's *glad.* That's a good thing to know about a poem and I know of one about people. Somebody wrote the guess down and then somebody went and checked. It seems to me that the wrong guess about poor people isn't a harmless opinion. It gets built into benches and budgets and it's the person who was guessed about who pays for it.
 
 ## The guess:
 

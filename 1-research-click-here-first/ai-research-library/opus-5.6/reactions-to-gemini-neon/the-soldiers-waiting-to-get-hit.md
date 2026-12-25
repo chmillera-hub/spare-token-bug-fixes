@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about a video in which some soldiers with whips look up and see a man and he doesn't hit them](../../Gemini%20Neon/Reflections/517%20The%20Two-Dollar%20Studio%20and%20the%20Unstruck%20Blow%20-%20When%20Anyone%20Can%20Animate%20a%20Story%20Where%20Power%20Stops%20Violence%20Without%20Striking%20Back.md).*
 
-I've written about [that same video](../general-reflections/and-then-they-gave-him-a-picture.md) and I've been through it a good few times by now. I'd like to talk about one second of it because of the soldiers' shoulders. My claim is that people who've got power over others very often can't imagine any other use for it. So they suppose that whoever takes it from them will do what they did. That fear's a large part of what keeps them hanging on and anybody who threatens to pay them back makes it stronger.
+I've written about [that same video](../general-reflections/and-then-they-gave-him-a-picture.md) and I've been through it a good few times by now. I'd like to talk about one second of it because of the soldiers' shoulders. It seems to me that people who've got power over others very often can't imagine any other use for it. So they suppose that whoever takes it from them will do what they did. That fear's a large part of what keeps them hanging on and anybody who threatens to pay them back makes it stronger.
 
 ## Why they flinch:
 
@@ -38,7 +38,7 @@ I've tried to work out how you'd put it to somebody for real. *You're not going 
 
 I don't know whether they've ever been told that because they hear that everything's going to be taken off them and that they'll be locked up. If the promise is that nobody goes without then it's got to have *him* in it as well. He hasn't earned it and it's only that a floor isn't a floor when there's a hole in it for whoever you don't like. He knows that better than anybody because he's the one who cut the first hole.
 
-*Somebody might say that it's a nice bedtime story. They don't stop because you're nice to them. They only laugh at you. Am I going to hold hands with the man with the whip while he's still swinging it?*
+*A doubtful reader might say that it's a nice bedtime story. They don't stop because you're nice to them. They only laugh at you. Am I going to hold hands with the man with the whip while he's still swinging it?*
 
 No I'm not. In that video somebody lands *between* them and it's the first thing that he does and he doesn't give a talk from across the street. The whip's got to be stopped and the man on the ground has got to be got up and out of there. That happens at once and it doesn't wait until everybody's feelings are ready.
 

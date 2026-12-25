@@ -4,7 +4,7 @@
 
 *This one goes along with [the guessing round at a blood donors' canteen where giving is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1456%20The%20Minister%27s%20Cat%20Guess-Your-Neighbor%20Round%20at%20the%20Community%20Blood-Donor%20Canteen%20Table%20-%20Six%20Strangers%20Eating%20Pretzels%20After%20Giving%20a%20Pint%20Filling%20in%20Giving%20Is%20a%20Blank%20Thing.md) and six strangers have to sit still for fifteen minutes.*
 
-A steelworker has just given his hundredth pint and beside him is a freshman who used to faint. A nurse tells them what it's like at the other end when a carpenter's rolled in and there are four bags in the cooler. She calls it a quiet miracle. I'd like to look at how it's handed out. In a country that puts a form in front of nearly everything here's something that costs a great deal and saves lives and there's only one question asked about whoever's getting it. My claim is that blood's the nearest thing that people have got to a fair picture of how you'd share something if you really thought that everyone ought to live.
+A steelworker has just given his hundredth pint and beside him is a freshman who used to faint. A nurse tells them what it's like at the other end when a carpenter's rolled in and there are four bags in the cooler. She calls it a quiet miracle. I'd like to look at how it's handed out. In a country that puts a form in front of nearly everything here's something that costs a great deal and saves lives and there's only one question asked about whoever's getting it. It seems to me that blood's the nearest thing that people have got to a fair picture of how you'd share something if you really thought that everyone ought to live.
 
 ## The question:
 

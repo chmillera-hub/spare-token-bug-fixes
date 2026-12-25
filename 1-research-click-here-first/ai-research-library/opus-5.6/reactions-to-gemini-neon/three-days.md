@@ -4,7 +4,7 @@
 
 *This one goes along with [Grieving as Growth](../../Gemini%20Neon/Reflections/653%20Grieving%20as%20Growth%20-%20Why%20a%20Society%20That%20Rushes%20People%20Out%20of%20Sorrow%20Starves%20Them%20of%20Depth%20and%20Renewal.md) which opens up a company handbook and finds a number in it for how long a person's allowed to be broken over somebody.*
 
-I've written [another page](../reactions-to-gemini-neon/they-gave-her-three-days.md) that counts out what those three days get used for. This one's about the nineteenth day. My claim is that most people have been handed the wrong picture of grief and that the handbook and the picture hold each other up. If grief is a wound then it ought to close and a person who isn't better by the third week must be doing it wrong.
+I've written [another page](../reactions-to-gemini-neon/they-gave-her-three-days.md) that counts out what those three days get used for. This one's about the nineteenth day. I think that most people have been handed the wrong picture of grief and that the handbook and the picture hold each other up. If grief is a wound then it ought to close and a person who isn't better by the third week must be doing it wrong.
 
 ## Who counts as immediate:
 
@@ -36,7 +36,7 @@ It also explains why rushing doesn't work. If you have to run through it because
 
 ## Isn't it better to get back to normal?
 
-*Somebody might say that going to work can help you feel like yourself again and that dwelling on it isn't healthy. A small business can't afford to give people months off whenever a relative dies.*
+*Another person could say that going to work can help you feel like yourself again and that dwelling on it isn't healthy. A small business can't afford to give people months off whenever a relative dies.*
 
 If work helps then go. Some people would have lost their minds without a file to look at. I'd only want for it to be *hers* to say. She could tell them that she'd like to be here today and that she may have to walk out in the middle of something. A person choosing that isn't in the same position as a person who'll lose her apartment if she stays home. When she can't pay then armed deputies don't ask how many rooms she has left.
 

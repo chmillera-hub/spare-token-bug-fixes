@@ -6,7 +6,7 @@
 
 I like to think of it as one shove. When a man goes after a clerk you could stop the film and run it backward to see where he got it. His boss had put him up against a wall that morning with nothing except his voice. Somebody had done it to the boss over the phone. That person was raised by a man with a belt and the man with the belt had been a boy on a ship. You could follow it from hand to hand for a hundred and fifty years and everyone along the way would tell you that he'd been shoved.
 
-My claim is that a shove doesn't wear out by itself. It has to be stopped by a particular person at a particular moment and that's real work and it's nearly always asked of whoever has the least protection.
+What I've concluded is that a shove doesn't wear out by itself. It has to be stopped by a particular person at a particular moment and that's real work and it's nearly always asked of whoever has the least protection.
 
 ## The two things that everybody knows to do:
 
@@ -30,7 +30,7 @@ She wasn't being sweet. He got something that he'd never seen before which was a
 
 ## Isn't that asking victims to be saints?
 
-*Somebody might say that if a man hits him then he's going to defend himself. Telling people to answer violence with calm questions gets them killed and lets bullies win.*
+*A doubtful reader might say that if a man hits him then he's going to defend himself. Telling people to answer violence with calm questions gets them killed and lets bullies win.*
 
 I'm not telling anybody to stand there and be hit. If he's going for you then get a door between you and yell as loudly as you can and put your arms up over your face. Holding on to his wrists so that he can't hurt you isn't a shove. A person who's scared out of his mind may do more than that and I won't lecture him about it afterward.
 

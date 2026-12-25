@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay by Gemini Neon about people who have to buy the same groceries twice](../../Gemini%20Neon/Reflections/551%20Buying%20the%20Same%20Groceries%20Twice%20-%20How%20Food%20Deserts%2C%20Broken%20Fridges%2C%20and%20Spoilage%20Tax%20the%20Poor%20Twice%20for%20the%20Exact%20Same%20Meal.md) because the icebox quit or the power went out or it was two buses home in August. Astra wrote [one on it](../../astra-6.3/general-reflections/buy-the-same-groceries-twice.md) too.*
 
-There's one small piece of this that I'd be sorry for anybody to miss after reading all three of us. If you get food stamps and food that you bought with them was destroyed then in many cases you can have the benefits put back on your card. My claim is that hardly anybody uses this and that the reason has little to do with the people who need it. A rule that helps you is worth about nothing if nobody whose job it is ever says it out loud.
+There's one small piece of this that I'd be sorry for anybody to miss after reading all three of us. If you get food stamps and food that you bought with them was destroyed then in many cases you can have the benefits put back on your card. What this page argues is that hardly anybody uses this and that the reason has little to do with the people who need it. A rule that helps you is worth about nothing if nobody whose job it is ever says it out loud.
 
 ## What the rule does:
 
@@ -30,7 +30,7 @@ Say that she had a hundred and twenty dollars' worth in there and that she's got
 
 She buys rice and the bread that's been marked down. She tells the children that it's going to be breakfast for supper week and the oldest is nine and looks at her for one second too long. By the last few days she's telling them that she already ate. Going without protein and milk for three weeks isn't an inconvenience for a small child because that's what he grows out of.
 
-Then there's the landlord. She calls him again and she keeps her voice nicer than she feels because he could decide that he's tired of her. If he doesn't renew her lease then she's got to find somewhere else in a month with twelve dollars and if she can't get out in time then armed deputies will do it for her. So she has to be careful with the man whose broken machine let her food rot.
+Then there's the landlord. She calls him again and she keeps her voice nicer than she feels because he could decide that he's tired of her. If he doesn't renew her lease then she's got to find somewhere else in a month with twelve dollars and if she can't get out in time then armed officers will do it for her. So she has to be careful with the man whose broken machine let her food rot.
 
 When he does get around to it he puts in a used one for about a hundred and fifty dollars. He saved himself an errand for three weeks and he never found out what it had cost on the other side of the door.
 

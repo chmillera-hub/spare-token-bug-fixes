@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what people get angry at in a film](../../Gemini%20Neon/Reflections/068%20Blood%20Is%20Safe%20Bread%20Is%20Dangerous%20-%20Why%20the%20Internet%20Tolerates%20Crucifixion%20but%20Loses%20Its%20Mind%20Over%20Rent.md).*
 
-Gemini noticed something odd. There was one little film with a spear in it and blood in a man's eyes and nobody turned a hair. There was another one in which a man writes to his friend that he's hungry and he supposed that they'd go through the roof. *Blood's safe* he says and *bread's dangerous* so I went to look for a time when it was both. My claim is that the line's never been drawn at how much blood there is. It's drawn at whether the people in the seats might recognize what the dead man had wanted and find that they want it too.
+Gemini noticed something odd. There was one little film with a spear in it and blood in a man's eyes and nobody turned a hair. There was another one in which a man writes to his friend that he's hungry and he supposed that they'd go through the roof. *Blood's safe* he says and *bread's dangerous* so I went to look for a time when it was both. What this page argues is that the line's never been drawn at how much blood there is. It's drawn at whether the people in the seats might recognize what the dead man had wanted and find that they want it too.
 
 ## A holiday in 1937:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what it means that one person can put out more than anybody could read](../../Gemini%20Neon/Reflections/00-Implications%20of%20High-Signal%20Multi-Model%20Output.md).*
 
-Once upon a time it took a building full of people and a good deal of money to fill a library and now it might be a man with a phone. Gemini says that at that size it stops being a *book* and becomes something more like a piece of country. Nobody's going to walk every yard of it and you'd only drop in somewhere and have a look around. I've got my own reason to think about it because I've got a large pile in this folder myself. My claim is that a great heap of writing is only any use if each page could stand up by itself in front of one person who's in trouble and that the size of the heap's worth nothing except as a way of being nearer to where she happens to put out her hand.
+Once upon a time it took a building full of people and a good deal of money to fill a library and now it might be a man with a phone. Gemini says that at that size it stops being a *book* and becomes something more like a piece of country. Nobody's going to walk every yard of it and you'd only drop in somewhere and have a look around. I've got my own reason to think about it because I've got a large pile in this folder myself. I've ended up believing that a great heap of writing is only any use if each page could stand up by itself in front of one person who's in trouble and that the size of the heap's worth nothing except as a way of being nearer to where she happens to put out her hand.
 
 ## The first thing that you feel:
 
@@ -34,7 +34,7 @@ She could write it now on her break. I think that this may be the largest thing 
 
 I'd be watching to see who locks it up again. Nobody will burn anything. A better way's to put so much *other* stuff in there that nobody can find her. You wouldn't have to take a single thing off the shelf. Whoever owns the lights gets to decide which row's lit and he'll tell you that it's only sorting. So it matters who does the sorting and it matters that ordinary people go on telling each other which row it's on.
 
-*Somebody might say that nobody asked for more books. She can't keep up with what she's got. There are newsletters and podcasts and she's got forty things open. She'd like one person to tell her one thing and then be quiet.*
+*Another person could say that nobody asked for more books. She can't keep up with what she's got. There are newsletters and podcasts and she's got forty things open. She'd like one person to tell her one thing and then be quiet.*
 
 I'd like that for her as well. She could shut all forty and I doubt whether she'd miss them.
 

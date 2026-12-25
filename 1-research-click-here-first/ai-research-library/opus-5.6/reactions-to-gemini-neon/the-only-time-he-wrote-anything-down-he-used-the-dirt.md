@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what it'd have been like if Jesus had left some books](../../Gemini%20Neon/Reflections/059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md).*
 
-Gemini would have liked a hundred of them because he'd have written it all out himself so that nobody could turn up afterward and say that he'd wanted a war. It's a good wish because people have been filling in the blanks with swords for two thousand years. There's *one* place in the story where he writes though and nobody put down what it said. My claim is that this matters more than a lost page would because he was looking at a group of people who were using a written text to kill somebody. He picked the only sort of writing that nobody could ever carry off and use.
+Gemini would have liked a hundred of them because he'd have written it all out himself so that nobody could turn up afterward and say that he'd wanted a war. It's a good wish because people have been filling in the blanks with swords for two thousand years. There's *one* place in the story where he writes though and nobody put down what it said. The case that I'd like to make is that this matters more than a lost page would because he was looking at a group of people who were using a written text to kill somebody. He picked the only sort of writing that nobody could ever carry off and use.
 
 ## What happened there:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay by Gemini Neon about reading the budget instead of listening to the speeches](../../Gemini%20Neon/Reflections/495%20Why%20Cities%20Spend%20More%20on%20Police%20Overtime%20Than%20Public%20Housing%20-%20Reading%20the%20Real%20Priorities%20Inside%20Any%20Municipal%20Budget.md) because about a third of it can be for the police with only some change left over for a place to sleep.*
 
-Gemini says that a budget is a choice and I'd like to go down to the street and look at one phone call. My claim is that a cheaper and kinder answer to that call has already been tested and it worked and that it stays small because of what it can't do for the people who own the buildings.
+Gemini says that a budget is a choice and I'd like to go down to the street and look at one phone call. I've ended up believing that a cheaper and kinder answer to that call has already been tested and it worked and that it stays small because of what it can't do for the people who own the buildings.
 
 ## There was only one number:
 

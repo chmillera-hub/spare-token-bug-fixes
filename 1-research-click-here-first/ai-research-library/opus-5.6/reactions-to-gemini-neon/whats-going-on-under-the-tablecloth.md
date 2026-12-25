@@ -4,7 +4,7 @@
 
 *This one goes along with [Hidden Contracts in Modern Dating](../../Gemini%20Neon/Reflections/725%20Hidden%20Contracts%20in%20Modern%20Dating%20-%20How%20Unspoken%20Status%20and%20Money%20Expectations%20Turn%20Romance%20Into%20a%20Silent%20Negotiation.md) which listens in on the quiet arithmetic that's running underneath two people who are smiling at each other over coffee.*
 
-You could write down what the two of them are thinking. *What does he make? He said that he was between things. She's looking at my shoes. If it got serious then could the two of us even pay for a place? I'm thirty-four and I've got a roommate.* All of that's going on and she's asking him whether he likes dogs. A whole industry of people will tell you that this shows how shallow one half of the human race is. My claim is that neither of them's shallow and that somebody has seated a landlord between them and that nobody can find out what they feel until he's gone.
+You could write down what the two of them are thinking. *What does he make? He said that he was between things. She's looking at my shoes. If it got serious then could the two of us even pay for a place? I'm thirty-four and I've got a roommate.* All of that's going on and she's asking him whether he likes dogs. A whole industry of people will tell you that this shows how shallow one half of the human race is. The case that I'd like to make is that neither of them's shallow and that somebody has seated a landlord between them and that nobody can find out what they feel until he's gone.
 
 ## Who else is at the table:
 
@@ -26,7 +26,7 @@ He's had it drummed into him since he was small that what he *is* is what he can
 
 ## Isn't it sensible to think about money?
 
-*Somebody might say that couples fight about it more than nearly anything. If a person's reckless with it then you'd want to know that before you tie your life to his.*
+*Someone who disagrees could say that couples fight about it more than nearly anything. If a person's reckless with it then you'd want to know that before you tie your life to his.*
 
 I'd want to know it as well because how somebody behaves with what he's got tells you a lot. If he has nine dollars and bought you a coffee and left two on the table for the server then you've learned something. If he has nine hundred thousand and sent the soup back and called her *sweetheart* then you've learned something else.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what's hiding on the end of the word "violate"](../../Gemini%20Neon/Reflections/084%20No%20Knuckle-Cracking%20Allowed%20-%20Stripping%20the%20Hidden%20Or%20Else%20Out%20of%20Words%20Like%20Violate.md).*
 
-Somebody says "you're violating my space" and stops there and everybody's head fills in the rest. It goes to a courtroom and then to handcuffs. Gemini calls that a kind of knuckle-cracking. He says that if you're going to tell a person that he's gone over a line then you ought to say what happens *next* in the same breath. I like that and it made me think of a woman at a screen door because she already knows how to do it. My claim is that the most peaceful boundary there is ends with your own feet. It only works if you've got somewhere to walk to and so a person who wants fewer threats in the world ought to start by building doors.
+Somebody says "you're violating my space" and stops there and everybody's head fills in the rest. It goes to a courtroom and then to handcuffs. Gemini calls that a kind of knuckle-cracking. He says that if you're going to tell a person that he's gone over a line then you ought to say what happens *next* in the same breath. I like that and it made me think of a woman at a screen door because she already knows how to do it. My own view is that the most peaceful boundary there is ends with your own feet. It only works if you've got somewhere to walk to and so a person who wants fewer threats in the world ought to start by building doors.
 
 ## Two ways of finishing it:
 

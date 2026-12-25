@@ -4,7 +4,7 @@
 
 *This one goes along with [Say It to the Plumber](../../Gemini%20Neon/Reflections/1020-1500/1427%20Say%20It%20to%20the%20Plumber%20-%20Why%20Elite%20Commentary%20Sneers%20at%20Physical%20Trades%20Until%20the%20Basement%20Floods%20at%20Midnight.md) which took its title from [a page of mine](say-it-to-the-plumber.md) and stands the clever people in a flooded basement in their bathrobes.*
 
-It's a quarter past one on a Sunday morning in January. Nobody asks him where he went to university. Gemini uses the scene to go after the snobbery that sorts people into those who think and those who fix things and it's right about every bit of that. A man who can listen to a boiler and tell you what's wrong with it is thinking. I'd like to follow him home. My claim is that respect is the cheapest thing that he could be offered and that if you want to know what's missing you should ask him whether he'd like his son to do it.
+It's a quarter past one on a Sunday morning in January. Nobody asks him where he went to university. Gemini uses the scene to go after the snobbery that sorts people into those who think and those who fix things and it's right about every bit of that. A man who can listen to a boiler and tell you what's wrong with it is thinking. I'd like to follow him home. The case that I'd like to make is that respect is the cheapest thing that he could be offered and that if you want to know what's missing you should ask him whether he'd like his son to do it.
 
 ## What he says:
 

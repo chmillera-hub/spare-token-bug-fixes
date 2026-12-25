@@ -4,7 +4,7 @@
 
 *This one goes along with [Hating a Teaching Without Hurting a Soul](../../Gemini%20Neon/Reflections/797%20Hating%20a%20Teaching%20Without%20Hurting%20a%20Soul%20-%20How%20to%20Tear%20Down%20Cruel%20Ideas%20While%20Protecting%20Every%20Human%20Life.md) which says that a person can despise a cruel teaching with everything he's got and still be completely committed to the safety and dignity of every human being who holds it.*
 
-When somebody says that poor people are poor because they're lazy there are two things sitting in the chair. One's a sentence and the other's a man. The sentence doesn't have a mother and never got scared in the night. You could take it out in the yard and hit it with a shovel until nothing's left and not one living creature would be any worse off. The man's a different matter since he's got arthritis and he's afraid of the dentist. My claim is that people mix those two up in both directions and that both mistakes end with somebody getting hurt.
+When somebody says that poor people are poor because they're lazy there are two things sitting in the chair. One's a sentence and the other's a man. The sentence doesn't have a mother and never got scared in the night. You could take it out in the yard and hit it with a shovel until nothing's left and not one living creature would be any worse off. The man's a different matter since he's got arthritis and he's afraid of the dentist. It seems to me that people mix those two up in both directions and that both mistakes end with somebody getting hurt.
 
 ## Two ways of getting it wrong:
 
@@ -12,7 +12,7 @@ The first one's loud. A person hears a sentence that makes room for children to 
 
 The second is so quiet that it passes for kindness. Somebody hears the sentence and says that everybody's entitled to his opinion and passes the rolls. At the far end of the table there's a boy whose mother uses food stamps. He's just learned what the family thinks of him and that nobody's going to say anything.
 
-The sentence gets to walk around the room with its hat on. It goes home with somebody and it'll be in a voting booth in November. Then the benefit gets cut and the rent isn't paid and armed deputies are at that boy's door. So being gentle with the sentence isn't gentle and being cruel to the man isn't brave.
+The sentence gets to walk around the room with its hat on. It goes home with somebody and it'll be in a voting booth in November. Then the benefit gets cut and the rent isn't paid and armed officers are at that boy's door. So being gentle with the sentence isn't gentle and being cruel to the man isn't brave.
 
 ## Why going after the man doesn't even work:
 
@@ -38,7 +38,7 @@ I'd be careful with facts and figures because people throw those like rocks and 
 
 ## What if he's dangerous?
 
-*Somebody might say that if a man thinks that people like her shouldn't exist then she isn't obligated to sit there and ask him about his childhood. Loving everybody sounds lovely until it's your neck.*
+*A reader might say that if a man thinks that people like her shouldn't exist then she isn't obligated to sit there and ask him about his childhood. Loving everybody sounds lovely until it's your neck.*
 
 Nobody's obligated. If she's the one whom the belief is aimed at then she can leave the table and never go back and not owe him a word. Her safety's worth more than his education. The one who talks with him should be somebody whom he can't hurt such as a nephew or an old friend from the plant.
 

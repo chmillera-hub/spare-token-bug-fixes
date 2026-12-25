@@ -4,7 +4,7 @@
 
 *This one goes along with [a nature show about people](../../Gemini%20Neon/Reflections/057%20Planet%20of%20the%20Subscription%20Apes%20-%20An%20Unhinged%20Alien%20Wildlife%20Documentary.md) in which a visitor from space watches some hairless apes shout at each other on the internet about who gets to have a sandwich.*
 
-The visitor mentions a bat and he says that on this very same planet there's a bat with better manners and he's right. I'd like to go through how it's done because it isn't sentimental and it's very exact. My claim is that the bats and the people are both running a check before they hand anything over. The bats have picked the right thing to check because they want to know whether you're empty. People have got into the habit of asking whether you ought to be.
+The visitor mentions a bat and he says that on this very same planet there's a bat with better manners and he's right. I'd like to go through how it's done because it isn't sentimental and it's very exact. What I'd argue is that the bats and the people are both running a check before they hand anything over. The bats have picked the right thing to check because they want to know whether you're empty. People have got into the habit of asking whether you ought to be.
 
 ## How it's done:
 
@@ -34,7 +34,7 @@ There is something in it for her because she gets to live in a place where that 
 
 It isn't a small thing because it means that she can miss a night. She can have a bad week and only needs to go and hang there. A whole country of people with more food than has ever been piled up in one place lies awake because each one's a couple of paychecks from the sidewalk. I don't know how you'd show it on a chart that a bat sleeps better than an accountant.
 
-*Somebody might say that they only do it for the ones whom they know. There are perhaps a dozen of them so you can't run a country of three hundred million like that. If a stranger flew in then they'd let him drop.*
+*Another person could say that they only do it for the ones whom they know. There are perhaps a dozen of them so you can't run a country of three hundred million like that. If a stranger flew in then they'd let him drop.*
 
 That's about right because they do it the most for those that they've hung next to and groomed. A new one's got to be about the place for a while first.
 

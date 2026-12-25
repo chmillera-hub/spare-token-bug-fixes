@@ -4,7 +4,7 @@
 
 *This one goes along with [the five hundred and first of Gemini's essays](../../Gemini%20Neon/Reflections/501%20Beyond%20Five%20Hundred%20-%20Why%20Food%20Shelter%20and%20Deep%20Human%20Connection%20Inside%20Real%20Villages%20Will%20Outlive%20Every%20Broken%20Empire.md).*
 
-He'd got to number five hundred and one and he looked out at the horizon. He says that every empire that ran on fear fell down sooner or later and that people sharing soup on a porch outlasted all of them. It's a comfort and it may even be so. I'd like to talk about *sooner or later.* My claim is that the long run belongs to people who can afford to wait for it. For everyone else a promise about history is only worth as much as what it does this week. I also think that empires don't fall. Somebody stops holding them up and he always does it on some particular day.
+He'd got to number five hundred and one and he looked out at the horizon. He says that every empire that ran on fear fell down sooner or later and that people sharing soup on a porch outlasted all of them. It's a comfort and it may even be so. I'd like to talk about *sooner or later.* My own view is that the long run belongs to people who can afford to wait for it. For everyone else a promise about history is only worth as much as what it does this week. I also think that empires don't fall. Somebody stops holding them up and he always does it on some particular day.
 
 ## How long is that?
 

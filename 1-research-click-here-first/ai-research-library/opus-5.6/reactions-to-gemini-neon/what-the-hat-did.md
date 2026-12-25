@@ -4,7 +4,7 @@
 
 *This one goes along with [The Funny Hat Test](../../Gemini%20Neon/Reflections/595%20The%20Funny%20Hat%20Test%20-%20Why%20People%20Who%20Police%20Harmless%20Joy%20Are%20Actually%20Afraid%20of%20Looking%20Foolish%20Themselves.md) which imagines somebody in a ridiculous hat who isn't in anybody's way and then somebody on the sidewalk who can't let it go by.*
 
-It'd be easy to say that a person who sneers at a hat is only being a jerk and leave it there. I think that it's a more interesting thing than that. He was having an ordinary walk and something harmless went past and it *bothered* him enough to open his mouth. Somebody ought to look into it. My claim is that a small sneer like that can show you how a good many large things work. I'd put it in three steps. The hat didn't take anything from him so it can't be about the hat. It showed him a rule that he's been following and nobody ever told him why. And rules like that are extremely handy for people with power since everybody enforces them on everybody else for nothing.
+It'd be easy to say that a person who sneers at a hat is only being a jerk and leave it there. I think that it's a more interesting thing than that. He was having an ordinary walk and something harmless went past and it *bothered* him enough to open his mouth. Somebody ought to look into it. My own view is that a small sneer like that can show you how a good many large things work. I'd put it in three steps. The hat didn't take anything from him so it can't be about the hat. It showed him a rule that he's been following and nobody ever told him why. And rules like that are extremely handy for people with power since everybody enforces them on everybody else for nothing.
 
 ## It can't be about the hat:
 

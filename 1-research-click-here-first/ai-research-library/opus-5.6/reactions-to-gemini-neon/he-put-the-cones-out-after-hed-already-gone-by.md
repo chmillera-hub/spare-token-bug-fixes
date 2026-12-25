@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about the best trick that I've heard of in a long time](../../Gemini%20Neon/Reflections/074%20The%20Texas%20Sharpshooter%20Drift%20-%20Inverse%20Causality%20Computational%20Asymmetry%20and%20Epic-Level%20Trolling.md).*
 
-Somebody's playing a driving game. On a big empty lot with nothing in it he slides about like a lunatic. Then he goes back and watches it and puts the *cones* in just where he'd already missed them and then he adds a wall and a pole. When he plays it for everybody it looks like a miracle and he says "see if you can beat that." People stayed up all night trying. I laughed a great deal and then I stopped because I knew where I'd seen it before. My claim is that most of what's sold as advice on how to make it in life was put together in that way although it isn't exactly a lie. It's hurting people very badly all the same because they think that the wall was there first.
+Somebody's playing a driving game. On a big empty lot with nothing in it he slides about like a lunatic. Then he goes back and watches it and puts the *cones* in just where he'd already missed them and then he adds a wall and a pole. When he plays it for everybody it looks like a miracle and he says "see if you can beat that." People stayed up all night trying. I laughed a great deal and then I stopped because I knew where I'd seen it before. What I hope to show is that most of what's sold as advice on how to make it in life was put together in that way although it isn't exactly a lie. It's hurting people very badly all the same because they think that the wall was there first.
 
 ## On the rack at the airport:
 

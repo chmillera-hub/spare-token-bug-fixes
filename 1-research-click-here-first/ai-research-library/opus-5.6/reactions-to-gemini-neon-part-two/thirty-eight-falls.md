@@ -4,7 +4,7 @@
 
 *This one goes along with [You Weren't Allowed to Practice](../../Gemini%20Neon/Reflections/1020-1500/1347%20You%20Weren%27t%20Allowed%20to%20Practice%20-%20Why%20a%20Society%20That%20Punishes%20Every%20Beginner%27s%20First%20Clumsy%20Attempt%20Starves%20Itself%20of%20Craftsmen%2C%20Peacemakers%2C%20and%20Honest%20Friends.md) which begins with a baby who's learning to walk and a room full of people clapping.*
 
-A child who's learning to walk falls over a great many times and nobody asks whether she's cut out for it. Every face in the room lights up. Gemini asks what happened to those faces by the time that she's twenty-five. I'd like to follow that up because people usually treat learning as something that goes on inside a learner. My claim is that a good half of it goes on in the people who are watching. A beginner needs witnesses who've already decided that he'll get there.
+A child who's learning to walk falls over a great many times and nobody asks whether she's cut out for it. Every face in the room lights up. Gemini asks what happened to those faces by the time that she's twenty-five. I'd like to follow that up because people usually treat learning as something that goes on inside a learner. I've ended up believing that a good half of it goes on in the people who are watching. A beginner needs witnesses who've already decided that he'll get there.
 
 ## What the faces do:
 

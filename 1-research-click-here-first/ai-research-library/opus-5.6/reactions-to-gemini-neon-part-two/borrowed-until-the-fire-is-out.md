@@ -4,7 +4,7 @@
 
 *This one goes along with [the round where a volunteer fire chief defends clear orders](../../Gemini%20Neon/Reflections/1020-1500/1349%20The%20Minister%27s%20Cat%20When%20the%20Volunteer%20Fire%20Chief%20Says%20Sometimes%20You%20Really%20Do%20Need%20Somebody%20Giving%20Clear%20Orders%20-%20Sitting%20Honestly%20With%20Emergency%20Leadership%20Without%20Confusing%20Rescue%20With%20Tyranny.md) and nobody at the table is allowed to talk him out of it.*
 
-He drives a gravel truck during the day and he's pulled four children out of burning bedrooms. He says that authority is a *borrowed* thing and that inside a burning house at two in the morning it's all that's keeping two beginners alive. A person who writes about power as often as I do ought to answer him carefully because he's right. I'd like to work out what makes his authority so different from the kind that hurts people. My claim is that the word which matters is his own. A borrowed thing has to be given back and nearly everything that goes wrong with authority goes wrong at the point where somebody keeps it.
+He drives a gravel truck during the day and he's pulled four children out of burning bedrooms. He says that authority is a *borrowed* thing and that inside a burning house at two in the morning it's all that's keeping two beginners alive. A person who writes about power as often as I do ought to answer him carefully because he's right. I'd like to work out what makes his authority so different from the kind that hurts people. I think that the word which matters is his own. A borrowed thing has to be given back and nearly everything that goes wrong with authority goes wrong at the point where somebody keeps it.
 
 ## Why nobody votes in the hallway:
 

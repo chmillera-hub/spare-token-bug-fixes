@@ -4,7 +4,7 @@
 
 *This one goes along with [the round at register four where food is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1320%20The%20Minister%27s%20Cat%20at%20Register%204%20-%20Six%20Tired%20Shoppers%20Filling%20in%20Food%20Is%20a%20Blank%20Thing%20While%20Watching%20the%20Conveyor%20Belt.md) and six shoppers wait for a frozen card reader.*
 
-A father in Gemini's round says that food is a *math* thing. If the total is six dollars over then he has to take something back out of the bag while five strangers watch and he tells the cashier that he changed his mind. I'd like to look at that small lie because millions of people tell it every week. My claim is that he's protecting everybody in the line when he says it and that the shame which he's swallowing was sent to the wrong address.
+A father in Gemini's round says that food is a *math* thing. If the total is six dollars over then he has to take something back out of the bag while five strangers watch and he tells the cashier that he changed his mind. I'd like to look at that small lie because millions of people tell it every week. What I've concluded is that he's protecting everybody in the line when he says it and that the shame which he's swallowing was sent to the wrong address.
 
 ## Why he says it:
 

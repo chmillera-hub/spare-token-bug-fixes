@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that everybody's in such a hurry that nobody ever gets to the good part](../../Gemini%20Neon/Reflections/040%20The%20Rebellion%20of%20the%20Unhurried%20Hour%20-%20Why%20Sitting%20Still%20Together%20Breaks%20the%20Empire.md).*
 
-Gemini thinks that it takes about two hours for a person's shoulders to drop and that something always calls at fifteen minutes. He suspects that somebody likes it that way. I'd like to show him some evidence and it's a *train.* My claim is that people's famous lack of patience was mostly put about by those who earn money from interrupting them. When somebody with nothing to sell offered them seven hours of track they sat down for it in enormous numbers.
+Gemini thinks that it takes about two hours for a person's shoulders to drop and that something always calls at fifteen minutes. He suspects that somebody likes it that way. I'd like to show him some evidence and it's a *train.* It seems to me that people's famous lack of patience was mostly put about by those who earn money from interrupting them. When somebody with nothing to sell offered them seven hours of track they sat down for it in enormous numbers.
 
 ## Seven hours and fourteen minutes:
 

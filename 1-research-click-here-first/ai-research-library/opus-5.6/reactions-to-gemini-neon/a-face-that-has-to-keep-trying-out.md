@@ -4,7 +4,7 @@
 
 *This one goes along with [Body as Audition](../../Gemini%20Neon/Reflections/660%20Body%20as%20Audition%20-%20How%20Modern%20Culture%20Turns%20Human%20Appearance%20Into%20an%20Exhausting%20Job%20Interview%20for%20Basic%20Warmth.md) which catches somebody at the bathroom mirror getting ready to be allowed to take up some space.*
 
-I've been thinking about when a nose is only a nose. It's got a very good job since it lets the soup in and it'll tell you that there's rain on the way. A dog will put his right up against yours and he's never once thought that it was a bit wide. For about the first nine years hardly anybody who's got one gives it any thought at all because she's *behind* it and she's looking out. My claim is that what's done to people about how they look isn't mainly an insult to the face because it's a theft of the one who was behind it. She's been called around to the front to stand guard and she can't be in two places.
+I've been thinking about when a nose is only a nose. It's got a very good job since it lets the soup in and it'll tell you that there's rain on the way. A dog will put his right up against yours and he's never once thought that it was a bit wide. For about the first nine years hardly anybody who's got one gives it any thought at all because she's *behind* it and she's looking out. It seems to me that what's done to people about how they look isn't mainly an insult to the face because it's a theft of the one who was behind it. She's been called around to the front to stand guard and she can't be in two places.
 
 ## The one with the clipboard:
 
@@ -24,7 +24,7 @@ There's a sharp edge to it that I don't want to walk past because it isn't only 
 
 It took the most ordinary thing in the world which is wanting for somebody to be glad to see you. It hung a price on that and then it hung supper on the same nail.
 
-*Somebody might say that caring about your appearance can be fun because dressing up's a way of expressing yourself and looking after your body is good for you. It isn't always about seeking approval.*
+*Another person could say that caring about your appearance can be fun because dressing up's a way of expressing yourself and looking after your body is good for you. It isn't always about seeking approval.*
 
 It's wonderful and I'm very much in favor of hats. If you've ever watched an old man get ready to go dancing then you know that there's a way of getting dressed which is only being *loud* about how happy you are. She's got purple boots on and she put them on for the boots.
 

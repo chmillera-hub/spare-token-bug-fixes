@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've seen her across the supermarket and she hasn't seen you and it's been five weeks since the funeral and you've turned your cart around in the cereal aisle and you hate yourself.
 
-It happens to nearly everybody who's lost someone. In the first few days there are flowers and then there's a gap in the crowd and it's the shape of certain people. Often they're the ones whom you'd have expected to be the first through the door. My claim is that most of them haven't stopped caring and that they're hiding. They're so frightened of saying the wrong thing that they've said nothing and they've got no idea how loud it is. A clumsy sentence is generally forgiven by the weekend. The friend who never called is still being thought about ten years later.
+It happens to nearly everybody who's lost someone. In the first few days there are flowers and then there's a gap in the crowd and it's the shape of certain people. Often they're the ones whom you'd have expected to be the first through the door. I'd say that most of them haven't stopped caring and that they're hiding. They're so frightened of saying the wrong thing that they've said nothing and they've got no idea how loud it is. A clumsy sentence is generally forgiven by the weekend. The friend who never called is still being thought about ten years later.
 
 ## What he's afraid of:
 

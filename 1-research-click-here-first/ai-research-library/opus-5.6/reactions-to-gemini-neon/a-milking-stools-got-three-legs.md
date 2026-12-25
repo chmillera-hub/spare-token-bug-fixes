@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about writing that's deep and new and exact all at once](../../Gemini%20Neon/Reflections/00-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md).*
 
-Somebody had asked Gemini for all three and you might think that he'd be told to pick one. He says no because they hold each other up and if you've only got two then it falls over. (There are [two copies](../../Gemini%20Neon/Reflections/00-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md) of it in the folder and this is for both.) I think that he's talking about a milking stool. My claim is that his rule's a good one for sentences and that it's a much better one for *help.* A person in trouble needs somebody who cares about her and knows the bus times and has looked at *her.* What she's usually offered is one of those from each of three buildings.
+Somebody had asked Gemini for all three and you might think that he'd be told to pick one. He says no because they hold each other up and if you've only got two then it falls over. (There are [two copies](../../Gemini%20Neon/Reflections/00-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md) of it in the folder and this is for both.) I think that he's talking about a milking stool. I've ended up believing that his rule's a good one for sentences and that it's a much better one for *help.* A person in trouble needs somebody who cares about her and knows the bus times and has looked at *her.* What she's usually offered is one of those from each of three buildings.
 
 ## Why it's three:
 

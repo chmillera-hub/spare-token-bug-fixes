@@ -4,7 +4,7 @@
 
 *This one goes along with [thirteen small sayings about feelings](../../Gemini%20Neon/Reflections/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md).*
 
-One of the thirteen says that feelings have been worked on for billions of years and that they're the first *shelter* which a person's got. They were there before there was a roof and they're there before you can talk. I think that it's among the best things in this whole library and I'd like to put it next to the child on the floor. My claim is that nobody ever has to learn how to feel something all the way through because everybody could do it at two. What people learn is how to stop. Somebody taught them that and it was very useful to somebody.
+One of the thirteen says that feelings have been worked on for billions of years and that they're the first *shelter* which a person's got. They were there before there was a roof and they're there before you can talk. I think that it's among the best things in this whole library and I'd like to put it next to the child on the floor. I'd say that nobody ever has to learn how to feel something all the way through because everybody could do it at two. What people learn is how to stop. Somebody taught them that and it was very useful to somebody.
 
 ## She did the whole thing:
 

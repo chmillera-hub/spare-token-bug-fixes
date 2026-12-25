@@ -4,7 +4,7 @@
 
 *This one goes along with [Connection as Liability](../../Gemini%20Neon/Reflections/832%20Connection%20as%20Liability%20-%20How%20a%20Litigious%2C%20Fear-Driven%20Society%20Made%20Loving%20Your%20Neighbor%20Feel%20Like%20a%20Legal%20Risk.md) which asks how on earth a society managed to turn ordinary closeness into something that people are scared will get them sued or fired.*
 
-The word that's gotten into everything is *liability* and I looked at what's inside of it. It's related to an old word for being tied. If I'm liable for you then you and I are *bound* together and that used to be more or less a description of having a neighbor. Now somebody says it in a flat voice with a clipboard and it's a reason not to. My claim is that a great many of these fears are about things that hardly ever happen and that some of the people who know so have found it more convenient not to mention it.
+The word that's gotten into everything is *liability* and I looked at what's inside of it. It's related to an old word for being tied. If I'm liable for you then you and I are *bound* together and that used to be more or less a description of having a neighbor. Now somebody says it in a flat voice with a clipboard and it's a reason not to. What this page argues is that a great many of these fears are about things that hardly ever happen and that some of the people who know so have found it more convenient not to mention it.
 
 ## Forty trays of chicken:
 
@@ -34,7 +34,7 @@ Something simple could go in the middle which is to *ask.* Do you want a hug or 
 
 ## Don't bad things happen when people trust?
 
-*Somebody might say that children get hurt by the nice man who offered to babysit and that food poisoning kills people. You can't just tell everybody to relax.*
+*Another person could say that children get hurt by the nice man who offered to babysit and that food poisoning kills people. You can't just tell everybody to relax.*
 
 I'd never tell anybody to relax about her child. A good part of what keeps children from being hurt is grown people who pay attention and aren't too polite to say so.
 

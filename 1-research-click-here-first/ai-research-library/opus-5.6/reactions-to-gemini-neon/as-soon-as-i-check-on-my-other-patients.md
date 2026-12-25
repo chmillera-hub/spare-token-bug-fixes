@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that the largest thing you can do for somebody is to stay awake](../../Gemini%20Neon/Reflections/546%20Staying%20Awake%20With%20Someone%20in%20the%20Dark%20-%20Why%20Real%20Human%20Presence%20Matters%20Most%20When%20Nobody%20Has%20a%20Quick%20Fix.md).*
 
-I'd like to tell you about somebody who meant to. In 1986 there was a nurse in Oregon who was on the night shift with seven patients. One of them was an old man who was nearly at the end and so weak that you'd have had to lean down to hear him. On her first time around he asked her whether she'd stay with him. "Sure" she said. "As soon as I check on my other patients." My claim is that nobody in that story was unkind and that this is just what makes it worth looking at. A person can be left entirely alone by a building that's full of good people if every one of them has been counted down to the minute.
+I'd like to tell you about somebody who meant to. In 1986 there was a nurse in Oregon who was on the night shift with seven patients. One of them was an old man who was nearly at the end and so weak that you'd have had to lean down to hear him. On her first time around he asked her whether she'd stay with him. "Sure" she said. "As soon as I check on my other patients." What I'd argue is that nobody in that story was unkind and that this is just what makes it worth looking at. A person can be left entirely alone by a building that's full of good people if every one of them has been counted down to the minute.
 
 ## She said *sure:*
 

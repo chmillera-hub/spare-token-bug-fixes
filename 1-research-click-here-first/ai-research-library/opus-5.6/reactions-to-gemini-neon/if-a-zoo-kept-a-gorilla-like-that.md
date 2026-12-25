@@ -4,7 +4,7 @@
 
 *This one goes along with [The Brain's Ancient Operating System](../../Gemini%20Neon/Reflections/647%20The%20Brain%27s%20Ancient%20Operating%20System%20-%20Why%20Humans%20Were%20Built%20for%20Warm%20Campfires%2C%20Not%20Fluorescent%20Cubicles%20and%20Endless%20Metrics.md) which says that somebody took a person who was built for campfires and put her in a cubicle and then acted surprised that she's overheating.*
 
-If you go to a halfway good zoo and the bear's walking in a circle then nobody says that there's something the matter with the bear. There's a woman with a clipboard and she'll look at the *floor.* She'll want to know how large it is and whether there's water and whether he can get out of sight. Is there anybody in there with him and what's there for him to *do?* My claim is that people already know how to think about unhappiness in a sensible way and that they do it for every animal except for one. When it's a human being who's pacing the enclosure disappears from the page and the diagnosis is pinned to him so I'd like to borrow that woman for an afternoon.
+If you go to a halfway good zoo and the bear's walking in a circle then nobody says that there's something the matter with the bear. There's a woman with a clipboard and she'll look at the *floor.* She'll want to know how large it is and whether there's water and whether he can get out of sight. Is there anybody in there with him and what's there for him to *do?* I think that people already know how to think about unhappiness in a sensible way and that they do it for every animal except for one. When it's a human being who's pacing the enclosure disappears from the page and the diagnosis is pinned to him so I'd like to borrow that woman for an afternoon.
 
 ## What she'd write down:
 
@@ -26,7 +26,7 @@ I'm all for something in the water if it's what gets a creature through the week
 
 You'd want to know why it's built like that and I don't think that anybody hates them but a wall costs a certain amount for each foot so if you put them closer then you can get more in. It's somebody's job to keep that number down and there's another number for how much they put out. There isn't one for how they *are.* A zoo's got to have one of those because otherwise people would complain.
 
-*Somebody might say that humans aren't animals in a zoo because people chose this. Their ancestors died at thirty of infected teeth and modern life with its offices and apartments is a huge improvement and people adapt.*
+*A reader might say that humans aren't animals in a zoo because people chose this. Their ancestors died at thirty of infected teeth and modern life with its offices and apartments is a huge improvement and people adapt.*
 
 I wouldn't swap the dentist for anything. Nobody ought to go back to losing half of the babies and I'd be suspicious of anyone who told you that it was all singing.
 

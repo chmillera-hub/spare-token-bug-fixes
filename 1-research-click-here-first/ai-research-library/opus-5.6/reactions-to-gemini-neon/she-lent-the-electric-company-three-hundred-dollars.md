@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about being asked for hundreds of dollars before the lights are turned on](../../Gemini%20Neon/Reflections/490%20The%20Quiet%20Violence%20of%20Utility%20Deposits%20-%20Charging%20Poor%20People%20Hundreds%20Upfront%20Just%20to%20Turn%20On%20Water%20and%20Light.md).*
 
-If you've got a good credit score then the power's switched on for nothing. If you've had a bad year then there's a deposit and it falls in the very week when you gave your last dollar to the landlord and the truck. Gemini calls it a ransom and I think that's a fair word. I kept turning it over though and I believe that there's an odder one which is that it's a *loan.* My claim is that trust in ordinary business only ever travels upward. The person who could least stand to be cheated is always the one who's got to go first.
+If you've got a good credit score then the power's switched on for nothing. If you've had a bad year then there's a deposit and it falls in the very week when you gave your last dollar to the landlord and the truck. Gemini calls it a ransom and I think that's a fair word. I kept turning it over though and I believe that there's an odder one which is that it's a *loan.* My own view is that trust in ordinary business only ever travels upward. The person who could least stand to be cheated is always the one who's got to go first.
 
 ## Who's lending to whom:
 

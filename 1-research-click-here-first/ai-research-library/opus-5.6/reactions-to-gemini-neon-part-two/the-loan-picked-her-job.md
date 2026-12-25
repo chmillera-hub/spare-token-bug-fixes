@@ -4,7 +4,7 @@
 
 *This one goes along with [the round in a college lounge before and after study is free where learning is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1460%20The%20Minister%27s%20Cat%20at%20the%20Same%20Community-College%20Student%20Lounge%20Before%20and%20After%20Debt-Free%20Public%20Higher%20Education%20and%20Trade%20Apprenticeships%20Arrive%20-%20Watching%20Six%20Young%20Adults%20Choose%20Their%20True%20Calling%20Instead%20of%20Survival%20Panic.md) and six students are surrounded by laptops and letters about money.*
 
-One of them's studying soil because she wanted to help small farms put back what's been blowing away. She'll owe fifty-five thousand dollars. The firms which pay enough to cover that every month are the ones whose chemicals she'd meant to replace. Her word for learning is *sell-out.* I've read a good deal about what student debt does to people's bank accounts and I'd like to talk about something else that it does. My claim is that a loan isn't only an amount. It's got a hand on the wheel because it narrows down where a person can go when she's twenty-two and nobody ever has to tell her why.
+One of them's studying soil because she wanted to help small farms put back what's been blowing away. She'll owe fifty-five thousand dollars. The firms which pay enough to cover that every month are the ones whose chemicals she'd meant to replace. Her word for learning is *sell-out.* I've read a good deal about what student debt does to people's bank accounts and I'd like to talk about something else that it does. What I'd argue is that a loan isn't only an amount. It's got a hand on the wheel because it narrows down where a person can go when she's twenty-two and nobody ever has to tell her why.
 
 ## How it steers:
 

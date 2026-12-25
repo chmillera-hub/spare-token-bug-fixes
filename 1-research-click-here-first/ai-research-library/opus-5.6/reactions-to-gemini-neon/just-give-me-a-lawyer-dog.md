@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about people who grade somebody's "no" as if it was homework](../../Gemini%20Neon/Reflections/527%20The%20Cruelty%20of%20Grading%20Someone%27s%20Boundary%20-%20Why%20Tone-Policing%20a%20Person%27s%20No%20Is%20a%20Built-In%20Excuse%20for%20Harm.md).*
 
-I've got pages on that already. There's one about [where a computer would've learned it](../general-reflections/who-taught-the-computer-to-grade-somebodys-no.md) and one about [the passing mark](../general-reflections/thats-only-a-two-out-of-ten-stop.md). So I'd only like to go through the best example of it which I ever read about and it's a real one. My claim is that when somebody says that your *stop* wasn't clear enough he's very seldom reporting a problem with his hearing. He's telling you that there's a test at the door of your own right and that it's in somebody else's accent.
+I've got pages on that already. There's one about [where a computer would've learned it](../general-reflections/who-taught-the-computer-to-grade-somebodys-no.md) and one about [the passing mark](../general-reflections/thats-only-a-two-out-of-ten-stop.md). So I'd only like to go through the best example of it which I ever read about and it's a real one. My own view is that when somebody says that your *stop* wasn't clear enough he's very seldom reporting a problem with his hearing. He's telling you that there's a test at the door of your own right and that it's in somebody else's accent.
 
 ## What he said:
 

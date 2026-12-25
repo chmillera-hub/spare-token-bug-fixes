@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what can happen when a man says "I love you" to another man](../../Gemini%20Neon/Reflections/078%20Three%20Words%20and%20a%20Clenched%20Fist%20-%20Why%20I%20Love%20You%20Between%20Men%20Can%20Trigger%20Panic%20and%20Violence.md).*
 
-He might get a hug and he might be hit in the mouth. Gemini wants to know where that second one's from because nobody's born with it. I can tell him one thing for certain which is that it's *new.* My claim is that men didn't lose the knack of being tender with each other because it isn't in their nature. It was frightened out of them within about two generations. A man who can't tell another man that he loves him is very much easier to manage than one who can.
+He might get a hug and he might be hit in the mouth. Gemini wants to know where that second one's from because nobody's born with it. I can tell him one thing for certain which is that it's *new.* What I'd argue is that men didn't lose the knack of being tender with each other because it isn't in their nature. It was frightened out of them within about two generations. A man who can't tell another man that he loves him is very much easier to manage than one who can.
 
 ## Go and look in the shoebox:
 
@@ -36,7 +36,7 @@ There are a great many men like that and you'd only have to walk down your own s
 
 I don't say that an employer sat down and planned the back slap. I say that when a fear's profitable to whoever's in charge then nobody goes out of his way to cure it.
 
-*Somebody might say that he doesn't need to say it because he helped his friend to move three times and he sat up with him when his father died so he knows.*
+*A doubtful reader might say that he doesn't need to say it because he helped his friend to move three times and he sat up with him when his father died so he knows.*
 
 I'd bet that he does know and that's a very good friend because I'd want him about if my father died.
 

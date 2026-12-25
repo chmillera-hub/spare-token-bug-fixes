@@ -2,7 +2,7 @@
 
 **Emotional energy:** The flight's been canceled and you're lying on a carpet with your shoes under your head and a stranger steps over you very carefully so as not to wake you.
 
-On any night when there's snow about you can see several hundred people sleeping on the floor of an airport. Some of them are snoring and one's got his mouth open and a woman's lying across three seats with her coat over her face. Staff walk around with thin blankets and somebody turns the music down. Nobody writes to the newspaper about it. My claim is that this is the most hopeful sight in the whole subject of people without beds because it proves that everybody already knows how to treat a person who's got to sleep in public. It isn't a skill that's been lost. It's being withheld and the thing which decides who gets it is a piece of paper with a seat number.
+On any night when there's snow about you can see several hundred people sleeping on the floor of an airport. Some of them are snoring and one's got his mouth open and a woman's lying across three seats with her coat over her face. Staff walk around with thin blankets and somebody turns the music down. Nobody writes to the newspaper about it. What this page argues is that this is the most hopeful sight in the whole subject of people without beds because it proves that everybody already knows how to treat a person who's got to sleep in public. It isn't a skill that's been lost. It's being withheld and the thing which decides who gets it is a piece of paper with a seat number.
 
 ## What's the same:
 

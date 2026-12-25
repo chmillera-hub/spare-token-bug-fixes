@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's Sunday afternoon and there's nothing in particular to do and your phone buzzes on the table and your stomach drops before you've even turned it over.
 
-There's a very old rule that says to stop for one day in every seven. Most people have heard of it as something to do with church or with what you weren't allowed to do. In a good many homes it meant itchy clothes and no ball games and I'd have hated it too. When I went back to what the rule *says* I found something that I hadn't expected. My claim is that it was one of the first laws that anybody ever wrote to protect people from their employers. Rather than say that you ought to rest it said that nobody was allowed to *make* you work and it had a list.
+There's a very old rule that says to stop for one day in every seven. Most people have heard of it as something to do with church or with what you weren't allowed to do. In a good many homes it meant itchy clothes and no ball games and I'd have hated it too. When I went back to what the rule *says* I found something that I hadn't expected. I've ended up believing that it was one of the first laws that anybody ever wrote to protect people from their employers. Rather than say that you ought to rest it said that nobody was allowed to *make* you work and it had a list.
 
 ## The list:
 

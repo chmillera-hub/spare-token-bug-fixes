@@ -4,7 +4,7 @@
 
 *This one goes along with [The Utility Shutoff Notice Printed in Cheerful Pastel Blue](../../Gemini%20Neon/Reflections/1020-1500/1379%20The%20Utility%20Shutoff%20Notice%20Printed%20in%20Cheerful%20Pastel%20Blue%20-%20How%20Bureaucratic%20Politeness%20Disguises%20Freezing%20a%20Family%20Out%20of%20Heat%20and%20Running%20Water.md) which opens the envelope and reads what's in the gray box.*
 
-A family owes a power company about three hundred dollars. Along with the fees it's four hundred and eighteen. The letter's headline says that the company's here to help. Halfway down in a neat box it says that the heat will be turned off on Tuesday. Gemini asks people to call that what it is. I'd like to follow the letter back to the desk where it was designed because that's a room which people don't often look into. My claim is that a soft voice on an act like that isn't politeness at all. It's there to make the person who's reading it feel that there's nobody to be angry with.
+A family owes a power company about three hundred dollars. Along with the fees it's four hundred and eighteen. The letter's headline says that the company's here to help. Halfway down in a neat box it says that the heat will be turned off on Tuesday. Gemini asks people to call that what it is. I'd like to follow the letter back to the desk where it was designed because that's a room which people don't often look into. The case that I'd like to make is that a soft voice on an act like that isn't politeness at all. It's there to make the person who's reading it feel that there's nobody to be angry with.
 
 ## The room with the color chart:
 

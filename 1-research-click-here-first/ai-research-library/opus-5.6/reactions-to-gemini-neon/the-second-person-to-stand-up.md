@@ -4,7 +4,7 @@
 
 *This one goes along with [Heroic Sacrifice Creates a Ripple](../../Gemini%20Neon/Reflections/685%20Heroic%20Sacrifice%20Creates%20a%20Ripple%20-%20Why%20One%20Unarmed%20Act%20of%20Courage%20Can%20Awaken%20an%20Entire%20Neighborhood.md) in which a whole hallway of people go past an eviction notice with their eyes down. It says that they haven't gone cold because each of them's only sure that he's the one person who minds.*
 
-Everyone has a picture of the first one. She sat down where she wasn't supposed to or he stood in front of a row of tanks with his shopping. Both of them deserve their statues. Nobody ever puts the next stretch of time in bronze though and it lasts for about eleven seconds. She's up and everybody's looking and it hasn't been settled yet whether this is the start of something or just a woman who's about to have a very bad day. My claim is that she's almost never the one who settles it because she's already done everything that she can do. It gets settled by whether there's the scrape of a second chair.
+Everyone has a picture of the first one. She sat down where she wasn't supposed to or he stood in front of a row of tanks with his shopping. Both of them deserve their statues. Nobody ever puts the next stretch of time in bronze though and it lasts for about eleven seconds. She's up and everybody's looking and it hasn't been settled yet whether this is the start of something or just a woman who's about to have a very bad day. I'd say that she's almost never the one who settles it because she's already done everything that she can do. It gets settled by whether there's the scrape of a second chair.
 
 ## What the first one changes:
 
@@ -28,13 +28,13 @@ I suspect that a good many of the great turnings in history happened because of 
 
 Most of them do care and I'd never want this to be one more thing for tired people to feel rotten about.
 
-If a man has a child on his insurance then standing up can cost that child her medicine. If he loses the job then the rent goes next and armed deputies will see to the apartment. In some parts of the world tonight the second person gets put into the same truck as the first. So before I asked why he didn't get up I'd ask who made it so expensive.
+If a man has a child on his insurance then standing up can cost that child her medicine. If he loses the job then the rent goes next and the sheriff's armed deputies will see to the apartment. In some parts of the world tonight the second person gets put into the same truck as the first. So before I asked why he didn't get up I'd ask who made it so expensive.
 
 The people who run things understand all of this very well. It's why they go so fiercely after the first one. They'd like to have her out of the building in under eleven seconds because they're afraid of the chairs.
 
 ## Isn't it dangerous to tell people to sacrifice themselves?
 
-*Somebody might say that martyrs mostly just die. A person has a right to stay alive and look after her family and one more body in the road doesn't always change anything.*
+*Another person could say that martyrs mostly just die. A person has a right to stay alive and look after her family and one more body in the road doesn't always change anything.*
 
 I'd go further than that. I don't like the word *sacrifice* because it's gotten a great many young people killed on behalf of men who stayed home. If anybody's telling you that your death would be useful then get away from him since something's the matter with a cause that needs you dead. I want her alive and I want him alive and I'd like for both of them to be home in time to eat.
 

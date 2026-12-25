@@ -6,7 +6,7 @@
 
 Stay at that table for a moment. There are twelve people and it's somebody's birthday. A man halfway down can see that the salt is by the woman in the blue sweater. He could say a few words. What he does is stretch for it with his sleeve in the gravy and tip his chair and take hold of the tablecloth and try to walk the salt toward him an inch at a time with everything on it. Every person there would sooner pass it a hundred times than watch him do that and he's the only one who doesn't know.
 
-I think of him whenever somebody tells me that she took four buses with a fever. My claim is that the fear of asking is mostly built on a wrong guess about other people and that the wrong guess has been very good for business.
+I think of him whenever somebody tells me that she took four buses with a fever. My own view is that the fear of asking is mostly built on a wrong guess about other people and that the wrong guess has been very good for business.
 
 ## What she thinks will happen:
 
@@ -30,13 +30,13 @@ It isn't always so and I'd be lying if I left that out. Some people asked and we
 
 This country likes a story about a man on a horse who did it all by himself. If you look into any real one of those men then you find a brother-in-law with a wagon and a wife who did nearly everything except sit on the horse and neighbors who turned out to raise the barn. Somebody cut those people because they didn't look good on the poster.
 
-The story has a use. If everybody believes that he ought to manage alone then when he can't it must be his own fault. He'll be too embarrassed to turn to the man at the next machine and say that he can't live on what they're paid here and ask whether he can. As long as nobody asks then nobody finds out that it's all of them. The owner goes on paying the same and each of them quietly skips meals and falls behind on the rent and thinks that he's the only one with a letter from the landlord. When the armed deputies show up then the neighbors are surprised because he'd never said a word.
+The story has a use. If everybody believes that he ought to manage alone then when he can't it must be his own fault. He'll be too embarrassed to turn to the man at the next machine and say that he can't live on what they're paid here and ask whether he can. As long as nobody asks then nobody finds out that it's all of them. The owner goes on paying the same and each of them quietly skips meals and falls behind on the rent and thinks that he's the only one with a letter from the landlord. When the deputies carrying guns show up then the neighbors are surprised because he'd never said a word.
 
 Meanwhile the people at the top ask for things all day long and have staff for it. When the head of a company wants something then he asks the governor for forty million dollars and he doesn't begin by saying that it's probably a dumb question.
 
 ## Doesn't it wear people out?
 
-*Somebody might say that he had a friend who was always asking. It was one crisis after another and he never heard from her when things were good. At some point a person has to stand on her own two feet.*
+*A doubtful reader might say that he had a friend who was always asking. It was one crisis after another and he never heard from her when things were good. At some point a person has to stand on her own two feet.*
 
 I believe him because that's worn down a lot of kind people. I'd look at what wore him out though. It wasn't that she asked. He was the only one she had and it only ever went in one direction. If she'd had eleven people then he'd have gotten an eleventh of it and he might have thought that she was a riot.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what high status really is](../../Gemini%20Neon/Reflections/00-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md).*
 
-Gemini had been writing about status as if it was a style such as how a person holds his glass. Somebody told him that he'd got it wrong. What ought to count is whether you'd hurt anyone and a person who's arranged his life so that nobody around him ever goes cold or gets frightened of him is the one who's at the top whatever he's got on. I think that's right and I'd like to try it out at a party. My claim is that everybody already knows this and that they know it in their feet. It's only that it takes an emergency to turn them around.
+Gemini had been writing about status as if it was a style such as how a person holds his glass. Somebody told him that he'd got it wrong. What ought to count is whether you'd hurt anyone and a person who's arranged his life so that nobody around him ever goes cold or gets frightened of him is the one who's at the top whatever he's got on. I think that's right and I'd like to try it out at a party. The case that I'd like to make is that everybody already knows this and that they know it in their feet. It's only that it takes an emergency to turn them around.
 
 ## Reading the feet:
 

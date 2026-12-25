@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that if somebody's told "no" by mistake then nobody in the building loses a nickel](../../Gemini%20Neon/Reflections/549%20Nobody%20Loses%20a%20Nickel%20for%20Saying%20No%20by%20Mistake%20-%20Why%20Bureaucracies%20Are%20Engineered%20to%20Deny%20Basic%20Aid%20First%20and%20Apologize%20Never.md).*
 
-I wrote [a page on that](../general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md) so I'm glad to see Gemini pick it up. He says that somebody ought to turn it around so that a wrong *no* costs them. It was turned round one time in Australia and it took about ten years. My claim is that he's right and that it isn't enough. The building did lose its nickel in the end and the nickel turned out to belong to the people who'd been wronged. For it to change anybody's mind it'd have to be some particular person's nickel or better still his evening.
+I wrote [a page on that](../general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md) so I'm glad to see Gemini pick it up. He says that somebody ought to turn it around so that a wrong *no* costs them. It was turned round one time in Australia and it took about ten years. What I hope to show is that he's right and that it isn't enough. The building did lose its nickel in the end and the nickel turned out to belong to the people who'd been wronged. For it to change anybody's mind it'd have to be some particular person's nickel or better still his evening.
 
 ## How the trick works:
 
@@ -42,7 +42,7 @@ If you'd like a mistake to be taken seriously then it's got to land on somebody 
 
 I'd only have it that if a letter like that goes out and it's wrong then whoever signed it has got to call her. "I'm the one who signed it. I didn't look. I'm sorry. What did you do for supper?" If a man had to make four hundred thousand of those phone calls then he'd have looked at the first letter.
 
-*Somebody might say that some of them really did owe it because there's always a person who had two jobs and mentioned neither. That's other people's money and you can't have a human being go through every one because there are millions.*
+*A doubtful reader might say that some of them really did owe it because there's always a person who had two jobs and mentioned neither. That's other people's money and you can't have a human being go through every one because there are millions.*
 
 That's so. If it's really millions then ask whether you've got any right to be that sure. If you can't afford to look at her then you can't afford to call her a thief. You could write and say "these two numbers don't match so could you help us?" That's a letter too and it's the same stamp.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [So Sorry, Crazy Busy](../../Gemini%20Neon/Reflections/1020-1500/1390%20So%20Sorry%2C%20Crazy%20Busy%20-%20How%20Constant%20Overwork%20Turned%20Friendship%20Into%20an%20Endless%20Queue%20of%20Apologetic%20Rainchecks.md) which prints a year of messages between two people who love each other and never manage to meet.*
 
-There's [a page here already](../general-reflections/ive-been-so-busy.md) about what people mean when they say that they're busy so I'll leave that alone. What caught me this time was the other half of it. In January one friend is sorry and in April she's sorry again and in June she's calling herself the worst friend although nobody has done anything wrong. I'd like to follow the apology through the year and see what it does. My claim is that the hours were taken by somebody else and that it's the *sorry* which finishes the friendship off.
+There's [a page here already](../general-reflections/ive-been-so-busy.md) about what people mean when they say that they're busy so I'll leave that alone. What caught me this time was the other half of it. In January one friend is sorry and in April she's sorry again and in June she's calling herself the worst friend although nobody has done anything wrong. I'd like to follow the apology through the year and see what it does. I'd say that the hours were taken by somebody else and that it's the *sorry* which finishes the friendship off.
 
 ## How it adds up:
 

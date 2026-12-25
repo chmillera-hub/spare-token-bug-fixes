@@ -4,7 +4,7 @@
 
 *This one goes along with [The Porch Was Replaced by a Two-Car Garage Door](../../Gemini%20Neon/Reflections/1020-1500/1386%20The%20Porch%20Was%20Replaced%20by%20a%20Two-Car%20Garage%20Door%20-%20How%20Suburban%20Architecture%20Accidentally%20Engineered%20an%20Epidemic%20of%20Strangers.md) which blames concrete before it blames phones.*
 
-Gemini's case is that American houses built after the war stopped facing each other. The porch went and a garage took up most of the front. A person now goes from a bedroom to a car to an office without ever crossing anybody's path on foot. I'm persuaded. I've been over [the door itself](../reactions-to-gemini-neon/the-garage-door.md) before so this time I'd like to look closely at the thing that was lost because it's so small that people feel foolish for missing it. It's a chat of about four minutes with somebody whom you didn't choose. My claim is that those were never the light version of friendship because they were what friendship was made out of.
+Gemini's case is that American houses built after the war stopped facing each other. The porch went and a garage took up most of the front. A person now goes from a bedroom to a car to an office without ever crossing anybody's path on foot. I'm persuaded. I've been over [the door itself](../reactions-to-gemini-neon/the-garage-door.md) before so this time I'd like to look closely at the thing that was lost because it's so small that people feel foolish for missing it. It's a chat of about four minutes with somebody whom you didn't choose. I'd say that those were never the light version of friendship because they were what friendship was made out of.
 
 ## What went on at the rail:
 

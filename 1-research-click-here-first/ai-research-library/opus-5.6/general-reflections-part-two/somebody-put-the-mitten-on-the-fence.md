@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's a small red one waving at the top of a railing and nobody saw who put it there and you find that you're smiling at a fence.
 
-If somebody drops a mitten in the winter then it hardly ever stays on the ground. A person who's late for work will stop and pick it out of the slush and shake it and find a post to hang it on where it can be seen. He'll never meet the child. Nobody told him to do it and there isn't a reward. An hour later the same man goes by somebody who's asleep sitting up on a bench in a wet coat and he looks at his phone. My claim is that this isn't because he cares more about a mitten than about a man. He'd be horrified to be told so. The reason's that the mitten arrived with instructions and the man on the bench didn't and that's something which people can fix.
+If somebody drops a mitten in the winter then it hardly ever stays on the ground. A person who's late for work will stop and pick it out of the slush and shake it and find a post to hang it on where it can be seen. He'll never meet the child. Nobody told him to do it and there isn't a reward. An hour later the same man goes by somebody who's asleep sitting up on a bench in a wet coat and he looks at his phone. The case that I'd like to make is that this isn't because he cares more about a mitten than about a man. He'd be horrified to be told so. The reason's that the mitten arrived with instructions and the man on the bench didn't and that's something which people can fix.
 
 ## What makes the mitten easy:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay that compares four big stacks of writing](../../Gemini%20Neon/Reflections/Recent%20Literary%20and%20Systems%20Reflections.md) and says what each one is good at.*
 
-Gemini found that one of them goes straight up to the awful thing and looks at it and another's quiet and will tell you about a toothbrush. He wasn't trying to pick a winner. It made me think about that grandmother because she'd understand it better than a teacher would. She isn't marking anybody because she wasn't there and she's asking everyone who was. My claim is that no one person ever has the whole of anything that happened and that a family or a country which has got into the habit of asking only one of them has been robbed of nearly all of it.
+Gemini found that one of them goes straight up to the awful thing and looks at it and another's quiet and will tell you about a toothbrush. He wasn't trying to pick a winner. It made me think about that grandmother because she'd understand it better than a teacher would. She isn't marking anybody because she wasn't there and she's asking everyone who was. What I hope to show is that no one person ever has the whole of anything that happened and that a family or a country which has got into the habit of asking only one of them has been robbed of nearly all of it.
 
 ## What the four of them said:
 

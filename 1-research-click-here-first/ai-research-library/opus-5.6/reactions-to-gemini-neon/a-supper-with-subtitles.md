@@ -6,7 +6,7 @@
 
 I made up a family so that I could test that. It's a Sunday and it's chicken. There's a mother and a retired father and three grown children and one of the children has brought her husband. If you'd looked in through the window then you'd have thought that it was a pleasant evening because nobody raised his voice. I wrote down what each of them said out loud and then underneath each line I wrote what had been on its way up at the same second and got turned back.
 
-What I expected to find was six people with nothing to say to each other. My claim is that it's nearly the opposite. A table like that is quiet because so much is trying to get through one small door at once that none of it can.
+What I expected to find was six people with nothing to say to each other. What I hope to show is that it's nearly the opposite. A table like that is quiet because so much is trying to get through one small door at once that none of it can.
 
 ## The two layers:
 
@@ -46,7 +46,7 @@ Some of the danger isn't over which is part of why the habit lasts. A man who's 
 
 ## Can't supper just be supper?
 
-*Somebody might say that sometimes you want to eat your chicken. You can't have an emotional scene every Sunday and there are things that people don't tell their parents.*
+*Someone who disagrees could say that sometimes you want to eat your chicken. You can't have an emotional scene every Sunday and there are things that people don't tell their parents.*
 
 Nobody should have to tell who they are to people who'd hurt them for it. If the youngest isn't safe there then the peas were the right answer and the truth can go to somebody who'll put the kettle on. No one owes it to a table.
 

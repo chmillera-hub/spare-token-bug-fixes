@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about the man who shouts that nobody ever helped him](../../Gemini%20Neon/Reflections/069%20The%20Sunk-Cost%20Fallacy%20of%20Suffering%20-%20The%20Unspoken%20Grief%20Behind%20Nobody%20Helped%20Me.md).*
 
-He ate noodles for three years and worked two jobs. Then he sees somebody simply *ask* and get a hot supper and he falls to pieces. Gemini says that it's grief with armor on and that what he's truly asking is what he suffered all by himself for. I think that's so and it turns out that somebody went and measured something like it at a lake. My claim is that he isn't cruel because he remembers what it was like. He's cruel because he can't. The one thing which would make him run to help has been taken away by the same mercy that let him go on living.
+He ate noodles for three years and worked two jobs. Then he sees somebody simply *ask* and get a hot supper and he falls to pieces. Gemini says that it's grief with armor on and that what he's truly asking is what he suffered all by himself for. I think that's so and it turns out that somebody went and measured something like it at a lake. It seems to me that he isn't cruel because he remembers what it was like. He's cruel because he can't. The one thing which would make him run to help has been taken away by the same mercy that let him go on living.
 
 ## They asked some before and some afterward:
 

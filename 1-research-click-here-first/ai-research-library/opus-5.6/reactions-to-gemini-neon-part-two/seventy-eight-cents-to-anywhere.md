@@ -4,7 +4,7 @@
 
 *This one goes along with [the post office round where distance is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1364%20The%20Minister%27s%20Cat%20in%20the%20Post-Office%20Line%20-%20Six%20Neighbors%20Clutching%20Taped%20Cardboard%20Boxes%20Filling%20in%20Distance%20Is%20a%20Blank%20Thing.md) and six neighbors stand in line with packages.*
 
-A stamp costs somewhere under a dollar in the United States. It'll take a letter across the road or to a cabin in Alaska where the mail goes in by plane. The price is the same. Gemini calls it a quiet miracle and I'd like to say why because it's become so ordinary that hardly anybody sees it. My claim is that a flat price is a political idea and one of the best that a country ever had. It says that nobody's too far away to count.
+A stamp costs somewhere under a dollar in the United States. It'll take a letter across the road or to a cabin in Alaska where the mail goes in by plane. The price is the same. Gemini calls it a quiet miracle and I'd like to say why because it's become so ordinary that hardly anybody sees it. I'd say that a flat price is a political idea and one of the best that a country ever had. It says that nobody's too far away to count.
 
 ## What a business would do:
 

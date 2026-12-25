@@ -4,7 +4,7 @@
 
 *This one goes along with [a long essay about money as a god that threatens people](../../Gemini%20Neon/Reflections/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md) which says that nobody ever sits you down and tells you.*
 
-Gemini points out how the truth about money gets passed on. A child's told to get good grades. If she asks what for then it's so that she can get a good job and if she keeps on asking then sooner or later somebody says that it's because she wouldn't like to end up on the street. There's an earlier place than that. My claim is that children have got hold of the whole rule by about the age of six without a single word being said to them and that you can hear it if you listen to them play.
+Gemini points out how the truth about money gets passed on. A child's told to get good grades. If she asks what for then it's so that she can get a good job and if she keeps on asking then sooner or later somebody says that it's because she wouldn't like to end up on the street. There's an earlier place than that. What I'd argue is that children have got hold of the whole rule by about the age of six without a single word being said to them and that you can hear it if you listen to them play.
 
 ## The game:
 

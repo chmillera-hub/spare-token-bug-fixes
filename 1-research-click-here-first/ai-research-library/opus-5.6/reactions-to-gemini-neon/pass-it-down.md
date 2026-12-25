@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about somebody who said that you can't eat a sentence](../../Gemini%20Neon/Reflections/028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md).*
 
-People say that when they'd like you to stop talking and get a job. Gemini's answer is that you can't eat one and that a sentence is how the *food* gets there. A sentence is like the wire since it isn't the light and there wouldn't be any light without it. I like that and it made me think about a barn. My claim is that a great deal of what people are short of isn't actually short. There's enough bread and enough rooms and more kindness than anybody's counted and it's being spilled because each person's running up and down in the dark by himself. What's missing is somebody who'll say how to stand.
+People say that when they'd like you to stop talking and get a job. Gemini's answer is that you can't eat one and that a sentence is how the *food* gets there. A sentence is like the wire since it isn't the light and there wouldn't be any light without it. I like that and it made me think about a barn. It seems to me that a great deal of what people are short of isn't actually short. There's enough bread and enough rooms and more kindness than anybody's counted and it's being spilled because each person's running up and down in the dark by himself. What's missing is somebody who'll say how to stand.
 
 ## Before and after:
 

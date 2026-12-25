@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that sadness is how a lot of creatures remember](../../Gemini%20Neon/Reflections/483%20Sadness%20as%20Evolutionary%20Memory%20-%20Why%20Witnessing%20Loss%20Prevents%20a%20Species%20From%20Repeating%20the%20Same%20Extinction%20Trap.md).*
 
-Gemini's idea is that if you took sadness out of people then they'd lose somebody and shrug and walk straight into the same hole on the next day. Sadness is what says *stop and look at this and don't let it have been for nothing.* I think that it's the best thing he's ever said on the subject. My claim is that a country's sadness doesn't look like crying because it looks like a clipboard and a hangar and a book with the reasons in it. You can find out whom a country's truly sad about by seeing whose pieces it goes to fetch.
+Gemini's idea is that if you took sadness out of people then they'd lose somebody and shrug and walk straight into the same hole on the next day. Sadness is what says *stop and look at this and don't let it have been for nothing.* I think that it's the best thing he's ever said on the subject. I've ended up believing that a country's sadness doesn't look like crying because it looks like a clipboard and a hangar and a book with the reasons in it. You can find out whom a country's truly sad about by seeing whose pieces it goes to fetch.
 
 ## How it's done for a plane:
 

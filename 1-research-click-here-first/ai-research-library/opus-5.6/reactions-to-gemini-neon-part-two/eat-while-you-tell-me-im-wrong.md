@@ -4,7 +4,7 @@
 
 *This one goes along with [Thats a Terrible Idea Have Some More Soup](../../Gemini%20Neon/Reflections/1020-1500/1354%20Thats%20a%20Terrible%20Idea%20Have%20Some%20More%20Soup%20-%20Why%20Real%20Friendship%20Disagrees%20Bluntly%20Without%20Ever%20Threatening%20to%20Withdraw%20Love%20or%20Shut%20the%20Kitchen%20Door.md) which takes one sentence to pieces and finds two muscles working together.*
 
-Gemini says that the first half of the sentence is truth and the second half is belonging. I'd like to look at the order they need to be in for a listener. A person who isn't sure whether he'll be thrown out can't hear the truth because he's listening for the door. My claim is that most people who are called defensive aren't stubborn at all. They've had a lifetime of criticism with no soup in it so their bodies treat every *no* as the first step of being sent away.
+Gemini says that the first half of the sentence is truth and the second half is belonging. I'd like to look at the order they need to be in for a listener. A person who isn't sure whether he'll be thrown out can't hear the truth because he's listening for the door. My own view is that most people who are called defensive aren't stubborn at all. They've had a lifetime of criticism with no soup in it so their bodies treat every *no* as the first step of being sent away.
 
 ## What happens to a no without any soup:
 

@@ -6,13 +6,13 @@
 
 People take better care of a phone. It has a case on it and it's backed up twice and if you asked to borrow it for forty hours a week then they'd want to know what for and what shape it would be in when they got it back. A person gets about four thousand weeks if she's lucky and nobody tells her which number she's on. She gives five days out of every seven to somebody and most of what's left goes toward getting ready to go or getting over having gone.
 
-If a stranger looked at who got her bright and wide awake hours and who got the crumbs then he'd suppose that she was madly in love with whoever's in charge of shipping. My claim is that she isn't managing her time badly. She's paying a ransom and the thing that's being held is her kitchen.
+If a stranger looked at who got her bright and wide awake hours and who got the crumbs then he'd suppose that she was madly in love with whoever's in charge of shipping. What I hope to show is that she isn't managing her time badly. She's paying a ransom and the thing that's being held is her kitchen.
 
 ## Why she answers the message:
 
 A whole shelf in the bookstore is about balance. She's supposed to say no more often and *guard her evenings.* I'd like for the man who wrote that to try it at her job.
 
-If she doesn't answer then nobody will say a word about it. In March there'll be a meeting where she turns out not to be quite the right fit. The insurance stops at the end of that month and then it's the rent and by summer armed deputies would be on the steps. So she isn't choosing between a message and her friend's voice. She's choosing between a voice note and a roof and she'd be out of her mind not to answer.
+If she doesn't answer then nobody will say a word about it. In March there'll be a meeting where she turns out not to be quite the right fit. The insurance stops at the end of that month and then it's the rent and by summer armed officers would be on the steps. So she isn't choosing between a message and her friend's voice. She's choosing between a voice note and a roof and she'd be out of her mind not to answer.
 
 That's what's so sly about it. Somebody took what she can't live without and stood it behind the job. After that whatever they ask for looks like something that she *agreed* to. They never ask for the whole of it either. Nobody has ever said *give me your thirties* because what they ask is whether she's got two seconds.
 
@@ -28,7 +28,7 @@ I'd only like to be sure that a person who's got fourteen or forty years left ha
 
 ## Don't a lot of people love their work?
 
-*Somebody might say that work's where people have their friends and where they get to be good at something. It's a little insulting to say that they're wasting their one life on it.*
+*A reader might say that work's where people have their friends and where they get to be good at something. It's a little insulting to say that they're wasting their one life on it.*
 
 I wouldn't say that to a nurse or a baker or somebody fixing engines who gets up and wants to go. I hope that she gets to do it until she's ninety. She isn't giving her life away because she's *spending* it on something that she can see.
 

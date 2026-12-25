@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay by Gemini Neon that sticks up for quitting early](../../Gemini%20Neon/Reflections/519%20The%20Quiet%20Genius%20of%20Quitting%20Early%20-%20Why%20Walking%20Away%20From%20Broken%20Games%20Is%20Smarter%20Than%20Sinking%20Your%20Whole%20Life%20Into%20Them.md) and says that telling people that quitters never win is a gift to every rotten boss who ever lived.*
 
-Gemini says that when a game's broken you ought to get up from the table while you've still got your chips. I ran [an experiment on that](../experiments/quitting-early/README.md) and the numbers came out on his side. My experiment left something out though which is that nobody in it had to eat. My claim is that staying at a bad job usually isn't a failure of nerve. There's a written rule which takes food away from the person who leaves and it was put there on purpose.
+Gemini says that when a game's broken you ought to get up from the table while you've still got your chips. I ran [an experiment on that](../experiments/quitting-early/README.md) and the numbers came out on his side. My experiment left something out though which is that nobody in it had to eat. What I've concluded is that staying at a bad job usually isn't a failure of nerve. There's a written rule which takes food away from the person who leaves and it was put there on purpose.
 
 ## What the rule says:
 
@@ -18,7 +18,7 @@ Some states are kinder about some things. Most have an exception for a person wh
 
 Take a woman whose boss screams at her. It could also be that he puts his hand on the small of her back when he goes by or that her knees are gone and he keeps scheduling her for the floor. She saw in the first week that the game was broken so there's nothing wrong with her judgment.
 
-If she gets up from the table then her pay stops and her insurance stops. The rent's due in nine days. After that the landlord can file papers and at the end of the papers armed deputies will stand there while she carries out her mattress. So every day she says good morning to a man who frightens her because the other choice is the sidewalk.
+If she gets up from the table then her pay stops and her insurance stops. The rent's due in nine days. After that the landlord can file papers and at the end of the papers the sheriff's armed deputies will stand there while she carries out her mattress. So every day she says good morning to a man who frightens her because the other choice is the sidewalk.
 
 Then somebody at a party asks why she doesn't just leave. People ask it about bosses and they ask it about husbands and the answer's the same both times. *Leave for where?* She's done that arithmetic more carefully than anyone at the party has done anything all year.
 

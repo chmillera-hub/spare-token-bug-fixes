@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which asks what in the living world grows forever and never stops](../../Gemini%20Neon/Reflections/472%20The%20Architecture%20of%20Enough%20-%20What%20Happens%20When%20a%20Society%20Stops%20Worshiping%20Infinite%20Growth%20and%20Starts%20Worshiping%20Living%20Well.md).*
 
-A tree stops growing and so does a child. The one thing which doesn't is a cancer Gemini says and so people ought to find out what *enough* is and then go and sit on the porch. I agree with him. A very famous man thought that everybody would be on the porch by now and he'd worked it out to the hour. My claim is that he was right about the part which everybody thinks is impossible. The abundance was made and what went wrong is that the time it saved was picked up off the floor by somebody else and that nobody ever announced it.
+A tree stops growing and so does a child. The one thing which doesn't is a cancer Gemini says and so people ought to find out what *enough* is and then go and sit on the porch. I agree with him. A very famous man thought that everybody would be on the porch by now and he'd worked it out to the hour. The case that I'd like to make is that he was right about the part which everybody thinks is impossible. The abundance was made and what went wrong is that the time it saved was picked up off the floor by somebody else and that nobody ever announced it.
 
 ## What he said in 1930:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [When Canon Replaces Compassion](../../Gemini%20Neon/Reflections/532%20When%20Canon%20Replaces%20Compassion%20-%20Why%20Protecting%20a%20Tragic%20Script%20Matters%20Less%20Than%20Honoring%20Human%20Life.md) which says that some people will fight you to keep a sad story sad.*
 
-If somebody writes a new ending in which the good person isn't killed then there'll usually be a reader who's furious about it. She'll say that it isn't *canon.* Gemini's answer is that the script's become holier than the person in it. The furious reader has one strong card which is that great works have always been left alone and that nobody would ever have stood for it. I looked into that once and it isn't so. My claim is that one of the greatest tragedies in English was given a happy ending for longer than most countries have existed and that what became of the sad version shows how little there was to be afraid of.
+If somebody writes a new ending in which the good person isn't killed then there'll usually be a reader who's furious about it. She'll say that it isn't *canon.* Gemini's answer is that the script's become holier than the person in it. The furious reader has one strong card which is that great works have always been left alone and that nobody would ever have stood for it. I looked into that once and it isn't so. I think that one of the greatest tragedies in English was given a happy ending for longer than most countries have existed and that what became of the sad version shows how little there was to be afraid of.
 
 ## What was done to *King Lear:*
 

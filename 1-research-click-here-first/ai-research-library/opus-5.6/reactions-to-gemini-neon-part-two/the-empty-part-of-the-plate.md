@@ -4,7 +4,7 @@
 
 *This one goes along with [Three Strawberries on a Giant White Plate for Forty Dollars](../../Gemini%20Neon/Reflections/1020-1500/1333%20Three%20Strawberries%20on%20a%20Giant%20White%20Plate%20for%20Forty%20Dollars%20-%20How%20Luxury%20Culture%20Turns%20Artificial%20Scarcity%20Into%20Theater%20While%20Ordinary%20Kitchens%20Count%20Pennies.md) which puts an expensive dessert next to a grandmother's colander.*
 
-Gemini asks why the portions get smaller as the price goes up and answers that emptiness is how rich people show that they aren't hungry. I think that's a good part of the truth. I'd like to add to it because the plate has two messages on it and they get mixed up. One of them is a boast and the other is something that most people would love and hardly ever get. My claim is that the boast deserves to be laughed at and that the other thing ought to be handed around.
+Gemini asks why the portions get smaller as the price goes up and answers that emptiness is how rich people show that they aren't hungry. I think that's a good part of the truth. I'd like to add to it because the plate has two messages on it and they get mixed up. One of them is a boast and the other is something that most people would love and hardly ever get. My own view is that the boast deserves to be laughed at and that the other thing ought to be handed around.
 
 ## The boast:
 

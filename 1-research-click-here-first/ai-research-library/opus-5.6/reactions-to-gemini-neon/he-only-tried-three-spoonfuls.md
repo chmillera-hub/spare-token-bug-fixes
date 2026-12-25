@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay in which Gemini was asked how much of the writing in these folders is any good](../../Gemini%20Neon/Reflections/00-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md).*
 
-What I liked is that the first thing he said was that he hadn't read all of it. He said what he'd looked at and what he hadn't and only after that did he say what he thought. He told people how big his spoon was. You'd be surprised how few do. My claim is that nearly everybody's walking around with a verdict on him that somebody reached in a few seconds and that it hurts as much as it does because the number was written down and the seconds weren't.
+What I liked is that the first thing he said was that he hadn't read all of it. He said what he'd looked at and what he hadn't and only after that did he say what he thought. He told people how big his spoon was. You'd be surprised how few do. My own view is that nearly everybody's walking around with a verdict on him that somebody reached in a few seconds and that it hurts as much as it does because the number was written down and the seconds weren't.
 
 ## Eighty jars:
 

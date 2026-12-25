@@ -4,7 +4,7 @@
 
 *This one goes along with [The Ghost Job Posting and the Four-Round Unpaid Interview Gauntlet](../../Gemini%20Neon/Reflections/1020-1500/1423%20The%20Ghost%20Job%20Posting%20and%20the%20Four-Round%20Unpaid%20Interview%20Gauntlet%20-%20How%20Corporate%20Hiring%20Platforms%20Waste%20Millions%20of%20Hours%20of%20Desperate%20Workers%20Lives.md) which adds up what it takes to apply for something that nobody's planning to fill.*
 
-A good many listings are for jobs that don't exist and managers have said so in surveys. They leave them up so that the company looks as though it's growing or so that the people who already work there will think that they could be replaced. Gemini calls it stealing time and it is. I'd like to write about what happens next because it's the part that nobody at the company ever has to see. My claim is that the four hours aren't the worst of it. She gave them a small amount of hope and they kept it and didn't tell her and she'll go on paying for that for weeks because she'll think that it was *her.*
+A good many listings are for jobs that don't exist and managers have said so in surveys. They leave them up so that the company looks as though it's growing or so that the people who already work there will think that they could be replaced. Gemini calls it stealing time and it is. I'd like to write about what happens next because it's the part that nobody at the company ever has to see. I'd say that the four hours aren't the worst of it. She gave them a small amount of hope and they kept it and didn't tell her and she'll go on paying for that for weeks because she'll think that it was *her.*
 
 ## What she does with silence:
 

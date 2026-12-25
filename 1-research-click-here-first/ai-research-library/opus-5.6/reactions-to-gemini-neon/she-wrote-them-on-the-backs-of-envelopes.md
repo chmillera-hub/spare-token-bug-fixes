@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about somebody who was told that he ought to write a book](../../Gemini%20Neon/Reflections/060%20The%20Book%20You%20Didn%27t%20Have%20the%20Attention%20Span%20For%20-%20Comparing%20Old%20Doubts%20to%20the%20Repository.md).*
 
-He'd said that he didn't think he'd got the attention span for it. Then a couple of years went by and it turned out that he'd written about four of them and had only never called it that because he'd been talking. I love that and I know of somebody else whom it was like that for. My claim is that a great many people are writing a book right now and would swear that they aren't. What stops them from knowing is a picture of a desk and a lamp and what stops everyone else from ever finding out is usually a truck.
+He'd said that he didn't think he'd got the attention span for it. Then a couple of years went by and it turned out that he'd written about four of them and had only never called it that because he'd been talking. I love that and I know of somebody else whom it was like that for. It seems to me that a great many people are writing a book right now and would swear that they aren't. What stops them from knowing is a picture of a desk and a lamp and what stops everyone else from ever finding out is usually a truck.
 
 ## The chest:
 

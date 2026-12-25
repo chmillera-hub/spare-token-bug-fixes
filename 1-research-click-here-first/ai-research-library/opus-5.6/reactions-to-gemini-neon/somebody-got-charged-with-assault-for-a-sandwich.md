@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about big words that get stretched over small things](../../Gemini%20Neon/Reflections/528%20Concept%20Creep%20and%20the%20Nuclear%20Word%20-%20How%20Stretching%20Physical-Violence%20Language%20Onto%20Everyday%20Disagreements%20Breaks%20Trust%20Online.md).*
 
-Gemini's thinking of people on their phones. Somebody doesn't like your post and so she calls it the worst thing that she can think of. I've written about [that word and whom it belongs to](../general-reflections/that-word-belongs-to-somebody.md) and I won't do it over again. He makes it sound as though it was only people being careless and I wanted to know who does it for a *living.* My claim is that there's a dial. When something small is done to somebody powerful the word gets bigger and when something enormous is done to a person who isn't then the word shrinks until you could put it to a lullaby.
+Gemini's thinking of people on their phones. Somebody doesn't like your post and so she calls it the worst thing that she can think of. I've written about [that word and whom it belongs to](../general-reflections/that-word-belongs-to-somebody.md) and I won't do it over again. He makes it sound as though it was only people being careless and I wanted to know who does it for a *living.* What I'd argue is that there's a dial. When something small is done to somebody powerful the word gets bigger and when something enormous is done to a person who isn't then the word shrinks until you could put it to a lullaby.
 
 ## The sandwich:
 
@@ -40,7 +40,7 @@ She picks up the largest word that she can lift and swings it and it lands on so
 
 She ought to have been able to say *I don't like it* and for that to be plenty. I think that it *is* plenty.
 
-*Somebody might say that I'm splitting hairs. The man's got a badge and if you let people throw a sandwich then next week it'll be a brick and you've got to draw the line somewhere.*
+*A reader might say that I'm splitting hairs. The man's got a badge and if you let people throw a sandwich then next week it'll be a brick and you've got to draw the line somewhere.*
 
 I'd draw it at the brick.
 

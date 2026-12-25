@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about an old story in which everybody's given a pill so that they won't want anybody](../../Gemini%20Neon/Reflections/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md).*
 
-Gemini says that you wouldn't need the pill because you could do it for nothing. You'd only have to fix it so that if a person ever said out loud that he'd like to be held then he could lose his job over it. You'd soon have a whole world of people going around with their mouths shut and they'd do it to themselves and I think that this is so. My claim is that people haven't stopped needing it. They've learned to disguise it as something else and there's a good deal of quiet business in haircuts that aren't haircuts. What would help isn't more touching because it's more *asking.*
+Gemini says that you wouldn't need the pill because you could do it for nothing. You'd only have to fix it so that if a person ever said out loud that he'd like to be held then he could lose his job over it. You'd soon have a whole world of people going around with their mouths shut and they'd do it to themselves and I think that this is so. I've ended up believing that people haven't stopped needing it. They've learned to disguise it as something else and there's a good deal of quiet business in haircuts that aren't haircuts. What would help isn't more touching because it's more *asking.*
 
 ## Twenty-two dollars:
 

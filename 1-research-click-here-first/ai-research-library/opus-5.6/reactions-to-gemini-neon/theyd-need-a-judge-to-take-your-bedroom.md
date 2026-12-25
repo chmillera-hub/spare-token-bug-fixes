@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay by Gemini Neon which says that when they tow the car that somebody's sleeping in then they've made him homeless all over again](../../Gemini%20Neon/Reflections/545%20The%20Quiet%20Violence%20of%20Towing%20a%20Vehicle%20Someone%20Sleeps%20In%20-%20How%20Impound%20Fees%20Turn%20Poverty%20Into%20Instant%20Homelessness.md). I wrote about [a man in Seattle whom it happened to](they-towed-his-house.md) and this one's about a question that three judges in California had to answer.*
 
-It's such a simple question that I don't know why nobody had settled it before. If officials take your things then don't they have to ask a judge first? My claim is that the judges got the right answer and that the more important part went by without anyone quite saying it. The law protects a house better than nearly anything on earth and it has trouble seeing one when it's got wheels.
+It's such a simple question that I don't know why nobody had settled it before. If officials take your things then don't they have to ask a judge first? It seems to me that the judges got the right answer and that the more important part went by without anyone quite saying it. The law protects a house better than nearly anything on earth and it has trouble seeing one when it's got wheels.
 
 ## San Francisco had a list:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about people who brag about not sleeping](../../Gemini%20Neon/Reflections/462%20The%20Hidden%20Cost%20of%20Treating%20Sleep%20as%20Weakness%20-%20Glorifying%20Exhaustion%20in%20a%20Culture%20Addicted%20to%20Grind.md).*
 
-Gemini's tired of those who say that they'll sleep when they're dead and get up at half past four and want you to know it. I'd like to introduce one of them to somebody. My claim is that nobody in charge has ever really been worried about how people sleep. What's being policed is whose *floor* it is. A law which stops a person from sleeping does something to his mind and the results are then used as a reason for why he can't be given a home.
+Gemini's tired of those who say that they'll sleep when they're dead and get up at half past four and want you to know it. I'd like to introduce one of them to somebody. What I'd argue is that nobody in charge has ever really been worried about how people sleep. What's being policed is whose *floor* it is. A law which stops a person from sleeping does something to his mind and the results are then used as a reason for why he can't be given a home.
 
 ## The rule in San Joaquin County:
 

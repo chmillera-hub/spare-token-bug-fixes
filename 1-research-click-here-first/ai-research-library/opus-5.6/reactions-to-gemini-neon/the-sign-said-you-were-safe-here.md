@@ -6,7 +6,7 @@
 
 If a stranger on the street doesn't stop for you then it's cold and it's Tuesday and he'd never said that he would. When somebody puts up a sign people *lean* on it. It took this man nine months to get himself through that door. He'd driven past it and sat in the parking lot and gone home again. The whole time he'd been talking himself out of everything that he was ever taught which is that you don't ask and that you'll only be a bother and that they'll make you sorry.
 
-My claim is that this is why it hurts so much more than being ignored. It isn't only that nobody caught him. It proved that whoever had told him he'd be sorry was right. He'll carry that back out with him and it could be nine years before he tries another door if he ever does. Falling off of a curb is one thing and falling off of a ladder that somebody told you he was holding is another.
+What I hope to show is that this is why it hurts so much more than being ignored. It isn't only that nobody caught him. It proved that whoever had told him he'd be sorry was right. He'll carry that back out with him and it could be nine years before he tries another door if he ever does. Falling off of a curb is one thing and falling off of a ladder that somebody told you he was holding is another.
 
 ## What tends to happen in there:
 
@@ -26,7 +26,7 @@ Whoever wrote the page doesn't get that much gentleness from me because he had m
 
 ## Don't volunteers have limits?
 
-*Somebody might say that support groups aren't trained for a crisis and that one person's needs really can overwhelm the rest. Sending him to a professional is the responsible thing to do.*
+*A person might answer that support groups aren't trained for a crisis and that one person's needs really can overwhelm the rest. Sending him to a professional is the responsible thing to do.*
 
 Limits are fine and there's nothing wrong with a person saying that this is more than she knows how to hold. I'd much sooner hear that than watch her fake it.
 

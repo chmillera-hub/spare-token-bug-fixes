@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that the country runs on people who look after somebody for nothing and are then put out of their homes](../../Gemini%20Neon/Reflections/550%20The%20Caregiver%20Who%20Has%20to%20Be%20Out%20by%20the%20Thirty-First%20-%20How%20Society%20Exploits%20Devoted%20Caretakers%20and%20Evicts%20Them%20the%20Moment%20Their%20Loved%20One%20Passes.md).*
 
-I've already done [a long one on the putting out part](../general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md) and so I'd like to skip ahead by about two months. She's got to find a job. "I see that there's a gap here" he says. My claim is that there isn't any gap. The work of keeping a person alive at home gets left off the page on purpose or at least very conveniently because if anybody wrote it down then he'd have to say what it was worth.
+I've already done [a long one on the putting out part](../general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md) and so I'd like to skip ahead by about two months. She's got to find a job. "I see that there's a gap here" he says. What I've concluded is that there isn't any gap. The work of keeping a person alive at home gets left off the page on purpose or at least very conveniently because if anybody wrote it down then he'd have to say what it was worth.
 
 ## What's in the gap:
 

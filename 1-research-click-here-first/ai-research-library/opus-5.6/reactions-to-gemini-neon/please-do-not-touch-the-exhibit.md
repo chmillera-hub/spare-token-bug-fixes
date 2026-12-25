@@ -4,7 +4,7 @@
 
 *This one goes along with [a pretend report from the year 2400](../../Gemini%20Neon/Reflections/051%20Year%202400%20Field%20Report%20-%20How%20the%2021st%20Century%20Turned%20Mammal%20Intimacy%20into%20an%20HR%20Incident.md) in which a professor can't work out how people from our time ever managed to have babies.*
 
-Her trouble is that they plainly wanted each other as much as anybody ever has and that saying so out loud could cost a person his job and make everyone laugh at him. She says that it's as if they'd tied their own hands and then complained about the rope. I'd like to go around the museum. My claim is that the saddest things in it aren't cruel things. Most of them are the clever and kindly meant ones that people had to invent because touching each other had been made so difficult and nearly every one of them began with a wound that was real.
+Her trouble is that they plainly wanted each other as much as anybody ever has and that saying so out loud could cost a person his job and make everyone laugh at him. She says that it's as if they'd tied their own hands and then complained about the rope. I'd like to go around the museum. What I've concluded is that the saddest things in it aren't cruel things. Most of them are the clever and kindly meant ones that people had to invent because touching each other had been made so difficult and nearly every one of them began with a wound that was real.
 
 ## What's in the cases:
 

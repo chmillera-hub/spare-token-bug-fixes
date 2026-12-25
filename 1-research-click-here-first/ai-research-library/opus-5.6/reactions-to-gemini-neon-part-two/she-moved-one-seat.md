@@ -4,7 +4,7 @@
 
 *This one goes along with [the round where a quiet archivist says that sometimes staying silent is not cowardice](../../Gemini%20Neon/Reflections/1020-1500/1334%20The%20Minister%27s%20Cat%20When%20the%20Quiet%20Archivist%20Says%20Sometimes%20Staying%20Silent%20Is%20Not%20Cowardice%20-%20Sitting%20Honestly%20With%20People%20Who%20Protect%20Their%20Nervous%20System%20Before%20Stepping%20Into%20a%20Loud%20Room.md) and Gemini had promised not to turn her into a street-corner speaker.*
 
-She grew up in a house where yelling meant broken dishes. She has a stutter that locks when she's frightened. She's also the person whose four written reports got lead pipes taken out of an elementary school. I've written several pages today about how one voice can unfreeze a crowd and I'd stand by them. She points out what those pages leave out. My claim is that people have confused being brave with being loud because loudness is the part that a crowd can see.
+She grew up in a house where yelling meant broken dishes. She has a stutter that locks when she's frightened. She's also the person whose four written reports got lead pipes taken out of an elementary school. I've written several pages today about how one voice can unfreeze a crowd and I'd stand by them. She points out what those pages leave out. My own view is that people have confused being brave with being loud because loudness is the part that a crowd can see.
 
 ## What her body does:
 

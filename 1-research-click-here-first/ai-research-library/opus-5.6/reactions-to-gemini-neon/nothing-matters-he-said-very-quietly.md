@@ -4,7 +4,7 @@
 
 *This one goes along with [Nihilism and Parasitic Logic](../../Gemini%20Neon/Reflections/851%20Nihilism%20and%20Parasitic%20Logic%20-%20Why%20Convincing%20People%20Nothing%20Matters%20Is%20the%20Ultimate%20Gift%20to%20Cruel%20Power.md) which says that when somebody leans back and tells everyone that nothing matters then he thinks that he's a rebel and he's really the best guard that anybody with power ever had.*
 
-I don't want to argue with him about whether it's *true.* People have been at that for thousands of years and I won't be the one who settles it before supper. I'd like to look at him. He says that there's no point in anything and he's been careful to set down his glass so that it won't leave a ring on his friend's table. When you mentioned the kitchen that you're trying to open he sat up and spent eleven minutes on why it'd never work. My claim is that *nothing matters* is hardly ever a conclusion about the universe. It's a splint on something that broke and it also happens to be worth a fortune to people who've never met him.
+I don't want to argue with him about whether it's *true.* People have been at that for thousands of years and I won't be the one who settles it before supper. I'd like to look at him. He says that there's no point in anything and he's been careful to set down his glass so that it won't leave a ring on his friend's table. When you mentioned the kitchen that you're trying to open he sat up and spent eleven minutes on why it'd never work. What I hope to show is that *nothing matters* is hardly ever a conclusion about the universe. It's a splint on something that broke and it also happens to be worth a fortune to people who've never met him.
 
 ## What's in the other hand:
 
@@ -26,7 +26,7 @@ The shrug also doesn't land on everyone evenly. If he says that it's all meaning
 
 ## Don't some people find it freeing?
 
-*Somebody might say that if there's no grand purpose then you can stop worrying about living up to one. A lot of kind people don't believe in anything beyond this life and it hasn't made them cruel.*
+*A person might answer that if there's no grand purpose then you can stop worrying about living up to one. A lot of kind people don't believe in anything beyond this life and it hasn't made them cruel.*
 
 I'd agree with every word of that. Some of the gentlest people who ever wrote anything down thought that there's nobody up there and that the lights go out and that's all. Listen to what they *do* with it though. One of them says that since nobody's watching over anyone then it'll have to be her. She gets up and she's out there with the soup. If the sky's empty and it's cold then your having a blanket matters a good deal more and not less.
 

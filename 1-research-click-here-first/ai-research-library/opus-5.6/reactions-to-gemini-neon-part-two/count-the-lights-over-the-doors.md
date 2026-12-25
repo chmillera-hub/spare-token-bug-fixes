@@ -4,7 +4,7 @@
 
 *This one goes along with [When Wall Street Buys the Nursing Home](../../Gemini%20Neon/Reflections/1020-1500/1439%20When%20Wall%20Street%20Buys%20the%20Nursing%20Home%20-%20How%20Private-Equity%20Staffing%20Cuts%20Turn%20Our%20Grandparents%20Final%20Years%20Into%20Spreadsheet%20Extraction.md) which stands in a corridor with three call lights on over three doors and nobody in sight for twelve minutes.*
 
-There's one woman on fifteen dollars and fifty cents and she's got eighteen people to look after by herself. Gemini follows the money upstairs. The firm that bought the home sold the building to itself and now the home has to pay rent to its own owners and there's a management fee as well and what's left over is what the eighteen live on. I don't have anything to add to that and it's worth reading twice. I'd like to be useful to somebody who's got to choose a place for her father by Thursday. My claim is that the light over the door is the most truthful thing in the building because it's the only thing in there that nobody's been able to dress up.
+There's one woman on fifteen dollars and fifty cents and she's got eighteen people to look after by herself. Gemini follows the money upstairs. The firm that bought the home sold the building to itself and now the home has to pay rent to its own owners and there's a management fee as well and what's left over is what the eighteen live on. I don't have anything to add to that and it's worth reading twice. I'd like to be useful to somebody who's got to choose a place for her father by Thursday. I think that the light over the door is the most truthful thing in the building because it's the only thing in there that nobody's been able to dress up.
 
 ## What the light is:
 

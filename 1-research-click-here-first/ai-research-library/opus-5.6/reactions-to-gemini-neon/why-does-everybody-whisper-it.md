@@ -4,7 +4,7 @@
 
 *This one goes along with [Hunger Said Out Loud](../../Gemini%20Neon/Reflections/726%20Hunger%20Said%20Out%20Loud%20-%20Why%20Admitting%20You%20Need%20Food%2C%20Shelter%2C%20or%20Company%20Should%20Never%20Feel%20Like%20a%20Confession.md) which listens to how a person's voice drops when she has to say that she can't cover the groceries and asks what on earth she's done.*
 
-A baby has no idea that it's embarrassing. When she's empty the whole building hears about it and nobody thinks any less of her. A dog stands by his bowl and looks at you. As far as I can tell only one animal on this planet will go without food for two days and then say that she had a big lunch. So the whispering has to be learned. My claim is that it's taught on purpose or at least kept up on purpose and that the shame belongs to somebody else who's walking around without a trace of it.
+A baby has no idea that it's embarrassing. When she's empty the whole building hears about it and nobody thinks any less of her. A dog stands by his bowl and looks at you. As far as I can tell only one animal on this planet will go without food for two days and then say that she had a big lunch. So the whispering has to be learned. I've ended up believing that it's taught on purpose or at least kept up on purpose and that the shame belongs to somebody else who's walking around without a trace of it.
 
 ## Where people learn it:
 
@@ -26,7 +26,7 @@ People get hurt by the lock. Somebody who's whispering to nobody will water down
 
 ## Isn't there something to be said for pride?
 
-*Somebody might say that a lot of people got through terrible times by keeping their heads up and not asking. If everyone just announced what they needed then nobody would ever try to stand on their own feet.*
+*Another person could say that a lot of people got through terrible times by keeping their heads up and not asking. If everyone just announced what they needed then nobody would ever try to stand on their own feet.*
 
 I've got a lot of feeling for that kind of pride. There are stories of women who put a pot of plain water on to boil so that the neighbors would see the steam. I'd take off my hat to any of them and I'd also want to go and knock.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about two cartoons that were made from the same page](../../Gemini%20Neon/Reflections/072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md).*
 
-It was the same man in the same bed with the same rent due and what everybody said was much the same. In one of them he's got a red plaid blanket held up to his chin and there's a cup of noodles going cold next to the bill. The other had different light and Gemini thinks that they'd got two different *souls.* I don't want to choose between them because what struck me is that somebody asked for it *twice.* My claim is that nearly everything worth knowing about a person is in his second answer and that most of the places which decide what happens to him are built so as only to hear the first.
+It was the same man in the same bed with the same rent due and what everybody said was much the same. In one of them he's got a red plaid blanket held up to his chin and there's a cup of noodles going cold next to the bill. The other had different light and Gemini thinks that they'd got two different *souls.* I don't want to choose between them because what struck me is that somebody asked for it *twice.* It seems to me that nearly everything worth knowing about a person is in his second answer and that most of the places which decide what happens to him are built so as only to hear the first.
 
 ## The one that he keeps by the door:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [Emotions and Meaning Creation](../../Gemini%20Neon/Reflections/871%20Emotions%20and%20Meaning%20Creation%20-%20Why%20Feeling%20Deeply%20Is%20How%20Human%20Beings%20Build%20a%20Life%20Worth%20Staying%20Awake%20For.md) which takes the idea that people would be so clever if they could only get rid of their feelings and tries it out for five seconds.*
 
-Nobody has to imagine that experiment because it's happened to some people. There's an area behind the forehead and when an injury or an operation damages it a person can wake up with nearly everything still in place. He can do sums and remember his address and score well on tests. What's gone is that nothing *tugs* at him anymore. My claim is that what happened to those people settles the argument about whether feelings get in the way of thinking. Take the feelings out and thinking runs perfectly and never arrives anywhere.
+Nobody has to imagine that experiment because it's happened to some people. There's an area behind the forehead and when an injury or an operation damages it a person can wake up with nearly everything still in place. He can do sums and remember his address and score well on tests. What's gone is that nothing *tugs* at him anymore. What I'd argue is that what happened to those people settles the argument about whether feelings get in the way of thinking. Take the feelings out and thinking runs perfectly and never arrives anywhere.
 
 ## The man with two pens:
 
@@ -36,7 +36,7 @@ The man with the glasses has feelings in the room as well. He's scared of whoeve
 
 ## Don't mobs run on feeling?
 
-*Somebody might say that emotions have driven people to do terrible things. A judge or a scientist has to set hers aside to be fair and cool reason is what saves people from their worst impulses.*
+*Another person could say that emotions have driven people to do terrible things. A judge or a scientist has to set hers aside to be fair and cool reason is what saves people from their worst impulses.*
 
 A mob is as emotional as anything gets and I'd be up a tree. I'd look at how many feelings the mob has got though. It's been boiled down to one and that one's roaring and everything else in there has been told to shut up. Somebody in the back feels sick. Somebody else has looked at the man's shoes and thought about her brother. If you could turn up all of *those* then the crowd would go home. What makes a mob dangerous isn't too much feeling since it's nineteen feelings with eighteen of them gagged.
 

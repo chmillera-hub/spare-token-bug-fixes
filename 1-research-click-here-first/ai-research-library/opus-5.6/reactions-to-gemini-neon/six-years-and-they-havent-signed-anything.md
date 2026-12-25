@@ -4,13 +4,13 @@
 
 *This one goes along with [Fear of Commitment](../../Gemini%20Neon/Reflections/656%20Fear%20of%20Commitment%20-%20Why%20People%20Hesitate%20to%20Bind%20Their%20Lives%20Together%20Inside%20a%20Society%20That%20Offers%20Zero%20Safety%20Net.md) which looks over the shoulders of two people who love each other and sees that there are three tabs open and they're the lease and the daycare and the clinic.*
 
-People have names for those two. He's a commitment-phobe and she's avoidant and somebody with a podcast can explain how it all goes back to their mothers. I'd like to look at the tabs. If you ask a man to walk across a river on a plank then he's going to look down and nobody would call that a phobia about planks. My claim is that the promise itself has grown until hardly anybody could keep it and that the two on the couch have noticed. They love each other fine. What frightens them is the job.
+People have names for those two. He's a commitment-phobe and she's avoidant and somebody with a podcast can explain how it all goes back to their mothers. I'd like to look at the tabs. If you ask a man to walk across a river on a plank then he's going to look down and nobody would call that a phobia about planks. I'd say that the promise itself has grown until hardly anybody could keep it and that the two on the couch have noticed. They love each other fine. What frightens them is the job.
 
 ## What the contract says now:
 
 Nobody ever reads it to them plainly so I tried writing it out.
 
-*I'll be the one who earns. I'll be your nurse if you get sick and your bank if you're laid off. When there's a baby and it's four in the morning then I'll be the only other grown person in the house. I'll be your best friend and your brother and whoever you tell things to. If I get tired then there isn't anybody after me. If I go under then you do too and armed deputies will put both of us out on the grass.*
+*I'll be the one who earns. I'll be your nurse if you get sick and your bank if you're laid off. When there's a baby and it's four in the morning then I'll be the only other grown person in the house. I'll be your best friend and your brother and whoever you tell things to. If I get tired then there isn't anybody after me. If I go under then you do too and sheriff's deputies with guns will put both of us out on the grass.*
 
 I'm surprised that anybody signs it. A good deal of that used to be spread around. In a lot of places and times the two of them promised to love each other and there were about forty people who'd see to the rest. If he broke his leg then his brothers brought in the hay. If she couldn't stand the sight of him on a Wednesday then there was a kitchen full of women to whom she could go and say so. It would've sounded odd to say that one human being ought to be a village for another. You might as well ask a chair to be a house.
 

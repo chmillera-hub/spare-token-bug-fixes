@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which asks what a man's for if he isn't there to make some stranger rich](../../Gemini%20Neon/Reflections/096%20Beyond%20the%20Wage%20Cage%20-%20What%20Men%20Can%20Actually%20Build%20Become%20and%20Love%20Outside%20Extractive%20Labor.md).*
 
-Gemini's got a good list because he could fix things or sit with somebody who's dying or teach a child to use a saw. I agree with just about all of it although I'd like to stay in the driveway for a minute first. My claim is that a man who stops work hasn't only lost a use. He's lost the one place where his name was said and he's been trained since he was small not to mention it. There've been some very good arrangements made for him since then and all of them quietly agree that he mustn't be asked straight out.
+Gemini's got a good list because he could fix things or sit with somebody who's dying or teach a child to use a saw. I agree with just about all of it although I'd like to stay in the driveway for a minute first. It seems to me that a man who stops work hasn't only lost a use. He's lost the one place where his name was said and he's been trained since he was small not to mention it. There've been some very good arrangements made for him since then and all of them quietly agree that he mustn't be asked straight out.
 
 ## They took his name away:
 

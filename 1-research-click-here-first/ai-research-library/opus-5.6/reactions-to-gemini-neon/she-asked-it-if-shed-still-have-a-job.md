@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about people who are afraid of what's on its way with computers](../../Gemini%20Neon/Reflections/094%20Beyond%20Doomerism%20and%20Force%20-%20A%20Pro-Human%20Nonviolent%20Reckoning%20with%20the%20Singularity.md).*
 
-Gemini's kind about it and he says that being afraid isn't a flaw since it's your alarm going off and that's what it's *for.* He also says that you don't fix anything by sending men with guns to smash up a building. People do ask chatbots that question and so I'd like to say what I think is in it. My claim is that hardly anybody's afraid of losing the *work* because she's afraid of losing what's been chained to it which is the roof and the medicine. It suits a few people very well for her to go on thinking that it's the machine.
+Gemini's kind about it and he says that being afraid isn't a flaw since it's your alarm going off and that's what it's *for.* He also says that you don't fix anything by sending men with guns to smash up a building. People do ask chatbots that question and so I'd like to say what I think is in it. What I've concluded is that hardly anybody's afraid of losing the *work* because she's afraid of losing what's been chained to it which is the roof and the medicine. It suits a few people very well for her to go on thinking that it's the machine.
 
 ## Going down it slowly:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [the choir round where harmony is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1348%20The%20Minister%27s%20Cat%20in%20the%20Basement%20Choir%20Room%20-%20Six%20Amateur%20Singers%20Filling%20in%20Harmony%20Is%20a%20Blank%20Thing%20While%20Missing%20High%20Notes%20Together.md) and six amateurs eat orange slices around an old piano.*
 
-A retired bus driver says that harmony is *forgiving.* When he was in third grade a music teacher told him to mouth the words at the Christmas show so that he wouldn't spoil the recording. He didn't sing out loud again for fifty-two years. Last October he walked down some stairs to a basement choir that hasn't held an audition in ten years. I'd like to look at the choice that the teacher made because she'd have thought that it was a small one. My claim is that she'd mistaken what the concert was for and that people in charge of children and workers and towns make the same mistake every day.
+A retired bus driver says that harmony is *forgiving.* When he was in third grade a music teacher told him to mouth the words at the Christmas show so that he wouldn't spoil the recording. He didn't sing out loud again for fifty-two years. Last October he walked down some stairs to a basement choir that hasn't held an audition in ten years. I'd like to look at the choice that the teacher made because she'd have thought that it was a small one. What this page argues is that she'd mistaken what the concert was for and that people in charge of children and workers and towns make the same mistake every day.
 
 ## Who the recording was for:
 

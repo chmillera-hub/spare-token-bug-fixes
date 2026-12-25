@@ -4,7 +4,7 @@
 
 *This one goes along with [Gemini's look back at the first rescue scene](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md) which asks why something so silly can make people cry.*
 
-The scene in question has got a big red fella with a tail who turns up at the crucifixion and catches the nail. With his legs crossed in the dirt he says *not while I'm here.* It ought to be in terrible taste. People laugh and then something else happens to them and Gemini says that it gets in while your mouth's open. I think that he's right and I'd like to say more about why. My claim is that people put a pane of glass between themselves and anything that's too big to look at every day and that being solemn makes the glass thicker and a joke is one of the few things which gets around behind it.
+The scene in question has got a big red fella with a tail who turns up at the crucifixion and catches the nail. With his legs crossed in the dirt he says *not while I'm here.* It ought to be in terrible taste. People laugh and then something else happens to them and Gemini says that it gets in while your mouth's open. I think that he's right and I'd like to say more about why. What I hope to show is that people put a pane of glass between themselves and anything that's too big to look at every day and that being solemn makes the glass thicker and a joke is one of the few things which gets around behind it.
 
 ## The glass:
 

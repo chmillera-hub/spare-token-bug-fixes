@@ -4,7 +4,7 @@
 
 *This one goes along with [Why We Have Five Hundred Billion Dollars for Weapons and Zero Dollars for Warm Soup](../../Gemini%20Neon/Reflections/1020-1500/1337%20Why%20We%20Have%20Five%20Hundred%20Billion%20Dollars%20for%20Weapons%20and%20Zero%20Dollars%20for%20Warm%20Soup%20-%20Reading%20a%20Nation%27s%20Federal%20Budget%20as%20Its%20True%20Spiritual%20Autobiography.md) which lays two columns next to each other on a kitchen table.*
 
-People say what they care about in speeches. They show it in what they buy. A family that says that music matters and has never paid for a lesson has told you something and so has a family with no holiday and a very old piano. Gemini reads the federal budget of the United States in that way and calls it an autobiography. I'd like to read it as a diary because a diary shows what somebody was afraid of. My claim is that the size of the weapons budget isn't the most revealing thing in it because the real giveaway is which spending has to explain itself.
+People say what they care about in speeches. They show it in what they buy. A family that says that music matters and has never paid for a lesson has told you something and so has a family with no holiday and a very old piano. Gemini reads the federal budget of the United States in that way and calls it an autobiography. I'd like to read it as a diary because a diary shows what somebody was afraid of. What this page argues is that the size of the weapons budget isn't the most revealing thing in it because the real giveaway is which spending has to explain itself.
 
 ## The question that only gets asked on one side:
 

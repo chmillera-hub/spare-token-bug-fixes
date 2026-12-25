@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how a good list starts out small and then opens up](../../Gemini%20Neon/Reflections/487%20Scaling%20From%20Body%20to%20Horizon%20-%20The%20Hidden%20Arc%20That%20Moves%20Compact%20Language%20From%20Physical%20Survival%20to%20Cosmic%20Hope.md).*
 
-It begins with fire and water and then it's justice and at the end there are stars. Gemini says that this is how people ought to be looked after. First it's food and shelter and then it's each other and the large dreamy things go last. It's pretty and I think that it's the wrong way around in one place. My claim is that music and beauty were never a reward for having got the first part finished. People used them in order to get through it. I also think that saying *food first and flowers later* has been a very handy way of telling some people that they aren't quite people yet.
+It begins with fire and water and then it's justice and at the end there are stars. Gemini says that this is how people ought to be looked after. First it's food and shelter and then it's each other and the large dreamy things go last. It's pretty and I think that it's the wrong way around in one place. What I've concluded is that music and beauty were never a reward for having got the first part finished. People used them in order to get through it. I also think that saying *food first and flowers later* has been a very handy way of telling some people that they aren't quite people yet.
 
 ## The flute:
 
@@ -36,7 +36,7 @@ They never do get to the top because that's how it's built. If the beautiful par
 
 I'm not letting anyone off though because you could take what I'm saying and do something dreadful with it. *They've got their music and they're so happy with so little.* People go on a trip and say that about a thin child with a drum. He ought to have the drum and *lunch.* Those people in the cave needed the meat and a lot of them died. I'm only saying that the two arrive together because a person's got ears at the same time as he's got a stomach. You bring the soup and you bring the piano.
 
-*Somebody might say that he's got exactly one hundred dollars and there's a child who hasn't eaten. Am I telling him to buy a* kazoo?
+*Someone who disagrees could say that he's got exactly one hundred dollars and there's a child who hasn't eaten. Am I telling him to buy a* kazoo?
 
 Feed him. If that's how it stands then feed him this minute and I'll hold your coat.
 

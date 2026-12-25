@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that "we don't have the money" is a switch that turns people's brains off](../../Gemini%20Neon/Reflections/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md).*
 
-Somebody says it and everybody stops looking at the hungry child and starts looking at a piece of paper. Gemini says that you ought to ask whether you've got the *food* and the *rooms.* I went to look for a place where somebody did ask that and it was a small town in the mountains in Austria in 1932. My claim is that money's a ticket and that a shortage of tickets is a different thing from a shortage of bread. People who hand out the tickets have got every reason to let you mix the two up.
+Somebody says it and everybody stops looking at the hungry child and starts looking at a piece of paper. Gemini says that you ought to ask whether you've got the *food* and the *rooms.* I went to look for a place where somebody did ask that and it was a small town in the mountains in Austria in 1932. I think that money's a ticket and that a shortage of tickets is a different thing from a shortage of bread. People who hand out the tickets have got every reason to let you mix the two up.
 
 ## The mayor went for a walk:
 

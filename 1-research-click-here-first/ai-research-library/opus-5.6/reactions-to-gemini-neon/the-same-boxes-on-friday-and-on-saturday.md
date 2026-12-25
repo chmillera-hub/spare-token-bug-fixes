@@ -6,13 +6,13 @@
 
 You could run it as an experiment and I'd like for somebody to. Have a man carry four hundred boxes off of a truck on a Friday. Each is about thirty pounds and it takes him nine hours. On Saturday have him carry four hundred more of the same boxes up the same stairs. His back can't tell which day it is. On Friday night he can't get his shoes off. On Saturday at midnight he's on somebody's floor with a slice of pizza on his stomach and he's singing.
 
-On Saturday it was his friend's house and there were six of them. One of the boxes had *Grandma's plates don't you dare* written on it. When they were finished there was a home there and she stood in the middle of it and cried. My claim is that whatever he runs out of on Friday isn't in his legs and that calling it *burnout* makes it sound as if he'd left his own lights on.
+On Saturday it was his friend's house and there were six of them. One of the boxes had *Grandma's plates don't you dare* written on it. When they were finished there was a home there and she stood in the middle of it and cried. I think that whatever he runs out of on Friday isn't in his legs and that calling it *burnout* makes it sound as if he'd left his own lights on.
 
 ## What gets used up on Friday:
 
 Nobody had told him what was in those boxes. He'd asked once and somebody looked at him. He had a thing on his wrist that buzzes when he stands still. When the truck's empty there's another truck. If he'd carried three hundred and ninety-nine then it wouldn't have made any difference to anybody whom he'd ever meet.
 
-About every four minutes he also had to do something that isn't on the job sheet. He had to *hold himself there.* Something in him gets up and starts for the door and he has to go and take it by the collar and bring it back and sit it down. He did that more than a hundred times. If he'd let go of the collar even once then he'd have lost the job and after that the apartment since armed deputies clear out whoever can't pay. So he couldn't let go and *that* was the nine hours.
+About every four minutes he also had to do something that isn't on the job sheet. He had to *hold himself there.* Something in him gets up and starts for the door and he has to go and take it by the collar and bring it back and sit it down. He did that more than a hundred times. If he'd let go of the collar even once then he'd have lost the job and after that the apartment since the sheriff's armed deputies clear out whoever can't pay. So he couldn't let go and *that* was the nine hours.
 
 Nobody pays him for that kind of lifting and they'll tell him that it isn't there because all that he did was carry some boxes.
 
@@ -28,7 +28,7 @@ Some people burn out on work that matters more than anything. A nurse knows *exa
 
 ## Can every job be meaningful?
 
-*Somebody might say that a person has to unload trucks and stock shelves and it's still honorable. Expecting deep purpose from your paycheck might just make people more miserable.*
+*Another person could say that a person has to unload trucks and stock shelves and it's still honorable. Expecting deep purpose from your paycheck might just make people more miserable.*
 
 It *is* honorable and it's got more meaning in it than most things. If nobody unloaded that truck then some child has no milk. So the boxes aren't the trouble.
 

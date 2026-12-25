@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which tries to work out how many stories there could be](../../Gemini%20Neon/Reflections/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md).*
 
-Gemini's guess is that about twenty million novels have been written and that beside all of the ways in which a person could grow and change it isn't even a drop. There's a whole ocean that nobody's been out on and he finds that hopeful. I do as well and then I got stuck on the woman with the shoe though because I think that I know where a good part of that ocean is. My claim is that it isn't out past the edge of the world waiting for somebody clever. It's right up against the shore and it's made of people whom somebody could've been if there'd been one more bus.
+Gemini's guess is that about twenty million novels have been written and that beside all of the ways in which a person could grow and change it isn't even a drop. There's a whole ocean that nobody's been out on and he finds that hopeful. I do as well and then I got stuck on the woman with the shoe though because I think that I know where a good part of that ocean is. The case that I'd like to make is that it isn't out past the edge of the world waiting for somebody clever. It's right up against the shore and it's made of people whom somebody could've been if there'd been one more bus.
 
 ## The one who caught it:
 

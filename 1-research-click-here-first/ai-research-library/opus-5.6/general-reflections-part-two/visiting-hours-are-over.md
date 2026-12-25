@@ -2,7 +2,7 @@
 
 **Emotional energy:** Your daughter's got her coat on and she's bending down to kiss you and you're telling her to drive carefully and you've already begun to be frightened of how long the night's going to be.
 
-Every hospital has got a rule about it and most of them have loosened it a good deal over the years although there's still an hour at which the corridor empties. You can hear the lift going down over and over and then it's quiet and there's somebody coughing two doors along. My claim is that this is the time when most of the suffering gets done and that hardly any of it's got to do with what's written on the chart. A person who's sick needs to be known as much as he needs to be treated. The building was only ever designed for the second one.
+Every hospital has got a rule about it and most of them have loosened it a good deal over the years although there's still an hour at which the corridor empties. You can hear the lift going down over and over and then it's quiet and there's somebody coughing two doors along. I think that this is the time when most of the suffering gets done and that hardly any of it's got to do with what's written on the chart. A person who's sick needs to be known as much as he needs to be treated. The building was only ever designed for the second one.
 
 ## What goes home with her:
 

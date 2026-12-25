@@ -6,7 +6,7 @@
 
 The story goes that about twenty-five hundred years ago a prince saw an old man and a sick man and a dead man and couldn't stop thinking about them. So he walked out of his palace in the middle of the night. After years of looking he sat down under a tree and worked out that people get tied up in knots because they're grabbing at things and that you can open your hand. People forget that he'd just *quit.* Somebody took what he found and put it on a phone and gave it to a woman in a parked car so that she could go back in and grab better.
 
-My claim is that there's nothing wrong with what the voice is telling her. What's wrong is who's telling her and what he's standing on.
+What this page argues is that there's nothing wrong with what the voice is telling her. What's wrong is who's telling her and what he's standing on.
 
 ## The man on the hose:
 
@@ -16,7 +16,7 @@ It's maddening because the pamphlet is *right.* She does need to breathe. If she
 
 She isn't breathing because three people are doing the work of seven. She's eating in a car because if she sits in the break room then somebody will ask her for something. He knows that and he signed off on it. Hiring the other four would've cost a couple of hundred thousand dollars a year and the app was about six dollars a head.
 
-The app also moves the blame without anybody noticing. If she's still a wreck in March then people can ask whether she did her sessions because there's a chart of it. So she's behind on one more thing and it's being at peace. Meanwhile her blood pressure is climbing and people die of that and if she quits before it happens then she can't pay for the apartment and armed deputies will empty it. No chart shows that part.
+The app also moves the blame without anybody noticing. If she's still a wreck in March then people can ask whether she did her sessions because there's a chart of it. So she's behind on one more thing and it's being at peace. Meanwhile her blood pressure is climbing and people die of that and if she quits before it happens then she can't pay for the apartment and armed officers will empty it. No chart shows that part.
 
 ## What got left in the wrapper:
 
@@ -30,7 +30,7 @@ Stillness gets spoiled along the way too. Sitting on a step and looking at a wal
 
 ## Doesn't it help people anyway?
 
-*Somebody might say that it helps no matter who's paying for it. A worker gets ten minutes of calm that she wouldn't have had and you can fix the staffing and offer meditation as well.*
+*A doubtful reader might say that it helps no matter who's paying for it. A worker gets ten minutes of calm that she wouldn't have had and you can fix the staffing and offer meditation as well.*
 
 She should take the ten minutes. Those minutes are hers and I wouldn't want her to feel foolish for liking them. If he'd hired the four people and *then* put in a quiet room with some cushions then I'd shake his hand.
 

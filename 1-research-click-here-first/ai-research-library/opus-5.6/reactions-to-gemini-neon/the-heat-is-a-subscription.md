@@ -4,11 +4,11 @@
 
 *This one goes along with [Comfort on Loan](../../Gemini%20Neon/Reflections/699%20Comfort%20on%20Loan%20-%20How%20Subscription%20Culture%20Turns%20Shelter%2C%20Heat%2C%20and%20Peace%20of%20Mind%20Into%20Temporary%20Rentals.md) which lies there in the dark with somebody while the rent and the power and the water and the phone and the car all help themselves one after another.*
 
-Ask a fox what a home is for and she'd say that it's the place where nothing can get at you. She's out all night with her ears up. Down in the den with her tail over her nose the ears go down. It can be made of mud because all that's special about it is that it's the one spot in the world where she isn't being asked for anything. My claim is that a great many people don't have a place like that even though they've got an address. What they have is a stage set of a den and it keeps standing for only as long as they hold up the walls.
+Ask a fox what a home is for and she'd say that it's the place where nothing can get at you. She's out all night with her ears up. Down in the den with her tail over her nose the ears go down. It can be made of mud because all that's special about it is that it's the one spot in the world where she isn't being asked for anything. What I've concluded is that a great many people don't have a place like that even though they've got an address. What they have is a stage set of a den and it keeps standing for only as long as they hold up the walls.
 
 ## Where the ears never go down:
 
-Picture the fox with a landlord. The dirt's rented. It's warm in there because she's paying somebody by the hour for warm and the water has a dial on it. A little box on the wall of the den goes *ping.* If she's nine days late then somebody a long way off touches a button and it all goes dark and cold at once. A few weeks after that armed deputies are at the mouth of the hole. When would she put her ears down?
+Picture the fox with a landlord. The dirt's rented. It's warm in there because she's paying somebody by the hour for warm and the water has a dial on it. A little box on the wall of the den goes *ping.* If she's nine days late then somebody a long way off touches a button and it all goes dark and cold at once. A few weeks after that the sheriff's armed deputies are at the mouth of the hole. When would she put her ears down?
 
 People say that they don't know why they can't unwind at home and they buy a candle. Look at what's in the room though. The heat could be shut off and so could the lights and the phone. The lock on the door belongs to somebody else. The family pictures are in a cloud with a monthly fee and if you miss that for long enough then so much for your grandmother. Hardly anything in there would stay put if you stopped running.
 
@@ -24,7 +24,7 @@ You can love each other in a house like that and millions of people do and I thi
 
 ## Doesn't heat cost money to make?
 
-*Somebody might say that a person has to run the power plant and fix the lines. It can't simply be free and if people didn't pay then they'd leave the windows open in January.*
+*Someone who disagrees could say that a person has to run the power plant and fix the lines. It can't simply be free and if people didn't pay then they'd leave the windows open in January.*
 
 I'd pay the lineman double because he's out there on a pole in an ice storm. The work's real and so is the copper and I wouldn't want anybody to think that it grows by itself.
 

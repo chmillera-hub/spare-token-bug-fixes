@@ -2,7 +2,7 @@
 
 **Emotional energy:** Somebody's slid a page across to you and they're holding out a pen and smiling and there's a black fence of marks on it and you pat your shirt pocket for something that was never in there.
 
-There are millions of grown people in rich countries who can't read well enough to understand a letter from a landlord. A great many of them have never told anybody and in some houses the wife doesn't know. When a form's put in front of one of them he'll say that he's left his glasses at home. My claim is that this man's one of the cleverest people in the building since he's running a whole secret life without a note of any kind and that the danger he's hiding from wasn't invented by him. It was built by everybody who ever made not reading into proof that a person's worth less.
+There are millions of grown people in rich countries who can't read well enough to understand a letter from a landlord. A great many of them have never told anybody and in some houses the wife doesn't know. When a form's put in front of one of them he'll say that he's left his glasses at home. The case that I'd like to make is that this man's one of the cleverest people in the building since he's running a whole secret life without a note of any kind and that the danger he's hiding from wasn't invented by him. It was built by everybody who ever made not reading into proof that a person's worth less.
 
 ## How much work it is:
 

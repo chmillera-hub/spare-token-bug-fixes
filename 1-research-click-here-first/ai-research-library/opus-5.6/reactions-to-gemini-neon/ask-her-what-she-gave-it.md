@@ -4,7 +4,7 @@
 
 *This one goes along with [a list of the best and worst things that people do](../../Gemini%20Neon/Reflections/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md) which gives each of them a number from one to ten.*
 
-A ten in that list is when somebody gives you supper and doesn't make you feel it. A one is when he's got you cornered and knows it. Gemini says that the numbers aren't meant to be unkind because they're a flashlight. I'm fond of a flashlight and I went to see who was holding it. My claim is that people are nearly always wrong about their own number. The kind ones are generally wrong in one direction and the cold ones in the other and the only person who could put it right is whoever was on the receiving end. She hardly ever gets asked.
+A ten in that list is when somebody gives you supper and doesn't make you feel it. A one is when he's got you cornered and knows it. Gemini says that the numbers aren't meant to be unkind because they're a flashlight. I'm fond of a flashlight and I went to see who was holding it. I've ended up believing that people are nearly always wrong about their own number. The kind ones are generally wrong in one direction and the cold ones in the other and the only person who could put it right is whoever was on the receiving end. She hardly ever gets asked.
 
 ## The nurse's two:
 

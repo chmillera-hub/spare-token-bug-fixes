@@ -4,7 +4,7 @@
 
 *This one goes along with [Five Handwritten Notes Slipped Under Five Apartment Doors](../../Gemini%20Neon/Reflections/1020-1500/1319%20Five%20Handwritten%20Notes%20Slipped%20Under%20Five%20Apartment%20Doors%20-%20Why%20Small%2C%20Unpolished%20Neighborly%20Invitations%20Beat%20Every%20Loneliness%20App%20Ever%20Funded.md) where somebody named Sam invites a whole corridor to share his chili.*
 
-Sam in 3C has made too much chili and he writes five notes and slides them under five doors. Gemini explains very well why a scrap of paper does what an expensive app can't. I'd like to talk about the fear that stops most people from writing one because the usual cheerful answer skips over it. The fear is *what if nobody turns up* so I'd like to take it seriously and suppose that nobody did. My claim is that the note still did something and that whoever understands what it did will be able to write a second one.
+Sam in 3C has made too much chili and he writes five notes and slides them under five doors. Gemini explains very well why a scrap of paper does what an expensive app can't. I'd like to talk about the fear that stops most people from writing one because the usual cheerful answer skips over it. The fear is *what if nobody turns up* so I'd like to take it seriously and suppose that nobody did. It seems to me that the note still did something and that whoever understands what it did will be able to write a second one.
 
 ## Suppose that they didn't come:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that turning off your feelings is like cutting the wires on the dashboard](../../Gemini%20Neon/Reflections/474%20Why%20Suppressing%20Emotions%20Is%20Like%20Unplugging%20Warning%20Lights%20on%20a%20Spaceship%20-%20The%20Cybernetics%20of%20Silent%20Failure.md).*
 
-Gemini says that the light which means *you're tired* goes on and you hit it with a wrench. Everybody remarks on how *calm* you are and then the engine goes. I agree with him. I noticed though that he's got a pilot in there and that it's the pilot who's holding the wrench. I'd like to talk about somebody who can see the light perfectly well. My claim is that a great many people don't need to be taught to feel their feelings. They need to be able to *act* on one without losing the rent and until they can it's rather cruel to go on telling them to listen to themselves.
+Gemini says that the light which means *you're tired* goes on and you hit it with a wrench. Everybody remarks on how *calm* you are and then the engine goes. I agree with him. I noticed though that he's got a pilot in there and that it's the pilot who's holding the wrench. I'd like to talk about somebody who can see the light perfectly well. My own view is that a great many people don't need to be taught to feel their feelings. They need to be able to *act* on one without losing the rent and until they can it's rather cruel to go on telling them to listen to themselves.
 
 ## He knows that he's sick:
 

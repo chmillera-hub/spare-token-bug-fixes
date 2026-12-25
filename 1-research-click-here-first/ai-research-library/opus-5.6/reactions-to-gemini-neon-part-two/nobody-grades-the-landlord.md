@@ -4,7 +4,7 @@
 
 *This one goes along with [When a City Grades Its Own Residents Like Used Cars](../../Gemini%20Neon/Reflections/1020-1500/1293%20When%20a%20City%20Grades%20Its%20Own%20Residents%20Like%20Used%20Cars%20-%20Why%20Credit%20Scores%2C%20Rental%20Algorithms%2C%20and%20Background%20Filters%20Quietly%20Reinvent%20Caste%20Systems%20Behind%20Polite%20Software.md) which compares a tenant's score with the sticker on a used car.*
 
-A person in the United States usually has to be scored before she can rent an apartment or finance a car. The score is three digits long and it follows her for years. Gemini calls the arrangement a caste system behind polite software. I'd like to look at the number itself because people who are hurt by it often start to believe it. My claim is that a credit score answers one narrow question for lenders and that harm begins when landlords and insurers and employers treat it as an answer to a question about her character.
+A person in the United States usually has to be scored before she can rent an apartment or finance a car. The score is three digits long and it follows her for years. Gemini calls the arrangement a caste system behind polite software. I'd like to look at the number itself because people who are hurt by it often start to believe it. It seems to me that a credit score answers one narrow question for lenders and that harm begins when landlords and insurers and employers treat it as an answer to a question about her character.
 
 ## What the number was built to say:
 

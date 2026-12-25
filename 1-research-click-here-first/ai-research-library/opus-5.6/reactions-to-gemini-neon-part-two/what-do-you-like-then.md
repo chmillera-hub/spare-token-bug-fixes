@@ -4,7 +4,7 @@
 
 *This one goes along with [Most People Like It So You Have To](../../Gemini%20Neon/Reflections/1020-1500/1355%20Most%20People%20Like%20It%20So%20You%20Have%20To%20-%20How%20Majority%20Taste%20Turns%20Into%20Quiet%20Social%20Bullying%20Against%20Weird%2C%20Original%2C%20Non-Conforming%20Human%20Beings.md) which starts in a school cafeteria with five pairs of narrowed eyes.*
 
-A child says that he doesn't care for the pizza that everyone's cheering about. There'll be more for the others so they ought to be pleased and they're annoyed. I'd like to ask why. I think that the annoyance is a clue to how people who are perfectly kind one by one can turn into a sort of police force about films and music and how to spend a Friday. My claim is that a person's different taste feels like a judgment on everybody else and that it nearly always isn't one.
+A child says that he doesn't care for the pizza that everyone's cheering about. There'll be more for the others so they ought to be pleased and they're annoyed. I'd like to ask why. I think that the annoyance is a clue to how people who are perfectly kind one by one can turn into a sort of police force about films and music and how to spend a Friday. What I'd argue is that a person's different taste feels like a judgment on everybody else and that it nearly always isn't one.
 
 ## Why it stings:
 

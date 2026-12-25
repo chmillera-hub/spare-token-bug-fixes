@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about people being pulled up by the roots because of money](../../Gemini%20Neon/Reflections/457%20The%20Quiet%20Violence%20of%20Homesickness%20-%20When%20Economic%20Displacement%20Tears%20People%20Away%20From%20the%20Land%20and%20People%20They%20Love.md) and being told to do it as though they were changing phone companies.*
 
-I wanted to take that man at his word and see how it goes when the truck's outside. My claim is that he's looking at what's in the back of it and thinks that it's *you.* What a person's got on a street that she's lived on for a long time is mostly people and they won't fit in a truck. For somebody without much money they aren't a comfort on top of her income since they're a large part of it.
+I wanted to take that man at his word and see how it goes when the truck's outside. What I'd argue is that he's looking at what's in the back of it and thinks that it's *you.* What a person's got on a street that she's lived on for a long time is mostly people and they won't fit in a truck. For somebody without much money they aren't a comfort on top of her income since they're a large part of it.
 
 ## What goes in and what doesn't:
 
@@ -38,7 +38,7 @@ He could move a *number* because a number doesn't weigh anything and hasn't got 
 
 If she stays and can't pay it then armed men will carry the bed out and set it on the grass and it'll be rained on. So "just move" wasn't ever really advice because it's the first and most polite way of saying that.
 
-*Somebody might say that people have always moved. Her grandparents got on a boat with nothing and never saw their mothers again. If they hadn't then she wouldn't be here.*
+*Someone who disagrees could say that people have always moved. Her grandparents got on a boat with nothing and never saw their mothers again. If they hadn't then she wouldn't be here.*
 
 That's so and it took a great deal of nerve and I'm glad that she's here. She might ask what they did when they landed though. A lot of them went over in a bunch and took up the same three blocks. They brought the baker and built a church and gave it the old name. Nobody could say that they were people who didn't need anybody since they'd picked up as much of the street as they could carry.
 

@@ -38,7 +38,7 @@ The trouble sits in the order she was given. The order said to hold the levee un
 
 ## Who taught the captain to read water:
 
-A captain who believes that one mistake can take the whole house didn't invent the idea. Plenty of people live where one mistake does take the house. A mechanic misses two shifts with a fever and the paycheck shrinks and the rent runs short and the landlord files papers and armed deputies stand in the doorway while strangers carry the bed to the curb and the mechanic sleeps outside in the cold. A person who has watched that chain happen on her own street would be careless to stay relaxed.
+A captain who believes that one mistake can take the whole house didn't invent the idea. Plenty of people live where one mistake does take the house. A mechanic misses two shifts with a fever and the paycheck shrinks and the rent runs short and the landlord files papers and sheriff's deputies with guns stand in the doorway while strangers carry the bed to the curb and the mechanic sleeps outside in the cold. A person who has watched that chain happen on her own street would be careless to stay relaxed.
 
 A set of researchers compared answers from more than 41000 college students in three countries between 1989 and 2016. Students' demands on themselves rose about 10 percent over those years. Their sense that other people demand perfection from them rose about 33 percent. The steepest climb was in the pressure that people felt arriving from outside.
 

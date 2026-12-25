@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about emotional conditioning](../../Gemini%20Neon/Reflections/858%20Breaking%20Emotional%20Conditioning%20-%20How%20to%20Unlearn%20the%20Silent%20Rules%20That%20Taught%20You%20to%20Shrink%20Your%20Heart.md) which says that a whole handbook had been put into her nervous system before she could read and that it was done with eyebrows.*
 
-It's thirty-one years later and it's her own home. The person at the door's her husband and he couldn't care less if she was lying upside down on the couch with a bag of chips. She *knows* that and she could give you a very good speech about how everyone's allowed to rest. There she is all the same with her heart going and she's wiping something that's clean. My claim is that people who can't stop working or asking for too little don't usually need convincing since they agree already. What runs them was put in without words and so it's got to be taken out in the same way and it's worth asking who's been doing well out of it in the meantime.
+It's thirty-one years later and it's her own home. The person at the door's her husband and he couldn't care less if she was lying upside down on the couch with a bag of chips. She *knows* that and she could give you a very good speech about how everyone's allowed to rest. There she is all the same with her heart going and she's wiping something that's clean. The case that I'd like to make is that people who can't stop working or asking for too little don't usually need convincing since they agree already. What runs them was put in without words and so it's got to be taken out in the same way and it's worth asking who's been doing well out of it in the meantime.
 
 ## How it got in there:
 
@@ -24,7 +24,7 @@ She'll never bring up a raise and she'll apologize when she's sick and nobody up
 
 So when she can't get her mouth to say "I'd like more than that" it feels to her like a private failing. I'd say that there's a whole economy sitting on top of that sentence. A good deal of money's made each year out of people who feel the floor dip when they ask what a job pays.
 
-*Somebody might say that some of those lessons are good ones. Learning to wait and not to take more than your share and to think of others is how you raise a decent person. Not every rule from childhood did you harm.*
+*A person might answer that some of those lessons are good ones. Learning to wait and not to take more than your share and to think of others is how you raise a decent person. Not every rule from childhood did you harm.*
 
 It didn't. If somebody taught you to leave some for the next one then thank her and leave some.
 

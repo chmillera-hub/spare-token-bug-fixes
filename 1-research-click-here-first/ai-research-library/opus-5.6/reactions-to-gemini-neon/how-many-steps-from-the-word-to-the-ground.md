@@ -4,7 +4,7 @@
 
 *This one goes along with [The Death Dial](../../Gemini%20Neon/Reflections/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md) which looks for a way to measure how much harm there is inside of a word.*
 
-Gemini says that you shouldn't judge a word by how it sounds. You ought to judge it by what it does to whether somebody eats and has a roof and has anyone. *Dead* is as far down as it goes and a good many pleasant words are on the same line and only partway along. He measures it with arrows and numbers. I'd like to do it with stairs because anybody could do that on her lunch break. My claim is that the more polite a word is the more steps it's generally got under it and that this is what the politeness is for. It puts enough floors between the person who says it and the person who lands that he can't hear anything.
+Gemini says that you shouldn't judge a word by how it sounds. You ought to judge it by what it does to whether somebody eats and has a roof and has anyone. *Dead* is as far down as it goes and a good many pleasant words are on the same line and only partway along. He measures it with arrows and numbers. I'd like to do it with stairs because anybody could do that on her lunch break. What I'd argue is that the more polite a word is the more steps it's generally got under it and that this is what the politeness is for. It puts enough floors between the person who says it and the person who lands that he can't hear anything.
 
 ## How to count:
 

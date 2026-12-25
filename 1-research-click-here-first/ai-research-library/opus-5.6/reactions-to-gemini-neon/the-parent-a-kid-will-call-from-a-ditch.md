@@ -6,7 +6,7 @@
 
 If I wanted to know how somebody was doing as a parent then I wouldn't watch her with a toddler. I'd skip ahead to a Saturday night at one o'clock. A sixteen-year-old's in a ditch and she isn't hurt. She'd had two beers and wasn't supposed to have the car and there's steam rolling off of the hood. Her phone has nine percent left on it. Whom does she call?
 
-A lot of them call a friend who's had two beers as well. Some try to drive it out and get killed that way. Others have walked for miles on the shoulder of a highway in the dark because the thing they feared most was at home in a bathrobe and loved them more than its own life. My claim is that this phone call is being decided right now in a kitchen with juice on the floor.
+A lot of them call a friend who's had two beers as well. Some try to drive it out and get killed that way. Others have walked for miles on the shoulder of a highway in the dark because the thing they feared most was at home in a bathrobe and loved them more than its own life. I think that this phone call is being decided right now in a kitchen with juice on the floor.
 
 ## What the shouting teaches:
 
@@ -28,7 +28,7 @@ People hand that mother a book. It tells her to get down on the child's level an
 
 ## Don't children need a parent and not a friend?
 
-*Somebody might say that if you're trying to be her buddy then you'll never tell her no. Somebody has to be the grown-up and children feel safer when there are rules.*
+*A person might answer that if you're trying to be her buddy then you'll never tell her no. Somebody has to be the grown-up and children feel safer when there are rules.*
 
 I'd agree with nearly all of that and I'd still keep the word *friend* because it depends on what sort of friend you've had. The one who laughs at whatever you say and never mentions your drinking isn't much of one. The best friend that I can imagine would take your keys away. He'd stand in the driveway in his socks while you called him every name in the book. He'd do it because he's *for* you and you'd know that even while you were throwing things.
 

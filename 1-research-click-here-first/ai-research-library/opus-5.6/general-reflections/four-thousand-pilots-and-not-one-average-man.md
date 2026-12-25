@@ -85,7 +85,7 @@ Some people carry a rule that every experience has to be exceptional and the rul
 
 Look at the objects again with the three needs in mind.
 
-**The envelope** holds a rent receipt. The most ordinary piece of paper in the building is why a man slept indoors in January. Nobody frames one. Take it away and armed deputies can carry his mattress to the sidewalk and he can die of cold in a coat.
+**The envelope** holds a rent receipt. The most ordinary piece of paper in the building is why a man slept indoors in January. Nobody frames one. Take it away and deputies with guns on their belts can carry his mattress to the sidewalk and he can die of cold in a coat.
 
 **The towel** is folded in thirds and then rolled. Ask why. *My brother was in the navy and he folded everything like it had to fit in a boot.* Three seconds ago there was a towel and now there's a brother in the room.
 

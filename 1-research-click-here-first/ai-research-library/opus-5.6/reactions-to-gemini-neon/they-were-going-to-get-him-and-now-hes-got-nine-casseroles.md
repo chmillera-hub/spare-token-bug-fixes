@@ -4,7 +4,7 @@
 
 *This one goes along with [a test for anything that you're about to build](../../Gemini%20Neon/Reflections/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md).*
 
-Gemini's test is to imagine that somebody's got hold of the thing and is using it on *you.* If it's a cage then you're in a cage and if it's a gun then you've been shot. If it's somebody turning up with soup to ask how you are then oh dear. I thought that it ought to be tried out. My claim is that it's better than most tests because it doesn't ask whether you mean well and everybody means well. What it asks is what the thing does in the hands of a person who doesn't and there's a very simple way to find out which is to see what happens when somebody says "no thank you."
+Gemini's test is to imagine that somebody's got hold of the thing and is using it on *you.* If it's a cage then you're in a cage and if it's a gun then you've been shot. If it's somebody turning up with soup to ask how you are then oh dear. I thought that it ought to be tried out. The case that I'd like to make is that it's better than most tests because it doesn't ask whether you mean well and everybody means well. What it asks is what the thing does in the hands of a person who doesn't and there's a very simple way to find out which is to see what happens when somebody says "no thank you."
 
 ## The war:
 

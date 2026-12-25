@@ -6,7 +6,7 @@
 
 A man bought some socks. The company that sold them knows what time it was and how he paid and that he'd looked at the brown ones first. Their computers can guess that he's lonely from the hours when he's up. If he fell nine days behind on a payment then a collector would find him at the bottom of the sea. Go down to the town hall and ask how many people froze to death last winter and there'll be a pause. Somebody will say that it isn't really something that's *tracked.*
 
-My claim is that a missing number is a kind of number. When people who could count something easily tell you that nobody has then they've let you know quite exactly how much they'd mind if you found out.
+My own view is that a missing number is a kind of number. When people who could count something easily tell you that nobody has then they've let you know quite exactly how much they'd mind if you found out.
 
 ## What gets counted:
 

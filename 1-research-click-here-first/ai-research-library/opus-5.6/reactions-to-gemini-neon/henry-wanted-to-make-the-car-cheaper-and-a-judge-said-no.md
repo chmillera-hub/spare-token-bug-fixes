@@ -34,7 +34,7 @@ A rope like that is comfortable to wear. If you've got one on then you didn't ch
 
 It usually reaches people as a lease. Take a woman who manages four hundred apartments. She's kind and there's a picture of her dog on the desk. Her boss has given her a number to hit which is eight percent. Nobody tells her to put out the old man on the third floor and if anybody said that aloud then the whole office would be horrified. They only say eight.
 
-Finding it is up to her. She goes up the list and down the list and the only place that it can be found is his apartment because he's been there for nineteen years and he pays less than the others. So he gets a letter and then a second letter and then armed deputies are on the stairs. He's seventy-six and it's February and people his age die in the cold.
+Finding it is up to her. She goes up the list and down the list and the only place that it can be found is his apartment because he's been there for nineteen years and he pays less than the others. So he gets a letter and then a second letter and then deputies carrying guns are on the stairs. He's seventy-six and it's February and people his age die in the cold.
 
 If you followed it all the way back then you might get to a pension fund that some teachers paid into so that they could retire. The teachers didn't do anything to him. The manager was hitting a number. Each person along the way can point at the next one and that's what makes it such a good machine. It can put an old man on the sidewalk without anybody in it having to dislike him.
 

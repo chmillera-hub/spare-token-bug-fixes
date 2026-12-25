@@ -4,7 +4,7 @@
 
 *This one goes along with [the round in a Tuesday night literacy class where reading is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1440%20The%20Minister%27s%20Cat%20Inside%20a%20Tuesday%20Night%20Adult%20Literacy%20Classroom%20-%20Six%20Adult%20Learners%20and%20a%20Volunteer%20Tutor%20Filling%20in%20Reading%20Is%20a%20Blank%20Thing.md) and it's drizzling and somebody's put out chamomile tea.*
 
-One man there is fifty-four and used to be in construction and his word is *un-hiding.* For thirty-eight years he knew the street signs by their shape and always had the Number 3 and whenever a boss gave him a clipboard he'd left his glasses in the truck. Then a granddaughter of four climbed onto his lap with a book about a dragon. I'd like to stay with the Number 3. My claim is that not being able to read cost him a certain amount and that *hiding* it cost him a great deal more because a secret doesn't stay the size of the thing that you're hiding. It grows until it's got hold of where you can go and what you can want.
+One man there is fifty-four and used to be in construction and his word is *un-hiding.* For thirty-eight years he knew the street signs by their shape and always had the Number 3 and whenever a boss gave him a clipboard he'd left his glasses in the truck. Then a granddaughter of four climbed onto his lap with a book about a dragon. I'd like to stay with the Number 3. I think that not being able to read cost him a certain amount and that *hiding* it cost him a great deal more because a secret doesn't stay the size of the thing that you're hiding. It grows until it's got hold of where you can go and what you can want.
 
 ## The size of a secret:
 

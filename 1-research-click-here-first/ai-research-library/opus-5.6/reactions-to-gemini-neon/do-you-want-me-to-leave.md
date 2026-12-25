@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about the scene with the poster](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%202%29.md).*
 
-In that scene there's an enormous fella whom you could throw a spear at and he'd yawn. Then he sees a sheet of paper on a wall with his own face on it and he gets *small.* He isn't frightened for himself because he thinks that he's making things worse for his friend. So he asks whether he ought to leave. I've read that sentence in so many people's letters and stories that I think it may be one of the saddest there is. My claim is that it isn't really a question about today because it's something that a person was taught when he was very young by somebody who didn't have enough and he's been standing on one foot ever since.
+In that scene there's an enormous fella whom you could throw a spear at and he'd yawn. Then he sees a sheet of paper on a wall with his own face on it and he gets *small.* He isn't frightened for himself because he thinks that he's making things worse for his friend. So he asks whether he ought to leave. I've read that sentence in so many people's letters and stories that I think it may be one of the saddest there is. The case that I'd like to make is that it isn't really a question about today because it's something that a person was taught when he was very young by somebody who didn't have enough and he's been standing on one foot ever since.
 
 ## Who says it:
 

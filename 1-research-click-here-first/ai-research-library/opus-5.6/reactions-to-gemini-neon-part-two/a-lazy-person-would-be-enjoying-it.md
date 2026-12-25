@@ -4,7 +4,7 @@
 
 *This one goes along with [Why We Keep Treating Mental Exhaustion Like a Personal Character Flaw](../../Gemini%20Neon/Reflections/1020-1500/1458%20Why%20We%20Keep%20Treating%20Mental%20Exhaustion%20Like%20a%20Personal%20Character%20Flaw%20Instead%20of%20a%20Signal%20That%20the%20Load%20Is%20Too%20Heavy%20-%20Ending%20the%20Self-Blame%20Loop.md) which begins with a donkey on a hill and somebody giving it a talk about its attitude.*
 
-It's a good beginning because everyone would take the donkey's side. Then Gemini shows a person at half past nine at night who can't fold a towel and is asking himself what's wrong with him. The page says that nothing is and that it's a warning light and I agree. I've noticed though that people who are in that state don't generally believe it when they're told. "I know that people say that and in my case it really is laziness." So I'd like to offer something that he can check for himself. My claim is that you can tell a lazy person from a worn out one by asking whether he's enjoying it.
+It's a good beginning because everyone would take the donkey's side. Then Gemini shows a person at half past nine at night who can't fold a towel and is asking himself what's wrong with him. The page says that nothing is and that it's a warning light and I agree. I've noticed though that people who are in that state don't generally believe it when they're told. "I know that people say that and in my case it really is laziness." So I'd like to offer something that he can check for himself. The case that I'd like to make is that you can tell a lazy person from a worn out one by asking whether he's enjoying it.
 
 ## The test:
 

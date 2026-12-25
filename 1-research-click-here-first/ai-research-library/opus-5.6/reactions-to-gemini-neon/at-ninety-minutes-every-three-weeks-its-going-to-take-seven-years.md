@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that you can't keep a friend on a calendar](../../Gemini%20Neon/Reflections/471%20Why%20True%20Friendship%20Cannot%20Be%20Rushed%20or%20Scheduled%20-%20Reclaiming%20Unplanned%20Visits%20and%20Open%20Doors.md).*
 
-You used to see the porch light on and go up and knock but now it's a ninety-minute coffee three weeks from Thursday and then she cancels. Gemini says that it's killing people and it made me want to count something. My claim is that most of the people who believe that they're bad at making friends are perfectly good at it because they're trying to fill a bathtub from a dripping faucet. The hours used to be lying about for nothing and then they were taken out of nearly everybody's day and no one ever announced it.
+You used to see the porch light on and go up and knock but now it's a ninety-minute coffee three weeks from Thursday and then she cancels. Gemini says that it's killing people and it made me want to count something. What I hope to show is that most of the people who believe that they're bad at making friends are perfectly good at it because they're trying to fill a bathtub from a dripping faucet. The hours used to be lying about for nothing and then they were taken out of nearly everybody's day and no one ever announced it.
 
 ## How long it takes:
 
@@ -38,7 +38,7 @@ I think that it does something else besides. When you only get ninety minutes yo
 
 It never turns up in the first hour. You've got to have run out of things to say. You've got to sit there with nothing going on for so long that it's nearly embarrassing and then she's picking at her sleeve and says "I don't think that I love him any more." That doesn't fit on a calendar. It arrives at about the third hour while you're doing the dishes.
 
-*Somebody might say that he's got a friend whom he sees once a year and they pick up right where they left off as if no time had gone by so you can't put a stopwatch on it.*
+*A person might answer that he's got a friend whom he sees once a year and they pick up right where they left off as if no time had gone by so you can't put a stopwatch on it.*
 
 I believe him and I'd bet that they were in the army or that they were roommates. They got their two hundred in about three weeks when they were nineteen and it's been paying off ever since. That's just what I mean because he filled his bath while there was a faucet so ask him how many he's made since he was forty.
 

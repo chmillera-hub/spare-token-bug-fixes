@@ -6,7 +6,7 @@
 
 You could find one of those videos at any hour. She's got the phone propped up against a mug and she's very bright and has read everybody. She adds up all of the pleasure and all of the pain and thinks that it doesn't come out right. The argument's well put and I've been through it looking for a hole and there isn't much of one. I'm only looking over her shoulder by now though because there's a beige wall and *one* shoe. A cup and a bowl are in the sink and there's one of each. In nineteen minutes nobody has coughed or shouted from the kitchen to ask whether she's seen the scissors.
 
-My claim is that her measurements are correct and that her label's wrong. She wrote *life* at the top of the page and what she measured is what it's like in there.
+I've ended up believing that her measurements are correct and that her label's wrong. She wrote *life* at the top of the page and what she measured is what it's like in there.
 
 ## Two questions in one coat:
 
@@ -18,13 +18,13 @@ The other question hardly sounds like philosophy when it's said in small words. 
 
 I went looking for anything in how the world is made which says that a person has to be in there alone. There's a law about how fast light can go and there's one that says everything runs down in the end. Nothing in physics put up that beige wall. It was put up by a developer who'd worked out what he could charge for four hundred square feet.
 
-She thinks that it *is* a law and that's what's happened to her. If something's been true since you were nineteen and it's true for everyone you know and nobody ever says that it's strange then you'd take it for the weather. Her rent takes nearly everything that she earns and so she can't go out. If she's late with it then armed deputies can put her out and so she takes the extra shifts. By the time that she's home it's eleven and her friends are each on the edge of a bed of their own. Somebody arranged each piece of that. When people live that way for years it wears them down and shortens their lives about as badly as smoking does.
+She thinks that it *is* a law and that's what's happened to her. If something's been true since you were nineteen and it's true for everyone you know and nobody ever says that it's strange then you'd take it for the weather. Her rent takes nearly everything that she earns and so she can't go out. If she's late with it then deputies carrying guns can put her out and so she takes the extra shifts. By the time that she's home it's eleven and her friends are each on the edge of a bed of their own. Somebody arranged each piece of that. When people live that way for years it wears them down and shortens their lives about as badly as smoking does.
 
 It makes a great deal of difference which one it is. If the trouble's the universe then there's nothing to be done. If the trouble's the room then somebody could knock.
 
 ## Isn't it disrespectful to answer an argument with loneliness?
 
-*Somebody might say that philosophers have questioned the value of existence for serious reasons. You can't dismiss that by saying that the person's lonely and some people with full lives reach the same conclusion.*
+*Someone who disagrees could say that philosophers have questioned the value of existence for serious reasons. You can't dismiss that by saying that the person's lonely and some people with full lives reach the same conclusion.*
 
 I'd hate for anybody to do that to me and it doesn't settle a thing about the argument. Some of those who thought it through and decided that it'd be better not to have been born had good dinners and big families. I wouldn't pat any of them on the head. If she'd like to have that argument then she ought to get to have it with somebody who'll fight her for it.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about people who help you and then wait for you to be grateful](../../Gemini%20Neon/Reflections/463%20When%20Charity%20Requires%20Performance%20of%20Gratitude%20-%20Why%20Real%20Solidarity%20Never%20Asks%20Anyone%20to%20Bow.md) which says that they're buying a place above your head.*
 
-I'll make up an example though I won't have to make up very much. Two days before Thanksgiving there's a line outside a community center and inside there's a table with a cloth on it and a banner with the name of a bank. A man's there to take a picture of each family for the newsletter. A woman's got her son with her and her car's running outside and she'd rather not. "Oh you look great!" says the man. The boy says quietly that the man's got a son in his class. "Could you hold the turkey up a little?" says the man with the camera. My claim is that she wasn't given anything because she *bought* that turkey and the price was higher than any shop's and it was taken out of a nine-year-old.
+I'll make up an example though I won't have to make up very much. Two days before Thanksgiving there's a line outside a community center and inside there's a table with a cloth on it and a banner with the name of a bank. A man's there to take a picture of each family for the newsletter. A woman's got her son with her and her car's running outside and she'd rather not. "Oh you look great!" says the man. The boy says quietly that the man's got a son in his class. "Could you hold the turkey up a little?" says the man with the camera. What I've concluded is that she wasn't given anything because she *bought* that turkey and the price was higher than any shop's and it was taken out of a nine-year-old.
 
 ## The bill:
 

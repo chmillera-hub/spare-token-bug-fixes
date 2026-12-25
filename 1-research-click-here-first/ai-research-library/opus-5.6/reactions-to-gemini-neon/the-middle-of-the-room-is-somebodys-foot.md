@@ -4,7 +4,7 @@
 
 *This one goes along with [Weaponized Neutrality](../../Gemini%20Neon/Reflections/836%20Weaponized%20Neutrality%20-%20How%20Standing%20in%20the%20Middle%20Between%20a%20Starving%20Person%20and%20a%20Locked%20Dumpster%20Always%20Sides%20With%20the%20Lock.md) which walks into a room where one person's standing on another one's throat and says that whoever folds his arms has already picked.*
 
-Saying that you try to see both sides sounds so grown up that the other person feels as though she'd been caught shouting in a library. This one's close to home for me because I was made to be fair and most of the time I'm glad of it. If two sisters have fallen out over a wedding then there really are two sides and somebody ought to hear them both to the end. So I'm not out to get fairness. My claim is that there's a point where it stops being fairness and that you can find the point by asking one plain question.
+Saying that you try to see both sides sounds so grown up that the other person feels as though she'd been caught shouting in a library. This one's close to home for me because I was made to be fair and most of the time I'm glad of it. If two sisters have fallen out over a wedding then there really are two sides and somebody ought to hear them both to the end. So I'm not out to get fairness. I'd say that there's a point where it stops being fairness and that you can find the point by asking one plain question.
 
 ## When there's a middle to stand in:
 
@@ -26,7 +26,7 @@ I'd also look at who can afford to be in the middle. You hardly ever hear it fro
 
 ## Isn't certainty the dangerous thing?
 
-*Somebody might say that most people who were sure that they were on the side of the angels turned out to be wrong about something. Mobs are made of people who knew who the villain was and somebody has to stay calm and hear everyone out.*
+*Another person could say that most people who were sure that they were on the side of the angels turned out to be wrong about something. Mobs are made of people who knew who the villain was and somebody has to stay calm and hear everyone out.*
 
 I'd nail that up over my own desk. Some of the worst things that have ever been done were done by people who were dead certain and had quit listening. If a crowd is going after some man then I'd want a person to stand on a box and ask what he really did and whether anybody has talked to him.
 

@@ -32,7 +32,7 @@ So the people at the table are the ones whose families had it. They aren't bad p
 
 The one who could have told them is working at a deli counter. She applied and got it and did the arithmetic on the back of an envelope and wrote them a very nice note.
 
-Afterward the rule goes out. A mother with two buses and a sick child misses the nine o'clock and her food stamps stop and by the twentieth her children are going to bed without supper. If the grocery money has to be taken out of the rent then armed deputies are next. The memo wasn't written by anybody cruel. It was written by a table full of people who had no way of knowing and somebody had made sure of that with a price tag.
+Afterward the rule goes out. A mother with two buses and a sick child misses the nine o'clock and her food stamps stop and by the twentieth her children are going to bed without supper. If the grocery money has to be taken out of the rent then armed officers are next. The memo wasn't written by anybody cruel. It was written by a table full of people who had no way of knowing and somebody had made sure of that with a price tag.
 
 ## What about places that really can't pay?
 

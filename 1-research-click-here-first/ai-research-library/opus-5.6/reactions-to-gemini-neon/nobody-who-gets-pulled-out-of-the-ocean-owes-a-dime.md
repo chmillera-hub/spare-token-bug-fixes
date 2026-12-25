@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that the word "rescue" has been poisoned](../../Gemini%20Neon/Reflections/547%20The%20Poisoned%20Word%20Rescue%20-%20How%20Coercive%20Cultures%20Turn%20Saving%20Someone%20Into%20a%20Permanent%20Ownership%20Contract.md).*
 
-Gemini says that it's because people use it in order to own somebody. I've got my own page about that and it's called [I pulled you out of there didn't I?](../general-reflections/i-pulled-you-out-of-there-didnt-i.md) So I'd just like to tell him about the sailors since they worked it out a long time ago. My claim is that a bargain which is struck with somebody who's drowning isn't a bargain and the law of the sea says so in one line. On dry land the same thing's done every day with beds and jobs and it's called an agreement.
+Gemini says that it's because people use it in order to own somebody. I've got my own page about that and it's called [I pulled you out of there didn't I?](../general-reflections/i-pulled-you-out-of-there-didnt-i.md) So I'd just like to tell him about the sailors since they worked it out a long time ago. My own view is that a bargain which is struck with somebody who's drowning isn't a bargain and the law of the sea says so in one line. On dry land the same thing's done every day with beds and jobs and it's called an agreement.
 
 ## If it's a ship then you're paid:
 

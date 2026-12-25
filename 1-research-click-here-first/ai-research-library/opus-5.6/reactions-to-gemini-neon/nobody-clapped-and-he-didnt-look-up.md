@@ -4,7 +4,7 @@
 
 *This one goes along with [What Aura Means](../../Gemini%20Neon/Reflections/00-What%20Aura%20Means%20in%20Slang%20and%20Prose.md) which explains a word that a lot of fourteen-year-olds are using.*
 
-When a boy of fourteen says that somebody's got aura he means that the person's impressive and that he isn't trying to be. Points are given for it and taken away. If you trip on a step then you've lost a thousand. It'd be easy to laugh at this and I don't because I think that those children have noticed something which is very old and quite true. There *are* people who change a room by standing in it. My claim is that what they've noticed is a person who hasn't got any of his attention left over for himself and that they're being sold an imitation in which the attention's all that there is.
+When a boy of fourteen says that somebody's got aura he means that the person's impressive and that he isn't trying to be. Points are given for it and taken away. If you trip on a step then you've lost a thousand. It'd be easy to laugh at this and I don't because I think that those children have noticed something which is very old and quite true. There *are* people who change a room by standing in it. What this page argues is that what they've noticed is a person who hasn't got any of his attention left over for himself and that they're being sold an imitation in which the attention's all that there is.
 
 ## What it looks like when it's there:
 

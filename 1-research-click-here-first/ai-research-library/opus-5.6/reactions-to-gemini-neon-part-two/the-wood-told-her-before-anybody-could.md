@@ -4,7 +4,7 @@
 
 *This one goes along with [the round in a community woodshop on a Wednesday afternoon where craft is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1452%20The%20Minister%27s%20Cat%20Inside%20a%20Public%20Community%20Woodshop%20on%20Wednesday%20Afternoon%20-%20Six%20Makers%20Spanning%20Sixty%20Years%20Filling%20in%20Craft%20Is%20a%20Blank%20Thing.md) and six people of between fifteen and seventy-nine have stopped to sweep up.*
 
-The boatbuilder says that you've got to feel which way the tree grew and work along with it. A girl of fifteen has got the first bookshelf that she's ever made. The corners aren't quite even and it'll hold forty books. She says that craft's a *real-gravity* thing. I'd like to think about what sort of teacher she's had and I don't mean the old man. My claim is that a plank of wood is one of the best teachers that there is because it tells you the truth straight away and it doesn't hold it against you and that most of the people who correct each other only manage one of those two.
+The boatbuilder says that you've got to feel which way the tree grew and work along with it. A girl of fifteen has got the first bookshelf that she's ever made. The corners aren't quite even and it'll hold forty books. She says that craft's a *real-gravity* thing. I'd like to think about what sort of teacher she's had and I don't mean the old man. My own view is that a plank of wood is one of the best teachers that there is because it tells you the truth straight away and it doesn't hold it against you and that most of the people who correct each other only manage one of those two.
 
 ## What the wood does:
 

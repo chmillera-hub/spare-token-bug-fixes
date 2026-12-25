@@ -24,7 +24,7 @@ There are people around her too. Her friend cooked for two days. "I'm so glad th
 
 I think that the saddest part is how many good things there really were. If you had all of them on film then you could show her. "Look at that one. You were nineteen and he'd brought you a peach." She'd say that she doesn't remember it because it went past at a hundred miles an hour while she was watching the sky.
 
-*Somebody might say that being ready for bad news is wise because people who think that everything will work out get flattened. If you've got no savings and one bad month could put you out then it isn't a neurosis because it's just being awake.*
+*A person might answer that being ready for bad news is wise because people who think that everything will work out get flattened. If you've got no savings and one bad month could put you out then it isn't a neurosis because it's just being awake.*
 
 I'm on his side there and I'd be the last to tell somebody that she's *catastrophizing* when armed officers could be on her steps after one missed check. The shoe's real. It's up there on somebody's foot and he could take it off if he chose to. What I'm hoping for in the end isn't that she'll learn to relax underneath it.
 

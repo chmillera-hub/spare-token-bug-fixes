@@ -6,7 +6,7 @@
 
 I decided to take that voice at its word. If it's impossible for everybody to have food and a roof then something must be stopping it and I wanted to find out what. You can't fly by flapping your arms because of gravity and so nobody holds meetings about it. I went looking for whatever plays the part of gravity here.
 
-My claim is that there isn't one. What I found was a stack of paper with people standing behind it and that's a very different sort of obstacle because somebody wrote it and somebody could write something else.
+What I'd argue is that there isn't one. What I found was a stack of paper with people standing behind it and that's a very different sort of obstacle because somebody wrote it and somebody could write something else.
 
 ## Going down the list:
 
@@ -36,7 +36,7 @@ There's somebody whom the voice helps however it got there. If you owned some th
 
 ## Haven't people tried this and had it end in disaster?
 
-*Somebody might say that every perfect society in history turned into a prison. He'd rather make small improvements and accept that human beings are flawed.*
+*A doubtful reader might say that every perfect society in history turned into a prison. He'd rather make small improvements and accept that human beings are flawed.*
 
 He's right about those disasters and I'd take them as seriously as he does. There were men who had a picture of a perfect world and when real people didn't fit into it they had those people killed. If anybody's plan needs for some group to be gotten rid of first then I'd get as far from him as I could.
 

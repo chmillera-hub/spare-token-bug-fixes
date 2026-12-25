@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about bonuses for not getting hurt](../../Gemini%20Neon/Reflections/543%20Who%20Lost%20the%20Bonus%20When%20You%20Got%20Hurt%20-%20How%20Corporate%20Safety%20Metrics%20Punish%20Injured%20Workers%20Into%20Hiding%20Their%20Own%20Pain.md) which says that what you'll buy with one is people not *saying* that they were.*
 
-I'd like to show what that looks like when it's gone all the way to the top. In April of 2010 an oil rig blew up in the Gulf of Mexico. Eleven men were killed. After burning for two days it sank and oil poured out of the bottom of the sea until July. A year later the company that owned the rig sent in the paper that says what its leaders are paid. A quarter of the bonus was for safety. The company wrote that it had been the best year for that in its history and gave them two thirds of it. My claim is that nobody had to lie for that to happen and that this is what's frightening about it. A number had taken the place of the thing that it was supposed to be about.
+I'd like to show what that looks like when it's gone all the way to the top. In April of 2010 an oil rig blew up in the Gulf of Mexico. Eleven men were killed. After burning for two days it sank and oil poured out of the bottom of the sea until July. A year later the company that owned the rig sent in the paper that says what its leaders are paid. A quarter of the bonus was for safety. The company wrote that it had been the best year for that in its history and gave them two thirds of it. What I hope to show is that nobody had to lie for that to happen and that this is what's frightening about it. A number had taken the place of the thing that it was supposed to be about.
 
 ## How it was arrived at:
 

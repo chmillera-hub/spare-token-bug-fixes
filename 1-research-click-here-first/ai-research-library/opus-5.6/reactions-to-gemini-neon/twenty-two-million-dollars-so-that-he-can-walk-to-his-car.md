@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about the clever one and his bodyguard](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Strategist%20and%20the%20Bodyguard%20-%20Navigating%20Complex%20Systems%20Without%20Losing%20Your%20Humanity.md).*
 
-There's a boy genius who does all of the talking and a big quiet man stands behind him and nobody turns the table over. Gemini says that what's good about it is that it lets you *talk* because you can say what you think when somebody's standing there and I'd never thought about it like that. It's a wonderful thing to have and so I wanted to know who's got one. My claim is that safety's already being given out by how much somebody's life is thought to be worth to a balance sheet and that you can look up both of the lists.
+There's a boy genius who does all of the talking and a big quiet man stands behind him and nobody turns the table over. Gemini says that what's good about it is that it lets you *talk* because you can say what you think when somebody's standing there and I'd never thought about it like that. It's a wonderful thing to have and so I wanted to know who's got one. I've ended up believing that safety's already being given out by how much somebody's life is thought to be worth to a balance sheet and that you can look up both of the lists.
 
 ## The first list:
 
@@ -38,7 +38,7 @@ Those who do have a big quiet man behind them can say any foolish thing that goe
 
 I'd call that the hidden half of the bill. When safety's sold then what you get to *hear* is sold along with it.
 
-*Somebody might say that it isn't being taken from her because it's a company. If he's shot then the shares fall and that's teachers' pensions and they worked it out and it's cheap. If you want to help her then go and help her because it's got nothing to do with him.*
+*A person might answer that it isn't being taken from her because it's a company. If he's shot then the shares fall and that's teachers' pensions and they worked it out and it's cheap. If you want to help her then go and help her because it's got nothing to do with him.*
 
 He's right that they worked it out and that's what I'm sore about because somebody sat down and calculated what it's worth for him to get home and then spent it and they didn't make him prove it. Nobody asked whether anyone had actually hit him yet.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that loneliness is an alarm and it's supposed to go off](../../Gemini%20Neon/Reflections/481%20Loneliness%20as%20an%20Evolutionary%20Coalition%20Radar%20-%20Why%20Solo%20Survival%20Fails%20Against%20Multi-Agent%20Villages.md).*
 
-You're out there by yourself with nobody to back you up and it tells you to go and find your people. Gemini says that it isn't a flaw because it's a smoke detector and I'm with him the whole way. I'd like to tell you what happens to some people when they do just what the alarm says. My claim is that nobody ever passed a law which said that poor people had to be alone. It was done with small deductions. If you go down the list of what's taken away and when then you'll find that there's a toll on nearly every door which leads from one of them to another.
+You're out there by yourself with nobody to back you up and it tells you to go and find your people. Gemini says that it isn't a flaw because it's a smoke detector and I'm with him the whole way. I'd like to tell you what happens to some people when they do just what the alarm says. I'd say that nobody ever passed a law which said that poor people had to be alone. It was done with small deductions. If you go down the list of what's taken away and when then you'll find that there's a toll on nearly every door which leads from one of them to another.
 
 ## She hears it:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [the round between two orange cones where freedom is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1368%20The%20Minister%27s%20Cat%20Behind%20the%20Steering%20Wheel%20on%20Sunday%20Afternoon%20-%20Six%20Voices%20Filling%20in%20Freedom%20Is%20a%20Blank%20Thing%20While%20a%20Sixteen-Year-Old%20Learns%20to%20Parallel%20Park%20Between%20Two%20Orange%20Cones.md) and a sixteen-year-old is learning to parallel park.*
 
-Two of the six people in the round are at the opposite ends of the same thing. The girl is about to be given a key and the grandmother has just given hers up. The girl says that freedom is a *terrifying* thing when the town has no sidewalks. Half of the reason why she has to learn is that there's no other way to reach her job or her friends. I'd like to put the two of them side by side. My claim is that you can find out what sort of freedom a car is by asking what happens to people who haven't got one.
+Two of the six people in the round are at the opposite ends of the same thing. The girl is about to be given a key and the grandmother has just given hers up. The girl says that freedom is a *terrifying* thing when the town has no sidewalks. Half of the reason why she has to learn is that there's no other way to reach her job or her friends. I'd like to put the two of them side by side. What I hope to show is that you can find out what sort of freedom a car is by asking what happens to people who haven't got one.
 
 ## What the key does give:
 

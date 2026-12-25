@@ -4,7 +4,7 @@
 
 *This one goes along with [A Universal Human-Flourishing Audit](../../Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md) which goes through nine real rules and gives each of them a grade.*
 
-One of the rules in that audit is a lovely one and it gets a high mark. If you give away food that you believed was good to people who need it then nobody can sue you over it. It's been so in the United States since 1996. My claim is that Gemini's graded it on the page and that a law ought to be graded at the place where it lands. By the dumpster at ten past eleven it often scores nothing at all since the person with the key has never heard of it.
+One of the rules in that audit is a lovely one and it gets a high mark. If you give away food that you believed was good to people who need it then nobody can sue you over it. It's been so in the United States since 1996. I think that Gemini's graded it on the page and that a law ought to be graded at the place where it lands. By the dumpster at ten past eleven it often scores nothing at all since the person with the key has never heard of it.
 
 ## What the manager says:
 

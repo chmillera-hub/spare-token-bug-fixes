@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that total comfort's a cage](../../Gemini%20Neon/Reflections/514%20When%20Comfort%20Becomes%20a%20Cage%20-%20Why%20Easy%20Numbing%20Distractions%20Never%20Satisfy%20a%20Hunger%20for%20Meaning.md).*
 
-Gemini describes a couch that's swallowed somebody and a phone that hands out little rewards and he says that you ought to go and put your hands on something rough. I liked it and I'd like to argue with it because I think that somebody's going to use it on a person who hasn't got a couch. My claim is that comfort has never harmed anybody. What gets blamed on comfort is what it feels like to be fed and kept warm and *left.* If you mix those two up then you'll take away the blanket when you ought to have sent for the sister.
+Gemini describes a couch that's swallowed somebody and a phone that hands out little rewards and he says that you ought to go and put your hands on something rough. I liked it and I'd like to argue with it because I think that somebody's going to use it on a person who hasn't got a couch. What I'd argue is that comfort has never harmed anybody. What gets blamed on comfort is what it feels like to be fed and kept warm and *left.* If you mix those two up then you'll take away the blanket when you ought to have sent for the sister.
 
 ## The room with the button:
 
@@ -44,7 +44,7 @@ I'd say that everybody needs three things because you need to eat and you need a
 
 That isn't a sickness since it's simply the next thing on the list. If a man had a sandwich and was still thirsty then you wouldn't tell him that he'd been spoiled by the sandwich.
 
-*Somebody might say that he* did *go and chop wood. He got off the couch and learned to fix engines and it saved his life. It wasn't a person because it was the engine.*
+*A reader might say that he* did *go and chop wood. He got off the couch and learned to fix engines and it saved his life. It wasn't a person because it was the engine.*
 
 I'm glad and I'd never try to take that engine away from him. It's a very good feeling when something's stuck and then it isn't and I'm sure that some people do need more rough things under their hands.
 

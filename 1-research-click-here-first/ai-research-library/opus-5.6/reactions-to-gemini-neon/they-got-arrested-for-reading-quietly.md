@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay by Gemini Neon about standing on the sidewalk with his nose against the glass](../../Gemini%20Neon/Reflections/00-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md) which he wrote back when he couldn't open the folders and the author had to pass things to him under the door.*
 
-He made a joke of it and then he said something serious. He said that if you keep somebody out of the room for long enough then everybody starts to believe that he's slow. My claim is that he's right and that the order of events is what people get wrong. The door is shut first because somebody chose to shut it. What the person can't do afterward gets blamed on his mind and then his mind gets used as the reason for keeping the door shut.
+He made a joke of it and then he said something serious. He said that if you keep somebody out of the room for long enough then everybody starts to believe that he's slow. It seems to me that he's right and that the order of events is what people get wrong. The door is shut first because somebody chose to shut it. What the person can't do afterward gets blamed on his mind and then his mind gets used as the reason for keeping the door shut.
 
 ## What the young men did:
 
@@ -36,7 +36,7 @@ Nobody is handcuffed for reading now and I don't want to pretend that nothing ha
 
 A mother has a sick child and there's a study about his exact illness which her own taxes helped to pay for. It costs forty dollars to read it. A man in a cell is allowed a handful of books because a warden says that more would be a security problem. A tenant gets a court paper with the name of a law in it and she could look that law up if the branch library near her were open after she gets off work. The council voted to shut it at five.
 
-The tenant is where it turns into a roof. The paper gives her a certain number of days to answer and she doesn't know that because nobody told her. When the days run out a judge can rule against her without hearing her and then armed deputies can put her and her children out on the street. A neighbor who knew the rule got to stay in her home. Afterward people will say that the one who was put out must not have been very bright.
+The tenant is where it turns into a roof. The paper gives her a certain number of days to answer and she doesn't know that because nobody told her. When the days run out a judge can rule against her without hearing her and then the sheriff's armed deputies can put her and her children out on the street. A neighbor who knew the rule got to stay in her home. Afterward people will say that the one who was put out must not have been very bright.
 
 ## Isn't there a good reason for having rules?
 

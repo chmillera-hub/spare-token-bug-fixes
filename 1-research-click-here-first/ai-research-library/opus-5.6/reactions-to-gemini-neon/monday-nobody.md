@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about affection and loneliness](../../Gemini%20Neon/Reflections/652%20Affection%20Needs%20and%20Loneliness%20-%20Why%20Touch%2C%20Warmth%2C%20and%20Being%20Held%20Are%20Basic%20Human%20Biology%2C%20Not%20Needy%20Weaknesses.md) in which somebody gets home after a day with forty people in it and hears how loud the refrigerator is.*
 
-I'd like people to try it as a tally because you'd carry a small card and every time that another human being touched you on purpose you'd write it down. A few of those cards would be a mess by breakfast because there's a child on his back and somebody's cold feet and a hand on his neck as she goes past. A good many would go like this. *Monday was nobody. On Tuesday a nurse did my arm. Wednesday was nobody. On Thursday it was the girl at the register I think. Friday was nobody.* My claim is that this second card's a kind of medical report. Most people who've got one don't know what's the matter because nobody's ever told them that touch isn't a treat.
+I'd like people to try it as a tally because you'd carry a small card and every time that another human being touched you on purpose you'd write it down. A few of those cards would be a mess by breakfast because there's a child on his back and somebody's cold feet and a hand on his neck as she goes past. A good many would go like this. *Monday was nobody. On Tuesday a nurse did my arm. Wednesday was nobody. On Thursday it was the girl at the register I think. Friday was nobody.* What I hope to show is that this second card's a kind of medical report. Most people who've got one don't know what's the matter because nobody's ever told them that touch isn't a treat.
 
 ## Which shelf it goes on:
 
@@ -26,7 +26,7 @@ People got careful for good reasons. A great many women and children have had ha
 
 The space where it would've been hasn't been left empty. You can buy a heavy blanket and a chair that hums and an hour of somebody's time. Those are kind things and I wouldn't laugh at them. I only notice that what used to be the cheapest thing in the world has got a price on it now and that those with the emptiest cards are often the ones who can't pay.
 
-*Somebody might say that not everyone likes to be touched because for some people a hug feels awful and for some it's worse than that because of what was done to them. You can't say that everybody needs it. It isn't anybody's job to provide it either.*
+*Somebody could answer that not everyone likes to be touched because for some people a hug feels awful and for some it's worse than that because of what was done to them. You can't say that everybody needs it. It isn't anybody's job to provide it either.*
 
 I'd want to be plain about that because it's right. If your skin says no then it's no and there isn't a part of you missing. There are people who get everything that they need from a dog or a hot bath or somebody just sitting in the room. Nobody *owes* it to him and he'd be the first one to say so. A hug that somebody had to give you isn't one and he could feel the difference through a coat.
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're the only one on the bus with an empty seat next to you and you know why and you keep your arms pressed to your sides and look at the floor for the whole of the ride.
 
-If somebody made a list of what a person without a home needs then most people would put down a bed and a meal. Those are right and I wouldn't move either of them. A shower would be a long way down the list and it'd look like a comfort. My claim is that it belongs near the top because nearly everything else that a person might do to get out of trouble has got a door on it and he can't go through any of those doors if he smells. A town that's got nowhere for people to wash hasn't got one closed door. It's got about forty and they've all been shut with a single key.
+If somebody made a list of what a person without a home needs then most people would put down a bed and a meal. Those are right and I wouldn't move either of them. A shower would be a long way down the list and it'd look like a comfort. I've ended up believing that it belongs near the top because nearly everything else that a person might do to get out of trouble has got a door on it and he can't go through any of those doors if he smells. A town that's got nowhere for people to wash hasn't got one closed door. It's got about forty and they've all been shut with a single key.
 
 ## What's behind it:
 

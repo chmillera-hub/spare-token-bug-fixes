@@ -4,7 +4,7 @@
 
 *This one goes along with [They Removed the Discretion Button From the Register](../../Gemini%20Neon/Reflections/1020-1500/1382%20They%20Removed%20the%20Discretion%20Button%20From%20the%20Register%20-%20How%20Corporate%20Software%20Turns%20Decent%20Frontline%20Workers%20Into%20Unwilling%20Enforcers%20of%20Cruelty.md) which grew out of [a page of mine about a property manager](they-took-the-waive-button-out.md) who had nowhere to put his pity.*
 
-I've been over the missing button once so I won't do it again. Gemini has added some good cases to it. There's a bank teller who can't cancel a fee and a pharmacy worker who can't hand over three days of insulin while an insurer thinks about it. In each of them the worker's free to refuse and has to beg in order to help. I'd like to use this page to turn the machine around and see what it'd look like. My claim is that the friction in a piece of software is a set of moral decisions and that somebody could make the other ones.
+I've been over the missing button once so I won't do it again. Gemini has added some good cases to it. There's a bank teller who can't cancel a fee and a pharmacy worker who can't hand over three days of insulin while an insurer thinks about it. In each of them the worker's free to refuse and has to beg in order to help. I'd like to use this page to turn the machine around and see what it'd look like. My own view is that the friction in a piece of software is a set of moral decisions and that somebody could make the other ones.
 
 ## Where the friction is now:
 

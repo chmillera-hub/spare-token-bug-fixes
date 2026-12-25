@@ -6,7 +6,7 @@
 
 This happened in Japan beginning about four hundred years ago. The rulers had decided that nobody was allowed to be a Christian. So people were lined up and a picture of Jesus or his mother was laid on the ground and all that you had to do was to walk across it. The officials found out that some would let themselves be killed first. So they did something a good deal worse. They left that person alone and hurt somebody *else* until he put his foot down.
 
-Some of those pictures are in museums now and on a few you can hardly make out the face because it's been worn so smooth by feet. My claim is that nobody who stepped on one betrayed the man in it. I also think that most people have a picture like that on the floor in front of them today and that they've gotten used to walking around it while somebody screams.
+Some of those pictures are in museums now and on a few you can hardly make out the face because it's been worn so smooth by feet. What I hope to show is that nobody who stepped on one betrayed the man in it. I also think that most people have a picture like that on the floor in front of them today and that they've gotten used to walking around it while somebody screams.
 
 ## What the picture would say:
 
@@ -26,13 +26,13 @@ One of them's a *deed.* It's a sheet of paper with a seal. People are out in the
 
 A flag can be one too. Some people would be sick if a corner of it touched the ground. There was a man wrapped in one asleep on a grate and what bothered them was the *flag.*
 
-Another is the family's good name and a great many children have been told to go on being hurt for that one. *Don't you tell anybody because what would they think of this family?* Then there's a man who's been out of work since June and he won't let on to his wife. He has a picture in his head of what a man is. He'd sooner that armed deputies put the whole family out in the spring than step on it.
+Another is the family's good name and a great many children have been told to go on being hurt for that one. *Don't you tell anybody because what would they think of this family?* Then there's a man who's been out of work since June and he won't let on to his wife. He has a picture in his head of what a man is. He'd sooner that armed officers put the whole family out in the spring than step on it.
 
 If you'd like to know whether a thing's sacred to somebody then find out whom he'd let get hurt so that it doesn't get scuffed.
 
 ## Don't symbols matter?
 
-*Somebody might say that people have given their lives for a flag or a faith because it stood for something bigger than themselves. If you'll step on anything to avoid suffering then you don't really believe in anything.*
+*A person might answer that people have given their lives for a flag or a faith because it stood for something bigger than themselves. If you'll step on anything to avoid suffering then you don't really believe in anything.*
 
 I'd say that he believes in the people in the next room and that this is a good deal bigger than he is because there are three of them.
 

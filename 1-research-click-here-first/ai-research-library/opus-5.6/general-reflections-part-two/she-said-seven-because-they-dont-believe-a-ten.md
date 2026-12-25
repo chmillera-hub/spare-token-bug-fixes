@@ -2,7 +2,7 @@
 
 **Emotional energy:** He's asked you to give it a number and you're sitting on the crackly paper trying to work out what sort of a face goes with a number that somebody would believe.
 
-There's a question which is asked in every hospital and it sounds as fair as a question can be. *On a scale from zero to ten how bad is it?* Anybody could answer that. In practice a great many people don't answer it at all because they do a small piece of arithmetic first. If she says ten then he'll look at how she's sitting and decide that she's dramatic. If she says five then she'll be sent home. So she says seven and tries to wince at about the right moment. My claim is that she's been turned into the advocate for her own body in front of somebody who's judging the performance. Whether she's believed has got very little to do with how much it hurts.
+There's a question which is asked in every hospital and it sounds as fair as a question can be. *On a scale from zero to ten how bad is it?* Anybody could answer that. In practice a great many people don't answer it at all because they do a small piece of arithmetic first. If she says ten then he'll look at how she's sitting and decide that she's dramatic. If she says five then she'll be sent home. So she says seven and tries to wince at about the right moment. I think that she's been turned into the advocate for her own body in front of somebody who's judging the performance. Whether she's believed has got very little to do with how much it hurts.
 
 ## The things that you've got to get right:
 

@@ -28,7 +28,7 @@ He's also tired. A person who's working two jobs to stay ahead of the armed depu
 
 ## Isn't it better not to have strings?
 
-*Somebody might say that he'd rather pay. When family does you a favor then you never hear the end of it and the person driving that car needs the money a lot more than he needs anybody's friendship.*
+*A doubtful reader might say that he'd rather pay. When family does you a favor then you never hear the end of it and the person driving that car needs the money a lot more than he needs anybody's friendship.*
 
 Some people will give you a lift and bring it up at every holiday until you die. I wouldn't call that a favor because it's a loan with terrible interest. If somebody keeps a list like that on you then paying a stranger is a relief and I'd do it too.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [Evaluating Negative Thought Patterns](../../Gemini%20Neon/Reflections/678%20Evaluating%20Negative%20Thought%20Patterns%20-%20Why%20Half%20of%20What%20We%20Call%20Anxiety%20Is%20Just%20an%20Accurate%20Reading%20of%20an%20Unkind%20System.md) in which somebody opens up an app about cognitive distortions and writes down the thing that's knotting up her stomach and finds out that it isn't distorted.*
 
-There's a needle on the dashboard and it's pointing at empty. You could tap on the glass. You could tell yourself that you've been on empty before and it worked out. If the gauge is broken then you ought to do all of that. Some people's needles have been stuck there since they were six with a full tank and it's a misery and those worksheets have helped a great many of them. My claim is that somebody ought to look in the *tank* first and that hardly anybody does because of what it would mean if it's dry.
+There's a needle on the dashboard and it's pointing at empty. You could tap on the glass. You could tell yourself that you've been on empty before and it worked out. If the gauge is broken then you ought to do all of that. Some people's needles have been stuck there since they were six with a full tank and it's a misery and those worksheets have helped a great many of them. What this page argues is that somebody ought to look in the *tank* first and that hardly anybody does because of what it would mean if it's dry.
 
 ## Reading what she wrote:
 

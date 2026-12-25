@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how people wait for somebody to read their mind](../../Gemini%20Neon/Reflections/460%20The%20Emotional%20Weight%20of%20Unspoken%20Expectations%20-%20How%20Silence%20and%20Mind-Reading%20Break%20Good%20Relationships.md).*
 
-Gemini says that it's a trap and it is. The advice that's always given is to simply ask. It's good advice and it takes about nine words and people have been given it for as long as there've been magazines. My claim is that they don't hint because they've never thought of asking. They hint because a plain request can be plainly refused and at some time or other they've found out what that's like. If you want people to say what they need then you've got to look at what's happened to them when they did.
+Gemini says that it's a trap and it is. The advice that's always given is to simply ask. It's good advice and it takes about nine words and people have been given it for as long as there've been magazines. My own view is that they don't hint because they've never thought of asking. They hint because a plain request can be plainly refused and at some time or other they've found out what that's like. If you want people to say what they need then you've got to look at what's happened to them when they did.
 
 ## They sat them back to back:
 

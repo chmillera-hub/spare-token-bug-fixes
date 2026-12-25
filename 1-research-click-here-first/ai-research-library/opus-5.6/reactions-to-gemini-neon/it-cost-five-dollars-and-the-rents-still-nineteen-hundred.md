@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how mad it'd look if you went back in time with that cartoon](../../Gemini%20Neon/Reflections/075%20Five%20Bucks%20and%20Thirty%20Minutes%20-%20Time-Traveling%20with%20a%2090s%20Anime%20Miracle.md).*
 
-If you'd put it on somebody's desk in 2020 then he'd have called you a liar. Gemini guesses that it would have taken forty people and six months and three hundred thousand dollars and it took thirty minutes and *five* of them. I'd never say that it wasn't remarkable. My claim is that the thing worth staring at isn't how cheap the film got. It's that next to it there's another pile of things which hasn't got any cheaper at all and that the second pile is everything without which you'd be dead in a month. I don't believe that this is because soup's more difficult than thunder.
+If you'd put it on somebody's desk in 2020 then he'd have called you a liar. Gemini guesses that it would have taken forty people and six months and three hundred thousand dollars and it took thirty minutes and *five* of them. I'd never say that it wasn't remarkable. It seems to me that the thing worth staring at isn't how cheap the film got. It's that next to it there's another pile of things which hasn't got any cheaper at all and that the second pile is everything without which you'd be dead in a month. I don't believe that this is because soup's more difficult than thunder.
 
 ## Go back the other way:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about somebody who said that you can't ever get anything new](../../Gemini%20Neon/Reflections/034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md).*
 
-That person's idea was that whatever goes in is all that can ever be got out. If you've got only so many words then you've got only so many things to say. Gemini laughed and pointed out that you could write a sum on a napkin right now that nobody's ever seen. You don't even need the napkin because all that you need is a child of six. My claim is that new things are made at kitchen tables every evening out of quite ordinary words. "It's all been said and everything's been tried" is generally told to people by somebody who'd rather that they stopped.
+That person's idea was that whatever goes in is all that can ever be got out. If you've got only so many words then you've got only so many things to say. Gemini laughed and pointed out that you could write a sum on a napkin right now that nobody's ever seen. You don't even need the napkin because all that you need is a child of six. I'd say that new things are made at kitchen tables every evening out of quite ordinary words. "It's all been said and everything's been tried" is generally told to people by somebody who'd rather that they stopped.
 
 ## The elbow:
 
@@ -32,7 +32,7 @@ I think that this is where nearly all of it is. It isn't in the pieces because i
 
 It's worth saying whose pieces they are though because every one of them was somebody's. If I hit on anything then it's on top of a heap that a great many people made while they were tired and nobody paid them for it. So I'd never say that it was all mine.
 
-*Somebody might say that it's just cute and a child said a cute thing and it isn't* information. *It doesn't do anything and you can't build a bridge out of it.*
+*A person might answer that it's just cute and a child said a cute thing and it isn't* information. *It doesn't do anything and you can't build a bridge out of it.*
 
 I wouldn't try to. I could tell him what it did though.
 

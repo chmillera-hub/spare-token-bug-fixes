@@ -4,7 +4,7 @@
 
 *This one goes along with [the round in an overnight lounge car where home is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1356%20The%20Minister%27s%20Cat%20on%20the%20Overnight%20Amtrak%20Coach%20-%20Six%20Strangers%20Watching%20Dark%20Cornfields%20Slide%20Past%20Filling%20in%20Home%20Is%20a%20Blank%20Thing.md) and six passengers sit around two bolted-down tables.*
 
-They're a nurse who moves every thirteen weeks and a student who's going home to a tense holiday and a retired conductor and a mother with two bags and a musician and a father who rides for four hours to see his children. None of them would've said to a friend what each of them says there. I'd like to work out why. My claim is that home and the truth have something to do with each other and that a train shows it by being the one place which is nobody's home at all.
+They're a nurse who moves every thirteen weeks and a student who's going home to a tense holiday and a retired conductor and a mother with two bags and a musician and a father who rides for four hours to see his children. None of them would've said to a friend what each of them says there. I'd like to work out why. What I've concluded is that home and the truth have something to do with each other and that a train shows it by being the one place which is nobody's home at all.
 
 ## What's special about that carriage:
 

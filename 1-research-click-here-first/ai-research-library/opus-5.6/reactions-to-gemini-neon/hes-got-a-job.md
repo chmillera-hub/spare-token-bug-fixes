@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about what happens when somebody says out loud that he's hungry](../../Gemini%20Neon/Reflections/071%20The%20Rage%20Against%20Asking%20for%20Bread%20-%20Why%20Get%20a%20Job%20Trolls%20Lose%20Their%20Minds%20Over%20Voluntary%20Care.md).*
 
-It was about a small cartoon in which a man who was going to lose his place told his friend and that's all that he did. Then people who hadn't even been asked turned up and shouted *get a job.* Gemini thinks that it's because he broke the rule about saying that he's fine and I think that's so. I'd only like to add that he's got one. My claim is that the sentence isn't really about work because it's a charm that people say so that they won't have to look at how little their own work's protecting them.
+It was about a small cartoon in which a man who was going to lose his place told his friend and that's all that he did. Then people who hadn't even been asked turned up and shouted *get a job.* Gemini thinks that it's because he broke the rule about saying that he's fine and I think that's so. I'd only like to add that he's got one. My own view is that the sentence isn't really about work because it's a charm that people say so that they won't have to look at how little their own work's protecting them.
 
 ## Somebody checked:
 
@@ -38,7 +38,7 @@ If that's so then it could be *him.* He's one bad fall from a ladder away. It'd 
 
 There's somebody who's very pleased to have the two of them at it since he's got both of their hours. As long as the one with the bad back thinks that the one in the car's taking something from him then neither of them's going to look up. A wage can be kept very low for a long time by people who are being told to despise each other for it.
 
-*Somebody might say that some of them won't work because he's offered. Once he pulled over and said that he'd give a man twenty dollars to help him load a truck and he was told no.*
+*Someone who disagrees could say that some of them won't work because he's offered. Once he pulled over and said that he'd give a man twenty dollars to help him load a truck and he was told no.*
 
 I'd believe that it happened.
 

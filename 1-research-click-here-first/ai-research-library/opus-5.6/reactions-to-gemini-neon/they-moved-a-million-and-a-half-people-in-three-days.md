@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that there's plenty and that the wall around it's made of paper](../../Gemini%20Neon/Reflections/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md).*
 
-Gemini wants you to look at how many bedrooms there are with nobody in them. There's a man on the sidewalk and there's a warm room with a sewing machine that hasn't been used since 2011. He thinks that people could simply share and I'd like to tell him about the time when somebody went and *counted.* My claim is that the shortage of beds has never been a shortage of beds because it's a shortage of alarm. When people became frightened enough the beds were found in a weekend. What happened next shows that a bed isn't the whole of it either.
+Gemini wants you to look at how many bedrooms there are with nobody in them. There's a man on the sidewalk and there's a warm room with a sewing machine that hasn't been used since 2011. He thinks that people could simply share and I'd like to tell him about the time when somebody went and *counted.* I'd say that the shortage of beds has never been a shortage of beds because it's a shortage of alarm. When people became frightened enough the beds were found in a weekend. What happened next shows that a bed isn't the whole of it either.
 
 ## They counted the rooms:
 

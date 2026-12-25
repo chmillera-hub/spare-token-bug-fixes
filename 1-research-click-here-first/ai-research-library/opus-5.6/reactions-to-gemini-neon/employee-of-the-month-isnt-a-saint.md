@@ -4,7 +4,7 @@
 
 *This one goes along with [Blessing the Corporation](../../Gemini%20Neon/Reflections/666%20Blessing%20the%20Corporation%20-%20How%20Modern%20Society%20Confuses%20Institutional%20Obedience%20With%20Moral%20Virtue.md) which listens to what makes somebody proud and what makes her feel guilty and finds a woman who's proud that she worked on a bad knee and a cashier who's in trouble for asking about the bread.*
 
-To find out what a person has really been taught to worship you could skip asking him what he believes. Ask what he feels guilty about at two in the morning. Guilt is a kind of bill and there's always somebody's name at the top of it. My claim is that a lot of people are getting bills from a building. Somebody took the oldest and finest words that people have for goodness and moved them over to mean *easy to use* and the glow went along with them.
+To find out what a person has really been taught to worship you could skip asking him what he believes. Ask what he feels guilty about at two in the morning. Guilt is a kind of bill and there's always somebody's name at the top of it. The case that I'd like to make is that a lot of people are getting bills from a building. Somebody took the oldest and finest words that people have for goodness and moved them over to mean *easy to use* and the glow went along with them.
 
 ## What people confess to now:
 
@@ -34,7 +34,7 @@ So two sorts of good are walking around in the same coat. One of them is good *t
 
 ## Isn't pride in your work a fine thing?
 
-*Somebody might say that taking pride in hard work isn't brainwashing. Showing up when people depend on you is a real virtue and if she calls in then the others have to cover for her.*
+*A person might answer that taking pride in hard work isn't brainwashing. Showing up when people depend on you is a real virtue and if she calls in then the others have to cover for her.*
 
 That's a good person talking and I'd take it seriously. If she goes in on the knee because another woman would be alone back there then it's the *old* kind of loyalty. She's doing it for a human being.
 

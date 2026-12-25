@@ -2,7 +2,7 @@
 
 **Emotional energy:** He's on the other end of the couch looking at a magazine and he hasn't turned a page in eleven minutes. You ask whether something's wrong and he says no in a voice which means yes.
 
-Hardly anybody has a good word for sulking. It gets called childish and manipulative and the usual advice is to ignore it until it stops. I'd like to look at it more closely than that because it's a very odd thing for a person to do. A person who's sulking is plainly unhappy and is plainly not saying why and he hasn't left the room. If he wanted to be alone then there's a whole house. My claim is that a sulk is a request that somebody has torn the label off of and that it's usually been torn off for a reason.
+Hardly anybody has a good word for sulking. It gets called childish and manipulative and the usual advice is to ignore it until it stops. I'd like to look at it more closely than that because it's a very odd thing for a person to do. A person who's sulking is plainly unhappy and is plainly not saying why and he hasn't left the room. If he wanted to be alone then there's a whole house. I think that a sulk is a request that somebody has torn the label off of and that it's usually been torn off for a reason.
 
 ## What's going on over there on the couch:
 
@@ -24,7 +24,7 @@ That's why ignoring it works so badly. The rule says that if you pay attention t
 
 ## Isn't it a way of controlling people?
 
-*Somebody might say that she's lived with a man who could go silent for nine days until everyone in the house was creeping around to please him. She wasn't being asked for anything. She was being punished.*
+*A person might answer that she's lived with a man who could go silent for nine days until everyone in the house was creeping around to please him. She wasn't being asked for anything. She was being punished.*
 
 What she's describing was punishment and I'd take that very seriously. There's a kind of silence that's used to frighten people. You can tell it from the other kind by what happens when somebody does ask. If you sit down beside a person who's sulking and say that you think you hurt him then he'll usually be difficult for a minute and then it'll all pour out because it's what he was waiting for. When it's punishment then asking doesn't end it. A man like that will make her guess and tell her that she's guessed wrong and he'll look as if he's enjoying the height of it.
 
@@ -46,7 +46,7 @@ If it's you on the couch then you might try saying the smallest true piece of it
 
 I've noticed the same pattern in groups of people. A worker who's stopped talking in meetings may have made a plain request in the spring about the heat in the warehouse. The manager told her to bring solutions and not problems. These days she's quiet and she does exactly what's in the job description and she looks at the clock. The owners call it a bad attitude and they send somebody around with a survey.
 
-She'd torn the label off because the last time that she left it on she was nearly let go and then there'd have been no rent and armed deputies at the door. A person in that spot has been taught that asking is dangerous. If the owners wanted to know what's wrong then it isn't a mystery. The answer's written down in an email from the spring and somebody could go and read it and fix the heat before another person faints.
+She'd torn the label off because the last time that she left it on she was nearly let go and then there'd have been no rent and the sheriff's armed deputies at the door. A person in that spot has been taught that asking is dangerous. If the owners wanted to know what's wrong then it isn't a mystery. The answer's written down in an email from the spring and somebody could go and read it and fix the heat before another person faints.
 
 So when anybody goes quiet and stays where you can see him I'd treat it as good news in a way. A sulking person is still in the room. Somebody who's given up completely doesn't sit at the other end of your couch and not turn pages. He's three quarters turned away and there's a quarter left and it's pointed at you.
 

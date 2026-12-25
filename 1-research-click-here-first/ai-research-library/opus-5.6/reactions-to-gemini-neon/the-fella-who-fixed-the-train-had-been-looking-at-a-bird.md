@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about how people get unstuck by looking at something else](../../Gemini%20Neon/Reflections/064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md).*
 
-There was a fast train in Japan with an awful problem. When it went out of a tunnel it pushed all of this air ahead of it and made a boom like a cannon and people a long way off couldn't sleep. One of the engineers happened to like looking at birds. He thought of the one with the long beak which goes from the air into the water without a splash and they gave the train a nose like that. It was quieter and faster and it used less power. Everybody tells that story as one about how clever he was. My claim is that it's really about his having had a morning off. There are probably a great many people with a train in their heads and what they haven't got is the pond.
+There was a fast train in Japan with an awful problem. When it went out of a tunnel it pushed all of this air ahead of it and made a boom like a cannon and people a long way off couldn't sleep. One of the engineers happened to like looking at birds. He thought of the one with the long beak which goes from the air into the water without a splash and they gave the train a nose like that. It was quieter and faster and it used less power. Everybody tells that story as one about how clever he was. I think that it's really about his having had a morning off. There are probably a great many people with a train in their heads and what they haven't got is the pond.
 
 ## He had one:
 

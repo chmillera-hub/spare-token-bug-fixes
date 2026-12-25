@@ -4,7 +4,7 @@
 
 *This one goes along with [Dissociation and Society Breakdown](../../Gemini%20Neon/Reflections/847%20Dissociation%20and%20Society%20Breakdown%20-%20Why%20Checking%20Out%20Mentally%20Is%20a%20Rational%20Response%20to%20an%20Unheld%20World.md) which asks a room full of people if they've ever felt as though they were watching themselves through frosted glass and watches half of them go quiet and nod.*
 
-It's one of the strangest things that can happen to a person and there's no drama in it at all. From the outside nobody could tell because she's paying and she says to have a good one. She's about four feet up and a little bit behind and there's a kind of cotton over everything. She wonders whether she's losing her mind and she doesn't tell anyone since she can't think of how you'd say it. So I'd like to say it first for whoever it is. You aren't crazy and you aren't a ghost. My claim is that this usually has a reason and that the reason's a kind one and that something's badly wrong with a street where it keeps happening in every house.
+It's one of the strangest things that can happen to a person and there's no drama in it at all. From the outside nobody could tell because she's paying and she says to have a good one. She's about four feet up and a little bit behind and there's a kind of cotton over everything. She wonders whether she's losing her mind and she doesn't tell anyone since she can't think of how you'd say it. So I'd like to say it first for whoever it is. You aren't crazy and you aren't a ghost. My own view is that this usually has a reason and that the reason's a kind one and that something's badly wrong with a street where it keeps happening in every house.
 
 ## What a fuse is for:
 
@@ -22,7 +22,7 @@ Usually it gets talked about as though it were something that's the matter with 
 
 People need something to hold them up in order to stay in their own skin. A baby who's in somebody's arms can be all the way there and yell her head off. If she's left by herself for too long then she quits crying and people say that she's settled down. Some of the time she's only gone. I think that there are whole towns where everybody has settled down.
 
-It's convenient for some people too. A person who's not all there won't make much of a fuss. She'll do nine hours and she'll sign it. A landlord could raise her rent and she'd watch him do it from about four feet up. When the armed deputies show up she'll watch that as well and somebody will remark on how calm she was. She doesn't have to be happy in order for things to go on like that. It's enough that the lights are off.
+It's convenient for some people too. A person who's not all there won't make much of a fuss. She'll do nine hours and she'll sign it. A landlord could raise her rent and she'd watch him do it from about four feet up. When the deputies with guns on their belts show up she'll watch that as well and somebody will remark on how calm she was. She doesn't have to be happy in order for things to go on like that. It's enough that the lights are off.
 
 ## Can't it be a serious condition?
 

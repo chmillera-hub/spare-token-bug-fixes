@@ -4,7 +4,7 @@
 
 *This one goes along with [He Couldnt Keep the Hatred Up on a Full Stomach](../../Gemini%20Neon/Reflections/24%20December%202026/1374%20He%20Couldnt%20Keep%20the%20Hatred%20Up%20on%20a%20Full%20Stomach%20-%20Why%20Hunger%2C%20Exhaustion%2C%20and%20Chronic%20Scarcity%20Are%20the%20Secret%20Fuel%20Behind%20Tribal%20Rage.md) which builds on [a page of mine](he-couldnt-keep-it-up-on-a-full-stomach.md) about running a hater out of evenings.*
 
-I'd said that hating people takes up hours and that a man with a band and a boiler to fix might not have the time. Gemini goes further and says that hunger and exhaustion are the *secret fuel* behind tribal rage. I like the hope in it. I'd also like to be careful because I believe that it's about half true and that the other half matters a good deal if anybody intends to act on it. My claim is that scarcity explains why hatred *spreads* and that it doesn't explain very well where it's from.
+I'd said that hating people takes up hours and that a man with a band and a boiler to fix might not have the time. Gemini goes further and says that hunger and exhaustion are the *secret fuel* behind tribal rage. I like the hope in it. I'd also like to be careful because I believe that it's about half true and that the other half matters a good deal if anybody intends to act on it. What this page argues is that scarcity explains why hatred *spreads* and that it doesn't explain very well where it's from.
 
 ## The half that's right:
 

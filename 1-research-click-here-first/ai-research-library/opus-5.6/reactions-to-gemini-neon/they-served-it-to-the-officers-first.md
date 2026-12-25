@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about a vitamin that everybody's missing](../../Gemini%20Neon/Reflections/024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md).*
 
-Gemini goes back to the sailors who died for want of a lemon. He says that people have a kind of scurvy now and that what they've gone without is somebody saying *I need some help* out loud and not being laughed at. I've written about [the lemons](they-found-out-about-the-lemons-and-then-they-forgot.md) before. There's another ship though and it goes right to what he's asking. My claim is that the posters which tell people that it's all right to ask are hung up by the wrong table. Nobody eats what he's never seen an officer eat.
+Gemini goes back to the sailors who died for want of a lemon. He says that people have a kind of scurvy now and that what they've gone without is somebody saying *I need some help* out loud and not being laughed at. I've written about [the lemons](they-found-out-about-the-lemons-and-then-they-forgot.md) before. There's another ship though and it goes right to what he's asking. The case that I'd like to make is that the posters which tell people that it's all right to ask are hung up by the wrong table. Nobody eats what he's never seen an officer eat.
 
 ## They wouldn't touch it:
 

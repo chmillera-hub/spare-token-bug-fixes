@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're nine and it's the first cold morning and you've got your hand over the collar because someone's written a name in there and it isn't yours.
 
-Nearly everybody who grew up without much has got a story about a coat. The coat had been a cousin's or it was from a box at the church and the sleeves were too long and a boy at school recognized it. My claim is that the shame in that story didn't grow in the child. Other people put it there and it's worth a great deal of money to them. What the child had on his back was proof that at least two families had thought about whether he'd be cold.
+Nearly everybody who grew up without much has got a story about a coat. The coat had been a cousin's or it was from a box at the church and the sleeves were too long and a boy at school recognized it. The case that I'd like to make is that the shame in that story didn't grow in the child. Other people put it there and it's worth a great deal of money to them. What the child had on his back was proof that at least two families had thought about whether he'd be cold.
 
 ## What was in the collar:
 

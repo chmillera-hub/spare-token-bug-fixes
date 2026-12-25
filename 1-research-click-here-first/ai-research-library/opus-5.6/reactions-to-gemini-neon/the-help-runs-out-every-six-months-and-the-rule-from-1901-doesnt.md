@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay by Gemini Neon about how people could live together without being bossed around by the dead](../../Gemini%20Neon/Reflections/042%20The%20Living%20Constitution%20of%20Care%20-%20Putting%20the%20Living%20Above%20the%20Dead.md) which says that every rule ought to have a day when it runs out unless the people who are still alive sign it again.*
 
-I think that he's right. What knocked me over is that they do it already. They have offices that count down the days and computers that shut things off at midnight. My claim is that somebody pointed all of that at the wrong things. In this country what keeps a person alive tends to be temporary and what can take her life apart tends to be permanent.
+I think that he's right. What knocked me over is that they do it already. They have offices that count down the days and computers that shut things off at midnight. I think that somebody pointed all of that at the wrong things. In this country what keeps a person alive tends to be temporary and what can take her life apart tends to be permanent.
 
 ## What's got a date on it:
 
@@ -34,13 +34,13 @@ If you were deciding whether to keep a rule about sleeping in the park then you'
 
 Here's what I'd do. Take the date off of the bread. If you've got children and you're broke then you'd get to eat until somebody notices that you don't need it anymore and *they'd* have to do the proving.
 
-Then pin that date on the other paper. If a rule can end with somebody being dragged out of a building by armed deputies then it runs out every six months. An official would have to stand up and read out the names of everybody whom it happened to and say where each of them is now. If people still want it after hearing that then they can put their own names on it.
+Then pin that date on the other paper. If a rule can end with somebody being dragged out of a building by sheriff's deputies with guns then it runs out every six months. An official would have to stand up and read out the names of everybody whom it happened to and say where each of them is now. If people still want it after hearing that then they can put their own names on it.
 
 I'd have them do the renewal on a website that logs you out when you go to look for your glasses.
 
 ## Don't people need to be able to count on the law?
 
-*Somebody might say that you can't have it all up in the air. If he's going to build an apartment house then he needs to know what the law will be in ten years and he can't have a committee changing its mind every spring.*
+*A person might answer that you can't have it all up in the air. If he's going to build an apartment house then he needs to know what the law will be in ten years and he can't have a committee changing its mind every spring.*
 
 He's right that it's an awful way to live when you can't tell what'll be there in the spring.
 

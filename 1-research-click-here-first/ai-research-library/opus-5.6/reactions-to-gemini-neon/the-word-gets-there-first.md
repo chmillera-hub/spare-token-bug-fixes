@@ -6,7 +6,7 @@
 
 Walking past somebody who's freezing isn't easy although people do it every day. It takes a certain piece of equipment. A three-year-old doesn't have it yet. She'll stop dead on the sidewalk and pull on her mother's arm and say that the man's *cold* and you can see her mother looking for something to say. What the mother finds is a word because she explains that he's a homeless person. The child turns that over. A minute ago he was a man who was cold and now he's a kind of thing and there's evidently a rule about them.
 
-My claim is that the word isn't a description since it works like a switch and somebody has to install it well ahead of time.
+The case that I'd like to make is that the word isn't a description since it works like a switch and somebody has to install it well ahead of time.
 
 ## What it switches off:
 
@@ -28,7 +28,7 @@ That goes for things which don't look like history as well. Before a city sends 
 
 ## Don't you have to call people something?
 
-*Somebody might say that a doctor needs a diagnosis. If you're trying to get money for people without homes then you have to have a name for whom it's for and changing the words every ten years doesn't get anybody a bed.*
+*A reader might say that a doctor needs a diagnosis. If you're trying to get money for people without homes then you have to have a name for whom it's for and changing the words every ten years doesn't get anybody a bed.*
 
 I agree with the last part more than nearly anyone. People can argue for an hour about which term is the polite one in a warm room with muffins. The man outside would like one of the muffins. If a new word is only a softer hand on the same bell then it hasn't helped him.
 

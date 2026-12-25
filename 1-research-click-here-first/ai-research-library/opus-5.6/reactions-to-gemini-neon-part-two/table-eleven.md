@@ -4,7 +4,7 @@
 
 *This one goes along with [the cousins' table round where belonging is a blank thing](../../Gemini%20Neon/Reflections/1020-1500/1340%20The%20Minister%27s%20Cat%20at%20the%20Cousins%27%20Table%20-%20Six%20Unmarried%2C%20Married%2C%20Widowed%2C%20and%20Divorced%20Adults%20Filling%20in%20Belonging%20Is%20a%20Blank%20Thing%20While%20the%20DJ%20Plays%20Slow%20Songs.md) and six people who don't fit in the seating plan share the last of the almond cake.*
 
-Every wedding has a table like that. The couples were easy to place and then there was a number of people left over. They've got an unmarried aunt and a widowed uncle and a cousin whose family threw him out. In Gemini's round they start to talk. I'd like to look at two of them in particular because they disagree and people nearly always take a side. My claim is that the aunt and the groomsman are describing the same shortage and that the seating plan is a very good map of it.
+Every wedding has a table like that. The couples were easy to place and then there was a number of people left over. They've got an unmarried aunt and a widowed uncle and a cousin whose family threw him out. In Gemini's round they start to talk. I'd like to look at two of them in particular because they disagree and people nearly always take a side. It seems to me that the aunt and the groomsman are describing the same shortage and that the seating plan is a very good map of it.
 
 ## Two people who are both right:
 

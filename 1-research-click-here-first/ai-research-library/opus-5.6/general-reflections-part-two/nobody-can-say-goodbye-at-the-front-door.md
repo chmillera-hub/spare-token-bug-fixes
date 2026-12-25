@@ -2,7 +2,7 @@
 
 **Emotional energy:** You said "well I'd better be going" half an hour ago and you're standing in the hall with your keys in your hand and she's just said very lightly that they found something on the scan.
 
-If you grew up in certain parts of the world then you'll know how it goes when somebody slaps his knees and stands up. There's a talk in the living room and another one in the hall and a third on the step with the cold getting in. Then she walks out to the car with you and leans in at the window and people make jokes about how long it takes. My claim is that the long goodbye isn't bad manners and it isn't a failure to leave. It's where a great deal of the truth gets told because the end of the evening's the only time when it's safe.
+If you grew up in certain parts of the world then you'll know how it goes when somebody slaps his knees and stands up. There's a talk in the living room and another one in the hall and a third on the step with the cold getting in. Then she walks out to the car with you and leans in at the window and people make jokes about how long it takes. What this page argues is that the long goodbye isn't bad manners and it isn't a failure to leave. It's where a great deal of the truth gets told because the end of the evening's the only time when it's safe.
 
 ## Why it's always the hall:
 
@@ -34,7 +34,7 @@ I don't think that anybody set out to get rid of it. Somebody was only trying to
 
 It falls on some people more than it does on others as well because if you've got a house then you've got a step to stand on. A woman who's been staying on her cousin's couch says goodbye on the sidewalk with everybody going past. A man in a shelter's got to be out by seven and there isn't anybody at the door to say *mind how you go.* You could go for a very long time without once being seen off.
 
-*Somebody might say that it's torture. He's been trying to leave for forty minutes and the children are in the car with the engine on and he's got to be up at five. His wife's still in there and he could cheerfully scream. If she'd something to say then she had three hours in which to say it.*
+*Another person could say that it's torture. He's been trying to leave for forty minutes and the children are in the car with the engine on and he's got to be up at five. His wife's still in there and he could cheerfully scream. If she'd something to say then she had three hours in which to say it.*
 
 I'm on his side about five o'clock in the morning because it does go on and there are people who'd keep you in a doorway until you took root. He's allowed to say "I've got to go now and I'll call you tomorrow" and then to go.
 

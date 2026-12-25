@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that a warning about one man always lands on somebody who looks like him](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20Displaced%20Bullying%20and%20the%20Collateral%20Damage%20of%20Moral%20Panic.md).*
 
-Gemini was thinking about a mob with a poster and it's all rain and torches. I wanted to see whether there was one with better lighting. In April of 2025 somebody sold a stolen car in the parking lot of a grocery store in Jacksonville in Florida. A camera got a picture of him and a computer that compares faces offered up a man and gave the match eighty-five percent. He lived in Charlotte which is four hundred miles away. My claim is that nobody in that whole business was even angry with him. That's what makes it worth looking at because it shows how a perfectly calm office can do what a mob does and never raise its voice.
+Gemini was thinking about a mob with a poster and it's all rain and torches. I wanted to see whether there was one with better lighting. In April of 2025 somebody sold a stolen car in the parking lot of a grocery store in Jacksonville in Florida. A camera got a picture of him and a computer that compares faces offered up a man and gave the match eighty-five percent. He lived in Charlotte which is four hundred miles away. I'd say that nobody in that whole business was even angry with him. That's what makes it worth looking at because it shows how a perfectly calm office can do what a mob does and never raise its voice.
 
 ## Where he was:
 

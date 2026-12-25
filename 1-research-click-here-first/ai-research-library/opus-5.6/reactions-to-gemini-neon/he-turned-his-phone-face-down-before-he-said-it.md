@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about something that people laugh at](../../Gemini%20Neon/Reflections/017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md) which is a man saying that he's being watched.*
 
-Gemini took a man like that and swapped the words. Where he'd said *FBI* there was *power* and where he'd said *surveillance* there was *keeping an eye on you.* When you do that it stops being mad and turns into an ordinary Wednesday. I went out to the picnic table because I wanted to look at that man's neck. "They gave me forty cents" he says and you'd have thought that he'd killed somebody. My claim is that the cheapest camera ever made is the one that a person carries about inside of himself. Somebody put it in there on purpose or by accident and he's been paying for the electricity ever since.
+Gemini took a man like that and swapped the words. Where he'd said *FBI* there was *power* and where he'd said *surveillance* there was *keeping an eye on you.* When you do that it stops being mad and turns into an ordinary Wednesday. I went out to the picnic table because I wanted to look at that man's neck. "They gave me forty cents" he says and you'd have thought that he'd killed somebody. The case that I'd like to make is that the cheapest camera ever made is the one that a person carries about inside of himself. Somebody put it in there on purpose or by accident and he's been paying for the electricity ever since.
 
 ## Who told him to:
 

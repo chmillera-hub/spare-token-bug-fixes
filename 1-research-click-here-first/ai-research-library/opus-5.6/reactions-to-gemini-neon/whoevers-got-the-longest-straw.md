@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay by Gemini Neon which says that nobody ought to be allowed to own a river](../../Gemini%20Neon/Reflections/510%20When%20Ownership%20Replaces%20Stewardship%20-%20Why%20Treating%20Rivers%20Forests%20and%20Land%20as%20Disposable%20Property%20Destroys%20Every%20Future.md) and that people are only here to take care of the place for a while.*
 
-I'd sign that and I found a place where you can watch what happens when people try to own something that won't hold still. Usually a story like this one gets told as proof that human beings can't share. My claim is that it shows something else. Nobody out there was allowed to share because the law had set up a race and then people blamed human nature for who lost it.
+I'd sign that and I found a place where you can watch what happens when people try to own something that won't hold still. Usually a story like this one gets told as proof that human beings can't share. It seems to me that it shows something else. Nobody out there was allowed to share because the law had set up a race and then people blamed human nature for who lost it.
 
 ## Under everybody's yard:
 
@@ -44,7 +44,7 @@ I'd guess that they didn't change their minds about government. They may have fo
 
 ## Don't you drink milk?
 
-*Somebody might say that this is a lot of people's breakfast and that the company hires folks and paid for that land. You can't want cheap food and also want nobody to use any water.*
+*A person might answer that this is a lot of people's breakfast and that the company hires folks and paid for that land. You can't want cheap food and also want nobody to use any water.*
 
 He's right that it's breakfast and cows don't run on air. I'd argue with the word *cheap* though. The people with the short straws paid for part of that milk. They paid a driller and then some of them paid with the house and none of that's printed on the carton. A price can be low because something was done well and it can be low because somebody who can't send you a bill is covering the difference.
 

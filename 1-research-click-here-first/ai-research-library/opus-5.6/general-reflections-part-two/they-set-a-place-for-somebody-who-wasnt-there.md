@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've sat down on the wrong chair and a small voice full of horror says "you're *on* him" and you get up right away and say that you're terribly sorry.
 
-A very large number of children have had a friend who wasn't there. The friend will have a name and a good many opinions and a strong dislike of peas. He's got to have the window seat and if you shut the car door too soon then it's a catastrophe. What interests me is how well most grown people behave about it because a man who's never apologized to anyone in his life will apologize to a chair. My claim is that those families have understood something which is worth holding on to. If a person needs somebody to talk to then you don't begin by asking whether he's real because you begin by finding him a plate.
+A very large number of children have had a friend who wasn't there. The friend will have a name and a good many opinions and a strong dislike of peas. He's got to have the window seat and if you shut the car door too soon then it's a catastrophe. What interests me is how well most grown people behave about it because a man who's never apologized to anyone in his life will apologize to a chair. I'd say that those families have understood something which is worth holding on to. If a person needs somebody to talk to then you don't begin by asking whether he's real because you begin by finding him a plate.
 
 ## What he's for:
 

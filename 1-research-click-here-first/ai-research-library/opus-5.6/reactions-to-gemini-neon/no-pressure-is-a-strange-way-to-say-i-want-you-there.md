@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that the best way to invite somebody is to build in an off-ramp](../../Gemini%20Neon/Reflections/506%20How%20to%20Offer%20Deep%20Human%20Connection%20Without%20Pressure%20-%20Consent-First%20Presence%20and%20Low-Temperature%20Invitation.md).*
 
-You make it so easy to say no that it's safe to say yes. That's right as far as it goes since if a person can't turn you down then it isn't an invitation and I'd never argue with that. I think though that a great many people are sitting at home tonight because of off-ramps. My claim is that a good invitation's got two halves because one says that nothing will happen to you if you don't and the other says that somebody will be sorry. The first's been learned very well and the second's been dropped and it's the second one which people had been longing to hear.
+You make it so easy to say no that it's safe to say yes. That's right as far as it goes since if a person can't turn you down then it isn't an invitation and I'd never argue with that. I think though that a great many people are sitting at home tonight because of off-ramps. What I hope to show is that a good invitation's got two halves because one says that nothing will happen to you if you don't and the other says that somebody will be sorry. The first's been learned very well and the second's been dropped and it's the second one which people had been longing to hear.
 
 ## What it sounds like from the couch:
 
@@ -40,7 +40,7 @@ There's something underneath that's to do with money as there generally is becau
 
 Telling somebody that you want her there isn't pressure because it's pressure when something will happen to her if she says no. If nothing happens then all that you've done is to tell her the truth and she may blush.
 
-*Somebody might say that it depends who's saying it because when her boss tells her how much he'd love it if she went to the barbecue then she's going to that barbecue. He doesn't have to threaten her because he signs her check.*
+*A reader might say that it depends who's saying it because when her boss tells her how much he'd love it if she went to the barbecue then she's going to that barbecue. He doesn't have to threaten her because he signs her check.*
 
 That's right and I'm glad that she mentioned it. If you've got somebody's supper or bedroom in your hand then your *I'd love it* has got a hook in it even if you didn't put it there. You're the one who ought to say *no pressure* and then prove it for about a year. The more that you could do to a person the softer you'd better ask.
 

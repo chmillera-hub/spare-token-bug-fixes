@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about a crowd in a market](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention%20%28Part%203%29.md) that had a poster of one man and got hold of another.*
 
-Gemini says that hatred can't aim. If you let a thing like that loose then you don't get to tell it where to land and it'll land on whoever's nearest with a tail. That's quite so and it made me think about how people shout *that's not even him!* when it happens. I'd do it too. If somebody had me up against a wall for another person's sake then I'd say it as loudly as I could. My claim is that it's a true sentence and a useful one and that there's a second sentence on the back of it. On that side it says *if it had been him then go ahead.*
+Gemini says that hatred can't aim. If you let a thing like that loose then you don't get to tell it where to land and it'll land on whoever's nearest with a tail. That's quite so and it made me think about how people shout *that's not even him!* when it happens. I'd do it too. If somebody had me up against a wall for another person's sake then I'd say it as loudly as I could. It seems to me that it's a true sentence and a useful one and that there's a second sentence on the back of it. On that side it says *if it had been him then go ahead.*
 
 ## Who heard it:
 

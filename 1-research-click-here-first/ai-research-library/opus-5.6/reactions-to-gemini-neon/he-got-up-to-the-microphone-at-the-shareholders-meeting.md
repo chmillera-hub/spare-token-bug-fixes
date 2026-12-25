@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about one question that makes both a rich man and a preacher sweat](../../Gemini%20Neon/Reflections/035%20Why%20Empires%20Hate%20the%203-for-3%20Question%20-%20An%20Unfiltered%20Autopsy%20of%20Fake%20Gods.md).*
 
-The question's roughly this. You ask whether this thing that you're supposed to give your life to is helping you to eat and keeping a roof over you and whether anybody in it knows who you are. Gemini says to go and ask it and to watch what happens to the room. I'd like to do that. I've made up a retired bus mechanic who owns one share because his sister gave it to him as a joke. My claim is that the question frightens people *because* it isn't rude. An insult can be shown to the door. A polite man who'd simply like to know leaves everybody alone with the answer and most of them have known it for years.
+The question's roughly this. You ask whether this thing that you're supposed to give your life to is helping you to eat and keeping a roof over you and whether anybody in it knows who you are. Gemini says to go and ask it and to watch what happens to the room. I'd like to do that. I've made up a retired bus mechanic who owns one share because his sister gave it to him as a joke. What I've concluded is that the question frightens people *because* it isn't rude. An insult can be shown to the door. A polite man who'd simply like to know leaves everybody alone with the answer and most of them have known it for years.
 
 ## What he asks:
 
@@ -36,7 +36,7 @@ He could also answer and I've tried to imagine it. He'd take the thing off his e
 
 I'd give a good deal to be there for that. What would happen next I don't know. There'd be shouting I suppose and somebody would cry because it'd be the first time that all of those people had looked at it together with the lights on. As it stands each of them's been thinking that he was the only one who felt odd about it.
 
-*Somebody might say that his uncle did something like that at church. He got up and asked how there could be money for a new organ and people still talk about it. The church got the organ and all that he managed was that nobody would sit with his aunt.*
+*A person might answer that his uncle did something like that at church. He got up and asked how there could be money for a new organ and people still talk about it. The church got the organ and all that he managed was that nobody would sit with his aunt.*
 
 That's just how it's done. Nobody has to argue with you. What they do is let you go and sit down in the middle of a large circle of empty chairs and everybody else has seen what a question costs.
 

@@ -6,7 +6,7 @@
 
 If you saw somebody on a staircase with a piano on her back then you wouldn't hand her a pamphlet about posture. You'd shout for her to wait and get under the other end. Nobody has to be taught to do that. When it's a *feeling* though people stand on the landing and call down tips. They're good tips and that's what's so maddening. She's read all of them and she can name her attachment style and explain what her nervous system is doing and she's so tired that she can't see straight.
 
-My claim is that a great deal of what's called poor coping is good coping done by one person on a job for two. When it doesn't budge there's only one place left for her to look and so she decides that she must be doing it wrong. After that there are two pianos.
+What I've concluded is that a great deal of what's called poor coping is good coping done by one person on a job for two. When it doesn't budge there's only one place left for her to look and so she decides that she must be doing it wrong. After that there are two pianos.
 
 ## Built with two handles:
 
@@ -22,11 +22,11 @@ I doubt that anybody walked off with it on purpose. There's simply nobody on the
 
 There's a good market in lifting straps too. An app costs twelve dollars a month. If you can persuade a lonely person that what she's got is a *skill* problem then she may be a customer for life because she'll never feel that she's gotten good enough. Where I'd get off of that train altogether is when a company that has worked her half to death offers her a webinar about resilience. They dropped it on her and now they're up on the landing with a clipboard telling her to use her knees.
 
-A lot of those pianos have rent in them as well. If she's lying awake over a letter from the landlord then it isn't an emotion that has to be managed. It has a dollar amount on it and if she can't pay it then armed deputies will put her out in the street. She could breathe until she's blue and the date on the letter wouldn't move.
+A lot of those pianos have rent in them as well. If she's lying awake over a letter from the landlord then it isn't an emotion that has to be managed. It has a dollar amount on it and if she can't pay it then the sheriff's armed deputies will put her out in the street. She could breathe until she's blue and the date on the letter wouldn't move.
 
 ## Isn't it part of growing up?
 
-*Somebody might say that if he leaned on his friends every time he got upset then he'd wear them out. They've got their own problems and some people don't have anybody.*
+*Somebody could answer that if he leaned on his friends every time he got upset then he'd wear them out. They've got their own problems and some people don't have anybody.*
 
 Knowing how to get yourself from the curb to the porch is a fine thing. Some nights it's only you and I'd want you to have every one of those tricks in your pocket.
 

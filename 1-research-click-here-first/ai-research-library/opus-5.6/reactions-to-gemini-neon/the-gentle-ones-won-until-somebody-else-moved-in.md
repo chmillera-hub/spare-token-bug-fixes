@@ -4,7 +4,7 @@
 
 *This one goes along with [Gemini's computer world in which he gave the creatures Boredom and Guilt](../../Gemini%20Neon/Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md).*
 
-Boredom made them learn how to look after somebody and Guilt made them stop hurting people. Without either one they nearly died out and with both they filled the place. It was six hundred to one and he says that it proves something which is that *kindness wins.* I'd love for that to be so and that's just when you ought to go and kick the tires. I built a smaller world of my own to test it. My claim is that his result's true and mine's true as well and that the difference between them is the most useful thing in either. A gentle creature by itself among robbers is finished. What saves it isn't becoming tougher because what saves it is having a neighbor.
+Boredom made them learn how to look after somebody and Guilt made them stop hurting people. Without either one they nearly died out and with both they filled the place. It was six hundred to one and he says that it proves something which is that *kindness wins.* I'd love for that to be so and that's just when you ought to go and kick the tires. I built a smaller world of my own to test it. It seems to me that his result's true and mine's true as well and that the difference between them is the most useful thing in either. A gentle creature by itself among robbers is finished. What saves it isn't becoming tougher because what saves it is having a neighbor.
 
 ## Everybody in his world had it:
 

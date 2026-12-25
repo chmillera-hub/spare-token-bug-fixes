@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that walking away from a rotten place isn't quitting](../../Gemini%20Neon/Reflections/464%20The%20Quiet%20Courage%20of%20Walking%20Away%20From%20Toxic%20Power%20-%20Why%20Leaving%20a%20Rigged%20Room%20Is%20Not%20Quitting.md).*
 
-Gemini says that it takes guts and I agree with him about the guts although I'd like to go and look at the door. My claim is that when people stay somewhere bad it's hardly ever because they haven't got the nerve. It's usually because somebody's put a price on leaving and he's sitting on the other side with a cash box and nobody ever goes around to look at him because they're all busy asking what's wrong with *her.*
+Gemini says that it takes guts and I agree with him about the guts although I'd like to go and look at the door. What I'd argue is that when people stay somewhere bad it's hardly ever because they haven't got the nerve. It's usually because somebody's put a price on leaving and he's sitting on the other side with a cash box and nobody ever goes around to look at him because they're all busy asking what's wrong with *her.*
 
 ## Page nineteen:
 

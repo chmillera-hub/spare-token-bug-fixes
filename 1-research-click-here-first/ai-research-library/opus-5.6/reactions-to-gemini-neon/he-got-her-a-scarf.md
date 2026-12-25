@@ -6,7 +6,7 @@
 
 There's a man standing in a store on Christmas Eve at a quarter to six with a scarf in one hand and a different scarf in the other. He loves her and I want to be good to him about it. He's asking himself what she likes and he's found out that he doesn't know. He knows what she liked in 2011. A girl in an elf hat asks him what his wife is into and he opens his mouth and it's like putting your foot on a stair that isn't there. So he buys the more expensive one. The extra forty dollars didn't go toward wool because it went toward that missing stair.
 
-My claim is that a present always says the same thing no matter what's under the lid. It says *I was thinking about you when you weren't here.* The person who unwraps it reads that part first and money can't fake it although an awful lot of people are kept so short of time that money's all they've got left to say it with.
+What I've concluded is that a present always says the same thing no matter what's under the lid. It says *I was thinking about you when you weren't here.* The person who unwraps it reads that part first and money can't fake it although an awful lot of people are kept so short of time that money's all they've got left to say it with.
 
 ## Reading what's in the box:
 
@@ -18,7 +18,7 @@ A small child will tell you to your face since she hasn't learned yet. She's out
 
 ## Why buying it is so much easier:
 
-The man may work sixty hours a week so that they'll have a house to be strangers in. By the time that he's home he's too tired to be asked a question much less to think of one. If he cut back then they couldn't make the payments and armed deputies could have them out of that house by the summer. So somebody bought his evenings and gave him money for them and the money's what he's *got.* A person holds out whatever's in his pocket. He's trying to buy some of the time back for her in the shape of a scarf and I find it difficult to laugh at that.
+The man may work sixty hours a week so that they'll have a house to be strangers in. By the time that he's home he's too tired to be asked a question much less to think of one. If he cut back then they couldn't make the payments and armed officers could have them out of that house by the summer. So somebody bought his evenings and gave him money for them and the money's what he's *got.* A person holds out whatever's in his pocket. He's trying to buy some of the time back for her in the shape of a scarf and I find it difficult to laugh at that.
 
 Another part of it isn't about being tired and it's more delicate. If he sat down across from her and asked her what it's been like to be her this year then she might *tell* him. Some of it might be about him. A long quiet might follow and he'd have to be there for it with nothing in his hands. A box is a great deal safer because it has an end. One person says thank you and the other says you're welcome and everybody can go and look at the ham.
 

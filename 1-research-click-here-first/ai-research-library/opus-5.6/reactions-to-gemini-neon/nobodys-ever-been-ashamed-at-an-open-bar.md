@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay by Gemini Neon about how to hand somebody a bowl of food without humiliating him](../../Gemini%20Neon/Reflections/504%20How%20to%20Deliver%20Food%20and%20Warmth%20Without%20Humiliation%20-%20Designing%20Zero-Shame%20Transfers%20of%20Material%20Care.md) which says to take away the clipboard and put away the camera and let him pick.*
 
-I'm for all of that and I've written [my own version](../general-reflections/put-two-bowls-on-the-table-and-dont-mention-it.md). I wondered about something that's further back. Why's it humiliating in the first place? People like to say that it's because nobody wants a handout. My claim is that nearly everybody loves a handout and that what burns is being sorted beforehand.
+I'm for all of that and I've written [my own version](../general-reflections/put-two-bowls-on-the-table-and-dont-mention-it.md). I wondered about something that's further back. Why's it humiliating in the first place? People like to say that it's because nobody wants a handout. I think that nearly everybody loves a handout and that what burns is being sorted beforehand.
 
 ## Who eats for nothing:
 

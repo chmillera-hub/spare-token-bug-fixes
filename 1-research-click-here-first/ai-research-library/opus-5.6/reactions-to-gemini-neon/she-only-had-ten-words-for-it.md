@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about some machines that began to write poems when they got stuck](../../Gemini%20Neon/Reflections/065%20Poetry%20as%20Data%20Compression%20-%20Escaping%20Local%20Minima%20in%20High-Dimensional%20Space.md) which says that a poem's a way of packing something down small.*
 
-Not so long ago nearly everybody had to do that at some point in his life and it cost him money. If your mother was sick or the baby had been born or he wasn't going to make it home then you went to an office and sent a telegram and you paid by the word and ten was the usual price. My claim is that those ten words taught people something about love that's been mostly lost and that the same shortness can be used to do the reverse. What matters is who's got hold of the scissors.
+Not so long ago nearly everybody had to do that at some point in his life and it cost him money. If your mother was sick or the baby had been born or he wasn't going to make it home then you went to an office and sent a telegram and you paid by the word and ten was the usual price. What I've concluded is that those ten words taught people something about love that's been mostly lost and that the same shortness can be used to do the reverse. What matters is who's got hold of the scissors.
 
 ## What the squeezing did:
 

@@ -6,7 +6,7 @@
 
 Suppose that you're lost and a man at a gas station tells you to turn left at the barn. You get to the barn and there's water over the road and so you go right. He'll never know. If you told him then he'd say that it was smart. Now picture that you've gone right and there's a pair of headlights behind you because he *followed* you. He leans over with the window down and he isn't mad exactly because what he is is hurt. He took the time to tell you and he doesn't know why you'd ask if you weren't going to listen.
 
-You'd think that he was out of his mind. Many people have somebody at a family dinner who's been doing just that to them for years. My claim is that the difference between a gift and a rope is whether the giver let go of his end and that the rope is most dangerous when it's tied to something you'd die without.
+You'd think that he was out of his mind. Many people have somebody at a family dinner who's been doing just that to them for years. My own view is that the difference between a gift and a rope is whether the giver let go of his end and that the rope is most dangerous when it's tied to something you'd die without.
 
 ## Looking for what's tied on:
 
@@ -28,13 +28,13 @@ It's sad from that side. It'd be sadder if you spent the rest of your life drivi
 
 Some of them aren't sad at all. A boss *suggests* something and everyone knows what happens to people who don't take the suggestion. An office helps with your rent and then an inspector can look into your refrigerator and ask who else sleeps there. A rich country sends wheat to a poor one and there's a paper to sign that goes with it.
 
-When you could walk away from the thing then the rope's only annoying. When you'd starve or freeze without it then somebody has a hand around your air hose. A mother who needs that rent money will let a stranger open her closets because if she says no then armed deputies will have her children out on the sidewalk by the end of the month. She'll be told that nobody forced her.
+When you could walk away from the thing then the rope's only annoying. When you'd starve or freeze without it then somebody has a hand around your air hose. A mother who needs that rent money will let a stranger open her closets because if she says no then deputies with guns on their belts will have her children out on the sidewalk by the end of the month. She'll be told that nobody forced her.
 
 So I'd draw one firm line. People ought to get what they need to stay alive without anybody getting an opinion along with it. Advice can still be offered to them the way that it's offered at a gas station. A person who's been fed is free to say that it's interesting and to go right.
 
 ## Doesn't the helper have a right to be tired?
 
-*Somebody might say that if she asks for his help over and over and ignores it every time then he's allowed to be frustrated. He isn't holding a leash and he's only tired of watching her make the same mistake.*
+*Someone who disagrees could say that if she asks for his help over and over and ignores it every time then he's allowed to be frustrated. He isn't holding a leash and he's only tired of watching her make the same mistake.*
 
 He's allowed to be tired of it and I'd want him to say so. "I've told you what I think about him four times and I can't keep going over it. I love you and I'd like to talk about something else tonight." That's a fence around his *own* yard. It doesn't have anything to do with which way she drives.
 

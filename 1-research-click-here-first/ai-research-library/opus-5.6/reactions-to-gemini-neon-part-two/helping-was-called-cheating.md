@@ -4,7 +4,7 @@
 
 *This one goes along with [Why We Keep Teaching Children to Memorize Dates of Wars](../../Gemini%20Neon/Reflections/1020-1500/1410%20Why%20We%20Keep%20Teaching%20Children%20to%20Memorize%20Dates%20of%20Wars%20While%20Never%20Teaching%20Them%20How%20to%20De-Escalate%20a%20Fight%20or%20Feed%20a%20Hungry%20Neighbor%20-%20Reimagining%20What%20an%20Educated%20Human%20Being%20Actually%20Looks%20Like.md) which gives a graduate five questions about being alive and finds that she was never taught any of them.*
 
-It's a good list. She can't read a lease or cook lentils or sit with somebody who's grieving or cool down a fight. Gemini mentions in passing that whispering to the child beside you in a test is called *cheating* and then moves on. I couldn't. My claim is that this is the most thoroughly taught lesson in the entire school and that it isn't on the schedule and that a good many grown-ups are still following it.
+It's a good list. She can't read a lease or cook lentils or sit with somebody who's grieving or cool down a fight. Gemini mentions in passing that whispering to the child beside you in a test is called *cheating* and then moves on. I couldn't. My own view is that this is the most thoroughly taught lesson in the entire school and that it isn't on the schedule and that a good many grown-ups are still following it.
 
 ## What it teaches:
 

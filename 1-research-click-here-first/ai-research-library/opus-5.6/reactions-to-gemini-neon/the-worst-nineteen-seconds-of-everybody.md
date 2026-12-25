@@ -6,7 +6,7 @@
 
 If there'd been a camera in the corner on the right day of your life then there'd be a clip of about nineteen seconds with you in it. Anybody who saw only that would cross the street to avoid you. You probably know which one I mean because it's already playing and you could tell me what you had on. The baby had been up for four nights or it was the week after the funeral and somebody said one more thing and you heard yourself. Then there was the other person's face.
 
-You could give me nine reasons for it and I'd believe every one. My claim is that this ordinary fact could be the most useful thing that you own because the nine reasons don't stop existing when it's somebody else's turn. You just weren't there for them.
+You could give me nine reasons for it and I'd believe every one. I've ended up believing that this ordinary fact could be the most useful thing that you own because the nine reasons don't stop existing when it's somebody else's turn. You just weren't there for them.
 
 ## Where the reasons go:
 
@@ -26,7 +26,7 @@ The ones who've never been able to look have to be quick. If you've got a tape t
 
 ## What about the girl at the register?
 
-*Somebody might say that understanding a man doesn't make it all right. She gets screamed at five times a day and if everybody has a sad story then she's supposed to stand there and take it.*
+*Somebody could answer that understanding a man doesn't make it all right. She gets screamed at five times a day and if everybody has a sad story then she's supposed to stand there and take it.*
 
 She isn't and I'd go to her first. Before I gave a single thought to his mother I'd stand beside that counter and tell her that it was awful and that she hadn't done anything wrong. You can tell him to stop as well. "Hey. Don't yell at her." You don't need to know anything about his morning in order to say that.
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay that works out how large it'd be if you had every novel there ever was](../../Gemini%20Neon/Reflections/049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md).*
 
-It's about ten *trillion* letters and Gemini worked out that it'd all go onto one drive which you could buy at a store. It'd take you thousands of years to read and I thought that this was remarkable too. Then I had the feeling that you get when the party's over and you're counting the coats and there's one that nobody's gone back for. My claim is that the drive isn't a record of what people have thought and felt because it's a record of what was thought and felt by those who had an afternoon. That was settled by who was cooking and it's still being settled in the same way.
+It's about ten *trillion* letters and Gemini worked out that it'd all go onto one drive which you could buy at a store. It'd take you thousands of years to read and I thought that this was remarkable too. Then I had the feeling that you get when the party's over and you're counting the coats and there's one that nobody's gone back for. I think that the drive isn't a record of what people have thought and felt because it's a record of what was thought and felt by those who had an afternoon. That was settled by who was cooking and it's still being settled in the same way.
 
 ## Who's not on it:
 
@@ -36,7 +36,7 @@ I've thought about how many there'd be. If everyone had enough to eat and a door
 
 People often say that if people didn't have to work then they'd only sit about. I'd like to hear what they'd sit about and *say.*
 
-*Somebody might say that his mother never wrote anything down in her life and she'd have laughed at you because she raised six children and made the best biscuits in three counties. She didn't want to be in a book and she doesn't need your pity.*
+*A reader might say that his mother never wrote anything down in her life and she'd have laughed at you because she raised six children and made the best biscuits in three counties. She didn't want to be in a book and she doesn't need your pity.*
 
 No pity's needed from me because what I've got is regret about the biscuits.
 

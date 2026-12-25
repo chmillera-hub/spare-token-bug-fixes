@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've filled in your name and your street and the pen stops above a line that says *in an emergency call* and you go on holding it there as though somebody might walk in and be the answer.
 
-There's a line on nearly every form that a clinic hands to anyone. It asks for the name and number of a person who should be told if something goes wrong. Most people write down a husband or a mother without noticing that they've done anything. For some people that line takes longer than all the rest of the clipboard because they have to go through everybody they know and find out that there's no one whom they'd feel able to put. My claim is that a blank there is the most important piece of medical information on the page and that hardly any clinic in the country treats it as information at all.
+There's a line on nearly every form that a clinic hands to anyone. It asks for the name and number of a person who should be told if something goes wrong. Most people write down a husband or a mother without noticing that they've done anything. For some people that line takes longer than all the rest of the clipboard because they have to go through everybody they know and find out that there's no one whom they'd feel able to put. It seems to me that a blank there is the most important piece of medical information on the page and that hardly any clinic in the country treats it as information at all.
 
 ## What happens at the desk:
 

@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that once you've asked whether somebody deserves to eat you've already lost](../../Gemini%20Neon/Reflections/00-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md).*
 
-Gemini goes through all of the ways in which people get sorted and there's the good poor and the bad poor and a forty-page form to tell which is which. I'd like to show him a place where they stopped sorting. It isn't Sweden and it's about as far from Sweden as you could get because it's full of people with rifles and snow machines who can't abide the government. My claim is that the shame of being helped was never in the money. It's in the *line* that's drawn between those who get it and those who don't and when nobody draws the line then the shame's got nothing to stand on.
+Gemini goes through all of the ways in which people get sorted and there's the good poor and the bad poor and a forty-page form to tell which is which. I'd like to show him a place where they stopped sorting. It isn't Sweden and it's about as far from Sweden as you could get because it's full of people with rifles and snow machines who can't abide the government. The case that I'd like to make is that the shame of being helped was never in the money. It's in the *line* that's drawn between those who get it and those who don't and when nobody draws the line then the shame's got nothing to stand on.
 
 ## Alaska's envelope:
 
@@ -32,7 +32,7 @@ That's it. That's what it feels like when it's *yours.*
 
 I'd like to ask them one thing with my hat off. Who made the wheat? Who made the rain? There's a man in Ohio who's hungry and he lives here too. Other people built those roads and thought up the alphabet and found out how to keep milk cold and they've all been dead for years. They didn't leave it to any one person with a fence around him. If the oil's yours because you live there then why does he have to bring in a note from a doctor?
 
-*Somebody might say that you've got to find a billion dollars under a glacier first and it isn't a plan because it's a jackpot. Two thousand a year doesn't put a roof on anybody. There are people sleeping out in the snow up there with that check in their pocket so what have they solved?*
+*A person might answer that you've got to find a billion dollars under a glacier first and it isn't a plan because it's a jackpot. Two thousand a year doesn't put a roof on anybody. There are people sleeping out in the snow up there with that check in their pocket so what have they solved?*
 
 They haven't solved it and I'd never say that they had. There are tents in Anchorage and it isn't enough.
 

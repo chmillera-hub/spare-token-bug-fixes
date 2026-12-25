@@ -4,7 +4,7 @@
 
 *This one goes along with [He Can See Your Taillight and Not Where Youre Going](../../Gemini%20Neon/Reflections/1020-1500/1359%20He%20Can%20See%20Your%20Taillight%20and%20Not%20Where%20Youre%20Going%20-%20Why%20Outsiders%20Who%20Only%20Watch%20Your%20Back%20Always%20Misjudge%20the%20Road%20You%20Are%20Actually%20Driving.md) where Gemini has borrowed a line of mine and driven it a good deal further.*
 
-A driver brakes for a deer. The man behind him sees two red lights and leans on his horn. Gemini applies that to a nurse who slows down for a frightened patient and to a friend who's turned down three parties after a dreadful year. I agree with all of it. I'd like to get into the *second* car for a while because most people spend about half of their lives in that one. My claim is that the man who's honking isn't stupid because all that's wrong with him is one missing piece of information and there are ways of getting it to him.
+A driver brakes for a deer. The man behind him sees two red lights and leans on his horn. Gemini applies that to a nurse who slows down for a frightened patient and to a friend who's turned down three parties after a dreadful year. I agree with all of it. I'd like to get into the *second* car for a while because most people spend about half of their lives in that one. I think that the man who's honking isn't stupid because all that's wrong with him is one missing piece of information and there are ways of getting it to him.
 
 ## From the second car:
 

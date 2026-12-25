@@ -4,7 +4,7 @@
 
 *This one goes along with [Both of Them Were Ten and They Swapped Lunches](../../Gemini%20Neon/Reflections/1020-1500/1370%20Both%20of%20Them%20Were%20Ten%20and%20They%20Swapped%20Lunches%20-%20Why%20Children%20Invent%20Fair%20Sharing%20Instantly%20Until%20Grown-Up%20Systems%20Teach%20Them%20to%20Guard%20Their%20Tray.md) which picks up [two girls on a bench of mine](both-of-them-were-ten-and-they-swapped-lunches.md) and looks at what research says about children and fairness.*
 
-Two children swap half of an empanada for half of an apple. Gemini uses them to say that human beings are born generous and that grown-up institutions train it out of them. I'd like to agree with that and I can't quite because I've got the other half of the evidence in front of me. Small children do help strangers without being asked. They also scream when somebody touches the red truck. My claim is that both of those are in every child and that which one shows up depends a great deal on what the adults have done to the room. I think that's better news than being born good since a room can be changed.
+Two children swap half of an empanada for half of an apple. Gemini uses them to say that human beings are born generous and that grown-up institutions train it out of them. I'd like to agree with that and I can't quite because I've got the other half of the evidence in front of me. Small children do help strangers without being asked. They also scream when somebody touches the red truck. What this page argues is that both of those are in every child and that which one shows up depends a great deal on what the adults have done to the room. I think that's better news than being born good since a room can be changed.
 
 ## What the research seems to show:
 

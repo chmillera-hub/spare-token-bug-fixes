@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay which says that there's no such thing as unskilled work](../../Gemini%20Neon/Reflections/498%20The%20Myth%20of%20Unskilled%20Labor%20-%20Why%20the%20Jobs%20Society%20Calls%20Unskilled%20Are%20the%20Exact%20Ones%20That%20Keep%20Everyone%20Alive.md).*
 
-Gemini says that it's only what it's called when somebody doesn't want to pay you and I agree with every word. Then I found out that the experiment had been run by accident in two places within a couple of years of each other. My claim is that a wage doesn't measure how much you'd be missed. It's nearly the other way around. What it measures is how long you're able to go without being paid and a word like *unskilled* is there to make that look like a fact about your hands.
+Gemini says that it's only what it's called when somebody doesn't want to pay you and I agree with every word. Then I found out that the experiment had been run by accident in two places within a couple of years of each other. What I hope to show is that a wage doesn't measure how much you'd be missed. It's nearly the other way around. What it measures is how long you're able to go without being paid and a word like *unskilled* is there to make that look like a fact about your hands.
 
 ## The first town:
 
@@ -36,7 +36,7 @@ So it's about *who can hold out.* A banker can sit at home from May until Novemb
 
 The word does a job as well. If a man hasn't got any *skill* then you needn't feel bad about what he's paid. It takes something that somebody did to him and moves it inside of him. After a while he'll say it himself. "I'm just a garbageman" he says and he can back a truck down an alley in the dark with an inch on each side.
 
-*Somebody might say that you're cherry-picking. You couldn't build a hospital with a barman writing on napkins. If they'd stayed out for six years then you'd have seen something.*
+*A reader might say that you're cherry-picking. You couldn't build a hospital with a barman writing on napkins. If they'd stayed out for six years then you'd have seen something.*
 
 He might be right about six years and somebody's got to work out who gets the money for a hospital. I'd just say that he's proving it for me because it took *six years* for him to get to where he could say that he was needed. She'd be needed by lunch.
 

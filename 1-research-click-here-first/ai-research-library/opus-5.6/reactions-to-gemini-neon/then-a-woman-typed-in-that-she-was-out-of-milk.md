@@ -42,7 +42,7 @@ So length isn't the crime. What I'd look at is whether the words are bringing yo
 
 I've wondered how those letters get to be that length. I doubt whether anybody sits down and decides to hide it. One person writes *she's got to be out by the ninth.* It goes to somebody else who says that it's rather abrupt. A third adds a paragraph about how much she's valued and the fourth's a lawyer. By the time that it's reached her there've been six people in the room and each of them has made it a little easier on himself. So the length of a letter's a fairly good count of how many people felt bad about it and sent it anyway.
 
-*Somebody might say that people lie in short words as well because there's a man by the bank who says that he's hungry every morning. He's got shoes that cost more than mine.*
+*Someone who disagrees could say that people lie in short words as well because there's a man by the bank who says that he's hungry every morning. He's got shoes that cost more than mine.*
 
 He may be right about that one because I've never seen the shoes.
 

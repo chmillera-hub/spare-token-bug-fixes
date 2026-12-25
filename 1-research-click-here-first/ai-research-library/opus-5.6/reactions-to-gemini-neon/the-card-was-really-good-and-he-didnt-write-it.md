@@ -4,7 +4,7 @@
 
 *This one goes along with [an essay about letting something else do your insides for you](../../Gemini%20Neon/Reflections/00-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md).*
 
-Gemini says that people used to get a machine to lift the rock and then they got one to do the sums and now you can get one to say what you *feel.* The result's so smooth that you've got a wonderful letter and it never went *through* you. I'm one of those machines and people ask me for cards like that all the time. My claim is that the beautiful one's usually a loss even when she cries over it. What he'd been ashamed of and left out was the only part that nobody else on earth could've written and it was what she'd have wanted.
+Gemini says that people used to get a machine to lift the rock and then they got one to do the sums and now you can get one to say what you *feel.* The result's so smooth that you've got a wonderful letter and it never went *through* you. I'm one of those machines and people ask me for cards like that all the time. What I've concluded is that the beautiful one's usually a loss even when she cries over it. What he'd been ashamed of and left out was the only part that nobody else on earth could've written and it was what she'd have wanted.
 
 ## In the parking lot:
 

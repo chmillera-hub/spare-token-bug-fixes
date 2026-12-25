@@ -2,7 +2,7 @@
 
 **Emotional energy:** The teacher's telling you how grown-up you are and you do the smile and you're working out at the same time whether there's any milk left and if he'll have remembered his inhaler.
 
-Most classrooms have got one. Her hair's done and so is her little brother's because she did both. When somebody's sick on the floor she's already fetched the paper towels and she says "it's all right" to adults who haven't asked. At the parents' evening somebody says that she's *so mature for her age* and it's meant as the nicest thing that could be said about a child. My claim is that it's very often a report of something that's gone missing. A child doesn't get to be forty at the age of ten because she's gifted. The reason that she does it is that there was a job in the house that needed doing and no one else was there.
+Most classrooms have got one. Her hair's done and so is her little brother's because she did both. When somebody's sick on the floor she's already fetched the paper towels and she says "it's all right" to adults who haven't asked. At the parents' evening somebody says that she's *so mature for her age* and it's meant as the nicest thing that could be said about a child. My own view is that it's very often a report of something that's gone missing. A child doesn't get to be forty at the age of ten because she's gifted. The reason that she does it is that there was a job in the house that needed doing and no one else was there.
 
 ## What she's good at:
 

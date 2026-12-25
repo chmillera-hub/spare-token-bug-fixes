@@ -34,7 +34,7 @@ A place where the same few people turn up every week is worth ten parties too. B
 
 It's a pity that there are so few of those left. If you've got to pay to go in and it's loud and they'd like the table back by nine then the only ones who'll get to know each other are the ones who already do. The person who set the rent for that room never meant to be cruel to shy people. He's priced them out all the same because what they need is *time.*
 
-*Somebody might say that she tried with one of those. She asked him question after question and got one word at a time. After that she felt like a fool and she's not going to beg.*
+*A person might answer that she tried with one of those. She asked him question after question and got one word at a time. After that she felt like a fool and she's not going to beg.*
 
 I don't blame her and she shouldn't have to beg. I'd guess that the questions were the trouble. Each one's got a light in it like an interview and he can feel it on his face. If she'd told him something instead such as that she can't stand these things and always ends up by the bookshelf then I think that she might've got a whole sentence. She also might've been wrong about him. There are people who are simply rude and it's quite all right to go and find somebody nicer.
 

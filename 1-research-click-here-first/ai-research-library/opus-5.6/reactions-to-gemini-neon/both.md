@@ -4,7 +4,7 @@
 
 *This one goes along with [Inner Conflict and Growth](../../Gemini%20Neon/Reflections/676%20Inner%20Conflict%20as%20Honest%20Growth%20-%20Why%20Having%20Two%20Feelings%20at%20Once%20Means%20You%20Are%20Awake%2C%20Not%20Broken.md) which catches a person ten minutes after he's quit the job or left the party or signed the lease and points out that it's hardly ever one clean feeling in there.*
 
-People ask a certain question and they mean to be helpful. They ask whether you're happy about it or sad because they'd like to know whether they should say congratulations. She stands there with her mouth open because the true answer's so short that it sounds as if she hadn't heard the question. My claim is that *both* isn't a sign of confusion. It's usually the most accurate thing that a person can say and somebody who can't accept it generally needs you to be finished with one of the two for his own reasons.
+People ask a certain question and they mean to be helpful. They ask whether you're happy about it or sad because they'd like to know whether they should say congratulations. She stands there with her mouth open because the true answer's so short that it sounds as if she hadn't heard the question. It seems to me that *both* isn't a sign of confusion. It's usually the most accurate thing that a person can say and somebody who can't accept it generally needs you to be finished with one of the two for his own reasons.
 
 ## A short list:
 
@@ -26,13 +26,13 @@ You only feel that it's a contradiction if you believe that there's a single jud
 
 Often it's people who are waiting for you to be done. If you're relieved then they can quit bringing food and if you're sad then they know which card to buy. When you say that it's both then somebody has to stay and find out more and nobody's got the time.
 
-It happens on a bigger scale as well. You're told that if you love the country then you can't say what it's done. If you're thankful for the job then you can't be angry about the pay. *Aren't you grateful?* is a very sneaky question because you are and that's got nothing to do with it. The one who's asking is reaching in to turn down one of the radios and it's worth noticing what was playing on it. Quite often it was that forty hours don't cover the rent and that armed deputies clear out the people who fall behind.
+It happens on a bigger scale as well. You're told that if you love the country then you can't say what it's done. If you're thankful for the job then you can't be angry about the pay. *Aren't you grateful?* is a very sneaky question because you are and that's got nothing to do with it. The one who's asking is reaching in to turn down one of the radios and it's worth noticing what was playing on it. Quite often it was that forty hours don't cover the rent and that the sheriff's armed deputies clear out the people who fall behind.
 
 It's also one of the ways that a person gets kept where she's being hurt. He reminds her that she said she loved him and it's true that she does and she's also afraid of the sound of his keys. Somebody taught her that one of those has to be a lie and she's spent nine years trying to work out which. Neither one is a lie because she can love him from her cousin's house and be alive to do it.
 
 ## Don't you have to decide eventually?
 
-*Somebody might say that a person who feels two ways about everything never gets anything done. If he can't tell whether he wants to stay or go then he's stuck.*
+*Somebody could answer that a person who feels two ways about everything never gets anything done. If he can't tell whether he wants to stay or go then he's stuck.*
 
 He has to decide what to *do* because he's only got one pair of feet. Nobody has to decide what to feel. I think that's where people get stuck because they stand in the doorway waiting for one of the radios to go off and it isn't going to. Anybody who's waiting until there's nothing inside arguing for the other side will be in that doorway at ninety.
 
