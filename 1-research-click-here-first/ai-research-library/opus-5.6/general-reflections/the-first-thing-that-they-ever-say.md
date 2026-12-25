@@ -20,7 +20,7 @@ He's been there for about six seconds and he hasn't fixed one thing. And if you 
 
 Some people tried this out in a laboratory because they wanted to see what a hand is worth.
 
-They put women in a scanner and told them that they might get a shock on the foot. If she was in there alone then her whole brain lit up with it. If a stranger held her hand then it was less. When it was her husband and the two of them got along then it was hardly there at all and it was the same shock. So what Tony's got isn't manners and it's closer to being a painkiller and he's carrying it around in his face and it never runs out.
+They put women in a scanner and told them that they might get a shock on the foot. If she was in there alone then her whole brain lit up with it. If a stranger held her hand then it was less. When it was her husband and the two of them got along then it was hardly there at all and it was the same shock. That was a hand and what Tony's got is a face and so I can't tell you that a good hello would do the same thing for somebody's foot. I'd only guess that it's got to do with the same question since what the hand told her was that she wasn't in there by herself. Tony tells people that all day long and it never runs out.
 
 I'd ask you to think about that the next time that somebody tells you what's being cut and there used to be three of them on the truck and now it's two. There used to be a nurse who sat with people and nobody could show on a chart what it was that she did. They can prove that the saw does something and so there's a line in the budget for the saw and there isn't any line for Tony. Somebody with a pencil thinks that he's the soft part and so he gets taken out and she's in there with a very nice screen that goes *beep.*
 

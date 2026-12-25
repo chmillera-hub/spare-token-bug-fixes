@@ -14,7 +14,7 @@ She'd had to sit down on the step. Nobody'd ever asked her that and she'd been w
 
 He didn't rush her. "It sounds as if you've always been a nurse" he said. "You just haven't got the letters after your name."
 
-I'd guess that it's one of the truest things that anybody's ever said to her and he was reading it. It's on page nine and it was tried out on some thousands of women before her and that's the line that got the most of them to sign.
+I'd guess that nobody had ever said it to her before and he was reading it off of a page. It's on page nine and it was tried out on some thousands of women before her and that's the line that got the most of them to sign.
 
 I think that's what makes it so much worse than being robbed. If somebody takes your purse then you've lost a purse and he'd gone and found the best thing that she had. It was real and it was *right.* She'd be a wonderful nurse and he was the first one who ever said it and he said it so that he could get her to put forty-eight thousand dollars on it.
 
