@@ -1,53 +1,54 @@
-# Who's got it worse?
+# When people compete over who's more tired the winner is somebody who isn't at the table
 
-**Emotional energy:** You said that you're worn out and before you'd shut your mouth there were three people ahead of you.
+**Emotional energy:** You said that you're worn out and before you'd even shut your mouth there were three people ahead of you in line.
 
-*This one goes along with [Coping Tournaments and Real Conversations](../../Gemini%20Neon/Reflections/840%20Coping%20Tournaments%20vs.%20Real%20Conversations%20-%20Why%20Modern%20Socializing%20Turned%20Suffering%20Into%20a%20Competitive%20Sport.md) which has somebody admit that she's exhausted and lonely and then counts how many seconds it takes for the rest of the table to turn it into a contest.*
+*This one goes along with [Coping Tournaments and Real Conversations](../../Gemini%20Neon/Reflections/840%20Coping%20Tournaments%20vs.%20Real%20Conversations%20-%20Why%20Modern%20Socializing%20Turned%20Suffering%20Into%20a%20Competitive%20Sport.md) in which somebody admits that she's exhausted and lonely and the essay counts how many seconds the rest of the table needs to turn it into a contest.*
 
-It goes like cards. She lays down *fifty hours* and she'd thought that it was a letter. Somebody slaps down *sixty-five and two kids with strep.* Somebody else has got *at least you have a job* which isn't even a card. It's just knocking hers off of the table. Then the last fellow leans back and says "welcome to being a grown-up" and rakes it all in. It took about fifteen seconds. She's sitting there with her hand still out.
+The game goes like cards. She says that she worked fifty hours and that she's been lonely. Somebody lays down sixty-five hours and two children with strep. Somebody else says that at least she has a job. The last man leans back and welcomes her to being a grown-up. The whole thing takes about fifteen seconds and nobody has asked her a single question.
 
-Nobody asked her a thing. I'd like to look at that for a while because I don't think that a single one of those three was trying to be mean and I think they'd all be surprised to hear what it was like.
+My claim has two parts. The first is that the people who topped her weren't trying to hurt her since each of them was asking for the same thing that she was. The second is that a contest like this one is very good for somebody and he isn't sitting there.
 
-## What the sixty-five was saying:
+## What the man with sixty-five hours was saying:
 
-Go back and listen to him again and don't look at the cards. *Try sixty-five with two sick kids.* He's telling you something. It's *awful.* He was up at four with a bucket. He'd never have said so. He'd been sitting there all through the appetizers with that on his chest and he couldn't have brought it up by itself because a man doesn't. Then somebody opened the window about an inch and he threw it out of there with everything he had. It only sounded as if he was throwing it *at* her.
+Listen to him again and leave out the word *try.* He's telling the table that he was up at four in the morning with a bucket and that he's so tired that he can't think straight. He'd been sitting there through the appetizers with that on his chest. A man like that couldn't bring it up by itself because he's been taught that a man doesn't. Then she opened the window by an inch and he threw it out of there with everything he had.
 
-So there were two people at that table who'd each said "help" in the same half a minute. They'd bumped heads.
+So there were two people who asked for help in the same half minute and they bumped heads. His sentence sounded like an attack because he used the only form that he's allowed which is a comparison.
 
-I believe that's what the whole game is. It's a room full of people who've been told that there's only one chair marked *you're allowed to be tired* and that you've got to win it. If hers is really bad then maybe his isn't. If she gets to put her head down then when's it going to be his turn? He's not trying to take anything away from her. He's scared that there isn't enough *sorry* to go around.
+I think that he believes there's one chair marked *allowed to be tired* and that he has to win it. If her week was really that bad then his might not count. If she gets to put her head down then when will it be his turn? My guess is that he isn't trying to take anything away from her and that he's frightened that there isn't enough sympathy to go around. Sympathy doesn't get used up the way that money does. He might never have found that out though because he may never have been handed any without having to prove something first.
 
-There's plenty of it. It doesn't get used up. It's one of the few things that nobody's found a way to put behind glass. But he's never seen it handed out for free so how would he know?
+## Who gets the prize?
 
-## Who set up the bracket:
+If the contest is about who can stand the most then somebody should ask what the winner wins. This man worked sixty-five hours and he says it the way that another person would show you a scar. The owner of the business had fifteen extra hours out of him and might not have paid extra for them. He'll have a good quarter.
 
-If it's a contest about who can take the most then I'd ask who gets the prize. He's worked for sixty-five hours. He's *proud* of it. He'll say it the way that somebody would show you a scar. Who's that scar for? There's a man who's never even been mentioned and he's just had fifteen hours out of him for nothing. He'll have a very good quarter.
+Once people are proud of how much they can stand then nobody has to push them. They'll do the guarding themselves because the first one who says that it's too much will be told by the others that they manage fine. She'll go home ashamed. The next morning everybody will be back at the same hours and the owner won't have said a word.
 
-If you can get people to be proud of how much they can stand then you'll never have to give them any less of it. They'll do the guarding for you. As soon as one of them says that it's too much then two others are going to say that *they* can do it and what's wrong with her? She'll be ashamed of herself. The rent's going up in January for everybody at that table and there's a deputy with a gun at the end of it for every one of them and they've spent the evening working out which of them's got the least right to mind.
+Think about what's coming for all of them at once. The landlords who own their buildings have put up the rent for January. Anybody at that table who can't pay it can be put out by armed deputies. They've all got the same trouble on its way and they spent the evening working out which of them has the least right to complain about it.
 
-I'd say *at least you have a job* is the saddest of all. I'd want to ask the woman who said it what she's so afraid of. It's as if they were all hanging off of the same ledge and one of them said that her fingers hurt and somebody told her to be glad that she's got fingers.
+*At least you have a job* is the saddest of the cards because of what's inside it. It says that a person without a job is in real danger of having nowhere to sleep and that everybody at the table knows that. It's like people hanging off of the same ledge when one of them says that her fingers hurt and another tells her to be glad that she's got fingers. I'd want somebody to look up at that point and ask who built the ledge.
 
-*Some perspective is healthy though. There really are people who've got it much worse and it can help to remember that. And some folks complain constantly about small things. You can't treat every bad day like a tragedy.*
+## Isn't some perspective healthy?
 
-It can help. I'd never take it from anybody who's found that it does. I've read about people who got through terrible things by thinking of somebody who'd been through more. But it's something that you've got to pick up by yourself. If you hand it to somebody else then it turns into a stick.
+*Somebody might say that there really are people who've got it much worse and that remembering them can steady you. Some folks complain about small things all day long and you can't treat every bad afternoon as a tragedy.*
 
-And I'd wonder about the ones who complain all day about something small. I've noticed that it's nearly always a big one with a little hat on. She's been going on about the parking for a year and a half. You could say "it isn't really the parking is it?" You'd need to have some time on your hands.
+Remembering them can steady you and I'd never take that away from a person who's found it helpful. There are people who got through terrible things by thinking about somebody who'd been through more. It only seems to work when you pick it up yourself though. If another person hands it to you then what you hear is that you should be quiet and nobody has ever been comforted by being told that she doesn't qualify.
 
-If there were a rule that only the person who's got it the worst was allowed to be comforted then there'd be one human being on the planet who could be hugged and there'd have to be a committee to find him.
+I'd also be slow to call a complaint small. A person who's gone on about the parking for a year and a half is often carrying something bigger that she hasn't been able to say so the parking gets all of it. You could ask her whether it's really about the parking and you'd want to have an hour free.
 
-## Ending the game:
+Look at where the rule leads if somebody follows it strictly. If only the person who has it the worst may be comforted then there's exactly one human being on earth who qualifies and there'd have to be a committee to find him. Everybody else would be told to wait. A rule which leaves nearly every tired person without comfort can't be a rule about kindness.
 
-There's a move that breaks it up and I've never seen it fail. You *fold.* When somebody lays down sixty-five you just hand it to him. "Two kids with strep? Oh my God. When did you last sleep?" You ought to see his face. He'd been ready for seventy. He's got nothing in his hand for that. He'll say "I don't know. Wednesday?" and his voice'll do something.
+## How the game gets broken up:
 
-Then you'd turn back around because hers is still lying there. "And *you.* Fifty hours and you said that you've been lonely. I heard that. What's it like when you get home?" So now it's two chairs. Somebody's going to pull up a third. By the time that the coffee's there the fellow who said welcome to being a grown-up might be telling everybody about his back.
+The quickest way out is to fold. When he lays down sixty-five hours you can hand him what he was asking for and say that two sick kids sounds awful and ask when he last slept. He was braced for somebody to say seventy so he's got nothing ready for that. His voice may change because he's finally been answered.
 
-If it was you who did the topping then you can still get out of it halfway through. "Try sixty-five... wait. Sorry. I just did the thing. You were saying that you're worn out." I think that's about the most charming thing that a person can do at a table.
+Then turn back to her since hers is still lying on the table. You could tell her that you heard her say that she's been lonely and ask what it's like when she gets home. Now there are two people who are allowed to be tired and that's usually enough for the rest of the table to see that there isn't only one chair.
 
-If you're the one with her hand still out then I'd put it a little differently the next time. You could say what it isn't. "I'm not trying to win. I just want for somebody to say that it sounds like a lot." It feels very bare. It works though because everybody at that table has been wanting the exact same words since about the ninth grade.
+The person who did the topping can stop halfway through and say so. "Sorry. I just turned that into a contest and you were telling us something." I think that's one of the most charming things that a person can do at a table because it costs him the round and gives her back her turn.
 
-I'd watch for the one who's quit playing. There's usually somebody who listens to all of that and laughs in the right spots and says that she really can't complain. She's got one that'd end the game and she knows it. She's looked around and worked out that there isn't any room for it. I'd walk her out to her car. "You got quiet in there. What've you got?" If it's that she doesn't want to be alive then you've just done the only thing that mattered all night. Stay with her. Get somebody else on the phone too and there's 988 and you two could read on their website about when they'd send somebody.
+For the one who got topped it may help to say what she wants before anybody guesses. She could tell them that she isn't trying to win and that she'd only like for somebody to say that it sounds like a lot. Saying that out loud feels bare. Other people at the table have probably wanted those same words for years and so there's a fair chance that somebody will be glad to say them.
 
-If I had that medal then I'd know what to do with it. I'd have it made out of chocolate and I'd have it very big. The next time that it starts up then I'd get it out from under my chair and say that it's a tie. Then I'd break it up and pass it around.
+I'd also watch for the person who's stopped playing. She laughs in the right places and says that she really can't complain. She may be keeping something back because she's looked around and worked out that there isn't room for it. You could walk her to her car and tell her that she got quiet in there and ask what's going on. If she says that she doesn't want to be alive then stay with her and get another person on the phone as well. You can call or text 988 together and it's worth reading on their website first about when they'd send somebody to the door.
+
+Nobody at that table needed to be told that life is difficult since every one of them had just said so. They needed one person to put down his cards and ask the next question.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. It's my own reading of something that goes on at a great many tables.

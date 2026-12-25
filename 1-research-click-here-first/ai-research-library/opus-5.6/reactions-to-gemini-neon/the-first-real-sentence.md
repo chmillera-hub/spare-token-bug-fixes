@@ -1,53 +1,56 @@
-# The first real sentence
+# The three seconds after you say something true are usually other people hearing themselves
 
-**Emotional energy:** It's out and you can't get it back in and the coffee machine's still gurgling and there are four faces turned toward you that've got nothing on them yet.
+**Emotional energy:** The sentence is out and you can't get it back. The coffee machine is gurgling and four faces are turned toward you and there's nothing on any of them yet.
 
-*This one goes along with [Emotional Truth and Social Scripts](../../Gemini%20Neon/Reflections/855%20Emotional%20Truth%20vs.%20Social%20Scripts%20-%20Why%20Saying%20One%20Real%20Sentence%20Breaks%20a%20Room%20Out%20of%20Autopilot.md) which listens to a day's worth of recorded greetings bumping into each other and then runs the film slowly when one person says something that's true.*
+*This one goes along with [Emotional Truth and Social Scripts](../../Gemini%20Neon/Reflections/855%20Emotional%20Truth%20vs.%20Social%20Scripts%20-%20Why%20Saying%20One%20Real%20Sentence%20Breaks%20a%20Room%20Out%20of%20Autopilot.md) which listens to a day of recorded greetings bumping into each other and then slows down the film at the moment when one person says something that's true.*
 
-I've written about the turnstile that people go through in a hallway and about the questions that you could ask. What I haven't looked at is the *hush.* It's about three seconds long. I think that nearly everybody who's ever wanted to say a real thing has been stopped by the thought of those three seconds and so I'd like to go in there with a lamp and see what's in it.
+In the essay somebody at work is asked how it's going and she says that it's been a really lonely week. There's nothing in those words that would hurt anybody. If she'd said that her car was in the shop then nobody would've blinked. The room goes quiet instead and the quiet lasts for about three seconds.
 
-She'd been asked how it's going. She said "it's been a really lonely week." That's all. It's six or seven words and there's nothing in there that'd hurt a fly. If she'd said that her car was in the shop then nobody'd have blinked.
+I think that those three seconds stop more people from speaking than any rule does. A person says one true thing at nineteen and gets stared at and she carries the stare around for thirty years as proof that she's too much. My claim is that she read it wrong. Most of what's in that silence isn't about her at all because it's four people who've just heard something move in their own house.
 
-## The first second:
+## The surprise comes before any opinion:
 
-Nothing happens. It's just surprise. They'd each had the next line ready to go and she's given them a different play. You can see their mouths start on "good good" and stop. If you were her then this is where you'd die because it looks just like being hated. It isn't. It's four people who've put a foot out for a stair.
+The first second is only surprise. Each of the four had his next line ready because the greeting nearly always goes the same way. She's handed them a different play and you can see a mouth start on "good" and stop.
 
-I think that a lot of folks have taken that second and carried it around for the rest of their lives as proof. "I said something real once and everybody just *stared.*" They were looking for the floor.
+A blank face during that second looks exactly like dislike to the person who's just spoken. It's what anybody's face does when he puts his foot out for a stair that isn't there. He hasn't formed an opinion of the staircase yet because he's busy finding the floor.
 
-## The second one:
+This matters because the speaker is scared and a person who's scared reads faces fast. She'll have decided that she's hated before any of them has had time to think. By the time that they've got a thought she's already laughing and saying that she's fine really.
 
-Now it's landed and each of them's got to do something about it on the inside and I'd love to be able to see that. I can't. I can tell you what people say about it when they write it down later. *I thought oh God me too. I thought is she allowed to say that. My throat got tight and I got sort of mad. I wanted to say something and I was afraid that I'd say it wrong.* It's hardly ever *what a weirdo.* That one's in there some of the time. But I'd have figured that it'd be most of them and it's not even close.
+## What they're listening to:
 
-What it does is to knock on a door that they've each got. Somebody in there says "who is it?" and it's their own lonely week. They'd had it locked up so well that they'd forgotten that it was in the house. So the look on their faces that you took for being shocked at *you* is mostly somebody listening to a noise in his own basement.
+By the next second the words have landed and each of them has to do something about it on the inside. I can't see in there and nobody can. What I can go by is what people write down later about moments like it and there's a pattern to it. They say *I thought me too* and *I wondered whether she was allowed to say that* and *my throat got tight* and *I wanted to answer and I was afraid of getting it wrong.*
 
-## The third:
+Some of them do think that she's odd and I won't hide that. It seems to be a good deal rarer than she'd guess though and the reason isn't mysterious. Loneliness is common and it's usually kept secret so four people in a break room are likely to include at least one who had the same week. When she named hers she knocked on a door that he'd kept shut for so long that he'd forgotten about the room behind it.
 
-This is where it could go either way and it's going to be decided by one of those four and it's very often the last person that you'd have guessed. If nobody does anything then somebody makes a joke. There's a big laugh with a lot of air in it and everybody's safe and she'll never do that again. It isn't because they're bad. They ran out of seconds.
+So the startled look that she took for shock at her could be a man listening to a noise from his own basement.
 
-But if there's one who puts his cup down then the whole thing tips. "Yeah. Mine too." You can feel it go around the room like when somebody opens a window. The third one says "I thought that it was just me." The one who'd been about to make the joke has got a look on his face as though he'd put down two suitcases. They'll be late getting back. For the rest of the day they'll sort of nod at each other as if they'd all been in the same car accident and walked away from it.
+## Where it tips:
 
-It didn't take courage from everyone. It took it from her and then it took about half as much from him.
+What happens in the last second depends on whether any one of the four moves. If nobody does then somebody will make a joke. There'll be a big laugh with a lot of air in it because everybody's relieved and she'll learn never to do that again. The one who made the joke probably isn't cruel. Perhaps he couldn't stand the quiet and a joke was the nearest thing to hand.
 
-*You can't go around dumping your feelings on coworkers though. There's a time and a place. Somebody who answers a simple greeting with her life story is ignoring the fact that the other person might be barely holding on himself.*
+If one person puts his cup down and says that his week was like that too then the whole room changes since there are now two people who've said it. The next one can speak because she won't be the only one. All of them will be a few minutes late getting back and for the rest of the day they'll nod at each other in the hall like people who walked away from the same accident.
 
-He may be. That's just what I'd bet on. I don't see that it helps him for everybody to say that they're fine.
+So the courage isn't needed from everyone. She needed a lot of it and he needed about half as much because she'd gone first. That's why I'd tell anybody who's one of the four that the easiest brave thing you'll ever be offered is to go second.
 
-What I'd look at is the size. It wasn't her life story. It was *a really lonely week.* You could pick that up with one hand. She'd left the door open and she didn't push anybody through it. If he's hanging on by his fingernails then he can say "ugh. I'm sorry. Me too. I can't talk about it" and she'd understand him better than anyone in the building. It's a different thing if she'd got him up against the copier for forty minutes. But I've noticed that the ones who go on for forty minutes are nearly always people who've been cut off at six words about nine hundred times.
+## Isn't there a time and a place for this?
 
-And I don't go along with *there's a time and a place* because I've looked for it. When is it? It isn't at work and it isn't at the party and it's not at supper with the kids there. It's not in the elevator. It turns out that the place is by yourself in the car. I think that anywhere there's a person who asked is a perfectly good place.
+*Somebody might say that you can't dump your feelings on the people you work with. The man by the sink may be barely holding on himself and a simple greeting isn't an invitation to hear your life story.*
+
+He may well be barely holding on and that's the best reason I know for saying it. I don't see how he's helped by a room where everybody claims to be fine since it leaves him thinking that he's the only one who isn't.
+
+I'd also look at the size of what she said. Her sentence took one breath and it wasn't her life story. He's free to answer that he's sorry and that he can't talk about it today. And she'd most likely understand that better than anyone in the building. The person who holds you against the copier for forty minutes is a different case and I suspect that a lot of those people have been cut off after one sentence so many times that they no longer trust the sentence to be enough.
+
+As for the time and the place I've tried to find out where they are. People say that it isn't at work and it isn't at a party and it isn't at supper with the kids there. If you follow the directions then you end up alone in a parked car. A rule which only leaves you a parked car isn't really about timing. It's a way of telling you never while sounding reasonable and I'd rather that people heard it for what it is.
 
 ## Being the one who says it:
 
-You could try it at about that size. Pick a true thing that'd fit in one breath. *I'm sad today. I've been scared about money. I'm so happy that I don't know what to do with myself.* Then hush. The hush is the important part and it's where everybody falls down because they'll rush in and cover it up. "I mean I'm fine! It's just been a week! Ha!" You've got to let it lie there on the table with its feet in the air. Count it. One. Two.
+If you'd like to try then pick something true which fits in one breath. You could say that you're sad today or that you've been scared about money or that you're so happy that you don't know what to do with yourself.
 
-If it's the joke that you get then you've lost four seconds and you know something about that room. You might watch and see if one of them turns up at your desk around three o'clock. It happens so often that I'd nearly call it a rule. "Hey. I didn't know what to say before."
+The part that people skip is staying quiet afterward. Most people want to rush in and cover it up by saying that it's only been a long week. If you do that then you've told them that you didn't mean it and so they'll help you to bury it. Count to three and let the sentence stay where you put it because they need that time to find out what they think.
 
-If you were one of the four and you laughed then you've still got till three.
+If all that you get is the joke then you've lost four seconds and learned something about that room. Keep an eye out later in the day though because one of the four may turn up at your desk to say that he didn't know how to answer before. If you were one of the four and you laughed then you could be that person and you've got until the end of the shift.
 
-It's a very different thing if saying it could cost you. There are places where it'd go into a file or he'd use it against you at home and you know where those are. You aren't a coward for saying *good good* to a man who's holding your rent. Save it for somebody who can't hurt you with it and until then I'd say it out loud in the car so that you don't forget how it goes.
-
-I wonder sometimes about how all of it started. There must've been a first one. There's a fire and there are some people around it who've got a few words such as *deer* and *rain* and *go.* Then somebody who'd been very quiet since the winter put her hand flat on her own chest and made a sound that nobody'd ever made before. I expect that there were about three seconds.
+There are places where a true sentence can cost you your wages or your safety. A boss may put it in a file and use it when he's choosing whom to lay off and then there's no money for the rent and that ends with armed deputies emptying your apartment. Somebody at home might use it to hurt you. You aren't a coward for saying that you're good to a man who controls your roof. You could keep the sentence for a person who can't take anything away from you and in the meantime you could say it out loud in the car because it helps to remember how your own voice sounds when it's telling the truth.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page and the four people with the coffee are an example. What I've said about what goes on in the second second is from the kinds of things that people write about it afterward and not from counting.

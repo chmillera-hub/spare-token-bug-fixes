@@ -1,55 +1,60 @@
-# It isn't impossible and it's only locked
+# I looked for the law of nature which says that some people have to sleep outside
 
-**Emotional energy:** You'd let yourself picture it for a whole minute on the bus and then something in you said *grow up* and you looked out the window.
+**Emotional energy:** You'd let yourself picture it for a whole minute on the bus. Then something in you said to grow up and you looked out the window.
 
-*This one goes along with [The Village We Can Still Build](../../Gemini%20Neon/Reflections/694%20The%20Village%20We%20Can%20Still%20Build%20-%20Why%20Food%2C%20Shelter%2C%20and%20Deep%20Human%20Connection%20Are%20Always%20Within%20Reach.md) which looks right at the locked dumpsters and the empty apartments and then goes after the voice that says that this is the best that people are ever going to do.*
+*This one goes along with [The Village We Can Still Build](../../Gemini%20Neon/Reflections/694%20The%20Village%20We%20Can%20Still%20Build%20-%20Why%20Food%2C%20Shelter%2C%20and%20Deep%20Human%20Connection%20Are%20Always%20Within%20Reach.md) which looks right at the locked dumpsters and the empty apartments and then goes after the voice which says that this is the best that people are ever going to do.*
 
-I took that voice at its word. It says that it can't be done. So I figured that there must be something that's stopping it and I went to find out what it was because if there's a real reason then I'd like to know it. You can't fly by flapping your arms and there's no use in having a meeting about it. There's *gravity.* I was hoping to find something like that. I wanted the law that says that some people have to sleep outside.
+I decided to take that voice at its word. If it's impossible for everybody to have food and a roof then something must be stopping it and I wanted to find out what. You can't fly by flapping your arms because of gravity and so nobody holds meetings about it. I went looking for whatever plays the part of gravity here.
 
-I started with food since if there isn't enough then that's that. There's enough. They throw 70 million tons of it away in a year in this country. So it isn't food.
+My claim is that there isn't one. What I found was a stack of paper with people standing behind it and that's a very different sort of obstacle because somebody wrote it and somebody could write something else.
 
-Then I thought that it'd be houses. There were twelve million sitting empty all year round at the last count and there were 745 thousand people without one. If you gave every single one of them his own then you'd have more than eleven million left. So it isn't that.
+## Going down the list:
 
-I thought that it might be that nobody knows how. A person can build a house. There've been folks doing it with mud for nine thousand years. Anybody can make soup.
+I started with food because if there isn't enough then the argument's over. There's enough. People in this country throw away about 70 million tons of it in a year and so nobody is hungry here because the ground wouldn't grow it.
 
-It had to be the third one then. You can't *make* people care about each other. Then I read about what happens in a flood. The water's hardly up to the porch and there's a man in a rowboat who you've never met.
+Then I thought that it would be houses. There were about twelve million homes sitting empty all year round at the last count and there were about 745 thousand people without one on a single night in January. If each of those people got a home of his own then there'd still be more than eleven million left over. Some of the empty ones are falling down and some are far from any work so it wouldn't be as simple as handing out keys. It shows that the trouble isn't a shortage of walls though.
 
-## What turned up in its place:
+I wondered whether nobody knows how it's done. People have been building houses out of mud for about nine thousand years and nearly anybody can learn to make soup.
 
-I got all the way to the bottom and there wasn't any law of nature down there. What there was was some paper. There's a deed and a zoning map and a rule about how many people can live in a house and there's a price. If somebody ignored the paper then there'd be a man with a gun. That's *it.* That's what the whole of the impossible's made out of. Somebody wrote it down on a certain day in a certain year and he had a cold and he was thinking about his lunch.
+That left the last one which is that you can't make people care about each other. Then I read about what happens in a flood. The water's hardly up to the porch before there's a man in a rowboat at the window whom the family has never met. People seem to care quite readily when nothing is telling them not to.
 
-I don't mean that it's nothing. A man with a gun is very real when he's on your steps. It's only that he's a different sort of a thing from gravity. You could never talk gravity into going home to its kids.
+## What turned up instead:
 
-So the voice has got something wrong and I think that it's on purpose. It says *impossible* when what it means is *not allowed.* If you think that a door's a wall then you'll never even try the knob.
+At the bottom of all that there was some paper. There's a deed and there's a zoning map and there's a rule about how many people may live in one house and there's a price. If a cold family walks into an empty building in spite of the paper then armed officers will take them out of it. That's what the impossible turns out to be made of.
 
-## Whose voice it is:
+I don't mean that it's nothing. A man with a badge is very real when he's standing on your steps. He's a different kind of thing from gravity though because he's got a supervisor and a mortgage and an opinion. Nobody has ever talked gravity into going home to its kids. People have changed deeds and zoning maps and prices thousands of times and most of those changes were made by a dozen people in a room with bad coffee.
 
-I'd ask that. It's right there in the back of your own head and it sounds like you. It's so tired and so sensible. But nobody was born with it. If you asked a five-year-old if everyone could have a house then she'd say yes and she'd want to know what color.
+So the voice has got a word wrong. It says *impossible* when what it means is *not allowed.* The mistake matters because of what a person does next. If you think that a door is a wall then you never try the knob and the door can stay locked forever without anybody having to guard it.
 
-It got put in. It wasn't all at once. It was somebody snorting. It's a teacher who said that it's a nice idea and it's every single movie where the person who wants to fix things turns out to be a fool or a tyrant. And it's from trying. I'd never leave that out. She went to the meetings for two years and they built the parking garage anyhow and she said that she was done. I can't blame her. A person who's been burned that way isn't cynical. She's just got her arm in a sling.
+## Where the voice gets it from:
 
-There's somebody that it helps though. If you owned the eleven million houses then what would you want people to believe? You wouldn't need them to love you. You wouldn't even need them to think that it's fair. All that you'd want is for them to shrug. It's the cheapest thing in the world to guard a door when everybody on the other side of it's quite sure that it isn't one.
+It sounds like you and that's why it's so easy to believe. It got in there a little at a time. Somebody snorted when you were nine and a teacher said that it was a nice idea. In movie after movie the person who wants to fix things turns out to be a fool or a tyrant.
 
-*People have tried to build perfect societies before though and it's ended in disaster. Every utopia turns into a prison. Isn't it safer to make small improvements and accept that human beings are flawed?*
+Some of it's from trying and I wouldn't leave that out. A woman goes to the meetings for two years and the council votes for the parking garage anyway and she says that she's done. I wouldn't call her cynical. She used her arm and it got broken and it's in a sling.
 
-I've read about those. There were men who'd got a perfect picture and when folks didn't fit in it then they started to saw off the parts that stuck out. If anybody's got a plan for the whole world that needs for some people to be got rid of first then I'd get as far away from him as I could and I'd take you with me.
+There's somebody whom the voice helps however it got there. If you owned some thousands of those empty homes and were waiting for the price to go up then what would you want people to believe? You wouldn't need for them to like you or even to think that it's fair. It'd be enough if they shrugged. A shrug is the cheapest guard in the world because it works all night and nobody has to pay it.
 
-I'm not after perfect. In what I'm thinking of they'd still be fighting about the dishes. Somebody'd be in love with the wrong person. It'd rain. It's just that nobody'd be out in it at four in the morning. I don't think that's a utopia. It's more like a decent campground.
+## Haven't people tried this and had it end in disaster?
 
-And you'd never need to make anybody do anything. That's how you'd tell it from the other kind. You'd just have to *stop* stopping them. All those disasters started with a man who had an army and an idea. This one'd start with taking a padlock off of a bin.
+*Somebody might say that every perfect society in history turned into a prison. He'd rather make small improvements and accept that human beings are flawed.*
+
+He's right about those disasters and I'd take them as seriously as he does. There were men who had a picture of a perfect world and when real people didn't fit into it they had those people killed. If anybody's plan needs for some group to be gotten rid of first then I'd get as far from him as I could.
+
+What I'm describing doesn't need anybody to be perfect. People would still fight about the dishes and fall in love with the wrong person and it'd still rain. The only difference is that nobody would be out in it at four in the morning. That isn't a utopia since it's closer to a well run campground.
+
+There's also a way of telling the two apart. The disasters began with armed men forcing people to do something. This would begin with somebody who stops forcing them. A padlock gets taken off of a bin and a rule about unrelated adults sharing a house gets struck out and a church with a kitchen gets permission to use it. Nobody has to be made into a better person for any of that. If a plan works by letting people do what they already do in a flood then I'm a good deal less worried about where it ends.
 
 ## Trying the knob:
 
-It's been done in pieces. There are cities where about half of the people live in homes that the city owns or helps to pay for and they're nice and teachers live there and bus drivers. There've been towns that got it down to where there was hardly anybody left sleeping outside. There are schools where every kid gets lunch and nobody's got to say who's poor. If somebody's done it in one place then it's not impossible. It's only somewhere else.
+Pieces of this exist already. In Vienna about half of the people live in homes that the city owns or helps to pay for and teachers and bus drivers live in them too. There are schools where every child gets lunch and nobody has to say who's poor. If people have done it in one place then it can't be impossible and it's only somewhere else.
 
-So when the voice starts I'd ask it for the law. "Which one? Could you show me?" I'd do it out loud on the bus if you don't mind having a seat to yourself.
+So when the voice starts up you could ask it which law it means. If it can't name one then you've learned that it was only a mood.
 
-Then I'd pick one door. I'd make it a little one that you walk past every day. It might be that lot. It might be the church kitchen or a landlord's rule about guests or a bin behind the bakery. Find out who's got the key and what his name is. You'd ask him "what would you need in order to say yes?" A good many times it's something so small that you'll want to cry. He'd need somebody to sign for it. He'd need a second set of keys. And if he won't then get some other people who'd also like to know.
+After that I'd pick one door and I'd make it a small one that you walk past every day. It might be a church kitchen or a landlord's rule about guests or a bin behind a bakery. Find out who has the key and ask him what he'd need in order to say yes. Sometimes it's so small that you could cry since all that he needs is a second set of keys or somebody's signature. If he won't then find a few neighbors who'd also like to know why.
 
-You don't have to believe that it's going to work. I think that's where folks get stuck. They figure that they've got to *feel* hopeful first and they'll never feel it. I'd leave that alone. You could go down there and try the thing while you're in a terrible mood.
+You don't have to feel hopeful first and I think that's where many people get stuck. They're waiting for a feeling and it doesn't show up and so they never go. You could go down there and try the knob while you're in a terrible mood because the lock can't tell.
 
-And if you've been at it for so long that you've quit picturing anything then sit down. Let somebody else hold the handle for a year. You're allowed. What I'd ask is that you don't tell the next one that there's nothing back there. If some kid walks up to you with her eyes all lit then you could say "I couldn't get it open. I got it to *move* though. You want to see where?"
+If you've been at it for years and your arm's in that sling then sit down and let somebody else hold the handle. I'd only ask one thing. When a kid walks up to you with her eyes lit and says that it could be different then don't tell her that there's nothing back there. You could tell her that you never got it open and that you did get it to move and then you could show her where.
 
 ## Where the facts are from:
-
 - [A 2026 report on wasted food](https://refed.org/downloads/progress-on-the-plate-2026-refed-u-s-food-waste-report) has the 70 million tons and [a count from the fall of 2026](https://wolfstreet.com/2026/10/28/the-growth-of-the-vacant-housing-stock-in-the-us-q3-2026/) has the empty homes and [the January count from 2025](https://nlihc.org/resource/hud-2025-annual-homelessness-assessment-report-finds-first-reduction-overall-homelessness) has the 745652 people. Vienna's the city that's best known for publicly backed housing and about half of the people there live in it or in homes with limited rents.
