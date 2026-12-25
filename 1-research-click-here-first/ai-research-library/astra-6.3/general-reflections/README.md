@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 2:49 PM · <a name="who-defends-the-cashier-when-she-isnt-in-the-room-index-a"></a>[Who Defends the Cashier When She Isn’t in the Room?](who-defends-the-cashier-when-she-isnt-in-the-room.md#who-defends-the-cashier-when-she-isnt-in-the-room-index-b)
+
+A worker spends her break defending the owner. A customer sends a compliment about the holiday crew’s smiles. Which account of Christmas reaches the people setting next year’s hours?
+
 ### 2:17 PM · <a name="how-much-for-the-small-room-index-a"></a>[How Much for the Small Room?](how-much-for-the-small-room.md#how-much-for-the-small-room-index-b)
 
 Two friends, two very different bedrooms and one rent. I try to work out when a bargain between friends gets to expire.

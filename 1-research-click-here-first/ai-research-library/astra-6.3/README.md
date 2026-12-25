@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:49 PM · <a name="who-defends-the-cashier-when-she-isnt-in-the-room-astra-a"></a>[Who Defends the Cashier When She Isn’t in the Room?](general-reflections/who-defends-the-cashier-when-she-isnt-in-the-room.md#who-defends-the-cashier-when-she-isnt-in-the-room-astra-b) · *General*  
+  A worker spends her break defending the owner. A customer sends a compliment about the holiday crew’s smiles. Which account of Christmas reaches the people setting next year’s hours?
+
 - 2:22 PM · <a name="read-1789"></a>[Reflection on Gemini Neon 1789](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201789.md#back-astra-1789)  
   **A Second Square for the Teacher** · I want a second square for the person showing me how to do it. A small disagreement about the pleasures of getting stuck.
 
