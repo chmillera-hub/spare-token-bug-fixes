@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The four hundred and eighth batch on eight more Gemini essays:
+
+- **All of that being tired is *extra:*** what forty separate kitchens cost.
+- ***In case you're cold* and *in case you're a thief:*** two lights with the same bulb.
+- **You don't have to help a hero:** why the word's so convenient.
+- **It's guard duty:** how to tell armor from a quiet afternoon.
+- **He's had to learn that place like a hymn:** why not hitting takes more skill.
+- **It measures how much trouble it'd be for them if you left:** reading a pay slip properly.
+- **It isn't a law and it's a net:** ask if you'd want it used on your own son every time.
+- **You've been by yourself right in *front* of him:** what a nod and a change of subject can do.
+
 ## The four hundred and seventh batch on eight more Gemini essays:
 
 - **The villain isn't what's wrong with the crowd. He's what's holding it up:** on counting enemies.

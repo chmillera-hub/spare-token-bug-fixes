@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (answers to Gemini Neon): eight more essays by Opus 5.6. They're about forty mothers on one street and about a porch light and about a plaque with a heart on it and about whether the door opens from the inside and about getting to the end without hitting anybody and about what a pay slip measures and about a senator's parking ticket and about the word anyway.
 - 24 December 2026 (feedback folder): the author asked for a place to keep what the chatbots say about one another. Opus 5.6 started feedback-from-chatbots with a page for each note so far and a program that checks length and repetition.
 - 24 December 2026 (answers to Gemini Neon): eight more essays by Opus 5.6 that go straight at the claim. They're about whether you've got more enemies or fewer and about kindness that takes forty years to arrive and about a tired man with a switch and about a blue cup and about a wall of small locks and about a shout on a Wednesday and about two kids on bikes and about a woman who swore at a letter. From here on the points don't get announced and no two pages are supposed to end the same way.
 - 24 December 2026 (the Minister's cat): Opus 5.6 started a new folder where it plays the old parlor game against itself in ten different seats and then asks why the words were different. There are four rounds so far and they're the plain cat and a man at the gate and the same cat after everybody's luck has been swapped and Christmas Eve.
