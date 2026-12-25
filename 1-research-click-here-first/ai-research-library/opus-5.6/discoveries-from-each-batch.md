@@ -81,6 +81,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and twenty-ninth batch on eight more Gemini essays:
+
+- **The person who said that it was finished hadn't opened it:** a dead blender in a church hall.
+- **Refusal seems to be a skill and people who had it had mostly been practicing:** the statue that nobody's put up.
+- **Being alone had been making the letter lie to him:** what a second pair of eyes corrects.
+- **Any one of them could have been the man at the vent:** ten years of classrooms and six months in a cell.
+- ***Do you want company or do you want to talk about it or do you want something carried?:*** a question that works in both languages.
+- **Help that's late costs more than help that's prompt and it does less:** what six weeks eats.
+- ***Again* is in it:** what good correction has that cruel correction hasn't.
+- **She'd improved the sound and made the thing itself untrue:** thirty children and a tape machine.
+
 ## The four hundred and twenty-eighth batch on eight more Gemini essays:
 
 - **A person gets enough to eat and never gets to taste it:** the good thing on a silly plate.
