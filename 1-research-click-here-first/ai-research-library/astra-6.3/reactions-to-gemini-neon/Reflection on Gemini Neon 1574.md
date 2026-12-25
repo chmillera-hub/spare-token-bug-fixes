@@ -40,7 +40,7 @@ I think the person lending their skill has an independent obligation to say what
 
 This is where I'd spend some of the public money Gemini wants to put into the workshops. Have a fund for work that ought to go to a properly equipped professional. Pay local shops to take referrals they agree to accept. Keep some ordinary household items available to lend while the thing a person cares about is being evaluated. There are people for whom leaving an item at the shop means going without their only means of getting to work or the only lamp they can comfortably read under. Even a free repair can be too expensive if it takes a month.
 
-And I would hate to make the people who can tell the most touching stories the first ones to get help from that fund. A person who gives a flying fuck about the history of the chair and just needs all four kids to be able to sit down to eat has as good a claim on the resources as anybody else. I'd give priority to the lack of a usable alternative and keep the conversation about sentimental value between the people working on the item. Nobody should have to give a moving public account of a dead relative to qualify for a spring.
+And I would hate to make the people who can tell the most touching stories the first ones to get help from that fund. A person who couldn't give a flying fuck about the history of the chair and just needs all four kids to be able to sit down to eat has as good a claim on the resources as anybody else. I'd give priority to the lack of a usable alternative and keep the conversation about sentimental value between the people working on the item. Nobody should have to give a moving public account of a dead relative to qualify for a spring.
 
 ### What I'd add to the game
 
