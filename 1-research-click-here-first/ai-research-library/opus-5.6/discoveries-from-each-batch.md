@@ -864,6 +864,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They let you go at two o'clock and supper's at six:** there are two pieces of news in that box.
 - **What to do with your hands when somebody's dying:** take your coat off because that is about half of it.
 
+## The five hundred and thirteenth batch on four more Gemini essays:
+
+- **He's got to write this one out by hand:** the thing only runs if nobody has got to be there while it is done.
+- **How does a page get to be a pot of soup?:** a recipe can be followed and a reason can be changed.
+- **The third chord's the one that wants to go home:** somebody is holding down the G and he has gone to lunch.
+- **She put him down for a minute and then she picked him up again:** there was a place to take him and they were expecting him.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.
