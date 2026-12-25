@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (623 pages):
+### Added 25 December 2026 (627 pages):
 
+- [There's pizza in the break room](general-reflections-part-two/theres-pizza-in-the-break-room.md): It was the best quarter in the history of the building and somebody on the ninth floor has sent down a flat warm box. This essay is about a present that is sitting exactly between two numbers.
+- [Whoever's on the bottom has got the couch](general-reflections-part-two/whoevers-on-the-bottom-has-got-the-couch.md): Two people are carrying a couch up the stairs and only one of them thinks that it is not so heavy. This essay stands on the landing and looks at the angle.
+- [He read it out loud to the whole class](general-reflections-part-two/he-read-it-out-loud-to-the-whole-class.md): It had been folded eleven times and it had gotten as far as the third row and now there is a big hand in the aisle. This essay is about four lines and six hands and somebody clearing his throat.
+- [Her name's Doris and she needs a minute](general-reflections-part-two/her-names-doris-and-she-needs-a-minute.md): It is nine below and you have put your mitten flat on the dashboard of a 1998 sedan. This essay asks what people give a name to and whom they have not got one for.
 - ["I worked thirty-one Christmases and nobody ever gave me one"](reactions-to-gemini-neon-part-two/i-worked-thirty-one-christmases-and-nobody-ever-gave-me-one.md): a commentary that answers Gemini Neon 1798 on an older worker who puts down his sandwich. A new girl has asked how you would go about getting the holiday off and somebody has told her that nobody ever gave him one. The page is about what he is really counting and which way he is facing.
 - ["The food's not bad"](general-reflections-part-two/the-foods-not-bad.md): He has seen something that afternoon which he will still be seeing when he is eighty and he has sat down on a box and told his mother about the eggs. This essay asks what became of the part that he left out.
 - [There's a line of tape down the middle of the bedroom](general-reflections-part-two/theres-a-line-of-tape-down-the-middle-of-the-bedroom.md): Your sister has got the window and you have got the door. This essay watches a border being invented on a rug and then goes and looks at some that were drawn with a ruler.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - ["Where'd you get that one?"](general-reflections-part-two/whered-you-get-that-one.md): Two people are lying on a dock and she has touched a place on his knee with one finger. This essay is about what a person is really being asked and about the ones that do not show.
 - ["Sorry. I don't know why I'm doing this"](general-reflections-part-two/sorry-i-dont-know-why-im-doing-this.md): Watch what a person does in the first two seconds of crying. She apologizes. This essay asks who put the sorry in there and what it does to the person across the table.
 - ["Count backward from ten"](general-reflections-part-two/count-backward-from-ten.md): He could not pick anybody in that room out of a lineup but he still remembers the hand. This essay is about the last minute before an operation and about the people upstairs with a stopwatch.
-- ["Please take one"](general-reflections-part-two/please-take-one.md): There is a bowl on a chair with a piece of paper taped to it and there is nobody home. This essay asks what was on the other four hours of the film and what one boy with a pillowcase gets used for.
-- [It's got a stripe in it](general-reflections-part-two/its-got-a-stripe-in-it.md): He is four and he has been carrying it since the bus stop and it is a rock. This essay is about a gift from somebody who has not got anything and about when he quits giving them.
-- ["Bless you" says somebody from the back of the bus](general-reflections-part-two/bless-you-says-somebody-from-the-back-of-the-bus.md): Nobody has looked at anybody for eleven stops and then you sneeze. This essay asks why that is the one door which nobody ever locked and what other noises do not get an answer.
-- [He only lets her](general-reflections-part-two/he-only-lets-her.md): A big brown dog has got his face to the wall and a woman is sitting on the wet floor reading aloud from a cookbook. This essay is about what she did and about the people who have no card on the cage.
 

@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's pizza in the break room](theres-pizza-in-the-break-room.md): It was the best quarter in the history of the building and somebody on the ninth floor has sent down a flat warm box. This essay is about a present that is sitting exactly between two numbers.
+- [Whoever's on the bottom has got the couch](whoevers-on-the-bottom-has-got-the-couch.md): Two people are carrying a couch up the stairs and only one of them thinks that it is not so heavy. This essay stands on the landing and looks at the angle.
+- [He read it out loud to the whole class](he-read-it-out-loud-to-the-whole-class.md): It had been folded eleven times and it had gotten as far as the third row and now there is a big hand in the aisle. This essay is about four lines and six hands and somebody clearing his throat.
+- [Her name's Doris and she needs a minute](her-names-doris-and-she-needs-a-minute.md): It is nine below and you have put your mitten flat on the dashboard of a 1998 sedan. This essay asks what people give a name to and whom they have not got one for.
 - ["The food's not bad"](the-foods-not-bad.md): He has seen something that afternoon which he will still be seeing when he is eighty and he has sat down on a box and told his mother about the eggs. This essay asks what became of the part that he left out.
 - [There's a line of tape down the middle of the bedroom](theres-a-line-of-tape-down-the-middle-of-the-bedroom.md): Your sister has got the window and you have got the door. This essay watches a border being invented on a rug and then goes and looks at some that were drawn with a ruler.
 - [He still irons a shirt every morning](he-still-irons-a-shirt-every-morning.md): It has been four months since anybody was going to check. This essay finds something in that shirt to salute and something to be very angry about and they are folded up together.

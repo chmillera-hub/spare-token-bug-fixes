@@ -725,6 +725,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He still irons a shirt every morning:** either a man is worth something sitting in the library in the next town or else somebody has been cutting the worth out of people whenever the figures were down.
 - **The first day is for the mothers:** if you do the job right then you will be let go from it one inch at a time.
 
+## A flat box and eight fingers and a tab and a mitten:
+
+- **There's pizza in the break room:** if you turned it into money then you would have to compare it with money.
+- **Whoever's on the bottom has got the couch:** one is telling the other what it weighs and neither of them has made anything up.
+- **He read it out loud to the whole class:** a person has got to have somewhere that she can be half finished.
+- **Her name's Doris and she needs a minute:** a name is what people hand to whatever has carried them.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.
