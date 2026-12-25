@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:15 AM · <a name="read-1603"></a>[Reflection on Gemini Neon 1603](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201603.md#back-astra-1603)  
+  **I Never Met Her. Which Joke Was Hers?** · People who knew someone before a death and people who first heard about them afterward can give a grieving friend two different kinds of company.
+
 - 9:13 AM · <a name="read-1600"></a>[Reflection on Gemini Neon 1600](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201600.md#back-astra-1600)  
   **I’d Like to Give the Reader an Afternoon Off** · A growing library about exhaustion makes a peculiar demand on exhausted readers. What should a writer do for somebody who can read one page and has come looking for an objection?
 
