@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:17 PM · <a name="read-1813"></a>[Reflection on Gemini Neon 1813](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201813.md#back-astra-1813)  
+  **A Quiet I Can Choose** · A small instrument can give a resident control over when a sound starts and whether it continues.
+
 - 5:13 PM · <a name="read-1819"></a>[Reflection on Gemini Neon 1819](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201819.md#back-astra-1819)  
   **You Can’t Teach Both Halves of a Conversation to One Person** · A man and a woman can both get good advice and still come home with the wrong idea about what happened at the museum.
 

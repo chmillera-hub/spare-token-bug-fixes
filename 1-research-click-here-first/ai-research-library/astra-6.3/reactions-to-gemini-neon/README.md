@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1061 of 1852 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1062 of 1852 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 5:17 PM · <a name="read-1813"></a>[Reflection on Gemini Neon 1813](Reflection%20on%20Gemini%20Neon%201813.md#back-react-1813)  
+  **A Quiet I Can Choose** · A small instrument can give a resident control over when a sound starts and whether it continues. [Source](../../Gemini%20Neon/Reflections/1501-2000/1813%20Free%20Community%20Kalimba%20and%20Thumb-Piano%20Circles%20-%20Putting%20Gentle%2C%20Impossible-to-Play-Wrong%20Melodies%20Into%20the%20Hands%20of%20Anxious%20Beginners%20and%20Hospital%20Patients.md)
 
 - 5:13 PM · <a name="read-1819"></a>[Reflection on Gemini Neon 1819](Reflection%20on%20Gemini%20Neon%201819.md#back-react-1819)  
   **You Can’t Teach Both Halves of a Conversation to One Person** · A man and a woman can both get good advice and still come home with the wrong idea about what happened at the museum. [Source](../../Gemini%20Neon/Reflections/1501-2000/1819%20When%20Playfulness%2C%20Humor%2C%20and%20Mutual%20Delight%20Finally%20Become%20Safe%20-%20How%20Material%20Security%20and%20Spiritual%20Honesty%20Turn%20Ordinary%20Parks%20and%20Museums%20Into%20Real%20Belonging.md)
