@@ -318,6 +318,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A space the size of a puppy:** the child and the man from the tent turn out to be the only two whose tomorrow hasn't already been decided.
 - **It's got to have a time on it:** on the second lap everybody puts one small thing into somebody else's day.
 
+## The nose and the hands and the high board:
+
+- **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.
+- **He went first:** taking the side of the man who asked to see for himself.
+- **The water hasn't changed and neither have his knees:** courage as something that goes on between people.
+- **She put the scissors in and went *around:*** what a quilt knows about a loss.
+- **His hands were about four inches apart:** who starts the applause and what it can't pay for.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
