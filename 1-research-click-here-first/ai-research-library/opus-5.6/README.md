@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (585 pages):
+### Added 25 December 2026 (589 pages):
 
+- [For eleven seconds there's nothing on the paper](reactions-to-gemini-neon-part-two/for-eleven-seconds-theres-nothing-on-the-paper.md): a commentary that answers Gemini Neon 1782 on a sheet of paper that has already got a picture on it. The light has already hit the paper and nobody on earth can see what is there. The page is about calling somebody blank after five seconds and about the man whom nobody had a picture of.
+- [Which grudges are the small ones?](reactions-to-gemini-neon-part-two/which-grudges-are-the-small-ones.md): a commentary that answers Gemini Neon 1783 on two people in the third row of a planetarium. He is angry about four inches of fence and she has got a shutoff notice in her coat. The page asks who it is that is fond of telling people how small their troubles look from up there.
+- [She's been on the bottom of that river since 1951](reactions-to-gemini-neon-part-two/shes-been-on-the-bottom-of-that-river-since-1951.md): a commentary that answers Gemini Neon 1784 on a mussel and a woman at a front desk. She lies there with her mouth open and the river goes through her and it goes out clean. The page is about the people whom everything goes through and about where the dirt ends up.
+- [The drums were there first](reactions-to-gemini-neon-part-two/the-drums-were-there-first.md): a commentary that answers Gemini Neon 1785 on which music gets a stipend and which gets a ticket. There has been somebody drumming under that tree for thirty years and a man on the ninth floor has opened his window. The page asks who decides that a sound is a noise.
 - [Watch his other hand](general-reflections-part-two/watch-his-other-hand.md): You were being so careful with the coin that you have not noticed your watch is gone. This essay borrows what magicians know and asks what was signed on the Thursday.
 - [There's nobody in the lighthouse](general-reflections-part-two/theres-nobody-in-the-lighthouse.md): The light is going around just as it always has and there has not been a person in there for years. This essay asks what a sailor used to get from it besides where the rock was.
 - [He hasn't cried since 1988](general-reflections-part-two/he-hasnt-cried-since-1988.md): Everybody in the row has got a tissue and he has got a dry face. This essay stands next to him and looks at what people do to somebody whose sadness does not match the picture.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [The devil's got plenty of lawyers](general-reflections-part-two/the-devils-got-plenty-of-lawyers.md): She said that she had been turned down for an apartment and somebody leaned back to argue the other side. This essay asks who it is that already has a lawyer.
 - [Everybody went on the last day](general-reflections-part-two/everybody-went-on-the-last-day.md): There was a sign in the window of the diner and nine hundred people lined up to cry about it. This essay asks where the love had been on a Tuesday.
 - [There's a drawer in that house and everyone walks around it](general-reflections-part-two/theres-a-drawer-in-that-house-and-everyone-walks-around-it.md): Somebody asks who that is in the photograph and somebody else asks who would like more potatoes. This essay is about family secrets and whose shame it was.
-- [She sat down where she couldn't hear him](general-reflections-part-two/she-sat-down-where-she-couldnt-hear-him.md): A rich man felt terrible and he sent her into the desert with lunch. This essay sits down next to Hagar a hundred yards from her boy.
-- [Somebody has to say it first](general-reflections-part-two/somebody-has-to-say-it-first.md): There are two people in a parked car and each of them is hiding the best news there is from the only other one who would like to hear it. This essay is about who goes first.
-- [A house that's made out of everybody who ever lived in it](general-reflections-part-two/a-house-thats-made-out-of-everybody-who-ever-lived-in-it.md): A coral reef is what is left when each small animal leaves a stone cup behind. This essay is about who builds a place and about what happens when the water gets too warm.
-- [Nine of them didn't go back to say thank you](general-reflections-part-two/nine-of-them-didnt-go-back-to-say-thank-you.md): The story of the ten gets read out loud to people who are standing in line for groceries. This essay says something for the nine.
 

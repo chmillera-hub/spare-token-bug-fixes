@@ -680,6 +680,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He hasn't cried since 1988:** she had it go out through her eyes and he had it go out through a hammer. If he can't say yes and he can't say no then nobody is asking him anything.
 - **Why does he get to be the king:** the hat is held up by everybody's not knowing what the next fellow thinks.
 
+## The five hundred and eighth batch on four more Gemini essays:
+
+- **For eleven seconds there's nothing on the paper:** she does not know that it is blank. She knows that it has been five seconds.
+- **Which grudges are the small ones?:** you can put a thing down without being told that it wasn't heavy.
+- **She's been on the bottom of that river since 1951:** one thing that you could do about a dirty river is to look for a tougher mussel. The other is to walk upstream.
+- **The drums were there first:** the number on the meter is real and it is only ever taken out for some people.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.
