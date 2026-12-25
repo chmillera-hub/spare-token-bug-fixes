@@ -1,87 +1,55 @@
-# The tallest man in the room got down on the floor
+# If you want to know who's highest in the room then ask who you'd want if you were bleeding
 
-**Emotional energy:** Everybody's got a drink. Everybody's got their stomach pulled in. They're talking to you and they're looking just over your shoulder to see who else is here. *And what do YOU do?*
+**Emotional energy:** Everybody's got a drink and a held-in stomach and they're talking to you and looking just past your shoulder to see who else is here and somewhere by the stairs a child's got blood running through his fingers.
 
-And there's a kid over by the stairs and he's got his hand on his face and there's blood running through his fingers.
+*This one goes along with [an essay about what high status really is](../../Gemini%20Neon/Reflections/00-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md).*
 
-Gemini Neon got told that [he had it wrong about who's high up](../../Gemini%20Neon/Reflections/00-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md). He'd been talking about it like it was a *style.* It's how you hold your glass. And somebody said no. It's whether you'd hurt anybody. If a person's got it all worked out so that nobody around him ever goes cold or gets scared of him then *he's* the one who's up at the top. I don't care what he's got on.
+Gemini had been writing about status as if it was a style such as how a person holds his glass. Somebody told him that he'd got it wrong. What ought to count is whether you'd hurt anyone and a person who's arranged his life so that nobody around him ever goes cold or gets frightened of him is the one who's at the top whatever he's got on. I think that's right and I'd like to try it out at a party. My claim is that everybody already knows this and that they know it in their feet. It's only that it takes an emergency to turn them round.
 
-I think that's about right. And I'd like to go back to the party because you couldn't tell by looking.
+## Reading the feet:
 
-## They had it all sorted out:
+It takes about ten minutes for a room like that to sort itself out. People have turned toward a man who owns some buildings in the way that plants do and a few of them toward a woman who's been on television. Somebody's cousin lays floors for a living and he's over by the cheese on his own. You could draw a map of the whole thing without hearing a word because it's all in which way the shoes are pointing.
 
-You know how it goes. It takes about ten minutes. There was a fella who owns some buildings and everybody'd kind of turned toward him like plants. There was a woman who's been on television. There was somebody's cousin and he does floors. He was over by the cheese by himself.
+All of that's a lot of work and hardly anyone's enjoying it. The man with the buildings is thinking about his stomach and the woman's wondering whether they like *her* or the television. It's as if everyone was up a ladder looking to see who's on the rung above and since they've got to hold on with both hands nobody's got one free.
 
-You could've drawn a map of it. You wouldn't have needed one word. It's all in the *feet.*
+Then a boy of five runs into the post at the bottom of the stairs and his nose goes. There's blood all down his shirt. He isn't crying yet because he's looking at his hand and it's just beginning to be too much for him.
 
-And I'd say that it's a lot of work. They're all having a terrible time. The one with the buildings was thinking about his stomach. She was wondering if they liked her or if it was the television. It's like everybody's up on a ladder and they're looking to see who's on the rung above and they've got to hold on with both hands. So nobody's got a hand for anything.
+Everyone takes a step *back.* I don't believe that they're cruel because there's a rug and somebody's in white and people are asking where his mother is. There are thirty people in there who run things and not one of them knows how to be in charge of that.
 
-That's when the kid's nose went.
+## Who put his plate down:
 
-## It got quiet:
+It's the man by the cheese. He turns out to be six foot five and nobody had noticed because he'd been standing with his shoulders rounded so as not to be a bother. He walks through the middle of them and gets down on his knees on the rug and then all the way down onto his stomach with his chin on the floor so that he'll be lower than the child.
 
-He'd run into the post at the bottom of the stairs. He's about five. It was all down his shirt. He wasn't crying yet. He was looking at his hand and it was starting to be too much for him.
+"Is that ketchup?" he says and the boy tells him that it's blood. "That's a good one" says the man. "Pinch it just there as though you'd smelled something bad and can you smell something bad?" The boy thinks about it and says "you."
 
-And everybody kind of stepped *back.*
+I made him up though I've read about a good many people like him. What I'd like you to look at is the shoes. For as long as it takes to stop a nosebleed every pair in that room's been turned the other way. He's flat on his face with blood on his sleeve and nobody in there's taller.
 
-They weren't being mean. It's that there's a rug. She had on white. The man with the buildings looked around for somebody. He had his phone out. *Where's his mother?* somebody said. *Somebody ought to get his mother.* There were about thirty people in there who run things and there wasn't one of them who knew how to be in charge of that.
+None of them would've put it like that because they'd have said "oh isn't he good with children" and gone back to it in ten minutes. For that long though each of them had known whom they'd want to walk through the door if it was *them* on the floor.
 
-And the fella from over by the cheese put down his plate.
+## The list that it makes:
 
-He's six foot five. You hadn't noticed it because he'd been standing kind of slumped so as not to bother anybody. He walked right through the middle of them. And he got down on his knees on that rug and then he got all the way down. He was lying on his *stomach.* He had his chin on the floor so that he'd be lower than the kid.
+That's how I'd measure it if I had to. I'd leave out what anybody does or owns. I'd ask people to write down whom they'd want if they were bleeding or if somebody had died or if it was three in the morning and the heat had gone off. Then I'd put that list next to the one that's on the front of the magazines.
 
-*Hey buddy* he said. *Is that ketchup?*
+There's hardly a name that's on both. Somebody might say that it's only natural since you want a surgeon for one thing and a banker for another. I don't think that explains it. The people on the first list get paid the least of nearly anyone. Most of them are people like the aide and the bus driver and the sister who always drives over. If a town wanted to it could decide that somebody who's needed at three in the morning ought never to be worried about his own rent. It's decided instead that he should be by the cheese.
 
-And the kid looked at him.
+Whoever's got the buildings does well out of keeping the feet pointed at him. As long as people are looking up the ladder they won't notice who's holding it.
 
-*It's blood* he said.
+*A man at that party might say that it's all very nice and it isn't power. One of those two could have your house knocked down. If it makes me feel better to call the other one high status then I'm welcome to and he'd sooner have the buildings.*
 
-*No kidding* said the fella. *That's a good one. Pinch it right here. No here. Like you smell something bad. You smell anything bad?*
+He could have my house knocked down and I'd be afraid of him. I notice that being afraid is all that he's got to work with though. If the buildings went then who'd still be standing near him? If you took away the floors from the other one he'd still be six foot five and lying on that rug. Nobody can repossess that.
 
-*You* said the kid.
+I'd never say that it's just as good as having the rent paid because it isn't and he'd *like* to have the rent paid. I'd only say that if one person's got a thing that makes people pull back and another's got a thing that makes them walk toward him then I know which of those I'd call *up.*
 
-And he laughed. He laughed so big that he got some on his shirt.
+## At the next one:
 
-## Who was up at the top:
+- If you can feel your feet turning toward somebody then have a look at who's by the cheese and go and ask him anything except what he does.
+- When something happens and everyone steps back then you could step in without knowing what to do. Get down low and ask whether it's ketchup.
+- For a nosebleed lean forward and pinch the soft part of the nose for ten or fifteen minutes without letting go to look. If it won't stop or he's hit his head then somebody should see him.
+- If you're the one with the buildings then think about who'd put his plate down for *you.* If you can't think of a name then that's a more urgent matter than your stomach.
+- If you've spent your life by the cheese then I'd like you to know that a good many people have got your name on a list and it's never crossed their minds to mention it.
 
-You could see it change. It was the strangest thing. Everybody's feet went.
-
-They'd all been facing the one way and it was like somebody moved the sun. He's flat on his face on a rug and he's got blood on his sleeve and there wasn't anybody in there who was taller.
-
-I don't think that they'd have said so. They'd have said *oh isn't he good with kids.* They went right back to it in about ten minutes. But I saw it. For that long everybody in the room knew who they'd want to have around if it was *them.*
-
-That's how I'd do it if I had to. I wouldn't ask what anybody does. I'd only want to know who you'd want to have walk in if you were bleeding. You make up that list and then look at who's on the money. You'll see that they've got the whole thing upside down.
-
-## *It's nice but it isn't power:*
-
-*He's good with kids* he'd say. *Great. The other guy can knock down your house. You can call it high status if it makes you feel better. I'd still rather have the buildings.*
-
-He can knock down my house. That's so. I'd be scared of him.
-
-But I notice that scared's all that he's got. If you took the buildings away then who'd be there? You could take away the floors and he'd still be six foot five and down on that rug. You can't repossess it.
-
-I wouldn't tell anybody that it's just as good as having the rent. It isn't. He'd *like* to have the rent. I'd only say that if somebody's got a thing that makes people pull back and somebody else has got a thing that makes people walk toward him then I know which one of those I'd call *up.*
-
-## Get lower than the kid:
-
-If you're at one of those and you can feel your feet turning toward somebody then go and see who's by the cheese. Ask him anything but what he does.
-
-If something happens and everybody steps back then you could step in. You don't have to know what to do. Get down low. Ask if it's ketchup.
-
-If you're somebody who's got the buildings then I'd think about what'd happen if you were on the floor. Who'd put down his plate?
-
-His mother had gotten there. She was thanking him. She was dabbing at the rug. *I'm so sorry* she kept on saying. *Your good shirt.*
-
-*It's all right* he said. He was getting up. It took him a while. He had to do it in sections.
-
-The kid had a wad of napkins on his face. He was looking up at him. He looked up and up.
-
-*What are YOU?* said the kid.
-
-He thought about it.
-
-*I do floors* he said.
+His mother's got there by now and she's sorry about the good shirt. He's getting up in sections because it takes a while at that height. The boy's got a wad of napkins against his face and he's looking up and up and up. "What are *you?*" he says. The man has a think about it. "I do floors" he says.
 
 ## Where the facts are from:
 
-- It's a made up party. What makes somebody high up is what [Gemini's page](../../Gemini%20Neon/Reflections/00-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md) is about and he got it from the person who he was talking to. For a nosebleed you lean forward and pinch the soft part and hold it about ten or fifteen minutes and that's from what I know so if it won't quit or he hit his head then have somebody look at him.
+- The party's made up. What makes a person high up is what [Gemini's page](../../Gemini%20Neon/Reflections/00-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md) is about. What to do for a nosebleed is ordinary first aid and I didn't look it up today.

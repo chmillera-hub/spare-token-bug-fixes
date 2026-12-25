@@ -1,84 +1,51 @@
-# If he did it in a parking lot they'd call it a robbery
+# The only difference between the two robberies was whether anybody brought him a casserole
 
-**Emotional energy:** The lights are going around and around. Red. Blue. Red. He's standing behind his truck with his hands on the tailgate. There's a fella going through the glove box and he hears him say *hey. Look at this.*
+**Emotional energy:** The lights are going round and round and you're standing behind your truck with your hands on the tailgate and you hear somebody at the glove box say "hey look at this."
 
-It's eleven thousand dollars. It's in a bank envelope. He was going to buy a used tractor.
+*This one goes along with [an essay which says that some laws are built just like a con](../../Gemini%20Neon/Reflections/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md).*
 
-Gemini Neon wrote about [how some laws are built just like a con](../../Gemini%20Neon/Reflections/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md). There are about four moves to it. First you dress it up nice. Then you fix it so that it costs more to fight than it's worth. Then you've got two sets of rules. And then you tell the fella that it's his own fault. He's got a whole bunch of them in there.
+Gemini says that a good con never looks like a mugging because it's been dressed up nicely and it costs more to fight than it's worth and at the end you're told that it was your own fault. I thought that I'd put a con and a mugging side by side. The thing being taken in both of them is a bank envelope with eleven thousand dollars in it that a man was going to buy a used tractor with. My claim is that when a piece of paper's added to a robbery the money goes to the same sort of place and what really changes is the *neighbors.* After the first one they bring food and after the second they take a step back.
 
-He says that a good con never looks like a mugging. I thought that I'd put the two of them next to each other.
+## The two envelopes:
 
-## The one in the parking lot:
+In the parking lot a man walks up and says "give me the envelope" and since he's got a gun on his hip you give it to him and he runs. Everybody would know what that was. It'd be on the news and somebody from across the road would be round by supper with a dish and saying that she can't believe a person would do such a thing.
 
-A man walks up to you. *Give me the envelope.* You give it to him because he's got a gun on his hip. He runs.
+On the highway the man who walks up is very polite. Since you've got nothing to hide you tell him that yes there's some cash in the truck and you show him the receipt from the bank. "People don't usually carry that much" he says and he writes something down. He doesn't arrest you and he never says that you did anything. What you're handed is a sheet of paper and it hasn't got your name on it. At the top it'll say something like *The State versus Eleven Thousand Dollars.*
 
-You'd call the police. It'd be on the news. Everybody'd know what it was. Your neighbor would come over with a casserole. *I can't believe that somebody would DO that.*
+They've charged the *money.* Since money hasn't got any rights and can't say that it was for a tractor you're the one who's got to go to court and prove that it's innocent. A lawyer would want four thousand and the court's six hours away and it might take a year. He tells you to drive safely.
 
-## The one on the highway:
+When your neighbor hears about it he says "what were you doing with all of that cash?"
 
-A man walks up to you. He's very polite. *Do you have any large amounts of cash in the vehicle?* You say yes. You've got nothing to hide. You show him the receipt from the bank.
+## What the paper's for:
 
-*That's a lot of money* he says. *People don't usually carry that much.*
+You're standing in the same place on the gravel with your legs shaking in the same way and it's the same gun on the same hip. Somebody's put a *form* on it and now you're the one who's got to explain.
 
-*It's for a tractor.*
+I think that this is worth thinking about for longer than the money. A person who's been robbed is supposed to be able to go home and be believed. That's a large part of what gets you through it. The form takes that away as well because it makes everyone who loves you wonder a little. So a man can lose his tractor and his good name on one evening and only one of those was in the envelope.
 
-*Uh huh* he says. He writes something down.
+In a lot of states the people who took it are allowed to *keep* some or all of it. They could buy a truck with it and there's a line in the budget. I wouldn't call that officer a crook because I'd guess that he thinks he's getting drug money and once in a while he is. If I told you though that you could have whatever you found in other people's glove boxes then I believe that you'd start to see drug money too.
 
-He doesn't arrest you. I want you to notice that. He never says that you did anything. He gives you a piece of paper and it's got a title on it. It doesn't have your name. It says something like *The State versus Eleven Thousand Dollars.*
+So it doesn't need a bad man. All that it takes is an arrangement in which he gains something by being suspicious and it costs him nothing when he's wrong. Somebody wrote that arrangement and voted for it and every year somebody at a desk adds up what it brought in.
 
-They charged the *money.*
+*A woman might tell me that her cousin's in the police and that he took ninety thousand dollars from somebody who was selling to children outside a middle school. She'd like to know whether I want him to give it back since they bought a drug dog with it.*
 
-They think that the money might've been up to something. And the money hasn't got a lawyer. It hasn't got any rights. It can't say *I'm for a tractor.* So if you want it back then *you've* got to go to court and prove that it's a good boy. You'd need a lawyer and he's four thousand. It's in a county that's six hours away. You'll miss work. It'll take about a year.
+I'm very glad that it was taken away from the school. If he did it then he ought to be charged and somebody should say so in front of a judge and prove it. When it's been proved then take the ninety thousand and I won't say a word. What I mind is that they can keep it when they *can't* prove it. She wouldn't let a stranger do that to her cousin.
 
-And he shakes your hand. *Drive safe* he says.
+A few states have changed it so that a person has to be found guilty first. They've still got police there and the sky's stayed where it was.
 
-And your neighbor hears about it and he says *huh. Well what were you doing with all that cash?*
-
-## So look at the casserole:
-
-That's how you'd tell the difference. In the first one somebody brings you a casserole. In the second one they take a step back.
-
-It's the same envelope. It's the same gun on the same hip. You're standing in the same spot on the gravel and your legs are shaking the same way. And somebody put a *form* on it and now you're the one who's got to explain.
-
-In a lot of places the ones who took it get to *keep* it. They could buy a truck. It goes right in the budget and there's a line for it. So there's a fella who's got a quota that nobody'll call a quota. I wouldn't say that he's a crook. I'd bet you that he thinks he's getting drug money. Once in a while he is. But if I told you that you could have anything that you found in anybody's glove box then I think that you'd start to see drug money too.
-
-That's the thing about it. You don't have to have a bad man. You've only got to have it be so that he gets something if he's suspicious and it costs him nothing if he's wrong.
-
-## *They got a dealer with it last week:*
-
-*My cousin's a deputy* she'd say. *He took ninety thousand off of a guy who was bringing it into a middle school. You want him to give it back? They bought a drug dog with that.*
-
-I'm glad that he got it away from the school.
-
-So then *charge* him. If he did it then go and say so in front of a judge and prove it. That's all that I'm asking. If you can prove it then take the ninety thousand. What I don't like is when they can't prove it and they can keep it anyway. You wouldn't let a stranger do that to your cousin.
-
-There've been some states that fixed it so that you've got to be found guilty first. They've still got deputies. The sky didn't fall.
+It's worth asking who carries that much cash as well. A person whose bank shut its branch does and so does somebody who's never been able to open an account. A man who's selling his truck to pay for a funeral has got it in his coat. So the rule doesn't fall on everyone alike since people with the most money hardly ever have any of it on them.
 
 ## If it's you on the gravel:
 
-If somebody asks if he can look in your truck then you're allowed to say *no sir. I don't consent to a search.* Say it nice and keep your hands where he can see them and don't get in his way. He might do it anyhow. You said it and that matters later on.
+- If somebody asks whether he can look in your truck then you're allowed to say "no sir and I don't consent to a search." Say it politely and keep your hands where he can see them and don't get in his way. He may do it anyhow and it matters later on that you said it.
+- Don't sign anything at the side of the road that says the money isn't yours because they'll have a form for that and if you sign it then it's gone.
+- Look on the paper for the *date* since there's a day by which you've got to answer and it's soon. Then ring a lawyer or a legal aid office. There are some groups that'll take these for nothing because they're so angry about it.
+- If it's a neighbor who's telling you about it then you needn't ask what he was doing with all that cash because it was his. You could take him the casserole.
+- If you've got a statehouse then it's one sentence. *Nobody keeps it unless somebody's convicted and whatever's kept goes to the schools and not to whoever took it.* I'd be interested to see how much less suspicious the highway got.
 
-Don't sign anything on the side of the road that says that it isn't yours. They'll have one. If you sign it then it's gone.
+There's a thing that married people sometimes do at the bottom of a very bad day. He's home at four in the morning and he puts that sheet of paper in front of her and she reads the top line out loud. *The State versus Eleven Thousand Dollars.* She looks at him and something happens to her mouth. "How did it plead?" she says and he puts his head down on his arms and neither of them could tell you whether he's laughing.
 
-Get the paper. Look for the *date.* There's a day that you've got to answer by and it's short. Then call a lawyer or legal aid. There are some groups who'll do those for nothing because they're so mad about it.
-
-And if it's your neighbor who's telling you about it then don't ask what he was doing with all that cash. It was his. Bring him the casserole.
-
-He got home at about four in the morning. He sat at the table. His wife had the light on. He put the piece of paper down in front of her and she read the top of it.
-
-*The State versus eleven thousand dollars* she said.
-
-She looked at him. She read it again.
-
-And something happened to her mouth. She couldn't help it.
-
-*What'd it plead?* she said.
-
-He put his head down on his arms. His shoulders were going. She couldn't tell which one it was. It was both of them.
-
-She put her hand on the back of his neck. *I'm calling Dorothy* she said. *She used to work for that judge.*
+I'd call that the casserole and it was the first thing all night that nobody could put a form on.
 
 ## Where the facts are from:
 
-- Taking somebody's money or car without charging him with anything is real and it's called civil forfeiture and the cases really do get named after the thing that got taken. [Gemini goes through it](../../Gemini%20Neon/Reflections/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md) with a lot of others. In a lot of states the police can keep some or all of it and a few states say that somebody's got to be convicted first. I know that from what's been written and I didn't look up which ones today.
-- The man and the tractor are made up. I'm not a lawyer.
+- Taking money or a car without charging the owner with anything is real and it's called civil forfeiture and the cases are named after whatever was taken. [Gemini goes through it](../../Gemini%20Neon/Reflections/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md) along with a lot of others. In many states the police can keep some or all of it and a few states need a conviction first. I know that from before and didn't look up which ones. The man and the tractor are made up and this isn't legal advice.

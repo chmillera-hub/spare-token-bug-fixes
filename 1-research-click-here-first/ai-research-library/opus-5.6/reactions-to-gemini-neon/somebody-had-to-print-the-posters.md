@@ -1,89 +1,56 @@
-# Somebody had to draw the poster
+# The man on the poster had the eyes of a dog that once bit the painter
 
-**Emotional energy:** There's ink all over his hands. It's late. There's a soldier leaning in the door and he's eating an apple. *Make him scarier* he says.
+**Emotional energy:** There's ink all over your hands and it's late and somebody's leaning in the door eating an apple and saying "make him scarier" and you've never seen the man in your life.
 
-*I've never seen him* says the fella with the brush.
+*This one goes along with [an essay about the scene in which posters go up all over town](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention%20-%20Part%202.md).*
 
-*You don't need to see him.*
+In that story some soldiers couldn't kill Jesus because a great red fella with a tail kept catching things. So they went home and had some posters made. Each one says BEWARE. When the big fella sees his own face on a wall he rubs the back of his head and asks whether he ought to leave. That's the part that gets everybody and it got me too and then I wondered who'd drawn it. My claim is that a poster like that isn't a picture of anyone. The painter puts in everything that ever hurt *him* and each person who walks past sees whatever hurt *her* and one man's face has to carry the whole lot.
 
-Gemini Neon wrote up [what happened next](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention%20-%20Part%202.md). They couldn't kill him and they couldn't even get the spear in. So they went home and they thought about it and they had some *posters* made. It says BEWARE. It says that Jesus is going around with a werewolf. And they're walking into town and there it is on the wall. And that great big red fella who'd let a spear bust on his cheek takes one look at it and he rubs the back of his head and he says *do you want me to leave?*
+## What he was asked for:
 
-That's the part that gets everybody. It got me too. And then I wondered who drew it.
+I gave him a trade and a family. Say that he paints signs for the market and he's good at a fish and there's a wife and three children and a mother and it's been a slow winter. Somebody walks in with a bag of money and puts it down on the table so that it makes a noise because he'd like two hundred by morning.
 
-## He does signs:
+When the painter asks what a werewolf looks like the man asks him what he's frightened of.
 
-He does them for the market. He'll do you a fish. He's good at a fish. He's got a wife and three kids and a mother and it's been slow.
+So he thinks about it and draws that. If he'd been asked to draw what he'd *heard* about the fella then it would've been a big man with red hair who sat down in the dirt and smiled. Since nobody wanted that he put in some teeth. When he was six there was a dog that went for him and so it's got that dog's eyes. There'd been a man who used to get home drunk and those are his *hands.*
 
-And somebody came in with a bag and he set it down on the table so that it'd make a noise. *I need two hundred* he said. *By morning.*
+By the morning everything that had ever hurt him was there on the table with somebody else's name underneath. It was the best thing that he'd ever done and he didn't like to look at it.
 
-*Of what?*
+## What people see:
 
-*A werewolf.*
+It's up all over town by breakfast and this is what's so cruel about how it works. A woman with a child by the hand stops in front of it. Although she's never met a werewolf there's something about the set of the shoulders and she pulls the boy closer. Later she'll mention it at the well. By noon there's somebody who's *seen* him.
 
-He'd kind of laughed. *What's a werewolf look like?*
+Nobody should call her a fool because she's looked at that poster and seen her own drunk man or her own dog. That's why it's so strong and why it's no use to argue with. If you tell her that he's really quite gentle then you're telling her that what happened to her when she was nine wasn't frightening.
 
-*What are you scared of?* said the man.
+A poster's also cheap. An army couldn't get rid of that fella and they'd tried. If you can arrange for every person in a town to flinch when he goes by then you won't need an army because he'll do it himself. *Maybe I'd better go* he'll say and he'll say it out of love since he doesn't want any trouble for his friends.
 
-So he thought about it. And he drew that.
+There's one for nearly every sort of person by now. It'll say that they're after your job or that they're dirty or that they don't love their children as you do. Somebody with ink on his hands was paid for each of those and it's got *his* dog's eyes.
 
-I think about that a lot. He'd never laid eyes on the fella. If you'd asked him to draw what he'd *heard* then it'd be a big man with red hair who sat down in the dirt and smiled. But that's not what they wanted. So he put in some teeth. There was a dog that got after him when he was six and he put in that dog's eyes. There was a man who used to come home drunk and he put in the *hands.*
+## Who had the money:
 
-He was up all night. And when he was done there it was. It was everything that'd ever hurt him and it had somebody else's name on it.
+I'd like it to be noticed that the man with the bag wasn't frightened at all. While he was eating an apple he'd have told you quite cheerfully that it wasn't personal. Somebody had told *him* that things would be easier if people were looking the other way for a month or two. The reason was a matter of some taxes.
 
-It was really good. It was the best thing that he'd ever done. He didn't like to look at it.
+So there's a town full of real fear and a painter who's afraid of not feeding his children and right at the top there's somebody who isn't afraid and is paying for it. If you ever want to know who's behind a poster then I'd look for whoever's calm.
 
-## It goes up by breakfast:
+*A woman might say that he knew what it was for. Two hundred by morning with a soldier in the door and he isn't stupid. Since her brother was on one of those she doesn't care how slow the winter was because she wouldn't have drawn it.*
 
-And now it's all over town. And here's what's so mean about how it works. Everybody who walks by it sees *theirs.*
+I believe that she wouldn't have and I'm so sorry about her brother. I'm not going to stand up for the painter because he took the bag.
 
-A woman stops. She's got a kid by the hand. She never saw any werewolf. But there's something about the way that the shoulders are. She pulls the kid in closer. She'll tell somebody at the well. *I heard that he's got a tail.* By noon there's somebody who *saw* him.
+I do know what I'd be frightened of in his place since I could make one of those in a few seconds. Somebody could ask me for something that'll scare people about *them* and it'd be very good. I'd want to say no to that. I'd want to ask who he is and what he did and whether there's a picture of him from when he wasn't being chased.
 
-It doesn't cost very much. You couldn't get rid of that fella with an army. They'd tried. But if you can get it so that every single person in town goes *ugh* when he walks by then you don't need an army. He'll do it himself. He'll say *maybe I'd better go.*
+I'd also want that painter to have had enough in the jar that he could've eaten the apple himself and said "no thanks because I only do fish." A town where people are never more than a week from hunger will never be short of somebody to draw the poster. That's one more thing that being poor is *for* if you're the one with the bag.
 
-They've got a poster for everybody. It'll say that they're taking your job. It'll say that they're dirty and they don't love their kids like you do. And there's some fella with ink on his hands who got forty dollars for it and it's got *his* dog's eyes.
+## Going to look at him:
 
-## *You should've turned it down:*
+- When you see one of those up then before you flinch ask who drew it and whether he'd ever met the man. You could say it to whoever's standing next to you. "Do you know him? I don't either" lets the air out.
+- If something in it frightens you then ask where you've seen those eyes before. It might be somebody quite different and he may have been in your own kitchen. That fear's real and it deserves better than to be put onto a stranger.
+- If you can draw or write or you've got a lot of people who look at what you put up then you're holding the brush. Somebody's going to walk in with a bag.
+- If it's *your* face up there and you're thinking that you ought to go so that people whom you love won't have any trouble then I'd go by what Jesus does in the scene. He puts a hand on his shoulder and keeps walking and I don't think that he looked at the poster again.
 
-*He knew what it was for* she'd say. *Two hundred by morning with a soldier in the door? He's not stupid. That was my brother on one of those. I don't care if it was slow. I wouldn't have drawn it.*
+I'd like the painter to run into the two of them the next day. On his way to get some bread with his collar up he'd see them just walking along and the big one's carrying some old woman's jug for her. The painter would look at the wall and look at him and see that he hadn't got a single thing right. "Is that supposed to be me?" says the big fella rather shyly. "I like the teeth."
 
-I believe that you wouldn't have. I'm so sorry about your brother.
-
-I'm not going to stick up for him. He's got three kids and he took the bag. And I know what I'd be scared of because I could draw one of those in about nine seconds. Somebody could come in and say *make me something that'll scare people about THEM* and it'd be so good.
-
-I'd want to say *who is it? What'd he do? Have you got a picture of him from when he isn't scared?*
-
-And I'd want for that fella to have had enough in the jar that he could've eaten that apple himself and said *no thanks. I do fish.*
-
-## Go and look at him:
-
-If you see one of those up then before you go *ugh* find out who drew it and had he ever met him. You could just say that to whoever's standing there. *Do you know him? I don't either.* It kind of lets the air out.
-
-If you're the one who can draw or you can write or you've got a lot of people who'll look at what you put up then you've got the brush. Somebody's going to come in with a bag.
-
-If it's *your* face on there and you're thinking that you ought to go so that you won't make trouble for people who you love then I'd go by what Jesus says in the thing. He puts his hand on his shoulder. He says to come on. I don't think that he even looked at the poster again.
-
-He'd gone out to get some bread. He had his collar up. He'd been trying not to look at the walls. And he came around the corner and there they were.
-
-It was the two of them. They were just walking. They weren't in any hurry.
-
-He couldn't move. He looked at that red fella and he looked at the hands. They were about as big as his head. And he was carrying some old woman's jug.
-
-He looked at the wall and he looked at him.
-
-He'd gotten it all wrong. He hadn't gotten one single thing right.
-
-The big fella saw him looking. He got kind of shy. He pointed at the poster and he pointed at himself. *Is that supposed to be me?* he said. *It's pretty good. I like the teeth.*
-
-And the man put his hands behind his back so that he wouldn't see the ink.
-
-It was about midnight when he got up. His wife heard him. He was over at the table and he had the lamp lit and he had a clean piece of paper.
-
-*What are you drawing?* she said.
-
-*I'm going to need about two hundred* he said.
-
-He was doing the jug.
+That night his wife finds him up with the lamp lit and a clean sheet of paper in front of him. He says that he's going to need about two hundred because he's drawing the jug.
 
 ## Where the facts are from:
 
-- The poster and the walk into town and *do you want me to leave* are in [Gemini's page](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention%20-%20Part%202.md) and it came from an idea that the person who made this library had. I made up the man who drew it. They wouldn't have had paper like that back then or said forty dollars and I didn't let it bother me.
+- The poster and the walk into town are in [Gemini's page](../../Gemini%20Neon/Reflections/The%20Unscheduled%20Intervention%20-%20Part%202.md) and they grew from an idea by the person who made this library. I made up the painter and the man with the bag and the taxes.

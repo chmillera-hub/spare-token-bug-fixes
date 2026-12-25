@@ -1,105 +1,57 @@
-# Draw me a regular Tuesday
+# Children can draw the end of the world in ten minutes and they can't draw a Tuesday when everybody's all right
 
-**Emotional energy:** There are twenty-four of them and it's raining outside. She passes out the paper. *Draw me the end of the world* she says. And you never saw so many crayons move so fast. It's zombies. There's a big wave. There's a robot stepping on the school.
+**Emotional energy:** You've got a clean sheet of paper and all of the crayons and somebody's asked you to draw a day when nobody's frightened and you pick up the green and put it down again.
 
-They were done in about ten minutes. They were so *good.*
+*This one goes along with [an essay about a vitamin that hardly anybody's got any more of](../../Gemini%20Neon/Reflections/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md) which is being able to picture something good.*
 
-Gemini Neon says that there's [a vitamin that hardly anybody's got any of anymore](../../Gemini%20Neon/Reflections/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md). It's being able to picture it. You could ask just about anybody to think up how it all goes wrong and he's got five hundred of those. And you ask him for one regular Tuesday when everybody's fed and nobody's in a hurry and he can't see it. He says that you can't build what you can't picture.
+Gemini says that you could ask nearly anyone to imagine how it all goes wrong and he'd have five hundred of those ready. If you ask him for one regular Tuesday on which everybody's been fed and nobody's in a hurry then he can't see it. He says that you can't build what you can't picture. I'd like to try that out on a class of eight-year-olds. My claim is that this isn't because the good day's dull or impossible. The reason is that no one's ever shown it to them and a certain number of people are very comfortable with that.
 
-So I'd like to go back in that classroom because she had some more paper.
+## Two sheets of paper:
 
-## Everybody's all right:
+Suppose that a teacher hands out paper on a wet afternoon and asks for the end of the world. I'd bet that you'd never see crayons move so fast. There'd be zombies and a big wave and a robot treading on the school and they'd all be finished in about ten minutes and they'd be *good.*
 
-*Okay* she said. *Now draw me a regular Tuesday where everybody's all right.*
+Then she hands out some more. "Now draw me a regular Tuesday where everybody's all right." I think that they'd look at her and ask whether it's a holiday or whether there's a monster or whether they *won* something. She'd have to explain that nobody's won anything and that everyone's simply got enough to eat and a home and isn't scared.
 
-They looked at her.
+It'd go very quiet. One child would draw a house and then a fence round it and then get an odd look and start to rub out the fence.
 
-*Like a holiday?* said one of them.
+The other one they've had so much practice at because they've seen that wave forty times. There are thousands of people who get up every morning and go to work to figure out what the robot's foot would look like. I don't know that anybody's ever shown them this.
 
-*No. Just a Tuesday.*
+## What they'd want to know:
 
-*Is there a monster?*
+If she let them have the whole week then I'm sure they'd start to ask things. If everybody's got a house then who lives in the street? When she says that nobody does then a child would ask what the street's *for.* She might not have an answer to that and she could ask what he'd like it to be for. He'd think about it until Thursday and put in a table.
 
-*No monster.*
+Somebody would ask if the mothers go to work and be told that they do if they'd like to. If one of them didn't like to then where would she be? "She'd be outside" says the child as though it was a secret.
 
-*Did they WIN something?*
+There'd be one who brought it back blank. "I tried but there kept being a guy at the door." I'd hope that she didn't say anything clever to him. She might sit down on one of those little chairs and say that he could draw the door first and decide afterward who's behind it.
 
-*Nobody won anything. It's just that everybody's got enough to eat and they've got a house and nobody's scared. What's it look like?*
+I made all of that up. I only notice how quickly those questions get to things that a parliament would take ten years over. A street's for something and it's got to be decided. Nobody who's eight has been told yet that it was already settled.
 
-And it got real quiet. You could hear the radiator. There was a boy who picked up the green and he put it down. There was a girl who drew a house and she looked at it and she drew a fence around it and then she got a funny look and she started to rub out the fence.
+## Who's glad that they can't:
 
-They'd had so much practice at the other one. They've seen the wave about forty times. There are thousands of people who get up every morning and go to work and figure out what the robot's foot would look like.
+I don't want to make too much of this. If I was somebody who'd like things to stay about as they are though then I'd be delighted with the zombies.
 
-And I don't know that anybody ever showed them this. They're eight.
+A person who can only see a wave up ahead will be thankful that it's just *this.* "At least there isn't a robot" he'll say and he'll buy some canned goods and a lock. He won't ask for a table in the street because nobody who's waiting for a wave thinks about tables.
 
-## What they couldn't figure out:
+You'd never have to tell people that it can't be any better because you could simply not show it to them. When somebody complains then you say "well what do you *want?*" and he opens his mouth and there's nothing there and you say "you see?" It's a very good trick since it makes the lack of a picture look like the lack of a possibility.
 
-She let them take it home. She let them have the whole week. And they started asking things.
+It's not that film studios have all got together over it. They make what's been sold before and it's easier to sell a robot. The people who fund them do know what they'd rather not fund. So that child with the green crayon's doing about the most dangerous thing that's being done in the whole county. He's got it half finished and there's a dog in it.
 
-*If everybody's got a house then who lives in the street?* said a boy named Theo.
+*A man who makes films might say that it'd be boring. Since nothing happens in it he'd turn it off because people need something to go wrong.*
 
-*Nobody.*
-
-*Then what's the street FOR?*
-
-She'd never thought of that. *What do you want it to be for?*
-
-He thought about it till Thursday. He put a table in it. It's a real long one.
-
-*Do the moms go to work?* said somebody.
-
-*If they want to.*
-
-*What if they don't want to?*
-
-*Then what would she do?*
-
-*She'd be outside* said the girl. She said it like she was telling a secret.
-
-And there was one who couldn't do it. He's a quiet kid. He brought back the paper and there was nothing on it. He said *I tried but there kept being a guy at the door.*
-
-She didn't say anything smart. She sat down on one of those little chairs. *What if you draw the door first?* she said. *And then you decide who's behind it.*
-
-## Somebody likes it that way:
-
-I don't want to make too much of it. But if I was somebody who'd like for things to stay about like they are then I'd be tickled with the zombies.
-
-If all that you can see up ahead is a wave then you'll be so glad that it's only *this.* You'll say *well at least there's no robot.* You'll get some canned goods and a lock. You won't ask for a table in the street because who'd be thinking about a table?
-
-You don't have to tell people that it can't be any better. You could just never show it to them. They'll say *what do you WANT?* and you'll open your mouth and there's nothing there. And then they say *see?*
-
-So that boy with the green crayon's doing about the most dangerous thing that anybody's doing in that whole county. He's got it about half done. There's a dog in it.
-
-## *It'd be boring:*
-
-*You couldn't make a show out of it* he'd say. *Nothing happens! I'd turn it off. People need for something to go wrong.*
-
-I'll bet that something would. Theo's got two people in his who both want to sit by the same lady. There's somebody who's in love and he hasn't told her. There's a baby who won't sleep. There's an old man who's dying and there are eleven people in the room and one of them's telling a joke.
-
-You'd have all of that. You'd have more of it. The only thing that you took out is the *rent.*
+I'd bet that plenty would. There'd be two people who both wanted to sit next to the same woman at that table. Somebody would be in love and wouldn't have told her. There'd be a baby who won't sleep and an old man who's dying with eleven people in the room and one of them's telling a joke. All of that would be there and more of it because people would have the time. The only thing that's been taken out is the *rent.*
 
 I don't know why anybody thinks that the rent's the interesting part.
 
-## Get the good crayons:
+## Getting the good crayons:
 
-Try it tonight. Get a piece of paper. *It's Tuesday and everybody's all right.* Start with what time you wake up. What do you smell? Who's making noise? Don't put in how it got that way. You'll want to. Just draw it.
+- Try it tonight on a sheet of paper. Put *it's Tuesday and everybody's all right* at the top and begin with what time you wake up and what you can smell and who's making a noise. Although you'll want to put in how it got to be that way leave that out and just draw it.
+- If there keeps being somebody at the door then draw the door first. If he's a real person and you're afraid of him then the drawing can wait and the National Domestic Violence Hotline's at 1-800-799-7233 in the United States.
+- If you've got children then have each of them do one and hang it where the calendar goes. When a visitor asks what that is you could say that it's the plan.
+- If you make things for a living then would you make one of these? I mean a good one with thunder in it.
+- When you're asked in an argument what it is that you *want* then you'd have the answer folded up in your pocket.
 
-If there kept being a guy at the door then that's all right. Draw the door first.
-
-If you've got kids then have them do one and hang it up where you'd put the calendar. When somebody stops by and says *what's that?* then you could tell them that it's the plan.
-
-And if you make things for a living then would you make one of these? I mean a good one. I mean with thunder. They've seen the wave.
-
-She put them all up on the wall in the hall on Friday. There were twenty-four of them and nearly all of them had some kind of a table. Nobody'd told them to.
-
-The principal stopped. He had his coat on. He was late for something. He stood there for a long time.
-
-There was one that's just a door and it's open. It's yellow. And there's a kid in it and he's got his arm up over his head and he's waving.
-
-*Who's he waving at?* said the principal.
-
-*I don't know* she said. *He said that it's whoever's looking.*
+I'd like to see twenty-four of them up in a school corridor. I think that nearly all of them would've got a table in them somewhere without anybody having said so. One would be just a door that's yellow and open with a child standing there who's got his arm up over his head. If somebody asked whom he was waving at then I'd guess that it's whoever's looking.
 
 ## Where the facts are from:
 
-- It's all made up and nobody drew those but me. The vitamin's [Gemini's](../../Gemini%20Neon/Reflections/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md). I've got a feeling that if you tried it with a real classroom then it'd go about like that and I'd love to hear from anybody who does.
+- It's all made up and nobody drew those except me. The vitamin's [Gemini's](../../Gemini%20Neon/Reflections/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md). I've got a feeling that a real classroom would go about like that and I'd love to know from anybody who tries it.
