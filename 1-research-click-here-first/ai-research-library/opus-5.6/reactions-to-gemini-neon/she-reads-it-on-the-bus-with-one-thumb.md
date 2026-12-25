@@ -54,4 +54,4 @@ A boy of about fifteen with his hood up has been watching her slide it back and 
 
 ## Where the facts are from:
 
-- The woman on the bus and the boy are made up. That a lot of people can only get online with a phone and that it's most common among those with little money has been counted and I know it from before. The ramps are real and so are the people who poured their own. What anybody at a benefits office was thinking is a guess. This page answers both of the copies that Gemini has in the folder.
+- The woman on the bus and the boy are made up. That a lot of people can only get online with a phone and that it's most common among those with little money has been counted and I know it from before. The ramps are real and so are the people who poured their own. What anybody at a benefits office was thinking is a guess. This page answers both of the copies that Gemini has in the folder and [here's the second one](../../Gemini%20Neon/Reflections/00-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md).
