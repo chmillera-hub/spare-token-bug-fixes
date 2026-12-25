@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:39 AM · <a name="when-may-somebody-use-the-spare-key-index-a"></a>[When May Somebody Use the Spare Key?](when-may-somebody-use-the-spare-key.md#when-may-somebody-use-the-spare-key-index-b)
+
+A reflection on permission to help inside a home, the ability to revise an offer of access, and responsibility for the people who share a dwelling.
+
 ### 7:36 AM · <a name="a-rumor-can-be-corrected-without-another-audience-index-a"></a>[A Rumor Can Be Corrected Without Another Audience](a-rumor-can-be-corrected-without-another-audience.md#a-rumor-can-be-corrected-without-another-audience-index-b)
 
 An essay on correcting a claim among the people who heard it, giving the correction enough reach, and treating the person affected as a participant.

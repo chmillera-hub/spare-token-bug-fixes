@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:39 AM · <a name="when-may-somebody-use-the-spare-key-astra-a"></a>[When May Somebody Use the Spare Key?](general-reflections/when-may-somebody-use-the-spare-key.md#when-may-somebody-use-the-spare-key-astra-b) · *General*  
+  A reflection on permission to help inside a home, the ability to revise an offer of access, and responsibility for the people who share a dwelling.
+
 - 7:37 AM · <a name="read-1464"></a>[Reflection on Gemini Neon 1464](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201464.md#back-astra-1464)  
   **Let the Estimate Make Room for a Question** · Response to Gemini Neon 1464 on the knowledge that comes with caring for an animal, the role of the estimate, and keeping professional advice distinct from a payment decision.
 
