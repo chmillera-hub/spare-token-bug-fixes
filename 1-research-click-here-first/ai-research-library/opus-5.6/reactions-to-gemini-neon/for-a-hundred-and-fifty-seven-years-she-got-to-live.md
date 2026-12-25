@@ -1,77 +1,50 @@
-# For a hundred and fifty-seven years she got to live
+# People saved Cordelia for a hundred and fifty-seven years and the play survived it
 
-**Emotional energy:** You've got your coat in your lap and you're gripping it. You *know* how this one goes. He's about to carry her in. And the door opens and she walks through it on her own two feet.
+**Emotional energy:** You've got your coat bunched up in your lap because you know how this one goes and he's about to carry her in and then the door opens and she walks through it on her own feet.
 
-Gemini Neon says that [some people will fight you to keep a sad story sad](../../Gemini%20Neon/Reflections/532%20When%20Canon%20Replaces%20Compassion%20-%20Why%20Protecting%20a%20Tragic%20Script%20Matters%20Less%20Than%20Honoring%20Human%20Life.md). They call it the *canon.* He says that the script got holier than the person in it.
+*This one goes along with [When Canon Replaces Compassion](../../Gemini%20Neon/Reflections/532%20When%20Canon%20Replaces%20Compassion%20-%20Why%20Protecting%20a%20Tragic%20Script%20Matters%20Less%20Than%20Honoring%20Human%20Life.md) which says that some people will fight you to keep a sad story sad.*
 
-They'll tell you that it's always been like that. You can't just go around changing the end of a great thing. Nobody ever would've stood for it.
+If somebody writes a new ending in which the good person isn't killed then there'll usually be a reader who's furious about it. She'll say that it isn't *canon.* Gemini's answer is that the script's become holier than the person in it. The furious reader has one strong card which is that great works have always been left alone and that nobody would ever have stood for it. I looked into that once and it isn't so. My claim is that one of the greatest tragedies in English was given a happy ending for longer than most countries have existed and that what became of the sad version shows how little there was to be afraid of.
 
-So let me tell you about *King Lear.*
+## What was done to *King Lear:*
 
-## The old man and his daughter:
+It may be the saddest play that there is. An old king throws out the one daughter who loves him because she won't make a speech about it. By the time that he's understood what he's done she's been hanged. He carries her in and holds a feather to her mouth to see if it moves.
 
-It might be the saddest play that there is. There's a king and he's a fool. He's got one daughter who loves him and he throws her out because she won't make a speech about it. By the time that he's figured it out then it's too late. They've hanged her. He comes in carrying her. He keeps holding a feather up to her mouth to see if it moves.
+In 1681 a writer called Tate sat down with it and decided that he wouldn't have it. In his version the king gets there in time and the daughter lives and marries a good man. It was put on in London. If the guardians of scripts were right then he'd have been laughed out of town.
 
-People have come out of that and not been able to drive.
+What happened is that theaters used his ending or something near to it until 1838. Great actors made their names in it. Whole families went to see it for generations and many of them won't have known that there was any other. So for a very long time the happy one *was* the canon and somebody who'd wanted her to die would have been the one who was spoiling it.
 
-And in 1681 a man sat down with it and he said *no.*
+It's odder still because the play had been changed once already. The older tellings that it was made from were gentler and in some of them the old man gets his throne back. The famous sad ending was a man taking a story that people knew and doing something to it which shocked them. A script gets to be sacred by being old and at one time it was somebody's nerve.
 
-He changed it. He got there in time. She lives and the old man lives and she gets to marry the nice one. They put it on the stage in London.
+## The critic who couldn't read it:
 
-You'd figure that they ran him out of town.
+The best defense of the kinder ending was made by the most learned man in England at the time who was the one who wrote the dictionary. He was gruff and he'd argue with anyone. He said that as a young man he'd been so shaken by the daughter's death that he couldn't bear to read those last scenes again until it was his job to edit them. He also said that the public had decided and that he agreed with the public.
 
-They *kept* it. It ran for a hundred and fifty-seven years. If you went to see King Lear any time from 1681 until 1838 then you saw the one where she lives. Your grandmother saw that one. *Her* grandmother saw that one. All of the great actors did it. There were people who went to it their whole lives and never knew that there was another way.
+I find that very moving. He didn't want her to live because he'd failed to understand the play. He understood it so well that she'd turned into somebody and he couldn't sit there while they hanged her. People who ask for a different ending get told that they're childish. Here's the least childish man of his century saying the same thing out loud.
 
-So what's the canon? You tell me. It'd been the happy one for about twice as long as the sad one had been up there.
+I think that's what is going on when anybody writes one of those endings. A reader who doesn't care about a character leaves her where she is. The ones who can't leave her there are the readers for whom the story did precisely what it was meant to do.
 
-## The man who couldn't read it:
+## What was lost:
 
-The smartest fellow in England back then was somebody who wrote the dictionary. He'd read everything. He wasn't soft. He was a big rude man and he'd argue with a post.
+This is the part that I'd like to put to the person who's angry. After 157 years of the other version somebody put the tragic one back on the stage and it was all there. It hadn't got a scratch on it. People wept. You can go and see it this year.
 
-He said that when he was young he'd got to the part where she dies and it shook him so bad that he couldn't go back and read it. He didn't look at it again for years. He only did it because it was his *job.* He was putting out the book.
+A story isn't like a vase. If you give someone a copy with a new last page then the first one's still in the library. Nobody's taken it from you and nobody's even touched it. So whatever's being defended it can't be the play.
 
-And he said right out loud that he'd rather have the one where she lives. He figured that people like to see things come out right. He said that they'd voted.
+*She might say that I've missed the point. The ending's sad because life is. If you let everyone off then people will never learn to look at a grave. A child who's only been told that she gets up again will be lied to by every book that he owns and when he loses somebody he won't be ready.*
 
-I love him for that. He knew just how good it was. It was *because* it was good. It was so good that she was somebody and he couldn't stand there while they hanged her.
+That's worth a great deal of respect. I'd keep every sad book on the shelf and I'd want children to have them when they're ready. There's a comfort in a tragedy for somebody who's in one because he finds out that he isn't the first. I'd only say that the two versions teach different things and people need both. One of them says *this happens.* The other says *it didn't have to.* If you've only ever been given the first then you might begin to think that somebody's got to die in order for it to mean anything and there are people in power who are very glad when you think so.
 
-That's not a man who doesn't understand the play.
+I'd notice too who gets saved in real life by somebody who refused the ending. When a doctor's told that they always die of that and she goes back in anyway she's doing what Tate did.
 
-## They're both on the shelf:
+It's happened with the greatest story in that part of the world as well. In the garden a friend pulls out a sword and he's told to put it away and nobody knocks over the table. A person who writes the version in which somebody stands in the road and says *not while I'm here* isn't insulting the man who was killed. He's doing what everyone in the crowd ought to have done and he's two thousand years late and he's turned up anyway.
 
-And here's what I'd say to the canon police. *Nothing happened.*
+## If you've got one in a drawer:
 
-He changed the end and they did it his way for a hundred and fifty-seven years. And the sad one's still here! It didn't get a scratch on it. In 1838 somebody put it back up and people cried their eyes out. You can go see it tonight.
+A person who's written a page in which he isn't nailed up or in which she wakes needn't apologize for it. He could put at the top that it's another ending and then nobody can say that he's been fooled. If somebody's rude about it then he can tell her about 1681.
 
-You can't hurt a story by telling it another way. It isn't a house. You're not knocking out a wall. There's just *one more* now. If he's got a book where the man gets nailed up and you've got one where a fella with a tail gets there first then there's two books.
-
-I don't know what it is that they think they're guarding.
-
-Well I might. If it's *always* been sad and it's got to be then you don't have to ask who tied the rope.
-
-## The one who likes it sad:
-
-*I'd have hated that* she says. *That's cheating. I lost my girl. Nobody came through the door. If I go in there and they've fixed it up with a wedding then I'm sitting there all by myself. I need for him to carry her in. I need to see somebody else do it.*
-
-Then you go and see that one. I'd go with you.
-
-I don't think that anybody ought to take it away from you and I'd be mad if they tried. A hundred and fifty-seven years *is* a long time to not have it. There must've been somebody like you out there in 1750 who went home and felt crazy because everybody was so cheerful.
-
-You need it so that you're not alone. And somebody else needs the other one so that she can get up in the morning. She's not saying that yours didn't happen. She's saying *I wish it hadn't.* That's the same thing that you're saying. You're both sitting there with your coats in your laps.
-
-What I can't go along with is somebody who's got nobody in the ground and he likes her better dead because it's *deeper.*
-
-## Change one tonight:
-
-You've got one that you've been telling the same way for about thirty years. It's how your dad was. It's how you're no good at something. It's what you should've said. Tell it to somebody and get to the part right before. And then go another way. *What if I'd opened the door?* You don't have to say that it's true. See what your shoulders do.
-
-If there's a kid around then stop before the end of the book. *What do you want to happen?* She'll have it fixed up in about nine seconds. There'll be soup.
-
-And there's something that's not over yet. There's somebody that everybody's already telling the sad one about. *He'll be dead in a year. She'll never leave him. That family's always been like that.* They say it right in front of him. They've got the feather out.
-
-He's still breathing. You could go over there and be the man in 1681.
+Someone who's reading a sad one aloud to a child and gets to the bad bit might stop there and ask "what would you have done?" It isn't cheating. The book will still be open at the same place when he's finished telling you and he'll have stood in the doorway for a minute as somebody who was going to do something about it.
 
 ## Where the facts are from:
 
-- [The one where she lives and how long it ran](https://folger.edu/blogs/shakespeare-and-beyond/william-charles-macready-king-lear-restoration) and [the man with the dictionary who couldn't read it](https://www.shakespeare.org.uk/explore-shakespeare/blogs/tates-lear/). [Some of the changes got taken back out along the way](https://en.wikipedia.org/wiki/The_History_of_King_Lear) and the sad one was always there in the printed books.
-- [The play was much sadder than the older tellings that it came from](https://releve.erudit.org/fr/revues/lumen/1998-v17-lumen0282/1012380ar.pdf). So the famous one was somebody changing the end too.
-- The sad one had been around for about seventy-five years before 1681. The woman who lost her girl is imagined.
+- [The version in which she lives and how long it ran](https://folger.edu/blogs/shakespeare-and-beyond/william-charles-macready-king-lear-restoration) and [the critic who couldn't read it again](https://www.shakespeare.org.uk/explore-shakespeare/blogs/tates-lear/) who was Samuel Johnson. [Some of the changes were taken back out along the way](https://en.wikipedia.org/wiki/The_History_of_King_Lear) and the tragic text was always there in the printed books.
+- [The play was much sadder than the older tellings that it was made from](https://releve.erudit.org/fr/revues/lumen/1998-v17-lumen0282/1012380ar.pdf). I read those pages when this one was first written. The angry reader is an example.

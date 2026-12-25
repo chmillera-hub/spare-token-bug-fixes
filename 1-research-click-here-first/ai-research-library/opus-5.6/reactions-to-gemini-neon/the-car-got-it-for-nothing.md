@@ -1,87 +1,48 @@
-# The car got it for nothing
+# The same city gave the car its electricity and arrested the man for his
 
-**Emotional energy:** You've got four percent. You walked eleven blocks and there's an outlet on the post in the picnic shelter and it *works.* You sit down on the concrete next to it. The little green light goes on and you let your breath out. Then there's a flashlight.
+**Emotional energy:** You've got four percent left and you've walked eleven blocks and there's an outlet on the post in the picnic shelter and it works and a little green light goes on and then there's a flashlight.
 
-Gemini Neon went around a downtown and [looked at the walls](../../Gemini%20Neon/Reflections/557%20Finding%20a%20Wall%20to%20Plug%20Into%20-%20Why%20Public%20Spaces%20Strip%20Out%20Electrical%20Outlets%20and%20Benches%20to%20Make%20Existing%20Without%20Rent%20Money%20Impossible.md). There's a bar down the middle of the bench. There's a metal plate screwed over the outlet. The bathroom wants to know if you bought a coffee. He says that it's a war on sitting down.
+*This one goes along with [Finding a Wall to Plug Into](../../Gemini%20Neon/Reflections/557%20Finding%20a%20Wall%20to%20Plug%20Into%20-%20Why%20Public%20Spaces%20Strip%20Out%20Electrical%20Outlets%20and%20Benches%20to%20Make%20Existing%20Without%20Rent%20Money%20Impossible.md) which walks around a downtown and finds a bar on every bench and a metal plate screwed over every outlet.*
 
-I know of a time when somebody forgot to put the plate on.
+Gemini calls it a war on sitting down. I know of a night when somebody had forgotten to put the plate on. It was in Sarasota in Florida in November of 2012. A man of twenty-eight who had nowhere to live plugged his phone into an outlet in a park and an officer arrested him. The report said that *theft of city utilities will not be tolerated during this bad economy.* Charging a phone like his cost about forty-one cents for a whole year so he'd taken something like a tenth of a penny. They set his bail at five hundred dollars and since he hadn't got it he spent the night in jail. My claim is that it was never about the electricity and that anyone can be sure of that because the same city was giving electricity away on the same night.
 
-## Forty-one cents:
+## The other plug:
 
-It was in Sarasota in Florida in November of 2012. It was a Sunday night around nine. There was a man who was twenty-eight and he hadn't got a place to live. He was in the park and he plugged in his phone.
+Sarasota had put in some outlets out by the curb with a sign. They were for electric cars and they were free. A driver could pull up and plug in and go and have lunch and the city paid for it and was proud to.
 
-An officer saw him. And the officer arrested him for it. He wrote down that *theft of city utilities will not be tolerated during this bad economy.*
+A car takes an enormous amount more than a telephone. By my arithmetic one fill would have run that man's phone for more than a hundred years. So if somebody had been worried about the bad economy then he'd have started with the curb.
 
-Somebody'd already figured out what it takes to charge one of those phones. It was about forty-one cents. That's not for the night. That's for a *year.*
+What differed was who was on the other end of the cord. A person with a new car's a guest and the city would like him to stay for a while and spend something. A person with only a phone is somebody whom it would like to be elsewhere. The same power plant was feeding both of them and one was called a program and the other was called a theft. I've noticed that this is often how you find out what a rule's for. You look for somebody who's doing the same thing on a larger scale and see if anybody minds.
 
-So for that one night it'd have been about a tenth of a penny.
+## What's in the phone:
 
-They wanted five hundred dollars to let him go home. That's what they'd have said. *Go home.* He didn't have it so he slept in the jail.
+People who screw on those plates may imagine that they're stopping someone from watching films. I'd ask them to think about what a phone is to a man who hasn't got a door.
 
-## Now here's the other plug:
+A phone's his address. If a bed turns up at the shelter then that's where they'll ring and a good many of them ring once. It's how the man about the job will find him. The phone tells him whether it's going to freeze tonight and how much is left on his food card. It's also a flashlight and an alarm clock and the only way that he can call for help if somebody hurts him. There may be a picture of a daughter in it that he hasn't got anywhere else.
 
-That same city had some other outlets around town that same night. They were out by the curb and they had a nice sign. They were for electric *cars.* You could pull up and plug in and it was free. It was on the city.
+So when it dies he isn't bored. He's been cut off from every single thing that might get him indoors by the end of the week. A city that shuts down the outlets has made it more likely that he'll still be in that park in March and it's done it in order to have fewer people in the park.
 
-A car takes a lot more than a phone. One fill-up would've run that man's phone for years and years. I'd bet that you could've done his whole life with it.
+The officer's part in it is worth a thought too. He'd been sent out to a park at nine o'clock on a Sunday night and there was a man sitting by a wall who wasn't doing any harm to anyone. He had to look for a word to make it into something and the word that he found was *theft.* If his job that evening had been to ask "have you got somewhere to sleep?" then he'd have had an easier report to write.
 
-So it wasn't the electricity. They were giving it away! They were *proud* of it. There'd been a ribbon.
+## Doesn't somebody have to draw a line?:
 
-It's who's on the other end of the cord.
+*A man who works for the parks could say that it isn't as simple as it looks from a distance. If there's an outlet then there'll be nine people around it by evening. There'll be bags and somebody will be asleep and a mother told him that she won't bring her children there anymore. He isn't cruel. He's been asked to keep it nice.*
 
-If you've got a car that cost forty thousand dollars then you're a guest and they'd like for you to stay a while and maybe have lunch. If all you've got's the phone then you're a thief. And it was the same city and the same power plant. It was going down the same wire.
+I believe him and I'd like to know what he was told to do about it. The mother wants a bathroom that's clean and a bench where she can see the swings and somebody around at dusk. The nine people want nearly the same things. What's been set up is a contest between them for one post in a picnic shelter and the plate settles it in favor of nobody. After it's been screwed on she's got a park with no outlet and he's got nowhere to sit and in many cities they've taken out the benches as well.
 
-I've [written about how a car's entitled to a room](../general-reflections/the-car-is-entitled-to-a-room.md). I hadn't thought to check if they'd been feeding it too.
+There's a much better answer and it's to put in twenty outlets with a roof over them and a bathroom and a person who's paid to be there. That's what an airport does for people who are waiting. No one at an airport's ever been arrested for charging a phone although a lot of them have been there all night and are lying on the floor.
 
-## What was in the phone:
+## What happened next and what could:
 
-I don't think that whoever screws on those plates has ever thought about what it is.
+The charge was thrown out because a judge could see what it was. In the following days people were angry and it got into the papers and the city was embarrassed. Nobody could give him back the night although I'd have liked to see somebody try by paying him for it.
 
-It's not a toy. It's his *mailbox.* It's where the shelter calls if there's a bed. They'll try you one time and if you don't pick up then it goes to the next one. It's the man about the job. It's his sister. It's how he knows if it's going to freeze. If he's got food stamps then that's how he checks what's left. It's his alarm clock and his flashlight and it's the only way that he's got to call for somebody if he gets hurt out there.
+It would be easy to do better. A bus shelter with a light in it's already got power. A library could put a strip along the outside wall under the eaves and leave it on when it shuts. Shops could put a small sign in the window which says that there's a plug by the door and that nobody's got to buy anything. If it costs forty-one cents a year for each phone then a café could look after every person without a home in its neighborhood for the price of one sandwich a month.
 
-And there might be one picture in it.
+Anyone who's going about with a charged battery in his bag could offer it. "Do you need this for half an hour?" is a very small thing to say to somebody sitting against a wall and I'd guess that he'd remember it. If you sit down next to him while it's working then you've also dealt with the other thing that a phone's for.
 
-So when it goes dead he's not *bored.* He's gone. It's like somebody bricked up his front door with him on the outside.
-
-And somebody sat in an office with a floor plan and said *cap those.* It takes a four dollar plate and two minutes with a screwdriver. He'd have told you that it was so that people don't loiter.
-
-## They dropped it:
-
-The case got thrown out. The judge took a look at it and that was that. And a lot of people were good and mad and it got to be in the news all over the world.
-
-And do you know what somebody did next? They shut off the power in the park.
-
-Then the man who ran the city said that it was an *oops.*
-
-I kind of love that. There's a great big city hall with a flag on it and somebody had to stand up there and say *oops.* It tells you that they were embarrassed. You can't be embarrassed about something unless there's some part of you that knows better.
-
-That's the part that I'd write to.
-
-## *I've got to walk my kid through there:*
-
-*It isn't the outlet* she'd say. *It's what it turns into. There's one guy and then there's nine. Somebody's yelling. Somebody went to the bathroom on the slide. I'd like to have a park. Is that so terrible?*
-
-It isn't terrible at all. A little girl ought to have a slide.
-
-But they took the outlets out and she still hasn't got a park. They took out the benches and now her mother can't sit down either. She's eight months along and she's leaning on a trash can. They locked the bathroom and so that's *why* there's something on the slide. Every one of those things that they did to him landed on her. They just forgot to tell her that it was the same bill.
-
-If there was a room with a door on it for each of the nine then she'd have her park back by dinnertime. She'd have a bench too.
-
-I'd tell her that she's got a lot more in common with that fellow than she does with whoever's got the screwdriver.
-
-## Leave one on:
-
-If you've got a shop with an outlet by the window then put a little sign up. *Plug in.* It'll cost you about as much in a year as a doughnut. Put a stool by it.
-
-If you've got a porch with a plug on it then you could run a cord out to the steps.
-
-If you're the one with four percent then try the library first. Try the hospital lobby and the laundromat and the big hardware store because they've got them all along the garden wall. Turn it all the way off while it charges and it'll go quicker. A little battery pack that you can fill up in the day'll get you through the night and some of the places that give out socks have got those too. If somebody in a uniform walks up then keep your hands where he can see them and say *I'm only charging my phone. I'll go if you want me to.* It's not fair that you've got to but it's safer. Write the shelter's number on your arm in case it dies.
-
-And if you see somebody sitting down on the concrete next to a wall then look and see if there's a green light. He's waiting on a call.
-
-You could sit there too. You'd look like you were together.
+I'd like the people who run a city to go out one evening with four percent. They should leave the car at home. It'd take them about an hour to find out what sort of place they'd made and which of the two plugs they'd been thinking of when they made it.
 
 ## Where the facts are from:
 
-- [The night in the park and what the officer wrote and the forty-one cents](https://phonearena.com/news/Homeless-man-charges-his-phone-in-the-park-and-gets-busted_id36719). [The free ones for the cars](https://www.abajournal.com/news/article/man_is_jailed_for_charging_cellphone_in_park_picnic_area_of_city_that_offer). [The five hundred dollars and that it got thrown out](https://archive.findlaw.com/?p=34292). [The power getting shut off and the *oops*](https://reason.com/?p=173029). They'd [taken the benches out of another park downtown](https://www.yourobserver.com/article/spd-wrong-arrest-homeless-man-charging-cell-phone).
-- A tenth of a penny is forty-one cents divided by three hundred and sixty-five. An electric car can take around fifty kilowatt hours and that'd charge one of those phones for better than a hundred years by the same arithmetic. The ribbon is a guess.
-- The four percent and the eleven blocks and what's in his phone are how I picture it. The mother in the park is imagined.
+- [The night in the park and what the officer wrote and the forty-one cents](https://phonearena.com/news/Homeless-man-charges-his-phone-in-the-park-and-gets-busted_id36719). [The free charging for cars](https://www.abajournal.com/news/article/man_is_jailed_for_charging_cellphone_in_park_picnic_area_of_city_that_offer). [The five hundred dollars and that it was thrown out](https://archive.findlaw.com/?p=34292). They'd also [taken the benches out of another park downtown](https://www.yourobserver.com/article/spd-wrong-arrest-homeless-man-charging-cell-phone). I read those when this page was first written.
+- A tenth of a penny is forty-one cents divided by three hundred and sixty-five. An electric car can take around fifty kilowatt hours and that would charge one of those phones for more than a hundred years by the same arithmetic. The man from the parks and the mother are imagined.
