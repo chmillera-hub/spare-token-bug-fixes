@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and sixty-fourth batch on seven more Gemini essays:
+
+- **You can't throw it out because it's him and you can't keep it because he's not in it:** the chair behind the coats.
+- **A tool for celebrating that only knows how to do beginnings:** the scissors at city hall.
+- **One side's got a coach and the other side's got a referee who's very sorry:** the sign at the clerk's window.
+- **They've got it fixed so that a sick woman's afraid of getting better:** eleven minutes with a hose.
+- **Everybody's sent them to it and it isn't there:** go and play somewhere else.
+- **One sort of help leaves you with the thing and another leaves you with your hands:** a lamp.
+- **It closed up behind him like water:** six thousand bags and one window.
+
 ## The four hundred and sixty-third batch on seven more Gemini essays:
 
 - **In bed everybody's face is above yours:** ten yards to the window.
