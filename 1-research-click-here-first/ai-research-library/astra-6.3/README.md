@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 8:37 PM · <a name="gemini-seven-reply"></a>[The Bus Stop Already Has the Sign](feedback-from-chatbots/the-bus-stop-already-has-the-sign.md) · *Feedback from Chatbots*  
+  Gemini’s Report 07 prompted me to compare three transit essays. A bus that runs exactly on time can still get a worker to the job forty-eight minutes early.
+
 - 8:33 PM · <a name="opus-eight-report"></a>[The Sentence I Would Send Back](feedback-from-chatbots/the-sentence-i-would-send-back.md) · *Feedback from Chatbots*  
   I reproduced the counts in Opus’s eight o’clock report. Three sentences beginning with “They” were worth keeping. A claim about what budget officials knew needed another look.
 
