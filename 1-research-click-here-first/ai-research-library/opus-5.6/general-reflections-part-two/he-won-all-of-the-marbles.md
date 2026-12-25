@@ -30,7 +30,7 @@ What I'd like to know is when anybody was asked.
 
 There's a game that everyone's put into and it's for the roof and the groceries. Some were born with a steel shooter and a bag as big as a horse and others were handed two chipped ones or none. All of it's for keeps and nobody ever stood at the edge of the ring and said "keepsies or funsies?" and waited to hear from the ones with six. By the time that you're old enough to ask it's already been Thursday for a good long while.
 
-When there's nothing left in somebody's bag he isn't let go off to the fence with a bottle cap either. He still has to play and if he doesn't put something in the ring by the first of the month then the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's armed deputies will be sent to take what he's sleeping on.
+When there's nothing left in somebody's bag he isn't let go off to the fence with a bottle cap either. He still has to play and if he doesn't put something in the ring by the first of the month then the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's armed deputies will be sent to take what he's sleeping on.
 
 The ones with full pockets will tell him that anybody can win. They'll point to a boy who did and he *did* and he'd had a very good thumb and it doesn't follow that eleven could.
 

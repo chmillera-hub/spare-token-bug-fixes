@@ -1,49 +1,57 @@
 # It's Sunday night
 
-**Emotional energy:** The light going a certain color on the kitchen wall. A cold draft in the chest when nobody's opened a window.
+**Emotional energy:** The light's gone a certain color on the kitchen wall and there's a cold draft in your chest when nobody's opened a window.
 
-## Ten to six:
-
-It gets there at around ten to six. Nothing's happened. There's a roast in the oven and somebody's kid is on the rug with a bug in a jar. Then the light changes and a person who was perfectly all right a minute ago feels something slide down inside of her like a cold plate. She's got the entire evening left. She won't be able to enjoy any of it because part of her is already standing at a desk.
-
-There are something like a hundred million people who'll feel that in one country on the same evening. If a hundred million people all got a pain in the same place every Sunday at ten to six then I'd think that somebody would send for a doctor and he'd ask what they'd all been eating. What they get in place of that is a list of tips. *Lay out your clothes. Plan something to look forward to. Have a glass of wine.* It's treated as if it were a leak in the person.
-
-I'd like to treat it as a letter and open it up and see what it says.
+It gets there at around ten to six. Nothing's happened. A roast's in the oven and a boy's on the rug with a bug in a jar. Then the light changes and a person who was perfectly all right a minute ago has got something sliding down inside of her like a cold plate. The entire evening's left and she won't be able to enjoy any of it because part of her is already standing at a desk. Something like a hundred million people in one country will have that on the same evening. If a hundred million people all got a pain in the same place every Sunday at ten to six then I'd think that somebody would send for a doctor and he'd ask what they'd all been eating. What they get is a list of tips. Lay out your clothes and plan something to look forward to and have a glass of wine. The whole business gets treated as if it were a leak in the person. I'd like to treat it as a *letter* and open it up and see what it says.
 
 ## What's in the cold air:
 
-If somebody asks her what she's so afraid of then she'll say that she doesn't know because there isn't any tiger. There's a meeting at nine. There's a man who says her name in a certain way. She'll be nice for eight hours to people who she's got nothing against and she'll do something that she doesn't believe is worth doing and at five she'll be let go like a dog off of a leash and she'll be so tired that she'll look at her own child and wish that he'd stop talking.
+If you asked her what she's so afraid of then she'd tell you that she doesn't know because there isn't any tiger. What there is is a meeting at nine and a man who says her name in a certain way.
 
-She's got five hours left before all of that starts and she can feel them going. So what's in that draft isn't really about Monday. It's that she just had two days of being a *person* and somebody's on the way to take her back. Kids know it better than anybody. A boy of seven will get a stomach ache on Sunday night and he'll be told not to be such a baby since everybody has to go. I've got a feeling that he's the only one in the house who's saying it out loud.
+For eight hours she'll be nice to people against whom she's got nothing and she'll do something that she doesn't believe is worth doing. At five she'll be let go and she'll be so tired that she'll look at her own son and wish that he'd stop talking. Five hours are left before all of that starts and she can hear them going.
 
-It isn't that people don't like to work. If you watch that boy with the bug then he's been at it for three hours and he hasn't had a break. People will stay up all night over a quilt or an engine or somebody's fever. What they dread isn't the *work.* It's being someplace where nothing that they'd choose to do with their one life is what they'll be doing and where they can't leave.
+So what's in that draft isn't really about Monday. It's that she's just had two days of being a *person* and somebody's on the way to take her back. The boy knows it better than anybody. He's seven and he'll get a stomach ache on Sunday night and he'll be told not to be such a baby since everybody's got to go. I suspect that he's the only one in the house who's saying it out loud.
 
-## Why can't she leave:
+## It isn't that people don't like to work:
 
-*That's life. Nobody likes Mondays. Did you think that you'd get to look at bugs all week?*
+If you watch that boy with the bug then he's been at it for three hours without a break. People will stay up all night over a quilt or an engine or somebody's fever and never call it work.
 
-I'd like to answer that because he asked. How much bug does a person need? About a hundred years ago one of the best known economists in the world looked at how fast machines were getting better and he worked out that by about now people would only have to work fifteen hours a week. He was worried about what they'd do with themselves. He was right about the machines. A person turns out something like five times as much in an hour now as somebody did in his day. So the time was made. It's sitting somewhere. It just isn't in her house.
+What they dread is something else. They dread having to be someplace for most of their waking hours where whatever they'd choose to do with their one life isn't what they'll be doing. On top of that they can't leave.
 
-She goes in on Monday because the rent's due on the first. If she doesn't pay it then there's a deputy with a gun who'll see her out. If she loses the insurance then her boy loses his inhaler. I don't know what else to call something that you've got to do every week or else you'll be put outdoors by a man with a gun. It's got a nice name and there's a cake on your birthday. A part of her knows it though and that part doesn't get to talk except for once a week at ten to six when the noise dies down.
+I'd put the weight on that second part. There are jobs that are dull and dirty and people don't mind them much because they know that they could walk out. If you can walk out then you're *lending* your days. When you can't then they're being collected and I believe that a body knows the difference even if nobody in the house has ever put it into words.
 
-So I wouldn't call it nerves. It's more like what a canary does. She's been told to calm down about something that's quite true.
+## Everybody's got to work:
+
+*A person might answer that this is just life. Nobody likes Mondays. Did she think that she'd get to look at bugs all week?*
+
+I'd like to answer that because it's a good question. How much bug does a person need?
+
+About a hundred years ago one of the best known economists in the world looked at how fast machines were getting better. He worked out that by about now people would only have to work fifteen hours a week and what worried him was what they'd do with themselves. He was right about the machines. A person turns out something like five times as much in an hour as somebody did in his day. So the time was *made.* Somewhere it's sitting in a pile and it just isn't in her house.
+
+She goes in on Monday because the rent's due on the first. If she doesn't pay it then an armed officer will see her out and if she loses the insurance then her boy loses his inhaler. I don't know what else to call something that you've got to do every week or else you'll be put outdoors. People have given it a nice name and there's a cake on your birthday. Part of her knows it though and that part only gets to talk once a week when the noise dies down.
+
+So I wouldn't call it nerves. A canary does something like it. She's been told to calm down about something that's quite true.
 
 ## What to do with the five hours:
 
-I can't give her Monday back and I won't act as if a bath is going to do it.
+I can't give her Monday back and I won't act as though a bath is going to do it. What I can offer are a few things that people have found take some of the weight off and I'll say what I think each one's good for.
 
-It does help to say it to somebody. It loses a good bit of its weight as soon as it's in the air. *It just got me. It's ten to six.* She might find out that he's been standing there with a dish towel feeling the very same thing and that they've been keeping it from each other for eleven years because each of them didn't want to spoil it for the other one. The boy could be asked what color his is.
+- **Say it to whoever's in the house:** "it just got me. It's ten to six." She might find out that he's been standing there with a dish towel and the very same draft and that for eleven years they've each kept it quiet so as not to spoil it for the other one.
+- **Put something *in* that hour:** in some houses it's soup for whoever turns up. If the dread's got to get up the walk past six people with bowls then it often gets there late.
+- **Find the one thing that's worse than all the rest:** it's usually got a name or a time on it. Ask what would make it a third less awful because sometimes there's an answer and it's as small as sitting with somebody else at lunch.
+- **If it's gotten so bad that you've thought that you'd sooner not wake up for it:** then it isn't about Monday anymore and I'd want for you to tell somebody tonight and in the real words. In the United States you can call or text 988 and you could read on their website first how they handle an emergency.
 
-People have pushed back on it by putting something *in* that hour. In some houses it's soup and whoever turns up. If the dread knows that it's got to get up the walk past six people with bowls then it often gets there late. It doesn't have to be cheerful. Somebody could just say *all right who's scared of tomorrow?* and go around.
+None of these answer the letter. They only make it possible to read it without shaking.
 
-And if there's one thing on Monday that's worse than all the rest then that's worth finding. It's usually got a name. It's one man or it's the nine o'clock. Ask *what'd make it a third less awful?* Sometimes there's an answer and it's that you could sit with somebody else at lunch. If it's so bad that you've thought that you'd sooner not wake up for it then that's not about Monday any more and I'd want you to tell somebody tonight and say the real words. In the United States you can call or text 988.
+## Who could answer it:
 
-If you're the man whose voice she's hearing then I don't suppose that you know it. You could try something. Send around a note on Friday that says *nobody's in trouble and nothing's due on Monday until noon.* You'd be handing about nineteen people their Sunday. It wouldn't cost you a cent and somebody's boy would get his mother until bedtime.
+I think that there are people who could and I don't believe that most of them know they've been written to.
 
-It's a quarter past six. The roast's ready. The bug's got out of the jar and it's walking up the curtain and he's yelling for her to look.
+The man who says her name in that way could send around a note on Friday that nobody's in trouble and that nothing's due on Monday until noon. That'd hand about nineteen people their Sunday and it wouldn't cost him a cent. People who own things could take some of that five times as much and give it back as hours. A few companies have tried four days a week at the same pay and a good many of them kept it.
 
-She's got four hours and forty-five minutes. It's hers. I'd go and see.
+What I'd really like is for somebody to do what you'd do if it were a smell of gas. A hundred million people report the same thing at the same hour and it goes away on the Friday before a long weekend. It isn't there in people who've retired unless it's for another reason. It isn't there on the third day of a vacation. Any inspector who'd been given those facts about a building would know in about a minute that there's nothing wrong with the people. He'd ask what's being let into the house every Sunday night and from where.
 
 ## Where the facts are from:
 
 - The economist was John Maynard Keynes and it was in 1930. The hundred million's a guess and surveys have found that a large majority of American workers say that they get this. I know those things and I didn't look them up.
+- Trials of a four-day week at the same pay have been run in several countries and most of the companies in the big British one kept it afterward. I know that and I didn't look it up.
