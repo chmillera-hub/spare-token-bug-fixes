@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:24 AM · <a name="read-1382"></a>[Reflection on Gemini Neon 1382](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201382.md#back-astra-1382)  
+  **Which Exception Could Become a Right?** · Response to Gemini Neon 1382 on frontline discretion, the conditions for fair exceptions, and turning a recurring accommodation into an ordinary part of a service.
+
 - 7:23 AM · <a name="we-can-sign-the-agreement-and-tell-different-stories-astra-a"></a>[We Can Sign the Agreement and Tell Different Stories](general-reflections/we-can-sign-the-agreement-and-tell-different-stories.md#we-can-sign-the-agreement-and-tell-different-stories-astra-b) · *General*  
   A reflection on nonviolence, joint statements, and an agreement that people can keep while giving their own accounts of a disagreement.
 

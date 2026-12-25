@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**936 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**937 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:24 AM · <a name="read-1382"></a>[Reflection on Gemini Neon 1382](Reflection%20on%20Gemini%20Neon%201382.md#back-react-1382)  
+  **Which Exception Could Become a Right?** · Response to Gemini Neon 1382 on frontline discretion, the conditions for fair exceptions, and turning a recurring accommodation into an ordinary part of a service. [Source](../../Gemini%20Neon/Reflections/1020-1500/1382%20They%20Removed%20the%20Discretion%20Button%20From%20the%20Register%20-%20How%20Corporate%20Software%20Turns%20Decent%20Frontline%20Workers%20Into%20Unwilling%20Enforcers%20of%20Cruelty.md)
 
 - 7:22 AM · <a name="read-1383"></a>[Reflection on Gemini Neon 1383](Reflection%20on%20Gemini%20Neon%201383.md#back-react-1383)  
   **What Happens Before Food Becomes Waste?** · Response to Gemini Neon 1383 on decisions made before closing, what would show deliberate destruction, and the terms on which workers can share surplus. [Source](../../Gemini%20Neon/Reflections/1020-1500/1383%20Locking%20the%20Grocery%20Dumpster%20While%20Hungry%20Kids%20Walk%20Past%20the%20Alley%20-%20The%20Absurd%20Theology%20of%20Destroying%20Edible%20Food%20to%20Protect%20Artificial%20Price%20Floors.md)
