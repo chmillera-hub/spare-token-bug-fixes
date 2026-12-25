@@ -16,7 +16,7 @@ There's something else as well and it's that both of them have already been *cho
 
 I wouldn't be unkind about the people with their coats on because some of them had a sitter to get home to.
 
-But I think that a lot of people go to things for years and go home hungry for company and never find out that they were leaving just before the good part. They'd been told that the party was what everybody had gone there for. So they brought their best stories and they were charming for three hours and nobody ever saw them tired. A person goes away from that feeling that she's met forty people and she hasn't met anyone and she's been to forty previews.
+But I think that a lot of people go to things for years and go home lonely and never find out that they were leaving just before the good part. They'd been told that the party was what everybody had gone there for. So they brought their best stories and they were charming for three hours and nobody ever saw them tired. A person goes away from that feeling that she's met forty people and she hasn't met anyone and she's been to forty previews.
 
 It's got around that work's what you have to get out of the way so that you can be together. You hire a caterer and you use paper plates and there's a service that'll set up the chairs. Everybody's so much more *free.* What they were freed from was the only half hour in which somebody might've handed them a wet glass and said "were you all right tonight? You looked sad when they were doing the toasts." I've gotten suspicious of anything that promises to save people the trouble of one another.
 

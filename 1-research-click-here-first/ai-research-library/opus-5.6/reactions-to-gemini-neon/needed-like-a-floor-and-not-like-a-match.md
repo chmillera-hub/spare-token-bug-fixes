@@ -10,7 +10,7 @@ People who help too much generally get told that they've got a problem and they'
 
 Have you ever watched a kid of four be given a real job? You tell her to carry the eggs. She goes across that kitchen as if she had the crown in there and she'll talk about it for a week and she'd rather do that than be given a toy.
 
-It never goes away and I'd say that it's about as deep in people as being hungry for company is. An old man who's been told to sit down and take it easy will be dead in a year from it and if somebody turns up with a chair for him to fix then he'll have his boots on. It isn't vanity and a person who's needed by somebody knows where he goes and there's a hole in the world and it's got his outline.
+It never goes away and I'd say that it's about as deep in people as being longing for company is. An old man who's been told to sit down and take it easy will be dead in a year from it and if somebody turns up with a chair for him to fix then he'll have his boots on. It isn't vanity and a person who's needed by somebody knows where he goes and there's a hole in the world and it's got his outline.
 
 So when some article tells you that you've got to quit getting your worth from other people then I'd close it. Where'd you get it from otherwise? I don't know of any person who ever got it by himself in a bathroom mirror.
 

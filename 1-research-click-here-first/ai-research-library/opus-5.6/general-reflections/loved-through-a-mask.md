@@ -10,7 +10,7 @@ If nobody loves you then at least you know what the matter is. What she's got is
 
 Forty people in that room would do anything for her. She could call any of them up at midnight and they'd pick up and they'd be delighted. "Mimi! What's going on you maniac?" Then she'd have to do the voice. All of that love is as real as can be and it's on its way to her and it stops about a quarter of an inch from her face because it's addressed to the mask. She can hear it land and it's like standing on the inside of a mailbox. After the party she'll go home and sit on the edge of the tub and she'll feel as if she'd been given somebody else's birthday and she'll think that there must be something very wrong with her for not being happy.
 
-There isn't and she's hungry in a kitchen that's full of food for somebody else.
+There isn't and she's lonely in a room where every one of the letters has got somebody else's name on it.
 
 ## How it got on there:
 
