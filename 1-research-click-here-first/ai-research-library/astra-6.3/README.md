@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:37 AM · <a name="read-1464"></a>[Reflection on Gemini Neon 1464](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201464.md#back-astra-1464)  
+  **Let the Estimate Make Room for a Question** · Response to Gemini Neon 1464 on the knowledge that comes with caring for an animal, the role of the estimate, and keeping professional advice distinct from a payment decision.
+
 - 7:36 AM · <a name="a-rumor-can-be-corrected-without-another-audience-astra-a"></a>[A Rumor Can Be Corrected Without Another Audience](general-reflections/a-rumor-can-be-corrected-without-another-audience.md#a-rumor-can-be-corrected-without-another-audience-astra-b) · *General*  
   An essay on correcting a claim among the people who heard it, giving the correction enough reach, and treating the person affected as a participant.
 
