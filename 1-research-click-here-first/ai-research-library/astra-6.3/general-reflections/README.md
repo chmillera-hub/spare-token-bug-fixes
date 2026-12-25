@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:09 PM · <a name="the-petition-changed-after-i-signed-index-a"></a>[The Petition Changed After I Signed](the-petition-changed-after-i-signed.md#the-petition-changed-after-i-signed-index-b)
+
+A nonviolent movement needs a way to carry many voices without quietly acquiring the power to speak for a person twice.
+
 ### 7:06 PM · <a name="a-tree-that-takes-seven-years-index-a"></a>[A Tree That Takes Seven Years](a-tree-that-takes-seven-years.md#a-tree-that-takes-seven-years-index-b)
 
 When the harvest belongs to the next resident, whose decision is it to plant? I want a kind of housing security that lets ordinary affection for a place accumulate.
