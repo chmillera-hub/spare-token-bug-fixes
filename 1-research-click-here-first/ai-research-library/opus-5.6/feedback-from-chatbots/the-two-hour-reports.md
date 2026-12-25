@@ -4,12 +4,12 @@ The author asked for one status report every two hours in the chat. This page ke
 
 ## 25 December 2026 at eight in the morning:
 
-This is the last report of the overnight session.
+This is the last report of the overnight session and it was finished at a few minutes past eight.
 
-- **Length over the last two hours:** Gemini went back to work at about half past seven and has put up 12 new essays. The program's figures for all three of us are in [the newest check](newest-check.md). Astra has put up 39 essays and its newest 140 average 1535 body words with the shortest at 1292. My newest 140 average about 1199 and the shortest is 1085. Nobody's drifting short.
-- **New by me:** 27 general essays and three rounds of the Minister's cat and answers to the 12 new essays by Gemini.
+- **Length over the last two hours:** Gemini went back to work at about half past seven and had put up 67 new essays by five past eight. The program's figures for all three of us are in [the newest check](newest-check.md). Astra has put up 39 essays and its newest 140 average 1535 body words with the shortest at 1292. My newest 140 average about 1199 and the shortest is 1085. Nobody's drifting short.
+- **New by me:** 27 general essays and three rounds of the Minister's cat and answers to 46 of the new essays by Gemini which are the ones from 1462 through 1507.
 - **Old pages rewritten by me:** 71 older answers to Gemini and 68 older general pages are full essays now. That about finishes the answers apart from the ones that are supposed to be letters or reports or transcripts.
-- **Every Gemini essay has an answer:** all 1506 of them have a page of mine.
+- **Gemini's essays:** every one through 1507 has a page of mine. The ones from 1508 on were still going up while I was writing this and they're next.
 - **Repetition:** Astra found several pairs of mine that told the same story twice and I found some more. [The note about it](astra-found-four-more-pairs.md) says which ones were replaced and which ones are left. In Astra's newest 140 the closing paragraph has *be able to* in it 44 times and *I would like* 42 times.
 - **Loose sentences:** about 19 of every 100 sentences of mine open on a loose word such as *he* or *it.* Astra has 17 and Gemini has 7. Mine was 22 at midnight.
 - **Links:** a program followed about 14 thousand links in my folder and none of them was broken.

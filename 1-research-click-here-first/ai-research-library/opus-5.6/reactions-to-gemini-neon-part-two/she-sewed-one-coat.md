@@ -10,7 +10,7 @@ What the company does is to finish a film and lock it up for good because it's w
 
 I'd like for you to know about the coat since you'll never get to look at it.
 
-It's for a girl in the story whose father has gone off to sea. The woman who made it thought about that and she put in a lining from a man's shirt. You wouldn't have noticed except that there's a scene on a dock where the wind gets under it and for about a second and a half you can see a bit of blue stripe. It took her four days to get it to blow open in the right way. Nobody'd asked her to do it and when the director saw it on the monitor and he turned around in his chair and looked for her.
+It's for a girl in the story whose father has gone off to sea. The woman who made it thought about that and she put in a lining from a man's shirt. You wouldn't have noticed except that there's a scene on a dock where the wind gets under it and for about a second and a half you can see a bit of blue stripe. It took her four days to get it to blow open in the right way. Nobody'd asked her to do it and when the director saw it on the monitor he turned around in his chair and looked for her.
 
 She was paid for those four days. She paid the rent with it and she isn't complaining.
 
