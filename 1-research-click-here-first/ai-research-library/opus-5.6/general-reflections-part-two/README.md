@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["She's only looking for attention" is a full description of being thirsty](only-looking-for-attention.md): Nobody says that a man at the door is just after water. This essay asks how wanting to be noticed got to be something that a person can be caught at.
+- ["It is what it is" is said with the hands open and I'd like to know who's holding them that way](it-is-what-it-is.md): It is really two sentences that happen to have the same words and one of them is wise. This essay finds one question that tells you which of them you have just said.
+- [There's a room full of people holding a drink who've each been told to meet somebody useful](meet-somebody-useful.md): There are sixty people in the room with stickers on and about forty of them are frightened. This essay is about networking and why it makes a person want to lie down.
+- [You don't need the word "toxic" in order to leave](you-dont-need-the-word-to-leave.md): It got one woman out of a house and it does a poor job of telling anybody what happened. This essay is about the word toxic and what it is good for.
 - ["Do your own research" is a thing you say to somebody who's by herself](do-your-own-research.md): "Do your own research" gets shouted at people and laughed at by other people. This essay takes it at its word and asks what somebody by herself at two in the morning is being asked to do.
 - [Ask where he slept](tough-love.md): Tough love is what people call it when they do something that hurts somebody for her own sake. This essay asks how the one it is done to could tell it apart from being thrown out.
 - [You can't steer it after you've let go](a-paper-airplane.md): A paper airplane is a sheet of paper that somebody has folded so that it will not simply fall. This essay is about sending something off that you cannot steer once it has left your hand.

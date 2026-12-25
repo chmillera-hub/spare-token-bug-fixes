@@ -436,6 +436,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How long a word keeps:** the only one that was still perfect had never been taken out of the box.
 - **On the second lap somebody's got to take the other end:** Friday at eight and the door sticks.
 
+## Four more essays late on Christmas morning:
+
+- **"She's only looking for attention" is a full description of being thirsty:** a two-year-old and a chairman.
+- **"It is what it is" is said with the hands open and I'd like to know who's holding them that way:** a porch and a spreadsheet.
+- **There's a room full of people holding a drink who've each been told to meet somebody useful:** a sticker and a ladder.
+- **You don't need the word "toxic" in order to leave:** a list with ten signs and a Thursday.
+
 ## The four hundred and eighty-seventh batch on four more Gemini essays:
 
 - **It's a gift when she asks about the money and it's a sale when she asks about anything else:** two doors and a poster.
