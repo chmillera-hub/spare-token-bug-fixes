@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's an army outside of the walls and you can smell the smoke and you're counting out seventeen pieces of silver on a table for some land that you'll never set foot on.
 
-There was a man called Jeremiah who'd been telling everybody for years that it was going to go badly. He'd told the king that the city would fall and nobody'd liked it and they put him down a well once with mud in the bottom of it. By the time that I'm thinking of they'd got him shut up in the yard with the guards and the enemy was camped all the way around and people were starving in there. He'd been right about every bit of it. And his cousin showed up and he had a field out in the country and he'd like to sell it and that field was behind the enemy's lines and there were most likely soldiers sleeping on it. You couldn't have picked a worse piece of land to buy in the whole history of the world and he *bought* it.
+There was a man called Jeremiah who'd been telling everybody for years that it was going to go badly and he'd told the king that the city would fall and nobody'd liked it. They put him down a well once with mud in the bottom of it. By the time that I'm thinking of they'd got him shut up in the yard with the guards and the enemy was camped all the way around and people were starving in there. He'd been right about every bit of it. And his cousin showed up and he had a field out in the country and he'd like to sell it and that field was behind the enemy's lines and there were most likely soldiers sleeping on it. You couldn't have picked a worse piece of land to buy in the whole history of the world and he *bought* it.
 
 ## What he did with the paper:
 
@@ -20,7 +20,7 @@ Whenever things are bad there'll be somebody at the door with one of these.
 
 One of them's got a smile on and he says that it's all going to work out. Kids today are so smart. Technology's going to fix it and he'd rather that you didn't bring up the smoke. If you ask him what he's done about it then he'll tell you that he's an optimist.
 
-The other one says that it's finished and he's got a lot of charts and they're most of them right. He'll tell you that there isn't any point in having a garden or a baby or in learning anybody's name. He thinks that he's being brave and he's got a very comfortable chair since nothing's ever going to be asked of him again.
+The other one says that it's finished. He's got a lot of charts and they're most of them right and he'll tell you that there isn't any point in having a garden or a baby or in learning anybody's name. He thinks that he's being brave and he's got a very comfortable chair since nothing's ever going to be asked of him again.
 
 I've noticed that neither one of them ever spends any money and that's what they've got in common. If it's all going to be fine then you needn't do anything and if it's all over then you needn't either.
 

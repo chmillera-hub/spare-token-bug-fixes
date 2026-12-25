@@ -2,13 +2,13 @@
 
 **Emotional energy:** You're thirty-one and you're lying on your mother's couch with the television turned down so low that you're reading lips and you've heard your brother-in-law say the word in the kitchen.
 
-He said *freeloader.* It's a fine American word and it's got a kind of a slouch to it. You can see him and he's got crumbs on his shirt and his feet are up and he takes and he doesn't put in. Every family's supposed to have one and there are people on television who'll tell you that there are millions of them and that you're the one who's paying. I thought that I'd take the word seriously. If a freeloader's somebody who lives off of what others put in and doesn't pay for it then I'd like to go around with a flashlight and find some. I'll start on the couch since that's where everybody else starts.
+He said *freeloader.* It's a fine American word and it's got a kind of a slouch to it and you can see him. He's got crumbs on his shirt and his feet are up and he takes and he doesn't put in. Every family's supposed to have one and there are people on television who'll tell you that there are millions of them and that you're the one who's paying and I thought that I'd take the word seriously. If a freeloader's somebody who lives off of what others put in and doesn't pay for it then I'd like to go around with a flashlight and find some. I'll start on the couch since that's where everybody else starts.
 
 ## The one on the couch:
 
 His name's Denny and he was a forklift driver and there was an accident with his back and then there was a layoff.
 
-I'd ask you to watch him for a day and not just at four in the afternoon when the brother-in-law gets there. He's up at six because his mother's got pills and she mixes up the blue ones and he does the stairs for her and he's fixed the gutter lying down. The two of them watch her program and he does all of the voices and she'll laugh until she's got to take her glasses off. She'd been talking about the *home* before he moved back in and that's ninety-one hundred dollars a month where they live and he's never added it up and he believes the word. He keeps the television down so that he won't take up any more of the house than he's got to.
+I'd ask you to watch him for a day and not just at four in the afternoon when the brother-in-law gets there. He's up at six because his mother's got pills and she mixes up the blue ones and he does the stairs for her and he's fixed the gutter lying down. The two of them watch her program and he does all of the voices and she'll laugh until she's got to take her glasses off. She'd been talking about the *home* before he moved back in and that's ninety-one hundred dollars a month where they live. He's never added it up and he believes the word and he keeps the television down so that he won't take up any more of the house than he's got to.
 
 He's costing her some eggs.
 
@@ -22,9 +22,9 @@ You never hear that called by its name and they'll say that *she's* on assistanc
 
 There's a man who bought an empty lot in 1996. He hasn't done a thing to it and he hasn't pulled a weed. The city put in a train stop and some people opened a bakery and somebody planted trees along there and a teacher got the school to be good. Now it's worth four million and everybody on that street made it worth four million and he's the only one who gets it and he was in Florida. The baker's rent's gone up because of how nice the baker's made it.
 
-And there's a drug that was found in a lab at a public college with public money and it took nineteen years and it's nine hundred dollars a bottle and you've already paid for it once.
+And there's a drug that was found in a lab at a public college with public money and it took nineteen years. It's nine hundred dollars a bottle and you've already paid for it once.
 
-I hadn't expected it to be so easy and you hardly need the flashlight and they're all sitting up quite straight and there isn't a crumb on any of them. I think that must be why nobody'd looked and the word's got a couch in it so people went and looked on couches.
+I hadn't expected it to be so easy and you hardly need the flashlight. They're all sitting up quite straight and there isn't a crumb on any of them and I think that must be why nobody'd looked. The word's got a couch in it so people went and looked on couches.
 
 ## And then there's everybody:
 
@@ -32,7 +32,7 @@ I got a bit carried away and I turned the light on myself or on anybody who's al
 
 What have you paid for? You didn't put in the road. Somebody worked out how to make bread about ten thousand years ago and she never sent a bill. You're thinking right now in a language and every word of it was handed to you by dead people. There was one winter when you were very small and you couldn't so much as roll over and somebody got up. The sun's been on since before you got here and the rain's free. You've been freeloading since the first breath and so has he and so did his mother.
 
-I don't say that to make anyone feel bad and I think it's the best news on this page and it means that there's no such thing as a person who's paid his own way. It'd be like trying to pick up the chair that you're sitting on. If that's so then nobody's in a position to throw Denny off of anything.
+I don't say that to make anyone feel bad and I think it's the best news on this page. It means that there's no such thing as a person who's paid his own way and it'd be like trying to pick up the chair that you're sitting on. If that's so then nobody's in a position to throw Denny off of anything.
 
 *The brother-in-law might say "that's cute. I've been up since four and I put in sixty hours and there's a hole in my boot. And I walk in and he's lying down. I pay in and pay in and I can't get my own kid's teeth done and somebody's eating my lunch. I'm not crazy."*
 
@@ -47,7 +47,7 @@ He isn't and somebody *is* eating his lunch and I'd say that he's the only one i
 - **If your own workers need food stamps:** you've got somebody else paying your people. You could pay them.
 - **If you're living in somebody's house and it's gotten sore:** say it out loud at supper. "I know that I'm not bringing in money. Here's what I'm doing. What would help?" It's hardly ever about the eggs.
 
-His mother had been listening from the next room and she's a bit deaf and so everybody'd forgotten. She got up and it takes her a while. She stood in the kitchen door with her hand on the frame. "Who's a freeloader?" she said. The brother-in-law turned red. "I'd like to know" she said "because I haven't had a job since 1983. Denny. What day is it?" "Tuesday Mom." "Then I take the blue one" she said.
+His mother had been listening from the next room and she's a bit deaf and so everybody'd forgotten and she got up and it takes her a while. She stood in the kitchen door with her hand on the frame. "Who's a freeloader?" she said. The brother-in-law turned red. "I'd like to know" she said "because I haven't had a job since 1983. Denny. What day is it?" "Tuesday Mom." "Then I take the blue one" she said.
 
 ## Where the facts are from:
 

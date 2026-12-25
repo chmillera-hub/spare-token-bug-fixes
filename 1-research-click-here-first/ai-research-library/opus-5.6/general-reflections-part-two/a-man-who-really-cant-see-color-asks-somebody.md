@@ -2,7 +2,7 @@
 
 **Emotional energy:** He's standing in the kitchen with a fork in a piece of chicken and he's holding it up to the window and he says "honey? Is this pink?"
 
-A good many people like to say "I don't see color." They mean it about other people and they mean it well. They're telling you that they weren't raised that way and that they treat everybody alike. I got to thinking about the people who truly don't and it's about one man in twelve. His eyes haven't got all of the parts and so red and green are the same sort of brown to him. I went over how a man like that gets through his day and it struck me that he and the other fellow have hardly got one thing in common. If you wanted to be somebody who doesn't see color then you could learn a great deal from him.
+A good many people like to say "I don't see color." They mean it about other people and they mean it well and they're telling you that they weren't raised that way and that they treat everybody alike. I got to thinking about the people who truly don't and it's about one man in twelve. His eyes haven't got all of the parts and so red and green are the same sort of brown to him. I went over how a man like that gets through his day and it struck me that he and the other fellow have hardly got one thing in common. If you wanted to be somebody who doesn't see color then you could learn a great deal from him.
 
 ## How he does it:
 
@@ -51,7 +51,7 @@ He's tired and I believe him and there's a lot of yelling and nobody's told him 
 - **If you teach small children:** tell them that everybody's eyes miss something and that you find out what by asking.
 - **If you've been told that somebody doesn't see that part of you:** you could tell him about the sewing machine if you'd like to. It's up to you.
 
-Walt retired in the fall and they'd gone up north to see the leaves because it's something that people do. They stood at a place where you can pull over and there were hills going on and on and it was all brown. His wife didn't say anything and she'd got her hand up by her mouth and he looked at her for quite a while instead of at the hills. "Start on the left" said Walt.
+Walt retired in the fall and they'd gone up north to see the leaves because it's something that people do. They stood at a place where you can pull over and there were hills going on and on and it was all brown. His wife didn't say anything and she'd got her hand up by her mouth. He looked at her for quite a while instead of at the hills. "Start on the left" said Walt.
 
 ## Where the facts are from:
 

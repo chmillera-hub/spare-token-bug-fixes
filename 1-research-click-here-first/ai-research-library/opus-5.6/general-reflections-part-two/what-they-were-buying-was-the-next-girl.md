@@ -8,7 +8,7 @@ There's a kind of paper that says you'll take some money and that you'll never t
 
 I've made up a woman named Corazon who cleaned rooms in a good hotel.
 
-One of the vice presidents used to be staying there and it isn't going to do anybody any good for me to tell you what he did and so I won't. She'd reported it and there were some weeks when nobody'd look at her. Then she's in a room with a carafe of water and they're being very kind and they don't say that it happened. "Without admitting any wrongdoing" it says. It's forty thousand dollars and that's about two years for her and there's a page and a half on what she can't do. She can't talk about it to a newspaper or to a friend and she can't say so on a form if another hotel should ask her why she left. She's not allowed to tell anybody that there's a paper.
+One of the vice presidents used to be staying there and it isn't going to do anybody any good for me to tell you what he did and so I won't. She'd reported it and there were some weeks when nobody'd look at her. Then she's in a room with a carafe of water and they're being very kind and they don't say that it happened. "Without admitting any wrongdoing" it says. It's forty thousand dollars and that's about two years for her and there's a page and a half on what she can't do and she can't talk about it to a newspaper or to a friend. She can't say so on a form if another hotel should ask her why she left and she's not allowed to tell anybody that there's a paper.
 
 She's got a boy with a cough. Of course she signs. I'd have handed her the pen.
 
@@ -20,7 +20,7 @@ But I keep on looking at the empty chair.
 
 If she'd been able to say what happened then nobody'd have needed to pay her forty thousand for *that.* It was over. You can't buy back a Tuesday. What have they got that they'll be able to use? They've got the fifteenth floor. They've got him going up there next spring with his bag and a new girl who's twenty-two and named Ines pushing her cart down the hall and she's humming. Nobody's told her anything and there isn't anyone who's allowed to and that's what the forty thousand dollars was for. They'd bought *Ines.* She's never going to know that there was a price or that somebody'd set it or that it had been paid to a woman who'd have given every cent of it to warn her.
 
-It's a terrible thing to do to Corazon as well and it's a separate one and she'll work that out some night. She'll be lying there and she'll think of the cart and they've fixed it so that she's a part of how it's done.
+It's a terrible thing to do to Corazon as well and it's a separate one. She'll work that out some night and she'll be lying there and she'll think of the cart and they've fixed it so that she's a part of how it's done.
 
 I think that the paper's a machine for turning one person who's been hurt into a wall that the next one can't see over. If you wanted a man like that to go on for thirty years then I don't know how you could do it without some of those. When it finally does break then you'll find that there are forty women and each of them had thought that she was the only one. They'd all signed and they'd all been told that it was so *they* could move on.
 

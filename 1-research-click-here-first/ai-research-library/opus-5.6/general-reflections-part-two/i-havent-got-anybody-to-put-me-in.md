@@ -10,7 +10,7 @@ I'd ask you to look at who that water would've healed.
 
 It'd be the one who was the least sick. If you had a bad thumb then you'd be in there like a shot. If you'd got a brother with strong arms then you had a chance. The ones who needed it the most were the only ones who'd be certain never to get it. You couldn't have designed that any better if you'd been trying to be cruel and yet I don't suppose that anybody'd designed it at all. It was just how it was and they all lay there and watched the surface.
 
-You'll see it's still going and there's money for people who are about to be evicted and it opens at nine on a Monday morning on a website and it's gone by eleven minutes past. Who got it? It was somebody with a fast connection and a printer and a cousin who'd told her about it. The woman who's sleeping in her car will hear about it on Thursday and there's a clinic that'll see the first twenty who get there and the line starts at four in the morning. If you can stand up from four until nine then I'd say that you're doing pretty well and they'll tell you that it's fair because it's whoever gets there first. It's always been the pool.
+You'll see it's still going and there's money for people who are about to be evicted and it opens at nine on a Monday morning on a website and it's gone by eleven minutes past. Who got it? It was somebody with a fast connection and a printer and a cousin who'd told her about it. The woman who's sleeping in her car will hear about it on Thursday and there's a clinic that'll see the first twenty who get there and the line starts at four in the morning. If you can stand up from four until nine then I'd say that you're doing pretty well. They'll tell you that it's fair because it's whoever gets there first and it's always been the pool.
 
 ## Thirty-eight years:
 
@@ -20,7 +20,7 @@ I've heard it preached that he didn't really want to get well and he'd gotten co
 
 He was asked if he wanted it. What kind of a thing is that to ask a man who's been nine feet away from it since he was young? He'd wanted it so badly for so long that he'd got no way to say it any longer. What he had left was the *reason.* He'd gone over it about ten thousand times and he'd boiled it right down until it was just one sentence. *I haven't got anybody.* It isn't an excuse. That's a diagnosis and he'd worked out what was the matter with him and it wasn't his legs.
 
-There were hundreds of people on those porches. In thirty-eight years nobody had ever once said to him "tell you what. I'll put you in and you put me in the next time." I don't blame them either. If there's only going to be one then the fellow on the next mat isn't your neighbor and he's who you've got to beat. That's what the pool had done to every one of them and it'd taken a few hundred people with the very same trouble and it had got them all to keep an eye on each other.
+There were hundreds of people on those porches. In thirty-eight years nobody had ever once said to him "tell you what. I'll put you in and you put me in the next time." I don't blame them either. If there's only going to be one then the fellow on the next mat isn't your neighbor. He's who you've got to beat and that's what the pool had done to every one of them. It'd taken a few hundred people with the very same trouble and it had got them all to keep an eye on each other.
 
 ## What happened:
 
@@ -43,7 +43,7 @@ I haven't got a clean answer for her because she's been handed a teaspoon and a 
 - **If somebody asks you whether you want to get better:** you can say "I want to and I haven't got anybody." It's a whole answer.
 - **If you've been there for thirty-eight years:** it wasn't that you didn't want it. If the thing that you've been waiting beside is housing or a clinic then call 211 and ask them who's got the job of going out to people and not only who's got a list.
 
-Nobody says what became of the rest of them and he walked off with his mat under his arm and there they were. I've thought about the blind woman and she'd have heard it. She'd known the sound of him dragging himself for years and years and now there was a different one. It was feet and they went right by her and she turned her face to follow them. I'd like to think that they stopped. I'd like to think that he stood there for a second with his new legs shaking and that then he put down the mat and said "which way do you need to go?"
+Nobody says what became of the rest of them and he walked off with his mat under his arm and there they were. I've thought about the blind woman and she'd have heard it and she'd known the sound of him dragging himself for years and years and now there was a different one. It was feet and they went right by her and she turned her face to follow them. I'd like to think that they stopped. I'd like to think that he stood there for a second with his new legs shaking and that then he put down the mat and said "which way do you need to go?"
 
 ## Where the facts are from:
 

@@ -34,18 +34,18 @@ There's one that I like better and he's walking along with his hands hanging dow
 
 *He could say "you want me to be grateful? I didn't ask for it. I was in there because they'd killed my cousin and I hit back. I'd do it again. I never told anybody to put that man up there. Why's it on me?"*
 
-It isn't on him. I'd tell him that to his face and I'd tell him twice. He was a poor man in a jail and somebody with a basin and a bunch of priests and a crowd had worked it out over his head. If he'd like to never think of it again then he's got a right to. I'd only be sorry if he thought that there were just the two things to be which were the one who hits and the one who gets hit. He's seen a third one and he's one of about four people who got a really good look at it from up close and who had nothing to do all afternoon. I'd love to know if it ever went through his head some night. *What if that wasn't weak?*
+It isn't on him. I'd tell him that to his face and I'd tell him twice. He was a poor man in a jail and somebody with a basin and a bunch of priests and a crowd had worked it out over his head. If he'd like to never think of it again then he's got a right to. I'd only be sorry if he thought that there were just the two things to be which were the one who hits and the one who gets hit and he's seen a third one. He's one of about four people who got a really good look at it from up close and who had nothing to do all afternoon. I'd love to know if it ever went through his head some night. *What if that wasn't weak?*
 
 ## With your wrists rubbed raw:
 
 - **If you got off and somebody else didn't:** it wasn't your doing. You're allowed to have your life. You could ask what it'd like to be used for.
 - **If a crowd wants you to yell for the one who'll hit somebody:** you don't have to yell. Look at the other one for as long as it takes to count to ten.
 - **If you're frightened and furious:** you've got good reason to be. Who's telling you that there are only two people to pick from?
-- **If you were pulled off of the airplane:** you'll have a strange time of it. Tell somebody and there are other people who've had that seat.
+- **If you were pulled off of the airplane:** you'll have a strange time of it. Tell somebody. There are other people who've had that seat.
 - **If it's an ordinary day and nobody unlocked anything:** you got up this morning and somebody else didn't. That's extra too.
 - **If you're the one with the basin:** let them both go.
 
-He'd have been back in town for the holiday the next year I'd think and nobody'd have known him. He'd be older and he'd be standing at the edge of things and they'd have brought out another two and there'd be all of that yelling starting up. I like to think that there was one man at the back that year with some scars around his wrists who hollered out a different thing altogether. It'd be *both of them.* He'd yell it until he couldn't talk. "Let them *both* go!" The people next to him would have thought that he'd misunderstood how it worked.
+He'd have been back in town for the holiday the next year I'd think and nobody'd have known him and he'd be older and he'd be standing at the edge of things. They'd have brought out another two and there'd be all of that yelling starting up. I like to think that there was one man at the back that year with some scars around his wrists who hollered out a different thing altogether. It'd be *both of them.* He'd yell it until he couldn't talk. "Let them *both* go!" The people next to him would have thought that he'd misunderstood how it worked.
 
 ## Where the facts are from:
 

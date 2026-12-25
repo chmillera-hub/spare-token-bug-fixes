@@ -2,13 +2,13 @@
 
 **Emotional energy:** He's leaning on the podium with his sleeves rolled up and he's said something about how there's no time to lose and a cold little feeling has gone down the back of your arms because you could finish the sentence.
 
-Most people have had it happen that they walk into a kitchen that they've never been in and they're sure that they have. It's called déjà vu and it lasts for a few seconds and it's got a queer shiver to it. The people who study brains have got an idea about what it is. There's one part of you that says *I know this* and another part that goes and checks. Now and then the first one goes off by itself and the second one looks and says "no we don't." So the shiver isn't that you've been fooled. It's the feeling of being *caught* in time and it's you noticing that you're being told that something's familiar when it isn't. I've been thinking about it because there's another thing that people have nearly the reverse of and they've heard something before and nobody's checking.
+Most people have had it happen that they walk into a kitchen that they've never been in and they're sure that they have. It's called déjà vu and it lasts for a few seconds and it's got a queer shiver to it and the people who study brains have got an idea about what it is. There's one part of you that says *I know this* and another part that goes and checks. Now and then the first one goes off by itself and the second one looks and says "no we don't." So the shiver isn't that you've been fooled. It's the feeling of being *caught* in time and it's you noticing that you're being told that something's familiar when it isn't and I've been thinking about it because there's another thing that people have nearly the reverse of. They've heard something before and nobody's checking.
 
 ## The speech:
 
 It goes about like this and I'm not going to say which one because it's all of them.
 
-There's a very bad man a long way off and he's about to do something and there's hardly any time. The people who live there will be so glad and it'll be over by the fall and it's going to pay for itself. Anybody who asks how much or how long doesn't care about the troops and there's a map with some red on it.
+There's a very bad man a long way off. He's about to do something and there's hardly any time and the people who live there will be so glad. It'll be over by the fall and it's going to pay for itself. Anybody who asks how much or how long doesn't care about the troops and there's a map with some red on it.
 
 If you're twenty-two then you're hearing it for the first time and it's got a drum in it and you want to stand up. You've got no way to know. If you're seventy then you've sat through it five times. You heard it in a high school gym and there was a boy next to you named Dennis. The words are so nearly the same that you could mouth them and it's got a different name in the blank.
 
@@ -18,9 +18,9 @@ And it isn't only wars. "This will only hurt the people who are cheating." "It's
 
 There used to be someone in the room whose job that was and she was about eighty.
 
-She didn't have to say much. The man on the radio would be going on and she'd be shelling peas and she'd say that it was what the last one had told them. It'd go around the table and a boy who'd been about to sign up for it would look at her and it doesn't take a professor. It only wants somebody who was *there* and who's sitting close enough that you can hear her.
+She didn't have to say much and the man on the radio would be going on and she'd be shelling peas. She'd say that it was what the last one had told them and it'd go around the table. A boy who'd been about to sign up for it would look at her and it doesn't take a professor. It only wants somebody who was *there* and who's sitting close enough that you can hear her.
 
-I think that it might be one of the things that was lost when everybody got sorted out by how old they are. She's in a building with a fountain out in front and a hundred others who'd remember and they all know. They sit there in the lounge and the speech is on and there's a whole room of white heads that are going slowly from side to side. And two miles away there are four thousand people in a stadium who've never heard it before in their lives and nobody's plan was to keep those two rooms apart. But if you'd wanted to give that speech again in twenty years then you'd be glad of it.
+I think that it might be one of the things that was lost when everybody got sorted out by how old they are. She's in a building with a fountain out in front and a hundred others who'd remember. They all know and they sit there in the lounge and the speech is on and there's a whole room of white heads that are going slowly from side to side. And two miles away there are four thousand people in a stadium who've never heard it before in their lives and nobody's plan was to keep those two rooms apart. But if you'd wanted to give that speech again in twenty years then you'd be glad of it.
 
 You could say that it's all written down. Anybody can look and it's so and it isn't the same. If you read that it was going to be over by the fall then it's a fact about 1965. If your grandmother puts down the peas and says "his name was Dennis" then you've got the shiver.
 
@@ -30,7 +30,7 @@ You can go wrong in the other direction and I'd be cheating if I didn't put that
 
 There'll be a man who's heard it all and so he won't get up for anything. "They always say that." Somebody runs in to tell him that the dam's cracked and he's heard that before too. It was in 1981 and nothing happened and he's so pleased with being nobody's fool that he drowns.
 
-So what I'm asking for isn't *it's always the same.* That's only another way of not looking and it's what those two parts of your head do when they're working. The one says "I know this." Then the other one goes and checks. Is it really the same? What did they say would happen the last time and what did? Who got the money? What's different about this one? Sometimes it'll turn out that it *is* new. Somebody might really be in terrible trouble over there and need help and you'd find out by checking and not by the drum.
+So what I'm asking for isn't *it's always the same.* That's only another way of not looking. It's what those two parts of your head do when they're working and the one says "I know this." Then the other one goes and checks. Is it really the same? What did they say would happen the last time and what did? Who got the money? What's different about this one? Sometimes it'll turn out that it *is* new. Somebody might really be in terrible trouble over there and need help and you'd find out by checking and not by the drum.
 
 *The man at the podium could say "every single time there's somebody who says it's a lie and once in a while it isn't. If they'd listened to your grandmother in 1939 then you'd be speaking German. You can't run a country on peas."*
 

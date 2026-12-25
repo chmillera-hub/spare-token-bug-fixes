@@ -10,13 +10,13 @@ In those days people who built bridges expected to kill somebody about every so 
 
 The chief engineer didn't care for the arithmetic. He made them wear hard hats and he had a great net put up under the whole floor of the thing that stuck out ten feet on either side. It cost a hundred and thirty thousand dollars and that was a fortune in 1936. I'd imagine that somebody took him aside to tell him that the men would start to fool around out there.
 
-What happened is that nineteen of them fell and got up again and they called themselves the Halfway to Hell Club. That's the part that people remember. The part that I'd like to have carved over a door is that the work went *quicker.* A man who's sure that he'll die if he slips has got to use up about half of himself in being sure that he doesn't slip. He creeps and he'll keep one hand for the beam and so he's only got one hand for the bolt. When there was something under him he could stand up straight and use both of them.
+What happened is that nineteen of them fell and got up again. They called themselves the Halfway to Hell Club and that's the part that people remember. The part that I'd like to have carved over a door is that the work went *quicker.* A man who's sure that he'll die if he slips has got to use up about half of himself in being sure that he doesn't slip. He creeps and he'll keep one hand for the beam and so he's only got one hand for the bolt. When there was something under him he could stand up straight and use both of them.
 
 ## What fear's good for:
 
 I don't want to say that fear isn't good for anything because it'll get you off of a railroad track. What it's no good for is a long day.
 
-I've made up a woman named Corinne and she's got a bad idea for a bakery and that's what she calls it. She's worked the counter in somebody else's for sixteen years and she knows how the bread ought to go and she's got the recipe worked out on the back of a calendar. If she quits then she'll lose the insurance and her boy's got asthma. So she can't try it since it isn't only her own neck. Nobody's ever going to write down that there wasn't a bakery on that corner. She'll go on being careful for another twenty years and her boss will tell people how steady she is.
+I've made up a woman named Corinne and she's got a bad idea for a bakery. That's what she calls it. She's worked the counter in somebody else's for sixteen years and she knows how the bread ought to go and she's got the recipe worked out on the back of a calendar. If she quits then she'll lose the insurance and her boy's got asthma. So she can't try it since it isn't only her own neck. Nobody's ever going to write down that there wasn't a bakery on that corner. She'll go on being careful for another twenty years and her boss will tell people how steady she is.
 
 There must be millions of Corinnes creeping along the beam with one hand. You'll hear it said that what this country needs is people who'll take a chance. Look at who does take them. It's mostly somebody whose father could catch him and I don't say that to be mean about him. He proves the whole case and he had a net and it didn't make him lazy because it's *why* he jumped.
 
@@ -28,7 +28,7 @@ I'd be telling you a fairy tale if I left out February.
 
 They were nearly done. A platform with a dozen men on it pulled loose and it weighed five tons and it went into the net and the net tore. Ten of them died. The net had been made to hold men who slipped and nobody'd made it to hold a mistake of that size by whoever had bolted up the platform.
 
-I think that it belongs in here for two reasons. One's that they were real people and somebody had cooked their breakfast. The other's that you'd expect somebody to have used it to say that nets are no good. If you look at the numbers then eleven died on that bridge and it had been planned on thirty-five. So there are two dozen men who went home to supper because of a thing made out of rope and nobody knows which ones they were. They didn't know it either. One of them's your grandfather perhaps.
+I think that it belongs in here for two reasons. One's that they were real people and somebody had cooked their breakfast. The other's that you'd expect somebody to have used it to say that nets are no good. If you look at the numbers then eleven died on that bridge and it had been planned on thirty-five. So there are two dozen men who went home to supper because of a thing made out of rope and nobody knows which ones they were and they didn't know it either. One of them's your grandfather perhaps.
 
 *Somebody could say "I'll give you the bridge. A man on a beam *wants* to finish. But I had an uncle who lay down in his net and stayed there. He got a check for a back that was fine. I drove by him every morning on my way to work and I'm still mad."*
 

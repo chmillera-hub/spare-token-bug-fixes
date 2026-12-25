@@ -2,7 +2,7 @@
 
 **Emotional energy:** He's got your papers in front of him and a pen and he's sat back and smiled and there are four hundred things in your throat and not one of them's allowed.
 
-It's about the best thing that one person can say to another. *Tell me about yourself.* If somebody said it to you with his coat off and the rest of the evening free then you might not go home until it was light. And yet nearly everybody who's heard it lately heard it across a desk and he felt sick and there are whole books on how to answer. They'll all tell you the same thing which is to say nothing about yourself and I'd like to work out how the kindest question that there is got to be the one that people dread the most.
+It's about the best thing that one person can say to another. *Tell me about yourself.* If somebody said it to you with his coat off and the rest of the evening free then you might not go home until it was light. And yet nearly everybody who's heard it lately heard it across a desk and he felt sick. There are whole books on how to answer and they'll all tell you the same thing which is to say nothing about yourself. I'd like to work out how the kindest question that there is got to be the one that people dread the most.
 
 ## The answer that goes there:
 
@@ -30,7 +30,7 @@ It's a real loss and I don't mean only for them. Suppose that everyone on a stre
 
 You'll have noticed that it only goes one way.
 
-She's got to tell about herself and he doesn't and all that she knows is that his name's Greg and there's a picture on his desk of a boat. If she said "and what about you?" then he'd laugh and look at his watch. Whoever's got the power asks and whoever hasn't answers and that's how you could tell with your eyes shut which was which. The clinic's like that and so are the welfare office and the border. They know when you last had a period and you don't know if he's got a dog.
+She's got to tell about herself and he doesn't and all that she knows is that his name's Greg and there's a picture on his desk of a boat. If she said "and what about you?" then he'd laugh and look at his watch. Whoever's got the power asks and whoever hasn't answers and that's how you could tell with your eyes shut which was which. The clinic's like that and so are the welfare office and the border and they know when you last had a period and you don't know if he's got a dog.
 
 So I don't believe that it's really a question there and it's more like *turn around so that I can see the back.* It's been borrowed from the other thing since it sounds so much nicer.
 

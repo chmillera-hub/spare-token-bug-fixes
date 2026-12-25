@@ -8,7 +8,7 @@ I've never heard anybody make enough of the end of this one and there was a man 
 
 I'd like to be fair to them and two thousand pigs is a tremendous lot of pigs.
 
-I'd guess that it was most of what there was and it'd be somebody's rent and it'd be somebody's daughter's wedding. There was a man who'd put in everything he had. Nobody asked him and he'd gotten up that morning with a business and by noon it was floating. If you'd told him that it was all in a good cause then he'd have hit you.
+I'd guess that it was most of what there was. It'd be somebody's rent and it'd be somebody's daughter's wedding and there was a man who'd put in everything he had. Nobody asked him and he'd gotten up that morning with a business and by noon it was floating. If you'd told him that it was all in a good cause then he'd have hit you.
 
 So there are two things there in front of them and they've got to look at both. On the one side there's a human being who was in the worst kind of misery that they'd ever seen and he isn't any longer. On the other side there's a great deal of pork. And what I can't get past is that they added it up and there's no other way to put it. They stood there and they looked at him and they looked at the lake. Then they said that they'd rather that it had been the other way.
 
@@ -34,7 +34,7 @@ You'll run into them everywhere once you've learned what they look like and ther
 
 *The man who'd owned them could say "it's easy to talk. You didn't lose anything. If you'd told me I'd have given a hundred pigs. I might have given two hundred. But he took *all* of them and he never even said that he was sorry. What are my kids supposed to eat? His right mind?"*
 
-He's got me there. If you're going to turn a whole town upside down in order to make somebody well then the people whose living was standing on it have got to be in the plan as well. It can't be just him who pays and I'd want the rest of them to have taken him in too and they could have passed a hat. There were enough people standing on that bank that it'd have been a few pigs each and it's a funny thing that nobody thought of it. They could think of chains when it was him who was in trouble. What I'd have told that farmer is that he and the fellow with the shirt on had both been left to carry something by themselves that belonged to the whole town. They might've had a good deal to say to each other.
+He's got me there. If you're going to turn a whole town upside down in order to make somebody well then the people whose living was standing on it have got to be in the plan as well. It can't be just him who pays and I'd want the rest of them to have taken him in too. They could have passed a hat and there were enough people standing on that bank that it'd have been a few pigs each. It's a funny thing that nobody thought of it and they could think of chains when it was him who was in trouble. What I'd have told that farmer is that he and the fellow with the shirt on had both been left to carry something by themselves that belonged to the whole town. They might've had a good deal to say to each other.
 
 ## On the bank:
 
@@ -45,7 +45,7 @@ He's got me there. If you're going to turn a whole town upside down in order to 
 - **If you've got a town that lives off of a jail:** somebody could start on the plan for afterward this year. It ought to have the guards in it.
 - **If you've been the one out there:** you were a person the whole time. The howling was a true report.
 
-The man asked if he could go along on the boat. You can see why he'd want to and the stranger told him no and he said to go home to his own people and tell them about it. I used to think that was rather cold and he'd be sending him right back in there with those faces. But I think that I see it now. If he'd gotten on the boat then they could've shut the windows again. As it was somebody'd be walking down that street every day buying his bread with a clean shirt on and he'd say good morning and they'd have to say it back.
+The man asked if he could go along on the boat and you can see why he'd want to. The stranger told him no and he said to go home to his own people and tell them about it. I used to think that was rather cold and he'd be sending him right back in there with those faces. But I think that I see it now. If he'd gotten on the boat then they could've shut the windows again. As it was somebody'd be walking down that street every day buying his bread with a clean shirt on and he'd say good morning and they'd have to say it back.
 
 ## Where the facts are from:
 

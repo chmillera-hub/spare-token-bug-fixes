@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's a nice day in May and you've got a square hat on and a man who's made a fortune in software is telling four thousand of you that if you do what you love then you'll never work a day in your life.
 
-There must be a good many thousand of those speeches given every spring and that line's in about half of them and it's got a lovely sound. The man means it too and he was mad about computers when he was fifteen and look at him now. I'd like to take it apart since I think that it's sent more people into misery than he'd ever guess and it's not because there's anything wrong with loving things. It's a question of who it was that got up there to say it. Nobody ever asks the fellow who loved computers just as much and who's fixing copiers in Akron.
+There must be a good many thousand of those speeches given every spring and that line's in about half of them and it's got a lovely sound. The man means it too and he was mad about computers when he was fifteen and look at him now. I'd like to take it apart since I think that it's sent more people into misery than he'd ever guess and it's not because there's anything wrong with loving things. It's a question of who it was that got up there to say it and nobody ever asks the fellow who loved computers just as much and who's fixing copiers in Akron.
 
 ## Who gets to the microphone:
 
@@ -16,11 +16,11 @@ And it turns around on you afterward. If love's what does it and it hasn't happe
 
 Here's the part that I think ought to be said from the platform.
 
-If you love it then they can pay you less and it's as simple as that. Everybody who does the hiring knows it.
+If you love it then they can pay you less. It's as simple as that and everybody who does the hiring knows it.
 
 Look at who's poor in a town and then look at who loves her job and there's the one who sits up with dying people. There's the woman who runs the animal shelter and the man who teaches second grade and buys the paper himself. There's a zookeeper with a master's degree who's on food stamps. If they ask for more money then somebody's going to look a bit hurt. "I thought that you were in it for the children." Nobody has ever said that to a man who trades in oil. They don't expect him to be in it for the oil.
 
-So what gets called a passion is very often a coupon and she's handed over a discount on herself and she did it with shining eyes. There are whole businesses that couldn't open their doors on Monday if the people in them only liked their work.
+So what gets called a passion is very often a coupon. She's handed over a discount on herself and she did it with shining eyes and there are whole businesses that couldn't open their doors on Monday if the people in them only liked their work.
 
 ## Two different things that got tied together:
 
@@ -28,7 +28,7 @@ I'd like for somebody to have told Suzanne that there are two of them.
 
 One's what you love and it might be a cello or it might be bees or your sister's children. You'll be doing that until you die if you're lucky and it isn't *for* anything.
 
-The other's how you get your supper. A person's got to have that and I'd say that everybody ought to have it whether they love anything or not. It used to be that a man could be a welder until half past three and there'd be enough in that for a house. Then he'd go out to the garage and he'd be building a harpsichord. Nobody had ever told him that he ought to turn it into a brand and he'd have laughed at you. He wasn't *following* it and he'd just got home early enough.
+The other's how you get your supper. A person's got to have that and I'd say that everybody ought to have it whether they love anything or not. It used to be that a man could be a welder until half past three and there'd be enough in that for a house. Then he'd go out to the garage and he'd be building a harpsichord. Nobody had ever told him that he ought to turn it into a brand. He'd have laughed at you and he wasn't *following* it and he'd just got home early enough.
 
 Somewhere they took away the half past three. The rent went up and the shift got longer and there wasn't any evening left. I think that's when they started saying it in the speeches. If you can't have any time outside of your work for what you love then the only thing to do is to try and get your love in there with you. So it's a very pretty way of telling people that there isn't going to be anything else.
 

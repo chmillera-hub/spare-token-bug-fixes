@@ -20,7 +20,7 @@ I've made up a woman named Marguerite and she'd tell you that she doesn't know w
 
 She's a very good worker and she's the sort who can't stand to let anybody down and there's a job that began at forty hours. Somebody up there found out about her. "We're a family here" he said. It's seven at night and the thing buzzes on the table and it's red. *Urgent.* There are eight of them at once. She's up and she'll do it at the stove and she'll do it in the car with one wheel on the curb. If she doesn't then somebody's going to be let down and she can *hear* them.
 
-Meanwhile there's a daughter who used to draw at the kitchen table and she'd stopped about a year ago. She didn't make any fuss and there's a sister whom she keeps on meaning to call and there's a man in the bedroom who's learned not to say anything until the weekend and there used to be a cello. All of that's down in the grass and it isn't making a sound.
+Meanwhile there's a daughter who used to draw at the kitchen table and she'd stopped about a year ago and she didn't make any fuss. There's a sister whom she keeps on meaning to call and there's a man in the bedroom who's learned not to say anything until the weekend and there used to be a cello. All of that's down in the grass and it isn't making a sound.
 
 And if you asked her what the eight urgent things were on the fourteenth of last month then she'd laugh and she wouldn't be able to tell you one.
 
@@ -34,7 +34,7 @@ I've noticed that it's always *her* who's got something to learn and she ought t
 
 It's a bit like telling the warbler that she ought to be less of a mother. What she needs isn't less. It's one other bird on the branch who'll say "look down. Those are yours." She can't see it for herself because she never gets to stand still and because what's red and loud will always be in front of what's quiet.
 
-There really are some small birds who've learned and they've been cheated so often that they've begun to put a mark on their own eggs. It's a sort of a scribble and each mother has got her own. When she gets home she looks for her scribble and if there's one in there that hasn't got it then over it goes. It isn't that she stopped feeding and she's only learned to check who's asking.
+There really are some small birds who've learned and they've been cheated so often that they've begun to put a mark on their own eggs and it's a sort of a scribble and each mother has got her own. When she gets home she looks for her scribble and if there's one in there that hasn't got it then over it goes. It isn't that she stopped feeding and she's only learned to check who's asking.
 
 *Her boss could say "nobody's making her. I tell people to unplug. I've got it in the handbook. If I send something at nine at night it's just because that's when I thought of it. I'd be fine with an answer in the morning."*
 
@@ -47,7 +47,7 @@ I'd guess that he means it and he's most likely feeding one himself and he can't
 - **If you've got a Marguerite:** don't tell her to say no. Sit next to her on the branch. "What did you use to do on Wednesdays?" You could do one of the trips.
 - **If you're the boss:** hold it until morning. And don't say *family* unless you'd let her sleep on your couch.
 - **If you make the thing that buzzes:** you know which red it is. You tested it.
-- **If you've thrown out the cello:** eggs that go over the side are done for but a cello isn't. It's in the closet and it'll need strings.
+- **If you've thrown out the cello:** eggs that go over the side are done for but a cello isn't. It's in the closet. It'll need strings.
 
 Her daughter had left a drawing on the counter and it'd been there since Thursday and it was next to the charger. Marguerite had set her cup on it once. She'd got the thing in her hand and it was buzzing and she reached across to plug it in and she looked down. It was a picture of a house with one window lit and somebody small in it at a table. In the corner where the name goes there was a kind of a scribble.
 

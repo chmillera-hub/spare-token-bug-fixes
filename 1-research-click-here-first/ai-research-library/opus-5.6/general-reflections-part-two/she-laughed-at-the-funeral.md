@@ -6,11 +6,11 @@ It's the worst place in the world for it and it's as quiet as snow in there and 
 
 ## What it isn't:
 
-If you ask them then they'll tell you that it wasn't funny and that's what scared them.
+If you ask them then they'll tell you that it wasn't funny. That's what scared them.
 
 His middle name was Percival and nobody'd known and that's all that it was and it's hardly even a joke. If you'd heard it at breakfast then you'd have said "huh." So whatever was in that laugh had been in there already. Percival was only what knocked the cork out.
 
-They'd loved him and he was the one who'd taught them to spit. They'd driven all night to get there and they hadn't cried yet because every time that it started somebody would hand them something to carry. There was the food and there was their mother and they'd got the whole of him packed in there under their good dresses and it had to go somewhere. You've only got the one throat and crying uses it and so does laughing and they're next door to each other. If you've ever watched somebody from behind then you'll know that you can't tell which it is. Her shoulders do just the same thing.
+They'd loved him and he was the one who'd taught them to spit and they'd driven all night to get there and they hadn't cried yet because every time that it started somebody would hand them something to carry. There was the food and there was their mother and they'd got the whole of him packed in there under their good dresses and it had to go somewhere. You've only got the one throat and crying uses it and so does laughing and they're next door to each other. If you've ever watched somebody from behind then you'll know that you can't tell which it is. Her shoulders do just the same thing.
 
 So I'd say that what happened in the third pew was that something very big was trying to get out by the front door and it had been locked and it went out by the side.
 

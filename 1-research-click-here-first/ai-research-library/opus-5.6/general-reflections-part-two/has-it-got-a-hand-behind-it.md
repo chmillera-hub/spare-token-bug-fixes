@@ -24,21 +24,21 @@ Those are all words and not one of them's any louder than a sneeze. And at the o
 
 That's the question that I'd like for a child to have. *Has it got a hand behind it?*
 
-If it hasn't then you can be hurt by it and sad and you can go and find somebody who thinks you're wonderful. If it has then it isn't a name anymore and it's the front end of a stick. You ought to be frightened of it and it's right to make a fuss and it'll most likely be said in a very nice voice.
+If it hasn't then you can be hurt by it and sad and you can go and find somebody who thinks you're wonderful. If it has then it isn't a name anymore. It's the front end of a stick and you ought to be frightened of it and it's right to make a fuss and it'll most likely be said in a very nice voice.
 
 ## The one in between:
 
 I'd nearly stopped there and then I remembered what it was really like.
 
-There's a third kind and there's a girl at a lunch table and somebody's said that she smells. That hasn't got a judge behind it and it isn't a stranger in a truck and she's going to see all of them again tomorrow. Nobody touches her and it's only that when she sets down her tray the others slide over and it's about four inches and the next day there isn't a place.
+There's a third kind and there's a girl at a lunch table and somebody's said that she smells. That hasn't got a judge behind it and it isn't a stranger in a truck and she's going to see all of them again tomorrow and nobody touches her. It's only that when she sets down her tray the others slide over and it's about four inches and the next day there isn't a place.
 
-So I had to ask what the hand is in that one. I believe it's everybody's and each of them's only moved by four inches and a name like that's an instruction. It tells a whole room what to do with somebody and if they do it then she'll be by herself for six years and that can make a person really sick. People who've got nobody die sooner and they die of ordinary things and it'll never be traced back to a Tuesday and the word *smells.*
+So I had to ask what the hand is in that one and I believe it's everybody's and each of them's only moved by four inches and a name like that's an instruction. It tells a whole room what to do with somebody and if they do it then she'll be by herself for six years and that can make a person really sick. People who've got nobody die sooner and they die of ordinary things and it'll never be traced back to a Tuesday and the word *smells.*
 
 That's the one place where I'd tell the child that the rhyme's dead wrong. But it's got some hope in it as well because you don't need to stop the word and it's been said and it only works if everybody slides. If just one of them stays where he is then it's a noise that some kid made.
 
 *A grandfather could say "you're overcomplicating it. I got called everything there was. I sang that song and I got a thick skin and I went on and had a good life. If you tell kids that names can hurt them then they'll go to pieces every time."*
 
-He did and I'm glad and I'd like to know what he did that evening though. I'll bet that there was somebody at home and it might have been a big loud kitchen where he was called Champ. I think it was *that* and not the song and it's easy for a name to roll off of you when there are nine people who know your real one. And I'd ask him if there wasn't one that got in and there'll be one and he's eighty and he could tell you what the boy had on.
+He did and I'm glad and I'd like to know what he did that evening though and I'll bet that there was somebody at home. It might have been a big loud kitchen where he was called Champ and I think it was *that* and not the song. It's easy for a name to roll off of you when there are nine people who know your real one. And I'd ask him if there wasn't one that got in and there'll be one. He's eighty and he could tell you what the boy had on.
 
 ## Which kind is it:
 
@@ -49,7 +49,7 @@ He did and I'm glad and I'd like to know what he did that evening though. I'll b
 - **If you've got a hand behind yours:** you're not ever just talking. You might read it out loud first and picture where it lands.
 - **If somebody near you gets called something:** you don't need a speech. Stay where you are.
 
-I'd make a different song if I could and it'd be a good deal tougher to sing and I can't get it to rhyme. It would say that somebody called you a name and that it hurt and you were right that it hurt. It'd say look behind him and see if there's anybody there. Then there'd be a part for the rest of the table and it hasn't got any words and it's only the sound of nobody's chair moving.
+I'd make a different song if I could and it'd be a good deal tougher to sing and I can't get it to rhyme. It would say that somebody called you a name and that it hurt and you were right that it hurt. It'd say look behind him and see if there's anybody there and then there'd be a part for the rest of the table. It hasn't got any words and it's only the sound of nobody's chair moving.
 
 ## Where the facts are from:
 

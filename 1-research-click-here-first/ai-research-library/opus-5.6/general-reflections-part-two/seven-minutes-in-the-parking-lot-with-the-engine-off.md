@@ -18,9 +18,9 @@ It'd be one thing if you could go back at five and pick it all up again and be y
 
 It doesn't stay where it's put. After nine hours of being glad to see people there's something the matter with the glad part. She'll get home and her little boy's made her a drawing and she hears her own voice say "oh *wow* that's so great!" in just the tone that she used on a man who was returning a blender. She hears it and so does he. She's been spending the same coin all day at the store and when she gets to the only person whom she'd really like to give it to then it's worn smooth.
 
-I think that's the real cost and it doesn't show up in anybody's figures and it isn't only that she's tired. It's that the thing she was made to counterfeit was hers. A person's delight is about the best thing that she's got and she's supposed to have it for when somebody hands her a drawing.
+I think that's the real cost and it doesn't show up in anybody's figures. It isn't only that she's tired and it's that the thing she was made to counterfeit was hers. A person's delight is about the best thing that she's got and she's supposed to have it for when somebody hands her a drawing.
 
-There's a second cost and it's the loneliness of it. She's sitting in one car and there's a man two spaces over who's doing just the same thing. They've worked together for six years and she thinks that he's a cheerful fellow and he's said to his wife that he wishes he could be as steady as she is. When they meet at the door he says "how are you?" and she says "living the dream!" and they both laugh and hold it open for each other. They'd been thirty feet apart.
+There's a second cost and it's the loneliness of it. She's sitting in one car and there's a man two spaces over who's doing just the same thing. They've worked together for six years. She thinks that he's a cheerful fellow and he's said to his wife that he wishes he could be as steady as she is. When they meet at the door he says "how are you?" and she says "living the dream!" and they both laugh and hold it open for each other. They'd been thirty feet apart.
 
 ## Who'd rather not know:
 
@@ -30,7 +30,7 @@ There are plenty of offices where they'll tell you to *bring your whole self to 
 
 So everybody learns that the only safe place to have a face is a car with the windows up. A company's paying for the lights and the heat and the music in the ceiling. It's the worker who's providing the room for her own grief and she's paying for the gas.
 
-*A nurse might say "I need those seven minutes. Don't take them. I can't walk into a room with a dying man in it and hand him my transmission. It isn't fake. I'm putting my own things down so that I've got my hands free for his."*
+*A nurse might say "I need those seven minutes. Don't take them. I can't walk into a room with a dying man in it and hand him my transmission and it isn't fake. I'm putting my own things down so that I've got my hands free for his."*
 
 She's right and I think it's the best account of it that there is. What she does in the car is a kind of love and she's picking which part of herself to carry in. An actor does it and a priest does it and so does a father who's had some terrible news and who stands for a second outside of the nursery. I'd only want to ask who's choosing. If she's putting it down so that she's got room for *him* then it's a gift and she'll most likely feel larger at the end of it. When somebody's told to put it down so that nobody will be put off from buying a blender then she's being asked to disappear. You'd do the very same thing with your face in the mirror and you'd get home as two different people.
 

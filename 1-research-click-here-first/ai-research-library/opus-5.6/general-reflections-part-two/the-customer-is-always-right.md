@@ -8,7 +8,7 @@ It sounds so friendly. You'd think that it was somebody's grandfather with a whi
 
 I'll call her Bree and she's got a headset and a visor and she makes twelve dollars an hour.
 
-The man in the back room's got a sheet with it printed on and he reads it out to her. If you take it apart then there are three people in that sentence and only one of them's mentioned. There's the customer and he's right and there's Bree and if he's right then she must be wrong before anything's even happened. And there's the one who's saying it and he isn't in the sentence at all. You'd hardly notice that he'd gone out through the window.
+The man in the back room's got a sheet with it printed on. He reads it out to her. If you take it apart then there are three people in that sentence and only one of them's mentioned. There's the customer and he's right. There's Bree and if he's right then she must be wrong before anything's even happened. And there's the one who's saying it and he isn't in the sentence at all. You'd hardly notice that he'd gone out through the window.
 
 So look at what he's done. If somebody's coffee is cold then it might be because he'd put one person on where there used to be three. It might be since he'd bought a cheaper machine. The customer's angry and he's quite right that it's cold and he's been standing there for twenty minutes. Who's he going to be angry at? The one who decided about the machine lives in Connecticut. The only thing on the premises with a face is Bree. She's been set out there like a sandbag and the sentence is what they've tied to her so that she can't move.
 
@@ -20,9 +20,9 @@ I think it's bad for him as well and that hardly ever gets talked about.
 
 He isn't a monster and he's called Don and he's been pushed around since six in the morning. A foreman talked to him as if he were a dog and he's got a letter from a bank in his pocket. All day long he's had to swallow it since everybody who's done something to him has got more power than he does. Then he walks in under a sign with a sun on it and there's one person in the entire world who isn't allowed to answer him back. Somebody's *arranged* that. It's the only kingdom that he's got and it's four feet wide and it goes with a medium coffee.
 
-So he does to her what was done to him and he'd be ashamed if his mother saw. He'll be a bit ashamed out in the truck. If you'd wanted to teach a decent man to be cruel then I couldn't think of a better way than to give him somebody who's got to smile at it for three minutes a day.
+So he does to her what was done to him and he'd be ashamed if his mother saw and he'll be a bit ashamed out in the truck. If you'd wanted to teach a decent man to be cruel then I couldn't think of a better way than to give him somebody who's got to smile at it for three minutes a day.
 
-And he'll go home thinking that he won. The coffee was cold because of a man in Connecticut and he's never even going to know that there is one. He and Bree have got about everything in common and they've both been yelled at since breakfast by somebody who can't be yelled at. They could have worked it out between them if there hadn't been a sign up that said which one of them was right.
+And he'll go home thinking that he won. The coffee was cold because of a man in Connecticut and he's never even going to know that there is one. He and Bree have got about everything in common. They've both been yelled at since breakfast by somebody who can't be yelled at and they could have worked it out between them if there hadn't been a sign up that said which one of them was right.
 
 ## The part that I'd keep:
 
@@ -34,11 +34,11 @@ So I'd put it a little differently. Whoever's got less power in the room ought t
 
 *Somebody who owns a small place could say "I'm not in Connecticut. I'm right here with a mop. If I tell a customer that he's wrong then he goes on his phone and gives me one star and I've got four people on payroll. I can't afford to be proud."*
 
-I'd believe her about the star. She's got somebody leaning over *her* counter too and it's a man at a company with a map on it who never answers his mail. She can still do something that he can't. When a fellow's got his finger an inch from Bree she can walk over there and stand next to her on the same side. "Your coffee's cold and I'm sorry about that and here's a hot one. You can't talk to her like that. Would you like it to go?" It's about four seconds long. He might give her one star. I think that she'd find out that the other people in line had been waiting for somebody to say it for about ten years.
+I'd believe her about the star. She's got somebody leaning over *her* counter too and it's a man at a company with a map on it who never answers his mail and she can still do something that he can't. When a fellow's got his finger an inch from Bree she can walk over there and stand next to her on the same side. "Your coffee's cold and I'm sorry about that and here's a hot one. You can't talk to her like that. Would you like it to go?" It's about four seconds long. He might give her one star and I think that she'd find out that the other people in line had been waiting for somebody to say it for about ten years.
 
 ## Behind the counter:
 
-- **If your coffee's cold:** say so. It *is* cold. Then ask how many of them there are on today and she'll tell you.
+- **If your coffee's cold:** say so. It *is* cold. Then ask how many of them there are on today. She'll tell you.
 - **If you've leaned over a counter:** you could go back. You wouldn't have to say much. "I was having a rotten day and it wasn't you."
 - **If you're in line and he's doing it to her:** say something to *her* and not to him. "You're doing fine. Take your time."
 - **If you're the manager:** stand next to her. It ought to be on the sheet.

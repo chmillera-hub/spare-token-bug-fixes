@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've got mud on your sandals and some bread in your bag and you've stopped to see what the noise is and there's a hand on your shoulder with a spear in the other one.
 
-There's a man who's in the story for one sentence. They were taking somebody out to be killed and he'd been beaten so badly that he couldn't carry the beam. The soldiers weren't about to pick it up. So one of them looked around and he grabbed a fellow out of the crowd who was just getting into town. He was from a long way off in Africa and he was called Simon and he'd got two boys at home. That's nearly everything that anyone knows. Nobody asked him what he thought about any of it and he hadn't volunteered and they put it on his back and he walked behind. I can't stop thinking about him since I believe that most of the good that's done in the world gets done by somebody who was on his way to something else.
+There's a man who's in the story for one sentence. They were taking somebody out to be killed and he'd been beaten so badly that he couldn't carry the beam. The soldiers weren't about to pick it up. So one of them looked around and he grabbed a fellow out of the crowd who was just getting into town. He was from a long way off in Africa and he was called Simon and he'd got two boys at home and that's nearly everything that anyone knows. Nobody asked him what he thought about any of it and he hadn't volunteered. They put it on his back and he walked behind. I can't stop thinking about him since I believe that most of the good that's done in the world gets done by somebody who was on his way to something else.
 
 ## What kind of a day he'd been having:
 
@@ -20,11 +20,11 @@ But then he's got it on his back and he's walking. What happens in there?
 
 He's behind a man whom he's never met and he'd be looking right at that man's heels and he can see what's been done to him. A quarter of an hour ago it was a noise and now it's got feet. I'd guess that for about the first hundred steps he was thinking only about himself. *My cousins will be wondering. What if they think that it's me? What if when we get there they don't take it off of me and give it back?* That's what I'd be thinking.
 
-And somewhere along that street I think it'd have turned over and it's heavy and it's got somebody's blood on it that's still wet and it's on his neck now. He'd know how much it weighed and in that entire city there was only one other person who did. Everybody else was looking at it and they'd got opinions. He and that man were the only two who'd had it *on.*
+And somewhere along that street I think it'd have turned over and it's heavy. It's got somebody's blood on it that's still wet and it's on his neck now and he'd know how much it weighed. In that entire city there was only one other person who did. Everybody else was looking at it and they'd got opinions. He and that man were the only two who'd had it *on.*
 
 I don't suppose they said much. If you've ever helped somebody to carry a thing that's too big for one then you'll know that you don't. You get to where you can feel the other one's breathing. For as long as it took to go up that hill there was one person in the world who wasn't yelling at him or crying over him and he was just taking the weight.
 
-He couldn't stop it. I'd like for people to be told that too because it's what keeps so many from doing anything at all and it ended the same way. What he'd done was to make it so that for half a mile a man who was being tortured to death could stand up straight. I'd say that's worth a good deal more than one sentence.
+He couldn't stop it and I'd like for people to be told that too because it's what keeps so many from doing anything at all and it ended the same way. What he'd done was to make it so that for half a mile a man who was being tortured to death could stand up straight. I'd say that's worth a good deal more than one sentence.
 
 ## Who's on the way in from the country:
 

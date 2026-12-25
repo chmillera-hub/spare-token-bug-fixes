@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're at a folding table across from a lady with a form and you've been out for nine days and she says "we'd like to see you become a productive member of society."
 
-It gets said to people who are getting out of prison and it gets said to people who've quit drinking. A judge will say it with his glasses on and they'll put it at the end of a graduation. *A productive member of society.* It sounds like a compliment that you haven't earned yet. I'd always let it go by and then one day I thought that I'd take it at its word and ask what they'd want him to produce. It turned into one of those threads that you pull and you've got half of a sweater in your lap and I don't believe that it means anything like what it says. If you hold it up to actual people then it lets in some you'd be scared of and it throws out nearly everyone whom you've ever loved.
+It gets said to people who are getting out of prison and it gets said to people who've quit drinking and a judge will say it with his glasses on. They'll put it at the end of a graduation. *A productive member of society.* It sounds like a compliment that you haven't earned yet and I'd always let it go by. Then one day I thought that I'd take it at its word and ask what they'd want him to produce. It turned into one of those threads that you pull and you've got half of a sweater in your lap and I don't believe that it means anything like what it says. If you hold it up to actual people then it lets in some you'd be scared of and it throws out nearly everyone whom you've ever loved.
 
 ## Holding it up:
 
@@ -14,7 +14,7 @@ In 1B there's Mrs. Abernathy and she hasn't had a job since 1988. She sits by th
 
 In 1C there's a baby and it's never done a thing. Its father had been a very closed sort of a man.
 
-There's a fellow in 1D who's dying and it's taking a while and people have been going in there and they've been staying longer than they'd meant to. A nephew who hadn't talked to his mother in four years drove eight hours and the two of them did the dishes in there last night. I don't know what you'd call that and he's lying on his back and he can't lift a cup.
+There's a fellow in 1D who's dying and it's taking a while. People have been going in there and they've been staying longer than they'd meant to. A nephew who hadn't talked to his mother in four years drove eight hours and the two of them did the dishes in there last night. I don't know what you'd call that and he's lying on his back and he can't lift a cup.
 
 So it's Kirk and he's the only one on the hall who'd get past the lady with the form.
 
@@ -32,7 +32,7 @@ I'd worry about anyone who believed that all the way down. What happens to him w
 
 *His parole officer might say "I've seen what happens when they don't find work. They sit there and it's three weeks and they're back with the same guys. A job's what gets him up in the morning and I'm not being philosophical. I'm trying to keep him alive."*
 
-I believe her and I'd want him to have one by Monday if he'd like it. Being needed at eight in the morning can hold a person up like nothing else will. But look at what she said. It was *what gets him up* and *who he's with.* That's what a job was carrying and it's somebody who'd notice. It's got a coffee pot and a fellow who says "where were you?" You could get that to him with a job and you could get it to him in a couple of other ways while he's looking. When he's told that he's got to produce something before he's a member she's put it backward and he'd be able to do a great deal if he was already in.
+I believe her and I'd want him to have one by Monday if he'd like it. Being needed at eight in the morning can hold a person up like nothing else will. But look at what she said and it was *what gets him up* and *who he's with.* That's what a job was carrying and it's somebody who'd notice. It's got a coffee pot and a fellow who says "where were you?" You could get that to him with a job and you could get it to him in a couple of other ways while he's looking. When he's told that he's got to produce something before he's a member she's put it backward and he'd be able to do a great deal if he was already in.
 
 ## What have you brought forward:
 

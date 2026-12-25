@@ -8,7 +8,7 @@ There was a sign in the window. *After 61 years we'll be closing our doors on Sa
 
 I imagine that he was glad and I also think that it must've been very peculiar.
 
-He's turning over hash browns for people who are crying and they'd like to take a picture with him. They tell him that this place *was* their childhood and that the town won't be the same. And he's nodding and he's got his spatula and there's a sum going on in his head that he can't stop. If each of them had been in twice a year then he wouldn't be closing and that's all that it would have taken. It'd have been two plates of eggs.
+He's turning over hash browns for people who are crying. They'd like to take a picture with him and they tell him that this place *was* their childhood and that the town won't be the same. And he's nodding and he's got his spatula and there's a sum going on in his head that he can't stop. If each of them had been in twice a year then he wouldn't be closing. That's all that it would have taken and it'd have been two plates of eggs.
 
 He wouldn't say that to anybody because he's a polite man and because they mean it. I believe that they do. The woman with her hand on her heart isn't putting it on and she really did sit in that booth with her grandpa. What she'd believed for all this time was that it was *there.* She'd drive by and she'd see the light on and it did her good. It never entered her mind that the light needed anything from her.
 
@@ -18,7 +18,7 @@ People take care of what they think might die and they don't take care of what t
 
 It's a trick that the mind plays and I don't suppose that anyone's free of it. If a thing's always been around then you file it with the river and the hill. You don't check on a hill. The diner and the bus and the woman who's run the library since you were seven and your own father's voice on the phone all get put in that drawer. You feel warmly about them when they cross your mind and the warm feeling seems like something that you've *done.* You've got a sort of loyalty to the place and you'd fight anybody who ran it down. You just haven't eaten there since before the pandemic.
 
-Then a sign goes up in the window and in one second it's moved from one drawer to the other. It's going to end! Now you can see it and it's as if somebody had plugged it in. You remember the crack in the red vinyl and how he always put the pickle on the side. You'd have sworn that you'd forgotten all of that.
+Then a sign goes up in the window and in one second it's moved from one drawer to the other. It's going to end! Now you can see it. It's as if somebody had plugged it in. You remember the crack in the red vinyl and how he always put the pickle on the side. You'd have sworn that you'd forgotten all of that.
 
 I think it's one of the sad things about how people are made that love so often needs an ending in order to show up for work. The crowd wasn't false on that Saturday and it was *late.*
 
@@ -26,7 +26,7 @@ I think it's one of the sad things about how people are made that love so often 
 
 I'd be careful not to hang the whole of it on the woman in line.
 
-She'd have gone more if she'd had a lunch hour and she used to have one. These days she's got twenty-two minutes and she eats in front of a screen and she'd have gone on a Sunday except that she's working on Sundays. Half of the people who used to fill up that counter at six in the morning had worked at a plant that some men in another state shut in 2009. His rent had been six hundred dollars for as long as anybody could remember because he'd shaken hands on it with the owner. The owner died and his kids sold the block to a company with a number for a name. It's forty-one hundred now.
+She'd have gone more if she'd had a lunch hour and she used to have one. These days she's got twenty-two minutes and she eats in front of a screen and she'd have gone on a Sunday except that she's working on Sundays. Half of the people who used to fill up that counter at six in the morning had worked at a plant that some men in another state shut in 2009. His rent had been six hundred dollars for as long as anybody could remember because he'd shaken hands on it with the owner. The owner died and his kids sold the block to a company with a number for a name and it's forty-one hundred now.
 
 So the people in line were crying over something that *was* taken from them. When a thing's been taken and you can't see by whom then you'll most likely decide that times change or that it was your own fault for not ordering more eggs. Both of those let the man with the forty-one hundred go home for the weekend. If you'd like to be truly loyal to that place then his is a name that somebody ought to have read out loud while there were nine hundred people on the sidewalk.
 

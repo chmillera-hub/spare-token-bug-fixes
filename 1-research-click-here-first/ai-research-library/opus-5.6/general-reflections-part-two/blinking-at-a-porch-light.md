@@ -8,7 +8,7 @@ If you had fireflies when you were small then you'll have noticed that there are
 
 I think that a great many people are in that lawn right now.
 
-I've made up two of them. One's named Paulette and she lives over a dry cleaner and she's put something up on the internet about the thing that she's afraid of. She'd taken an hour to write it and she pressed the button and it went out with four hundred million others that day. There's a man across town who's awake and who's afraid of exactly that and he'd have given his arm to read it. He was looking at a video of a truck going into a pond and he hadn't gone looking for the truck and it was only the brightest thing there.
+I've made up two of them. One's named Paulette and she lives over a dry cleaner and she's put something up on the internet about the thing that she's afraid of. She'd taken an hour to write it and she pressed the button and it went out with four hundred million others that day. There's a man across town who's awake and who's afraid of exactly that and he'd have given his arm to read it. He was looking at a video of a truck going into a pond and he hadn't gone looking for the truck. It was only the brightest thing there.
 
 She looked at it for a while and it had one little heart from a cousin. So she concluded what anybody would. *There's nobody out there who's like me.* He'd put up something himself on the Sunday and he'd concluded the same.
 
@@ -28,7 +28,7 @@ And you'll have seen what the bright things are. The bright ones are angry or go
 
 A female will sometimes sit and flash at the garage.
 
-It doesn't mean that she's stupid and she was made to go toward a light because for a hundred million years a light in the grass was always *somebody.* There'd never been any other kind. So the thing that gets her into trouble is the very best thing about her which is that she wants to be answered. It's just the same with a girl who's been staring at that screen for five hours. People tell her that she's lazy and vain. She's got her face turned to the brightest thing in the room since everything in her is telling her that if it's bright then there's someone there.
+It doesn't mean that she's stupid and she was made to go toward a light because for a hundred million years a light in the grass was always *somebody.* There'd never been any other kind. So the thing that gets her into trouble is the very best thing about her which is that she wants to be answered. It's just the same with a girl who's been staring at that screen for five hours. People tell her that she's lazy and vain and she's got her face turned to the brightest thing in the room since everything in her is telling her that if it's bright then there's someone there.
 
 What's so cruel is that nobody's there and so the light will never wait two seconds and flash back.
 

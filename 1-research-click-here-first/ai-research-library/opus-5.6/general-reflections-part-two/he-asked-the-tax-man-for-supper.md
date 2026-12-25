@@ -2,13 +2,13 @@
 
 **Emotional energy:** You're a rich man and you're up a tree in your good clothes and a whole street full of people who can't stand you has just stopped and looked up.
 
-There's a story about a fellow who collected taxes for the soldiers who'd taken over his town and he got to keep whatever he could squeeze out on top. So he'd bled everybody whom he'd grown up with and he'd done it for years and he had a very fine house. He was also short. When it got around that a certain teacher was walking through then he couldn't see over the crowd and nobody was about to let *him* through to the front. He ran on ahead and climbed up in a sycamore and I've always liked that because you've got to picture it. He's a grown man of some importance and he's hanging on to a branch with his robe hiked up. What I'd like to look at is what got said to him when he was up there and I think that nearly everybody would've done it differently.
+There's a story about a fellow who collected taxes for the soldiers who'd taken over his town and he got to keep whatever he could squeeze out on top. So he'd bled everybody whom he'd grown up with and he'd done it for years and he had a very fine house and he was also short. When it got around that a certain teacher was walking through then he couldn't see over the crowd and nobody was about to let *him* through to the front. He ran on ahead and climbed up in a sycamore and I've always liked that because you've got to picture it. He's a grown man of some importance and he's hanging on to a branch with his robe hiked up. What I'd like to look at is what got said to him when he was up there and I think that nearly everybody would've done it differently.
 
 ## What people would've liked to hear:
 
 If you'd been in that crowd then you'd have had some ideas.
 
-There was a woman in there whose goats he'd taken. There was a man whose daughter had gone to work in somebody else's kitchen at eight years old to pay it off and they'd known him since he was a boy. When the teacher stopped under that tree and looked up then every one of them must have thought *oh good.* Now he's going to get it. They'd want him to be brought down out of there and stood in the middle of the road and they'd want for him to say what he'd done and he ought to cry. If he cried enough then somebody might say that he could try to make up for it.
+There was a woman in there whose goats he'd taken and there was a man whose daughter had gone to work in somebody else's kitchen at eight years old to pay it off. They'd known him since he was a boy. When the teacher stopped under that tree and looked up then every one of them must have thought *oh good.* Now he's going to get it. They'd want him to be brought down out of there and stood in the middle of the road and they'd want for him to say what he'd done and he ought to cry. If he cried enough then somebody might say that he could try to make up for it.
 
 That's how it generally goes even now. If somebody's done a lot of harm then first he's got to be sorry and he's got to be sorry in front of people and it's got to look right. After that you might let him sit down and it feels like justice since it goes in order.
 
@@ -26,7 +26,7 @@ There isn't any wall for *could I have supper with you?* It goes right in. He ne
 
 And then he did the thing that everybody'd wanted and he stood there in his own front hall and he said that he'd give half of it away. Whoever he'd cheated could have it back four times over. Nobody had told him to and I'd ask you to notice what order it's in. It didn't go *sorry* and then *pay* and then *supper.* The supper went first. He'd been let back in and *then* he could stand to look at what he'd done and I believe that's the only way that it ever really happens. As long as you're outside with people throwing things at you then you can't afford to see it and you've got to use both of your hands to cover your head.
 
-And look at what he said and it wasn't that he felt terrible. If he did then nobody wrote it down and it was goats.
+And look at what he said and it wasn't that he felt terrible. If he did then nobody wrote it down. It was goats.
 
 ## The ones in the road:
 

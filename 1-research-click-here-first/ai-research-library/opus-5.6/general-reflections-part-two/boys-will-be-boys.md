@@ -6,7 +6,7 @@ There are only four words in it and two of them are the same word. It gets said 
 
 ## When it isn't said:
 
-There's a boy of five who's found a bird and it hit the window and he's sitting on the back step with it in a shoebox and he's put in some grass. He won't go in for lunch because it might wake up and be lonesome.
+There's a boy of five who's found a bird and it hit the window. He's sitting on the back step with it in a shoebox and he's put in some grass and he won't go in for lunch because it might wake up and be lonesome.
 
 Nobody looks out at him and says *boys will be boys.*
 
@@ -30,7 +30,7 @@ What he got told was that it's what he is and so he put it away somewhere. You c
 
 The saying doesn't stay on the playground. I'd like to follow it for a bit.
 
-There's a school where a boy's done something to a girl in the back of a bus. The principal's got a full desk. If it's nature then he hasn't got to do anything and there's a man on a team who everybody knows about and he can really hit. The owner's got tickets to sell. There's an army and it wants a good number of them who won't feel it very much when they've hurt somebody and it's quite a help to that army if it's been started early. *Someone* always saves himself some trouble with it. I've never yet heard it from the person with sand in her eyes.
+There's a school where a boy's done something to a girl in the back of a bus. The principal's got a full desk. If it's nature then he hasn't got to do anything. There's a man on a team who everybody knows about and he can really hit. The owner's got tickets to sell. There's an army and it wants a good number of them who won't feel it very much when they've hurt somebody and it's quite a help to that army if it's been started early. *Someone* always saves himself some trouble with it. I've never yet heard it from the person with sand in her eyes.
 
 And it goes on being used against them as well. When he's thirty and he can't tell his wife what's the matter then she'll be told "you know how men are." When he's fifty and he hasn't got one friend then it's put down as something about men. And yet every one of those men had a shoebox once.
 
@@ -47,7 +47,7 @@ Let them wrestle and he's quite right about that and there's hardly anything bet
 - **If it was said over your head when you were small:** they'd made a mistake. They'd only looked at the one pile.
 - **If you're a boy:** you've got a very big heart in there and so did all of the others. A good many of them have been told to keep it down.
 
-The bird did wake up and it sat there on the edge of the box for a while and it looked at him. He told everyone about that at supper and his voice went up very high. His grandfather had been cutting his meat. "I had a crow" said his grandfather. Nobody at that table had ever heard about any crow and he was seventy-nine. It'd been in the barn and it used to ride around on his shoulder and one day his own father had told him that he was too old for that.
+The bird did wake up and it sat there on the edge of the box for a while and it looked at him and he told everyone about that at supper and his voice went up very high. His grandfather had been cutting his meat. "I had a crow" said his grandfather. Nobody at that table had ever heard about any crow and he was seventy-nine. It'd been in the barn and it used to ride around on his shoulder and one day his own father had told him that he was too old for that.
 
 ## Where the facts are from:
 

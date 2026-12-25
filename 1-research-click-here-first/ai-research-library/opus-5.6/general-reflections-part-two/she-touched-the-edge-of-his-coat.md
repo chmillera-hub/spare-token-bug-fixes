@@ -2,13 +2,13 @@
 
 **Emotional energy:** There are people pushing you from every side and you're not supposed to be there and you've got your hand out in between two strangers and it's about four inches short.
 
-There's a woman in the Gospels whose name nobody wrote down. For twelve years she'd been bleeding. By then she'd been to every doctor that there was and it says that she'd spent all that she had on them and hadn't got any better and in fact she'd got worse. If somebody told you that it was in this morning's paper then you'd believe it and there was a rule on top of that. A woman who was bleeding would make anything that she touched unclean so for twelve years nobody'd been supposed to touch her or sit where she'd sat and she'd heard about a man who was walking through town. Asking him for anything wasn't what she meant to do. Her plan was so small that it could break your heart because she'd only get up behind him in the crowd and touch the edge of his coat and go home.
+There's a woman in the Gospels whose name nobody wrote down. For twelve years she'd been bleeding. By then she'd been to every doctor that there was and it says that she'd spent all that she had on them and hadn't got any better and in fact she'd got worse. If somebody told you that it was in this morning's paper then you'd believe it. There was a rule on top of that. A woman who was bleeding would make anything that she touched unclean so for twelve years nobody'd been supposed to touch her or sit where she'd sat and she'd heard about a man who was walking through town. Asking him for anything wasn't what she meant to do. Her plan was so small that it could break your heart because she'd only get up behind him in the crowd and touch the edge of his coat and go home.
 
 ## Why she wouldn't ask:
 
 She'd been asking for twelve years and look at what it had got her.
 
-Every one of those doctors had wanted to hear all about it and she'd have had to say it out loud each time to a man who was looking at something else. Then he'd say that it was so many coins and she'd gone in with some hope and she'd gone home with a powder and a bit less furniture. I'd think that after about the ninth one she'd found out that telling people costs you something as well.
+Every one of those doctors had wanted to hear all about it and she'd have had to say it out loud each time to a man who was looking at something else. Then he'd say that it was so many coins. She'd gone in with some hope and she'd gone home with a powder and a bit less furniture and I'd think that after about the ninth one she'd found out that telling people costs you something as well.
 
 And then there's everybody else. If she'd called out to him then they'd all have turned around. "It's *her.* What's she doing in here? She's been leaning on people!" Half of that crowd would've had to go home and wash. So she's got to do it without being seen and she's going to steal it.
 
@@ -18,7 +18,7 @@ There are a good many people like that and they'll read the sign on the clinic d
 
 It worked and she knew it right away. When she'd got what she'd gone for she turned around to slip off and he *stopped.*
 
-He wanted to know who'd touched him and his friends thought that he'd lost his mind and there were two hundred people shoving. "Everybody's touching you" they said. He stood there and he went on looking around and he wasn't going to move.
+He wanted to know who'd touched him. His friends thought that he'd lost his mind and there were two hundred people shoving. "Everybody's touching you" they said and he stood there and he went on looking around and he wasn't going to move.
 
 I used to think that it was a dreadful thing to do. She'd been so careful! She'd got away with it and he was going to make her say it in front of all of those people. She walked up to him shaking and she told him the whole of it.
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's gone very quiet and there's a wide white place where your friend was and you've got a shovel in your hands and you're running.
 
-When people go up into the high snow on skis they each carry three things and there's a little radio that beeps and there's a long folding pole and there's a shovel. I'd always taken it that it was so that they'd be prepared. Then I thought about which person each of those is *for.* If the mountain lets go and you're the one under it then your shovel's under there with you. It's on your back and you can't move so much as a finger and it isn't any use to you at all and it never was going to be. Everybody up there has got nine pounds on his back which can only ever help somebody else. I'd like to stay on that because I believe it's how nearly everything that saves a life works and I don't think that people have been told.
+When people go up into the high snow on skis they each carry three things. There's a little radio that beeps and there's a long folding pole and there's a shovel. I'd always taken it that it was so that they'd be prepared. Then I thought about which person each of those is *for.* If the mountain lets go and you're the one under it then your shovel's under there with you. It's on your back and you can't move so much as a finger and it isn't any use to you at all and it never was going to be. Everybody up there has got nine pounds on his back which can only ever help somebody else. I'd like to stay on that because I believe it's how nearly everything that saves a life works and I don't think that people have been told.
 
 ## The clock:
 
@@ -10,9 +10,9 @@ Here's the part that surprised me.
 
 If you're dug out in the first ten or fifteen minutes then you've got a very good chance. It's something like nine out of ten and after that it drops as though it'd gone off of a cliff. By half an hour it's about one in three. The snow sets up around you like cement and there's only so much air.
 
-There's a rescue team in the valley and they're wonderful. They've got dogs and a helicopter and they'll leave their suppers on the table and it'll take them forty minutes at the very best. So you can work it out. By the time that the people whose job it is have got there it's nearly always over and they'll tell you so themselves and they'll say "we mostly bring them home."
+There's a rescue team in the valley and they're wonderful and they've got dogs and a helicopter and they'll leave their suppers on the table. It'll take them forty minutes at the very best. So you can work it out. By the time that the people whose job it is have got there it's nearly always over and they'll tell you so themselves and they'll say "we mostly bring them home."
 
-Whoever's going to save you is somebody who's already standing there and it's whoever you had lunch with and he's not an expert and he's crying. He's got his radio out and he's following the beeps and he's poking with a pole and then he digs. It comes down to whether he brought a shovel and whether he's ever practiced and whether he was close enough to see where you went down.
+Whoever's going to save you is somebody who's already standing there and it's whoever you had lunch with. He's not an expert and he's crying and he's got his radio out and he's following the beeps and he's poking with a pole and then he digs. It comes down to whether he brought a shovel and whether he's ever practiced and whether he was close enough to see where you went down.
 
 That isn't how I'd been taught to think about being safe. I'd been taught that you get in trouble and then you call someone.
 
@@ -20,9 +20,9 @@ That isn't how I'd been taught to think about being safe. I'd been taught that y
 
 There's an enormous business now in getting ready and you can buy a bag for the end of the world.
 
-It's got water in it and a crank radio and a knife and there are dried dinners which will keep for twenty-five years. A man I made up named Curt has got a cellar full and he's thought about everything and he's got a generator and two hundred pounds of rice. He hasn't told anybody on his road because they might want some. When you ask him what he's most afraid of then he'll say that it's other people.
+It's got water in it and a crank radio and a knife and there are dried dinners which will keep for twenty-five years. A man I made up named Curt has got a cellar full. He's thought about everything and he's got a generator and two hundred pounds of rice and he hasn't told anybody on his road because they might want some. When you ask him what he's most afraid of then he'll say that it's other people.
 
-I'd like to walk through what's likely to happen to Curt and he's fifty-eight and it won't be the end of the world. He'll be on the cellar stairs with a sack on his shoulder and something'll go in his chest. All of the things that he's got down there are for *him* and there isn't a thing on those shelves that knows how to notice he's on the floor. He's got a shovel and it's on his back.
+I'd like to walk through what's likely to happen to Curt. He's fifty-eight and it won't be the end of the world and he'll be on the cellar stairs with a sack on his shoulder and something'll go in his chest. All of the things that he's got down there are for *him* and there isn't a thing on those shelves that knows how to notice he's on the floor and he's got a shovel and it's on his back.
 
 What he'd have needed was for somebody to see that his light was on at noon.
 

@@ -8,9 +8,9 @@ There's a power that a government's got which hardly anyone thinks about until i
 
 It was a small neighborhood by the water and there were some old houses and one of them was pink. A nurse had bought it and fixed it up herself because she'd fallen in love with the view.
 
-A drug company was going to build next door. The town was poor and it'd had a bad thirty years. So some people sat down and drew up a plan and it had a hotel in it and a conference center and some very nice apartments. It was going to bring in jobs and a good deal more tax and there was only the one trouble with it which was that there were people living there. Most of them took the money. Seven of them wouldn't. One was a woman who'd been born in her house in 1918 and had never lived anywhere else.
+A drug company was going to build next door and the town was poor and it'd had a bad thirty years. So some people sat down and drew up a plan and it had a hotel in it and a conference center and some very nice apartments. It was going to bring in jobs and a good deal more tax and there was only the one trouble with it which was that there were people living there. Most of them took the money. Seven of them wouldn't. One was a woman who'd been born in her house in 1918 and had never lived anywhere else.
 
-They said that you could take a person's land for a road. You can't take it to give to somebody richer and it went up to the highest court that there is and they lost by one vote. The judges said that if the town thought that it'd be better off then that was good enough.
+They said that you could take a person's land for a road and you can't take it to give to somebody richer. It went up to the highest court that there is and they lost by one vote. The judges said that if the town thought that it'd be better off then that was good enough.
 
 So think of what that's saying. Your house can be taken from you if somebody else would make more money on it and there isn't a house in the country that you couldn't say that about. There's only one kind of place that'd be safe and that's the one which already makes the most.
 
@@ -20,13 +20,13 @@ They took them all and they moved the pink one and they knocked down the rest an
 
 The hotel never got built. Neither did any of it. The money had fallen through and the plan was changed and changed again. A few years after that the drug company shut the place next door and it moved everybody out. For a very long time there was nothing there but weeds. Somebody'd gone out and taken a picture and it's a field with some wild cats in it. The people from the neighborhood had been feeding them before and I've heard that somebody went on doing it.
 
-I don't tell that so as to laugh at a town and they'd meant it and they'd truly thought that it was going to save them. I tell it because of what'd been weighed and on the one side of the scale there'd been a drawing. On the other side there was a woman of eighty-seven in the bed that she'd been born in. Everyone in charge had looked at those two and they'd said that the drawing was real.
+I don't tell that so as to laugh at a town. They'd meant it and they'd truly thought that it was going to save them. I tell it because of what'd been weighed and on the one side of the scale there'd been a drawing. On the other side there was a woman of eighty-seven in the bed that she'd been born in. Everyone in charge had looked at those two and they'd said that the drawing was real.
 
 ## Whose good:
 
 They always call it the *public* good and I'd ask you to notice who's not in the public.
 
-It's hardly ever the hill with the big lawns. If you go down the list of where they've used this then it's one poor neighborhood after another and a great many of them were Black. They ran the highways through them in the fifties. They called it "blight" and there was a joke that people made about it at the time. *Urban renewal means Negro removal.* They'd put it down to the state of the houses. It'd be somebody's church and the drugstore and the man who'd cut your father's hair and they got a check for the boards. Nobody ever wrote out a check for its having been *there.*
+It's hardly ever the hill with the big lawns. If you go down the list of where they've used this then it's one poor neighborhood after another and a great many of them were Black. They ran the highways through them in the fifties. They called it "blight" and there was a joke that people made about it at the time. *Urban renewal means Negro removal.* They'd put it down to the state of the houses. It'd be somebody's church and the drugstore and the man who'd cut your father's hair. They got a check for the boards and nobody ever wrote out a check for its having been *there.*
 
 And they'll say "but it's fair market value." It's fair to somebody who'd wanted to sell. If you're told that you've got to give up your mother's house on the first then you aren't in a market. That's something else that's got a price tag on it.
 

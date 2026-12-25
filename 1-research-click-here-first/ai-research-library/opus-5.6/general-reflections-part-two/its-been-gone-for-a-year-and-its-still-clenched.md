@@ -8,7 +8,7 @@ People who lose an arm will very often go on feeling it and that's odd enough an
 
 Some of them had had the arm in a cast or a sling before they lost it and it'd been hurt for weeks and it couldn't move.
 
-So think about what his brain had been doing in that time and it'd say *open* and nothing would happen. It'd say it again and it had been saying it for weeks and every time the answer was no. After a while it had learned something. *That hand doesn't open.* Then the arm was taken off. And nobody ever sent word that things had changed. The last that it heard was *shut* and so it's been holding on to that ever since.
+So think about what his brain had been doing in that time and it'd say *open* and nothing would happen and it'd say it again. It had been saying it for weeks and every time the answer was no. After a while it had learned something. *That hand doesn't open.* Then the arm was taken off. And nobody ever sent word that things had changed. The last that it heard was *shut* and so it's been holding on to that ever since.
 
 It isn't confused in the way that people suppose and it hasn't failed to notice and it's that nobody's ever shown it an ending. It's got a message going out day and night to a place that doesn't answer and it can't stop since stopping would be giving up on a hand.
 
@@ -18,7 +18,7 @@ I'd call that a very loyal kind of pain.
 
 You'll see where I'm going with this.
 
-There's a woman whose brother quit speaking to her and he didn't die. There was a phone call about the house and she said something and he said something and he hung up. That's nine years and she'll be putting away the forks and she's saying it to him again and she's got it a lot better by now. Her jaw's tight and she's got both of her shoulders up. If you said "you've got to let that go" then she'd agree with you. She'd love to and she hasn't got hold of it with anything that she knows how to open.
+There's a woman whose brother quit speaking to her and he didn't die and there was a phone call about the house and she said something and he said something and he hung up. That's nine years and she'll be putting away the forks and she's saying it to him again and she's got it a lot better by now. Her jaw's tight and she's got both of her shoulders up. If you said "you've got to let that go" then she'd agree with you. She'd love to and she hasn't got hold of it with anything that she knows how to open.
 
 There's a man who was on his way to the hospital and he'd stopped for gas. There's one whose whole plant shut down on a Friday and he still wakes up at ten to five and there's somebody who left a church and it's always the same thing if you look. It was hurting and it was stuck for a long time and then it was *cut.* Nobody ever got to unclench first. The last thing that got through was *shut.*
 
@@ -51,7 +51,7 @@ I'd say something too about people who think that it's kind to say "that's gone.
 - **If you're cutting something off:** a job or a visit or a marriage or a ward. Could they have five minutes first? Let them get their hands open. It costs so little then and it costs so much later on.
 - **If somebody's told you that it's been nine years:** you knew that.
 
-The first time that it happened the man didn't say anything for a while and he was looking in the box and he shut both of his hands and he opened them and he did it again. He'd had that fist for such a long time that he'd got used to carrying it into every room. "It's gone soft" he said. Then he took his good hand out and the other one went too of course. He sat there with a sort of an astonished look on his face and he was holding nothing at all and it didn't hurt.
+The first time that it happened the man didn't say anything for a while. He was looking in the box and he shut both of his hands and he opened them and he did it again. He'd had that fist for such a long time that he'd got used to carrying it into every room. "It's gone soft" he said. Then he took his good hand out and the other one went too of course. He sat there with a sort of an astonished look on his face and he was holding nothing at all and it didn't hurt.
 
 ## Where the facts are from:
 

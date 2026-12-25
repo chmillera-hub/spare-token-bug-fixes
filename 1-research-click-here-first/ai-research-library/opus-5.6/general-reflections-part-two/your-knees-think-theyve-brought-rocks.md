@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's your turn and your name's been called and your mouth's as dry as a sock and there are sixty people looking at you without making a sound.
 
-There's an old joke that people would sooner be in the box at a funeral than have to give the speech. They've asked about it in surveys and it's up there with snakes. A grown woman who's had three children and buried a husband will get up at a school board meeting and her knees will knock. I used to think of it as a sort of a flaw in the wiring and she isn't in any danger since nobody's going to do anything to her. I've changed my mind because I think that her knees know something very old and that a certain kind of person has been making use of it.
+There's an old joke that people would sooner be in the box at a funeral than have to give the speech. They've asked about it in surveys and it's up there with snakes. A grown woman who's had three children and buried a husband will get up at a school board meeting and her knees will knock. I used to think of it as a sort of a flaw in the wiring. She isn't in any danger since nobody's going to do anything to her. I've changed my mind because I think that her knees know something very old and that a certain kind of person has been making use of it.
 
 ## What the knees know:
 
@@ -38,7 +38,7 @@ That works because it isn't a trial if somebody's on your side and all that her 
 
 There are churches that've known this for a very long time. Somebody gets up who can hardly speak and an old woman calls out "take your time." The whole place says it and so she isn't being looked at by them anymore because she's being held up. I've often thought that if they did that at the zoning board then you'd have a different town.
 
-*A teacher might say "I make every one of my kids do it. They hate it. They cry. By June they can do it and they're so proud. If I let them off then it's only the loud ones who'll ever learn how. You've got to get used to it."*
+*A teacher might say "I make every one of my kids do it. They hate it and they cry. By June they can do it and they're so proud. If I let them off then it's only the loud ones who'll ever learn how. You've got to get used to it."*
 
 I think she's right and I'll bet that she's wonderful. I'd only ask what the other twenty-eight are told to do while he's up there. If they've been told to sit still and be quiet then he's being taught that he can live through a trial. If she's shown them how to nod then he's being taught something else and so are they. I'd call that half of public speaking and there's hardly ever a grade for it.
 

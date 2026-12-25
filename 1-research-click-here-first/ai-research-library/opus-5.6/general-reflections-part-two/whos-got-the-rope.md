@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's as black as a sack in there and you've been turned around three times and you've got a stick in your hands and forty people are screaming *left! No! Up! Up! HIT IT!*
 
-I like a birthday and I like a paper donkey with fringe on it and I don't want to spoil anybody's party and I'll get to the good part. But suppose that you were at one and you happened to be standing off to the side by the fence. If you'd never seen it before then you'd wonder what was being taught and there's a child of six who can't see. He's been handed something to hit with and everybody who *can* see is standing well back and telling him which way to swing it. When it breaks open there's candy and I can't get that picture out of my head. I think that I've seen it somewhere else and that nobody was laughing.
+I like a birthday and I like a paper donkey with fringe on it and I don't want to spoil anybody's party and I'll get to the good part. But suppose that you were at one and you happened to be standing off to the side by the fence. If you'd never seen it before then you'd wonder what was being taught. There's a child of six who can't see and he's been handed something to hit with and everybody who *can* see is standing well back and telling him which way to swing it. When it breaks open there's candy and I can't get that picture out of my head. I think that I've seen it somewhere else and that nobody was laughing.
 
 ## The one with the stick:
 

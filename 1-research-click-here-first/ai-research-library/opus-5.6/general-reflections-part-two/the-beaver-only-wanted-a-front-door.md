@@ -12,15 +12,15 @@ When they trapped them all to make hats nobody'd thought about the water and the
 
 So for a few hundred thousand years the whole country had been held up by somebody who was only thinking about his front door. When he was gone nobody could work out what had been lost since he'd never put up a sign.
 
-I find that a great deal more encouraging than most of what I read. If you tell somebody that he's got to save the world then he'll lie down and it's too big and he hasn't had his breakfast. But suppose you told him that all he's got to do is to make a place where he's truly safe and to make it out of something that holds water.
+I find that a great deal more encouraging than most of what I read. If you tell somebody that he's got to save the world then he'll lie down. It's too big and he hasn't had his breakfast. But suppose you told him that all he's got to do is to make a place where he's truly safe and to make it out of something that holds water.
 
 ## Which front doors do that:
 
 It isn't true of every house and so I had to think about what's different.
 
-I made up a man named Royce who's got a front door too and he's put a wall around it and there's a gate with a code and a camera. He's quite safe. And nothing's living there and it's gravel. You could walk around the outside of that wall for a mile and you wouldn't find so much as a frog who was better off on account of it.
+I made up a man named Royce who's got a front door too. He's put a wall around it and there's a gate with a code and a camera and he's quite safe. And nothing's living there and it's gravel. You could walk around the outside of that wall for a mile and you wouldn't find so much as a frog who was better off on account of it.
 
-Then there's a woman named Ophelia and she'd been very lonely when her husband died and she couldn't stand the evenings. All that she wanted was for there to be some noise. So she put a table out in the front yard and she started eating her supper there and that's the whole of what she did. She'd have told you that it was selfish. By the second summer there were more chairs than she'd ever owned and there's a boy who does his homework there because his mother's on until nine. Two old men who hadn't spoken since a card game have got a card game. Somebody's sister got a job from somebody's cousin. When the power went out in August it was the only place on the block where everybody knew to go.
+Then there's a woman named Ophelia and she'd been very lonely when her husband died and she couldn't stand the evenings. All that she wanted was for there to be some noise. So she put a table out in the front yard and she started eating her supper there and that's the whole of what she did and she'd have told you that it was selfish. By the second summer there were more chairs than she'd ever owned and there's a boy who does his homework there because his mother's on until nine. Two old men who hadn't spoken since a card game have got a card game. Somebody's sister got a job from somebody's cousin. When the power went out in August it was the only place on the block where everybody knew to go.
 
 They were both only looking after themselves and the difference is in what it's *made* of. Royce's keeps things out and hers holds things up. A wall sends the water around. If you build a dam then it's got to leak and there's always some going over the top and that's what the ducks are drinking.
 
@@ -34,7 +34,7 @@ I know some people like that. You'll be at somebody's house and he hears that a 
 
 *A farmer could say "you ever had one on your place? He flooded nine acres of my corn. He took down my grandmother's cherry trees. I trapped him and there was another one in a month and it's not a fairy tale. It's a rat that ruins your road."*
 
-I believe every word of it and I'd be livid about the cherry trees and he's a menace if he's in the wrong place and he'll never once ask you first. That's the thing about Ophelia's table too and there's a woman next door to her who gets up at four and she's got to listen to that card game. It isn't enough that it does some good and you've got to go next door. But they've worked something out for the farmers. You run a pipe through the dam at just the height that you can live with and you put a cage on the end so that he can't hear it. He's got his pond and you've got your corn. I like that a lot. Nobody won. Somebody had only taken the trouble to find out what each of them couldn't stand.
+I believe every word of it and I'd be livid about the cherry trees. He's a menace if he's in the wrong place and he'll never once ask you first and that's the thing about Ophelia's table too. There's a woman next door to her who gets up at four and she's got to listen to that card game and it isn't enough that it does some good. You've got to go next door. But they've worked something out for the farmers. You run a pipe through the dam at just the height that you can live with and you put a cage on the end so that he can't hear it. He's got his pond and you've got your corn. I like that a lot and nobody won. Somebody had only taken the trouble to find out what each of them couldn't stand.
 
 ## With a branch in your teeth:
 
@@ -45,7 +45,7 @@ I believe every word of it and I'd be livid about the cherry trees and he's a me
 - **If you're the neighbor who gets up at four:** say so. There's a pipe for that.
 - **If you're about to get rid of somebody who's a nuisance:** find out what he's been holding back.
 
-They've been putting them back in some places where the land had gone dry. In the 1940s somebody in Idaho was in such a hurry about it that he dropped them out of airplanes in wooden boxes with parachutes. The box fell open when it hit. The first one down was an old male and he climbed out and looked around him at all of that dust. I'd give a lot to know what he thought and there wasn't a pond or a tree that was any use. There was a bit of a trickle going by and he'd have put his head on one side.
+They've been putting them back in some places where the land had gone dry. In the 1940s somebody in Idaho was in such a hurry about it that he dropped them out of airplanes in wooden boxes with parachutes. The box fell open when it hit. The first one down was an old male and he climbed out and looked around him at all of that dust. I'd give a lot to know what he thought. There wasn't a pond or a tree that was any use and there was a bit of a trickle going by and he'd have put his head on one side.
 
 ## Where the facts are from:
 

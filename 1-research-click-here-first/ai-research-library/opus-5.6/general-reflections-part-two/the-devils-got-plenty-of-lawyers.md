@@ -12,7 +12,7 @@ There's a woman at this table whose name's Yolanda and I've made her up and she'
 
 She hadn't planned to bring it up and it'd slipped out because it was that same afternoon and it was still sitting in her chest. And there's a man across from her who isn't a bad sort. He's quick and he likes a good argument and he says "well to play devil's advocate the landlord could've had a better applicant." Then everybody looks at *her.*
 
-She's got to make a case now. A minute ago she was a person who'd had a rotten day among friends and she's turned into a witness and he's the lawyer and she'll have to say what the man's face did when he opened the door. He's got an answer for that because there's an answer for everything if you aren't the one that it happened to. "Maybe he was tired." He isn't being cruel. He's enjoying himself and he'd say that he's only testing the idea and that it's got nothing to do with her. She can feel her ears getting warm and she knows that if she raises her voice then she's lost.
+She's got to make a case now. A minute ago she was a person who'd had a rotten day among friends and she's turned into a witness and he's the lawyer and she'll have to say what the man's face did when he opened the door. He's got an answer for that because there's an answer for everything if you aren't the one that it happened to. "Maybe he was tired." He isn't being cruel and he's enjoying himself. He'd say that he's only testing the idea and that it's got nothing to do with her and she can feel her ears getting warm and she knows that if she raises her voice then she's lost.
 
 When it's over he'll say "good talk." He'll sleep very well and she'll be lying there till three going over what she ought to have said.
 

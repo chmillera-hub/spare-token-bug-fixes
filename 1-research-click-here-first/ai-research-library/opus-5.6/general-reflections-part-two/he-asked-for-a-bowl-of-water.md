@@ -8,9 +8,9 @@ There was a governor who had to decide whether a man would be killed and he'd ta
 
 What I can't get over is how much it gives away.
 
-If he'd thought that it was right then he wouldn't have needed any water. People who believe in what they're doing don't wash. If he'd thought that it was wrong and he didn't care then he wouldn't have needed it either. He'd have signed the thing and had his breakfast and it's only somebody who knows perfectly well and who's going to do it anyway who sends for a bowl. So it's a confession and he stood up there in front of some thousands of people and he told them that there was blood in it.
+If he'd thought that it was right then he wouldn't have needed any water. People who believe in what they're doing don't wash. If he'd thought that it was wrong and he didn't care then he wouldn't have needed it either. He'd have signed the thing and had his breakfast. It's only somebody who knows perfectly well and who's going to do it anyway who sends for a bowl. So it's a confession and he stood up there in front of some thousands of people and he told them that there was blood in it.
 
-And he'd got the power and that's what makes it so strange to look at. There wasn't one other person in that whole country who could have stopped it with a word and he's got soldiers. He says that his hands are clean and he says it with his hands on the only switch that there was. I'd think that he almost believed it and he'd have felt the cool water and somebody'd have given him a towel.
+And he'd got the power and that's what makes it so strange to look at and there wasn't one other person in that whole country who could have stopped it with a word. He's got soldiers and he says that his hands are clean and he says it with his hands on the only switch that there was. I'd think that he almost believed it and he'd have felt the cool water and somebody'd have given him a towel.
 
 ## Where the bowls are:
 
@@ -26,7 +26,7 @@ I'd say that the bowl's the most useful thing in there and you couldn't run it w
 
 She's in it for one line and I'd like to stop with her for a minute.
 
-She sent a note and she'd had an awful night. She couldn't go down there herself and she had no vote in it and it wasn't her business. But she wrote it down and she had somebody run over there with it while he was sitting up on the platform. I'd like to know what it cost her and I'd imagine that she wasn't supposed to do that.
+She sent a note and she'd had an awful night and she couldn't go down there herself and she had no vote in it and it wasn't her business. But she wrote it down and she had somebody run over there with it while he was sitting up on the platform. I'd like to know what it cost her and I'd imagine that she wasn't supposed to do that.
 
 And he'd *read* it. So nobody could say that he hadn't been told and there's nearly always a note and it'd be an email from somebody down in engineering. A nurse has said "I don't feel right about this one." Somebody's daughter said "Daddy why do they have to leave?" at supper. It isn't that the people who do these things never hear it and they get it in the middle of the morning when there are a lot of people yelling and they fold it up.
 
@@ -45,7 +45,7 @@ That's what I've got against the water and it isn't that it lets him off since I
 - **If somebody tells you that his hands are tied:** ask who tied them and ask for that man's name. Then ask what he'd do if they weren't.
 - **If you've had the bad dream:** send the note. He might fold it up. Somebody ought to be able to say that he was told.
 - **If you've already washed:** it doesn't work. You can still go down there. There's somebody on a sidewalk with a mattress and you know which street it's on because you've got the paper.
-- **If you've been put out by a whole hallway of clean people:** somebody did it. You aren't crazy and it had a signature.
+- **If you've been put out by a whole hallway of clean people:** somebody did it. You aren't crazy. It had a signature.
 
 They say that he was called back home after a few years on account of some other people whom he'd had killed. Nobody knows what happened to him. There's an old story in the mountains of Switzerland that he's in a lake up there and that once a year he gets up out of it and sits on a rock and he isn't doing any harm. If you go by then you'll see an old man in good clothes who's leaning over the edge with his sleeves up. It's a whole lake and he's been at it for two thousand years and he keeps on holding them up to the light.
 

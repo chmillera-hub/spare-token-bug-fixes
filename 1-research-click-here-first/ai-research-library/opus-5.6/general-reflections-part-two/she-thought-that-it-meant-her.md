@@ -8,11 +8,11 @@ I'd like to look at two words on a door. A *resource* is something that you use 
 
 I'll call her Delphine and she was in the billing office for nine years.
 
-The man over her had a way of standing behind her chair and he'd say things and it'd gotten worse in the spring. She'd cried in her car and her sister had said "go to HR. That's what they're *for.*" She'd seen the poster. It had a picture of hands on it in all different colors. So she put on her good jacket and she went down there on a Wednesday.
+The man over her had a way of standing behind her chair and he'd say things and it'd gotten worse in the spring. She'd cried in her car and her sister had said "go to HR. That's what they're *for.*" She'd seen the poster and it had a picture of hands on it in all different colors. So she put on her good jacket and she went down there on a Wednesday.
 
 She'd read the two words the way that anyone would and she'd thought that it was a place where there were resources for humans.
 
-The woman in there was lovely and she really was and I don't believe that she was putting it on. She said "that must have been so difficult." She got everything down. She asked for the dates and whether anybody else had seen it and she asked if there'd been anything going on at home. Delphine told her about the divorce since she'd never been asked so nicely and that went down too.
+The woman in there was lovely. She really was and I don't believe that she was putting it on and she said "that must have been so difficult." She got everything down. She asked for the dates and whether anybody else had seen it and she asked if there'd been anything going on at home. Delphine told her about the divorce since she'd never been asked so nicely and that went down too.
 
 Around the end of June she was let go for a mistake that she'd made in 2019. When she got hold of her file there it was in very neat handwriting. *Employee reports stress at home.*
 
@@ -36,12 +36,12 @@ Names like that do some work. If you've got to let four hundred persons go in De
 
 *One of them could say "I got into this because I like people. I've stopped a lot of things that you'll never hear about. I got a guy into rehab. I fought for a woman's leave and I won. If everybody's told not to talk to me then the ones like me can't help."*
 
-I'm sure that it's so and I'd like to shake her hand and she's down there with a teaspoon and she's bailed out more than anybody knows. I wouldn't tell people never to go in. There's a time when you've *got* to because a law may ask if you'd told the company and if you never did then you could lose your case. I'd only like for them to go in knowing whose room it is and she'd want that too if she's who she says. She could start off with it. "Before you tell me anything I've got to let you know who I work for. I'll do what I can." I think that people would trust her more. She'd be the first one in that building who'd told them.
+I'm sure that it's so and I'd like to shake her hand. She's down there with a teaspoon and she's bailed out more than anybody knows. I wouldn't tell people never to go in and there's a time when you've *got* to because a law may ask if you'd told the company and if you never did then you could lose your case. I'd only like for them to go in knowing whose room it is and she'd want that too if she's who she says. She could start off with it. "Before you tell me anything I've got to let you know who I work for. I'll do what I can." I think that people would trust her more. She'd be the first one in that building who'd told them.
 
 ## Before you go down the hall:
 
 - **If something's being done to you at work:** write it down tonight at home with the dates and what was said and who was there. Keep it off of the company's computer.
-- **If you're going to HR:** go with it in writing and send it from your own address so that there's a copy. Say what happened and what you want and they don't need to hear about the divorce.
+- **If you're going to HR:** go with it in writing and send it from your own address so that there's a copy. Say what happened and what you want. They don't need to hear about the divorce.
 - **If you want somebody who's really on your side:** that's a union steward if you've got one or an employment lawyer or legal aid. In the United States the EEOC takes complaints about being treated badly over things like race or sex and there's a deadline which can be as short as 180 days.
 - **If you haven't got a union:** you've got some people at lunch. If two of you go in together about how you're treated then the law's got a good deal more to say about protecting you.
 - **If you're the one with the pen:** tell her who you work for before she cries.

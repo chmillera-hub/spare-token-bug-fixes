@@ -8,7 +8,7 @@ You'll find one over the door of a hospital or a school or the place where the o
 
 They say that it encourages people and somebody's got that for her whole job and she's got a list.
 
-The prices have all been worked out so that you can have the building for twenty million. It's four for the lobby and seven hundred and fifty thousand for an operating room and there've been some where you could get a drinking fountain or a chair. If they didn't put up the names then a good many of them wouldn't give and that's what she'll tell you and I expect that she's right. She'd know better than anybody.
+The prices have all been worked out so that you can have the building for twenty million. It's four for the lobby and seven hundred and fifty thousand for an operating room. There've been some where you could get a drinking fountain or a chair. If they didn't put up the names then a good many of them wouldn't give. That's what she'll tell you and I expect that she's right and she'd know better than anybody.
 
 I'd just like to stop there because I think that people go by it too fast and she's told you that he wouldn't have done it if nobody knew. So the money wasn't for the children with bad hearts then or it wasn't *only.* There was something that he'd wanted to buy and what it cost was a wing.
 
@@ -20,7 +20,7 @@ I've made up a man who had five weeks of that hallway because it was his wife in
 
 Every morning he used to read those letters. By about the second week he'd begun to do something for himself and he'd put up some other names. There was a Filipino nurse on nights who used to talk to her while she turned her over even though she couldn't answer. He'd think of it in brass. *The Luz Villanueva Wing.* A man who mopped at four in the morning would go around her bed as if it was an altar. A girl had found the vein when nobody else could and by then it'd be getting quite crowded up there. Harold had never been in that room and he'd most likely never been on that floor.
 
-The money was Harold's of course and so then Desmond got to thinking about that and he looked him up. Harold had made it in a certain kind of a company and part of how it had done so well was that it didn't give anyone insurance. The newspaper had a big story once about how many of the people who worked for him were on Medicaid. Some of them would have been on this floor. Those would be the ones who'd got there late because they'd been trying to wait it out.
+The money was Harold's of course and so then Desmond got to thinking about that and he looked him up. Harold had made it in a certain kind of a company and part of how it had done so well was that it didn't give anyone insurance. The newspaper had a big story once about how many of the people who worked for him were on Medicaid and some of them would have been on this floor. Those would be the ones who'd got there late because they'd been trying to wait it out.
 
 I'm not saying that it's always like that and I made that one up. But it's worth going and looking because there's nearly always a lot of people standing behind a name like that whose work it was. If four thousand of them had each been paid what they ought to have been then there'd be no wing with his name on it. They'd all have paid a tax and there'd be a hospital and it wouldn't be called anything.
 

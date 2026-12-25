@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's the middle of the night and you're holding out your hands to somebody else's fire and a girl's looking at you with her head on one side and she says "weren't you with him?"
 
-They'd arrested his friend. He'd run off with the rest of them and then he'd turned around and followed along a good way behind and he'd got as far as the courtyard. It was cold and somebody'd made a fire out there and he went and stood at it with the servants and some of the guards. You'll know what's next because it's what he's famous for. Three different people asked him if he knew the man and he said that he didn't and he said it three times and then a rooster crowed. He went outside and cried and people have used him ever since to talk about being a coward. I'd like to put in a word for him and it's got to do with the fire.
+They'd arrested his friend. He'd run off with the rest of them and then he'd turned around and followed along a good way behind and he'd got as far as the courtyard. It was cold and somebody'd made a fire out there and he went and stood at it with the servants and some of the guards. You'll know what's next because it's what he's famous for and three different people asked him if he knew the man. He said that he didn't and he said it three times and then a rooster crowed and he went outside and cried. People have used him ever since to talk about being a coward and I'd like to put in a word for him and it's got to do with the fire.
 
 ## Where everybody else was:
 
@@ -20,9 +20,9 @@ He'd have been all right if he hadn't been cold.
 
 It's a very ordinary thing to need and he'd been up all night. If he'd stayed out by the wall then nobody would've seen his face. But he was shaking and there was a fire and there's only one way to use one. You've got to go up to it and hold out your hands and then it's shining on you. And it wasn't his and it belonged to the men who worked for the people who were going to kill his friend. As long as he was warm he was standing in *their* light.
 
-So look at what he was up against and it wasn't a sword and she only asked him. She wasn't threatening anybody and she might have been making conversation. But he could feel how it'd go. If he said yes then he'd have to step back from there and it was so *cold.*
+So look at what he was up against and it wasn't a sword. She only asked him and she wasn't threatening anybody and she might have been making conversation. But he could feel how it'd go. If he said yes then he'd have to step back from there and it was so *cold.*
 
-I've got a feeling that this is how nearly everybody gets it done to him and it's seldom somebody with a weapon and you've got a job and there's insurance with it. You're at a table where the food's good and somebody says a thing about those people. "You're not one of *those* are you?" says the nice girl from accounting. And you'd have to give up your place at the fire. So you laugh a little. "Who me?" you say. You've got no idea that you've even done it and it isn't until you're out in the parking lot and some bird goes off that you hear what you said.
+I've got a feeling that this is how nearly everybody gets it done to him and it's seldom somebody with a weapon. You've got a job and there's insurance with it. You're at a table where the food's good and somebody says a thing about those people. "You're not one of *those* are you?" says the nice girl from accounting. And you'd have to give up your place at the fire. So you laugh a little. "Who me?" you say. You've got no idea that you've even done it and it isn't until you're out in the parking lot and some bird goes off that you hear what you said.
 
 You could tell people to be braver and I'd sooner ask why there's only the one fire. If his friends had had one of their own going around the corner then he could have said "yes I was with him" and walked out of there and been warm in five minutes.
 

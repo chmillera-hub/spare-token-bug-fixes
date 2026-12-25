@@ -10,7 +10,7 @@ If you read the beginning of it then it's one of the saddest things in the Bible
 
 The two of them lived in one house and nobody else did. They weren't married and the book's quite plain about what they did to get by and so I'd guess that there weren't many neighbors who'd have knocked. Each of them had a baby and the two babies were three days apart. No midwife's mentioned and neither is a grandmother. They were two very poor women who'd each just given birth and who had nobody except for one another.
 
-In the night one of them rolled over in her sleep and her baby died and that happens. It happens to people who are tired beyond anything and who've got one bed and she woke up in the dark and she found him. What she did next was dreadful. She got up and took the living child from beside the other woman and put her own dead one in his place and lay down again.
+In the night one of them rolled over in her sleep and her baby died. That happens and it happens to people who are tired beyond anything and who've got one bed. She woke up in the dark and she found him. What she did next was dreadful. She got up and took the living child from beside the other woman and put her own dead one in his place and lay down again.
 
 I've tried to stand next to her while she did that and I don't think that I'd call it wicked. I think she'd gone out of her mind. Her arms had something in them and then they hadn't and there was a warm one six feet away. Anyone who's worked with mothers who've lost a baby will tell you about how their *arms hurt.* They'll wake up holding a pillow.
 
@@ -45,7 +45,7 @@ I haven't and it would've been unbearable. The other mother sat up in the gray l
 - **If you're the one with the folder:** when you've closed it then stay for ten more minutes. Ask if there's any heat in the apartment.
 - **If you're sleeping next to a new baby because there's only one bed:** ask at a hospital or a health department about a crib since many of them give one away for nothing.
 
-I've wondered what happened when they got home since it was the same house. The story doesn't say and there'd have been one of them on each side of the wall. I can't tell you that it went well and I don't know how it could have. But I think of a night a good while later when the baby wouldn't settle. He's screaming and his mother's been up for two days and she's so tired that she's frightened to lie down with him. She knows what can happen now and there's one other person in the house who knows it. She stands in the doorway with him for a long time. "I'm scared that I'll fall asleep" she says.
+I've wondered what happened when they got home since it was the same house. The story doesn't say and there'd have been one of them on each side of the wall. I can't tell you that it went well and I don't know how it could have. But I think of a night a good while later when the baby wouldn't settle. He's screaming and his mother's been up for two days and she's so tired that she's frightened to lie down with him. She knows what can happen now and there's one other person in the house who knows it and she stands in the doorway with him for a long time. "I'm scared that I'll fall asleep" she says.
 
 ## Where the facts are from:
 

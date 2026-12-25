@@ -8,7 +8,7 @@ A woman I'll call Renee went out for noodles with somebody from work and they'd 
 
 A person can only hold so much on a given night.
 
-That's so and there's nothing wrong with her for it and the woman with the noodles might have had a bathtub of her own and she might've been up with a sick kid. She may have asked about family in the way that people ask it and then been handed something the size of a piano and it's allowed for your arms to be full. If she'd wanted to stop then she'd every right to and she wouldn't have owed anybody a reason. Nobody ought to be made to sit there and take it because the other one's crying.
+That's so and there's nothing wrong with her for it and the woman with the noodles might have had a bathtub of her own. She might've been up with a sick kid and she may have asked about family in the way that people ask it and then been handed something the size of a piano. It's allowed for your arms to be full. If she'd wanted to stop then she'd every right to and she wouldn't have owed anybody a reason. Nobody ought to be made to sit there and take it because the other one's crying.
 
 There's a sentence for that and it goes "I can't hold this tonight." It's about *her.* It's got a night in it so there might be another one. It doesn't say one word about whether the thing was worth telling.
 
@@ -16,11 +16,11 @@ There's a sentence for that and it goes "I can't hold this tonight." It's about 
 
 Now look at the word that she used in place of it.
 
-What do you dump? You dump garbage. You dump it out of a truck where you've got no business and you drive off. So it's a sentence about Renee and it's a sentence about the bathtub and it says that what happened to her when she was seven is trash. It says that when she told it to someone she was littering.
+What do you dump? You dump garbage. You dump it out of a truck where you've got no business and you drive off. So it's a sentence about Renee and it's a sentence about the bathtub. It says that what happened to her when she was seven is trash and it says that when she told it to someone she was littering.
 
-She'll have heard that and people who've had things done to them very often think it already and they've felt dirty since they were small and nobody'd ever said so out loud. Here's somebody who did and she did it with a term and it sounds like it's from a book. If it had only been "that was a lot for me" then Renee could've said "oh I'm sorry. It was a lot for me too." They might have laughed. You can't say anything back to a term. She'll go home and she'll go over it and what she'll end up with is a rule. *Don't ever do that again.* She's fifty-one and it'd taken her until fifty-one to do it once.
+She'll have heard that. People who've had things done to them very often think it already and they've felt dirty since they were small and nobody'd ever said so out loud. Here's somebody who did and she did it with a term and it sounds like it's from a book. If it had only been "that was a lot for me" then Renee could've said "oh I'm sorry. It was a lot for me too." They might have laughed. You can't say anything back to a term. She'll go home and she'll go over it and what she'll end up with is a rule. *Don't ever do that again.* She's fifty-one and it'd taken her until fifty-one to do it once.
 
-That's what I'd like people to weigh and the one with the noodles lost an evening and I don't make light of an evening and the other one lost the whole idea of telling.
+That's what I'd like people to weigh and the one with the noodles lost an evening. I don't make light of an evening and the other one lost the whole idea of telling.
 
 ## Why everyone's arms are full:
 

@@ -8,7 +8,7 @@ A boss will say it on the first day and he'll nearly always mean it. "If there's
 
 He's sitting in there and it's about four steps from his chair to the door and he's looked at it and it's open.
 
-He started on that floor himself. He's called Warren and he brings in doughnuts and he hates a closed door because he had a boss once who kept his locked. He'd like for people to walk in. When nobody does then what he thinks is that it must be going pretty well out there and it's a perfectly natural thing to think. If you'd put a bowl of apples out and nobody had taken any for two years then you'd suppose that they weren't hungry.
+He started on that floor himself and he's called Warren and he brings in doughnuts and he hates a closed door because he had a boss once who kept his locked. He'd like for people to walk in. When nobody does then what he thinks is that it must be going pretty well out there. It's a perfectly natural thing to think. If you'd put a bowl of apples out and nobody had taken any for two years then you'd suppose that they weren't hungry.
 
 What he can't see is that he's the only person in the building for whom it's just a door. The hinges and the wood are the same for everyone. But there's something in front of it and it isn't in front of *him.*
 
@@ -16,7 +16,7 @@ What he can't see is that he's the only person in the building for whom it's jus
 
 Out on the floor it's a different length for each of them.
 
-For Pete it's about ten steps since they fish together. For a woman named Ofelia it's a mile and a half and she's got to stand up first and that means that everyone will see her. She's got to walk past the desk of the man whom it's about. When she gets there she'll have Warren's face to look at and she'll have to say it in English and her English goes when she's upset. She doesn't know if he plays cards with that man. If it goes wrong then he doesn't lose anything because he'll still have an office and she's got a visa and it's got the name of the company on it.
+For Pete it's about ten steps since they fish together. For a woman named Ofelia it's a mile and a half. She's got to stand up first and that means that everyone will see her and she's got to walk past the desk of the man whom it's about. When she gets there she'll have Warren's face to look at and she'll have to say it in English and her English goes when she's upset. She doesn't know if he plays cards with that man. If it goes wrong then he doesn't lose anything because he'll still have an office. She's got a visa and it's got the name of the company on it.
 
 So she does what anybody would and she adds it up. On one side there's the chance that he'll do something. On the other there's a job and a country. She walks by with a folder and she goes to the bathroom and washes her hands.
 
@@ -43,7 +43,7 @@ He does go around and it's more than most of them do and I'd ask him what he doe
 - **If nobody's told you anything for two years:** that's not good news. It's the loudest thing that you'll ever hear out of them.
 - **If you're a parent or a teacher or a priest:** you've got one of these too. "You can tell me anything" is an open door. How long's the hall?
 
-It'd be a very short sentence if you wanted to fix it and you could say it on the first day with the same doughnuts. "I'm going to go and find you" would do. She'd be startled and she'd wait to see if he did. On some Thursday or other he'd turn up with his bucket and he'd get told that everything was fine. He'd have to go back the next week. I'd guess that it'd be about the fourth one when she'd look over at Gary's desk and then look back at him and not say anything at all and he'd know that he'd finally gotten to the end of that hallway and that it had been a very long one.
+It'd be a very short sentence if you wanted to fix it and you could say it on the first day with the same doughnuts. "I'm going to go and find you" would do. She'd be startled and she'd wait to see if he did. On some Thursday or other he'd turn up with his bucket and he'd get told that everything was fine and he'd have to go back the next week. I'd guess that it'd be about the fourth one when she'd look over at Gary's desk and then look back at him and not say anything at all and he'd know that he'd finally gotten to the end of that hallway and that it had been a very long one.
 
 ## Where the facts are from:
 

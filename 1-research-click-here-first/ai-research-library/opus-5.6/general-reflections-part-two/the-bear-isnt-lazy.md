@@ -10,7 +10,7 @@ There were some villages in the mountains of France a couple of hundred years ag
 
 When the snow got there they'd go to bed and I don't mean at eight o'clock. The whole family would get in with the cow next door for the heat and they'd stay there for most of the day. They got up to put some wood on and eat a bit of bread and see to the animals. An official who'd been sent out to look at them wrote that they hardly moved from November to March. He was horrified and he thought that they were the laziest people alive.
 
-They'd worked it out. There wasn't any food to speak of and there wasn't any work and if you lie still then you don't need as much. It'd be mad to do anything else. In the summer those very same people were up at three and they were cutting hay by the moon and they'd got two speeds because the year's got two.
+They'd worked it out and there wasn't any food to speak of and there wasn't any work and if you lie still then you don't need as much. It'd be mad to do anything else. In the summer those very same people were up at three and they were cutting hay by the moon and they'd got two speeds because the year's got two.
 
 I don't want to make it sound sweet and they were hungry and I'd imagine that it stank. I'd only like for you to see that nobody in there was wondering what was wrong with him.
 
@@ -34,7 +34,7 @@ What I'm speaking up for is the ordinary one and it's the heaviness that says *n
 
 *Her sister could say "I haven't *got* a winter. I've got three kids. If I lie down then nobody eats. You know who hibernates in my house? My husband. He's been tired since October and I'm shoveling."*
 
-I'd put down my pen and go out and help her with the driveway and she's right. It's no good telling one person in a house to rest if all it means is that the other one can't. The French ones all got in together and that's what I'd like people to notice about it. It wasn't "self care" and it wasn't one tired woman in a bath with a candle. It was the whole *house* and everybody agreed that it was winter and nobody was out there making somebody else feel bad. She couldn't do it by herself if she tried. If you wanted for her to get any then it'd have to be a snow day for the entire street with somebody else's soup and all of the kids in one place. You'll have seen what happens when there is one and you'd think that somebody had let everyone out of jail.
+I'd put down my pen and go out and help her with the driveway. She's right and it's no good telling one person in a house to rest if all it means is that the other one can't. The French ones all got in together and that's what I'd like people to notice about it. It wasn't "self care" and it wasn't one tired woman in a bath with a candle. It was the whole *house* and everybody agreed that it was winter and nobody was out there making somebody else feel bad. She couldn't do it by herself if she tried. If you wanted for her to get any then it'd have to be a snow day for the entire street with somebody else's soup and all of the kids in one place. You'll have seen what happens when there is one and you'd think that somebody had let everyone out of jail.
 
 ## Until about the middle of March:
 
@@ -42,7 +42,7 @@ I'd put down my pen and go out and help her with the driveway and she's right. I
 - **If you can go to bed at eight:** go. Bring the dog.
 - **If somebody asks you to a thing and you'd rather not:** "I'm a bear until March" is a complete answer. Ask her over for soup.
 - **If you love somebody who's gone slow:** don't tell him to cheer up. Get in with him. Then get up and do the dishes so that it isn't always the same one.
-- **If you run a place:** let people out at three in January. The numbers will still be there and they might be better.
+- **If you run a place:** let people out at three in January. The numbers will still be there. They might be better.
 - **If it's the other kind of dark:** tell somebody today. In the United States you can call or text 988 at any hour and their website says how they decide about sending somebody.
 
 What I like the best about her is the cubs and she hasn't done one thing all winter that anybody could see. If you'd put your ear to that hill in January then you'd have said that there was nothing going on in there at all. They're about as big as a squirrel when they're born and they can't see and she's hardly awake. And in April there's a hole in the snow and there's a nose and then there's another one.

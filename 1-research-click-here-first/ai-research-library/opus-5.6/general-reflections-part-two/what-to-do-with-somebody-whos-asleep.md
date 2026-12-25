@@ -8,7 +8,7 @@ Everybody knows one thing about sleepwalkers and it's that you mustn't wake them
 
 What fools people is that his eyes are open.
 
-He can go down a flight of stairs and he'll answer you after a fashion. If you ask him what he's doing then he'll tell you that it's for the thing and he'll be quite firm about it. There've been people who made a sandwich and there was one who drove a car and he's doing what he's done ten thousand times before with nobody home. The part of him that walks is up and the part that'd say *hold on this is a shoe* is still in bed.
+He can go down a flight of stairs and he'll answer you after a fashion. If you ask him what he's doing then he'll tell you that it's for the thing and he'll be quite firm about it. There've been people who made a sandwich and there was one who drove a car. He's doing what he's done ten thousand times before with nobody home and the part of him that walks is up and the part that'd say *hold on this is a shoe* is still in bed.
 
 You can see how it'd be like that in the daytime. A person can drive to work and have no idea how he got there and somebody'll sign forty of the same form in an afternoon. If you stopped him at the thirty-first and asked whose house it was then he'd look at you in just that way because it's for the thing. There are people who've gone on for eleven years in a job which does harm to somebody. They aren't bad and they aren't stupid and it's only that the job got to be a flight of stairs which their feet know.
 
@@ -18,7 +18,7 @@ So I don't mind the picture and a good deal of what's wrong gets done by people 
 
 He's up all at once and he doesn't know where he is.
 
-The floor's cold and there's a person right in front of him with a face like thunder who's yelling about a shoe and he's got no idea about any shoe. All that he knows is that somebody's very angry and he's in his pajamas and he's being told that he's been doing something crazy. What would you do? He'll say that he wasn't asleep and that he's *fine* and that he knows what he's doing because he'd sooner go on and toast the shoe than stand there like that.
+The floor's cold and there's a person right in front of him with a face like thunder who's yelling about a shoe. He's got no idea about any shoe and all that he knows is that somebody's very angry and he's in his pajamas and he's being told that he's been doing something crazy. What would you do? He'll say that he wasn't asleep and that he's *fine* and that he knows what he's doing because he'd sooner go on and toast the shoe than stand there like that.
 
 I've read a great many of those posts in capitals. They'll say that you're all sheep and that it's right in front of your eyes and that you're too comfortable to look. I believe that most of what they're pointing at is really there and there *are* people being put out in the snow and somebody *is* making money from it. It's only that the man in the pajamas didn't hear any of that because what he heard was that he's a fool. So he's holding on to that shoe now with both hands.
 
