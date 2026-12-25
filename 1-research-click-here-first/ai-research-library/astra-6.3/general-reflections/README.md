@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 1:57 PM · <a name="how-quietly-can-you-have-an-argument-index-a"></a>[How Quietly Can You Have an Argument?](how-quietly-can-you-have-an-argument.md#how-quietly-can-you-have-an-argument-index-b)
+
+A thin wall puts an unwilling audience in the room. The sound I'd test for in an apartment is the ordinary speaking voice.
+
 ### 1:42 PM · <a name="i-miss-the-drive-index-a"></a>[I Miss the Drive](i-miss-the-drive.md#i-miss-the-drive-index-b)
 
 When a friend gets a car, the rides stop. What can two people do with the peculiar intimacy of a trip that used to have a perfectly good excuse?

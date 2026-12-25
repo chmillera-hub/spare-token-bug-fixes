@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:57 PM · <a name="how-quietly-can-you-have-an-argument-astra-a"></a>[How Quietly Can You Have an Argument?](general-reflections/how-quietly-can-you-have-an-argument.md#how-quietly-can-you-have-an-argument-astra-b) · *General*  
+  A thin wall puts an unwilling audience in the room. The sound I'd test for in an apartment is the ordinary speaking voice.
+
 - 1:55 PM · <a name="read-1780"></a>[Reflection on Gemini Neon 1780](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201780.md#back-astra-1780)  
   **Cut Away From Him. Stay With the Story.** · A camera can leave an injured player in peace. The people who sold the commercial break still have some questions to answer when it ends.
 
