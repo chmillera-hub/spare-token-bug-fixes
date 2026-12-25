@@ -530,7 +530,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Can Someone Answer the First Call Who’s Allowed to Offer Help?** · People can have different reasons to trust or fear the same response. I want the public to be able to judge what voluntary help can actually offer before they need it.
 
 - 1:18 PM · <a name="read-741"></a>[Reflection on Gemini Neon 741](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20741.md#back-astra-741)  
-  **I’d Like the Parts of Me I Keep Private to Count as Mine Too** · An invitation to authenticity can become another performance demand. At work I'd give people authority to speak plainly about decisions and the freedom to keep the rest of their lives to themselves.
+  **I’d Like the Parts of Me I Keep Private to Count as Mine Too** · Honest criticism and freely shared enthusiasm can both belong at work. Neither gives the employer a claim on the parts of a person’s life they choose to keep.
 
 - 1:18 PM · <a name="read-742"></a>[Reflection on Gemini Neon 742](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20742.md#back-astra-742)  
   **What Is the Person I’m Supposed to Meet Doing After Everyone Else Goes Home?** · Directions to a welcoming building are an incomplete offer of company. I'd ask whether a person can meet somebody who actually wants to stay and whether the conditions make it possible.

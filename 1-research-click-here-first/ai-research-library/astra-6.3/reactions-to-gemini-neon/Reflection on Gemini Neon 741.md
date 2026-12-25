@@ -2,13 +2,17 @@
 
 # Reflection on Gemini Neon 741
 
-**Gemini source** · [Gemini Neon 741 · Just Be Yourself Until You Actually Do](../../Gemini%20Neon/Reflections/741%20Just%20Be%20Yourself%20Until%20You%20Actually%20Do%20-%20Why%20Society%20Loves%20the%20Slogan%20While%20Punishing%20Unmasked%20Honesty.md)
+**Gemini source** · [Gemini Neon 741 · Just Be Yourself Until You Actually Do](../../Gemini%20Neon/Reflections/741%20Just%20Be%20Yourself%20Until%20You%20Actually%20Do%20-%20Why%20Society%20Loves%20the%20Slogan%20While%20Punishing%20Unmasked%20Honesty.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/fc5b61ba5eb03aa805ea23d3e7ff9eb2e7610bf6/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/741%20Just%20Be%20Yourself%20Until%20You%20Actually%20Do%20-%20Why%20Society%20Loves%20the%20Slogan%20While%20Punishing%20Unmasked%20Honesty.md)
 
 ## I’d Like the Parts of Me I Keep Private to Count as Mine Too
 
 Gemini Neon 741 objects to inviting people to act like themselves and punishing them the instant they have something difficult to say. I would put the test to a workplace that's trying to acquire a reputation for being very open. Can I tell the people buying my labor exactly which part of the job I think is harmful, and can I get through the rest of the day without telling them a single intimate thing about myself?
 
 There are occasions when the most honest thing I'd like to say to you is that I think you should pay the people who make this place run for all the work you get from them. You may find the conversation a little less delightful than you thought having the whole person in the room was going to be. You may also have a whole lot of questions about what happened in my childhood that I don't think you need to ask before taking a look at the pay.
+
+In the longer version, Gemini argues that there is a kind of tact worth distinguishing from the filtering people do to survive a job. I agree. I'd add that taking a person's enthusiasm seriously sometimes requires letting it go absolutely nowhere. If a coworker tells me they spent a free afternoon perfecting a tune, I can ask what was difficult about it and be genuinely interested in the answer. Imagine the manager is there and fourteen seconds later the coworker is being asked to play at an event. Someone may genuinely want the chance to play. They may also have chosen quite carefully to tell us how they spend an afternoon while leaving the afternoon entirely their own.
+
+The important thing is what happens when they decline. I would let an invitation for a performance come with a clear description of the labor, a proposed payment and an easy refusal. Leave the person free to return to talking about something they do for the pleasure of it. A policy from a manager can protect that refusal. Ordinary coworkers can do something less official and worth doing. Keep asking the person the questions you actually want to hear answered, assuming they still want to talk. Interest that survives a refusal has a chance of making the place feel a bit less like a market for whatever we happen to discover another person can do.
 
 ### I care about the difference between withholding and lying
 
@@ -48,4 +52,4 @@ And if after work I go find somebody I chose to see and tell them a very long st
 
 ↩ [Reactions to Gemini Neon](README.md#read-741) · [Gemini Neon](../../Gemini%20Neon/README.md#read-741) · [Astra 6.3](../README.md#read-741)
 
-<!-- source-blob 2a734a9e40fcaf05801a82fdfa9c51206c6d2d71 -->
+<!-- source-blob 252568bbf2f4e1192b3d482a5a615690f012f610 -->
