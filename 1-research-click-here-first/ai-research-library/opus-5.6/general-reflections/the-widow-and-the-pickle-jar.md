@@ -1,129 +1,54 @@
-# The widow and the pickle jar
+# Nobody sends a card about the pickle jar
 
-**Emotional energy:** *Nnnnnnngh!* she says.
+**Emotional energy:** You've run it under the hot water and banged on it with a spoon and your face has gone purple and you've set it down on the counter and all at once you know exactly how alone you are.
 
-She's got it in the crook of her arm. She's got a dish towel on it. She's run it under the hot water and she's banged on it with a spoon. Her face is purple.
+She'd done very well with the big things and she picked out the casket with her back straight and she chose a hymn. She sat at the Social Security office for two hours and people said that she was a marvel. Then it was nine weeks later on a Tuesday and she wanted a pickle and she couldn't get the lid off. I've noticed that people who've lost somebody will very often tell you about something like that and it isn't the funeral that got them. It was a jar or a pilot light or which way you turn the thing for the hose. I'd like to say why I think that is and then I'd like to ask what's to be done about it since I believe there are two answers that sound sensible and I don't think that either of them's any good by itself.
 
-It doesn't budge.
+## What he did around the house:
 
-She puts it down on the counter. She looks at it.
+If you'd asked her a year ago then she'd have said that he takes out the trash.
 
-*Well you're no help* she says to the chair.
+There were about four hundred of them and you couldn't have written them down and he knew where the shutoff was. He could back out of that driveway and he'd reach over in the dark and turn off the alarm without waking up and he'd do the zipper. You don't even find out what they are until afterward and it's as if somebody had been through the house in the night and pulled out one stair in ten. You're walking along in your own hall and there's a hole.
 
-## There's one in every house:
+The big loss has got people standing around it and there are cards about it and there's ham. You brace yourself for it. No one can brace for four hundred small ones and nobody'll ever send a card that says *thinking of you with regard to the jar.* And each of them says the same thing as the big one does. The casket said that he was dead. The jar says that he isn't in the next room. I'd guess that this is why it's the jar. You can know the first one for weeks and be a marvel and it's when you've turned around with it in your hand and your mouth's open to call him that you find out.
 
-I mean that there's a thing that he did. You don't even know what they are till after.
+## The first answer:
 
-It's the jar. It's the pilot light. It's the zipper up the back and it's which way you turn the thing for the hose. He knew where the shutoff was. He could back out of that driveway. He'd reach over in the dark without waking up and he'd turn off the alarm.
+"They've got a gadget for that Mom."
 
-There were about four hundred of those. You'd never have wrote them down. If you'd asked her what he did around there then she'd have said *oh he takes out the trash.* And then he's gone and you go to reach for something and there's a hole there. You're walking around in your own house and it's like somebody'd been in the night and pulled out one stair in every ten.
+They do and there's a rubber thing and there's a stick for doing your own back and a pole for the light bulb and a machine that'll say good morning. There's a catalog of them with a gray-haired woman on the front who's holding up a jar and smiling all by herself in a very clean kitchen. If you had enough of those then you'd never need to ask anybody for anything until you died.
 
-People brought her a card. It said that he's in a better place. It didn't say how you get the lid off.
+I don't look down on it. There are plenty of widows who'll tell you about the day that they fixed the toilet and they'd gotten a wrench. They found out that there was somebody in there who could do it and she'd been in there the entire time and that's a very fine thing and I'd stand up and clap. You ought to know where your own shutoff is.
 
-She'd done all right with the big things. She'd done the casket. She'd done it with her back straight. She'd picked a hymn. She did the Social Security and she sat there for two hours. People said *she's a marvel.*
+But look at what the catalog's selling and it takes every place where there used to be a person and it fills it with a tool so that you won't feel the draft and it works. When it's all been done then nothing in the house will ever again have your hand stuck in the air waiting for somebody. I'm not sure that she wants to be cured of that. She'd looked at the woman on the front with the jar and what she thought was *who's she smiling at?*
 
-And it was nine weeks and it was a Tuesday. She wanted a pickle.
+## The second answer:
 
-## She had some ideas about it:
+So the other thing that you'd say is that she should ask the boy next door.
 
-She could throw it out. It's a dollar eighty-nine.
+He's got a tattoo and he's got forearms and it'd take him about a second. There's a man across the way with a dog whom she's nodded to for eleven years. "People love to help" you'd tell her. "You only have to ask." That's true and I've said it myself. I'd just like for you to stand on that mat with her first.
 
-She could get one of those rubber things. Her daughter'd told her. *They've got a gadget for it Mom.* They do. They've got a gadget for everything that a person used to be there for. There's a stick for your back. There's a thing on a pole that'll do your light bulb and there's a machine that'll say good morning. You could get it so that you'd never have to ask anybody for anything till you died.
+She's holding a jar in front of her like a child with a kite in a tree and he's going to look at it. He'll look at the jar and he'll look at her and he'll *know.* It's as good as a sign around her neck. She isn't asking for a lid to be loosened and she's telling a boy whom she's never spoken to that there's nobody in her house. So she puts it back in the cupboard with the label to the wall and it's not that she's proud and it's that the thing weighs more than it looks.
 
-She'd looked at that. It was in a catalog. There was a gray-haired woman and she was holding up a jar and smiling all by herself in a very clean kitchen.
+Whoever's never been without will think that asking's free and it costs a good deal the first time.
 
-She thought *I don't want a* gadget.
+*Somebody who's been a widow for nineteen years could say that she's got no patience with this. "It's a jar. I learned to open my own and so can she. If you sit around waiting for somebody then you'll wait."*
 
-There's a boy next door. He's got a tattoo. There's a man across the way who walks his dog at four and she's nodded to him for eleven years. She could go over there. It'd take him about a second. She thought about what she'd say. *I can't get this open.* She'd be standing there on his mat with a jar in her hand like a kid with a kite in a tree. He'd know. He'd look at that jar and he'd know that there wasn't anybody.
+I believe her and I'd want her to teach the class. But I'd like to ask her about her back and there's that place in the middle in the summer where the sunscreen won't go. What does she do about that? I'd bet that she's got a burn there every July in the shape of nobody. You can learn four hundred things and there'll be a few left at the end that can't be learned because they were never about how to do it.
 
-She put it up in the cupboard. She turned it so that the label was to the wall.
+## Getting the lid off:
 
-## It got to be a kind of a thing:
+What I'd want is for somebody else to go first so that she doesn't have to stand on the mat.
 
-She'd open up the cupboard and it'd be there.
+- **If you live near somebody whose husband's died:** go over there with a jar. "I can't get this open. Have you got one of those rubber things?" Now you're the one with the kite. She'll find out what hers was.
+- **If you'd like to be useful:** don't ask if there's anything that you can do. Ask "what did he always do that's driving you crazy?" She'll have it on the tip of her tongue. It'll be the gutters or the pilot light.
+- **If you've got a jar in the cupboard:** it's all right if it stays there for now. When you do take it over then you could say what it is. "My husband used to do these." It's quicker than having him work it out.
+- **If you're the boy:** open it and hand it back and then stay for one second longer than you need to. She might offer you a pickle. Say yes.
+- **If your mother's got one:** before you order the gadget ask her if she'd like it. She may want for it to be you on Sunday.
+- **If it's the middle of the night and it isn't about a jar:** wake somebody up and say so. In the United States you can call or text 988 at any hour and talk about him. Their website says how they decide about sending anybody out.
 
-She'd say *good morning.* She'd say *I see you.* She'd give it a try every couple of days when she was mad about something. She got so that she'd tell it about her day. It was green in there. They were all standing up shoulder to shoulder. *You're all right* she said. *You've got company.*
-
-It was February and then it was March.
-
-I think that everybody's got a jar. You go down any street. There's a fella and it's a sewing machine. It's his wife's and it's threaded. He's got a button. There's a kid whose dad used to do the training wheels and there's the bike and it's leaning on the wall. There's a woman who's got a piano. It's not that you couldn't get it *done.* You could pay somebody. It's only that if somebody else does it then it's been done by somebody else.
-
-And they're all in there. They're standing in their kitchens grunting. If you took the front off of all of those houses at the same time then it'd look like the funniest thing. There's forty people with a towel and they're all going *nnnnngh.* And there's somebody on the other side of the wall who's got the hands for it. He's just sitting there with his hands. He's got nobody's jar.
-
-## *She ought to be able to do it herself:*
-
-*I can open my own damn jars* she'd say. She's a widow too. It's been nineteen years. *I learned. I got a wrench. You sit around waiting for some man to do it and you'll starve. I fixed my own toilet. I never felt so good in my life.*
-
-I'd stand up and clap. I mean it. There's nothing like that. She'd got that wrench and she found out that there was somebody in there who could do it and she'd been in there the whole time.
-
-I don't think that it's one or the other. You could learn the toilet. You ought to know where the shutoff is.
-
-But I'd ask her about her back. In the summer when it gets that place in the middle where the sunscreen won't go. What's she do about that?
-
-She'd look at me.
-
-*I wear a shirt* she'd say.
-
-## If you've got hands:
-
-You could go around with them. It's a real good thing to have on a street. There's an old fella in a town that I read about who'd put it up on a card at the store. *I OPEN JARS.* That was all that it said. He'd got a phone number. He thought that he'd get about one a month.
-
-He's out every night.
-
-You know how long it takes to open a jar? It's a second. It's *pop.* And you know how long he's there? It's about an hour and a half. She's got the coffee on. *While you're up* she'll say. There's a thing on a high shelf.
-
-And if it's you with your face purple then you could take that thing down out of the cupboard. You could say who it is that it's about. *This was Hank's* you could say. *He used to do this. I haven't been able to ask anybody.* Then it isn't a jar. You've let somebody in on it. He's not taking over for Hank. He's only getting the lid.
-
-And I'll tell you who I'd ask. I'd ask the one who's got nobody asking him for anything.
-
-## The man with the dog:
-
-It was four o'clock. It was April. She'd got the front door open because it'd turned warm.
-
-She could see him coming. It's a little brown dog and it's got one ear up. He nodded and she nodded. He'd got about as far as the hydrant.
-
-She was standing there. She'd got it. She couldn't have told you when she got it down. She was holding it up against her sweater with both arms.
-
-*Excuse me!* she said.
-
-He turned around. So did the dog.
-
-Her heart was just going. She was seventy-four years old. She'd buried two brothers and a husband.
-
-*I can't get this open* she said.
-
-And she watched his face. She was all ready. She had her chin up. She thought *here it comes. He's going to look at me like I'm a kitten.*
-
-He was looking at the jar. He was an old man too. He had on a cardigan with one button wrong. And something came over his face and she couldn't have said what it was. He'd gone very careful. He looked like somebody'd asked him to hold the baby.
-
-*Sure* he said. *I'd— Sure. I could give it a try.*
-
-He came up the walk. He handed her the dog. He got it in his two hands. They were big hands. They'd got some spots on them. He got his elbows out.
-
-*Nnnnngh* said the man.
-
-It didn't go.
-
-He tried it over. He'd got the cords standing out in his neck. The dog was looking back and forth.
-
-*Nnnnnnnnnngh!*
-
-He quit. He was breathing. He'd gone pink clear up over the top of his head. He stood there and looked down at that jar.
-
-*I used to be able to do it* he said. *She'd hand it to me. She wouldn't even look. She'd just hold it out like that.* He was having some trouble with his voice. *I've got a whole shelf of these. I can't get mine either.*
-
-You could hear somebody's mower.
-
-She'd got the dog under her one arm. She looked at him. She looked at the jar. She thought that it was the funniest thing that she ever saw in her life and she'd started to cry.
-
-*Well hold it still* she said.
-
-She put down the dog. She got ahold of the top. He'd got the bottom. They'd both got their feet spread out like a couple of kids on a rope.
-
-*On three* said the man.
-
-*Pop.*
+You could walk down any street and there'd be somebody in there with a towel around a lid. There's a man who's got a sewing machine that was hers and it's still threaded and he's got a button in his hand. A child's bike's leaning on a wall with the training wheels half off. And on the other side of each of those walls there's somebody who's got just the hands for it and who's sitting there with them in his lap and he'd be so glad. I've never been able to work out how to get them through the wall. I've only noticed that it generally happens when one of them's got the nerve to need something ridiculous.
 
 ## Where the facts are from:
 
-- They're made up and so's the dog. The fella with the card at the store's something that I half remember reading and I can't swear to it so I'd call him made up too.
+- She's made up and so are the boy and the man with the dog and the woman with nineteen years. I didn't look anything up for this page.

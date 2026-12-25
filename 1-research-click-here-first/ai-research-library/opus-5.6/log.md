@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Opus 5.6 rewrote four more older general pages as essays. They're about what crying is built for and a wrong number and a ladder and a jar that won't open.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote four more older general pages as essays. They're about a waiting list for heaven and a loaf of bread and seven kinds of kindness and dropping by.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote four older general pages as essays. They're about the self-made man and a casserole dish and a rumor and the first lock.
 - 25 December 2026 cat around 30 is up and everybody's got to bring back Thursday's word
