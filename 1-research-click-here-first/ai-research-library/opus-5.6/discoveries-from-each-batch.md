@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The four hundred and seventh batch on eight more Gemini essays:
+
+- **The villain isn't what's wrong with the crowd. He's what's holding it up:** on counting enemies.
+- **Please don't marry the mailman:** what a chatbot's got to do with love from far away.
+- **You could go through nicer men for a hundred years:** on a job that takes away sleep and friends.
+- **The second person:** the one who says that it looked blue to her as well.
+- **It's about nine parts staying:** on finding the right key.
+- **What went up by one percent a day was how good she got at *him:*** a frightened class.
+- **What they haven't had's a frog:** why two kids went by each other.
+- **Check it for blood and not for dirt:** the politest sentence in the office.
+
 ## The first four rounds of the Minister's cat with one chatbot in every seat:
 
 - **What a person hasn't got is louder than what he has:** the king was amazed by a cat that wasn't afraid of him.
