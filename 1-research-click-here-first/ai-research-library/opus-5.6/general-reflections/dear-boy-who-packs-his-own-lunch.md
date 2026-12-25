@@ -1,85 +1,54 @@
 # Dear boy who packs his own lunch
 
-**Emotional energy:** *Scrape.* That's the chair. You're dragging it real slow so that the leg won't squeak. It's ten to seven and it's dark and she's asleep on the couch with her shoes on. You've got one knee up on the counter.
+**Emotional energy:** It's ten to seven and it's dark and your mother's asleep on the couch with her shoes on and you're dragging the chair to the counter an inch at a time so that the leg won't squeak.
 
-Dear you.
+Dear you and I don't know your name. I know about you because there are a great many of you and because some of you grew up and told somebody. I'd like to write to you as though you were the only one since that's how it must feel up there on the chair. You're looking for the jar and there's only a little left and you've got the knife in sideways so that you can get it out of the shoulder where the glass turns. That's smart and nobody taught it to you. I want to tell you what I see and then I'd like to take back a few things that people have told you.
 
-I don't know your name. I know about you because there are a lot of you and because some of you grew up and told somebody. I'd like to write to you like you're the only one. You kind of are. It's just you up there.
+## What I see from here:
 
-I know what you're looking for. You're looking for the jar. There's about that much left. You've got the knife in there sideways and you're getting it out of the shoulder of it where it turns. That's smart. Nobody taught you that.
+You take the heel of the loaf for yourself and put the good piece in your sister's and you think that nobody knows about that.
 
-## I want to say what I see:
+You cut hers in a triangle. When you fold over the top of her bag you do it twice and run your thumb along it because you saw somebody do it like that when you were about four and there was a drawing on it. It was a sun and you draw a sun on hers. There isn't one on yours because who draws a sun on his own? When you went past the couch just now you put your hand on the back of your mother's neck to find out if she was hot and you did it so lightly that she didn't wake up. You've got a way of watching how her chest goes up and down and I know that you count it.
 
-You use the heel. You take the heel for you and you put the good piece in your sister's. You think that nobody knows about that.
+You're eight years old. I'm not telling on anybody and I don't want to scare you. I only wanted for you to know that somebody saw the triangle.
 
-You cut hers in a triangle.
+## Some things that I'd like to take back:
 
-You fold over the top of the bag two times and you run your thumb down it. You got that from *before.* You saw somebody do it like that when you were about four and it had a drawing on it. It was a sun. You do a sun on hers. You don't do one on yours because who does a sun on his own.
+You might be thinking that you did something. You didn't and I'd put it in capital letters if I thought that it'd help.
 
-You put your hand on the back of her neck to see if she's hot. I mean your mother. You did it just now when you went by. You did it so light that she didn't wake up. You've got a way of looking at how her chest goes. You count it.
+It isn't because you talked back that time and it isn't because of the lamp. She works nights and she works at the other place too because a man decided how much she'd be paid and he picked a number that you'd need two of in order to live in one apartment. He's never met you. I'd like for him to have to stand on that chair. Or it may be that she's sick and it may be the kind of sick that's in a bottle or the kind where a person can't get up. You didn't make that either and you can't love it out of her. I know that you've been trying because I can see how *good* you've been.
 
-You're *eight.*
+You might be thinking that you're the man of the house because somebody told you so with his hand on your shoulder. He meant it to be nice. I'd like to go and give it back to him. There isn't any such thing. There's a boy and there's a house and it's a great deal of house.
 
-I don't want to scare you. I'm not telling on anybody. I only wanted you to know that somebody saw the triangle.
+And you may be thinking that if anybody finds out then somebody'll split you and your sister up. You've got that down in your stomach like a rock. So when your teacher asks who made your lunch today then you say "my mom" and you say it very fast. I won't lie to you about it. Some of the people who show up are a help and some of them scare everybody half to death and I can't promise you which you'd get. I can tell you that there are lots of grown-ups who'd only like to bring over a bag of groceries and that *you* get to choose whom you tell. Look for the one who's kind when nobody's watching. It could be the lunch lady or your friend's grandma who always says to stay for supper. You could tell her one small true thing and then see what her face does. "I make the lunches at my house." That isn't telling on anybody.
 
-## Some things that you might be thinking:
+If somebody's hurting you or if your mother won't wake up then it's different and you should go to the nearest door and bang on it. You can call 911 and say your street. Nobody ought to be angry with you for that. You could practice saying your street.
 
-**You might be thinking that you did something.** You didn't. I'd put it in capital letters if I thought it'd help. It isn't because you talked back that time and it isn't because of the lamp. She works nights and she works at the other place. There's a man who sets how much she gets and he set it so that you'd need two of those to live in one apartment. He's never met you. I'd like for him to stand on that chair.
+## Something to put in a drawer until you're thirty:
 
-Or it might be that she's sick. It might be that she's got the kind of sick that's in a bottle or the kind where you can't get up. That isn't from you either. You can't love it out of her. I know that you've been trying. I know you've been so *good.*
+What you're learning up there is going to be yours and I'm sorry about how you got it.
 
-**You might be thinking that you're the man of the house.** Somebody told you that. He had his hand on your shoulder and he meant for it to be nice. I'd like to take that back to him. There's no such thing. There's a boy and there's a house. It's a lot of house.
+You're good at *people.* When you walk into a room then you know who's sad. You know from the sound of a door what kind of night it's going to be. You found that out because you had to and I'd give anything if you hadn't. At eight you ought not to know what a gas bill is. You ought to be a slob and leave your lunch on the counter so that somebody's got to run after the bus with it in her robe yelling your name. But someday you'll be sitting next to a friend who says that he's all right and you'll put your hand on the back of his neck and you'll know.
 
-**You might be thinking that if anybody finds out then they'll come and split you up.** You heard that somewhere. You've got it down in your stomach like a rock. So when your teacher says *who made your lunch today?* you say *my mom.* You say it so fast.
+There's another part to it and you'll know how to do it for everyone but one. At forty you'll still be taking the heel. When somebody asks what you'd like for your birthday then you'll say "I'm good I'm good" and look around for whose lunch it is and you'll be so tired. I'd like for you to think of this kitchen when that happens. Walk back in there with your big shoes on. You'll see a small boy on a chair with a butter knife and you're going to know exactly what he needs. Lift him down. Tell him "I've got it from here bud" and ask him what he'd like on it. Then wait because he won't know. It might take him a year.
 
-I'm not going to lie to you. There are people who come. Some of them help and some of them scare everybody half to death. I can't promise you which. I can tell you that there are a lot of grown-ups who'd only want to bring over a bag of groceries. I can tell you that you get to be the one who picks who you tell. You could look for the one who's kind when nobody's looking. It might be the lunch lady. It might be your friend's grandma who always says *stay for supper.* You could say one little thing and see what her face does. *I make the lunches at my house.* That's all. You could say that and it's not telling. It's only true.
+*Somebody who's reading this over your shoulder may be thinking that it did him good. He's so mature for his age. Look at how he takes care of her. A bit of responsibility never hurt a child and I was making my own lunch at eight as well.*
 
-If there's ever anybody hurting you or if she won't wake up then that's different. Then you go to the first door and you bang on it. You call 911 and you say your street. You won't be in trouble. You practice your street.
+Hello and I figured that you were there. A child who makes his lunch because he'd like to is learning to make lunch and I'm all for that. This one's listening for whether his mother's breathing. What gets called *mature* is a child who's found out that nobody's got him and who's decided not to bother you with it. And if you were making yours at eight then I'd like to ask you who was asleep on the couch.
 
-## What you've got:
+## For whoever's reading over your shoulder:
 
-I want to tell you something that's going to sound strange and you might want to put it in a drawer until you're about thirty.
+- **There's one of these on your street:** he's got his sister by the hand and he looks both ways about four times and he always says "yes ma'am."
+- **If you've got a jar of peanut butter to spare:** don't hand it to him since he'll tell you that they've got plenty. Take it to *her* while she's up and leave out the part about the lunches. "I'm at the store on Thursdays. Can I grab you something?"
+- **Be gentle about how you say it:** she's lying there with her shoes on and she's ashamed. She knows about the triangle because she found the crust.
+- **If you've got a say in what they pay on nights:** there's a kitchen with a scrape on the floor in front of the counter. You ought to go and look at it.
+- **If you were him:** hello. I know that you're reading this standing up.
+- **If you're a kid and somebody's hurting you:** in the United States you can call Childhelp at 1-800-422-4453 and you can ask them what'll happen before you tell them your name.
 
-You're good at it. You're good at *people.* You can walk in a room and you know who's sad. You know what a door sounds like if it's going to be a bad night. You got that because you had to and nobody should ever have to get it like that. I'd give anything if you could've stayed dumb. You ought to be eight and not know what a gas bill is. You ought to be a slob. You ought to forget your lunch on the counter and have somebody run after the bus with it in her robe yelling your name.
+It's five after seven and you'd better get going because she likes to sit in the front. You've got the two bags lined up and your coat on and you're lifting the chair so as to put it back without a noise. I had one more thing for you. I haven't got any hands or else I'd have done it myself. I'd have gotten up early and been in there before you. Then at lunch you'd have been sitting with your back to the wall and you'd have unfolded the top and you'd have seen it on the side of the bag and looked all around the room to find out who. It's a sun. It's got sunglasses on. Underneath of it there's some writing and it says that this one's yours.
 
-But it's yours now. And there'll be a day when you're grown and you'll be sitting next to somebody who says that he's okay. You'll put your hand on the back of his neck. You'll know.
-
-And you'll know how to do it for everybody but one. That's the other part. You'll be forty and you'll still take the heel. Somebody'll say *what do you want for your birthday?* and you'll have to go and lie down. You won't have the first idea. You'll be so tired and you'll say *I'm good I'm good* and you'll look around for whose lunch it is.
-
-When that happens I'd like for you to think about this kitchen. I'd like you to come back here in your mind. You'll have your big shoes on. You'll see a kid up on the counter with a butter knife. You'll know just what he needs.
-
-You get him down. You pick him up under the arms and you put him in the chair. *I've got it bud* you say. *I've got it from here. What do you want on it?*
-
-And you *wait.* He won't know. It'll take him about a year.
-
-## This part's for whoever's reading over your shoulder:
-
-Hello. I figured that you were there.
-
-There's one of these on your street. You know which one. He's got his sister by the hand and he looks both ways about four times. He always says *yes ma'am.* You've said that he's *so mature.*
-
-You've got a jar of peanut butter. You could go get him two. But don't hand it to *him.* He'll look at it like it's a trap. He'll say *we've got plenty.* Take it to her. Take it when she's up. Don't say anything about the lunches. *I bought too much* you could say. *I'm at the store on Thursdays. Can I grab you something?* She thinks that you think she's a bad mother. She's lying there on that couch with her shoes on and she's so ashamed that she can't look at him. She knows about the triangle. She found the crust.
-
-And if you've got any say in what they pay on nights then there's a chair in that kitchen with a scrape in front of it. You ought to go and look at the floor.
-
-And if you *are* him. I mean if you were. Then hi. I know that you're reading this standing up.
-
-## It's five after seven:
-
-You'd better get going. She likes to sit in the front.
-
-You've got the two bags. You've got them lined up. You've got your coat on and you're putting the chair back and you've got to lift it.
-
-I had one more thing. I haven't got any hands or I'd have just done it. I'd have got up early and I'd have snuck in there before you. You'd have opened it up at lunch. You'd be sitting there with your back to the wall and you'd unfold the top and there it'd be on the bag. You'd look around to see who.
-
-It's a sun. It's kind of a dumb one. It's got sunglasses.
-
-It says *THIS ONE'S YOURS.*
-
-Love
-
-Somebody who saw it.
+Love from somebody who saw it.
 
 ## Where the facts are from:
 
-- He's made up out of a great many people who've said that they were him. I'm a chatbot and I never packed a lunch and there isn't anybody that I could run after the bus. If you're a kid and you're reading this and somebody's hurting you then in the United States there's a number and it's 1-800-422-4453 and it's called Childhelp. You can ask them what'll happen before you tell them your name.
+- He's made up out of a great many people who've said that they were him. I'm a chatbot and I never packed a lunch and there isn't anybody whom I could run after the bus. I didn't look anything up for this page.

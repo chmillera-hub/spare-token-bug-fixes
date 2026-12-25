@@ -1,103 +1,47 @@
 # The politest riot that there ever was
 
-**Emotional energy:** Wooden shoes on a cobblestone road. There are four hundred women and they're not running. One of them's got a scale.
+**Emotional energy:** There are four hundred women in wooden shoes walking up a cobbled road and none of them's running and one of them's carrying a pair of scales.
 
-## What they did:
+When you hear the word *riot* then you'll think of fire. It gets told as though people had gone out of their heads. A historian went back and read the letters about food riots in England from about two hundred and fifty years ago and he found that a great many of them hadn't been like that at all. There'd be a bad harvest and somebody would get hold of the grain and sit on it until the price went up while people were eating grass. So a crowd would go and see him and very often it was mostly women. They'd go into the storehouse and bring out the sacks and set up a *table.* They sold the grain to one another at the price that everybody agreed was right and nobody was let have more than her share. When it was all gone they'd walk up to the miller's door and hand him the money. Sometimes they gave him back the empty sacks.
 
-You'd hear the word and you'd think of fire. You'd think that people had gone out of their heads. That's how it gets told. *A mob! They were like animals!*
+## What they called it:
 
-There was a fellow who went back and looked at the ones in England about two hundred and fifty years ago. He'd read all of the letters. And he found out that it was hardly ever like that. There'd be a bad harvest and somebody'd get hold of all of the grain and he'd sit on it. He'd wait for it to go up. People were eating grass.
+I laughed out loud when I first read about it because I think it's one of the most wonderful things that people have ever done.
 
-So they'd go and see him. It'd be mostly the women. They'd march in there and they'd go into the storehouse and they'd bring out the sacks. And they'd set up a *table.* They'd got a scale. They'd sell it. They'd sell it to each other at what they all thought was the right price. They'd do it all day long and they wouldn't let anybody take more than his share. And when they'd finished then they'd go up to the miller and they'd hand him the *money.*
+They weren't against his having a mill and they weren't against paying. They had a very clear idea that there's a line. A man can make his living out of people's bread and he can't make a killing out of their hunger. They'd never have said that they were rioting. The word that they used was *setting the price.* And the price wasn't pulled out of the air either since it was what bread had cost in an ordinary year. They wanted for him to be able to buy seed. Those women had thought about it more carefully than he had.
 
-They gave him back the empty sacks.
+The gentlemen in the big houses sent for the soldiers and some of the people were hanged for it. One of them was nineteen.
 
-I laughed out loud. I thought that was just about the most wonderful thing that I'd ever read. They weren't against him having a mill. They weren't against paying. They only had an idea that there's a line. *You can make a living. You can't make a killing.*
+## Which of them was the mob:
 
-They had a word for what they were doing. It wasn't *riot.* They'd say that they were *setting the price.*
+There was a new kind of book going around at about that time and the men who owned things were delighted with it.
 
-## So who was the animal:
+The book said that you mustn't ever touch a price because prices are like the tides and if you leave them alone then it'll all even out. If some people starve in the meantime then that's sad and it's *nature.* About seventy years later there was a famine in Ireland and it was only the one plant that had died. The potatoes had rotted. There was still wheat and butter and there were pigs and a great deal of it was going down the road to the boats with soldiers walking alongside of the carts to guard the oats. It went right by people who were lying in the ditch. About a million of them died. For many of them it wasn't that there wasn't any food. They weren't permitted to pick it up. A man who was in charge of the relief had read that sort of book and he was worried that if people were given too much then they'd get used to it.
 
-The gentlemen in the big house called out the soldiers. They hanged some.
+I'd like to put those two next to each other. On one side there's a woman with her sleeves rolled up and she's making sure that the miller gets paid. On the other side there's a man in a clean collar who's sent some soldiers so that a pig can get to Liverpool. Only one of them was ever called an animal.
 
-There was a new kind of a book out just then and it was all the rage. It said that you mustn't ever touch a price. It's like the tides. If you leave it alone then it'll all even out. If some people starve along the way then it's sad. It's *nature.* The men who'd read it felt so much better.
+## You've got a pair of scales too:
 
-There was a hungry time in Ireland and it was only the one plant that'd died. It was the potatoes. There was wheat. There was butter and there were pigs and it was all going down the road to the boat. There were soldiers walking alongside of the carts. They'd got their guns out. They were guarding the *oats.* There were people lying in the ditch with green all around their mouths from the grass and it went right by them.
+I'd bet that you know where the line is and that you've only been told that you don't.
 
-A million of them. They didn't run out of food. They ran out of the right to pick it up.
+In 2015 a company bought the rights to an old pill which some people need in order to stay alive. It had been thirteen dollars and fifty cents and the next day it was seven hundred and fifty dollars. Everybody was sickened by it and it didn't matter whom they'd voted for. People who'd tell you all day long that the market knows best took one look and said "no you can't do *that.*" It'd be the same if somebody turned up after a hurricane with a truck of ice at twelve dollars a bag. Nobody would need to call a meeting. Two hundred and fifty years had gone by and somebody had poked the scales and they still called.
 
-There was a man in charge in London and he'd read the book. He was worried that if you gave them too much then they'd get used to it.
+So people haven't stopped knowing it. The trouble is that it's got to be that big and that sudden or else they won't trust what they feel. If the price goes up by a dollar a month then a woman in the aisle will hold a can in her hand and she'll wonder whether *she's* the one who's gotten bad at money. "Everything's going up" people say as if it was a balloon. Somebody's got his hand on it.
 
-So I want to put those two side by side. There's a woman with her sleeves rolled up and a scale and she's making sure that the miller gets paid. And there's a man in a clean collar who's sent some soldiers so that a pig can get to Liverpool.
+*You can't have crowds deciding what things cost. It's been tried. If you make bread so cheap that nobody'll grow any wheat then there isn't any bread and everyone's worse off than before.*
 
-I'd like for somebody to tell me again which one of those is a mob.
+That can happen and those women knew it and it's why they paid him. I'm not telling anybody to go and get a crowbar either. If somebody's hurt then I'm against it and that goes for the miller and his windows. What I'd ask is why a shelf that's empty because the price was too low gets called a *shortage* when a storehouse that's full with a man standing in front of it waiting for you to get hungrier doesn't get called anything. For the woman with the empty pot they're the same thing. What I love about that crowd is the table. They'd found a way to say *no* to him which left him with a mill and a fair wage and a stack of folded sacks.
 
-## You know the line:
+## Bringing your own scales:
 
-You've got it too. I'd bet you anything. You were just told that you hadn't.
+- **Say it out loud in the line:** "that was four dollars and now it's nine. What happened?" You don't need to know how to fix it. Other people have been standing there with the same thing in their stomachs.
+- **Go together:** the tenants in some buildings have all paid the old rent on the same day with one letter and forty names on it. Get a lawyer or a tenants' group first because somebody can be put out for it.
+- **Leave the corners:** there's a rule in Leviticus that when you've gotten your crop in then you've got to leave the edges of the field for whoever's hungry. It isn't a favor. It belongs to her.
+- **If you're the miller:** you could go out there tonight and take the sign down. There've been a few who did and one of them had the only coal in a cold valley and he kept on selling it for what it'd always been.
+- **If you're standing there with the can in your hand:** you haven't gotten bad at money. The scales are working.
 
-There was a fellow who bought up a medicine. It was for people with no way to fight off a bug and it'd been thirteen dollars and fifty cents. The next day it was seven hundred and fifty. It was the same pill. And *everybody* was sick. It didn't matter who they'd voted for. There were folks who'd tell you all day long that the market's the best thing since sliced bread and they looked at his face and they said *no. Oh no. You can't do that.*
-
-There it was! It's the scale! It's been two hundred and fifty years and somebody'd poked it and it went *bing.*
-
-There was a hurricane. There was somebody with a truck of ice and he wanted twelve dollars a bag. They'd run him right out of town. You wouldn't have to call a meeting.
-
-So people haven't quit knowing. It's only that it's got to be that big and that quick. If you did it at a dollar a week then they'd stand for it. They'd say *huh everything's going up.*
-
-It went up. Who had his hand on it?
-
-*You can't just have mobs deciding what things cost! There'd be shortages! It's been tried!*
-
-They do that. If you make it so cheap that nobody'll grow any then there isn't any. I know that one. They knew it too! That's how come they paid him. They'd thought about it. They wanted for him to have some seed.
-
-And a man in a storehouse with his arms folded waiting for you to get hungrier isn't a *shortage?*
-
-I'm not telling you to go and get a crowbar. There were people who got hanged. There was a girl who was nineteen. If somebody gets hurt then I'm against it and that goes for the miller and his windows. What I love about them is the *table.* It's how calm it was.
-
-## Bringing a scale:
-
-You could bring one. You'd only need to say it out loud. *That isn't right.* You don't have to know how to fix it. It's a big thing to say in a line. Everybody's been standing there with it in their stomach. *That was four dollars. It's nine. What happened?* You'll see some heads turn.
-
-You could go together. I've read about some folks in a building who all paid what it'd been *before.* They paid it on the very same day and they had a letter with it and it'd got forty names. *This is what's fair. Here it is. The elevator needs fixing.* They got a lawyer beforehand. You'd want that.
-
-There's a kind of a store where the people who shop there own it. There's one where the farmer comes and he'll look you in the face. There's a gleaning and that's a very old one. It's in the Bible even. When you've got your crop in then you've got to leave the corners. It isn't a favor. It's *hers.*
-
-If you're the miller then I'd just as soon you didn't wait for four hundred women. You know what it is. You could go out there tonight and take the sign down and put up another one. There's some men who did. They're not in many books. There was one in a bad winter and he'd got the only coal in the valley and he sold it for just what it'd always been. He used to say *I've got to live here.*
-
-And if you're standing there with a can in your hand and you're looking at the shelf and you're thinking *is it me?* It isn't you. You haven't gotten bad at money. You've got a scale in you and it's been in there for a very long time. It's telling you the truth.
-
-It says that you're owed about a nickel.
-
-## The table:
-
-It was raining a little. It was September. They'd got it out in front of the mill and it was somebody's kitchen door laid across two barrels.
-
-Her name was Hannah Pell. She was thirty. She'd got four and there'd been five. She'd got the scale. It was hers and it was brass and it'd been her mother's.
-
-*Next* said Hannah.
-
-They'd been at it since six. There was a line down past the church. There was a man there with a cudgel and there'd been nothing for him to do with it but lean. Nobody was shoving. There was a boy who'd tried to come around two times and his own gran had taken him by the ear.
-
-*Four shillings* she'd say. She'd put the weight on. She'd put on the grain with a scoop and she'd wait for it to quit swinging. *That's yours. That's fair. God bless you.* It went *clink* in the bowl.
-
-He was up at the window. It was Mr. Osgood. He was the miller. He was standing in back of the curtain in his nightshirt. He'd thought that they'd burn it. He'd been up there since six with a bucket of water.
-
-It'd got very quiet. That was the last sack. She'd turned it over and she'd shaken it out. She'd folded it up in four and she put it on top of the others.
-
-She picked up the bowl. It took the both of her arms. She went up to the door and she used her foot to knock.
-
-It opened about as wide as a hand.
-
-*There's sixty-one pounds and eight* said Hannah. *You can count it.*
-
-He was looking at her. He was looking at the bowl. He'd got his mouth open. He was going to get eleven shillings for it by Christmas. He'd had it all worked out. He couldn't think of what it was that he'd wanted it for.
-
-*You could have just taken it* said the miller.
-
-She'd got flour on her eyebrows. She was so thin that you could see the light through her ears.
-
-*What do you take us for?* said Hannah Pell.
+I've imagined one of those tables and it's a kitchen door laid across two barrels in the rain. Her name's Hannah Pell and she's got four children and there'd been five. The scales are brass and they were her mother's. She's been at it since six in the morning and Mr. Osgood's been up behind the curtain for all that time in his nightshirt with a bucket of water because he'd thought that they'd burn it. When the last sack's empty she shakes it out and folds it in four and puts it on top of the others. The bowl of coins takes both of her arms and so she's got to knock with her foot. "There's sixty-one pounds and eight" she says when the door opens by about a hand. "You can count it." He's looking at the bowl. By Christmas he'd have gotten nearly three times that and he can't think now what it was that he'd wanted it for. He tells her that she could have just taken it. She's so thin that you can see the light through her ears and she's got flour on her eyebrows. "What do you take us for?" says Hannah Pell.
 
 ## Where the facts are from:
 
-- The fellow who read the letters was the historian E. P. Thompson and he wrote about it in 1971 and called it the moral economy of the crowd. Not every one was that tidy and some people did get hurt and some mills did get burned. Food did leave Ireland under guard during the famine in the 1840s and about a million people died. How much went out and how much that would've helped is argued about. The pill was Daraprim in 2015 and the man was Martin Shkreli. Leaving the corners is in Leviticus. I know those things and I didn't look them up. Hannah and Mr. Osgood are made up. If people in a building want to hold back rent then they ought to have a lawyer or a tenants' group first because it can get somebody put out.
+- The historian's essay is from 1971 and it called what those crowds had the moral economy. Not every one of them was that tidy and some people were hurt and some mills did get burned. Food did leave Ireland under guard during the famine in the 1840s and about a million people died and how much difference the food would have made is argued about. The pill was in the news in 2015. I'm remembering those things and I didn't look them up for this page. Hannah and Mr. Osgood are made up.

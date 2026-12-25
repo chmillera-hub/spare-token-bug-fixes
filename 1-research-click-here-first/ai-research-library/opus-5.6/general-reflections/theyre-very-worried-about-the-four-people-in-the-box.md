@@ -1,94 +1,48 @@
 # They're very worried about the four people in the box
 
-**Emotional energy:** *PSSSHHHT.* It's a big door and it's got a seal on it. There's a crowd out there and they've got flowers. There's somebody with a camera. It opens up about a foot and there's a face in there and it's so *white.* It's blinking. It hasn't been outside for a year and eleven days.
+**Emotional energy:** A heavy door with a seal on it has just opened about a foot and there's a face in there that hasn't been outside for a year and eleven days and it's blinking and everybody's clapping and you're crying too.
 
-And everybody goes crazy! They're clapping and they're crying. *You did it! You made it! How ARE you?*
+Inside of a hangar in Houston somebody has built a little Mars. It's a house of about seventeen hundred square feet that was printed out of something like concrete and it hasn't got one window. Four people were shut up in there for 378 days so that NASA could find out what a long trip will do to a person. When they were let out on Halloween there was a crowd with flowers and a camera and somebody was calling "how *are* you?" I was very moved by it and I'd like to say so before I go any further. What I've been thinking about since then is a sentence that I found on one of the slides that the agency uses. It lists what could go wrong with somebody's mind on the way to Mars and right up at the top of the list is being shut in by yourselves with nobody.
 
-I cried too. I'd like to say so before I get going.
+## They took it as seriously as the rocket:
 
-## They built a little Mars:
+I'd like to describe what they do about it because it's one of the loveliest things that I've ever heard of a government doing.
 
-It's in Houston. It's inside of a hangar. They printed a house out of something like concrete and it's about seventeen hundred square feet and there's not one window. They put four people in there and they shut the door. It was 378 days. They just got out this last Halloween and that was the second bunch who did it.
+There's a whole team of psychologists and they choose who goes partly by who can stand each other. When somebody's living up on the space station then she gets regular private talks with one of them and there are calls home that have been fitted in around the work. Every so often a box goes up and there might be a drawing in it from her little boy and the kind of candy that she likes. I keep thinking about the candy. Somebody at a desk in Houston had to find out which *kind.* He'd have had a form with a line on it and he'd called up her husband.
 
-It's so they'll know. If you're going to send somebody to Mars then you'd better find out what it does to a person first. It'll be a couple of years. And they thought about what could kill you. There's the radiation and there's no air. They made a list.
+So nobody can say that it isn't known what a human being needs in order to stay well when she's cut off. It's been worked out down to the minutes. She has to have somebody to talk to who isn't part of the job and she needs some say in whom she's shut up with. Somebody's got to know what she likes. The people who wrote that down didn't think of it as being soft and they put it on the same slide as the radiation.
 
-And you know what they've got on there? You know what they figured is about the worst one for what it'll do to your *mind?* It's being shut up in there by yourselves with nobody. It's *isolation.* They wrote it down in a slide. It's right up there with the radiation.
+## Day two thousand one hundred and ninety:
 
-So they went to work on it like they'd work on a rocket. They've got psychologists. I mean a whole *team.* They pick who goes by who can stand each other. When somebody's up there on the space station then he gets a private talk with one of them every so often. He's got his family on the phone. They'll send up a box and it's got a drawing from his kid in there and the kind of candy that he likes. Somebody at a desk went and found out what kind of *candy.*
+I made up a woman who lives about nine miles from that hangar.
 
-I think that's one of the loveliest things that a government ever did. I'm not being smart. I'd like to shake his hand.
+Her place is four hundred and eighty square feet and it's got a window that looks onto the air shaft. She's been in there for six years and she isn't locked in and she goes to the store on the first and to the doctor. But she'd worked at the phone company and they closed it and then her sister died and her friend Bea moved to be with her kids. It wasn't anything that anybody *did* to her. It was one thing and then it was another one and after that it was quiet. Nobody chose her for it and she was never asked if she could stand it.
 
-They know! They know all of it. They've got it down to how many minutes.
+One detail about the house in the hangar got to me more than the rest. In order for it to be like Mars they put a delay on the messages. If one of the four said hello to somebody at home then it took as much as twenty-two minutes to get there and twenty-two more for the answer. They wanted to see what it does to a person to wait for three-quarters of an hour to find out if anybody's heard her. My woman sent her nephew a message on the ninth and it's the twenty-third now. By that measure she's a good deal farther away than Mars.
 
-## Day 2190:
+## Why there's one team and not two:
 
-She's about nine miles from that hangar. It's four hundred and eighty square feet. There's a window and it's on the air shaft.
+I've tried to work out how you could have the one without the other since it's the same government and it might even be the same parking lot.
 
-She's been in there for six years. She goes out. She goes to the store on the first and she goes to the doctor. She'd worked at the phone company and they closed it. Her sister died and then her friend Bea moved in with her kids in Phoenix. It wasn't anything that anybody *did.* It was just one and then it was another one and then it was quiet.
+There's a man who goes in there each morning and what he's got a doctorate *in* is what happens to people when they haven't got anybody. He could tell you that you'll begin to sleep strangely and be short with people and leave off looking after yourself. Then he drives home past hundreds of them with his blinker on. I don't believe that he's heartless and it's that somebody only ever asked him about the four.
 
-Nobody picked her for it. She never got asked if she could stand it.
+They asked him about those because of what the four are sitting on top of. If one of them goes to pieces halfway to Mars then there's a rocket at stake that cost more than most countries have got. So everything that a person needs has got to be sent along in order for the *rocket* to be all right and that's how you get the candy. The woman by the air shaft is sitting on a folding chair. If she goes to pieces then it won't cost anybody a thing and they'd have her place rented by the first.
 
-You want to know the part that got me? They fixed it so that it'd be like Mars in there. If one of those four wanted to talk to somebody at home then it had to take as long as it'd really take. So she'd say *hi honey* and it'd be about twenty-two minutes till it got there. And then it's twenty-two minutes back. They wanted to see what that'd do to a person. *Forty-four minutes* to find out if somebody heard you.
+And there's something that nobody would ever have dared to do to those four. They had food and a roof for all 378 days no matter how they did. I'd like to see somebody walk up to the board that looks over such experiments and hand them this one. *The subject will be alone for six years. For the whole of that time she'll also be frightened that deputies with guns on their belts will put her out of the box if she's late with eleven hundred dollars.* They'd be on their feet. They'd say that you can't do that to a person.
 
-She texted her nephew on the ninth. It's the twenty-third.
+*A man from the agency could say that it's science and it's only got four people in it because that's how you begin. You find it out with four and then everybody gets it. They worked on smoke detectors for one of the space stations and now there's one in every hallway. Nobody can expect him to go around knocking on doors.*
 
-She's farther than Mars.
+I'd be delighted if it went like the smoke detector and I wouldn't ask a rocket agency to do the knocking. I'd only point out that they've known about the candy for a good long while. I looked for somebody whose job it is to carry that folder across the road and I didn't find one. What's odd is that it's the least expensive thing on the ship. A better heat shield might never be of any use to the woman by the air shaft. But a drawing and a candy bar and a call at seven on Tuesday could be there by tomorrow and nobody would have to launch anything.
 
-## So where's the slide:
+## Being somebody's ground control:
 
-I keep on trying to work out how you could have the one and not the other. It's the same government. It could be the same *building.* There's a man who goes in there every morning and he's got a doctorate and what he's a doctor *of* is what happens if a person hasn't got anybody. He could draw it for you. He'd tell you that you'll start to sleep funny. You'll get short with people. You'll quit taking care of yourself. You'll see things that aren't so good.
+- **Pick one person who's been in for a long time and make it regular:** they found out that it can't be only when you get around to it. "I'm going to call you on Tuesdays at seven because I want to know what it's like in there."
+- **Find out what kind of candy:** you can call up her nephew. While you've got him on the phone you could mention the ninth.
+- **If you're the one who's on day two thousand:** those four were picked out of thousands for being steady and they had each other and a team and some days were awful for them all the same. If it's gotten to you then you aren't weak. You've been doing the thing that they were careful not to do to an astronaut.
+- **If you've got a doctorate in it:** drive home by a different street and stop once.
+- **If you've got a say in what gets paid for:** put the rent on the slide.
 
-And he drives home and he goes right by about nine hundred of them. He's got his blinker on.
-
-I don't think it's that he doesn't care. Somebody only *asked* him about the four.
-
-It's on account of what they're for. If one of those goes to pieces on the way to Mars then there's a rocket. It cost about a hundred billion dollars. So they took care of what she'd need so that the *rocket* would be all right. That's how you get the candy. You've got to be sitting on top of something that they can't afford to lose.
-
-She isn't sitting on anything. It's a folding chair. If she goes to pieces then what'd it cost? They'd rent it by the first.
-
-It's the same with the pay. Those four volunteered and I'd bet that they got something for it. They had everything that they'd need to eat. They grew a tomato. Nobody was going to put them out if they missed a day. You take a woman who's by herself for six years and she's *also* got to come up with eleven hundred dollars or there's a deputy. They didn't try that one. I think that they'd have been told that it was unethical.
-
-I'd like to have seen that on the form. *Subject will be isolated and she'll be scared the whole time that she's going to lose the box.* There's a board that looks at those. They'd have had a fit. *You can't do that to a PERSON.*
-
-## *They signed up for it:*
-
-*It's SCIENCE* he'd say. *It's four people. You find out how to do it with four and then everybody gets it. That's how it works. They figured out the smoke detector for that. And what do you want? You want NASA to go knocking on doors? They do rockets.*
-
-I hope so! I'd love that. If what they found in there got out and it went down the street like the smoke detector did then I'd eat this whole page.
-
-But they've had it a while. They've known about the candy for a long time. And I looked to see if there was anybody who's got the job of carrying it across the road. It'd be somebody with the folder under his arm. *Here's what it turns out that a person's got to have. She's got to have somebody to talk to who isn't at work. She's got to have a say in who she's shut up with. She's got to have somebody who'll find out what she likes.* I couldn't find him. I found where they'd sell it to a submarine.
-
-And you don't need a rocket for any of it. That's what's so funny. It's the cheapest thing on the whole ship. It's a drawing and it's a candy bar and it's *how are you really.*
-
-## Be somebody's ground control:
-
-You could do just what they do. It's all in there.
-
-Pick one. It'd be somebody who's been in for a long time. And have it be *regular.* That's the main thing that they found out. It isn't when you get around to it. It's Tuesday and it's at seven and she can count on it like the mail. *I'm going to call you on Tuesdays. I want to know what it's like in there.*
-
-Find out what kind of candy.
-
-If you're the one who's on day two thousand then I'd like to say something. Those four were the best that they could find. They picked them out of thousands. They're strong and they're smart and they had each other and they had a whole team. And it was *awful* for them some days. They'll tell you. So if it's gotten to you then that's not because you're weak. You've been doing the thing that they were scared to do to an astronaut. You did it with no doctor and you did it with the rent due.
-
-I don't know who you'd call to get let out. I looked. There ought to be somebody whose whole job is the door.
-
-It was on the news. She had it on with the sound off. There was the door and there was the crowd. There was that white face.
-
-She watched it for a while. She looked at her own door. She had to go down and get the paper anyway.
-
-She got her keys. It sticks so you've got to pull. She got it open.
-
-There was a boy in the hall. He's from 4D. He's about six and he'd been sitting on the stairs with somebody's phone and he was watching it too. It was the same thing. It was all of those people clapping.
-
-He looked up. He saw a door open and he saw an old woman come out of it into the light. She was blinking.
-
-He didn't even think about it. He put down the phone. He stood up.
-
-And he started to clap.
-
-She put her hand on the doorframe.
-
-*You did it!* he said. He was clapping as fast as he could. *How long were you IN there?*
+It was on the news that night and she had it on with the sound turned off. She watched the door open and the crowd and that white face. After a while she looked at her own door. She had to go down for the paper anyhow so she got her keys and gave it a pull because it sticks. A boy of about six from 4D was sitting out there on the stairs with somebody's phone and he'd been watching the very same thing. He looked up when he heard the door. What he saw was an old woman walking out into the light and she was blinking and he didn't think about it for even a second. He put down the phone and he stood up on the stairs and he began to clap. "You *did* it!" he said and he was going as fast as he could. "How long were you *in* there?"
 
 ## Where the facts are from:
 
