@@ -781,6 +781,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **One of them reads and the other one's supposed to be asleep:** he can tell from how she does a comma.
 - **Everybody run! It's blinking!:** a home is a hole in the second row with your name on it and people hollering.
 
+## A frog and a lamp and a bell and a sack of beans:
+
+- **Everything in the bottom left drawer:** the boy who had got four things in there had tried four times to tell somebody.
+- **Knock knock:** listen to it as a sentence and leave out the joke. I am at the door and ask me who I am.
+- **Bring out your knives:** all that you had to do was to open a drawer because he did the walking.
+- **It won't boil while you're looking at it:** by five o'clock she is older than you are.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

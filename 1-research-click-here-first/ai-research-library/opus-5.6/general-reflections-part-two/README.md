@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Everything in the bottom left drawer](everything-in-the-bottom-left-drawer.md): It is June and your teacher has pulled the drawer all the way out and set it up on her desk. This essay goes through what was taken away all year before the bell rings.
+- [Knock knock](knock-knock.md): She is four and she is about to tell you a joke that she made up herself and there is not going to be anything in it. This essay thinks that she has understood nearly all of it.
+- [Bring out your knives](bring-out-your-knives.md): A small bell is ringing down at the far end of the block and all up and down the street you can hear drawers opening. This essay is about how many people used to go past the door.
+- [It won't boil while you're looking at it](it-wont-boil-while-youre-looking-at-it.md): The phone is face up on the table and you have wiped the counter twice and it has only been eleven minutes. This essay looks for what the first woman who said that had noticed.
 - [Free piano if you can move it](free-piano-if-you-can-move-it.md): There is a card up at the laundromat and nobody has torn off a strip and it says please. This essay wonders what went wrong for the piano since it has not gotten any worse at being one.
 - [There's a nest over the back door](theres-a-nest-over-the-back-door.md): You are standing in the yard with the groceries and there is a gray paper ball over the knob with something walking around on it. This essay asks what changed between breakfast and now.
 - [One of them reads and the other one's supposed to be asleep](one-of-them-reads-and-the-other-ones-supposed-to-be-asleep.md): There is one lamp and it is your turn and the weight on your arm has been getting heavier for about a page. This essay is about two people who are both a long way off in the same place.
