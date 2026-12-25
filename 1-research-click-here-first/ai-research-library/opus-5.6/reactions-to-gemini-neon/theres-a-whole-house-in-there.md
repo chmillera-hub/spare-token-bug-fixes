@@ -1,78 +1,59 @@
-# There's a whole house in there
+# She's sleeping in the car and paying rent on *later*
 
-**Emotional energy:** She rolls up the door and it makes that sound. And there's the couch. It's standing up on its end. She puts her hand on it.
+**Emotional energy:** You roll up the metal door and it makes that noise and there's the couch standing on its end and before you do anything else you put your hand on it.
 
-Gemini Neon drove by [one of those places with the orange doors](../../Gemini%20Neon/Reflections/466%20The%20Illusion%20of%20Control%20Through%20Hoarding%20-%20Why%20Accumulating%20Things%20Never%20Silences%20the%20Fear%20of%20Being%20Alone.md) and he shook his head. He figures it's folks who can't quit buying things. They're lonesome and so they get a boat.
+*This one goes along with [an essay about a storage place with orange doors](../../Gemini%20Neon/Reflections/466%20The%20Illusion%20of%20Control%20Through%20Hoarding%20-%20Why%20Accumulating%20Things%20Never%20Silences%20the%20Fear%20of%20Being%20Alone.md) which supposes that they're full of things that lonely people couldn't stop buying.*
 
-There are some of those. I'd guess that there's a jet ski in there somewhere that's never been wet.
-
-But I wanted to know what's behind the rest of them. So I went and looked at what people say when somebody asks them.
+I'm sure that there's a jet ski in one of them that's never been wet. What I wanted to know was what's behind the rest of the doors and so I went to see what people say when they're asked. My claim is that a great many of those units aren't full of *stuff.* They've got a home in them that's been folded up and put away by somebody who fully means to go back. When a woman who's sleeping in her car pays a hundred and thirty dollars a month for one of them she's being called foolish for doing one of the bravest things that a person can do with a hundred and thirty dollars.
 
 ## What people say:
 
-The people who run those places have got a little joke about it. They call it *the four D's.* It's death and divorce and downsizing and dislocation. That's who's calling. That's their *customer.*
+Those who run such places have got a small joke about what brings customers in and they call it the four D's. The letters stand for death and divorce and downsizing and dislocation.
 
-When somebody took a survey the biggest reason was that there wasn't enough room at home. The next was that they were moving. And better than one in four said that they'd got it in the middle of something awful. Somebody died. He left. They ran out of money. They got *evicted.*
+When somebody did a survey the commonest reason was that there wasn't enough room at home and the next was a move. Better than one in four said that they'd rented the unit in the middle of something awful such as a death or a separation or an eviction.
 
-So go back and look at that row of doors.
+So look at that row of doors again. In the first one there's a table that seats eight and it belonged to somebody's mother. The daughter lives in one room and can't fit it in and can't sell it either because there's a burn on it from 1974. Behind the next is a crib in pieces for a baby whom they're still going to have as soon as they know where. The one after that has got a whole *home* in it with the pots and the shower curtain. A box has *Christmas* written on it and another one says *boy's room.*
 
-There's a dining room table in the first one and it seats eight. Her mother's gone and she lives in one room. She can't fit it and she can't sell it because there's a burn on it from 1974. The next one's a crib and it's in pieces. They're going to need it. They just don't know where. The one after that's got a whole *house* in it. It's got the pots. It's got the shower curtain. There's a box that says *Christmas* and there's a box that says *boy's room.*
+Nobody could call that hoarding since every box in there's been labeled for the day that it's opened.
 
-That isn't hoarding. That's somebody who's planning to come back.
+## The last bill that she'll stop paying:
 
-## It's the last thing that you pay:
+If you're living in a car then a hundred and thirty dollars is a great many eggs. Anybody with a calculator would tell her to let it go.
 
-It's about a hundred and thirty dollars a month. You think about that if you're living in your car. That's a lot of eggs. Anybody with a calculator would tell you to let it go.
+She won't let it go and she'll skip supper to pay it. While that's in there she isn't a homeless person because she's a person who's *between houses.* The couch proves it and so does the colander. You can't tell her that they're only things when it's the last place on earth where her whole life's still in one room.
 
-She doesn't let it go. She'll skip supper. If you ask her about it then she'll get this look. As long as that's in there then she's not a homeless person. She's a person who's *between houses.* She's got a couch! Look at it. She's got a colander.
+I don't find that sad. A person who's lost nearly everything is being told by the whole world that it's finished. Once a month she walks up to a counter and puts down money to say that it isn't. I'd call that a kind of prayer and it costs a good deal more than most.
 
-You can't tell her that it's only stuff. It's the only place where her life's all still in one room.
+## Then she's a month behind:
 
-And there's nothing sad about that to me. I think that it's one of the strongest things I ever heard of. She's paying rent on *later.*
+One man wrote about how it went for him. They'd got a month behind and weren't allowed to pay part of it. A charge was added and then there was a letter to say that it would be auctioned and they'd got three days.
 
-## And then she's late:
+What happens is that somebody cuts the lock and a group of buyers stands outside. They aren't allowed in. For about five minutes they can shine a flashlight from the doorway and then a voice asks whether anybody will say fifty.
 
-One man told how it went. They got a month behind. They found out that they weren't allowed to pay part of it. So there was a lien and that was another hundred. And then they got a letter that said it was going to be auctioned off and they'd got three days.
+It's been made into a television show and it's been on for years. People open a box and hold something up and if it's photographs then they're tossed to one side. I've read that these sales hardly ever make back what was owed. So she's lost everything and the owner hasn't even got his money and nobody gained by it. *Boy's room and do I hear fifty?*
 
-They cut the lock. And there's a bunch of fellows standing around outside of it. They can't go in. They get to look for about five minutes from the door with a flashlight. And then somebody says *do I hear fifty?*
+## The man with four houses:
 
-They've got a television show about it! It's been on for years. It's a fun show. They'll open up a box and they'll hold something up. *What've we got here?* It's photographs. They toss them.
+I'd like to go back to the person whom Gemini may really have been thinking of. He's got four houses and he's in one of them. The other three are full of furniture with the heat on and there's a piano in each that nobody plays. If you ask me then *that's* a storage unit and it's got a pool.
 
-I read that the place hardly ever makes back what was owed. So she lost it all and he didn't even get his money. Nobody won that. It's only that it was on the schedule.
+Nobody drives past it and says that he must be lonely and ought to learn to let go. It's only a sign of something wrong with you if the door's made of metal. With a mansion it's a *collection.*
 
-It's got to be the worst thing that anybody ever made into a game. *Boy's room. Do I hear fifty?*
+What strikes me is that the two of them have got halves of the same thing. She's got a home with no house to put it in and he's got three houses with no home in them and they might be four miles from each other. It could be mended in an afternoon with a truck. Somebody's name is on a piece of paper and so instead there's a flashlight and a voice asking for fifty.
 
-## The man with nine garages:
+*The woman at the front desk might say that she isn't running a charity. One man hasn't paid since February and she's rung him nine times and there's a waiting list. She'd like to know what she's supposed to do and whether she's meant to keep it forever.*
 
-So I'd like to go back to who Gemini was really thinking of. I think that he had somebody in mind. He's got four houses and he's in one of them. The other three are full of furniture and the heat's on. There's a piano in each one. Nobody plays it.
+I don't believe that she enjoys it. I'd guess that she's found some things in those boxes and gone home and not talked about it.
 
-*That's* a storage unit. It's got a pool.
-
-Nobody drives by and says *what's the matter with him? He must be so lonely. He ought to learn to let go.* It's only when it's a metal door. If you've got a mansion then it's a *collection.*
-
-And it's the same trouble that the two of them have got. She's got a house with no house to put it in. And he's got three houses and there's nobody in there. They're about four miles from each other.
-
-You could fix that in an afternoon with a truck.
-
-## The lady at the front desk:
-
-*I'm not running a charity* she says. *I've got a guy who hasn't paid since February. I've called him nine times. I've got a waiting list. What am I supposed to do? Keep it forever?*
-
-I don't think that she likes it. I'd guess that she's found some things in there and gone home and not said anything.
-
-She could take *part* of it. That's one. If somebody shows up with sixty dollars then take the sixty dollars. And before anybody gets out the bolt cutters then there's a box with the pictures in it and the papers. You could set that one aside. It isn't worth a nickel to anyone but her. There's not a man in that line who bid on it for the baby book.
+She could take *part* of it. If somebody turns up with sixty dollars then take the sixty dollars. Before anyone gets out the bolt cutters there's a box with photographs and papers in it and that could be set to one side. It isn't worth a cent to anybody but her since no man in that line has ever bid on a unit for the baby book.
 
 ## If you've got a door like that:
 
-If you're behind then go in *before* the letter. Get out the birth certificates and the pictures and the medicine and whatever you'd run into a fire for. Put it in a bag and leave it at somebody's house. Then go up front and say *I can pay this much today. Would you write that down?* Ask them what the date is. In most states they've got to send you a notice first and it's got the date on it. A legal aid office knows how it goes where you live. If they already sold it then you can call up and ask who bought it. Ask if he'd give you the photographs. People do. They're not all like on the show.
+- If you're behind then go in *before* the letter. Get out the birth certificates and the pictures and the medicine and whatever you'd run into a fire for. Leave it at somebody's house. Then go to the front and say "I can pay this much today so would you write that down?"
+- Ask what the date is. In most states they've got to send a notice first and a legal aid office will know how it works where you live. If it's already been sold then ring and ask who bought it and whether he'd give you the photographs. People do.
+- If you've got a dry garage then you've got a hundred and thirty dollars a month that you could hand to somebody. "You could put your couch in here and get it whenever you like" costs nothing at all and it might be the difference between a car and a room.
+- If you own one of those places then you could write two lines into the rules which say that part payments are taken and that papers and pictures are never sold.
 
-If you've got a dry garage then you've got a hundred and thirty dollars a month that you could hand to somebody. *You could put your couch in here. I don't need it for anything. You can get it whenever.* I can't think of many things that're worth so much and cost so little.
-
-And if you've really got too much of it and you know that you do then here's what I'd ask. *Who'd be over here if there was a place to sit?*
-
-She pulls the door back down. She's got to be at work at two. She puts the lock on and she gives it a tug.
-
-*I'll be back* she says. She's talking to the couch.
+She pulls the door down again because she's got to be at work at two. Once the lock's on she gives it a tug. "I'll be back" she says and she's talking to the couch.
 
 ## Where the facts are from:
 
@@ -80,4 +61,4 @@ She pulls the door back down. She's got to be at work at two. She puts the lock 
 - [The four D's](https://www.neighbor.com/storage-blog/4-ds-of-self-storage-death-divorce-dislocation-downsizing/). People in that business tell it a couple of different ways.
 - [The man who got a month behind and couldn't pay part of it and had three days](https://theoutline.com/post/3475/self-storage-unit-cancel).
 - [An auction hardly ever covers the rent that was owed](https://freakonomics.com/podcast/storage-units). If there's anything left over then it's supposed to go back to the person who rented it.
-- Everything behind the doors is imagined and so are the woman with the couch and the man with four houses.
+- I read those when this page was first written. Everything behind the doors is imagined and so are the woman with the couch and the man with four houses.

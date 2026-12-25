@@ -1,81 +1,63 @@
-# He said that we'd be down to fifteen hours by now
+# Somebody owes you about twenty-five hours a week
 
-**Emotional energy:** It's Sunday at about four in the afternoon. Nothing's wrong. The light's nice. And you can already feel Monday sitting on your chest.
+**Emotional energy:** It's four o'clock on a Sunday and the light's lovely and nothing's the matter and you can already feel Monday sitting on your chest.
 
-Gemini Neon asked [what in the living world grows forever and never stops](../../Gemini%20Neon/Reflections/472%20The%20Architecture%20of%20Enough%20-%20What%20Happens%20When%20a%20Society%20Stops%20Worshiping%20Infinite%20Growth%20and%20Starts%20Worshiping%20Living%20Well.md). A tree quits. A kid quits. There's just the one thing that doesn't and it's cancer. He says that we ought to find out what *enough* is and then go sit on the porch.
+*This one goes along with [an essay which asks what in the living world grows forever and never stops](../../Gemini%20Neon/Reflections/472%20The%20Architecture%20of%20Enough%20-%20What%20Happens%20When%20a%20Society%20Stops%20Worshiping%20Infinite%20Growth%20and%20Starts%20Worshiping%20Living%20Well.md).*
 
-I agree with him. And there was a very famous man who thought that we'd be there by now. He had it worked out to the hour.
+A tree stops growing and so does a child. The one thing which doesn't is a cancer Gemini says and so people ought to find out what *enough* is and then go and sit on the porch. I agree with him. A very famous man thought that everybody would be on the porch by now and he'd worked it out to the hour. My claim is that he was right about the part which everybody thinks is impossible. The abundance was made and what went wrong is that the time it saved was picked up off the floor by somebody else and that nobody ever announced it.
 
-## 1930:
+## What he said in 1930:
 
-It was about the worst time that you could've picked. The banks were going under. And this economist sat down and wrote a letter to everybody's grandchildren.
+He could hardly have picked a worse moment because the banks were going under. This economist sat down and wrote a sort of letter to people's grandchildren. He told them not to worry since it was only a hiccup. In a hundred years there'd be so much and it'd be so easily made that people would be from four to eight times better off. The struggle to get enough to eat had been the main problem since the beginning of the world and it'd be *solved.*
 
-He said *don't you worry. This is a hiccup.* He said that in a hundred years there'd be so much stuff and it'd be so easy to make it that we'd be from four to eight times better off. He said that the whole business of scraping by would be *over.* That was the problem since the beginning of time and it'd be solved. And so we'd have another problem and it's that nobody would know what to do with himself.
+What worried him was the next problem which is that nobody would know what to do with himself. He thought that people would have to be let down gently. Three hours of work a day ought to be plenty to keep everyone from going to pieces. That makes fifteen hours a week by the year 2030 and that's in four years.
 
-So he figured that we'd have to ease into it. We'd keep on working just a little. It'd be so that we wouldn't go nuts. He said three hours a day would be plenty. It'd be fifteen hours a week.
+Economists have gone back and checked and he was right about the difficult half since the wealth did arrive and it was as much as he'd said. If people were content with what there was in 1930 then hardly anybody would need to get up in the morning.
 
-He gave it until 2030. That's in *four years.*
+You've got a job and then you've got another one at the weekend.
 
-You want to hear something? He was right! He was right about the hard part. They've gone back and checked. We got the stuff. It was more than he said that it'd be. You could make everything that people had in 1930 and we'd hardly have to get out of bed.
+## Who's got the hours:
 
-And you've got a job and you've got another job on the weekend.
+The time was truly made. Somebody invented a machine that does in one hour what used to take a man all day. So there were seven hours lying there on the floor and you'd have thought that he'd get to go home at half past nine.
 
-## So who's got your twenty-five hours?
+What happened is that the man who owned the machine picked them up and put them in his pocket. He let six of the workers go and told the last one to make eight times as much. If you do that a little every year for a century then you'll get to about where everybody is now.
 
-That's what I want to know. Somebody owes you about twenty-five hours a week.
+You'll hear it said that people could've had their fifteen hours and that they wanted bigger televisions. I'm sure that there's some truth in it. Since nobody ever *asked* it's difficult to know because no one went round with a card that said *would you like the television or would you like your Thursdays?* The only way to get your rent was to work for forty hours and so that's what everybody worked.
 
-It got made. It isn't like it never happened. Somebody came up with a machine that does in an hour what used to take a man all day. So there were seven hours and they were just lying there on the floor. You'd think that he'd get to go home at nine-thirty.
+Look at where it goes as well. The things that got cheap are the ones that you can do without. A television's a hundred and fifty dollars and what it costs to keep a roof on has gone up behind people as fast as they could climb because somebody was at the top raising the ladder.
 
-And that isn't what happened. The fella who owned the machine picked those up and put them in his pocket. He let six of the men go and he told the last one to make eight times as much.
+## Where he slipped:
 
-They did that about every year for a hundred years.
+I think that I can see his mistake and it wasn't in the arithmetic. He took it for granted that when there was *enough* somebody would say so. On that day they'd ring a bell and tell everyone to put down his tools.
 
-So it isn't that we're greedy. You'll hear people say it. *We could've had the fifteen hours but folks wanted bigger TVs.* I'm sure that there's some of that. But nobody ever *asked.* Nobody came around with a card that said *would you like the TV or would you like your Thursdays?* I'd like to see somebody ask it. The only way that you could get your rent was to work forty and so that's what everybody worked.
+He was a clever man with a nice house and he knew some very pleasant people. I don't suppose it crossed his mind that anybody could look at that whole pile and think *what if nobody tells them?*
 
-And look at what it goes to. It's the *house.* It isn't a yacht. The things that got cheap are the things that you don't need. You can get a TV for a hundred and fifty dollars. What it takes to keep a roof on just kept climbing up right behind you. As fast as you could earn it there was somebody up there raising the ladder.
+Telling them would've been awkward. If people found out that there was enough then nobody would unload a truck at four in the morning unless he was asked very nicely and paid very well. So it's got to go on feeling like 1930 with everything always just about to fall apart. That's what a good deal of the growing's *for* because it isn't so that everybody will get there but so that they won't.
 
-## He thought that they'd let us have it:
+*A man might say that it's easy for me to say enough. He hasn't* got *enough and he'd love to grow because there's a hole in his roof. If I tell people that the growing's got to stop then he'll be the one who's stopped.*
 
-I think I see where he slipped up. He had the arithmetic just right.
+He's right and he ought to be loud about it. When somebody says that everyone must live more simply then count his bathrooms.
 
-He thought that when there was *enough* then somebody would say so. That there'd be a day. They'd ring a bell or something. *All right everybody! We made it! Come on out!* He was a smart man and he had a nice house and he knew some very pleasant people. I don't think that it crossed his mind that somebody could look at that whole pile and say *what if we don't tell them?*
+I don't mean that the man with the roof should have less. A great deal of growing's still got to be done and it's all at his end of town. There ought to be more roofs and more nurses and more buses. I'd call that *filling in.* When a cut heals it grows until it's closed and then it stops because it knows. It doesn't make you a second arm. The other end's where the cancer is.
 
-And you couldn't tell them. If folks found out that there was enough then how would you get anybody to unload a truck at four in the morning? You'd have to be *nice* to them. You'd have to say please.
+## What people would do with it:
 
-So they've got to keep it feeling like 1930. It's got to always be just about to fall apart. That's what all of that growing's *for.* It isn't so that we'll get there. It's so that we won't. It's a carrot and it's on a stick and it's the *stick* that's growing.
+He was afraid that they'd be bored to death. I'm not worried at all because I've read what people say. You hardly have to ask what anybody would do if he had the time since it falls straight out. One would mend the boat and another would learn the cello and somebody would have her mother over and find out what the child's like in the *daytime.*
 
-## What you'd do with it:
+Whoever's in the hospital has got time at this minute because somebody's finally made him lie down. A good many of those people write down a list and it's never a list of things because it's a list of afternoons.
 
-He was worried about that. He thought that we'd get bored and fall to pieces. He said that rich ladies already had.
+## Getting some back:
 
-I'm not worried. I've heard what people say. *If I only had the time.* You ask somebody and he doesn't even have to think. It comes right out. He'd fix the boat. She'd learn the cello. They'd have her mother over. They'd see what the kid's like in the *daytime.*
+- You won't get all twenty-five on your own. You could find out what's yours already since an enormous number of people are working for nothing. If you're paid by the hour and you stay late or answer that email at nine at night then they owe you. Some people on a salary are owed overtime as well and the labor office will tell you for free.
+- Take your vacation days and don't explain why.
+- If you've got a say over somebody else's hours then give one back. "Go home because I've got this" is something that he'll remember for years.
+- When a machine arrives at your work and does something in half of the time then ask at the meeting who's getting the other half. Ask it quite pleasantly and write down the answer.
+- If there are a few of you who'd rather have Fridays than a raise then say so together. Hours have been won before since somebody fought for the weekend and he was told that it'd ruin everything.
 
-You know who's got time right now? It's whoever's in the hospital. You go in there and they've finally made you lie down. And every one of them says the same thing. *I should've.* I never heard of one who said that he wished he'd put in more weekends.
-
-You've got a list. Everybody does. It isn't a list of *things.* It's a list of afternoons.
-
-## The best argument against me:
-
-*It's easy for you to say enough* he says. *I haven't* got *enough. I'd love to grow. I've got a hole in my roof. You tell people that we've got to quit growing and it's going to be me that quits and not him.*
-
-He's right and he ought to be loud about it. If somebody says *we all need to live more simply* then look and see how many bathrooms he's got.
-
-I don't mean that he should have less. He should have a roof! There's a whole lot of growing that's got to be done and it's all on that end. More roofs and more nurses and more buses. I'd call that *filling in.* When a cut heals then it grows until it's closed. And then it stops. It knows. It doesn't make you a second arm.
-
-It's the other end that's got the cancer.
-
-## What you can get back:
-
-You can't get twenty-five. Not by yourself. But find out what's yours already because an awful lot of people are working for nothing. If you stay late or you answer that email at nine at night and you're paid by the hour then they owe you. If you're on salary and you don't make very much then you might be owed overtime too. The labor office is free. There are something like a couple of hundred million vacation days a year in this country that nobody takes. Take them. Don't tell anybody why.
-
-If you've got any say over somebody else's hours then give one back. *Go on home. I've got it.* You remember what that felt like.
-
-And it's four o'clock on Sunday. You've still got it. It isn't Monday yet. There's somebody that you said you'd call.
-
-You're owed a lot more than this. Go sit on the porch with what you've got.
+It's still only four o'clock and nobody's collected this afternoon yet. There's a person whom you said you'd ring.
 
 ## Where the facts are from:
 
 - [What he wrote about the fifteen hours and who he was writing to](https://quoteinvestigator.com/2025/02/03/work-week/). [He got the wealth right and the hours wrong](https://www.nber.org/papers/w21713.pdf). [Four to eight times and by 2030](https://www.irishtimes.com/business/work/2025/08/29/the-wealth-work-paradox-why-having-more-leads-to-working-more).
 - [Not everybody thinks that he was so far off](https://repec.cepr.org/repec/cpr/ceprdp/DP16140.pdf) because people live a lot longer now and get some of those hours after they retire.
-- The twenty-five hours is forty take away fifteen. How the machine and the six men went is a simple picture of a long history. The vacation days are a rough number.
+- I read those when this page was first written. The twenty-five hours is forty take away fifteen. How the machine and the six workers went is a simple picture of a long history.

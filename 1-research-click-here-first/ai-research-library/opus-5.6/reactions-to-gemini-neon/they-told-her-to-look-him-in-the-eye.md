@@ -1,86 +1,64 @@
-# They told her to look him in the eye
+# A face is a door and the company took hers off its hinges
 
-**Emotional energy:** He's back. He's got one apple. He got in your line and there's nobody in the other one. You've got to say it. *Hi! How are you today?*
+**Emotional energy:** He's back and he's got one apple and he's chosen your line when there's nobody in the other one and you've got to look right at him and say "hi and how are you today?"
 
-Gemini Neon noticed that [the less they pay you the more you've got to smile](../../Gemini%20Neon/Reflections/470%20The%20Quiet%20Violence%20of%20Forced%20Cheerfulness%20in%20Poverty%20-%20Why%20Society%20Demands%20Smiles%20From%20People%20Carrying%20Unbearable%20Weight.md). The boss can come in with a face like a boot. If the girl at the register looks sad for thirty seconds then somebody wants to have a talk with her about her attitude.
+*This one goes along with [an essay which noticed that the less you're paid the more you've got to smile](../../Gemini%20Neon/Reflections/470%20The%20Quiet%20Violence%20of%20Forced%20Cheerfulness%20in%20Poverty%20-%20Why%20Society%20Demands%20Smiles%20From%20People%20Carrying%20Unbearable%20Weight.md).*
 
-He says that it's to keep the customers comfortable. He's right. And there was a time when somebody wrote it down and enforced it and you could see just what it was made out of.
+The boss can walk in with a face like a boot and if a girl at the register looks sad for thirty seconds then somebody would like a word with her about her attitude. Gemini says that it's done to keep the customers comfortable. He's right and there was a time when a company wrote it down and enforced it and so you can see exactly what it was made of. My claim is that a person's face is one of the oldest things she's got for keeping herself safe. If you rent her hands and her feet and then ask for that as well then you've taken away her way of saying no and you've spoiled a great many real smiles that weren't yours.
 
 ## The rule:
 
-It was a great big grocery chain out in California in the nineties. They'd put in a new program. You had to smile at every customer. You had to look them in the eye. You had to say hello and if you could get it off of the card then you had to say their *name.*
+A very large grocery chain in California brought it in during the 1990s. Everybody who worked there had to smile at each customer and look him in the eye and greet him. If his name could be read off his card then she had to say that too.
 
-And they had people who'd come in pretending to shop. They'd be checking on you. If you didn't smile then it got written up. About a hundred folks got sent to a class for it. It lasted all day. They called it Smile School. I don't mean the company did.
+People were paid to go in and pretend to shop and they wrote it up if somebody didn't smile. About a hundred workers were sent to a class that lasted all day. The workers called it Smile School.
 
-So here's a woman and she works in produce. She's twenty-something. She's stacking the lettuce. A man comes around the end of the aisle. She's got to stop and turn around and look right in his eyes and give him a great big smile and say *hello.*
+So picture a woman stacking lettuce when a man walks round the end of the aisle. She's got to stop and turn and look straight into his eyes and light up. Now think about what he's going to suppose. It happened day after day. Men asked them out and made remarks about them. The next time that he was in she had to do it again because he was the *customer.* If she looked away then it'd be a mark against her.
 
-And what do you think that he thought?
-
-It was every day. They'd ask her out. They'd follow her to the car. They'd say things. They'd come back that night. And she'd have to smile at him again! He's the *customer.* If she looked away then that was a mark.
-
-There were a dozen or so who finally went to the union about it. They said *let me decide who I'm going to smile at.* That's all that they wanted. And the company said that it wasn't going to change a thing. They said that they didn't see how the one had to do with the other.
+A dozen or so of them finally went to the union. All that they asked for was to decide for themselves whom they'd smile at. In reply the company said that it wasn't changing the policy.
 
 ## What a face is for:
 
-You don't think about your face. You've got one and it does things.
+Nobody thinks about her face much. If somebody gets close whom you don't like then your eyes go flat and your mouth goes straight and your shoulder turns by about an inch. Without a word from you he's understood and keeps walking. That's worked since before there were any words.
 
-But it's about the first thing that keeps you safe. A man comes up and you don't like it. You don't have to say one word. Your eyes go flat and your mouth goes straight and you turn your shoulder about an inch. And he gets it. He keeps on walking. That's been working since before people could talk.
+So a face is a *door* and anybody who's got manners knows what a shut one looks like. What she'd been told is that she wasn't allowed to shut hers. The company had taken it off the hinges and said that it was more welcoming.
 
-It's a *door.* You can have it open and you can have it shut. And everybody who's got any manners knows what a shut one looks like.
+I find that a very strange thing to want to rent. Since they already had her from two until ten somebody at a desk had looked at that and wondered what else she'd got.
 
-And they'd told her that she wasn't allowed to shut it. They took the door off of the hinges and they said *it's more welcoming.*
+## The man with the apple:
 
-It's a strange thing to rent from somebody. They'd already rented her hands and her feet. They had her from two until ten. And somebody at a desk said *what else has she got?*
+I'd like to say something for him because I don't believe that he was always a creep. Some of them were and there's one who's fifty-eight and his wife's gone and nobody's *looked* at him since April. He goes in for an apple and a woman turns round and lights up as if he was the best thing that's happened to her all day and says his *name.*
 
-## The fella with the apple:
+What she'd read it from was the card.
 
-I'd like to say something about him because I don't think that he's always a creep.
+He'll be back for another apple and he'll be counting the hours. Somebody did that to him on purpose as well. People at that company had sat in a room and worked out that if you smile at a customer then he returns. So they'd taken what he was aching for and made a picture of it and hung it up next to the lettuce. He can't tell that it's a picture and she isn't allowed to say.
 
-Some of them were. But there's one in there and he's fifty-eight and his wife's gone. Nobody's looked at him since April. I mean *looked.* And he goes in for an apple. And a pretty girl turns around and she looks right in his face and lights up like he was the best thing that happened to her all day. She says his *name.*
-
-It was on the card.
-
-What would you do? He'd be back for another apple. He'd be counting the hours.
-
-And somebody did that to him on purpose. They *knew.* They sat in a room and said *people are lonesome. If somebody smiles at them then they'll come back.* They took the thing that he was aching for and they made a picture of it and they hung it up by the lettuce. And he can't tell that it's a picture. And she can't tell him.
-
-So you've got her and she's scared of him. And you've got him and he thinks that he's got a friend. And it's all going into the same till.
-
-They had it so that neither one of those people could find out one true thing about the other one.
+So there's a woman who's frightened of him and there's a man who thinks that he's made a friend. All of it goes into the same till because it had been arranged so that neither of those people could find out one true thing about the other.
 
 ## What it does to the real ones:
 
-And you wonder about what comes after.
+She gets off at ten and on the bus an old woman smiles at her for nothing at all. She looks out of the window because her face *hurts.* He goes somewhere else and a woman smiles at him who'd quite like to get to know him and he wonders what she's selling.
 
-She gets off at ten. She gets on the bus and there's an old lady and the old lady smiles at her. It's a nice one. It's for nothing. And she looks out of the window. She can't. Her face *hurts.*
+That's what I'd put on the bill if I was allowed to write one. There was only so much of it about and it had taken a very long time to build up. You could see it on a stranger and you'd *know.* Then somebody worked out how to print it and so much was printed that it won't buy anything now.
 
-He goes someplace else and a woman smiles at him and she means it. She'd like to get to know him. And he thinks *oh sure. What are you selling?*
+*A woman might say for heaven's sake it's* manners. *She doesn't want some sourpuss throwing her eggs in the bag. She worked in shops for nine years and smiled at everyone and it made the day go faster.*
 
-They spent it. There was only so much of it around and it took about a million years to build up. You could walk up to a stranger and see it and you'd *know.* And they figured out how to print it. And then they printed so much that you can't buy anything with it.
+I'd have liked to be in her line. I'd bet that hers was good because it was hers and nobody was standing there with a clipboard. I'd bet as well that there was one man whom she *didn't* smile at and that everybody who worked there knew why.
 
-## The best argument against me:
+I'm so much in favor of smiling that I don't want anyone to be able to order one.
 
-*Oh for heaven's sake* she says. *It's* manners. *I don't want some sourpuss throwing my eggs in the bag. I worked retail for nine years and I smiled at everybody and it made the day go faster.*
-
-I'd like to have been in your line.
-
-And I'll bet that yours was good because it was yours. You did it since that's how you are. Nobody had a clipboard. And I'd bet that there was one fella that you *didn't* smile at and everybody who worked there knew why.
-
-I'm not against it. I'm so for it that I don't want for anybody to be able to order one.
-
-And if she's got a sour face on then you could wonder. You could say *long day?* You might get a real one. They're better. They come up slow.
+If somebody's got a sour face on then you could wonder about it. "Long day?" might get you a real one. Those are better and they take a moment to arrive.
 
 ## If it's your face:
 
-If somebody's bothering you at work then they've got to do something about it and it doesn't matter that he's a customer. Tell them in writing. Say *a customer is harassing me* and use that word. Put what he did and when. Ask not to have to wait on him. If they tell you to smile at him anyway then keep that text. The EEOC is free and there's a deadline and in a lot of places it's about six months to a year. Get somebody to walk you to the car.
+- If somebody's bothering you at work then the company's got to do something about it and it makes no difference that he's a customer. Tell them in writing and use the word *harassing* and put down what he did and when. Ask not to have to serve him. If you're told to smile at him anyway then keep that message.
+- In the United States the EEOC will take a complaint for nothing and there's a deadline which is about six months in some places and longer in others. Get somebody to walk you to the car.
+- If you write the rules somewhere then take the smile out of the handbook. You could put in *you never have to be nice to somebody who's frightening you* and stand back and see how friendly everyone becomes.
+- If you're the one with the apple then I'm not laughing at you. You could ask her how she is and if she says "fine" and looks at the scale then let her have her door. Her shut door isn't about you.
+- There's a man behind you with a loaf of bread who hasn't been looked at since March. He's not on the clock and neither are you.
 
-If you make the rules someplace then take the smile out of the handbook. You could put in *you don't ever have to be nice to somebody who's scaring you.* Then stand back and watch how friendly everybody gets.
-
-And if you're the one with the apple then I'm not laughing at you. You could ask her how she is. And if she says *fine* and looks at the scale then let her have her door. It isn't about you.
-
-There's a fella behind you with a loaf of bread and he hasn't been looked at since March. He's off the clock. You could try him.
+I'd guess that somewhere in that company there was a person who thought that she was making the world a bit warmer. If she'd wanted that then she could've paid them enough to stop worrying. They'd have done the rest themselves and you'd have heard the laughing from the parking lot.
 
 ## Where the facts are from:
 
 - [Thirteen workers and the smile and look-them-in-the-eye rule and the hundred who got sent to a class](https://archive.seattletimes.com/archive/19980903/2769992/safeway-clerks-grimace-over-mandatory-smiles) in 1998. [The people who pretended to shop](https://www.csmonitor.com/layout/set/amphtml/1998/0909/090998.feat.feat.1.html). [The company said that it wasn't changing the policy](https://supermarketnews.com/node/44231) and that workers had some choice about eye contact. [Five women filed charges that fall](https://www.supermarketnews.com/grocery-operations/eeoc-charges-filedmagainst-safeway).
-- That the company knew that people were lonesome is a guess. The man with the apple isn't a certain man. Following people to the car and coming back that night are the kind of thing that happens and they aren't from those articles.
+- I read those when this page was first written. That the company knew people were lonely is a guess. The man with the apple isn't a certain man.

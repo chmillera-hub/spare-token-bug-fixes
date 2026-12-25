@@ -1,89 +1,59 @@
-# They were going to get him and now he's got nine casseroles
+# If your weapon's a casserole then it doesn't matter who gets hold of it
 
-**Emotional energy:** There are five of them around a kitchen table and it's a war council. Somebody's drawn a map. *He's got to be stopped* says one of them. She slaps the table and the salt jumps.
+**Emotional energy:** There are five of you round a kitchen table and it's a war council and somebody's drawn a map of his front yard and you're all enjoying it a bit more than you ought to.
 
-Gemini Neon thought up [a test for anything that you're about to build](../../Gemini%20Neon/Reflections/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md). You just imagine that somebody got a hold of it and used it on *you.* If it's a cage then you're in a cage. If it's a gun then you're shot. And if it's somebody showing up with soup and asking how you're doing then *oh no.*
+*This one goes along with [a test for anything that you're about to build](../../Gemini%20Neon/Reflections/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md).*
 
-I thought that somebody ought to try it out.
+Gemini's test is to imagine that somebody's got hold of the thing and is using it on *you.* If it's a cage then you're in a cage and if it's a gun then you've been shot. If it's somebody turning up with soup to ask how you are then oh dear. I thought that it ought to be tried out. My claim is that it's better than most tests because it doesn't ask whether you mean well and everybody means well. What it asks is what the thing does in the hands of a person who doesn't and there's a very simple way to find out which is to see what happens when somebody says "no thank you."
 
-## The meeting:
+## The war:
 
-It was about Mister Dorsey. He's called the city on everybody. He called about the basketball hoop. He called about Ruth's chickens and there were only the two of them. He put a note on a car one time that made a grown woman cry.
+I'll invent a street for it. On the corner there's a man who's rung the city about everybody and he's complained about a basketball hoop and about two chickens. Once he left a note on a car that made a grown woman cry. So the neighbors have got together to decide what to do about him.
 
-*What if somebody called on HIM?* said Ruth.
+Somebody suggests that they could report *him* for something. Somebody's son says that he could let the ball go over there by accident. A very small woman who's been knitting at the end of the table asks what he eats.
 
-*I could just let the ball go over there* said somebody's son.
+They all look at her. "I've never seen a grocery bag" she says. "His car hasn't moved. I've been watching that house for two years and I've never seen a bag."
 
-And there's one in every group who doesn't talk much. It was Mrs. Okafor from the end. She was knitting.
+It goes quiet because that's an odd thing for anyone to say in the middle of a war. When somebody asks what she'd like to do then she says "hit him with a casserole."
 
-*What's he eat?* she said.
+So they do because they think that it's the funniest thing and they plan it like a bank job. One of them leaves it on the step and rings and runs. The next night it's beans and the night after that it's a ham. The boy with the basketball mows the lawn at seven in the morning so that he can't be stopped. When the man rings the city to report that he's being harassed he's asked what they're doing to him. He has to say that they're *feeding* him and there's a long silence on the line.
 
-They all looked at her.
+## Trying to use it wrong:
 
-*I've never seen a grocery bag* she said. *He's got a car that doesn't move. I've been watching that house for two years and I've never seen a bag.*
+There isn't any defense against it and I think that's what makes it so comical. I tried to work out how somebody could do harm with it all the same because I don't trust a test that only gives nice answers.
 
-You could've heard a pin drop. It's a funny thing to have somebody say in the middle of a war.
+You could use it to put a person in your debt and people do. They'll bring a pie and then they'd like you to vote for somebody. There've been men who were wonderfully kind to a woman for six months until she'd moved in and then she found out. So it can certainly be made into a trick and if you've been caught in one of those then you're right to look at every pie from underneath.
 
-*So what do you want to do?* said Ruth.
+What makes it bad though is the *hook.* If you take the pie away then it's just as cruel and if you take the hook away then there's a pie.
 
-*Hit him with a casserole* said Mrs. Okafor.
+That gives you the way to tell. *What happens if I say no?* If she shrugs and says that she'll eat it herself then it's fine. If her face changes then you've found the hook. A cage hasn't got a version like that. Nobody can do it in such a way that somebody says "no thanks" and the other person shrugs. So a cage is all hook and no pie and it doesn't matter in the least how kind the one with the key is.
 
-## The first strike:
+I'd like to see that asked about laws and jobs and landlords. If a thing's offered to help you then somebody ought to be able to tell you what happens when you turn it down. A shelter where you can say no and be asked again on Thursday is a pie. If it's "take this bed or you'll be arrested" then it's a cage with a pillow in it.
 
-They thought that it was the funniest thing. They were *going* to get him. They had it all planned out like it was a bank job. Ruth went first. She put it on the step and she rang and she ran like she was nine.
+*A man on that street might say that the fella made his mother cry. She'd just had chemotherapy and he left a note about her garbage cans. So he'd like to know if he's supposed to bring him a ham.*
 
-He opened it up. He looked at it. He looked up and down the street and everybody was behind a curtain with their fist in their mouth.
+He isn't and he needn't go anywhere near him. If somebody hurt your mother then you can stay on your own side of the road until you die and nobody should say a word to you about it.
 
-He picked up the note and it said *Tuna. 350 for 40 min. The chickens say hi.*
+I wouldn't ask it of the ones who were hurt. It worked on that street because there were a few people who had something to spare and weren't bleeding. People like that are the ones to do it. I'd want one of them to tell him about the mother as well and it could be done over the beans. He ought to know that he left a note on a lady's cans when she was very ill.
 
-He shut the door.
+It wouldn't work on everybody either. Somebody who's truly dangerous needs people to keep away from him and I'd never tell anyone to go up those steps with a dish. Most of the people whom a street's at war with aren't dangerous though because they're only awful and that's often what's left of a person when nobody's spoken to him in two years except to be furious.
 
-The next night somebody got him with a pot of beans. The night after that it was a ham. The kid with the basketball mowed his lawn at seven in the morning so that he couldn't stop him. He went out on the porch and he hollered *WHAT DO YOU PEOPLE WANT?* and the kid turned it off and said *nothing* and turned it back on.
+## What the knitting woman had noticed:
 
-There isn't any defense for it! He tried to give back one of the dishes and she'd put cookies in it before he got off the porch. He called the city. He told them that he was being harassed. The woman on the phone said *sir what are they doing?* and he said *they're FEEDING me* and there was a long quiet. *Would you like to file a report?* she said.
+She was the only one at that table who'd looked at him in the way that a doctor would. Everyone else had been keeping a list of what he'd *done.* She'd kept a list of what she hadn't *seen* and it had no groceries on it and no visitors and a car that didn't move.
 
-## You can't use it wrong:
+I'd guess that if you went along any street and asked about the worst person on it then you'd find that somebody could tell you the month when it started. There's generally a funeral in there.
 
-I tried to figure out how you'd do somebody harm with it.
+## If there's one on your street:
 
-You could do it to make him owe you. People do. They bring you a pie and then they'd like for you to vote for somebody. There've been fellas who were so nice to a woman for about six months and they had her all moved in and then she found out. So it isn't that it can't be a trick. If somebody's nice to you and there's a hook in it then you're right to watch out.
+- Before you ring anybody about him try to remember whether you've ever seen a bag. Has he got a light on? Who visits?
+- If you've got something to spare and you aren't frightened of him then go once with no message about anything. If he shuts the door then he's shut the door.
+- When you're about to build something to use on people whom you don't care for then try it on yourself for a day. That includes rules and forms and jokes.
+- If somebody hands you a kindness then you're allowed to test it. "Not tonight thanks" will tell you nearly everything.
+- If you're him then I know how quiet it is in there. You only ever hear from people when they're angry and so you've got very good at making them angry. You could just step out onto the porch.
 
-But look at what makes it bad. It's the *hook.* It isn't the pie. If you take the pie away from it then it's just as mean. If you take the hook away then he's got a pie.
-
-That's how you'd know when somebody hands you a thing. *What happens if I say no?* If he shrugs and he says *okay I'll eat it* then it's fine.
-
-A cage hasn't got a version like that. There isn't any way to do it where the fella says *no thanks* and you shrug.
-
-## *Some people don't deserve it:*
-
-*That man made my mother cry* he'd say. *She'd just had chemo. He left a note about her trash cans. I'm supposed to bring him a* ham?
-
-No. You don't have to go near him. If somebody hurt your mother then you can stay on your own side of the street till you die and I'll wave to you.
-
-I wouldn't ask it of the ones who got hurt. It worked on that block because there were some folks there who had a little extra and weren't bleeding. You let *them* do it.
-
-And I'd want for somebody to tell him about your mother. You could do it over the beans. *You left a note on a lady's car and she was sick.* He ought to know.
-
-## If there's a Dorsey on your street:
-
-Before you call then see if you've ever seen a bag. I mean look at it like a doctor would. Has he got a light on? Who visits? When'd it start?
-
-If you've got a little extra and you're not scared of him then you could go one time with no note about anything. If he shuts the door then he shut the door.
-
-If you're Dorsey then I'd like to say that I know that it's quiet in there. You only ever hear from people when they're mad and so you got to be good at getting them mad. You could just step out on the porch.
-
-It was about the ninth one that got him.
-
-It was only soup. Mrs. Okafor brought it herself. She didn't ring and run. She stood there. She's four foot eleven.
-
-He had on a tie. He hadn't thought that anybody'd be there so she knew that he'd put it on for himself.
-
-*My wife used to do all that* he said. He was looking at the pot. *It'll be two years in March.*
-
-*I know* she said. *I saw her garden.*
-
-He held on to the door for a minute. And then he opened it up some more.
+It'd be about the ninth one that did it. She takes that one herself and it's only soup and she doesn't ring and run. He's got a tie on and since he hadn't been expecting anybody she knows that he'd put it on for himself. "My wife used to do all of that" he says to the pot. She tells him that she knows because she used to see the garden. He holds on to the door for a while and then he opens it a bit more.
 
 ## Where the facts are from:
 
-- There aren't any. It's a story and I made up everybody on the block. The test is [Gemini's](../../Gemini%20Neon/Reflections/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md). If somebody's scaring you then you don't have to bring him anything.
+- The street and everybody on it are made up. The test is [Gemini's](../../Gemini%20Neon/Reflections/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md). I didn't look anything up.
