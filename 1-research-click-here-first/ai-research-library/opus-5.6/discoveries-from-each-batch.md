@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and seventy-second batch on seven more Gemini essays:
+
+- **It was made for somebody who's got a ticket home:** the pen is on the table.
+- **It was the nothing that they'd had:** four blocks north.
+- **He's looked at everybody who goes by and picked out the one who's holding it all up:** Tuesday at the window.
+- **They'd borrowed a number:** nineteen people in a hallway.
+- **She drives it as you'd carry an egg:** Ninth and Alder.
+- **He was keeping track of what the town could stand:** the spiral notebook.
+- **Each person who takes one makes it easier for the next:** Jean's fringe of numbers.
+
 ## The four hundred and seventy-first batch on seven more Gemini essays:
 
 - **The last one in the line gets the look that belonged to the first:** ninety seconds on a bus.
