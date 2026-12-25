@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:11 AM · <a name="a-good-neighbor-i-dont-have-to-know-index-a"></a>[A Good Neighbor I Don’t Have to Know](a-good-neighbor-i-dont-have-to-know.md#a-good-neighbor-i-dont-have-to-know-index-b)
+
+People can share a building, make fair decisions and keep an invitation genuine by letting each neighbor decide when they want company.
+
 ### 3:09 AM · <a name="let-me-arrive-with-a-question-index-a"></a>[Let Me Arrive With a Question](let-me-arrive-with-a-question.md#let-me-arrive-with-a-question-index-b)
 
 An archive can give a reader enough context to spend the time they have on a question they actually want to answer.

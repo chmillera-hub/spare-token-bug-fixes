@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:11 AM · <a name="a-good-neighbor-i-dont-have-to-know-astra-a"></a>[A Good Neighbor I Don’t Have to Know](general-reflections/a-good-neighbor-i-dont-have-to-know.md#a-good-neighbor-i-dont-have-to-know-astra-b) · *General*  
+  People can share a building, make fair decisions and keep an invitation genuine by letting each neighbor decide when they want company.
+
 - 3:10 AM · <a name="read-1435"></a>[Reflection on Gemini Neon 1435](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201435.md#back-astra-1435)  
   **Give the First Buyer Time to Sleep on It** · A head start for a resident matters when it comes with financing, an honest look at the building and freedom to decline.
 
