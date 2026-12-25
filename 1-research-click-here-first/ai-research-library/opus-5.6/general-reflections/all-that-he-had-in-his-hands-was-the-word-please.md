@@ -1,66 +1,58 @@
 # All that he had in his hands was the word please
 
-**Emotional energy:** The kind of mad where you start laughing because somebody's explaining it to you in a very calm voice and every single word of it is upside down.
+**Emotional energy:** Somebody's explaining it to you in a very calm voice and every word of it is upside down and you can feel yourself starting to laugh in the way that people do right before they shout.
 
-On a scale of one to ten it's a ten.
+A man walks up to a gate with nothing in his hands and says *please don't kill anybody.* The ones with the guns and the clubs look over everybody who's there and they decide that *he's* the danger. So they beat him or they put him in a cage and in the evening they tell their families that they kept people safe. I'd like to ask what it was that they kept people safe *from* since all that he had on him was a sentence. What I've concluded is that he isn't treated so roughly by mistake. People who give orders to kill have got a good reason to be frightened of the word please and it's a different reason from the one that they give.
 
-I mean this one piece of it. A person walks up with nothing in his hands and says *please don't kill anybody.* And the ones with the guns and the clubs and the cages look over everybody who's there and decide that *he's* the danger. Then they beat him or they lock him up and they go home and tell their families that they kept people safe today.
+## Take off the shirts:
 
-Safe from what? He had a *sentence.*
+It helps to forget about uniforms for a minute and only look at what each person's doing.
 
-## The shirt trick:
+One man's about to kill somebody. A second man steps up and tells him to stop. Then a third man grabs the second one and locks him up so that the first can finish. If you saw that in a parking lot then you wouldn't need a law degree to say who ought to be stopped and who was trying to help.
 
-Take the shirts off of everybody for a second and just look at what the people are doing.
-
-One man's about to kill somebody. Another man steps up and says stop. A third man grabs the one who said stop and throws him in a cage so that the first man can finish. If you saw that in a parking lot then you wouldn't need a law degree. You'd know who needed to be stopped and you'd know who was trying to help.
-
-Now put the shirts back on. The first man's got a badge or a flag on his sleeve and so does the third. Not one thing about the person who's getting killed has changed. She's got the same blood and she's got the same mother. A bullet doesn't slow down to read a patch. All that the shirt did was change what everybody else is allowed to *call* it. So *killing* turns into *an operation* and *a cage* turns into *custody* and *begging for somebody's life* turns into *interfering.*
-
-That's a hell of a lot of work to get out of some cotton.
+Now put the shirts back on. The first man's got a flag on his sleeve and so does the third. Not one thing has changed for the person who's getting killed because she's got the same blood that she had a moment ago and a bullet doesn't slow down in order to read a patch. All that the shirt changed is what everybody else is allowed to *call* it. Killing becomes *an operation* and a cage becomes *custody* and begging for somebody's life becomes *interfering.* That's a tremendous amount of work to get out of a piece of cotton.
 
 ## They really do put them in there:
 
-There's an Army base in Georgia that had a school on it for soldiers from Latin America. Some of its graduates were linked to the murder of six priests and their housekeeper and her daughter in 1989. So every November people went down there with crosses and coffins to ask for the school to be closed.
+There's an Army base in Georgia that had a school on it for soldiers from Latin America. Some of its graduates were linked to the murder of six priests and their housekeeper and her daughter in 1989. For years afterward people went down there every November with crosses and coffins and asked for it to be closed.
 
-One year thirty-two of them got charged for walking onto the base and nobody said that they'd been anything but peaceful. The youngest was nineteen and the oldest was *eighty-one.* A nun who was sixty-nine got six months in federal prison. So did a priest who was seventy-three. A judge had told an earlier bunch that their right to speak up stopped at the edge of the property.
+One year thirty-two of them were charged for walking onto the base and the youngest was nineteen and the oldest was eighty-one. A nun of sixty-nine got six months in a federal prison and so did a priest of seventy-three.
 
-I'd like for you to picture the van. It's got a nun in it. Somebody had to look at a woman who was pushing seventy and who'd walked across some grass to say *quit teaching people how to do this* and he had to decide that she's who the public needed to be protected from.
+I'd like you to picture the van with a nun in it. Somebody had to look at a woman who was nearly seventy and who'd walked across some grass to ask people to quit teaching this. After that he had to decide that the public needed to be protected from *her.*
 
-## Why I'd take a point off of insane:
+## What a soft voice can do:
 
-I'd give it the whole ten for how cruel it is and the whole ten for how stupid. But I'd hold back a little on *insane* because insane sounds like an accident. This works very well for whoever's giving the orders.
+It'd be easy to call that insane and I'd hold back from it because insane sounds like an accident. For whoever's giving the orders it works quite well.
 
-Think about what a person who's saying please does to a room full of people with guns. He doesn't swing. So there isn't anything to swing back at and there isn't any story about how scared they were. There's just his face and what he asked for. Any one of them could hear it. Any one of them might set the thing down and go home. If you're the man in the office who needs forty people to keep on doing something that they'd never do on their own then one gentle voice is about the most dangerous thing that could get through the gate.
+Think of what a person who only says please does to a room full of armed people. Since he doesn't swing there's nothing to swing back at and nobody gets to go home with a story about how scared he was. There's just a face and what it asked for. Any one of them can hear it and any one of them might set the thing down and go home to his kids. A man in an office who needs forty people to go on doing what they'd never do on their own has got one great worry which is that they might *stop.* So one gentle voice at the gate is about the most dangerous thing that could get through to them.
 
-You don't build a cage for a voice that nobody would listen to.
+Nobody builds a cage for a voice that no one would listen to. I take the cage as a kind of confession that it might've worked.
 
-So that's my guess about why they're so rough with somebody who's so soft. He isn't a threat to anybody's life. He's a threat to the *spell.*
+## A heaven with a guard tower on it:
 
-## Heaven with a guard tower on it:
+A good many of the people who do this say that they're building something holy. It'll be peaceful once it's finished and on the way there they need to kill some people and lock up some others.
 
-Then there's the part where they say that they're building something holy. It's going to be peaceful and it's going to be good and to get there they need permission to kill some people and lock some others up.
+I'd like to be shown around it. Who's in the cage beside the front door and who's holding the key and does he ever get to put it down? If somebody who lives there says "please let that man out" then does she get to stay or does she go in there with him? If she goes in then nothing new was ever built. They've put up the same place that people already had and painted the fence.
 
-All right. Then walk me through it. I'm standing at the front gate of your heaven. Who's in the cage by the door? Who's holding the key and does he ever get to put it down? If somebody inside there says *please let that man out* then does she get to stay or does she go in the cage with him?
+The way to find out what a place is like is to look at what happens to the gentlest person in it when she says no.
 
-If she goes in the cage then you haven't built heaven. You've built the same place that we've already got and you've painted the fence.
+## So who stops the man with the gun?:
 
-You can tell what a place is by what happens to the gentlest person in it when she says no.
+*Somebody's sister called for help one night and two officers got there and stopped him and she's alive. She'd want to know what your fellow with the sentence would've done.*
 
-## *So who stops the man who's got the gun?*
+I'm glad that she's alive and I'd want that more than I'd want to win an argument about it. People have disagreed over that night for as long as there've been people and I wouldn't tell her that she's wrong to be glad.
 
-That's the best thing that anybody could ask me. *My sister called for help and two officers got there and they stopped him. She's alive. What was your fellow with the sentence going to do?* People have disagreed over that for as long as there've been people and I'm not going to tell her that she's wrong to be glad. I'm glad too. I want her sister alive more than I want to win anything.
-
-But look at who's in that story. There's a man who was hurting somebody. The person I'm talking about wasn't hurting *anybody.* You could believe in every police department and every army on the face of the earth and you'd still have no reason to break the ribs of somebody whose hands are empty. Stopping a killer can't be your reason for beating up the one who's asking for the killing to stop. He's on her sister's side!
-
-And if what you're after is fewer people getting killed then he's the best news that you've had all week. There are groups that train regular people to go into places where there's fighting and stay next to whoever's being threatened with no weapons at all. Most of what I found on how well it works was written by people who believe in it so I'd hold that loosely. But I'd love to see the people who run an army get asked the same question every time that they want more money. *Show me that it works.*
+I'd only ask her to look at who's in her story. There was a man in it who was hurting somebody. The one I'm talking about wasn't hurting *anybody.* You could believe in every army and every police force on the face of the earth and you still wouldn't have a reason to break the ribs of somebody whose hands are empty. Stopping a killer can't be the grounds for beating up the one who's asking for the killing to stop because the two of them want the same thing.
 
 ## If somebody's lying awake over this:
 
-I don't want anybody to get killed proving that I'm right. If you walk up to a base or a station by yourself then somebody could shoot you or hurt you or lock you up and your people would be without you. Nobody owes that to the world and the world needs you in it.
+- **If you'd like to say it yourself:** please don't go up to a base or a station alone. You could be shot or beaten or locked up and nobody owes that to the world since your people need you at home. The same words work from the public sidewalk across the road.
+- **If you go with others:** have somebody stay back with a camera and write a lawyer's number on your arm in marker.
+- **If you'd sooner write it:** put it where a soldier could read it at two in the morning when nobody can see his face. "You could set it down. I'd be so glad if you did."
+- **If you're the one in the shirt:** you're allowed to have heard him. There are lines such as the GI Rights Hotline where people help soldiers think through what they can and can't refuse and you could read about it first before you call anybody.
+- **If you've got the power to fix it:** begin with one line that says *nobody gets touched for asking for the killing to stop.* It wouldn't cost a dime. If a commander can't bring himself to sign that then he's told everyone what he was protecting.
 
-The same words work from farther back. You could say every bit of it from the public sidewalk since a lot of those charges are about crossing onto the property. You could go with other people and have somebody across the street with a camera and a lawyer's phone number written on your arm in marker. You could put it in writing where a soldier might read it at two in the morning when there's nobody around to see his face. *You could set it down. I'd be so glad if you did.* He's got a mother too. He might've been waiting for years for somebody to say so.
-
-And the people with the power to fix it could start with one line. *Nobody gets touched for asking us not to kill.* It wouldn't cost a dime. If a commander or a chief or a lawmaker can't bring himself to sign that then he's told you what he's protecting and it was never you.
+What stays with me is the nun's hands. They'd have been searched at the gate since that's the procedure. Somebody turned them over and looked at both sides and wrote down on a form that there wasn't anything in them.
 
 ## Where the facts are from:
 

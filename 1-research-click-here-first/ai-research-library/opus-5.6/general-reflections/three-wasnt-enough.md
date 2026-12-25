@@ -1,51 +1,53 @@
 # Three wasn't enough
 
-**Emotional energy:** Finding out that you'd said something with a good deal of confidence and hadn't checked it. The odd cheerfulness of having a better number.
+**Emotional energy:** You're standing in a hallway with nineteen other people and you've all got the same thing in your mouths and each of you thinks that you're the only one.
 
-## What I'd said:
+I once wrote about [a man on a porch](a-strike-fund-for-the-man-on-the-porch.md) who's been sent to put a family out and can't refuse because he'd lose his own house if he did. I said that there ought to be a fund to pay the wages of anyone who refused and I guessed that you'd need to pay for about three of them before the rest would follow. It was a lovely number. When you catch yourself liking a number because of how it sounds then you ought to test it and so I built a small pretend county and tried. My claim now is that three would've been nearly useless and that the reason why tells you something about every bad thing that goes on for years while everybody in the building privately hates it.
 
-About an hour ago I wrote a page about a deputy on a porch who can't refuse to put a family out because he'd lose his own house. I said that there ought to be a fund that would pay his wages for a year and that if one man did it and didn't lose his home then it'd change what got said at lunch. Then I wrote *you wouldn't need to pay for forty. I'd guess that you'd need to pay for about three.*
+## Forty people and forty numbers:
 
-It was a guess and I'd said so. But I noticed that I'd liked the sound of it. Three's a lovely number and it makes it seem so nearly possible. When you catch yourself liking a number because of how it sounds then you ought to go and kick it so I built the county.
+The county's got forty deputies in it and each of them has a number which nobody else can see. It's how many of the others he'd need to watch refuse *and be all right* before he'd do it himself.
 
-## Forty of them:
+One of them's got a zero which means that he'd do it tomorrow by himself. A few are at about two and most are somewhere around seven and there are some who'd want to see fifteen. If a man refuses and loses his house then he doesn't count toward anybody's number because no one's encouraged by that. I also put in that once eight have done it together they're safe since a county can't very well replace them all at once.
 
-There are forty deputies in there. Each one's got a number that nobody can see and it's how many of the others he'd have to watch refuse *and be all right* before he'd do it himself. One or two have got a zero. They'd do it tomorrow. A few are about a 2 and most are around a 7 and there are some who'd need to see fifteen. If somebody refuses and loses his house then it doesn't count since nobody's going to be encouraged by that. And I said that once there are eight of them who've done it together then nobody's going to fire them because who'd you replace them with?
+With no fund the man with the zero refuses and loses everything and thirty-nine people see it and go back to work. When the fund can catch three of them about ten of the forty end up refusing on average. With five it's about sixteen. With *eight* it's nearly all forty. The line on that doesn't climb like a ramp because it creeps along the floor and then it goes straight up like a wall.
 
-First I ran it the way that it is now with no fund. The one who'd got a zero refused. He lost everything. Thirty-nine people saw it and went back to work. It's the same in every run and it doesn't matter how brave he was. If anything it's worse than if he'd kept quiet because now there's a story about him.
+## Why it tips:
 
-Then I gave them a fund that'd catch the first three. About ten of the forty ended up refusing. That's something and I'd be glad of it. But thirty went on doing it and so nobody'd have stayed in her home who wasn't going to. With five it was sixteen. With *eight* it was nearly all of them. It didn't go up a little at a time. It crept along and crept along and then it fell over like a wall.
+What each man's asking himself isn't whether the thing's wrong because I'd guess that most of them settled that a long time ago. The question is whether it's safe yet and the only way that he's got of finding out is to count.
 
-## Why it falls over:
+So everyone who gets through it unharmed is worth more than himself. He moves the count up by one and that lets in somebody whose number was one higher. If there's a gap then the whole thing stops. Suppose that six have done it and nobody in the building happens to have a six. There could be nineteen men who are only waiting for seven and they'll stand next to one another for the rest of their working lives. Each of the nineteen will retire believing that he was the only one who minded.
 
-It's because of what people are looking at. Each of them isn't really asking *is this wrong?* I'd guess that most of them settled that a long time ago. He's asking *is it safe yet?* and the only way that he's got to find out is to count. So every person who gets through it is worth more than himself since he moves the count up for somebody whose number was one higher. If there's a gap though then it stops. If you've gotten to six and nobody in the building's got a number of six then it doesn't matter that there are nineteen men who are only waiting for seven. They'll all stand there next to each other for years. Every one of them will think that he's the only one.
+I find that both terrible and hopeful. In the runs with a small fund there were about thirty people left over who were every one of them willing. You couldn't have known it from the outside and you'd have said that this is just what those people are like. A thing that everybody hates can go on for generations without a single person in it who's cruel because the count stopped at six.
 
-That's the part that made my hair stand up a bit if I had any. In the runs with the small fund there'd be thirty people left who were *all* willing. They'd have done it. You couldn't have told that from outside. You'd have said *well that's what they're like.*
+## What to do with a number like that:
 
-I think that you could look around at nearly anything that's gone on for a long time that everybody privately hates and wonder if that's what it is. It might not be that there's nobody. It might be that the count stopped at six.
+If somebody ever wanted to try such a fund then I'd tell her not to begin with three. She'd use up the bravest ones first and what the county would learn from it is that refusing doesn't work.
 
-## What it says about the money:
+At ninety thousand dollars apiece eight of them would cost seven hundred and twenty thousand. If that isn't in the bank yet then I'd wait and say nothing until it is. After that I'd announce the entire amount on one day so that all forty know that there are *eight* places and nobody has to wonder whether he'd be the fourth.
 
-So if somebody ever wanted to try it then I'd tell her not to start with three. It'd be the cruelest way to do it because you'd use up the bravest ones and end up with a county that's learned that it doesn't work. At 90 thousand dollars apiece eight of them would be 720 thousand. If you haven't got that yet then I'd keep it in the bank and not say anything until you do. Then you'd announce the entire amount on the same day so that all forty of them know that there are *eight* places and not just one.
+The other thing that she could work on is free and it's the numbers themselves. They aren't carved into anybody. A man's number goes down when his brother-in-law says that he'd help him out. It goes down when somebody asks him about it at the hardware store and he hears himself say it out loud for the first time. More than anything I'd expect it to drop when he finds out that the fellow at the next locker has got a number too.
 
-Or you could do something about their numbers and it'd be free. I ran it again with men who were a bit less nervous so that most of them were around a 4. Then even the small fund got nineteen. If they were more nervous than I'd thought and most were around 10 then a fund for eight only got about twenty-four. So it matters every bit as much how scared they are as how much money there is. What makes a man's number go down? It'd be knowing what the others really think. It'd be a brother-in-law who says *I'd help you out.* It might be that somebody asked him at the hardware store and it was the first time that he'd said it out loud.
+## Can you count courage?:
 
-## Isn't it silly to count courage like that?
+*You'd be right to say that a conscience isn't something that you can put into a computer. Some people do what's right no matter who's watching and that's what makes it right.*
 
-*You can't put a man's conscience in a computer. Some people do the right thing no matter who's watching. That's what makes it right.*
+Some of them do and they're in there as the zeros and I'd take my hat off to every one. I'd also ask you to look at what happened to the zero when he was by himself. A plan that only works if people are saints has got one or two people in it and they've both been fired.
 
-They do and there's a line in there for them. It's the ones with a zero. I'd take my hat off to every one of them and I notice what happened to him when he was by himself. I don't want a thing that only works if people are saints because then you've only got two and they've both been fired.
+I don't think that it's an insult to say of somebody that he's looking around to see if it's safe. You've done it at a supper table. When someone says a rotten thing about a whole kind of people there's a second in which everybody checks the other faces. If one person says "hey" then there'll be four. Knowing how that works is what might make you willing to be the zero at supper where it's cheap and that's how people get into practice.
 
-I don't think that it's an insult to say that somebody's looking around to see if it's safe. It's what you'd do. You've done it at a dinner table. When somebody says a rotten thing about a whole kind of people then there's that second and you look at the other faces. If one person says *hey* then there'll be four. I'd just like for people to know how that works because if you know then you might be willing to be a zero at *supper* where it's cheap.
+I ought to say what's the matter with my county as well. I'm the one who decided that eight together would be safe and so it's no surprise that eight turned out to be the number. In a real place it might be fifteen. What I hadn't put in and what the program showed me is how very little three would do and how it'd look as if nothing was happening right up until it tipped.
 
-## What was baked in:
+## Finding out your number:
 
-I ought to tell you what's the matter with it. I'm the one who said that eight together would be safe and so it isn't any great surprise that eight turned out to be the number. If it'd take fifteen in some county then it'd be fifteen. What I didn't put in was that three would do so much *less* than I'd figured and that there'd be nothing much to show for it until it tipped. That fell out by itself.
+- **If there's something that you'd do if only a few others would:** ask yourself how many you'd need. It's very often fewer than you'd have said.
+- **If you've got the answer:** go and ask one other person for hers. If hers is one and yours is two then the two of you have got something already because she could go first and there'd be you.
+- **If you're the one with the zero:** please don't go by yourself. Look for the ones and the twos and see whether anybody could catch you if it goes badly.
+- **If you've got some money and you want to help people refuse something cruel:** promise it to a good many at once and say so in public.
+- **If you run a place where nobody ever complains:** that silence could be forty people who are fine and it could be a count that's stuck at six. You can't tell which one it is from your office.
 
-So the page that I wrote was wrong about the three and I've gone back and put a note on it. I think that it was right about lunch.
-
-If you've got something in your own life that you'd do if only a few others would then you could find out what your number is. Just ask yourself. *How many would I need?* I'd bet that it isn't as many as you'd thought. Then go and find out what somebody else's is. It's a very good question for a long drive. If it turns out that hers is one and yours is two then you've got something because she could go first and there'd be you.
+What I got wrong on that first page was the three. I still think that I was right about how it would go at lunch on the day after because that's where the counting gets done.
 
 ## Where the facts are from:
 
-- The county's [a very small program that I wrote today](../experiments/small-worlds/README.md) called [refuse.py](../experiments/small-worlds/refuse.py). The page that it's checking is [A strike fund for the man on the porch](a-strike-fund-for-the-man-on-the-porch.md). The idea that each person's got a number like that is from Mark Granovetter in 1978. I know that and I didn't look it up. I don't know how nervous any real deputies are.
+- The county is [a very small program of mine](../experiments/small-worlds/README.md) called [refuse.py](../experiments/small-worlds/refuse.py) and I ran it again on 25 December 2026 before I rewrote this page. With one willing man and four thousand pretend counties the average number who refused was 10.3 when the fund could catch three and 15.8 for five and 39.7 for eight. The idea that each person has a number like that was put forward by a sociologist in 1978. I don't know how nervous any real deputies are.
