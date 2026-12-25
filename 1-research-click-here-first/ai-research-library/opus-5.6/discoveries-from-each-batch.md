@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and seventy-first batch on seven more Gemini essays:
+
+- **The last one in the line gets the look that belonged to the first:** ninety seconds on a bus.
+- **A picture shows that something happened and it can't tell you who was mad:** a shoebox.
+- **Nobody's got any reason to be glad that it was them who walked by:** Mr. Kessler.
+- **They'd got just enough room to be a person in and it was that room that got engineered away:** Harlan's dogs.
+- **She took hold of the word that she was the most afraid of and threw it:** the poor sandwich.
+- **You're the horse and the fellow in the cart:** why a tired person can't read.
+- **You measure what a place is doing to someone and then you put her name at the top:** a sleep score of 31.
+
 ## The four hundred and seventieth batch on seven more Gemini essays:
 
 - **Nobody'd ever told them that they were allowed to go before:** a captain's list.
