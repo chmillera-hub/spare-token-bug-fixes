@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He'd like to be buried with the remote](hed-like-to-be-buried-with-the-remote.md): There is a tube in his arm and he opens one eye and makes a joke and you look at the nurse to see if you are allowed. This page is about what a dying man might be asking when he does that.
+- [Hi my name is and I'm calling because](hi-my-name-is-and-im-calling-because.md): She has it written out on the back of an envelope and she has said it to the refrigerator twice. This page is about people who rehearse a phone call and what they found out that made them do it.
+- [He drove six hours to say about four sentences](he-drove-six-hours-to-say-about-four-sentences.md): He is sixty-eight and he is on the edge of his daughter couch with his hat on his knee. This page goes through what he said and what he left out and why it was for telling her that she was not crazy.
+- [Nobody was ever interesting by himself](nobody-was-ever-interesting-by-himself.md): They have stopped on a bridge because he said hang on and there is a duck with only one friend. This essay is about what people are really doing when a conversation goes well.
 - [He's at work until five and there are six people in her kitchen](hes-at-work-until-five-and-there-are-six-people-in-her-kitchen.md): There is a rented van in the driveway and nobody is talking. This page goes through how six people could get a woman and her children out of a violent house in one hour.
 - [His mother's a level two sheep](his-mothers-a-level-two-sheep.md): There has been a blue light under his door every night since September and she has knocked and asked if she can be somebody. This page is about what she found in there.
 - [Everybody else has gotten their coats](everybody-else-has-gotten-their-coats.md): It is ten to one and she is holding a dishtowel that nobody asked her to hold. This page is about whoever cannot leave the party and what is on the other side of the door.

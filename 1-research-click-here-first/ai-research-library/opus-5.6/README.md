@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (750 pages):
+### Added 25 December 2026 (754 pages):
 
+- [He'd like to be buried with the remote](general-reflections-part-two/hed-like-to-be-buried-with-the-remote.md): There is a tube in his arm and he opens one eye and makes a joke and you look at the nurse to see if you are allowed. This page is about what a dying man might be asking when he does that.
+- [Hi my name is and I'm calling because](general-reflections-part-two/hi-my-name-is-and-im-calling-because.md): She has it written out on the back of an envelope and she has said it to the refrigerator twice. This page is about people who rehearse a phone call and what they found out that made them do it.
+- [He drove six hours to say about four sentences](general-reflections-part-two/he-drove-six-hours-to-say-about-four-sentences.md): He is sixty-eight and he is on the edge of his daughter couch with his hat on his knee. This page goes through what he said and what he left out and why it was for telling her that she was not crazy.
+- [Nobody was ever interesting by himself](general-reflections-part-two/nobody-was-ever-interesting-by-himself.md): They have stopped on a bridge because he said hang on and there is a duck with only one friend. This essay is about what people are really doing when a conversation goes well.
 - [He's at work until five and there are six people in her kitchen](general-reflections-part-two/hes-at-work-until-five-and-there-are-six-people-in-her-kitchen.md): There is a rented van in the driveway and nobody is talking. This page goes through how six people could get a woman and her children out of a violent house in one hour.
 - [His mother's a level two sheep](general-reflections-part-two/his-mothers-a-level-two-sheep.md): There has been a blue light under his door every night since September and she has knocked and asked if she can be somebody. This page is about what she found in there.
 - [Everybody else has gotten their coats](general-reflections-part-two/everybody-else-has-gotten-their-coats.md): It is ten to one and she is holding a dishtowel that nobody asked her to hold. This page is about whoever cannot leave the party and what is on the other side of the door.
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [What to do with your hands when somebody's dying](general-reflections-part-two/what-to-do-with-your-hands-when-somebodys-dying.md): You are on a plastic chair with your coat on and your two hands in your lap. This page says what there is to do in there and it is all small and nearly anybody can do it.
 - [He's just told you that he's lonely and you've got about ten minutes](general-reflections-part-two/hes-just-told-you-that-hes-lonely.md): The others have gone in to the game and he is drying the same glass for the third time. This page goes through the next ten minutes and says why there is nothing to fix in the first eight.
 - [I've never asked anybody for anything](general-reflections-part-two/ive-never-asked-anybody-for-anything.md): Your thumb is a quarter of an inch from the glass and your whole face is hot. This page has got the actual words for somebody who has always been the one whom other people call.
-- [He gets out on Tuesday](general-reflections-part-two/he-gets-out-on-tuesday.md): He is standing on the outside of a gate with a mesh bag and there is a bus stop. This is what he needs in the first two days and who could do it.
-- [There's a room upstairs that nobody's in](general-reflections-part-two/theres-a-room-upstairs-that-nobodys-in.md): You only went up to look for the wrapping paper and it is sixty-eight degrees in there and eleven outside. This is a plan for the middle between nobody and somebody forever.
-- [The first minute with somebody who's sleeping outside](general-reflections-part-two/the-first-minute-with-somebody-whos-sleeping-outside.md): You are about nine feet off with a paper cup in your hand and you have not got any idea what to say. This one goes through sixty seconds slowly and gives the reason for each part.
-- [Six families and one hot supper apiece](general-reflections-part-two/six-families-and-one-hot-supper-apiece.md): It is ten past three and the woman who watches your two has just said that she cannot do it any longer. This is a plan for six families to trade afternoons that could be going in ten days.
 

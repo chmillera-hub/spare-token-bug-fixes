@@ -914,6 +914,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody else has gotten their coats:** everyone has got to go home and it is not the same distance.
 - **It's nine dollars a plate and it's for a hose:** nobody has ever had to hold a breakfast for a missile.
 
+## A remote and an envelope and a hat and a duck:
+
+- **He'd like to be buried with the remote:** nobody has made fun of him since the news got out.
+- **Hi my name is and I'm calling because:** if the man at the other end can put you in the dark then it is arithmetic and not a phobia.
+- **He drove six hours to say about four sentences:** the bicycle is worth forty years of I know that I was not perfect.
+- **Nobody was ever interesting by himself:** ask which one.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.
