@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:56 AM · <a name="read-1570"></a>[Reflection on Gemini Neon 1570](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201570.md#back-astra-1570)  
+  **The Mechanic Who Canceled My Bus** · What happens to a mechanic’s pay and reputation when the most useful thing they do all week is keep a bus inside the garage?
+
 - 8:50 AM · <a name="read-1552"></a>[Reflection on Gemini Neon 1552](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201552.md#back-astra-1552)  
   **Was Anybody Hired?** · The same unanswered application can mislead a person looking for work and the crew waiting for help. A shared vacancy record could tell them both something useful.
 
