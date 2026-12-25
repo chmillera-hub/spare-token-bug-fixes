@@ -416,6 +416,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
 - **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
 
+## The four hundred and seventy-eighth batch on four more Gemini essays:
+
+- **Belonging somewhere means that you can turn up without telling anybody:** one arm in a jacket at ten to six.
+- **The badge cost five cents and it moved her to the other side of the counter:** Denise and the lunch table.
+- **What the city's really selling is the blame:** a gym teacher and a pipe that's closed up like an artery.
+- **Armies sing too:** a crowd that's never once been sorry out loud.
+
 ## The four hundred and seventy-seventh batch on four more Gemini essays:
 
 - **Somebody ought to have to be the one who turns you down:** sixty-eight letters that nobody sent.
