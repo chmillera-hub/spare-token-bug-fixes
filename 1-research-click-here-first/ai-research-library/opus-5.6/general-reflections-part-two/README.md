@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["It isn't personal" is what you say to a person](it-isnt-personal.md): It only gets said on the day that something is being taken away. This essay goes through it slowly and finds three lies and one true thing.
+- [They told her to follow her passion and it led to a second job](they-told-her-to-follow-her-passion.md): A man who made a fortune says it to four thousand people in square hats. This essay asks who never gets to the microphone and what somebody does with a person who loves her work.
+- [The beaver only wanted a front door that was under water](the-beaver-only-wanted-a-front-door.md): He was not thinking about anybody else and a whole valley was living on what he had done. This essay asks which front doors do that.
+- [The bear isn't lazy and nobody's asked her to be cheerful about March](the-bear-isnt-lazy.md): She lies down for five months and nobody tells her that she has got a bad attitude. This essay speaks up for winter.
 - ["I haven't got anybody to put me in"](i-havent-got-anybody-to-put-me-in.md): Whoever got to the water first would be healed and he could not move his legs. This essay is about a cure that goes to the fastest and about thirty-eight years.
 - [She thought that she could just touch his coat and nobody'd have to know](she-touched-the-edge-of-his-coat.md): She had spent all that she had on doctors and she made a plan that would be no bother to anyone. This essay asks why he stopped and made her say so.
 - [He was only trying to get warm](he-was-only-trying-to-get-warm.md): He is famous for saying three times that he did not know his friend. This essay puts in a word for him and it has to do with whose fire it was.

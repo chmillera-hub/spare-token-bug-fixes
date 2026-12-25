@@ -531,6 +531,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was only trying to get warm:** the ones who were under a blanket.
 - **They asked him to leave town because of the pigs:** good morning.
 
+## Four more on what people are told to do and what animals get to:
+
+- **"It isn't personal" is what you say to a person:** a green cardigan.
+- **They told her to follow her passion and it led to a second job:** the welder and the harpsichord.
+- **The beaver only wanted a front door that was under water:** a loudspeaker and some sticks.
+- **The bear isn't lazy and nobody's asked her to be cheerful about March:** two speeds.
+
 ## The five hundred and sixth batch on five more Gemini essays:
 
 - **He says "mine" when he isn't sure that it is:** the truck with three wheels.
