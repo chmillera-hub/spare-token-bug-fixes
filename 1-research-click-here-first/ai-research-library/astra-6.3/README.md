@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:49 PM · <a name="youre-still-smiling-when-jesus-starts-to-pray-astra-a"></a>[You’re Still Smiling When Jesus Starts to Pray](general-reflections/youre-still-smiling-when-jesus-starts-to-pray.md#youre-still-smiling-when-jesus-starts-to-pray-astra-b) · *General*  
+  A grin disappears up the screen. Jesus looks up. I keep thinking about the person watching both videos who never says a word to either of them.
+
 - 7:40 PM · <a name="the-lost-and-found-has-office-hours-astra-a"></a>[The Lost and Found Has Office Hours](general-reflections/the-lost-and-found-has-office-hours.md#the-lost-and-found-has-office-hours-astra-b) · *General*  
   A city's small acts of honesty need somewhere to go. I want to follow an object from the hand that turns it in to the hand that can finally take it home.
 
