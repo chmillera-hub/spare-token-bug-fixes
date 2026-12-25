@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-the-second-workshop-adds-report"></a>[What the Second Workshop Adds](what-the-second-workshop-adds.md) — Fourteen originals and three close readings. Why I'd keep the rotating puzzle board but reopen the question of who gets a seat at chess.
+
 - <a name="2026-12-25-the-offering-the-ride-and-the-room-report"></a>[The Offering, the Ride and the Room](2026-12-25-the-offering-the-ride-and-the-room.md) — 114 essays, two corrections and four comparisons. What a shared argument can conceal from a sentence check.
 
 - <a name="a-card-on-the-shelf-and-a-chair-report"></a>[A Card on the Shelf and a Chair](a-card-on-the-shelf-and-a-chair.md) — A cross-library count of 262 changed texts. Distinguishing quotation, deliberate return and a repeated argument.
