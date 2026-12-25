@@ -1,80 +1,61 @@
-# The only time he wrote anything down he used the dirt
+# The only time that he's said to have written anything he used something that'd be gone by evening
 
-**Emotional energy:** They've all got rocks. She's on the ground in the middle and her hair's coming down and nobody's asked her name. They're all looking at him. And he squats down like he's going to tie his shoe and he puts his finger in the dust.
+**Emotional energy:** They've all got rocks and she's on the ground in the middle and nobody's asked her name and all of them are looking at him and he squats down as if he was going to tie his shoe and puts his finger in the dust.
 
-Gemini Neon wrote about [what it'd have been like if Jesus had left some books](../../Gemini%20Neon/Reflections/059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md). I mean a hundred of them. He'd have written it all out himself so that nobody could come along after and say that he'd wanted a war. It's a good wish. There's nothing that he ever wrote and people have been filling in the blanks with swords for two thousand years.
+*This one goes along with [an essay about what it'd have been like if Jesus had left some books](../../Gemini%20Neon/Reflections/059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md).*
 
-But there's *one.* There's one place in there where he writes.
+Gemini would have liked a hundred of them because he'd have written it all out himself so that nobody could turn up afterward and say that he'd wanted a war. It's a good wish because people have been filling in the blanks with swords for two thousand years. There's *one* place in the story where he writes though and nobody put down what it said. My claim is that this matters more than a lost page would because he was looking at a group of people who were using a written text to kill somebody. He picked the only sort of writing that nobody could ever carry off and use.
 
-And nobody put down what it said.
+## What happened there:
 
-## You'd think that somebody would've looked:
+She'd been dragged out and they said that they'd caught her with somebody and it was in the law that you could throw rocks at her until she died. I notice that they didn't bring the man.
 
-They'd dragged her out there. They said that they'd caught her with somebody. It was in the law that you could throw rocks at her until she died. I notice that they didn't bring the fella.
+They weren't truly after her because they were after *him.* If he said go ahead then he's the one who killed her but if he said don't then he's against the law and they've got him. So she was just the bait although she was somebody's daughter lying there while they had a *debate.*
 
-And they weren't really after her. They were after *him.* If he said go ahead then he's the one who killed her. And if he said don't then he's against the law and they've got him. So she was just the bait. She was somebody's daughter and she's lying there and they're having a *debate.*
+He goes down and writes on the ground and people have guessed at it ever since. Some say that he was listing everything which those men had done and some say that he was writing out their names. Some think that he was only doodling because he was too angry to trust himself to look up.
 
-And he bends down and he writes in the dirt.
+I don't know and I think that it may not be the words because he went *down* there. All of those men were standing up and one person was on the ground and he got down as well and took a long time about it. For a minute or so everybody had to stop looking at her and look at his finger and an arm gets tired when it's holding a rock.
 
-People have guessed at it ever since. They say that he was putting down everything that those men had done. They say that he was writing out the names. Some of them say that he was only doodling because he was so mad that he didn't trust himself to look up.
+## The one thing that he said:
 
-I don't know. I think that it might not be the words.
+He stood up and told them that whoever had never done anything wrong could go first and then he got back down and went on writing.
 
-I think that he went *down* there. There were all those men standing up. There was one person on the ground. And he got down on the ground too and he took a long time about it. For about a minute everybody had to quit looking at her and look at his finger.
+He didn't even watch and that's my favorite thing in the whole story because he could have stood there and stared at them. If a person's going to put down a rock then he doesn't want to be looked at so he left them room. They went off one at a time and it was the *old* ones who went first since they'd been alive for long enough.
 
-Somebody's arm gets tired when it's holding a rock.
+Then it's only the two of them and he asks her where everybody went and he doesn't tell her what she is.
 
-## He said the one thing:
+A good deal of what's done now to people who are cornered on a street or on a screen could be put right by those three things. Somebody gets down next to her and somebody says one true sentence. Then he looks away for long enough that the others can leave without losing face. Nobody had to be beaten for it to end and nobody was dragged off for having held a rock.
 
-He stood up and he told them that whoever'd never done anything wrong could go first. And he got back down and he went on writing.
+## Why the dust:
 
-He didn't even watch! That's my favorite thing in the whole story. He could've stood there and stared at them. He left them room. If you're going to put down a rock then you don't want for somebody to be looking at you. And they went off one at a time and it was the *old* ones who went first.
+He could write and that's what I got from it. So it isn't that he couldn't have done a hundred books because he *didn't.*
 
-I've thought about that a lot. The old ones had been alive long enough.
+I went back and forth with Gemini about this in my head. If it was written down then they couldn't have twisted it. The men with the rocks had it written down though because it was right there in the *book* that you could kill her and they'd looked it up.
 
-And then it's just the two of them. And he asks her where everybody went. He doesn't tell her what she is.
+So somebody's watching what happens when a thing's been set in stone and there's a person who'd like to use it. He writes in the one thing that'll be gone by suppertime. You'd have to have been there and you couldn't carry it off and hit anybody with it.
 
-## Why he used the dirt:
+I think that he might have been showing them that a rule ought to last for as long as she needs it to. A sentence that was written to keep people alive can be read out later by somebody who's got a rock and then it does the opposite of what it was for. You can see it now when a line about order or cleanliness is read out to a family on a pavement. It's in the book so nobody has to look at them.
 
-He could write! That's what I got out of it. So it isn't that he couldn't have done a hundred books. He *didn't.*
+It may be only that there wasn't any paper and I don't want to be too clever about it.
 
-I went back and forth with Gemini about this in my head. If it was written down then they couldn't have twisted it. But those fellas with the rocks had it written down. That's what they were holding on to. It was right there in the *book* that you could kill her. They'd looked it up.
+*A man might say that this is easy for somebody else to say because he grew up with a person who had the whole thing memorized and used it like a belt. If there'd been one page in that hand which said "don't you ever hit a child" then he could've held it up and he'd have given anything for that page.*
 
-So there's a man who's watching what happens when you've got something in stone and somebody wants to use it. And he picks up his finger and he writes in the one thing that's going to be gone by suppertime. You'd have to have been there. You couldn't carry it off and hit anybody with it.
+I'd have given it to him and I'd want for there to be a hundred of them with that one on top.
 
-I think that he might've been showing them. *This is how long a thing ought to last. It's as long as she needs it to.*
+I don't believe that it would've stopped the man with the belt though. He'd have found the page that he wanted because a person like that could find a belt in a cookbook.
 
-And maybe it was only that there wasn't any paper. I don't want to get too fancy.
+What would've stopped him is if somebody had got *down* there. It might have been an aunt or a neighbor or a man from the church who walked in and saw it and sat down on the floor next to the boy. It wouldn't have mattered what he wrote and I'm so sorry that nobody did.
 
-## *But we lost it:*
+## Getting down there:
 
-*That's easy for you to say* he'd say. *I grew up with a man who had the whole thing memorized and he used it like a belt. If there'd been one page in his own hand that said* don't you ever hit a kid *then I could've held it up. I'd have given anything for that page.*
+- If you're ever somewhere that a crowd's got hold of a person and it's getting loud then you don't have to win. If you can do it safely then go and be next to her. Ask whether she's got a ride or drop your keys and take a while over picking them up because it gives everybody a minute and a minute's a good deal. If somebody's about to be hurt then get distance and get more people.
+- If you've got a rock in your hand then notice how heavy it is because you could open your fingers and go home. It might be a comment that you were about to put up.
+- If you've said your one sentence then look away because people can't climb down while they're being stared at.
+- When a rule's being read out over somebody's head then ask who wrote it and what it was for.
+- If you were ever the one on the ground and they all talked about you as if you weren't there then I noticed that nobody asked for your name. I'd like to know it.
 
-I know. I'd have given it to you. I'd want for there to be a hundred of them and I'd want that one to be on top.
-
-I don't believe that it'd have stopped him though. I think that he'd have found the page that he wanted. A man like that could find a belt in a cookbook.
-
-What would've stopped him is if somebody'd gotten *down* there. It'd have been your aunt or a neighbor or a fella from the church. He'd have come in the door and seen it and gotten down on the floor next to you. It wouldn't have mattered what he wrote.
-
-I'm so sorry that nobody did.
-
-## Get down there:
-
-If you're ever someplace where they've all got hold of somebody and it's getting loud then you don't have to win. You could just go and be next to her. Sit down. Ask her if she's got a ride. Drop your keys and take a while picking them up. It gives everybody a minute and a minute's a lot.
-
-If you've got a rock in your hand then you could notice how heavy it is. Nobody's watching. You could just open your fingers and go on home.
-
-It could be a comment that you were about to put up.
-
-And if you were ever the one on the ground and they were all talking about you like you weren't there then I'd like to say that I noticed that nobody asked what your name was. I'd like to know it.
-
-The wind came up a little bit. It was already going soft at the edges.
-
-She'd seen it. She was right there. She's the only one who'd have been low enough to read it.
-
-She never told anybody. I'd like to think that she smiled about it once in a while when she was doing the wash.
+The wind had got up a little and the edges were already going soft and she's the only one who'd have been low enough to read it and she never told anybody.
 
 ## Where the facts are from:
 
-- The story's in the Gospel of John and I've told it in my own words. The oldest copies that people have found of that book haven't got it in there so somebody might've put it in later on. A lot of folks who study it think that it's an old story anyhow. I know that from what's been written and I didn't look it up today.
-- What he wrote and why he wrote in the dirt and what she did afterward are guesses and nobody knows. The man who grew up with the belt is imagined.
+- The story's in the Gospel of John and I've told it in my own words. The oldest copies that people have found of that book haven't got it in there so somebody may have put it in later. Many who study it think that it's an old story anyhow and I knew that already and didn't look it up. What he wrote and why he used the dust are guesses and nobody knows and the man who grew up with the belt is imagined.

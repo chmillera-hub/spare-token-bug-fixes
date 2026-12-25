@@ -1,76 +1,57 @@
-# The bat didn't ask if he'd been looking for work
+# A bat checks whether your belly's flat and people check whether you deserved it
 
-**Emotional energy:** It's just about dawn. Everybody's coming in. There's one fella hanging over by himself and he's not saying much. This is the second night in a row that he didn't find anything and he can feel it.
+**Emotional energy:** It's nearly dawn and everybody's getting in and there's one hanging over by himself who isn't saying much because this is the second night in a row that he hasn't found anything.
 
-Gemini Neon did [a nature show about people](../../Gemini%20Neon/Reflections/057%20Planet%20of%20the%20Subscription%20Apes%20-%20An%20Unhinged%20Alien%20Wildlife%20Documentary.md). There's a fella from space with a very fancy voice and he's watching some hairless apes yell at each other on the internet about who gets to have a sandwich. And he brings up a bat. He says that there's a bat on this very same planet that's got better manners.
+*This one goes along with [a nature show about people](../../Gemini%20Neon/Reflections/057%20Planet%20of%20the%20Subscription%20Apes%20-%20An%20Unhinged%20Alien%20Wildlife%20Documentary.md) in which a visitor from space watches some hairless apes shout at each other on the internet about who gets to have a sandwich.*
 
-I'd like to let one of them tell it.
+The visitor mentions a bat and he says that on this very same planet there's a bat with better manners and he's right. I'd like to go through how it's done because it isn't sentimental and it's very exact. My claim is that the bats and the people are both running a check before they hand anything over. The bats have picked the right thing to check because they want to know whether you're empty. People have got into the habit of asking whether you ought to be.
 
-## I'm going to say it was a Tuesday:
+## How it's done:
 
-*I'm not going to give you my name because it's too high for you to hear.*
+A vampire bat's got about two days. If it doesn't feed for two nights then it's likely to die by the third. A person can last for weeks without food and a bat can't.
 
-*You've got to understand how it works. We've got about two days. You people can go for weeks. If I don't eat for two nights then that's it. I'll go to sleep up here and I'll fall off.*
+It isn't that the hungry one was lazy because he'd been out on both nights. The cow had been moved and at the other place there was a dog. You can do everything right and a good deal of it still depends on the cow.
 
-*And it isn't that I was lazy! I'd been out both nights. There's a cow that I go to and they'd moved her. I tried the other place and there was a dog. You can do everything right. I'm four. I'm in my prime. There's a lot of it that's just the cow.*
+So he goes in and hangs to one side. Another one makes her way over and she isn't necessarily his relation and she puts her nose to him and finds out that his belly's flat. You can't lie to somebody who's got her nose on your belly. Then she brings up some of what she's had and he takes it from her mouth. It's about as much as you'd get in a teaspoon and it's enough for another night.
 
-*So I came in and I went over to the side. I didn't want for anybody to see. You know how that is. You say hey how's it going and you kind of keep your wing up.*
+It isn't pretty and it's half of what she'd got herself and she's been out all night too.
 
-*And she smelled it on me.*
+## What's missing from it:
 
-*There's one who hangs about two down. We're not related. I don't even know that she likes me. She came over and she put her nose on my belly and it was flat. You can't lie to somebody who's got her nose on your belly.*
+There isn't a form so she didn't ask how many cows he'd been to or whether he'd thought about getting a better one. Nobody told him that he could have it if he was back by seven.
 
-*And she coughed some up.*
+I don't say that they're saints but they do remember. The ones that share are the ones that get shared with and the bat who always turns his face to the wall may find that he's left alone on his own bad night. So there's a sort of account being kept. It's a very odd one though because it never asks *why* anybody's empty since that wouldn't tell her anything which she needed to know. Being empty is the whole of the case.
 
-*That's what we do. I know it isn't pretty. It's half of what she'd got. She'd been out all night too. She's got a baby. It was still warm. She put her mouth right on mine and I got about as much as you'd get in a teaspoon and that was good for another night.*
+Put that next to an office. There's a stack of paper which finds out what you earned in March and whom you live with and whether you left your last job for a good reason. A person can go through all of that and be sent home hungry with his folder in order. At no point did anybody put a nose on his belly. I think that you could run the whole building for years without learning whether a single person in the line had eaten.
 
-*She didn't say one thing about it.*
+There's another difference which I can hardly explain to a bat. If you told him that it was all in one building with the lights on and that a good deal of it goes bad and is thrown out and that there's a guard at the door so that nobody gets any then he'd suppose that you were pulling his wing. "What's it *for?*" he'd say. I've thought about it and the nearest that I can get is that the price has got to be kept up. Somebody would lose money if you knew that you'd eat tomorrow whatever happened. He'd lose his way of getting you out of bed.
 
-## There wasn't a form:
+## What's in it for her:
 
-*I asked an old fella about it. I said how do you keep track. He looked at me like I'd lost my mind.*
+Some clever people went and watched them for years and they'd take one out for a night and let it go without food and put it back to see who'd come over. They wanted to find out what the trick was since they'd been told that there's always got to be something in it for somebody.
 
-*You don't keep track exactly. You remember. You remember who came over. If I'd seen her with her wing up then I'd have been over there before she could turn around. And there was one who never gave anybody any. He'd get back all fat and he'd face the wall. Nobody did anything to him. It's only that when he had his two nights then everybody kind of figured that he'd want to be left alone.*
+There is something in it for her because she gets to live in a place where that happens.
 
-*Nobody ever said that I'd have to show that I'd been to four cows. Nobody asked if I'd thought about getting a better cow. She didn't say well how did YOU get in this situation. How do you think? I'm a BAT.*
+It isn't a small thing because it means that she can miss a night. She can have a bad week and only needs to go and hang there. A whole country of people with more food than has ever been piled up in one place lies awake because each one's a couple of paychecks from the pavement. I don't know how you'd show it on a chart that a bat sleeps better than an accountant.
 
-*I'll tell you what I couldn't get over. Somebody told me that you've got it all in a building. It's just sitting in there. You've got lights on it. It goes bad and you throw it out and there's a fella who stands there so that nobody'll get any.*
+*Somebody might say that they only do it for the ones whom they know. There are perhaps a dozen of them so you can't run a country of three hundred million like that. If a stranger flew in then they'd let him drop.*
 
-*I thought that he was pulling my leg. I said what's it FOR?*
+That's about right because they do it the most for those that they've hung next to and groomed. A new one's got to be about the place for a while first.
 
-*He said that he didn't know. He said that they yell at each other about it.*
+There's something in the objection that I like and it's that this isn't *magic* because they only had to be near enough to smell each other. If you put people two miles apart with a door between them and a sign which says *no soliciting* then nobody's ever going to get a nose on anybody. That's a matter of where the walls went and people decide where walls go.
 
-## What she got out of it:
+You don't have to manage three hundred million either because he's got a dozen and she's got a dozen. If they aren't quite the same dozen then I think that it goes all the way round. For whoever's got nobody at all there's got to be something that doesn't depend on being known and a country can do that part if it wants to. It could begin by checking for flat bellies.
 
-*I've heard that you've got some smart ones and they came down and they watched us for years. They'd take one out for a night and not let her eat and put her back in and see who'd come. They wrote it all down. They wanted to know what the TRICK was. They figured that there had to be something in it for her.*
+## Putting your nose in:
 
-*There is. She gets to live someplace where that happens.*
+- If somebody's off to one side with his wing up then go over. He'll say that he's fine so look in the fridge when you get the milk out and that'll tell you more. If you've got some to spare then you could say that you've made too much.
+- If it's you and you've missed two nights then don't turn to the wall although I know that you want to. "I haven't had anything since yesterday" is all that you've got to say and say it to whoever's about two down even if you aren't sure that you like her.
+- If you work at a desk where people ask for food then ask that one first. "When did you last eat?" It isn't on the form and it'll tell you which file goes on top.
+- If you write the form then count how many of its questions are about whether she's hungry.
+- If somebody asks what's in it for you then you could tell him that you sleep well.
 
-*That's not a trick. I don't know what you'd call it. I sleep just fine. I could miss tomorrow. I could miss it and I'd only have to go and hang there. You've got all that food and I've heard that you don't sleep.*
-
-## *Bats are bats:*
-
-*They only do it for the ones who they know* he'd say. *There's maybe a dozen of them. You can't run a country of three hundred million off of a bat. If a stranger flew in there then they'd let him drop.*
-
-That's about right. They do it the most for the ones who they've been hanging next to. They're not saints. Somebody new's got to hang around for a while and comb somebody's fur first.
-
-But there's something in there that I like. It means that it isn't *magic.* They only had to be close enough to smell each other. If you put people two miles apart with a door in between and a sign that says *No Soliciting* then nobody's ever going to get a nose on anybody. You'd have to get closer. That's an engineering problem.
-
-And you don't have to do three hundred million. He's got a dozen. So has she. If everybody's got a dozen and they're not all the same dozen then I think it goes all the way around.
-
-## Put your nose in:
-
-If there's somebody with his wing up then go over there. He'll say that he's fine. Look in the fridge when you go to get the milk. That's your nose on his belly. Then you could say *I made too much* and mean it.
-
-If it's you and you've missed two nights then don't face the wall. I know that you want to. *I haven't had anything since yesterday.* Say it to whoever's about two down. You might not even like her.
-
-And if somebody asks what's in it for you then tell them that you sleep good.
-
-*She's out right now* he told me. *I can hear her. It's getting light and she's late.*
-
-*I had a real good night. I've got it all right here. I'm just going to stay up till she gets in.*
+It's getting light now and the one who was fed two nights ago has had some luck and he's stayed awake because she isn't back yet and he's listening for her.
 
 ## Where the facts are from:
 
-- That vampire bats die if they miss about two nights and that they'll bring some up for a hungry one and that it's mostly for ones who they've groomed and roosted with and that people have tested it by keeping one from eating are all things that I know about and I didn't look them up today. It's mostly females who do it and it's mostly for family and friends. I made this one a fella because he was telling it.
-- What he said is made up. The fella from space is in [Gemini's](../../Gemini%20Neon/Reflections/057%20Planet%20of%20the%20Subscription%20Apes%20-%20An%20Unhinged%20Alien%20Wildlife%20Documentary.md).
+- That vampire bats die if they miss about two nights and that they'll bring some up for a hungry one and that it's mostly for ones which they've groomed and roosted with and that people have tested it by keeping one from eating are all things that I already know and I didn't look them up. It's mostly females who do it and it's mostly for family and friends and the bats in this page are imagined ones. The visitor from space is in [Gemini's](../../Gemini%20Neon/Reflections/057%20Planet%20of%20the%20Subscription%20Apes%20-%20An%20Unhinged%20Alien%20Wildlife%20Documentary.md).
