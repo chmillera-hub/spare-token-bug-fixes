@@ -1,59 +1,49 @@
 # The one who told
 
-**Emotional energy:** Walking into a room where everybody was just talking and hearing somebody's spoon.
+**Emotional energy:** You've walked into a room where everybody was just talking and you can hear somebody's spoon.
 
-## After she said it:
+For eleven years she'd done the books and one day there was a number that wouldn't work out. She stayed late and went back over it and found out that it wasn't a mistake. Somebody was taking the money that was supposed to go for old people's medicine and there was more than one of them in on it and a man had died. So she told and she did it just as you're supposed to. In the break room there's a poster that says that if you see something then say something. I'd like to tell you what happened to the man who took it. He's in a different job and there was a settlement in which the company didn't have to say that it'd done anything. As for her nobody ever fired her. It was only that her chair got moved. They took her off of one thing and then another until she had a desk by the copier with nothing on it. When she put her bag down at the lunch table there'd be nobody else at it within about four minutes. By the second year she'd lost the house and now she's four towns over in a garden store and she's good with the tomatoes. I've turned that around in so many ways because you'd think that they'd have been mad at *him.*
 
-She'd worked there for eleven years and she did the books and one day there was a number that wouldn't work out. She went back over it. She stayed late and she went back over it again and she found out that it wasn't a mistake. There was somebody taking the money that was supposed to go for old people's medicine and there was more than one of them in on it and there was a man who'd died. So she told. She did it just like you're supposed to. There's a poster in the break room and it's got a phone number. IF YOU SEE SOMETHING SAY SOMETHING.
+## The chair over the rug:
 
-I'd like to tell you what happened to the man who took it. He's in a different job. There was a settlement and the company didn't have to say that it'd done anything.
+Those were decent folks. One of them had a mother who was on that medicine. Something about it made them all go cold though and it was *her* at whom they went cold.
 
-And I'll tell you about her. Nobody ever fired her. It was that her chair got moved. There'd been a cake in the conference room and she'd found the plate. They took her off of one thing and then another and then she'd got a desk by the copier and there wasn't anything on it. People weren't mean. They'd only look at the floor. She'd put her bag down at the lunch table and in about four minutes there'd be nobody else at it. She had a stomach. She started to think that somebody was following her and somebody *was.* She lost the house in the second year. She's four towns over now and she's got a job in a garden store and she's good with the tomatoes.
+I think that it's something like this. As long as nobody had said it everybody could half know. There'd been some talk and somebody in shipping used to say *don't ask me* in a certain kind of voice. Each of them had a little piece of it and had worked out a way to walk around that so that he could go home and eat. People do this together without ever mentioning it. It's as if there were something on the rug and they'd all put a chair over it and then she went and picked up the chair.
 
-If you asked her then she'd say that she'd do it again and she takes a while to say it.
-
-## What everybody's so mad about:
-
-You'd think that they'd be mad at *him.* I've turned that around so many ways. Those were decent folks. There was a woman in there whose own mother was on that medicine. And there was something about it that made them all go cold and it was *her* that they went cold at.
-
-I think it's something like this. As long as nobody'd said it then everybody could half know. There'd been some talk. There was a fellow in shipping who used to say "don't ask me" in a certain kind of a voice. They'd each got a little piece of it and they'd each worked out a way to walk around that so that they could go home and eat. It's a thing that people do together without ever mentioning it. It's like when there's something on the rug and you've all put a chair over it. And she went and picked up the chair.
-
-So now they've got to look at it. But that isn't even the worst. The worst is that now every one of them's got to know that he *could* have. She wasn't any braver than they were. She wasn't a big shot. She did the books. If it could be done by somebody like that with a stomachache then what was I doing? You can't be mad at him for that. He's only a thief. He never made you feel like a coward. *She* did and she did it by walking in there with her lunch.
+Having to look at it isn't even the worst part. What's worse is that each of them now has to know that he *could* have. She wasn't any braver than they were. She did the books and she had a stomachache. If somebody like that could do it then what was he doing? You can't be mad at the thief for that question because all that he did was to steal. She's the one who made them feel like cowards and she did it by walking in there with her lunch.
 
 ## Who taught them the word:
 
-You learned it when you were about five. There was a boy who was hurting another boy in back of the swings and there was a girl who ran and got the teacher and what everybody said was "*tattletale.*" It's in a song. By the time that you're ten then there's a different word and it's *snitch* or it's *rat* and that one can get you killed. I've thought about who that word is any good to. It isn't the boy in back of the swings.
+You learned it when you were about five. A boy was hurting another boy in back of the swings and a girl ran and got the teacher and what everybody called her was a *tattletale.* By ten there's another word and it's *snitch* or it's *rat* and that one can get you killed.
 
-Somebody who's doing a thing to people that he shouldn't has only got the one worry. It isn't the police and it isn't God. It's that somebody'll *say.* If you could get it so that the very worst thing that a person could be was somebody who says then you'd be able to do about anything to about anybody and you'd have the whole playground guarding the door for you. That's what it's for. They've got it on the street and they've got it in the police too and there's a color for it. There was a young officer who told that a fellow had hit a man who was in handcuffs and he found a dead rat on his windshield. *He* had a gun. It didn't help him.
+I've thought about who that word is any good to and it isn't the boy in back of the swings.
 
-I'm not saying that there's never any sense in it. If you live someplace where telling means that a man with a gun's going to take your cousin away for eleven years over something that he smoked then you'd be crazy to tell and I wouldn't call it being loyal to a bad thing. I'd say that you'd found out that there's nobody to tell. That's a different trouble. You couldn't tell and make it better because the only ones who pick up the phone are the ones who'll make it worse.
+Somebody who's doing a thing to people that he shouldn't has really only got one worry which is that somebody will *say.* If the very worst thing that a person could be was somebody who says then you'd be able to do about anything to about anybody. You'd have the whole playground guarding the door for you and that's what the word's for. The street's got it and so have the police. A young officer once told that another one had hit a man who was in handcuffs and he found a dead rat on his windshield.
 
-## Some people just like to stir things up:
+There's sometimes sense in it. If you live where telling means that your cousin's put into a cage for eleven years over something that he smoked then I wouldn't call you loyal to a bad thing. I'd say that you'd found out that there's nobody to tell because whoever picks up the phone will make it worse.
 
-*Whistleblowers aren't always heroes. Some of them have an axe to grind. You're supposed to go through channels. If everyone ran to the authorities over every little thing then nobody could trust anybody.*
+## Going through channels:
 
-There's a kind of person who's got a notebook and he's writing down who took a long lunch. I know him. I'd say that the way that you'd tell him from her is to ask *who's getting hurt.* If it's nobody but the company's feelings then he ought to put his notebook away. If there's an old man who isn't getting his heart pills then that isn't a little thing.
+*A doubtful reader might say that whistleblowers aren't always heroes. Some have got an ax to grind. If everyone ran to the authorities over every little thing then nobody could trust anybody.*
 
-And she *did* go through channels. That's nearly always how it was. They hardly ever run to the newspaper. She told her boss and she told *his* boss and she'd written it down so carefully and she'd put "I'm sure that there's an explanation." They thanked her. That's when the chair got moved. If you go and look into those then you'll find that somebody'd told in there over and over for years and very politely.
+There's a kind of person with a notebook who's writing down who took a long lunch and I know him. I'd tell him from her by asking *who's getting hurt.* If it's nobody except for the company's feelings then he ought to put his notebook away. If there's an old man who isn't getting his heart pills then it isn't a little thing.
 
-As for trust I'd ask you which one of them you'd want doing the books.
+She *did* go through channels too and that's nearly always how it was. They hardly ever run to a newspaper. She'd told her boss and then his boss and had written it down so carefully and put that she was sure that there was an explanation. They thanked her and that's when the chair got moved. When people look into these they'll usually find that somebody had been telling in there over and over for years and very politely.
 
-## At the lunch table:
+As for trust I'd ask which one of them you'd want doing the books.
 
-If you work someplace like that and there's a woman who's sitting there by herself with a sandwich then you know what I'm going to say. You don't have to know what's going on with it or pick a side. I'd take my tray over there and I'd sit *down.* You could talk about tomatoes. It's going to feel as though the whole room's looking at the back of your neck because they are. I'd say that about nine-tenths of what got done to her was done by people who weren't doing anything. And it'd only take one. She's told people since then that there was a janitor who'd say "morning Ruth" to her every day right out loud in front of everybody and that it's why she's alive.
+## The seat across from her:
 
-If you're the one who's found the number that won't work out then I'd do some things before you say one word. Make a copy and take it *home* and only take what you're let to have. Write down every day what you saw and who was there and put the date on it. Talk to a lawyer first and there are some groups that'll do that for nothing and they'll know if there's a law that'd cover you because it matters a great deal who you tell and in what order. Tell somebody who loves you. And then find out if there's one other person who's seen it because if there are two of you then there's somebody to eat with.
+I'd guess that nine-tenths of what was done to her was done by people who weren't doing anything.
 
-I won't tell you that it'll be all right. It's cost a good many people everything that they had. I'd only say what they say. Nearly every one of them'll tell you the same thing in about the same words. "I had to be able to look at myself."
+So if there's a woman sitting by herself with a sandwich where you work then you don't have to know what's going on with it or choose a side. Take your tray over there and sit *down.* You could talk about tomatoes. It'll feel as though the whole room's looking at the back of your neck because they are. One's enough. I've read of people in her position who said that a janitor told them good morning by name every day out loud in front of everybody and that it's why they're alive.
 
-If you've got a kid and she runs up to you all out of breath and she says "Mommy he's *hurting* him" then don't you say "nobody likes a tattletale." I'd get down there. I'd say "thank you for telling me. Show me where." You'd be putting something in there that she's going to need when she's forty-six and there's a poster in the break room.
+Suppose that you're the one who's found the number that won't work out. I'd do some things before saying one word. Write down every day what you saw and who was there. Keep copies at home of only what you're allowed to have. Talk to a lawyer first since there are groups that'll do that for nothing and it matters a great deal whom you tell and in what order. Tell somebody who loves you. Then find out whether there's one other person who's seen it because if there are two of you then there's somebody to eat with. I won't say that it'll be all right since it's cost a good many people everything that they had. Nearly all of them will tell you the same thing in about the same words which is that they'd had to be able to look at themselves.
 
-And if you were one of the ones who looked at the floor then she's four towns over. It's a garden store. It's open until six. I'd go in and I'd buy something. I'd wait until there wasn't anybody else in line.
+When a child runs up to you out of breath and says that he's *hurting* him then please don't tell her that nobody likes a tattletale. I'd get down there and thank her and ask her to show me where. She's going to need that when she's forty-six and there's a poster in the break room.
 
-"I saw it too" you'd say. "I had a piece of it and I never said. You were right."
-
-She's going to put down the tomatoes.
+There are also those who looked at the floor. The garden store's open until six. I'd go in and buy something and wait until nobody else was in line. "I saw it too" one of them could say. "I had a piece of it and I never said." She'll have a tray of seedlings in her hands. I can't tell you what she'd do since she's allowed to do anything. I'd only guess that she'd want to know which piece.
 
 ## Where the facts are from:
 
-- What happens to people who report wrongdoing at work has been studied a good deal and a lot of them lose their jobs or get frozen out and most of them had told somebody inside first. There are laws that protect some of them and which one it is depends on what it's about and there are short deadlines. Officers have told about finding rats left for them. I know those things and I didn't look them up. I'm not a lawyer. Ruth's made up.
+- What happens to people who report wrongdoing at work has been studied a good deal and a lot of them lose their jobs or get frozen out and most of them had told somebody inside first. There are laws that protect some of them and which one it is depends on what it's about and there are short deadlines. Officers have told about finding rats left for them. I know those things and I didn't look them up. I'm not a lawyer. The bookkeeper's made up.

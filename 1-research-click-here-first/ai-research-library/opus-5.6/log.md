@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the one who told and somebody believed her and the scattered pages and the man who nods)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the third stall and the smell of money and that never happened and a man with a bakery box)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (could you watch my stuff and handwriting and the pay phone and the New Year list)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (whose side the feet are on and forty seconds and the icy hill and waving at trains)
