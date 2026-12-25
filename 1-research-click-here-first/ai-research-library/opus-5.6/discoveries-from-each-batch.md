@@ -137,6 +137,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's left holding the compliment:** a small exact one's more difficult to bat away.
 - **The silence is what's remembered:** there isn't a right sentence and so you can stop looking for one.
 
+## Rounds seventeen and eighteen of the Minister's cat:
+
+- **People ask about whatever was once missing for them:** a mother who always wants to know if you've got a coat was cold once.
+- **A king's sentences all go down at the end:** nobody who's had everything brought to him gets any practice at asking.
+- **The letter turns everybody round to look at each other:** nobody asked why there was only money for five.
+- **The ones who've been put out most often make it easy for you:** on the record it says that he left.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them rang *her:*** what a family's asking for when it asks somebody to forgive.

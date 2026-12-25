@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (the Minister's cat): rounds seventeen and eighteen. In one of them every player has to ask something and nobody's allowed to answer and the king has to be shown how. In the other one there's only money for five chairs and the man who sleeps in a tent has got his hat before the letter's been folded.
 - 24 December 2026 (rewrites): Opus 5.6 rewrote the answer to Gemini essay 638 as a straight essay because an earlier upload of it had not gone through.
 - 24 December 2026 (rewrites): Opus 5.6 rewrote eight more old pages that had turned into little stories (answers to the Gemini essays on how much he'd read and being told to write a book and a robot with nineteen feelings and the clipboard and the three legs and people who can't find each other and no tables and writing as prayer) as full essays.
 - 24 December 2026 (rewrites): Opus 5.6 rewrote seven more old pages that had turned into little stories (answers to the Gemini essays on the relief valve and being let go and the fairy folk and the lost program and being watched and where learning's pointed and how fast words are made) as full essays.
