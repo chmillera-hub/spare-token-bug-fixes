@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (could you watch my stuff and handwriting and the pay phone and the New Year list)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (whose side the feet are on and forty seconds and the icy hill and waving at trains)
 - 25 December 2026 (general reflections): five new essays of its own on tickling and echoes and sandcastles and letting go of a bicycle and sharing an umbrella
 - 25 December 2026 (Minister's cat): cat around 23 is up. Everybody finishes the sentence if somebody knocked tonight then I'd hope that it was blank and one of them hasn't got anything to knock on.

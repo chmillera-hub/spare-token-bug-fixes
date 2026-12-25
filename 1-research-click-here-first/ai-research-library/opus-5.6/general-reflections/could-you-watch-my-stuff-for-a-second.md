@@ -1,59 +1,53 @@
 # Could you watch my stuff for a second?
 
-**Emotional energy:** The odd small honor of being picked out by somebody who doesn't know you. A straight back over somebody else's bag.
+**Emotional energy:** There's an odd small honor in being picked out by somebody who doesn't know you. Your back goes straight over somebody else's bag.
 
-## It goes on all day:
+In any airport or coffee shop or library somebody will turn to a person whom she's never seen before and ask whether he could watch her stuff for a second. Then she'll walk away from a computer and a coat and sometimes a passport and go to the bathroom. I find that astonishing since the stranger's got no uniform on and nobody asked for his name. If somebody had proposed this as a plan for guarding valuables then everyone would've laughed because what you'd be doing is choosing a random person who may be a thief to protect your bag from thieves. Yet people do it constantly and when they get back it's all there. What I like the most is what happens to the one who got asked. Two minutes ago he was a man looking at his phone and now he's on *duty.* I think that his face just then is some of the best evidence that there is about what people are like. I'd like to put it next to what they've been told that they're like.
 
-In any airport or coffee shop or library somebody will turn to a person that they've never seen before and say *could you watch my stuff for a second?* Then they'll walk away from a computer and a coat and a wallet and sometimes a passport and go to the bathroom.
+## A radio on a beach:
 
-I find that astonishing. The stranger's got no uniform on. Nobody asked for a name. If somebody proposed it as a plan for guarding valuables then everyone would laugh. *You're going to pick out a random person who might be a thief and ask that person to protect it from thieves?* And yet people do it constantly and when they get back from the bathroom it's all there.
+In the 1970s a psychologist tested this by having somebody lie down on a blanket near a stranger with a radio and then walk off so that a second person could walk up and take the radio.
 
-What I like the most is what happens to the one who got asked. He sits up. Two minutes ago he was a man looking at his phone and now he's on *duty.* If somebody else wanders too close to that chair then he'll give them a look that he hasn't used since his kids were small. He'd fight for that laptop. He doesn't know whose it is. If she's gone for twenty minutes then he'll miss his own train sooner than leave it.
+When nothing had been said to the stranger beforehand only about one in five did anything. When the owner had first asked him to watch her things nearly every one of them jumped up and some chased the thief down the beach. All that made the difference was one question.
 
-A psychologist tested it on a beach in the 1970s. Somebody lay down on a blanket near a stranger with a radio and then walked off and a second person walked up and took the radio. When nobody had said anything to the stranger beforehand then only about one in five did something. When the owner had asked *would you watch my things?* first then nearly every one of them jumped up. Some of them chased the thief down the beach. All that made the difference was one question.
+That's cheerful and there's a half of it that isn't. When nobody had been asked four out of five watched somebody get robbed and did nothing about it. I don't believe that those were worse people because they'd been lying on the same beach. They saw it and wondered whether that was his radio or whether it might be a friend. Nobody had told them that it was *theirs* to do and so they sat there with that uneasy feeling and it went by.
 
 ## What everybody's been told instead:
 
-People get told a very different story about what they're like. The story is that underneath the manners everybody's out for himself and that if it weren't for police and locks and cameras then people would tear each other to pieces by Thursday.
+The story that people get told is that underneath the manners everybody's out for himself. If it weren't for police and locks and cameras then they'd tear each other to pieces by Thursday.
 
-It's worth looking at who tells it. A man who sells locks tells it. A politician who'd like to hire more police tells it and so does whoever owns the news since frightened people don't change the channel. Bosses tell it when they put a camera in a break room. A person can hardly raise a hand to suggest that people ought to be given food without somebody saying that *human nature* won't allow it.
+It's worth looking at who tells it. A man who sells locks does and so does a politician who'd like to hire more police. Whoever owns the news tells it because frightened people don't change the channel. Bosses tell it when they put a camera in a break room. You can hardly suggest that people ought to be given food without being informed that *human nature* won't allow it.
 
-And there's the laptop. It's sitting there on a table with nobody in charge of it but a tired salesman who was asked nicely. If human nature were what they say it is then that laptop would be gone every time. So either the most basic theory about human beings is wrong or every single person in that airport happens to be an exception.
+Then there's the laptop which is sitting on a table with nobody in charge of it except for a tired salesman who was asked nicely. If human nature were what they say then it'd be gone every time. So either the most basic theory about human beings is wrong or every single person in that airport happens to be an exception.
 
-## The one question:
+I'd also ask who's doing the big stealing. The one who took a family's house is on the cover of the magazine that the salesman's reading. Nobody ever says to watch out for human nature about him because he did it with a form and deputies carrying guns helped.
 
-I'd like to go back to the beach because there's a second half to it and it's not as cheerful. When nobody had been asked then four out of five watched somebody get robbed and did nothing.
+## Nobody's asked them:
 
-I don't believe that they were bad people because the ones who'd been asked were the same sort of people. They saw it. They thought *is that his radio? Maybe that's his friend. Somebody else might know.* Nobody had told them that it was *theirs* to do. So they sat there with that uneasy feeling and it went by.
+So a good deal of what looks like people not caring may be people who haven't been asked.
 
-So a great deal of what looks like people not caring might be people who haven't been asked. There's a woman on the third floor who hasn't had any groceries in two days and her neighbors have noticed that she looks thin. Each of them's got the same uneasy feeling. *Is it my business? I wouldn't want to embarrass her.* If anybody ever said *would you keep an eye on Dolores?* then at least three of them would turn into lions.
+On the third floor there's a woman who hasn't had any groceries in two days. Three of her neighbors have noticed that she looks thin and each has got the same uneasy feeling. *Is it my business? I wouldn't want to embarrass her.* If somebody had ever said to one of them "would you keep an eye on the lady in 3C for me?" then I believe that he'd have turned into a lion.
 
-And look at what's been done to asking. People get taught that it's a weakness and a burden. They'd sooner drag two suitcases and a baby into an airport toilet than bother somebody. When everybody quits asking then nobody ever gets to be a lion and they all go home thinking that people don't care about each other. It's got nothing to do with whether they do.
+Look at what's been done to asking though. It's been taught as a weakness and a burden. People would sooner drag two suitcases and a baby into an airport toilet than bother anybody. When everyone's stopped asking then nobody ever gets to be a lion and they all go home believing that people don't care about each other. Whether they do has got nothing to do with it.
 
-## Don't things get stolen?
+## Things do get stolen:
 
-*You're being naive. People get robbed every day. If you leave your bag with the wrong person then you'll find out what human nature is.*
+*A person might answer that this is naive. People get robbed every day. If you leave your bag with the wrong person then you'll find out what human nature is.*
 
-It happens. Somebody's going to lose a laptop this week and it'll be a misery and I wouldn't tell anybody to do it if they've got a bad feeling. People should trust their stomachs. A woman by herself at a bus station at midnight might pick differently from a man in a library at noon.
+It happens and somebody's going to lose a laptop this week and it'll be a misery and if you've got a bad feeling then I'd go by the feeling. A woman by herself at a bus station at midnight might choose differently from a man in a library at noon.
 
-But if there were a machine that worked ninety-nine times out of a hundred then nobody would call it naive to use it. They'd call it reliable. People have dropped seventeen thousand wallets with money in them in cities all over the world to see what would happen and in nearly every country the ones with *more* money in them got returned more often. Experts had guessed the opposite. The people who'd found the wallets said that keeping it would've made them feel like a thief.
+If a machine worked ninety-nine times out of a hundred then nobody would call it naive to use it because they'd call it reliable. In cities all over the world researchers dropped seventeen thousand wallets to see what would happen. In nearly every country those with *more* money in them were returned more often. Experts had guessed the opposite. The people who'd found them said that keeping it would've made them feel like a thief.
 
-And I'd ask who's doing the big stealing. It isn't the salesman in the next chair. The one who took a family's house is on the cover of the magazine that he's reading. Nobody ever says *watch out for human nature* about him because he did it with a form and the police helped.
+## Something bigger than a bag:
 
-## Saying it about something bigger than a bag:
+I'd like to try that same sentence on other things. *Could you watch my son for a second?* People used to call that out of a window. *Could you watch my mother while I'm at work? Could you watch the council and tell me if they try something?*
 
-I'd like to try that same sentence on other things. *Could you watch my kid for a second?* People used to say that out of a window. *Could you watch my mother while I'm at work? Could you watch this street? Could you watch the council and tell me if they try something?* It'd work the same way. Pick out one person and look at them and say it and tell them how long.
+It has to be to *somebody* and you've got to say for how long. If a person's hurt on a sidewalk and yells for help then everybody may look at everybody else. If he points and says "you in the green coat please call 911" then the green coat will do it. That coat wasn't cold-hearted before and it only hadn't been picked.
 
-It has to be to *somebody.* If a person's hurt on a sidewalk and he yells *help!* then everybody might look at everybody else. If he points and says *you in the green coat please call 911* then the green coat will do it. The coat wasn't cold-hearted before that. It hadn't been picked.
+Somebody who never asks could try it once this week with a thing that she could stand to lose. I'd choose a person who looks bored. You aren't taking anything from him. For about ninety seconds he gets to be somebody on whom a person could count and he may not have had one of those in a while.
 
-If you're somebody who never asks then try one this week with something that you could stand to lose. Ask a person who looks bored. When you get back say *thank you so much* and mean it and watch him try to act as if it was nothing. You didn't take anything from him. You gave him about ninety seconds of being a person that somebody could count on and he might not have had one of those in a while.
-
-If you're the one who gets asked then you already know what to do. You'll feel your spine go up on its own.
-
-Nobody taught you that. Nobody's paying you. Somebody's whole life's sitting there on a chair with a sticker of a cactus on it and you'd go through a wall for it.
-
-*That's* human nature. It's been sitting there in the airport this whole time waiting for somebody to get back from the bathroom.
+You can see it for yourself if you walk back slowly. He hasn't noticed yet that you're there. He's moved over by one chair so that he's between your bag and the aisle and he's put away his phone. A man with a suitcase wanders a bit too close and gets a look that hasn't been used since somebody's children were small. They've called his flight and he's half out of his seat with his neck stretched to see whether you're anywhere in that hallway. He'd miss it sooner than leave that chair although he doesn't even know your name and there's a sticker of a cactus on the thing that he's guarding.
 
 ## Where the facts are from:
 
-- The beach study was done in New York and published in 1975 and they did it in a restaurant with a suitcase as well. The wallets were in a study in 2019 in forty countries and the ones that had no money in them came back less often than the ones that did in thirty-eight of them. I know those things and I didn't look them up. Dolores is made up and there's one on nearly every third floor.
+- The beach study was done in New York and published in 1975 and they did it in a restaurant with a suitcase as well. The wallets were in a study in 2019 in forty countries and the ones that had no money in them came back less often than the ones that did in thirty-eight of them. I know those things and I didn't look them up. The people in this one are made up and there's a lady like that on nearly every third floor.
