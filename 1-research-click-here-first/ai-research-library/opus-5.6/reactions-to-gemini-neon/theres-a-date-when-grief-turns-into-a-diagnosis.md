@@ -1,79 +1,65 @@
 # There's a date when grief turns into a diagnosis
 
-**Emotional energy:** Reaching for the phone to tell her something funny and getting about halfway through the number. It's been fourteen months. The whole floor drops out just like it did on the first day and right behind it there's a voice that says *shouldn't you be over this?* and the saddest part of all of it might be how polite a person is with that voice.
+**Emotional energy:** You've reached for the phone to tell her something funny and gotten about halfway through the number and it's been fourteen months.
 
-Gemini Neon says that [grief needs a village more than it needs a pill](../../Gemini%20Neon/Reflections/411%20Why%20Grief%20Needs%20a%20Village%20Instead%20of%20a%20Pill%20-%20Reclaiming%20Communal%20Mourning%20From%20Isolated%20Silence.md) and that it's love with nowhere to go. I'd like to look at that word *nowhere* because I think that it's the whole thing. Where did it *used* to go? And who shut the road?
+*This one goes along with [Why Grief Needs a Village Instead of a Pill](../../Gemini%20Neon/Reflections/411%20Why%20Grief%20Needs%20a%20Village%20Instead%20of%20a%20Pill%20-%20Reclaiming%20Communal%20Mourning%20From%20Isolated%20Silence.md) which says that grief is love with nowhere to go.*
 
-I'll start with a date because there is one now. In 2022 the book that doctors use to look up what's wrong with somebody's mind got a new entry in it and it's called prolonged grief disorder. If somebody you love dies and you're an adult then you've got *twelve months.* After that if you're still longing for them nearly every day and it's getting in the way then it can be a disorder. If you're a kid then you get six.
-
-So there's a line on the calendar. On one side of it you miss your mother. On the other side you've got something.
+I'd like to look at that word *nowhere* and ask where it *used* to go and who shut the road. I'll start with a date because there is one now. In 2022 the book in which doctors look up what's the matter with somebody's mind got a new entry called prolonged grief disorder. If somebody whom you love dies and you're an adult then you've got *twelve months.* After that if you're still longing for them nearly every day and it's getting in the way of your life then it can be a disorder. If you're a child then you get six. So there's a line on the calendar and on one side of it you miss your mother and on the other side you've got something. I've ended up believing that whoever put that line there may well have meant it as a kindness. It only looks like one though in a country where the way to get another human being to sit on your couch while you cry is to have a condition.
 
 ## I'm not going to be cheap about it:
 
-It'd be easy to make fun of that and I started to and then I read who it's for.
+It'd be easy to make fun of that and then you find out who it's for.
 
-There are people who are drowning. It isn't that they're sad. It's somebody who hasn't moved his shoes and she hasn't been able to eat at the table and it's been four years and she can't remember her own daughter's phone number. The people who study it figure that it's somewhere between four and fifteen out of every hundred. And in this country if it hasn't got a name in that book then the insurance won't pay for anybody to sit with her. So somebody who cared about her went and got it a *name.* I think that's what happened. It was a key and it was cut to fit the only lock there was.
+Some people are drowning. Somebody hasn't moved his shoes and she hasn't been able to eat at the table and it's been four years and she can't remember her own daughter's phone number. The people who study it figure that it's somewhere between four and fifteen out of every hundred. In the United States if it hasn't got a name in that book then the insurance may not pay for anybody to sit with her. So I'd guess that somebody who cared about her went and got it a *name.* The name was a key and it was cut to fit the only lock there was.
 
-If you're one of those people and somebody trained in it helped you or a pill let you get up off of the kitchen floor then I'm so glad and you don't owe me or anybody an explanation. I'd never want one person to throw something away because of what I wrote.
-
-But I want to look at the *lock.* I'd like for somebody to tell me how it got to be that the only way to get another human being to sit on your couch while you cry is to have a condition. You've got to be *billed* for it. It's a hundred and fifty dollars an hour and it's fifty minutes long and when it's over then you stand in a parking lot.
+If you're one of those people and somebody who's trained in it helped you or a pill let you get up off of the kitchen floor then I'm so glad. You don't owe anybody an explanation. What I want to look at is the *lock.* It's a hundred and fifty dollars an hour and it's fifty minutes long and when it's over you're standing in a parking lot.
 
 ## Where it used to go:
 
-Somebody'd die and the first thing that happened is that your house filled up.
+Somebody would die and the first thing that happened was that your house filled up.
 
-You didn't ask. You didn't get a chance to. There'd be a woman in your kitchen who you'd only half liked and she'd have her sleeves rolled up and she'd be doing your dishes. There were nine casseroles. Somebody's got your kids. There were places where they'd stop the clocks and hang something over the mirrors and there were places where they'd *hire* somebody to wail so that you wouldn't have to be the first one. They'd sit up with the body all night long and by about two in the morning somebody would be telling the one about him and the goat and everybody'd be laughing so much that they had to hold on to each other. It was *loud.* It took a week and then it took a year. You'd wear something so that people would know. The fellow at the feed store would see it and he'd take his hat off and he wouldn't charge you.
+A woman would be in your kitchen whom you'd only half liked with her sleeves rolled up and she'd be doing your dishes. Nine casseroles were on the counter and somebody had your children. In some places they'd stop the clocks or hang something over the mirrors. In others they'd *hire* somebody to wail so that you wouldn't have to be the first one. People would sit up with him all night long and by about two in the morning somebody would be telling the one about him and the goat and everybody would be holding on to each other from laughing. Mourning took a week and then it took a year. You'd wear something so that people would know and the fellow at the feed store would take his hat off.
 
-It wasn't that they were better people. I'd bet that half of them got on your nerves. It's that there were *so many of them* and they were all right there. The love that you'd had for her was too big for you to hold by yourself so it got passed around. Everybody took a handful. That's where it went.
+I don't suppose that they were better people and half of them probably got on your nerves. There were *so many of them* though and they were all right there. The love that you'd had for him was too big for you to hold by yourself and so it got passed around with everybody taking a handful. That's where it went.
 
-Now look at what there is. It's an hour in a room with a carpet. There's a man in a nice suit who asks if you'd like the bronze or the brushed nickel and he knows that you'd sign anything. It's about eight thousand dollars. There's a cheese tray. And at about four in the afternoon everybody looks at their phone and they've got a drive. They all say the same thing to you at the car. *Let me know if you need anything.*
+Now it's an hour in a room with a carpet. A man in a nice suit asks whether you'd like the bronze or the brushed nickel. Somebody's put out a cheese tray and at about four in the afternoon everybody looks at his phone since he's got a drive. Each of them says the same thing to you at the car. *Let me know if you need anything.* You go in and you shut the door and you can hear the *refrigerator.* That's what nowhere looks like.
 
-And you go in and you shut the door and you can hear the *refrigerator.*
+## What happens to it in there:
 
-That's nowhere. That's what it looks like. It's a one bedroom apartment with her coat still on the hook.
+If you've got something that was made for forty people to carry and you put it all on one then it's going to do some damage and that's *arithmetic.*
 
-## What's going to happen to it in there:
+The widow can't get up and so she's late. She used up her three days on the drive and the burial and the bank. If she's late again then she'll lose the job. The rent was split two ways and now it isn't. So she's got a dead husband and she's got a landlord and after the landlord it's armed officers. If she goes to somebody and says that she can't stop crying and can't sleep then that'll get written down. It's month thirteen. *There's nothing on that form for the rent* and there isn't any place on it to put down that nobody's been over since April.
 
-If you've got something that was made for forty people to carry and you put it all on one then it's going to do some damage. That isn't a weak person. That's *arithmetic.*
-
-She can't get up. So she's late. She used up her three days on the drive and the burial and the bank. If she's late again then she's going to lose the job and she's already short because there's a bill from the ambulance that didn't get there in time. The rent was split two ways and now it isn't. So she's got a dead husband and she's got a landlord and she can feel both of them standing in the hall. And if she goes to somebody and says that she can't stop crying and she can't sleep and she can't see how she's going to do this then they'll write it down. It's month thirteen.
-
-*And there's nothing on that form for the rent.* There isn't any place on it to put down that nobody's been over since April.
-
-So I'm not surprised that she's got symptoms. I'd like to know what the *building's* got. If you locked anybody up by themselves with the worst thing that ever happened to them and sent them a bill every thirty days then in about a year you'd have something that you could give a name to.
-
-I'd be willing to bet that a whole lot of what's in that book is just what loneliness does when it's left alone with something heavy.
+So I'm not surprised that she's got symptoms. If you shut anybody up by himself with the worst thing that ever happened to him and sent him a bill every thirty days then in about a year you'd have something to which you could give a name. I'd guess that a good deal of what's in that book is what loneliness does when it's left alone with something heavy.
 
 ## The ones who don't cry:
 
-I want to put this in because people get hurt by it. There's no right way.
+Nobody's got the one right way to do it and people get hurt by those who think that they have.
 
-Somebody'll be sitting in the front row with dry eyes and there's a cousin watching her and thinking that she must not have loved him. She might be thinking about the parking. She might not feel anything. She might be *relieved* because he'd been sick for nine years or because he was mean. All of that's allowed. It doesn't mean she's in shock and it doesn't mean that it's going to hit her later and she doesn't owe anybody any tears. If you've got a village that only lets you in when you're sobbing then that's just another ticket window.
+Somebody will be in the front row with dry eyes and a cousin's watching her and concluding that she must not have loved him. She might be thinking about the parking. She might be *relieved* because he'd been sick for nine years or because he was mean. All of that's allowed and she doesn't owe anybody any tears. If a village only lets you in when you're sobbing then that's just another ticket window. What a person could use isn't for somebody to make her cry. It's for somebody to be there and not need for her to be any particular way.
 
-What you need isn't for somebody to make you cry. It's for somebody to be there and not need you to be any particular way.
+## Time heals:
 
-## Three things that people say:
+*Somebody might say that you've got to move on and that time heals. People stay away because they don't know what to say.*
 
-**You've got to move on.** Where to? She's not a bus stop. I've never met anybody who loved somebody and then *quit.* They get so they can carry it. And they get so that they can carry it because somebody else had the other end for a while.
+I'd like to know where she's supposed to move on to. People do get so that they can carry it. I think that it's very often because somebody else had the other end for a while. Time by itself isn't what does that. If you leave a broken leg alone for a year then it's had plenty of time.
 
-**Time heals.** I don't think that it does all by itself. I think that people do it and it takes them some time. If you leave a broken leg alone for a year then it's had plenty of time.
-
-**People stay away because they don't know what to say.** I believe that. They're scared that they'll make it worse. They think *what if I say his name and she falls apart.* She's already apart. She's been wanting to hear his name for so long. She's been saying it to the *dog.* You can't remind her that he's dead. She knew.
+I believe that they stay away because they're scared. They think that if they say his name then she'll fall apart. She's already apart. She's been wanting to hear it for so long that she's been saying it to the *dog.* You can't remind her that he's dead because she knew.
 
 ## If it's you or it's somebody down the hall:
 
-- **If it's been a year and you're still reaching for the phone** then there's nothing on that calendar that you've got to be ashamed of. You could dial it all the way. Lots of people do. If it's been given to somebody else then you might get a very nice stranger.
-- **If you're the friend then don't say** ***let me know.*** That's one more thing for her to do. If you've got an hour then say *I'm on my way over with soup and I'm going to do your dishes and you don't have to talk.* And say *his* name. Say it in the first five minutes.
-- **Put it in your phone for six months from now.** That's when everybody's gone. Put down the birthday and put down the day that it happened. Send her one line. *I was thinking about him and that goat.*
-- **If you've got nobody** then some hospices will let you into a grief group even if your person wasn't one of theirs and it's usually free. It isn't a village. But there'll be somebody in there who doesn't flinch.
-- **If you can't get up and it's been that way for a good while** then please let somebody who knows about it have a look. That's not failing at it. You could tell them about the rent too. Say that out loud. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and 211 might know about help with a burial bill.
-- **If you've been thinking that you'd like to go and be with them** then tell somebody that tonight in just those words. It's 988 by phone or text and somebody'll stay on with you. They do send officers on some of those calls so if there's a person who could sleep on your couch then wake them up too. I think that whoever you lost would want you to wake them up.
+- **If it's been a year and you still reach for the phone:** there's nothing on that calendar of which you've got to be ashamed. You could dial it all the way since lots of people do. If the number's been given to somebody else then you might get a very nice stranger.
+- **If you're the friend:** don't say *let me know* because that's one more thing for her to do. If you've got an hour then say "I'm on my way over with soup and I'm going to do your dishes and you don't have to talk." Say *his* name in the first five minutes.
+- **Put it in your phone for six months from now:** put down the birthday and the day that it happened. "I was thinking about him and that goat."
+- **If you've got nobody:** some hospices will let you into a grief group even if your person wasn't one of theirs and it's usually free.
+- **If you can't get up and it's been that way for a good while:** let somebody who knows about it have a look and tell them about the rent too. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and in the United States 211 might know about help with a burial bill.
+- **If you've been thinking that you'd like to go and be with them:** tell somebody that tonight in just those words. There's 988 by phone or text and their website says how they decide about sending somebody out. If there's a person who could sleep on your couch then wake her up. I think that whoever you lost would want you to.
 
-She put the phone back down on the counter. She stood there with her hand on it. She'd wanted to tell her that the neighbor's cat had gotten into the church again.
+It wasn't even a very good story. The cat from next door had gotten into the church again.
 
-*You could tell me. What'd the cat do?*
+She'd stood there with the phone in her hand and what had stopped her wasn't that there'd be nobody on the other end. It's that she'd got the voice ready. There's one that you only use for telling a thing like that to one person and it starts down low because you both know what's on the way. She hadn't used it in fourteen months and it had just walked out of her mouth on its own. So she turned around and told the dog. She did the whole thing with the organ and the hats.
 
-## Sources:
+## Where the facts are from:
 
 - **The twelve months and the six and how many people:** [the psychiatrists' own page](https://www.psychiatry.org/patients-families/prolonged-grief-disorder). It also says that it's got to be more than what's usual for where you're from. [A paper on what people argue about](https://pmc.ncbi.nlm.nih.gov/articles/PMC10291380/).
-- What a funeral costs and how people used to sit up with the dead are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The woman with the cat is made up. That a lot of it's loneliness is my own guess and I'm not a doctor.
+- What a funeral's like now and how people used to sit up with the dead are things that I know from before. The woman with the cat is made up. That a lot of it's loneliness is my own guess and I'm not a doctor.
