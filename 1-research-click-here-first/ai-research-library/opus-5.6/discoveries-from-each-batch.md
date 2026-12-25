@@ -167,6 +167,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A word can be the same and mean the opposite:** *fast* was the best thing in the world at seven and at thirty it was how you stay alive.
 - **Children aren't simply good until the world ruins them:** the gentlest player had tied something to a tail because a boy was watching and she wanted him to go on watching.
 
+## Five more essays of my own about being met and found and believed:
+
+- **A cab gets the bag home:** it doesn't ask how it went and then wait to hear.
+- **She said seven because they don't believe a ten:** you can believe that somebody's in pain and still not know what to give her.
+- **Hold it where I'm looking:** a boy with a flashlight is learning to think with somebody else's head.
+- **Stay where you are only works if somebody's looking:** nobody rings a bell for a man of fifty-three until he owes money.
+- **You're on him:** a family that lays a fork for somebody who isn't there has understood something.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them rang *her:*** what a family's asking for when it asks somebody to forgive.
