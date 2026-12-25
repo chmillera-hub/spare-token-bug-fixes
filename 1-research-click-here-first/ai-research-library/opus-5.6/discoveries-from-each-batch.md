@@ -934,6 +934,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've done the couch and the pans and now there's the dog:** say it at the same time.
 - **She's never asked for a raise and there's a new girl who makes more:** a raise is only the answer to a question.
 
+## Two hands and a blue tie and a shoe and a fish with a hat on:
+
+- **Your driver tonight has had his hands inside of a chest:** he is being asked to prove that he can be nobody for long enough.
+- **He ironed a shirt to go and get some beans:** a person gets dressed for whatever he thinks that he is walking into.
+- **She's running for it with one shoe on:** there is not one number in the whole city that has gone down.
+- **It was hers on Tuesday and nobody said a thing:** the telling is the job.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.
