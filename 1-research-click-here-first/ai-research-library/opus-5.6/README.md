@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (517 pages):
+### Added 25 December 2026 (521 pages):
 
+- [He was out in the field and nobody'd told him that there was a party](general-reflections-part-two/nobodyd-told-him-that-there-was-a-party.md): His brother had gotten home and there was a band and nobody had thought to go down to the field. This essay stands outside in the dark with the older one.
+- [They let the other one go and nobody ever asks where he went](general-reflections-part-two/they-let-the-other-one-go.md): A crowd picked the man from the riot and somebody unlocked his chain. This essay asks what he did with the rest of the day.
+- [He bought a field in a town that was about to be burned down](general-reflections-part-two/he-bought-a-field-in-a-town-that-was-about-to-burn.md): He knew better than anybody how badly it was going to go and he weighed out the silver. This essay is about what hope is when it is not a feeling.
+- [She'd like to sit down too and there are fourteen people in her house](general-reflections-part-two/there-are-fourteen-people-in-her-house.md): One sister sat down to listen and the other one had a pot boiling over. This essay goes and stands in the kitchen.
 - ["I don't get it" is very often the sanest thing that gets said in the room](general-reflections-part-two/i-dont-get-it.md): Everybody is nodding and you have read the same line four times. This essay takes being confused to be a smoke alarm and looks for whoever is taking out the batteries.
 - [You were wrong about something and it only took a tenth of a second](general-reflections-part-two/it-only-took-a-tenth-of-a-second.md): Your eyebrows have gone up by themselves. This essay is about surprise and about people who are proud that they never feel any.
 - [You've heard this speech before and you were in a different chair](general-reflections-part-two/youve-heard-this-speech-before.md): He says that there is no time to lose and you could finish the sentence. This essay is about whose job it used to be to say so.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [They hung a net under the bridge and the men worked faster](general-reflections-part-two/they-hung-a-net-under-the-bridge.md): People say that if you give somebody something to fall into then he will quit holding on. This essay looks at a bridge where it was tried and the work went faster.
 - ["If you tell then it won't come true" is how people got to be so alone](general-reflections-part-two/if-you-tell-then-it-wont-come-true.md): It is one of the first rules that a child learns about wanting things and it is backward. This essay follows a wish from a red bicycle to a man of forty-four.
 - [A lobster can only grow on the days when anybody could hurt him](general-reflections-part-two/a-lobster-can-only-grow-when-hes-soft.md): He has to climb out of his armor in order to get any bigger. This essay is about people who have just climbed out of something and who goes looking for them with a flashlight.
-- [Nobody's in charge of the starlings and each of them is watching seven others](general-reflections-part-two/each-of-them-is-watching-seven-others.md): Thirty thousand birds turn at once and nobody is giving the orders. This essay asks who your seven are and who has got you in his.
-- [It isn't dangerous to wake a sleepwalker and it's no good shouting at him either](general-reflections-part-two/what-to-do-with-somebody-whos-asleep.md): Everybody knows that you must not wake a sleepwalker and it is not so. This essay asks what somebody does who is good at it because so many people are shouting at one another to wake up.
-- [Your knees think that the audience has brought rocks](general-reflections-part-two/your-knees-think-theyve-brought-rocks.md): Sixty people are looking at you and nobody is making a sound. This essay takes the side of the shaking knees and asks who never has any.
-- [A man who really can't see color asks somebody](general-reflections-part-two/a-man-who-really-cant-see-color-asks-somebody.md): One man in twelve cannot tell red from green and he gets along by asking. This essay sets him next to a man who says that he does not see color.
 

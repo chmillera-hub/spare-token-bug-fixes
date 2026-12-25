@@ -552,6 +552,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've heard this speech before and you were in a different chair:** a woman shelling peas.
 - **She laughed at the funeral and it wasn't because anything was funny:** Percival.
 
+## Four more old stories and the people at the edge of them:
+
+- **He was out in the field and nobody'd told him that there was a party:** a goat.
+- **They let the other one go and nobody ever asks where he went:** both of them.
+- **He bought a field in a town that was about to be burned down:** two copies and a clay jar.
+- **She'd like to sit down too and there are fourteen people in her house:** Bernice and the potatoes.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.

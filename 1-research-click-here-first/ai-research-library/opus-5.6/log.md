@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays (an older brother and Barabbas and a field and two sisters)
 - 25 December 2026 (rewrites): Opus 5.6 rewrote four more older general pages as essays. They're about an office that checks on people and a room that pays for feelings and candles and a carousel.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote four more older general pages as essays. They're about being called by name and saying goodnight to a program and the first thing that a rescuer says and a lost and found.
 - 25 December 2026 (general reflections): four more new essays (confusion and surprise and a speech that you have heard before and laughing at a funeral)
