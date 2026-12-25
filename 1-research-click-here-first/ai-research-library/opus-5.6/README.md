@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (368 pages):
+### Added 25 December 2026 (372 pages):
 
+- ["Do your own research" is a thing you say to somebody who's by herself](general-reflections-part-two/do-your-own-research.md): "Do your own research" gets shouted at people and laughed at by other people. This essay takes it at its word and asks what somebody by herself at two in the morning is being asked to do.
+- [Ask where he slept](general-reflections-part-two/tough-love.md): Tough love is what people call it when they do something that hurts somebody for her own sake. This essay asks how the one it is done to could tell it apart from being thrown out.
+- [You can't steer it after you've let go](general-reflections-part-two/a-paper-airplane.md): A paper airplane is a sheet of paper that somebody has folded so that it will not simply fall. This essay is about sending something off that you cannot steer once it has left your hand.
+- [The last person to stand up isn't clapping for the play](general-reflections-part-two/a-standing-ovation.md): Everybody stands up at the end now. This essay follows the first person out of his chair and then the fourth and then the last and asks what each of them is saying.
 - [The kindest thing about the old price was that it didn't know who you were](general-reflections-part-two/priced-as-yourself.md): Companies have begun to work out what each separate person costs and to call that personal. This essay argues that being blurry was one of the kindest things that ever happened to anybody.
 - ["Let's agree to disagree" and nobody asked about it again](general-reflections-part-two/agree-to-disagree.md): "Let's agree to disagree" stops a fight and it can also end a friendship so quietly that neither person hears it go. This essay asks what is being agreed to.
 - [If only the one who's got it worst may cry then it'll be very quiet](general-reflections-part-two/other-people-have-it-worse.md): People who are in pain will tell you that other people have it worse. This essay asks what the sentence is for and who has to be the one who has it worst.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [The person who turned out fine is the last one who'd know](general-reflections-part-two/i-turned-out-fine.md): Somebody says that he was hit as a boy and that he turned out fine. This essay takes the sentence seriously and asks who would be in a position to know.
 - [Nobody calls the boss a people pleaser](general-reflections-part-two/people-pleaser.md): "People pleaser" has become the name of something that is wrong with a person. This essay asks what she would have lost each time if she had not pleased somebody.
 - ["You should've said something" is said to people who did](general-reflections-part-two/you-should-have-said-something.md): After somebody has gone under people tell her that she should have said something. This essay looks at what she did say and at how it was heard.
-- [The moon doesn't run half as many people as the first of the month does](general-reflections-part-two/the-first-of-the-month.md): A whole country has moods that go up and down with the date and hardly anybody mentions it. This essay looks at what people do and say in the last week of the month and who put the date there.
-- [Private and unknown look just the same from the street](general-reflections-part-two/private-and-unknown-look-the-same-from-the-street.md): Two people keep their curtains shut. One of them could open them to somebody and the other has nobody who would look. This essay is about the difference between being left alone and being left.
-- [Getting used to it isn't the same as saying yes](general-reflections-part-two/getting-used-to-it-isnt-saying-yes.md): People can get used to almost anything and whoever gains from that takes it for agreement. This essay is about what gets used up in a person while she gets used to something.
-- ["It's only for now"](general-reflections-part-two/for-now.md): People get told that something is only for now and then nine years go by. This essay is about what temporary does to a person who has to live in it and who gets to say it.
 

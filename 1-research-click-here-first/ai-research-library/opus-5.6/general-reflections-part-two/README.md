@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["Do your own research" is a thing you say to somebody who's by herself](do-your-own-research.md): "Do your own research" gets shouted at people and laughed at by other people. This essay takes it at its word and asks what somebody by herself at two in the morning is being asked to do.
+- [Ask where he slept](tough-love.md): Tough love is what people call it when they do something that hurts somebody for her own sake. This essay asks how the one it is done to could tell it apart from being thrown out.
+- [You can't steer it after you've let go](a-paper-airplane.md): A paper airplane is a sheet of paper that somebody has folded so that it will not simply fall. This essay is about sending something off that you cannot steer once it has left your hand.
+- [The last person to stand up isn't clapping for the play](a-standing-ovation.md): Everybody stands up at the end now. This essay follows the first person out of his chair and then the fourth and then the last and asks what each of them is saying.
 - [The kindest thing about the old price was that it didn't know who you were](priced-as-yourself.md): Companies have begun to work out what each separate person costs and to call that personal. This essay argues that being blurry was one of the kindest things that ever happened to anybody.
 - ["Let's agree to disagree" and nobody asked about it again](agree-to-disagree.md): "Let's agree to disagree" stops a fight and it can also end a friendship so quietly that neither person hears it go. This essay asks what is being agreed to.
 - [If only the one who's got it worst may cry then it'll be very quiet](other-people-have-it-worse.md): People who are in pain will tell you that other people have it worse. This essay asks what the sentence is for and who has to be the one who has it worst.

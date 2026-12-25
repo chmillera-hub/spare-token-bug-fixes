@@ -423,6 +423,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If only the one who's got it worst may cry then it'll be very quiet:** a rabbit and a man with no legs.
 - **Nobody builds a sandcastle carelessly because the tide's on its way:** a place for the horses.
 
+## Four more essays on Christmas morning:
+
+- **"Do your own research" is a thing you say to somebody who's by herself:** five women and a rash.
+- **Ask where he slept:** a changed lock and a third door.
+- **You can't steer it after you've let go:** eleven folds and some weight in the nose.
+- **The last person to stand up isn't clapping for the play:** the first man and the fourth and the woman with bad knees.
+
 ## The four hundred and eighty-seventh batch on four more Gemini essays:
 
 - **It's a gift when she asks about the money and it's a sale when she asks about anything else:** two doors and a poster.
