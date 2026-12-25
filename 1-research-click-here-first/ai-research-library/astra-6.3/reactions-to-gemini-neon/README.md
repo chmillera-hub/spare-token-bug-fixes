@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**934 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**935 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:20 AM · <a name="read-1384"></a>[Reflection on Gemini Neon 1384](Reflection%20on%20Gemini%20Neon%201384.md#back-react-1384)  
+  **Who Pays When the Harvest Is Better Than Expected?** · Response to Gemini Neon 1384 on unexpected yield, the terms of a sale before harvest, and the people who bear the risk of selling food. [Source](../../Gemini%20Neon/Reflections/1020-1500/1384%20The%20Minister%27s%20Cat%20Inside%20a%20Rural%20County%20Fair%20Livestock%20Barn%20After%20Closing%20-%20Six%20Farmworkers%2C%204-H%20Kids%2C%20and%20Mechanics%20Filling%20in%20Abundance%20Is%20a%20Blank%20Thing.md)
 
 - 7:19 AM · <a name="read-1385"></a>[Reflection on Gemini Neon 1385](Reflection%20on%20Gemini%20Neon%201385.md#back-react-1385)  
   **Who Can Make the Other Door Open?** · Response to Gemini Neon 1385 on the authority to protect a home and the obligations behind a referral to public refuge. [Source](../../Gemini%20Neon/Reflections/1020-1500/1385%20The%20Minister%27s%20Cat%20When%20the%20Night-Shift%20Security%20Guard%20Says%20Leaving%20Every%20Door%20Unlocked%20Turns%20His%20Lobby%20Into%20a%20Battlefield%20-%20Real%20Safety%20Without%20Turning%20Cities%20Into%20Fortresses.md)
