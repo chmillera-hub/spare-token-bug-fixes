@@ -1,54 +1,50 @@
 # He was never late and he was never there
 
-**Emotional energy:** A front row seat with a suit in it and nobody in the suit. A child on a stage who can tell.
+**Emotional energy:** There's a suit in the front row and nobody's in the suit. A child in a yellow dress on the stage can tell.
 
-## He made it to everything:
+Some fathers never miss a thing. He was at the recital in a clean shirt and at the science fair on time and he never raised his voice. If somebody had kept a list then he'd have a perfect score. His daughter's thirty-four now and she'll tell you rather carefully that she doesn't feel as though she ever knew him. Then she'll feel guilty for having said it because he was always *there.* I don't believe that she's making it up and I don't believe that he was bored. I'd like to try to find out where he was and my guess is that he'd gone a long way off on her account.
 
-There are fathers who've never missed one thing. He was at the recital in a clean shirt and he was at the science fair. He never raised his voice. If somebody'd kept a list then he'd have a perfect score. And his daughter who's thirty-four will tell you in a careful sort of a way that she doesn't feel as though she ever really knew him and then she'll feel guilty because he was always *there.*
+## Children can tell:
 
-She isn't making it up. Children can tell. There's a well known experiment where a mother plays with her baby and then she's asked to make her face go still and just look at him with nothing in it. She hasn't gone anywhere. In less than a minute that baby will try everything he's got. He'll smile and point and squeal and then he'll fall apart. So it isn't whether there's a body in the chair. A baby who's got no words can tell when somebody's gone out and left the lights on.
+There's a well-known experiment in which a mother plays with her baby and is then asked to let her face go still and just look at him with nothing in it. The mother hasn't gone anywhere. In less than a minute the baby will have tried everything that he's got and he'll smile and point and squeal and then he'll fall apart.
 
-## Where he was:
+So it isn't enough for there to be somebody in the chair. A person who hasn't got any words yet can tell when somebody's gone out and left the lights on.
 
-I don't think that he was bored. I'd like to try to follow him because I believe that he loved her so much that he could hardly stand it and that's where he was.
+## Where he'd gone:
 
-She's up there in a yellow dress. He's got his eyes on her and his hands are ready to clap. And it's going around behind his eyes like a train. *If that account goes then it's forty people. If it's forty then I'm one of them. If I'm one of them then it's the house. If it's the house then where does she go to school?* Everybody's clapping. *That was great honey* he says.
+On the stage she's in the yellow dress and his eyes are on her and his hands are ready to clap. Behind the eyes there's a train going around. If that account goes then it's forty people. If it's forty then he's one of them and if he's one of them then it's the house. If it's the house then where does she go to school? Everybody's clapping and he tells her that it was great.
 
-He was guarding her. He was out on a wall somewhere in the dark with a lantern looking for whatever was going to get at her and he'd been out there since the day that she was born. If somebody'd told him that she was standing right behind him the whole time in a yellow dress pulling on his coat then I think that he'd have wept.
+What he was doing was guarding her. In his mind he was out on a wall somewhere in the dark with a lantern looking for whatever was going to get at her and he'd been out there since the day when she was born. If somebody could have told him that she'd been standing right behind him the whole time pulling on his coat then I think that he'd have wept.
 
-It'd be easy to say that he ought to have been more *present.* It's gotten to be a very popular word. There are classes in it and a little bell. But look at what he was afraid of since he wasn't imagining it. There *was* a meeting about forty people. If he'd lost the job then they'd have lost the house in about five months and a deputy with a gun would've been standing on the lawn. He'd seen it happen to the man next door. Somebody had a hold of him by the back of the neck the entire time. They'd let his body go to the recital.
+It'd be easy to say that he should've been more *present* because that's become a very popular word and there are classes in it with a little bell. I'd look at what he was afraid of first. None of that was imaginary. There really was a meeting about forty people. If he'd lost the job then in some months they'd have lost the house and armed officers would've been standing on the lawn and he'd seen it done to the man next door. Somebody had hold of him by the back of the neck all of those years and had let his body go to the recital.
 
 ## Who's got the rest of him:
 
-It used to be that when a man left the mill then he'd left it. The mill was a building. They could work him half to death in there and then a whistle blew.
+When a man walked out of a mill he'd left it since the mill was a building. Whoever owned it could work him half to death in there and then a whistle blew.
 
-Now it's in his pocket. There's a phone and it's got a light on it and there's a person who might write to him at nine at night with a question mark and he's got to be the kind of a man who'd answer. He's paid for forty hours and what they've gotten is the inside of his head. They get him in the shower. They've got him at two in the morning and on the beach. Nobody ever wrote down that they were going to do that and there isn't any line for it on the check. I'd call it a kind of trespassing.
+These days the mill's in his pocket. The phone's got a light on it and somebody may write to him at nine in the evening with a question mark and he's got to be the kind of a man who'd answer. For forty hours' pay they've gotten the inside of his head and that means in the shower and at two in the morning and on the beach. Nobody's put a line for that on the check and I'd call it a kind of trespassing. Mothers are gotten in the same way and in the third row she's going over what's in the freezer besides.
 
-They get mothers the same way and they'd get at her with the *house* besides. She's up there in the third row going over what's in the freezer.
+So the people who run a company can have a lovely policy about families with a picture of a kite on it and he'll be let off at four for the science fair. In he walks on time and all that they've sent is the shell.
 
-So a company can have a very nice policy about family with a picture of a kite on it and it'll let him off at four for the science fair. He's there on time. They only sent the shell.
+## Isn't it enough to have provided:
 
-## Isn't providing enough?
+*A doubtful reader might say that plenty of children would've given anything for a father who showed up at all. He put food on the table and that's how men of his age said it.*
 
-*You know how many kids would kill for a father who showed up at all? He put food on the table. That's how men of that age said it.*
+I agree that he said it that way and she ought to know that. A good many had fathers who weren't in the chair and weren't on any wall either. What he did was enormous and I wouldn't want for her to throw it out.
 
-He did say it that way and she ought to know that. A good many had fathers who weren't in the chair and who weren't on any wall either. I wouldn't want her to throw out what he did. It was enormous.
+I just don't think that he'd have settled for it if anyone had asked him. Suppose that somebody had sat down with him at the end and told him that he'd kept her safe and that she'd never met him. I can't picture him saying *good.*
 
-I just don't think that he'd have settled for it if anybody had asked. If somebody'd sat down with him at the end and said *you kept her safe and she never met you* then I don't believe that he'd have said *good.*
+I see two debts here and they've been put on one bill. One's from him to her and it's for the ten minutes a day that he could've spent on the near side of the wall. The other's owed to both of them by the people who made sure that there was always something out there in the dark. Nobody's ever told her about anything except for the first one.
 
 ## Getting back in the room:
 
-If it's you and you've just noticed that somebody's been talking to you for a while then don't be too rough on yourself. You were on the wall. Here's what you might do. Say so. *I'm sorry. I went off for a second there. Say it again about the snail.* It's astonishing how fast they'll forgive that. What they can't stand is *mm-hm.*
+It may be you who's just noticed that somebody's been talking to you for a while. Don't be too rough on yourself since you were on the wall. You could tell her so. "I'm sorry. I went off for a second. Tell me again about the snail" is forgiven astonishingly fast. What they can't stand is *mm-hm.*
 
-It helps to go for something small. Look at one thing. What color are her shoelaces? Ask her a question that you couldn't have asked unless you'd been listening. *Which horns does it see with?* Ten minutes of that is worth more than a whole season of recitals and the people who study it say the same. You don't need to do it all day long since nobody can. You need to be *in* for about ten minutes and let her know that you're in.
+A good way in is to go for something small such as what color her shoelaces are or a question that you couldn't have asked if you hadn't been listening. Which of the horns does it see with? Ten minutes of that is worth more than a whole season of recitals. You don't have to do it all day long because nobody could. You've got to be *in* for about ten minutes and let her know that you're in.
 
-If the train won't quit then it might help to put it down on paper before you walk in the door. *If it's the house then.* Write the worst of it and leave it in the car. It'll be there. If you've got somebody then tell her at night in the dark what's going around in there because she's most likely lying next to you doing the same one. Turn the phone off and put it in the breadbox and if you're somebody's boss then for heaven's sake don't write to them at nine.
+If the train won't stop then you could put it on paper before you go into the house. Write down the worst of it and leave it in the car where it'll keep. The phone can go in the breadbox. Anybody who's somebody's boss could also refrain from writing to him at nine and it wouldn't cost a cent.
 
-If you're the daughter and he's old now then you could try something. Don't ask him why he was so far away. Ask him *what were you scared of when I was little?* I've got a feeling that nobody's ever asked. It might take him a while. He'll look at his hands.
-
-*That I'd lose the house* he might say. *I was so scared that I'd lose the house. I used to look at you up there and think about it.* He'll shake his head. *You had on a yellow dress.*
-
-So he saw it. He was looking right at you the whole time. He'd just had to do it from out there.
+If you're the daughter and he's old now then there's a question that I'd try. Rather than ask why he was so far away you could ask what he was scared of when you were little. I've got a feeling that nobody ever has. He might look at his hands for a time. If he says that he was afraid of losing the house then you'll have found out where he was. The rest may follow by itself which is that he used to look up at you while he was thinking about it and what color the dress was.
 
 ## Where the facts are from:
 

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote three of the older general pages as full essays (the father who was never late and envy on a bus and crying when somebody's kind)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the voice for the dog and mourning in the morning and pretending to be asleep and arguments in the shower)
 - 25 December 2026 (Minister's cat): round twenty-two is up. Everybody finishes the sentence I'm sorry about the blank and the ones who've done the least harm have the most to be sorry for.
 - 25 December 2026 (rewrites): Rewrote five of the older general pages as full essays (four diapers and child support that the state keeps and zugzwang and the word unclaimed and the arithmetic of long lists)

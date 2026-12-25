@@ -1,57 +1,49 @@
 # Envy has got its nose on the glass
 
-**Emotional energy:** A hot little stab on a bus at somebody else's laughing. Shame right behind it and something underneath the both of them that's only homesick.
+**Emotional energy:** There's a hot little stab on a bus at the sound of somebody else's laughing. Shame's right behind it and underneath the two of them there's something that's only homesick.
 
-## The woman on the phone:
+Across the aisle a woman's on the phone with her mother and they're laughing about nothing. It might be about a ham. The person who's watching gets a feeling that goes through her like a nail and she'd like to take that phone and throw it off of a bridge. Then she's horrified at herself and turns to the window and she won't tell a soul because it's such an ugly thing to have felt. Envy's been on a list of the seven worst things for about fourteen hundred years. A famous painter showed it as a skinny old woman with a snake growing out of her mouth. I'd like to put in a word for it because I think that it's got two parts and that one of them's nearly the most useful feeling that there is.
 
-Somebody's on a bus and there's a woman across the aisle who's on the phone with her mother. They're laughing about nothing. It might be about a ham. And the person who's watching gets a feeling that goes through her like a nail. *Shut up. Shut up.* She'd like to take that phone and throw it off of a bridge.
+## A very good nose:
 
-Then she's horrified. *What's the matter with me? She's only talking to her mother.* She turns and looks out of the window and she won't tell a soul about it. It's on a list of the seven worst things that there are and it's been on there for about fifteen hundred years. People painted it as a skinny old woman with snakes for hair who's eating her own heart.
+If you'd asked her that morning what she wanted out of life then she'd have said that she didn't know and perhaps a vacation. She'd have told you that she and her own mother aren't very close and that it's fine.
 
-If you'd asked her that same morning what she wanted out of life then she'd have said *I don't know. A vacation?* She'd have told you that she and her own mother aren't very close and that it's fine.
+Look at what the ugly thing did. Without stopping it went past everything that she's been saying for ten years and put its finger on the spot. Envy's got no manners at all and it's got the best nose in the business. In about a second and a half it found what she could've paid somebody two hundred dollars an hour to look for.
 
-So look at what the ugly thing just did. It went straight past everything that she's been saying for ten years and put its finger on the one spot. It's got no manners at all but it's got the best nose in the business. It found out in about a second and a half what a person could've paid somebody two hundred dollars an hour to look for.
+## The two pieces:
 
-## It's in two pieces:
+The first is *I want that.* Nothing in the world's the matter with that because it's a hand held out. When a baby sees another baby with a spoon he reaches for it and nobody would call him wicked.
 
-I'd say that there are two things stuck together in there and that they need to be pried apart since one of them's worth a great deal.
+The second is *and so she shouldn't have it.* The snake belongs to that one. On account of it somebody's slightly pleased about a divorce and a man will vote against a thing that would help him because it might help somebody else more.
 
-The first is *I want that.* There's nothing in the world the matter with it. It's a hand held out. When a baby sees another baby with a spoon then he'll reach for it and nobody'd say that he's wicked.
+I got to wondering how the first turns into the second since it isn't automatic. If you see somebody drinking at a fountain then you'll be thirsty and you'll get in line. It wouldn't cross your mind to knock the cup out of her hand. The first one only goes bad when you've been told that there's just *one.* Then every bit of it that the woman on the bus has is a bit that's been taken from you.
 
-The second is *and so she shouldn't have it.* That's the part with the snakes. It's what makes a person be a little bit pleased when somebody gets divorced. It's what'll make a man vote against a thing that'd help him because it might help somebody else more.
+## Is there only one:
 
-What I got to wondering was how the first one turns into the second one. It isn't automatic. If somebody sees a person drinking from a fountain then she'll be thirsty and she'll get in line and it doesn't cross her mind to knock the cup out of anybody's hand because there's plenty of water. It only goes bad when she's been told that there's *one.* If there's just the one then every bit of it that the woman on the bus has is a bit that got taken away.
+So I'd ask her to look again at what she saw. What she saw was somebody laughing with her mother. Nobody keeps a warehouse with a fixed number of those in it. If two more people started up in the back of that bus then the first one wouldn't have any less.
 
-## The part that isn't short:
+Most of what people envy the most is like that. What they'd like is a hand on somebody's back or a table with noise at it or a person who isn't scared. None of those has got a limit and the more there is the more there gets to be since it's catching. A house that's known for its laughing will have more people in it by the end of the year and they'll have brought their own.
 
-And here's where I'd like for her to look again. What was it that she saw? It was somebody laughing with her mother. Is there only one of those? There isn't some warehouse with a certain number of mothers laughing in it. If two more of them started up on the back of that bus then the first one wouldn't have any less.
+Other things really are kept short and then it's worth finding out who's keeping them that way. If it's somebody's *apartment* that she envies then there's one with a dishwasher and nine people want it and it isn't because the bricks ran out. Somebody decided how many to build. When people are kept a little short of what they've got to have they'll watch each other's plates and not one of them looks up to see who's holding the pot. A landlord doesn't mind at all if his tenants are jealous of each other. If they ever got over it then all of them might turn around at the same time and he's only got so many the sheriff's armed deputies.
 
-Most of what people envy the most is like that. It's somebody's hand on somebody's back. It's a table with noise at it. It's a person who isn't scared. There's no limit on any of those and the more there is the more there gets to be since it's catching.
+Advertisers have been making envy on purpose for a hundred years. The ad will show her the ham and the laughing and the mother and then it turns out that what's for sale is a *phone.*
 
-There are other things that really are kept short and it's worth knowing who's keeping them that way. If she's envying somebody's *apartment* then that's a different matter. There's one with a dishwasher and nine people want it and it isn't because bricks ran out. Somebody decided how many to build. When people are kept a little short of something that they've got to have then they'll watch each other's plates and not one of them will look up to see who's got the pot. A landlord with a deputy and a gun on call doesn't mind it at all if his tenants are jealous of each other. He'd be in trouble if they ever got over it.
+## If she can't ever have it:
 
-So advertisers have been making envy on purpose for a hundred years. They'll show her the ham and the laughing and the mother and then what they've got for sale is a *phone.*
+*She might say that there's no use in telling her that it isn't in short supply. She can't have what that woman's got. Her own mother would never talk to her like that.*
 
-## What if she can't ever have it?
+I believe her and then there's grief in it and that's what the nail was. Somebody else's mother isn't what she's after. She's missing one whom she never had and I'd let that be as sad as it is. Standing outside of a lit window and looking in isn't a flaw in anybody.
 
-*I can't have what she's got. Mine would never talk to me like that. It's no use telling me that it isn't in short supply.*
-
-I believe it. Then it's got grief in it and that's what the nail was. She's not after that woman's mother. She's missing one that she never had. I'd let that be as sad as it is. It isn't a flaw in anybody to stand outside of a lit window and look.
-
-It's only that the nose might be pointing at something a bit wider than *mother.* What was it exactly? Was it that somebody was glad to hear from her? Was it that they were laughing about nothing at all and neither one of them had to be careful? You can't go out and get a mother. There are women of seventy all over that town who've got nobody to call them about a ham. It's possible to get to where somebody lights up when it's you on the phone.
+I'd only say that the nose may be pointing at something a bit wider than *mother.* Was it that somebody was so glad to hear from her? Was it that they were laughing about nothing and neither one of them had to be careful? You can't go out and get a mother. All over that town though there are women of seventy who've got nobody to call them about a ham. It's possible to get to where somebody lights up because it's you on the phone.
 
 ## What it was pointing at:
 
-So the next time that it gets you I'd try saying thank you to it. It'll be startled. Then ask *what'd you see?* and make it be exact. If it says *her whole life* then say *no. Which part?* It'll nearly always be something small enough to fit on a spoon.
+The next time that it gets you I'd try thanking it because it'll be startled. Then ask what it saw and make it be exact. If it says *her whole life* then I'd ask which part. Nearly always it'll be something small enough to fit on a spoon. Once that's written down you've got a map. You may not be able to get there this year and you know which way it is and that's more than you knew at breakfast.
 
-Write that down. You've got a map now. You might not be able to get there this year but you know which way it is and that's more than you knew at breakfast.
+If you've got the nerve then you could tell the one who has it. When it's a friend you'd say that you'd gotten so jealous of her and her sister the other night and that you'd love to have something of the kind. You'd expect that to be the end of everything and it's one of the nicest things that anybody can be told. She may well say to get yourself over there on Sunday because they're all awful and you'd fit right in.
 
-If you've got the nerve then tell the one who has it. I don't mean the stranger on the bus though that might be all right too. If it's a friend then say *I got so jealous of you and your sister the other night. I'd love to have something like that.* It sounds as though it'd be the end of everything. It's one of the nicest things that a person can be told. She may say *get yourself over here on Sunday then. They're all awful. You'd fit right in.*
-
-And if you happen to be the one who's laughing on the bus then you couldn't have known. Go on and laugh. If you hang up and look across and there's a woman over there who's staring very fixedly out of the window with her jaw tight then you might offer her a piece of gum. *That was my mother* you could say. *She's put a whole ham in the bathtub.*
-
-I'd give it even odds that she'll laugh. That'd make two.
+As for the woman who's laughing on the bus she couldn't have known and she ought to go right on. When she's hung up she may notice that somebody across the aisle is staring very fixedly out of the window with her jaw tight. "That was my mother" she could say to her. "She's put a whole ham in the bathtub." I'd give it even odds that there'd then be two of them laughing and that somebody by the back door would be getting a feeling like a nail.
 
 ## Where the facts are from:
 
-- The list is an old church one and it was put in something like its present form in about the year 590. The old woman with the snakes was painted that way by Giotto around 1305 or close to it. I know those things and I didn't look them up.
+- The list is an old church one and it was put in something like its present form in about the year 590. Giotto painted envy as an old woman with a snake around 1305 or close to it. I know those things and I didn't look them up.
