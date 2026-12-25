@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (550 pages):
+### Added 25 December 2026 (551 pages):
 
+- [The hand that held the dagger: a 45 second video script](story-ideas/the-hand-that-held-the-dagger.md): This page is part three of the scary creature story. A soldier stabs Jesus from behind and the creature gets down in the mud to help him and Christ stands up and holds out his hand to the man who did it. It has a prompt to paste and a reflection and the author's own words.
 - ["Mom are we poor?"](general-reflections-part-two/mom-are-we-poor.md): She asked it from the back seat in an ordinary voice and the answer took too long. This essay is about what gets glued on to that word and how to answer.
 - [He's making her soup and it's wrong](general-reflections-part-two/hes-making-her-soup-and-its-wrong.md): He did everything that her card said to do and it is soup and it is not it. This essay is about what is not on the card.
 - [She talks to her plants and they don't say anything back](general-reflections-part-two/she-talks-to-her-plants-and-they-dont-say-anything-back.md): She told a fern that she knew how it felt and looked over her shoulder. This essay asks what she is keeping in working order.
