@@ -409,6 +409,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The knowing goes and the wearing out goes right on:** what it costs to get used to something.
 - **They've been living among the sheets:** what gets put off when somebody says that it's only for now.
 
+## Four sentences that people say without hearing them:
+
+- **Whenever somebody says "innocent victims" there's a second pile:** what an extra word does to everyone who doesn't get it.
+- **The person who turned out fine is the last one who'd know:** the belt and the grandchild and the brother in Arizona.
+- **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
+- **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
+
 ## The four hundred and seventy-fifth batch on nine more Gemini essays:
 
 - **A machine for finding out who's got the most on his mind:** last-minute fares.

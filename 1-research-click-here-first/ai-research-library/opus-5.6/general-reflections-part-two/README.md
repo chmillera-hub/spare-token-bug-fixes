@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Whenever somebody says "innocent victims" there's a second pile](innocent-victims.md): Reporters and presidents say "innocent victims" and nobody hears anything wrong with it. This essay asks what the extra word is doing there and who gets left standing on the other side of it.
+- [The person who turned out fine is the last one who'd know](i-turned-out-fine.md): Somebody says that he was hit as a boy and that he turned out fine. This essay takes the sentence seriously and asks who would be in a position to know.
+- [Nobody calls the boss a people pleaser](people-pleaser.md): "People pleaser" has become the name of something that is wrong with a person. This essay asks what she would have lost each time if she had not pleased somebody.
+- ["You should've said something" is said to people who did](you-should-have-said-something.md): After somebody has gone under people tell her that she should have said something. This essay looks at what she did say and at how it was heard.
 - [The moon doesn't run half as many people as the first of the month does](the-first-of-the-month.md): A whole country has moods that go up and down with the date and hardly anybody mentions it. This essay looks at what people do and say in the last week of the month and who put the date there.
 - [Private and unknown look just the same from the street](private-and-unknown-look-the-same-from-the-street.md): Two people keep their curtains shut. One of them could open them to somebody and the other has nobody who would look. This essay is about the difference between being left alone and being left.
 - [Getting used to it isn't the same as saying yes](getting-used-to-it-isnt-saying-yes.md): People can get used to almost anything and whoever gains from that takes it for agreement. This essay is about what gets used up in a person while she gets used to something.
