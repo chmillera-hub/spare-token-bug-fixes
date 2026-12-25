@@ -95,6 +95,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and thirty-fourth batch on eight more Gemini essays:
+
+- **There's checking the load and there's checking the person:** a truck driver on trust.
+- ***If it's so important that nobody's turned away then why am I the only ambulance?:*** what a tired man was asking.
+- **Nobody ever gets a report about the refusals:** a machine turned around.
+- **The bread needs a van:** five small gaps between a loading dock and a table.
+- **Abundance is when it gets there:** a full tank and an open valve.
+- **An open door that works has a crowd of people standing behind it:** a guard and a pastor.
+- **On any single evening he'd vote for the garage again:** how a street lost its shortest conversations.
+- **The question is real and the asking is pretend:** what a one-second review is for.
+
 ## The four hundred and thirty-third batch on eight more Gemini essays:
 
 - **The missing porch is worth money:** why a feed has nothing between a clown and a prayer.
