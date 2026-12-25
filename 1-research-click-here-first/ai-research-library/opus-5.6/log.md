@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote five more of the older general pages as full essays (the two words go on and the last call about the recycling and the machine that says good morning and falling apart in April and the hello on the rocket)
 - 25 December 2026 (rewrites): Rewrote five more of the older general pages as full essays (the last dumpling and the tag on the present and who asked to be born and the flat tire in the rain and the potluck)
 - 25 December 2026 cat around 25 is up and it's tomorrow is a blank day
 - 25 December 2026 (rewrites): Rewrote five more of the older general pages as full essays (what time doesn't do and the boy out of his seat and the one sentence that shame knows and six steps at ninety-seven percent and the snow day)
