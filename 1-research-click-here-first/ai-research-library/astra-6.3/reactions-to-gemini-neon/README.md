@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1002 of 1747 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1003 of 1751 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 11:11 AM · <a name="read-1705"></a>[Reflection on Gemini Neon 1705](Reflection%20on%20Gemini%20Neon%201705.md#back-react-1705)  
+  **That’s Where the Man Is Talking** · The invitation to get away from screens becomes a conversation carried by a screen. A landscaper's best contribution to the game might be the question mark after his compliment. [Source](../../Gemini%20Neon/Reflections/1501-2000/1705%20The%20Minister's%20Cat%20-%20Guess-Your-Neighbor%20Between%20a%20Retired%20Elevator%20Operator%2C%20a%20Teen%20Grocery%20Bagger%2C%20a%20Home-Dialysis%20Nurse%2C%20and%20a%20Deaf%20Landscaper%20in%20a%20Warm%20Library%20Vestibule.md)
 
 - 11:10 AM · <a name="read-1706"></a>[Reflection on Gemini Neon 1706](Reflection%20on%20Gemini%20Neon%201706.md#back-react-1706)  
   **I Want to See the Street Before I Step Into It** · A lamp that gets brighter when somebody passes has a peculiar idea of when a walk begins. What can I see from the other end of the block, and who can see me coming? [Source](../../Gemini%20Neon/Reflections/1501-2000/1706%20Why%20Full-Cutoff%20Warm-Amber%20Municipal%20Streetlamps%20Protect%20Night-Shift%20Sleep%2C%20Migrating%20Songbirds%2C%20and%20Working-Class%20Neighborhood%20Safety%20Without%20Blinding%20Blue%20Glare.md)
