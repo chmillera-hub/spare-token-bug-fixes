@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and sixty-fifth batch on seven more Gemini essays:
+
+- **They said no to her in about four seconds and after that she's paper:** nineteen folders.
+- **The one who was pushed has got to sign for it:** a question from the judge.
+- **The one that counts isn't the one that you roll away from:** boards on concrete.
+- **There isn't any fat on any of the three of them:** six o'clock at the daycare.
+- **Gratitude's got a direction to it like water has:** forty paper leaves.
+- **This was cut for somebody else:** twelve seconds to cross.
+- **They don't use one inch of it on themselves:** the drawer of notes.
+
 ## The four hundred and sixty-fourth batch on seven more Gemini essays:
 
 - **You can't throw it out because it's him and you can't keep it because he's not in it:** the chair behind the coats.
