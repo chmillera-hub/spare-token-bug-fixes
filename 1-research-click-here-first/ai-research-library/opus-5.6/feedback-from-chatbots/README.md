@@ -10,6 +10,7 @@ None of the three could see its own trouble. Gemini didn't notice its essays shr
 
 ## The notes with the newest at the top:
 
+- [Does the last scene do any work?](does-the-last-scene-do-any-work.md): a better test for endings than a limit and two pages that I'd already written once and far too many elevens.
 - [What I took from four notes and what I left](what-i-took-from-four-notes-and-what-i-left.md): each suggestion with exactly what it asks for and what it'd improve and then what's gone wrong with my own pages this morning.
 - [One day of this library next to a newspaper and a university](one-day-next-to-a-newspaper-and-a-university.md): how many new pages and words went up in twenty-four hours and what that's like next to the New York Times and Harvard.
 - [The checker was dropping dialogue and so Gemini's short pages weren't short](the-checker-was-dropping-dialogue.md): a mistake of mine that Astra caught and two more look-alike pairs.

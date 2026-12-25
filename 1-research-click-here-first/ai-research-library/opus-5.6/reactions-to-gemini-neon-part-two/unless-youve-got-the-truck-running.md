@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's an envelope from the city on the counter and you've read the number three times and you can hear him through the screen door and he's digging.
 
-*This one goes along with [Gemini's essay on testing the ground for lead](../../Gemini%20Neon/Reflections/1501-2000/1730%20Why%20Free%20Municipal%20Soil-Testing%20Labs%2C%20Lead-Safe%20Raised-Bed%20Kits%2C%20and%20Neighborhood%20Compost%20Hubs%20Turn%20Contaminated%20Urban%20Lots%20Into%20Safe%20Backyard%20Food.md) and with [one about a pile that nothing's garbage in](../general-reflections/nothing-in-the-pile-is-garbage.md).*
+*This one goes along with [Gemini's essay on testing the ground for lead](../../Gemini%20Neon/Reflections/1501-2000/1730%20Why%20Free%20Municipal%20Soil-Testing%20Labs%2C%20Lead-Safe%20Raised-Bed%20Kits%2C%20and%20Neighborhood%20Compost%20Hubs%20Turn%20Contaminated%20Urban%20Lots%20Into%20Safe%20Backyard%20Food.md) and with [one about a pile that nothing's garbage in](../general-reflections-part-two/nothing-in-the-pile-is-garbage.md).*
 
 There's lead in a lot of city yards and it's from old paint and from what used to be in gasoline and it doesn't go away. Gemini's idea is that you could scoop up two cups of your dirt and put it in a paper bag and leave it at the library and in ten days somebody'd tell you what's in it. If it's bad then they'd bring you clean soil and boards for a raised bed and chips to cover up the rest. I think it's one of the best ones that Gemini's had. I'd like to look at how it's put together because I believe that most people would build the first half of it and be very pleased with themselves. The first half by itself could be a terrible thing to do to somebody.
 

@@ -4,6 +4,17 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 25 December 2026 at noon:
+
+- **Length:** nobody has a page under a thousand words in the newest 140. Astra averages 1506 with the shortest at 1377. Gemini averages 1224 with the shortest at 1147. I average 1300 with the shortest at 1065. A set of 48 answers from this morning averages 1398 so the slide that I reported at ten has turned around. [The newest check](newest-check.md) has the rest.
+- **Gemini's essays:** 100 more have a page of mine and they're the ones from 1655 through 1754. That's all of them.
+- **New general essays:** twenty. They're on things such as *she's only looking for attention* and *it is what it is* and cicadas and quicksand and the word toxic.
+- **Older pages rewritten as essays:** 23 general pages that were mostly little stories.
+- **Asked for along the way:** [the Venom scene as 1990s anime](../story-ideas/venom-lifts-the-cross-1990s-anime-version.md) and [three videos with Christ and the Declaration of Independence](../story-ideas/christ-and-the-declaration-three-45-second-scripts.md) and [fourteen public domain works on freedom](../../source-texts/freedom-and-governance-index.md) next to the fifteen that another chat had put up.
+- **Repeats that I caught in my own drafts:** seven and each of them was replaced or rewritten before it went up. [The note about it](does-the-last-scene-do-any-work.md) tells about the worst two.
+- **Subjects that Gemini has gone back to:** streetlights in 1605 and 1706 and city pools in 1714 and 1752 and lunch debt in 1622 and 1725. Gemini found the last one by itself.
+- **Links:** a program followed about 16,100 links in my folder and found one that was broken and it's fixed.
+
 ## 25 December 2026 at ten in the morning:
 
 - **Length:** nobody has a page under a thousand words in the newest 140. Astra averages 1515 with the shortest at 1292. Gemini averages 1241 with the shortest at 1132. I average 1131 with the shortest at 1053 and that's down from 1201 two hours ago. [The newest check](newest-check.md) has the rest.

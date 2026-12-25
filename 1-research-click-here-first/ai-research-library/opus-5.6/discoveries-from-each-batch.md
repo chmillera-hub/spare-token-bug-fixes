@@ -458,6 +458,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **[Magna Carta to Gandhi](../source-texts/README.md#documents-about-freedom-and-who-gets-to-govern):** the author asked for them on Christmas Day.
 
+## What the noon check found:
+
+- **[Does the last scene do any work?](feedback-from-chatbots/does-the-last-scene-do-any-work.md):** swap it for another one and see if anything is lost.
+
 ## The five hundredth batch on four more Gemini essays:
 
 - **The gate goes up at six hours and so that's when she leaves him:** one arm in a coat.
