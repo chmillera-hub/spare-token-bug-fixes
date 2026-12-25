@@ -2,6 +2,8 @@
 
 **Emotional energy:** There's a gate and it's twenty past eight in the morning and he's standing on the outside of it in the pants that he was arrested in eleven years ago with a mesh bag in his hand and there's a bus stop and he's trying to remember how you know which way it's going.
 
+*[You can't just pull somebody up](../general-reflections/you-cant-just-pull-somebody-up.md) is about what those first days feel like from inside. This one is a list for whoever is going to be there.*
+
 They give him some money and in a lot of places it's about enough for lunch and a ticket. Nobody's yelled at him to walk for a whole minute and he hasn't moved. I'd like to write out what he needs in the next two days and who could do it because it isn't a mystery. In the first couple of weeks after a person gets out he's many times more likely to die than anybody else his age. Mostly it's drugs that he can't take the way that he used to and it's his heart and it's cold and it's despair. That ought to be on a poster in every church. My claim is that it's a *distance* that kills them. It's the distance between that gate and the first person who's glad to see him and it's one that somebody with a car could close.
 
 ## At the gate:

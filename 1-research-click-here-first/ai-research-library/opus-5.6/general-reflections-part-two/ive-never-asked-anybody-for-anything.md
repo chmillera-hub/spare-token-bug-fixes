@@ -2,6 +2,8 @@
 
 **Emotional energy:** You've had the phone in your hand for so long that it's gotten warm and you've got her name up and your thumb's a quarter of an inch from the glass and your whole face is hot and there's nobody even in the room.
 
+*[How to ask somebody for money](../general-reflections/how-to-ask-somebody-for-money.md) is about money by itself. This one is for anybody who finds it nearly impossible to ask for anything at all.*
+
 You're the one whom *other* people call. You've driven them to the airport and you've lent the truck. And it's the twenty-second and there's eleven dollars and the gas is going to be shut off on Monday or it's your back or it's that you can't be in that apartment by yourself one more night. There's a rule in you that's so old that you couldn't say who put it there. *You don't ask.* I'd like to help you to get your thumb down that last quarter of an inch and I'm going to do it by giving you the actual words since I think that people get told to "reach out" and nobody'll say what your mouth's supposed to do once you've reached. First I'd like to have a quick look at the rule because it's got a hole in it.
 
 ## The hole in the rule:
