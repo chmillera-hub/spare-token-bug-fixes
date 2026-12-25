@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's a picture of a man being killed over your grandmother's bed](the-picture-over-your-grandmothers-bed.md): The most looked-at picture of violence in the world helps people get to sleep. This essay asks what makes it different from a cruel picture and why a machine or a mayor might not want you to look.
 - [They hung a net under the bridge and the men worked faster](they-hung-a-net-under-the-bridge.md): People say that if you give somebody something to fall into then he will quit holding on. This essay looks at a bridge where it was tried and the work went faster.
 - ["If you tell then it won't come true" is how people got to be so alone](if-you-tell-then-it-wont-come-true.md): It is one of the first rules that a child learns about wanting things and it is backward. This essay follows a wish from a red bicycle to a man of forty-four.
 - [A lobster can only grow on the days when anybody could hurt him](a-lobster-can-only-grow-when-hes-soft.md): He has to climb out of his armor in order to get any bigger. This essay is about people who have just climbed out of something and who goes looking for them with a flashlight.

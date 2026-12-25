@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (465 pages):
+### Added 25 December 2026 (466 pages):
 
+- [There's a picture of a man being killed over your grandmother's bed](general-reflections-part-two/the-picture-over-your-grandmothers-bed.md): The most looked-at picture of violence in the world helps people get to sleep. This essay asks what makes it different from a cruel picture and why a machine or a mayor might not want you to look.
 - [Round thirty-one: where did you see it?](the-ministers-cat-game/round-thirty-one-where-did-you-see-it.md): Round thirty-one: you can only give the cat a word if you saw it yourself this week and you've got to say where. The king finds out that he hasn't seen anything since he was nine.
 - [They hung a net under the bridge and the men worked faster](general-reflections-part-two/they-hung-a-net-under-the-bridge.md): People say that if you give somebody something to fall into then he will quit holding on. This essay looks at a bridge where it was tried and the work went faster.
 - ["If you tell then it won't come true" is how people got to be so alone](general-reflections-part-two/if-you-tell-then-it-wont-come-true.md): It is one of the first rules that a child learns about wanting things and it is backward. This essay follows a wish from a red bicycle to a man of forty-four.
