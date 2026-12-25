@@ -1,58 +1,54 @@
 # Closure is a word from a store
 
-**Emotional energy:** Somebody asking you if you've been able to put it behind you and you look over your shoulder and there it is.
+**Emotional energy:** Somebody's asked whether you've been able to put it behind you and you look over your shoulder and there it is.
 
-## The question:
+It's been about a year and a half and she's in the store. A woman whom she knows from somewhere has put a hand on her arm and her head's gone over to one side. She's heard that they finally had the trial and she hopes that it gave her some *closure.* You ought to see what the first one does because she's gotten very good at it. She says "thank you. Everybody's doing all right" and gives a kind of smile and pushes the cart around the end of the aisle and stands there and looks at the rice. All this time she's been trying to find out what closure is. Everybody seems to think that she'd have it by now and they ask about it as if it were a package. She went to the funeral and to the trial and did the thing with the balloons and as far as she can tell there isn't any end to it that you could shut. What she's got isn't a door because it's only *Tuesday.* I made her up and I'd like to defend her against that word. I think that it was brought over from someplace where it made sense and that it's been hurting people ever since.
 
-It's been about a year and a half. She's in the store and there's a woman who she knows from somewhere and that woman's put her hand on her arm and her head's gone over to one side. "I heard that they finally had the trial" she says. "I hope that it gave you some *closure.*" And you ought to see what she does because she's gotten very good at it. She says "thank you. Everybody's doing all right" and she gives her a kind of a smile and she pushes the cart around the end of the aisle and stands there and looks at the rice.
+## It's for a jar:
 
-She's been trying to find out what it is. Everybody seems to think that she'd have it by now. They ask about it as if it was a package. She's thought that there might be something the matter with her because she went to the funeral and she went to the trial and she did the thing with the balloons and she keeps on looking and as far as she can tell there isn't any end to it that you could shut. It's not a door. It's only *Tuesday.*
+That's a very strange word to use on a person when you think about it. A jar has got a closure and so has a zipper and it's what you'd call the part on a bag that keeps the chips from getting out.
 
-## Where it's from:
+Nobody was going around with that word for a dead child until about forty years ago. Old books have got a great deal in them about grief. People tore their clothes and covered up the mirrors and wore black for years so that everybody would know. You won't find one of them who thought that he was supposed to get it *closed.*
 
-It's a very strange word to use on a person when you think about it. It's for a jar. It's for a zipper. It's what you call the part on a bag that goes over so that the chips won't get out. Nobody was going around with that word for a dead child until about forty years ago. I looked for it in my head as far back as I could go and there's a lot about grief in old books and there's *mourning* and there's *sorrow* and people tore their clothes and they covered up the mirrors and they'd wear black for years so that everybody'd know. You won't find one of them who thought that he was supposed to get it *closed.*
+My guess is that somebody brought it over from a store or an office. You close a sale and you close an account. You've got a file and there's something in it that's making a mess and what you'd like is to put a stamp on that and stick it in the drawer. That's a perfectly good thing to want about a file.
 
-I think that somebody brought it over from a store or an office. You close a sale. You'd close an account. You've got a file and there's something in it that's making a mess and what you'd like is to put a stamp on that and stick it in the drawer. And it's a perfectly good thing to want about a file.
+## Who it is that wants it:
 
-So who is it that wants it? I'd ask you to listen to how it gets said because I've never heard a person say it about herself first. It's always the one with her head on one side. "I hope that you can find some closure." What I think she's saying is *I can't stand to look at that. When are you going to be done?* She doesn't know that it's what she's saying. She's a nice woman. But she's asking somebody who's got a hole blown in the front of her if she could please find a way to do up the buttons.
+I'd ask you to listen to how it gets said because it's hardly ever by the person herself. It's the one with her head on one side.
 
-## Who's selling it:
+What I think that she may be saying is *I can't stand to look at that and when are you going to be done?* The woman doesn't know it and she's nice and she'd be horrified. All the same she's asking somebody who's got a hole blown in the front of her if she could please find a way to do up the buttons.
 
-It'd be bad enough if it was only in the store. But there are some people who've found out that you could sell it. There's a fellow at the funeral home who'll tell you that seeing the good casket helps with that. There's a book and it's got steps. There's somebody running for office who's telling a room full of people that they've got to kill a man at midnight because the family *needs closure* and there she is up on the stage next to him holding a picture. He's holding her elbow. They'd told her that she'd feel it when it happened. She'd waited nineteen years. She went in there and sat down on a folding chair behind the glass and there was a man with a gun on each side of the door and she watched another woman's son die. And she drove home and it was just as quiet in there. The bed was made.
+It's worse than that because some people have found out that you could sell it. A man at the funeral home will tell you that seeing the good casket helps. Somebody else has got a book with steps in it. A man running for office tells a room full of people that a man has got to be killed at midnight because the family *needs closure.* Next to him on the stage she's holding a picture and he's holding her elbow.
 
-I've read what a number of them said about that afterward. Some said that they were glad and some of them said that it was the worst night since the first one because they'd been holding on to that. It'd been a thing up ahead. They'd been told that there was a door at the end of the hall and they went the entire length of that hall and they put out their hand and it was painted on.
-
-I'd say that it's about as cruel a thing as you could do to a person and it was all done with a hand on her elbow.
+I've read what a number of people have said after they'd watched one of those. Some of them were glad. Others said that it was the worst night since the first one because they'd been holding on to that. For nineteen years they'd been told that there was a door at the end of the hall. They went the entire length of the hall and watched another woman's son die and put out their hand and it was painted on.
 
 ## What it's more like:
 
-I'll tell you what people say who've had it for a long time because you could get about the same thing from nearly any of them. It doesn't get smaller. That's what surprised them. They'd figured that it'd shrink and it's just the same size that it was. What happened is that *they* got bigger. It'd been the whole room and after a few years there's a room and it's in there and you can walk around it. You'd get so that you know where the corners are. Then you'll go around one some night with your arms full and there it is right in the shin.
+People who've had it for a long time tend to say about the same thing and it surprised them. The grief doesn't get smaller. They'd supposed that it would shrink and it's the same size that it was and what happened is that *they* got bigger. At first it was the whole room and after a few years there's a room and it's in there and you can walk around it. You'd get so that you know where the corners are and then some night with your arms full there it is right in the shin.
 
-Or it's like a tree that grew up around a piece of fence. You've seen those. Nobody could ever get that out now. It's been in there for forty years and you'd have to cut the whole tree down. It didn't *close.* It's got a fence in it and it's got leaves.
+Others say that it's like a tree that grew up around a piece of fence. Nobody could ever get that out now without cutting the whole tree down. That tree didn't *close* because it's got a fence in it and it's got leaves.
 
-And there are a good many who'd be furious if you took it out. That's what he left. If it ever quit hurting altogether then she'd have to wonder where he went.
+A good many of them would be furious if you took it out. That's what he left. If it ever quit hurting altogether then she'd have to wonder where he went.
 
-## People have to move on with their lives:
+## People have to move on:
 
-*Nobody's saying that you have to forget. But you can't live in the past forever. At some point it's healthy to let go. Closure just means finding peace.*
+*Somebody could answer that nobody's telling her to forget. You can't live in the past forever though. At some point it's healthy to let go. Closure just means finding peace.*
 
-If that was all that it meant then I'd leave it alone. I'd like for her to have some peace. I think that she's got some. She was out in the yard the other day with her hands in the dirt and there was a bird and for about four minutes she was all right. She didn't have to be finished with him to do that. He was there. He used to eat the dirt.
+If that were all that it meant then I'd leave it alone because I'd like for her to have some peace. I think that she's got some. The other day she was out in the yard with her hands in the dirt and for about four minutes she was all right. She didn't have to be finished with him in order to do that.
 
-I'd only want to be careful about *let go* because I've noticed that it's nearly always being said by somebody who isn't holding anything. You wouldn't tell a woman with a living son that it's been eighteen months and she ought to be able to think about something else by now. She's his mother. There's no other word for what she is. It's the longest job that there is and nobody told her that she'd been let go from it.
+I'd only want to be careful about *let go* because it's nearly always being said by somebody who isn't holding anything. You wouldn't tell a woman with a living son that it's been eighteen months and she ought to be able to think about something else by now. She's his mother and there's no other word for what she is.
 
-What I've noticed is that people do seem to be able to put it down for a while if they know that they can pick it right back up again. It's when somebody's trying to take it off of them that they've got to hang on with both hands.
+What I've noticed in what people write is that they do seem to be able to put it down for a while if they know that they can pick it right back up. It's when somebody's trying to take it off of them that they've got to hang on with both hands. So anybody who really wanted for her to be able to rest would do the opposite of what's usually done. He'd keep telling her that nobody's going to touch it.
 
 ## In the aisle:
 
-So if you see her by the rice then I'd leave that one out. I'd put my hand on her arm if she likes that. I wouldn't ask if she was done. I'd ask her something about *him.* "I was thinking about your boy. What would he have been doing this summer?" You're going to see something happen and it won't be what you're afraid of because her whole face will sort of get up. She's had nobody to say his name to since Easter. She'll tell you that he'd have been driving. She'd have been a wreck. You'll both be standing there in the way of everybody's carts.
+- **If you see her by the rice:** leave that word out. Don't ask whether she's done and ask her something about *him.* "I was thinking about your son. What would he have been doing this summer?" You might see her whole face sort of get up because it could be that nobody's said his name to her since Easter.
+- **If you're the one with the cart:** you don't have to have it. You haven't failed at something that everybody else got done in a year and a half. If somebody asks you whether you've got closure then you could say "no. Have you got a minute?"
+- **If it's gotten so that there isn't any room around it at all and you've been thinking about going to where he is:** that's something that people know how to help with and it isn't the same as being sad. Tell somebody just that. In the United States there's 988 for tonight and you can ask them first what they'll do.
 
-If you're the one with the cart then you don't have to have it. There's nothing the matter with you. You haven't failed at something that everybody else got done in a year and a half. There isn't any such place. You're allowed to laugh at something on the way home and you're allowed to pull over. If somebody asks you if you've got closure then you could say "no. Have you got a minute?"
+I tried to work out what word I'd put in its place and I couldn't get one. *Peace* has been used up and *healing* makes it sound like a leg.
 
-If it's gotten so that there isn't any room around it at all and it's been that way for a long time and you can't eat and you've been thinking about going to where he is then that's a thing that people know how to help with and it's not the same as being sad. I'd tell somebody just that. There's 988 for tonight and you can ask them first what they'll do.
-
-And if you're somebody who's got a microphone and there's a woman next to you with a picture then take your hand off of her elbow. I'd ask you to turn around and look at it. You've been holding it up all this time and I'd bet that you couldn't tell me what color his shirt is.
-
-It's green. He'd picked it out.
+Then I thought that it might be the question that's wrong and not the word. People who ask about closure are asking *is it over?* If you'd like to know how somebody is then there are other things that you could ask. Where is it today? Is it in the whole room or can you get around it? Did you bring it with you or did you leave it in the car? Those sound odd. She'd know exactly what you meant though and she'd have an answer. Next week it would be a different one and so you'd have to ask her again.
 
 ## Where the facts are from:
 
