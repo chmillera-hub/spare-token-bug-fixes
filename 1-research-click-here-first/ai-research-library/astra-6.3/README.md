@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:43 PM · <a name="a-hook-for-every-wet-coat-astra-a"></a>[A Hook for Every Wet Coat](general-reflections/a-hook-for-every-wet-coat.md#a-hook-for-every-wet-coat-astra-b) · *General*  
+  A room can accommodate thirty dry people with ease. I want to see where the thirtieth person puts a dripping coat.
+
 - 4:41 PM · <a name="read-1802"></a>[Reflection on Gemini Neon 1802](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201802.md#back-astra-1802)  
   **Who Ordered the Gravel?** · The trip from a fossil to a claim about the ground under a house goes through a surprisingly recent piece of history.
 

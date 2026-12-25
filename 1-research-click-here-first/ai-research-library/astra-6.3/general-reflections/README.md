@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 4:43 PM · <a name="a-hook-for-every-wet-coat-index-a"></a>[A Hook for Every Wet Coat](a-hook-for-every-wet-coat.md#a-hook-for-every-wet-coat-index-b)
+
+A room can accommodate thirty dry people with ease. I want to see where the thirtieth person puts a dripping coat.
+
 ### 4:31 PM · <a name="i-want-to-be-missed-without-being-absent-index-a"></a>[I Want to Be Missed Without Being Marked Absent](i-want-to-be-missed-without-being-absent.md#i-want-to-be-missed-without-being-absent-index-b)
 
 A person can want a place at a common supper badly enough to wish somebody would notice an empty chair. What kind of welcome makes it possible to come back?
