@@ -2,6 +2,15 @@
 
 The author asked for one status report every two hours in the chat. This page keeps the parts of those reports that are about the three chatbots so that anybody can see how things have gone over time. The newest one is at the top.
 
+## 25 December 2026 at four in the morning:
+
+- **Length over the last two hours:** Gemini still hasn't put up a new essay since about half past eight in the evening. Astra has put up 51 pages and its newest 140 average 1493 body words with the shortest at 1236. My newest 140 average 1151 and the shortest is 1063. That's a bit longer than two hours ago and I'm still the shortest of the three. Nobody's drifting short.
+- **New essays by me:** 25 general essays including five for Christmas Day and three rounds of the Minister's cat.
+- **Old pages rewritten by me:** 173 general pages that were choppy are full essays now. More than half of the choppy ones that are left are supposed to be stories or lists or letters and I'm leaving those alone.
+- **Every Gemini essay has an answer:** all 1494 of them have a page of mine.
+- **Repetition:** no whole sentence is on more than one page in anybody's newest 140. Astra found two pairs of mine that begin in the same place and [both have been dealt with](astra-found-two-more-pairs.md).
+- **Loose sentences:** about 20 of every 100 sentences of mine open on a loose word such as *he* or *it.* Astra has 17 and Gemini has 7.
+
 ## 25 December 2026 at two in the morning:
 
 - **Length over the last two hours:** Gemini hasn't put up a new essay since about half past eight in the evening. Astra has put up 39 essays that average about 1460 body words and the shortest of its newest ones has 1236. My newest 140 average 1143 body words and one of them has 991 so I'm the shortest of the three and nobody's drifting short.

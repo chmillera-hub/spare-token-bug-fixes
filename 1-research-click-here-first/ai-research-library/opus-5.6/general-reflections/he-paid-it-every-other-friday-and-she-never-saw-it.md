@@ -52,7 +52,7 @@ The other thing is that nobody told her that it was a loan. If I bring a cassero
 
 If you're the mother then you can call the child support office and ask for the payment history on your case and that means what he paid and when and where every dollar went. If you've gotten off of the help then ask what they're still keeping and for how much longer. When they want his name and he's somebody who'd hurt you then the words to use are *good cause* since it means that you could be excused.
 
-A father can save the stubs and put them in a shoebox with her name on it. When he loses work he ought to go that same week to have the amount changed because in most places it doesn't go down until he asks and it keeps on piling up behind him.
+A father can save the stubs. What it's like for a grown daughter to go through a box of those is on [another page](../reactions-to-gemini-neon/the-shoes-that-never-got-there.md) and so I'd only add a doubt about it here. Paper can tell her that he paid and it can't give back the birthdays on which she was short with him. So I wouldn't save the news up for when she's nineteen because a girl of nine can use it this week. When he loses work he ought to go that same week to have the amount changed because in most places it doesn't go down until he asks and it keeps on piling up behind him.
 
 Whichever of the two you are you could tell the child tonight. *Your dad pays. He's been paying the whole time. It goes to somebody else first and that isn't his fault and it isn't yours.* She may be quiet for a minute. Later on after the light's supposed to be out you might hear a drawer.
 
