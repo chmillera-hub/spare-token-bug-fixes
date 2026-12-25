@@ -1,63 +1,51 @@
 # You can be terrible at this
 
-**Emotional energy:** A man on a porch with the wrong kind of soup and his finger an inch from the bell. A strong wish to go home and send a card.
+**Emotional energy:** You're on the porch with the wrong kind of soup and your finger's an inch from the bell. You've got a very strong wish to go home and send a card.
 
-## Before he backs out:
+Somebody's friend has had something awful happen and he's driven over there. He's sitting out front with the engine off and there's a chicken in a bag on the seat next to him. For ten minutes he's been practicing. *I'm sorry for your loss* sounds like a greeting card and *how are you* is idiotic. The last time that he was at a thing like this he asked a widow whether she'd done anything nice for the weekend and he still thinks about it in the shower. So he's decided that somebody who's good at it ought to go. I'd like to talk to him before he turns the key because I'm fairly sure that he's worried about the wrong thing.
 
-Somebody's friend has had something awful happen and he's driven over there. He's sitting in the car. He's got a rotisserie chicken in a bag and he's been practicing. *I'm so sorry for your loss* sounds like a card. *How are you?* is idiotic. The last time that he was at a funeral he shook the widow's hand and said *congratulations.* He thinks that he'd better leave this to people who are good at it. He could text. He puts the car in reverse.
+## What people remember:
 
-I'd like to get to him before he backs out of that driveway because he's about to make the only mistake that there is.
+People who've lost somebody will tell you about the clumsy ones and they usually end up laughing. A neighbor talked for forty minutes about her gutters and a man from work shook hands with the coat rack and an uncle said that he'd had a good run about somebody who was thirty-one.
 
-He thinks that it's a kind of a test and that there's a right thing to say and that other people have been told what it is. There isn't one. Nobody's got it. The minister hasn't got it. If you ask people who've been through the worst week of their lives what they remember then they'll tell you about *who.* They'll say that he showed up. They might tell you that he stood there for an hour holding a chicken because he didn't know where to set it down. They'll be laughing and crying when they tell it and what it means is that he's theirs for life.
+Then their faces change and they tell you about the other kind. Somebody was supposed to be her best friend and she never heard from her until she saw her in the store about a month later and watched her turn her cart around and go down another aisle. She'll tell you that thirty years afterward and she can still see the coat.
 
-I've never come across anybody who said *and he put it so beautifully.*
-
-## What does get remembered:
-
-There's one other thing that people remember for thirty years and it isn't the clumsy ones. It's the ones who never showed up. *She was supposed to be my friend. I never heard from her. I saw her in the store and she turned down another aisle.* She'll say it in a very even voice and you can tell that it's gone in deep.
-
-And the one who turned down the aisle wasn't cold at all. She'd been worrying about it for weeks. She'd let the first few days go by because she didn't want to bother them and then it had been two weeks and she felt terrible and by the time that it was a month she was so ashamed that she couldn't face them. So she hid behind the cereal. She loved that woman. What the woman got was an empty aisle.
-
-So a person can't really do it *wrong.* You can bring the wrong soup and say the wrong name and knock over a lamp. It's only possible to *not* do it.
+So there are two ways of getting it wrong and he's only been thinking about the first because that's the one that he'd be there to see. If he says something stupid then he'll have been somebody who said something stupid in her kitchen while he was holding a chicken. If he goes home then he's the coat. I think that if people knew how lopsided it is then there'd be a good deal more bad soup on porches.
 
 ## Who told him that he needed a license:
 
-He wasn't born thinking that. A child of four will walk right up to somebody who's crying and hand her a truck.
+He wasn't born thinking so. A child who isn't even two yet will walk right up to somebody who's crying and hand her a truck.
 
-It got put into him bit by bit that there are people for that. There's a *professional* with a clipboard and there's a hotline and there's a page on the internet called *Ten Things Never to Say to Someone Who's Grieving* and he's read it and now he's afraid of all ten. It's meant to help. What it's done is to make a perfectly good neighbor feel as though he'd be operating without a certificate.
+Bit by bit he's been taught that there are people for that. A professional's got a clipboard and there's a hotline and a webpage with a list of things that you must never say. Every one of those was made by somebody who meant well. What he's gotten from all of it together is that another person's pain is like a fuse box and that if you haven't been trained then you'd better not touch it.
 
-I don't knock the ones who do it for a living because some nights you really want one. But there are about nine of them for the entire county and it's a hundred and eighty dollars an hour and there's a wait until March. If everybody who loves her stands back so as to let the experts through then she's going to be sitting in there by herself. Nobody's on the way. A good many people have been talked out of a thing that they've known how to do for a hundred thousand years and then it's been sold back to them by the hour.
+I'd ask who does well out of that. When ordinary people have lost their nerve then comfort's got to be bought and it runs to about two hundred dollars an hour. Somebody who can't pay it goes without and she's told that she ought to have reached out. A family's lost its father and three weeks later armed deputies are on the steps because it was his paycheck and the whole street feels terrible about it and nobody knows what to say. I've thought about that last part because a street where nobody knows what to say is a very quiet one for the landlord.
 
-It's the same when a family's been put out. The neighbors stand at their windows. *I didn't know what to say* they'll tell you. There's a deputy with a gun in the yard and he's got a form and he knows exactly what to say. He isn't shy. I'd give a lot for one of those neighbors to walk across the grass in the wrong shoes and say something stupid.
+## Doesn't it sometimes make it worse?
 
-## Don't some people make it worse?
+*Somebody could answer that her aunt told her that God had needed another angel. A man at church said that at least she was young. She'd rather have been left alone.*
 
-*My aunt told me that God needed another angel. Somebody said that at least I was young. I'd rather have been alone.*
+I believe her and I'm sorry about it because a few things do land like a slap. If you look at them then nearly all of them start with *at least* or else they give a reason. What they've got in common is that they're trying to make it smaller. The person who's saying it can't stand how big it is and he'd like for her to agree that it isn't.
 
-I'm sorry about that and I believe you. There are a few things that do land like a slap. Nearly all of them start with *at least.* The other ones explain it. If you find that you're about to tell somebody *why* it happened then you could put the chicken in your mouth.
+That's the only thing that I'd ask him to leave in the car. He can be awkward and get the name of the dog wrong and cry more loudly than she's crying. As long as he isn't trying to shrink it then he can hardly do any harm.
 
-You didn't owe that aunt anything. You're allowed to have a person at the door say that you're asleep.
-
-I'd only notice that you can do that and have somebody all the same. The trouble with your aunt wasn't that she turned up. It's that she turned up with a *reason.*
+Some people do want to be left alone and you'll know because they'll say so. You can leave the bag on the step and wave. She'll remember that you got as far as the step.
 
 ## What to do then:
 
-Ring the bell. When the door opens say *I don't know what to say.* It's so and it's short and it's generally the best thing that anybody's said all day. If you want to add something then add *I'm so sorry* and his name. Then stop.
+Ring the bell and when the door opens say that you don't know what to say. That's true and it's short and it's very often the best thing that anybody's said all day. If you'd like to add something then add that you're so sorry and say his *name.* People are afraid to because they think that it'll remind her and she hadn't forgotten.
 
-Look for something that needs doing with your hands. There'll be a full trash bag. There's a dog who hasn't been out. Don't ask *is there anything I can do?* because she can't think. Say *I'm going to take the dog around the block* and then take him. Put the chicken in the refrigerator with a piece of tape that says CHICKEN.
+After that look for something that needs doing and do it badly. You could take out the trash or wash the glasses and put them in the wrong cupboard and she'll be finding them until spring and thinking of you. If she'd like to talk then sit down and if there's a silence then it's not yours to fix and you could count the tiles.
 
-If she talks then listen and if she doesn't then sit there. You can look at the floor. It'll feel as if you're doing nothing and that you ought to go. Stay for about ten minutes longer than that. If she's worn out then go home.
+You'll want to get out of there and you're allowed to as long as you say when you're going to be back. Make it a day with a name such as Thursday and promise another terrible chicken. Everybody goes home after the first week and by the sixth there's nobody. If you turn up in the sixth week then you could be the worst conversationalist in the county and you'd still be the one she tells people about.
 
-Then go back in three weeks when everybody's quit. That's when you'd get extra credit if there were any. *I was thinking about him today. He had the worst golf swing I ever saw.* If you've already missed it and it's been a year then it isn't too late. Walk up to her by the cereal. *I didn't call and I should have. I was scared that I'd say the wrong thing. I've thought about you the whole time.* She may be hurt and she's got a right to be. I'd sooner be the one who said it.
+If you've already missed it and it's been four months or four years then you aren't too late. You could write that you didn't know what to say and that you were ashamed and that after it'd been so long you were more ashamed and that you think about him. I've got a feeling that a letter like that would get read more than once.
 
-If she says something that frightens you such as that she doesn't want to be here either then ask her straight out if she's thinking about killing herself and stay right there while you call or text 988 together. You don't need to be good at that either. You've only got to not leave.
+I might add that I'm supposed to be good with words. I could write him a lovely speech and he could learn it on the way over. I'd rather that he went in without it. Something that was written by a machine doesn't smell of chicken and it can't take out the trash.
 
-I'm not very good at this myself. I haven't got a chicken. I've most likely said the wrong thing to somebody on this very page. I keep on ringing the bell anyhow.
+He's called it. He can hear somebody walking up the hall and he's forgotten everything. The door opens and she's got a dish towel over her shoulder and her eyes are like two holes. He holds up the bag. "I got a chicken" he says. "I don't know why. You're a vegetarian."
 
-It's been a minute and a half since he put it in reverse. He's sitting there with his foot on the brake. The porch light just went on.
-
-Somebody's seen the car.
+She looks at the bag and then she looks at him. Something starts to happen to her mouth. It's the first time in nine days.
 
 ## Where the facts are from:
 
-- What people remember is from what a great many of them have written about their own losses. That a small child will try to comfort somebody who's crying before he's two has been seen in studies. I know those things and I didn't look them up.
+- I didn't look anything up for this page. What people remember is taken from what a great many of them have written about their own losses. Small children have been seen trying to comfort somebody who's upset before they're two years old. The man with the chicken is made up.

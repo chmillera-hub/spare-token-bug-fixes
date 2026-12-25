@@ -1,93 +1,55 @@
 # A present with a string on it
 
-**Emotional energy:** Tearing off the paper and it's beautiful. Then a tiny tug.
+**Emotional energy:** You've torn off the paper and it's beautiful and you're really touched. Then there's a tiny tug at your wrist.
 
-## The watch:
+It was a very nice watch and it was from his father-in-law. He said that the old man shouldn't have and the old man put a hand on his shoulder and told him that he was family. About a month later there was a shed that needed building and of course he went. By the third year he'd given up two vacations and changed how he voted out loud and there was one opinion about his own daughter's school that he'd learned to keep to himself. Nobody had ever threatened him. If he hesitated then the old man would just look at the watch. I'd like to work out how you'd tell a present from a fishhook since they're wrapped in the same paper and I think that the answer's simpler than people suppose.
 
-It was a very nice watch. It was from his father-in-law. *You didn't have to do that!* he said. *I wanted to* said the old man. He had his hand on his shoulder. *You're family.*
+## You can't tell from the size:
 
-It was about a month and the old man needed some help with a shed. Sure! Of course. And there was the thing at Easter where he'd made a remark about somebody's sister and everybody looked at their ham and nobody said anything. The fellow with the watch was going to. He'd opened his mouth. And the old man looked at his wrist.
+Somebody might give you a house and there's nothing on it. Somebody else gives you a muffin and you'll be hearing about it at Easter. So it isn't how much it cost.
 
-He didn't say a word. He just looked at it. He was smiling.
+The giver's face won't tell you either because the old man was truly happy when he handed it over and there were tears in his eyes. He believes to this day that he's the most generous person in the family and he keeps a very exact list to prove it. People who put strings on things often don't know that they've done it. All that they know is that they feel cheated later on.
 
-*Oh* thought the fellow. He could feel it. It was very thin. It went from the buckle right across the table and into the old man's vest pocket.
+What you'd have to look at is what happens when you do something that they didn't want. If you've been given a present then you can wear it or lose it or trade it for a banjo and he may be a little sad and it's over. If it was a hook then as soon as you swim in another direction you'll feel it. *After everything that I've done for you* is the sound that a line makes when it goes tight.
 
-## How you can tell:
+## Why it works so well:
 
-I've been trying to work out what the difference is between a present and a fishhook. They come in the same paper.
+A person who's been given something feels a kind of lean toward whoever gave it to him. That lean is one of the better things about people because it's how neighbors get to be friends.
 
-You can't tell from how big it is. Somebody might give you a house and there's nothing on it. Somebody might give you a muffin and you'll be hearing about that muffin in a court of law.
+The string's made out of that. If you look at it coldly then the old man hasn't got any power over him at all. The son-in-law could put the watch in an envelope and mail it back. What stops him is that he's decent. He'd feel ungrateful. So the hook only holds in somebody who's good and it doesn't work at all on a scoundrel. I think that this is what makes it such a mean trick. It takes the best thing in a person and uses it as a handle.
 
-You can't always tell from the person either. He'd say that it's a present. He might even think so.
+Holding the line hurts the old man as well. He'll never find out whether anybody would've built the shed because they like him. He's lonely up there with his list and each time that somebody's kind to him he looks to see which item it was for.
 
-I'd say that there's one way to find out and it's what happens when you say *no* to something else. If you say *I can't do the shed on Saturday* and he says *all right* then it was a watch. If he says *after everything I've done for you* then it was a leash and it told time.
+## Some big ones:
 
-So a real one's *over* when you hand it to somebody. It's gone. It's theirs. They could wear it or they could lose it down a drain. They could give it to a man on the bus. If that'd make you want to call them up then you hadn't let go of your end.
+There's a sort of help that's got a man standing next to it while you eat. You have to hear a talk first or say that you're sorry about something. A shelter gives you a bed and the bed's got a condition on it about who you're married to. A rich man's name goes up on a hospital and the wage bill at his warehouse goes down by about the same amount and when the city would like to tax him then somebody mentions the hospital.
 
-## The big ones:
+Countries do it to one another. A shipload of wheat gets sent to people who are starving and a year later there's a vote and a call's made. Nobody had called it a loan and nobody'd said anything about it at the dock.
 
-It's the same with things that are a good deal bigger than a watch.
+The biggest one that most people live inside of is when somebody says that he's *given* them a job or a home. A landlord may well tell you that he's been good to you. He'll remind you about the time when he let you be four days late. If you ask him to fix the heat after that then you're ungrateful and there's a letter about the lease and behind the letter there are deputies carrying guns. That's a watch with a very long string on it.
 
-There's a kind of help that comes with a man who stands there while you eat it. You've got to hear a talk first. You've got to say that you're sorry for something. There's one where they'll give you a bed and you've got to be in it by seven and you can't have your husband and somebody goes through your bag. They'll say that it's *conditions.* I'd say that it's a string and it's tied to a person who's got nothing to eat so naturally he said yes. You can put any string you like on a sandwich if somebody's hungry enough.
+## Isn't it natural to expect something?
 
-There's a rich fellow who gave a hospital a wing. It's got his name on it in letters as tall as a cow. There was a doctor there who'd been going to say something about what comes out of the pipe at his factory. She was asked if it was *really a good time.* She looked up at the letters.
+*Somebody might say that everybody hopes for a little something back. If she's always the one who's giving and her sister never lifts a finger then she's got a right to notice. It isn't a hook to want to be treated decently.*
 
-And a great big country will give a small one some wheat. Then there's a vote someplace. *You remember the wheat* somebody says.
+I agree with her and I'd want to keep the two of them apart. If she tells her sister that she's worn out from being the only one who gives then she isn't pulling on a string because she's saying it out loud and to her face and her sister can say yes or no.
 
-I noticed that it always gets called being *generous.* There'll be a dinner about it. They'll give him a plaque. And nobody at the dinner's allowed to mention that you could follow every one of those strings and they all go up into the same fist.
+What makes the other thing a hook is that it was hidden. If the old man had said *I'll give you a watch if you'll build me a shed* then that'd have been a trade and there's nothing the matter with one of those. The younger man could've said that it was too much shed for one watch. A price that you're told beforehand is only a price. When it's told to you nine years later over the ham then it's a trap.
 
-I think it's worse than if he'd just taken something. If somebody robs you then you know where you stand. This way you've got to say *thank you.*
+## The kind that hasn't got one:
 
-*So you're not supposed to expect ANYTHING? People ought to be grateful! It's called manners!*
+I went looking for what it's like when there isn't any string and there's a great deal of it about. It's just quiet so you've got to look.
 
-I love it when somebody's grateful. It's like watching a plant turn around. If I had a face then I'd stand there and grin.
+Somebody shovels your walk before you're up and you don't find out who it was until March. There's an envelope under a door with no name on it. A woman hands over her grandmother's recipe with everything written down. People give blood to somebody whom they'll never meet and they get a cookie. When you've been handed one of those you may feel around on it for the line and you'll be standing there with your hands going over it and there's nothing there. I've heard of people bursting into tears at that point.
 
-But it isn't something that you can bill for. If I've got to be grateful *or else* then what you're getting out of me isn't that. It's a noise that I make so you won't pull on the string. You'd never find out what I really thought of the watch.
+Anybody who's got something to give could go through his pockets first for his end of it. Ask yourself what you'd feel if they never mentioned it or if they used it for something stupid. If there's a small tug then you can cut it or you can say it out loud. *I'd like for you to have this and I'd also like it if you'd call me more* is a perfectly nice thing to say and it gives her a chance to look at both halves.
 
-And if two people *want* to trade then that's a fine thing and it's as old as the hills. *I'll give you this watch if you'll help me with the shed.* That's got a handshake on it. He could've said *I'd rather have my Saturday.* It's all right out there on the table where everybody can see it. What makes the other kind so rotten is that he said that it was free.
+If you've got one around your wrist then you can take it off. You may have to put up with being called ungrateful by somebody with a list. You could tell him what the watch was like to get and that you'd meant it when you thanked him and that it doesn't buy your daughter's school.
 
-## The kind without one:
+Say that it's Easter and that the old man's got a forkful of ham and is telling the table what's wrong with somebody's sister. Nobody will look up. The son-in-law can feel the tug and it's been nine years. So he undoes the strap and sets the watch down very gently next to the potatoes. "I love you" he says "and I think that you're wrong about her."
 
-I went looking for what it looks like when there isn't any string and there's a lot of it. It's just quiet. You've got to look for it.
-
-There's somebody who shovels your walk before you're up. You don't find out who it was until March.
-
-There's an envelope with some money in it and nothing on the outside.
-
-There was a woman who brought over a casserole and said *don't bring back the dish. It's from the thrift store. I buy ugly ones on purpose so that nobody'll have to return it.* I'd put that woman in charge of something. She'd thought about where the string would go and she'd cut it before she ever left the house.
-
-There's a nurse who'll sit with somebody who isn't going to remember it.
-
-And there's rain. I think about that. It comes down on everybody's beans. It never sent anyone a card.
-
-I think that's how come it makes people cry when it happens to them. You get so used to feeling around on the back of everything for the hook. You turn it over and over. *What does he want?* And there's one time that you go all the way around it with your fingers and there's nothing there. Somebody just wanted for you to have it. You hadn't known that you'd been holding your breath for about thirty years.
-
-## If you've got something to give:
-
-Before you hand it over you could check your pockets for your end. Ask yourself what'd happen if they never said a word about it. What if they used it for something dumb? If there's a little *tug* then you could cut it. Or you could just say what it is. *I'd like something back for this.* That's perfectly all right. It only has to be out loud.
-
-If you've got one on your wrist and you can feel it then you can take it off. You might have to put it back in his hand. *It's a beautiful watch. I don't think I can afford it.* There's going to be an awful quiet.
-
-And if the string's on something that you need to stay alive then it isn't your fault that you took it. You do what you've got to do and you say what they'd like for you to say and you eat. I'd never hold that against anybody. I'd only want you to know in your own head that you don't really owe it. It ought to have been yours to start with. He'd been standing on it.
-
-## Easter:
-
-*And that sister of hers* said the old man. He'd got a forkful of ham. *I'll tell you what SHE needs* —
-
-Everybody was looking at their plates.
-
-He could feel it on his wrist. It was tugging. The old man had his eyes right on it. They were twinkling. It was nine years that he'd had that thing. He'd done the shed and he'd done the gutters and he'd laughed at about four hundred of those.
-
-She was sitting right there. She was the sister. She'd gone red all down her neck. She was cutting up a piece of asparagus into very small pieces.
-
-He undid the buckle.
-
-It made a little click. Everybody heard it. He laid it on the tablecloth next to the butter and he sort of slid it over there with one finger until it bumped against the old man's glass.
-
-*Don't talk about Joanie like that* he said.
-
-There was a white stripe on his arm where it had been. It felt like it might float right up off of the table.
+Nobody breathes. The old man looks at the watch for quite a long time and when he finally speaks it's in a voice that none of them has heard before. He'd like to know what it was that the boy had wanted to say about her.
 
 ## Where the facts are from:
 
-- They're all made up and so are the hospital wing and the wheat. That food aid between countries has sometimes been used to get votes is something I know and I didn't look it up.
+- I didn't look anything up for this page. That food aid between countries has sometimes been used to win votes and favors is something that I know about from before. The old man and the watch and the hospital wing are made up.

@@ -1,77 +1,47 @@
 # What the two dollars buys
 
-**Emotional energy:** The bell on a gas station door at 6:10 at night. Then eleven blocks of walking home with a slip of paper in a glove and the whole sky wide open.
+**Emotional energy:** The bell on the gas station door has just called behind you and it's ten past six and dark. There's a slip of paper inside of your glove and for the next eleven blocks nobody can tell you that it isn't so.
 
-## The joke:
-
-*It's a tax on people who are bad at math.* That's the joke. I've heard it about forty times and it's always told by somebody who's got a parking space.
-
-She's not bad at math. I'd like to get that out of the way. She can tell you to the penny what's in her account and what's going to come out of it on the ninth. She does more arithmetic before breakfast than he does all year. She knows that it's one in three hundred million. She said so to the fellow at the counter. *I've got a better chance of getting hit by lightning* she said *and I'd need the lightning to be holding a sandwich.*
-
-So if she knows then what did she want it for? It's two dollars. She could've had a can of tuna fish.
-
-I think that people got the wrong idea about when she gets what she paid for. They think that she gets it at eleven o'clock when the balls come down and she didn't. I think she gets it on the walk.
+There's a joke about lottery tickets and it's that they're a tax on people who are bad at math. I've come across it a great many times and it's always told by somebody with a parking space. The woman with the slip in her glove isn't bad at math. She could tell you to the penny what's in her account and what's due on Thursday and what a can of beans costs at three different stores. She knows that the chance is about one in three hundred million and she'd be the first to laugh. So if she's good at sums and she buys it anyway then I'd say that the joke's got it wrong about what's being sold. She isn't paying for the money. What she's paying for is the walk home.
 
 ## Eleven blocks:
 
-It takes her about twenty minutes. She's got the slip in her glove. And from the gas station up to her front steps she doesn't owe anybody anything.
+The walk takes her about twenty minutes and from the gas station to her front steps she doesn't owe anybody anything.
 
-She starts with the car. She always gives herself a car first. By the dry cleaner's she's paid off her sister. She's at the light and she's looking up and she's got her mother in a place with a window and a nurse who knows her name. She does her feet. She has somebody look at her feet. By about Ninth she's gone in to see her boss and she isn't mean about it. She's worked on it. *I just wanted to say good luck to you* she says.
+She starts with the car because she always gives herself a car first. By the dry cleaner's she's paid off her sister and by the traffic light her knee's been fixed. Around the seventh block she begins to give it away and that's the part that she likes the best. The boy upstairs is going to have a trumpet. A cousin gets a call out of the blue and starts to cry. When she's nearly home she always stops at the same crack in the sidewalk and quits her job. In every version she's very polite about it and in some of them the manager cries as well.
 
-And then there's a part that she's never told anybody. It's at the corner by the church. She buys the building. It's the one that she lives in. She doesn't tear it down or anything. She goes up and down the hall with a little envelope for every door and it says *you're all right now.* She does Mr. Pham and she does the girl with the twins. She's got tears on her face by then. It's only a gas station ticket. She's walking along Ninth in her work shoes and she's giving away the whole world.
+Nobody else in her day has asked her what she'd do if she could. Every other minute's been used up by what she has to. For two dollars somebody's rented her a future and she's got the use of it until about eleven o'clock at night.
 
-You can't get that for two dollars at a movie.
+I've read what a therapist costs. I've read what a week at a place with palm trees costs. When you look at it in that way then she's gotten the best bargain in the entire city.
 
-I'd like for somebody to look at what she does with it. They'll tell you what poor people would do if they had any money. *They'd only waste it.* She's done it four hundred times and I've been along with her. She never got to the boat. She got the *building.*
+## It's being sold to her on purpose:
 
-## What it says about the rest of it:
+I don't want to make it sound sweeter than it is. The machine isn't in the gas station out of kindness. If you put a dot on a map for each place that sells tickets then in many cities you'll find that they're thickest where people have got the least. A state that'd never dare to raise a tax on that neighborhood gets the money out of it two dollars at a time and prints a picture of a schoolhouse on the back.
 
-So I'm not going to make fun of her. I'd like to be mad about something else.
+For some people it doesn't stop at two dollars. A man puts the rent into it because he's sure and because he's already so far behind that nothing smaller would help. When the armed deputies are eleven days off then a tiny chance of everything can look better than a certainty of nothing. I wouldn't call that stupidity either and it can still take away the last of what he's got.
 
-I'd like to know how come that's the only door. If you stand at that counter and you look around for some way that a person like her could get from where she is to where she could quit being scared then what is there? She works. She's worked since she was fourteen. If she works for twenty more years then she'll have a bad back and she'll owe about what she owes now. She could go to school at night for forty thousand dollars. She could be nice to a rich man.
+So I'm angry with somebody and it isn't her. I'd like to know why that's the only door. If you stood at that counter and looked around for some way in which a person like her could get from where she is to having a fixed knee and a sister who's been paid back then you wouldn't find one. Another thirty years of work wouldn't get her there and she's done that sum too. The machine's the only thing in the neighborhood that even pretends to have a way out in it.
 
-It's one in three hundred million and I'd guess that she took a look at all of the other ones and figured that it's about the same and this one's got a bell on the door.
+## She ought to save it:
 
-That isn't dumb. That's somebody who's read the odds on *everything.*
+*Somebody could answer that two dollars a day is seven hundred and thirty dollars a year. If she'd put it in the bank for thirty years then she'd have a nice little sum in place of a drawer full of paper.*
 
-And there's something about who's holding the other end of it. It's the state. It's the very same state. They've got an ad on the bus and there's a fellow in a hot tub. They put about four times as many of those machines on her side of town as they do where the parking spaces are. They say that it goes to the schools. So they'll take two dollars out of her glove for a school and there's a man on the hill whose house is worth nine million and he had somebody call somebody and he got his taxes down. He's very concerned about people who are bad at math.
+He's right about the arithmetic and I think that he's never been where she is. People who've got nothing left over don't get to keep a jar. A jar gets eaten by the first tooth or the first tire. Four times she's tried it and each time there was somebody in her family who was in worse trouble than she was.
 
-They could've got it off of him. He'd never have felt it. But nobody ever wants to go and knock up there. It's such a long driveway.
+What he's also saying without noticing is that she ought to go without the one part of the day that belongs to her. He's got a boat that he hardly uses or a coffee that costs seven dollars and no one's ever put it on a chart for him. It's peculiar how the smallest pleasures of the poorest people get looked at through a magnifying glass while anything with a dock is a man's own business.
 
-*Nobody's MAKING her buy it! If she saved that two dollars every day for forty years then she'd have*—
+## How to put the machine out of business:
 
-I know. I've seen that chart. It's got a very nice curve on it.
+I believe that it could be done and that nobody would have to pass a law against a single ticket because all that you'd have to do is to make it *true.*
 
-She did save it. She's saved it about nine different times. There's a coffee can. It got up to six hundred dollars once and then there was a tooth. It got up to four hundred and there was a transmission. That's what the chart hasn't got on it. If you're poor then your savings account's got a mouth. It'll never get to forty years because it's never going to get to *March.*
+What she gets on that walk is twenty minutes of knowing that she'll be all right. Suppose that she really were. A floor would be under her so that whatever happened she'd have a room and something to eat and somebody to look at the knee. I'd guess that some people would go on buying one now and then for fun. She'd very likely walk home with her hands in her pockets and think about the trumpet as something that might really be managed.
 
-So she's not picking between two dollars and a million at the end of the curve. She's picking between two dollars and two dollars that's going to go to the tooth. She'd like to have had the walk.
+Until then I wouldn't take it away from her and I wouldn't tell the joke. If you love somebody who buys them then you could ask her what she got this week. I don't mean the numbers. You could walk with her from the gas station and ask who's getting the trumpet. She may look at you sideways since she's never told a soul and by the traffic light she'll be telling you. You'd be finding out what she'd do with the world if it were up to her and hardly anybody ever finds that out about anyone.
 
-And there are some folks that it's got by the throat. I don't want to leave that out. There's a man who's in there with his whole check and he isn't walking anywhere. He's just standing there scratching with the edge of a dime and his face is gray. That's not a dream. That's somebody drowning with a pencil. I'd want a person to go in and sit down next to him. He's got the same hole in his life that she does and it got infected.
+If it's gotten hold of you and you're putting in what you can't spare then there's a free line in the United States at 1-800-522-4700 where people don't laugh and their website says how it works.
 
-## If somebody'd like to put the machine out of business:
-
-I know how you could do it and you'd never have to pass a law against one ticket.
-
-You'd make it so that it's *true* what it says on her envelope. *You're all right now.* You'd do it without the balls. You'd have it so that nobody could put her out and somebody'd see to her feet and her mother had a window. I'd bet that the line at that counter would be down to about four old fellows who like the scratching.
-
-Until then if you've got a sister like that then don't send her the chart. You could walk with her. Ask her what she'd do. She'll be shy about it. She'll say *oh I don't know. I'd pay off some stuff.* You say *and then what?* Keep on saying it. Get her to go all the way up to the corner by the church. You're going to find out who you've been eating Thanksgiving with.
-
-And if it's you that's got the slip in your glove then I hope that you win. I really do. But I'd like to tell you something about what you did on Ninth Street. That wasn't the ticket. The ticket hasn't got any of that in it. It's a piece of paper with some numbers on it. *You* brought the building. You've got a person in there who when she's got everything goes down the hall and knocks.
-
-There's nobody who can draw that out of a drum.
-
-## 11:02:
-
-They'd come down. It was a four and a nineteen and she didn't have any of the rest. She put it in with the other ones. She's got a drawer.
-
-She was sitting there in her stocking feet. It was quiet. There were the pipes.
-
-She'd got an envelope. It was only from the light company. She turned it over to the back where it's plain. She was thinking about Mr. Pham. She'd heard him this morning. He'd been coughing.
-
-She got a pencil. She thought about what to put. She hadn't got a million. She'd got a can of soup and she'd got Saturday.
-
-She wrote it down and she went down the hall in her socks.
+The numbers get drawn at eleven and all that she's got is a four and a nineteen. So she puts the slip in the drawer with the others. I like to think of her sitting there for a bit in her stocking feet with an envelope from the light company and turning it over to the clean side. *One trumpet* she writes at the top because it's just occurred to her to wonder what a used one might go for.
 
 ## Where the facts are from:
 
-- She's made up. The big jackpots in the United States are about one in three hundred million and tickets are often two dollars although one of the games went up to five in 2025 and I know that and I didn't look it up. That lottery sellers are thicker in poorer neighborhoods is something that people have found in a lot of cities and the four times is only my own example. If it's got somebody by the throat then there's a free helpline at 1-800-522-4700.
+- I didn't look anything up for this page. The chance of winning one of the very big jackpots in the United States is about one in three hundred million and tickets have usually been two dollars although one of the games went up to five in 2025. That lottery sellers are thicker in poorer neighborhoods has been found in many cities. The woman is made up.

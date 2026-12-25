@@ -1,65 +1,55 @@
 # Eleven people saw him fall
 
-**Emotional energy:** A sound like a sack of flour hitting concrete and then a very odd quiet. Eleven pairs of eyes going from one face to another.
+**Emotional energy:** There's a sound like a sack of flour hitting concrete and then a very odd quiet. You're looking at the man on the ground and then you're looking at everybody else's face to find out what it was that you saw.
 
-## 8:52:
+It's eight minutes to nine and a man goes down in front of a shoe store. He's in his fifties and he's got an old coat on and he simply folds up. Eleven people see it and for what feels like a very long time not one of them moves. If you were watching from a window then you might decide that people had gone cold and that nobody cares about anybody these days. I'd say that it's something quite different and that it's worth understanding because you'll be one of the eleven at some point. Each of them was waiting for information and all of them had gone looking for it in the same place.
 
-A man goes down on a sidewalk in front of a shoe store. He's in his fifties and he's got on an old coat and he just folds up. There are eleven people who see it. For a while nobody does a thing. If you were watching it from up above then you'd think that they were the eleven coldest people in the world.
+## What they were waiting for:
 
-I'd like to go down there and stand next to them one at a time because I don't believe that there's a cold one in the bunch.
+If you're by yourself and a man falls down in front of you then there's only one person who could do anything and it's you. So you go.
 
-There's a woman with a stroller and her stomach dropped when he hit. She looked up to see how bad it was. She looked at the man with the coffee and he was only standing there. *He can see his face from where he is* she thought. *It must not be bad.* So she stood there.
+With ten others there it's a different problem. You don't know whether he's drunk or dying or looking for something that he dropped. You glance at the other faces to see how worried you ought to be. They're all glancing at yours. Everybody's being very calm while he finds out and so everybody can see that everybody's calm and that must mean that it isn't serious. I find that nearly funny. Eleven people have asked each other a question in complete silence and each of them has given the wrong answer without knowing that he'd been asked.
 
-The man with the coffee was looking at *her.* She had a baby with her. *She'd know* he thought. *If it was bad then she'd be yelling.* The shoe salesman was looking through the window at the two of them and he thought that they must have already called somebody. So it goes around and around. Each of them's got his heart pounding and has fixed his face so as not to look foolish and each one's reading the other ten faces and what every one of them says is *nothing's wrong.*
+There's a kinder set of facts too. When some researchers looked at film from street cameras in three countries they found that in about nine out of ten real fights or emergencies at least one person stepped in. The more people there were the likelier it got that *somebody* would. So the old idea that crowds don't help isn't quite so. There's a pause and then somebody's foot moves.
 
-It isn't that nobody cared. It was eleven people who each cared by themselves and thought that they were the only one.
+## It was the coat:
 
-## What else was on their minds:
+Something else was on their minds and hardly any of them would say it out loud.
 
-There was something besides that and hardly anybody'd say it out loud. It was the coat.
+If he'd been in a good suit then I believe that somebody would've been on her knees by seven minutes to nine. People have tried it. The same man has been made to lie down on the same steps in a suit and then again in dirty clothes with a can in his hand and he gets a good deal more help in the suit.
 
-If he'd been in a good suit then somebody'd have been on her knees by 8:53. People have tried that. They've had the same man lie down on the same steps in a suit one day and in dirty clothes with a bottle the next and he got stepped over a good deal more on the second one. They'd looked at the coat and thought *he's drunk.* What if he was? I've never understood why that makes a sidewalk any softer. A drunk man can have a stroke and he can choke and freeze. They'd been taught to see a person like that as a part of the street.
+What the coat says to people is that this is a thing that happens to him. They've gotten used to stepping around men in coats like that. There's a rule about it that nobody ever told them and it's that a person who's on the ground on purpose isn't an emergency. They pass somebody lying on a grate every morning and if they were to let themselves think *that man's fallen down* each time then they'd never get to work.
 
-And I'd guess that a few of them were frightened of being the one who touched him. *What if I do it wrong? What if I get sued? What if somebody calls the police and I'm the one who's standing over him?* One of the eleven was a young Black man in a hood and he had some very good reasons to wonder what it'd look like when an officer with a gun walked around the corner and saw him kneeling with his hands in somebody's coat. He knows first aid. He's a lifeguard. He stood there with his hands opening and closing.
+I'd say that this is where the damage was done and it was done years before eight fifty-two. People in charge had let it get to where it's ordinary for human beings to be lying on the sidewalk. A good many of them had been put there by armed officers over the rent. Once that's ordinary then nobody can tell any longer who's having a heart attack. It's as if somebody had disconnected an alarm because it kept on going off.
 
-It costs some people a good deal more than others to be kind on a sidewalk.
+## One foot:
 
-## Somebody's foot moved:
+The girl who broke it was about nineteen and she worked at the pretzel stand. She didn't know any first aid and she'd be the first to tell you that she hadn't thought it through. Her foot just went. She stepped off of the curb and said "sir?"
 
-What broke it was a girl of about nineteen who worked at the pretzel stand. She didn't know any first aid and she hadn't thought anything through. Her foot just went. She stepped off of the curb. *Sir?* she said.
+You should picture what happened next because it was as if somebody had cut a string. A woman with a stroller already had her phone out. Two men got down on either side of him and one of them turned out to have been a medic in the army. Somebody took off a scarf. A boy ran to the shoe store to ask for some water and a chair. All of that had been standing there the entire time. Not one of them had been short of kindness and every one of them had only been short of somebody to go second to.
 
-You should have seen it. It was as if somebody'd cut a string. All eleven of them moved at one time. The coffee went on the ground. The lifeguard was there in two steps. The woman had a blanket out of the stroller and the shoe man was on the phone yelling the address. In about nine seconds there was a whole ambulance crew made out of people who'd been standing there like posts and one of them was holding his hand and saying *you're all right buddy. You're all right.*
+So I don't think that she was better than the others. She was *first* and it's a different thing and it's a good deal easier to learn.
 
-They'd been *leaning* the entire time. All that any of them had needed was to see one other person do it.
+## You might only get in the way:
 
-People who've gone through hundreds of hours of real film from street cameras in several countries found something that I like a lot. In about nine out of ten times when there was trouble somebody stepped in. It wasn't rarer when there were more people around. It was more likely. So the story about how nobody'll ever help you isn't right. It only takes a while for the first foot.
+*Another person could say that you shouldn't rush in if you don't know what you're doing. You could hurt him or he could hurt you or you could get sued. It's better to leave it to people who've been trained.*
 
-## It isn't only sidewalks:
+If there's a wire down or a knife then I'd stay back and call. When a man's lying on a sidewalk then the person who's been trained is nine minutes away and somebody's got to be the one who told her where to go. You can do that much in ten seconds. You can say his name if he's able to give it to you and hold his hand and put your coat under his head. If he isn't breathing then the voice on the phone will tell you where to put your hands and you can't make him any worse than that.
 
-I keep on seeing those eleven people in other places. There's a meeting and somebody's just said something cruel and there's a silence and everyone's looking at the table. A whole street knows that there's something wrong at number 9. There's a woman at the end of the hall who hasn't picked up her mail. Each of them's lying in bed thinking *somebody must have said something by now. They'd know better than I would.*
+In nearly every state there's a law that protects somebody who's trying in good faith to help. I've never read of a man who woke up and was angry that somebody had gotten her knees dirty over him.
 
-It goes on with a thing as big as a country. There'll be a rule that's plainly doing harm such as a family that's put out in January by men with guns. You'd be amazed at how many people are sick about it. They look around and nobody else is yelling. *I guess it's just me* they think. *I guess that's how it's done.* Then they fix their own faces and somebody else looks over and sees that.
+## Other sidewalks:
 
-It'd be worth a great deal to whoever was doing it to have everybody go on thinking that they're the only one.
+I keep on seeing the eleven in other places. Someone's just said something cruel in a meeting and there's a silence and everybody's looking at the table. An entire street knows that there's something wrong at number nine. There's a woman at the end of the hall whose papers have been piling up on the mat since Friday and four people have noticed and each of them has supposed that one of the others had knocked.
 
-## Being the foot:
+It helps to know in advance that a quiet crowd doesn't mean that nothing's wrong. When you catch yourself looking around to see what the others are doing then *that's* the alarm. They're looking at you.
 
-It's a good thing to know ahead of time that a quiet crowd doesn't mean that nothing's wrong. When you find yourself looking around to see what the others are doing then that's the alarm. They're looking at *you.*
+You don't need to know what to do. Take one step toward him and say anything. If you need help then don't call out to everybody because everybody will think that you mean somebody else. Point at a person. *You in the green hat. Call 911 and tell them that he's down outside of the shoe store.* She'll be so relieved.
 
-You don't need to know what to do. Take one step toward him and say something out loud. *Is he okay?* does it. *Are you all right?* As soon as somebody's said it then the string's cut. Then point. *You in the green coat call 911. You in the hat go in and ask if they've got a defibrillator.* If you say *somebody call!* then you've got eleven people again.
+If you've been one of the eleven and your foot didn't move and you still think about it then I wouldn't call it a verdict on you. You've learned what it feels like from the inside and that's more than most people know. Your foot's going to be a bit quicker the next time.
 
-If he doesn't answer when you shake his shoulder and he isn't breathing or he's only gasping then somebody's got to push on the middle of his chest and do it fast and deep and not stop. The person on the phone will count it out loud with you. You can't make it worse. In every state in the United States there's a law that protects somebody who tries.
-
-If you're the one who's on the ground and you can talk then don't say *help.* Look at one of them. *You with the coffee. Please.* He'll be so glad.
-
-If you were one of the eleven once and you didn't move then I'd bet that you've never forgotten it. You were leaning. I believe that. You were looking at ten other faces and every one of them was lying to you. I don't think that it tells you what kind of a person you are. It tells you what happens when nobody goes first.
-
-You know about it now. You could be the first.
-
-They got him up at 9:15. It was his sugar. He sat on the step with a pretzel and eleven people around him and they didn't seem to want to leave. They'd all started to talk at once. It turned out that nine of them had been going by that same shoe store at 8:52 every morning for years.
-
-They'd never seen each other before.
+He'd opened his eyes by then. The first thing that he saw was a ring of faces against the sky and he tried to get up because he thought that they were going to move him along. "No no" said the girl. She still had her paper hat on. "You stay right there. Everybody here's got you."
 
 ## Where the facts are from:
 
-- The film from the street cameras was from England and the Netherlands and South Africa and it was published in 2019. The older experiments where people in a group waited longer than somebody by himself are from after 1968. The man in the suit and the man in dirty clothes has been tried on subway cars and sidewalks by several people. I know those things and I didn't look them up. The eleven are made up.
+- I didn't look anything up for this page. The study of film from street cameras covered cities in England and the Netherlands and South Africa and was published in 2019. The older experiments in which people in a group waited longer than somebody by himself were done from 1968 on. Versions of the test with good and shabby clothes have been done by several people. The eleven are made up.
