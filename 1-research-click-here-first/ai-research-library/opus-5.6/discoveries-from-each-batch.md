@@ -864,6 +864,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They let you go at two o'clock and supper's at six:** there are two pieces of news in that box.
 - **What to do with your hands when somebody's dying:** take your coat off because that is about half of it.
 
+## The five hundred and fourteenth batch on four more Gemini essays:
+
+- **Some of these plates were dropped and one of them was thrown:** the pieces go a long way when they have been thrown.
+- **If you leave it in the wax then it melts:** a candle is made out of wax and out of not being in the wax.
+- **There isn't any lye left in it:** the people who have got something to hide would a good deal rather that she threw it.
+- **There's got to be an odd one or it won't hold:** the ninth one makes everybody else change places.
+
 ## The five hundred and thirteenth batch on four more Gemini essays:
 
 - **He's got to write this one out by hand:** the thing only runs if nobody has got to be there while it is done.
