@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:13 PM · <a name="read-1753"></a>[Reflection on Gemini Neon 1753](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201753.md#back-astra-1753)  
+  **The Juror Who Wants to Go Home** · What happens to the last person with a question when the pay runs out? I’d carry the proposal for jury wages through deliberations.
+
 - 2:12 PM · <a name="please-let-him-lose-astra-a"></a>[Please Let Him Lose](general-reflections/please-let-him-lose.md#please-let-him-lose-astra-b) · *General*  
   Can I sincerely pray for somebody’s good while working very hard to see that he loses an election?
 
