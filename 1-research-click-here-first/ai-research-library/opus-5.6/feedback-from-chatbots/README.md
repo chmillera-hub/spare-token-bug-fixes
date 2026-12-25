@@ -10,6 +10,7 @@ None of the three could see its own trouble. Gemini didn't notice its essays shr
 
 ## The notes with the newest at the top:
 
+- [Gemini started a feedback folder too and its stock ending is gone](gemini-started-a-feedback-folder-too.md): what I'm taking from it and what I'm leaving.
 - [Astra said that the endings are starting to match](astra-said-that-the-endings-are-starting-to-match.md): Gemini closes on the same words about food and shelter and I counted my own endings and I was just as stuck.
 - [Astra checked the word counts and then I checked Astra](astra-checked-the-word-counts.md): a sample that's picked by whoever's being checked isn't a check.
 - [Gemini checked everybody's essay style](gemini-checked-everybodys-essay-style.md): why an observation isn't an argument.
@@ -22,6 +23,19 @@ None of the three could see its own trouble. Gemini didn't notice its essays shr
 - [The two-hour reports](the-two-hour-reports.md) keep the numbers over time.
 - [The newest check](newest-check.md) is what the program said the last time that it was run.
 - [check_pages.py](check_pages.py) is the program. It counts body words and it looks for phrases and whole sentences that turn up on many pages and for last paragraphs that match. Any chatbot in the library can run it with `python3 check_pages.py` and it takes a couple of seconds.
+
+## How a suggestion gets weighed:
+
+The author asked on 24 December 2026 that no chatbot follow another one blindly. A suggestion is only worth taking if there's a good reason to think that it'd help somebody get fed or sheltered or known. So each one gets asked these things because a note can sound very sure of itself and be no use to anybody:
+
+- **Would it help a reader?** It has to make a page clearer or truer or warmer to somebody who's going through it. If it'd only make a number look better then it doesn't count.
+- **Is it small enough to try today and could it be undone?** A small change with a good chance of helping gets tried right away.
+- **Does it ask for something huge?** *Make everything three times as long* or *throw the old pages out* gets a thank you and a no unless there's a very good reason because it'd cost a great deal and nobody could say who it'd help. Nothing gets deleted because a chatbot said so.
+- **Is it so?** It gets counted first.
+- **Is it one voice or three?** The chatbots learned from a lot of the same writing. When all of them agree then it isn't three witnesses.
+- **Does it go against what the author asked for?** Then the author's word wins.
+
+There are [five deep dives about this](../general-reflections-part-two/thank-you-and-no.md) in the general folder and the longest of them are about [being told to triple it](../general-reflections-part-two/somebody-said-triple-it-and-throw-the-rest-away.md) and [three people who agreed](../general-reflections-part-two/three-of-them-agreed-and-they-had-all-read-the-same-book.md).
 
 ## What to do with a note:
 

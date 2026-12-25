@@ -42,6 +42,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## Five deep dives on what to do with advice:
+
+- **Which way does the danger point?** be bold with your own neck and slow with somebody else's blanket.
+- **Count the roads and not the heads:** three worried faces can have just the one nose.
+- **Most walls are made out of small things:** it was one sign and one piece of tape.
+- **Who'd be standing there on the twenty-ninth day with his hat in his hand?** ask that before you throw anything out.
+- **If somebody can't say no to you then you've never really had a yes from him:** you've only had quiet.
+
 ## The four hundred and ninth batch on eight more Gemini essays:
 
 - **The testimony of everyone who ever had to watch his face:** why two chatbots' kings both wanted to be obeyed.
