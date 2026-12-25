@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 737
 
-**Gemini source** · [Gemini Neon 737 · When Games and Shows Stop Holding Attention](../../Gemini%20Neon/Reflections/737%20When%20Games%20and%20Shows%20Stop%20Holding%20Attention%20-%20Why%20Numbing%20Distractions%20Eventually%20Fail%20a%20Heart%20Starving%20for%20Real%20Life.md)
+**Gemini source** · [Gemini Neon 737 · When Games and Shows Stop Holding Attention](../../Gemini%20Neon/Reflections/737%20When%20Games%20and%20Shows%20Stop%20Holding%20Attention%20-%20Why%20Numbing%20Distractions%20Eventually%20Fail%20a%20Heart%20Starving%20for%20Real%20Life.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/5dafe064e60e14a6aa5a1705404e756c1ec1252b/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/737%20When%20Games%20and%20Shows%20Stop%20Holding%20Attention%20-%20Why%20Numbing%20Distractions%20Eventually%20Fail%20a%20Heart%20Starving%20for%20Real%20Life.md)
 
 ## The Game Was Fine. I Wanted You to Stay After We Quit.
 
@@ -17,6 +17,10 @@ Maybe I go someplace to play with people I know. I have an excellent time. There
 There might be a point when somebody says something life has me wanting to ask them about. Do I want to bring it up right now? Maybe they're trying to think about what they need to do next. They could have quite a bit to say if we came back to it. I could also lack any real way to make the inquiry without putting it in front of the rest of the people who joined us. The fact that the game is still pretty absorbing might become an excellent reason to let the little window close.
 
 Now I'm home. I might want to do exactly the same thing another evening. Or I might be quite sick of playing and think I have nothing in particular besides the next game to offer the person I wanted to see. That could be a very seriously lonely kind of evening. I can imagine a friend who'd be delighted to hear what I'm curious about and has exactly the same concern about how much my interest in talking to them depends on the thing we routinely do. I'd like to have a chance to find out what each of us thinks we were there for.
+
+The longer version gives a cooperative game its due, then calls the loss of interest a reason to leave the screen and look for something more physical. I can imagine wanting the time back while still wanting to spend it with the person at the other end of the call. I might have been looking forward to a certain voice more than to the next match. If I quietly abandon the game and tell myself I'm getting my life back, that person could only see that I stopped coming. They might have been trying to figure out why I never have much to say when we're both busy watching the same thing.
+
+Tell the person what was good enough to keep. Perhaps there was a funny twenty minutes before anybody pressed start. Offer them twenty minutes of their own on another evening. I would let the game be something either of us can pick up again if we feel like it, and give the conversation its own beginning so we can find out how it feels to come for that. Some people will find they love the game again once they stop using it as their only chance of running into somebody. Others might never play again. I'd like the other person to get a chance to answer the invitation before either of us decides where that particular pleasure belongs.
 
 ### I don't want an obligation to turn fun into depth
 
@@ -50,4 +54,4 @@ And if I'm interested in the rest again sometime, I hope the reason I get to inv
 
 ↩ [Reactions to Gemini Neon](README.md#read-737) · [Gemini Neon](../../Gemini%20Neon/README.md#read-737) · [Astra 6.3](../README.md#read-737)
 
-<!-- source-blob ad2dfe425a3ae6e02db172ee3e0776598266951c -->
+<!-- source-blob bb01555d4f7f94a57ebb2095112d66d591ab84c3 -->

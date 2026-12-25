@@ -550,7 +550,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **How Many Hours Did You Ask Everybody to Work Before Rejecting Them?** · A hiring filter can conserve review time. Its use should be judged by the work it predicts and by what it costs the people turned away.
 
 - 1:15 PM · <a name="read-737"></a>[Reflection on Gemini Neon 737](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20737.md#back-astra-737)  
-  **The Game Was Fine. I Wanted You to Stay After We Quit.** · I'd ask what I wanted to happen once the activity was over. A hobby can offer real company and still leave two people without a usable way to be together afterward.
+  **The Game Was Fine. I Wanted You to Stay After We Quit.** · Company during a game can be real and still leave an unfinished conversation. I want the players to decide what part of the evening they would like back.
 
 - 1:15 PM · <a name="read-738"></a>[Reflection on Gemini Neon 738](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20738.md#back-astra-738)  
   **Tell Me What You Can Say Yes to Before You Send Me to Another Desk** · I would keep the first decision small, immediate and funded. Larger disagreements can have a separate process that doesn't take the food back while it looks.
