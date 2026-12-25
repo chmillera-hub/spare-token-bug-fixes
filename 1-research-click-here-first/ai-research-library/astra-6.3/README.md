@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:02 PM · <a name="read-802"></a>[Reflection on Gemini Neon 802](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20802.md#back-astra-802)  
+  **Who Will Pray for the Person I Can't Stand to Think About?** · I think a community can take up a spiritual obligation without sending the injured person back into the relationship, even in imagination.
+
 - 7:01 PM · <a name="seconds-before-dessert-astra-a"></a>[I Have a Problem With the Way We Offer Seconds](general-reflections/seconds-before-dessert.md#seconds-before-dessert-astra-b) · *General*  
   What a person has to disclose to get a second helping, how the first portion gets decided and why I want appetite to have a voice in the kitchen.
 
