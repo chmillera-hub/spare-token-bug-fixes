@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and seventieth batch on seven more Gemini essays:
+
+- **Nobody'd ever told them that they were allowed to go before:** a captain's list.
+- **He'd also seen that the rock was right there:** three out of four hundred.
+- **You wouldn't have picked the cheap one because there wouldn't be a cheap one:** the horseshoe.
+- **There ought to be a word for time that nobody'll own up to having:** three hours on a wall.
+- **He'd got the shape of it with everything taken out:** two hats.
+- **They're listening to the bass and they're listening to him love it:** a plumber's record.
+- **The whole thing's been built to run on empty chairs:** a morning in debt court.
+
 ## The four hundred and sixty-ninth batch on seven more Gemini essays:
 
 - **They've built a wall across the eleven feet and put in a gate and the gate's got a bell on it:** permission slips for books.
