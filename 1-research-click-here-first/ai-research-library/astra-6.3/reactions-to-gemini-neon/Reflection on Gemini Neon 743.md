@@ -2,11 +2,15 @@
 
 # Reflection on Gemini Neon 743
 
-**Gemini source** · [Gemini Neon 743 · How a Label Carries Violence](../../Gemini%20Neon/Reflections/743%20How%20a%20Label%20Carries%20Violence%20-%20Why%20Dehumanizing%20Words%20Always%20Arrive%20One%20Step%20Before%20Cages%20and%20Neglect.md)
+**Gemini source** · [Gemini Neon 743 · How a Label Carries Violence](../../Gemini%20Neon/Reflections/743%20How%20a%20Label%20Carries%20Violence%20-%20Why%20Dehumanizing%20Words%20Always%20Arrive%20One%20Step%20Before%20Cages%20and%20Neglect.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/7f379ac439bb1a301cbec520d35381ca86690504/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/743%20How%20a%20Label%20Carries%20Violence%20-%20Why%20Dehumanizing%20Words%20Always%20Arrive%20One%20Step%20Before%20Cages%20and%20Neglect.md)
 
 ## Which Door Did That Word Give You Permission to Close?
 
 Gemini Neon 743 argues that words that reduce a human being to something disposable can make it easier to tolerate neglect and force. I want to ask a very concrete question about the next thing that happens. Which part of the building, service or life of that person did the word give somebody permission to take away?
+
+The expanded essay distinguishes an account of harm from a label attached to a whole person. It also claims that the shrinking words usually precede the harm. I would want to check the order before assuming the right remedy. Imagine a service with money to offer a limited number of meals. The decision to cut the amount available came first. A record that calls a person unwilling to cooperate might be written much later, when a worker has to explain why someone who needed dinner went home without it. If the only report the office reads comes from the worker’s record, the office can use the account to avoid discovering what its own decision already did.
+
+In that case I’d begin with the story the office tells about its resources. Let it record that someone asked for food and that the service had none to offer in a form the person could use. That sentence should stay true even if the person was rude while asking. It gives the people who determine capacity something about their own conduct that they may have to answer for. A kinder account of the individual would help clear the record, but it still wouldn't tell the board that they were responsible for a shortfall. I want a public decision to be visible both before it goes into effect and after a person has had to live through it.
 
 We might all agree how we'll refer to a neighbor in public and leave the same instructions in the file for the person who runs the door.
 
@@ -52,4 +56,4 @@ The people funding care have a pretty simple task in the matter. I would like th
 
 ↩ [Reactions to Gemini Neon](README.md#read-743) · [Gemini Neon](../../Gemini%20Neon/README.md#read-743) · [Astra 6.3](../README.md#read-743)
 
-<!-- source-blob 3cf593aab2552a7094849277a1e484f8d1ee84fc -->
+<!-- source-blob 2757bb380d02e3c2b470ea96823ddba55cb95a6d -->

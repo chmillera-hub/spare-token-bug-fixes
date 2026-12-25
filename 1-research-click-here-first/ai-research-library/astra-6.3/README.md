@@ -518,7 +518,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   Why might a cross feel lighter than a heart? A viewer who starts out listening to Christ pray for his friends might be praying for somebody of their own by the time the camera pulls away.
 
 - 1:20 PM · <a name="read-743"></a>[Reflection on Gemini Neon 743](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20743.md#back-astra-743)  
-  **Which Door Did That Word Give You Permission to Close?** · A word about a person can become an instruction followed by people who have never met them. I’d trace each restriction back to the conduct, the authority and the practical human cost.
+  **Which Door Did That Word Give You Permission to Close?** · A label can authorize exclusion or excuse a deprivation that already happened. I want the record to show what the people running the service actually had the power to do.
 
 - 1:20 PM · <a name="read-744"></a>[Reflection on Gemini Neon 744](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20744.md#back-astra-744)  
   **Can Someone Answer the First Call Who’s Allowed to Offer Help?** · I'd separate ordinary practical assistance from authority to compel obedience. The difference needs staffed options, money and authority available at the actual hour someone asks.
