@@ -1,103 +1,40 @@
 # They only put up the one with the horse
 
-**Emotional energy:** A cold bronze boot. There's a pigeon on his hat. A kid's looking up and up and she's asking *what'd he do?*
+**Emotional energy:** You're about seven and you've just learned to read and you're standing by a cold bronze boot with your head tipped all the way back and you'd like to know what he did.
 
-## What he did:
+There's one by the courthouse in nearly every town and he's on a horse and he's got one arm out and he's pointing at something. It's got his name on it and two dates and a word like *valor.* He's about eleven feet up. The girl asks her mother what he did and her mother says that he won a battle. "What's a battle?" asks the girl. Her mother looks over at the ice cream truck because there isn't any nice way to go on from there. He got nine thousand boys up out of bed one morning and told them to walk across a field of corn. By lunchtime four thousand of them were lying in it calling out for their mothers and he was up on the hill on that horse with some cold chicken. "And they gave him a *statue?*" says the girl. You can see it going in and it'll stay there. So that's how you get one.
 
-You've got one. It's by the courthouse. He's on a horse and he's got his arm out and he's pointing at something. It's got his name and there are two dates on it and there's a word. It's *valor* or it's *victory.* It's about eleven feet up so you've got to tip your head back.
+## Some people who aren't up there:
 
-I like to imagine being about seven. You've just learned to read. *What'd he do Mama?*
+I've been making a list of who I'd expect to find on a square like that and I've put them together from the kinds of people whom every town has had.
 
-*He won a battle.*
+There'd be a midwife who caught babies in that county for forty-one years. She'd walk out there in the snow and there were about three thousand of them and she remembered the names of the ones whom she'd lost. If you turned over nearly any grown person on the square then you'd find her thumbprint. A man dug all of the wells. During a flood a cook stood on a table for four days and fed eleven hundred people out of a washtub.
 
-*What's a battle?*
+One soldier was put in a line with some others across from a row of people who had their backs to a wall. When the officer gave the order then he laid his rifle down on the grass and he was yelled at and he said "no sir." What he got for it was prison. The man next to him had seen him do it and he put his down as well and I'd have thought that would be worth some bronze. And there was a night when a crowd was walking up a street with a rope and one old woman went out onto her front steps in a nightgown and said that they'd have to go around her. They went home. So nothing happened and it isn't in any book. Something terrible was about to be done and then it *wasn't.* I don't know how you'd even make a statue of that and it'd be a man walking down the street with his hat on whom nobody had killed.
 
-She looks at the ice cream truck. *It's when a lot of people get together and they* — and there isn't any nice way to go on from there. He got nine thousand boys up out of bed one morning and he told them to walk across a field. It was corn. By about lunchtime there were four thousand of them lying in it calling out for their mothers. He was up on the hill on that horse. He had some chicken.
+## What the horse is for:
 
-*And they gave him a statue?*
+People did know about the midwife and the cook. I think that whoever pays for the bronze has usually got something in mind.
 
-*Yes baby.*
+It works like an advertisement. If you're going to need some more boys to walk across a field one day then you'd better give them something to look at while they're seven. It's got to be handsome and it's got to have a horse and you'd leave off the corn. You can tell nearly everything about what a town thinks is large by whom it's got eleven feet up. When the only way to be made out of metal is to have gotten a great many people killed then nobody ought to be surprised by what some fellow will do who's lonely and who's afraid that no one will ever know his name.
 
-She's thinking. You can see it going in. It's going to stay there. *So that's how you get one.*
+Notice as well that he's by *himself.* There's nobody else on the block and he did it all alone apart from the horse and nobody's written down who made his boots. You couldn't do that with the midwife because there'd be three thousand people in it and she'd have her sleeves rolled up and she'd be kneeling and you'd only be able to see her back. No one's worked out how to make a hero out of somebody who isn't looking at you because she's busy.
 
-## Who isn't up there:
+*A man with a small flag on his porch could say that this is disrespectful to people who died for everybody's freedom.*
 
-I went around town with my list. I was looking for the others.
+I'd never want it to be and there was a boy in that corn who was nineteen and had a letter in his pocket. I'd put up one for *him.* I'd have him lying down with his mouth open and I'd put it right there by the ice cream truck where people would have to walk around him. It'd have his name on it and it'd say that he'd wanted his mother. Then I'd like to hear somebody make a speech in front of that about valor. After the first world war there was an artist in Germany whose son had been killed at eighteen and she made one and it's a father and a mother on their knees. It took her about seventeen years to finish and it was put in the cemetery where he was and it isn't up on anything. You could get down next to her.
 
-There was a woman and she caught every baby in that county for forty-one years. She'd walk out there in the snow. There were about three thousand of them. She lost some and she'd remember their names. If you were to go up to anybody on that square and turn him over then he'd have her thumbprint on him. There's no statue. There's nothing. I found her on a microfilm. It said *Midwife. Colored. Buried at county expense.*
+## Putting up some others:
 
-There was a man who dug the wells.
+- **I'd leave the one with the horse where he is:** I might turn him around so that he's looking at the graveyard.
+- **I'd put the rest on the ground at the size that people are:** you'd be walking to the bank and there'd be a woman with a washtub holding out a bowl to you and it'd be shiny inside from everybody's hands.
+- **You could do it with chalk:** there's a corner that you know about where something good was done and nobody else knows. "Mr. Alvarez taught nine kids to ride a bike right here." It'll wash off and you can do it over again.
+- **You could tape a piece of paper to a lamp post:** "A woman named Bev sat on this curb with me for two hours in 2016. She missed her bus."
+- **If a child asks you what he did:** don't look at the truck. Tell her that he got a great many boys hurt. Then ask if she'd like to see where somebody did something that took some nerve and take her around the corner.
+- **If you're somebody whom nobody's ever going to put up:** go and stand on the square at noon. They're all walking around with sandwiches. One of them's laughing so much that he's got to lean on the horse. That's yours. It's life-size and it moves.
 
-There was a cook. There was a flood and she stood up on a table for four days and she fed eleven hundred people out of a washtub.
-
-There was a fellow who was supposed to shoot somebody. He was in a line of men and they all had their guns up and there were some people with their backs against a wall. An officer said *fire.* He put his down. He just put it down on the grass. The officer yelled at him and he said *no sir.* He never got a thing. They put him in jail. There was one more who'd seen him do it and he put his down too.
-
-You'd think that'd be worth some bronze.
-
-And there was a night in 1919 or thereabouts and there was a crowd with a rope and there was one old lady who came out in her nightgown and stood on the steps. *You'll have to go around me* she said. They went home. So nothing happened. It's not in any of the books. There was going to be something terrible and there *wasn't.* How would you even make a statue of that? There'd be a fellow walking down the street with his hat on and nobody killed him.
-
-## What it's for:
-
-It isn't that people didn't know about her. They knew. I think that whoever's paying for the bronze has got something in mind.
-
-It's like an *ad.* If you're going to need some more boys to go and walk across a field then you'd better have something for them to look at when they're seven. It's got to be good-looking. It's got to have a horse. You'd leave off the corn.
-
-You could tell just about everything about a town by who they've got eleven feet up. *This is what's big here. This is what gets remembered.* If the only way to get to be made out of metal's to get a whole lot of people killed then you oughtn't to be surprised at what some fellow'll do who's lonely and thinks that nobody'll ever know his name.
-
-And look at how they've got him! He's by *himself.* There's nobody else up there. It's him and the horse. He did it all alone. Then look up who made his boots.
-
-You couldn't do that with the midwife. There'd be three thousand people. She'd have her sleeves rolled up. She'd be *under* somebody. Nobody's ever figured out how to make a hero out of a person who's got her back to you because she's busy.
-
-*You're disrespecting people who died for your freedom!*
-
-I'm not. I'd never. That boy in the corn was nineteen and he had a letter in his pocket. I'd put up one for *him.* I'd do him lying down. I'd do him with his mouth open. I'd put it right there by the ice cream truck so that you'd have to go around him and it'd say *HIS NAME WAS ARTHUR AND HE WANTED HIS MOTHER.*
-
-Then I'd like to see somebody make a speech in front of it about valor.
-
-They never do him like that. There were some women in one country and they'd lost their kids and they made one. It's a mother and a father and they're on their knees. She couldn't stand the ones with the swords. She'd had a boy who went at eighteen. It took her seventeen years to finish it. It's in a field with all of them. It isn't up on anything. You could go and get down next to her.
-
-## Put up some others:
-
-I don't care if they take him down or not. I might turn him around. I'd have him looking at the graveyard.
-
-I'd put some more *in.* I wouldn't put them up on a block. I'd put them on the ground at about the size that people are. You'd be walking to the bank and there'd be a woman with a washtub and she's looking right at you. She's holding out a bowl. It'd be all shiny there from people putting their hand in it.
-
-There'd be one on some steps in a nightgown.
-
-There'd be one of a fellow who's just setting something down on the grass. You could go up to it and see that his hand's open.
-
-You could do it for nothing. You could do it with some chalk. There's a corner where something good happened and you know about it and nobody else does. *MR. ALVAREZ TAUGHT NINE KIDS TO RIDE A BIKE RIGHT HERE.* It'll wash off. You could do it over again. You could tape up a piece of paper on a lamp post. *A woman named Bev sat on this curb with me for two hours in 2016. She missed her bus.*
-
-If a kid's looking up at the horse and she asks you then don't look at the truck. You could tell her. You could make it short. *He got a lot of boys hurt.* And then you'd say *you want to see where somebody did something that took some nerve?* You take her by the hand and you take her around the corner.
-
-And if you're somebody that nobody's ever going to put up then I know it. You've got your back to everybody. You're under somebody. You've been catching them for forty-one years.
-
-You won't get any bronze. I went and looked at what you did get though. I stood there on the square at noon. They were all just walking around. They were eating sandwiches. There was one of them who was laughing so much that he had to lean on that horse.
-
-I thought *there it is. It's life-size. It's moving.*
-
-## The other side of the square:
-
-The class was going back to the bus. There were twenty-two of them on a rope. There was one at the very end and she'd let go.
-
-There was a bench over there by the drugstore. There was a plaque on it. It was about as big as a playing card and somebody'd screwed it on themselves and it was crooked. She'd got down on her knees to read it.
-
-*IDA MAE POOLE* it said. *SHE CAUGHT ME. 1931.*
-
-There was another one right under it. It was a different kind of metal. *ME TOO. 1933.*
-
-There were some all the way along. They went down the legs. There were some that were done with a nail. *1928. 1940. TWINS.* They went around in back and they went on down the arm.
-
-*Kaylee!* somebody was yelling. *Kaylee the bus is leaving!*
-
-She didn't hear. She was running her finger along. She'd found one that she could read all of. It was her own last name.
-
-*Who was she?* said the girl.
-
-There was an old man at the other end of it with a paper sack. He was having a pear. He had his hand down flat on the seat next to him like you'd put it on somebody's back.
-
-*Sit down on it* he said. *It's what it's for.*
+I've imagined a school trip on that same square and there are twenty-two of them holding on to a rope and one's let go. Across the way by the drugstore there's a bench and it's got a small plaque on it that somebody screwed on by himself so that it's crooked. She gets down on her knees to read it. *Ida Mae Poole. She caught me. 1931.* There's another right under it in a different kind of metal and it says *me too* and it says 1933. They go all the way along and down the legs. Some of them were done with a nail. One of them only says *twins.* Somebody's calling her because the bus is leaving and she doesn't hear since she's running her finger along and she's found one where she can read the whole of it. It's her own last name. An old man's sitting at the other end with a pear in a paper sack and he's got one hand flat on the seat beside him as you'd put it on somebody's back. She asks him who that was. "Sit down on it" he tells her. "It's what it's for."
 
 ## Where the facts are from:
 
-- The mother and father on their knees are by Käthe Kollwitz and her son Peter was killed in Belgium in 1914 and it got put in the cemetery there in 1932. There really were a lot of Black midwives in the South who caught thousands of babies and there's hardly a thing with their names on it. I know that and I didn't look it up. In the United States most of the statues of a real person are of a man and somebody counted it in about 2021 and there were a good many more of mermaids than of congresswomen. Ida Mae Poole and the fellow with the gun and the woman in the nightgown are made up and there've been real ones like all three of them.
+- The kneeling father and mother are in a cemetery in Belgium and they were put there in 1932. There really were a great many Black midwives in the American South who caught thousands of babies and there's hardly anything with their names on it. Most of the statues of real people in the United States are of men. I'm remembering those things and I didn't look them up for this page. The midwife and the soldier and the woman in the nightgown are made up and there've been real people like all three.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): four more older pages (the mask and the statue and the lunchroom light and the river) have been written over again in full sentences
 - 25 December 2026 (rewrites): four more older pages (the trapeze and the piano and the cancel button and the Roman cement) have been written over again in full sentences
 - 25 December 2026 (rewrites): three more older pages (the four people in the box and the boy with the lunches and the polite riot) have been written over again in full sentences
 - 25 December 2026 (rewrites): three more older pages (the Christmas double and the eclipse and the letter for three in the morning) have been written over again in full sentences

@@ -1,107 +1,45 @@
 # What the river calls itself
 
-**Emotional energy:** Bare feet in cold water. It's going by on both sides of your ankles and it doesn't slow down. Something in your chest that's been in a fist for a year opens up one finger.
+**Emotional energy:** You're standing in cold water up to your ankles and it's going by on both sides and it doesn't slow down for you and something in your chest that's been a fist for about a year has just let go with one finger.
 
-## Standing in it:
+There's a river by a town and it's got a name on a sign. Somebody's grandfather learned to swim there. If you'd gone away for thirty years then you'd walk down to the bank on your first day home and you'd say "there she is." There isn't a drop in it that you've ever met. All of what you swam in was gone before you'd dried off. It's been in the ocean since then and it's been a cloud and some of it's been in a horse. What you're looking at got there about four seconds ago. So I've wondered what it is that everybody's calling by that name since it can't be the water. If you put some in a jar then you'd have a jar of water. As near as I can tell it's a kind of *shape.* It's how the water moves when it gets to that rock.
 
-There's a river by a town. It's got a name and it's on a sign. Somebody's grandfather learned to swim in it. If you went away for thirty years and you came back then you'd walk down there and you'd say *there she is.*
+## It may be good news:
 
-There's not a drop in there that you ever met.
+People are a good deal like that and it's more than a manner of speaking.
 
-It's all gone. It was gone by the time that you'd dried off. It went down and it was somebody else's river and it went out to the sea and it was a cloud and it's been in a horse. What you're looking at's brand new. It got here about four seconds ago. It'll be gone before you're done saying its name.
+The outside of your skin's about a month old. Most of what's in your blood is from around the end of the summer. What you're made of today was in a field not very long ago and some of it was an onion. A few parts do stay put for good and there aren't many. So you could ask who it was exactly that got hurt in 1994. I don't say so in order to be clever about it. I know that it hurts now and you can put your finger right on the place. I'd never tell anybody that it wasn't really her.
 
-So what is it that hasn't left? You couldn't put it in a jar. If you did then it'd be a jar of water.
+I only thought that it might help with something. A person who's been badly hurt will often say that she's *cracked* and that it's for good and she's thinking of herself as the rock. I don't believe that she ever was the rock and she's what's going around it. There's a deep place there and a swirl and it's got some leaves caught in it and it's been in the same spot every time that she's looked for thirty years. It seems as if it's stuck. But there's been brand-new water going through that old hurt on every one of those days and it only looks the same because it keeps on being the same shape. You can change a shape and it's slow work and you'd begin by moving one stone.
 
-It's a kind of *shape.* It's how it goes around that rock. It's a way that the water's got of moving when it gets to here.
+## Looking for yourself with a net:
 
-## You:
+There are a good many books that tell you to find out who you really are and they always make it sound like something that you'd dropped.
 
-They say that you're like that too. There's hardly any of you that's been there the whole time. Your skin's about a month old. Your blood's from about the end of the summer. What you're made of now was in a field. Some of it was an onion.
+It's in a drawer or on a mountain and if you sit still for long enough then you'll reach down and there it'll be with your name on the bottom. People do go and look and they get frightened. *I'm one way with my mother and I'm another way at work and I'm somebody else with him. There isn't anybody in here!* They'd gone down to the river with a net and they're upset that they couldn't catch it. A river's *supposed* to be different by the bridge from how it is at the falls. In one place it's got to squeeze and in another you could float a baby on it and it'd never enter anybody's head to ask which of those was the real one.
 
-So who was it that got hurt in 1994?
+Some people in the old days sat still for years in order to look into this and what they said afterward was that they'd searched the whole house and there wasn't anybody home. It sounds like about the worst thing that you could find out and they're nearly always described as laughing though. I've wondered about that and here's my guess and they'd been up every night guarding that house with a stick for as long as they could remember. They finally went around and opened all of the doors and found out that there wasn't anything in there to steal. What they'd felt on their faces was a breeze.
 
-I don't say that to be cute. I know that it hurts now. I'd never tell anybody *oh that wasn't even you.* You can put your finger right on it.
+## There's a rotten way to use that:
 
-I just thought that it might be good news. You've been thinking that you're a rock. You figured that you got a crack in you and it's going to be there for good. And you were never the rock. You're what's going *around* it. It's a deep place and there's a swirl there every single time. It's got some leaves caught in it. But it's *moving.* There's been brand new water going through that same old hurt every day for thirty years.
+Somebody in a robe with nine cars will tell a woman that she's only suffering because she's so attached to her *self* and he'll say it when she's just asked him about the rent.
 
-It isn't stuck. It only looks like it is because it keeps on being the same shape.
+I don't want to hear about any breeze if somebody's got his hand on your throat because then you've got a throat. A river with nothing in it hasn't been enlightened. It's *dry* and somebody upstream has got a wall across it and he's selling the water by the gallon. When I see a person who's gone all still with a green skin over the top of him then I don't think that he needs any lessons in letting go. He'd love to and he's got nowhere to go *to.* He used to run down through the whole of that valley and past about nine people's porches. Then he was moved for his job and there was a fence and a phone. He isn't a river who's thinking wrongly and he's a pond and what's the matter is the plumbing.
 
-And you can change a shape. It's slow. You could move one stone.
+*That's all very poetic but a person needs to know who he is. You can't just be a puddle.*
 
-## What they tell you about finding yourself:
-
-I've read a good many books about that. *Find out who you really are.* It's always as though you'd dropped it. It's in a drawer. If you could only go to the right mountain and sit there then you'd reach down in and there it'd be. It'd be shiny. It'd have your name on the bottom.
-
-And people go and look and they can't find it. I've heard how scared they get. *I don't know who I am! I'm different with everybody. I'm one way with my mom and I'm another way at work. There's nobody in here!*
-
-You went down to the river with a net and you're upset that you couldn't catch it.
-
-It's *supposed* to be different by the bridge than it is by the falls. It's wide there. It's got to squeeze here. It's loud in the one place and in another you could float a baby on it. It'd never cross anybody's mind to say *which one's the real one?*
-
-There are some very old folks who sat still for a long time and that's what they came back and said. They'd looked and looked and they said *there's nobody home.* It sounds like the worst thing in the world. They were all laughing though. I wondered about that. I think it's that they'd been guarding that house for so many years. They'd been up all night with a stick. They'd been so worried that somebody'd break in. And they finally went around and opened up all of the doors and there wasn't a thing in there to steal.
-
-It was just a nice breeze.
-
-## Somebody put a dam on it:
-
-I want to be careful here because there's a way to use that and it's a rotten one.
-
-There'll be some fellow in a robe and he's got nine cars. *You're only suffering because you're attached to your self* he'll say. He's saying it to a woman who's just asked him about the rent.
-
-If somebody's got a hand on your throat then you've got a throat. I don't want to hear about any breeze. A river that's got nothing in it's not enlightened. It's *dry.* Somebody upstream's got a wall and he's selling it by the gallon.
-
-That's what I'd go and look at. If you see somebody who's gone all still and there's a green skin on the top of him then you don't need to teach him about letting go. He'd love to. He's got nowhere to go *to.* He used to run down through that whole valley. He went by about nine people's porches. Then they moved him for the job and they put up a fence and he's got a phone. He's a pond.
-
-It isn't what he's thinking about. It's plumbing.
-
-*That's all very poetic but a person needs a stable identity! You can't just be a PUDDLE!*
-
-You'd have banks. That's what they're for. Without those then it's a flood and it's in everybody's kitchen. You've got a name and there's some folks who know how you take your coffee. There's a *no* that you say. That's bank. It's what makes it a river.
-
-I only mean that the bank isn't it either.
+You'd have banks and that's what they're for since without them it's a flood and it's in everybody's kitchen. You've got a name and there are some people who know how you take your coffee and there's a *no* that you say. All of that's bank and I'd look after it. I only mean that the bank isn't the river either.
 
 ## Going down there:
 
-You could go and stand in one. I'd recommend it. If you haven't got a river then a hose'll do. You put your wrist in it.
+- **Stand in one if you can:** if there isn't a river then a hose will do. Hold your wrist in it.
+- **Ask what's going by:** there's some anger and a song from a commercial and there's your mother. You don't have to pick any of it up and you needn't throw rocks at it. You've been jumping in after every stick.
+- **If something's caught on you:** don't yank. Get down there and see how it's lying since it may only want to be turned a little. Have somebody hold on to your belt.
+- **If it isn't a breeze and it's more like being behind glass with hands that aren't yours:** that's something else and it happens to many people after they've been through too much. Put your feet flat on the floor and hold something cold and say out loud what's in the room. Then tell somebody who knows about it because there's help for that and you aren't disappearing.
+- **If you've ever wondered whether any of you got through to anybody:** you said something to a kid on a bus in about 2003. He says it to his own kid now. It's gone around so many rocks that you wouldn't know it and it's you.
 
-You could say *what's going by?* It's how those old folks did it. *There's some mad. There's a song from a commercial. There's my mother.* You don't have to pick it up. You don't have to throw rocks at it either. It's going by. You've been jumping in after every stick.
-
-If there's something that's caught on you then don't yank. Get down there and see how it's lying. It could be that it only wants to be turned a little. *Oh. It's hung up on that thing that he said.* You could get somebody to hold your belt.
-
-If you've been feeling as if there's nobody in there and it isn't a breeze and it's more like you're behind some glass and your hands aren't yours then that's something else. It's got a name and it happens to a lot of people who've been through too much. Put your feet flat. Hold on to something that's cold. Say out loud what's in the room. And tell somebody who knows about it. You aren't disappearing. It's a thing that a mind does when it was all too loud.
-
-And there's this. You've been in other people. I don't know if you've ever thought of it. There's a thing that you said to a kid on a bus in about 2003. It went into him. He says it to his own kid now. It's gone by so many rocks by this time that you wouldn't know it. But some of what's going past that little girl's ankles was you.
-
-So I couldn't tell you where you quit. I went and looked. I got as far as the sea.
-
-## The sign:
-
-They were on the bridge. He was seventy-nine and he was in a chair. She was his great-granddaughter and she was four. She was hanging on to the bars with her face stuck through.
-
-*What's its name?* she said.
-
-He told her. It's on a sign.
-
-*Does it know?*
-
-*Does it know what?*
-
-*That that's its name.*
-
-He'd learned to swim in there. His brother'd thrown him off of that rock. He'd asked a girl something about a quarter mile down. He'd put some ashes in it. It was June and there was some light on it that was moving around.
-
-*I don't believe it does* said the old man.
-
-*So what does it call itself?*
-
-They listened. It was going over the stones. It was going around the one that he'd been thrown off of and it had been saying the same thing there for as long as he'd been alive and it'd never said it with the same water.
-
-*Shhhhhhhhhhhh* said the river.
-
-The little girl looked up at him. Her mouth was wide open.
-
-*Me too!* she said.
+An old man in a wheelchair was on the bridge with his great-granddaughter and she had her face stuck through the bars. She asked him what its name was and he told her since it's on the sign and she wanted to know if the river *knew* that and he had to think about it. He'd learned to swim there when his brother threw him off of that very rock and he'd asked a girl something about a quarter of a mile down and he'd scattered some ashes. He told her that he didn't believe that it did. "So what does it call itself?" said the girl. The two of them listened to it going over the stones and it had been saying the same thing in that spot for as long as he'd been alive and it'd never once said it with the same water.
 
 ## Where the facts are from:
 
-- It was a Greek named Heraclitus who said something about how you can't step in the same river twice. There's a Buddhist teaching that there isn't a fixed self in there that you could point to and people who follow it don't all put it the same way. Your outer skin does turn over in about a month and red blood cells last around four months. Some of you does stay put and that's most of the cells in your brain and the middle of your eye. I know that and I didn't look it up. The feeling of being behind glass is called depersonalization and it's common after something frightening and there's help for it. The two on the bridge are made up.
+- A Greek who lived about twenty-five hundred years ago said something about how you can't step into the same river twice. There's a Buddhist teaching that there isn't any fixed self which you could point to and people who follow it don't all put it in the same way. The outer layer of the skin does turn over in about a month and red blood cells last for around four months and most of the cells in your brain stay with you. I'm remembering all of that and I didn't look it up for this page. The two on the bridge are made up.
