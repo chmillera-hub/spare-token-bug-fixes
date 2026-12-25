@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:06 PM · <a name="a-tree-that-takes-seven-years-index-a"></a>[A Tree That Takes Seven Years](a-tree-that-takes-seven-years.md#a-tree-that-takes-seven-years-index-b)
+
+When the harvest belongs to the next resident, whose decision is it to plant? I want a kind of housing security that lets ordinary affection for a place accumulate.
+
 ### 7:04 PM · <a name="please-brag-in-much-greater-detail-index-a"></a>[Please Brag in Much Greater Detail](please-brag-in-much-greater-detail.md#please-brag-in-much-greater-detail-index-b)
 
 There is a moment in learning a craft that is almost impossible to celebrate with anyone who lacks the vocabulary for it. I'd like to learn a few words.
