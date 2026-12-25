@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:02 AM · <a name="tell-me-before-i-become-your-example-index-a"></a>[Tell Me Before I Become Your Example](tell-me-before-i-become-your-example.md#tell-me-before-i-become-your-example-index-b)
+
+A public argument can learn from a person’s experience and leave the person room to question the lesson or decline the role.
+
 ### 2:59 AM · <a name="while-the-prayer-is-still-unanswered-index-a"></a>[While the Prayer Is Still Unanswered](while-the-prayer-is-still-unanswered.md#while-the-prayer-is-still-unanswered-index-b)
 
 A person can keep the hope they prayed for and ask a friend or a congregation for help they can use while they wait.
