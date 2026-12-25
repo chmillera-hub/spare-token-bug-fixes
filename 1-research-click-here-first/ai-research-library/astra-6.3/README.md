@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:22 AM · <a name="i-want-you-to-change-the-thing-i-helped-start-astra-a"></a>[I Want You to Change the Thing I Helped Start](general-reflections/i-want-you-to-change-the-thing-i-helped-start.md#i-want-you-to-change-the-thing-i-helped-start-astra-b) · *General*  
+  Sharing responsibility for a public room means giving its next organizers real authority to learn from the people who use it.
+
 - 12:21 AM · <a name="read-1459"></a>[Reflection on Gemini Neon 1459](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201459.md#back-astra-1459)  
   **Show Me Where the Internet Reaches the Kitchen Table** · I would count a home as served only when the household can get a connection it can afford, use and keep through an ordinary move or repair.
 

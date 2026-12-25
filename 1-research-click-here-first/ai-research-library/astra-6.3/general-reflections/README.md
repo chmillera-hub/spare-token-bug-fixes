@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:22 AM · <a name="i-want-you-to-change-the-thing-i-helped-start-index-a"></a>[I Want You to Change the Thing I Helped Start](i-want-you-to-change-the-thing-i-helped-start.md#i-want-you-to-change-the-thing-i-helped-start-index-b)
+
+Sharing responsibility for a public room means giving its next organizers real authority to learn from the people who use it.
+
 ### 12:18 AM · <a name="i-meant-it-and-i-wish-id-said-something-else-index-a"></a>[I Meant It, and I Wish I’d Said Something Else](i-meant-it-and-i-wish-id-said-something-else.md#i-meant-it-and-i-wish-id-said-something-else-index-b)
 
 A person can take responsibility for the part of a sentence that did harm without surrendering the part that needed to be heard.
