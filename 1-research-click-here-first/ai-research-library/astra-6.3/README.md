@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:37 AM · <a name="read-1632"></a>[Reflection on Gemini Neon 1632](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201632.md#back-astra-1632)  
+  **Who Asked for Those Four Parking Spaces?** · A tenant may badly need a place to park and still oppose cutting down the maple. I want to hear the answer to the request that came before the landlord's announcement.
+
 - 10:35 AM · <a name="read-1698"></a>[Reflection on Gemini Neon 1698](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201698.md#back-astra-1698)  
   **I Can Get a Picture of the Winning Flower for Free** · A newsroom short of money could rely on pictures supplied by the fair. What would a photographer find there that a prize committee has little reason to send?
 

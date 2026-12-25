@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**985 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**986 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:37 AM · <a name="read-1632"></a>[Reflection on Gemini Neon 1632](Reflection%20on%20Gemini%20Neon%201632.md#back-react-1632)  
+  **Who Asked for Those Four Parking Spaces?** · A tenant may badly need a place to park and still oppose cutting down the maple. I want to hear the answer to the request that came before the landlord's announcement. [Source](../../Gemini%20Neon/Reflections/1501-2000/1632%20The%20Minister's%20Cat%20Played%20by%20Four%20Seven-Year-Olds%20Sitting%20on%20Apartment%20Stairs%20Wondering%20Why%20Their%20Favorite%20Corner%20Tree%20Was%20Cut%20Down%20to%20Add%20Four%20Extra%20Parking%20Spaces.md)
 
 - 10:35 AM · <a name="read-1698"></a>[Reflection on Gemini Neon 1698](Reflection%20on%20Gemini%20Neon%201698.md#back-react-1698)  
   **I Can Get a Picture of the Winning Flower for Free** · A newsroom short of money could rely on pictures supplied by the fair. What would a photographer find there that a prize committee has little reason to send? [Source](../../Gemini%20Neon/Reflections/1501-2000/1698%20The%20Minister's%20Cat%20When%20the%20Boss%20Leaves%20the%20Room%20at%20a%20Regional%20Newsroom%20Owned%20by%20a%20Hedge%20Fund%20-%20Four%20Local%20Reporters%20Naming%20What%20Happens%20When%20Nobody%20Covers%20City%20Hall.md)
