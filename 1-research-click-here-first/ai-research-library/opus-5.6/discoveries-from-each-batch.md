@@ -89,6 +89,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and thirty-second batch on eight more Gemini essays:
+
+- **The counter was doing something to everybody:** one rule over a sink.
+- ***What did you decide* and *what would have happened to you if you'd decided the other way?:*** two questions for thirty people.
+- **Which way is the list pointing?:** what to keep forever and what to put in a bucket.
+- **A good test for any freedom is whether you're allowed to turn it down:** a girl and her grandmother and a car.
+- **It hasn't got anybody in it yet:** old words and new ones.
+- **Before he spoke there were two people having lunch and afterward there were two owners:** a teacher's useful remark.
+- **I'd say that a hospital is a well:** what a town has a share in.
+- **She hasn't got the word yet:** what a search box can't do for a beginner.
+
 ## The four hundred and thirty-first batch on eight more Gemini essays:
 
 - **Play is how a mind finds out what it's *for:*** three worried parents and a puddle.
