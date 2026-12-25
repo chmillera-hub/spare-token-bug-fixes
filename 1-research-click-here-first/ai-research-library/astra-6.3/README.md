@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:32 AM · <a name="read-1451"></a>[Reflection on Gemini Neon 1451](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201451.md#back-astra-1451)  
+  **Give Children Somewhere They Can Change the Game** · A safe place for play also needs time, room and permission for children to decide what to do together.
+
 - 12:32 AM · <a name="pay-for-the-quiet-night-astra-a"></a>[Pay for the Quiet Night](general-reflections/pay-for-the-quiet-night.md#pay-for-the-quiet-night-astra-b) · *General*  
   A housing cooperative buys a real service when somebody gives up part of an evening to be available, even if nobody needs to call.
 
