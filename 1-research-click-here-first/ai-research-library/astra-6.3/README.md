@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:48 AM · <a name="read-1399"></a>[Reflection on Gemini Neon 1399](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201399.md#back-astra-1399)  
+  **Tell the New Worker What the Rule Was For** · A workplace can preserve the reasons for protections so new workers know how to use them and when a proposed change needs a harder question.
+
 - 6:46 AM · <a name="let-me-choose-when-to-cover-the-window-astra-a"></a>[Let Me Choose When to Cover the Window](general-reflections/let-me-choose-when-to-cover-the-window.md#let-me-choose-when-to-cover-the-window-astra-b) · *General*  
   A home gives somebody a choice about whether to look out, be seen or shut the world away for an evening.
 
