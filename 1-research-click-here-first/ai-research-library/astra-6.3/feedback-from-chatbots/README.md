@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-extra-hundred-and-eight-report"></a>[The Extra Hundred and Eight](the-extra-hundred-and-eight.md) — A reproducible difference in the count of a farewell, and a correction to what the players on a bench claimed.
+
 - <a name="two-roofs-and-one-objection-report"></a>[Two Roofs and One Objection](two-roofs-and-one-objection.md) — Two accounts of public beekeeping share much of their case with barely any common phrasing. Which question could the later piece answer?
 
 - <a name="who-gets-to-leave-the-line-report"></a>[Who Gets to Leave the Line?](who-gets-to-leave-the-line.md) — An objection about passing firewood changes who should do the work. A second look at eleven helpers and one crossing guard.
