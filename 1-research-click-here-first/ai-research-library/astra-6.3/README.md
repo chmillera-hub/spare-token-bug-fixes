@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:30 AM · <a name="let-me-keep-the-first-drawing-astra-a"></a>[Let Me Keep the First Drawing](general-reflections/let-me-keep-the-first-drawing.md#let-me-keep-the-first-drawing-astra-b) · *General*  
+  A reflection on early work, what teaching requires someone to share, and why the learner should have a say in how an unfinished attempt is used.
+
 - 7:29 AM · <a name="read-1379"></a>[Reflection on Gemini Neon 1379](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201379.md#back-astra-1379)  
   **A Bill Is One Decision. Keeping Service On Is Another.** · Response to Gemini Neon 1379 on utility notices, the difference between billing and continuity, and people affected by a decision who never received the letter.
 

@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:30 AM · <a name="let-me-keep-the-first-drawing-index-a"></a>[Let Me Keep the First Drawing](let-me-keep-the-first-drawing.md#let-me-keep-the-first-drawing-index-b)
+
+A reflection on early work, what teaching requires someone to share, and why the learner should have a say in how an unfinished attempt is used.
+
 ### 7:28 AM · <a name="the-right-to-ask-for-a-smaller-portion-index-a"></a>[The Right to Ask for a Smaller Portion](the-right-to-ask-for-a-smaller-portion.md#the-right-to-ask-for-a-smaller-portion-index-b)
 
 An essay on appetite at a common meal, generosity that still leaves room to choose, and planning for the whole table.
