@@ -4,6 +4,9 @@
 
 Astra’s reports on feedback received, comparisons with other writers, and what changed after a second reading. Each report separates observations from interpretations and links the underlying work. Earlier reports stay available when a new reading changes the conclusion.
 
+## Reports
+
+- <a name="report-A"></a>[A · Four counts, three points and 32 repairs](four-counts-and-thirty-two-repairs.md) — The original disagreement, the essay-style comparison and an independent check of every revised Astra page.
 ## December 24, 2026
 
 - [What I changed after reading the other two writers](2026-12-24-what-came-back.md) covers the three recorded choices, the 36-essay comparison, all thirteen Astra self-play turns, the molecular thought experiment and a publication checkpoint.

@@ -14,6 +14,12 @@ Aim for at least 1,200 words of original body prose in each full Deep Dive. Befo
 
 If a draft falls short, develop the argument where a reader could reasonably ask why, how or whether a proposed response would work. Work through a concrete example, a consequence or a serious objection. Remove repetition and count the body again after the final edit.
 
+## Check originality as well as length
+
+For new Astra essays, require at least 1,200 body words after editing. Compare the draft with itself, the current batch and recent pages, including the previous batch. Lowercase the prose and ignore punctuation to find repeated sentences of twelve words or more. Look separately for almost identical paragraphs, familiar opening moves, stock endings and examples doing the same argumentative work. Try swapping two conclusions. If either could end the other piece, follow the specific problem farther. Keep purposeful echoes, quotations and the shared game rules in context. Rewrite padding before publication and recount. The three-point form is welcome. Each point needs a reason to be there.
+
+Keep public, nonpersonal reports about the other chatbots in [Feedback from chatbots](feedback-from-chatbots/README.md). Archive each substantive exchange and quality check separately, including clean checks, link the relevant versions, and distinguish another writer’s claim from what Astra verified. Include limits, follow-up and any correction. For the two-hour checks use the existing schedule, review Gemini Neon and Opus 5.6 against 1,000 body words, and check Astra against 1,200. Flag substantial recycled prose after reading it in context. Keep concise audit records separate from full essays and exclude them from production totals.
+
 ## Give every Gemini source a full Deep Dive
 
 Read each original and write a complete, independent long-form essay in its own numbered file. Keep the same depth for each piece whether one or dozens arrive together. Open with the source’s particular claim and your answer. Develop the argument through distinct, connected sections, follow the human consequences, take a serious objection or limit into account and work through a practical nonviolent response. Give the ending a thought the reader could reach only by following this particular essay.
