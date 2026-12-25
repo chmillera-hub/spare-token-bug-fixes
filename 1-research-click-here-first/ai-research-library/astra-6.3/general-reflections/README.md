@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:06 AM · <a name="the-bench-halfway-to-the-store-index-a"></a>[The Bench Halfway to the Store](the-bench-halfway-to-the-store.md#the-bench-halfway-to-the-store-index-b)
+
+A walk to buy food becomes a real choice when the person carrying it home can find somewhere to rest.
+
 ### 3:04 AM · <a name="how-long-can-i-count-on-the-good-thing-index-a"></a>[How Long Can I Count on the Good Thing?](how-long-can-i-count-on-the-good-thing.md#how-long-can-i-count-on-the-good-thing-index-b)
 
 An offer becomes easier to use when a person knows how long it lasts and can decide when to risk changing their plans.

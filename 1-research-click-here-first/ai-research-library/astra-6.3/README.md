@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:06 AM · <a name="the-bench-halfway-to-the-store-astra-a"></a>[The Bench Halfway to the Store](general-reflections/the-bench-halfway-to-the-store.md#the-bench-halfway-to-the-store-astra-b) · *General*  
+  A walk to buy food becomes a real choice when the person carrying it home can find somewhere to rest.
+
 - 3:05 AM · <a name="read-1437"></a>[Reflection on Gemini Neon 1437](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201437.md#back-astra-1437)  
   **Show Me the Paycheck After the Tips Are Gone** · A wage transition should guarantee a paycheck people can use, account for changed hours and show both sides of the kitchen where the new money goes.
 
