@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**949 of 1591 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**950 of 1591 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 8:32 AM · <a name="read-1544"></a>[Reflection on Gemini Neon 1544](Reflection%20on%20Gemini%20Neon%201544.md#back-react-1544)  
+  **How Many Times Did We Count the Same Neighbor?** · Two towns can promise each other help and both be counting on the same person to leave work. What a public promise of mutual aid should include. [Source](../../Gemini%20Neon/Reflections/1501-2000/1544%20The%20Minister%27s%20Cat%20When%20the%20Exhausted%20Rural%20Volunteer%20Firefighter%20Says%20Cities%20Take%20Rural%20Mutual%20Aid%20for%20Granted%20While%20Defunding%20County%20Clinics%20and%20Ambulances%20-%20Fair%20Public%20Funding%20for%20Small%20Towns.md)
 
 - 8:31 AM · <a name="read-1545"></a>[Reflection on Gemini Neon 1545](Reflection%20on%20Gemini%20Neon%201545.md#back-react-1545)  
   **The Take I Want Erased** · A public studio can give musicians control of a recording all the way from the first playback to a decision about the local archive. [Source](../../Gemini%20Neon/Reflections/1501-2000/1545%20Why%20Publicly%20Funded%20Community%20Recording%20Studios%2C%20Rehearsal%20Rooms%2C%20and%20Instrument%20Lending%20Libraries%20Belong%20Inside%20Every%20City%20-%20Keeping%20Music%20Out%20of%20the%20Rich-Kids-Only%20Lane.md)
