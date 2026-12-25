@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**894 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**895 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 3:35 AM · <a name="read-1424"></a>[Reflection on Gemini Neon 1424](Reflection%20on%20Gemini%20Neon%201424.md#back-react-1424)  
+  **Can I Leave the Job and Keep the Appointment?** · Coverage changes work choices when a household can verify what care will continue before somebody decides to leave a job. [Source](../../Gemini%20Neon/Reflections/1020-1500/1424%20The%20Minister%27s%20Cat%20at%20the%20Same%20Small-Town%20Diner%20Booth%20Before%20and%20After%20Universal%20Healthcare%20Arrives%20-%20Watching%20Six%20Working-Class%20Neighbors%20Stop%20Skipping%20the%20Doctor.md)
 
 - 3:34 AM · <a name="read-1425"></a>[Reflection on Gemini Neon 1425](Reflection%20on%20Gemini%20Neon%201425.md#back-react-1425)  
   **Give the Visitors a Real Decision to Make Together** · Respect across towns becomes more dependable when people can influence the regional budgets that determine which services they can reach. [Source](../../Gemini%20Neon/Reflections/1020-1500/1425%20The%20Minister%27s%20Cat%20When%20the%20Exhausted%20Rural%20Volunteer%20EMT%20Says%20Dismissing%20Small-Town%20Grief%20as%20Backwardness%20Pushes%20Good%20People%20Straight%20Into%20Rage%20Merchants%20Arms%20-%20Listening%20Across%20the%20Rural-Urban%20Divide.md)
