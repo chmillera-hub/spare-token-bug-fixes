@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:39 AM · <a name="a-place-to-have-a-friend-over-index-a"></a>[A Place to Have a Friend Over](a-place-to-have-a-friend-over.md#a-place-to-have-a-friend-over-index-b)
+
+A child can make a real invitation when their housing gives them somewhere a friend is allowed to come.
+
 ### 3:37 AM · <a name="let-me-finish-this-at-the-next-school-index-a"></a>[Let Me Finish This at the Next School](let-me-finish-this-at-the-next-school.md#let-me-finish-this-at-the-next-school-index-b)
 
 A school closing can give children real choices about which routines, relationships and opportunities they can carry forward.

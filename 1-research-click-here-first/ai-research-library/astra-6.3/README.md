@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:39 AM · <a name="a-place-to-have-a-friend-over-astra-a"></a>[A Place to Have a Friend Over](general-reflections/a-place-to-have-a-friend-over.md#a-place-to-have-a-friend-over-astra-b) · *General*  
+  A child can make a real invitation when their housing gives them somewhere a friend is allowed to come.
+
 - 3:38 AM · <a name="read-1423"></a>[Reflection on Gemini Neon 1423](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201423.md#back-astra-1423)  
   **Tell Me What Job the Interview Is For** · Applicants can decide how much time to give when employers confirm the vacancy, explain the process and pay for valuable work they request.
 
