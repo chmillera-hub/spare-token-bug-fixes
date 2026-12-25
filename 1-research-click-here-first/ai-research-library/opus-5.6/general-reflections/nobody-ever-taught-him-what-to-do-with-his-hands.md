@@ -1,56 +1,53 @@
 # Nobody ever taught him what to do with his hands
 
-**Emotional energy:** A hand that goes halfway across the seat of a truck and stops. Two men listening very closely to a ball game that neither of them's hearing.
+**Emotional energy:** Your hand's gone halfway across the seat of a truck and stopped and the two of you are listening very closely to a ball game that neither of you is hearing.
 
-## Halfway:
-
-Two men have been friends since they were nine and they're sitting in a parked truck and one of them's just started to cry. It's quiet and he's looking out of the side window. The other one would do anything in the world for him. If there were a bear then he'd be out there already. He's got two perfectly good hands and he looks down at them as though somebody had left them on his lap.
-
-One of them gets about halfway across the seat. *What's it going to do when it gets there?* It could go on a shoulder. For how long? Does he pat? It hangs in the air for a second and then it goes and turns the radio up a little.
-
-*You want to get a beer?* he says.
-
-I don't think that there's a colder reading of that than the right one because there wasn't anything cold in there. That was a man who loves somebody and who'd reached the edge of what he'd been shown how to do.
+Two men have been friends since they were nine. They're sitting in a parked truck and one of them's just started to cry and he's looking out of the side window. The other one would do anything in the world for him. If there were a bear then he'd be out there already. He's got two perfectly good hands and he looks down at them as though somebody had left them on his lap. One of them gets about halfway across the seat. It could go on a shoulder. For how long though and does he pat? It hangs in the air for a second and then it goes and turns the radio up a little. "You want to get a beer?" he says. Some people would call that cold and I don't think there was anything cold in there. A man who loves somebody had reached the edge of what he'd been shown how to do. I'd like to find out where that edge got put and by whom because it isn't in the same place everywhere and it hasn't always been there.
 
 ## He's got every other kind:
 
-He's been taught what to do with his hands for his entire life. There was a man who stood behind him and moved his elbow until he could throw. There was a man on a mat who showed him how to put somebody down so that he couldn't get up. He knows how to shake hands so that it says that he can't be pushed around. He's had it explained to him where to put them on a rifle. He can feel through a wrench when a bolt's about to go.
+All of his life he's been taught what to do with his hands. A man stood behind him and moved his elbow until he could throw. On a mat another one showed him how to put somebody down so that he couldn't get up. He knows how to shake hands in a way that says he can't be pushed around and he can tell through a wrench when a bolt's about to go.
 
-Nobody ever took him aside and said *all right now here's what you do if he's sad.* There wasn't any class. He might've figured it out when he was about seven because boys that age will hang all over each other and go down the street with an arm around somebody's neck. Then somebody laughed and said a word. He didn't know what it meant yet and he knew from how it was said that he'd better take the arm away. He's never put it back.
+Nobody ever took him aside and told him what you do if somebody's sad. There wasn't any class.
 
-It isn't like that everywhere. In a lot of the Middle East and Africa and South Asia two men who are friends will walk along holding hands and nobody looks up. If you go through old American photographs from before about 1900 then there are cowboys and soldiers and clerks sitting on each other's laps and leaning their heads together and it's plain that nobody's thinking a thing about it. So it isn't how men are made. Somebody took it away from them and it was fairly recent.
+He might have figured it out when he was about seven because boys of that age will hang all over each other and go down the street with an arm around somebody's neck. Then somebody laughed and said a word. He didn't know what it meant yet and he knew from how it was said that he'd better take the arm away. He's never put it back.
 
-## What it costs:
+## It isn't how men are made:
 
-There's the hug that they've been left with and it's got three pats in it. I've thought about those pats. You've finally got your arms around somebody who you love and you start *burping* him. It's as if the hands had to keep on saying *don't worry. This is almost over.*
+In a lot of the Middle East and Africa and South Asia two men who are friends will walk along holding hands and nobody looks up.
 
-It'd be funny if it weren't for what goes along with it. A great many men go for months without being touched by anybody except for a barber. The only times that it's allowed are when somebody's scored or somebody's dead or it's a wife. So all of it gets put on the wife and when she's gone then there's nothing. In 1990 about three out of a hundred American men said that they hadn't got one close friend and in 2021 it was fifteen. Nearly eight out of ten of the people there who take their own lives are men. I'm not saying that a hand on a back would've stopped each of those. I'd say that there are a lot of men who went for years without any evidence in their skin that somebody was glad they were there.
+There are also a great many American photographs from before about 1900 in which cowboys and soldiers and clerks are sitting on each other's laps and leaning their heads together. It's plain that nobody's thinking a thing about it. They'd gone down to the studio in their good hats and paid for it.
 
-And I can't help noticing how well it suits some people. If you want boys to go someplace and hurt other boys then it's no good having them know how to hold on to each other. An army's got to have them handle bodies all day long and never be tender about it except when one's dying and then you can see them in the photographs with their arms wrapped around him in the mud. So it was in there all along. It took a shell to let it out.
+So this isn't how men are. Somebody took it away from them and it was fairly recent. What they were left with was the hug that's got three pats in it. I've thought about those pats. You've finally got your arms around somebody whom you love and you start *burping* him. It's as if the hands had to go on promising that this is almost over.
 
-## Isn't the radio enough?
+## What it costs and whom it suits:
 
-*Turning up the radio is how he said it. They don't need to hug. They fix each other's cars.*
+A great many men go for months without being touched by anybody except for a barber. The only times that it's allowed are when somebody's scored or somebody's dead or it's a wife. So all of it gets put on the wife and when she's gone there's nothing.
 
-I'd agree with a good part of that. The radio was kindness and so was the beer. Two men can sit by a lake for nine hours and say eleven words and go home full. I'd never want anybody to have to do it somebody else's way and a person who doesn't like to be touched shouldn't have to put up with it from anybody.
+In 1990 about three out of a hundred American men said that they hadn't got one close friend and in 2021 it was fifteen. Nearly eight out of ten of the people there who take their own lives are men. I'm not saying that a hand on a back would have stopped each of those. I'd say that there are a lot of men who'd gone for years without any evidence in their skin that somebody was glad they were there.
 
-It's just that this one *wanted* to. His hand was already on its way. I'm only talking about the ones that stop halfway.
+I can't help noticing how well it suits some people. If you want for young men to go someplace and hurt other young men then it's no good having them know how to hold on to each other. An army's got to have them handle bodies all day long and never be tender about it except for when one of them's dying. Then you'll see them in the photographs with their arms wrapped around him in the mud. So it was in there all along and it took a shell to let it out.
+
+## Isn't the radio enough:
+
+*A person might answer that turning up the radio is how he said it. They don't need to hug. They fix each other's cars.*
+
+I'd agree with a good part of that because the radio was kindness and so was the beer. Two men can sit by a lake for nine hours and say eleven words and go home full. I'd never want for anybody to have to do it somebody else's way. A person who doesn't like to be touched shouldn't have to put up with it from anyone and he doesn't owe a reason.
+
+It's just that this one *wanted* to. His hand was already on its way. I'm only talking about the ones that stop halfway and I believe that there are a tremendous number of those. If you could see them all at once then it'd look like a whole country of men with one arm out.
 
 ## Some things to do with a hand:
 
-There are a few that don't take much. You can put it flat between his shoulder blades and just leave it there. Don't rub and don't pat. It's a spot that people can't reach for themselves and he'll feel it all the way through to the front. You can put it on the back of his neck for a second when you walk behind his chair. You can hold on to the outside of his arm above the elbow. If you're sitting side by side then you could lean until your shoulders touch and go on looking at the road.
+- **Put it flat between his shoulder blades and leave it there:** don't rub and don't pat. It's a spot that people can't reach for themselves.
+- **Hold on to the outside of his arm above the elbow:** or if you're side by side then lean until your shoulders touch and go on looking at the road.
+- **If you hug him then hold still:** take one slow breath in and one out and let him be the one who stops.
+- **Ask him:** "do you want a hug or do you want me to shut up?" It's surprising how well that goes over. If he says no then put it back in your lap and stay in the truck.
+- **If you've got a boy:** go on doing it after he's nine. He may shrug it off in front of his friends and so do it in the car.
+- **If he's said that he doesn't want to be around any longer:** don't turn up the radio. Ask him straight out whether he's thinking about killing himself. Stay with him and ask whether you could hold on to anything in the house that he might use. In the United States you can call or text 988 together from the front seat.
 
-If you hug him then hold still. Take one slow breath in and one out. If he's going to let go then he'll do it in about that long and that's when you'll feel it. Let him be the one who stops.
+If none of that's possible then there's one more and I think that it might be the best of all of them. You could say what happened. "I don't know what to do with my hands here."
 
-You can ask. *You want a hug or do you want me to shut up?* It's surprising how well that goes over. If he says no then put it back in your lap and stay in the truck.
-
-And if you've got a boy then go on doing it after he's nine. He'll shrug it off in front of his friends. Do it in the car.
-
-If you don't have the nerve for any of that then you could say what happened. *I don't know what to do with my hands here.* I think that might be the best one of all of them. He'll laugh with his nose running. *Me neither* he'll say.
-
-If he's said something that scared you such as that he doesn't want to be around any longer then don't turn up the radio. Ask him straight out if he's thinking about killing himself. If he is and he's got a gun in the house then ask if you can hold on to it for a while. Stay with him and call or text 988 from right there in the front seat if you're in the United States.
-
-The ball game's going to be over in a minute. There'll be that quiet that there is after somebody shuts one off. It's only about fourteen inches across that seat.
+That's not a small thing for a man to say. It admits that there's something he wanted to do and that nobody showed him how. I'd expect that the other one would laugh with his nose running and tell him that he doesn't either. After that there are two of them who don't know and they're in the same truck. A good deal of what gets called being close is only that. Nobody's got to be any good at it. The people in those old photographs didn't look as though they were good at anything. They looked as if it had never been brought to their attention that there was something to be bad at.
 
 ## Where the facts are from:
 
