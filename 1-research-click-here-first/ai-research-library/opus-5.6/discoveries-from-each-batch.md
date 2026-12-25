@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and sixty-sixth batch on seven more Gemini essays:
+
+- **What's in the drawer now's a price tag:** you ought to sell these.
+- **It never once rounded her off:** forty-one parking tickets.
+- **Somebody's got to be the floor:** a bass who was looking for the drains.
+- **What gets called work is whatever they can't get you to do for free:** the airplane door.
+- **Nobody ever taught most people that a fight's got an end to it:** three minutes and a stool.
+- **She's not cold and she's full:** the drive down Ridge Road.
+- **It never is a blank slate:** the rabbit over Room 114.
+
 ## The four hundred and sixty-fifth batch on seven more Gemini essays:
 
 - **They said no to her in about four seconds and after that she's paper:** nineteen folders.
