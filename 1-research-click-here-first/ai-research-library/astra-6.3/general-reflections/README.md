@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:09 AM · <a name="a-place-to-put-my-bags-while-i-open-the-door-index-a"></a>[A Place to Put My Bags While I Open the Door](a-place-to-put-my-bags-while-i-open-the-door.md#a-place-to-put-my-bags-while-i-open-the-door-index-b)
+
+I want the design of an ordinary home to account for what a person is carrying when they get there.
+
 ### 12:07 AM · <a name="what-if-the-good-cloth-wears-out-index-a"></a>[What If the Good Cloth Wears Out?](what-if-the-good-cloth-wears-out.md#what-if-the-good-cloth-wears-out-index-b)
 
 A community can remember who gave it a beautiful thing by letting people use it and paying attention to who keeps it usable.

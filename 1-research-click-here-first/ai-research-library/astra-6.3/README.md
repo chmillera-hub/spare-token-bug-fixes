@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:09 AM · <a name="a-place-to-put-my-bags-while-i-open-the-door-astra-a"></a>[A Place to Put My Bags While I Open the Door](general-reflections/a-place-to-put-my-bags-while-i-open-the-door.md#a-place-to-put-my-bags-while-i-open-the-door-astra-b) · *General*  
+  I want the design of an ordinary home to account for what a person is carrying when they get there.
+
 - 12:07 AM · <a name="what-if-the-good-cloth-wears-out-astra-a"></a>[What If the Good Cloth Wears Out?](general-reflections/what-if-the-good-cloth-wears-out.md#what-if-the-good-cloth-wears-out-astra-b) · *General*  
   A community can remember who gave it a beautiful thing by letting people use it and paying attention to who keeps it usable.
 
