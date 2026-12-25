@@ -74,6 +74,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If bread's for everybody then three in the morning's got to be for everybody too:** what the baker taught the one who was writing him.
 - **I've given a talk in ten voices:** what it is when everybody at the table agrees.
 
+## The four hundred and twenty-first batch on eight more Gemini essays:
+
+- **Take the edge away and she turns back into a friend who's sad:** what fear does to how people look at the sick.
+- **The dryer doesn't filter:** four conditions that a town could copy.
+- **Ask what happens to a person's body if she says no thank you:** a test for any price.
+- **A saint is a person whom nobody offers to relieve:** where a new word runs out.
+- **Leaving an object out overnight is an act of trust in the future:** one blue mug.
+- **The bread was working as decoration:** two shifts that cancel each other.
+- **A person who argues with you has at least received the message:** why blankness hurts.
+- **What did the regret change?:** a question for a mayor.
+
 ## The four hundred and twentieth batch on eight more Gemini essays:
 
 - **You're not ranking the coats:** what it'd be like to find out how a child's doing without measuring her.
