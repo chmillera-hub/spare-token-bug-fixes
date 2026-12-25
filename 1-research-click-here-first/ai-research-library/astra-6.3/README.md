@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:14 AM · <a name="read-1712"></a>[Reflection on Gemini Neon 1712](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201712.md#back-astra-1712)  
+  **Can We Take the Same Afternoon Off?** · Bereavement leave can put two friends on opposite sides of a counter. I'd like some of the time after a death to be available to the person whose company is wanted.
+
 - 11:13 AM · <a name="read-1703"></a>[Reflection on Gemini Neon 1703](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201703.md#back-astra-1703)  
   **Whose House Did the Court Just Volunteer?** · Removing a daily monitoring charge leaves a question for the other people living at the approved address. What are they being asked to enforce, and what happens if they refuse?
 
