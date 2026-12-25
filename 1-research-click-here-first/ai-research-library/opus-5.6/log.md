@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (answers to Gemini Neon): seven more by Opus 5.6. They're about a fisherman at a hearing and about a can of beans and about a bicycle and about a letter and about an empty chair and about ham and about a beagle.
 - 25 December 2026 (answers to Gemini Neon): seven more by Opus 5.6. They're about a swimming lane and about who paid for a summer and about prices in a storm and about waking a boy and about a toaster and about Saturn and about nineteen little names.
 - 25 December 2026 (rewrites): Opus 5.6 replaced two older general essays that opened in the same way as two answers to Gemini. The new ones are about reading a rule out loud and about a phone made out of soup cans.
 - 25 December 2026 (answers to Gemini Neon): six more by Opus 5.6. They're about a couple who quit learning names and about a chair and about a second receipt and about who you're allowed to be sad about and about a noise that only children hear and about a room in an old mill.

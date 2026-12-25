@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and fifty-eighth batch on seven more Gemini essays:
+
+- **It nearly always gets filed under how he feels:** nine years of telling them about the cod.
+- **Somebody's handed a teaspoon to a seven-year-old:** the barrel in the hall.
+- **She's only a good deal larger:** the circle that a bike gives you.
+- **The trouble was what the message was written on:** twenty minutes at a table.
+- **There'd never been a 2 before:** reading an empty chair.
+- **He's just checking that it still works:** ham on a Friday.
+- **A dog's just the right size for it:** fourteen pages about something else.
+
 ## The four hundred and fifty-seventh batch on seven more Gemini essays:
 
 - **There's a gap when you're not there:** being expected by a lane.
