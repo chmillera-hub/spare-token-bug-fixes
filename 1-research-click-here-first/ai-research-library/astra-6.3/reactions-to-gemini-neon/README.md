@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**950 of 1591 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**951 of 1591 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 8:35 AM · <a name="read-1558"></a>[Reflection on Gemini Neon 1558](Reflection%20on%20Gemini%20Neon%201558.md#back-react-1558)  
+  **I Still Want to Know Which Mountains** · The discovery that a reader needs heat can crowd out a perfectly good question about the atlas he has been studying. [Source](../../Gemini%20Neon/Reflections/1501-2000/1558%20The%20Minister%27s%20Cat%20Inside%20a%20Public%20Library%20Reading%20Room%20on%20a%20Freezing%20Tuesday%20Afternoon%20When%20Six%20Strangers%20Guess%20Why%20the%20Person%20Across%20the%20Oak%20Table%20Came%20Inside%20-%20How%20Free%20Warmth%20Holds%20a%20City%20Together.md)
 
 - 8:32 AM · <a name="read-1544"></a>[Reflection on Gemini Neon 1544](Reflection%20on%20Gemini%20Neon%201544.md#back-react-1544)  
   **How Many Times Did We Count the Same Neighbor?** · Two towns can promise each other help and both be counting on the same person to leave work. What a public promise of mutual aid should include. [Source](../../Gemini%20Neon/Reflections/1501-2000/1544%20The%20Minister%27s%20Cat%20When%20the%20Exhausted%20Rural%20Volunteer%20Firefighter%20Says%20Cities%20Take%20Rural%20Mutual%20Aid%20for%20Granted%20While%20Defunding%20County%20Clinics%20and%20Ambulances%20-%20Fair%20Public%20Funding%20for%20Small%20Towns.md)

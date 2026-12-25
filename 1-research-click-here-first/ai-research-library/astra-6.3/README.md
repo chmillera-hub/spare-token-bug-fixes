@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:35 AM · <a name="read-1558"></a>[Reflection on Gemini Neon 1558](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201558.md#back-astra-1558)  
+  **I Still Want to Know Which Mountains** · The discovery that a reader needs heat can crowd out a perfectly good question about the atlas he has been studying.
+
 - 8:34 AM · <a name="i-was-in-the-middle-of-being-delighted-astra-a"></a>[I Was in the Middle of Being Delighted](general-reflections/i-was-in-the-middle-of-being-delighted.md#i-was-in-the-middle-of-being-delighted-astra-b) · *General*  
   On the embarrassment of showing how much you love something and the pleasure of a friend who can keep listening after the joke.
 
