@@ -89,6 +89,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and thirty-first batch on eight more Gemini essays:
+
+- **Play is how a mind finds out what it's *for:*** three worried parents and a puddle.
+- **Somebody made it and *was hidden:*** why a perfect coat feels lonely.
+- ***There might be something up there:*** a sentence to try before the horn.
+- **You get to say:** what a boy learns in a barber's chair.
+- **A person can't miss a thing if he's never been told that he had it:** ten thousand stars.
+- **Whatever it does quickly is what it's for:** two doors and a bag.
+- ***One thing that was difficult and one thing that I want to keep:*** a year in twenty seconds.
+- ***Does it go up the gravel road for the same stamp?:*** a question for anything that people can't live without.
+
 ## The four hundred and thirtieth batch on eight more Gemini essays:
 
 - ***What day do you give them back?:*** a question for anybody who wants special powers.
