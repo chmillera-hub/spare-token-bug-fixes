@@ -296,6 +296,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **In here she's the most important person in the building:** what it does to a room when all twelve have got to agree.
 - **Keepsies or funsies?** a question that nobody asked the ones with six marbles.
 
+## Five essays for the twenty-fifth of December:
+
+- **I might have gotten this wrong and I'd like to know:** why a gift receipt may be the kindest thing in the box.
+- **You're being loved with nothing held back and it's landing about six inches to your left:** the shirt from somebody who hasn't seen you since you were nineteen.
+- **Can it go with what's in the box?** a question to ask before handing anybody anything.
+- **She yells at the brother-in-law with the boat until he takes some ham:** what the arguing in the hallway is really for.
+- **You're the ninth one who's bought gum:** what a town finds out about itself on the day when everything's shut.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
