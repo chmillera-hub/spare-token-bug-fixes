@@ -95,6 +95,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and thirty-third batch on eight more Gemini essays:
+
+- **The missing porch is worth money:** why a feed has nothing between a clown and a prayer.
+- ***Run it back:*** what makes a rivalry safe.
+- **Feed everyone and then go and look at who was on the platform:** which part of hatred a supper can reach.
+- **Both of them are scared and only one of them has a rule that turns being scared into a reason:** the other side of the car.
+- **It's a second job with a worse boss:** the drive home.
+- **They see an empty silence and a full one and they can't tell which is which:** a mistake that people who care about loneliness can make.
+- ***I won't notice that you're lonely if you don't notice that I am:*** the treaty under the jokes.
+- **Everything about the letter has been softened except for Tuesday:** a meeting about a color.
+
 ## The four hundred and thirty-second batch on eight more Gemini essays:
 
 - **The counter was doing something to everybody:** one rule over a sink.
