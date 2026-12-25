@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (613 pages):
+### Added 25 December 2026 (617 pages):
 
+- [Is it all right to be happy with all of that going on?](general-reflections-part-two/is-it-all-right-to-be-happy-with-all-of-that-going-on.md): You are laughing so much that you are holding on to the counter and then you think about the picture that you saw this morning. This essay asks who paid for it and what the small cold voice is good for.
+- [The shirts that say they won](general-reflections-part-two/the-shirts-that-say-they-won.md): There are two boxes under the stadium and only one of them is going to be true. This essay follows the other one to a red dirt road.
+- ["I'll do it when I'm ready"](general-reflections-part-two/ill-do-it-when-im-ready.md): Your toes are over the edge and you have been about to go for nine minutes. This essay went looking for the part where people had felt ready and it is hardly ever in there.
+- [The teacher put down the chalk and said "she's right and I'm wrong"](general-reflections-part-two/shes-right-and-im-wrong.md): He stood with his back to them for so long that she had begun to feel sick and then he rubbed it out with the side of his fist. This essay is about four seconds that somebody remembers fifty years later.
 - [He slept outside for one night and it was in the paper](general-reflections-part-two/he-slept-outside-for-one-night-and-it-was-in-the-paper.md): A banker in a new sleeping bag says that it has opened his eyes. This essay follows him home to the hot shower and asks what he could have signed while he was still cold.
 - [It was only good at the one store](general-reflections-part-two/it-was-only-good-at-the-one-store.md): They counted his wages out in brass with a hole in the middle. This essay turns out a present-day pocket and looks for the hole.
 - ["Would you like to round up for hungry children?"](general-reflections-part-two/would-you-like-to-round-up.md): It is thirty-one cents and there is a line behind you and your ears have gone hot. This essay stands at the counter and looks at who is asking whom.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - ["No no I insist"](general-reflections-part-two/no-no-i-insist.md): Two hands have shot out for the folder and somebody has an elbow in the bread. This essay is about the only fight in which everybody is trying to end up with less and about the third person at the table.
 - [She'd only ever seen that word written down](general-reflections-part-two/shed-only-ever-seen-that-word-written-down.md): She said it in front of six people and the bump was in the wrong place. This essay is about the two doors that a word can walk in by and what everybody at the table had just found out about her.
 - [There wasn't anybody on the other end of the phone](general-reflections-part-two/there-wasnt-anybody-on-the-other-end-of-the-phone.md): He saw the clipboard from half a block away and put his phone to his ear and said that he would be there by six. This essay asks what people are holding up in front of themselves.
-- [He still sleeps on the left](general-reflections-part-two/he-still-sleeps-on-the-left.md): There are three and a half feet of mattress behind him and he has not gone near it in two years. This essay asks what he is keeping over there.
-- [Kiss it better](general-reflections-part-two/kiss-it-better.md): She ran forty feet on it and held it up to your face. This essay asks whether a small child with a scraped knee is being fooled.
-- ["What happened to the other two points?"](general-reflections-part-two/what-happened-to-the-other-two-points.md): He ran all the way home with a ninety-eight and his father smiled and asked about the rest. This essay is about what the father thought that he was saying and about who does well out of a person who can never be finished.
-- ["Where are you *really* from?"](general-reflections-part-two/where-are-you-really-from.md): She told him Cincinnati and he tilted his head. This essay is about one word in a friendly question and about what he might have asked for.
 

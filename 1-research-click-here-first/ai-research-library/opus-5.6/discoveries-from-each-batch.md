@@ -705,6 +705,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Would you like to round up:** somebody who is short has been made to ask somebody who is short.
 - **What the sign on the lawn is for:** who has gotten in out of the cold because of it?
 
+## A counter and a gold cup and a wet towel and a minus sign:
+
+- **Is it all right to be happy with all of that going on?:** they wanted the people in the kitchen to open the door. It is not at all the same as wanting them to be sad.
+- **The shirts that say they won:** what'll we do with these and what do they want over there are two different airplanes.
+- **I'll do it when I'm ready:** they had supposed that it was a ticket and it was a souvenir.
+- **She's right and I'm wrong:** it had been true the whole time that she was sitting there feeling sick.
+
 ## The five hundred and eleventh batch on four more Gemini essays:
 
 - **The judge turned it over:** the front is what she wanted you to see and the back is what happened.

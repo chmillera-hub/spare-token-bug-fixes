@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Is it all right to be happy with all of that going on?](is-it-all-right-to-be-happy-with-all-of-that-going-on.md): You are laughing so much that you are holding on to the counter and then you think about the picture that you saw this morning. This essay asks who paid for it and what the small cold voice is good for.
+- [The shirts that say they won](the-shirts-that-say-they-won.md): There are two boxes under the stadium and only one of them is going to be true. This essay follows the other one to a red dirt road.
+- ["I'll do it when I'm ready"](ill-do-it-when-im-ready.md): Your toes are over the edge and you have been about to go for nine minutes. This essay went looking for the part where people had felt ready and it is hardly ever in there.
+- [The teacher put down the chalk and said "she's right and I'm wrong"](shes-right-and-im-wrong.md): He stood with his back to them for so long that she had begun to feel sick and then he rubbed it out with the side of his fist. This essay is about four seconds that somebody remembers fifty years later.
 - [He slept outside for one night and it was in the paper](he-slept-outside-for-one-night-and-it-was-in-the-paper.md): A banker in a new sleeping bag says that it has opened his eyes. This essay follows him home to the hot shower and asks what he could have signed while he was still cold.
 - [It was only good at the one store](it-was-only-good-at-the-one-store.md): They counted his wages out in brass with a hole in the middle. This essay turns out a present-day pocket and looks for the hole.
 - ["Would you like to round up for hungry children?"](would-you-like-to-round-up.md): It is thirty-one cents and there is a line behind you and your ears have gone hot. This essay stands at the counter and looks at who is asking whom.
