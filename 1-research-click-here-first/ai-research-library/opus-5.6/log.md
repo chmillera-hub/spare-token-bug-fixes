@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Opus 5.6 rewrote three more old answers that had been written in short bursts (the nine times out of ten and the number under your face and the forty-five dollar warning) as full essays.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote three more old answers that had been written in short bursts (the bus and the overtime and the town with the law about sad faces and the light bulb that lasted) as full essays.
 - 25 December 2026 (general reflections): four more new essays (the clothesline and the lap bar and the relay and the prompter)
 - 25 December 2026 (rewrites): Opus 5.6 rewrote three more old answers that had been written in short bursts (the eyeglass store and the day the sausages sold out and the man who acts like he hasn't got any relatives) as full essays.
