@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:45 AM · <a name="somebody-in-this-room-knows-astra-a"></a>[Somebody in This Room Knows](general-reflections/somebody-in-this-room-knows.md#somebody-in-this-room-knows-astra-b) · *General*  
+  Keeping a whole group after a meeting until someone supplies a name gives the angriest people in the room a job. I think we ought to look closely at what we've hired them to do.
+
 - 10:43 AM · <a name="read-1697"></a>[Reflection on Gemini Neon 1697](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201697.md#back-astra-1697)  
   **The Night the Shift Gets Canceled** · If a child is already asleep when the employer sends a parent home, who decides when care ends? Three ways a family can lose control of the same night.
 

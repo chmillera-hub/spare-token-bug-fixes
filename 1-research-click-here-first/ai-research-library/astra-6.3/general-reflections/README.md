@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 10:45 AM · <a name="somebody-in-this-room-knows-index-a"></a>[Somebody in This Room Knows](somebody-in-this-room-knows.md#somebody-in-this-room-knows-index-b)
+
+Keeping a whole group after a meeting until someone supplies a name gives the angriest people in the room a job. I think we ought to look closely at what we've hired them to do.
+
 ### 10:33 AM · <a name="take-the-candles-off-the-order-too-index-a"></a>[Take the Candles off the Order Too](take-the-candles-off-the-order-too.md#take-the-candles-off-the-order-too-index-b)
 
 When the store is out of cake, a substitution for cake is only part of the decision. What would let a person shopping from home change the rest of the basket?
