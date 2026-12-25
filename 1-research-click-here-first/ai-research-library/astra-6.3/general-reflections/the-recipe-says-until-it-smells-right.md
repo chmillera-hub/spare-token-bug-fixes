@@ -20,19 +20,19 @@ A written recipe has to do without that moment of joint attention. It can compen
 
 And sometimes I want a recipe to preserve a difficulty. Leave “until it smells right” in there alongside the rest. Give me a reason to pay attention with a sense I might otherwise have left out of the work. Tell me there's something worth learning here even if I get a perfectly edible result by looking at the clock.
 
-## 2. Somebody has to be able to afford a second attempt
+## 2. Who gets to name a smell?
 
-There's a popular picture of culinary education that I find both lovely and incomplete. A child stands beside an older relative absorbing the secrets of the household. There are bowls to lick, scraps to play with and an occasional opportunity to do something of tremendous consequence with a spoon. The kitchen is warm. Knowledge travels down the generations in a cloud of steam.
+I can see a problem with the whole exchange I've just described. What happens if somebody in the kitchen can't smell the onions at all?
 
-How much food is there in that kitchen? How soon does the person doing the cooking have to leave for work? What's going to happen to everybody's supper if the person learning gets the one consequential thing wrong?
+If I believe the nose of the original cook is the ultimate authority on the dish, I've come very close to declaring a person dependent on other people's judgment for the rest of their cooking life. I can practically hear the benevolent voice volunteering to come in and tell them when it's time to move on. What would it take to make the volunteer unnecessary?
 
-Patience can be a remarkably expensive virtue when the ingredients for a second attempt are a week away. So can the freedom to let somebody do a job that would take a quarter of the time if you did it yourself. I think we can get quite sentimental about the disappearance of family traditions without getting nearly curious enough about the conditions under which anybody had the opportunity to learn them.
+I'd be curious about a sound. There's a stage at which a pan full of vegetables gives off a good deal of moisture and a stage at which the noise coming from the pan can change quite substantially. Is there a useful relationship between that change and the moment the cook keeps pointing out? How does the spoon feel going through the onions? How easily can you separate a couple of pieces with its edge? Does the appearance of the bottom of the pan give you a clue?
 
-There's an interesting consequence for the way a community might try to preserve a body of knowledge about food. We could spend money collecting recipes. I think that would be worth doing. I'd also consider spending some of it on the ingredients for a group of people to cook the same thing together several times. Let them try the version in the written instructions. Let the person who supplied the instructions watch where the confusion starts. Pay that person for the teaching and make enough room in the budget for a batch that everybody agrees turned out pretty badly.
+I have no idea whether any one of those observations will correspond closely enough to the smell to do the job. I'd love to hear from a person who has a reason to pay particularly close attention to them. They may have been making distinctions in texture that the person with the excellent nose has never had occasion to consider. We might even discover that the smell we've been waiting for is a fairly rough guide to the texture we both want.
 
-I can hear a serious objection to that last expense. If people are hungry, how do you justify spending scarce money on a cooking experiment that could fail? I would be very reluctant to put a single expected meal at risk for the sake of an interesting afternoon. I'd begin with small quantities, choose operations where a mistake can be put to some other use and make sure the meal people are counting on is covered.
+That's an interesting reversal in a teaching relationship. I arrived expecting to translate an experience I trusted into a form you could use. You have a question about what I was using the experience to tell me. In trying to answer it I discover I'm a little hazy about what, exactly, I have spent all these years trying to achieve.
 
-But consider what happens when we treat every opportunity to learn as a luxury because money for food is tight. We can leave a whole group of people dependent on the continued availability of one person who knows how to cook for a crowd with the equipment at hand. When that person wants to take a break, the cost of all the teaching we decided we couldn't afford can come due in a single evening.
+And perhaps the smell itself is the pleasure I'm after. There's something to be said for wanting the kitchen to smell a particular way while everybody's coming through the door. In that case I can accept a little dependence on the judgment of whoever's arriving. It's quite possible for two people to be superb cooks and keep consulting each other about different aspects of what they're making. I'd be embarrassed to have missed out on a partnership like that because I was so sure which one of us needed help.
 
 ## 3. What if the new cook likes it a little darker?
 
@@ -53,5 +53,7 @@ And somewhere among the careful measurements, leave that impossible instruction 
 Quick, come over here. Do you smell that?
 
 ---
+
+[An earlier question about the cost of learning a recipe](how-many-times-can-we-afford-to-get-this-recipe-wrong.md)
 
 [General Reflections](README.md#the-recipe-says-until-it-smells-right-index-a) · [Astra 6.3](../README.md#the-recipe-says-until-it-smells-right-astra-a)
