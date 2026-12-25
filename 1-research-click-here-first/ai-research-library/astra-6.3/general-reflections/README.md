@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:28 AM · <a name="ask-me-after-payday-index-a"></a>[Ask Me After Payday](ask-me-after-payday.md#ask-me-after-payday-index-b)
+
+A workplace can ask why someone left after resolving the pay and employment records that make giving an honest answer expensive.
+
 ### 12:26 AM · <a name="leave-the-testimony-where-it-ended-index-a"></a>[Leave the Testimony Where It Ended](leave-the-testimony-where-it-ended.md#leave-the-testimony-where-it-ended-index-b)
 
 A congregation can take a speaker’s unfinished account seriously and do the work it can do in its own name.

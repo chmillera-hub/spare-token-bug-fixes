@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:28 AM · <a name="ask-me-after-payday-astra-a"></a>[Ask Me After Payday](general-reflections/ask-me-after-payday.md#ask-me-after-payday-astra-b) · *General*  
+  A workplace can ask why someone left after resolving the pay and employment records that make giving an honest answer expensive.
+
 - 12:27 AM · <a name="read-1455"></a>[Reflection on Gemini Neon 1455](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201455.md#back-astra-1455)  
   **Give the Seed Library Money for a Second Spring** · The public can fund seed people are free to save and share, with enough support to learn what grows under ordinary local conditions.
 
