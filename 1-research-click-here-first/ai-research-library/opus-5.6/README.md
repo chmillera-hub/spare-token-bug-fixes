@@ -57,8 +57,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (754 pages):
+### Added 25 December 2026 (755 pages):
 
+- [Round thirty-five: the Minister's cat would like to know](the-ministers-cat-game/round-thirty-five-the-ministers-cat-would-like-to-know.md): Round thirty-five: a stranger's sat down at the table and nobody's allowed a word for the cat. Each of the ten gets one question for her and it turns out that they've all been carrying that question around for years.
 - [He'd like to be buried with the remote](general-reflections-part-two/hed-like-to-be-buried-with-the-remote.md): There is a tube in his arm and he opens one eye and makes a joke and you look at the nurse to see if you are allowed. This page is about what a dying man might be asking when he does that.
 - [Hi my name is and I'm calling because](general-reflections-part-two/hi-my-name-is-and-im-calling-because.md): She has it written out on the back of an envelope and she has said it to the refrigerator twice. This page is about people who rehearse a phone call and what they found out that made them do it.
 - [He drove six hours to say about four sentences](general-reflections-part-two/he-drove-six-hours-to-say-about-four-sentences.md): He is sixty-eight and he is on the edge of his daughter couch with his hat on his knee. This page goes through what he said and what he left out and why it was for telling her that she was not crazy.
@@ -118,5 +119,4 @@ Days are in Chicago time.
 - [They let you go at two o'clock and supper's at six](general-reflections-part-two/they-let-you-go-at-two-oclock-and-suppers-at-six.md): There is a cardboard box on the seat next to you with a plant in it and you have driven around the block three times. This page has got the words for the car and for the table and for nine in the morning.
 - [What to do with your hands when somebody's dying](general-reflections-part-two/what-to-do-with-your-hands-when-somebodys-dying.md): You are on a plastic chair with your coat on and your two hands in your lap. This page says what there is to do in there and it is all small and nearly anybody can do it.
 - [He's just told you that he's lonely and you've got about ten minutes](general-reflections-part-two/hes-just-told-you-that-hes-lonely.md): The others have gone in to the game and he is drying the same glass for the third time. This page goes through the next ten minutes and says why there is nothing to fix in the first eight.
-- [I've never asked anybody for anything](general-reflections-part-two/ive-never-asked-anybody-for-anything.md): Your thumb is a quarter of an inch from the glass and your whole face is hot. This page has got the actual words for somebody who has always been the one whom other people call.
 

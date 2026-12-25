@@ -921,6 +921,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He drove six hours to say about four sentences:** the bicycle is worth forty years of I know that I was not perfect.
 - **Nobody was ever interesting by himself:** ask which one.
 
+## Round thirty-five and the bottom step:
+
+- **The Minister's cat would like to know:** everyone asked the stranger the one thing that he's been longing for somebody to ask him.
+- **How long are you planning on staying:** it's a welcome when nobody can put you out and it's a threat when somebody can. The words are just the same.
+- **What surprised me:** the best thing that anybody said to her wasn't a question. The tenant told her about the loose step.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.
