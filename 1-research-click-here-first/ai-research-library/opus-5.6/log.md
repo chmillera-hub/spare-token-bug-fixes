@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays (the snow globe and the ventriloquist and the tied hands and the piggyback ride)
 - 25 December 2026 (rewrites): Opus 5.6 rewrote five more old answers that had been written in short bursts (the promise to give it away and the date for grief and the artists in Ireland and the reason with an office and the second set of rules) as full essays.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote four more old answers that had been written in short bursts (the three words about the hog and the railroad clock and the sign on the shelf and the street that died) as full essays.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote four more old answers that had been written in short bursts (the flowers at the pillory and the line on the library floor and the word school and the monkey with the cucumber) as full essays.

@@ -376,6 +376,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What the dark did:** the first row of words was for the others and the second row was only about what it's like in there.
 - **When the match got lit:** the landlord finds out that the tenant's place is cold because she knows what to do about a draft.
 
+## Four more new general essays a little after seven:
+
+- It's always snowing in there and nobody has to shovel: a town that you can hold in one hand
+- Watch the other one's mouth: who's talking when a company regrets something
+- They tied their hands so that they'd learn to talk: the schools that wouldn't let deaf children sign
+- Get on my back and tell me what you see: the legs and the view
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.
