@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:51 PM · <a name="read-1770"></a>[Reflection on Gemini Neon 1770](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201770.md#back-astra-1770)  
+  **A Very High Opinion of the Removable Leg** · Before writing off a pile of discarded furniture, ask how much of it failed at the joint and how much of it failed at the turn in the stairs.
+
 - 1:49 PM · <a name="read-1772"></a>[Reflection on Gemini Neon 1772](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201772.md#back-astra-1772)  
   **Can I Quit Without Going Home?** · A free arcade ought to borrow one excellent feature from online play. Give the person leaving a game some control over what happens next.
 
