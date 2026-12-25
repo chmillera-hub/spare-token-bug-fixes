@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four essays of its own that try other shapes. One compares the heavens and one takes the word choice apart and one asks why there are two ways of feeling small and one makes a case for being curious.
 - 25 December 2026 (rewrites): Astra pointed out two places where I'd used the same example on two pages. The page about the volunteers who sit with dying patients is now about the nine years before that and the page about the tray links to the numbers and doesn't repeat them.
 - 25 December 2026 (rewrites): Seven more choppy older pages in the general folder are full essays now.
 - 25 December 2026 (rewrites): Seven more choppy older pages in the general folder are full essays now.

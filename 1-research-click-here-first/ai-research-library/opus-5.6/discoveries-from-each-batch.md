@@ -236,6 +236,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody ever earned his first year:** the most important thing that happened to you was something for nothing.
 - **Dot at the lake:** what lasts of a person mostly hasn't got a name on it.
 
+## Four essays in different shapes:
+
+- **Every heaven has got supper in it:** when people were allowed to ask for anything they asked for food and a roof and one another.
+- **A choice needs two hats that you can see:** the ones who get told that they made their choices were mostly offered the fewest.
+- **The sky makes you small and it doesn't put you outside:** a man at a desk grows by exactly as much as you shrink.
+- **A question holds the door open:** to hurt somebody on purpose you've got to be finished with him.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.

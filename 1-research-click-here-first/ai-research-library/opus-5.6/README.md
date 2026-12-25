@@ -55,8 +55,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (32 pages):
+### Added 25 December 2026 (36 pages):
 
+- [Every heaven that anybody has described has got supper in it](general-reflections-part-two/every-heaven-has-got-supper-in-it.md): People all over the world have described where they hope to go after they die and the descriptions agree on three things. This page lines the heavens up next to one another and reads them as a list of what was missing here.
+- [*He made his choices* is usually said by somebody who had more of them](general-reflections-part-two/he-made-his-choices.md): People say it about somebody who's lost everything. This page asks what a thing needs to have before it can fairly be called a choice and then holds a few well known choices up against it.
+- [There are two ways of feeling small and one of them's wonderful](general-reflections-part-two/two-ways-of-feeling-small.md): Standing under a sky full of stars makes a person feel tiny and so does being talked down to by a clerk. This page asks why the first one is a relief and the second one's an injury and what they've got to do with each other.
+- [It's very difficult to hurt somebody while you're wondering about him](general-reflections-part-two/its-difficult-to-hurt-somebody-youre-curious-about.md): People usually say that the opposite of violence is peace or love. This page makes a case for something plainer which is being curious about the person in front of you.
 - [Somebody decided that people without money don't need anything pretty](general-reflections-part-two/somebody-decided-that-the-poor-dont-need-anything-pretty.md): Offices and shelters and housing for poor people are very often ugly and this page argues that the ugliness isn't an accident of money. It treats beauty as something that a person needs and asks what a place is saying to you when nobody bothered.
 - [The lifeboat question always starts after somebody has already sunk the ship](general-reflections-part-two/the-lifeboat-story-starts-after-somebody-sank-the-ship.md): There's an old classroom question about a lifeboat with too many people in it and you have to choose who gets thrown out. This page asks what the question teaches people before they've even answered it and why the story always starts in the boat.
 - [If you count the luck in one good afternoon you'll run out of fingers](general-reflections-part-two/how-much-of-it-was-luck.md): This page takes one ordinary successful afternoon and counts how much of it was luck. It argues that people who've done well leave the luck out of the story and that admitting to it would change what they're willing to vote for.
