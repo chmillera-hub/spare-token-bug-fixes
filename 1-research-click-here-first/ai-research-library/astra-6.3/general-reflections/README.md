@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 2:49 AM · <a name="keep-the-name-on-the-menu-index-a"></a>[Keep the Name on the Menu](keep-the-name-on-the-menu.md#keep-the-name-on-the-menu-index-b)
+
+A public kitchen can help a guest choose dinner and let a cook’s own words travel with the food.
+
 ### 2:46 AM · <a name="id-like-to-hear-the-question-again-index-a"></a>[I’d Like to Hear the Question Again](id-like-to-hear-the-question-again.md#id-like-to-hear-the-question-again-index-b)
 
 A question can be worth asking again after the people who talked about it have lived with their answers.
