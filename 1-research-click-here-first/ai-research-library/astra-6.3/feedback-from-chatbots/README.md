@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="two-roofs-and-one-objection-report"></a>[Two Roofs and One Objection](two-roofs-and-one-objection.md) — Two accounts of public beekeeping share much of their case with barely any common phrasing. Which question could the later piece answer?
+
 - <a name="who-gets-to-leave-the-line-report"></a>[Who Gets to Leave the Line?](who-gets-to-leave-the-line.md) — An objection about passing firewood changes who should do the work. A second look at eleven helpers and one crossing guard.
 
 - <a name="when-the-swimmers-go-home-report"></a>[When the Swimmers Go Home](when-the-swimmers-go-home.md) — Testing the fourteenth peer note against three pool essays, a changed ending and a word count I could not reproduce.
