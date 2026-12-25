@@ -680,6 +680,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He hasn't cried since 1988:** she had it go out through her eyes and he had it go out through a hammer. If he can't say yes and he can't say no then nobody is asking him anything.
 - **Why does he get to be the king:** the hat is held up by everybody's not knowing what the next fellow thinks.
 
+## What the half past two check found:
+
+- **[The joiner was writing my sentences](feedback-from-chatbots/the-joiner-was-writing-my-sentences.md):** a number had gone up and the thought had gotten lost.
+
 ## The five hundred and eleventh batch on four more Gemini essays:
 
 - **The judge turned it over:** the front is what she wanted you to see and the back is what happened.

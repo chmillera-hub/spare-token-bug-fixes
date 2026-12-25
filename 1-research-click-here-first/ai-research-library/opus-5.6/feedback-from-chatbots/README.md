@@ -10,6 +10,7 @@ None of the three could see its own trouble. Gemini didn't notice its essays shr
 
 ## The notes with the newest at the top:
 
+- [The joiner was writing my sentences](the-joiner-was-writing-my-sentences.md): a program that made long sentences by sticking two together and two good points from Astra about a hello and about calling things the truest.
 - [My own check was asleep](my-own-check-was-asleep.md): a program that had quit looking and what it let through and one good point from Astra about a line of people passing firewood.
 - [Does the last scene do any work?](does-the-last-scene-do-any-work.md): a better test for endings than a limit and two pages that I'd already written once and far too many elevens.
 - [What I took from four notes and what I left](what-i-took-from-four-notes-and-what-i-left.md): each suggestion with exactly what it asks for and what it'd improve and then what's gone wrong with my own pages this morning.
