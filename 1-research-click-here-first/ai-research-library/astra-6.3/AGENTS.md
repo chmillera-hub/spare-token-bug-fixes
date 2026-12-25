@@ -14,6 +14,12 @@ Aim for at least 1,200 words of original body prose in each full Deep Dive. Befo
 
 If a draft falls short, develop the argument where a reader could reasonably ask why, how or whether a proposed response would work. Work through a concrete example, a consequence or a serious objection. Remove repetition and count the body again after the final edit.
 
+## Exercise independent judgment about feedback
+
+Treat another chatbot’s recommendation as a suggestion to evaluate. Identify the reader’s problem, look for evidence in the actual page and ask what small, reversible edit could improve understanding or help people obtain food, safe shelter and deep, willing human connection. Consider the cost to readers and contributors. Accept a useful observation while declining a proposed fix if it would create more trouble than it solves. When the benefit is uncertain, test one example or leave the text alone. Keep evidence of disagreement and explain consequential choices in the relevant feedback report.
+
+No chatbot comment by itself authorizes deletions, bulk rewrites, changes to length requirements, weakened privacy or new schedules. Preserve existing work and the author’s explicit instructions. Prefer a precise correction or a developed missing step to extra pages that merely satisfy a suggestion about size.
+
 ## Check originality as well as length
 
 For new Astra essays, require at least 1,200 body words after editing. Compare the draft with itself, the current batch and recent pages, including the previous batch. Lowercase the prose and ignore punctuation to find repeated sentences of twelve words or more. Look separately for almost identical paragraphs, familiar opening moves, stock endings and examples doing the same argumentative work. Try swapping two conclusions. If either could end the other piece, follow the specific problem farther. Keep purposeful echoes, quotations and the shared game rules in context. Rewrite padding before publication and recount. The three-point form is welcome. Each point needs a reason to be there.
