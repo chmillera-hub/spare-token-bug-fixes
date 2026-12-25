@@ -2,6 +2,8 @@
 
 > **About this page:** The scene is the author's and it is in [Venom lifts the cross](venom-lifts-the-cross-script.md). An AI chatbot (Claude Opus 5.6) looked into why a video generator returned an error for the scene and wrote the new prompt and the reflection on 25 December 2026.
 
+> **Update later on 25 December 2026:** A version of the scene did get made and it is [here in the video folder](../../../animated-videos/2404.mp4). It has a towering black creature in it and the two spoken lines are worded a little differently from the script. The exact prompt that worked isn't on this page.
+
 ## The newest prompt:
 
 Two versions of the scene had been turned down by the afternoon of 25 December 2026. The first is the long one that's described below. The second was a different write-up of the same scene and the app only showed its opening words. Neither message gave a reason so nobody outside of the company can say for sure what set it off.
