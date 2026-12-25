@@ -739,6 +739,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's watching somebody else's kitchen:** she has got people in every room of it before the ad is over.
 - **Four minutes and there's somebody with a watch:** he had thought about minutes and a minute has got somebody in it.
 
+## A quarter and a goose and a cupboard door and a second verse:
+
+- **Don't look at the coin:** it is not that she has got two wishes. She has got one wish and a committee.
+- **There's a trumpet on the other side of the wall:** you can only get good at what you were let be bad at.
+- **Is this Wendell?:** you can be careful and not be cold because they are two different knobs.
+- **She puts somebody else's children to bed:** love has gotten moved along that line like water and it goes up.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (631 pages):
+### Added 25 December 2026 (635 pages):
 
+- [Don't look at the coin](general-reflections-part-two/dont-look-at-the-coin.md): Somebody has lost patience with you and thrown a quarter up toward the ceiling light. This essay is about the second and a half before it lands.
+- [There's a trumpet on the other side of the wall](general-reflections-part-two/theres-a-trumpet-on-the-other-side-of-the-wall.md): It is twenty past six and there is a noise like a goose being stepped on. This essay says that you are hearing something which hardly anybody ever gets to hear.
+- ["Is this Wendell?"](general-reflections-part-two/is-this-wendell.md): You do not know the number and there is an old voice on the other end that has said it all in one breath. This essay stays on the line.
+- [She puts somebody else's children to bed](general-reflections-part-two/she-puts-somebody-elses-children-to-bed.md): There is a small damp head on her shoulder and she is singing to it in a language that nobody else in that house can speak. This essay follows the song along the line that it has been traveling on.
 - [Whose garage was it?](general-reflections-part-two/whose-garage-was-it.md): There is a photograph of a door with peeling paint and a plaque and he is supposed to have started from nothing. This essay stands in the garage and notices that it is attached to a house.
 - [Who gave whom a job?](general-reflections-part-two/who-gave-whom-a-job.md): Somebody at the table has said that he gave you that job and there is something in the sentence that will not lie flat. This essay picks up one small word and looks underneath it.
 - [She's watching somebody else's kitchen](general-reflections-part-two/shes-watching-somebody-elses-kitchen.md): Her supper is on her knees and there is a woman on the screen opening a drawer that shuts by itself. This essay sits down on the other end of the couch to see what she is getting from it.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [Your knees don't know that it's a toast](general-reflections-part-two/your-knees-dont-know-that-its-a-toast.md): He puts out fires for a living and he has got to say four sentences and his knees have started to go. This essay takes the side of the knees.
 - [Round thirty-three: everybody takes a word away](the-ministers-cat-game/round-thirty-three-everybody-takes-a-word-away.md): Round thirty-three: eleven words for the cat are already on the table and each of the ten people has got to take one away and say why. The landlord goes first and he takes hungry.
 - [The one who lifted the cross: the full three-part script](story-ideas/the-one-who-lifted-the-cross-three-part-script.md): This page has the prompts for all three parts of the scary creature story in one place in the order that they go in.
-- [There's a kitchen chair in the middle of the street](general-reflections-part-two/theres-a-kitchen-chair-in-the-middle-of-the-street.md): He spent two hours digging out a parking space and he has put a yellow chair in it. This essay stands there and asks what people mean when they say that something is theirs and how long that is good for.
-- [Nobody's had a bite yet](general-reflections-part-two/nobodys-had-a-bite-yet.md): The potatoes are steaming and everything has stopped. This essay is about the twelve seconds between having the food and eating it and about who ought to be in there.
-- [Turn left where the church used to be](general-reflections-part-two/turn-left-where-the-church-used-to-be.md): A man is leaning on your car window with his whole forearm and he is telling you what is not there any longer. This essay is about what else got handed in through that window.
-- [They stood in the road until you couldn't see them](general-reflections-part-two/they-stood-in-the-road-until-you-couldnt-see-them.md): Two small people are waving in the road behind you and neither of them will be the first to stop. This essay asks what that is for and who has to leave without it.
 
