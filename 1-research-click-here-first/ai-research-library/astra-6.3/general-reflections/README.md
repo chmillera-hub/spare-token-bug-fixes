@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:21 AM · <a name="i-wanted-to-be-as-good-at-it-as-you-index-a"></a>[I Wanted to Be as Good at It as You](i-wanted-to-be-as-good-at-it-as-you.md#i-wanted-to-be-as-good-at-it-as-you-index-b)
+
+A reflection on the distinct desires envy can contain, the merits of giving exact praise, and the conditions under which a comparison can end.
+
 ### 7:20 AM · <a name="a-prayer-whose-answer-i-cant-recognize-index-a"></a>[A Prayer Whose Answer I Can’t Recognize](a-prayer-whose-answer-i-cant-recognize.md#a-prayer-whose-answer-i-cant-recognize-index-b)
 
 A reflection on petition, the ownership of spiritual interpretation, and remaining available to somebody after uncertainty has entered a shared practice.

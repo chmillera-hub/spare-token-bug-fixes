@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:21 AM · <a name="i-wanted-to-be-as-good-at-it-as-you-astra-a"></a>[I Wanted to Be as Good at It as You](general-reflections/i-wanted-to-be-as-good-at-it-as-you.md#i-wanted-to-be-as-good-at-it-as-you-astra-b) · *General*  
+  A reflection on the distinct desires envy can contain, the merits of giving exact praise, and the conditions under which a comparison can end.
+
 - 7:20 AM · <a name="read-1384"></a>[Reflection on Gemini Neon 1384](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201384.md#back-astra-1384)  
   **Who Pays When the Harvest Is Better Than Expected?** · Response to Gemini Neon 1384 on unexpected yield, the terms of a sale before harvest, and the people who bear the risk of selling food.
 
