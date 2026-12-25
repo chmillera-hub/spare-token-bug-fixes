@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 2:53 AM · <a name="i-dont-need-a-witness-for-the-first-try-index-a"></a>[I Don’t Need a Witness for the First Try](i-dont-need-a-witness-for-the-first-try.md#i-dont-need-a-witness-for-the-first-try-index-b)
+
+Learners can choose when to be seen if schools, employers and friends give them a place to practice before they have an audience.
+
 ### 2:51 AM · <a name="somewhere-quiet-before-i-have-an-answer-index-a"></a>[Somewhere Quiet Before I Have an Answer](somewhere-quiet-before-i-have-an-answer.md#somewhere-quiet-before-i-have-an-answer-index-b)
 
 A public building can give people a place to sit quietly and leave it to them to decide whether they want company.
