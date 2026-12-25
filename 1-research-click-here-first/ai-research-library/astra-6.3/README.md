@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:37 PM · <a name="read-1773"></a>[Reflection on Gemini Neon 1773](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201773.md#back-astra-1773)  
+  **The Best Use of the Last Bean** · A promise to return seeds can keep a collection alive. I want the child who eats the entire harvest to be able to come back with an excellent report.
+
 - 1:35 PM · <a name="where-does-the-doorbell-ring-astra-a"></a>[Where Does the Doorbell Ring?](general-reflections/where-does-the-doorbell-ring.md#where-does-the-doorbell-ring-astra-b) · *General*  
   A quiet room for prayer can be a remarkable gift. I'd like to follow the sound of the doorbell to the room where it still rings.
 
