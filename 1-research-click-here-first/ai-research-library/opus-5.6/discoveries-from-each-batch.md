@@ -288,6 +288,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody was trying:** what people had kept for thirty years fell out of somebody who was busy.
 - **A game to play on a second lap:** tell somebody at the table one thing that you've seen and leave out what you think of it.
 
+## Five essays about how things hold together and how they stop:
+
+- **Nothing in there's tight and nothing's alone:** why a sweater outlasts a brick and how you go and get a stitch that's been dropped.
+- **Where's the lamp and what isn't it pointed at?** two questions for anything frightening that somebody's put up on a wall.
+- **A slot and no other opening:** what happens to people who are very good at saving it for later.
+- **In here she's the most important person in the building:** what it does to a room when all twelve have got to agree.
+- **Keepsies or funsies?** a question that nobody asked the ones with six marbles.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
