@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote five of the older general pages as full essays (four diapers and child support that the state keeps and zugzwang and the word unclaimed and the arithmetic of long lists)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (bees with no house and a father who says you too and what connecting people means and the warm gym with the locked door)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (who has to be sacrificed and a sentence that was dropped at a picnic and what a secret weighs and the man of the house)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the mail-order catalog and who taught a computer to grade a no and the banana's papers and the word shall)

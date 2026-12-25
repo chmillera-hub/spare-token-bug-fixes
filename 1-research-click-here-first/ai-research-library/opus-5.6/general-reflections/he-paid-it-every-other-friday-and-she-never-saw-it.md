@@ -1,92 +1,60 @@
 # He paid it every other Friday and she never saw it
 
-**Emotional energy:** You're nine. You heard your mother say on the phone that he hasn't sent anything. So that night you take his picture off of the dresser and you put it in the drawer with the socks.
+**Emotional energy:** You're nine and you've heard your mother say on the phone that he hasn't sent anything. That night you take his picture off of the dresser and put it in the drawer with the socks.
 
-There's a man who's got a daughter in another town. He and her mother couldn't make it work. He stocks shelves at night. Every other Friday there's two hundred and ten dollars gone out of his check before he sees it and it says *child support* next to it.
-
-He doesn't mind. He's *glad.* He's got a one-room place with a hot plate and he'll look at that line on the stub and think *that's her shoes. That's her lunch.* It's about the only way that he gets to be her dad.
-
-And there's her mother across town with the lights off in every room but one. She's got a hundred and forty dollars until the first. She's told the girl that they're having *breakfast for supper* again. And she says into the phone *no he hasn't sent a dime.*
-
-They're both telling the truth.
+A man who stocks shelves at night has got a daughter in another town. Every other Friday two hundred and ten dollars is gone out of his check before he sees it and it says *child support* next to it. He's glad. He's got one room and a hot plate and he'll look at that line and think that it's her shoes and her lunch. Across town her mother's got a hundred and forty dollars until the first and it's breakfast for supper again and she's saying into the phone that he hasn't sent a dime. They're both telling the truth. I'd like to show where the money went and then I'd like to show what else was taken along with it because I believe that the second thing was worth more.
 
 ## Where it went:
 
-She had to go and ask for help after they split up. She got some cash from the state so that they could eat and hang on to the apartment. And there was a paper to sign.
+After they split up she'd gone and asked for help and gotten some cash from the state so that they could eat and hang on to the apartment. There was a paper to sign. What it says is that whatever he pays from then on belongs to the government. The idea is that they'd given her money for the child and so when he sends money for the child he's paying *them* back.
 
-What it says is that if he pays then it's *theirs.* It goes to the government. They figure that they gave her some money for the kid and so when he sends money for the kid then he's paying *them* back.
+I had to read that several times. In 2025 around nine hundred and fifty million dollars was collected in this way from parents whose families were on that help or once had been. Seventy-seven cents of every dollar was kept. In twenty-one states the family gets nothing out of it at all. In some others she might see fifty dollars. Many of the mothers aren't even on the help anymore since they've found work and gotten off and the state's still catching up with them.
 
-I had to read that a couple of times.
-
-In 2025 they collected around nine hundred and fifty million dollars like that from fathers and some mothers. It was for families that were on that help or had been. And they kept seventy-seven cents out of every dollar. It comes to about seven hundred and thirty million.
-
-There are twenty-one states where the family gets *nothing* out of it. There are some where she'll get fifty dollars and they'll have the rest. A lot of the ones they do it to aren't even on the help anymore. She got a job and she got off of it. They're still catching up.
-
-That money was for shoes. It had a girl's name on it.
+I ought to say that most families in the child support program were never on that kind of help and get everything that's paid. This is about the ones who were the poorest to begin with.
 
 ## What the girl knows:
 
-So let's go and stand in the kitchen because that's where it lands.
+Nobody ever sat her down and told her that her father pays every two weeks and that the state keeps it. Her mother may not know herself because it could've been on page six. The girl goes by what she can see and what she sees is that there's never any money and that he's the one who left. So she believes that he forgot about her.
 
-Nobody ever sat her down and said *your dad pays every two weeks and the state keeps it.* I don't know if her mother even knows. It might've been on page six. What the girl knows is what she can see. There's never any money and he's the one who left.
+When he calls she's short with him. He can hear it and he doesn't know what he's done and he's afraid to ask. So he begins to call a little less and she notices *that.*
 
-So she thinks that he forgot about her.
-
-When he calls she's short with him. She says *fine* and *I guess.* He can hear it and he doesn't know what he did. He'd like to ask but he's scared to. So he calls a little less. And she notices *that.*
-
-You could take a father away from somebody with a line on a form. You wouldn't have to say one bad word about him. You'd just have to keep the envelope.
-
-I think that's the part that'd make me holler if I was going to. They didn't only take the money. They took the *news.* Every other Friday for years there was a man saying *I love you* in the only way that he'd been allowed and somebody at a desk opened it up and took out what was in there and didn't even pass along who it was from.
+You could take a father away from a child in this way without saying one bad word about him. You'd only have to keep the envelope. For years a man's been telling his daughter every other Friday that he loves her in the only way that he's been allowed to. Somebody at a desk has been opening it and taking out what was inside and hasn't even passed along who it was from. When I think of what was stolen I don't think first of the money. They took the *news.*
 
 ## And if he misses:
 
-He hurts his back and he's off for two months.
+Suppose that he hurts his back and he's out of work for two months. The people who kept what he paid are the same ones who'll go after him now. They can take away his license and then he can't drive to the warehouse. They can have him stand in front of a judge and the judge can put him in a cell. It'll be done in the name of the children and there may be a drawing of a balloon on the letterhead.
 
-Now the same people who kept it are the ones who come after him. They can take his license. Then he can't get to the warehouse. They can stand him up in front of a judge and a judge can put him in a cell. And they'll tell you that it's *for the children.*
+So there are men who've been locked up for not giving their daughters money that their daughters were never going to get.
 
-It says that on the letterhead. There might be a little drawing of a kid with a balloon.
+Whoever works there is probably nice. She's got a plant and there's a chart of what her office brought in this year. On the day when they beat last year's number there was a cake.
 
-So here's a man getting locked up for not giving his daughter money that his daughter was never going to get. You could look at that all day and not find the end of it.
+## What happened when they handed it over:
 
-And somebody's got a *job* doing that. She's nice. She has a plant. There's a chart of how much her office brought in this year and there was a cake.
+In Colorado somebody asked what would happen if the family just got it. Starting in April of 2017 whatever he paid went to her and it wasn't taken out of her help either.
 
-## In Colorado they just handed it over:
+Over the next year and a half what was collected for those families went *up* by about three-quarters. There were some more families in it and that was only about thirteen in a hundred. A place that tried a smaller version of it in Maryland didn't find that parents paid any more although the children did get more. So I won't promise that it'd go the same way everywhere.
 
-Somebody out there said *what if we gave it to them?*
+I'm not surprised by Colorado though. Before that he'd send two hundred dollars and his little girl would still have her toes poking out of her shoes. A man would need to be a saint to keep it up. Then one day he sends it and she calls him to say that she's got the ones that light up. I doubt that there's a judge anywhere who can make somebody pay the way that a phone call like that can.
 
-They started in April of 2017. If he paid then it went to her. All of it. And they didn't take it out of her help either.
+It's begun to move in other places too. In 2022 about a hundred million dollars got through to the children and in 2025 it was more than two hundred.
 
-And do you know what happened? Over the next year and a half what they collected for those families went *up* by about three quarters. There were a few more families in there but it was only about thirteen out of a hundred more. The rest of it was people *paying.*
+## That money isn't free:
 
-Well of course they did! Wouldn't you? Before that a man would send two hundred dollars and his little girl would still have her toes poking out of her shoes. He'd have to be a saint to keep it up. And then one day he sends it and she calls him. *Daddy I got the light-up ones.*
+*A man might say that he pays taxes and that he helped to feed that girl when her father wasn't around. Now the father's got it so why shouldn't he pay it back? It isn't stealing. It's a man taking care of his own so that other people don't have to.*
 
-That's worth more than a judge.
+I can see how it'd look like that from where he's sitting. He's been paying for a lot of things that he never got to see.
 
-And I hear that a few other states have gone and done it too. In 2022 it was about a hundred million dollars that got through to the kids and in 2025 it was better than two hundred. So it *moves.* Somebody's moving it.
+I'd show him two things. At the end of 2024 the states were sitting on nearly *ten billion dollars* that was meant for families like hers and hadn't been spent. They weren't short. They had that in one pocket and they were going through a nine-year-old's coat for two hundred and ten.
 
-## *That money's not free:*
+The other thing is that nobody told her that it was a loan. If I bring a casserole when your husband walks out and next month he sends you twenty dollars and I reach over and take it out of your hand then you wouldn't call me responsible. You'd ask for it back. The man at the counter wants for fathers to take care of their own and so do I and so I'd like for it to arrive.
 
-*I pay taxes* says the man at the end of the counter. *I helped feed that girl when he wasn't around. Now he's got it. Why shouldn't he pay it back? That's not stealing. That's him taking care of his own so that I don't have to.*
+## Asking to see the paper:
 
-I can see how it'd look like that from where he's sitting. He's tired too. He's been paying for a lot of things that he never got to see.
+If you're the mother then you can call the child support office and ask for the payment history on your case and that means what he paid and when and where every dollar went. If you've gotten off of the help then ask what they're still keeping and for how much longer. When they want his name and he's somebody who'd hurt you then the words to use are *good cause* since it means that you could be excused.
 
-But then I'd show him something. At the end of 2024 the states were sitting on close to *ten billion dollars* that was supposed to go for families like hers. They hadn't spent it. It was in the bank. So it isn't that they were short. They had ten billion in the one pocket and they were going through a nine-year-old's coat for the two hundred and ten.
+A father can save the stubs and put them in a shoebox with her name on it. When he loses work he ought to go that same week to have the amount changed because in most places it doesn't go down until he asks and it keeps on piling up behind him.
 
-And there isn't any loan. Nobody'd told her that it was a loan. If I bring you a casserole when your husband walks out and then he sends you twenty dollars and I reach over and I take it out of your hand then you wouldn't say that I was being *responsible.* You'd say *give me that.*
-
-He wants for the father to take care of his own. So do I. So let it get there.
-
-## Ask to see the paper:
-
-If you're the mother then call up the child support office and say *I'd like the payment history on my case. I want what he paid and when and where every dollar went.* They've got it. If you got off of the help then ask *what are you still keeping and how much longer?* If they want his name so that you can get the help and he's somebody who'd hurt you then say the words *good cause.* It means that you could be excused from it.
-
-If you're the father then save the stubs. Put them in a shoebox with her name on it. If you lose your job then go that same week and ask for the amount to be changed because in most places it doesn't go down until you ask and it keeps on piling up behind you.
-
-And whichever one you are then tell the kid. You could do it tonight. *Your dad pays. He's been paying the whole time. It goes to somebody else first and that's not his fault and it isn't yours.*
-
-She'll be quiet for a minute.
-
-Then I'd go and see if there's a picture in the sock drawer.
+Whichever of the two you are you could tell the child tonight. *Your dad pays. He's been paying the whole time. It goes to somebody else first and that isn't his fault and it isn't yours.* She may be quiet for a minute. Later on after the light's supposed to be out you might hear a drawer.
 
 ## Where the facts are from:
 

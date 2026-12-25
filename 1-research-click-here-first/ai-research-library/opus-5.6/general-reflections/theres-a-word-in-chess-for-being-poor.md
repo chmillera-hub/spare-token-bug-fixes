@@ -1,66 +1,54 @@
 # There's a word in chess for being poor
 
-**Emotional energy:** Eyes going over the same nine squares for the fortieth time at a kitchen table. A clock's ticking and somebody who isn't even playing says *you should've moved the bishop.*
+**Emotional energy:** Your eyes are going over the same nine squares for the fortieth time at the kitchen table. The clock's ticking and somebody who isn't even playing tells you that you should've moved the bishop.
 
-## Zugzwang:
+The word's *zugzwang* and it's German and it means that it's your turn and that you'd be perfectly all right if you could only leave everything where it is. The rules say that you've got to move though. You look at every piece that you've got and there isn't one that you could touch without losing something. Good players will work for an hour to get somebody into it and it's considered very elegant because nobody's threatening anything. You just quietly take away all of the other person's safe squares until the only thing that's left for him to do is to hurt himself. When I read about it I thought that I knew that woman. What I'd like to argue is that a great deal of what gets called bad decisions is really somebody playing this position very well.
 
-It's a German word and it's said about the way that it looks. It's when it's your turn to move and you'd be all right if you could only leave everything where it is. But you can't. The rule's that you've got to move. And you look at every piece that you've got and there isn't one that you could touch without losing something.
+## Her board:
 
-Good players will work for an hour to get somebody into it. It's considered very elegant. There's no attack. Nobody's threatening anything. You just very quietly take away all of the other fellow's safe squares until the only thing that he's got left to do is hurt himself.
+It's the twenty-third and she's got a hundred and ninety dollars.
 
-I read about that and I thought *I know that lady.*
+If she has the car fixed then she's short on the light bill. If she pays the light bill then the car stays dead and she can't get to work and there won't be a check on the seventh. If she borrows from the place with the yellow sign then she can do both and by spring she'll have paid it back about three times. Her brother could be asked once more and she's got a feeling about February. If she calls in sick to go to an office that might help then it's a point against her and she's already got four.
 
-## Here's her board:
+What people don't always see is that she can't pass. If she could only hold still until spring then she'd be fine. But tomorrow it'll be the twenty-fourth and not deciding is a move as well and that one's called *late.*
 
-It's the twenty-third. She's got a hundred and ninety dollars.
-
-If she fixes the car then she's short on the light bill. If she pays the light bill then she can't get to work since the car's dead and if she doesn't get to work then there's no check on the seventh. If she borrows from the place with the yellow sign then she can do both and by March she'll have paid it back about three times. If she asks her brother then that's the last time she can ask him and she's got a feeling about February. If she calls in sick to go down to the office that might help then that's a point against her and she's got four.
-
-And she can't pass. You see? That's what people don't get. If she could just hold still until spring then she'd be fine. But it's the twenty-third and it's going to be the twenty-fourth and *not* deciding is a move too and that one's called *late.*
-
-So she moves. She has to. She picks the one that's the least awful and something falls over.
-
-And somebody'll look at that board afterward. He'll have his thumbs in his belt. He's going to say *well see that's the problem right there. She makes bad decisions.*
-
-There weren't any good ones on there! She played it *perfectly.* I went over it with a pencil. She found the best move that there was and it cost her a tooth.
+So she moves and takes the one that's the least awful and something falls over. Afterward a man will look at that board with his thumbs in his belt and he'll say that there's the problem right there because she makes bad decisions. I went over that board with a pencil and she'd found the best move that there was and it cost her a tooth.
 
 ## What it does to a mind:
 
-There's something that happens to a person who's been in that spot for long enough. People have even measured it. If you're worrying about money then it takes up so much room in there that you'd do worse on a test. It's about like losing a night of sleep. They took the very same farmers and tested them before the harvest when they were broke and after the harvest when they weren't and it was like two different people had come in.
+Researchers have tried to measure what goes on in somebody who's been in that spot for long enough. In one study the very same sugarcane farmers were tested before the harvest when they were broke and after it when they weren't and it was as if two different groups of people had sat down. Worrying about money seemed to take up as much room as losing a night of sleep. Some of what's been done since then backs that up and some of it doesn't and so I'd hold it loosely.
 
-So it's not that somebody's poor since she doesn't think well. She's thinking *constantly.* She's running nine boards at the same time in her head while she's calling up your groceries. She just gave you a five in place of a one and she'll have to make it up. If you could see what she's doing in there then you'd take off your hat. It's like watching somebody play the piano while she's carrying one.
+I'd put it like this. Nobody could say that she's poor because she doesn't think since she's thinking *constantly.* While she's calling up your groceries she's running nine boards at once in her head and she's just handed you a five in place of a one and she'll have to make it up. Imagine watching somebody play the piano while she's carrying one.
 
-And here's a rich man and he's got a cup of coffee and he's *so* relaxed. He's so thoughtful. He'll tell you that the secret is to think long term. He can. He's got forty safe squares. If he makes a stupid move then he's out some money and he'll tell it as a funny story at dinner. He's not a better player than she is. He's playing on a board where he's allowed to pass.
+Then there's a rich man with a cup of coffee and he's so relaxed and so thoughtful. According to him the secret's to think long term and he can since he's got forty safe squares. If he makes a stupid move then he's out some money and it'll be a funny story at dinner. I don't believe that he's a better player than she is because he's on a board where you're allowed to pass.
 
-## Somebody took the squares away:
+## Going back over the game:
 
-It isn't the weather. That's what I'd like to say about it. In a chess game you can go back over it and see just when it happened. *There. That's where she lost the safe squares.*
+In chess you can go back through the moves afterward and find the point where it happened. I think that you can do that here.
 
-She used to be able to skip a car since there was a bus. Somebody cut the bus. She used to be able to skip a week since there was some slack in the rent and then somebody bought the building and he had a program that worked out exactly how much slack there was. There used to be a clinic. There was a time when you could be a day late and a human being would say *oh all right.* Now there's a machine that charges you at midnight.
+A few years ago she could do without a car because there was a bus and then some people at a meeting cut the bus. There was a bit of slack in the rent until somebody bought the building who had a program that worked out exactly how much slack there was. The clinic closed. In the old days you could be a day late and a human being would tell you that it was all right this once and now there's a machine that charges you at midnight because somebody's set it to.
 
-Each one was only one little square. Nobody attacked her. They'd be very hurt if you said so. And every one of those people had a good dull reason and they took it a square at a time until there's a woman in a kitchen who can't touch anything that she owns without it costing her something.
+Each of those was only one small square. The people who took them had good dull reasons and they'd be very hurt if you called it an attack. Between them they've arranged for there to be a woman in a kitchen who can't touch a thing that she owns without its costing her something. If she stops moving altogether then the sheriff's armed deputies are the ones who'll clear the board.
 
-That's what I mean by violence with its shoes off. Nobody laid a hand on her and she's got no place to put her foot.
+## Some people get out of it:
 
-*But SOME people get out of it! I was broke once and I worked my way up. It's about making the right choices!*
+*A doubtful reader might say that he was broke once and worked his way up. It was a matter of making the right choices and he doesn't see why she can't make them.*
 
-I'm glad that you got out. I'd like to go back over your game with you.
+I'm glad that he got out and I'd really like to go back over his game with him.
 
-Was there a square? I'd bet that there was. There was an uncle who had a room over the garage. Somebody forgot to cash your check until Friday. You had a car that ran for one more winter than it had any right to. You made a good move and you had someplace to make it *to.* I'm not taking anything away from you. I'd just want you to look at her board and find me the uncle.
+Was there a square? My guess is that he'd find one. Perhaps there was an uncle with a room over the garage or somebody forgot to cash his check until Friday or his car ran for one winter more than it had any right to. He made a good move and he had someplace to make it *to* and I'm not taking anything away from the move. I'd just ask him to look over her board and find me the uncle.
 
-If you can't find one then it isn't a lesson that she needs. It's a square.
+If there isn't one then what she needs is a square and not a lesson.
 
 ## How to be a square:
 
-That's a nice way of thinking about help because it's so small. You don't have to play her game for her. You don't have to tell her what she should've done with the bishop. You'd only want to give her one spot where she could stand for a minute and nothing falls over.
+I like that way of thinking about help because it's so small. You don't have to play somebody's game for her or tell her what she should've done with the bishop. All that you'd be giving her is one spot where she can stand for a minute without anything falling over.
 
-A hundred and forty dollars for the car is a square. A ride to work until the seventh is a square. If you're the one in the office then *I'm going to put you down for the fifteenth and there's no fee* is a square and it's within about an inch of your hand. If you run the machine that charges at midnight then you could have it not do that. You'd be surprised at how the whole board opens up. She makes the *next* move and it's a good one because she's always been good at it.
+A hundred and forty dollars for the car is a square and so's a ride to work until the seventh. For whoever's behind the desk "I'm going to put you down for the fifteenth and there's no fee" is a square and it's within about an inch of your hand. The person who sets the machine that charges at midnight could set it to something else. You'd be surprised at how a whole board opens up from one of those. She'll make the *next* move and it'll be a good one because she's been good at this the whole time.
 
-If you can't spare a square without losing one of your own then don't. You'd only be putting two people in the same corner. You could send her over to somebody who's got a whole row of them and go along with her and say *you've got forty. She needs one.* That's who ought to be asked first anyhow.
+If you can't spare a square without losing one of your own then don't because there'd only be two people in the same corner. You could go along with her to somebody who's got a whole row of them. He ought to have been asked first in any case.
 
-And if it's your board and it's the twenty-third then I'd like to tell you something that I wish somebody'd put up on a billboard. You're not bad at this. You're in zugzwang. It's got a name and there've been grand masters in it. They don't get called lazy. They shake the other fellow's hand and everybody says how brilliantly he was *trapped.*
-
-You could call 211 and say it just like that. *It's my turn and every move I've got makes it worse. I need somebody to help me look.* And you might get somebody dumb. You might have to call twice. But it's something to have another pair of eyes come and lean over the table with you and not say one word about the bishop.
+It may be your board that I've been describing and it may be the twenty-third. In that case I'd like to tell you something that ought to be up on a billboard. You aren't bad at this. There've been grand masters in zugzwang and nobody calls them lazy. You could call 211 and tell them that it's your turn and that every move you've got makes it worse and that you'd like somebody to look at it with you. You might have to call twice before you get one who'll do it. All that you're hoping for is another pair of eyes at the table. She'll lean over the board next to you for quite a long time and if she's any good then she won't say a word about the bishop.
 
 ## Where the facts are from:
 
