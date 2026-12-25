@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:39 AM · <a name="what-if-this-is-the-size-i-want-index-a"></a>[What If This Is the Size I Want?](what-if-this-is-the-size-i-want.md#what-if-this-is-the-size-i-want-index-b)
+
+A good class can stay small, pay the people who make it possible, and give newcomers another place to learn.
+
 ### 12:38 AM · <a name="i-dont-need-to-be-there-when-you-meet-index-a"></a>[I Don’t Need to Be There When You Meet](i-dont-need-to-be-there-when-you-meet.md#i-dont-need-to-be-there-when-you-meet-index-b)
 
 A good introduction can give two people a chance to know each other without making either of them report back to the person who helped them meet.
