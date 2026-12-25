@@ -55,8 +55,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (5 pages):
+### Added 25 December 2026 (6 pages):
 
+- [In round twenty everybody at the table has to say what enough is](the-ministers-cat-game/round-twenty-what-is-enough.md): It's Christmas morning and the Minister changes the blank to 'enough is when'. The baker and the king and the soldier and the tenant each finish it and the answers turn out to measure what each one is afraid of.
 - [She always said that she liked the neck](general-reflections-part-two/she-always-said-that-she-liked-the-neck.md): Many people find out as adults that a mother who said that she preferred the worst piece of the chicken didn't. This page looks at hidden sacrifice and asks what a child learns from it and who was supposed to buy the bigger bird.
 - [A sulk is a request with the label torn off](general-reflections-part-two/a-sulk-is-a-request-with-the-label-torn-off.md): People treat sulking as childish and punish it by ignoring it. This page argues that a sulk is somebody asking to be asked and that it usually begins in a person whose plain requests were turned down or laughed at.
 - [There's a name in the collar of his coat and it isn't his](general-reflections-part-two/theres-a-name-in-the-collar-and-it-isnt-his.md): A boy starts school in a coat with another boy's name sewn into it. This page is about hand-me-downs and argues that what stings isn't the used coat and is being the only one who has to get his from strangers.

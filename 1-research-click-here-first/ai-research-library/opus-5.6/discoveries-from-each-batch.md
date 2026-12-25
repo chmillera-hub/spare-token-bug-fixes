@@ -183,6 +183,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The door's the only worry with a handle:** a person checks a lock nine times because there isn't any way to lock the rest of it.
 - **There was an hour and nobody to stand in it:** a missed doctor's visit and a lost job can be the same trouble.
 
+## Round twenty of the Minister's cat:
+
+- **Two kinds of wanting more:** the baker wants more of the thing and the king wants more than *him* and only the second one needs for somebody else to be short.
+- **Enough is when you can put something down and it's there when you get back:** a door is what lets you own a thing without holding on to it.
+- **Ask where your number was sent from:** some people's *enough* is what their family was short by in one bad year.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
