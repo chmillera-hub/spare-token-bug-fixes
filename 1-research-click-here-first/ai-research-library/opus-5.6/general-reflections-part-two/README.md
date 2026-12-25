@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["Mom are we poor?"](mom-are-we-poor.md): She asked it from the back seat in an ordinary voice and the answer took too long. This essay is about what gets glued on to that word and how to answer.
+- [He's making her soup and it's wrong](hes-making-her-soup-and-its-wrong.md): He did everything that her card said to do and it is soup and it is not it. This essay is about what is not on the card.
+- [She talks to her plants and they don't say anything back](she-talks-to-her-plants-and-they-dont-say-anything-back.md): She told a fern that she knew how it felt and looked over her shoulder. This essay asks what she is keeping in working order.
+- [The wave was for the person behind you](the-wave-was-for-the-person-behind-you.md): It lasts for a second and a half and people think about it for eleven years. This essay looks at the half second before anybody pretended to be pointing at a bird.
 - [She gives wonderful advice and she can't use a word of it](she-gives-wonderful-advice-and-she-cant-use-a-word-of-it.md): Everybody calls her up at midnight and then she answers four more emails with a fever. This essay asks why the same words will not go in when they are her own.
 - [The coat's still got him in it](the-coats-still-got-him-in-it.md): She went to the closet for the vacuum cleaner and her sleeve brushed against his coat. This essay is about a smell that runs out and the bag that she has never told anyone about.
 - [People cry at the weddings of people they hardly know](people-cry-at-the-weddings-of-people-they-hardly-know.md): He was looking for a napkin in the ninth row and he had only met them in the parking lot. This essay is about which line it is that does it.

@@ -607,6 +607,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What the box did to them:** they thought that they were hearing what was in his head and they were only hearing what was in his pocket.
 - **Nobody had made a rule against sharing:** it was a child who asked.
 
+## A red light and a recipe card and Gerald and an arm in the air:
+
+- **Mom are we poor:** the word has got a plain part and a part that somebody glued on. What a child needs is the plain part and whose fault it is not and what is certain about supper.
+- **He's making her soup:** what he tastes is everything that he had not noticed. You can love somebody for forty-three years and never once stand where she stands.
+- **She talks to her plants:** a person who is playing scales is not confused about whether it is a concert. There is enough good morning on the fourth floor for a whole street.
+- **The wave was for the person behind you:** what is embarrassing is having been caught hoping. A wave is not like a sandwich.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.
