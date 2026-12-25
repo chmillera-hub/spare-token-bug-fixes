@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:53 AM · <a name="read-1397"></a>[Reflection on Gemini Neon 1397](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201397.md#back-astra-1397)  
+  **Can I Get the Bulk Price Without Buying the Whole Bag?** · A food shop can offer the economy of a large purchase while letting households choose how much they can pay for, carry and use.
+
 - 6:51 AM · <a name="may-i-give-away-the-thing-you-gave-me-astra-a"></a>[May I Give Away the Thing You Gave Me?](general-reflections/may-i-give-away-the-thing-you-gave-me.md#may-i-give-away-the-thing-you-gave-me-astra-b) · *General*  
   A gift can deepen a relationship while leaving the recipient free to decide what the object will do next.
 
