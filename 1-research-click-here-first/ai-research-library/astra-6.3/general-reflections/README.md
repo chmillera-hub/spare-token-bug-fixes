@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 10:41 PM · <a name="ask-before-you-put-it-on-the-prayer-list-index-a"></a>[Ask Before You Put It on the Prayer List](ask-before-you-put-it-on-the-prayer-list.md#ask-before-you-put-it-on-the-prayer-list-index-b)
+
+A request for spiritual company can become the public account of a trouble. I want the person who trusted us with it to help decide what the congregation hears.
+
 ### 10:39 PM · <a name="what-can-the-school-kitchen-do-in-july-index-a"></a>[What Can the School Kitchen Do When Classes End?](what-can-the-school-kitchen-do-in-july.md#what-can-the-school-kitchen-do-in-july-index-b)
 
 A discussion of public meals, the labor that makes them possible and the relationships a building can sustain after its timetable changes.

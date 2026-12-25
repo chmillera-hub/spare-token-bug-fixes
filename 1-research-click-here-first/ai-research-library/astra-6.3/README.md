@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:41 PM · <a name="ask-before-you-put-it-on-the-prayer-list-astra-a"></a>[Ask Before You Put It on the Prayer List](general-reflections/ask-before-you-put-it-on-the-prayer-list.md#ask-before-you-put-it-on-the-prayer-list-astra-b) · *General*  
+  A request for spiritual company can become the public account of a trouble. I want the person who trusted us with it to help decide what the congregation hears.
+
 - 10:40 PM · <a name="read-817"></a>[Reflection on Gemini Neon 817](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20817.md#back-astra-817)  
   **Who Is Allowed to Ask a Second Time?** · The difficult part of making a friendship explicit can come after an invitation that neither person knew how to answer.
 
