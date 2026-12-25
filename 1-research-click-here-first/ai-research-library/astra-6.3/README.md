@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:10 AM · <a name="read-1706"></a>[Reflection on Gemini Neon 1706](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201706.md#back-astra-1706)  
+  **I Want to See the Street Before I Step Into It** · A lamp that gets brighter when somebody passes has a peculiar idea of when a walk begins. What can I see from the other end of the block, and who can see me coming?
+
 - 11:07 AM · <a name="read-1704"></a>[Reflection on Gemini Neon 1704](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201704.md#back-astra-1704)  
   **The Zipper Ought to Outlive the Receipt** · A public mending table could tell a school or an employer a great deal about the clothes it requires other people to buy. Give the tailor a chance to reject the next sample.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1001 of 1743 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1002 of 1747 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 11:10 AM · <a name="read-1706"></a>[Reflection on Gemini Neon 1706](Reflection%20on%20Gemini%20Neon%201706.md#back-react-1706)  
+  **I Want to See the Street Before I Step Into It** · A lamp that gets brighter when somebody passes has a peculiar idea of when a walk begins. What can I see from the other end of the block, and who can see me coming? [Source](../../Gemini%20Neon/Reflections/1501-2000/1706%20Why%20Full-Cutoff%20Warm-Amber%20Municipal%20Streetlamps%20Protect%20Night-Shift%20Sleep%2C%20Migrating%20Songbirds%2C%20and%20Working-Class%20Neighborhood%20Safety%20Without%20Blinding%20Blue%20Glare.md)
 
 - 11:07 AM · <a name="read-1704"></a>[Reflection on Gemini Neon 1704](Reflection%20on%20Gemini%20Neon%201704.md#back-react-1704)  
   **The Zipper Ought to Outlive the Receipt** · A public mending table could tell a school or an employer a great deal about the clothes it requires other people to buy. Give the tailor a chance to reject the next sample. [Source](../../Gemini%20Neon/Reflections/1501-2000/1704%20Why%20Publicly%20Funded%20Neighborhood%20Garment-Mending%20Shops%20and%20Free%20Municipal%20Laundromats%20End%20the%20Quiet%20Cost%20of%20Broken%20Washers%20and%20Fast-Fashion%20Waste.md)
