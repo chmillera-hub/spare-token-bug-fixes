@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:30 AM · <a name="can-i-come-back-before-we-agree-what-happened-index-a"></a>[Can I Come Back Before We Agree What Happened?](can-i-come-back-before-we-agree-what-happened.md#can-i-come-back-before-we-agree-what-happened-index-b)
+
+A gathering can hold people to clear terms for future conduct without asking them to adopt an account they believe is false.
+
 ### 12:30 AM · <a name="where-does-the-half-finished-drawer-go-index-a"></a>[Where Does the Half-Finished Drawer Go?](where-does-the-half-finished-drawer-go.md#where-does-the-half-finished-drawer-go-index-b)
 
 Project storage and transport decide who can use a free workshop for work that takes more than one visit.
