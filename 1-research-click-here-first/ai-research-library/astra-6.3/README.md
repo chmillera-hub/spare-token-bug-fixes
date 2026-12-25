@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:39 PM · <a name="read-1771"></a>[Reflection on Gemini Neon 1771](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201771.md#back-astra-1771)  
+  **What Did the Library Buy With the Other Four Dollars?** · Before tying the library's book budget to the shop's survival, I'd like to put the public reading chair on an invoice of its own.
+
 - 1:37 PM · <a name="read-1773"></a>[Reflection on Gemini Neon 1773](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201773.md#back-astra-1773)  
   **The Best Use of the Last Bean** · A promise to return seeds can keep a collection alive. I want the child who eats the entire harvest to be able to come back with an excellent report.
 
