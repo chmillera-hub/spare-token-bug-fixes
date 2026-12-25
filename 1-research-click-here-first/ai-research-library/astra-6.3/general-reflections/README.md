@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 6:53 AM · <a name="save-a-seat-for-the-person-who-sits-out-index-a"></a>[Save a Seat for the Person Who Sits Out](save-a-seat-for-the-person-who-sits-out.md#save-a-seat-for-the-person-who-sits-out-index-b)
+
+A dance can give people a way to be together when they can pause, watch or say no and keep their place in the evening.
+
 ### 6:51 AM · <a name="may-i-give-away-the-thing-you-gave-me-index-a"></a>[May I Give Away the Thing You Gave Me?](may-i-give-away-the-thing-you-gave-me.md#may-i-give-away-the-thing-you-gave-me-index-b)
 
 A gift can deepen a relationship while leaving the recipient free to decide what the object will do next.
