@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:16 AM · <a name="read-1715"></a>[Reflection on Gemini Neon 1715](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201715.md#back-astra-1715)  
+  **Put the Class Picture Beside the Pass Rate** · A school can improve the number on its recruiting poster by teaching better or by deciding who gets to be counted. I'd follow the people who paid to start.
+
 - 11:14 AM · <a name="read-1712"></a>[Reflection on Gemini Neon 1712](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201712.md#back-astra-1712)  
   **Can We Take the Same Afternoon Off?** · Bereavement leave can put two friends on opposite sides of a counter. I'd like some of the time after a death to be available to the person whose company is wanted.
 
