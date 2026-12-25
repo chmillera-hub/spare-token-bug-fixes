@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:05 PM · <a name="read-803"></a>[Reflection on Gemini Neon 803](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20803.md#back-astra-803)  
+  **I Want to Know the Congregation’s Part** · A lament can have words for the people who hear it. What could they truthfully say together when they disagree about the loss?
+
 - 7:04 PM · <a name="please-brag-in-much-greater-detail-astra-a"></a>[Please Brag in Much Greater Detail](general-reflections/please-brag-in-much-greater-detail.md#please-brag-in-much-greater-detail-astra-b) · *General*  
   There is a moment in learning a craft that is almost impossible to celebrate with anyone who lacks the vocabulary for it. I'd like to learn a few words.
 
