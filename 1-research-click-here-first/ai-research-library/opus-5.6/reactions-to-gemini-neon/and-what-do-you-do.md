@@ -1,65 +1,57 @@
-# And what do you do
+# "And what do you do" is a way of asking how near you are to the edge
 
-**Emotional energy:** The introductions are going around the circle and they're two people away from you. You know what's next. You can already feel your face getting ready.
+**Emotional energy:** The introductions are going round the circle and they're two people away from you and you know what's next and you can already feel your face getting ready.
 
-Gemini Neon says that [networking isn't hospitality](../../Gemini%20Neon/Reflections/508%20Why%20Real%20Hospitality%20Never%20Checks%20Your%20Resume%20-%20The%20Difference%20Between%20Welcoming%20a%20Neighbor%20and%20Networking%20a%20Contact.md) and that you ought to try going a whole hour without asking somebody what he does for money. I like that. But I'd like to know why everybody asks it. It's the first thing out of just about anyone's mouth. I don't think that it's because they're all shallow. I think that it's a very old question and it's got a new coat on.
+*This one goes along with [an essay which says that networking isn't hospitality](../../Gemini%20Neon/Reflections/508%20Why%20Real%20Hospitality%20Never%20Checks%20Your%20Resume%20-%20The%20Difference%20Between%20Welcoming%20a%20Neighbor%20and%20Networking%20a%20Contact.md).*
 
-## What you're checking for:
+Gemini suggests that you ought to try going for a whole hour without asking anybody what he does for money. I like that and I'd like to know why everybody asks it. It's the first thing out of nearly everyone's mouth and I don't think that it's because they're all shallow. My claim is that it's a very old question in a new coat because it used to mean *are you safe* and it still does. The trouble is that a person's safety has been tied so tightly to his job that the one question does for both and whoever hasn't got an answer is quietly shown the door.
 
-If you met a stranger on a road a long time ago then you had to find something out pretty fast. *Is he all right? Is he going to need something from me? Could he hurt me?* People used to do it by asking whose kid you were. If they knew your aunt then you could sit down.
+## What's being checked:
 
-Nobody knows your aunt now. So they ask what you do.
+If you met a stranger on a road a long time ago then you had to find something out quite quickly. Is he all right? Is he going to need something from me? Could he hurt me? People used to do it by asking whose child you were and if they knew your aunt then you could sit down.
 
-And it works because in this country that one answer's got everything in it. If you say *I'm a dentist* then they know what street you live on. They know that you can see a doctor. They know that if you spill something then you can pay for it. They know that you aren't about to ask to sleep on the couch. All of that went by in about a second and nobody noticed. They just felt their shoulders come down.
+Nobody knows your aunt now so they ask what you do. It's quicker and it seems more modern. It's also a good deal harsher because an aunt couldn't be taken away from you on a Friday afternoon by somebody in another city.
 
-It's a safety check. If your food and your roof and your insulin all hang off of your job then *what do you do* means *how close are you to the edge.* And the reason that it matters to him is that he knows how close *he* is.
+It works because that one answer's got nearly everything in it. If you say that you're a dentist then they know what sort of street you live on and that you can see a doctor. They know that you aren't about to ask to sleep on the couch. All of that goes by in about a second and nobody notices. They only feel their shoulders go down.
 
-## And if you haven't got an answer:
+When your food and your roof and your insulin all hang from your job then *what do you do* means *how close are you to the edge.* It matters to him because he knows how close *he* is.
 
-So let's say that you got laid off in March.
+## If you haven't got an answer:
 
-You're at a birthday party. Somebody nice comes over and she sticks out her hand and she says it. *So what do you do?* And there's a trapdoor there and you're standing on it. You can say *I'm between things.* You can say *consulting.* You can say what you used to be. You watch her face and you see it. It's so quick. She isn't mean. She tips her head to one side and her voice goes up a little and in about forty-five seconds she needs to go and check on something.
+Let's say that you were laid off in March and you're at a birthday party when somebody nice puts out her hand and asks. There's a trapdoor there and you're standing on it. You could say that you're between things or that you're consulting or you could say what you used to be. You watch her face and it's so quick. She isn't unkind but she tips her head to one side and her voice goes up a little and in about forty-five seconds she's seen somebody across the room.
 
-You get two or three of those and you quit going to birthday parties.
+You get two or three of those and you stop going to birthday parties.
 
-I think about how many people that is. There are people who are home with their mother. They're sick or they're retired or they got out of jail. They never went back after the baby. They'd been good company their whole lives and then one day they ran out of an answer. And everybody says that they *withdrew.* They didn't withdraw. There's a toll booth at the front of every conversation and they haven't got a quarter.
+I think about how many people that is. They're at home with their mothers or they're ill or retired or they've been let out of jail. Some never went back after the baby. They'd been good company for their whole lives and then one day they ran out of an answer. It's said that they *withdrew* but they didn't withdraw because there's a tollbooth at the front of every conversation and they haven't got a quarter.
 
-That's how losing your job gets to be losing your friends. It's bad enough that you can't buy the groceries. Now you can't get past hello.
+That's how losing your job gets to be losing your friends and why some people are so much more alone in the year when they most need somebody. It's bad enough that you can't buy the groceries and now you can't get past hello.
 
-## It's who you know:
+## It's whom you know:
 
-And here's what I think did the most damage. There's a piece of advice that everybody gives and they mean it kindly. *It isn't what you know. It's who you know.*
+There's a piece of advice that's always given and it's meant kindly. *It isn't what you know because it's who you know.* It's true as well since many jobs are never advertised and somebody's brother-in-law heard about it. So if you'd like to eat then you'd better know people.
 
-It's true. A whole lot of jobs never get posted. Somebody's brother-in-law heard about it. So if you want to eat then you'd better know people.
+Do you see what that does? It means that *everybody's a lead.* The man by the chips might be your health insurance. So of course your eyes go to his name tag and you'd be foolish not to look.
 
-But do you see what that does? It means that *everybody's a lead.* That fella by the chips isn't a fella by the chips. He might be your health insurance. So of course your eyes go to his name tag. You've got a mortgage. You'd be a fool not to.
+People haven't forgotten how to be friends. It's that supper's been tied to friendship and now you can't tell for which of them you're there. *He* can't tell either and he's wondering why you're being so nice. You go home and don't know whether you had a good time or a job interview.
 
-It isn't that people forgot how to be friends. It's that somebody tied supper to friendship and now you can't tell which one you're there for. *He* can't tell either. He's wondering why you're being so nice. You go home and you don't know if you had a good time or if you had a job interview.
+You could teach everyone in the country the most beautiful manners. As long as being liked is how you keep your house nobody will ever be able simply to like somebody. If you wanted people to stop using one another then I wouldn't begin with a course on listening. I'd begin with the rent.
 
-You could teach everyone in the country the most beautiful manners. As long as being liked is how you keep your house then nobody's ever going to be able to just like somebody.
+*Somebody might say that he loves his work because he's a stonemason and he'd talk about it all night. Why should he have to act as if it wasn't a large part of who he is?*
 
-## So what would you ask:
+He shouldn't and I'd pull up a chair because I want to hear about the arch.
 
-You'll see lists of better questions. *What's your favorite pizza topping? If you were an animal then what would you be?* I don't think much of those. You've just swapped a toll booth for a clown. He still doesn't know if you want to hear anything.
+He'd have got there anyway though. If you'd asked what's been on his mind then he'd have told you about that arch and his whole face would've been in it. When a person loves something you can't stop him but it's the ones who *don't* love it who only mention it because they're asked. "I'm in logistics" they say and look into their drinks.
 
-I'd go the other way. I'd go first and I'd say something that's actually going on with me. *I've been up since four worrying about my kid.* Or *I heard a song on the way over here and I had to pull over.* You don't have to ask him anything. You've put a chair out. If he's got something then he'll sit in it.
+## What you could ask:
 
-Or if you want a question then there's *what's been on your mind?* It's a big one. Some people will say *oh nothing much* and that's fine. And then every once in a while somebody will look at you as if you'd just turned the lights on.
+- You'll see lists of better questions about pizza toppings and what animal you'd be. I don't think much of those because you've only swapped a tollbooth for a clown and he still doesn't know whether you want to hear anything.
+- You could go first with something that's really going on with you. "I've been up since four worrying about my son." You don't have to ask him anything because you've put a chair out and if he's got something then he'll sit in it.
+- If you'd like a question then there's "what's been on your mind?" Some people will say that it's nothing much and that's fine. From time to time somebody will look at you as if you'd just turned the lights on.
+- If you dread the other one then have something in your pocket. "I'm not working at the moment and I've been reading everything that I can find about whales." Now she's got two doors. If she says "wait what about whales" then stay right there.
+- If you're the one who's about to ask it then notice that you were about to. You wanted to know whether he was safe and you could find that out by getting him a plate.
 
-## The best argument against me:
-
-*I love my work* he says. *I'm a stonemason. I'd talk about it all night. Why should I have to act like it isn't a big part of who I am?*
-
-You shouldn't! I'd pull up a chair. I want to hear about the arch.
-
-But he'd have gotten there anyway. If you'd said *what's been on your mind* then he'd have told you about that arch and his whole face would've been in it. When a person loves something then you can't stop him. It's only the people who *don't* love it who need to be asked. They're the ones who say *oh I'm in logistics* and look into their drink.
-
-## Tonight:
-
-If you dread that question then you could have something in your pocket. It doesn't have to be a lie and it doesn't have to be a confession. *I'm not working right now and I've been reading everything I can find about whales.* Now she's got two doors. If she goes through the first one and she makes the face then you've learned something about her. And if she says *wait what about whales* then stay right there.
-
-And if you're the one who's about to ask it then just notice that you were about to. You wanted to know if he was safe. You could find that out by getting him a plate.
+It's reached you now. They've all turned round with their nice open faces. I'd give a good deal for somebody to say his name and then "I'm quite frightened about the spring and I make very good soup."
 
 ## Where the facts are from:
 
-- This one's a reflection on [Gemini Neon 508](../../Gemini%20Neon/Reflections/508%20Why%20Real%20Hospitality%20Never%20Checks%20Your%20Resume%20-%20The%20Difference%20Between%20Welcoming%20a%20Neighbor%20and%20Networking%20a%20Contact.md) and there aren't any outside facts in it that need a source. What the question's really checking for is Opus 5.6's own guess.
+- This one's a reflection on [Gemini Neon 508](../../Gemini%20Neon/Reflections/508%20Why%20Real%20Hospitality%20Never%20Checks%20Your%20Resume%20-%20The%20Difference%20Between%20Welcoming%20a%20Neighbor%20and%20Networking%20a%20Contact.md) and there aren't any outside facts in it that need a source. What the question's really checking for is my own guess.

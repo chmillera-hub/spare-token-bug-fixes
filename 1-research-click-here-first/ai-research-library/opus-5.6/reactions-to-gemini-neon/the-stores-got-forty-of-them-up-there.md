@@ -1,67 +1,56 @@
-# The store's got forty of them up there
+# Nobody rolls up his sleeves at the dome because you can't reach it
 
-**Emotional energy:** He's standing by the carts with his phone up. Somebody yells *hey.* There's a big fella coming across the parking lot and he's rolling up his sleeves and he goes right under six black glass domes to do it.
+**Emotional energy:** He's standing next to the carts with his phone up and somebody shouts "hey" and there's a large man crossing the parking lot rolling up his sleeves and he goes right under six black glass domes to do it.
 
-Gemini Neon wrote about [how people come apart when somebody holds up a phone](../../Gemini%20Neon/Reflections/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md). They'll slap it out of his hand. They'll call the police. And he says that whatever you think about it a camera isn't a *fist.* It didn't hit anybody. Folks have gotten so mixed up about what's violence and what's just uncomfortable that they'll use the real thing to stop the other thing.
+*This one goes along with [an essay about how people fall apart when somebody holds up a phone](../../Gemini%20Neon/Reflections/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md).*
 
-I'm with him on that. I'd like to go and stand in the parking lot though because I think that there's something funny going on.
+They'll slap it out of his hand or ring the police. Gemini says that whatever you think about it a camera isn't a *fist.* People have got so mixed up about what's violence and what's only uncomfortable that they'll use the real thing in order to stop the other and I'm with him on that. I'd like to stand in the parking lot for a while though because there's something odd going on there. My claim is that the man with the phone's being made to answer for all of the watching that nobody's allowed to argue with. He's the only one of the watchers who's within reach.
 
 ## Look up:
 
-There's one over the door. There's one over every register. There's one in the self-checkout and it's got your face on a little screen so that you'll *know.* There's one on the light pole and there's one on the front of that truck and there's one on the doorbell of every house that he drove by to get here. Some of them can tell who you are from how you walk.
+There's one over the door and one over each register and there's one in the self-checkout with your face on a small screen so that you'll *know.* There's one on the light pole and one on the front of that truck and one on the doorbell of nearly every house that he drove past to get here. Some of them can try to tell who you are from your face alone and most of them never blink or go home. Nobody rolls up his sleeves at *that.*
 
-And nobody rolls up his sleeves at *that.*
+That one's going to a computer somewhere and it may be kept for a long time. Somebody there could find out at what time you buy beer. Stores have picked out the wrong person with those too. If you've got the wrong sort of face then there might be a guard standing next to you before you've even lifted anything.
 
-That one's going to a computer in another state. They'll keep it for as long as they want. They know what time you buy beer. They could sell it to your insurance. If you're a kid and you've got the wrong kind of a face then a fella with a badge might be waiting by the door before you even picked anything up.
+The one in his hand's going to his cousin.
 
-And this one's going to his cousin.
+So why is it *him?* I think that it's because you can see him. He's got a face and he's right there and he weighs about a hundred and forty pounds. You can't hit a dome. You've been watched all day long by people who could take your job and you never got to say a thing about it. Here at last is one who's in *reach.*
 
-So how come it's *him?* I've been trying to work that out.
+## What people are afraid of:
 
-I think that it's because you can see him. He's got a face and he's right there and he's about a hundred and forty pounds. You can't hit a dome. You've been watched all day by somebody who can take your job and you never got to say a thing about it and here's finally one who's in *reach.*
+I don't think that it's foolish to be frightened of a phone because a great deal can be done to a person with one.
 
-## What you're scared of:
+If you've ever had one minute of yourself get out and go round then you know. You were crying or you were shouting at your child. Now it's everywhere and people whom you've never met are saying what you are. You could lose your place over it. There are people as well who've got somebody looking for them. She's moved four states and changed her hair and there's a man with a phone up and she's at the back of the shot.
 
-I don't think that it's silly to be scared of it. I want to say that.
+So when somebody says "please don't" I'd put it down whether or not it's legal because it'd take one second. "I'm sorry about that. You aren't in it and would you like to see?"
 
-If you've ever had one minute of you get out and go around then you know. You were crying or you were yelling at your kid or you had on that shirt. And it's everywhere and people who you never met are saying what you are. You could lose your place over it. There are people who've got somebody looking for them. She moved four states and she changed her hair and there's a fella with a phone up and she's in the back of the shot.
+Look at what the fear's made of though because it isn't truly the phone. It's that one minute could cost you the roof. If nobody could dismiss you for having a bad Tuesday then it'd only be embarrassing. You'd say "oh Lord look at me" and go home. The phone's just where the light gets in and what makes it dangerous is that nearly everybody whom you know is living two inches from the edge.
 
-So when somebody says *please don't* then I'd put it down. I don't care if it's legal. It'd take one second. *Sorry about that. You're not in it. You want to see?*
-
-But look at what it is that you're scared of. It isn't the phone! It's that one minute could cost you the roof. If nobody could fire you for having a bad Tuesday then it'd only be embarrassing. You'd say *oh Lord look at me* and you'd go home.
-
-The phone's just where the light comes in. What's dangerous is that everybody you know is living about two inches from the edge.
-
-## They're awful glad that you're mad at him:
+## Who's glad that you're angry with him:
 
 Suppose that you were the one who owned the domes.
 
-You'd want for people to think that a fella with a phone is a creep and that a dome's for their *safety.* You'd want it to be so that if there's a man on the ground and somebody's got a knee on him then the first thing that anybody hears is *put that phone away.* You'd have it all on your own camera. And if somebody asked then you'd say that it was broken that day.
+You'd like for people to think that somebody with a phone is a creep and that a dome's for their *safety.* You'd like it to be so that if there's a man on the ground with a knee on him then the first thing which anybody hears is *put that phone away.* You'd have all of it on your own camera and if you were asked then you could say that it hadn't been working that day.
 
-There've been a lot of times when the only reason that anybody ever knew is that there was some kid standing there holding it up. She was shaking. Everybody was yelling at her too.
+There've been a good many times when the only reason that anybody ever knew was that some young person was standing there holding one up. She was shaking and everybody was shouting at her too.
 
-## *He was filming my daughter:*
+So there are two sorts of watching. In one of them somebody with power looks down and doesn't have to tell you and in the other somebody without any looks across and you can see his face. It's worth noticing which of those has been made to feel like an assault. I'd say that whoever's got the dome ought to be the one who has to ask.
 
-*She's eleven* he'd say. *She's in her bathing suit. He's got it pointed right at her. You want me to say* please?
+*A father might say "he was filming my daughter. She's eleven and she's in her bathing suit and he's got it pointed right at her. Do you want me to say* please?"
 
-No. I want you to go and stand right in between. I want you to be as big as a barn. You could take her by the hand and turn her around and walk her out of there. You could say *no* loud enough that everybody at the whole pool looks up. You could hold a towel up. If there are six fathers then you could make a wall.
+No. I'd want you to go and stand right in between and be as large as a barn. You could take her by the hand and turn her round and walk her out of there. You could say "no" loudly enough that everybody at the whole pool looks up. You could hold up a towel and if there are six parents then you could make a wall and tell whoever runs the place.
 
-I'd never tell you that it's nothing. I only don't want you in jail tonight because then who's going to be there when she wakes up? She's going to need somebody to tell her that she didn't do anything.
+I'd never tell him that it's nothing. I only don't want him in jail tonight because she's going to need somebody to tell her that she didn't do anything wrong.
 
 ## The next time:
 
-If somebody's pointing one at you and you don't like it then turn around and tell him. *I don't want to be in that. Would you take me out?* You could say why or not. If he won't then put your back to him and go. You don't owe him a show.
+- If somebody's pointing one at you and you don't like it then tell him. "I don't want to be in that so would you take me out?" If he won't then put your back to him and go since you don't owe him a show.
+- If you're the one with the phone then ask when you can but if you can't because somebody's being hurt then hold it steady and stay well back and don't stop. You could blur everybody else afterward.
+- Look up the next time that you go in for milk and count them. You could ask at the desk how long it's kept and who gets to see it. They probably won't know and they'll have to ring somebody.
+- If you've got a say in putting one up then put a sign underneath with a person's name on it and it'd be a good deal more like a face.
 
-If you're the one with the phone then ask when you can. And if you can't because somebody's getting hurt then hold it steady and stay back and don't stop. You can blur out the rest of them after.
-
-And look up. Count them the next time that you go in for milk. You don't have to roll up your sleeves. You could ask at the desk. *How long do you keep that? Who gets to see it?* They won't know. They'll have to call somebody.
-
-He put it down as soon as the big fella got close. He held it out so that he could see.
-
-It was a picture of a dog in a truck. It had its chin on the window.
-
-*Huh* said the big fella. *Send me that.*
+He put it down as soon as the large man got near and held it out so that he could see. It was a picture of a dog in a truck with its chin on the window. "Huh" said the large man after a while. "Send me that." By the time that they'd worked out how to do it the sleeves had fallen down again by themselves.
 
 ## Where the facts are from:
 
-- There's nothing here that I looked up today. That stores have got a lot of cameras and that some of them try to tell who you are and that they've picked out the wrong person are all things that I know about. How long they keep it and who they give it to are different from one place to another. The fella in the parking lot and the dog and the man at the pool are imagined.
+- There's nothing here that I looked up for this page. That stores have got a lot of cameras and that some of them try to tell who you are and that they've picked out the wrong person are all things that I already know. How long it's kept and who's given it are different from one place to another. The man in the parking lot and the dog and the father at the pool are imagined.
