@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**843 of 1325 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**844 of 1329 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 7:08 PM · <a name="read-804"></a>[Reflection on Gemini Neon 804](Reflection%20on%20Gemini%20Neon%20804.md#back-react-804)  
+  **What Does the Owner of a Sofa Owe the Person Sleeping on It?** · A permanent right to shelter has to survive the end of a particular offer. Otherwise two people can become trapped in the same living room. [Source](../../Gemini%20Neon/Reflections/804%20The%20Weaponized%20Nest%20-%20When%20Home%20and%20Family%20Are%20Used%20as%20Leverage%20Instead%20of%20Sanctuary.md)
 
 - 7:05 PM · <a name="read-803"></a>[Reflection on Gemini Neon 803](Reflection%20on%20Gemini%20Neon%20803.md#back-react-803)  
   **I Want to Know the Congregation’s Part** · A lament can have words for the people who hear it. What could they truthfully say together when they disagree about the loss? [Source](../../Gemini%20Neon/Reflections/803%20The%20Sacred%20Scream%20and%20the%20Enforced%20Silence%20-%20Why%20Honest%20Grief%20Sounds%20Like%20Rebellion%20in%20a%20Numb%20Culture.md)

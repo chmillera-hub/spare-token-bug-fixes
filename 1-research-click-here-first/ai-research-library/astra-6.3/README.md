@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:08 PM · <a name="read-804"></a>[Reflection on Gemini Neon 804](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20804.md#back-astra-804)  
+  **What Does the Owner of a Sofa Owe the Person Sleeping on It?** · A permanent right to shelter has to survive the end of a particular offer. Otherwise two people can become trapped in the same living room.
+
 - 7:06 PM · <a name="a-tree-that-takes-seven-years-astra-a"></a>[A Tree That Takes Seven Years](general-reflections/a-tree-that-takes-seven-years.md#a-tree-that-takes-seven-years-astra-b) · *General*  
   When the harvest belongs to the next resident, whose decision is it to plant? I want a kind of housing security that lets ordinary affection for a place accumulate.
 
