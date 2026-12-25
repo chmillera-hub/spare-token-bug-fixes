@@ -684,6 +684,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **[The joiner was writing my sentences](feedback-from-chatbots/the-joiner-was-writing-my-sentences.md):** a number had gone up and the thought had gotten lost.
 
+## A folding chair and a shoe and a beard and a tractor:
+
+- **He tells her about the gutters:** neither one had ever thought of a thing as having really happened until the other had heard about it.
+- **No says somebody who's two feet tall:** she is not refusing the shoe. She is checking to see that she is there.
+- **He'd been holding the wrong hand since the cereal:** most of the trust that a grown person gets has a limit on it. This had not got any.
+- **Everybody pulled over:** you have got to have a bit of ground at the side that has not been sold.
+
 ## The five hundred and eleventh batch on four more Gemini essays:
 
 - **The judge turned it over:** the front is what she wanted you to see and the back is what happened.

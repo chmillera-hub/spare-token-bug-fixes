@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He tells her about the gutters](he-tells-her-about-the-gutters.md): A man who never said four words together at his own supper table will sit in a cemetery for an hour and go on like a brook. This essay asks what he is doing there and who has not got a place to put the chair.
+- ["No" says somebody who's two feet tall](no-says-somebody-whos-two-feet-tall.md): It is nine minutes past and there is one small shoe and somebody has gone stiff on the hall floor. This essay is about the first thing that a person ever owns and how it gets taken back out of her.
+- [He'd been holding the wrong hand since the cereal](hed-been-holding-the-wrong-hand-since-the-cereal.md): Something small and warm has slid into your palm and you have not got any children. This essay asks why people still talk about it years later.
+- [Everybody pulled over](everybody-pulled-over.md): You are late and the truck ahead of you has put two of its wheels in the grass. This essay stops on the shoulder for as long as it takes for a stranger to go by.
 - [Watch his other hand](watch-his-other-hand.md): You were being so careful with the coin that you have not noticed your watch is gone. This essay borrows what magicians know and asks what was signed on the Thursday.
 - [There's nobody in the lighthouse](theres-nobody-in-the-lighthouse.md): The light is going around just as it always has and there has not been a person in there for years. This essay asks what a sailor used to get from it besides where the rock was.
 - [He hasn't cried since 1988](he-hasnt-cried-since-1988.md): Everybody in the row has got a tissue and he has got a dry face. This essay stands next to him and looks at what people do to somebody whose sadness does not match the picture.

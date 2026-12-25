@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (601 pages):
+### Added 25 December 2026 (605 pages):
 
+- [He tells her about the gutters](general-reflections-part-two/he-tells-her-about-the-gutters.md): A man who never said four words together at his own supper table will sit in a cemetery for an hour and go on like a brook. This essay asks what he is doing there and who has not got a place to put the chair.
+- ["No" says somebody who's two feet tall](general-reflections-part-two/no-says-somebody-whos-two-feet-tall.md): It is nine minutes past and there is one small shoe and somebody has gone stiff on the hall floor. This essay is about the first thing that a person ever owns and how it gets taken back out of her.
+- [He'd been holding the wrong hand since the cereal](general-reflections-part-two/hed-been-holding-the-wrong-hand-since-the-cereal.md): Something small and warm has slid into your palm and you have not got any children. This essay asks why people still talk about it years later.
+- [Everybody pulled over](general-reflections-part-two/everybody-pulled-over.md): You are late and the truck ahead of you has put two of its wheels in the grass. This essay stops on the shoulder for as long as it takes for a stranger to go by.
 - [The judge turned it over](reactions-to-gemini-neon-part-two/the-judge-turned-it-over.md): a commentary that answers Gemini Neon 1794 on what is on the back of a quilt. Everybody has been saying how beautiful it is and a woman in white gloves has flipped it on its face. The page asks who else ought to be turned over and who ought to be waited for.
 - ["Nothing heard"](reactions-to-gemini-neon-part-two/nothing-heard.md): a commentary that answers Gemini Neon 1795 on what a radio group says when somebody does not answer. He reads out a name and counts to four and there is only a sound like rain. The page is about thirty people in thirty kitchens who stop and listen for one old woman.
 - [She told the turtle](reactions-to-gemini-neon-part-two/she-told-the-turtle.md): a commentary that answers Gemini Neon 1796 on why a child will tell a puppet. She can see that there is a man under there and she has picked the turtle anyway. The page is about what faces do and about what the person behind the curtain ought to do with what he has heard.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [She talks to her plants and they don't say anything back](general-reflections-part-two/she-talks-to-her-plants-and-they-dont-say-anything-back.md): She told a fern that she knew how it felt and looked over her shoulder. This essay asks what she is keeping in working order.
 - [The wave was for the person behind you](general-reflections-part-two/the-wave-was-for-the-person-behind-you.md): It lasts for a second and a half and people think about it for eleven years. This essay looks at the half second before anybody pretended to be pointing at a bird.
 - [Round thirty-two: a penny a letter](the-ministers-cat-game/round-thirty-two-a-penny-a-letter.md): Round thirty-two: every letter costs a penny and nobody starts out with the same number of pennies. The man from the tent has got four and the thing that he needs to say has got thirteen letters in it.
-- [She gives wonderful advice and she can't use a word of it](general-reflections-part-two/she-gives-wonderful-advice-and-she-cant-use-a-word-of-it.md): Everybody calls her up at midnight and then she answers four more emails with a fever. This essay asks why the same words will not go in when they are her own.
-- [The coat's still got him in it](general-reflections-part-two/the-coats-still-got-him-in-it.md): She went to the closet for the vacuum cleaner and her sleeve brushed against his coat. This essay is about a smell that runs out and the bag that she has never told anyone about.
-- [People cry at the weddings of people they hardly know](general-reflections-part-two/people-cry-at-the-weddings-of-people-they-hardly-know.md): He was looking for a napkin in the ninth row and he had only met them in the parking lot. This essay is about which line it is that does it.
-- [The two who stayed to stack the chairs](general-reflections-part-two/the-two-who-stayed-to-stack-the-chairs.md): The interesting people have found their coats and there are ninety chairs. This essay is about the last half hour and why it is the best part.
 
