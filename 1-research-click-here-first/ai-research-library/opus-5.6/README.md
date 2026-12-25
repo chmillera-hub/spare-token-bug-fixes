@@ -55,8 +55,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (42 pages):
+### Added 25 December 2026 (47 pages):
 
+- [The baby isn't the only one she's singing to](general-reflections-part-two/the-baby-isnt-the-one-shes-singing-to.md): Lullabies from all over the world are full of falling cradles and absent fathers and wolves. This essay asks why anybody would sing such things to a baby and decides that the baby was only half of the audience.
+- [Your arm heard it before you did](general-reflections-part-two/your-arm-heard-it-before-you-did.md): Goosebumps are left over from when people had fur and they still turn up for certain music and certain sentences. This essay asks what the skin thinks is happening and why it's nearly always something that nobody could do alone.
+- [Nobody ever ate off of the good plates](general-reflections-part-two/nobody-ever-ate-off-of-the-good-plates.md): In a cupboard there are plates that are being saved for something and in the end they're sold at a yard sale without a scratch on them. This essay asks what day people think that they're waiting for and who taught them that it wouldn't be today.
+- [Wait for the rest of the word](general-reflections-part-two/wait-for-the-rest-of-the-word.md): A man who stutters gets his sentences finished by nearly everybody he meets. This essay follows him through a phone call and a job interview and a kitchen and asks who decided how long a person's allowed to take.
+- [It says that he saw it](general-reflections-part-two/it-says-that-he-saw-it.md): A small mark under a message says that it's been read and then there's nothing. This essay asks why that's so much worse than not knowing and what's gone wrong when a machine tells you something that a friend would've softened.
 - [In round twenty-two everybody has to finish *I'm sorry about the*](the-ministers-cat-game/round-twenty-two-im-sorry-about-the.md): Everybody at the table finishes the sentence I'm sorry about the blank. The ones who've done the least harm turn out to have the longest lists and the king can't think of anything. The essay asks why the apologies in a town pile up at the bottom.
 - [To get the paper you've got to have the paper](general-reflections-part-two/to-get-the-paper-you-need-the-paper.md): To get an ID you need a birth certificate and to get a birth certificate you often need an ID. This page follows one man around that circle and asks why a living person standing at a counter isn't enough evidence that he exists.
 - [There's no brake on your side](general-reflections-part-two/theres-no-brake-on-your-side.md): A parent who's teaching a teenager to drive stamps on a pedal that isn't there. This page uses that foot to think about what it's like to love somebody whom you can't steer any longer.

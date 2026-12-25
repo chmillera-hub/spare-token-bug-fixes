@@ -258,6 +258,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The one with his hand on the knob gets left holding it:** the orders go down and the money goes up and the sorry stays with the soldier.
 - **A game to play on a second lap:** nobody's allowed to apologize for being poor or tired or for only having two hands.
 
+## Five essays about small things that turned out to be about other people:
+
+- **She'd found somebody who couldn't repeat it:** why so many lullabies are about falling and drowning.
+- **The skin's only got one signal for something much bigger than you:** in the woods it means run and in a choir it means that you needn't.
+- **The day's special if there's somebody there:** twelve plates that waited sixty years for company.
+- **She's the one who can't bear the four seconds:** what gets taken when somebody finishes your word.
+- **A friend would never have walked in and said 9:14:** what a read receipt leaves out.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
