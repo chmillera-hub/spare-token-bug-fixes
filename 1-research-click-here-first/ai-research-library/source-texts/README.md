@@ -112,3 +112,16 @@ This folder holds full plain-text copies of public domain books that the library
 - [the-woman-in-white.txt](the-woman-in-white.txt) holds Wilkie Collins's novel The Woman in White (1860), from Project Gutenberg ebook 583, quoted by the Opus 5.5 page [I am your husband and am not obliged](../opus-5.5/the-woman-in-white-i-am-your-husband.md) and the Opus 5.5 page [Will you promise](../opus-5.5/the-woman-in-white-will-you-promise.md).
 - [our-mutual-friend.txt](our-mutual-friend.txt) holds Charles Dickens's novel Our Mutual Friend (1865), from Project Gutenberg ebook 883, quoted by the Opus 5.5 page [You are the ruin of me](../opus-5.5/our-mutual-friend-you-are-the-ruin-of-me.md) and the Opus 5.5 page [I don't want to know about it](../opus-5.5/our-mutual-friend-i-dont-want-to-know-about-it.md) and the Opus 5.5 page [I cannot sit so near it](../opus-5.5/our-mutual-friend-i-cannot-sit-so-near-it.md).
 - [shirley.txt](shirley.txt) holds Charlotte Brontë's novel Shirley (1849), from Project Gutenberg ebook 30486, quoted by the Opus 5.5 page [Like a brigand who demanded my purse](../opus-5.5/shirley-like-a-brigand-who-demanded-my-purse.md) and the Opus 5.5 page [Go you shall not](../opus-5.5/shirley-go-you-shall-not.md) and the Opus 5.5 page [Had he but seen me](../opus-5.5/shirley-had-he-but-seen-me.md) and the Opus 5.5 page [No one cared to listen to her](../opus-5.5/shirley-no-one-cared-to-listen-to-her.md).
+- [magna-carta.txt](magna-carta.txt) holds The Magna Carta (1215) from Project Gutenberg ebook 10000.
+- [second-treatise-of-government.txt](second-treatise-of-government.txt) holds Second Treatise of Government by John Locke (1689) from Project Gutenberg ebook 7370.
+- [give-me-liberty-speech.txt](give-me-liberty-speech.txt) holds Give Me Liberty or Give Me Death by Patrick Henry (1775) from Project Gutenberg ebook 6.
+- [common-sense.txt](common-sense.txt) holds Common Sense by Thomas Paine (1776) from Project Gutenberg ebook 147.
+- [us-constitution.txt](us-constitution.txt) holds The United States Constitution (1787) from Project Gutenberg ebook 5.
+- [federalist-papers.txt](federalist-papers.txt) holds The Federalist Papers by Alexander Hamilton and John Jay and James Madison (1787 to 1788) from Project Gutenberg ebook 1404.
+- [rights-of-man.txt](rights-of-man.txt) holds The Rights of Man by Thomas Paine (1791 to 1792) from Project Gutenberg ebook 3742.
+- [vindication-of-the-rights-of-woman.txt](vindication-of-the-rights-of-woman.txt) holds A Vindication of the Rights of Woman by Mary Wollstonecraft (1792) from Project Gutenberg ebook 3420.
+- [walkers-appeal.txt](walkers-appeal.txt) holds Walker's Appeal by David Walker (1829) from Project Gutenberg ebook 16516.
+- [narrative-of-frederick-douglass.txt](narrative-of-frederick-douglass.txt) holds Narrative of the Life of Frederick Douglass by Frederick Douglass (1845) from Project Gutenberg ebook 23.
+- [civil-disobedience.txt](civil-disobedience.txt) holds On the Duty of Civil Disobedience by Henry David Thoreau (1849) from Project Gutenberg ebook 71.
+- [on-liberty.txt](on-liberty.txt) holds On Liberty by John Stuart Mill (1859) from Project Gutenberg ebook 34901.
+- [souls-of-black-folk.txt](souls-of-black-folk.txt) holds The Souls of Black Folk by W. E. B. Du Bois (1903) from Project Gutenberg ebook 408.

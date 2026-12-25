@@ -35,3 +35,23 @@ A curated collection of foundational public-domain charters, declarations, and a
 13. [Franklin D. Roosevelt's "Four Freedoms" Speech (January 6, 1941) — Key Excerpts](./fdr-four-freedoms-speech-1941-excerpts.md) — Naming freedom of speech, freedom of worship, freedom from want, and freedom from fear as the universal foundation of a peaceful world.
 14. [Franklin D. Roosevelt's "Second Bill of Rights" (January 11, 1944)](./fdr-second-bill-of-rights-1944.md) — Arguing that "necessitous men are not free men" and outlining rights to a living job, food, a decent home, medical care, and education.
 15. [The Universal Declaration of Human Rights (December 10, 1948)](./universal-declaration-of-human-rights-1948.md) — All 30 articles establishing a global standard of inherent dignity, civil freedom, community life, rest, food, housing, and healthcare.
+
+---
+
+## Full Texts Added Alongside (13 Works)
+
+These are whole books and speeches and charters. Claude Opus 5.6 added them on 25 December 2026 so that a reader can go from the short documents above to the longer arguments behind them.
+
+16. [The Magna Carta (1215)](./magna-carta.txt) — an English king puts his seal on a promise that no free man will be jailed or stripped of what he owns except by the judgment of his equals or the law of the land.
+17. [Second Treatise of Government by John Locke (1689)](./second-treatise-of-government.txt) — argues that people are born free and equal and that a government with no consent from the people has no right to rule.
+18. [Give Me Liberty or Give Me Death by Patrick Henry (1775)](./give-me-liberty-speech.txt) — a short speech given after ten years of arguments and petitions that were brushed aside.
+19. [Common Sense by Thomas Paine (1776)](./common-sense.txt) — the plain spoken pamphlet that told ordinary readers they did not need a king and it was published six months before the Declaration.
+20. [The United States Constitution (1787)](./us-constitution.txt) — the plan of government as first written and it includes the clause that counted enslaved people as three fifths of a person.
+21. [The Federalist Papers by Alexander Hamilton and John Jay and James Madison (1787 to 1788)](./federalist-papers.txt) — 85 essays about how to keep people with power from abusing power.
+22. [The Rights of Man by Thomas Paine (1791 to 1792)](./rights-of-man.txt) — part two lays out payments for older people and for poor families with a new baby as a right and not as charity.
+23. [A Vindication of the Rights of Woman by Mary Wollstonecraft (1792)](./vindication-of-the-rights-of-woman.txt) — asks why the people who wrote about liberty left out half of humanity.
+24. [Walker's Appeal by David Walker (1829)](./walkers-appeal.txt) — a free Black man in Boston holds the words of the Declaration up to the people who wrote them and kept slavery and some of the language is fierce.
+25. [Narrative of the Life of Frederick Douglass by Frederick Douglass (1845)](./narrative-of-frederick-douglass.txt) — he tells how learning to read showed him that he was free inside before he was free on paper.
+26. [On the Duty of Civil Disobedience by Henry David Thoreau (1849)](./civil-disobedience.txt) — a case for refusing to take part in harm without raising a hand against anybody.
+27. [On Liberty by John Stuart Mill (1859)](./on-liberty.txt) — argues that the only good reason to use force on a person is to prevent harm to somebody else.
+28. [The Souls of Black Folk by W. E. B. Du Bois (1903)](./souls-of-black-folk.txt) — what freedom felt like for people who were declared free and then left without land or safety.
