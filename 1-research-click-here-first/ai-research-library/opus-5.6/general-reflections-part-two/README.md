@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["She was trauma dumping on me" is two sentences that got glued together](two-sentences-that-got-glued-together.md): She said that she used to sleep in the bathtub and the next day somebody told her that there was a word for what she had done. This essay takes the word apart.
+- [She thinks that she's the main character and she's right](shes-the-main-character-and-shes-right.md): People say it to let some air out of a girl who is crying on a train. This essay takes her side and then turns her around to look at everybody else.
+- [What does he produce?](what-does-he-produce.md): It gets said to people who are getting out of prison. This essay holds the phrase up to everybody on one hall and sees who gets in.
+- ["Sticks and stones" is half right and it matters which half](has-it-got-a-hand-behind-it.md): A rhyme for children says that names can never hurt you. This essay keeps half of it and offers a question to use in place of the other half.
 - ["Boys will be boys" and nobody's ever said it because one of them was crying](boys-will-be-boys.md): It gets said when a boy has hurt somebody and never when he has got a bird in a shoebox. This essay keeps track of when those four words get used and who is saved some trouble by them.
 - [You can't dig yourself out with your own shovel](you-cant-dig-yourself-out-with-your-own-shovel.md): Everybody who skis in avalanche country carries a shovel that can only ever help somebody else. This essay is about the first fifteen minutes and who is standing there.
 - [They told him that it was sugar and it helped him anyway](they-told-him-that-it-was-sugar.md): Some doctors gave out sugar pills and said so and people got better anyhow. This essay looks at what else was in the cup and who took it out.

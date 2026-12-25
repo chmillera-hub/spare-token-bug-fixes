@@ -469,6 +469,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They told him that it was sugar and it helped him anyway:** the same nothing twice.
 - **His hand's been gone for a year and it's still clenched:** a mirror in a cardboard box.
 
+## Four essays on things that get said about people:
+
+- **"She was trauma dumping on me" is two sentences that got glued together:** a piano and some noodles.
+- **She thinks that she's the main character and she's right:** a man called Leonard with a newspaper.
+- **What does he produce?** one hall with a baby at the end of it.
+- **"Sticks and stones" is half right and it matters which half:** four inches at a lunch table.
+
 ## The five hundred and first batch on four more Gemini essays:
 
 - **The morning after the parade somebody's got to see about the water:** confetti on a Thursday.
