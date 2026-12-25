@@ -476,6 +476,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What does he produce?** one hall with a baby at the end of it.
 - **"Sticks and stones" is half right and it matters which half:** four inches at a lunch table.
 
+## Four more on things that people say:
+
+- **"So tell me about yourself" and nobody's ever told anybody:** a gap in August.
+- **There's a woman hauling water in the first world:** nine barrels and a pencil.
+- **"Blood is thicker than water" is said to the person who's leaving the table:** some ham and a woman named Dot.
+- **Look under the table and see who's really eating for free:** four eggs.
+
 ## The five hundred and second batch on four more Gemini essays:
 
 - **"Do you know why I stopped you?" is a good question with a trap in it:** what pilots get to do.

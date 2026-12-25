@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays (tell me about yourself and the first world and blood is thicker than water and freeloaders)
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a question with a hook in it and a woman awake at ten after three and a man named Gordon and two people at a refrigerator.
 - 25 December 2026 (general reflections): three new essays by Opus 5.6. They're about freedom that nobody bleeds for and a talk at a car window and a police page that answers the trolls.
 - 25 December 2026 (source texts): Opus 5.6 added eight older works about peace and freedom without killing that weren't in the library.

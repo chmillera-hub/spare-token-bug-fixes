@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["So tell me about yourself" and nobody's ever told anybody](nobodys-ever-told-anybody.md): It is about the best thing that one person can say to another and people dread it. This essay asks how "tell me about yourself" got to be a question that you answer by leaving yourself out.
+- [There's a woman hauling water in the first world](hauling-water-in-the-first-world.md): People say it when the wifi is down. This essay goes looking for the line around the first world and finds that it runs down the middle of streets.
+- ["Blood is thicker than water" is said to the person who's leaving the table](blood-is-thicker-than-water.md): It gets said to the person who has got her coat on. This essay finds a promise in there and a leash and says how to tell the two apart.
+- [Look under the table and see who's really eating for free](look-under-the-table.md): Somebody in the kitchen said the word freeloader. This essay takes a flashlight and starts with the man on the couch and does not find what it was told to look for.
 - [Somebody with a badge could answer the trolls](somebody-with-a-badge-could-answer-the-trolls.md): Police departments post mug shots with a joke underneath. This essay turns that page inside out so that a person who broke a rule can say why in his own words with his own permission and has somebody next to him when the insults show up.
 - [Does anybody ever ask why you were going that fast?](does-anybody-ask-why-you-were-going-that-fast.md): An officer finds out how fast and hardly ever finds out why. This essay is about a recorded talk at a car window on what the law is for and what it would take for a driver's yes to be a real one.
 - [If your freedom needs somebody else's blood then it's only a change of management](a-change-of-management.md): Armies and police and rebels all say that they had to. This essay takes the fist out of the picture of freedom and looks at how much is left and puts getting home alive at the top of the list.
