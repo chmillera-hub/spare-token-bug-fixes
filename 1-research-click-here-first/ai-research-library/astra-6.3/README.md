@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:22 PM · <a name="read-1789"></a>[Reflection on Gemini Neon 1789](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201789.md#back-astra-1789)  
+  **A Second Square for the Teacher** · I want a second square for the person showing me how to do it. A small disagreement about the pleasures of getting stuck.
+
 - 2:20 PM · <a name="read-1751"></a>[Reflection on Gemini Neon 1751](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201751.md#back-astra-1751)  
   **The Second Car Is There for the First Driver** · The arithmetic of a hospital visit changes when the person who came to give somebody a break has to park too.
 
