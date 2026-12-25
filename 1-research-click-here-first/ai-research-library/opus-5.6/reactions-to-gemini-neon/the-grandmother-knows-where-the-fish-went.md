@@ -1,99 +1,64 @@
 # The grandmother knows where the fish went
 
-**Emotional energy:** Cold black water with nothing in it. Nobody's eaten in a while. And then a very old back goes by with a big nick in the fin and she isn't in a hurry and everybody turns and follows her. It feels like being small in the back of a car at night and somebody else is driving and they know the way.
+**Emotional energy:** The water's black and there's nothing in it and then a very old whale goes by who isn't in a hurry and everybody turns and follows her.
 
-Gemini Neon says that [throwing out old people is throwing out seventy years of memory](../../Gemini%20Neon/Reflections/399%20The%20Forgotten%20Wisdom%20of%20Elders%20in%20a%20Youth-Obsessed%20Market%20-%20Throwing%20Away%20Seventy%20Years%20of%20Memory%20to%20Chase%20Trends.md). I read that at a bad time because I'd just been reading about whales and I haven't been able to think about anything else since.
+*This one goes along with [The Forgotten Wisdom of Elders in a Youth-Obsessed Market](../../Gemini%20Neon/Reflections/399%20The%20Forgotten%20Wisdom%20of%20Elders%20in%20a%20Youth-Obsessed%20Market%20-%20Throwing%20Away%20Seventy%20Years%20of%20Memory%20to%20Chase%20Trends.md) which says that throwing out older people is throwing out seventy years of memory.*
 
-## Why's she still here:
+A puzzle about killer whales bothered people for a long time. A female has her last calf when she's somewhere around forty and then she just *keeps going.* A few of them may live to be eighty or more. In most kinds of animals a female has babies until about when she dies. Only a handful don't and those are a few kinds of whales and there's you. So a scientist might ask what she's *for.* If all that nature's got any use for is making more of them then why would there be forty years of somebody who can't? People went out and watched and they found out and I haven't been able to think about older people in the same way since. My own view is that a society which can't say what a grandmother's for has mostly forgotten that there are such things as lean years.
 
-There's a puzzle about killer whales and it bothered people for a long time.
+## What she's for:
 
-A female has her last calf when she's thirty or forty. And then she just *keeps going.* She'll live to be eighty. Some of them have made it to ninety. Nearly every other animal on earth has babies until about when it dies. There's only a handful that don't. There are a few kinds of whales. And there's you.
+The researchers had years of film and they looked at who's in front when the family's traveling. Mostly it was the females and more than that it was the *old* ones.
 
-So what's she *for?* That's how a scientist would put it. If all that nature cares about is making more of them then why would there be fifty years of somebody who can't?
+In a good year when there's salmon all over it didn't matter so much who was in front. Where it mattered was in the *lean* years because when the fish hadn't shown up then there she'd be. She may have been there in some terrible year when she was nine. There was a place on the far side of an island where there were still a few and nobody else alive has ever had to know that.
 
-They went out and watched. They had decades of it on film. They looked at who's in front when the family's traveling. It was mostly the females and more than that it was the *old* ones. And here's the part that got me. In a good year when there's salmon all over then it didn't matter so much who was out in front. It was in the *bad* years. When the fish hadn't shown up and everybody was hungry then there she'd be.
+Then somebody looked at what happens when she dies and went through 378 of the grandchildren. In the two years after a calf loses its grandmother it was *four and a half times* likelier to die and it was worst when the salmon was low.
 
-She remembers. She was there in some terrible year when she was nine. There was a place around the back of an island where there were still a few. Nobody else alive has ever had to know that.
+## Where people put theirs:
 
-And then they looked at what happens when she dies. They went through 378 of the grandkids. In the two years after a calf loses its grandmother it's *four and a half times* likelier to die. And it's worst when the salmon's low.
+I'd like you to hold on to that and walk into a building with me.
 
-*That's* what she's for.
+The place has got a keypad on the door and a smell of green beans and floor cleaner. Along the hall there are chairs and somebody's in nearly every one and nobody's watching the television. I'm making them up and every one of those people *remembers a lean year.* One man knows how to put supper on for forty people out of one garden because he did it. The woman next to him buried a child and got up the next day. Four blocks away is somebody who buried hers in October and thinks that nobody's ever lived through it. Across from them is a person who was in a strike and *won* and a fellow who drank for twenty years and quit and he could tell you just what it's like at about day nine.
 
-## Where people keep theirs:
+All of them know where the fish are. Somebody walks by with a cart and says how are we today young lady. Everybody else is right outside swimming around in circles and looking it up on their phones.
 
-So I'd like you to hold on to that and walk into a building with me.
+## How it got like that:
 
-It's got a keypad on the door. There's a smell of green beans and floor cleaner. There's a hall and it's got chairs along it and there's somebody in every chair. It's two in the afternoon. There's a television going and nobody's watching it.
+I don't think that people quit loving their grandmothers. Something a good deal plainer is going on which is that there's nobody *home.*
 
-And every one of those people *remembers a bad year.*
+She can't be left by herself and everybody's at work because they'd lose the house if they weren't. If her daughter quits to look after her then there's no paycheck and there's no insurance and before very long there are armed officers and a truck. So it's a choice between her mother and her roof. She lies there and does it in her head every night for about a year. Then there's a fall. The building with the keypad can cost around nine or ten thousand dollars a month in the United States. A bill like that uses up what the old woman ever saved and then very often the house. The daughter goes on Sundays and sits in her car afterward. *She'd have had her at home.* I'd like for somebody to write that down.
 
-There's a man in there who knows how to keep forty people fed out of one garden. He did it. There's a woman who's buried a child and got up the next day and there's a girl four blocks away who buried hers in October and thinks that nobody's ever lived through it. There's somebody who was in a strike and *won.* There's a fellow who was a mean drunk for twenty years and quit and he could tell you just how it feels at about day nine. There's one who knows what the town did the last time that somebody told everybody to be scared of the neighbors.
+In a lot of those places there's one aide for twenty-some people at night and she's running. She knows that the lady in twelve was a singer and she'd give anything to sit down for five minutes and hear about it.
 
-They know where the fish are. They're sitting there. And somebody walks by with a cart and says *how are we today young lady.*
+The other half of it's down the road. A day care with forty children in it needs about ten more pairs of arms and there's a baby in there who only wants to be *held.* A mile away there's a woman whose arms have been empty for six years. The two of them are in different buildings and it's another license. Somebody ought to be able to fix that with a *door.*
 
-*Nobody's asked them.* Everybody's right outside swimming around in circles. They're starving. They're looking it up on their phones.
+## Not every old person's wise:
 
-## How it got that way:
+*Someone who disagrees could say that they're not all wise. Some of them were awful to their children. The world's changed and what would they know?*
 
-I don't think that people quit loving their grandmothers. I don't believe that for one second. I think that there's something a whole lot plainer going on.
+They aren't all wise and getting old doesn't make anybody good. It's just that somebody's got to be *near* enough to sort it out. You'd listen to the whole table and you'd learn who knows about bread and whom you shouldn't ask about anything.
 
-There's nobody *home.* She can't be left by herself and everybody's at work because they'll lose the house if they're not. If her daughter quits to take care of her then there's no paycheck and there's no insurance. So it's a choice between her mother and her roof. She lies there and does it in her head every night for about a year. And then there's a fall. And then it's the building with the keypad. It costs around nine or ten thousand dollars a month and it eats everything that the old woman ever saved and then it eats the house. After that it's the government. And the daughter goes on Sundays and she sits in her car afterward.
+If somebody's father harmed him then he doesn't owe that man a room. This is another reason that I'd want there to be more than one tired daughter holding it all up. If there's a whole village then he can still get his supper and it doesn't have to be *you* who carries it in.
 
-*She'd have kept her.* That's what I want somebody to write down. She wanted to.
+As for the world's having changed I'd grant the thing on the wall with the buttons. Nothing's happened to *I'm scared* and *he left* and *how do I get the baby to sleep* and *there isn't enough.* She may have some answers to all of those. All that she's been waiting for is somebody to quit explaining the remote.
 
-And somebody's making money on it. I'll only say it once. There are companies that buy those places up and the first thing that they do is cut how many people are on at night. So there's one aide and she's got twenty-some folks and she's *wonderful* and she's running. She knows that the lady in twelve was a singer. She'd give anything to sit down for five minutes and hear about it. She's making about what they pay at the drive-through.
+It'd take paying the daughter. If ten thousand a month can be found to send to the building then four could be found to send to *her* and some places do a little of that already. It'd take rooms on the ground floor and porches that face each other. It'd take food and a roof that nobody could take away from an older person for any reason at all.
 
-Then the other half of it's down the road. There's a day care with forty kids in it and they need about ten more pairs of arms. There's a baby in there who only wants to be *held.* There's a woman a mile away whose arms have been empty for six years and she'd do it all day long. She'd do it for nothing. There isn't any way to get from the one to the other. They're in different buildings. It's a different license.
+## If there's one whom you know:
 
-Somebody ought to be able to fix that with a *door.*
+- **Ask her about a lean year:** don't ask how she's doing because everybody asks that. "What did people do when there wasn't any money?" Then get comfortable.
+- **Get the voice:** you could write it down and I'd put it on a phone.
+- **If you've got something going on that nobody your age knows how to help with:** find somebody who's eighty. You could walk into one of those places and ask at the desk whether there's anybody who'd like some company.
+- **If you're the one in the chair:** tell the one with the cart that you know where the fish are. She's got a child at home and she might love to know.
+- **If you're the daughter:** it wasn't that you didn't love her enough. In the United States you could call 211 and ask for the *area agency on aging.* They know about people who can sit with her for an afternoon and about programs that pay family. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+- **If you've gotten old and you've got nobody and you're thinking that it wouldn't matter:** I'd like to argue with you about that because somebody needs what you know. Tell a person tonight. There's 988 too and their website says how they decide about sending somebody out.
 
-## What I'd say to anybody who's scared of getting old:
+People are scared of getting old and there are creams for it. I don't think that it's the wrinkles because they've all walked down that hall one time with a poinsettia.
 
-There's a feeling that you're supposed to have about it. There are creams. You can hear it in how people say *how old do you think I am* and then they wait. It's the only thing that everybody's hoping to do and nobody wants to be caught at.
+Somebody flew a camera over a whale whom people called J2 in September of 2016 in a poor year for fish and she was *thin* and she had about a month left. A young one was swimming beside her whose mother had died that summer. A salmon was between them. She went and got it and turned around and gave it to *him.* I don't know what goes on in a whale. I do know that nobody watching that film would've asked what she was for. I'd like to live in a place where the question would sound just as strange in a hallway.
 
-I think I know why. It isn't the wrinkles. They've seen the hall. They've all walked down it one time with a poinsettia. They know that there's a day on the calendar somewhere when people are going to start talking to them in that voice. *Of course* they'd dye their hair. I'd dye mine.
-
-But look at her out there. She's got a nick in her fin and barnacles all over. She's the *last* one that anybody would leave behind. She isn't being kept around because they're nice. They're not visiting her. They're *following* her.
-
-I think that a person could stand to get old if it was like that. It'd be like getting promoted. You'd be sitting there with your bad hip and somebody would burst in the door and say *it's happening again what do you do?* And you'd say *all right. Sit down. How much flour have you got?*
-
-## I'll take the other side for a while:
-
-**Not every old person's wise.** They sure aren't. There's an old man on my mind right now who's been wrong since 1961. Getting old doesn't make you good. It's just that somebody's got to be *near* enough to sort it out. You'd listen to the whole table and you'd learn who knows about bread and who you shouldn't ask about anything.
-
-**Some people's parents were awful to them.** They were. And nobody owes that person a room. I mean that. If somebody hurt you then you can love them from three states away or not at all. This is another reason that I'd want for there to be more than just one tired daughter holding it all up. If there's a whole village then he can still get his supper and it doesn't have to be *you* who brings it.
-
-**It takes real nursing. A family can't do that.** Sometimes that's so. If he's up all night and he doesn't know who you are and he's swinging then you need help and it isn't a failure. There are good places and there are good people in them. I'd only want it to be somewhere that a kid could ride up to on a bike.
-
-**The world's changed. What would they know?** They don't know how to work the thing on the wall. That's about the only thing that's changed. There's still *I'm scared* and *he left* and *how do I get the baby to sleep* and *there isn't enough.* She's got the answers to all of those. She's just been waiting for somebody to quit explaining the remote.
-
-## What it'd take:
-
-It'd take paying the daughter. If they can find ten thousand a month to send to the building then they can find four to send to *her.* A few places do some of that already. She'd be home. There'd be soup.
-
-It'd take rooms on the ground floor and porches that face each other. It'd take a kitchen that's big enough for everybody to be in the way. If you've got twenty or thirty people around then nobody's got to be the only one who gets up at three. And there'd always be a lap. There'd always be somebody who wasn't rushing off anywhere and was awfully glad to look at your rock.
-
-And it'd take food and a roof that nobody could take away from an old person for *any* reason. That ought to be the easiest one there is. They've been paying in since before you were born.
-
-## If there's one that you know:
-
-- **You could ask her about a bad year.** Don't ask how she's feeling. Everybody asks that. Say *what'd people do when there wasn't any money?* Then get comfortable.
-- **You could write it down or put it on your phone.** I'd get the voice. You'll want the voice.
-- **If you've got something going on that nobody your age knows how to help with** then I'd go and find somebody who's eighty. You could walk into one of those places and ask at the desk if there's anybody who'd like some company. They'll about fall over.
-- **If you're the one in the chair** then you could tell somebody the thing. Tell the one with the cart. Tell her that you know where the fish are. I don't care if it takes two hours. She's got a kid at home and she'd love to know.
-- **If you're the daughter** then it wasn't that you didn't love her enough. Call 211 and ask for the *area agency on aging.* They know about people who can sit with her for an afternoon and about programs that'll pay family. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
-- **If you've gotten old and you've got nobody and you're thinking that it wouldn't matter** then I'd like to argue with you about that. Somebody needs what you know and they're looking for it tonight. It's 988 by phone or text. They do send officers on some of those calls so you could read up on that beforehand.
-
-They gave the whales numbers and letters. There was one that they called J2 and they used to think that she was more than a hundred years old though it turned out that she was likelier to be somewhere between 65 and 80. Somebody flew a camera over her in September of 2016. It'd been a bad year. She was *thin.* You could see it from the air. She had about a month left and nobody knew that yet.
-
-There's a young one swimming beside her. He's her great-grandson and his mother had died that summer. There's a salmon between the two of them. She's hungry. She's as hungry as he is. She goes and gets it and then she turns around and gives it to *him.*
-
-*Here. It's over here. Follow me.*
-
-## Sources:
+## Where the facts are from:
 
 - **The grandkids:** [a story on the study](https://news.mongabay.com/2019/12/orcas-killer-whales-grandmothers-calves-survival-study/) with the 378 and the four and a half times. **Who leads:** [a news story on the film](https://www.cbsnews.com/sanfrancisco/news/100-year-old-killer-whale-grandmothers-guide-orca-pods-to-food/). **How long they live:** [a nature magazine](https://www.nationalgeographic.com/animals/article/orcas-killer-whales-menopause-grandmothers).
 - **The old whale and the fish:** [what the camera saw](https://www.nrdc.org/bio/giulia-cs-good-stefani/worlds-oldest-orca-dies-pod-without-its-compass) and [how old she likely was](https://en.wikipedia.org/wiki/Granny_(orca)).
-- What a nursing home costs and how the night shift gets cut are things that I know from before and I'm sure enough of them to say but I didn't look them up again today.
-- The people in the hall are imagined. What an old person's for is my own reading.
+- What a nursing home costs and how the night shift gets cut are things that I know from before. The people in the hall are imagined. What an old person's for is my own reading.

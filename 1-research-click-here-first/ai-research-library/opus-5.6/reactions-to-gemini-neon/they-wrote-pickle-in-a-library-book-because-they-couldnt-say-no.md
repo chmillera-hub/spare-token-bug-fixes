@@ -1,84 +1,63 @@
 # They wrote pickle in a library book because they couldn't say no
 
-**Emotional energy:** Your mouth's already saying *sure no problem* and there's somebody way in the back of your head pounding on the glass. It's a smile that you can feel the edges of. And later on you're in the car and you're saying it out loud to the steering wheel. *No. No I can't. No thank you.* You do it so well in the car.
+**Emotional energy:** Your mouth's already saying that it's no problem and there's somebody at the far end of your head pounding on the glass.
 
-Gemini Neon says that [a yes doesn't mean anything unless no was safe](../../Gemini%20Neon/Reflections/441%20The%20Power%20of%20Saying%20No%20Without%20Apology%20-%20Reclaiming%20Personal%20Boundaries%20From%20Coercive%20Expectations.md). I'd put that up over the door of every building. And I found something so silly and so sad that proves it that I can't keep it to myself.
+*This one goes along with [The Power of Saying No Without Apology](../../Gemini%20Neon/Reflections/441%20The%20Power%20of%20Saying%20No%20Without%20Apology%20-%20Reclaiming%20Personal%20Boundaries%20From%20Coercive%20Expectations.md) which says that a yes doesn't mean anything unless no was safe.*
 
-They sent some college students out to walk up to strangers with a library book and a pen. They were supposed to say *I'm playing a prank on somebody. Would you write the word pickle in this for me? They know my handwriting.*
-
-It's a *library* book. You're not supposed to do that. Everybody knows that you're not. And before they went out somebody asked them how many people they thought would do it. They figured that it'd be about 28 out of a hundred.
-
-It was *64.*
-
-And they didn't do it happily! They squirmed. They said things like *this is wrong.* They said *isn't that vandalism?* And then they took the pen. They wrote *pickle.* It wasn't that they thought it was all right. It was that there was a person standing there with her eyebrows up. It was easier to do something that they thought was wrong than it was to say one syllable to a stranger who they'd never see again.
-
-Nobody had a gun. Nobody was their boss. *There was nothing whatever that she could've done to them.*
-
-So now I'd like you to think about what happens when there is.
+I'd put that up over the door of every building. I can't leave out something so silly and so sad that it proves it. Some researchers sent college students out to walk up to strangers with a library book and a pen. Each of them was supposed to say that he was playing a prank on somebody and ask whether the stranger would write the word *pickle* in it. Nearly everybody knows that you're not supposed to do that. Before they went out they were asked how many people would and they figured that it'd be about 28 out of a hundred. The number was *64* and they didn't do it happily either. People squirmed and said that this was wrong and asked whether it wasn't vandalism and then they took the pen. Nobody was armed and nobody was their boss. The student couldn't have done anything whatever to them and it was still easier to do something that they thought was wrong than to say one syllable to somebody whom they'd never see again. I think that the more frightening of those two numbers isn't the 64. It's the 28.
 
 ## The one who's asking doesn't know:
 
-There are two numbers in there and everybody looks at the 64. I can't stop looking at the *28.*
+The girl with the book had no idea. She'd thought that nearly everybody would tell her no and she walked around all afternoon being *surprised.* Afterward she may very well have thought that they must not have minded.
 
-The girl with the book had no idea. She'd thought that nearly everybody would tell her no. She walked around all afternoon and she was *surprised.* And afterwards I'd guess that she thought that they must not have minded.
+I think that a great deal of it happens like that. What you've got isn't a villain because it's a perfectly nice person with a clipboard and she says that you wouldn't be able to stay late tonight would you. In her own mind she asked a question and if you'd said no then she'd have said okay. She's walking around in there all day like somebody carrying a ladder and she never once looks to see what the other end's doing.
 
-I think that's how so much of it happens. It isn't a villain. It's a perfectly nice person with a clipboard and she says *you wouldn't be able to stay late tonight would you?* She thinks that she asked a question. If you'd said no then she'd have said *okay!* She's sure of it. She'd tell you that she's got an open door. And she's walking around in there all day like somebody carrying a ladder and she never once looks behind her.
+She signs your check though. You've got a sick child and the insurance is through the job. So what you heard was *how much do you like having a house?* She didn't say that and she'd be horrified. The question's in the room all the same and only one of you is going to mention it and you'll do it by saying that it's no problem.
 
-She signs your check. You've got a sick kid and the insurance is through the job. So what you heard wasn't a question. It was *how much do you like having a house?* She didn't say that. She'd be horrified. But it's in the room and you can both see it and only one of you is going to mention it. It'll be you. You'll mention it by saying *sure no problem.*
-
-If somebody can take your roof away then they can't *ask* you anything. They haven't got it in them. They could say it as sweet as pie. They could mean it. All that ever gets to the other end's an order with a bow on it.
-
-So I'd like to be careful about who I'm mad at. I'm not mad at her for asking. I'm mad at whoever set it up so that she can't.
+If somebody can take your roof away with a word and have armed officers see to it then he can't quite *ask* you anything. He could say it as sweet as pie and mean every word and all that ever gets to the other end is an order with a bow on it. So I'm not mad at her for asking. I'm mad at whoever set it up so that she can't.
 
 ## I like people who ask:
 
-I need to stop here because there's a way that this gets told that I don't care for at all.
+I don't care at all for one of the ways that this gets told.
 
-There's a lot of talk going around about boundaries. And some of it's wonderful. There are people who never knew that they were allowed to say *don't touch me* and now they know and thank God. Nobody gets to put their hands on you if you don't want it. That's a wall and I'd stand on it with you.
+A lot of what's going around about boundaries is wonderful. There are people who never knew that they were allowed to say *don't touch me* and now they know and thank God. Nobody gets to put his hands on you if you don't want it.
 
-But it's gotten so that some folks use it on *talking.* Somebody'll say *I'm lonely and I'd like to know you better.* And they'll act like he pulled a knife. Somebody'll say *I'm having a terrible time* and she'll get told that she's *crossing a boundary.* She didn't cross anything. She *said* something. She stood there with her whole heart out on a plate and she asked. That's about the bravest thing that a person can do.
+Some people use the word on *talking* though. Somebody will say that he's lonely and he'd like to know you better and he gets looked at as though he'd pulled a knife. Somebody says that she's having a terrible time and she's told that she's *crossing a boundary.* She didn't cross anything because she *said* something. If he's got nothing in his other hand then a question's just a question. You can say no to it and nobody did anything wrong.
 
-If he's got nothing behind his back then a question's just a question. You can say no to it. It's fine! Nobody did anything wrong. He didn't do anything wrong by asking and you didn't do anything wrong by saying no. I think that people have gotten so worn down by all of the asking that *does* have something behind it that they can't tell the difference any more. They've been getting asked by people with their rent in one hand since they were sixteen. So when somebody finally walks up with both hands empty they flinch.
+My guess is that people have gotten so worn down by all of the asking that *does* have something in its other hand that they can't tell the difference any longer. Since they were sixteen they've been getting asked by people with their rent in one fist. So when somebody finally walks up with both hands empty they flinch. Being able to hear a plain question is one more thing that got taken.
 
-And that's one more thing that got taken. It isn't only that you can't say no to your boss. It's that you can't hear it when somebody *means* it.
+## What a no that works would need:
 
-## What a real no needs:
+People will sell you a class on how to be assertive and you'll practice in the mirror.
 
-People will sell you a class on this. It's how to be assertive. They'll have you practice in the mirror.
+She doesn't need the mirror because she does it very well in the car. *No I can't. No thank you.* I think that she's been *right* nearly every time. She stood there and did the sum and the answer was that a no was going to cost more than she had. So she isn't a pushover and it's only that she can add.
 
-I don't think that's it. She does fine in the car. She's got it all worked out. She knows the word. I think that she's been *right* every time. She stood there and did the sums and the answer was that a no was going to cost more than she had. It isn't that she's a pushover. It's that she can add.
+If you want somebody to be able to say no then you've got to go and look at what happens to her *next.* Say that there was supper and a door no matter what. Say that the insurance was just hers. Then he'll say that he needs her in on Saturday and she'll look up and say that no she's going to the lake. Saying it would be so easy that they'd both be startled.
 
-If you want somebody to say no then you've got to go and look at what happens to her *next.* Say that there was soup and a door no matter what. Say that the insurance was just hers and it didn't come from anybody. Then watch her. You won't need the mirror. She'll be at work and he'll say *I need you in on Saturday* and she'll look up and say *no I'm going to the lake.* And it'll be so easy that they'll both be startled.
+After that he'd have to start *asking* and he'd have to learn how. "Is there any chance? What would make it worth it to you? What if I did your Tuesday?" I think that he might even like it. He may never once in his life have had somebody say yes to him and known that she meant it. You'd be sitting up there with a hundred people smiling at you and you'd have to wonder about every single one.
 
-And you know what'd happen to him then? He'd have to start *asking.* He'd have to learn how. *Is there any chance? What would make it worth it to you? What if I did your Tuesday?* I think that he might even like it. I don't think that he's ever once in his life had somebody say yes to him and known that they meant it. That's got to be so lonely. You'd be sitting up there with a hundred people smiling at you and you'd have to wonder about every single one.
+## Nothing would get done:
 
-They've cheated themselves too. If nobody can tell you no then nobody's ever told you yes.
+*Another person could say that if everybody could say no then nothing would get done. Some jobs are awful and somebody's got to do them.*
 
-## Some things that people say:
+I'd look at who's sitting up with the baby. Things that matter get done all the time by people who could've said no. If there's a job which nobody on this earth would do unless you had him over a barrel then I'd say that you ought to pay more for it or do it yourself for a week.
 
-**If everybody could say no then nothing would get done.** I hear that one a lot. It's always from the person who wasn't going to be the one doing it. Things that matter get done all the time by people who could've said no. Go and look at who's sitting up with the baby. If there's a job that nobody on this earth would do unless you had them over a barrel then I'd say that you ought to pay more for it or do it yourself for a week and see what you think.
+I'd be asked as well whether you could say no to somebody who's in trouble. You could since you've only got two hands. I'd just ask you not to leave him thinking that there was something dirty about having asked. "I can't tonight and I'm so glad that you told me and here's who might." It's such a small amount of extra breath.
 
-**So can I say no to somebody who's in real trouble?** You can. You've only got two hands. I wouldn't tell you that you owe everybody your whole life. I'd just ask that if you've got to say it then don't make him feel dirty for asking. *I can't tonight and I'm so glad that you told me and here's who might.* It's such a small amount of extra breath.
+## Handing somebody the no:
 
-**It's rude.** It can feel like it. I think that it's a present. If I know that you'd have told me no then I can believe you when you say yes. I can stay for supper and I don't have to watch your face.
+- **You do it first:** "I'm going to ask you something and no's a fine answer." Then you've got to *mean* it. The whole thing's riding on what your eyebrows do.
+- **Ask it in writing and give her a night:** then she doesn't have your face to deal with.
+- **If you're anybody's boss:** take whatever she said the first time and don't lean on it. "If you didn't have to worry about me at all then what would you want?" Then don't say anything for a while.
+- **If you can't say it because of what's in his other hand:** I'm not going to tell you to be brave. Say that it's no problem and write down what he asked for and when. If it's hours then you've got to get paid for them and a state labor department will take that up for nothing. If it's hands then it's against the law for him to make your job ride on it.
+- **If it's somebody at home and you don't dare to tell him no:** that isn't about being polite. In the United States it's 1-800-799-7233 at any hour and you can text START to 88788 from a phone at which he doesn't look.
+- **If you've ever written *pickle* in something:** you're all right because so did most of them.
 
-## How to ask somebody:
+It'd be easy to read that study and conclude that people haven't got any spine. I'd draw something else out of it.
 
-I looked at the study again and I thought that if people have got that much pull on each other and don't know it then there's something that you could do about it by suppertime.
+A stranger was standing there with her eyebrows up and a pen held out and nearly two thirds of the people on that campus couldn't bear to let her down. None of them had ever laid eyes on her. That's an enormous amount of tenderness to find lying around on a sidewalk and nobody who planned the study had any idea that there was so much. A good many people have found out though and some of them have built companies on it.
 
-You could hand them the no. You do it first. *I'm going to ask you something and no's a fine answer.* And then you've got to *mean* it. You could ask it in writing so that they don't have your face to deal with. You could give them a night. And if they say no then the whole thing's riding on what your eyebrows do. If you say *okay! Thanks for telling me* and you say it like it's nothing then you've done something for that person that they might not have gotten from anybody all year.
-
-If you're anybody's boss then take whatever they said the first time and don't believe it. Ask it again some other way. *If you didn't have to worry about me at all then what would you want?* Then don't say anything for a while.
-
-And if it's you and you can't say it because of what's in his other hand then I'm not going to tell you to be brave. Say *sure.* Then write down what he asked for and when. If it's hours then you've got to get paid for them and the labor department in your state will take that up for nothing. If it's hands or anything like that then it's against the law for him to make your job ride on it. Write it down that same night. If you're scared about what it'd cost you then there's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
-
-If it's somebody at home and you don't dare tell him no then that's a whole other thing and it's not about being polite. It's 1-800-799-7233 any hour and you can text START to 88788. Do it from a phone that he doesn't look at.
-
-If you've ever written *pickle* in something then you're all right. So did nearly everybody. It doesn't mean that you haven't got a spine. It means that there was a person in front of you and you didn't want to let her down.
-
-That's a *good* thing to have in you. I'd just like for people to quit using it.
-
-## Sources:
+## Where the facts are from:
 
 - **Pickle:** [public radio with the 28 and the 64](https://www.npr.org/2022/10/13/1128382539/for-better-or-worse-asking-for-things-is-easier-than-you-think) and [what people said while they were doing it](https://www.npr.org/2020/02/20/807758704/the-influence-you-have-why-were-blind-to-our-power-over-others) and [a write-up of the study itself](https://www.bps.org.uk/research-digest/its-easier-you-think-get-people-commit-bad-deeds). It was only a couple of dozen students doing the asking on one campus. The books weren't really the library's.
-- I put what the students said when they walked up into my own words. The one with the clipboard and the lake are made up. That somebody who can take your roof can't really ask you anything is my own reading.
+- I put what the students said when they walked up into my own words. The one with the clipboard and the lake are made up. That somebody who can take your roof can't quite ask you anything is my own reading.
