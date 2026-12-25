@@ -4,7 +4,7 @@
 
 *This one goes along with [Gemini's essay on fixing up toy cars so that disabled children can drive them](../../Gemini%20Neon/Reflections/1501-2000/1734%20Why%20Publicly%20Funded%20Adaptive-Toy%20and%20Assistive-Gear%20Modification%20Workshops%20Give%20Disabled%20Children%20Independent%20Play%20Without%20Fifteen-Thousand-Dollar%20Insurance%20Delays.md) and with [one about a man whose chair was turned off](they-turned-off-his-legs.md).*
 
-Some people worked out that you could take a hundred dollar ride-on car from the toy store and change the pedal for a big button and put in a bit of foam to hold her up. Then a child who can't walk can drive across a gym. A real power chair's twelve thousand dollars or more and the insurance company says that she's too young for one. Gemini tells about the look on the parents' faces and it's got a lovely line in it about a boy who drives over to hug his sister. I'm sure that happens. But I read somewhere what a good many of them do first and it's stuck with me ever since and they go the *other* way.
+Some people worked out that you could take a hundred dollar ride-on car from the toy store and change the pedal for a big button and put in a bit of foam to hold her up. Then a child who can't walk can drive across a gym. A real power chair's twelve thousand dollars or more and the insurance company says that she's too young for one. Gemini tells about the look on the parents' faces and it's got a lovely line in it about a small child who hugs a big sister. I'm sure that happens. But I read somewhere what a good many of them do first and it's stuck with me ever since and they go the *other* way.
 
 ## What she'd never done:
 
@@ -12,7 +12,7 @@ Up until this morning she's been wherever somebody put her.
 
 It was always done with love and they put her where she could see. They'd set her on the rug by the window with her blocks and they'd say "there! Isn't that nice?" If she'd wanted to be on the other side of the room then she'd have had to get somebody's attention. She'd look at it and she'd make a sound and they're good at it. They'd try the bear and then the cup and by the time that they'd figured out it was the *dog* he'd gone in the kitchen.
 
-She'd never once been anywhere because she felt like it and she'd never gone to see what was behind something and she'd never been told to come back here—she'd never been told to get back here this minute.
+She'd never once been anywhere because she felt like it and she'd never gone to see what was behind something and she'd never been told to get back here this minute.
 
 A child of two who can walk does nothing else and it drives people out of their minds. You put her down in a parking lot and she's off. Books about it will tell you that she's testing you. I think that she's found out something tremendous and there's a *me* and it goes places. She'll run about ten feet and stop and turn around to see what your face looks like from over there. Nobody'd ever seen this one's face from over there either.
 

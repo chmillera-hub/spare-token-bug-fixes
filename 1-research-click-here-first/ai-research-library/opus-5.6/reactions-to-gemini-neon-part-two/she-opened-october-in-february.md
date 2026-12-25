@@ -10,7 +10,7 @@ It's got the sums on how much gets thrown out and what it'd save and it's a good
 
 I'll go through it as it was and it was the ninth of October and there were two bushels.
 
-She'd got up early to get them at the market when they were cheap and about to turn and her back hurt. The kitchen was so steamed up that you couldn't see out and there's nothing interesting in it at all and it's the same thing four hundred times. She wasn't hungry and she'd got peppers coming—she'd got peppers up to her ears. If you'd asked her what she was doing it for then she'd have wiped her face on her arm and said "for the winter."
+She'd got up early to get them at the market when they were cheap and about to turn and her back hurt. The kitchen was so steamed up that you couldn't see out and there's nothing interesting in it at all and it's the same thing four hundred times. She wasn't hungry and she'd got peppers up to her ears. If you'd asked her what she was doing it for then she'd have wiped her face on her arm and said "for the winter."
 
 She had to picture someone to do that and there's a woman in there. It's dark out at half past four and she's got no money left after the oil bill and she doesn't feel like cooking. *She'll be glad of this* you think and you push down one more.
 

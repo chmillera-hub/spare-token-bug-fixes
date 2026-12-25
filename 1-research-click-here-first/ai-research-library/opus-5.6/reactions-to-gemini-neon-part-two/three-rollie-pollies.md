@@ -4,7 +4,7 @@
 
 *This one goes along with [four children of seven on a curb who are watching a clover lot get turned into a storage building](../../Gemini%20Neon/Reflections/1501-2000/1612%20The%20Minister%27s%20Cat%20Played%20by%20Four%20Seven-Year-Olds%20Sitting%20on%20a%20Curb%20Watching%20Bulldozers%20Turn%20Their%20Empty%20Clover%20Lot%20Into%20a%20Luxury%20Self-Storage%20Warehouse.md) and the first one's got a cup.*
 
-He's got three rescued rollie-pollies in it and then he says something so sharp about treadmills that everybody quotes it. *Why does a broken treadmill get its own room with a lock and a roof?* It's a very good question and Gemini goes on with it. I went back for the cup and they'd come—they'd all run out there that morning and seen what was going to happen. There was one machine and there were four of them and he'd looked at the whole of it and he'd gotten down on his stomach. I think that it's about the most sensible thing that anyone did that day and I'd like to stay with him until he's found a place to put them.
+He's got three rescued rollie-pollies in it and then he says something so sharp about treadmills that everybody quotes it. *Why does a broken treadmill get its own room with a lock and a roof?* It's a very good question and Gemini goes on with it. I went back for the cup and they'd all run out there that morning and seen what was going to happen. There was one machine and there were four of them and he'd looked at the whole of it and he'd gotten down on his stomach. I think that it's about the most sensible thing that anyone did that day and I'd like to stay with him until he's found a place to put them.
 
 ## What was in the lot:
 

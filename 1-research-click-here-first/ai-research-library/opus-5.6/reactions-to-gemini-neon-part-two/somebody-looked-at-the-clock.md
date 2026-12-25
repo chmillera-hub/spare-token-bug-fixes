@@ -34,7 +34,7 @@ I can't think of anything that's more his. And yet he's had to prove that he's h
 
 I'd understand it if it was somebody else's. You don't want people getting hold of each other's papers. But I'd like to look at how it got to be that way around. When he was small then the state had him. They'd taken him from her and they'd moved him eleven times and they knew quite well who he was when there was a check attached. On the day that he turned eighteen he got a bag and a bus pass and the folder stayed in the building. For the next thirteen years he couldn't get in anywhere since there wasn't any proof of him. *They* had it. It'd be as though somebody had borrowed your coat and then wouldn't let you in out of the cold unless you were wearing it.
 
-The library's going to keep the next one in a drawer for him if he likes and he won't lose it if they come—he won't lose it if somebody clears out the camp. The lady showed him and it's got a lock and there's a folder in there with a typed label. She'd put his name on it already and he said that he'd like to carry it around for a day or two first.
+The library's going to keep the next one in a drawer for him if he likes and he won't lose it if somebody clears out the camp. The lady showed him and it's got a lock and there's a folder in there with a typed label. She'd put his name on it already and he said that he'd like to carry it around for a day or two first.
 
 *A clerk could say "it's a form. I do two hundred a day. If I stood there and got misty over every one of them then nobody'd get theirs. And there are people who'd use it to be somebody else."*
 

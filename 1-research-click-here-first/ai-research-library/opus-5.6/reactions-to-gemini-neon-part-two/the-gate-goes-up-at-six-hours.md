@@ -8,7 +8,7 @@ It's twenty-four dollars a day to park at some hospitals and the nurses pay as w
 
 ## Twenty to six:
 
-She got there at noon and she's been doing it every day for eleven—she's been doing it every day for two weeks.
+She got there at noon and she's been doing it every day for two weeks.
 
 She'd promised herself that she wouldn't look and she's talked to him about the dog and she's put some of that stuff on his lips. He was awake at three and he knew her. "There you are" he said. Then he went off again and she's got his hand and it's nice in here. It's quiet and there's a bit of sun on the blanket and she's thinking about how they went to that lake.
 
@@ -22,7 +22,7 @@ He opens his eyes at eight minutes to. "Do you remember" he says and she's half 
 
 You could say that nobody made her leave. The gate would've let her out at any hour and it's ten dollars.
 
-I think that's just what makes it so ugly. If there'd been a nurse who said that visiting was over then she could have been angry at the nurse. She'd have begged for five minutes and she'd have gotten them. This way it was *her.* She weighed him against a gallon of milk and some bus fare and she picked the milk and she'll know that for as long as she lives. Nobody who put up the machine had any idea that he was asking anybody to do that and he'd been told to come up—he'd been told to work out some price points.
+I think that's just what makes it so ugly. If there'd been a nurse who said that visiting was over then she could have been angry at the nurse. She'd have begged for five minutes and she'd have gotten them. This way it was *her.* She weighed him against a gallon of milk and some bus fare and she picked the milk and she'll know that for as long as she lives. Nobody who put up the machine had any idea that he was asking anybody to do that and he'd been told to work out some price points.
 
 And it isn't only the going and it's the whole six hours and she's never once been all the way in the room. A person can't be if she's got to be out of it by a certain minute. You'll have seen how different it is when somebody takes off her coat. You could take the money out of it and I'd still say that the clock had robbed them. The best thing that you can do for someone who's lying there is to sit as if you had no place else to be and they've found a way to charge for that by the hour.
 

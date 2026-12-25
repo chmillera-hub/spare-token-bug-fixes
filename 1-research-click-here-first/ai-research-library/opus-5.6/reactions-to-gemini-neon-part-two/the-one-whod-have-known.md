@@ -30,7 +30,7 @@ So he's on the interstate listening to the ball game and he's got the piece that
 
 ## What you can't see from the box:
 
-That's what I find so hard to—that's what I'd most like people to look at and they can't tell.
+That's what I'd most like people to look at and they can't tell.
 
 If you've got a hole in a wall then you see the hole. If you've got twelve people who've all had the same sort of a life then it feels like *agreement.* They'll go around the table and nobody's got any trouble with it. They'll think that it was very clear. The foreman'll say later on that it was a good group and that they'd worked well together and they'd done everything that they were asked to do with great care and they'd done it with one eye shut.
 

@@ -12,7 +12,7 @@ Admiration's the same trick going the other way and she doesn't know how you do 
 
 And I'd put charity in with those when there's a photographer and I don't mean the giving. I mean the big cardboard check and the turkeys and a lady who's got to hold hers up a bit and smile. Sometimes there's a man in the middle of that picture who put her rent up two hundred dollars in the spring and the others will only hurt your feelings. That one's taken your supper out of the back door and is handing it to you at the front.
 
-In all three of those there were two people who could've been on a level and one of them's been moved. She's up on a pedestal or down in a hole and it comes to—it amounts to the same thing since you can't sit next to anybody on either one.
+In all three of those there were two people who could've been on a level and one of them's been moved. She's up on a pedestal or down in a hole and it amounts to the same thing since you can't sit next to anybody on either one.
 
 ## The ones that shut the subject:
 

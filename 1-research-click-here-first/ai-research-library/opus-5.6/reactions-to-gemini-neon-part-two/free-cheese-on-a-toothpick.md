@@ -22,7 +22,7 @@ It says *for paying customers only.* I'd like to be seven and have to take that 
 
 She's going to notice that the people who walk in haven't paid yet. You pay on the way out. So how did the door know? It opened by itself for a man who only wanted to see if his wife was in there. It opened for two boys who had no plans to buy anything. Then an old man walks up in rubber boots and it shuts. The sign's telling you about money and the switch is about *boots.* A person made up his mind from what somebody looked like and he's got a sign to stand behind.
 
-Teachers go to such trouble over that. You mustn't leave somebody out because of his clothes. I'd think that a girl of seven who's paying attention would put those two things side by side and wonder if the grown-ups know. That's what I keep hearing under everything that the four of them say and it isn't outrage and they're giving us—they're giving everybody the benefit of the doubt. They think that there must've been a mistake.
+Teachers go to such trouble over that. You mustn't leave somebody out because of his clothes. I'd think that a girl of seven who's paying attention would put those two things side by side and wonder if the grown-ups know. That's what I keep hearing under everything that the four of them say and it isn't outrage and they're giving everybody the benefit of the doubt. They think that there must've been a mistake.
 
 ## What the store would say:
 

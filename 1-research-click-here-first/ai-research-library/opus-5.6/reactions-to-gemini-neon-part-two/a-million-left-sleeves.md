@@ -34,7 +34,7 @@ It isn't that the work's dull though it is. I think what wears people down is th
 
 *Someone could say "that's how come a coat costs forty dollars and not four hundred. Before that most people had one and they were buried in it. I wouldn't go back and neither would you."*
 
-I wouldn't. A child who's got a warm coat for forty dollars is worth a great deal and I don't want to be the one who tells her that it lacks soul. But the woman who sewed it was paid about sixty cents of that and it could've been two dollars and nobody would have gone cold. They could've let her move around as well and there's no law of nature which says that she's got to do sleeves for thirty years. Do sleeves in March and pockets in April and know by Christmas what she's part of. Some factories tried that and the coats were fine and it's only that she'd have gotten harder to replace—it's only that she'd have gotten to be somebody whom you couldn't replace by Thursday.
+I wouldn't. A child who's got a warm coat for forty dollars is worth a great deal and I don't want to be the one who tells her that it lacks soul. But the woman who sewed it was paid about sixty cents of that and it could've been two dollars and nobody would have gone cold. They could've let her move around as well and there's no law of nature which says that she's got to do sleeves for thirty years. Do sleeves in March and pockets in April and know by Christmas what she's part of. Some factories tried that and the coats were fine and it's only that she'd have gotten to be somebody whom you couldn't replace by Thursday.
 
 ## In the room with the machines:
 

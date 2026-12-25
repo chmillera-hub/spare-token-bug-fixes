@@ -24,7 +24,7 @@ It took down all four hours. If you'd like to find out about the trash then you'
 
 So the whole thing's sitting out there in broad daylight and it's as safe as if it were at the bottom of the sea. I'd go so far as to say that it's *safer* than if they'd met in secret. If they'd locked the door then somebody would've wanted to know why and this way when you object they can say very pleasantly that it's all on the website.
 
-It's a trick that's used a good deal and I don't always think that it's on purpose. You'll be told that it was in the packet and it's on page nine. We sent an email—they sent an email and there was a notice posted for thirty days in the basement of the annex. In each case a person did put it where you *could* have seen it and he's quite sure that this is the same as telling you. I'd make him try it at home. "I left a note about it in the glove compartment dear. It's been there since March."
+It's a trick that's used a good deal and I don't always think that it's on purpose. You'll be told that it was in the packet and it's on page nine. They sent an email and there was a notice posted for thirty days in the basement of the annex. In each case a person did put it where you *could* have seen it and he's quite sure that this is the same as telling you. I'd make him try it at home. "I left a note about it in the glove compartment dear. It's been there since March."
 
 ## Whether it's got to be Frank:
 
@@ -34,7 +34,7 @@ There were whole parts of town where Frank never went. If you lived in them then
 
 So I wouldn't say that you've got to get Frank back. I'd say that you need the *row.* It's got to be somebody who's there every time and she's got to know enough to tell when a sentence has gone funny. She has to be able to ask out loud and she's got to tell people about it who'll care. Those four are what made him work and none of them's got anything to do with being a newspaper. It could be a retired bookkeeper and a kid from the high school. It could be eleven people who've each taken one Thursday and who write it up on a sheet and tape it in the window of the laundromat.
 
-*Someone on the board could say that he's got nothing against it. He's sat there for sixteen years for ninety dollars a meeting and he'd love for somebody to turn up and they only ever come—they only ever turn up when they're mad. He puts out the chairs.*
+*Someone on the board could say that he's got nothing against it. He's sat there for sixteen years for ninety dollars a meeting and he'd love for somebody to turn up and they only ever turn up when they're mad. He puts out the chairs.*
 
 I believe him about the chairs and I'd like to shake his hand and he's lonely up there too. I think that a person on a board who means well is worse off than anybody without the row because when he votes no and it's five to two then nobody on earth knows that he did. He could be the best man in the county and he'll go home and there won't be one soul who says "I saw that." So it isn't only so as to catch people. If you're being decent in an empty room then after enough years you'll start to wonder what for.
 

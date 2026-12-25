@@ -30,7 +30,7 @@ It used to be that a man could be beaten in a back room until he'd say anything.
 
 You can see how it went from there and nobody hits him now. What they've got works a good deal better and it isn't a thing that you can point to because it's on paper and it's all been done by the book. The question stayed on the card though. It got asked so many millions of times with everyone knowing what he was supposed to say that it turned inside out. It isn't there any longer to find out if he was pushed and it's there so that nobody will ever be able to say afterward that he was. The one who was pushed has got to sign for it.
 
-I find that very hard—very heavy to look at and it'd be bad enough to do it to him. They need him to say that they didn't.
+I find that very heavy to look at and it'd be bad enough to do it to him. They need him to say that they didn't.
 
 ## What he's left with:
 

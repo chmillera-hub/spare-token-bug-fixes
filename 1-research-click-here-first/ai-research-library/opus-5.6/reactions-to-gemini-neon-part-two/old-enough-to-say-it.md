@@ -30,7 +30,7 @@ And they'll say now that nobody ever *complained.*
 
 I'd like to look at what changed and he didn't get any braver. He'll tell you so himself. "I'm eighty-two and nobody can fire me."
 
-He's got a check and it comes on—it gets there on the third Wednesday of the month whatever he said on Tuesday. He's got Medicare and he's in an apartment for seniors and they'd have a time getting him out. If you give a man a roof and a doctor and something to eat that can't be taken away because of what he says then he'll stand up at city hall. It took about a week. You could say that it's a very old experiment with a clear result and the only odd thing about it is that it's just been tried on people who are nearly dead.
+He's got a check and it gets there on the third Wednesday of the month whatever he said on Tuesday. He's got Medicare and he's in an apartment for seniors and they'd have a time getting him out. If you give a man a roof and a doctor and something to eat that can't be taken away because of what he says then he'll stand up at city hall. It took about a week. You could say that it's a very old experiment with a clear result and the only odd thing about it is that it's just been tried on people who are nearly dead.
 
 What if he'd had it at thirty? I don't mean that he'd have quit. I'd guess that he liked the brass. But he'd have been able to turn around in that cage and say "I beg your pardon?"
 

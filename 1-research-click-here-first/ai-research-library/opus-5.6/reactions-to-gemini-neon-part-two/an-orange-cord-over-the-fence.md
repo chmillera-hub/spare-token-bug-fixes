@@ -36,7 +36,7 @@ On that Thursday there was a family three doors down on the *even* side who'd ha
 
 No one had been cruel about it and they hadn't *known.* She'd told people that she liked candles. When a storm does it then it's nobody's fault and you can say so and everyone's out in the road in boots. If it's a bill then you'd sooner freeze than have it get around. So you've got the same dark house twice and one of them's got eleven people running toward it and the other's got its curtains shut.
 
-I think that it's one of the most useful things that a storm ever shows. It turns out that people would've come—that they'd have gone out in the snow for you all along and what was missing was a way for them to find out that wasn't shameful.
+I think that it's one of the most useful things that a storm ever shows. It turns out that people would've gone out in the snow for you all along and what was missing was a way for them to find out that wasn't shameful.
 
 *A sensible man would tell you that you're going to burn somebody's house down. Those cords aren't made for that. You run a heater off of three of them in the snow and it'll melt in the wall and then you've got no house and no lights.*
 

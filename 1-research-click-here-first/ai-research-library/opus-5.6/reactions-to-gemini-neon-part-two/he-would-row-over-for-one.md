@@ -57,7 +57,7 @@ Some places have worked it out though. They've kept the big ones on the main roa
 - **If you've been told that they can't do it for just you:** somebody used to.
 - **If you've got a frog:** he'd have liked to see it.
 
-The post's still there. It's in some weeds behind a pump station and the bell's gone and there's a rusted loop where the rope went. A man was fishing down below and he was old and he said that his grandfather had been the last one. I asked him—you could ask him whether it wasn't a dreadful life and he'd reeled in a bit and he thought about it.
+The post's still there. It's in some weeds behind a pump station and the bell's gone and there's a rusted loop where the rope went. A man was fishing down below and he was old and he said that his grandfather had been the last one. I asked him whether it wasn't a dreadful life and he'd reeled in a bit and he thought about it.
 
 "He used to say that he never once got over there and found nobody" he'd have told you.
 

@@ -12,7 +12,7 @@ When you lie down you're doing something that no other time of day asks of you. 
 
 If the house caught fire you wouldn't know. If your little boy stopped breathing then you might not know it. For that whole time you're counting on it that somebody's paying attention and you never say so since it'd keep you up. A woman's looking at the pressure in the water main. A man's at the firehouse and he's asleep too but he's asleep in his socks. There's a nurse and a baker and a person at a desk who picks up when it's 911. In a house with a baby one of the two is always sleeping a bit less than the other one. Animals do it. A herd's never all down at once.
 
-So it isn't that some people work at night and it's that sleep comes in—that sleep needs two people and one of them doesn't get any. That's been true for as long as there've been leopards. It's as near as I can get to the first job that there ever was. *You lie down. I'll sit up.*
+So it isn't that some people work at night and it's that sleep needs two people and one of them doesn't get any. That's been true for as long as there've been leopards. It's as near as I can get to the first job that there ever was. *You lie down. I'll sit up.*
 
 And it's such a big gift that people have mostly quit seeing it. You'd thank somebody for passing the salt. I don't think I've ever heard anybody say thank you for last night.
 

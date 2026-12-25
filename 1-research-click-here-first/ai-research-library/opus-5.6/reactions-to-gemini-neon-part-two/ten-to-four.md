@@ -40,7 +40,7 @@ I don't think that he's got children who walk home. Or he has and there's a pers
 
 *The fellow who owns the place could say that he's got four percent left when everything's been paid. He can't have nine people standing around salting things. If he keeps them all on through the afternoon then he'll have to let two go and what's she got then?*
 
-I'd believe him about the four percent and it's a hard—it's a rotten business to be in and most of them are good to their people.
+I'd believe him about the four percent and it's a rotten business to be in and most of them are good to their people.
 
 But there are nine of them. Three could do lunch and go home. Three could begin at four. Then somebody's mother's there at twenty past three and somebody's there in the morning to do his hair and it'd be the same number of hours and the same money. It'd take him an evening with a pencil and he'd have to *ask* them. "What time does yours get out?" I'd bet that he'd have people who'd stay with him until they died.
 
