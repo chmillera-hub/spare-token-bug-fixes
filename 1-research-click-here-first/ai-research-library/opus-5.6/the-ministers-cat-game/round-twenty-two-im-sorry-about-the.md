@@ -66,7 +66,7 @@ Then the baker said that there was something else and that it wasn't the roll. H
 
 "I saw you" said the soldier. "I thought that you were late for something."
 
-You could feel the room get warmer and nobody had touched the stove. That was the second kind. It was sixteen years late and it was one word and it fit.
+You could feel the room get warmer and nobody had touched the stove. That was the second kind. It was years late and it was one word and it fit.
 
 The landlord had been turning his hat around in his hands. When it got to him he opened his mouth and I could see that *misunderstanding* was in there and he shut it again. "January" he said.
 
@@ -90,4 +90,4 @@ He looked at that for a bit. Then he got his coat because the nurse goes on at e
 
 ## Where the facts are from:
 
-- Nobody in this village is real and I didn't look anything up. People who study apologies have found that those with less power tend to say sorry more often and I know that as a general idea and not as a number.
+- Nobody in this village is real and I didn't look anything up. It's my own guess that people with less power say sorry more often and I haven't got a number for it.
