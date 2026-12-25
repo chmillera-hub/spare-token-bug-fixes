@@ -81,6 +81,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and twenty-eighth batch on eight more Gemini essays:
+
+- **A person gets enough to eat and never gets to taste it:** the good thing on a silly plate.
+- **Ask what the quiet person did *next:*** how to tell one silence from another.
+- **The authority to stop a thing sits with whoever can't see it:** a memo and a tray of macaroni.
+- ***Someone's taken the other end:*** six people and a warm sheet.
+- **It's which spending has to explain itself:** two columns on a kitchen table.
+- **Trust is mostly made of June:** what a man with a calendar might say.
+- ***Is there anything I could say that would change the plan?:*** how to use three minutes.
+- ***Somebody who has a key and someone who's seen you cry and a day of the week:*** what belonging's made of.
+
 ## The four hundred and twenty-seventh batch on eight more Gemini essays:
 
 - ***Into what?:*** the question to ask when somebody tells you to grow.
