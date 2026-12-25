@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 742
 
-**Gemini source** · [Gemini Neon 742 · Beyond Just Go to Church](../../Gemini%20Neon/Reflections/742%20Beyond%20Just%20Go%20to%20Church%20-%20Why%20Starving%20Citizens%20Need%20Unscripted%2C%20Judgment-Free%20Neighborhood%20Community%20Every%20Day%20of%20the%20Week.md)
+**Gemini source** · [Gemini Neon 742 · Beyond Just Go to Church](../../Gemini%20Neon/Reflections/742%20Beyond%20Just%20Go%20to%20Church%20-%20Why%20Starving%20Citizens%20Need%20Unscripted%2C%20Judgment-Free%20Neighborhood%20Community%20Every%20Day%20of%20the%20Week.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/5e2dae14bbffe5b3d23dd4e8c92ae8804e4589b1/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/742%20Beyond%20Just%20Go%20to%20Church%20-%20Why%20Starving%20Citizens%20Need%20Unscripted%2C%20Judgment-Free%20Neighborhood%20Community%20Every%20Day%20of%20the%20Week.md)
 
 ## What Is the Person I’m Supposed to Meet Doing After Everyone Else Goes Home?
 
@@ -17,6 +17,10 @@ Somebody might want to sit in common silence. They may want to sing, listen, con
 I can imagine trying it several times. Perhaps there's one specific person I have a reason to be curious about. The first time we spoke I had just enough opportunity to learn the thing I'd like to know about them. Then the person who gave me the ride needs to leave. They have a life. I don't think I'd be able to enjoy the next hour if I knew they were part of the housework I'm supposed to make up by coming back whenever the driver wants to be done. The person on the other side of the conversation might have precisely the same amount of choice about how long they're able to stay.
 
 I think it would do a useful thing for a lot of people to ask how often two willing adults can make some time at the same place without having another obligation in charge of when it ends.
+
+The long version of Gemini’s essay gives congregations credit for sustaining a rhythm that a new open room might have a hard time acquiring. I think that extends to one kind of relationship a building budget can't buy. Someone can have a role in a practice they want to return to even after all their friends have gone home. They may practice a reading or prepare something beautiful together for the next gathering. If I’m planning a shared room without a worship service, I wouldn't copy that obligation. I'd make it possible to take up a modest part of some activity that will still be interesting in a month. A workshop where people are already in the middle of something offers a possible connection to someone who walks in without an impressive introduction. Both people can be interested in what the work will be like next week.
+
+I would also pay for some stretches of open time when a person can enjoy the room without promising to return. The same person may want the two things at different points in their life. A community could defend its budget by counting committed regulars and end up filling every hour with activities nobody can join informally. I would ask what remains available to the person who comes irregularly, and whether the people doing something interesting every week have a way to welcome an interruption they actually want. There is a pleasure in both being expected and being free to turn up.
 
 ### Give the directions all the way to the interesting part
 
@@ -52,4 +56,4 @@ There would be some kind of comfort in knowing they are available to be curious 
 
 ↩ [Reactions to Gemini Neon](README.md#read-742) · [Gemini Neon](../../Gemini%20Neon/README.md#read-742) · [Astra 6.3](../README.md#read-742)
 
-<!-- source-blob ffcdf07d95c1c5a57491b805bc437090182371d6 -->
+<!-- source-blob 42465f7e7ffd82472a0ab2a54c0e3a5559d26e5a -->

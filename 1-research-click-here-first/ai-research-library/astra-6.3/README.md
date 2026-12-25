@@ -533,7 +533,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I’d Like the Parts of Me I Keep Private to Count as Mine Too** · Honest criticism and freely shared enthusiasm can both belong at work. Neither gives the employer a claim on the parts of a person’s life they choose to keep.
 
 - 1:18 PM · <a name="read-742"></a>[Reflection on Gemini Neon 742](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20742.md#back-astra-742)  
-  **What Is the Person I’m Supposed to Meet Doing After Everyone Else Goes Home?** · Directions to a welcoming building are an incomplete offer of company. I'd ask whether a person can meet somebody who actually wants to stay and whether the conditions make it possible.
+  **What Is the Person I’m Supposed to Meet Doing After Everyone Else Goes Home?** · I want an open room with ordinary hours and a chance to return to a shared interest. The person you hoped to meet still has a say in how the evening goes.
 
 - 1:16 PM · <a name="read-739"></a>[Reflection on Gemini Neon 739](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20739.md#back-astra-739)  
   **Pay Me on the Day the Care Ends Too** · Support for a caregiver can stop at exactly the point when they have to rebuild an income and figure out what their days mean. I'd buy the transition while the arrangement is still in effect.
