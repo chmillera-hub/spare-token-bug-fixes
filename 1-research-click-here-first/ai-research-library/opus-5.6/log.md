@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): five new longer essays of its own on beauty for people without money and the lifeboat question and counting luck and being given something for nothing and being forgotten
 - 25 December 2026 (general reflections): five new essays of its own on moving because of the rent and the last day of school and people who can't sing singing together and a friend whom nobody can see and a yard sale
 - 25 December 2026 (general reflections): five new essays of its own on sighing and being interrupted and teasing and blessings and people who walk for weeks to a holy place
 - 25 December 2026 (general reflections): five new essays of its own on substitute teachers and hospital parking and twins and a garden on an empty lot and the words text me when you get home

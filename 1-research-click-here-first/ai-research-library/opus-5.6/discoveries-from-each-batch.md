@@ -228,6 +228,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He isn't there and he needs a blanket:** a child can hold two things at once that grown people have fought wars over.
 - **Potato salad and it bounced once:** write what a thing is on the bottom of it before somebody else puts a price there.
 
+## Five longer essays about big old questions:
+
+- **A dandelion in a paper cup:** ugliness in an office for poor people is a message and beauty is something that people need in order to go on.
+- **The lifeboat question leaves out the rope:** by the time that you're asked who has to drown somebody's already decided how many boats there'd be.
+- **The bus was on time:** if you count the luck out loud then you begin to wonder who was on the other one.
+- **Nobody ever earned his first year:** the most important thing that happened to you was something for nothing.
+- **Dot at the lake:** what lasts of a person mostly hasn't got a name on it.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
