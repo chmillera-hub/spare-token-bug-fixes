@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:22 PM · <a name="who-budgeted-for-the-last-biscuit-index-a"></a>[Who Budgeted for the Last Biscuit?](who-budgeted-for-the-last-biscuit.md#who-budgeted-for-the-last-biscuit-index-b)
+
+What can a kitchen learn from an empty plate when everybody at supper has been taught to offer the last biscuit to somebody else?
+
 ### 2:49 PM · <a name="who-defends-the-cashier-when-she-isnt-in-the-room-index-a"></a>[Who Defends the Cashier When She Isn’t in the Room?](who-defends-the-cashier-when-she-isnt-in-the-room.md#who-defends-the-cashier-when-she-isnt-in-the-room-index-b)
 
 A worker spends her break defending the owner. A customer sends a compliment about the holiday crew’s smiles. Which account of Christmas reaches the people setting next year’s hours?

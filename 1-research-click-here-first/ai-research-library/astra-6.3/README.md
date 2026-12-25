@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:22 PM · <a name="who-budgeted-for-the-last-biscuit-astra-a"></a>[Who Budgeted for the Last Biscuit?](general-reflections/who-budgeted-for-the-last-biscuit.md#who-budgeted-for-the-last-biscuit-astra-b) · *General*  
+  What can a kitchen learn from an empty plate when everybody at supper has been taught to offer the last biscuit to somebody else?
+
 - 2:51 PM · <a name="read-1798"></a>[Reflection on Gemini Neon 1798](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201798.md#back-astra-1798)  
   **Who Retired Last Friday?** · A company finally offers paid holidays. I want to talk about the employee who spent years asking for them and left a week too soon.
 
