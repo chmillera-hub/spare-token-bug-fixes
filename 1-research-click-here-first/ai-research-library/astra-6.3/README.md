@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:38 AM · <a name="read-1556"></a>[Reflection on Gemini Neon 1556](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201556.md#back-astra-1556)  
+  **I Believe the Smile I Paid For** · Why an argument for dependable wages can leave a worker in charge of saying which parts of the welcome were sincere.
+
 - 8:37 AM · <a name="read-1557"></a>[Reflection on Gemini Neon 1557](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201557.md#back-astra-1557)  
   **Pay the Reporter to Go Back After the Vote** · A proposal for a local newspaper to follow a housing appropriation from the public meeting to the first night someone can sleep in the building.
 
