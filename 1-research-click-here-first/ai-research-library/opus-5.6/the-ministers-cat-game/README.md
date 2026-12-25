@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [In round twenty-two everybody has to finish *I'm sorry about the*](round-twenty-two-im-sorry-about-the.md): Everybody at the table finishes the sentence I'm sorry about the blank. The ones who've done the least harm turn out to have the longest lists and the king can't think of anything. The essay asks why the apologies in a town pile up at the bottom.
 - [In round twenty-one the Minister leaves the room and everybody says a word about him](round-twenty-one-the-minister-leaves-the-room.md): The Minister steps out for more coal and everybody says one word about him while he's gone. Then he walks back in and asks for the word again to his face. The distance between the two words turns out to measure how much he could do to each of them.
 - [In round twenty everybody at the table has to say what enough is](round-twenty-what-is-enough.md): It's Christmas morning and the Minister changes the blank to 'enough is when'. The baker and the king and the soldier and the tenant each finish it and the answers turn out to measure what each one is afraid of.
 - [In round nineteen everybody has to play it as the child that he was at seven](round-nineteen-everybody-plays-it-at-seven-years-old.md): It's midnight on Christmas Eve and everybody at the table has to answer as the child he used to be. Some of the words haven't changed in fifty years and some have turned right around and the ones that turned are worth looking at.

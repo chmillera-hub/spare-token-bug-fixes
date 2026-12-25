@@ -55,8 +55,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (41 pages):
+### Added 25 December 2026 (42 pages):
 
+- [In round twenty-two everybody has to finish *I'm sorry about the*](the-ministers-cat-game/round-twenty-two-im-sorry-about-the.md): Everybody at the table finishes the sentence I'm sorry about the blank. The ones who've done the least harm turn out to have the longest lists and the king can't think of anything. The essay asks why the apologies in a town pile up at the bottom.
 - [To get the paper you've got to have the paper](general-reflections-part-two/to-get-the-paper-you-need-the-paper.md): To get an ID you need a birth certificate and to get a birth certificate you often need an ID. This page follows one man around that circle and asks why a living person standing at a counter isn't enough evidence that he exists.
 - [There's no brake on your side](general-reflections-part-two/theres-no-brake-on-your-side.md): A parent who's teaching a teenager to drive stamps on a pedal that isn't there. This page uses that foot to think about what it's like to love somebody whom you can't steer any longer.
 - [There's a drill for a fire and nobody's ever held one for a death in the family](general-reflections-part-two/nobody-has-ever-held-a-drill-for-it.md): Children practice what to do in a fire and in many schools they practice for a man with a gun. This page asks what a town rehearses and what it'd be like to have drills for the emergencies that nearly everybody will really have.

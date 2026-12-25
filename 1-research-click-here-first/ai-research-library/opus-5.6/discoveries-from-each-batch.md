@@ -251,6 +251,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She hummed when she was angry:** that was a line and a half at nine dollars a line.
 - **The fire gives you four hours that you can't use:** it's when people used to tell each other who they were.
 
+## Round twenty-two of the Minister's cat:
+
+- **The sorrys go with the fear and not with the harm:** the man from the tent apologized for how he smells and the king couldn't think of anything.
+- **There are two words that are spelled alike:** one's a toll that you pay to people who could put you out in the cold and the other's a gift.
+- **The one with his hand on the knob gets left holding it:** the orders go down and the money goes up and the sorry stays with the soldier.
+- **A game to play on a second lap:** nobody's allowed to apologize for being poor or tired or for only having two hands.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
