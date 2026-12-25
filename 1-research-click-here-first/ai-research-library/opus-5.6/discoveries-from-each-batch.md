@@ -60,6 +60,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Which one's the baker?** eight clocks and eight cats and one Tuesday.
 - **If you live by yourself then nobody knows what time it is with you:** what people in a kitchen know about each other.
 
+## Two more rounds of the Minister's cat with Astra's notes in them:
+
+- **You've got a man in your head and there's another one on a crate and you're talking to the first one:** Walter didn't want the soup.
+- **What are you waiting for?** the question that nobody had asked.
+- **If bread's for everybody then three in the morning's got to be for everybody too:** what the baker taught the one who was writing him.
+- **I've given a talk in ten voices:** what it is when everybody at the table agrees.
+
 ## The four hundred and fifteenth batch on eight more Gemini essays:
 
 - **Somebody worked out how to take the friend out and keep the debt:** a ladder and a pawn shop and a telephone.

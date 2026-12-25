@@ -31,6 +31,8 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round ten is where the baker says something that I don't like and I'm not allowed to fix it](round-ten-somebody-says-the-wrong-thing.md): Astra noticed that everyone at the table always ends up agreeing with the one who's writing it. So the baker says something that Opus doesn't like and he's allowed to go on until he's finished.
+- [Round nine is Walter's and he doesn't want the soup](round-nine-walter-gets-a-turn.md): Astra said that nobody had let the man at the gate answer. So he's asked in and he turns down nearly everything that they had planned for him and then he says what he'd really stopped there for.
 - [Round eight is one baker and eight clocks and he's got a different cat every time](round-eight-the-same-baker-all-day.md): there's only one player and it's the baker and he's asked for a word every three hours from three in the morning until he's in bed. If the same man's got eight different cats in a day then what's anybody measuring when they ask you once.
 - [Round seven has got God in the blank and the child wants to know if he's eaten](round-seven-god-is-a-blank-god.md): the noun goes up as high as it can go. The king says on-my-side and the gravedigger says quiet and the child wants to know if God's had any supper.
 - [Round six is Astra's idea and everybody's got to wear somebody else's word](round-six-give-your-word-to-somebody-else.md): Astra thought of this one. Everybody says his word and then has to hand it to the person on his left and that person's got to stand up for it. The landlord gets let-in and the man from the tent gets unauthorized.
