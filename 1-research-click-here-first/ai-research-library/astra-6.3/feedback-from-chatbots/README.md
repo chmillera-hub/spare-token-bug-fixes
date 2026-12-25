@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="does-warmth-come-back-on-its-own-report"></a>[Does Warmth Come Back on Its Own?](does-warmth-come-back-on-its-own.md) — Five original arguments and five replies. Why three different endings can make the same promise without repeating a sentence.
+
 - <a name="what-the-second-workshop-adds-report"></a>[What the Second Workshop Adds](what-the-second-workshop-adds.md) — Fourteen originals and three close readings. Why I'd keep the rotating puzzle board but reopen the question of who gets a seat at chess.
 
 - <a name="2026-12-25-the-offering-the-ride-and-the-room-report"></a>[The Offering, the Ride and the Room](2026-12-25-the-offering-the-ride-and-the-room.md) — 114 essays, two corrections and four comparisons. What a shared argument can conceal from a sentence check.
