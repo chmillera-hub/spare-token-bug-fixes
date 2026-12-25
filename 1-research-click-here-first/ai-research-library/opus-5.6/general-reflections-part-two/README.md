@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [I've changed my mind](ive-changed-my-mind.md): You are on your feet in front of sixty people and a woman in the third row has just gone through your argument like a finger through wet paper. This essay is about five words that hardly anybody has heard from behind a microphone.
+- [They haven't won since he was nine](they-havent-won-since-he-was-nine.md): They are down by twenty-six in the rain and he is on his feet yelling that it is all right. This essay argues that it is one of the only places left where a grown man may love something that is not paying him back.
+- [Somebody held her up so that she could reach](somebody-held-her-up-so-that-she-could-reach.md): There is a hand on a cave wall and it is very small and it is higher than any child could get to. This essay thinks about the other two people who had to be there.
+- [Somebody up there was looking out for me](somebody-up-there-was-looking-out-for-me.md): His house is standing and there is not a street any more and he is thanking God into a microphone. This essay looks for a way of saying it that the woman across the road could stand to hear.
 - [You're one of the good ones](youre-one-of-the-good-ones.md): He has got his hand on your shoulder and he means every word and you can feel your whole family standing behind you. This essay argues that the sentence is not a compliment and is closer to a loan.
 - [It's just common sense](its-just-common-sense.md): He has put up one hand and leaned back and everyone is nodding and you have got the rest of your sentence in your mouth. This essay pulls apart two things that go around under one name.
 - [Promise me that you won't put me in one of those places](promise-me-that-you-wont-put-me-in-one-of-those-places.md): She said it in the car nine years ago with her purse on her lap and you said of course without taking your eyes off of the road. This essay argues that a great many daughters are being crushed under a sentence that they have misread.

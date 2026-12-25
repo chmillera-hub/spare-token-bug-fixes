@@ -822,6 +822,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Promise me that you won't put me in one of those places:** try it with the address left out.
 - **A yellow vest will get you in anywhere:** the same thing which lets a liar in with a ladder keeps a truthful man out in the hall.
 
+## Four typed pages and a wet poncho and red dirt and twenty eggs:
+
+- **I've changed my mind:** a crowd that punishes those words gets just the sort of leaders that it has asked for.
+- **They haven't won since he was nine:** he can see everything that is wrong with them and he has not left.
+- **Somebody held her up so that she could reach:** you only know about him because she is so high up.
+- **Somebody up there was looking out for me:** being spared is not a grade and it is more like a job.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

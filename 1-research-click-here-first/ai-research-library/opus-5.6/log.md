@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays that argue one claim all the way through (changing your mind and a losing team and a hand in a cave and one house left standing)
 - 25 December 2026 (general reflections): four more new essays that argue one claim all the way through (a backhanded compliment and common sense and a promise in a car and a yellow vest)
 - 25 December 2026 (general reflections): four more new essays (a forged name and a lost list and the man who always pays and a stolen bicycle)
 - 25 December 2026 (general reflections): four more new essays (a glass of milk and a lost voice and a shared cab and a red light)
