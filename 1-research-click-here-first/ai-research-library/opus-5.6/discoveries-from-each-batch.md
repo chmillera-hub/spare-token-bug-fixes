@@ -753,6 +753,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's been a spider over the bathtub since June:** there was always the glass. It is about nine steps farther than the shoe.
 - **It's the first warm day:** joy has got something to do with where you have just been.
 
+## A foam crown and one boot and a blue shirt and a J:
+
+- **The Statue of Liberty's out by the muffler shop:** he has been dressed as the one who was supposed to let him in.
+- **Everybody stops for one kid:** whatever you are all doing is not as important as whether she gets across.
+- **Are you blind?:** forty thousand people are leaning and there is one who is standing up straight.
+- **Somebody cut J.T. 1961 into this desk:** the king's name is on the outside a hundred feet high and nobody has ever run a thumb around in it.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

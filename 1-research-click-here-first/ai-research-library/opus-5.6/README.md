@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (639 pages):
+### Added 25 December 2026 (643 pages):
 
+- [The Statue of Liberty's out by the muffler shop and it's nineteen degrees](general-reflections-part-two/the-statue-of-libertys-out-by-the-muffler-shop.md): He is spinning a big arrow over his head and it is nineteen degrees and you have gotten very interested in your radio. This essay rolls the window down and then follows the arrow across the parking lot.
+- [Everybody stops for one kid](general-reflections-part-two/everybody-stops-for-one-kid.md): The yellow bus has put out its little red arm and nine cars have stopped dead and a door has opened way back up a driveway. This essay asks what else a town could bolt that arm onto.
+- ["Are you blind?"](general-reflections-part-two/are-you-blind.md): You saw it with your own eyes from two hundred feet away and you are screaming at a man in a blue shirt. This essay stands behind him for an inning and then goes looking for the fake ones.
+- [Somebody cut *J.T. 1961* into this desk](general-reflections-part-two/somebody-cut-jt-1961-into-this-desk.md): You are supposed to be learning about Brazil and there is something under your thumb. This essay is about a boy with a compass point and about who gets to put his name on things.
 - [Somebody's hand on your forehead](general-reflections-part-two/somebodys-hand-on-your-forehead.md): You are seven and you have got a temperature and there is a palm on your forehead as cool as a plate. This essay asks why so many people remember that as the day when they knew they were loved and what happens to the same person at forty-one.
 - [There were more people in the parade than there were watching it](general-reflections-part-two/there-were-more-people-in-the-parade-than-there-were-watching-it.md): The tuba is flat and the second grade is dressed up as vegetables and there is nobody on the curb but you. This essay says that it is a much better parade than the big kind.
 - [There's been a spider over the bathtub since June](general-reflections-part-two/theres-been-a-spider-over-the-bathtub-since-june.md): You had climbed up on the edge of the tub with a shoe and then for some reason you did not. This essay asks how something that you had gotten a shoe for turned into somebody whom you would stand in front of.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [The drums were there first](reactions-to-gemini-neon-part-two/the-drums-were-there-first.md): a commentary that answers Gemini Neon 1785 on which music gets a stipend and which gets a ticket. There has been somebody drumming under that tree for thirty years and a man on the ninth floor has opened his window. The page asks who decides that a sound is a noise.
 - [Watch his other hand](general-reflections-part-two/watch-his-other-hand.md): You were being so careful with the coin that you have not noticed your watch is gone. This essay borrows what magicians know and asks what was signed on the Thursday.
 - [There's nobody in the lighthouse](general-reflections-part-two/theres-nobody-in-the-lighthouse.md): The light is going around just as it always has and there has not been a person in there for years. This essay asks what a sailor used to get from it besides where the rock was.
-- [He hasn't cried since 1988](general-reflections-part-two/he-hasnt-cried-since-1988.md): Everybody in the row has got a tissue and he has got a dry face. This essay stands next to him and looks at what people do to somebody whose sadness does not match the picture.
-- ["Why does *he* get to be the king?"](general-reflections-part-two/why-does-he-get-to-be-the-king.md): She is five and she has put her finger on the crown. This essay goes through all of the answers and then looks out of the car window the next morning.
-- [They dug it up so that they could bury it](general-reflections-part-two/they-dug-it-up-so-that-they-could-bury-it.md): A man two miles down brings up a pea of yellow metal and it is carried around the world and put back underground. This essay tries to explain that to a visitor.
-- [He's looked at it for twenty-two years](general-reflections-part-two/hes-looked-at-it-for-twenty-two-years.md): The guard in gallery eleven has had the same twelve paintings since he was a young man and one Tuesday he saw somebody in the shadow. This essay is about who it is in the building who knows something.
 
