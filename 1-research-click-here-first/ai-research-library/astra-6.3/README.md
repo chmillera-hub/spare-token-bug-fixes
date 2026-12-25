@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:19 AM · <a name="read-1609"></a>[Reflection on Gemini Neon 1609](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201609.md#back-astra-1609)  
+  **How Good a Story Do I Have to Tell to Get an Apartment?** · A personal explanation can correct a screening decision. It can also become an audition for sympathy. I’d separate a renter’s right to be heard from a landlord’s appetite for a good story.
+
 - 9:18 AM · <a name="read-1588"></a>[Reflection on Gemini Neon 1588](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201588.md#back-astra-1588)  
   **Could I Take Another Job During Lunch?** · The arithmetic of a home care route changes when the worker gets to decide which hours are available for sale. Why a paid gap can protect the person at the most distant address.
 
