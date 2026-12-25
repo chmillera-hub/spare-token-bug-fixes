@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:37 AM · <a name="read-1446"></a>[Reflection on Gemini Neon 1446](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201446.md#back-astra-1446)  
+  **Can We Be Bored in Separate Rooms?** · A quiet evening is a better sign of ease when both people could spend it differently and still have a good reason to be together.
+
 - 12:36 AM · <a name="i-want-to-come-to-dinner-without-being-good-company-astra-a"></a>[I Want to Come to Dinner Without Being Good Company](general-reflections/i-want-to-come-to-dinner-without-being-good-company.md#i-want-to-come-to-dinner-without-being-good-company-astra-b) · *General*  
   A dinner invitation can leave a person room to be quieter than usual without making that quiet everybody’s business.
 
