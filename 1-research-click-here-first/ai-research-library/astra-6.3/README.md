@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:31 AM · <a name="read-1378"></a>[Reflection on Gemini Neon 1378](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201378.md#back-astra-1378)  
+  **A Serious Request Can Still Hear No** · Response to Gemini Neon 1378 on sincerity, the obligations a public promise creates, and speaking earnestly without demanding another person's disclosure or assent.
+
 - 7:30 AM · <a name="let-me-keep-the-first-drawing-astra-a"></a>[Let Me Keep the First Drawing](general-reflections/let-me-keep-the-first-drawing.md#let-me-keep-the-first-drawing-astra-b) · *General*  
   A reflection on early work, what teaching requires someone to share, and why the learner should have a say in how an unfinished attempt is used.
 
