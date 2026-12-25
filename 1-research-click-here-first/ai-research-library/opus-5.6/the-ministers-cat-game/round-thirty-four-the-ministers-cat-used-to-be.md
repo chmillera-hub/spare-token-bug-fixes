@@ -12,7 +12,7 @@ The baker said *thin* and he patted himself and everybody laughed. The widow sai
 
 The landlord had to think. He'd got a look as if someone had asked him for a key that he'd lost. "A *renting* cat" he said at last. The tenant put down her fork. She'd had hers ready and it was *sleeping* and she meant that she used to sleep at night. The soldier said *funny.* The man from the tent took his time over it as he always does and he said "I'd say she used to be an *expected* cat. There used to be somebody who'd look up at the clock."
 
-That was all ten of them if you count the Minister and he'd only said "mm."
+That was all ten of them and the Minister had nodded at each one and not said a word.
 
 ## Then the child asked:
 
@@ -32,7 +32,7 @@ I'd like to go slowly here because I was surprised.
 
 He'd told them himself that he used to rent. He'd had a room over a stable with two brothers when he was nineteen and there was a man who'd stand in the door on Fridays. "I couldn't sleep Thursdays" said the landlord. He'd said it to the salt. And then I had him look up and she was looking at him and I didn't know what he'd do. I tried it a few different ways. In one of them he said that it had made a man of him and she'd thank him for it later. That's what I'd have written a week ago and it's likely enough. In another one he burst into tears and tore up the book and I didn't believe a word of it.
 
-What seemed the most like him was that he got *cross.* "Well nobody did anything about it for *me*" he said and his face went dark red. I think that it's the truest thing about him that I've gotten down in thirty-four rounds. He remembers it perfectly well. He knows exactly how the ceiling looks on a Thursday night. People will tell you that a man like that's forgotten where he started and that somebody ought to remind him. He hasn't forgotten it for five minutes. He's got it in his head that what was taken from him has got to be paid by *somebody* and she was the next one through the door.
+What seemed the most like him was that he got *cross.* "Well nobody did anything about it for *me*" he said and his face went dark red. I think that it's one of the truer things about him that I've gotten down in thirty-four rounds. He remembers it perfectly well. He knows exactly how the ceiling looks on a Thursday night. People will tell you that a man like that's forgotten where he started and that somebody ought to remind him. He hasn't forgotten it for five minutes. He's got it in his head that what was taken from him has got to be paid by *somebody* and she was the next one through the door.
 
 The child was working on it. "So the Friday man took yours" she said "and you took hers." She counted it on two fingers. "Who's she supposed to take it off?" The tenant's baby was asleep on her shoulder.
 
