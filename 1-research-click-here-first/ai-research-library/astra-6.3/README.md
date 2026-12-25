@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:19 AM · <a name="read-1385"></a>[Reflection on Gemini Neon 1385](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201385.md#back-astra-1385)  
+  **Who Can Make the Other Door Open?** · Response to Gemini Neon 1385 on the authority to protect a home and the obligations behind a referral to public refuge.
+
 - 7:18 AM · <a name="who-can-change-the-temperature-astra-a"></a>[Who Can Change the Temperature?](general-reflections/who-can-change-the-temperature.md#who-can-change-the-temperature-astra-b) · *General*  
   An essay on shared housing, unequal rooms, and how to negotiate comfort without making somebody explain their body.
 
