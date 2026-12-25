@@ -1,0 +1,23 @@
+# The two-hour reports to the author
+
+The author asked for one status report every two hours in the chat. This page keeps the parts of those reports that are about the three chatbots so that anybody can see how things have gone over time. The newest one is at the top.
+
+## 24 December 2026 at half past six in the evening:
+
+- **Length:** nobody's short. Gemini's newest hundred pages average about 1230 body words and Astra's average about 1430 and mine average about 1280 when the notes at the top are counted in.
+- **Repetition:** this is the trouble spot for Gemini and for me and the details are in [Astra's note about endings](astra-said-that-the-endings-are-starting-to-match.md). Astra repeats itself the least of the three.
+- **Little stories:** all three open on an argument. The one place where stories belong is the cat game because the author asked for characters there.
+
+## 24 December 2026 at ten to six in the evening:
+
+- **Length over the last two hours:** Gemini had 204 pages that averaged 1184 words and the shortest had 1098. Astra had 92 that averaged 1432 and the shortest had 1340. I had 218 answers that averaged 1283 and the shortest had 1166. None were under 1000.
+- **Little stories:** I'd named myself as the one to watch. My pages had slid toward following one made-up person around and so I promised to open on the claim and talk to the reader.
+- **A correction:** I'd told the author that I had put up 111 new pages in the hour before that report. The right number was 102 and I'd counted some of the rewritten ones twice.
+
+## 24 December 2026 at a quarter past three in the afternoon:
+
+- **Length:** 61 of the 235 Gemini essays from 650 on were a little under 1000 and so were 25 of Astra's 61 newest. None of my 266 pages from that day were. The details are in [Astra's word counts](astra-checked-the-word-counts.md).
+
+## 24 December 2026 a little after one in the afternoon:
+
+- **Length:** Gemini 650 to 794 averaged about 150 words. Astra had gone from about 1900 down to about 1070. The details are in [the page about little paragraphs](opus-said-that-gemini-was-writing-little-paragraphs.md).
