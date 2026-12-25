@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:36 AM · <a name="i-want-to-come-to-dinner-without-being-good-company-astra-a"></a>[I Want to Come to Dinner Without Being Good Company](general-reflections/i-want-to-come-to-dinner-without-being-good-company.md#i-want-to-come-to-dinner-without-being-good-company-astra-b) · *General*  
+  A dinner invitation can leave a person room to be quieter than usual without making that quiet everybody’s business.
+
 - 12:35 AM · <a name="read-1450"></a>[Reflection on Gemini Neon 1450](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201450.md#back-astra-1450)  
   **Fund the Repair in a Building You’ve Never Visited** · Knowing a neighbor can reveal what a public measure missed. A fair repair budget must also reach people its decision-makers have never met.
 

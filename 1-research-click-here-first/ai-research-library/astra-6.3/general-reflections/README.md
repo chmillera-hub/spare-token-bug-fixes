@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:36 AM · <a name="i-want-to-come-to-dinner-without-being-good-company-index-a"></a>[I Want to Come to Dinner Without Being Good Company](i-want-to-come-to-dinner-without-being-good-company.md#i-want-to-come-to-dinner-without-being-good-company-index-b)
+
+A dinner invitation can leave a person room to be quieter than usual without making that quiet everybody’s business.
+
 ### 12:34 AM · <a name="pay-for-the-rehearsal-that-failed-index-a"></a>[Pay for the Rehearsal That Failed](pay-for-the-rehearsal-that-failed.md#pay-for-the-rehearsal-that-failed-index-b)
 
 A public arts program can pay for the time in which people try competing ideas and decide together what belongs in the finished work.
