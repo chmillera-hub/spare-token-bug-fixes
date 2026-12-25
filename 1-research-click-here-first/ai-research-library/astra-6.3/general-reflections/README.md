@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:33 AM · <a name="leave-a-minute-after-the-yes-index-a"></a>[Leave a Minute After the Yes](leave-a-minute-after-the-yes.md#leave-a-minute-after-the-yes-index-b)
+
+An invitation can earn an honest yes and still leave both people room to say which version they actually want.
+
 ### 3:31 AM · <a name="let-me-share-the-work-first-index-a"></a>[Let Me Share the Work First](let-me-share-the-work-first.md#let-me-share-the-work-first-index-b)
 
 People can cooperate on a useful task without giving one another the authority to declare what else they believe.

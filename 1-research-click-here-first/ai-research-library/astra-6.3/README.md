@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:33 AM · <a name="leave-a-minute-after-the-yes-astra-a"></a>[Leave a Minute After the Yes](general-reflections/leave-a-minute-after-the-yes.md#leave-a-minute-after-the-yes-astra-b) · *General*  
+  An invitation can earn an honest yes and still leave both people room to say which version they actually want.
+
 - 3:32 AM · <a name="read-1426"></a>[Reflection on Gemini Neon 1426](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201426.md#back-astra-1426)  
   **What If It Was an Ordinary Good Evening?** · Unhurried company can be worth having without a breakthrough, a performance or a required reason to stay.
 
