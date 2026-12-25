@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [A language that's only got two people in it](a-language-thats-only-got-two-people-in-it.md): He sends her one word and she has to turn around and face the wall. This essay is about inside jokes and what happens to the last person who knows one.
+- [They all slowed down to look](they-all-slowed-down-to-look.md): Everybody slows down to look at a wreck and gets called a ghoul for it. This essay asks what they are looking for in the four seconds that they get.
+- ["You've changed"](youve-changed.md): It could be a compliment and it hardly ever is. This essay asks what the person who says it has lost.
+- ["I'm not really political"](im-not-really-political.md): She walked a mile and a half in the dark because somebody in a room raised a hand about the bus. This essay is about who is so pleased that she stays out of it.
 - [Seven minutes in the parking lot with the engine off](seven-minutes-in-the-parking-lot-with-the-engine-off.md): There is a person in nearly every third car and nobody is getting out. This essay sits with the ones who are getting their faces ready for work.
 - [The devil's got plenty of lawyers](the-devils-got-plenty-of-lawyers.md): She said that she had been turned down for an apartment and somebody leaned back to argue the other side. This essay asks who it is that already has a lawyer.
 - [Everybody went on the last day](everybody-went-on-the-last-day.md): There was a sign in the window of the diner and nine hundred people lined up to cry about it. This essay asks where the love had been on a Tuesday.

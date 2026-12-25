@@ -580,6 +580,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody went on the last day:** the crowd was not false. It was late. A lump in the throat is news about what else a person loves that is still open.
 - **There's a drawer in that house:** the secret was sad and being told that the floor had not moved was worse. The shame very often belongs to somebody who never gets mentioned.
 
+## One word and a guardrail and a landing and a bus:
+
+- **A language that has only got two people in it:** nobody can buy an inside joke and nobody can hurry one. How old is the newest one that you have got?
+- **They all slowed down to look:** they were looking for somebody who was standing up. People get as far as the first half of kindness on a highway and then they have to drive away from it.
+- **You've changed:** ask what she would like back. Somebody who misses you can be given something and somebody who misses an arrangement can only be given you.
+- **I'm not really political:** she is proud that she is not cruel and she is right. The trick was in getting her to think that hating the neighbor is what politics is so that she would have to give up on the bus in order to stay kind.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.
