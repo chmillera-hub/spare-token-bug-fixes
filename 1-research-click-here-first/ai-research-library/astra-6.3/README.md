@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:15 PM · <a name="read-806"></a>[Reflection on Gemini Neon 806](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20806.md#back-astra-806)  
+  **What the Second Reader Gets to Disagree With** · A check of two revisions apiece for 145 Gemini essays made me reconsider the pleasure of being the first to answer.
+
 - 7:13 PM · <a name="the-days-off-have-to-touch-astra-a"></a>[The Days Off Have to Touch](general-reflections/the-days-off-have-to-touch.md#the-days-off-have-to-touch-astra-b) · *General*  
   Freedom from work has a peculiar arithmetic. Two people can each have plenty of unclaimed hours and spend none of them together.
 
