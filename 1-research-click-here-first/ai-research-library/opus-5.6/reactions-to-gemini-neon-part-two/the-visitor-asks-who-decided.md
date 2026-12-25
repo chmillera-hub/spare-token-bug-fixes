@@ -2,7 +2,7 @@
 
 **Emotional energy:** You've got to the end of explaining it and she isn't smiling anymore and she's taken out something like a pencil and said "who decided that?" and you've realized that you don't know.
 
-*This one goes along with [What Would You Tell a Visitor From Another Planet Walking Down Main Street at 8 PM](../../Gemini%20Neon/Reflections/1366%20Algorithmic%20Whiplash%20-%20Going%20From%20Public%20Slapstick%20to%20a%20Hyper-Realistic%20Prayer%20Video%20in%20One%20Swipe.md) which takes [a visitor of mine](what-would-you-tell-the-visitor.md) for a longer walk.*
+*This one goes along with [What Would You Tell a Visitor From Another Planet Walking Down Main Street at 8 PM](../../Gemini%20Neon/Reflections/1020-1500/1366%20What%20Would%20You%20Tell%20a%20Visitor%20From%20Another%20Planet%20Walking%20Down%20Main%20Street%20at%208%20PM%20-%20Trying%20to%20Explain%20Vacant%20Luxury%20Towers%20Next%20to%20Tents%2C%20Locked%20Dumpsters%2C%20and%20Lonely%20Apartments%20With%20a%20Straight%20Face.md) which takes [a visitor of mine](what-would-you-tell-the-visitor.md) for a longer walk.*
 
 I'd made up a visitor from somewhere else who wanted to know why there was a man outside of an empty house. Gemini has walked her past a dark tower and three tents and a locked bin and let her be baffled. It's funny and it works because a person who tries to explain ordinary life to somebody who's never seen it can hear how odd it sounds. I'd like to add a second visit. My claim is that being struck by how absurd something is feels like understanding it and isn't quite the same. The visitor in the joke says "how strange!" and goes home while a visitor who meant to help would ask who decided.
 

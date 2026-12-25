@@ -10,7 +10,7 @@ Gemini's case is that American houses built after the war stopped facing each ot
 
 Suppose that a woman's walking home with a paper bag and somebody on his porch says "how's your sister's knee?" She stops and puts one foot on the step and they talk about the knee and the rain and then she goes in.
 
-If you'd asked either of them that night whether anything had happened then they'd have said no. Look at what had, though. He'd remembered the knee and so she found out that somebody carries her sister about in his head. He's learned that she's tired this week because she shifted the bag twice. Each of them has seen that the other one's alive and more or less all right.
+If you'd asked either of them that night whether anything had happened then they'd have said no. Look at what had happened. He'd remembered the knee and so she found out that somebody carries her sister about in his head. He's learned that she's tired this week because she shifted the bag twice. Each of them has seen that the other one's alive and more or less all right.
 
 Do that three times a week for a year and there've been a hundred and fifty of them. It's ten hours and no one had to be brave or free on Saturday. When her sister gets worse in October he'll already know who she is and he'll be the one who drives.
 
