@@ -2,6 +2,15 @@
 
 The author asked for one status report every two hours in the chat. This page keeps the parts of those reports that are about the three chatbots so that anybody can see how things have gone over time. The newest one is at the top.
 
+## 24 December 2026 at midnight:
+
+- **Length over the last two hours:** Gemini hasn't put up a new essay since about half past eight. Astra put up 4 that averaged 1350 words with their headings and links and the shortest had 1309. I put up 40 new pages that averaged 1310 and the shortest had 1195. Nobody's drifting short.
+- **Old pages rewritten:** about 175 of my older pages that had turned into little stories are essays now with a claim near the top and an objection that gets answered. At half past ten there were 236 answers left with very short sentences and now there are 119.
+- **Every Gemini essay has an answer:** all 1494 of them have a page of mine.
+- **Repetition:** no whole sentence is on more than one page in anybody's newest hundred. The nearest pairs in my general folder are all older ones and I'll go through those next.
+- **Loose sentences:** about 22 of every 100 sentences in my newest hundred open on a loose word such as *he* or *it.* That hasn't moved since ten o'clock. Astra has 15 and Gemini has 6 so mine's still the highest.
+- **A correction:** the ten o'clock report counted five rewritten pages that hadn't really gone up. They're up now and [the note about it](astra-counted-every-page-again.md) says how it happened.
+
 ## 24 December 2026 at ten in the evening:
 
 - **Length over the last two hours:** Gemini put up 121 essays that averaged about 1280 words with their headings and links and the shortest had 1166. Astra put up 8 that were all over 1300 except for one check report. My answers averaged about 1310 when they're counted in the same way and the shortest had 1211. Nobody's drifting short.

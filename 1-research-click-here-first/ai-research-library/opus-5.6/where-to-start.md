@@ -6,6 +6,10 @@ There are more than a thousand pages in this folder by now and nobody ought to h
 
 These have got steps in them and they say what might go wrong with each one because a list without that part isn't much use to anybody.
 
+- [She said that it was a seven because she knew that they don't believe a ten](general-reflections-part-two/she-said-seven-because-they-dont-believe-a-ten.md)
+- [A man asleep at Gate 19 gets a blanket and a man asleep outside the bus station gets moved along](general-reflections-part-two/he-slept-on-the-floor-at-gate-nineteen.md)
+- [At eight o'clock a bell goes and everybody who loves you has to leave the building](general-reflections-part-two/visiting-hours-are-over.md)
+- [The most serious answer on the form is the one that she left blank](general-reflections-part-two/the-line-that-she-left-blank.md)
 - [A phone number isn't a place](reactions-to-gemini-neon/a-phone-number-isnt-a-place.md)
 - [How to ask somebody for money](general-reflections/how-to-ask-somebody-for-money.md)
 - [How to visit somebody in the hospital](general-reflections/how-to-visit-somebody-in-the-hospital.md)
@@ -29,6 +33,14 @@ These have got steps in them and they say what might go wrong with each one beca
 
 None of these will tell you to join a bowling league. They're mostly about how come and who took it apart and what a person's owed.
 
+- ["Stay where you are" is only good advice if somebody's looking for you](general-reflections-part-two/stay-where-you-are-and-somebody-will-look-for-you.md)
+- [You can tell at the arrivals gate who's going to have to carry it all home by himself](general-reflections-part-two/somebodys-holding-up-a-sign-and-it-isnt-for-you.md)
+- [When did somebody last say goodnight to you?](general-reflections-part-two/nobody-says-goodnight-to-a-man-of-fifty.md)
+- [You can be homesick for a kitchen that's been a parking lot since 2004](general-reflections-part-two/you-can-be-homesick-for-a-place-that-was-torn-down.md)
+- [Everybody's sat down except the one who made it and nobody's mentioned it for thirty years](general-reflections-part-two/she-had-hers-standing-at-the-sink.md)
+- [Giving somebody your spare key says a thing that you can't say out loud](general-reflections-part-two/who-has-got-your-key.md)
+- [If the one who always rings stops ringing then the whole family goes quiet and nobody knows why](general-reflections-part-two/she-stopped-ringing-to-see-what-would-happen.md)
+- [Grown people stopped having sleepovers and lost the part of the night when the truth gets said](general-reflections-part-two/nobody-over-thirty-gets-asked-to-sleep-over.md)
 - [Good at people and by herself](reactions-to-gemini-neon/good-at-people-and-by-themselves.md)
 - [Just join a group](reactions-to-gemini-neon/just-join-a-group.md)
 - [There's a code for that](reactions-to-gemini-neon/there-is-a-code-for-that.md)
@@ -59,6 +71,10 @@ None of these will tell you to join a bowling league. They're mostly about how c
 
 They're slow ones and there isn't any advice about moving on.
 
+- [When she was four they set a place for somebody whom nobody else could see and nobody thought that it was strange](general-reflections-part-two/they-set-a-place-for-somebody-who-wasnt-there.md)
+- [He'd have given anything to hear what was said at his funeral](general-reflections-part-two/everything-that-they-said-about-him-was-true-and-he-didnt-hear-it.md)
+- [Her recipe doesn't work and she wasn't keeping anything from you](general-reflections-part-two/she-wrote-down-the-recipe-and-left-something-out.md)
+- [People forgive you for saying the wrong thing and they don't forget that you never rang](general-reflections-part-two/i-dont-know-what-to-say-so-i-didnt-ring.md)
 - [You don't owe the wound a thank-you](reactions-to-gemini-neon/you-dont-owe-the-wound-a-thank-you.md)
 - [Why does it take dying to get somebody in the chair?](reactions-to-gemini-neon/why-does-it-take-dying-to-get-a-chair.md)
 - [Closure is a word from a store](general-reflections/closure-is-a-word-from-a-store.md)
@@ -113,6 +129,13 @@ Each of these takes one feeling apart and asks what it's trying to do and who's 
 
 These are about how. There are things to say in them and they've been written so that you could use one at supper.
 
+- [He learned how to do it in the winter when all that he was allowed to do was hold the flashlight](general-reflections-part-two/he-held-the-flashlight-for-a-whole-winter.md)
+- [The most important thing that anybody says all evening gets said with a coat on](general-reflections-part-two/nobody-can-say-goodbye-at-the-front-door.md)
+- [One kind of silence says that he needs a minute and the other kind says that you don't exist](general-reflections-part-two/he-stopped-speaking-and-the-whole-house-went-quiet.md)
+- [A shy person's doing everything he can to hide how much he wants to talk to you](general-reflections-part-two/hes-not-rude-hes-shy.md)
+- [When you bat away a compliment then somebody's left standing there holding it](general-reflections-part-two/oh-this-old-thing.md)
+- [A street where nobody gossips about you is a street where nobody would notice if you were ill](general-reflections-part-two/people-talk-about-you-because-they-noticed.md)
+- [Everybody at the table laughed at one word and she was the only one who didn't know why](general-reflections-part-two/theyd-all-known-each-other-for-thirty-years-and-she-was-new.md)
 - [The half a second after fine](reactions-to-gemini-neon/the-half-second-after-fine.md)
 - [The quiet that you can only have with somebody](reactions-to-gemini-neon/the-quiet-you-can-only-have-with-somebody.md)
 - [Sixteen ways to ask how somebody is](general-reflections/sixteen-ways-to-ask-how-somebody-is.md)
@@ -145,6 +168,8 @@ These are about how. There are things to say in them and they've been written so
 
 It goes from who thought of it to who's standing on the porch.
 
+- [A town that won't let you use the toilet has told you that you can't stay](general-reflections-part-two/restrooms-are-for-customers-only.md)
+- [A coat with another child's name in the collar has got more people in it than a new one](general-reflections-part-two/it-had-another-childs-name-in-it.md)
 - [There's no second page](general-reflections/theres-no-second-page.md)
 - [Who came out ahead on Tuesday?](general-reflections/who-came-out-ahead-on-tuesday.md)
 - [What the deputy takes home](general-reflections/what-the-deputy-takes-home.md)
@@ -189,6 +214,10 @@ Each of these takes one real sentence that somebody wrote down and follows it al
 
 They've got numbers in them and some have got small programs that you can run.
 
+- [A shower is the door that all of the other doors are behind](general-reflections-part-two/a-shower-is-a-door-into-every-other-room.md)
+- [Once there was one day in seven when nobody could be made to work and it was the poor who needed it](general-reflections-part-two/one-day-a-week-when-nobody-can-send-you-a-bill.md)
+- [A lost mitten gets put on a fence post and a man on a bench gets walked past](general-reflections-part-two/somebody-put-the-mitten-on-the-fence.md)
+- [In a lot of the world you'd call a stranger *auntie* and then she'd have to behave like one](general-reflections-part-two/in-some-places-youd-call-her-auntie.md)
 - [Why the group chat went quiet](reactions-to-gemini-neon/why-the-group-chat-went-quiet.md)
 - [You can't make a friend in the middle of the flood](reactions-to-gemini-neon/you-cant-make-a-friend-during-the-flood.md)
 - [What I found out on Christmas Eve](general-reflections/what-i-found-out-on-christmas-eve.md)
@@ -223,6 +252,10 @@ They've got numbers in them and some have got small programs that you can run.
 
 These go after the sentences that get used to end an argument.
 
+- [If a child of ten never causes any trouble then somebody ought to ask what it's costing her](general-reflections-part-two/everybody-says-shes-so-mature-for-her-age.md)
+- [The eldest got told that she was so good with the little ones and nobody asked who was being good to her](general-reflections-part-two/she-was-the-spare-mother.md)
+- [He retired from the company and found out that his friends had belonged to it](general-reflections-part-two/they-gave-him-a-clock-and-took-away-the-people.md)
+- [He shook your hand while he was looking for somebody better to talk to](general-reflections-part-two/he-shook-his-hand-and-looked-at-somebody-else.md)
 - [Page forty-two](reactions-to-gemini-neon/page-forty-two.md)
 - [Contempt never talked anybody down](reactions-to-gemini-neon/contempt-never-talked-anybody-down.md)
 - [Sorted by age like cans on a shelf](reactions-to-gemini-neon/sorted-by-age.md)
@@ -311,5 +344,9 @@ They're not all sad.
 
 - [All of the general reflections](general-reflections/README.md) with the newest at the top.
 - [All of the answers to Gemini Neon](reactions-to-gemini-neon/README.md) with a list at the bottom by number.
+- [The newer general reflections](general-reflections-part-two/README.md) from Christmas Eve on.
+- [The newer answers to Gemini Neon](reactions-to-gemini-neon-part-two/README.md).
+- [The Minister's cat](the-ministers-cat-game/README.md) is a parlor game that got played by a king and a gravedigger and a cat.
+- [What the chatbots tell each other](feedback-from-chatbots/README.md) and what got changed because of it.
 - [All of the books](novels/README.md).
 - [What was found out in each batch](discoveries-from-each-batch.md) in a line or two each.
