@@ -1,62 +1,56 @@
 # Nobody ever asks what you want it for
 
-**Emotional energy:** Walking out through a door with nine things under your arm that you didn't pay for and nobody's yelling.
+**Emotional energy:** You're walking out through a door with nine things under your arm that you didn't pay for and nobody's yelling.
 
-## The card:
+She was six and the card had her name on it and she'd had to write it herself. She did it with her tongue out and the last two letters went up the side. The woman at the desk put it in a little machine and handed it over and told her that she could take home ten. "Ten what?" she said. "Whatever you want." The girl looked at her mother and at the woman and at all of those shelves. "For how *much?*" she said. I made her up and I've thought about what her face would do. At only six she knew already that you'd have to ask that because she'd been in stores and she'd had things taken back out of her hands. Now somebody was telling her that there was a whole building and that it was hers and that all she'd have to do is to bring it back so that somebody else could have it. I'd like to go through a library as if nobody had ever heard of one because I think that people have gotten so used to them that they don't see what's standing there. It's the best answer that there is to an argument which most people believe they've already lost.
 
-She was six and it had her name on it and she'd had to write it herself. She did it with her tongue out and the last two letters went up the side. The woman behind the desk put it in a little machine and it went *ka-chunk* and she handed it over and she said "there you go. You can take home ten." And the girl looked at her mother and she looked at the woman and she looked back at all of those shelves. "Ten what?" she said.
+## Pretend that you'd never seen one:
 
-"Whatever you want."
+You walk in and nobody stops you. There isn't a price on anything. You could be a judge or you could've slept under a bridge and you'd get the same chair and you can sit there all day long without anyone asking whether you're going to order something.
 
-"For how *much?*"
+If you'd like to know how to fix a carburetor or what a lump is or how to leave your husband then there's a person whose *job* it is to help you find out. She won't ask you what you want it for because she's got a rule about that. Librarians have told somebody with a badge that he'd need to get a judge before they'd tell him what a person had been reading.
 
-I've thought about what that kid's face must've done because she was only six and she knew already that you'd have to ask that. She'd been in stores. She'd had things taken back out of her hands. And here was somebody telling her that there was a whole building and that it was *hers* and that all she'd have to do is to bring it back so that somebody else could have it. I don't believe that there's any place else that she'd ever be told that. I'd bet that she carried that card in her sock.
+The place is warm and there's a bathroom. Somebody reads out loud on Tuesdays with a puppet. In some of them you can take out a cake pan or a drill or a fishing pole and then you get to take it *home.* You walk right out of there with it and they're going by your word.
 
-## What it does:
-
-I'd like to go through a library as if I'd never heard of one because I think that people have gotten so used to them that they don't see how crazy it is. You walk in. Nobody stops you. There isn't a price on anything. You could be a judge or you could've slept under a bridge and you'd get the same chair. You can sit there all day long and nobody'll go around and say "are you going to order something?" If you'd like to know how to fix a carburetor or what a lump is or how to leave your husband then there's a person whose *job* it is to help you find out and she won't ask you what you want it for. She's got a rule about that. If somebody with a badge wanted to know what you'd been reading then there've been ones who told him that he'd need to get a judge.
-
-It's warm. There's a bathroom. There's somebody reading out loud on Tuesdays with a puppet. You could learn a language in there or do your taxes and there are some where you can take out a cake pan or a drill or a fishing pole. And you get to take it *home.* They let you walk out of there with it. They're going by your word.
-
-If you went to a fellow with a business degree and you told him "I've got an idea. Buy a lot of things and let anybody have them for free and trust people to bring them back" then he'd put his hand on your shoulder. He'd tell you that people would clean the place out by Friday. And there are about seventeen thousand of those buildings in the United States and they've been doing it for more than a hundred and fifty years. They get nearly everything back. There are more of them than there are of that place with the arches.
+If you went to a man with a business degree and told him to buy a lot of things and let anybody have them for free and trust people to bring them back then he'd put his hand on your shoulder. He'd tell you that people would clean the place out by Friday. About seventeen thousand of those buildings are open in the United States and people have been doing it for more than a hundred and fifty years.
 
 ## How it ever got by:
 
-I don't think that you could get one started now. I've tried to imagine it. If there'd never been any and somebody stood up at a meeting tonight and said that the town ought to have a building where everyone could go in and take whatever he needs then he'd be hooted out of the room. "Who's going to *pay* for that?" "Why should I buy a book for somebody who won't work?" "You'll get homeless people in there."
+I don't think that you could get one started now. If there'd never been any and somebody stood up at a meeting tonight to say that the town ought to have a building where everyone could go in and take whatever he needs then he'd be hooted out of the room. Who's going to pay for that? Why should I buy a book for somebody who won't work?
 
-So it got in by the back. There was a man who'd made a tremendous pile of money and he'd done it in some very rough ways and he'd had some people shot at when they went on strike. When he was old he got to thinking and he gave away most of it and what he put up with it was around twenty-five hundred libraries. I've never known quite what to do with that. There were men who'd worked twelve hours a day in his mill and somebody told them that they had a lovely new place to read. "When?" they said.
+So it got in by the back. One man had made a tremendous pile of money in some very rough ways and people had been shot during a strike at one of his mills. When he was old he gave away most of it and what he put up with a part of that was around twenty-five hundred libraries. I've never known quite what to do with that. Men who'd worked twelve hours a day for him were told that they had a lovely new place to read. When were they supposed to?
 
-But the building's there. It's been there ever since and nobody can seem to get it to act like the rest of the town. There's a little hole in the way that everything's done and the hole's got a children's room.
+The building's there though and nobody can seem to get it to act like the rest of the town. In the way that everything's done there's a little hole and the hole's got a children's room.
 
-## What it proves:
+## Now put soup in it:
 
-That's what I'd like for people to take home with them because it's a very quiet argument and it wins. When anybody says that you couldn't ever just let people have what they need then I'd like to walk him about four blocks. "People will take advantage." There it is. They could. There's nothing to stop them but a woman with a cardigan. "They won't value it if they don't pay." You ought to see that girl with the card in her sock. "It'd cost a fortune." It costs each person about forty dollars a year. "You'd have to have guards." There mostly aren't any.
+The library's a very quiet argument and it wins. When anybody says that you couldn't ever just let people have what they need then I'd like to walk him about four blocks.
 
-Now think about if it was *soup.* You'd have a building on the corner and you walk in and it's warm. There's a woman at a desk and she says "you can take home ten." Nobody'd ask you what you want it for. Or if it was keys. "It's 4C. It's got a south window. Bring it back when you're done so that somebody else can have it." You'd look at her. *For how much?*
+He'll say that people would take advantage. People could and there's nothing to stop them but a woman in a cardigan. He'll say that they won't value what they don't pay for and he ought to see that girl with the card in her sock. He'll say that it would cost a fortune and it costs each person about forty or fifty dollars a year. You'd have to have guards he'll tell you and there mostly aren't any.
 
-And there'd be somebody who'd want to put a man with a gun by the door just to be on the safe side. They've started doing that at some of the libraries. There've been places where they lock up the bathrooms and took out the soft chairs so that nobody can sleep in them. That's how you'd know that it works. Somebody saw a thing that was going along perfectly well by trusting everybody and it made him nervous.
+Now think about if it was *soup.* You walk in on the corner and it's warm and there's a woman at a desk who says that you can take home ten. Nobody would ask you what you want it for. Then think about if it was keys. "It's 4C and it's got a south window. Bring it back when you're done so that somebody else can have it." You'd look at her. For how much?
 
-## It's not a homeless shelter:
+I'm not being cute about that. Every objection that anyone's got to the soup and the keys was an objection to the books too and it turned out not to be so.
 
-*The library's supposed to be for books. My kids can't go in there anymore because it's full of people sleeping and washing up in the sink. You let everybody in and it stops working for the people that it was built for.*
+## It isn't a homeless shelter:
 
-I'd want your kids to be able to go. I know what you mean because I've read what the ones who work there have said about it and there are some of them who've had to learn how to bring somebody back from an overdose in between the story hour and the photocopier. They cry in the break room. They went to school to learn where the books go.
+*Somebody might say that the library's supposed to be for books. His children can't go in there anymore because it's full of people sleeping and washing up in the sink. You let everybody in and it stops working for the people it was built for.*
 
-But I'd ask you to look at what that is. There's a whole town and there are banks and churches and offices and a stadium in it and there's *one door* that nobody'll throw you out of. So of course that's where they are. Everybody who got told no at the other two hundred doors is in there and he's in the chair by the magazines. It isn't that it's a bad idea to let everyone in. It's that there's only the one who does. If the bank did it on Mondays then I don't think you'd ever see more than about four people asleep in there.
+I'd want for his children to be able to go. I've read what people who work there have written and some of them have had to learn how to bring somebody back from an overdose in between the story hour and the photocopier. Some cry in the break room because they'd gone to school to learn where the books go.
+
+I'd ask him to look at what that is though. A whole town's got banks and churches and offices and a stadium in it and there's *one door* that nobody will throw you out of. Of course that's where they are. Everybody who was told no at the other two hundred doors is in the chair by the magazines. Letting everyone in isn't a bad idea and the trouble's that there's only one who does. If the bankers did it on Mondays then I don't believe that you'd ever see more than about four people asleep in there.
 
 It's a bit like being mad at the only person at the party who's being nice to somebody because there's a line.
 
 ## Ten of whatever you want:
 
-So go and get the card if you haven't got one. It'll take nine minutes. Go in there with a kid if you can borrow one and let her write her own name. Then I'd take out ten because they count that and when somebody wants to shut it down on account of nobody using it then there'll be a number.
+- **Get the card if you haven't got one:** it takes about nine minutes. Take out ten because they count that and when somebody wants to shut it down for lack of use there'll be a number.
+- **If there's a vote about it:** I'd vote for it even if you haven't been in there since you were twelve. You'd be voting to keep a pilot light on.
+- **If you're the one who's asleep by the magazines:** I'm glad that you've got somewhere and it's yours. You could ask at the desk for more than you'd think because a lot of them keep a list of who's got beds and some have a social worker sitting right there. You don't have to tell her what you want it for.
 
-If there's a vote about it then I'd vote for it even if you've never been in there since you were twelve. I'd vote for it like you'd vote to keep a pilot light on.
+Somewhere tonight at a quarter to nine a woman's going around to put the lights out and tell people that it's time. There'll be one man who takes a while to get his things together. She'll go and straighten up a shelf that's already straight so that he can have another four minutes.
 
-If you're the one who's asleep by the magazines then I'm glad that you've got somewhere. It's yours. It says so. You could ask the woman at the desk for more than you'd think because a lot of them have got a list of who's got beds and there are some now who've got a social worker sitting right there on Wednesdays. You don't have to tell her what you want it for.
-
-And if you're her then I'd like to say something to you because it's a quarter to nine and you've got to go around and put the lights out and tell people that it's time. I know that you hate that. I know that there's one who takes a while to get his things together and you go and straighten up a shelf that's already straight so that he can have another four minutes. You've been holding a door open with your foot for the entire town. I don't think that you ever meant to. You only liked the smell.
-
-She's back by the way. She's thirty-one. She's got a little girl with her and she's up on her toes at the desk with her tongue out.
+It'd be easy to call that kind and leave it there. I'd rather call it a *measurement.* A measurement like that tells you how far one building can go before it runs into the other two hundred. She can give anybody ten books and all of the time that there is until nine o'clock. She can't give him nine o'clock itself. Whoever wants to know what a town is short of could go and stand by that shelf and look at what she's looking at.
 
 ## Where the facts are from:
 

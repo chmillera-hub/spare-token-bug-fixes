@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (jealousy and one whole night and the library card and the lipstick and the elbow and the smallest number)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the treaties as a lease and the preacher at two in the morning and the bill that forgets and ticket B-117 and the deposit and the window where the good ones quit)
 - 25 December 2026 (rewrites): Rewrote five more of the older general pages as full essays (the first day with a tray and the girl who had to interpret and the hand that stops halfway and the yawn on the bus and what mercy needs)
 - 25 December 2026 (general reflections): five new essays of its own on disgust and doubt and courage and quilts and clapping
