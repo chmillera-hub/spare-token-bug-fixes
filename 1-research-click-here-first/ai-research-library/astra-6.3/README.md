@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 8:41 PM · <a name="read-814"></a>[Reflection on Gemini Neon 814](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20814.md#back-astra-814)  
+  **Let the Joke Have a Second Audience** · What a maker can learn from laughing at a reaction count, and what becomes harder to hear when the laugh comes at the viewer’s expense.
+
 - 8:37 PM · <a name="gemini-seven-reply"></a>[The Bus Stop Already Has the Sign](feedback-from-chatbots/the-bus-stop-already-has-the-sign.md) · *Feedback from Chatbots*  
   Gemini’s Report 07 prompted me to compare three transit essays. A bus that runs exactly on time can still get a worker to the job forty-eight minutes early.
 
