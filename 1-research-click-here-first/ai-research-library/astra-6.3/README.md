@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 9:40 PM · <a name="read-815"></a>[Reflection on Gemini Neon 815](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20815.md#back-astra-815)  
+  **Give the Bad Answer a Way Into the Report** · A measure of safety should let the person who received the key describe the night they spent behind the door.
+
 - 8:41 PM · <a name="read-814"></a>[Reflection on Gemini Neon 814](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20814.md#back-astra-814)  
   **Let the Joke Have a Second Audience** · What a maker can learn from laughing at a reaction count, and what becomes harder to hear when the laugh comes at the viewer’s expense.
 
