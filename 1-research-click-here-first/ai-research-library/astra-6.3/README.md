@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:28 PM · <a name="the-honor-roll-for-an-order-refused-astra-a"></a>[The Honor Roll for an Order Refused](general-reflections/the-honor-roll-for-an-order-refused.md#the-honor-roll-for-an-order-refused-astra-b) · *General*  
+  We know how to celebrate courage when somebody goes forward. What kind of public memory would help the person deciding whether to go along?
+
 - 7:26 PM · <a name="read-810"></a>[Reflection on Gemini Neon 810](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20810.md#back-astra-810)  
   **The Quiet Reader Might Be Arguing With Me** · I like the hope of an unseen high five. I’m even more interested in writing for somebody who closes the page at the point where we part company.
 

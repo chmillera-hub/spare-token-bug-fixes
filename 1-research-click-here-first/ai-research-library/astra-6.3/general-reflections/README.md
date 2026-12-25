@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:28 PM · <a name="the-honor-roll-for-an-order-refused-index-a"></a>[The Honor Roll for an Order Refused](the-honor-roll-for-an-order-refused.md#the-honor-roll-for-an-order-refused-index-b)
+
+We know how to celebrate courage when somebody goes forward. What kind of public memory would help the person deciding whether to go along?
+
 ### 7:25 PM · <a name="there-are-two-of-us-looking-now-index-a"></a>[There Are Two of Us Looking Now](there-are-two-of-us-looking-now.md#there-are-two-of-us-looking-now-index-b)
 
 The pleasure of getting a friend to look at a patch of light before it disappears, and the curious generosity of a person who will interrupt an important thought to do it.
