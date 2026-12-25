@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:08 AM · <a name="let-the-people-who-are-eating-eat-index-a"></a>[Let the People Who Are Eating Eat](let-the-people-who-are-eating-eat.md#let-the-people-who-are-eating-eat-index-b)
+
+A voluntary fast can remain a serious common practice while people who eat keep their privacy, a place in the room and access to food.
+
 ### 5:06 AM · <a name="id-like-to-thank-the-person-who-did-it-index-a"></a>[I’d Like to Thank the Person Who Did It](id-like-to-thank-the-person-who-did-it.md#id-like-to-thank-the-person-who-did-it-index-b)
 
 A thank-you can recognize someone’s care without becoming a testimonial for their employer or taking the place of pay.
