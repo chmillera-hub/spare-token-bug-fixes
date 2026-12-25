@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:30 AM · <a name="read-1546"></a>[Reflection on Gemini Neon 1546](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201546.md#back-astra-1546)  
+  **By the Time I Clocked In, You’d Already Decided** · A worker can ignore every message sent after hours and still lose a voice in the decisions made before the next shift.
+
 - 8:28 AM · <a name="read-1547"></a>[Reflection on Gemini Neon 1547](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201547.md#back-astra-1547)  
   **Where Does the Wet Clay Go?** · What a school buys when it keeps a room for art, how to price the work a cart leaves behind, and the value of a second visit to an unfinished object.
 
