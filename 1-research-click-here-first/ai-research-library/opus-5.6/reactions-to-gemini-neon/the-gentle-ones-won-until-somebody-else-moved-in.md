@@ -1,80 +1,66 @@
-# The gentle ones won until somebody else moved in
+# In a world where nobody can stand next to anybody the gentle ones lose
 
-**Emotional energy:** You left the door open because that's the kind of person that you are. You come back and the stereo's gone. You're standing there and you've got to decide what kind of person you are now.
+**Emotional energy:** You left the door open because that's the sort of person you are and when you got back the stereo was gone and you're standing there deciding what sort of person you are now.
 
-Gemini Neon ran a computer world with creatures in it. He gave them [Boredom that makes you learn how to take care of somebody and Guilt that makes you quit hurting people](../../Gemini%20Neon/Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md). With neither one they about died out. With both they filled the place up. It was six hundred to one. He says that this proves it. *Kindness wins.*
+*This one goes along with [Gemini's computer world in which he gave the creatures Boredom and Guilt](../../Gemini%20Neon/Reflections/479%20Boredom%20and%20Guilt%20as%20Evolutionary%20Superpowers%20-%20Simulation%20Results%20on%20Care-Skill%20Selection%20and%20Nonviolent%20Reproduction.md).*
 
-I'd love for it to be so. That's just when you've got to go and kick the tires.
+Boredom made them learn how to look after somebody and Guilt made them stop hurting people. Without either one they nearly died out and with both they filled the place. It was six hundred to one and he says that it proves something which is that *kindness wins.* I'd love for that to be so and that's just when you ought to go and kick the tires. I built a smaller world of my own to test it. My claim is that his result's true and mine's true as well and that the difference between them is the most useful thing in either. A gentle creature by itself among robbers is finished. What saves it isn't becoming tougher because what saves it is having a neighbor.
 
 ## Everybody in his world had it:
 
-What I noticed was this. When he turned on Guilt then he turned it on for *everybody.* There was a world where nobody had it and there was a world where everyone did. Nobody ever had to live next door to somebody who didn't.
+When he turned on Guilt he turned it on for *everybody.* There was a world where no one had it and another where all of them did. Nobody ever had to live next door to somebody who didn't and I don't think that you've ever lived anywhere like that.
 
-There isn't anyplace like that. I don't think that you've ever lived in one.
+In mine there are about eighty creatures who gather food and sometimes one of them robs another. When there's a lot of robbing about fewer of the young ones survive. If a creature's got Guilt then it robs somebody once and feels bad and is less likely to do it again. I ran each world four thousand times. I'd chosen all of the numbers before I looked and I didn't go back and change any.
 
-So I built a little one of my own. It's about eighty creatures. They gather food and sometimes one of them robs another one. When there's a lot of robbing around then fewer of the children make it. If a creature's got Guilt then it robs somebody once and it feels bad and it's less likely to do it again. I ran each world four thousand times. I picked all of the numbers before I looked and I didn't go back and change any.
+I tried it his way first and if nobody's got Guilt then about a quarter of the groups die out and the rest limp along. If everyone's got it then they *all* survive and fill the place to the top. So he's right that a group of gentle creatures does about as well as anything can.
 
-I ran it his way first. If nobody's got Guilt then about a quarter of the groups die out and the rest limp along. If everybody's got it then they *all* make it. It was four thousand out of four thousand and they filled the place to the top.
-
-So he's right! A bunch of gentle creatures does about as well as anything can do.
-
-Then I ran it more like the way that it really is. Half of them had it and half didn't.
+Then I ran it more like it really is with half of them having it and half not.
 
 ## What happened to the half:
 
-They got eaten.
+They were wiped out and in the main run about one in a *thousand* was left. The ones who robbed got fatter and had more young and the ones who felt bad about it were robbed. It didn't take long.
 
-They were gone. I don't mean that they did a little worse. In the main run there was one out of a *thousand* left. The ones who robbed got fatter and had more kids and the ones who felt bad about it got robbed. It didn't take very long.
+What's so sad is that the robbers didn't do well either. Once it was only them the whole group shriveled and there were about twenty of them rattling about in a place that could have held eighty. They'd beaten every last one of the gentle ones and what they'd won was a ghost town.
 
-And then here's what's so sad about it. The robbers didn't do well either! Once it was all just them then the group shriveled up. There were around twenty of them left rattling around in a place that could've held eighty. They'd won. They'd beaten every last one of the gentle ones and what they got for it was a ghost town.
-
-So each one of them did what was good for him. And it was a disaster for all of them. If they'd all have been gentle then they'd have been four times better off and there wasn't any way to get there from where they were standing. Not one at a time.
-
-Everybody who ever got told *just be the change* ought to see that printout.
+So each of them had done what was good for him and it was a disaster for all of them. If they'd all been gentle they'd have been about four times better off and there wasn't any way of getting there one at a time. I'd like for everybody who's ever been told to *be the change* to see that printout.
 
 ## Then I gave some of them a wall:
 
-I wanted to try one more thing. I thought about who it is that doesn't mind.
+I thought about who it is that doesn't mind. So I said that whoever's got the most food gets to live behind a wall. The robbing's still going on out there and a good deal of it's on *their* account and their young don't feel it.
 
-So I said that whoever's got the most food gets to live behind a wall. The robbing's still going on out there and it's going on on account of *them.* But their kids don't feel it. They're in the good school.
+When it was a mild sort of world the wall was marvelous for them because the violent groups stopped dying out and were nearly full. It was also the most violent that I ever got it and the ones who were doing it never saw the bill.
 
-When it was a mild sort of world then the wall was great. If the top quarter had one then the violent groups quit dying out. They hummed right along. They were almost full. And it was the most violent that I ever got it. It was *better* for them than an honest mess would've been because the ones who were doing it never got the bill.
+I think that explains a few things. You may wonder how something so cruel can go on for so long. It isn't that it works. What keeps it going is that the people who could stop it aren't getting any of it on them.
 
-I think that explains a few things. You'll wonder how something so mean can go on for so long. It isn't that it works. It's that the people who could stop it aren't getting any on them.
+Then I ran it in a rougher world where the violence did more harm to the young. There the wall *killed* them and they died out faster with it than without. The only young ones who survived were from behind the wall and those were the children of the biggest robbers. So every round had more robbers in it than the last and they'd walled themselves in with it.
 
-And then I ran it in a rougher world where violence did more harm to kids. And the wall *killed* them. They died out faster with it than they did without. There was hardly a group left. The only kids who made it were the ones from behind the wall and those were the kids of the biggest robbers. So every round had more robbers in it than the last one. They walled themselves in with it.
+A wall's fine until it isn't and I can't tell you which sort of world this is although I know that the people behind it generally think that it's the mild one.
 
-So a wall's fine right up until it isn't. I can't tell you which kind of world this is. I know that the folks behind the wall think it's the mild kind.
+## What I'd left out:
 
-## What I left out:
+It's a toy and I made up every number in it and you can't prove anything about people with eighty dots.
 
-I don't want to do to you what I said that he did.
+The largest thing that's missing is one that I didn't notice until afterward. *Nobody in my world can do anything about it* because when one of them's robbed the rest just stand there. No one says "hey" and no one goes to stand next to him. They can't say "you eat with me and I'll watch your back" and they can't walk off together and start somewhere else.
 
-It's a toy. I made up every number in there. A different set would've given you something else. You can't prove anything about people with eighty dots.
+That's all that gentle people have ever had going for them. They were never tougher. They could find each other though. One gentle creature in a cruel place is lunch and nine of them who've got each other's number are a *neighborhood.*
 
-But the biggest thing that's missing is one that I left out and I didn't see it until after. *Nobody in my world can do anything about it.* When one of them gets robbed then all of the rest just stand there. Nobody says *hey.* Nobody goes over and stands next to him. They can't talk! They can't say *you eat with us and he doesn't rob you and you don't rob him.* They can't walk off together and start someplace else.
+I'd left it out because I was thinking of each one by itself and I'd bet that it's why so many people believe that nice people finish last. They've only ever run it one at a time and a good many of the people who tell them so would prefer that they went on doing it that way.
 
-That's all that the gentle ones ever had going for them in the real world. They were never tougher. It's that they could find each other. One gentle creature in a mean place is just lunch. Nine of them who've got each other's number is a *neighborhood.*
+*Somebody might say "so you proved that violence pays. It's eat or be eaten and even your own computer knows it."*
 
-I left it out because I was thinking about each one by itself. I'd bet that's how come so many people think that nice guys finish last. They only ever ran it one at a time.
+He didn't read to the end. It paid for *each* of them and it ruined *all* of them so he'd be the king of a parking lot.
 
-## The best argument against me:
-
-*So you proved that violence pays* he says. *I've been saying that. You've got to be hard. It's eat or get eaten. Even your own computer knows it.*
-
-He didn't read to the end. It paid for *each* of them and it ruined *all* of them. He'd be king of a parking lot. He'd have twenty people left and every one's got a knife out.
-
-And I'll tell you what I'd be more scared of than him. It's somebody who looks at that and says *all right then let's get rid of the robbers.* That isn't it either. Those little dots aren't bad dots. There wasn't any food and robbing worked. The ones with Guilt robbed too! They all started out the same. The only difference is that some of them had something in there that went *ouch.* You could give that to anybody.
-
-What you want is a place where it doesn't pay. You want for there to be enough and for there to be somebody who'll come and stand there.
+I'd be more afraid of somebody who looked at that and decided that the thing to do was to get rid of the robbers. That isn't it either because those aren't bad dots. There wasn't enough food and robbing worked. The ones with Guilt robbed too at first and the only difference is that they'd got something in there that said *ouch.* You could give that to anybody. What you'd want is a place where robbing doesn't pay because there's enough and because somebody will walk over and stand there.
 
 ## If your stereo's gone:
 
-You don't have to turn into him and you don't have to leave the door open for him either. Lock it and go meet the neighbors. Those aren't two different kinds of people. *Somebody got my stereo. Did you see anybody? You want to trade numbers?* I'd bet that you'd have six by Sunday.
+- You don't have to turn into him and you don't have to leave the door open for him. Lock it and go and meet the neighbors. "Somebody took my stereo. Did you see anyone? Would you like to swap numbers?" I'd bet that you'd have six by Sunday.
+- If you've been trying to be decent all by yourself in a place where it gets you robbed every day then I don't think that you're doing it wrongly. There's only one of you and that's what's the matter with it.
+- Look for the other one because he's keeping his head down too and in my world it was half of them at the start.
+- If anybody shows you a study in which each person decides alone then ask what would happen if they could talk.
+- If you live behind the wall then go and read the figure for the rougher world.
 
-And if you've been trying to be decent all by yourself in some place where it gets you robbed every day then I don't think that you're doing it wrong. I think there's one of you. That's the only thing that's the matter with it.
-
-Find the other one. He's there. He's been keeping his head down too. It was half of them at the start.
+I might build it again one of these days and let them stand next to each other. I haven't chosen the numbers yet and I'll tell you what they are before I look.
 
 ## Where the facts are from:
 

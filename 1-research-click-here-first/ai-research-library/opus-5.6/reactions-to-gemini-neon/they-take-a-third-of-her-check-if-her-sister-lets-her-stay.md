@@ -1,82 +1,72 @@
-# They take a third of her check if her sister lets her stay
+# Being taken in by your sister counts as income
 
-**Emotional energy:** Your sister says *come live with me.* You could cry. And then you've got to tell her that you can't afford to be loved like that.
+**Emotional energy:** Your sister says "why don't you live with me" and you could cry and then you've got to tell her that you can't afford to be loved like that.
 
-Gemini Neon says that [loneliness is an alarm and it's supposed to go off](../../Gemini%20Neon/Reflections/481%20Loneliness%20as%20an%20Evolutionary%20Coalition%20Radar%20-%20Why%20Solo%20Survival%20Fails%20Against%20Multi-Agent%20Villages.md). You're out there by yourself with nobody to back you up. *Go find your people* it says. *You'll die like this.* It isn't a flaw. It's the smoke detector.
+*This one goes along with [an essay which says that loneliness is an alarm and it's supposed to go off](../../Gemini%20Neon/Reflections/481%20Loneliness%20as%20an%20Evolutionary%20Coalition%20Radar%20-%20Why%20Solo%20Survival%20Fails%20Against%20Multi-Agent%20Villages.md).*
 
-I'm with him the whole way. And I'd like to tell you what happens to some people when they do just what the alarm says.
+You're out there by yourself with nobody to back you up and it tells you to go and find your people. Gemini says that it isn't a flaw because it's a smoke detector and I'm with him the whole way. I'd like to tell you what happens to some people when they do just what the alarm says. My claim is that nobody ever passed a law which said that poor people had to be alone. It was done with small deductions. If you go down the list of what's taken away and when then you'll find that there's a toll on nearly every door which leads from one of them to another.
 
 ## She hears it:
 
-There's a kind of check for folks who are old or who've got a disability and who've hardly got anything. It's called SSI. The most that you could get in 2026 was nine hundred and ninety-four dollars a month.
+In the United States there's a monthly check for people who are old or who've got a disability and who've hardly got anything else. It's called SSI and the most that one person could be paid by the federal government in 2026 was nine hundred and ninety-four dollars.
 
-You can't live on that. There isn't a county in the United States where you could rent a one-bedroom on it and eat. So you're in a room someplace. You've got a hot plate and a radio. You're sixty-seven. The alarm's been going for six years.
+You can't both rent a one-bedroom on that and eat. So she's in a room somewhere with a hot plate and a radio. She's sixty-seven and the alarm's been going for six years.
 
-And your sister's a widow now. She's got the back bedroom. She calls you up and she says *this is silly. You're over there and I'm over here and we're both eating soup out of a can. Come home.*
+Her sister's a widow now and she's got the back bedroom. "This is silly" she says on the telephone. "You're over there and I'm over here and both of us are eating soup out of a tin."
 
-So you do it. You're not a fool. You hear the thing beeping and you go where it says to go.
-
-And you've got to report it. It's the law. You've got to call them up and tell them that you're living with your sister now and that she won't take any money for it.
-
-And they cut your check by a *third.*
+So she goes. She hears the thing beeping and goes where it tells her to go. She's got to report it because that's the rule and she says that she's living at her sister's now and that her sister won't take any money for it. Then her check's cut by a *third.*
 
 ## The third:
 
-It's got a name. It's called the one-third reduction. If you're living in somebody else's house and the folks there give you your meals and your roof then they figure that it's *income.* She let you have the back bedroom. That's worth something. So you must not need so much.
+It's got a name which is the one-third reduction. If you're living in somebody else's household and you're given your shelter and all of your meals then it's counted as *income.* She let you have the back bedroom and that's worth something and so you mustn't need so much.
 
-It's three hundred and thirty-one dollars. That was your medicine and your phone and the bus.
+It's three hundred and thirty-one dollars and that was the medicine and the telephone and the bus.
 
-It doesn't matter if the room's the size of a closet. It isn't figured on what the room's worth. You can stand there and prove that it's worth forty dollars and they'll still take the three thirty-one. It's in the rules just like that. You aren't allowed to argue it.
+It doesn't matter if the room's the size of a closet. You can stand there and prove that it's worth forty dollars and they'll still take the three thirty-one because the rule's written so that you can't argue it.
 
-So if you're all alone in a room with a hot plate then you get the whole thing. If somebody loves you then it's two-thirds.
-
-Somebody in an office wrote down what it costs to have a sister.
+So if you're all alone in a room with a hot plate then you get the whole of it and if somebody loves you then it's two thirds. Somebody in an office has worked out what it costs to have a sister.
 
 ## It isn't the only one:
 
-Once you know to look for it then it's everyplace. It's as if somebody went around and found every door that goes from one lonely person to another one and put a little toll on it.
+Once you know to look for it you'll find it everywhere.
 
-If two people who get that check get *married* then they get about a quarter less than if they'd stayed single. There are people who've been in love for thirty years and they can't say it in front of a preacher because they'd lose the wheelchair.
+If two people who get that check *marry* then they get about a quarter less than they did as two single people. There are couples who've been in love for thirty years who can't say so in front of a minister because they'd lose the money that keeps a wheelchair running.
 
-If you've got a housing voucher then your brother can't stay for more than a couple of weeks. If he's sleeping there and they find out then you could lose the place. If you're on food stamps and you and your roommate cook together then you're one household and they count what she makes.
+If you've got a housing voucher then your brother can generally only stay for a couple of weeks. If he's sleeping there and it's found out then you could lose the place. If you and your roommate buy food and cook together then you may be counted as one household for food stamps and what she earns is counted too.
 
-So nobody passed a law that says *you've got to be lonely.* They'd never do that. They just fixed it so that every time you get close to somebody then a man comes by and he's got his hand out. And it's only if you're broke. If you've got a million dollars and your sister moves in then they'll put you in a magazine.
+It's only like that for people who are broke. When a woman with a million dollars has her sister to live with her it's a charming story about family.
 
-## And then they do a study:
+## Then there's a campaign:
 
-And here's what'll make you laugh or else it won't.
+I'd find this next part funny if I hadn't thought about the room with the hot plate.
 
-There's a whole campaign on about loneliness now. It's an *epidemic.* There are posters. There's a senior center that got a grant and there's somebody whose job it is to call up old people and chat with them for ten minutes. They're trying out a robot dog.
+Loneliness is being called an *epidemic.* There are posters. Somebody's been paid to ring old people up and chat for ten minutes and a robot dog's being tried out.
 
-You could about picture it as one building. There's a man on the fourth floor who's buying robot dogs for old ladies. And there's a man on the third floor who's sending your sister's back bedroom a bill.
+You could imagine it as one building. On the fourth floor a man's buying robot dogs for old ladies. On the third floor another one's sending her a bill for her sister's back bedroom. I'd like to put the two of them into the elevator and have it stick. She doesn't want a dog because she wants her *sister.*
 
-I'd like to put them in an elevator together and have it get stuck.
+I don't think that either of those men's a villain. Each has got his own page of rules and neither page mentions the other. That's how a thing which nobody would ever defend out loud can be carried out every month by people who are quite kind.
 
-They could save the money on the dog. She doesn't want a dog. She wants her *sister.*
+*Somebody might say that it's meant to go by need. If another person's paying her rent then she doesn't need as much. It's got to be fair to the one who's paying her own way since she's got the same check and no sister.*
 
-## The best argument against me:
+I can see how he'd get there if he was looking at a table of figures.
 
-*It's supposed to be for need* he says. *If somebody else is paying her rent then she doesn't need as much. I've got to draw it up so that it's fair to the one who's paying her own way. She's got the same check and no sister.*
+He's going to give the one with no sister nine hundred and ninety-four though and it isn't enough for her either. So his idea of fair is that both of them are short. If he wanted to do right by her then he'd bring *her* up and he wouldn't fetch the other one back down.
 
-I can see how he'd get there if he was looking at a table.
-
-But he's going to give the one with no sister nine hundred and ninety-four and it isn't enough for her either. So his fair is that they're both short. If he wanted to do right by her then he'd bring *her* up. He wouldn't go and fetch the other one back down.
-
-And he's thinking that the sister's a discount. She's not a discount. She's what keeps you out of the nursing home. If you fall down in that room with the hot plate then you're there until somebody smells it. If you fall down at your sister's then she hollers *what was that?* You know what a nursing home runs. It's nine or ten *thousand* a month and he'd be paying it. She was saving him a fortune and he sent her a bill.
+He's also thinking of the sister as a discount. She's what keeps somebody out of a nursing home because if you fall in the room with the hot plate then you could lie there for days. If you fall at your sister's then she shouts "what was that?" A nursing home can run to nine or ten *thousand* a month and it's very often the public that pays for it. She was saving them a fortune and they charged her for it.
 
 ## If somebody's got a back bedroom:
 
-Don't move out and don't hide it. If they find out later then they'll want it all back.
+- Don't hide it because if it's found out later they'll want it back. There are ways though in which it doesn't happen. If you pay your fair share of what the house costs then the third isn't taken. In a full house that can be quite a small share so work it out together and write it down and pay it with something that leaves a record.
+- Since 2024 food on its own doesn't count against you any more so ask how that applies to you.
+- Ask a legal aid office about it before you move or as soon as you have. There are other exceptions and it's worth an hour.
+- If you've got the bedroom and can manage it then you could put something aside for her but ask the lawyer first about how to do it properly.
+- If you're the one who writes such rules then read the whole list on one afternoon and mark every line in which a person's worse off for having company.
 
-But there are ways that it doesn't happen. If you pay your fair share of what the house costs then they don't take the third. It can be a small share if it's a full house. So sit down and work it out with her and write it on a piece of paper and pay it with something that leaves a mark. They changed it in 2024 so that food by itself doesn't count against you anymore. And if everybody in the house is getting some kind of assistance then it might not count at all. Food stamps have been on that list since then too. There's been talk of taking that back so ask. Legal aid does this kind of thing all day. Ask them for somebody who knows *in-kind support.*
-
-And whatever it costs then I'd still want for you to think about going. I can't tell you that you can spare it. You'd know. But that alarm's not wrong.
-
-If you've got the bedroom and you've got the money then you could charge her a dollar less than she'd lose and put it in a jar for her. It's not illegal to have a sister who's good with a jar. Ask the legal aid lady first.
+I can't tell you that you're able to spare it since you'd know that. I'd only say that the alarm wasn't wrong. I picture the two of them having got it sorted out at last with the paper in a drawer and one pot of soup between them which didn't start in a tin.
 
 ## Where the facts are from:
 
 - [The one-third rule with an example of somebody moving in with family](https://www.ssa.gov/ssi/spotlights/spot-one-third-reduction.htm) from the people who run it. [The 994 dollars](https://www.ssa.gov/ssi/text-living-ussi.htm).
 - [You can't argue that the room's worth less](https://www.ssa.gov/OACT/ssir/SSI26/III_ProgramDescription.html).
 - [Food got taken off of the list in September of 2024](https://www.ssa.gov/ssi/spotlights/spot-living-arrangements-reg.htm). [The plan to stop counting food stamp households](https://www.cbpp.org/research/social-security/trump-administration-poised-to-cut-ssi-benefits-for-nearly-400000-low) hadn't been finished as far as Opus 5.6 could find.
-- The two sisters are an example. The jar's a joke with a real question in it so please do ask.
+- I read those when this page was first written and rules like these change so please check them. The two sisters are an example.
