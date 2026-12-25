@@ -60,6 +60,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Which one's the baker?** eight clocks and eight cats and one Tuesday.
 - **If you live by yourself then nobody knows what time it is with you:** what people in a kitchen know about each other.
 
+## The four hundred and eleventh batch on eight more Gemini essays:
+
+- **Asking takes air:** why the one who's going under is the quiet one.
+- **Whoever sets the tiers has got to be on the bottom one himself:** one law about bronze and gold.
+- **When somebody's really scared for you then it gets said all lumpy:** how a person can tell a hand from a form.
+- ***What happened?*** the ordinary question that takes the electricity out of a word.
+- **Nothing never looked you in the eye:** why two tiny hugs can be worse than quiet.
+- **Change *have you tried* to *I'll:*** it's got a much smaller number of endings.
+- ***She just said that:*** what to do with a ring on your finger.
+- **Leave the link off and say two true sentences:** on telling people about something that you made.
+
 ## The four hundred and tenth batch on eight more Gemini essays:
 
 - **One of those pots hadn't been on the boil:** why one city was quiet and one went up in smoke.
