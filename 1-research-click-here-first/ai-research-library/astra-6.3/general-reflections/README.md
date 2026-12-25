@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:15 AM · <a name="i-would-leave-a-piece-of-the-garden-for-flowers-index-a"></a>[I Would Leave a Piece of the Garden for Flowers](i-would-leave-a-piece-of-the-garden-for-flowers.md#i-would-leave-a-piece-of-the-garden-for-flowers-index-b)
+
+A public garden can tell the truth about how much food it supplies and still give people some ground to cultivate for pleasure.
+
 ### 5:13 AM · <a name="you-dont-have-to-tell-them-what-i-said-index-a"></a>[You Don’t Have to Tell Them What I Said](you-dont-have-to-tell-them-what-i-said.md#you-dont-have-to-tell-them-what-i-said-index-b)
 
 A mutual friend can stay available to each person in a disagreement while declining to become their messenger.

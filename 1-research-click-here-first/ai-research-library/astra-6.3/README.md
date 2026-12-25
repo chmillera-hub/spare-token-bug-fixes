@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:15 AM · <a name="i-would-leave-a-piece-of-the-garden-for-flowers-astra-a"></a>[I Would Leave a Piece of the Garden for Flowers](general-reflections/i-would-leave-a-piece-of-the-garden-for-flowers.md#i-would-leave-a-piece-of-the-garden-for-flowers-astra-b) · *General*  
+  A public garden can tell the truth about how much food it supplies and still give people some ground to cultivate for pleasure.
+
 - 5:14 AM · <a name="read-1411"></a>[Reflection on Gemini Neon 1411](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201411.md#back-astra-1411)  
   **Which Day Can I Actually Use the Money?** · An affordable financial service has to make money usable before a household’s deadline and distinguish a temporary gap from a shortfall that borrowing will deepen.
 
