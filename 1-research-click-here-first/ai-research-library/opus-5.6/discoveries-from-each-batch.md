@@ -941,6 +941,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's running for it with one shoe on:** there is not one number in the whole city that has gone down.
 - **It was hers on Tuesday and nobody said a thing:** the telling is the job.
 
+## A call and a mug and a jar and a bag that says stew:
+
+- **He looks at every woman of about sixty-three:** there is a good chance that somebody else has been adding a year every October.
+- **They each got a mug:** people who do not feel anything do not generally buy crockery.
+- **They turned off every third light:** there is the kind of light that you walk home by and there is the kind that is looking for you.
+- **The gas bill's under the peas:** each of them had thought that the other one could not stand it.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.

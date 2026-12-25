@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He looks at every woman of about sixty-three](he-looks-at-every-woman-of-about-sixty-three.md): There is a woman across the aisle on the train who turns her ring with her thumb and he does that. This page is about a grown man who was adopted and the first page of his own book.
+- [They each got a mug](they-each-got-a-mug.md): It is the last shift and a young man from the main office is standing on a pallet with a box. This page is about a present that was trying to say that everybody was even.
+- [They turned off every third light](they-turned-off-every-third-light.md): She has her keys between her fingers and she is counting the steps from one yellow part to the next. This page is about streetlights and who got theirs back.
+- [The gas bill's under the peas](the-gas-bills-under-the-peas.md): He only went in there for some ice and there are eleven envelopes in a bag that says stew. This page is about somebody who has been standing in front of a door for eight months.
 - [Your driver tonight has had his hands inside of a chest](your-driver-tonight-has-had-his-hands-inside-of-a-chest.md): He has looked at you in the mirror and he says that you should not wait on that leg. This page is about a surgeon who drives a cab and about a county two hours up the road with no doctor in it.
 - [He ironed a shirt to go and get some beans](he-ironed-a-shirt-to-go-and-get-some-beans.md): He is third from the end of a line around the side of a church in a gray suit and a tie. This page is about what the suit was answering and what the man in the hood told him.
 - [She's running for it with one shoe on](shes-running-for-it-with-one-shoe-on.md): The doors have closed and every person on that side of the bus has seen her and nobody has said a word. This page stops it right there with the driver hand on the lever.
