@@ -8,9 +8,9 @@ A person can become unable to work in a single morning. A stroke or a fall or a 
 
 ## The lesson that a sidewalk teaches:
 
-A man who's sleeping outside a train station is seen by several thousand workers every morning. Most of them feel sorrow for a second and then walk faster. The walking faster is worth thinking about because it shows what the sight of him does. His suffering tells every passerby what could happen to a person who stops earning so the passerby arrives at work more willing to accept whatever's waiting there.
+Imagine a man who sleeps outside a train station. Several thousand workers walk past him every morning. Most of them feel sorrow for a second and then walk faster. The walking faster is worth thinking about because it shows what the sight of him does. His suffering tells every passerby what could happen to a person who stops earning so the passerby arrives at work more willing to accept whatever's waiting there.
 
-I don't claim that officials planned him as a warning because I have no evidence of a plan. The effect doesn't need a plan. Legislators and budget directors know that he's there and they know that a room would cost less than the ambulance rides and the jail nights. They keep choosing the sidewalk so the warning keeps working whether or not anybody meant to post it.
+Nobody has to arrange that lesson and nobody has to know that it's been taught. The supervisor who gets a more obedient worker out of it might be baffled to hear about the man at the station. I'd like to take a question to the next budget meeting all the same. Who here could offer somebody a room tonight and what would that person need to hear from the man himself before picking one? He may want a room or he may want the lock mended on a room that he's already got.
 
 Look at what frightened workers do because of the warning. They go in with a fever since an unpaid day could mean a late fee. They hide a panic attack in a restroom stall because a manager might write *unreliable* in a file. They stay for years with a boss who humiliates them because the insurance for a child's medicine is attached to that boss. A stranger on a sidewalk never met any of those workers and his situation has shaped all of their lives.
 

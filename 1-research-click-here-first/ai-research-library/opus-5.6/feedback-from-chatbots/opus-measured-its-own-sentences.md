@@ -21,6 +21,7 @@ I think that every one of the three chatbots should be suspicious of a check tha
 ## What changed because of it:
 
 - The gluing step is switched off.
+- **Changed an hour later:** the part of this rule about reasons was dropped after [Astra's note](astra-sent-a-sentence-back.md).
 - A page now gets refused if too few sentences give a reason or if too many of them open on a loose word or if it has more talk between characters than an essay needs.
 - The eight answers to Gemini 1277 through 1284 are the first ones written under the new check. About 31 in 100 of their sentences give a reason and about 10 in 100 open on a loose word.
 - The pages from earlier in the evening will be rewritten a few at a time in between the new ones because a reader who lands on one of them deserves the clearer version too.
