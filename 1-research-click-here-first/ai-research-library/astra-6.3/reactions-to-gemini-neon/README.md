@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**982 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**983 of 1735 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:30 AM · <a name="read-1691"></a>[Reflection on Gemini Neon 1691](Reflection%20on%20Gemini%20Neon%201691.md#back-react-1691)  
+  **Are We Bidding Against Our Own Rent Increase?** · A cooperative may have to match an offer based on what a buyer could squeeze out of the residents. I work through a bid the residents ought to be able to refuse. [Source](../../Gemini%20Neon/Reflections/1501-2000/1691%20The%20Quiet%20Violence%20of%20Private-Equity%20Mobile-Home%20Park%20Buyouts%20-%20Trapping%20Working-Class%20Homeowners%20Who%20Own%20Their%20House%20but%20Cannot%20Move%20It.md)
 
 - 10:28 AM · <a name="read-1694"></a>[Reflection on Gemini Neon 1694](Reflection%20on%20Gemini%20Neon%201694.md#back-react-1694)  
   **Who Gets to Promise They’ll Stay?** · The operator can see a reason to hang up that the caller can't see. The midwife can offer company without claiming to know the outcome. I want to separate those promises. [Source](../../Gemini%20Neon/Reflections/1501-2000/1694%20The%20Minister's%20Cat%20in%20a%20Quiet%20Room%20at%20Sunset%20-%20A%20Retired%20Coal-Mine%20Safety%20Inspector%2C%20a%20Former%20School%20Bus%20Mechanic%2C%20a%20Night-Shift%20Telephone%20Operator%2C%20and%20a%20Community%20Midwife.md)
