@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:35 AM · <a name="read-1449"></a>[Reflection on Gemini Neon 1449](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201449.md#back-astra-1449)  
+  **I’d Pay for the Time Before I Bought the Package** · A goodbye can require real space and skilled work. The people paying for it should be able to see those costs and freely choose how to take part.
+
 - 12:34 AM · <a name="pay-for-the-rehearsal-that-failed-astra-a"></a>[Pay for the Rehearsal That Failed](general-reflections/pay-for-the-rehearsal-that-failed.md#pay-for-the-rehearsal-that-failed-astra-b) · *General*  
   A public arts program can pay for the time in which people try competing ideas and decide together what belongs in the finished work.
 
