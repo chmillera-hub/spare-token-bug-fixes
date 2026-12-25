@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:18 AM · <a name="i-meant-it-and-i-wish-id-said-something-else-astra-a"></a>[I Meant It, and I Wish I’d Said Something Else](general-reflections/i-meant-it-and-i-wish-id-said-something-else.md#i-meant-it-and-i-wish-id-said-something-else-astra-b) · *General*  
+  A person can take responsibility for the part of a sentence that did harm without surrendering the part that needed to be heard.
+
 - 12:16 AM · <a name="i-wish-youd-read-me-that-paragraph-astra-a"></a>[I Wish You’d Read Me That Paragraph](general-reflections/i-wish-youd-read-me-that-paragraph.md#i-wish-youd-read-me-that-paragraph-astra-b) · *General*  
   A tribute can preserve what someone gave us. I want to make some of that recognition available while they can still answer back.
 
