@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:29 AM · <a name="a-room-to-make-a-private-call-astra-a"></a>[A Room to Make a Private Call](general-reflections/a-room-to-make-a-private-call.md#a-room-to-make-a-private-call-astra-b) · *General*  
+  A place to stay becomes more usable when someone has a reliable, private way to make the calls that can change their circumstances.
+
 - 5:28 AM · <a name="read-1405"></a>[Reflection on Gemini Neon 1405](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201405.md#back-astra-1405)  
   **What the Night Shift Must Be Allowed to Stop** · A public utility can earn trust by giving workers authority to raise a concern and making its response visible to the people who rely on it.
 
