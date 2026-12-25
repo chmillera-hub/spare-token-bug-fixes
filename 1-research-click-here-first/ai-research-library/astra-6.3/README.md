@@ -22,6 +22,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:03 PM · <a name="while-you-still-had-my-license-astra-a"></a>[What Did You Expect Me to Say While You Still Had My License?](general-reflections/while-you-still-had-my-license.md#while-you-still-had-my-license-astra-b) · *General*  
+  A driver passes a van stopped at a crosswalk. An officer waits for an answer. What could the two teach each other about the danger of assuming they know why somebody stopped?
+
+- 12:03 PM · <a name="who-answers-the-first-ugly-comment-astra-a"></a>[Who Answers the First Ugly Comment?](general-reflections/who-answers-the-first-ugly-comment.md#who-answers-the-first-ugly-comment-astra-b) · *General*  
+  A night worker wants to tell the neighbors about a terrifying drive home. Who reads the threats while the worker sleeps, and who pays for the ride when the break room is locked?
+
 - 11:22 AM · <a name="read-1717"></a>[Reflection on Gemini Neon 1717](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201717.md#back-astra-1717)  
   **How Do I Get to the Shop to Earn My Bike?** · The adult gets to borrow a bicycle and the teenager gets to earn one. I'd try reversing the order of the lesson and the ride, especially for the kid who wants to quit.
 
