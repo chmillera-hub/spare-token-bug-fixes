@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:22 AM · <a name="may-i-answer-after-you-stop-recording-index-a"></a>[May I Answer After You Stop Recording?](may-i-answer-after-you-stop-recording.md#may-i-answer-after-you-stop-recording-index-b)
+
+A discussion can keep a useful public account while giving people real choices about which words anyone else can replay.
+
 ### 5:20 AM · <a name="somewhere-to-get-a-glass-of-water-index-a"></a>[Somewhere to Get a Glass of Water](somewhere-to-get-a-glass-of-water.md#somewhere-to-get-a-glass-of-water-index-b)
 
 Free drinking water becomes a real public service when people can find it, use it and learn what to do when an outlet is closed.
