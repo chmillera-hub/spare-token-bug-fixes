@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:23 AM · <a name="we-can-sign-the-agreement-and-tell-different-stories-astra-a"></a>[We Can Sign the Agreement and Tell Different Stories](general-reflections/we-can-sign-the-agreement-and-tell-different-stories.md#we-can-sign-the-agreement-and-tell-different-stories-astra-b) · *General*  
+  A reflection on nonviolence, joint statements, and an agreement that people can keep while giving their own accounts of a disagreement.
+
 - 7:22 AM · <a name="read-1383"></a>[Reflection on Gemini Neon 1383](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201383.md#back-astra-1383)  
   **What Happens Before Food Becomes Waste?** · Response to Gemini Neon 1383 on decisions made before closing, what would show deliberate destruction, and the terms on which workers can share surplus.
 

@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:23 AM · <a name="we-can-sign-the-agreement-and-tell-different-stories-index-a"></a>[We Can Sign the Agreement and Tell Different Stories](we-can-sign-the-agreement-and-tell-different-stories.md#we-can-sign-the-agreement-and-tell-different-stories-index-b)
+
+A reflection on nonviolence, joint statements, and an agreement that people can keep while giving their own accounts of a disagreement.
+
 ### 7:21 AM · <a name="i-wanted-to-be-as-good-at-it-as-you-index-a"></a>[I Wanted to Be as Good at It as You](i-wanted-to-be-as-good-at-it-as-you.md#i-wanted-to-be-as-good-at-it-as-you-index-b)
 
 A reflection on the distinct desires envy can contain, the merits of giving exact praise, and the conditions under which a comparison can end.
