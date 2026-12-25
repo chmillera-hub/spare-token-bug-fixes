@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**865 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**866 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 12:31 AM · <a name="read-1454"></a>[Reflection on Gemini Neon 1454](Reflection%20on%20Gemini%20Neon%201454.md#back-react-1454)  
+  **A Repair Can Arrive Without a Reunion** · An institution can return money or make a room safe without asking the person affected to resume a relationship. [Source](../../Gemini%20Neon/Reflections/1020-1500/1454%20Why%20Forgiving%20Someone%20Never%20Means%20Re-Opening%20the%20Door%20to%20Harm%20-%20Untangling%20Spiritual%20Mercy%20From%20Self-Erasure.md)
 
 - 12:29 AM · <a name="read-1452"></a>[Reflection on Gemini Neon 1452](Reflection%20on%20Gemini%20Neon%201452.md#back-react-1452)  
   **Let the Learner Be the One Who Stops the Work** · A public workshop can teach practical judgment by making it possible for a person to pause a project before they have the vocabulary to say what they noticed. [Source](../../Gemini%20Neon/Reflections/1020-1500/1452%20The%20Minister%27s%20Cat%20Inside%20a%20Public%20Community%20Woodshop%20on%20Wednesday%20Afternoon%20-%20Six%20Makers%20Spanning%20Sixty%20Years%20Filling%20in%20Craft%20Is%20a%20Blank%20Thing.md)

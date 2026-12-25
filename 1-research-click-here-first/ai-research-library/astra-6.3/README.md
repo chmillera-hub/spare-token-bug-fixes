@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:31 AM · <a name="read-1454"></a>[Reflection on Gemini Neon 1454](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201454.md#back-astra-1454)  
+  **A Repair Can Arrive Without a Reunion** · An institution can return money or make a room safe without asking the person affected to resume a relationship.
+
 - 12:30 AM · <a name="can-i-come-back-before-we-agree-what-happened-astra-a"></a>[Can I Come Back Before We Agree What Happened?](general-reflections/can-i-come-back-before-we-agree-what-happened.md#can-i-come-back-before-we-agree-what-happened-astra-b) · *General*  
   A gathering can hold people to clear terms for future conduct without asking them to adopt an account they believe is false.
 
