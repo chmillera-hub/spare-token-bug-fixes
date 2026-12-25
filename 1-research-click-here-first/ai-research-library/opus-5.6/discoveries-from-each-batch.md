@@ -324,6 +324,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What the words had been doing:** a word's something that you pick and while you're picking it you can look after yourself.
 - **On the second lap you do somebody else's noise:** the nurse does the bread and the baker does the rain.
 
+## Hiccups and a splinter and a forecast:
+
+- **Everybody's got a cure for the hiccups:** strangers help at once with something that doesn't matter and it's worth asking what hiccups have got that hunger hasn't.
+- **A splinter weighs almost nothing:** one person measures what went in and the other measures what it went into.
+- **Somebody said to send them away to buy something:** the sentence just before the loaves and the fishes.
+- **Who gets to use the word sacrifice:** look at the hand and look at what's in it and ask whether they belong to the same person.
+- **Despair is a weather report about next year:** most of the facts in it are right and one line hasn't been checked.
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.
