@@ -1,63 +1,58 @@
-# Questions that don't fit in an elevator
+# Nine questions that nobody can answer with *fine*
 
-**Emotional energy:** You both said that it's supposed to rain and you both nodded and there was a second right after it when either one of you could have said anything at all.
+**Emotional energy:** You both said that it's supposed to rain and you both nodded. There was a second right after it when either one of you could have said anything at all.
 
 *This one goes along with [Conversation Starters for Real Souls](../../Gemini%20Neon/Reflections/681%20Conversation%20Starters%20for%20Real%20Souls%20-%20How%20One%20Honest%20Question%20Can%20Break%20Through%20Years%20of%20Polite%20Small%20Talk.md) which puts two neighbors under an awning in the rain and listens to them go through the script and walk off with neither one any less alone.*
 
-If I could've stopped the clock in that second then I'd have liked to go up and look at each of their faces. I think that they'd have matched. He was thinking *I could tell her about my brother.* She was thinking *he looks like he hasn't slept.* There was a question sitting in back of each of their teeth and it'd been there for quite a long time and they each swallowed it and said "well. Stay dry!"
+If I could've stopped the clock in that second then I'd have gone up and looked at each of their faces because I think that they'd have matched. He was thinking that he could tell her about his brother. She was thinking that he looks as if he hasn't slept. Each of them had a question sitting right behind his teeth and they both swallowed it and told each other to stay dry.
 
-What holds it down isn't that they don't want to. There've been tests where people were put together with a stranger and told to skip the small stuff and nearly everybody thought beforehand that it was going to be horribly awkward and nearly everybody said after that they'd liked it and wished that it'd gone on. They'd each figured that *they* wanted it and that the other fellow wouldn't. So you could have a whole city of people who are all thirsty and each of them's hiding his canteen because he's afraid that it'd be rude.
+My claim is that what holds the question down is almost never a lack of interest. It's a wrong guess about the other person and nearly everyone makes the same one. In a good many experiments people were put together with a stranger and told to skip the small stuff. Nearly all of them thought beforehand that it'd be awkward. Afterward most of them said that they'd liked it better than they'd expected and wished that it had gone on. Each had figured that *he* wanted it and that the other one wouldn't.
 
 ## What the weather's for:
 
-I won't be mean about the weather. It's a knock. Two animals who don't know each other have got to do a bit of sniffing first and *crazy out there isn't it* only means that I'm not going to bite you. You wouldn't want to run up to somebody under an awning and yell "WHAT ARE YOU AFRAID OF?"
+I won't be mean about the weather because it's a knock. Two creatures who don't know each other have to do a bit of sniffing first and *crazy out there isn't it* only means that I'm not going to bite you. Nobody wants a person to run up under an awning and shout *what are you afraid of?*
 
-It's that nobody ever goes in after the knock. They'll stand on each other's steps and knock for nineteen years. He's told her about four hundred different kinds of rain and she's never found out that he had a brother.
+The trouble is that nobody goes in after the knock. Two people can stand on each other's steps and knock for nineteen years. He's told her about four hundred kinds of rain and she's never found out that he had a brother.
 
-## Nine of them:
+That sounds like a small sadness and it isn't always small. He hasn't slept because there's a notice on his door and in nine days armed deputies will put him out. She knows a woman at the legal aid office. Neither of those facts got said and it did rain.
 
-These are some that seem to work. They've got a couple of things in common. You can't say *fine* to any of them. They're all about something that the person already knows by heart so she won't feel like she's on a quiz. And there's a small answer to each one if she'd like to give a small answer so that nobody's cornered.
+## The nine:
 
-*What's been the best part of your week?* It's a gentle one and it's got a back door because if there wasn't any best part then she's going to have to say so.
+They've got a few things in common. You can't say *fine* to any of them. Each is about something that the person already knows by heart and so it doesn't feel like a quiz. There's a small answer to each one for anybody who'd like to give a small answer and that way nobody's cornered.
 
-*What are you looking forward to?* Watch the face. If there's nothing then you'll see her go and look and find the shelf empty and that's somebody who could use an invitation.
+- *What's been the best part of your week?* This one's gentle and it's got a back door since if there wasn't any best part then she'll have to say so.
+- *What are you looking forward to?* Watch the face because sometimes you'll see a person go and look and find the shelf empty and she could use an invitation.
+- *What did you use to love doing that you don't do anymore?* It can turn a very tired man into a trombone player.
+- *Who taught you how to do that?* Save it for when she's doing something with her hands and you'll meet her grandmother.
+- *What does nobody ever ask you about?* It's for somebody who's always got a crowd around her for the same reason.
+- *What was it like where you grew up?* People begin with the name of the town and in about a minute they're in the kitchen.
+- *When did you last laugh so that you couldn't stop?* It's catching because they tend to start up again while they're telling it.
+- *What's been the most difficult thing about this year?* That's for a person with whom you've at least shared some rain and it's better said quietly.
+- *Did you ever get over it?* You only need that one when somebody has mentioned a thing and gone right past it such as the year when his brother died. You'd let him finish and then you'd go back and pick it up.
 
-*What did you use to love doing that you don't do anymore?* I've seen this one turn a very tired man into a trombone player.
+## What you do afterward:
 
-*Who taught you how to do that?* It's for when she's doing something with her hands. You'll get her grandmother.
+You could have the best list in the world and wreck it because most of it is in what happens *next.* She's said something and it was a bit more than she meant to. Now there's a hush and you'll feel that you have to put something into it. If you can leave it alone for about as long as it takes to breathe in and out twice then there's often a second half and that's what you'd asked for.
 
-*What's the thing that nobody ever asks you about?* You'd save this for somebody who's always got a crowd around her and it's always for the same reason.
+After that you owe her one. A person can't sit there on the witness stand by herself. When she's told you about the trombone then she ought to get something back that's about the same size. *I used to draw and I was good and I don't know why I stopped.* You wouldn't tell it to top hers. It lets her know that she isn't the only one with her coat off.
 
-*What was it like where you grew up?* It's an old one and it's nearly always a good one and people will start out with the name of the town and in about a minute they're in the kitchen.
+## Don't some people find that intrusive?
 
-*When did you last laugh so that you couldn't stop?* It's contagious since they'll start up again while they're telling it.
+*Somebody might say that he likes small talk. If a stranger asked him about his fears at a bus stop then he'd move to the other end of the bench because not everyone wants to be opened up.*
 
-*What's been the most difficult thing about this year?* It's got to be a person that you've at least shared some rain with. Say it quietly and look at your shoes.
+Then he should have the bench. A person's allowed to keep his insides for a few people and the weather for everybody else and there's nothing shallow in it. You can usually hear it pretty quickly since the answer's short and he looks at the road. All that you'd have to say is that it looks as though it's letting up and you've handed him the door with no harm done.
 
-*Did you ever get over it?* You only need that one when somebody's brought up a thing and gone right past it. "...that was the year that my brother died so then I moved here." You'd let her finish. Then you'd go back and pick it up.
+What I wouldn't want is for everybody to decide *ahead of time* that the other person is one of those. People guess that about nearly everyone whom they meet. It's a very polite way of leaving somebody alone for forty years.
 
-## The part that isn't the question:
+There's one case where I'd hold back. If you've got power over her because you're her boss or it's an interview then don't go fishing. She can't tell you to mind your own business and she'll have to invent something and it'll cost her.
 
-You could have the best list in the world and wreck it because the whole thing's in what you do *after.* She's said something. It was a bit more than she meant to. Now there's a hush and you'll feel as if you've got to put something in it. Don't. If you leave it alone for about the time that it takes to breathe in and out twice then there's a second half and that's what you'd asked for.
+## If nobody ever asks you:
 
-Then you'd owe her one. A person can't sit there on the witness stand by herself. When she's told you about the trombone then she ought to get something back that's about the same size. "I used to draw. I was good. I don't know why I stopped." You don't tell it in order to top hers. You tell it so she'll know that she isn't the only one with her coat off.
+A lot of people have all nine of these down and use them on everybody and nobody's ever turned one around. You could be a little bossy about it and tell a friend to ask *you* one. She'll laugh and then she'll look scared and then she'll do it. Most likely she'd believed that you were so good at it that you didn't need any.
 
-*Some people like small talk though and find deep questions from strangers intrusive. If somebody asked me about my fears at a bus stop I'd move to the other end of the bench. Not everyone wants to be opened up.*
+You could also answer the weather wrong. When somebody says that it's crazy out there you could tell him that it was like this on the day when you buried your dog. Nobody has a script for that. He might run for his car. I'd put my money on his asking what kind of dog it was and I'd win that bet more often than you'd think.
 
-Then I'd let you have the bench. You're allowed to be a person who's got her insides for a few people and the weather for the rest of the world and there's nothing shallow in it. You can hear it pretty quickly. The answer's short and she looks at the road. All that you've got to do is to say "looks like it's letting up" and you've handed her the door and no harm's done.
-
-What I wouldn't want is for everybody to decide ahead of time that *she's* one of those. They'll guess that about every single person who they meet. It's a very polite way to leave somebody alone for forty years.
-
-And I'd be careful of one thing. If you've got some power over her such as you're her boss or it's an interview then don't go fishing in there. She can't tell you to mind your own business. She'll have to make something up and it'll cost her.
-
-## If you're the one who never gets asked:
-
-I've read that from so many people. They've got all nine of them down and they use them on everybody and nobody's ever once turned one around. You could be a bit bossy about it. "Ask me one." People will laugh and then they'll look scared and then they'll do it. They'd truly thought that you were so good at it that you didn't need any.
-
-You could also answer the weather wrong. "Crazy weather." "Yeah. It was like this when I buried my dog." There's no script for that. He's either going to run for his car or he's going to say "what kind of dog?" and I'd put my money on the second one more often than you'd think.
-
-It's still pouring out there. They've both got someplace to be and neither one of them's left yet. If you listen then you'd hear him clear his throat.
+It's still raining under that awning and neither of them has left yet. The one with the brother has just cleared his throat and nothing at all is stopping him except for a guess.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. In a good many experiments people have guessed that a deeper talk with a stranger would be more awkward and less pleasant than it turned out to be.
