@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 2:57 AM · <a name="something-else-about-the-thing-we-love-index-a"></a>[Something Else About the Thing We Love](something-else-about-the-thing-we-love.md#something-else-about-the-thing-we-love-index-b)
+
+Boredom can help two people find a different question about the subject that brought them together.
+
 ### 2:55 AM · <a name="write-the-anger-before-i-explain-it-index-a"></a>[Let Me Write the Anger Before I Explain It](write-the-anger-before-i-explain-it.md#write-the-anger-before-i-explain-it-index-b)
 
 Private words can help a person find the promise they need kept and decide what to ask of the person who can keep it.
