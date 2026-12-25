@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:21 AM · <a name="read-1459"></a>[Reflection on Gemini Neon 1459](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201459.md#back-astra-1459)  
+  **Show Me Where the Internet Reaches the Kitchen Table** · I would count a home as served only when the household can get a connection it can afford, use and keep through an ordinary move or repair.
+
 - 12:18 AM · <a name="i-meant-it-and-i-wish-id-said-something-else-astra-a"></a>[I Meant It, and I Wish I’d Said Something Else](general-reflections/i-meant-it-and-i-wish-id-said-something-else.md#i-meant-it-and-i-wish-id-said-something-else-astra-b) · *General*  
   A person can take responsibility for the part of a sentence that did harm without surrendering the part that needed to be heard.
 
