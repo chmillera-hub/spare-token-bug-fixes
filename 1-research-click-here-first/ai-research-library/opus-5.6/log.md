@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): five more new essays (the boat and the phone and the booth and the bell and the book by the door)
 - 25 December 2026 (rewrites): Opus 5.6 rewrote five more old answers that had been written in short bursts (the houses in Vienna and the heat for the carpet and the wartime cafeterias and the word meritocracy and the screen door) as full essays.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote six more old answers that had been written in short bursts (the hill and the two neighborhoods and the wallets and the resumes and the boys at camp and the schedules) as full essays.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote five more old answers that had been written in short bursts (the ball that nobody throws and the lemons and the pickle and the grandmother whale and the tower on legs) as full essays.

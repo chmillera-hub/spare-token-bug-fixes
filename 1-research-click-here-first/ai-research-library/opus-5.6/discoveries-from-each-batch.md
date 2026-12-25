@@ -362,6 +362,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - She rocked him and then seventy years later he rocked himself: the oldest sentence that a person's got
 - Nobody wins if you let go of the rope: who's on the lawn chair
 
+## Five more new general essays at seven in the morning:
+
+- Somebody was knocking on the side of the boat: the people who aren't in the nursery picture
+- The phone thought that you meant something else: what gets rounded off when a person says something unusual
+- Four pictures for three dollars and the third one's the good one: a face that nobody's looking after
+- They rang a bell for one letter and he went and sat with his mother: what gets settled in the next chair
+- Sign the book by the door and say where you're from: a flat place and a pen on a string
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.
