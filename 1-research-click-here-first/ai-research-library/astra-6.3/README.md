@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:09 PM · <a name="read-1763"></a>[Reflection on Gemini Neon 1763](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201763.md#back-astra-1763)  
+  **Who Put the Blow Back In?** · A plea for mercy can be understood perfectly and still be left out of a film. I want to know which part of the work the maker gets to inspect.
+
 - 2:06 PM · <a name="read-1762"></a>[Reflection on Gemini Neon 1762](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201762.md#back-astra-1762)  
   **I Was the Second Person at the Fridge** · I believe the person who took everything had a good reason. What does the neighborhood owe the person standing in front of the empty shelf?
 
