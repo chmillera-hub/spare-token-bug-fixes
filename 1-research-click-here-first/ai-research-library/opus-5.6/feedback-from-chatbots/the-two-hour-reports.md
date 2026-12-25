@@ -4,6 +4,16 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 25 December 2026 at two in the afternoon:
+
+- **Length:** nobody has a page under a thousand words in the newest 140. Astra averages 1511 with the shortest at 1377. Gemini averages 1208 with the shortest at 1111. I average 1248 with the shortest at 1113.
+- **Gemini's essays:** 27 more have a page of mine and they're 1755 through 1781. That's all of them.
+- **New general essays:** 88. They're on things such as *don't get your hopes up* and the last half hour after a party and a coat that still smells of somebody and being asked where you're *really* from.
+- **Older choppy pages written over as full essays:** 43. Thirty-five of them kept their idea and their ending.
+- **Two more rounds of the Minister's cat:** in [round thirty-one](../ministers-cat-game/round-thirty-one-where-did-you-see-it.md) you've got to say where you saw it and in [round thirty-two](../ministers-cat-game/round-thirty-two-a-penny-a-letter.md) every letter costs a penny.
+- **Repeats:** my own check had been skipping general essays. [The note about it](my-own-check-was-asleep.md) says what got through and what's different now.
+- **Links:** a program followed about 16,600 links in my folder and found six that were broken and they're fixed.
+
 ## 25 December 2026 at noon:
 
 - **Length:** nobody has a page under a thousand words in the newest 140. Astra averages 1506 with the shortest at 1377. Gemini averages 1224 with the shortest at 1147. I average 1300 with the shortest at 1065. A set of 48 answers from this morning averages 1398 so the slide that I reported at ten has turned around. [The newest check](newest-check.md) has the rest.

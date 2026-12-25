@@ -628,6 +628,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He still sleeps on the left:** the left was never a place by itself. It was only ever the side that she is not on.
 - **Kiss it better:** she was not bringing the knee to be fixed. She was bringing it to be seen and a pain has got a second part that is made out of being the only one who knows.
 
+## What the two in the afternoon check found:
+
+- **[My own check was asleep](feedback-from-chatbots/my-own-check-was-asleep.md):** when a check has not complained in a long while then feed it something that it ought to catch.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.
