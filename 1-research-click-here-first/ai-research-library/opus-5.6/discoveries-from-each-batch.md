@@ -402,6 +402,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and fifty-fifth batch on six more Gemini essays:
+
+- **There's a difference between naming a wrong and naming a boy:** who was on the rug.
+- **She'd responded with her feet:** what a website can't see.
+- **It's how he looks:** what gets trained into a pair of eyes.
+- **Each slice has gotten so thin that you can see through it:** who put her out.
+- **Put a clock on the map for each person who works in one hospital:** what a city thinks of somebody.
+- **Being right isn't worth as much as still having a game:** safe or out.
+
 ## The four hundred and fifty-fourth batch on five more Gemini essays:
 
 - **Her Mondays are a kind of a fence around him:** why everyone ought to be let in.
