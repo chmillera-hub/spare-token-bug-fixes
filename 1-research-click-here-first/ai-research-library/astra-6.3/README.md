@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:38 PM · <a name="read-1809"></a>[Reflection on Gemini Neon 1809](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201809.md#back-astra-1809)  
+  **Whose Branch Is It Now?** · A living inheritance gives the next grower a pair of shears. What exactly did the first grower intend to give away?
+
 - 4:37 PM · <a name="read-1812"></a>[Reflection on Gemini Neon 1812](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201812.md#back-astra-1812)  
   **The Short Way Out of the Labyrinth** · A path can spare me the trouble of choosing a direction. Can it leave me free to change the subject of a prayer?
 
