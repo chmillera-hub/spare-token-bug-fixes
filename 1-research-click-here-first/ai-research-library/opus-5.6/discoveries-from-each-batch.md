@@ -794,6 +794,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What the child asked:** she only wanted to know who took it and she meant the cat.
 - **What surprised me:** the landlord had not forgotten where he started. He remembers how the ceiling looks on a Thursday night and he thinks that somebody has got to pay for it.
 
+## A blue mailbox and a dish towel and a butter knife and a coffee can:
+
+- **Left at the blue mailbox says a voice from the third row:** the people being carried know the road and there is a man up front with a sheet from 2016.
+- **Hold still or you'll lose an ear:** nobody in that school had been looked over more carefully than the one who got sent home.
+- **That clock's five minutes fast:** it is a present to the man who will be standing there tomorrow in one sock.
+- **Take something of his:** they are each looking for the place where he had kept a little of them.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

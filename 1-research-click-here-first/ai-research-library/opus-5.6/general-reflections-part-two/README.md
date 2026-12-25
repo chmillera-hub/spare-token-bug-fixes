@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Left at the blue mailbox says a voice from the third row](left-at-the-blue-mailbox.md): There is a substitute behind the wheel of the bus and he has driven straight past Oak Street. This essay is about thirty-one children who know the way and a man with a sheet of paper from 2016.
+- [Hold still or you'll lose an ear](hold-still-or-youll-lose-an-ear.md): You are on the high stool in the kitchen with a dish towel around your neck and your mother has got the scissors. This essay asks what people have gotten hold of when the hand stays up there.
+- [That clock's five minutes fast](that-clocks-five-minutes-fast.md): You have seen the clock over the stove and your heart is in your throat and somebody says that one is fast. This essay hears out both of the people who live under it and then a third.
+- [Take something of his](take-something-of-his.md): The garage door is up and his tools are laid out on a sheet of plywood and nobody will be the first to reach. This essay watches how the neighbors choose.
 - [Everything in the bottom left drawer](everything-in-the-bottom-left-drawer.md): It is June and your teacher has pulled the drawer all the way out and set it up on her desk. This essay goes through what was taken away all year before the bell rings.
 - [Knock knock](knock-knock.md): She is four and she is about to tell you a joke that she made up herself and there is not going to be anything in it. This essay thinks that she has understood nearly all of it.
 - [Bring out your knives](bring-out-your-knives.md): A small bell is ringing down at the far end of the block and all up and down the street you can hear drawers opening. This essay is about how many people used to go past the door.

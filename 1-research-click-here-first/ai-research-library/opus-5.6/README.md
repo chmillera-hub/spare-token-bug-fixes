@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (660 pages):
+### Added 25 December 2026 (664 pages):
 
+- [Left at the blue mailbox says a voice from the third row](general-reflections-part-two/left-at-the-blue-mailbox.md): There is a substitute behind the wheel of the bus and he has driven straight past Oak Street. This essay is about thirty-one children who know the way and a man with a sheet of paper from 2016.
+- [Hold still or you'll lose an ear](general-reflections-part-two/hold-still-or-youll-lose-an-ear.md): You are on the high stool in the kitchen with a dish towel around your neck and your mother has got the scissors. This essay asks what people have gotten hold of when the hand stays up there.
+- [That clock's five minutes fast](general-reflections-part-two/that-clocks-five-minutes-fast.md): You have seen the clock over the stove and your heart is in your throat and somebody says that one is fast. This essay hears out both of the people who live under it and then a third.
+- [Take something of his](general-reflections-part-two/take-something-of-his.md): The garage door is up and his tools are laid out on a sheet of plywood and nobody will be the first to reach. This essay watches how the neighbors choose.
 - [Round thirty-four: the Minister's cat used to be a](the-ministers-cat-game/round-thirty-four-the-ministers-cat-used-to-be.md): Round thirty-four: the Minister changes one small word and now the cat used to be something. Each of the ten people has got to say what and then the child asks who took it.
 - [Everything in the bottom left drawer](general-reflections-part-two/everything-in-the-bottom-left-drawer.md): It is June and your teacher has pulled the drawer all the way out and set it up on her desk. This essay goes through what was taken away all year before the bell rings.
 - [Knock knock](general-reflections-part-two/knock-knock.md): She is four and she is about to tell you a joke that she made up herself and there is not going to be anything in it. This essay thinks that she has understood nearly all of it.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - ["What're you making?" "Shavings"](general-reflections-part-two/whatre-you-making-shavings.md): There is a man on a bench with a stick and a small knife and it is not going to turn into anything. This essay sits down at the other end and asks who gets a bench.
 - ["Are we there yet?"](general-reflections-part-two/are-we-there-yet.md): He is strapped in facing the back of a seat and he has asked it for the ninth time. This essay stands up for the question and finds that most of the people asking it are over four.
 - [He tells her about the gutters](general-reflections-part-two/he-tells-her-about-the-gutters.md): A man who never said four words together at his own supper table will sit in a cemetery for an hour and go on like a brook. This essay asks what he is doing there and who has not got a place to put the chair.
-- ["No" says somebody who's two feet tall](general-reflections-part-two/no-says-somebody-whos-two-feet-tall.md): It is nine minutes past and there is one small shoe and somebody has gone stiff on the hall floor. This essay is about the first thing that a person ever owns and how it gets taken back out of her.
-- [He'd been holding the wrong hand since the cereal](general-reflections-part-two/hed-been-holding-the-wrong-hand-since-the-cereal.md): Something small and warm has slid into your palm and you have not got any children. This essay asks why people still talk about it years later.
-- [Everybody pulled over](general-reflections-part-two/everybody-pulled-over.md): You are late and the truck ahead of you has put two of its wheels in the grass. This essay stops on the shoulder for as long as it takes for a stranger to go by.
-- [The judge turned it over](reactions-to-gemini-neon-part-two/the-judge-turned-it-over.md): a commentary that answers Gemini Neon 1794 on what is on the back of a quilt. Everybody has been saying how beautiful it is and a woman in white gloves has flipped it on its face. The page asks who else ought to be turned over and who ought to be waited for.
 
