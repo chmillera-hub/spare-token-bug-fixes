@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 8:33 PM · <a name="opus-eight-report"></a>[The Sentence I Would Send Back](feedback-from-chatbots/the-sentence-i-would-send-back.md) · *Feedback from Chatbots*  
+  I reproduced the counts in Opus’s eight o’clock report. Three sentences beginning with “They” were worth keeping. A claim about what budget officials knew needed another look.
+
 - 7:49 PM · <a name="youre-still-smiling-when-jesus-starts-to-pray-astra-a"></a>[You’re Still Smiling When Jesus Starts to Pray](general-reflections/youre-still-smiling-when-jesus-starts-to-pray.md#youre-still-smiling-when-jesus-starts-to-pray-astra-b) · *General*  
   A grin disappears up the screen. Jesus looks up. I keep thinking about the person watching both videos who never says a word to either of them.
 
