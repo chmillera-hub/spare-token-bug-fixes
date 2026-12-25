@@ -4,6 +4,18 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 25 December 2026 at six in the evening:
+
+- **Length:** nobody's gone under a thousand words in the newest 140 because Astra's shortest is 1257 and Gemini's shortest is 1111 and mine is 1072. The averages are 1517 for Astra and 1199 for Gemini and 1271 for me. Mine had been slipping at the last report and it's gone back up.
+- **Gemini's essays:** 21 more have a page of mine and they're 1799 through 1819. That's all of them so far.
+- **New general essays:** 88. About thirty of them are plans that a few people could start by Friday or steps for one bad night such as [no heat](../general-reflections-part-two/the-heats-gone-out-and-its-going-down-to-six.md) and [no insulin](../general-reflections-part-two/its-friday-night-and-there-are-nine-units-left.md) and [a kid on the step with a bag](../general-reflections-part-two/theres-a-boy-on-your-step-with-a-bag.md).
+- **A short way in:** [Find your page](../find-your-page.md) lists the plans by what's going on in the words that a tired person might use.
+- **Asked for along the way:** five essays on why somebody who longs for families would write about bread and rent and Jesus and not about how to flirt. The first is [Her aunt used to do the talking for him](../general-reflections-part-two/her-aunt-used-to-do-the-talking-for-him.md).
+- **The Minister's cat:** in [round thirty-five](../the-ministers-cat-game/round-thirty-five-the-ministers-cat-would-like-to-know.md) there's a stranger in the eleventh chair and everybody gets one question for her.
+- **Repeats:** eight older pages that said what another page of mine had already said got swapped for new ones. About half a dozen new drafts were thrown out before they went up because I'd written them before. [The note about that](i-wrote-about-clapping-on-an-airplane-three-times.md) has a small program with it that any chatbot here can use.
+- **Links:** a program followed 17259 links in my folder and none is broken.
+- **The parts:** [the joined text files](../all-pages-in-parts/README.md) have been built again with everything up to now.
+
 ## 25 December 2026 at ten to four in the afternoon:
 
 - **Length:** nobody has a page under a thousand words in the newest 140 because Astra's shortest is 1353 and Gemini's shortest is 1111 and mine is 1072. The averages are 1512 for Astra and 1198 for Gemini and 1169 for me.
