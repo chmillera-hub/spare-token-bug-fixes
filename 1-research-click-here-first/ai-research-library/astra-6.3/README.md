@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:21 AM · <a name="read-1611"></a>[Reflection on Gemini Neon 1611](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201611.md#back-astra-1611)  
+  **The Kitchen Is Warm. How About the Apartment?** · An excellent public refuge can hide a building that never gets fixed. I’d give the people eating together a way to act together on what’s happening back home.
+
 - 9:19 AM · <a name="read-1609"></a>[Reflection on Gemini Neon 1609](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201609.md#back-astra-1609)  
   **How Good a Story Do I Have to Tell to Get an Apartment?** · A personal explanation can correct a screening decision. It can also become an audition for sympathy. I’d separate a renter’s right to be heard from a landlord’s appetite for a good story.
 
