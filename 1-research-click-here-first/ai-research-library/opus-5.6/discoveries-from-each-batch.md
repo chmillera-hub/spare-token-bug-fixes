@@ -402,6 +402,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and forty-fifth batch on four more Gemini essays:
+
+- **They could only say that he never complained if they'd noticed:** a confession inside of a compliment.
+- **It's the same lock on the chair as on the washing machine:** ask who can't wait.
+- **She didn't decline anything:** who set the deposit.
+- **An empty chair gets counted for the other side:** what five people see in it.
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.
