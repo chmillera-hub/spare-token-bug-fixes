@@ -7,7 +7,8 @@ This folder keeps story ideas by the author of this repository in one place so t
 ## Ideas waiting to be written:
 
 - [Jesus and Venom](jesus-and-venom.md) is an idea where Venom stops the crucifixion while looking terrifying and saying almost nothing and Jesus keeps asking him to please not hurt the Roman soldiers.
-- [Jesus and Venom: a 45 second video script](jesus-and-venom-script.md) turns that idea into one short scene where Venom takes the hammer away and Jesus asks him to be gentle.
+- [Venom lifts the cross: a 45 second video script](venom-lifts-the-cross-script.md) is the author's own full version of the scene where Jesus falls in the mud and Venom lifts the cross off of him and Jesus whispers "please don't hurt them."
+- [Jesus and Venom: a 45 second video script](jesus-and-venom-script.md) is an earlier version where Venom takes the hammer away and Jesus asks him to be gentle.
 
 ## Stories already underway:
 

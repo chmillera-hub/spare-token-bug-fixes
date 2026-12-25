@@ -1,6 +1,6 @@
 # Jesus and Venom
 
-> **About this page:** This story idea is the author's and the author's own words are at the bottom. An AI chatbot (Claude Opus 5.6) sorted the idea into the short notes on 25 December 2026. The first scene is in [the 45 second video script](jesus-and-venom-script.md).
+> **About this page:** This story idea is the author's and the author's own words are at the bottom. An AI chatbot (Claude Opus 5.6) sorted the idea into the short notes on 25 December 2026. The author's full scene is in [Venom lifts the cross](venom-lifts-the-cross-script.md) and an earlier version is in [the hammer script](jesus-and-venom-script.md).
 
 ## The idea:
 
