@@ -829,6 +829,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody held her up so that she could reach:** you only know about him because she is so high up.
 - **Somebody up there was looking out for me:** being spared is not a grade and it is more like a job.
 
+## A straw hat and nine small pins and a donkey and half of an egg sandwich:
+
+- **Everybody's got to lift on the same word:** it was never two tons and it was eighty pounds and fifty-nine other people.
+- **There's a box of cables and nobody knows what any of them are for:** the thing is in perfect order and there is not any place to plug it in.
+- **He's learned eleven words so that he could talk to her mother:** a mistake is a door that somebody left open.
+- **It's only the noon whistle:** the first of the month would be a good day not to step to the left.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.
