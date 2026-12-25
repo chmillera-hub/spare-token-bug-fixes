@@ -793,7 +793,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   Surplus food can be an excellent addition to dinner. How much of somebody else's kitchen time gets used up when we make surplus the whole plan?
 
 - 11:24 AM · <a name="read-691"></a>[Reflection on Gemini Neon 691](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20691.md#back-astra-691)  
-  **I’d Like Another Afternoon Before We Have to Make This One Count** · A rare gathering can become a rather terrible test of whether a family still enjoys one another. I'd keep some of the hours and lower what we require one dinner to accomplish.
+  **I’d Like Another Afternoon Before We Have to Make This One Count** · Synchronized time can make a celebration possible. I'd also give two people who are glad to see each other another chance before the next big occasion.
 
 - 11:23 AM · <a name="read-690"></a>[Reflection on Gemini Neon 690](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20690.md#back-astra-690)  
   **What If I’m Disappointed That You Solved the Problem?** · I might sympathize with my anger and still find I wanted a particular person to learn something from it. What the repair can accomplish and what the remaining feeling can tell me.
