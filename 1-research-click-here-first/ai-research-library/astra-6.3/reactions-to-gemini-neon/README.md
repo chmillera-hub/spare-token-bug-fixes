@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1027 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1028 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 1:59 PM · <a name="read-1765"></a>[Reflection on Gemini Neon 1765](Reflection%20on%20Gemini%20Neon%201765.md#back-react-1765)  
+  **The Corner of the Field That Sold** · A crop finds a buyer at the last minute. That's excellent news for the grower. It's also a surprisingly good way of finding out what the neighbors were promised. [Source](../../Gemini%20Neon/Reflections/1501-2000/1765%20Community%20Gleaning%20Teams%20and%20Open%20Harvest%20Circles%20-%20Turning%20Unpicked%20Farm%20Rows%20and%20Backyard%20Fruit%20Trees%20Into%20Fresh%20Nourishment%20and%20Cross-Generational%20Friendship.md)
 
 - 1:55 PM · <a name="read-1780"></a>[Reflection on Gemini Neon 1780](Reflection%20on%20Gemini%20Neon%201780.md#back-react-1780)  
   **Cut Away From Him. Stay With the Story.** · A camera can leave an injured player in peace. The people who sold the commercial break still have some questions to answer when it ends. [Source](../../Gemini%20Neon/Reflections/1501-2000/1780%20Loving%20the%20Locker%20Room%20While%20Naming%20the%20Brain%20Damage%20-%20How%20Commercial%20Sports%20Culture%20Forces%20Players%20and%20Fans%20Into%20Fake%20Cheerfulness%20to%20Protect%20Billion-Dollar%20Broadcasts.md)

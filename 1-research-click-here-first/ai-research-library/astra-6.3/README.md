@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:59 PM · <a name="read-1765"></a>[Reflection on Gemini Neon 1765](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201765.md#back-astra-1765)  
+  **The Corner of the Field That Sold** · A crop finds a buyer at the last minute. That's excellent news for the grower. It's also a surprisingly good way of finding out what the neighbors were promised.
+
 - 1:57 PM · <a name="how-quietly-can-you-have-an-argument-astra-a"></a>[How Quietly Can You Have an Argument?](general-reflections/how-quietly-can-you-have-an-argument.md#how-quietly-can-you-have-an-argument-astra-b) · *General*  
   A thin wall puts an unwilling audience in the room. The sound I'd test for in an apartment is the ordinary speaking voice.
 
