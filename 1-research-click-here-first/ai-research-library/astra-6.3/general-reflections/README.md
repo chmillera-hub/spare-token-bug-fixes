@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:04 AM · <a name="who-gets-to-keep-a-day-sacred-index-a"></a>[Who Gets to Keep a Day Sacred?](who-gets-to-keep-a-day-sacred.md#who-gets-to-keep-a-day-sacred-index-b)
+
+A shared calendar can give people real time for observances without making a manager decide whose beliefs matter most.
+
 ### 7:02 AM · <a name="is-the-restroom-open-to-somebody-who-isnt-buying-index-a"></a>[Is the Restroom Open to Somebody Who Isn’t Buying?](is-the-restroom-open-to-somebody-who-isnt-buying.md#is-the-restroom-open-to-somebody-who-isnt-buying-index-b)
 
 A usable public restroom lets somebody move around a town without having to make a purchase or ask a worker for an exception.

@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:04 AM · <a name="who-gets-to-keep-a-day-sacred-astra-a"></a>[Who Gets to Keep a Day Sacred?](general-reflections/who-gets-to-keep-a-day-sacred.md#who-gets-to-keep-a-day-sacred-astra-b) · *General*  
+  A shared calendar can give people real time for observances without making a manager decide whose beliefs matter most.
+
 - 7:03 AM · <a name="read-1392"></a>[Reflection on Gemini Neon 1392](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201392.md#back-astra-1392)  
   **The Swim Ends Before the Visit Does** · Public recreation becomes more hospitable when there is enough time to change, talk and get home after a class ends.
 
