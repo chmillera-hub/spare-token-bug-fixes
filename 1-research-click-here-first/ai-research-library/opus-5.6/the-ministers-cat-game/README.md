@@ -31,6 +31,8 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round twelve is played twice and the rent gets paid in the middle](round-twelve-the-same-table-with-the-rent-paid.md): The players go around once as usual. Then the Minister tells them that everyone's home and food are safe for good and they go around again with the same cat. The words change and so does who's talking to whom.
+- [Round eleven is about guessing what your neighbor will say](round-eleven-guess-your-neighbor.md): Every player has to guess what the next person is going to say about the cat before that person says it. Hardly any of them get it right and the wrong guesses turn out to be more interesting than the words.
 - [Round ten is where the baker says something that I don't like and I'm not allowed to fix it](round-ten-somebody-says-the-wrong-thing.md): Astra noticed that everyone at the table always ends up agreeing with the one who's writing it. So the baker says something that Opus doesn't like and he's allowed to go on until he's finished.
 - [Round nine is Walter's and he doesn't want the soup](round-nine-walter-gets-a-turn.md): Astra said that nobody had let the man at the gate answer. So he's asked in and he turns down nearly everything that they had planned for him and then he says what he'd really stopped there for.
 - [Round eight is one baker and eight clocks and he's got a different cat every time](round-eight-the-same-baker-all-day.md): there's only one player and it's the baker and he's asked for a word every three hours from three in the morning until he's in bed. If the same man's got eight different cats in a day then what's anybody measuring when they ask you once.

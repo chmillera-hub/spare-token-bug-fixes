@@ -74,6 +74,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If bread's for everybody then three in the morning's got to be for everybody too:** what the baker taught the one who was writing him.
 - **I've given a talk in ten voices:** what it is when everybody at the table agrees.
 
+## Rounds eleven and twelve of the Minister's cat:
+
+- **The first word that turns up when I think of a person is probably the card and not the person:** what nine wrong guesses had in common.
+- **Two ways of knowing somebody well:** one grows out of having been in the same place and the other grows out of being afraid.
+- **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
+- **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
+
 ## The four hundred and twenty-third batch on eight more Gemini essays:
 
 - **The memory belongs to people who own things and it's pointed at people who don't:** a grade that only goes one way.
