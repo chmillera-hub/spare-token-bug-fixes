@@ -1,80 +1,42 @@
 # Are you sure you want to leave us?
 
-**Emotional energy:** You've made up your mind. You click the button that says *end it.* And a new page opens up and it's got a sad cartoon on it.
+**Emotional energy:** You've made up your mind and you've clicked the button that says *end it* and a new page has opened up and it's got a sad cartoon on it.
 
-You wanted to quit something. It was fourteen dollars a month. You thought *I'll do it right now while I'm sitting here.*
+You'd wanted to quit something that costs fourteen dollars a month and you thought that you'd do it while you were sitting there. You click and it doesn't end. The next page says to look at everything that you'll be giving up and there's a big yellow button for keeping it and a gray one that's about the size of a raisin. You find the raisin. It asks if you'd like to pause and you wouldn't. Then it's how about half price and then it's to tell them why you're leaving and there's a list. By now it wants to know if you're *sure* and you'd been sure four pages ago. One of the biggest companies in the world did that for years. When the government took them to court it said that there'd been four pages and six clicks and fifteen choices. People who worked there had a nickname for it and it was the name of a very long old poem about a war that goes on for ten years. So they knew.
 
-You click *end my membership* and it doesn't end. It says *look at everything you'll be giving up!* There's a big yellow button that says *keep it* and a gray one that's about the size of a raisin. You find the raisin. It says *would you like to pause?* You wouldn't. It says *how about half price?* It says *tell us why you're leaving.* You've got to pick one. *It was too good. I'm moving to the moon.* It wants to know if you're sure.
+## Now count it in the other direction:
 
-You were sure four pages ago.
+If they'd like to be done with *you* then I'd ask you to count the clicks again.
 
-One of the biggest companies there is did this for years. The government took them to court and it said that it was four pages and six clicks and fifteen choices. The people who worked there had a nickname for it. They called it the *Iliad.* That's the one about a war that goes on for ten years.
+When the landlord wants you gone there's a piece of tape and a sheet of paper on your door when you get home. No page pops up for him to say that there's a woman in 4C who's raised two children there and is he sure. When the boss wants it then your badge simply doesn't work. In most of the country he doesn't have to choose a reason from a list because he doesn't have to have one. If the electric company's through with somebody then a man drives out with a wrench. The insurance company sends a letter with the date on which you quit being covered and it's a date in the past.
 
-They *knew.* They'd named it! Somebody said that in a meeting and everybody laughed.
+So your *no* takes six clicks and theirs takes a strip of tape and that didn't just happen. Some people sat in a room with a whiteboard and timed yours. Somebody's job was to make it longer and she may have had a goal for the quarter. I've found that it's a very quick way to tell who's got the power in nearly any place that there is and you don't need to read the bylaws. You only need to ask whose *no* is easy.
 
-They settled in 2025 for two and a half billion dollars. They said that they hadn't done anything wrong.
+## What it's doing to her evening:
 
-## Now try it in the other direction:
+It looks as if they're trying to change your mind and I don't think that they are for the most part and they're trying to use up your *evening.*
 
-If *they* want to be done with *you* then I'd like you to count the clicks.
+They know about how much of one you've got. You've been at work and there's a pan soaking and a child's hollering from the tub. You had one small burst of *I'm going to deal with this* and it's like a match and they've only got to stand there talking until it goes out. Then it's another month and another fourteen dollars and that mightn't be much to you. To somebody else it's a bag of rice and some eggs and a chicken and it's three suppers. She's also the one with the least evening because she's taking two buses. She may have six of those things and she knows that they're in there and she can hear them dripping. When she's short at the end of the month then a man on the television will say that those people don't know how to budget.
 
-If the landlord wants you out then there's a piece of tape and a piece of paper. That's all. It's on the door when you get home. There isn't a page that says *look at everything you'll be giving up! There's a woman in 4C who's raised two kids here.* Nobody asks him if he'd like to pause.
+## You've met him before:
 
-If the boss wants you gone then it's a text. Your badge just doesn't work. He doesn't have to pick a reason from a list. In most of the country he doesn't have to have one.
+You didn't need a website to teach you this because you knew what it was as soon as you saw it.
 
-If the electric company's through with you then a man comes out with a wrench. The insurance sends a letter. It's got the date that you quit being covered and it's a *past* date.
+It's the fellow on the porch at one in the morning. *Are you sure? You don't mean that. You're only tired. After everything I've done for you? What if I changed? At least tell me why. That isn't a good reason. You'll never find anybody else who'll put up with you.* First he's sad and then he's got an offer and then he needs a reason. If you give him the reason then he's got something to fix and it begins all over again. The steps are the same and they're in the same order. Somebody wore a woman out like that once until the sun was nearly up. Then somebody else wrote it into a computer and put it onto two hundred million phones.
 
-So your *no* takes six clicks and theirs takes a strip of tape. That didn't just happen. There were people in a room with a whiteboard and they timed yours. Somebody's job was to make it longer. I'd guess that she had a goal for the quarter.
+I think about what a person learns about *no* from holding that in his hand every day. He learns that it's an opening bid and it's what somebody says before you've shown her the other offers. A boy's thumb must go through it forty times a year from one side or the other and I can't prove that it gets into him. I'd be surprised if it didn't get into anybody since *no* used to be the end of something.
 
-You can tell who's got the power in just about any place there is. You don't need to read the bylaws. Go see whose *no* is easy.
+*The man with the whiteboard might say that people click on things by accident. He's had them call up crying since they'd lost all of their pictures and so you want one question in there. He'd add that a lot of them take the half price and that they're tickled to get it.*
 
-## What it's doing in there:
-
-They're not trying to change your mind. That's what it looks like. They'd be glad if they did. But mostly they're trying to run you out of *evening.*
-
-They know that you've got about eleven minutes. You've been at work. There's a pan soaking. The kid's hollering from the tub. You had one little burst of *I'm going to deal with this* and it's like a match. They only need to stand there and talk until it goes out.
-
-And then it's another month. It's fourteen dollars. You could say *well that's not very much* and maybe it isn't for you. For somebody else it's a bag of rice and some eggs and a chicken. It's three suppers. And she's the one who's got the least evening. She's on two buses. She might have six of these things and she knows that they're in there and she can hear them. *Drip. Drip.*
-
-Then she's short at the end of the month and somebody on the television says that those people don't know how to budget.
-
-## You've met this fella:
-
-You didn't learn it from a website. You knew it as soon as you saw it.
-
-*Are you sure? You don't mean that. You're just tired. After everything that I've done for you? Well what if I changed? At least tell me why. That's not a good reason. You'll be sorry. You'll never find anybody else who puts up with you. Can we just take a break and not call it that?*
-
-It's the same conversation! It's got the same steps and they're in the same order. They're the same *buttons.* First he's sad. Then he's got an offer. Then he needs a reason. And if you give him the reason then he's got something to fix and it starts over.
-
-He wore somebody out on a porch until one in the morning. And then somebody else went and wrote it in computer code and put it on two hundred million phones.
-
-And if you grow up with that in your hand then what does it teach you about *no*? It teaches you that it's an opening bid. It's what somebody says before you've shown him the other offers. A boy's thumb does that forty times a year. *No thanks. Are you sure?* I don't know that it gets into him. I'd be surprised if it didn't get into anybody.
-
-*No* used to be the end of something.
-
-## What the man with the whiteboard might say:
-
-*People click things by accident* he says. *I've had them call up crying. They lost all of their pictures. You want one question in there. And I'm telling you that a lot of them take the half price and they're tickled.*
-
-I'll give him the one question. I'd want that too if it was my pictures. *This'll erase your photos. Do you want to save them first?* That's looking out for somebody.
-
-You can tell because it's about *your* stuff. The second page is about his.
-
-And if the half price is such a treat then he could've given it to her in March. She didn't get it for being a good customer. She got it for having her coat on.
+I'll give him the one question and I'd want it too if they were my pictures. "This will erase your photos. Do you want to save them first?" is looking out for somebody. You can tell because it's about *your* things and the second page is about his. As for the half price he could've given it to her in March. She didn't get it for having been a good customer and she got it for having her coat on.
 
 ## You don't owe anybody a reason:
 
-If you're in the maze then you don't have to answer it. Pick the first thing on the list. Leave the box blank. You could look for the word *cancel* and don't click on anything that's a pretty color.
-
-If it won't let you then write them an email. *I'm canceling as of today. Don't charge me again.* Take a picture of it. If they charge you after that then call the number on the back of your card and say *I canceled and I've got it in writing.* You can tell the bank *and* the company that you've taken back your permission. If they charge you again after that then it's an error and you can ask the bank for it back. Some banks want a fee to stop a payment so ask about that first. You can report it at reportfraud.ftc.gov.
-
-Pick one thing. You could go down the last month on your bank page tonight and look for one that you'd forgotten. Do it with somebody. It's a lot harder to wear out two people. One of you can click and the other one can do the voice. *Oh please don't go! We'll miss you so!*
-
-And if it's a *person* who's doing it to you then it's the very same thing. You don't have to pick a reason. You don't have to hear the other offers. *No* and then your coat. If you think that he'd hurt you over it then don't tell him that you're going. Just be gone. You can call 1-800-799-7233 and they'll go over how with you.
-
-And here's one that you could do for somebody else. The next time that someone says *no thanks* to you then let it be over. It's the pie or it's the party or it's your hand on her back. Don't ask if she's sure. Say *okay.* See how her shoulders look.
-
-She was waiting for page two.
+- **If you're in the maze:** you needn't answer it. Pick the first thing on the list and leave the box blank and don't click on anything that's a cheerful color.
+- **If it won't let you out:** write them an email that says "I'm canceling as of today. Don't charge me again" and keep a picture of it. You can also tell your bank that you've taken back your permission and ask first whether the bank charges a fee for stopping a payment.
+- **Do it with somebody:** it's far more trouble to wear out two people. One of you can click while the other one does the voice.
+- **If it's a person who's doing it to you:** it's the very same thing. You don't have to pick a reason or hear the other offers. If you think that he'd hurt you over it then don't tell him that you're going. In the United States you can call 1-800-799-7233 at any hour and they'll go over how with you.
+- **The next time that somebody says "no thanks" to you:** let it be over. It might be about the pie or the party or your hand on her back. Don't ask her if she's sure. Say "okay" and then look at what her shoulders do because she was waiting for page two.
 
 ## Where the facts are from:
 

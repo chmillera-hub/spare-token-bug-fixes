@@ -1,102 +1,47 @@
 # The one who flies can't grab
 
-**Emotional energy:** Fingers that've just let go of a bar. Forty feet of air. Both arms out and every nerve is screaming *reach.*
+**Emotional energy:** Your fingers have just opened and there's forty feet of air underneath you and both of your arms are out and every nerve that you've got is screaming at you to *reach.*
 
-## How it's done:
+There are two people in a trapeze act and only one of them's on the poster. The one who swings out and lets go and turns over in the air is called the flyer and she gets the applause. On the other side there's somebody hanging upside down by his knees and he's called the catcher and nobody in the seats could tell you his name. People who do it will tell you something about it that sounds backward. You'd think that a person with nothing under her ought to snatch at whatever goes by. She mustn't. If she's grabbing and he's grabbing then all four hands are moving and they'll miss or somebody's wrist will snap. What she's got to do is to stretch out her arms and hold them *still* and wait for him to close his hands around her wrists. Everything that she's responsible for in that second is the most frightening thing in the world and it's nothing.
 
-There are two of them up there. There's one who swings out and lets go and turns over in the air and she's called the flyer. She gets all of the applause. There's another one and he's hanging upside down by his knees on the other side and he's called the catcher. Nobody knows his name.
+## Two ways to get it wrong:
 
-People who do it will tell you a thing that sounds backward. Everybody thinks that she's got to grab on to him. She's up there with nothing under her. You'd think that she'd reach out and clutch at whatever came by.
+You can feel the first one in your own hands because if somebody told you that you were falling then your fingers would shut.
 
-She can't. If she does then she'll wreck it. If she's grabbing and he's grabbing then their hands are both moving and they'll miss or she'll hit him wrong and somebody's wrist'll snap. What she's got to do is to stretch out her arms and *hold them there.* She does her turn and she opens up and she puts her hands out into the empty air and she waits. He'll come to her. It's his job. He's watching her the whole time. He's got the timing. He's going to close his hands around her wrists and if she's holding still then he'll have her.
+People do it when they're lonesome. A man who hasn't had anybody in six years meets a woman who laughs in the right place and his whole arm goes out. He calls her four times by Thursday and tells her that she's saved his life. The sad thing is that her hand had already been on its way since she'd been swinging over there as well and he hit it. I'd never tell him that he wants too much. When you're forty feet up then of course you want it. It's only that for a moment he'd quit being somebody who could be caught.
 
-All that she's got to do is the scariest thing in the world and that's nothing.
+The other way is quieter. A woman was dropped one time and she learned from it. She still goes up there and her swing's beautiful and when she gets to the top she keeps hold of the bar. Back and forth she goes and she tells everybody that she's fine up there by herself. Across from her somebody's hanging by his knees with his arms out until he's blue. So a person's got to let go and after that she's got to keep from grabbing and it's no wonder that so many people would sooner stay on the ground.
 
-## Everybody's been told to grab:
+## Who's upside down:
 
-You can feel it in your own hands right now. If I said that you were falling then your fingers would shut.
+What I'd really like to talk about is the catcher since the advice that people get is always about the flyer.
 
-It's what people do when they're lonesome too. There's a man and he hasn't had anybody in six years. He meets somebody. She laughs at the right place. And he's *falling* and he sees her go by and his whole arm goes out. He calls four times. He tells her that she saved his life. He's got ahold of her sleeve. And her hand was already on its way! She'd been swinging over there. And he hit her wrist so that she let go.
+*You've got to have faith. You've got to trust.* There's a poster of it with an eagle. She can trust until she's purple. She could hold her arms out as still as a picture and if there's nobody hanging over there then what she's going to do is fall. It won't have been because her faith was too small. It'll be because somebody sold her a ticket to do one half of an act.
 
-It wasn't that he wanted her too much. I'd never tell anybody that they want too much. You're forty feet up! Of course you want it! It's just that he quit being somebody who could be caught.
+That's what makes me angry and I hear it said to people all the time who are in the worst trouble of their lives. Someone will tell a woman who's losing her house to let go and let God. She lets go. Who's got his knees hooked over something? They'll tell a man who's three days out of prison that he's got to take a leap. Off of what and on to whom? He was told to be brave and nobody had rigged the other side. If you're going to tell people that they ought to let go then I think that you'd better be the one with the blood in your head.
 
-And there's the other way of doing it wrong. There's a woman who learned about the wrists. She was dropped one time. So now she'll swing out there and it's beautiful and she gets to the top and *she doesn't let go of the bar.* She just goes back and forth. She tells people that she's fine up there. He's hanging upside down across from her with his arms out until he's blue.
+## The net:
 
-So you've got to let go and then you've got to not grab. It's no wonder that people stay on the ground.
+There's one more thing on the ground that the poster leaves out.
 
-## Now look at him:
+They don't ever practice without a net. When you see somebody do it with none then it's for show and it's because people will pay more to watch if there's a chance that she'll die. All of the good ones will tell you that they'd never have learned anything if every miss had killed them. You've got to be able to fall about nine hundred times. You fall and you bounce and somebody calls out that you were early and then you climb up again.
 
-That's the thing that I'd like to talk about because everybody only ever talks about the flyer. They'll tell her *you've got to have faith! You've got to trust!* They've got it on a poster with an eagle.
+I'd say the same about a town where nobody's taking any chances on anybody else. I wouldn't put up an eagle. I'd go and see about the net. If missing once means that a person's going to be sleeping in her car then she'd be out of her mind to let go of the bar and that's true of a bad job and it's true of a bad husband. A lot of what gets called fear in people is only that they've looked down and counted the bolts.
 
-Who's the *catcher?* Is there one?
+*A person could say that you can't go through life waiting for somebody to catch you. You've got to catch yourself.*
 
-She can trust until she's purple. She can have her arms out and hold as still as a picture and if there's nobody hanging over there by his knees then what she's going to do is fall. It wasn't that she didn't have enough faith. It was that somebody sold her a ticket to do half of an act.
+I'd buy a ticket to see that. There's a good deal that you can do on your own because nobody can climb the ladder for you or chalk your hands or do the turn. But there's a part in the middle that takes two people and I don't know of any way around it. When somebody tells me that he caught himself then I think that he's most likely forgotten what it felt like on his wrists.
 
-I get so mad about that. They'll say it to a woman who's losing her house. *Let go and let God.* She lets go. Then who's upside down? They'll say it to a man who's just gotten out of jail. *You've got to take a leap!* Off of what? On to who? Somebody told him to be brave and nobody'd rigged the other side.
+## From both sides:
 
-If you're going to tell people to let go then you'd better have your knees hooked over something.
+- **If you're the one who's upside down:** start your swing before she goes since you can't be hanging there and only notice when she's in the air. Tell her while she's on the platform "I'm out here and I've got you and you can take your time."
+- **Take her by the wrist and not by the hand:** that's how it's really done. If you've got each other by the wrist then she's holding you as well.
+- **If you miss:** go down into the net with her and say "that was me."
+- **If you're on the platform:** I can't tell you to jump because I don't know whether he's there. You're allowed to stand and look for as long as you like. Have you seen him catch somebody? What did he do when he missed? If there's nobody across from you and it's cement down below then stay where you are.
+- **If you'd like to try a small one:** do it two feet off of the ground. "I'm having a bad day" is letting go. Then hold your arms still and don't say that it's fine since that's grabbing.
+- **If nobody's hand was there:** I'm so sorry and I hope that you land on something soft. You didn't do it wrong. It was a beautiful turn.
 
-And there ought to be a net. I looked that up. They don't *ever* practice without one. When you see somebody do it with no net then it's for show and it's because somebody'll pay more to watch if there's a chance that she'll die. All of the good ones will tell you that they'd never have learned a thing if every miss had killed them. You've got to be able to fall about nine hundred times. You fall and you bounce and somebody says *you were early* and you climb back up.
-
-So if there's a whole town and nobody's taking any chances on each other then I wouldn't put up an eagle. I'd go and see about the *net.* If missing means that you're sleeping in your car then who the hell is going to let go of the bar?
-
-*You can't go through life waiting for somebody to catch you! You've got to catch yourself!*
-
-I'd like to see that. I'd buy a ticket.
-
-There's a lot that you can do by yourself. You can climb up there. You chalk your own hands. Nobody can do the turn for you. But there's a part in the middle that takes two people and there isn't any way around it. I think that somebody who says that he caught himself has just forgotten what it felt like on his wrists.
-
-## If you're the one who's hanging upside down:
-
-You don't get a spangle. You've got all of the blood in your head and your knees are killing you.
-
-There's something that catchers do. They swing before she ever goes. They've got to be going already. You can't just be hanging there and then when she's in the air say *oh! Is it time?* So get up there early. Get your swing going. Say it to her when she's on the platform. *I'm out here. I've got you. Take your time.*
-
-You watch *her.* You don't watch the crowd. You don't say *lean this way.* You go to where she's going to be.
-
-And you take her by the wrist and not the hand. It's a real thing. If you've got ahold of her hand then she can slip. If you've got each other by the wrist then she's got you too. You don't squeeze till it bruises. You just close.
-
-If you miss then you go down in the net with her and you say *that was me.*
-
-## If you're on the platform:
-
-I can't tell you to jump. I don't know if he's there.
-
-You could look. You're allowed to stand there for as long as you want and look across. Is he swinging? Is he looking at you? Have you seen him catch somebody? What did he do when he missed? Is there something under you? If there's nothing over there and there's cement down below then *stay on the platform.* That isn't fear being foolish. She's the one who's counting the bolts.
-
-You could do a little one. You go about two feet off of the ground over a mattress. *I'm having a bad day.* That's letting go. You put it out there and hold your arms still. Don't say *but it's fine!* That's grabbing. Just leave it out there in the air for a second and see if there's a hand.
-
-If there is then you'll know. It isn't like anything. It's right around your wrists.
-
-If there isn't then I'm so sorry and it's going to hurt and I'd want you to have a mattress. Go somewhere soft. You were early or he wasn't there. You didn't do it wrong. It was a beautiful turn.
-
-## Friday night:
-
-She'd been doing it for three weeks. She was fifty-eight. It was at a place out by the airport and it had been a warehouse. It'd been her daughter's idea of a present. She'd been a widow for four years. She'd climbed up that ladder every Friday and she'd swung out there and she had never once let go.
-
-*That's all right* they'd say. *That was a nice swing.*
-
-There was a man on the other side. His name was Teo and he was about as big as a refrigerator. He was hanging there by his knees. He'd been hanging there for eleven Fridays if you counted the others.
-
-*I'm out here* he said. He said it every time. *I've got my swing. I'm not going anywhere. If you don't want to then don't.*
-
-She was on the board. She had her toes over. There was a net and it looked about as big as a handkerchief. She could hear her own heart in her ears. She'd got chalk up to her elbows.
-
-She jumped. It's a big *whoosh* and your stomach stays behind. She went down and through and up and she was at the top and there's a place right there where you don't weigh anything. She knew it. She'd been to it every Friday. It's about as long as a breath.
-
-*Hep* said Teo.
-
-She'd been hanging on to one thing or another since the fourteenth of March.
-
-Her hands opened.
-
-There was nothing. There wasn't one thing touching her anywhere. She was all by herself up there under the lights. Every bit of her was yelling *GRAB! GRAB SOMETHING!* and she could feel it go down her arms and get all the way to her fingers.
-
-She put them out. She held them there. She'd shut her eyes. She was fifty-eight years old and she was lying on the air with her two hands out in front of her as open as a baby's.
-
-*I'm not going to* she thought. *I'm not. I'm just going to be here.*
-
-Something closed around her wrists.
+There's a woman of fifty-eight whom I made up and she's been going to a warehouse by the airport for three Fridays because it was her daughter's idea of a present. She's been a widow for four years. Every week she climbs the ladder and swings out and she's never once let go. "That was a nice swing" they tell her. The man on the other side is named Teo and he's about as big as a refrigerator and what he says is always the same. "I've got my swing. I'm not going anywhere. If you don't want to then don't." This time she goes down and through and up and at the top there's a place where you don't weigh anything for about as long as a breath. She'd been hanging on to one thing or another since the fourteenth of March and her hands opened. Nothing at all was touching her anywhere and everything in her was yelling to grab something and she could feel it go down her arms as far as the fingers. She put them out and held them there. She was lying on the air with her eyes shut and her two hands as open as a baby's. Something closed around her wrists.
 
 ## Where the facts are from:
 

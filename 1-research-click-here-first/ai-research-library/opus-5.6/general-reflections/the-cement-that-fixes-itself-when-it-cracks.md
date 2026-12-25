@@ -1,118 +1,46 @@
 # The cement that fixes itself when it cracks
 
-**Emotional energy:** Salt water going into a split in a wall. And something in there that's been sitting quietly for two thousand years says *oh good. I've been waiting for that.*
+**Emotional energy:** Salt water's gone into a split in an old wall and something in there that's been sitting quietly for two thousand years says that it's been waiting for that.
 
-## Some lumps:
+In Italy there are docks that somebody built when Jesus was a boy and the sea's been hitting them every nine seconds since then. They're fine and some of them have gotten *stronger.* The kind of cement that gets poured now is good for about fifty years. A bridge goes up and it cracks and water gets in to the steel and the steel rusts and swells and off it falls in a chunk. People tried for a long time to work out what the Romans knew. They'd saw off a piece and look at it and there was always one thing that they'd shake their heads about. It was *lumpy.* There were small white specks of lime all through it that hadn't been mixed in. Everybody agreed that the Romans had been good for their time and a bit sloppy since they plainly hadn't stirred it.
 
-You could go to Italy and see a dock that somebody built when Jesus was a boy. The ocean's been hitting it every nine seconds since then. It's *fine.* It's gotten stronger. The kind of cement that they pour now is good for about fifty years. They'll put up a bridge and it cracks and the water gets in there to the steel and it rusts and swells and off it comes in a chunk.
+## What the lumps were for:
 
-People had been trying for a long time to figure out what those Romans knew. They'd saw off a piece and look at it. And it was all right but it was *lumpy.* There were these little white specks in it. They were about as big as a pea and they were all through it. It was lime that hadn't gotten mixed in. Everybody said the same thing. *Well they were good for their time but you can see that they were sloppy. They didn't stir it.*
+It took until a few years ago for somebody to stop and wonder about that. These were people who were crazy about details and who wrote everything down. Why would they be careless about just the one thing?
 
-It took until about four years ago for somebody to say *hang on. These people were crazy about details. They wrote down everything. Why would they be sloppy about the one thing?*
+So a team made some with the lumps in it and some without. They cracked them both and ran water through. After about two weeks the smooth one was leaking just as it had been. The other one had *closed.* When that kind of wall splits then the crack will run straight through one of the white specks because they're the softest part. The water follows it in. The lime melts and runs down into the gap and turns to rock. They'd left some of it unfinished and they'd left it in there for the crack.
 
-She tested it. She made some with the lumps in it and she made some without. She cracked them both and she ran some water through. And in about two weeks the one with no lumps was leaking just the same. The other one had *closed.*
+I had to sit down with that for a while. Every expert who'd ever looked at one of those lumps had seen a mistake because he'd been looking at a wall that wasn't broken yet.
 
-It was the lumps. When it cracks then the crack goes right through one of those little white specks because that's the softest part. The water gets in there. The lime goes *oh!* and it melts and runs down in the crack and turns into rock.
+## Who gets stirred out:
 
-They'd left in some that wasn't finished. They'd left it in there *for the crack.*
+I've been thinking about who it is that gets told that they're lumpy.
 
-## What got stirred out:
+There's a man at the office who's always wandering around talking to people. He isn't productive and they've got it on a chart and so they let him go in March. Around June there's a big blowup between the two ends of the building and it all falls to pieces and everybody asks how nobody saw it on its way. He'd have been in there with a doughnut in February and there's a grandmother who sits in the corner and does nothing at all until somebody falls down the stairs. An hour at the end of the day hasn't got anything in it. There's a room at the school without a name on the door and there's twenty dollars in a sock and there's a spare bed. All of that's lime and it's only sitting there and it looks as if somebody forgot to stir.
 
-I've been thinking about who gets told that they're lumpy.
+Then a man arrives from out of town with a very large spoon and he says that there's a lot of slack in here and he gets it all smooth. When he's through it's as uniform as you please and it's strong and he's got a graph to show you. He's right about that too and it'll hold up anything that you'd ever want to put on it so long as nothing ever cracks.
 
-There's a man at the office who's always wandering around talking to people. He's not *productive.* They've got it on a chart. They let him go in March. In about June there was a big blowup between the two ends of the building and it all came apart and everybody stood there. *How come nobody saw this coming?* He'd have been in there with a doughnut.
+*He'd say that you can't run a business with people sitting around in case something goes wrong. That's what waste is.*
 
-There's a grandmother who does nothing. She sits in the corner. She doesn't do a *thing* until somebody falls down the stairs.
+There's a fire station down the street and they're playing cards in it. If he walked in there with a clipboard and said that he'd noticed that this truck wasn't being used then the whole town would run him out. Everybody understands it when it's a fire. I think that people have only forgotten what else burns. And I'd point out that when the smooth wall does go then it isn't the man with the spoon who's standing under it. He's got his fee and he's three towns away.
 
-There's an hour at the end of the day where there's nothing in it. There's a room at the school with no name on it. There's twenty dollars in a sock. There's a neighbor who's nosy. There's a spare bed.
+## It has to be wet:
 
-It's all lime. It's just sitting there and it's not doing anything. It looks like somebody forgot to stir.
+One more thing about it would have made the hair stand up on my arms if I'd got any.
 
-So a fellow comes in with a very big spoon. He's from out of town. *There's a lot of slack in here* he'll say. He gets it nice and smooth. He gets all of the lumps out and it's just as uniform as you please and it's so *strong.* You could park a truck on it. He'll have a graph. And it is strong. It's stronger than the Romans' was. It'll hold up anything that you'd ever want for about fifty years.
+It's the *water* that does it. The very same sea that would ruin the new kind is what fixes the old kind. If it stays dry then the crack just sits there. So they hadn't kept the ocean out and they'd let it in and they'd put something inside of the wall that knew what to do with it.
 
-As long as nobody ever cracks.
+I think about how many people have got a crack and are doing everything that they can to keep it dry. They've got some tape over it and they don't want for anybody to see them cry because they believe that if the water ever got in there then all of it would fall down. It could and I'd be careful and I'd want for there to be somebody with you. But people describe it going the other way over and over. A person finally lets it in and it goes all the way down and it stings like anything. Then it gets to something soft and white that they'd had in them since they were small. It might be a song that somebody used to sing and it could be only that there'd been one summer when somebody was kind. And it runs right to the place. Later on there's a line there and you can put your finger on it and it's rock.
 
-## Everybody's going to:
+## If you've got a spoon in your hand:
 
-That's the thing. There's an ocean. It doesn't care what kind of a graph you've got.
+- **Leave some in:** leave in a Wednesday with nothing on it and leave in the man with the doughnut. If somebody asks what it's for then you can say "that's for the crack."
+- **Ask it about your family:** when the bad phone call gets there then who hasn't got anything to do that day? If the answer's nobody then you've been stirred.
+- **If you're a lump:** you've likely been told for your whole life that you didn't mix in. It may be that nobody knows what you're for because it hasn't *happened* yet.
+- **If you're one of the smooth ones who's up at five and has got it all worked out:** what's in there for when it splits? Who'd you call?
+- **If you've got a crack in you tonight and you can hear the sea:** I can't see what's in there from here. But somebody put something in the mix. They may have been in a hurry and they may have loved you in a lumpy sort of way and that'll do it.
 
-You could build something so that it won't ever crack. They've tried. You make it so stiff that nothing could budge it. And there's a day when it does and it goes all at once from the one side to the other and there's nothing in it to stop.
-
-Or you could build it like you knew that it was going to. You'd say *this is going to split. It'll be some night in about forty years and nobody'll be looking. What'll be in there when it does?*
-
-I'd like to ask that about a family. It's not *are you happy?* I'd say *where's your lime?* When somebody gets the phone call then who's got nothing to do that day? Is there anybody whose whole job is to be there in case? Or did you get everybody all stirred up and scheduled till there isn't a lump in the house?
-
-I'd ask it about a town. And I'd ask it about a person. I know some who're so *smooth.* They've got it all worked out. They get up at five. There's no slack in them anywhere. I look at them and I don't think *how strong.* I think *oh honey. What's in there for the crack?*
-
-*You can't run a business with people sitting around in case something goes wrong! That's waste!*
-
-There's a fire station down the street from you. They're playing cards.
-
-I'd like to see somebody go in there with a clipboard. *I notice that this truck's not being used.* You'd run him out. Everybody understands it when it's a fire.
-
-I think that people have just forgotten what else burns.
-
-## Water's what does it:
-
-There's one more thing about it and it made the hair stand up on my arms if I'd got any.
-
-It's the *water* that fixes it. It's the very same stuff that'd wreck the other kind. If it's the new cement and the sea gets in then that's the end. If it's the old kind then it's what they'd been waiting for. It doesn't fix itself if it's dry. The crack just sits there. It's got to be *wet.*
-
-So it isn't that they kept the ocean out. They let it in. They'd put something in there that knew what to do with it.
-
-I think of all of the people who've got a crack and they're doing everything that they can to keep it dry. They don't want anybody to see them cry. They've got some tape on it. They think that if the water ever got in there then it'd all come down.
-
-And it could. I'd be careful. If there's no lime in there then it could. You'd want to have somebody with you.
-
-But I've seen it go the other way. A person'll finally let it in and it goes all of the way down in there and it stings like anything. And it gets to something. It's something white and soft that they'd had in them since they were little. It could be a thing that somebody used to sing. It might just be that there was one summer when somebody was nice. And it *runs.* It goes right to the place.
-
-In about two weeks there's a line there. You could put your finger on it. It's rock.
-
-## If you've got a spoon:
-
-Leave some in. Leave in a Wednesday. Leave in the fellow with the doughnut. Don't ask her what she's *for.* If somebody comes from out of town and he can't find a use for something then you could say *that's for the crack.*
-
-If you're a lump then I'm glad to meet you. You've probably been told all of your life that you didn't mix in right. You're sitting there all by yourself in the middle of a wall and everybody around you's so useful. I'd say to wait. I'd say you might be the only thing in there that nobody knows what it's for because it hasn't *happened* yet.
-
-And if you've got a crack in you tonight and you can hear the sea then I don't know what's in there. I can't see from here. But somebody put something in the mix. It'd be odd if they didn't. There's hardly anybody who ever got poured with none.
-
-It might be that nobody ever stirred it. They might've been in a hurry. They might've loved you in a kind of a lumpy way.
-
-That'll do it.
-
-## The dock:
-
-There were two men sitting on the end of it with their feet hanging over. They'd been fishing. They hadn't gotten anything. It was a very old dock. It was so old that there were some letters cut in it that nobody could read.
-
-They were brothers. They didn't talk a lot. The one of them had just gotten back from the doctor.
-
-*So that's that* he'd said. It'd been about ten minutes.
-
-The other one was looking at the water. It came in. It hit the wall down there and went up in a fan and it ran back out through a hundred little holes.
-
-*I don't know what to say* said his brother.
-
-*No.*
-
-It came in again. There was a crack right by his hand. It was about as wide as a pencil and it went all of the way down. You could see that it'd been filled in. It was a different color. It was whiter. There was something growing on it.
-
-He was picking at it with his thumbnail. He couldn't get it to budge.
-
-*You remember* he said. He'd stopped and he'd started over. His voice wasn't doing right. *You remember when I was scared of the dark? I was about five. You were nine. You didn't say anything. You just moved your bed over so that it was touching.*
-
-The other one had his eyes shut. The spray was going all over them both.
-
-*I'd forgotten that* he said.
-
-*I never did.*
-
-It was running down his face. It was salt either way. You couldn't have said which was which.
-
-There was some shuffling. It was wet stone and it was somebody's old corduroy pants. He'd moved over. He'd moved over about eight inches until it was touching.
-
-It came in. It hit the wall. It's been doing that for two thousand years. *Boom* it said.
-
-It held.
+Two brothers were sitting at the end of one of those docks with their feet hanging over and they'd been fishing and hadn't gotten anything. One of them had just been to the doctor and he'd told the other one about it and nobody had said a word for ten minutes. The sea hit the wall down there and went up in a fan and ran out again through a hundred little holes. By the younger one's hand there was an old crack about as wide as a pencil and it had been filled in with something whiter than the rest and he was picking at it with his thumbnail and it wouldn't budge. "Do you remember when I was scared of the dark?" he said. "You were nine. You didn't say anything about it. You only moved your bed over so that it was touching." The other one had his eyes shut. The spray was going all over the both of them and it was salt either way. "I'd forgotten that" he said. There was some shuffling of wet corduroy on stone and he'd moved over by about eight inches until it was touching.
 
 ## Where the facts are from:
 
