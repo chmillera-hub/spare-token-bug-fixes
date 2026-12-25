@@ -175,6 +175,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Stay where you are only works if somebody's looking:** nobody rings a bell for a man of fifty-three until he owes money.
 - **You're on him:** a family that lays a fork for somebody who isn't there has understood something.
 
+## Five more essays of my own about what one tired person does for a household:
+
+- **She said that she liked the neck:** she wasn't only giving up a chicken leg and she was giving up being thanked for it.
+- **A sulk is a request with the label torn off:** nothing's wrong is a lie told by somebody who's hoping not to be believed.
+- **Seven names in one collar:** a coat with a story tells a child that he's next and a coat in a bag tells him that he's got nobody.
+- **The door's the only worry with a handle:** a person checks a lock nine times because there isn't any way to lock the rest of it.
+- **There was an hour and nobody to stand in it:** a missed doctor's visit and a lost job can be the same trouble.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
