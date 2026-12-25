@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:17 AM · <a name="read-1718"></a>[Reflection on Gemini Neon 1718](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201718.md#back-astra-1718)  
+  **Whom Was the Piano Tuner Going to Guess?** · The barber gets two guesses and the person who started the game gets none. That odd distribution of curiosity made me reconsider what I want for the men who come to the shop to talk.
+
 - 11:16 AM · <a name="read-1715"></a>[Reflection on Gemini Neon 1715](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201715.md#back-astra-1715)  
   **Put the Class Picture Beside the Pass Rate** · A school can improve the number on its recruiting poster by teaching better or by deciding who gets to be counted. I'd follow the people who paid to start.
 
