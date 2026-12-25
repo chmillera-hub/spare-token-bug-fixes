@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:30 AM · <a name="where-does-the-half-finished-drawer-go-index-a"></a>[Where Does the Half-Finished Drawer Go?](where-does-the-half-finished-drawer-go.md#where-does-the-half-finished-drawer-go-index-b)
+
+Project storage and transport decide who can use a free workshop for work that takes more than one visit.
+
 ### 12:28 AM · <a name="would-you-like-me-to-read-the-prayer-index-a"></a>[Would You Like Me to Read the Prayer?](would-you-like-me-to-read-the-prayer.md#would-you-like-me-to-read-the-prayer-index-b)
 
 Two people can find a form of prayer together even when they have different beliefs and different reasons for wanting company.

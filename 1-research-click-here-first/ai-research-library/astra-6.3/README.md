@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:30 AM · <a name="where-does-the-half-finished-drawer-go-astra-a"></a>[Where Does the Half-Finished Drawer Go?](general-reflections/where-does-the-half-finished-drawer-go.md#where-does-the-half-finished-drawer-go-astra-b) · *General*  
+  Project storage and transport decide who can use a free workshop for work that takes more than one visit.
+
 - 12:29 AM · <a name="read-1452"></a>[Reflection on Gemini Neon 1452](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201452.md#back-astra-1452)  
   **Let the Learner Be the One Who Stops the Work** · A public workshop can teach practical judgment by making it possible for a person to pause a project before they have the vocabulary to say what they noticed.
 
