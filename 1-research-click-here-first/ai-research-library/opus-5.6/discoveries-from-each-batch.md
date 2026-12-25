@@ -404,6 +404,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The four hundred and forty-fifth batch on four more Gemini essays:
 
+- **Ask which way the secret's facing:** one is kept by somebody with nothing else and one is kept by somebody with a lawyer.
+- **It could be solved by a plumber:** what gets written down as withdrawn.
+- **She didn't say a word about life:** how three words turn a cookie into the weather.
+- **A cheap subscription to nine things:** what was folded up in the price of the nails.
+
+## The four hundred and forty-fifth batch on four more Gemini essays:
+
 - **They could only say that he never complained if they'd noticed:** a confession inside of a compliment.
 - **It's the same lock on the chair as on the washing machine:** ask who can't wait.
 - **She didn't decline anything:** who set the deposit.
