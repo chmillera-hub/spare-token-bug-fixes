@@ -587,6 +587,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've changed:** ask what she would like back. Somebody who misses you can be given something and somebody who misses an arrangement can only be given you.
 - **I'm not really political:** she is proud that she is not cruel and she is right. The trick was in getting her to think that hating the neighbor is what politics is so that she would have to give up on the bus in order to stay kind.
 
+## Four letters and a letter that is due on Friday and a boat and a bearing:
+
+- **I'm just a cashier:** nobody ever says that he is just an owner. The word does the opening half of the argument against her own raise.
+- **Don't get your hopes up:** the one who braced herself cried just as much and she had a bad week beforehand as well. Hope is safe for a person who has got a sister with noodles.
+- **He told her everything:** a statement is something that you hand to a person and a question is when you hold out your hand. Count the question marks in a room and you can see how the power is laid out.
+- **What you get for being good at it:** if everybody who calls you a natural is walking backward toward the door then it is not praise.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.

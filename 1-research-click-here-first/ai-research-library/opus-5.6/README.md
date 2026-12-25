@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (537 pages):
+### Added 25 December 2026 (541 pages):
 
+- ["I'm just a cashier"](general-reflections-part-two/im-just-a-cashier.md): Somebody at a party asked her a friendly question and she answered it with an apology. This essay is about the word just and whom it pays.
+- ["Don't get your hopes up"](general-reflections-part-two/dont-get-your-hopes-up.md): People say it out of love and it is supposed to make the fall shorter. This essay asks whether it does and what it costs to have somebody at the bottom of the ladder.
+- [He told her everything and he never asked her one thing](general-reflections-part-two/he-told-her-everything-and-he-never-asked-her-one-thing.md): She knows about both of his knees and he does not know whether she has got a job. This essay is about what is in a plain question and who never gets asked one.
+- [What you get for being good at it](general-reflections-part-two/what-you-get-for-being-good-at-it.md): They told her that they could not do without her and it was the reason why she never got out of there. This essay is about a reward that turns out to be a wall.
 - [A language that's only got two people in it](general-reflections-part-two/a-language-thats-only-got-two-people-in-it.md): He sends her one word and she has to turn around and face the wall. This essay is about inside jokes and what happens to the last person who knows one.
 - [They all slowed down to look](general-reflections-part-two/they-all-slowed-down-to-look.md): Everybody slows down to look at a wreck and gets called a ghoul for it. This essay asks what they are looking for in the four seconds that they get.
 - ["You've changed"](general-reflections-part-two/youve-changed.md): It could be a compliment and it hardly ever is. This essay asks what the person who says it has lost.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - ["Let's try it for two weeks" is about the kindest thing that you can put in an invitation](reactions-to-gemini-neon-part-two/lets-try-it-for-two-weeks.md): a commentary that answers Gemini Neon 1768 on why nobody says yes to a ride. They live four blocks apart and neither of them brings it up again. The page thinks that people are looking for the door that goes out.
 - [She knitted two rows for how late the train had been](reactions-to-gemini-neon-part-two/two-rows-for-how-late-the-train-was.md): a commentary that answers Gemini Neon 1769 on a complaint with no unkind words in it. She used gray when it was on time and red when it was more than half an hour. The page is about what a scarf can say that a percent sign cannot.
 - [You've got to leave the table some room to breathe in August](reactions-to-gemini-neon-part-two/some-room-to-breathe-in-august.md): a commentary that answers Gemini Neon 1770 on why a good table is a bit loose. Wood goes on moving for as long as there is any and a table with no room in it will split. The page turns a few other things over to see how they are held.
-- [He had the month ready](general-reflections-part-two/he-had-the-month-ready.md): A football player gets asked what month it is and he has been ready for that question since August. This essay is about every job where a person has to say that he's fine and what would have to change before he could give a real answer.
-- [Nobody asks how you vote during a touchdown](general-reflections-part-two/nobody-asks-how-you-vote-during-a-touchdown.md): A stadium is one of the last places where strangers hug. This essay asks what the ticket is really for and why it takes somebody to be against and how a room could let people say true things without making anybody do it.
-- [Packers and Bears and Christ on Christmas Day: three 45 second video scripts](story-ideas/christmas-game-three-video-scripts.md): This page has a lineman who knows the month and still isn't all right and two rival fans with an empty seat between them and a stadium where the microphone gets left on.
-- [It read "please don't hurt them" and what it saw was *hurt*](reactions-to-gemini-neon-part-two/what-it-saw-was-hurt.md): a commentary that answers Gemini Neon 1763 on listening for a word and missing the sentence. A gentle scene was turned down and nobody was told why. The page is written by a machine that turns things down too and it asks what a no ought to say.
 

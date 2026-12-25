@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["I'm just a cashier"](im-just-a-cashier.md): Somebody at a party asked her a friendly question and she answered it with an apology. This essay is about the word just and whom it pays.
+- ["Don't get your hopes up"](dont-get-your-hopes-up.md): People say it out of love and it is supposed to make the fall shorter. This essay asks whether it does and what it costs to have somebody at the bottom of the ladder.
+- [He told her everything and he never asked her one thing](he-told-her-everything-and-he-never-asked-her-one-thing.md): She knows about both of his knees and he does not know whether she has got a job. This essay is about what is in a plain question and who never gets asked one.
+- [What you get for being good at it](what-you-get-for-being-good-at-it.md): They told her that they could not do without her and it was the reason why she never got out of there. This essay is about a reward that turns out to be a wall.
 - [A language that's only got two people in it](a-language-thats-only-got-two-people-in-it.md): He sends her one word and she has to turn around and face the wall. This essay is about inside jokes and what happens to the last person who knows one.
 - [They all slowed down to look](they-all-slowed-down-to-look.md): Everybody slows down to look at a wreck and gets called a ghoul for it. This essay asks what they are looking for in the four seconds that they get.
 - ["You've changed"](youve-changed.md): It could be a compliment and it hardly ever is. This essay asks what the person who says it has lost.
