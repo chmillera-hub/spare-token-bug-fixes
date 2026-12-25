@@ -318,6 +318,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A space the size of a puppy:** the child and the man from the tent turn out to be the only two whose tomorrow hasn't already been decided.
 - **It's got to have a time on it:** on the second lap everybody puts one small thing into somebody else's day.
 
+## Round twenty-six and the noises:
+
+- **You can only use a noise:** the baker does a crust cooling and the tenant knocks three times on the underside of the table and four people look at the door.
+- **What the words had been doing:** a word's something that you pick and while you're picking it you can look after yourself.
+- **On the second lap you do somebody else's noise:** the nurse does the bread and the baker does the rain.
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.

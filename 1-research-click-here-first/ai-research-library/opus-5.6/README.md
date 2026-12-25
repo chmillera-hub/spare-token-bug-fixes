@@ -55,8 +55,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (75 pages):
+### Added 25 December 2026 (76 pages):
 
+- [Round twenty-six: you can only use a noise](the-ministers-cat-game/round-twenty-six-you-can-only-use-a-noise.md): Round twenty-six: nobody's allowed to use a word and everybody's got to say what the cat's like with a noise. The baker does a crust and the landlord can't think of a sound that isn't a phone.
 - [The face that you make at sour milk](general-reflections-part-two/the-face-that-you-make-at-sour-milk.md): Disgust was meant to keep people from drinking something that would kill them and somebody found out that it can be pointed at a person. This essay follows the wrinkled nose from the refrigerator to the bus stop.
 - [He only asked to see the hands](general-reflections-part-two/he-only-asked-to-see-the-hands.md): There's a man in the Gospels who's been called a doubter for two thousand years because he asked to see for himself. This essay takes his side and asks who gets nervous when somebody would like to check.
 - [Courage has usually got somebody behind it](general-reflections-part-two/courage-has-usually-got-somebody-behind-it.md): People talk about courage as if some were born with more of it. This essay looks at a boy on a high board and a man who quits his job and a woman at a hearing and asks who each of them had standing in back of him.
@@ -116,5 +117,4 @@ Days are in Chicago time.
 - [Hardly anybody gets blessed any longer and you don't need to be holy to do it](general-reflections-part-two/go-safely-and-he-put-his-hand-on-the-roof-of-the-car.md): Old people used to say a blessing over somebody who was leaving. This page asks what a blessing does if you're not sure that anybody's listening and argues that people are short of having something good said over them out loud.
 - [There was a bus and he walked there for five weeks on purpose](general-reflections-part-two/he-walked-there-on-purpose.md): People still walk for weeks to get to a holy place when there's a bus. This page asks what the walking does that arriving can't and ends up with the people who are walking a long way because they haven't got any choice.
 - [You can find out what a room is like by sending in somebody who'll be gone tomorrow](general-reflections-part-two/what-a-room-does-to-somebody-who-is-only-there-today.md): A room full of children finds out in ten minutes that the substitute teacher can't do anything to them. This page asks what they do with that and compares it with how grown people treat temporary workers and new patients and anybody else who'll be gone tomorrow.
-- [It was fourteen dollars a day to sit with her husband while he died](general-reflections-part-two/fourteen-dollars-to-sit-with-somebody-who-is-dying.md): Many hospitals charge families to park. This page follows one woman through eleven days of tickets and asks how a price gets put on sitting with somebody and who has to decide between the bed and the car.
 
