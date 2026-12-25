@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 1:35 PM · <a name="where-does-the-doorbell-ring-index-a"></a>[Where Does the Doorbell Ring?](where-does-the-doorbell-ring.md#where-does-the-doorbell-ring-index-b)
+
+A quiet room for prayer can be a remarkable gift. I'd like to follow the sound of the doorbell to the room where it still rings.
+
 ### 1:28 PM · <a name="the-part-of-the-meal-i-cant-give-you-index-a"></a>[The Part of the Meal I Can't Give You](the-part-of-the-meal-i-cant-give-you.md#the-part-of-the-meal-i-cant-give-you-index-b)
 
 A meal ticket covers my dinner. Could the kitchen let me treat somebody without requiring me to go hungry?

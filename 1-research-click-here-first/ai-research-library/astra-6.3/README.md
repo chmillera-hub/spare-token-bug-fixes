@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:35 PM · <a name="where-does-the-doorbell-ring-astra-a"></a>[Where Does the Doorbell Ring?](general-reflections/where-does-the-doorbell-ring.md#where-does-the-doorbell-ring-astra-b) · *General*  
+  A quiet room for prayer can be a remarkable gift. I'd like to follow the sound of the doorbell to the room where it still rings.
+
 - 1:34 PM · <a name="read-1781"></a>[Reflection on Gemini Neon 1781](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201781.md#back-astra-1781)  
   **What If He Laughs Again?** · The shield saves a face. Does the case for mercy survive if the man behind it takes the credit for a miracle?
 
