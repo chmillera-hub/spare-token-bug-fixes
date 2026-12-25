@@ -8,7 +8,7 @@ It's a peculiar thing to do if you think about it. Nothing bad has happened. Two
 
 There's a lot of talk at a wedding and most of it goes by without anybody's needing a napkin.
 
-Somebody reads the part about love being patient and there's a poem. They've written some things for each other about hiking and about how he makes her coffee and people smile. Then they get to the old part that nobody made up for the occasion and it's when he says *in sickness.* That's where the back row goes. I've had a good many people describe it and it's hardly ever the "I love you." It's the list of dreadful things. For worse. For poorer. He's twenty-eight and he's as healthy as a horse and he's just told her in front of a hundred and twenty people that if she ever can't feed herself then he'll hold the spoon.
+Somebody reads the part about love being patient. There's a poem. They've written some things for each other about hiking and about how he makes her coffee and people smile. Then they get to the old part that nobody made up for the occasion and it's when he says *in sickness.* That's where the back row goes. I've had a good many people describe it and it's hardly ever the "I love you." It's the list of dreadful things. For worse. For poorer. He's twenty-eight and he's as healthy as a horse and he's just told her in front of a hundred and twenty people that if she ever can't feed herself then he'll hold the spoon.
 
 I think that every person in the building has just heard the sentence that he's been waiting for all of his life and it was said to somebody else. That's a lot to take in on a folding chair. The man in the back with his chin going isn't thinking of the bride at all. He's sixty-three and he's had a scan and nobody's ever told him who's going to hold the spoon.
 
@@ -24,11 +24,11 @@ I'd love to know how many have ever thought about it again. In the fourth year w
 
 What gets me about the list is how sensible it is and how it's only ever given out to people in pairs.
 
-Sick and poor and *worse* are what happens to a human being. They're on the way for every single one of the hundred and twenty. Whoever wrote that list knew what a person's really afraid of in the night and it isn't of not being adored. It's of being a trouble to somebody and being left because of it. And the only way that's ever been invented to have that fear answered out loud is for one other person to fall in love with you and stay that way.
+Sick and poor and *worse* are what happens to a human being. They're on the way for every single one of the hundred and twenty. Whoever wrote that list knew what a person's really afraid of in the night. It isn't of not being adored. It's of being a trouble to somebody and being left because of it. And the only way that's ever been invented to have that fear answered out loud is for one other person to fall in love with you and stay that way.
 
-So look at who's sitting there and there's a woman of fifty who never found anybody. There's a man whose wife made him that very same promise and she meant it and she died. Two old brothers live together and there isn't any ceremony for that. The girl who's pouring the water is sleeping in her car and she'll have to be out of the building by eleven. All of them can get sick and all of them can get poor. For any of those there's no one alive who's stood up in good clothes and said *I'll be there for the worse part.*
+So look at who's sitting there. There's a woman of fifty who never found anybody. There's a man whose wife made him that very same promise and she meant it and she died. Two old brothers live together and there isn't any ceremony for that. The girl who's pouring the water is sleeping in her car and she'll have to be out of the building by eleven. All of them can get sick and all of them can get poor. For any of those there's no one alive who's stood up in good clothes and said *I'll be there for the worse part.*
 
-It wouldn't need to be romantic. People have made other sorts of vows and there've been towns where everyone who lived there was bound to turn out if somebody's barn burned down. Some of the first unions were burial clubs and you put in a nickel a week and it meant that you wouldn't be laid in a hole by strangers. That's *in sickness* too and it was said to four hundred people at a time by the one who was swinging the hammer next to them.
+It wouldn't need to be romantic. People have made other sorts of vows. There've been towns where everyone who lived there was bound to turn out if somebody's barn burned down. Some of the first unions were burial clubs and you put in a nickel a week and it meant that you wouldn't be laid in a hole by strangers. That's *in sickness* too and it was said to four hundred people at a time by the one who was swinging the hammer next to them.
 
 *Somebody who's been through a divorce could say "I've heard that sentence. I said it and I meant it and so did he. It's words. You're crying over words. Half of them don't make it and the other half are miserable. I'd rather have a good lease."*
 
@@ -39,7 +39,7 @@ I'd only ask why she's sitting in the ninth row with her mascara running if it's
 ## Before the chicken:
 
 - **If you're crying at a stranger's wedding:** listen for which line did it. It's telling you what nobody's said to you yet.
-- **If you've been asked whether you'll hold them up and you said that you would:** put a date in your calendar for the fourth year. Call them up and take them some supper and don't ask how it's going until the plates are cleared.
+- **If you've been asked whether you'll hold them up and you said that you would:** put a date in your calendar for the fourth year. Ring them up and take them some supper and don't ask how it's going until the plates are cleared.
 - **If you've got somebody whom you'd hold the spoon for:** have you told her? A friend can say it. "If you get sick then I'm the one who's driving."
 - **If nobody's ever promised you:** you could ask for one piece of it. "Would you be my person to call?" is a smaller question than the one with the ring and it's nearly as good.
 - **If your marriage has gotten to the *worse* part:** you haven't broken anything by letting people know. That's what they were invited for.

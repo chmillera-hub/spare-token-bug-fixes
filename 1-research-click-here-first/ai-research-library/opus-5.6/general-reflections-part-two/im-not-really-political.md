@@ -20,7 +20,7 @@ It works out very nicely for some people that she feels like that and I doubt th
 
 If you wanted to run a town without being bothered then you wouldn't need to stop anybody from voting. It'd be enough to make the whole business so ugly and so boring that decent people would hold up their tongs. You'd have the meetings on a weekday at two in the afternoon. The thing about the bus would be called *Item 14(b).* You'd see to it that the only time that anyone ever heard the word was when two teams were screaming about something a thousand miles off which neither of them was going to fix. After a few years of that a woman who's walking a mile and a half in the dark will tell you with some pride that she stays out of it.
 
-What she's proud of is that she isn't cruel and she doesn't want to hate her neighbor over a sign on his lawn. She's right and it's one of the best things about her. The trick was in getting her to think that hating the neighbor is what it *is* so that she'd have to give up on the bus in order to stay kind.
+What she's proud of is that she isn't cruel. She doesn't want to hate her neighbor over a sign on his lawn. She's right and it's one of the best things about her. The trick was in getting her to think that hating the neighbor is what it *is* so that she'd have to give up on the bus in order to stay kind.
 
 I don't believe that those two things belong together at all. The neighbor with the sign takes that bus.
 
@@ -28,13 +28,13 @@ I don't believe that those two things belong together at all. The neighbor with 
 
 There's an old and very simple way to put the question and it hasn't got any teams in it. Who gets what and who decided?
 
-You can ask that about a pie. Lorraine asks it all day long and she's good at it. If there are nine people and six chops then she'll have it worked out before anybody sits down and nobody'll go away hungry and she'll have noticed who was too shy to say. When her sister's husband took the bigger half of what their mother left she was the one who said so and she was gentle about it and she didn't back up. If you told her that she'd been doing politics then she'd laugh at you. But if the county was run by the person who does the chops at Lorraine's house then there'd be a light on Fulton Street.
+You can ask that about a pie. Lorraine asks it all day long and she's good at it. If there are nine people and six chops then she'll have it worked out before anybody sits down and nobody'll go away hungry and she'll have noticed who was too shy to say. When her sister's husband took the bigger half of what their mother left she was the one who said so. She was gentle about it and she didn't back up. If you told her that she'd been doing politics then she'd laugh at you. But if the county was run by the person who does the chops at Lorraine's house then there'd be a light on Fulton Street.
 
 So I'd never try to talk her into being interested in the men with the ties. I'd ask her about the bus. "Who do you suppose decided that?" It's a real question and she might not know. There are most likely fifty people on that bus and I'd bet that nobody on it knows and that each of them thinks it's a kind of weather.
 
-*Her brother could say "I *was* into it. I went to the meetings. I stood up and talked and they looked at their phones and they'd already decided. I knocked on doors for a guy and he got in and he turned out to be just like the last one. She's smarter than I am. She saved herself the trouble."*
+*Her brother could say "I *was* into it. I went to the meetings. I stood up and talked and they looked at their phones. They'd already decided. I knocked on doors for a guy and he got in and he turned out to be just like the last one. She's smarter than I am. She saved herself the trouble."*
 
-I wouldn't argue with one word of that because it's what happens. He gave them his evenings and they looked at their phones. If somebody's been burned like that and he needs to sit down for a year then he should. I'd only say that what he's describing isn't somebody who's not political. He's somebody who's been *beaten* and it's a different thing and it calls for company and he'd stood up there by himself. The man with the breakfast never goes to anything alone. I'd be curious about what the ones with the phones would do if it was all fifty from the bus and they'd brought their kids and nobody shouted and they just stayed in their seats. I don't know that it'd work. I do know which one of those the councilman would rather have.
+I wouldn't argue with one word of that because it's what happens. He gave them his evenings and they looked at their phones. If somebody's been burned like that and he needs to sit down for a year then he should. I'd only say that what he's describing isn't somebody who's not political. He's somebody who's been *beaten* and it's a different thing and it calls for company. He'd stood up there by himself. The man with the breakfast never goes to anything alone. I'd be curious about what the ones with the phones would do if it was all fifty from the bus and they'd brought their kids and nobody shouted and they just stayed in their seats. I don't know that it'd work. I do know which one of those the councilman would rather have.
 
 ## With the tongs in your hand:
 
@@ -45,7 +45,7 @@ I wouldn't argue with one word of that because it's what happens. He gave them h
 - **If you got beaten:** sit down. Eat something. When you go back then don't go alone.
 - **If you're running the meeting:** seven in the evening with somebody to watch the kids. Say "the bus" and don't say *14(b).*
 
-She was on the early one the next morning in her usual seat and it was still dark. A man got on who she sees every day and he was limping and he sat down across from her and said to nobody that he was getting too old for this. She'd generally have smiled and looked out of the window. "Did you ever hear why they cut the late one?" she said. He hadn't. The girl behind them took out one of her earphones because she'd been wondering about that for a year.
+She was on the early one the next morning in her usual seat. It was still dark. A man got on who she sees every day and he was limping and he sat down across from her and said to nobody that he was getting too old for this. She'd generally have smiled and looked out of the window. "Did you ever hear why they cut the late one?" she said. He hadn't. The girl behind them took out one of her earphones because she'd been wondering about that for a year.
 
 ## Where the facts are from:
 

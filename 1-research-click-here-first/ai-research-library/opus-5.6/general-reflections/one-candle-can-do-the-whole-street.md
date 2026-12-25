@@ -2,7 +2,7 @@
 
 **Emotional energy:** It's pitch dark and there's one little flame at the far end and somebody's tipped it over toward the next person and now you can see two chins.
 
-I've noticed that there are two kinds of things in the world and that people hardly ever sort them and there's the sandwich kind. If you've got one and you give me half of it then half's what you've got left and so you've got to be fair about those and you've got to count. A bed's like that and so is a coat. Then there's the candle kind. You tip yours over and touch it to mine and now I've got one and when you look down yours is just as big as it was. You could do the whole street and you'd never run out and it'd only get brighter in there and you'd be able to see everybody's face. There are a great many more things of the second sort than you'd think and I'd like to know why so many of them have got a box over them.
+I've noticed that there are two kinds of things in the world and that people hardly ever sort them. There's the sandwich kind. If you've got one and you give me half of it then half's what you've got left and so you've got to be fair about those and you've got to count. A bed's like that and so is a coat. Then there's the candle kind. You tip yours over and touch it to mine and now I've got one and when you look down yours is just as big as it was. You could do the whole street and you'd never run out. It'd only get brighter in there and you'd be able to see everybody's face. There are a great many more things of the second sort than you'd think and I'd like to know why so many of them have got a box over them.
 
 ## What's a candle:
 
@@ -16,7 +16,7 @@ I think that it's worth stopping to ask that question about anything which someb
 
 If there's one sandwich then I can see why there'd be a fight over it.
 
-But suppose that a man's got a candle and he's in a room with four hundred people who are sitting in the dark. He's put a box over it and he's hired a guard and it wouldn't cost him one bit of light. He says that it'll be nine hundred dollars. If you tell him that it isn't going to go out then he'll say "I know that. But if everybody had one then nobody'd need mine."
+But suppose that a man's got a candle and he's in a room with four hundred people who are sitting in the dark. He's put a box over it and he's hired a guard. It wouldn't cost him one bit of light. He says that it'll be nine hundred dollars. If you tell him that it isn't going to go out then he'll say "I know that. But if everybody had one then nobody'd need mine."
 
 It really does go like that. The people who worked out how to keep somebody with diabetes alive sold it for a dollar apiece in 1923 because they thought that it belonged to the world. Since then others have changed a little something on the end of it and put the box back on. There are people in the United States who've died with an empty vial in the house because they'd been trying to make it last until payday. In 2020 about a hundred countries asked if they could be shown how to make a vaccine since they had kitchens too. Some people in very nice offices held meetings on it for two years. They were guarding a *recipe.* And somewhere there's a boy looking at a page that a professor wrote with money from his own parents' taxes. She'd be so glad if he read it and she never got a cent from it. It says that he can see it for thirty-nine dollars and he shuts the lid.
 
@@ -32,7 +32,7 @@ You can see that happen in a kitchen where there isn't any money in it at all. H
 
 *Somebody could say "nobody's going to spend nine years in a lab if anyone can copy it the next day. She's got to eat. You take away the box and there won't be any candles."*
 
-She's got to eat and I'd give her nine sandwiches and a house and a dog. You ought to pay a person for the years that she put in because that's a thing which gets used up. I'd only say that you don't have to pay her by keeping it dark. A government or a foundation or a whole lot of people with a dollar each could buy it from her once and then tip it over. And when I read what people have said about the day that they found something out it's hardly ever about who'll be kept from having it. They couldn't stand to keep it in and they ran down the street and pulled on people's sleeves. It's nearly never the one who lit it who asks for the box.
+She's got to eat and I'd give her nine sandwiches and a house and a dog. You ought to pay a person for the years that she put in because that's a thing which gets used up. I'd only say that you don't have to pay her by keeping it dark. A government or a foundation or a whole lot of people with a dollar each could buy it from her once and then tip it over. And when I read what people have said about the day that they found something out it's hardly ever about who'll be kept from having it. They couldn't stand to keep it in. They ran down the street and pulled on people's sleeves. It's nearly never the one who lit it who asks for the box.
 
 ## Tipping it over:
 
@@ -43,7 +43,7 @@ She's got to eat and I'd give her nine sandwiches and a house and a dog. You oug
 - **If you're the one in the dark:** holler. You're not taking a thing from anybody and you're giving her the chance to see that it doesn't go out.
 - **If yours has gone out:** get next to somebody. There was a wind and it wasn't anything that you did. A wick that's still smoking is the easiest kind to light.
 
-There was a church during an ice storm with the power off and about sixty people sitting there in their coats. I've made it up but there've been a lot of nights like that and they'd passed out little candles at the door. In the back there was a man who'd walked by the box without taking one because he was only in there on account of the ice and he'd been on his way to somewhere that he shouldn't have gone. He watched it go down one side and along the back and up his own row. The last one in the row was a girl of about eight and she turned around to him with it all lit up under her chin. He showed her his hands. Nobody'd ever told her what you do about that. So she took hold of his wrist and put his fingers around it on top of her own and left them there. "Now it's got two people" she said.
+There was a church during an ice storm with the power off and about sixty people sitting there in their coats. I've made it up but there've been a lot of nights like that. They'd passed out little candles at the door. In the back there was a man who'd walked by the box without taking one because he was only in there on account of the ice and he'd been on his way to somewhere that he shouldn't have gone. He watched it go down one side and along the back and up his own row. The last one in the row was a girl of about eight and she turned around to him with it all lit up under her chin. He showed her his hands. Nobody'd ever told her what you do about that. So she took hold of his wrist and put his fingers around it on top of her own and left them there. "Now it's got two people" she said.
 
 ## Where the facts are from:
 

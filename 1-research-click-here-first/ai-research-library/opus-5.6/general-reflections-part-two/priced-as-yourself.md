@@ -8,7 +8,7 @@ For most of history a shopkeeper with a price tag didn't know a thing about you.
 
 Think about what goes into a price when they can't tell you apart from the next person.
 
-They've got to add up what everyone costs and divide it by everyone. So if you're healthy then you're paying a bit over your share and if you're sick then you're paying a good deal under. Somebody who lives next to the fire station pays the same as a woman nine miles out and it's all been stirred in. No one's got to go down the hall and prove that she needs it because no one can see her. It isn't charity either since charity's got a face at both ends and this was only ignorance. They *didn't know* and because they didn't know they had to be fair.
+They've got to add up what everyone costs and divide it by everyone. So if you're healthy then you're paying a bit over your share and if you're sick then you're paying a good deal under. Somebody who lives next to the fire station pays the same as a woman nine miles out. It's all been stirred in. No one's got to go down the hall and prove that she needs it because no one can see her. It isn't charity either since charity's got a face at both ends. This was only ignorance. They *didn't know* and because they didn't know they had to be fair.
 
 That's what I find so interesting about it. People have worked out all sorts of clever ways to be just and one of the most reliable has always been for the person who decides not to know who it's going to land on. It's why the statue at the courthouse has got a cloth over her eyes. You'd cut a cake much more evenly if you couldn't tell which piece you were going to get. For about two hundred years a large part of the economy had that cloth on without anybody having tied it there.
 
@@ -16,11 +16,11 @@ That's what I find so interesting about it. People have worked out all sorts of 
 
 Then somebody takes the cloth off and it's done one careful step at a time.
 
-A young man's offered a discount on his car insurance for letting a little box ride along with him. That sounds fine because he's a good driver. So the good drivers take it. Who's left in the old pot? The price in there goes up and so the next best ones take the box as well. After a few years nobody's been forced to and everybody's got one and whoever says that he'd rather not is paying as though he had something to hide. It turns out that the discount was never a present and it was how you get people to walk out of the pot by themselves.
+A young man's offered a discount on his car insurance for letting a little box ride along with him. That sounds fine because he's a good driver. So the good drivers take it. Who's left in the old pot? The price in there goes up and so the next best ones take the box as well. After a few years nobody's been forced to and everybody's got one and whoever says that he'd rather not is paying as though he had something to hide. It turns out that the discount was never a present. It was how you get people to walk out of the pot by themselves.
 
-And it finds out things that aren't anybody's fault and it isn't only whether you brake late. It's whether you're on the road at three in the morning and the ones who are on the road at that hour clean hospitals. It'll look at how far you live from a grocery store and it'll have a guess at your heart from what you buy. Each of those does tell you something about what you'll cost and so it's *accurate.* I think that's the worst of it. You can fight with a man who's got you wrong. When he's got you right to the penny then what are you going to say?
+And it finds out things that aren't anybody's fault. It isn't only whether you brake late. It's whether you're on the road at three in the morning and the ones who are on the road at that hour clean hospitals. It'll look at how far you live from a grocery store. It'll have a guess at your heart from what you buy. Each of those does tell you something about what you'll cost and so it's *accurate.* I think that's the worst of it. You can fight with a man who's got you wrong. When he's got you right to the penny then what are you going to say?
 
-So people end up being priced as themselves. I can't think of many lonelier ideas and it means that whatever's the matter with you is your own bill. If you were born with something then you'll be paying for it for as long as you live and there'll be a chart that proves that this is only reasonable.
+So people end up being priced as themselves. I can't think of many lonelier ideas. It means that whatever's the matter with you is your own bill. If you were born with something then you'll be paying for it for as long as you live and there'll be a chart that proves that this is only reasonable.
 
 ## Being known by the wrong ones:
 

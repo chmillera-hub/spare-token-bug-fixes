@@ -8,7 +8,7 @@ It might've been a singer or a man who wrote books for children or whoever ran t
 
 I'd start there since it's the part that people will try to take away from you first and they'll mean well.
 
-They'll say that you never really knew him and it's so. But I'd look at what went on in that bedroom and there was a girl on a floor with headphones on who'd been thinking that she might not be able to stand it. She heard something and she thought *oh somebody else has been in here.* She got up the next day. That happened and it happened in *her.* He'd put some notes on a tape in a room in another state and he may have been a wretched human being on the very afternoon that he did it. She's the one who took those and built something to stand on. If you'd found out that the man who poured the floor of your house had done something terrible then you'd be sick about it and you'd have every right to be. You wouldn't have been lying in the street all that time.
+They'll say that you never really knew him and it's so. But I'd look at what went on in that bedroom. There was a girl on a floor with headphones on who'd been thinking that she might not be able to stand it. She heard something and she thought *oh somebody else has been in here.* She got up the next day. That happened and it happened in *her.* He'd put some notes on a tape in a room in another state and he may have been a wretched human being on the very afternoon that he did it. She's the one who took those and built something to stand on. If you'd found out that the man who poured the floor of your house had done something terrible then you'd be sick about it and you'd have every right to be. You wouldn't have been lying in the street all that time.
 
 So she wasn't a fool and she was twelve and she used what there was.
 
@@ -16,17 +16,17 @@ So she wasn't a fool and she was twelve and she used what there was.
 
 The other thing in her hands belongs to somebody and I wouldn't want for it to be set down quietly while everyone's talking about their childhood.
 
-While the girl was on the floor there was another girl who was fourteen and who was in a room with him. She'd had the poster as well and that's how he'd gotten her in there. She told someone about it and she was told "do you know who that *is?*" For twenty-six years she's had to hear that song in dentists' offices. Everybody whom she might've told would get the same soft look on their faces and start in about what he'd meant to them and she wasn't up against a man and she was up against ten million bedrooms.
+While the girl was on the floor there was another girl who was fourteen and who was in a room with him. She'd had the poster as well and that's how he'd gotten her in there. She told someone about it and she was told "do you know who that *is?*" For twenty-six years she's had to hear that song in dentists' offices. Everybody whom she might've told would get the same soft look on their faces and start in about what he'd meant to them. She wasn't up against a man and she was up against ten million bedrooms.
 
-I think that's what makes it so painful to look at. The very love that kept the one girl going was what stood in front of his door for him and she didn't know. Nobody'd told her that she was being used for a wall.
+I think that's what makes it so painful to look at. The very love that kept the one girl going was what stood in front of his door for him. She didn't know. Nobody'd told her that she was being used for a wall.
 
 ## Somebody did know:
 
 He'd hardly ever have been able to do it alone and that's the third paragraph and people don't always get that far.
 
-There was a man who booked the rooms and there was a lawyer with a drawer full of agreements. An assistant had asked about it once and been moved to another job. They'd each got a rent or a yacht riding on it and so they'd all agreed not to finish their sentences. When it finally gets out then they'll say how shocked they are. A thing like that will be told as the story of one bad man and I can see why since it's a great deal tidier. He goes and everybody else stays right where they were and they've already got somebody new who's nineteen and can sing.
+There was a man who booked the rooms. There was a lawyer with a drawer full of agreements. An assistant had asked about it once and been moved to another job. They'd each got a rent or a yacht riding on it and so they'd all agreed not to finish their sentences. When it finally gets out then they'll say how shocked they are. A thing like that will be told as the story of one bad man and I can see why since it's a great deal tidier. He goes and everybody else stays right where they were and they've already got somebody new who's nineteen and can sing.
 
-I'm not calling for anyone to be thrown into a cage over it because I don't believe that it'd give either of those girls anything back. I'd like for the drawer to be opened. I'd like for whoever booked the rooms to have to say so out loud and never to have the key to another one. And the money's still arriving every time that somebody plays it and it could go to the ones who had to listen to it at the dentist.
+I'm not calling for anyone to be thrown into a cage over it because I don't believe that it'd give either of those girls anything back. I'd like for the drawer to be opened. I'd like for whoever booked the rooms to have to say so out loud and never to have the key to another one. And the money's still arriving every time that somebody plays it. It could go to the ones who had to listen to it at the dentist.
 
 *Somebody could say "you've got to separate the art from the artist. If I threw out everything by a bad man then I'd have an empty house. It's a good song. It didn't do anything to anybody."*
 

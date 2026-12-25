@@ -18,15 +18,15 @@ I've wondered why a person can't just laugh and say "oh you got my hopes up!"
 
 Most people seem to have been taught that being glad to see somebody's a thing that you've got to be invited to do. The other person goes first. If you're warm when you haven't been asked then it's as though you'd been found trying on somebody's hat. So there's a rule and the rule says *check first* and for a half second you forgot it. What you feel afterward is what you'd feel if an alarm had gone off in a shop.
 
-Who's looked after by that rule? It isn't the woman who was waving since she'd have been tickled. The man behind you wouldn't have cared and it's only there to make sure that no one's ever warmer than he's been given permission for. You can see what a whole street of that adds up to. Four hundred people are walking along with their arms ready and each of them's checking behind himself to see who it's really for. Any one of them would be delighted. None of them's going to be the first to put a hand up because it might not have been meant for him.
+Who's looked after by that rule? It isn't the woman who was waving since she'd have been tickled. The man behind you wouldn't have cared. It's only there to make sure that no one's ever warmer than he's been given permission for. You can see what a whole street of that adds up to. Four hundred people are walking along with their arms ready and each of them's checking behind himself to see who it's really for. Any one of them would be delighted. None of them's going to be the first to put a hand up because it might not have been meant for him.
 
-I know that some people have got much better reasons for being careful than a fear of looking foolish and there's a boy whose mother has told him to keep his hands where people can see them. If he waves back at somebody who wasn't waving at him then there are streets where a person will phone the police about it. For him it isn't a joke about hair. I'd say that he's been robbed of something and that it's a great deal more than one hello. Whoever's been taught to be frightened of his arm in the air has been taught it by somebody and they ought to be named when people talk about what's gone wrong with the neighborhood.
+I know that some people have got much better reasons for being careful than a fear of looking foolish. There's a boy whose mother has told him to keep his hands where people can see them. If he waves back at somebody who wasn't waving at him then there are streets where a person will phone the police about it. For him it isn't a joke about hair. I'd say that he's been robbed of something and that it's a great deal more than one hello. Whoever's been taught to be frightened of his arm in the air has been taught it by somebody and they ought to be named when people talk about what's gone wrong with the neighborhood.
 
 ## What the other two could do:
 
 There were three people on that corner and I've only talked about the one in the middle.
 
-The woman who was waving saw it and people nearly always do. She saw a stranger's face open up and shut again and she looked away quickly in order to be kind. I believe that looking away was the unkind thing. She'd got her arm up *anyway.* It wouldn't have cost her any more to move her eyes over by three feet and give him some of it. "You too!" she could have yelled. It'd have been the best thing that happened to him since Sunday and he'd have told people about it at supper.
+The woman who was waving saw it. People nearly always do. She saw a stranger's face open up and shut again and she looked away quickly in order to be kind. I believe that looking away was the unkind thing. She'd got her arm up *anyway.* It wouldn't have cost her any more to move her eyes over by three feet and give him some of it. "You too!" she could have yelled. It'd have been the best thing that happened to him since Sunday and he'd have told people about it at supper.
 
 And there's the man behind him who'd been the one that it was for. He walked right past and he might've said "she's waving at both of us." It isn't so and it'd have become so just as soon as he said it.
 
@@ -34,7 +34,7 @@ I like that about a wave and it may be why [people wave at trains](../general-re
 
 *A quieter sort of person could say "please don't. I'd die. If a stranger yelled "you too" at me from across the road then I'd cross at the next light for the rest of my life. Some of us were *hoping* that it was for somebody else."*
 
-I wouldn't want to make anyone cross at the next light and there are people for whom being hailed is like having a lamp switched on in their eyes. She ought to be let alone if she'd like to be. You can usually tell because her arm won't have gone up. The one I'm talking about had his halfway to the sky and he'd already answered. It's only for people like that and it can be done quietly. A nod would do it with your eyebrows up. It says "I saw that and it was nice." I'd think that even a quiet person has once or twice been caught with a hand in the air and would've been glad of a nod.
+I wouldn't want to make anyone cross at the next light and there are people for whom being hailed is like having a lamp switched on in their eyes. She ought to be let alone if she'd like to be. You can usually tell because her arm won't have gone up. The one I'm talking about had his halfway to the sky. He'd already answered. It's only for people like that and it can be done quietly. A nod would do it with your eyebrows up. It says "I saw that and it was nice." I'd think that even a quiet person has once or twice been caught with a hand in the air and would've been glad of a nod.
 
 ## On the corner:
 
@@ -45,7 +45,7 @@ I wouldn't want to make anyone cross at the next light and there are people for 
 - **If you've got a kid who waves at everybody:** let him. He hasn't found out about the rule yet and he's right.
 - **If you're the kind who'd phone about a boy's arm in the air:** put down the phone and try yours.
 
-I've read that in some small places out west people lift one finger off of the wheel for every car that goes by. They don't look to see who it is first and there isn't time and it'd be rude to be choosy. You'd be driving along in the middle of nowhere at sixty miles an hour with a rental sticker on the bumper and an old man in a truck whom you'll never see again would tell you good morning with one finger. No one behind you. It was for you and it'd have been for anybody and I can't work out which of those two I like better.
+I've read that in some small places out west people lift one finger off of the wheel for every car that goes by. They don't look to see who it is first. There isn't time and it'd be rude to be choosy. You'd be driving along in the middle of nowhere at sixty miles an hour with a rental sticker on the bumper and an old man in a truck whom you'll never see again would tell you good morning with one finger. No one behind you. It was for you and it'd have been for anybody and I can't work out which of those two I like better.
 
 ## Where the facts are from:
 

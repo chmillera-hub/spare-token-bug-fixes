@@ -8,11 +8,11 @@ It's usually a school that brings it up. Somebody's birthday was at a trampoline
 
 Before the mother's said anything at all the girl's already picked up most of it.
 
-She's found out that it's a word that can hurt a grown-up and she'll put that together with some other things that she'd noticed and hadn't had a drawer for. That's why there's a voice that her mother only uses on the phone with the electric company and it's why they always go to the park when the other family suggests lunch. All of those had been separate and now they've all got one name. And she's decided in about four seconds that she had better not ask for the trampoline.
+She's found out that it's a word that can hurt a grown-up and she'll put that together with some other things that she'd noticed and hadn't had a drawer for. That's why there's a voice that her mother only uses on the phone with the electric company. It's why they always go to the park when the other family suggests lunch. All of those had been separate and now they've all got one name. And she's decided in about four seconds that she had better not ask for the trampoline.
 
 A lot of parents say "no honey we're fine." They're trying to hand her a blanket. But she can feel that it isn't so and what she'll keep from it is that this is a thing that people lie about. Some of them say "don't you worry about that" and she'll worry about it alone from then on. The poorest answer that I ever read about was "who told you that?" It was said very sharply and it made the girl think that she'd been called something dirty and that somebody ought to be punished for having let it out.
 
-I don't blame any of them and nobody's ready for it at a red light.
+I don't blame any of them. Nobody's ready for it at a red light.
 
 ## What the word's made of:
 
@@ -28,13 +28,13 @@ I've collected some that seem to have done a child good and they've got the same
 
 One mother pulled over. She turned around in her seat so that the girl could see her face and she said something like this. "We don't have as much money as we need right now. I work and your grandma works and it still doesn't reach because the rent went up. That isn't your fault and it isn't mine. A lot of the people you know are in the same boat and they're probably embarrassed. You're going to have supper. If I'm ever worried about something that you need to know about then I'll tell you." It took under a minute.
 
-Look at what's in there. It's true and she can tell. It's got a reason in it with somebody's name nearly on it and it says whose fault it isn't. It takes the shame off of the word and hands her the plain part. She's told that there are others and that's maybe the best of the whole lot because she'll walk into school on Monday and look around that lunchroom with different eyes. And it says what's certain. A child doesn't need for the whole future to be safe. She needs to know about supper and that nobody's going to leave.
+Look at what's in there. It's true and she can tell. It's got a reason in it with somebody's name nearly on it. It says whose fault it isn't. It takes the shame off of the word and hands her the plain part. She's told that there are others and that's maybe the best of the whole lot because she'll walk into school on Monday and look around that lunchroom with different eyes. And it says what's certain. A child doesn't need for the whole future to be safe. She needs to know about supper and that nobody's going to leave.
 
 If there *isn't* going to be supper then I'd say so too and say who's being asked about it. Children who've been hungry nearly always knew. What they'll tell you afterward is that they'd thought that it was a secret which they had to keep from their own mother.
 
-*Another parent could say "she's seven. Let her be seven and she'll have her whole life to find out about rent. What good does it do to put that on a kid? My folks never told me a thing and I had a wonderful childhood because of it."*
+*Another parent could say "she's seven. Let her be seven. She'll have her whole life to find out about rent. What good does it do to put that on a kid? My folks never told me a thing and I had a wonderful childhood because of it."*
 
-He might've and I'm glad. I'd want to ask his sister. There's something fine in wanting to keep a child out of the weather for as long as you can and I wouldn't read her the bank statement or cry on her or ask her what she thinks that you ought to do about the car. That's giving her a grown person's load. I'd only point out that she's the one who brought it up and she's been carrying it since Thursday. If you say "you're seven" then she won't put it down and you'll have told her to carry it where you can't see. He's right that a child ought to get to be seven. What lets her is that somebody else has got hold of it and *says* so.
+He might've and I'm glad. I'd want to ask his sister. There's something fine in wanting to keep a child out of the weather for as long as you can and I wouldn't read her the bank statement or cry on her or ask her what she thinks that you ought to do about the car. That's giving her a grown person's load. I'd only point out that she's the one who brought it up. She's been carrying it since Thursday. If you say "you're seven" then she won't put it down and you'll have told her to carry it where you can't see. He's right that a child ought to get to be seven. What lets her is that somebody else has got hold of it and *says* so.
 
 ## At the red light:
 
@@ -45,7 +45,7 @@ He might've and I'm glad. I'd want to ask his sister. There's something fine in 
 - **If you teach her:** get rid of the different color of ticket. Every one of those children can see what it means from across the room.
 - **If you set the rent:** there's a girl who's stopped asking for the trampoline.
 
-I've gone over in my mind what I'd like for her to have when she's grown and she'll be thirty and she'll still know what a gallon of milk costs at three different stores. I hope that she's got a story about a car that was pulled over by a tire place with the blinker going. Her mother's twisted around with one arm over the seat and she isn't using the phone voice. I'd like for her to be able to say it at a table full of people who are all looking at their plates. "We were poor" she'd say and she'd reach for the bread. "I asked my mom about it once and she told me."
+I've gone over in my mind what I'd like for her to have when she's grown. She'll be thirty and she'll still know what a gallon of milk costs at three different stores. I hope that she's got a story about a car that was pulled over by a tire place with the blinker going. Her mother's twisted around with one arm over the seat and she isn't using the phone voice. I'd like for her to be able to say it at a table full of people who are all looking at their plates. "We were poor" she'd say and she'd reach for the bread. "I asked my mom about it once and she told me."
 
 ## Where the facts are from:
 

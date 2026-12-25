@@ -2,7 +2,7 @@
 
 **Emotional energy:** You liked it and you didn't love it and the row in front of you has gone up like a wall and you can't see the stage any longer and there's a hand that seems to be pushing at the small of your back.
 
-It used to be a thing that happened a few times in a life. Your grandmother would tell you about the night that they stood up for somebody and she'd still know what she was wearing. Now it's every Thursday and they'll stand up for the high school and for the fellow who introduced the speaker. People grumble that it's gotten cheap and I don't care very much about that since clapping's free and there's no reason to be stingy with it. What I find interesting is how it goes through a room. If you watch the first person to get up and the fourth one and the last then they're doing the same thing with their legs and they aren't doing the same thing at all. I'd like to go down the row because I think you can learn from it how a whole country ends up on its feet.
+It used to be a thing that happened a few times in a life. Your grandmother would tell you about the night that they stood up for somebody and she'd still know what she was wearing. Now it's every Thursday. They'll stand up for the high school and for the fellow who introduced the speaker. People grumble that it's gotten cheap and I don't care very much about that since clapping's free and there's no reason to be stingy with it. What I find interesting is how it goes through a room. If you watch the first person to get up and the fourth one and the last then they're doing the same thing with their legs and they aren't doing the same thing at all. I'd like to go down the row because I think you can learn from it how a whole country ends up on its feet.
 
 ## The first one:
 
@@ -16,7 +16,7 @@ What he's doing takes some nerve and he doesn't know it. For about four seconds 
 
 She'd been thinking about it and she had liked it very much and it hadn't quite got her out of the chair.
 
-Then she saw him and she thought *well yes.* Somebody'd gone first and so it was allowed. I've got a soft spot for the fourth one and she isn't faking and he's told her something about her own feelings that she hadn't been sure of. A great deal of what's good gets going in just that way. Somebody says out loud that it isn't right and there are three people nearby who'd been thinking it for years. They'd never have been the first and they'd have gone home and said that it bothered them a bit. All that they'd needed was to see that a person could stand up and not be struck by lightning.
+Then she saw him and she thought *well yes.* Somebody'd gone first and so it was allowed. I've got a soft spot for the fourth one. She isn't faking. He's told her something about her own feelings that she hadn't been sure of. A great deal of what's good gets going in just that way. Somebody says out loud that it isn't right and there are three people nearby who'd been thinking it for years. They'd never have been the first and they'd have gone home and said that it bothered them a bit. All that they'd needed was to see that a person could stand up and not be struck by lightning.
 
 So I wouldn't look down on anybody for following. If it weren't for the fourth one then the first one would sit down again and that'd be that. Whoever goes second or third or fourth is what turns a man into a movement.
 
@@ -28,15 +28,15 @@ By the time that it's gotten to row M people are getting up because they can't s
 
 She isn't clapping for the play and she's clapping so that she'll be let alone.
 
-If you took a photograph from the balcony at that moment then you'd see eight hundred people on their feet. You'd write that the house had risen as one and it'd be in the paper and nobody could say that it's not so. There's the picture. And you'd have counted the first man and the last woman as the same thing and *they* might've been the only two in there who knew what they really thought.
+If you took a photograph from the balcony at that moment then you'd see eight hundred people on their feet. You'd write that the house had risen as one. It'd be in the paper and nobody could say that it's not so and there's the picture. And you'd have counted the first man and the last woman as the same thing and *they* might've been the only two in there who knew what they really thought.
 
 ## Where else it goes through a room:
 
 You'll have gotten ahead of me by now.
 
-There've been countries where it was dangerous to be the first to *stop* clapping. People have told about a hall where they'd clapped for eleven minutes and every one of them was looking sideways at the others and their hands were on fire. When a leader says that all of the people are behind him then he may well have a picture. What he can't tell from up there is who's in row A and who's got bad knees. I doubt that he'd care to know and it suits him to have it be a wall.
+There've been countries where it was dangerous to be the first to *stop* clapping. People have told about a hall where they'd clapped for eleven minutes and every one of them was looking sideways at the others and their hands were on fire. When a leader says that all of the people are behind him then he may well have a picture. What he can't tell from up there is who's in row A and who's got bad knees. I doubt that he'd care to know. It suits him to have it be a wall.
 
-And I think of smaller rooms and there's a meeting where everybody's nodded. A family's said for thirty years that Dad was a wonderful man. Eleven people have put a heart on it. Whenever I see that everyone agrees then I'd like to run the film backward and find out who got up on his own and who couldn't see and who'd felt a hand on her back. It isn't that they're wrong and it could be a very good play. It's just that you haven't been told yet.
+And I think of smaller rooms and there's a meeting where everybody's nodded. A family's said for thirty years that Dad was a wonderful man. Eleven people have put a heart on it. Whenever I see that everyone agrees then I'd like to run the film backward and find out who got up on his own and who couldn't see and who'd felt a hand on her back. It isn't that they're wrong. It could be a very good play. It's just that you haven't been told yet.
 
 *A person in row M could say that this is making a great deal out of manners. The actors worked hard. It costs nothing and it makes them happy. If she's got bad knees then nobody minds if she stays put. Who's being hurt?*
 

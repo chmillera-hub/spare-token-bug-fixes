@@ -2,7 +2,7 @@
 
 **Emotional energy:** She's crossed the whole room with her hand out saying *yours* as though it was good news and you're smiling back at her with everything that you've got while you run up and down the stairs inside of your own head pulling out drawers.
 
-You know that you know her and you've sat next to her on something. She asks after your mother *by name* and she remembers about the knee. You say that it's so good to see her and you put a great deal of feeling into it because you're hoping that it'll cover the hole. "You remember my wife" you say and you turn to your wife with a look in your eye and she sticks out her hand and says "hi I'm Laura" and waits. It's an old trick and everybody's married to somebody who does it. If it doesn't work then you'll part in ten minutes without your ever having known and she'll have noticed in the first five seconds. I'd like to think about why it's so awful for both of you when all that's gone missing is a couple of syllables.
+You know that you know her. You've sat next to her on something. She asks after your mother *by name* and she remembers about the knee. You say that it's so good to see her and you put a great deal of feeling into it because you're hoping that it'll cover the hole. "You remember my wife" you say and you turn to your wife with a look in your eye and she sticks out her hand and says "hi I'm Laura" and waits. It's an old trick and everybody's married to somebody who does it. If it doesn't work then you'll part in ten minutes without your ever having known and she'll have noticed in the first five seconds. I'd like to think about why it's so awful for both of you when all that's gone missing is a couple of syllables.
 
 ## What a name is for:
 
@@ -10,7 +10,7 @@ It's a peculiar sort of a word since it doesn't mean anything and it's the only 
 
 If I say *nurse* or *tall* then there are millions of them. When somebody says your name from across a street then your head turns before you've decided to turn it. It was very likely the first word that you ever understood and it was said over your crib in a certain voice a few thousand times. So it's got that voice folded up in it. When a person whom you like uses it then you get a little of that back. When they've lost it then what your stomach hears isn't "he's got a poor memory." It hears that you'd been put down someplace and that nobody had gone back for you.
 
-That's why she'd rather that he'd forgotten the knee and he could've gotten her job wrong and her town wrong and she'd have laughed. There's nothing personal about a town.
+That's why she'd rather that he'd forgotten the knee. He could've gotten her job wrong and her town wrong and she'd have laughed. There's nothing personal about a town.
 
 ## It's hardly ever about how much you matter:
 

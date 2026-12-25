@@ -6,31 +6,31 @@ It's a dollar ninety-nine. A woman's standing in the aisle with it. I'd like to 
 
 ## Backward from the shelf:
 
-A boy put it there at about two in the morning and he'd turned the label so that it faced out and he doesn't have to do that. He just likes how it looks.
+A boy put it there at about two in the morning. He'd turned the label so that it faced out and he doesn't have to do that and he just likes how it looks.
 
-Before that there was a man who unloaded it and he's got a bad shoulder from that dock and he's told them that it was from bowling. A woman drove it a hundred and nineteen miles in the dark with the heater out and she sang to stay awake. Somebody stands next to the machine that blows open the bags and he does sixty a minute and he sees them go by on the ceiling when he shuts his eyes. The one who takes it out of the oven has got little burns all the way up her arms like the lines on a ruler. There's a baker who hardly gets to touch it anymore because it's all pipes but there's a place where the lid lifts off and he'll put his hand in and pinch it and say "not yet." He couldn't tell you what he feels.
+Before that there was a man who unloaded it and he's got a bad shoulder from that dock and he's told them that it was from bowling. A woman drove it a hundred and nineteen miles in the dark with the heater out and she sang to stay awake. Somebody stands next to the machine that blows open the bags. He does sixty a minute and he sees them go by on the ceiling when he shuts his eyes. The one who takes it out of the oven has got little burns all the way up her arms like the lines on a ruler. There's a baker who hardly gets to touch it anymore because it's all pipes but there's a place where the lid lifts off and he'll put his hand in and pinch it and say "not yet." He couldn't tell you what he feels.
 
 Then there's a miller and the man who works in the salt. There's a farmer who sat up in the cab for thirty-one hours since the rain was on its way and his little girl fell asleep on his lap and he steered with one arm. His father had planted it. In between those two he'd gone into the hospital and they brought him some in a coffee can so that he could put his hand on it.
 
-I've made up those people and there's nobody in there who I had to make up *from nothing* though. Every one of those jobs has got a person in it tonight.
+I've made up those people. There's nobody in there who I had to make up *from nothing* though. Every one of those jobs has got a person in it tonight.
 
 ## Farther back than the store goes:
 
-You'd think that the farm would be the end of it and it's hardly the beginning.
+You'd think that the farm would be the end of it. It's hardly the beginning.
 
-Whose ground is it? There were people living on it who had a name for that bend in the river and somebody turned up with a paper and there were soldiers standing in back of the paper. They're buried there. I don't know how you'd put that on the receipt and I don't think that it ought to be left off. And where's the seed from? For about ten thousand years you'd save some out of what you grew and put it in the ground the next spring. It'd gone over mountains in a sack and it'd been sewn into hems by people who were scared and who were going someplace where they didn't know if there'd be any. Now some of it's got a patent on it and if you hold any back then there's a lawyer.
+Whose ground is it? There were people living on it who had a name for that bend in the river and somebody turned up with a paper and there were soldiers standing in back of the paper. They're buried there. I don't know how you'd put that on the receipt and I don't think that it ought to be left off. And where's the seed from? For about ten thousand years you'd save some out of what you grew and put it in the ground the next spring. It'd gone over mountains in a sack. It'd been sewn into hems by people who were scared and who were going someplace where they didn't know if there'd be any. Now some of it's got a patent on it and if you hold any back then there's a lawyer.
 
 And way back behind all of that there's somebody on the side of a hill. Nobody wrote it down. I picture a woman with a baby on her back who was hungry. She'd rubbed some grass between her hands and blown on it and put what was left on her tongue. She could've eaten all of it and she put a bit down the front of her dress instead and stuck it in the dirt near where she slept to see what it'd do.
 
-That's the thing that I'd ask you to look at and it's not only that she had an idea. Everybody in that line since then has had to do what she did. Four hundred times in a row somebody was holding grain in the spring when the food's lowest and there were children looking at it and they *didn't eat it.* They kept some back for whoever was next. If only one of them hadn't then there wouldn't be a loaf.
+That's the thing that I'd ask you to look at. It's not only that she had an idea. Everybody in that line since then has had to do what she did. Four hundred times in a row somebody was holding grain in the spring when the food's lowest and there were children looking at it and they *didn't eat it.* They kept some back for whoever was next. If only one of them hadn't then there wouldn't be a loaf.
 
 ## What it was for:
 
-None of those people ever met. But if you could get them all into a field and ask then I think that they'd every one of them say the same thing and it was so that somebody could eat.
+None of those people ever met. But if you could get them all into a field and ask then I think that they'd every one of them say the same thing. It was so that somebody could eat.
 
-It hasn't got any other purpose and it isn't like gold. You can't hang it around your neck and in a week it's green. And it's gone through all of those hands and across all of that time and it's gotten to about nineteen inches from the mouth of somebody who's hungry. That's when it stops. Four hundred generations and the rain and a man in a salt mine have done everything that there was to do and there's a sticker on it.
+It hasn't got any other purpose. It isn't like gold. You can't hang it around your neck and in a week it's green. And it's gone through all of those hands and across all of that time and it's gotten to about nineteen inches from the mouth of somebody who's hungry and that's when it stops. Four hundred generations and the rain and a man in a salt mine have done everything that there was to do and there's a sticker on it.
 
-I don't want to be unfair about the sticker. The boy's got to be paid and so does the woman who sang. If nobody paid for bread then the truck wouldn't go. But I'd like to point out what it's asking and it's asking her what *she* did for it. And the true answer's that hardly anybody in the whole line did anything more than she's doing and they got handed it and they passed it along. The one who owns the store got handed it and he's only the last person to have had his hand on it before hers.
+I don't want to be unfair about the sticker. The boy's got to be paid and so does the woman who sang. If nobody paid for bread then the truck wouldn't go. But I'd like to point out what it's asking. It's asking her what *she* did for it. And the true answer's that hardly anybody in the whole line did anything more than she's doing. They got handed it and they passed it along. The one who owns the store got handed it. He's only the last person to have had his hand on it before hers.
 
 At closing time there'll be some that nobody bought and it'll go in the dumpster. In a good many places there's a lock on that.
 
