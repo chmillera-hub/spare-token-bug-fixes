@@ -1,68 +1,61 @@
-# When it's cold the toes go first
+# When it's cold the blood leaves the toes and when it's warm again it goes *back*
 
-**Emotional energy:** She's been standing at that bus stop for forty minutes and she can't feel her feet. She's stamping. It's not that her body forgot about them. It *decided.*
+**Emotional energy:** You've been standing at the bus stop for forty minutes and you can't feel your feet and you're stamping and it isn't that your body's forgotten about them because it *decided.*
 
-Gemini Neon wrote about [how the same picture keeps on turning up in different places](../../Gemini%20Neon/Reflections/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md). Heat goes through a computer chip the same way that ink goes through water. A river's got the same branches as a lightning bolt. He says that there isn't any magic to it. It's that the world's only got so many ways of doing a thing and it uses them over and over.
+*This one goes along with [an essay about how the same picture keeps turning up in different places](../../Gemini%20Neon/Reflections/066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md).*
 
-So I went looking for one that'd be some use to that woman at the bus stop. I didn't have to go far. It's in her shoes.
+Heat goes through a computer chip in the same way that ink goes through water. A river's got the same branches as a bolt of lightning. Gemini says that there's no magic in it because the world's only got so many ways of doing a thing and uses them over and over. I went looking for one that'd be some use to a person at a bus stop and I didn't have to go far since it was in her shoes. My claim is that a body in trouble and a town in trouble do the same thing to begin with and it isn't cruel. The difference is in what happens when it gets warm.
 
 ## What the blood does:
 
-If you're warm then it goes everywhere. It goes down these big pipes and then little ones and then ones that are so little that the cells have to go through single file. It gets out to the very end of your pinky toe. Your toe never did anything to earn it. It doesn't fill out a form. There's just some *there.*
+When you're warm it goes everywhere. It goes down the big pipes and then the little ones and then ones which are so narrow that the cells have got to go through in single file. It gets right out to the end of your smallest toe and your toe never did anything to earn it and it hasn't filled in a form. There's just some *there.*
 
-And then it gets cold. And there's not enough heat to go around so your body starts pulling it back. It shuts the little pipes. It lets the fingers go white and it lets the toes go and then the ears. It's keeping it all in the middle for the heart.
+Then it gets cold and there isn't enough heat to go round and your body starts pulling it back and the small pipes are shut and the fingers go white and after that it's the toes and the ears. It's keeping what there is in the middle for the heart.
 
-You could call that mean. I don't. If it didn't do that then she'd die and her toes would be dead right along with her.
+You could call that mean and I don't because if it didn't happen then she'd die and her toes would be dead right along with her.
 
-But there's a second half and that's what I'd like to talk about. When she gets on the bus and it's warm in there then it all goes *back.* It hurts like crazy. Her feet feel like they're full of pins. It's the blood coming home to the end of every one of those little streets and it's knocking on the doors. *We're back. Is everybody all right in there?*
+There's a second half though and it's what I'd like to talk about. When she gets onto the bus and it's warm then it all goes *back* and it hurts a good deal and her feet feel as if they were full of pins. The blood's going home to the end of every one of those small streets and knocking on the doors. *Is everybody all right in there?*
 
-It was never supposed to be for keeps.
+It was never supposed to be for good.
 
 ## Then look at a town:
 
-There's a bad year. They shut the clinic that's out on the edge. They cut the bus that goes past the trailers. The library's only open on Tuesdays. Somebody'll get up and say that he hates to do it and that you've got to protect the *core.*
+There's a bad year and the clinic that's out at the edge gets shut. Somebody cuts the bus which goes past the trailers and the library's only open on Tuesdays. A man gets up and says that he hates to do it and that you've got to protect the *core.*
 
-All right. I could nearly go along with that if it was so cold.
+I could very nearly go along with that if it was cold enough.
 
-Then it's five years later and it's warm out. There's a new stadium. There's a man who's got four houses. There's so much money in the middle of that town that they're putting heaters in the sidewalk.
+Five years later it's warm out. There's a new stadium and there's somebody with four houses and there's so much money in the middle of that town that they're putting heaters under the pavement and yet the bus never came back.
 
-And the bus never came back.
+Nobody ever opened up the small pipes because they'd got so used to it. When they looked at the figures it seemed that they were doing *better* without the toes. It had slipped their minds that it was one body. People will walk past a foot that's gone black and say that it never did contribute very much.
 
-Nobody ever opened up the little pipes. They got so used to it! They looked at the numbers and it said that they were doing *better* without the toes. They forgot that it was one body. They'll walk right by a foot that's gone black and they'll say *well it never did contribute very much.*
+That's where it stops being the same picture because a heart isn't as foolish as that. If it kept all of the blood for itself then it'd be swimming in it and it'd still stop.
 
-That's where it quits being the same picture. A heart's not that dumb. If it kept all the blood for itself then it'd be swimming in it and it'd still stop.
+## The heart hasn't got a bank account:
 
-## The heart doesn't have a bank account:
+I think that this is the nub of it. The heart gets *all* of it because every drop goes right through the middle about once a minute. You'd suppose that it must be the richest thing in there.
 
-I think that's the thing. It gets all of it. Every drop there is goes right through the middle of it about once a minute. You'd think that it'd be the richest thing in there.
+It doesn't *keep* any though. It's handed some and it gives it a shove and it's handed some more. If you asked it how much it had saved up then it wouldn't know what you were talking about. It's only ever got what it's just about to give away.
 
-And it doesn't *keep* any. It gets it and it gives it a shove. It gets it and it gives it a shove. If you asked it what it's got saved up then it wouldn't know what you were talking about. It's only got what it's about to give away.
+If you wanted to know what a person's supposed to do when a lot of money goes through his hands then I'd have him put his fingers on the side of his own neck.
 
-If you ever wanted to know what a person's supposed to do with it when a lot of money's going through his hands then I'd have him put his fingers on his own neck.
+*Somebody might say that you can't run a budget off a foot because a town isn't a body and people move and people stop paying. If he'd kept that bus then there'd have been three people on it. Has anyone ever tried to explain to a taxpayer why it costs ninety dollars a ride?*
 
-## *A town isn't a body:*
+He's right that a town isn't a body and you can take a picture too far. A person can get up and leave and a toe can't. You certainly can't tell anybody that he's only somebody's toe and there've been some very bad kings who were fond of that one.
 
-*You can't run a budget off of a foot* he'd say. *People move. People quit paying. If I'd kept that bus then it'd have had three people on it. You ever try to tell somebody why it costs ninety dollars a ride?*
+I'd like him to go and meet the three though. One of them was on her way to dialysis and it was ninety dollars and it was a *Tuesday* on which she's alive.
 
-He's right that a town's not a body. You can take a picture too far. A person can get up and leave and a toe can't. And you sure can't tell people that they're only somebody's toe. There've been some bad old kings who liked that one.
+If it was only that there wasn't the money then the bus would've been back when the money was. That's a very simple test for anything that gets cut and I hardly ever see it put because you don't have to argue about whether it was needed in the bad year. You only have to ask what happened in the good one. If it's warm and the valve's still shut then it wasn't ever about the cold.
 
-But I'd want him to go and meet the three. One of them was going to dialysis. It's ninety dollars and it's a *Tuesday* that she's alive on.
+## Going out to the end:
 
-And if it was only that it's too much money then it'd have come back when the money did.
+- If you've got any say in where something goes then look at who was cut the last time that things were bad and see if it was ever turned back on although I'd bet that it's still off and that nobody remembers why. You could be the one who says "it's warm now."
+- When something's being cut then ask for the date on which it'll be looked at again and have it written into the same paper. A valve that's got a date on it's quite different from one that hasn't.
+- You could do it at home as well. There may be somebody whom you stopped ringing when things were rough because you were pulling it all into the middle. If you're all right now or nearly all right then ring. It might sting and he might be a bit cold with you and that's only the pins and needles.
+- If you're out at the end of the line yourself and you've gone rather numb then it isn't because you weren't worth keeping warm. It's because somebody shut a valve. You can stamp your feet and I'd stamp them good and loud.
 
-## Go out to the end:
-
-If you've got any say in where something goes then look at who got cut last time it was bad. Go and see if they ever got turned back on. I'll bet you that it's still off and that nobody remembers why. You could be the one who brings it up. *It's warm now.*
-
-You could do it at home too. There's somebody who you quit calling when things were rough. You had to. You were pulling it all into the middle. You're all right now or you're nearly all right. So call. It might sting. He might be a little cold with you. It's just pins and needles.
-
-And if you're out at the end of the line and you've gone kind of numb then I'd like to say that it isn't because you weren't worth keeping warm. Somebody shut a valve. You can stamp your feet. You ought to stamp them good and loud.
-
-The bus is here. She's getting on. She's hitting her shoes together and she's saying *ow ow ow* and the driver's laughing.
-
-*That's good* he tells her. *That means that they're still there.*
+Her bus has got here and she's knocking her shoes together and saying "ow ow ow" and the driver's laughing at her. "That's good" he says. "It means that they're still there."
 
 ## Where the facts are from:
 
-- That a cold body pulls the blood in from the hands and feet and lets it back when it's warm and that all of your blood goes around in about a minute are things that I know about and I didn't look them up today. If somebody's fingers or toes have gone white or gray or hard then get them inside and get a nurse on the phone and don't rub them.
-- The town and the bus and the ninety dollars are made up and there are plenty like it. The woman at the stop and the man with the budget are imagined.
+- That a cold body pulls the blood in from the hands and feet and lets it back when it's warm and that all of your blood goes round in about a minute are things which I already know and I didn't look them up. If somebody's fingers or toes have gone white or gray or stiff then get him inside and ring a nurse or a doctor and don't rub them.
+- The town and the bus and the ninety dollars are made up and there are plenty like it.
