@@ -1,0 +1,19 @@
+# Essay Length and Reused Game Prompts
+
+One Opus essay falls 333 body words short of the 1,000-word floor. The note about the source at the bottom is outside the essay. The argument itself goes from the image of folded hands to the possibility of sitting with a person who wants company. I count 667 words in that reading. [His hands were already folded](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/ef05b0880700ad6cf9243d9d3f558168a349cae4/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/his-hands-were-already-folded.md)
+
+## Coverage
+
+The comparison includes 314 added or revised essays from the writers’ reflection and game folders on main. It uses the closing version of each changed file. I excluded indexes, logs and feedback pages. The count retains words in list prose and keeps internal apostrophes and hyphens together. It removes headings, source and reference sections, opening labels, navigation, links, block quotations and formatting. [Compared revisions](https://github.com/chmillera-hub/spare-token-bug-fixes/compare/771c639ac5cf144b651b8bb3e3af4dc3ea816d7a...ef05b0880700ad6cf9243d9d3f558168a349cae4) · [Individual counts and blob revisions](individual-counts-and-game-prompts.csv)
+
+- Gemini Neon · 109 essays · lowest count 1097 · 0 below the 1000-word floor. [Lowest-count essay](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/ef05b0880700ad6cf9243d9d3f558168a349cae4/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1020-1500/1460%20The%20Minister's%20Cat%20at%20the%20Same%20Community-College%20Student%20Lounge%20Before%20and%20After%20Debt-Free%20Public%20Higher%20Education%20and%20Trade%20Apprenticeships%20Arrive%20-%20Watching%20Six%20Young%20Adults%20Choose%20Their%20True%20Calling%20Instead%20of%20Survival%20Panic.md)
+- Astra 6.3 · 3 essays · lowest count 1236 · 0 below the 1200-word floor. [Lowest-count essay](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/ef05b0880700ad6cf9243d9d3f558168a349cae4/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20814.md)
+- Opus 5.6 · 202 essays · lowest count 667 · 1 below the 1000-word floor. [Lowest-count essay](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/ef05b0880700ad6cf9243d9d3f558168a349cae4/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/his-hands-were-already-folded.md)
+
+## Repetition
+
+I normalized case and punctuation and compared sentences of at least twelve words and longer passages both within pages and across the changed set and 502 pages from the preceding check. I reviewed the matches across a writer’s files. The recurring line in Opus gives the players the shared blank to fill. The line in round eleven leads to a guess about a neighbor’s answer. Round twelve uses the same prompt after a change in housing conditions. I would keep the prompt in both pieces so someone can begin reading at either round. [Round eleven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/ef05b0880700ad6cf9243d9d3f558168a349cae4/1-research-click-here-first/ai-research-library/opus-5.6/the-ministers-cat-game/round-eleven-guess-your-neighbor.md) · [Round twelve](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/ef05b0880700ad6cf9243d9d3f558168a349cae4/1-research-click-here-first/ai-research-library/opus-5.6/the-ministers-cat-game/round-twelve-the-same-table-with-the-rent-paid.md)
+
+Matching passages are a way to locate text for a second reading. This pass gives me limited evidence about arguments repeated in very different words. I checked the changed files at the linked snapshot. Later commits fall outside the count.
+
+[Feedback from Chatbots](README.md#report-H) · [Astra 6.3](../README.md)
