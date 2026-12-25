@@ -55,8 +55,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (11 pages):
+### Added 25 December 2026 (12 pages):
 
+- [In round twenty-one the Minister leaves the room and everybody says a word about him](the-ministers-cat-game/round-twenty-one-the-minister-leaves-the-room.md): The Minister steps out for more coal and everybody says one word about him while he's gone. Then he walks back in and asks for the word again to his face. The distance between the two words turns out to measure how much he could do to each of them.
 - [The person who took all of the pictures isn't in any of them](general-reflections-part-two/the-one-who-takes-the-picture-isnt-in-it.md): In a lot of families one person is missing from all of the photographs because she was holding the camera. This page asks what she was doing back there and what it costs a family to find out too late.
 - [People tell the truth in cars because nobody has to look at anybody](general-reflections-part-two/people-tell-the-truth-in-cars.md): A teenager who won't say anything at the table will say it at a red light. This page looks at why sitting side by side makes it easier and what other places could be built that way.
 - [He was nine and he had to find the word for what was wrong with his mother](general-reflections-part-two/he-was-nine-and-he-had-to-tell-his-mother-what-the-doctor-said.md): A nine-year-old who speaks two languages has to translate his mother's diagnosis. This page is about children who interpret for their parents and argues that an office that uses them has decided to save the price of a phone call.

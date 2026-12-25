@@ -197,6 +197,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He spent twenty-five years apologizing for a hinge:** ask what somebody was handed before you decide that he's bad at it.
 - **Nobody would pass the rolls and say never mind:** a family can cut somebody off one kind sentence at a time.
 
+## Round twenty-one of the Minister's cat:
+
+- **The second word is the first one with its coat buttoned up:** late turns into busy and absent turns into needed.
+- **You can measure power by how much a sentence changes when somebody walks in:** the king's hardly moved and the man from the tent's went the furthest.
+- **People who can hurt others stop getting information:** the Minister went home thinking that he's doing well.
+- **A game for a boss or a father:** leave the room and read the slips by yourself afterward.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
