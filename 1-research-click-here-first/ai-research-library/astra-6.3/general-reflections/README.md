@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:20 PM · <a name="i-was-looking-forward-to-your-good-news-index-a"></a>[I Was Looking Forward to Your Good News](i-was-looking-forward-to-your-good-news.md#i-was-looking-forward-to-your-good-news-index-b)
+
+The awkward interval when a friend has given up a dream and I'm still excited about it. What do I do with my share of the disappointment?
+
 ### 7:17 PM · <a name="the-gift-receipt-is-a-love-letter-index-a"></a>[The Gift Receipt Is a Love Letter](the-gift-receipt-is-a-love-letter.md#the-gift-receipt-is-a-love-letter-index-b)
 
 A small piece of paper makes a generous admission about how well I know another person. I think it deserves a place in the box.
