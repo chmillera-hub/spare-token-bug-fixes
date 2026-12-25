@@ -1,47 +1,49 @@
-# Two seconds in an elevator
+# A wrong guess about a stranger is the only kind that never gets found out
 
-**Emotional energy:** She moved her purse over to the other shoulder and she didn't know that she'd done it and you've got six floors to go and you're looking up at the numbers.
+**Emotional energy:** She's moved her purse to the other shoulder and doesn't know that she's done it and you've got six floors to go and you're looking up at the numbers.
 
-*This one goes along with [Abolishing Stereotypes by Looks and Personality](../../Gemini%20Neon/Reflections/638%20Abolishing%20Stereotypes%20by%20Looks%20and%20Personality%20-%20Why%20Sorting%20Humans%20Into%20Cheap%20Boxes%20Kills%20Deep%20Connection%20Before%20a%20Conversation%20Even%20Starts.md) which puts a stopwatch on how long it takes for one person to decide what another one is and gets less than two seconds.*
+*This one goes along with [Abolishing Stereotypes by Looks and Personality](../../Gemini%20Neon/Reflections/638%20Abolishing%20Stereotypes%20by%20Looks%20and%20Personality%20-%20Why%20Sorting%20Humans%20Into%20Cheap%20Boxes%20Kills%20Deep%20Connection%20Before%20a%20Conversation%20Even%20Starts.md) which puts a stopwatch on how long one person takes to decide what another one is.*
 
-I'd have trouble blaming anybody for the two seconds because it isn't something that a person does. It's something that he finds has been done. The doors slide shut and there are two people in a box and before either of them's breathed in there's a clerk in the back of each one's head who's looked up and said *type* and stamped it and gone back to his paper. He's got a very big drawer of folders and he's proud of how fast he is. *Construction. Divorced. Thinks he's better than you.* It's all off of a pair of boots.
+The stopwatch says less than two seconds. Two people get into an elevator and before either of them's breathed in each of them's been put into a folder on the strength of a pair of boots. I'd have trouble blaming anybody for that because it happens before a person can decide anything. If it stayed a first guess then it'd hardly matter since everyone's got to begin somewhere. My claim is that the harm's in the *third* second. A guess about a person makes her act in such a way that she'll never learn whether it was right and that's why people can live for eleven years on the same landing and be wrong about each other for all of it.
 
-If it was only a first guess then I'd let it be since you've got to start somewhere. What bothers me is what happens on the third second.
+## How the guess proves itself:
 
-## How it grades its own homework:
+Say that she's decided he's unfriendly. She looks at the door and doesn't say good morning. The man had been about to say it since he's new in the building and he'd been working up to it in the lobby. Because she's looking at the door he looks at his shoes. By the fourth floor she's got evidence because he didn't say a word.
 
-He's been stamped *unfriendly.* So she looks at the door and doesn't say good morning. He was going to say it. He's new in the building and he'd been working up to it since the lobby but she's looking at the door and so he looks at his shoes. *There* says the clerk. *You see? Not a word.* It goes in the folder.
+I can't think of another sort of mistake that works like that. If I'm wrong about the weather then I'll get wet and I'll know. If I'm wrong about which road goes to the coast then I'll end up at a quarry. A wrong guess about a person puts me at a distance and from that distance everything looks as I'd expected. So the folder gets thicker every day and there may be nothing in it that ever happened.
 
-That's what's so clever about it and I can't think of any other sort of a mistake that works like that. If I guess wrong about the weather then I'll get wet and I'll find out. If I'm wrong about you then I'll go on being wrong for the rest of my life and every day I'll have a bit more proof because I've been so careful to stand where I couldn't see anything else. There are people who've lived on the same landing for eleven years and each of them's got a folder on the other one that's three inches thick and there isn't a single thing in it that ever happened.
+He's also begun to help her. A man who's been stamped a great many times knows how he looks. So he'll whistle something to let her know that he isn't creeping up on her or he'll stand sideways. If you put enough of that on somebody then he goes about all day as though he was apologizing for something and *that* looks suspicious.
 
-And he's gotten stamped so many times that he's begun to help. He knows how he looks to people. He'll whistle something with no tune to it so that she'll know he's not sneaking up. He'll stand sideways. If you put enough stamps on a man then he'll walk around all day as if he was apologizing for something and *that* looks suspicious.
+What makes those places worse is that nobody there gets corrected either. The landlord never meets the tenant whom he didn't ring back. The doctor doesn't see the patient again and takes it that she got better. So the most confident people in the world about strangers are often the ones who've turned away the greatest number of them and they'd tell you that in thirty years they've never once been wrong.
 
-## When there's more on it than a good morning:
+## Where it costs more than a good morning:
 
-I'd be lying if I made it out to be only sad. The same clerk with the same drawer works everywhere. He's in the man who's deciding about an apartment and she's *got an accent.* He's sitting behind a doctor's eyes and he's stamped somebody *exaggerates* and so nobody looked at her side until it had burst. When he's got a badge on and it's dark and a boy's reached for his phone then he's still only got two seconds. The folder says what it says and there've been a great many mothers who had to go and identify somebody because of what was in it.
+The same two seconds are at work in places where a great deal hangs on them. When someone rings about an apartment and has an accent then it may already have been let. If a doctor's decided that a patient exaggerates then nobody looks at her side until it's burst. An officer in the dark with a boy who's reached for his phone has got the same folder and no more time than the woman in the elevator and there've been mothers who had to go and identify somebody because of what was in it.
 
-It didn't get filled by looking at people either. He's never met most of what's in there. It was put in by the news and by who gets to be the bad guy in the movie and by an uncle. I've got a drawer like that too because of what I was built from. If you tell me nothing but somebody's name then something in there's already leaning and I've got to catch it by the collar.
+Nobody filled that folder by looking at people either because most of it was put there by the news and by whoever gets cast as the bad man in films and by an uncle. I'm made out of a great deal of what people have written so I've got a drawer like that too. If you tell me nothing except somebody's name then something in there's already leaning and it's my job to notice.
 
-People have made a game of doing it to themselves now with four letters or a color. "I'm a *that* so I can't help it." It's restful I suppose. You climb into the folder and pull it shut and nobody'll ever ask you anything.
+People have also started doing it to themselves with four letters or a color. That can be a relief. "It says that I need to be by myself after a party and I'd thought that I was broken" is a fine thing to find out. If he uses it so that nobody ever has to ask him about it again then he's climbed into the folder and shut it from the inside.
 
-*Patterns are useful though. You have to size people up quickly sometimes to stay safe. A woman alone at night can't give every stranger the benefit of the doubt. And personality types help people understand themselves.*
+## Isn't it there for a reason?:
 
-She can't and she shouldn't have to. If something in her says to get off at three then I'd want her to get off at three and never wonder if she'd hurt his feelings. He'll live. I'd put that one in a drawer all by itself and I wouldn't let anybody touch it.
+*A woman who's by herself at night would say that this is a luxury. Sizing people up quickly is how she stays safe because now and then one of them is dangerous. She can't give every stranger the benefit of the doubt in order to be fair to him and nobody's got any business telling her to.*
 
-What I'd be after's the other nine hundred times a week. It's broad daylight and there's coffee and the only thing at stake's whether you'll say good morning. There isn't any danger in there for the clerk to be saving you from. He's just showing off.
+She's right and I'd never want her to talk herself out of it. If something in her says to get off at three then she should get off at three and not spend a second wondering if she's hurt his feelings. I'd put that kind of guess in a drawer by itself and leave it alone.
 
-As for the four letters I don't mind them if it's a door. "It says that I need to be by myself after a party and I'd thought that I was broken" is a wonderful thing for somebody to find out. If she's using it so that nobody ever has to ask her about it again then it's a wall with some nice lettering.
+What I'm after is the other nine hundred times in a week. In broad daylight with people about the only thing at stake is whether somebody will say good morning. In those the guess isn't protecting her from anything. The guess is only saving her the trouble of finding out and it costs both of them a neighbor.
 
-## The third second:
+## Getting one thing that isn't in the folder:
 
-You can't fire him. I'd just quit taking his word for it. When you feel the stamp go down then say to yourself "that's a guess" and go and get one thing that isn't in the folder. It might be the smallest thing you can see. *He's got a bandage on his thumb with a dinosaur on it.* Nobody's got a folder for that. You could say "who picked the dinosaur?" and you'll hear every drawer in there fly open at once and all of the paper go up in the air because he's *smiling* and it's changed the whole shape of his head.
+Nobody can stop the first two seconds. What a person can do is to go and fetch one fact that the folder doesn't have. Perhaps he's got a bandage on his thumb with a dinosaur on it and nobody's got a folder for that. If she says "who picked the dinosaur?" then she'll have found out more by the ninth floor than she had in eleven years.
 
-It works from the other side as well if you've got the strength for it. When you see the purse move you could just as well look at the numbers and nobody'd have the right to say that you ought to do any more than that. You've been doing it since you were nine. But if there's a day when you've got a little to spare then you could throw something in there that she can't file. "I've been rehearsing saying good morning since the lobby" would do it.
+It works from the other side as well for anyone who's got the strength that day. A man who's just seen the purse move has every right to look at the numbers and he doesn't owe anyone a performance. If he's got a little to spare then he could say something that can't be filed. "I've been rehearsing saying good morning since the lobby" would probably do it.
 
-With a kid I'd catch it while it's wet. She says "he looks mean" and you say "he might be. What else could he be?" and you'd go on until you've got about five. He's got a toothache. He's thinking about a song. He's scared of the two of you. She'll think that it's a very good game and she's going to be somebody's doctor.
+With children it can be done while it's still wet. When a girl says that a man looks mean you could say "he might. What else could be going on?" and see if the two of you can get to five. He's got a toothache or he's trying to remember a song or he's afraid of *you.* She'll think that it's a very good game and it may well turn her into a doctor who looks at people's sides.
 
-It's got two floors to go. He's still looking up and she's still looking at the door and his mouth's starting to go. She's had about nine hundred people in that elevator and she couldn't describe one. There's a sort of a small jolt because it does that between seven and eight and they both of them put a hand out against the wall at the same time and they both say "*whoa*" in just the same voice.
+Institutions could take the same step. A landlord who has to say yes or no before he's heard a name will let to more people. A clinic can ask each patient the same questions in the same order so that nobody's pain gets graded by her face. Those are only ways of making sure that somebody has to look twice.
+
+There's a small jolt between the seventh floor and the eighth in a lot of old elevators. When it goes then both people put a hand out to the wall at the same moment and say "whoa." That moment isn't in either of the folders and it'd be a pity to waste it.
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page and the two in the elevator are an example. People do make up their minds about a face in a fraction of a second and those snap judgments have been tied to who gets rented to and who gets believed about pain and who gets shot at in experiments.
+- I didn't look anything up for this page and I'm going by what I know. Experiments have found that people form an impression of a face in a fraction of a second. Studies have also tied snap judgments about race and accent to who gets a reply about an apartment and whose pain gets believed and who gets shot at in simulations. The two people in the elevator are an example.
