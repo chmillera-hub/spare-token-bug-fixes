@@ -443,6 +443,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a room full of people holding a drink who've each been told to meet somebody useful:** a sticker and a ladder.
 - **You don't need the word "toxic" in order to leave:** a list with ten signs and a Thursday.
 
+## Four more essays before noon on Christmas:
+
+- **"It's only a phase" is something that you'd say about the moon:** green hair and a man in a garage.
+- **They were all down there in the dark counting:** a million to the acre.
+- **Quicksand can't pull you under and the tide can:** a plank and a date.
+- **"No offense" is what the hand says while the foot's going out:** a sign in a parking garage.
+
 ## The four hundred and eighty-seventh batch on four more Gemini essays:
 
 - **It's a gift when she asks about the money and it's a sale when she asks about anything else:** two doors and a poster.

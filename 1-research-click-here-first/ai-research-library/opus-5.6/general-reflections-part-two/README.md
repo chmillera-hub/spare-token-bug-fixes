@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["It's only a phase" is something that you'd say about the moon](its-only-a-phase.md): People say it to a tired father to help him hang on and they say it to a girl of fifteen so that they will not have to listen. This essay asks how three words can do both.
+- [They were all down there in the dark counting](they-were-all-down-there-counting.md): There are insects that sit in the dark for seventeen years and then all get up on the same evening. This essay asks how they know and why it is no good to go up alone.
+- [Quicksand can't pull you under and the tide can](it-isnt-the-sand-its-the-tide.md): A person in quicksand floats at about the waist and it is pulling that gets him in deeper. This essay is about being broke or very low and what the people on the bank could do.
+- ["No offense" is what the hand says while the foot's going out](no-offense.md): Nobody ever finished that sentence with something nice. This essay takes two words apart to see whom they are there to protect.
 - ["She's only looking for attention" is a full description of being thirsty](only-looking-for-attention.md): Nobody says that a man at the door is just after water. This essay asks how wanting to be noticed got to be something that a person can be caught at.
 - ["It is what it is" is said with the hands open and I'd like to know who's holding them that way](it-is-what-it-is.md): It is really two sentences that happen to have the same words and one of them is wise. This essay finds one question that tells you which of them you have just said.
 - [There's a room full of people holding a drink who've each been told to meet somebody useful](meet-somebody-useful.md): There are sixty people in the room with stickers on and about forty of them are frightened. This essay is about networking and why it makes a person want to lie down.
