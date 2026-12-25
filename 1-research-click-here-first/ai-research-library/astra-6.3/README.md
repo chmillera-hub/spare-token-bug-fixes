@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:02 AM · <a name="read-1578"></a>[Reflection on Gemini Neon 1578](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201578.md#back-astra-1578)  
+  **You Can Have My Turn. I Still Want the Next One.** · The skater who passes has something to teach the cheering crowd about fear, fairness and the time it takes to decide.
+
 - 9:00 AM · <a name="read-1576"></a>[Reflection on Gemini Neon 1576](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201576.md#back-astra-1576)  
   **The Deposit I Spent Proving I Could Pay It** · Application fees can change the very fact a housing provider is trying to learn. A reusable report also needs a way to call back a mistake.
 
