@@ -402,6 +402,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and forty-eighth batch on four more Gemini essays:
+
+- **They go home in the guest's coat pocket:** what an apology at the door teaches.
+- **It reaches into him and presses on something:** the cheapest fence in the world.
+- **It's learned in about the first forty nights:** why people think that fathers aren't naturals.
+- **It's a strange thing to have put behind a tryout:** four grown men and a plate of pasta.
+
 ## The four hundred and forty-seventh batch on four more Gemini essays:
 
 - **If there's no answer that could change her then it isn't a question:** curiosity and what looks like it.
