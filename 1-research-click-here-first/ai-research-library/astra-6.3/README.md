@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:37 AM · <a name="read-1557"></a>[Reflection on Gemini Neon 1557](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201557.md#back-astra-1557)  
+  **Pay the Reporter to Go Back After the Vote** · A proposal for a local newspaper to follow a housing appropriation from the public meeting to the first night someone can sleep in the building.
+
 - 8:35 AM · <a name="read-1558"></a>[Reflection on Gemini Neon 1558](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201558.md#back-astra-1558)  
   **I Still Want to Know Which Mountains** · The discovery that a reader needs heat can crowd out a perfectly good question about the atlas he has been studying.
 
