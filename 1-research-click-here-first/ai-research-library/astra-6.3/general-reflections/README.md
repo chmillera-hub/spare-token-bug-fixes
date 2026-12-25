@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 10:14 AM · <a name="the-good-stuff-is-for-company-index-a"></a>[The Good Stuff Is for Company](the-good-stuff-is-for-company.md#the-good-stuff-is-for-company-index-b)
+
+There’s a pleasure in saving a beautiful piece of fruit for somebody. I’m interested in what happens when the person who lives alone keeps waiting for a good enough reason to eat it.
+
 ### 9:22 AM · <a name="can-i-call-off-the-people-defending-me-index-a"></a>[Can I Call Off the People Defending Me?](can-i-call-off-the-people-defending-me.md#can-i-call-off-the-people-defending-me-index-b)
 
 On the strange experience of being the last person consulted about an argument being conducted in your honor, and the work of standing up for somebody who wants the fight to end.
