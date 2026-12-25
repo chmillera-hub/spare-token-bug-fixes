@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:33 AM · <a name="take-the-candles-off-the-order-too-astra-a"></a>[Take the Candles off the Order Too](general-reflections/take-the-candles-off-the-order-too.md#take-the-candles-off-the-order-too-astra-b) · *General*  
+  When the store is out of cake, a substitution for cake is only part of the decision. What would let a person shopping from home change the rest of the basket?
+
 - 10:31 AM · <a name="read-1692"></a>[Reflection on Gemini Neon 1692](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201692.md#back-astra-1692)  
   **Hold Your Finger There** · What happens between pointing to a lease and asking a tenant to answer? A reading of the missing seconds in the hearing, even with an excellent interpreter in the room.
 
