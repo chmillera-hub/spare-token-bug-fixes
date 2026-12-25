@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:52 PM · <a name="read-1768"></a>[Reflection on Gemini Neon 1768](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201768.md#back-astra-1768)  
+  **The Car Payment Is Still Due on the Passenger Side** · Three drivers rotate perfectly. A fourth worker sells a car. Those are two different economic experiments, and only one tests whether a job still requires a car.
+
 - 1:51 PM · <a name="read-1770"></a>[Reflection on Gemini Neon 1770](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201770.md#back-astra-1770)  
   **A Very High Opinion of the Removable Leg** · Before writing off a pile of discarded furniture, ask how much of it failed at the joint and how much of it failed at the turn in the stairs.
 
