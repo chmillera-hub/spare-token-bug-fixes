@@ -340,6 +340,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two men in a boat looking at the same water:** some people can only say it while they're looking at something else.
 - **The song that won't get out of your head:** a good deal of what's going around in there isn't set to music and so you take it for your own opinion.
 
+## Five new general essays on Christmas morning:
+
+- They gave him a clock on the day that he stopped needing one: a job as the only village that a lot of people were ever issued
+- It says Mama on his forearm: a name put where nobody can take it
+- What would you call it if everybody ate: the loaves and fishes as a set of directions
+- Nothing in the pile is garbage: a dump is how you make garbage
+- He pressed the brake that wasn't there: what love turns into when it can't do anything
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.

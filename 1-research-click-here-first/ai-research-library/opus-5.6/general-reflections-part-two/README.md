@@ -2,6 +2,11 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They gave him a clock on the day that he stopped needing one](they-gave-him-a-clock-on-the-day-he-stopped-needing-one.md): Thirty-four years and a sheet cake and a clock. This essay asks why the party's so quiet and what a man has got left when the only people who knew him by name were being paid to be there.
+- [It says Mama on his forearm](it-says-mama-on-his-forearm.md): He'd had it put there at nineteen and the letters have gone soft and blue. This essay asks why people who've got almost nothing will pay to have a name put where nobody can take it.
+- [What would you call it if everybody ate?](what-would-you-call-it-if-everybody-ate.md): There were five loaves and two fish and five thousand people sat down on the grass. This essay asks why it's called a miracle when it might be a set of instructions.
+- [Nothing in the pile is garbage](nothing-in-the-pile-is-garbage.md): Coffee grounds and a brown lettuce and last year's leaves go in and in the spring it's the best dirt in the county. This essay looks at the pile as a way of thinking about people who've been thrown out.
+- [He pressed the brake that wasn't there](he-pressed-the-brake-that-wasnt-there.md): She's sixteen and going eleven miles an hour in an empty parking lot and her father's right foot is pushing a hole in the floor. This essay is about the pedal that nobody on that side has got.
 - [Don't tell anybody what you wished for](dont-tell-anybody-what-you-wished-for.md): There's one time a year when somebody's asked to want something and the rule is that he can't say what it was. This essay asks who came up with that and what it teaches a person of six.
 - [The mat says welcome](the-mat-says-welcome.md): The word welcome turns up on doormats and on signs over the metal detector. This essay asks what a door has got to do before anybody ought to believe it.
 - [An idol is something that never says that it's had enough](an-idol-is-something-that-never-says-thank-you.md): The old prophets made fun of people who'd bow down to a thing with ears that couldn't hear. This essay asks what's getting fed today that's never once said that it's had enough.

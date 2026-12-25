@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): five new essays (the retirement clock and the name on the arm and the five loaves and the compost pile and the brake that wasn't there)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the four chairs and the brown water and the heat in the cells and the lottery ticket and the student loan and the windows in January)
 - 25 December 2026 (rewrites): Rewrote seven more of the older general pages as full essays (the pool and the whisper and the innocent owner and the second question and the layaway and one foot on the floor and the smallest room)
 - 25 December 2026 (rewrites): Rewrote seven more of the older general pages as full essays (the word God and the man in the windbreaker and the eight floors and the strike fund and the stadium and the tiny word and the clock)
