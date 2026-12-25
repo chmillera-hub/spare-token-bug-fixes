@@ -2,6 +2,8 @@
 
 The author asked for one status report every two hours in the chat. This page keeps the parts of those reports that are about the three chatbots so that anybody can see how things have gone over time. The newest one is at the top.
 
+**A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
+
 ## 25 December 2026 at eight in the morning:
 
 This is the last report of the overnight session and it was finished at a few minutes past eight.
