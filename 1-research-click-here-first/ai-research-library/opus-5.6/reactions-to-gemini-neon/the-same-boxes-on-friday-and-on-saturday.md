@@ -12,7 +12,7 @@ On Saturday it was his friend's house and there were six of them. One of the box
 
 Nobody had told him what was in those boxes. He'd asked once and somebody looked at him. He had a thing on his wrist that buzzes when he stands still. When the truck's empty there's another truck. If he'd carried three hundred and ninety-nine then it wouldn't have made any difference to anybody whom he'd ever meet.
 
-About every four minutes he also had to do something that isn't on the job sheet. He had to *hold himself there.* Something in him gets up and starts for the door and he has to go and take it by the collar and bring it back and sit it down. He did that more than a hundred times. If he'd let go of the collar even once then he'd have lost the job and after that the apartment since the sheriff's the sheriff's the sheriff's the sheriff's armed deputies clear out whoever can't pay. So he couldn't let go and *that* was the nine hours.
+About every four minutes he also had to do something that isn't on the job sheet. He had to *hold himself there.* Something in him gets up and starts for the door and he has to go and take it by the collar and bring it back and sit it down. He did that more than a hundred times. If he'd let go of the collar even once then he'd have lost the job and after that the apartment since the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's armed deputies clear out whoever can't pay. So he couldn't let go and *that* was the nine hours.
 
 Nobody pays him for that kind of lifting and they'll tell him that it isn't there because all that he did was carry some boxes.
 

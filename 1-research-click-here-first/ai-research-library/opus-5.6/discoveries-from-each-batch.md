@@ -212,6 +212,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was charged for her own work:** the neighbors made the lot worth ninety thousand and the paper had somebody else's name on it.
 - **If you didn't get home tonight then who'd know and by what time:** it may be the plainest way there is to measure loneliness.
 
+## Five essays about small sounds and long walks:
+
+- **A sigh is a sentence that somebody gave up on:** the breath still had to go somewhere.
+- **She was walking toward one sentence:** somebody interrupted her with a joke about phones and nobody asked for the rest.
+- **What happens when he says enough:** that's how you can tell teasing from hitting.
+- **A blessing makes a promise on its way out of your mouth:** you can't wish somebody a full stomach and keep the leftovers.
+- **Two men are walking with the same bag:** one of them gets soup and a stamp and there's a law against the other one lying down.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
