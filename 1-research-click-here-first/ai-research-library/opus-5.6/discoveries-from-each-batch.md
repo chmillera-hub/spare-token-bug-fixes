@@ -646,6 +646,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bless you says somebody from the back of the bus:** a stomach that is growling is the same sort of noise as a sneeze. No one has ever told people what the words are.
 - **He only lets her:** he had said no and it worked. You can't really let somebody touch you until you have found out that you could stop them.
 
+## An elastic and a dock and a garage and a paper hat:
+
+- **It was coming out by the ear:** he had thought that it was hair. She would tell anybody who was standing behind her with a comb.
+- **Where'd you get that one:** when people tell you about a scar they are really telling you who was there. A good bit of the cost of labor has been paid in skin.
+- **Sorry. I don't know why I'm doing this:** she has sent up a great bright flare and in the same second she has said to ignore that.
+- **Count backward from ten:** nobody ever told her to stop holding hands. They have only arranged the day so that she has not got one free.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.

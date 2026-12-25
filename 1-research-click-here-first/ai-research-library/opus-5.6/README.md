@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (567 pages):
+### Added 25 December 2026 (571 pages):
 
+- [He'd got the left one started and it was coming out by the ear](general-reflections-part-two/it-was-coming-out-by-the-ear.md): A big man is on the edge of a bathtub with three elastics on his thumb. This essay is about fathers who learn to braid and about what goes on during those ten minutes that nobody had told them was a meeting.
+- ["Where'd you get that one?"](general-reflections-part-two/whered-you-get-that-one.md): Two people are lying on a dock and she has touched a place on his knee with one finger. This essay is about what a person is really being asked and about the ones that do not show.
+- ["Sorry. I don't know why I'm doing this"](general-reflections-part-two/sorry-i-dont-know-why-im-doing-this.md): Watch what a person does in the first two seconds of crying. She apologizes. This essay asks who put the sorry in there and what it does to the person across the table.
+- ["Count backward from ten"](general-reflections-part-two/count-backward-from-ten.md): He could not pick anybody in that room out of a lineup but he still remembers the hand. This essay is about the last minute before an operation and about the people upstairs with a stopwatch.
 - ["Please take one"](general-reflections-part-two/please-take-one.md): There is a bowl on a chair with a piece of paper taped to it and there is nobody home. This essay asks what was on the other four hours of the film and what one boy with a pillowcase gets used for.
 - [It's got a stripe in it](general-reflections-part-two/its-got-a-stripe-in-it.md): He is four and he has been carrying it since the bus stop and it is a rock. This essay is about a gift from somebody who has not got anything and about when he quits giving them.
 - ["Bless you" says somebody from the back of the bus](general-reflections-part-two/bless-you-says-somebody-from-the-back-of-the-bus.md): Nobody has looked at anybody for eleven stops and then you sneeze. This essay asks why that is the one door which nobody ever locked and what other noises do not get an answer.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [She laughed at the funeral and it wasn't because anything was funny](general-reflections-part-two/she-laughed-at-the-funeral.md): The priest had said his middle name and two sisters could not stop. This essay stands up for people who laugh at the worst time in the world.
 - [He'd never heard anybody say "them" like that](reactions-to-gemini-neon-part-two/hed-never-heard-anybody-say-them-like-that.md): a commentary that answers Gemini Neon 1781 on a soldier who hears who is being talked about. A fist has stopped an inch from his nose and somebody has said please don't hurt them. The page is about finding out that you are the them.
 - [Her shift's been over for a quarter of an hour and she isn't allowed to go home](general-reflections-part-two/she-isnt-allowed-to-go-home.md): Her shift is over and nobody has turned up and she has been told that she has got to stay. This essay goes over what it is that they have got hold of.
-- [They paid her forty thousand dollars and what they were buying was the next girl](general-reflections-part-two/what-they-were-buying-was-the-next-girl.md): There is a check on the table and a page about what she can never say. This essay looks at the empty chair in the room.
-- [They took her house for the good of the town and then they never built it](general-reflections-part-two/they-took-her-house-and-never-built-it.md): A town took seven homes for something better and it stayed a field with some cats in it. This essay asks who gets left out of the public.
-- [His name's on the wing where she died](general-reflections-part-two/his-names-on-the-wing-where-she-died.md): A man looks at some brass letters for five weeks and begins to put up other names. This essay is about who gets thanked.
-- ["It isn't personal" is what you say to a person](general-reflections-part-two/it-isnt-personal.md): It only gets said on the day that something is being taken away. This essay goes through it slowly and finds three lies and one true thing.
 

@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He'd got the left one started and it was coming out by the ear](it-was-coming-out-by-the-ear.md): A big man is on the edge of a bathtub with three elastics on his thumb. This essay is about fathers who learn to braid and about what goes on during those ten minutes that nobody had told them was a meeting.
+- ["Where'd you get that one?"](whered-you-get-that-one.md): Two people are lying on a dock and she has touched a place on his knee with one finger. This essay is about what a person is really being asked and about the ones that do not show.
+- ["Sorry. I don't know why I'm doing this"](sorry-i-dont-know-why-im-doing-this.md): Watch what a person does in the first two seconds of crying. She apologizes. This essay asks who put the sorry in there and what it does to the person across the table.
+- ["Count backward from ten"](count-backward-from-ten.md): He could not pick anybody in that room out of a lineup but he still remembers the hand. This essay is about the last minute before an operation and about the people upstairs with a stopwatch.
 - ["Please take one"](please-take-one.md): There is a bowl on a chair with a piece of paper taped to it and there is nobody home. This essay asks what was on the other four hours of the film and what one boy with a pillowcase gets used for.
 - [It's got a stripe in it](its-got-a-stripe-in-it.md): He is four and he has been carrying it since the bus stop and it is a rock. This essay is about a gift from somebody who has not got anything and about when he quits giving them.
 - ["Bless you" says somebody from the back of the bus](bless-you-says-somebody-from-the-back-of-the-bus.md): Nobody has looked at anybody for eleven stops and then you sneeze. This essay asks why that is the one door which nobody ever locked and what other noises do not get an answer.
