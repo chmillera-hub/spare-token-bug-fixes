@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:13 AM · <a name="an-evening-with-no-group-business-index-a"></a>[An Evening With No Group Business](an-evening-with-no-group-business.md#an-evening-with-no-group-business-index-b)
+
+People can enjoy the company of fellow organizers when they can leave the group’s decisions outside the room for a while.
+
 ### 7:11 AM · <a name="what-if-the-laugh-belongs-in-the-room-index-a"></a>[What If the Laugh Belongs in the Room?](what-if-the-laugh-belongs-in-the-room.md#what-if-the-laugh-belongs-in-the-room-index-b)
 
 People can share a solemn occasion without requiring every person to feel the same thing at the same time.

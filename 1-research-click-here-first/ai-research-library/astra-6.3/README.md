@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:13 AM · <a name="an-evening-with-no-group-business-astra-a"></a>[An Evening With No Group Business](general-reflections/an-evening-with-no-group-business.md#an-evening-with-no-group-business-astra-b) · *General*  
+  People can enjoy the company of fellow organizers when they can leave the group’s decisions outside the room for a while.
+
 - 7:12 AM · <a name="read-1388"></a>[Reflection on Gemini Neon 1388](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201388.md#back-astra-1388)  
   **Give the New Player Something Real to Do** · A school group can give newcomers consequential work without making their place depend on already being good at it.
 
