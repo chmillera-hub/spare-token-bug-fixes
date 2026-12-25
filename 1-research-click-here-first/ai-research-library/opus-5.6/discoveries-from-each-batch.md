@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The four hundred and ninth batch on eight more Gemini essays:
+
+- **The testimony of everyone who ever had to watch his face:** why two chatbots' kings both wanted to be obeyed.
+- **The landlord gets a whole personality and she's only got a temperature:** why somebody who's been evicted ought to have a silly word.
+- **A pair of very long tongs:** what handbook language is for.
+- **It's like having a photograph of your supper:** the difference between a name tag and a name.
+- **It isn't the weight and it's that nobody knows that she's got anything in her hands:** on listeners.
+- **If you hear a brand new word for some people and it's a bit cleaner than you'd expect:** then somebody's about to do something to them.
+- ***What's he waiting for?*** what a graph of watch-time hasn't got a column for.
+- **The whole great building's held up by about nine nouns:** a morning in court.
+
 ## The four hundred and eighth batch on eight more Gemini essays:
 
 - **All of that being tired is *extra:*** what forty separate kitchens cost.
