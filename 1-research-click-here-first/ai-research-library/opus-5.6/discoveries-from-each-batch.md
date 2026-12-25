@@ -476,6 +476,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What does he produce?** one hall with a baby at the end of it.
 - **"Sticks and stones" is half right and it matters which half:** four inches at a lunch table.
 
+## The five hundred and second batch on four more Gemini essays:
+
+- **"Do you know why I stopped you?" is a good question with a trap in it:** what pilots get to do.
+- **She only wanted to know how he'd picked her house:** a watch that didn't run.
+- **"They'd never do that" and what's her name?** a bench and a fern.
+- **"I'm only dropping something off" they both said:** a can of beans.
+
 ## The five hundred and first batch on four more Gemini essays:
 
 - **The morning after the parade somebody's got to see about the water:** confetti on a Thursday.
