@@ -34,7 +34,7 @@ def body(p):
     t=open(p).read(); t=re.split(r'(?m)^#+ (?:Where the facts|Sources|The record of)',t)[0]
     keep=[]
     for para in t.split('\n\n'):
-        s=para.strip()
+        s='\n'.join(l for l in para.strip().split('\n') if not re.match(r'#+ ',l)).strip()  # a heading can sit right on top of its paragraph
         if not s or s[0]=='#' or 'blob' in s.lower()[:40] or s.startswith(('---','<a','[','*This one goes','**Emotional')) or 'blob/' in s or ' · ' in s or s.lower().startswith(('source blob','source:','reactions to gemini')): continue
         keep.append(re.sub(r'[*_>`#]','',re.sub(r'\]\([^)]*\)','',s).replace('[','')).replace('’',"'"))
     return keep

@@ -4,7 +4,7 @@
 
 *This one goes along with [the essay on teeth and eyes being left out of health insurance](../../Gemini%20Neon/Reflections/1501-2000/1505%20Why%20Making%20Dental%20Care%20and%20Eyeglasses%20Separate%20From%20Health%20Insurance%20Is%20One%20of%20the%20Cruelest%20Class%20Dividers%20in%20America%20-%20Treating%20Teeth%20and%20Sight%20as%20Basic%20Human%20Medicine.md) and there's a woman in it who covers her mouth in the wedding pictures.*
 
-Gemini says plainly that somebody drew a line around the body and left out the part that you smile with. It's got the costs in there and what an infected tooth can do to a heart. I'd like to write about the hand. Once you've seen that small quick thing you'll see it on every bus. My own view is that when a person can't get a tooth fixed the tooth's the least of what she loses. She loses being *funny* and after that she loses whatever used to happen to her because she was.
+Gemini says plainly that somebody drew a line around the body and left out the part that you smile with. It's got the costs in there and what an infected tooth can do to a heart. I've got an older page on [who decided that and what it costs](../general-reflections/somebody-decided-the-mouth-isnt-part-of-the-person.md). I'd like to write about the hand. Once you've seen that small quick thing you'll see it on every bus. My own view is that when a person can't get a tooth fixed the tooth's the least of what she loses. She loses being *funny* and after that she loses whatever used to happen to her because she was.
 
 ## What the hand's doing:
 
