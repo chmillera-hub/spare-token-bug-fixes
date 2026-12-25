@@ -34,7 +34,7 @@ Each of those was set up so that you can't leave. Afterward somebody writes down
 
 ## You're wasting everybody's time:
 
-*Another person could say that you ought to say what you've got to say. If something's wrong then say so at dinner like an adult. He's stood in that hall and he was sweating and the children were melting down.*
+*A fair objection is that you ought to say what you've got to say. If something's wrong then say so at dinner like an adult. He's stood in that hall and he was sweating and the children were melting down.*
 
 I've got sympathy for whoever's holding the child. I also admire a person who can put it right down on the table with the potatoes. If you'd rather say it at the very start and not go around the barn then you ought to and I wish that there were more people who'd be glad of it.
 

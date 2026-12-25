@@ -26,7 +26,7 @@ I don't blame the monk. He'd had a very bad time once and he'd found something t
 
 ## They're good keys:
 
-*Somebody might say that this is unfair to meditation. It's helped millions of people and there's science behind it. She can't fix the whole hospital from a bench and she needs something that she can do today.*
+*A fair objection is that this is unfair to meditation. It's helped millions of people and there's science behind it. She can't fix the whole hospital from a bench and she needs something that she can do today.*
 
 All of that's so and I wouldn't throw either one of them out. I'd only like to put them in the right order.
 

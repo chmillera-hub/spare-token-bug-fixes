@@ -24,7 +24,7 @@ It can go a good deal further than rudeness. In much of this country a person wh
 
 ## Isn't it only children testing the edges?
 
-*Somebody might say that children test everybody and that it's how they learn where the edges are. It's a rite of passage for a teacher and no harm's done.*
+*A friend might object that children test everybody and that it's how they learn where the edges are. It's a rite of passage for a teacher and no harm's done.*
 
 Testing is part of being eleven and I'd never want for a room full of children to be so well behaved that nobody has ever hidden the chalk. A bit of mischief with somebody who's laughing along is one of the better things about school.
 

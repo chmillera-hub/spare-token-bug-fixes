@@ -32,7 +32,7 @@ Every time that somebody dies or gives up the list gets shorter and it goes into
 
 ## You've got to have some kind of a system:
 
-*Somebody might say that there are only so many apartments. You can't give everyone one tomorrow and if there weren't a list then it'd go to whoever shouted the loudest. A line's the fairest way that there is.*
+*The argument against this is that there are only so many apartments. You can't give everyone one tomorrow and if there weren't a list then it'd go to whoever shouted the loudest. A line's the fairest way that there is.*
 
 If there truly isn't enough of something then I'd rather have a line than a fistfight and I'd want for the ones who are in the most danger to go first. I've got nothing against the lady at the window. She inherited the drawer.
 

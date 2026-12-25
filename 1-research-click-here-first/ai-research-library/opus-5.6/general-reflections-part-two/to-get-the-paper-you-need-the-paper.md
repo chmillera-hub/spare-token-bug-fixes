@@ -26,7 +26,7 @@ So he exists in the opinion of everybody who's ever met him and he doesn't exist
 
 ## Somebody could be lying:
 
-*A reader might say that identities get stolen. If they'd hand a license to anyone who walked in with a sad story then you'd have people emptying each other's bank accounts by Friday.*
+*Somebody on the other side might say that identities get stolen. If they'd hand a license to anyone who walked in with a sad story then you'd have people emptying each other's bank accounts by Friday.*
 
 People do steal identities and I'd want the clerk to be careful with anybody's name. I'd look at who's being kept out though. A person who's got somebody else's folder and a printer can get around that circle in an afternoon because he's got papers. The only one whom it stops for certain is the one who's got nothing and nobody steals an identity in order to sleep behind a library in it.
 

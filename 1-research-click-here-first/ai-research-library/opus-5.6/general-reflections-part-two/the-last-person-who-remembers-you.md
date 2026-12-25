@@ -24,7 +24,7 @@ Those are what I mean by the something else that lasts. A thing like that goes f
 
 ## Isn't it sad all the same?
 
-*A reader might say that this is a nice way of dressing it up. She was a whole person and she's gone and nobody knows who she was and that's a tragedy. A way of laughing isn't Dot.*
+*Somebody on the other side might say that this is a nice way of dressing it up. She was a whole person and she's gone and nobody knows who she was and that's a tragedy. A way of laughing isn't Dot.*
 
 A way of laughing isn't Dot and I'd never want to say that nothing was lost. When the last one goes who could've told you how she took her tea then something that was the only one of its kind has gone out. A person ought to be allowed to cry about that at a flea market over somebody whom he's never met.
 

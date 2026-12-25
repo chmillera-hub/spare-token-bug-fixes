@@ -32,7 +32,7 @@ Maybe it scares people. If he's got a decent haircut then you've got to look at 
 
 ## He needs a house and not a haircut:
 
-*Another person could say that it's a nice gesture and it's a band-aid. A fresh fade doesn't get anybody off of the street. These stories make people think that they've done something. What about housing?*
+*Somebody on the other side might say that it's a nice gesture and it's a band-aid. A fresh fade doesn't get anybody off of the street. These stories make people think that they've done something. What about housing?*
 
 He's right and I'd holler it right along with him. That man ought to have a house and it ought to be tonight. I'd be sick if somebody looked at that barber and concluded that this was taken care of.
 

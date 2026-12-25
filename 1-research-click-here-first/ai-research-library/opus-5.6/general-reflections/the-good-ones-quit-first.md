@@ -32,7 +32,7 @@ I find that more frightening than any story about wicked people. Everybody goes 
 
 ## Maybe she wasn't cut out for it:
 
-*A doubtful reader might say that some people are too soft for that line of work. You need somebody who can keep a professional distance. If you fall apart over every sad case then you're no good to anyone.*
+*One answer to all of this is that some people are too soft for that line of work. You need somebody who can keep a professional distance. If you fall apart over every sad case then you're no good to anyone.*
 
 I'd want for somebody in an operating room not to faint. Being steady is a gift and some of the warmest people whom I've ever read about had it. They could sit there in the middle of the worst day of your life and be like a rock with a hand on it.
 

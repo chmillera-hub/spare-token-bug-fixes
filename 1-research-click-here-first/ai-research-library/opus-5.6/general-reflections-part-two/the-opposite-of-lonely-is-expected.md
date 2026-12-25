@@ -44,7 +44,7 @@ It also passes a test that the rest of them failed. *Would anything be different
 
 ## It sounds like a burden:
 
-*Another person could say that being expected is what wore her out in the first place. Everyone's got expectations of her. She'd love for just one day to go by without anybody waiting for her to turn up.*
+*A friend might object that being expected is what wore her out in the first place. Everyone's got expectations of her. She'd love for just one day to go by without anybody waiting for her to turn up.*
 
 That's the best objection that there is to this and I think that it's about a different word which happens to be spelled the same. People who've got expectations *of* you want something that you do. Somebody who's expecting *you* would be glad of you with nothing in your hands.
 

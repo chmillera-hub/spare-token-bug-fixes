@@ -36,7 +36,7 @@ I'm talking about people of any color sign who make their living on the second q
 
 ## There are differences that matter though:
 
-*Somebody might say that this is naive. People disagree about right and wrong. Some of them want to hurt people like me. You can't just pretend that it's all a misunderstanding.*
+*A fair objection is that this is naive. People disagree about right and wrong. Some of them want to hurt people like me. You can't just pretend that it's all a misunderstanding.*
 
 I'm not going to pretend that. Some of what gets voted on is one bunch of people deciding whether another bunch gets to go on being safe or married or in the country. If you're the one who's on the paper then it isn't a misunderstanding and you don't owe it to anyone to go over there with a pie. You can shut the door.
 

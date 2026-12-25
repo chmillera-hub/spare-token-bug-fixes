@@ -32,7 +32,7 @@ A man who's been outside for four months goes up to a desk and they've got a cla
 
 ## You've got to teach a man to fish:
 
-*A doubtful reader might say that you can hand out bread all day but if nobody ever deals with why he's under the tree then he'll be right back there. At some point somebody's got to talk about the choices.*
+*The argument against this is that you can hand out bread all day but if nobody ever deals with why he's under the tree then he'll be right back there. At some point somebody's got to talk about the choices.*
 
 Somebody might and it's right there in the story after the second nap. I'd never want for anyone to be left there with a jar of water forever.
 

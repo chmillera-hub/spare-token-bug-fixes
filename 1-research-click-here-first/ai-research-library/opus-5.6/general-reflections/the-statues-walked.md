@@ -32,7 +32,7 @@ What all of those have in common is that a person who was right next to the thin
 
 ## Doesn't that make every story true?
 
-*A reader might say that you can't take everything that anybody tells you as a fact. People have also said that the moon's made of cheese and that thunder's somebody bowling.*
+*Somebody on the other side might say that you can't take everything that anybody tells you as a fact. People have also said that the moon's made of cheese and that thunder's somebody bowling.*
 
 I wouldn't take it as a fact. What I'd do is to take it as a *report* and that only means that I'd ask one more question before I put it in a drawer. How do you mean? What did it look like when it walked? If there's nothing there then you'll know within a minute or two. The man with the notebook didn't believe too little. He'd stopped being curious one question too early and he'd put it down to being careful.
 

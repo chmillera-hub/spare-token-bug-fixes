@@ -36,7 +36,7 @@ My guess is that he'll be there for about two weeks. The cousin's got a lease an
 
 ## They aren't from here:
 
-*Somebody might say that one city can't take care of the whole country. If you build it then they'll all show up. These people have got families and the families should do it.*
+*Somebody on the other side might say that one city can't take care of the whole country. If you build it then they'll all show up. These people have got families and the families should do it.*
 
 I don't think that he's cruel because he's looking at how much money there is.
 

@@ -38,7 +38,7 @@ Then there are those who aren't in any house. All of the curtains on that street
 
 ## Just say Merry Christmas:
 
-*A reader might say that it's a card and not therapy. People are exhausted and they want one day on which they don't have to go deep. You can have that talk some other time.*
+*It could be said that it's a card and not therapy. People are exhausted and they want one day on which they don't have to go deep. You can have that talk some other time.*
 
 For whoever's exhausted I've got a good deal of sympathy. If somebody just wants to lie on the couch with her feet in your lap and not say a word then that's the thing itself and I wouldn't ask her about it. I'd rub her feet.
 

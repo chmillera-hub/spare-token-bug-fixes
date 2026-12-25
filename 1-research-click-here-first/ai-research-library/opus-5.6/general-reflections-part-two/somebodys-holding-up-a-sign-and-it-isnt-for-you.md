@@ -30,7 +30,7 @@ It's gone the way of a great many things that couldn't be sold. Somebody's shift
 
 I think that's how it's done to nearly everything of this sort. First the time's taken out of people's days and then somebody sells a version of the thing without the person in it. After that anyone who still asks for the person seems a bit demanding. "I don't want to put you out" she says. She's been put out herself for years. She only means that she's learned what an hour's worth and she doesn't think that she is.
 
-*A doubtful reader might say that this is a lot to hang on a ride. People are busy and it's kind to make things easy for them. I'd be embarrassed if somebody drove for two hours to stand behind a rope when there's a perfectly good train.*
+*Somebody on the other side might say that this is a lot to hang on a ride. People are busy and it's kind to make things easy for them. I'd be embarrassed if somebody drove for two hours to stand behind a rope when there's a perfectly good train.*
 
 You may well prefer the train and there's nothing sad about it if you do. Some people have been talked at for a week and would pay thirty dollars to be spoken to by nobody.
 

@@ -30,7 +30,7 @@ I don't think that this gets said plainly enough. People will tell you that atte
 
 ## Nobody owes anybody a read:
 
-*A reader might say that there's too much of it. Everybody's got something to say. He can't read every sad stranger's diary and so he's got to pick and choose.*
+*Somebody on the other side might say that there's too much of it. Everybody's got something to say. He can't read every sad stranger's diary and so he's got to pick and choose.*
 
 He does. If he read all of it then he'd be in bed by noon with a cloth on his head. It isn't a debt and she'd never want for it to be.
 

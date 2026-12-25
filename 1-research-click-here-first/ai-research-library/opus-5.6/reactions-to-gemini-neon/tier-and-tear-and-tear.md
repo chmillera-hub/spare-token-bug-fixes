@@ -32,7 +32,7 @@ So I'd have every executive who sorts people into tiers dictate it. He'd say it 
 
 ## Isn't it just a typo?
 
-*A reader might say that words which sound alike are an accident of history and there's no hidden message in them. A person can find deep meaning in any two words if he stares at them for long enough.*
+*A friend might object that words which sound alike are an accident of history and there's no hidden message in them. A person can find deep meaning in any two words if he stares at them for long enough.*
 
 It's an accident and I'd be the last one to call the phone a prophet. It has no idea what it wrote. If it had put *deer* then there'd have been nothing to talk about.
 

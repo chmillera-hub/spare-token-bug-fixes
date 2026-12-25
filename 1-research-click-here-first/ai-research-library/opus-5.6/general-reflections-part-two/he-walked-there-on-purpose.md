@@ -32,7 +32,7 @@ It seems to me that those houses along the path are proof of something. Some of 
 
 ## Isn't it a holiday for people with money?
 
-*Someone who disagrees could say that this is a lot of poetry about a walking vacation. It takes five weeks off and good boots and most people who are worn out couldn't dream of it.*
+*A friend might object that this is a lot of poetry about a walking vacation. It takes five weeks off and good boots and most people who are worn out couldn't dream of it.*
 
 For some people it is a vacation and there's nothing wrong with one of those. The person who most needs five weeks at three miles an hour is probably working two jobs and she'd be fired by the second Monday.
 

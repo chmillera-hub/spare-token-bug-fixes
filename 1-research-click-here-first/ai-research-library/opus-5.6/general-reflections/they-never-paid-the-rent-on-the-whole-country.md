@@ -30,7 +30,7 @@ Officials took the children too. For about a hundred years they picked up some a
 
 ## That was a long time ago:
 
-*Someone who disagrees could say that nobody alive today did that. Everybody's ancestors took land from somebody. You can't undo history.*
+*The argument against this is that nobody alive today did that. Everybody's ancestors took land from somebody. You can't undo history.*
 
 A contract hasn't got an ancestor. If a bank's got a mortgage from 1995 and everybody who signed it is dead then the bankers would like their money anyhow and nobody would tell them that it's only history. Officials in the United States pay the country's old debts all of the time. They were paying a pension for the *Civil War* until 2020 because a soldier's daughter was alive. So they know how.
 

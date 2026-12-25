@@ -32,7 +32,7 @@ What I can't stand is that she'll start doing it herself. At thirty she'll be as
 
 ## For heaven's sake it's a quarter:
 
-*Another person could say that children have to learn that some families have more than others. He'd gotten a nickel and survived. You don't need to make a federal case out of the tooth fairy.*
+*A friend might object that children have to learn that some families have more than others. He'd gotten a nickel and survived. You don't need to make a federal case out of the tooth fairy.*
 
 With both of her eyes shut she'd learn that and I'd never want for anybody to lie to her about it. There's a difference between *some people have got more money* and *you're worth less.* Nobody had ever explained that to her and so she did what any scientist would and went by what she had.
 

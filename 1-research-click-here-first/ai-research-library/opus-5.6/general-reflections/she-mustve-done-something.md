@@ -32,7 +32,7 @@ So the half a step is being taken by the person herself. She's backing away from
 
 ## Don't choices matter:
 
-*A reader might say that if nothing's anybody's fault then why try? A man who drinks every day and wrecks his car did do something.*
+*The other side of it is that if nothing's anybody's fault then why try? A man who drinks every day and wrecks his car did do something.*
 
 Choices do matter and I'd never tell somebody that she's a leaf. To find out that there's something you can do is one of the things that can make a person get up off of the floor.
 

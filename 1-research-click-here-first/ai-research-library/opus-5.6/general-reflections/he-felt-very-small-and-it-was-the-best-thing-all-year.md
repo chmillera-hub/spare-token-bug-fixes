@@ -34,7 +34,7 @@ A rich man's got his own version of it. He'll pay a fortune to go up in a rocket
 
 ## It doesn't put food on the table:
 
-*Someone who disagrees could say that this is nice for people who've got time to look at stars. A person who's worried about rent needs a check and not a sunset.*
+*Somebody on the other side might say that this is nice for people who've got time to look at stars. A person who's worried about rent needs a check and not a sunset.*
 
 He needs the check first and I'd never hand somebody a sunset in place of it.
 

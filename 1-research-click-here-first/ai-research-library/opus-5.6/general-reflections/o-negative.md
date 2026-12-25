@@ -24,7 +24,7 @@ The other kind of giving hasn't got anybody at the desk. On the second she helpe
 
 ## Doesn't it make her happy?
 
-*Somebody might say that some people are simply givers and that it's what makes them happy. If you took it away from her then she wouldn't know what to do with herself.*
+*A friend might object that some people are simply givers and that it's what makes them happy. If you took it away from her then she wouldn't know what to do with herself.*
 
 I wouldn't want to take it from her because it may well make her happy. There are few better feelings than being the one with the keys.
 

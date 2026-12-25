@@ -26,7 +26,7 @@ Perhaps that's one of the reasons why those who've got a lot of power have so of
 
 ## Isn't it only nostalgia:
 
-*A reader might say that you can't live in the past. She ought to make some new memories and learn to let go of things.*
+*It could be said that you can't live in the past. She ought to make some new memories and learn to let go of things.*
 
 The new ones are being made and she had a wonderful time at the aquarium. Nobody's trying to move back there because she remembers perfectly well that there wasn't any heat.
 

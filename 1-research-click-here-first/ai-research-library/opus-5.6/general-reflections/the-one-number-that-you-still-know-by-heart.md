@@ -30,7 +30,7 @@ The people who put his mother out weren't thinking about that and I don't believ
 
 ## Nobody needs to memorize anything:
 
-*Someone who disagrees could say that you can now reach anybody anywhere in two seconds. This is just nostalgia for a phone on a wall.*
+*The argument against this is that you can now reach anybody anywhere in two seconds. This is just nostalgia for a phone on a wall.*
 
 If you've broken down on the highway then it's a great deal better and I wouldn't go back. The cord isn't what I'm after.
 

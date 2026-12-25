@@ -26,7 +26,7 @@ It wasn't over though. It had only gone back to being the kind that happens to o
 
 ## You can't live like that:
 
-*A reader might say that this is adrenaline. People can do anything for a week. You can't run a town out of a gym and somebody's got to go back to work and pay for all of those eggs.*
+*It could be said that this is adrenaline. People can do anything for a week. You can't run a town out of a gym and somebody's got to go back to work and pay for all of those eggs.*
 
 Nobody would want to live in the gym because there's a man who snores. They did have to go back to work and I'd want for the one with the truck to have his restaurant.
 

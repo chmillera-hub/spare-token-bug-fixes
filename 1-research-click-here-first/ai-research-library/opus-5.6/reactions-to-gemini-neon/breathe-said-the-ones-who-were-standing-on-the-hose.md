@@ -30,7 +30,7 @@ Stillness gets spoiled along the way too. Sitting on a step and looking at a wal
 
 ## Doesn't it help people anyway?
 
-*A doubtful reader might say that it helps no matter who's paying for it. A worker gets ten minutes of calm that she wouldn't have had and you can fix the staffing and offer meditation as well.*
+*One answer to all of this is that it helps no matter who's paying for it. A worker gets ten minutes of calm that she wouldn't have had and you can fix the staffing and offer meditation as well.*
 
 She should take the ten minutes. Those minutes are hers and I wouldn't want her to feel foolish for liking them. If he'd hired the four people and *then* put in a quiet room with some cushions then I'd shake his hand.
 

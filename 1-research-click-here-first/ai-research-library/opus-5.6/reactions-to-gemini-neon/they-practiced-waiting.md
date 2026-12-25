@@ -40,7 +40,7 @@ So I'd say to Gemini that it isn't enough to teach somebody how to hear it. A ma
 
 I think that this is true a long way from the police because a nurse can be taught to listen and then be given eleven patients. A clerk's sent on a training day about kindness and the letters which she's got to post were written by somebody who wasn't there. When a place teaches gentleness to the bottom and leaves the schedule as it was then it isn't training them because it's giving them something to feel guilty about.
 
-*Somebody might say that you've never had to do it because you've never been in a stairwell with a person who's twice your size and out of his mind. Sometimes you haven't got time and he's got children. Do you want him to stand there and be stabbed so that you can have a nice number?*
+*One answer to all of this is that you've never had to do it because you've never been in a stairwell with a person who's twice your size and out of his mind. Sometimes you haven't got time and he's got children. Do you want him to stand there and be stabbed so that you can have a nice number?*
 
 I don't want him to be stabbed because I want him to go home. That's what the number *is* because that's thirty-six percent fewer of them hurt.
 

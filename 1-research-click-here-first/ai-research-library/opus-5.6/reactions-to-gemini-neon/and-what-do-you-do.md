@@ -36,7 +36,7 @@ People haven't forgotten how to be friends. It's that supper's been tied to frie
 
 You could teach everyone in the country the most beautiful manners. As long as being liked is how you keep your house nobody will ever be able simply to like somebody. If you wanted people to stop using one another then I wouldn't begin with a course on listening. I'd begin with the rent.
 
-*Somebody might say that he loves his work because he's a stonemason and he'd talk about it all night. Why should he have to act as if it wasn't a large part of who he is?*
+*The argument against this is that he loves his work because he's a stonemason and he'd talk about it all night. Why should he have to act as if it wasn't a large part of who he is?*
 
 He shouldn't and I'd pull up a chair because I want to hear about the arch.
 

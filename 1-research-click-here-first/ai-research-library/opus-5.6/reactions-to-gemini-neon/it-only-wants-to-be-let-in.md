@@ -26,7 +26,7 @@ It isn't good for the others either. People all see each other with dry faces an
 
 ## Can't a person drown in it?
 
-*Another person could say that some people let sadness take over and never get up again. She's afraid that if she started to cry then she wouldn't stop and she thinks that it's better to keep busy.*
+*A fair objection is that some people let sadness take over and never get up again. She's afraid that if she started to cry then she wouldn't stop and she thinks that it's better to keep busy.*
 
 I believe her about how it feels because there are years behind it. A lot of people have written about the day when they finally let it in and nearly all of them were surprised by the same thing which is that it *ended.* The crying was awful and it went on for something like twenty minutes. Then there was a sort of hiccup and they were hungry.
 

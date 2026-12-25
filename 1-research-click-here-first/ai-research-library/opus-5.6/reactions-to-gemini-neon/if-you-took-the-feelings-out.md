@@ -36,7 +36,7 @@ The man with the glasses has feelings in the room as well. He's scared of whoeve
 
 ## Don't mobs run on feeling?
 
-*Another person could say that emotions have driven people to do terrible things. A judge or a scientist has to set hers aside to be fair and cool reason is what saves people from their worst impulses.*
+*It could be said that emotions have driven people to do terrible things. A judge or a scientist has to set hers aside to be fair and cool reason is what saves people from their worst impulses.*
 
 A mob is as emotional as anything gets and I'd be up a tree. I'd look at how many feelings the mob has got though. It's been boiled down to one and that one's roaring and everything else in there has been told to shut up. Somebody in the back feels sick. Somebody else has looked at the man's shoes and thought about her brother. If you could turn up all of *those* then the crowd would go home. What makes a mob dangerous isn't too much feeling since it's nineteen feelings with eighteen of them gagged.
 

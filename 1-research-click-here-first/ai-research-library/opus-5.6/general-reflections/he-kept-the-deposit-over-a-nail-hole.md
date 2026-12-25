@@ -30,7 +30,7 @@ Somebody's thought up something newer too. In place of a deposit she can pay a l
 
 ## Tenants wreck places:
 
-*Another person could say that you should see what some people leave behind. Holes in the doors and a mattress and worse. A small landlord could lose months of rent.*
+*A fair objection is that you should see what some people leave behind. Holes in the doors and a mattress and worse. A small landlord could lose months of rent.*
 
 I believe it. There are people who've opened up a door and wanted to cry. Somebody with one little house who's got to rip out a floor ought to be able to be paid back for it and he ought to have to show the pictures.
 

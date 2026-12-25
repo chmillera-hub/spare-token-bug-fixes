@@ -28,7 +28,7 @@ So the people who run a company can have a lovely policy about families with a p
 
 ## Isn't it enough to have provided:
 
-*A doubtful reader might say that plenty of children would've given anything for a father who showed up at all. He put food on the table and that's how men of his age said it.*
+*A friend might object that plenty of children would've given anything for a father who showed up at all. He put food on the table and that's how men of his age said it.*
 
 I agree that he said it that way and she ought to know that. A good many had fathers who weren't in the chair and weren't on any wall either. What he did was enormous and I wouldn't want for her to throw it out.
 

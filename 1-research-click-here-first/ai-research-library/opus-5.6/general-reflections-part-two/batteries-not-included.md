@@ -26,7 +26,7 @@ The one who's hurt by that isn't whoever could've afforded a second trip to the 
 
 ## You can't hand people everything:
 
-*Somebody might say that you've got to leave something for them to do. If you give a person every last thing then he'll never learn. She'll appreciate it more if she has to wait.*
+*It could be said that you've got to leave something for them to do. If you give a person every last thing then he'll never learn. She'll appreciate it more if she has to wait.*
 
 By Friday she might appreciate it more and I don't believe that waiting's what'll hurt her.
 

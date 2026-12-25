@@ -30,7 +30,7 @@ I'd also look at who laughs first. When it's the good kind he's laughing before 
 
 ## Nobody can say anything these days:
 
-*Somebody might say that people have gotten too delicate. If you've got to check whether everyone's comfortable before you open your mouth then you'll end up with no teasing at all and that's a colder world.*
+*A fair objection is that people have gotten too delicate. If you've got to check whether everyone's comfortable before you open your mouth then you'll end up with no teasing at all and that's a colder world.*
 
 I'd hate that as well. A house where everyone's careful with each other all of the time is a lonely place to live. A person who never gets teased can start to feel like a guest. There are old men in care homes who are spoken to so gently all day long that they'd give a month's pudding for somebody to be rude to them.
 

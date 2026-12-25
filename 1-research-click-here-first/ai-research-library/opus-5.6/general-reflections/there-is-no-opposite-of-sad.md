@@ -30,7 +30,7 @@ A family that's had deputies carrying guns at the door will be handed a sheet of
 
 ## Isn't it better to be happy?
 
-*Another person could say that this is all very clever and that he's been sad and he's been happy and he knows which one he'd rather have. There's such a thing as being so sad that you can't get out of bed and somebody ought to help with that.*
+*It could be said that this is all very clever and that he's been sad and he's been happy and he knows which one he'd rather have. There's such a thing as being so sad that you can't get out of bed and somebody ought to help with that.*
 
 I'd rather that people had plenty to be glad about and I wouldn't argue with him. If you've got a choice then I'd take the party over the funeral.
 

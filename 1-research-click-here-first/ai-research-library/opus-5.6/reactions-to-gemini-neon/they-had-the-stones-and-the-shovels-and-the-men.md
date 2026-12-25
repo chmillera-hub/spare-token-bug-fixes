@@ -36,7 +36,7 @@ I'd like you to look at that for a moment because it's about the plainest view o
 
 So the next time that you're told that there isn't any money you might ask who's in charge of saying that there is.
 
-*Somebody might say that it was a stunt because you can't just print it. There've been countries which did that and you needed a wheelbarrow of it to buy an egg. It worked because it was tiny and new and it only lasted a year and somebody's got to mind the store or it all turns into confetti.*
+*The other side of it is that it was a stunt because you can't just print it. There've been countries which did that and you needed a wheelbarrow of it to buy an egg. It worked because it was tiny and new and it only lasted a year and somebody's got to mind the store or it all turns into confetti.*
 
 He's right about the wheelbarrow. If everybody's already working and there's no more bread to be had and you print twice as many tickets then all that you've done is to make the bread cost double. It's happened and people went hungry from it. Some historians think that this town's story has got shinier each time that it was told and there was real money in a bank behind the paper too.
 

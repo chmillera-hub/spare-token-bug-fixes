@@ -24,7 +24,7 @@ In each of those somebody was right there who knew since the boy could've told t
 
 ## Isn't it cheaper to make one kind?
 
-*Somebody might say that about nine people in ten are right-handed. You can't redesign the whole world for every exception and people learn to adapt.*
+*A fair objection is that about nine people in ten are right-handed. You can't redesign the whole world for every exception and people learn to adapt.*
 
 They do adapt and it's impressive. Plenty of left-handed people learned to cut with the wrong hand and they'll tell you about it cheerfully. I wouldn't want to take away the pride of anyone who figured out how to live in a building that forgot about him.
 

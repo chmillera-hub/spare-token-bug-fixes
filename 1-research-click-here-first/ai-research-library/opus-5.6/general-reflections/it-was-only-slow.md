@@ -28,7 +28,7 @@ I think that this is the cruelest part of doing it slowly. It isn't only that no
 
 ## You can't call everything a disaster:
 
-*A reader might say that towns change and people move on. If you ran around with your hair on fire about every cut in the bus schedule then nobody would listen to you when there was a real one.*
+*One answer to all of this is that towns change and people move on. If you ran around with your hair on fire about every cut in the bus schedule then nobody would listen to you when there was a real one.*
 
 That does worry me. Nobody could keep a siren going for eleven years since everyone would go deaf and I wouldn't blame them. Some of what changes slowly is also *good.* A tree does it and nobody's ever seen a child learn to read.
 

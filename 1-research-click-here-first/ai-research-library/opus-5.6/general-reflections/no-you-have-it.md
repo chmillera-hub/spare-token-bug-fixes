@@ -24,7 +24,7 @@ So there's a kind of man who's counting on it whether or not he'd say so. If he 
 
 ## Is it only with family:
 
-*Somebody might say that people will share with their own. Put them with strangers and it's different. Look at what happens at a sale.*
+*It could be said that people will share with their own. Put them with strangers and it's different. Look at what happens at a sale.*
 
 I know the footage from the day after Thanksgiving. Nobody ever sends a camera to the other six hundred stores where people held the door. The ones at the sale had been told for a month that there were only eleven of them left. If you take people who are short of things and scare them on purpose and then blow a whistle you can get nearly anything.
 

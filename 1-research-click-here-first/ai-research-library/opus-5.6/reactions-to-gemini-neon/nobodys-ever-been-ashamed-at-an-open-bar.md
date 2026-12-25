@@ -36,7 +36,7 @@ I can't tell you that anybody sat down and planned it. I do notice that the peop
 
 ## Should anybody buy lunch for a millionaire's child?
 
-*Somebody might say that it's his money and that he'd like it to go to the ones who need it.*
+*The argument against this is that it's his money and that he'd like it to go to the ones who need it.*
 
 I'd still buy that boy his chicken nuggets. They cost a few dollars and he's worth every penny because he's what makes it an open bar. He's sitting there with the same tray as everybody else and has no idea that he's doing anyone a favor.
 

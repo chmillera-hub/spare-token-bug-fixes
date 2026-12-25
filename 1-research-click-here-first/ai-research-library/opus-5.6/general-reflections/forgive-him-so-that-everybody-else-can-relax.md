@@ -32,7 +32,7 @@ In a number of old traditions there's an order to it that's been forgotten. The 
 
 ## Isn't somebody going to have to give?
 
-*Somebody might say that their mother's eighty-one. There may not be many more of these. Life's short and somebody's got to be the bigger person and it's a pity to break up a family over one thing.*
+*A fair objection is that their mother's eighty-one. There may not be many more of these. Life's short and somebody's got to be the bigger person and it's a pity to break up a family over one thing.*
 
 I agree that it's a pity and that life is short and I'd feel for anybody who's lying awake over that. I'd only like to look at who broke it since it wasn't her. Asking her is a bit like finding a window with a rock lying under it and telling the glass to be the bigger person.
 

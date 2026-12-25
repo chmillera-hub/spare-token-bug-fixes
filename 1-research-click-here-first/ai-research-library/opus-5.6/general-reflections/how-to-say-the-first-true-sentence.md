@@ -45,7 +45,7 @@ I'd have something ready for the no because it'll sting every time. "That's all 
 
 ## That's a lot for a stranger:
 
-*Someone who disagrees could say that you can't just walk up to people and ask when they last cried. Most people build up to it. You'll seem desperate and you'll push everybody away.*
+*Somebody on the other side might say that you can't just walk up to people and ask when they last cried. Most people build up to it. You'll seem desperate and you'll push everybody away.*
 
 You'll put some off and I've said so. I'd only ask what the other way costs since nobody ever counts that. If you spend ten years building up to it with people who were never going to go there then you've been *very* careful and you've been alone for ten years. The ones whom it puts off weren't going to be who you needed at three in the morning.
 

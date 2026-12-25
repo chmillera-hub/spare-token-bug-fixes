@@ -28,7 +28,7 @@ To some others it's worth a good deal as well. People who believe that half of e
 
 ## There really are thirty:
 
-*A doubtful reader might say that you're going to get somebody hurt. His sister trusted people and it only takes one. He'd rather be wrong and alive.*
+*The other side of it is that you're going to get somebody hurt. His sister trusted people and it only takes one. He'd rather be wrong and alive.*
 
 So would I. Those three in a hundred were put in there on purpose because I'd never tell anybody that they weren't real. If your stomach says to cross the road then cross it since you don't owe anybody a chance to turn out to be nice.
 

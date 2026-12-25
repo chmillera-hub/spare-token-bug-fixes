@@ -34,7 +34,7 @@ What it does to her is that she isn't mad at whoever measured it because she's m
 
 ## Just show me something:
 
-*Another person could say that he got up at four-thirty and he's got a bad shoulder. He doesn't mind helping somebody out but he'd like to know that they're trying. Is that so terrible?*
+*One answer to all of this is that he got up at four-thirty and he's got a bad shoulder. He doesn't mind helping somebody out but he'd like to know that they're trying. Is that so terrible?*
 
 I don't think that he's terrible at all. I think that he's tired and nobody's asked him about the shoulder.
 

@@ -24,7 +24,7 @@ I've also thought about the guns. As it is now the one who wants it done stays h
 
 ## You couldn't run anything:
 
-*Someone who disagrees could say that a company with a million customers can't visit every one of them. Some people would be cruel right to your face and enjoy it too. Plenty of terrible things in history were done up close.*
+*One answer to all of this is that a company with a million customers can't visit every one of them. Some people would be cruel right to your face and enjoy it too. Plenty of terrible things in history were done up close.*
 
 I'd take the second one first since it bothers me the most. There've been people who could look right at somebody and do it and there've been whole crowds of them. I won't pretend that a face stops everybody.
 

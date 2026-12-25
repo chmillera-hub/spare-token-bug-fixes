@@ -24,7 +24,7 @@ The odd thing is that the ones who are in the hole can see out perfectly well. A
 
 ## Then how would anybody know?
 
-*A reader might say that this is hopeless. If he can't see it and he can't tell that he can't see it then what's he supposed to do about it? He can't go around apologizing for things that he never noticed.*
+*A fair objection is that this is hopeless. If he can't see it and he can't tell that he can't see it then what's he supposed to do about it? He can't go around apologizing for things that he never noticed.*
 
 He can't see it and I'd begin there because it isn't a sin to have one when everybody does.
 

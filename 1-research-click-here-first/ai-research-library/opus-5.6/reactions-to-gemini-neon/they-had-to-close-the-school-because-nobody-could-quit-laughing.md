@@ -38,7 +38,7 @@ It isn't that they don't know that it's sad because they've got hold of somethin
 
 Some people will hear that and write down that she's *in good spirits.* She laughed so she must be all right and it's a very convenient thing to believe if you're the one who's selling the house. I've seen the same in reports on whole towns where somebody notes that the people are *resilient* and have a wonderful sense of humor. They'd probably have swapped it for a roof.
 
-*A reader might say that his whole family's like that and they laughed all the way through his mother's cancer because she started it. He doesn't want anyone feeling sorry for him since that was the best part.*
+*A fair objection is that his whole family's like that and they laughed all the way through his mother's cancer because she started it. He doesn't want anyone feeling sorry for him since that was the best part.*
 
 I wouldn't touch it and I'd have liked to be in that room.
 

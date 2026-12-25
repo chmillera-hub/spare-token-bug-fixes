@@ -32,7 +32,7 @@ Men say it a good deal less. When a man drives home upset his friends might say 
 
 ## Isn't it just a habit?
 
-*A doubtful reader might say that it's only something that people say. Half of the time they forget to text and the other one's asleep anyhow and nobody goes out to look.*
+*One answer to all of this is that it's only something that people say. Half of the time they forget to text and the other one's asleep anyhow and nobody goes out to look.*
 
 That happens a lot and nobody should feel bad for having dozed off. A habit isn't nothing though. People who kiss each other goodbye every morning aren't feeling it every morning and they'd both notice if it stopped. The saying keeps a path open. On the one night in ten years when it matters the path's already there and she doesn't have to work out whether it'd be strange to call him.
 

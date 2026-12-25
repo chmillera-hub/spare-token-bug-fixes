@@ -28,7 +28,7 @@ So the rule doesn't only leave some people hungry. It buys the silence of everyb
 
 ## Shouldn't everybody contribute something?
 
-*Another person could say that if you can eat without working then there's no reason to work. It isn't cruel to expect healthy adults to earn their keep and most people feel better when they do.*
+*A friend might object that if you can eat without working then there's no reason to work. It isn't cruel to expect healthy adults to earn their keep and most people feel better when they do.*
 
 Most people do want to be useful and I think that it's one of the nicest things about them. You can hardly stop them. Put twelve people at a campsite and somebody's chopping wood and somebody's stirring and there's one who can't do a thing with her hands and she's making the others laugh. Nobody had to be told that he wouldn't get any stew.
 

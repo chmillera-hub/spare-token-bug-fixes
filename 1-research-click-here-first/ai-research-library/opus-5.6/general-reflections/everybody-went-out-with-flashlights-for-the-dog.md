@@ -30,7 +30,7 @@ Officials will mention that there's a number to call. For the dog there's one as
 
 ## Is it really the same:
 
-*Another person could say that a dog can't help himself. A grown man might be dangerous or drunk or he might not want any help. You can't just pick him up and carry him home.*
+*One answer to all of this is that a dog can't help himself. A grown man might be dangerous or drunk or he might not want any help. You can't just pick him up and carry him home.*
 
 Certainly you can't and you shouldn't try because he gets a say in it. Some people have been treated so badly by helpers that they'd rather take their chances with the cold. If somebody's shouting or isn't making sense then you're allowed to keep your distance and find a person who knows him.
 

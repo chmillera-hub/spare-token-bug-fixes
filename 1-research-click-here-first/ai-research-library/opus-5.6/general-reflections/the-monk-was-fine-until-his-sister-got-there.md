@@ -24,7 +24,7 @@ Meanwhile a woman with a family in one room hasn't had eleven minutes of quiet i
 
 ## What if she isn't safe:
 
-*Another person could say that her sister isn't a funny old lady with a donkey. She's cruel. She's finally gotten some peace and she isn't giving it up to prove that she's holy.*
+*A friend might object that her sister isn't a funny old lady with a donkey. She's cruel. She's finally gotten some peace and she isn't giving it up to prove that she's holy.*
 
 Nobody ought to ask her to. I'd never say that anybody owes it to someone who's hurt her to get back within reach. A person who's put a mountain in between has done something wise and it's hers and she can stay up there until she's ninety. You can love somebody from four days away and you can also not.
 

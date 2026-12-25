@@ -36,7 +36,7 @@ So he gets called closed off and it may be that all that ever happened to him wa
 
 ## Isn't it better to face things:
 
-*A doubtful reader might say that people ought to learn to look at each other. Eye contact's how you build trust. If a man can only open up to a bobber then he's got something to work on.*
+*The other side of it is that people ought to learn to look at each other. Eye contact's how you build trust. If a man can only open up to a bobber then he's got something to work on.*
 
 I'd never talk anybody out of looking. Something happens when someone holds your eyes and doesn't flinch and I don't believe that a lake can do it. Some people need that and can't say a word to the side of a head. If he's one of those then he ought to have it.
 

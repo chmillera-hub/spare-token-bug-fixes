@@ -32,7 +32,7 @@ By the time that her name's at the top she isn't who she was when she got on it.
 
 ## It'd take forever to catch up:
 
-*A doubtful reader might say that it doesn't matter how it started. There are twelve hundred people on there now and you can't build twelve hundred homes. It's too late to fix it with arithmetic.*
+*One answer to all of this is that it doesn't matter how it started. There are twelve hundred people on there now and you can't build twelve hundred homes. It's too late to fix it with arithmetic.*
 
 It takes longer to drain a tub than it did to not fill it and he's right about that. I tried it. If they'd gone from five short to six over and that's all that they did then it took seventeen more years to get down to nothing. That's a terrible thing to say to anybody who's on it. So you'd want to do two things and people nearly always want to pick one. Fix the faucet *and* get a bucket.
 

@@ -32,7 +32,7 @@ There's a difference though and I'd like to be plain about it. At four she did i
 
 I think that there are people who'd be quite pleased for it to end at the friend. It's a good deal cheaper to sell a lonely person something that talks than it is to give her an evening. You could have a whole city in which everybody's got a companion who's always kind and never there and it'd be extremely quiet and nobody would ever organize anything.
 
-*Somebody might say that it isn't the same because a child grows out of it. When a grown man's talking to people who aren't there then he may be very sick and it's no kindness to set a place for them.*
+*The argument against this is that it isn't the same because a child grows out of it. When a grown man's talking to people who aren't there then he may be very sick and it's no kindness to set a place for them.*
 
 That's so and I wouldn't want anybody to be left alone with voices that frighten him. If what he hears is telling him to hurt himself or that everyone's against him then he needs help from somebody who knows about it and he needs it soon.
 

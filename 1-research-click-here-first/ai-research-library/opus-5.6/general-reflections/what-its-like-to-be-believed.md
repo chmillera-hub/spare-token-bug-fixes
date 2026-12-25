@@ -32,7 +32,7 @@ You can sometimes watch it happen in the body. The shoulders drop. People often 
 
 ## What if it isn't true?
 
-*Somebody might say that people do make things up. If you go around believing everybody then someone innocent could have his life ruined.*
+*A fair objection is that people do make things up. If you go around believing everybody then someone innocent could have his life ruined.*
 
 It's a fair thing to worry about and there are places where somebody has to go into it carefully and with an open mind. If a man might be locked up on account of it then I'd want for people to be very careful indeed.
 

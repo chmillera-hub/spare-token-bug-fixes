@@ -24,7 +24,7 @@ I think that a good part of the matter's right there. If a thing's in somebody's
 
 ## The tablet's better:
 
-*A doubtful reader might say that this is sentimental. The new boilers have sensors. Someone with a tablet can fix ten in the time that it took that man to stand there and commune with one.*
+*Somebody on the other side might say that this is sentimental. The new boilers have sensors. Someone with a tablet can fix ten in the time that it took that man to stand there and commune with one.*
 
 He can and I'd be glad to have him if mine were out. I don't think that everybody ought to go back to doing things by touch because a lot of what people did like that was wrong and some of it killed somebody.
 

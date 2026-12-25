@@ -34,7 +34,7 @@ I don't mean that he didn't do it. For the rest of her life the woman behind the
 
 ## Somebody's got to be accountable:
 
-*Somebody might say that if you never blame anybody then nobody will take the job seriously. She gave him the wrong drug and a man's dead. You can't just say that it's the system's fault and go home.*
+*A fair objection is that if you never blame anybody then nobody will take the job seriously. She gave him the wrong drug and a man's dead. You can't just say that it's the system's fault and go home.*
 
 I'd never say that it was the *system* because there isn't any such person and that's a way of blaming nobody. What I'm asking for is a good deal *more* than what was done and I'd like for it to go to forty people in place of one. I'd want the man who thought up the nine patients to sit in a room with the dead man's wife. It'd be a lot more work and he's the one who could change the number.
 

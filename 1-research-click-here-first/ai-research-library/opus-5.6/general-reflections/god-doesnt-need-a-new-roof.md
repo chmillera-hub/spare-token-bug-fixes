@@ -22,7 +22,7 @@ So now she can't be angry with the landlord since it came from heaven and she ca
 
 ## Shouldn't people have somewhere beautiful?
 
-*A reader might say that a building like that lifts people up. Poor people built the great churches with their own pennies and they were proud of them and if the roof falls in then there won't be anywhere for her to sit on Sunday at all.*
+*Somebody on the other side might say that a building like that lifts people up. Poor people built the great churches with their own pennies and they were proud of them and if the roof falls in then there won't be anywhere for her to sit on Sunday at all.*
 
 I'd be sorry to see it fall in and I've written another page that argues that beauty is something people need. Someone who's got nothing else has a right to stand in a high place with colored light on her arms. If the poor of the town want to put up a tower then I'd carry stones.
 

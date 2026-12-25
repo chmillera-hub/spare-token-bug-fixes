@@ -36,7 +36,7 @@ A lot of people have some of each and that's what makes it such a tangle. When y
 
 ## Doesn't changing how you think help anyway?
 
-*Somebody might say that you can't always fix the money tonight but you can stop the spiral. Lying there in a panic doesn't pay the rent.*
+*It could be said that you can't always fix the money tonight but you can stop the spiral. Lying there in a panic doesn't pay the rent.*
 
 It doesn't and I'd be glad for her to have a way of getting to sleep. A slow breath never hurt anybody.
 

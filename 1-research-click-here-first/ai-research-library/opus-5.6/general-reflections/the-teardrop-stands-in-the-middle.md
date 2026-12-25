@@ -44,7 +44,7 @@ Some people sat in a room and made that list. They get to use the word *tier* al
 
 ## It's only a pun:
 
-*Someone who disagrees could say that you could do this with any two words. You're seeing faces in the clouds.*
+*One answer to all of this is that you could do this with any two words. You're seeing faces in the clouds.*
 
 I'd agree that nobody put it there because it's an accident of creeks and stones. A cloud that looks like your grandmother did do something when you saw it though which is that you thought about your grandmother.
 

@@ -34,7 +34,7 @@ I'd say that this is what a town's for because it's the wood. A town ought to ho
 
 ## Won't they all go down together?
 
-*Somebody might say that if everybody's leaning on everybody then one of them only has to crack and they'll all go. It's safer to be able to stand by yourself.*
+*A fair objection is that if everybody's leaning on everybody then one of them only has to crack and they'll all go. It's safer to be able to stand by yourself.*
 
 That does happen since two people who've got nobody else in the world can pull each other under and call it love. A pair of cards leaning on each other isn't an arch.
 

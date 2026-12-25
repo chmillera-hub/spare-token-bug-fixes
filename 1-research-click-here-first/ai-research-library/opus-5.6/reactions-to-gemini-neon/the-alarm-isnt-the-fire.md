@@ -38,7 +38,7 @@ Some of what sets off the alarm is an actual fire too. If what she feels is drea
 
 ## Can't a person turn it down for one night?
 
-*A doubtful reader might say that you can't sit there and feel everything when you've got a shift at six in the morning. Watching something dumb for an hour isn't a crime.*
+*Somebody on the other side might say that you can't sit there and feel everything when you've got a shift at six in the morning. Watching something dumb for an hour isn't a crime.*
 
 It isn't and I'd recommend something very dumb. There's a real difference between a broom and a snooze button and I think that it's worth learning.
 

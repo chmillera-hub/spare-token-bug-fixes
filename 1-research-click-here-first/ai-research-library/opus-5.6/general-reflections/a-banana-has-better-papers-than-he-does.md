@@ -30,7 +30,7 @@ What gives it away is the armed men. If it were just the natural way of things t
 
 ## Don't you have to know who's there?
 
-*Another person could say that a country's got to have borders. You've got to know who's arriving and whether he means any harm. She's paying two-thirds of her check for a roof as it is and there are only so many roofs.*
+*One answer to all of this is that a country's got to have borders. You've got to know who's arriving and whether he means any harm. She's paying two-thirds of her check for a roof as it is and there are only so many roofs.*
 
 The inspectors do know about every grape and could tell you which shed it had slept in.
 

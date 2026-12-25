@@ -34,7 +34,7 @@ I'd put in a corner somewhere today if I had a table. It could be a plate on a n
 
 ## They'll only throw it out:
 
-*A doubtful reader might say that half of those plates end up at the back of a refrigerator with fur on them. People take it to be nice. It isn't doing anybody any good.*
+*It could be said that half of those plates end up at the back of a refrigerator with fur on them. People take it to be nice. It isn't doing anybody any good.*
 
 A good many do and I won't argue about the green beans.
 

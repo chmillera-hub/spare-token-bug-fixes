@@ -44,7 +44,7 @@ I'd say that everybody needs three things because you need to eat and you need a
 
 That isn't a sickness since it's simply the next thing on the list. If a man had a sandwich and was still thirsty then you wouldn't tell him that he'd been spoiled by the sandwich.
 
-*A reader might say that he* did *go and chop wood. He got off the couch and learned to fix engines and it saved his life. It wasn't a person because it was the engine.*
+*One answer to all of this is that he* did *go and chop wood. He got off the couch and learned to fix engines and it saved his life. It wasn't a person because it was the engine.*
 
 I'm glad and I'd never try to take that engine away from him. It's a very good feeling when something's stuck and then it isn't and I'm sure that some people do need more rough things under their hands.
 

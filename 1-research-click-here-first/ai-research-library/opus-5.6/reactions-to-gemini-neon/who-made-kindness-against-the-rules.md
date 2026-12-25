@@ -34,7 +34,7 @@ Something simple could go in the middle which is to *ask.* Do you want a hug or 
 
 ## Don't bad things happen when people trust?
 
-*Another person could say that children get hurt by the nice man who offered to babysit and that food poisoning kills people. You can't just tell everybody to relax.*
+*A friend might object that children get hurt by the nice man who offered to babysit and that food poisoning kills people. You can't just tell everybody to relax.*
 
 I'd never tell anybody to relax about her child. A good part of what keeps children from being hurt is grown people who pay attention and aren't too polite to say so.
 

@@ -36,7 +36,7 @@ There must be a great many more like her whom nobody wrote about. Some of them a
 
 ## Aren't those rules there to protect people?
 
-*Another person could say that a bank can't have its workers meeting customers in parking lots. What if he'd been dangerous? Those rules exist because somebody got hurt once and he'd feel terrible if one of his people was killed over something nice.*
+*It could be said that a bank can't have its workers meeting customers in parking lots. What if he'd been dangerous? Those rules exist because somebody got hurt once and he'd feel terrible if one of his people was killed over something nice.*
 
 That's a real worry and I wouldn't want her to get hurt either. So write a rule that would get the man home. Let the woman on the phone release twenty dollars of his own check when he's stranded. Let her call the gas station and pay for it from her desk. Thinking of something like that would take about four minutes. If you were truly scared for her then you'd fix it so that nobody ever had to drive out there.
 

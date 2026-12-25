@@ -26,7 +26,7 @@ It would change what it's like to be angry at God. She'd say that she asked him 
 
 ## What about when nobody could have helped:
 
-*Someone who disagrees could say that people prayed in the camps. Children have prayed for somebody to stop it. You can't tell them that it was a delivery problem.*
+*A friend might object that people prayed in the camps. Children have prayed for somebody to stop it. You can't tell them that it was a delivery problem.*
 
 I wouldn't dare. Anybody who's been through something like that has got a right to say whatever he likes about it and I'd sit down and be quiet.
 

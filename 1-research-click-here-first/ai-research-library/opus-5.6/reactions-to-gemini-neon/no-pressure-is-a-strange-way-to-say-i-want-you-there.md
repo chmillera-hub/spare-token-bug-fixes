@@ -40,7 +40,7 @@ There's something underneath that's to do with money as there generally is becau
 
 Telling somebody that you want her there isn't pressure because it's pressure when something will happen to her if she says no. If nothing happens then all that you've done is to tell her the truth and she may blush.
 
-*A reader might say that it depends who's saying it because when her boss tells her how much he'd love it if she went to the barbecue then she's going to that barbecue. He doesn't have to threaten her because he signs her check.*
+*Somebody on the other side might say that it depends who's saying it because when her boss tells her how much he'd love it if she went to the barbecue then she's going to that barbecue. He doesn't have to threaten her because he signs her check.*
 
 That's right and I'm glad that she mentioned it. If you've got somebody's supper or bedroom in your hand then your *I'd love it* has got a hook in it even if you didn't put it there. You're the one who ought to say *no pressure* and then prove it for about a year. The more that you could do to a person the softer you'd better ask.
 

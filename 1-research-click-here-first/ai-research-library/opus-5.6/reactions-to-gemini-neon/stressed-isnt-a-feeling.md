@@ -30,7 +30,7 @@ I think that's why there are so many gray words now such as *burnout* and *strai
 
 ## What about people who don't have the words?
 
-*A doubtful reader might say that some folks were raised without that vocabulary and some feelings really are vague. Demanding that a person be precise when she's hurting could feel like being quizzed.*
+*The argument against this is that some folks were raised without that vocabulary and some feelings really are vague. Demanding that a person be precise when she's hurting could feel like being quizzed.*
 
 I'd never demand it. If she's at the bottom of a hole then nobody should shout down for a more exact description. If she just makes a noise and leans on you then that's perfectly clear and doesn't need any English at all.
 

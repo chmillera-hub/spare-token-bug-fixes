@@ -42,7 +42,7 @@ So there is a process and they're telling the truth about that. Somebody with no
 
 ## The woman on the corner:
 
-*Somebody might say that she walks her little girl to school on that street. There were needles and there was a fire and a man yelled something at them. She votes for the nicest people she can find and she cried when she called the city. What's she supposed to do?*
+*A fair objection is that she walks her little girl to school on that street. There were needles and there was a fire and a man yelled something at them. She votes for the nicest people she can find and she cried when she called the city. What's she supposed to do?*
 
 A sidewalk's no place for anybody to live and the people who are living on it would be the first ones to tell her so.
 

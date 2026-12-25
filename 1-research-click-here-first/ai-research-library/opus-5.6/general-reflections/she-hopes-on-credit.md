@@ -26,7 +26,7 @@ I'd call that *mining.* Then when it's run out officials will announce a crisis 
 
 ## Don't people die without it:
 
-*Somebody might say that there was a man who'd been in the camps and that he could tell who'd be gone in the morning because they'd given up. You've got to have hope.*
+*A friend might object that there was a man who'd been in the camps and that he could tell who'd be gone in the morning because they'd given up. You've got to have hope.*
 
 I know that one and I'd never argue with anybody who'd been there. People do seem to die of losing it.
 

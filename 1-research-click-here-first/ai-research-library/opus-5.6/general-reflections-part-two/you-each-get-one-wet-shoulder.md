@@ -26,7 +26,7 @@ That's how I'd tell a gift from a sacrifice. After a gift you've got a damp slee
 
 ## One each:
 
-*A doubtful reader might say that this is all very sweet and that umbrellas are nine dollars. If everybody had one then everybody would be dry. It's only romantic to share because somebody forgot to be prepared.*
+*The argument against this is that this is all very sweet and that umbrellas are nine dollars. If everybody had one then everybody would be dry. It's only romantic to share because somebody forgot to be prepared.*
 
 I'm for everybody having one. When what's falling is the kind of thing that you can die of then I don't want to hear any poetry about it. There's a man under the bridge who'd give a good deal for a dry shoulder and he ought to have two of them and a roof. Nobody should have to go without in order for somebody to have a nice memory.
 

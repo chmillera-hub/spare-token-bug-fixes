@@ -16,7 +16,7 @@ If the walls of all of the bathrooms in one city could be read then I'd expect i
 
 ## Is it good for him:
 
-*Another person could say that this is just going around and around. He'd be healthier if he let it go.*
+*A friend might object that this is just going around and around. He'd be healthier if he let it go.*
 
 There is a kind of going over it that doesn't do anybody any good. If it's the same nine words for the four hundredth time and he can't sleep and feels smaller with each lap then he's stuck and it helps to have somebody reach in there and pull. That often goes along with being depressed and people do get better from it.
 

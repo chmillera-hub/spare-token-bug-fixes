@@ -40,7 +40,7 @@ I'm not saying that somebody ought to just quit sending the check. The schooltea
 
 ## It isn't like a kitchen:
 
-*Another person could say that this is too simple. A country isn't a household because it makes its own money. Debt isn't always bad since it builds things. If you taxed the rich more then they'd just leave.*
+*Somebody on the other side might say that this is too simple. A country isn't a household because it makes its own money. Debt isn't always bad since it builds things. If you taxed the rich more then they'd just leave.*
 
 I'd agree with him about the first part and I wish that he'd say it louder. The people at the microphone are the ones who keep saying that a country's like a kitchen and I've noticed that it tends to be when it's about the lunches. When it's a bomber then nobody brings up his grandmother's cookie jar.
 

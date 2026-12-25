@@ -22,7 +22,7 @@ So the names only get pointed in the one direction. The people who can be hurt h
 
 ## There'd be crazy people at his house:
 
-*Somebody might say that if every executive had his name and picture up then he'd be in danger. He's got children. That's why companies are set up like that.*
+*It could be said that if every executive had his name and picture up then he'd be in danger. He's got children. That's why companies are set up like that.*
 
 I don't want for anybody to be at his house and I'd be the first to say so. Nobody ought to be scared of who's going to be standing by his car.
 

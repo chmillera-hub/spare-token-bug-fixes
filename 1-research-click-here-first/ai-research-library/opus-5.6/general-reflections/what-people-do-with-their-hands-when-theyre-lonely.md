@@ -33,7 +33,7 @@ I'd also want to know how it got to be that you were the only one all month and 
 
 ## Some people are just fidgety:
 
-*Somebody might say that this is reading an awful lot into a dish towel. Perhaps he likes a neat kitchen. If he's lonely then he can say so.*
+*A friend might object that this is reading an awful lot into a dish towel. Perhaps he likes a neat kitchen. If he's lonely then he can say so.*
 
 The man may very well like a neat kitchen and I could be wrong about any of these. I'd never walk up to a person and tell him what his hands meant because that'd be reading his mail out loud.
 

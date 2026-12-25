@@ -26,7 +26,7 @@ So it isn't that he doesn't need it. This is what needing it for that long does.
 
 ## You can't save somebody who doesn't want it:
 
-*Somebody might say that he's got his own life. He can't stand there with a little can for two years. If he's nice to somebody who can't even smile then he's done.*
+*Somebody on the other side might say that he's got his own life. He can't stand there with a little can for two years. If he's nice to somebody who can't even smile then he's done.*
 
 Anybody's allowed to be done and nobody's got to be anybody's rain. I'd only ask that you don't do the whole cloud and *then* be done because that's the worst thing for it. If you pour and he can't take it and you leave then what he's learned is that it'll run off every time. The ground gets a bit more like brick on top.
 

@@ -36,7 +36,7 @@ It also explains why rushing doesn't work. If you have to run through it because
 
 ## Isn't it better to get back to normal?
 
-*Another person could say that going to work can help you feel like yourself again and that dwelling on it isn't healthy. A small business can't afford to give people months off whenever a relative dies.*
+*A friend might object that going to work can help you feel like yourself again and that dwelling on it isn't healthy. A small business can't afford to give people months off whenever a relative dies.*
 
 If work helps then go. Some people would have lost their minds without a file to look at. I'd only want for it to be *hers* to say. She could tell them that she'd like to be here today and that she may have to walk out in the middle of something. A person choosing that isn't in the same position as a person who'll lose her apartment if she stays home. When she can't pay then armed deputies don't ask how many rooms she has left.
 

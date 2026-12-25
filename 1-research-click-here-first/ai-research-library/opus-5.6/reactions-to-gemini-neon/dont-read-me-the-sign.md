@@ -26,7 +26,7 @@ What a slogan does is to stand in for the thing. After it's been said out loud a
 
 ## Couldn't you knock down anything that way?
 
-*Somebody might say that nothing lives up to its ideals. If you throw out every group that's fallen short of what's on its wall then nobody would be left and sometimes a good slogan is what people use to drag a place toward being better.*
+*One answer to all of this is that nothing lives up to its ideals. If you throw out every group that's fallen short of what's on its wall then nobody would be left and sometimes a good slogan is what people use to drag a place toward being better.*
 
 I think that he's right and it's the best use for one that there is. A lot of the finest things that people have ever pulled off began with somebody holding up the brochure and reading it aloud. *It says here that everybody was created equal.* She read them their own sign until they turned red. So I'd hang on to it and carry it around to the back with me.
 

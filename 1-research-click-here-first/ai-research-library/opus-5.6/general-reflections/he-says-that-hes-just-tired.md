@@ -25,7 +25,7 @@ They've done a thorough job on him. He'll tell you that he isn't a person who ha
 
 ## He'd say so if it was serious:
 
-*A doubtful reader might say that men don't want to be interrogated. If he says that he's tired then let him be tired. You'll only make him feel as though there's something wrong with him.*
+*The other side of it is that men don't want to be interrogated. If he says that he's tired then let him be tired. You'll only make him feel as though there's something wrong with him.*
 
 I wouldn't interrogate him. If you sat him down across a table and looked him in the eye and asked what he's *feeling* then he'd go right up the chimney. He really doesn't know since you've asked for something that nobody ever let him have.
 

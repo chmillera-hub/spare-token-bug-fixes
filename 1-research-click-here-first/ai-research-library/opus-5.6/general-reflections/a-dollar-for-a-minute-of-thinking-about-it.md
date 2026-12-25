@@ -32,7 +32,7 @@ It gets worse if you think about it. The people who could see to it that nobody 
 
 ## She could save it:
 
-*Someone who disagrees could say that it's a bad deal no matter how you dress it up. Some people spend five hundred dollars a year. It could be an emergency fund. You're making something pretty out of a thing that preys on desperate people.*
+*Somebody on the other side might say that it's a bad deal no matter how you dress it up. Some people spend five hundred dollars a year. It could be an emergency fund. You're making something pretty out of a thing that preys on desperate people.*
 
 It does prey on them and I'd shut it down tomorrow if I could give her something better on the way out of the door. One kind of it has got nothing dreamy about it at all and in that kind a man's in there with his whole check and his hands are shaking. He needs somebody to sit with him and I'm not being cute about that one.
 

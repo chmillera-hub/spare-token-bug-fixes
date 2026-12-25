@@ -36,7 +36,7 @@ There are a great many men like that and you'd only have to walk down your own s
 
 I don't say that an employer sat down and planned the back slap. I say that when a fear's profitable to whoever's in charge then nobody goes out of his way to cure it.
 
-*A doubtful reader might say that he doesn't need to say it because he helped his friend to move three times and he sat up with him when his father died so he knows.*
+*A friend might object that he doesn't need to say it because he helped his friend to move three times and he sat up with him when his father died so he knows.*
 
 I'd bet that he does know and that's a very good friend because I'd want him about if my father died.
 

@@ -26,7 +26,7 @@ The number's gone with it and that's the part which people don't see. For ninete
 
 ## He could go to the library:
 
-*Somebody might say that he could borrow a phone for a minute. You can't expect a company to keep one up for one man with three quarters.*
+*A fair objection is that he could borrow a phone for a minute. You can't expect a company to keep one up for one man with three quarters.*
 
 The library's where he does go and it's about the last place on earth where nobody asks what you're there for. It's shut on Sundays and that's when her birthday was.
 

@@ -30,7 +30,7 @@ More of the Americans who fought in the recent wars have died afterward by their
 
 ## People have always done it though:
 
-*A doubtful reader might say that you've only got to open a history book. There's been slaughter in every century and plenty of it was done by people who hadn't had any training at all.*
+*Somebody on the other side might say that you've only got to open a history book. There's been slaughter in every century and plenty of it was done by people who hadn't had any training at all.*
 
 I'm not trying to say that there isn't any anger in people since someone who's drunk and frightened can kill somebody in four seconds and children hit each other over a truck.
 

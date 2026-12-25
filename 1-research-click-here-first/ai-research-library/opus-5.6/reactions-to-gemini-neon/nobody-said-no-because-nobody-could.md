@@ -30,7 +30,7 @@ If somebody did that to you with his hands then I'd like to say it in so many wo
 
 ## Then does anybody ever agree to anything?
 
-*A reader might say that everyone has bills. If needing money means that you can't consent to a job then every worker in the world is a slave and that's insulting to people who like their work.*
+*It could be said that everyone has bills. If needing money means that you can't consent to a job then every worker in the world is a slave and that's insulting to people who like their work.*
 
 I'd be careful there because it *is* insulting to go up to a person who's proud of what she does and tell her that she didn't choose it. She did choose it because people make choices inside of a fence and they make them with a good deal of courage.
 

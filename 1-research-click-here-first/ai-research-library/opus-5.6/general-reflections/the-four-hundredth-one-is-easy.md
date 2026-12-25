@@ -36,7 +36,7 @@ If there's a child anywhere who's *good* at it then that ought to be what finall
 
 ## You've got to have a thick skin:
 
-*Another person could say that these jobs have to be done. If cops and nurses and soldiers fell to pieces over every case then nothing would get done. Being professional means that you leave your feelings at the door.*
+*The argument against this is that these jobs have to be done. If cops and nurses and soldiers fell to pieces over every case then nothing would get done. Being professional means that you leave your feelings at the door.*
 
 I want for the nurse to be able to find the vein. I'd ask him to look at what it's *for* though. She turned it down so that she could help somebody and she can turn it up again when she's washing her hands. Some of them go in the supply closet and cry for four minutes and go out and do it some more. She's sad and that's another thing from being worn away.
 

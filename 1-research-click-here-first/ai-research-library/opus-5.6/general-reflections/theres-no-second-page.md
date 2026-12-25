@@ -40,7 +40,7 @@ When you run into a sentence that quits right before the expensive part I'd say 
 
 ## A separate issue:
 
-*Somebody might say that a judge can only rule on what's in front of her. Whether they've got somewhere to go is sad but it's a separate issue. You can't make a landlord house people for free because the city failed.*
+*A fair objection is that a judge can only rule on what's in front of her. Whether they've got somewhere to go is sad but it's a separate issue. You can't make a landlord house people for free because the city failed.*
 
 It isn't all his to fix and I wouldn't put it on one old lady who's renting out her upstairs. It belongs to everybody and that's why I'd want for it to be *written down.*
 

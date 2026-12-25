@@ -30,7 +30,7 @@ If you looked down that line for quite a way then I think that you'd find a good
 
 ## Actions have consequences:
 
-*Somebody might say that children have to learn that there are rules. If he disrupts the class for everybody else then he should lose something. In the real world you don't get rewarded for acting up.*
+*Somebody on the other side might say that children have to learn that there are rules. If he disrupts the class for everybody else then he should lose something. In the real world you don't get rewarded for acting up.*
 
 Recess isn't a reward though. You could as well say that if he had some lunch then he'd be getting rewarded for being hungry.
 

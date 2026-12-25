@@ -30,7 +30,7 @@ It's such a neat trick because she ends up suspecting everybody in her own house
 
 ## Would you rather that it cost more?
 
-*Someone who disagrees could say that she runs a plant and that oats went up and so did diesel. She gave everyone on the floor a raise and she'd do it again. The big store told her that a dollar more would lose her the shelf. So she took out an ounce and four hundred people still have a job.*
+*A friend might object that she runs a plant and that oats went up and so did diesel. She gave everyone on the floor a raise and she'd do it again. The big store told her that a dollar more would lose her the shelf. So she took out an ounce and four hundred people still have a job.*
 
 I believe her. If oats went up then they went up and I wouldn't want for her to lose the shelf. When she's got the same choice again I'd ask her to put it on the front. *There's less in here than there was. Oats went up. We're sorry about it.* I think that people would take that quite well since it's how you'd tell a neighbor.
 

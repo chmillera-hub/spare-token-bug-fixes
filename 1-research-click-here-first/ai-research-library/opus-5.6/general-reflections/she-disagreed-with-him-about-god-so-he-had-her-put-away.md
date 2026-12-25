@@ -42,7 +42,7 @@ It lands on someone else as well. A woman's reading along who takes a pill every
 
 ## What if he is sick:
 
-*A doubtful reader might say that her brother talked about God for three weeks straight and quit sleeping and gave away his car. Everybody said that he was being spiritual and he wound up on a roof. She'd have given anything if one person had said something.*
+*Somebody on the other side might say that her brother talked about God for three weeks straight and quit sleeping and gave away his car. Everybody said that he was being spiritual and he wound up on a roof. She'd have given anything if one person had said something.*
 
 I'd never want for anybody to keep quiet about a brother who isn't sleeping and who's on a roof. Look at what she's wishing for though. She wishes that somebody had gone to *him.* She didn't need for a stranger to yell it across a room. She needed for somebody who loved him to notice that he hadn't slept or eaten and to go and sit down next to him. That's about whether he was safe and it isn't about whether his ideas were odd.
 

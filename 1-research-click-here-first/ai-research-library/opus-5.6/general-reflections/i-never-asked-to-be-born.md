@@ -34,7 +34,7 @@ There's an answer that people give and it's that she can do things now. She can 
 
 ## Nobody asked for any of it:
 
-*Someone who disagrees could say that he didn't ask either and he got up and went to work. That's life. You're not owed anything. You make the best of it like everybody else had to.*
+*Somebody on the other side might say that he didn't ask either and he got up and went to work. That's life. You're not owed anything. You make the best of it like everybody else had to.*
 
 So he did and I'd like to know who told him that he wasn't owed anything because I think that somebody took something from him. As a little boy he was brought here with nothing on and it was cold and he was told that it was his own lookout. He made the best of it and I take my hat off and I'd bet that it cost him a great deal that he's never gotten to say.
 

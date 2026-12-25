@@ -30,7 +30,7 @@ It's a useful test for a card or a speech or a mission statement. Go through it 
 
 ## Four new tires:
 
-*A doubtful reader might say that not everybody's a talker. Her dad never asked her how she felt in his life but he put new tires on her car. You can't say that this wasn't love.*
+*Somebody on the other side might say that not everybody's a talker. Her dad never asked her how she felt in his life but he put new tires on her car. You can't say that this wasn't love.*
 
 It was and I'd never say otherwise. He was scared about her out there in the snow and couldn't say so and he got down on his back in a driveway. If she knows how to read that then she's got something that some people never get.
 

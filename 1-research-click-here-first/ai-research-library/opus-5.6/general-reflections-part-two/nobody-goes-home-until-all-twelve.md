@@ -34,7 +34,7 @@ I'd like to know what would happen if you took that same table and moved it up t
 
 ## You'd never get anything done:
 
-*Somebody might say that this would take forever. One crank could hold up the whole town. There's a reason why people vote.*
+*A fair objection is that this would take forever. One crank could hold up the whole town. There's a reason why people vote.*
 
 One crank could and it's happened that a room like that got stuck and had to be let go. For whether to paint the bench green I'd vote and go to lunch.
 

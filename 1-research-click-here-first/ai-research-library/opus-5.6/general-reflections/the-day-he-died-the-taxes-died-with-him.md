@@ -32,7 +32,7 @@ I've begun to go by that. When a rule's about poor people then it'll often be wr
 
 ## It's a tax on a family's grief:
 
-*Another person could say that people shouldn't have to sell the family farm to pay the government because Dad died. He already paid taxes on that money once. It's a death tax.*
+*A friend might object that people shouldn't have to sell the family farm to pay the government because Dad died. He already paid taxes on that money once. It's a death tax.*
 
 I'd never want anybody's farm to be sold out from under them. If that's the worry then lawmakers could say that the first few million doesn't count or that it doesn't count as long as the family's working the land. That's been suggested lots of times.
 

@@ -28,7 +28,7 @@ That goes for things which don't look like history as well. Before a city sends 
 
 ## Don't you have to call people something?
 
-*A reader might say that a doctor needs a diagnosis. If you're trying to get money for people without homes then you have to have a name for whom it's for and changing the words every ten years doesn't get anybody a bed.*
+*Somebody on the other side might say that a doctor needs a diagnosis. If you're trying to get money for people without homes then you have to have a name for whom it's for and changing the words every ten years doesn't get anybody a bed.*
 
 I agree with the last part more than nearly anyone. People can argue for an hour about which term is the polite one in a warm room with muffins. The man outside would like one of the muffins. If a new word is only a softer hand on the same bell then it hasn't helped him.
 

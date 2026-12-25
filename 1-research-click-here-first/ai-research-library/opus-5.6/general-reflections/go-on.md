@@ -32,7 +32,7 @@ Nobody took her money right then or her house. A small thing got said in a kitch
 
 ## Some people never need to be asked:
 
-*Another person could say that you don't know his uncle. If you told him to go on then he'd be there until Easter. Some people ought to be hearing "wrap it up."*
+*A friend might object that you don't know his uncle. If you told him to go on then he'd be there until Easter. Some people ought to be hearing "wrap it up."*
 
 I think that there's one in nearly everybody's family. I've got a thought about him and it's only a guess. He may go on like that because in his whole life nobody's ever told him to. He's never once had the sense that somebody was *waiting* for the next part. So he can't leave a gap since if he did then he'd lose the floor and he might not get it back for a year. He's talking as a man runs for a bus.
 

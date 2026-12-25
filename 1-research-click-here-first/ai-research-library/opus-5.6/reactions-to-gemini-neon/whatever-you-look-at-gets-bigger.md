@@ -34,7 +34,7 @@ So she thinks that she's choosing what to look at because she's got a thumb. Wha
 
 ## Isn't the internet how some people found anybody at all?
 
-*Another person could say that if you're gay in a small town or have a rare disease then the person who understands you might be a thousand miles away. The neighbor isn't automatically better because he's close.*
+*The other side of it is that if you're gay in a small town or have a rare disease then the person who understands you might be a thousand miles away. The neighbor isn't automatically better because he's close.*
 
 I'm glad that somebody's holding me to that because it's as true as anything on this page. There are people who are alive because a person whom they'd never met wrote *me too* at three in the morning from another country. If she's looking at somebody and he's looking at her then the sun got there and I don't care how much wire is in between.
 

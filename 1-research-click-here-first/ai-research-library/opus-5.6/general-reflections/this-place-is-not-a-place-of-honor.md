@@ -44,7 +44,7 @@ You can't clean up something that everybody has agreed isn't there. A plain sign
 
 ## Isn't it better left alone?
 
-*A doubtful reader might say that she's old and that it's over and done with. If she's managed to keep it down for sixty years then why would you go and stir it up? Some things ought to go into the ground with the person.*
+*One answer to all of this is that she's old and that it's over and done with. If she's managed to keep it down for sixty years then why would you go and stir it up? Some things ought to go into the ground with the person.*
 
 If she'd like for it to go with her then that's hers to decide and nobody's got a right to dig it up. I'd never want for an old woman to be cornered at a holiday by somebody with a tape recorder.
 

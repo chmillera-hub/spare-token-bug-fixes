@@ -32,7 +32,7 @@ I'd ask it the other way about as well because it gets done in that direction to
 
 ## Suppose that he didn't mean to:
 
-*A doubtful reader might say that he's nine and he was running. Half of the time nobody meant any harm. If you go around looking for a foot in everything then you'll be angry for your whole life.*
+*A friend might object that he's nine and he was running. Half of the time nobody meant any harm. If you go around looking for a foot in everything then you'll be angry for your whole life.*
 
 I'd guess that he didn't mean very much by it and I'd still have him walk back there. He doesn't need to be hollered at and nobody's got to make him say a word that he doesn't feel. What he hasn't got is any idea of what was there. If she could stand it then she might show him where the kitchen was and which part was for the horses. I've got a feeling that a good many feet would slow down if they'd ever once been given the tour.
 

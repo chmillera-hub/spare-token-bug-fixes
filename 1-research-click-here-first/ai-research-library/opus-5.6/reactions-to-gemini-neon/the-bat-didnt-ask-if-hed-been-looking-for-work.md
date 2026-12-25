@@ -34,7 +34,7 @@ There is something in it for her because she gets to live in a place where that 
 
 It isn't a small thing because it means that she can miss a night. She can have a bad week and only needs to go and hang there. A whole country of people with more food than has ever been piled up in one place lies awake because each one's a couple of paychecks from the sidewalk. I don't know how you'd show it on a chart that a bat sleeps better than an accountant.
 
-*Another person could say that they only do it for the ones whom they know. There are perhaps a dozen of them so you can't run a country of three hundred million like that. If a stranger flew in then they'd let him drop.*
+*It could be said that they only do it for the ones whom they know. There are perhaps a dozen of them so you can't run a country of three hundred million like that. If a stranger flew in then they'd let him drop.*
 
 That's about right because they do it the most for those that they've hung next to and groomed. A new one's got to be about the place for a while first.
 

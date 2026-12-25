@@ -36,7 +36,7 @@ So people hand over their own eyes in order to be allowed to stay in the room. I
 
 ## Doesn't everybody throw this word around?
 
-*A reader might say that disagreeing with a person or remembering something differently isn't an attack. Memory's unreliable and sometimes you really are overreacting.*
+*The other side of it is that disagreeing with a person or remembering something differently isn't an attack. Memory's unreliable and sometimes you really are overreacting.*
 
 That belongs right next to the rest of this page. Two people can walk away from one supper with two different suppers in their heads and neither of them is lying. If every "I don't remember it like that" were called an attack then nobody could say anything.
 

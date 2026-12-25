@@ -30,7 +30,7 @@ Another sort isn't wounded at all and only has a good deal riding on it. If feed
 
 ## Isn't some of it really childish?
 
-*Somebody might say that a lot of dreamers never did the arithmetic. Real problems are complicated and it isn't cruel to say that a thing's unrealistic.*
+*The argument against this is that a lot of dreamers never did the arithmetic. Real problems are complicated and it isn't cruel to say that a thing's unrealistic.*
 
 It isn't cruel to say so with reasons and I'd want to hear them. Saying that a plan costs too much is a claim and somebody can check it.
 

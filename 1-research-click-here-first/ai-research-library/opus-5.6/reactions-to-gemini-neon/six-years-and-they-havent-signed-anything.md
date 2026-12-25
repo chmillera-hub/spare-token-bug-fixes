@@ -26,7 +26,7 @@ It'd take all afternoon and people would sit up very straight. I'd bet that if i
 
 ## Hasn't it always been scary?
 
-*Somebody might say that this is what makes it mean something. People got married in the Depression with nothing and if you wait until it's safe then you'll never do anything. Sometimes it really is only a fear of being close.*
+*The other side of it is that this is what makes it mean something. People got married in the Depression with nothing and if you wait until it's safe then you'll never do anything. Sometimes it really is only a fear of being close.*
 
 Sometimes it is. There's a jump in it no matter what and nobody can take the jump out for you. If a person has everything under him that he could want and he's still got one foot out of the door after nine years then she ought to believe the foot.
 

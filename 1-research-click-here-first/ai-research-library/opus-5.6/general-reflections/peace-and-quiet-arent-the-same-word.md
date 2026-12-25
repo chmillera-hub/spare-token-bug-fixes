@@ -32,7 +32,7 @@ There's an old complaint from somebody who'd watched an empire at work. He said 
 
 ## Isn't shouting just as bad?
 
-*Another person could say that she grew up in a house where everybody screamed and that there wasn't anything peaceful about it. She'd have given her right arm for that white house and its clock.*
+*Somebody on the other side might say that she grew up in a house where everybody screamed and that there wasn't anything peaceful about it. She'd have given her right arm for that white house and its clock.*
 
 I believe her and I'm not saying that noise is good. There's a kind of racket that's one person's anger filling up all of the rooms while everyone else is hiding under it. If you listen to that house carefully then you'll find that it's really a very quiet one with a single loud man in it.
 

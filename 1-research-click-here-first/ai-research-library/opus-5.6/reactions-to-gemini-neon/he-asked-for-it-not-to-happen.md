@@ -28,7 +28,7 @@ The one who believes it gets hurt twice since he's in pain and he's also alone. 
 
 ## Didn't he go through with it?
 
-*A reader might say that he accepted it in the end and that this is the point. You bear suffering when it's for something greater and if everyone begged to be spared then nobody would ever do anything brave.*
+*One answer to all of this is that he accepted it in the end and that this is the point. You bear suffering when it's for something greater and if everyone begged to be spared then nobody would ever do anything brave.*
 
 He did go and he'd gone there shaking. I'd say that nobody has ever done a brave thing any other way because if you aren't scared then it's only a walk.
 

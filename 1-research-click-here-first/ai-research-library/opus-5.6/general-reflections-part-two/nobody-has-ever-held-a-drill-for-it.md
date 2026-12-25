@@ -34,7 +34,7 @@ Two friends could do one over lunch. "If I ever told you that I was thinking abo
 
 ## Wouldn't it frighten people?
 
-*Another person could say that this is morbid. You'd be putting terrible ideas into children's heads and life's difficult enough without rehearsing the worst parts of it.*
+*One answer to all of this is that this is morbid. You'd be putting terrible ideas into children's heads and life's difficult enough without rehearsing the worst parts of it.*
 
 I've wondered about that and I notice that no one says it about the fire. Most of those children aren't more frightened of fire on account of the drill. They're rather bored by it and I think that being bored by a thing is about the best protection from it that you can have.
 

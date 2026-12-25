@@ -32,7 +32,7 @@ It ought to be about the cheapest thing in the world to give anybody. It doesn't
 
 ## People manage on less:
 
-*Someone who disagrees could say that plenty of people sleep badly and get up and do what's got to be done. New mothers do it and so do nurses and soldiers. You can't tell people that they need eight hours and a clean conscience before they're allowed to begin again.*
+*A friend might object that plenty of people sleep badly and get up and do what's got to be done. New mothers do it and so do nurses and soldiers. You can't tell people that they need eight hours and a clean conscience before they're allowed to begin again.*
 
 That's so and I've got nothing but respect for whoever's standing at that window with her shoes on. She'll go in to work and she'll be good at it. I wouldn't want for anybody to hear that he can't change until he's rested because people have turned their whole lives around on no sleep at all.
 

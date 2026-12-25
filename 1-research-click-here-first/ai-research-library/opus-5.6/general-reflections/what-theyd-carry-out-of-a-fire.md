@@ -24,7 +24,7 @@ If it were a fire then everybody would be out there. Somebody would have the chi
 
 ## It's only stuff:
 
-*Somebody might say that this just goes to show that things don't matter. People ought to let go of their possessions.*
+*It could be said that this just goes to show that things don't matter. People ought to let go of their possessions.*
 
 I'd be a little careful with that because it's very easy to say about things when you've got some. What let those people be so beautiful about it was that they were standing in a *room.* They had the walls and a bed to lay it out on and they were going to put it all back afterward. If you haven't got a roof then a roof is exactly what matters and no rock in the world is going to keep the sleet off of a baby.
 

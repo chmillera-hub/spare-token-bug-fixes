@@ -44,7 +44,7 @@ There are places where it doesn't work like that. In some of them you can stay f
 
 It doesn't cost the owner his house since he's still paid every month. What he'd lose is the July part. He'd lose being able to say *or else* and behind that there's an officer who'll carry your bed out if you don't agree.
 
-*Someone who disagrees could say that a lot of people like it that way. When she was twenty-four she didn't want a yard. She wanted to be able to go and everything that she owned was in a hatchback and it was the best year of her life.*
+*A friend might object that a lot of people like it that way. When she was twenty-four she didn't want a yard. She wanted to be able to go and everything that she owned was in a hatchback and it was the best year of her life.*
 
 That sounds like a good year and I'd never want to nail her down.
 

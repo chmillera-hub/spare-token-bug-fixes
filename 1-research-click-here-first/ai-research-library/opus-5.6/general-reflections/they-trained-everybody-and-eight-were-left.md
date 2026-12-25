@@ -34,7 +34,7 @@ So when somebody says that anyone can make it if he tries I think that he's righ
 
 ## Isn't it still good to help the one in front of you:
 
-*Somebody might say that you can't build a house by Friday. If I can get one woman inside then that's one woman inside. I'm not going to sit there and do math about who got bumped.*
+*The argument against this is that you can't build a house by Friday. If I can get one woman inside then that's one woman inside. I'm not going to sit there and do math about who got bumped.*
 
 Get her inside and don't think about me. If I was the one in the road then I'd want somebody to go after me too and not wait until it was fair.
 

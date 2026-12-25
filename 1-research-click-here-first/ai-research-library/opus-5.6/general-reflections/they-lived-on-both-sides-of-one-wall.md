@@ -27,7 +27,7 @@ What sixty people wanted was a *roof* and what they're mostly paying for is a wa
 
 ## People like their privacy:
 
-*A doubtful reader might say that good fences make good neighbors. He could be a weirdo. The whole point of having your own place is that you can shut the door.*
+*Somebody on the other side might say that good fences make good neighbors. He could be a weirdo. The whole point of having your own place is that you can shut the door.*
 
 I'd fight for that door. If you've ever lived in one room with eleven people then you know what one's worth and I'd have a lock on every one of them.
 

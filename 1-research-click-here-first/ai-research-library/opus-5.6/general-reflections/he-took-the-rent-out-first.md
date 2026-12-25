@@ -34,7 +34,7 @@ I'd say that they'd been fighting about twelve cents only on the surface. Undern
 
 ## He'd given them running water:
 
-*A doubtful reader might say that they'd have been in a swamp without him. He was losing money on some of the cars that he built that winter just to keep the shop open. He didn't have to give them anything.*
+*It could be said that they'd have been in a swamp without him. He was losing money on some of the cars that he built that winter just to keep the shop open. He didn't have to give them anything.*
 
 That's what he thought too and I believe that it hurt him very much. He died a few years later and he'd left orders for his coffin to be sunk in concrete under steel rails because he was so afraid of what the people from the nicest town in America would do to him.
 

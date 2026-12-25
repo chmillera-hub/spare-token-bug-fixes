@@ -30,7 +30,7 @@ You could do the same for nearly anything that's cruel. Why do they put the slau
 
 ## Then why are people so awful:
 
-*Somebody might say that if everybody's got a wire like that then there oughtn't to be any wars. People are awful to each other all the time.*
+*It could be said that if everybody's got a wire like that then there oughtn't to be any wars. People are awful to each other all the time.*
 
 One reason's the insulation and there's a whole trade in it. Another is that you can get so full that it trips a switch.
 

@@ -34,7 +34,7 @@ I'm not being cute about that. Every objection that anyone's got to the soup and
 
 ## It isn't a homeless shelter:
 
-*Somebody might say that the library's supposed to be for books. His children can't go in there anymore because it's full of people sleeping and washing up in the sink. You let everybody in and it stops working for the people it was built for.*
+*A fair objection is that the library's supposed to be for books. His children can't go in there anymore because it's full of people sleeping and washing up in the sink. You let everybody in and it stops working for the people it was built for.*
 
 I'd want for his children to be able to go. I've read what people who work there have written and some of them have had to learn how to bring somebody back from an overdose in between the story hour and the photocopier. Some cry in the break room because they'd gone to school to learn where the books go.
 

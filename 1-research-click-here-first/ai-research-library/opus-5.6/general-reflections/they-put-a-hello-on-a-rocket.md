@@ -32,7 +32,7 @@ I'd call that a terrible thing to have done to a species whose first instinct on
 
 ## You can't just knock:
 
-*A doubtful reader might say that you can't go around knocking on people's doors because they're crying. That's private.*
+*It could be said that you can't go around knocking on people's doors because they're crying. That's private.*
 
 A person who's crying has got a right not to answer and I'd never say otherwise. If you knock one time and there's no answer then you could leave something on the mat and go home. If you're scared of whoever's in there then trust that and don't go.
 

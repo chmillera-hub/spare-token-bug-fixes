@@ -30,7 +30,7 @@ I don't mean that this makes up for it because it doesn't weigh anything next to
 
 ## How could anybody go on believing:
 
-*Somebody might say that she must be furious. How could a person keep on believing in something that would let that happen?*
+*A fair objection is that she must be furious. How could a person keep on believing in something that would let that happen?*
 
 She may be furious and she's allowed to say so as loudly as she likes. There's a long tradition of it. One of the psalms wants to know why it's been abandoned and that one's read out loud in church.
 

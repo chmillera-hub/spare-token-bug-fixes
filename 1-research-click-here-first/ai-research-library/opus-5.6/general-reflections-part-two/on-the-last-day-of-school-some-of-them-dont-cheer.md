@@ -22,7 +22,7 @@ Others get a stomachache or they start asking odd questions. *Are you going to b
 
 ## It isn't the school's job:
 
-*Somebody might say that schools are for teaching. Teachers can't run a kitchen and a clinic and a second set of parents and if a child isn't being fed at home then that's for the family to sort out.*
+*The other side of it is that schools are for teaching. Teachers can't run a kitchen and a clinic and a second set of parents and if a child isn't being fed at home then that's for the family to sort out.*
 
 The teachers would be the first to agree that they're being asked to do too much. Many of them are buying the crackers with their own money and then going home to a stack of papers and a second job because what the people on the school board voted to pay them doesn't cover a two bedroom either. So this isn't a complaint about teachers and it isn't a request for them to do one more thing.
 

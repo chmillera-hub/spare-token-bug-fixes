@@ -26,7 +26,7 @@ I don't believe that it's anything very bad in people. People have been let down
 
 ## It's only a reflex:
 
-*Somebody might say that this is putting a lot of weight on a wave. People do it because other people do it. If you waved at everybody on the street then they'd think that something was wrong with you.*
+*A friend might object that this is putting a lot of weight on a wave. People do it because other people do it. If you waved at everybody on the street then they'd think that something was wrong with you.*
 
 Some would look at you and I'd grant that. In some parts of the country though every truck that goes by on a dirt road will lift one finger up off of the wheel. If you didn't lift yours then he'd worry about who's sick over there. It's about a quarter of an inch of trouble.
 

@@ -48,7 +48,7 @@ It wears out the word and that's what I'd be angriest about. People only have th
 
 ## Don't big companies need rules in writing?
 
-*Someone who disagrees could say that you can't run a business with ten million customers on handshakes. One lawsuit could sink it and so it has to be written down.*
+*The argument against this is that you can't run a business with ten million customers on handshakes. One lawsuit could sink it and so it has to be written down.*
 
 I like it when things are written down because a lot of people were cheated on a handshake.
 

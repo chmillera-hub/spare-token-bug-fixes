@@ -24,7 +24,7 @@ For some families it was done all at once because a man walked into a school wit
 
 ## Shouldn't you treasure every moment:
 
-*A reader might say that this is exactly why you've got to be present. Put your phone down since you never get it back.*
+*It could be said that this is exactly why you've got to be present. Put your phone down since you never get it back.*
 
 I'm all for putting the phone down. I've seen what that sentence does to people though. A mother who's been up since four with a screaming baby is told by a stranger at the store to enjoy it because it goes so fast. Now she's exhausted *and* she's wasting it.
 

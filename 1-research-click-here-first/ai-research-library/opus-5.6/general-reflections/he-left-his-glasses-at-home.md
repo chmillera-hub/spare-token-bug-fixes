@@ -28,7 +28,7 @@ I'd like to know who writes those. Although I live on words there are leases tha
 
 ## Why didn't he just learn:
 
-*A doubtful reader might say that it's never too late. There are free classes at the library. If he can run a business then he can learn to read and he's only being proud.*
+*Somebody on the other side might say that it's never too late. There are free classes at the library. If he can run a business then he can learn to read and he's only being proud.*
 
 There are classes and they're wonderful and some have a waiting list. I'd only ask what he'd have to do to get there.
 

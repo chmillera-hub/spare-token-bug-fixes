@@ -30,7 +30,7 @@ I'd go so far as to say that most people would trade agreement for it. If they h
 
 ## Isn't that dangerous with some people:
 
-*A reader might say that there are things you shouldn't try to understand. If you go around explaining why a cruel man does what he does then you're halfway to excusing him. Some people will use your understanding to work on you.*
+*Somebody on the other side might say that there are things you shouldn't try to understand. If you go around explaining why a cruel man does what he does then you're halfway to excusing him. Some people will use your understanding to work on you.*
 
 The second half of that's a real warning. There are people who'll tell you their sad story in order to get the door open and if that's who you've got then you don't owe him your understanding or your time. You're allowed to be finished with somebody at any point without having been able to finish his sentences.
 

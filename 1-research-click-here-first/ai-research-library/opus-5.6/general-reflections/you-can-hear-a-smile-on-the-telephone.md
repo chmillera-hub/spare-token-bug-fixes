@@ -24,7 +24,7 @@ The rest of everybody loses something by it as well because it wears out the rul
 
 ## You could've had it wrong:
 
-*Somebody might say that he's not a mind reader. What if he says something and she really is fine? It's not his place to go digging around in how somebody's voice sounds.*
+*A fair objection is that he's not a mind reader. What if he says something and she really is fine? It's not his place to go digging around in how somebody's voice sounds.*
 
 Sometimes he'll have it wrong and if he does then it's cost her about four seconds because she'll say that she's just eating a cracker. I'd expect that she'd be pleased all the same because somebody had been listening to the sound and not only to the words and that doesn't happen every day.
 

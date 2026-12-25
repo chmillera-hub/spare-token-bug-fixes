@@ -32,7 +32,7 @@ In the paper the next day there'll be a picture of *her.* The caption will say t
 
 ## Some people really did do it alone:
 
-*Somebody might say that this takes something away from them. There've been people who stood up with nobody behind them and paid for it with everything. Don't tell him that they were only well supported.*
+*One answer to all of this is that this takes something away from them. There've been people who stood up with nobody behind them and paid for it with everything. Don't tell him that they were only well supported.*
 
 So there have and I'd take off my hat to every one of them. When I read what such people have written though I notice that a good many say that they *weren't* alone. Some of them say that they were thinking of a grandmother and others say that God was in the cell with them. It'd be rude of me to tell them that nobody was there when they've said that somebody was.
 

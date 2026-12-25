@@ -26,7 +26,7 @@ The strange thing is that the hedge never works. In the library they sleep sitti
 
 ## If everybody walked on the grass:
 
-*A doubtful reader might say that you can't let people do whatever they want. If everyone walked on the grass then there wouldn't be any grass.*
+*The other side of it is that you can't let people do whatever they want. If everyone walked on the grass then there wouldn't be any grass.*
 
 They walk in *one line* though and that's what's so beautiful about it. It's a foot and a half wide and all of the rest is left alone. If you pour that line then you'll have the prettiest lawn in the county since nobody's got a reason to be on it anymore. When you won't they've got to go on finding new ways across and then it's mud from one end to the other.
 

@@ -38,7 +38,7 @@ I'd want for anybody who's doing something decent and getting nowhere to know th
 
 ## It's only a computer game:
 
-*Someone who disagrees could say that people aren't creatures with a Guilt switch. You can't learn anything about a town from a few hundred lines of code.*
+*A fair objection is that people aren't creatures with a Guilt switch. You can't learn anything about a town from a few hundred lines of code.*
 
 That's right about the switch. Nobody inherits decency from one parent on a coin toss. I'd also never want for anybody to read this and think that there's a better kind of person who ought to have more children. As soon as somebody starts counting babies to see which people are winning he's gone back to the ugliest idea of the last century.
 

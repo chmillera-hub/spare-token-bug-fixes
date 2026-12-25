@@ -24,7 +24,7 @@ On the wrong side of the highway there's a boy with an ear that's running. His m
 
 ## They have to have experts:
 
-*Someone who disagrees could say that you can't let everybody with an opinion run things. There's a reason why there are people with training. The cleaning lady doesn't know anything about epidemiology.*
+*It could be said that you can't let everybody with an opinion run things. There's a reason why there are people with training. The cleaning lady doesn't know anything about epidemiology.*
 
 Epidemiology's not what she knows and I'd want for somebody in there to. When there's something going around I'd like to have the person who knows how it moves. I'd only ask *what* each of them knows. He could tell you what happens to ears in general and how many out of a thousand. She knows about that road. If you haven't got both of them then you'll build a beautiful clinic in the wrong place.
 

@@ -30,7 +30,7 @@ She wasn't being sweet. He got something that he'd never seen before which was a
 
 ## Isn't that asking victims to be saints?
 
-*A doubtful reader might say that if a man hits him then he's going to defend himself. Telling people to answer violence with calm questions gets them killed and lets bullies win.*
+*Somebody on the other side might say that if a man hits him then he's going to defend himself. Telling people to answer violence with calm questions gets them killed and lets bullies win.*
 
 I'm not telling anybody to stand there and be hit. If he's going for you then get a door between you and yell as loudly as you can and put your arms up over your face. Holding on to his wrists so that he can't hurt you isn't a shove. A person who's scared out of his mind may do more than that and I won't lecture him about it afterward.
 

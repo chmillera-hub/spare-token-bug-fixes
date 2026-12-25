@@ -24,7 +24,7 @@ There's sometimes sense in it. If you live where telling means that your cousin'
 
 ## Going through channels:
 
-*A doubtful reader might say that whistleblowers aren't always heroes. Some have got an ax to grind. If everyone ran to the authorities over every little thing then nobody could trust anybody.*
+*The argument against this is that whistleblowers aren't always heroes. Some have got an ax to grind. If everyone ran to the authorities over every little thing then nobody could trust anybody.*
 
 There's a kind of person with a notebook who's writing down who took a long lunch and I know him. I'd tell him from her by asking *who's getting hurt.* If it's nobody except for the company's feelings then he ought to put his notebook away. If there's an old man who isn't getting his heart pills then it isn't a little thing.
 

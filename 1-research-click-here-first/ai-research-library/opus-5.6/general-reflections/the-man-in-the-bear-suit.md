@@ -26,7 +26,7 @@ It'd be worth asking who sews those. Somebody decided that whoever shows up at y
 
 ## Isn't it only fun:
 
-*A doubtful reader might say that it's a mascot. People are having a nice time at a ball game. Not everything's about loneliness.*
+*It could be said that it's a mascot. People are having a nice time at a ball game. Not everything's about loneliness.*
 
 It's fun and I'd be the first one in the line. It's only a peculiar *kind* of fun because you'd think that you'd get tired of it. If it were just something cute then you'd do it once and go and find your seat. They've got to have somebody along though to move people off of him. After twenty minutes a handler takes him by the elbow so that he won't pass out and there's always a person at the end of the line whose whole face falls.
 

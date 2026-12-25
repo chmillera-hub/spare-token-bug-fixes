@@ -30,7 +30,7 @@ Both of them were sold something as well. For a hundred years machines have been
 
 ## Some people like it:
 
-*Somebody might say that he'd go crazy sitting around. Some people have got energy and an idle mind's the devil's workshop.*
+*Somebody on the other side might say that he'd go crazy sitting around. Some people have got energy and an idle mind's the devil's workshop.*
 
 Then he ought to go to it because there are people who are only happy with a wrench in each hand and it's a joy to watch. Nobody should make them take up breathing.
 

@@ -24,7 +24,7 @@ So a second door doesn't only help whoever's running. It changes the air in the 
 
 ## Won't they all wander off:
 
-*Another person could say that if you make it that easy to leave then nobody will ever stick with anything. People need a little pressure.*
+*A fair objection is that if you make it that easy to leave then nobody will ever stick with anything. People need a little pressure.*
 
 The owners said that about the factory. They said that if you left the door unlocked then the girls would be in and out of it all day long.
 

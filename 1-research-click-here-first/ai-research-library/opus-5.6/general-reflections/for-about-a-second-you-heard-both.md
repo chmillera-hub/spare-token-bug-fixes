@@ -42,7 +42,7 @@ You don't need to go digging in everything. Living with somebody who heard *pass
 
 ## It's a groaner:
 
-*Another person could say that nobody really likes puns. They're what you make when you can't think of a proper joke.*
+*It could be said that nobody really likes puns. They're what you make when you can't think of a proper joke.*
 
 People do groan and I've noticed that they lean *in* when they do it. My guess is that a groan's what you do when you've been caught. You were going along being sensible and you'd thrown away the silly one like a grown person and here's somebody holding it up. You can't claim that you hadn't thought of it because in that case you'd never have gotten the joke.
 

@@ -22,7 +22,7 @@ People who believe that somebody made her and knows how many hairs she's got on 
 
 ## Isn't it proud to think that it depends on you:
 
-*Another person could say that you're not the savior. People burn themselves out thinking that they've got to rescue everybody. Sometimes you've just got to trust.*
+*One answer to all of this is that you're not the savior. People burn themselves out thinking that they've got to rescue everybody. Sometimes you've just got to trust.*
 
 I think that's wise and some people ought to have it on the refrigerator. A great many churches have got a woman in them who hasn't sat down since 1988. Somebody ought to tell *her* that God's got it and then take the tray out of her hands and make her believe it. You can't hold up the sky. If you gave away what you need to live on then there'd only be two people out in the snow and I'd never ask you for that.
 

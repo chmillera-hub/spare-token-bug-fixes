@@ -30,7 +30,7 @@ It's a great deal worse if you haven't got a table at which to be deaf. When an 
 
 ## They're in a drawer:
 
-*A reader might say that she bought him a pair and that he won't wear them. He says that they whistle. He's just stubborn and she's tired of yelling.*
+*Somebody on the other side might say that she bought him a pair and that he won't wear them. He says that they whistle. He's just stubborn and she's tired of yelling.*
 
 They do whistle and everything's too loud. For fifteen years the world got a bit softer each day and then somebody turned it all back on at once with the refrigerator and his own chewing and a bag being crumpled. A head takes some weeks to sort that out and hardly anybody was told so. They try it for an afternoon and it's awful. An hour a day in a quiet room with one person whom he likes would be a better way to begin. Very often they've got to be adjusted a few times as well and he'll tell the lady that it's fine because he didn't hear what she'd asked.
 

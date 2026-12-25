@@ -26,7 +26,7 @@ I'd also look at who can afford to be in the middle. You hardly ever hear it fro
 
 ## Isn't certainty the dangerous thing?
 
-*Another person could say that most people who were sure that they were on the side of the angels turned out to be wrong about something. Mobs are made of people who knew who the villain was and somebody has to stay calm and hear everyone out.*
+*A friend might object that most people who were sure that they were on the side of the angels turned out to be wrong about something. Mobs are made of people who knew who the villain was and somebody has to stay calm and hear everyone out.*
 
 I'd nail that up over my own desk. Some of the worst things that have ever been done were done by people who were dead certain and had quit listening. If a crowd is going after some man then I'd want a person to stand on a box and ask what he really did and whether anybody has talked to him.
 

@@ -28,7 +28,7 @@ A woman who sleeps by the library will pull in her feet if you go by her and say
 
 ## It's just being polite:
 
-*Another person could say that it's a habit and it doesn't mean anything. It keeps things pleasant and it doesn't cost anything. You want people to start arguing over who bumped into whom?*
+*It could be said that it's a habit and it doesn't mean anything. It keeps things pleasant and it doesn't cost anything. You want people to start arguing over who bumped into whom?*
 
 The habit does keep things pleasant and I'd be glad to live around people who say it too much and not too little. If both of you say it at the same time and laugh then that's about the nicest thing that can happen in a line. What it means then is that each of you has noticed that there's somebody else in here. I wouldn't take that away from anybody.
 

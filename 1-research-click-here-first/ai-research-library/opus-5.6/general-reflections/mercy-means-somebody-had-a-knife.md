@@ -24,7 +24,7 @@ You could go around and look at any place and tell how it's doing by how much me
 
 ## It's better than not:
 
-*Somebody might say that this is a cold way to look at it. If somebody spares him then he isn't going to complain about how the other one got the power. He'd rather have mercy than not.*
+*A fair objection is that this is a cold way to look at it. If somebody spares him then he isn't going to complain about how the other one got the power. He'd rather have mercy than not.*
 
 So would I. If you're on the ground then you want it and you want it now and I'd never tell anybody to hold out for something better. If you're the one who's standing there then for God's sake open your hand. It'll be years before anybody gets rid of all of the knives and in the meantime every single one that doesn't fall is somebody's whole life.
 

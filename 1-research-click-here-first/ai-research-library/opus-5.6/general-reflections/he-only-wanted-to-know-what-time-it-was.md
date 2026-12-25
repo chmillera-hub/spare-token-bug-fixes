@@ -32,7 +32,7 @@ Now look at what got in on her ticket. Her fear was of a man in a dark lot and t
 
 ## Better safe than sorry:
 
-*Somebody might say that statistics don't help you if you're the one who gets attacked. Trust your gut. She'd rather offend a hundred nice men than end up on the news.*
+*Somebody on the other side might say that statistics don't help you if you're the one who gets attacked. Trust your gut. She'd rather offend a hundred nice men than end up on the news.*
 
 In her place so would I. Nobody has to walk over to a man in a dark parking lot in order to make the world a friendlier place.
 

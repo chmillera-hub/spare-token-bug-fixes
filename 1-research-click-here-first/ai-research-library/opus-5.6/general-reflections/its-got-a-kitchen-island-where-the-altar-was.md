@@ -26,7 +26,7 @@ The same people who couldn't keep the church open are often the ones who can't k
 
 ## Good riddance:
 
-*Another person could say that he was fifteen when he told the pastor that he liked boys and that they had a meeting about it. His own mother couldn't look at him afterward. As far as he's concerned you could put a trampoline in every last one of them.*
+*Somebody on the other side might say that he was fifteen when he told the pastor that he liked boys and that they had a meeting about it. His own mother couldn't look at him afterward. As far as he's concerned you could put a trampoline in every last one of them.*
 
 He's owed a great deal and I'd never try to talk him out of it. What was done to him in there was done by people who'd been given the one room in town where a boy ought to have been able to say that and be held. I'd call that about as bad as anything that a person can do with a room.
 

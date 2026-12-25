@@ -40,7 +40,7 @@ She picks up the largest word that she can lift and swings it and it lands on so
 
 She ought to have been able to say *I don't like it* and for that to be plenty. I think that it *is* plenty.
 
-*A reader might say that I'm splitting hairs. The man's got a badge and if you let people throw a sandwich then next week it'll be a brick and you've got to draw the line somewhere.*
+*A fair objection is that I'm splitting hairs. The man's got a badge and if you let people throw a sandwich then next week it'll be a brick and you've got to draw the line somewhere.*
 
 I'd draw it at the brick.
 

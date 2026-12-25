@@ -26,7 +26,7 @@ I'd say that this is how you can tell. If somebody's homesick and what he'd like
 
 ## It wasn't good for everybody:
 
-*A reader might say that your good old days had a lot of people in them who weren't allowed in at the door. Some wouldn't go back for a million dollars. You've forgotten who was doing the dishes.*
+*A friend might object that your good old days had a lot of people in them who weren't allowed in at the door. Some wouldn't go back for a million dollars. You've forgotten who was doing the dishes.*
 
 That's so and it belongs right in the middle of the table. In the house with the nine people there was a woman who never once sat down. At the place on the corner there was a boy with a secret for which he could've been killed. In whole towns you'd better be gone by dark. When somebody's got a lump in his throat about a year then I'd want for him to go and ask who else was in it.
 

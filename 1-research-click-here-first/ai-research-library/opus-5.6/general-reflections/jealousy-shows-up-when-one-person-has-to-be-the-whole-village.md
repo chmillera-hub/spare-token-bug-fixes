@@ -42,7 +42,7 @@ Everybody knows what to do about that. You put your hand in between because biti
 
 That's the whole of my theory about jealousy. Nobody ever grew out of it. They only ran out of laps.
 
-*Somebody might say that sometimes he's right and she really is seeing somebody.* Sometimes she is and nobody's crazy for noticing. If somebody promised you a thing and broke it then you get to be heartbroken and you get to leave. Look at how different it is when you've got people though. If you find out on a Tuesday and there are nine of them who'd be on your porch by Tuesday night then it's the worst week of your life. If there's *nobody* then it's the end of the world and it's the same news.
+*A friend might object that sometimes he's right and she really is seeing somebody.* Sometimes she is and nobody's crazy for noticing. If somebody promised you a thing and broke it then you get to be heartbroken and you get to leave. Look at how different it is when you've got people though. If you find out on a Tuesday and there are nine of them who'd be on your porch by Tuesday night then it's the worst week of your life. If there's *nobody* then it's the end of the world and it's the same news.
 
 ## What would turn down the alarm:
 

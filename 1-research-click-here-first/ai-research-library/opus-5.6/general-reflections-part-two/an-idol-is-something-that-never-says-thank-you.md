@@ -38,7 +38,7 @@ It's very restful to be used by something that doesn't know your name.
 
 ## Aren't you just calling everything an idol:
 
-*Somebody might say that this is cheap. People work long hours because there's rent to pay. A business that quits growing goes under. You can't tell a man with a mortgage that he's kneeling in front of a log.*
+*The argument against this is that this is cheap. People work long hours because there's rent to pay. A business that quits growing goes under. You can't tell a man with a mortgage that he's kneeling in front of a log.*
 
 He's right and I'd take care to say which man I mean. If somebody's got to bring it his evenings or be put out by armed officers then he isn't worshiping because he's being *fed* to it and that's the other half of this. Whoever's at the bottom of the steps with his arms tied never picked the religion.
 

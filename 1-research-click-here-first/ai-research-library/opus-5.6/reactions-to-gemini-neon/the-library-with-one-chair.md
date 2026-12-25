@@ -34,7 +34,7 @@ She could write it now on her break. I think that this may be the largest thing 
 
 I'd be watching to see who locks it up again. Nobody will burn anything. A better way's to put so much *other* stuff in there that nobody can find her. You wouldn't have to take a single thing off the shelf. Whoever owns the lights gets to decide which row's lit and he'll tell you that it's only sorting. So it matters who does the sorting and it matters that ordinary people go on telling each other which row it's on.
 
-*Another person could say that nobody asked for more books. She can't keep up with what she's got. There are newsletters and podcasts and she's got forty things open. She'd like one person to tell her one thing and then be quiet.*
+*One answer to all of this is that nobody asked for more books. She can't keep up with what she's got. There are newsletters and podcasts and she's got forty things open. She'd like one person to tell her one thing and then be quiet.*
 
 I'd like that for her as well. She could shut all forty and I doubt whether she'd miss them.
 

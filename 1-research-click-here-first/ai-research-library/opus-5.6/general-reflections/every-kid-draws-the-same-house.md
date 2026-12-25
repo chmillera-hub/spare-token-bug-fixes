@@ -28,7 +28,7 @@ People who work with children after a war or an eviction will often have them dr
 
 ## It's only a scribble:
 
-*Another person could say that it's a symbol and that children copy it out of picture books. You can't build a housing policy out of finger paint.*
+*A fair objection is that it's a symbol and that children copy it out of picture books. You can't build a housing policy out of finger paint.*
 
 They do copy it and I'd ask why it's that one. She's seen ten thousand things including a purple dinosaur. This is the one that she keeps and she'll draw it on a napkin and on the wall behind the couch. When somebody's got a picture in her head that she can't help drawing then it reminds me of a bird who's got a nest in her before she's ever seen one.
 

@@ -30,7 +30,7 @@ When I set those next to each other what I see is that a child gets used whereve
 
 ## They ought to learn English:
 
-*A doubtful reader might say that if you live in a country then you should speak the language. It isn't the hospital's job.*
+*The other side of it is that if you live in a country then you should speak the language. It isn't the hospital's job.*
 
 Most of them are trying. There are waiting lists for the classes in a lot of cities and somebody who's cleaning offices until two in the morning isn't at her best at a nine o'clock lesson. It takes most grown people around five to seven years to get to where they could argue with a doctor. If whoever's saying that had to hear about his own liver in Mandarin after three years of night school then I'd want for him to have somebody too.
 

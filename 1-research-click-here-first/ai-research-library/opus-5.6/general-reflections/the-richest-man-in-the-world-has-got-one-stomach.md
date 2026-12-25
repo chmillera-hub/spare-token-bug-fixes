@@ -24,7 +24,7 @@ So there's somebody asleep outside of one of those eight houses and I don't say 
 
 ## He made it:
 
-*A reader might say that he built something that people wanted. He took risks. That money isn't sitting in a vault because it's in companies and it makes jobs. If you split it up it'd be a few hundred dollars for everybody and then it'd be gone.*
+*The argument against this is that he built something that people wanted. He took risks. That money isn't sitting in a vault because it's in companies and it makes jobs. If you split it up it'd be a few hundred dollars for everybody and then it'd be gone.*
 
 He may have built something good and I'd shake his hand for it. Nobody makes two hundred billion dollars though. Some people made some things and there was a gate that it all had to go through. If a woman had done brain surgery every day since the pyramids at ten thousand dollars a day and had saved every cent then she'd have about sixteen billion by now. That surgeon would have less than a tenth of him. So he didn't *work* for it in any way that you'd mean if you were talking about your uncle.
 

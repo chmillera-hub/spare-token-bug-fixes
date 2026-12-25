@@ -20,7 +20,7 @@ He'll get it back when there's a puppy. There are grown people who cry more when
 
 ## Isn't it insulting:
 
-*Another person could say that he'd punch anyone who used that tone on him. A woman of eighty who used to be a judge doesn't want to be asked how we are today sweetie.*
+*The other side of it is that he'd punch anyone who used that tone on him. A woman of eighty who used to be a judge doesn't want to be asked how we are today sweetie.*
 
 They're both right and it's been studied in nursing homes. People who are talked to in that way are more likely to dig in and fight about the bath. It's got something in it that says that she isn't all there and she's noticed.
 

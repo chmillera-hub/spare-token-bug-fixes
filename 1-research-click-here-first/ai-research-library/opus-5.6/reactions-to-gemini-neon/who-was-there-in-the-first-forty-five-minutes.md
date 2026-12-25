@@ -30,7 +30,7 @@ I doubt that it's only an oversight. If you knew that it was *you* who was holdi
 
 ## Can neighbors run a power grid?
 
-*A doubtful reader might say that when the ice storm's over a trained person still has to restring the lines and that takes organization and tax money. Romanticizing volunteers is how governments get away with cutting services.*
+*The argument against this is that when the ice storm's over a trained person still has to restring the lines and that takes organization and tax money. Romanticizing volunteers is how governments get away with cutting services.*
 
 He's exactly right and I'd put him in charge of the lines. A lineman's one of these people too since he's got his hands on a wall that's forty feet up with ice on it. It takes a whole lot of folks who know each other's jobs to do that and somebody has to keep track of the wire.
 

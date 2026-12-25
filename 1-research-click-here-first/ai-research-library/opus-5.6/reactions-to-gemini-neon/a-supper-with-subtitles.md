@@ -46,7 +46,7 @@ Some of the danger isn't over which is part of why the habit lasts. A man who's 
 
 ## Can't supper just be supper?
 
-*Someone who disagrees could say that sometimes you want to eat your chicken. You can't have an emotional scene every Sunday and there are things that people don't tell their parents.*
+*A friend might object that sometimes you want to eat your chicken. You can't have an emotional scene every Sunday and there are things that people don't tell their parents.*
 
 Nobody should have to tell who they are to people who'd hurt them for it. If the youngest isn't safe there then the peas were the right answer and the truth can go to somebody who'll put the kettle on. No one owes it to a table.
 

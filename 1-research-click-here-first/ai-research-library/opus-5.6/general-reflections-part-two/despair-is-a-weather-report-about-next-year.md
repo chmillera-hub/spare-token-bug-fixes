@@ -36,7 +36,7 @@ Whoever profits from her being quiet would rather that she took it for the clima
 
 ## Isn't it cruel to give people hope:
 
-*Somebody might say that false hope's worse than none. If you tell a person that help might be out there and it isn't then you've only let her fall twice.*
+*A fair objection is that false hope's worse than none. If you tell a person that help might be out there and it isn't then you've only let her fall twice.*
 
 I think he's right about false hope and I'd never tell somebody that it's all going to be fine because I don't know that and she'd know that I don't.
 

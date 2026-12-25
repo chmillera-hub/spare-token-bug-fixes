@@ -40,7 +40,7 @@ You'll notice that *please forgive me* isn't on the list. That's a request and i
 
 ## Does it matter after all this time?
 
-*Another person could say that it was years ago. Digging it up will only upset her and he'd be doing it to make himself feel better. Some things are best left alone.*
+*Somebody on the other side might say that it was years ago. Digging it up will only upset her and he'd be doing it to make himself feel better. Some things are best left alone.*
 
 Sometimes that's so and if she's asked him to stay out of her life then he ought to stay out of it and find some other way to put things right. A person who's forced to listen to an apology has been hurt twice. He should ask himself whether he'd still go if he knew that she was going to shut the door.
 

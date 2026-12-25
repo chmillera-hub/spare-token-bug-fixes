@@ -34,7 +34,7 @@ It turns out then that evictions can be stopped. They get stopped a couple of ti
 
 ## You couldn't have it all of the time:
 
-*Another person could say that it's only nice because it's rare. If every day were a snow day then nobody would plow the road and there wouldn't be any food in the stores.*
+*A friend might object that it's only nice because it's rare. If every day were a snow day then nobody would plow the road and there wouldn't be any food in the stores.*
 
 Somebody's got to go to work and you'd get tired of it by about the ninth day. Look at who went to work *anyhow* though. The fellow on the plow was up at three and if you ask him then he may well tell you that he loves it. He's out there all by himself in the dark with his lights going around and he knows that everybody's in bed on account of him. Nobody had to stand over the man with the shovel. The soup got made.
 

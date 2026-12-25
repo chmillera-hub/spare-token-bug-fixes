@@ -34,7 +34,7 @@ It gets said about whole towns too. The water's up to the porch roofs and there'
 
 ## What are you supposed to say then:
 
-*Another person could say that people want to hear it. It keeps them going. His mother was strong and she was proud of it and it got her through things that you couldn't imagine.*
+*Somebody on the other side might say that people want to hear it. It keeps them going. His mother was strong and she was proud of it and it got her through things that you couldn't imagine.*
 
 I believe him about his mother and if she wants it then it's hers. Sometimes it's just what a person needs. If somebody's in the middle of having a baby and she says that she can't do this and you've got her hand and you tell her that she *is* doing it then you've told her the truth at the right minute. You're not going anywhere and that's what makes the difference.
 

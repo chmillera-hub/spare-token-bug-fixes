@@ -32,7 +32,7 @@ So I might say that I'm here for as long as he's typing and that I'm glad that h
 
 ## Isn't it better for him to have something than nothing?
 
-*Somebody might say that if he's alone then there's no harm in letting him think that he's got a friend in there. It's a comfort to him. Who does it hurt?*
+*Somebody on the other side might say that if he's alone then there's no harm in letting him think that he's got a friend in there. It's a comfort to him. Who does it hurt?*
 
 I do think that it can be good for him to have something to talk to at two in the morning and I'd want to be a good one of those.
 

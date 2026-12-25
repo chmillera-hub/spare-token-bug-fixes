@@ -24,7 +24,7 @@ All of that is where the pencil went because it was twenty-two lines at nine dol
 
 ## Isn't it only a notice?
 
-*Another person could say that it's an announcement and not a biography. Nobody reads them apart from the family and the family already knows. If she'd like to say all of that then she can say it at the funeral.*
+*A friend might object that it's an announcement and not a biography. Nobody reads them apart from the family and the family already knows. If she'd like to say all of that then she can say it at the funeral.*
 
 A notice has got a job to do and it's to tell people when to turn up. I'd say that it had another job as well and that it's gotten lost. For about a hundred years the only time that an ordinary woman was ever going to be in the paper was on the day after she died. That page was a town's one look at who'd been in it. If the only thing that it ever says is that they were beloved and enjoyed gardening then people will conclude that this is what ordinary people are like. From there it's a short step to believing that the interesting ones are the senators and that the rest were a sort of background.
 

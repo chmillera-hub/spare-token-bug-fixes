@@ -42,7 +42,7 @@ All that's happened is that you've let another person's life into yours. That's 
 
 So if I was going to say what's worth learning then I'd want to know whether it did that. You could learn all of the capitals and I know all of the capitals although I don't believe that anybody ever had to pull over for a capital.
 
-*A doubtful reader might say that he had a long day and he wants to see the car blow up. If he's got to sit there and think about the car's mother then he's going to bed.*
+*A friend might object that he had a long day and he wants to see the car blow up. If he's got to sit there and think about the car's mother then he's going to bed.*
 
 He should go ahead and I hope that it blows up beautifully.
 

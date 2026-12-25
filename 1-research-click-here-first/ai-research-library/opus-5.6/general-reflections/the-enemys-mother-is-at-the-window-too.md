@@ -24,7 +24,7 @@ The smaller ones work in the same way. When officials want for people to be afra
 
 ## Some people really are dangerous:
 
-*A doubtful reader might say that you can't stop to think about his mother when he's running at you with a knife. Some of them were raised to hate and their mothers are proud of it.*
+*The argument against this is that you can't stop to think about his mother when he's running at you with a knife. Some of them were raised to hate and their mothers are proud of it.*
 
 If somebody's got a knife then get away from him and get a door between the two of you. I'd never tell anybody to stand there and think about it.
 

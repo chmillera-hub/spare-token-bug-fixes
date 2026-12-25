@@ -26,7 +26,7 @@ I think that the habit was learned at work. A boss can see your calendar and boo
 
 ## Isn't it kind to take the pressure off?
 
-*A reader might say that some people are overwhelmed and that she's grateful for a message that says she doesn't have to answer. If every text were a demand then she'd dread her phone.*
+*A friend might object that some people are overwhelmed and that she's grateful for a message that says she doesn't have to answer. If every text were a demand then she'd dread her phone.*
 
 I'd keep that kind of message because it's one of the best things you can send to somebody who's drowning. Put the two side by side and you can hear the difference.
 

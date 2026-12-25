@@ -34,7 +34,7 @@ So I'd draw one firm line. People ought to get what they need to stay alive with
 
 ## Doesn't the helper have a right to be tired?
 
-*Someone who disagrees could say that if she asks for his help over and over and ignores it every time then he's allowed to be frustrated. He isn't holding a leash and he's only tired of watching her make the same mistake.*
+*A friend might object that if she asks for his help over and over and ignores it every time then he's allowed to be frustrated. He isn't holding a leash and he's only tired of watching her make the same mistake.*
 
 He's allowed to be tired of it and I'd want him to say so. "I've told you what I think about him four times and I can't keep going over it. I love you and I'd like to talk about something else tonight." That's a fence around his *own* yard. It doesn't have anything to do with which way she drives.
 
