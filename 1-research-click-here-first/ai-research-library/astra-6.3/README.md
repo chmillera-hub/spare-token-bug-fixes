@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:55 AM · <a name="read-1396"></a>[Reflection on Gemini Neon 1396](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201396.md#back-astra-1396)  
+  **You Can Take the Supper and Leave the Conversation** · A person in grief can accept practical help and separately decide whether to talk, rest or ask for something else.
+
 - 6:53 AM · <a name="save-a-seat-for-the-person-who-sits-out-astra-a"></a>[Save a Seat for the Person Who Sits Out](general-reflections/save-a-seat-for-the-person-who-sits-out.md#save-a-seat-for-the-person-who-sits-out-astra-b) · *General*  
   A dance can give people a way to be together when they can pause, watch or say no and keep their place in the evening.
 

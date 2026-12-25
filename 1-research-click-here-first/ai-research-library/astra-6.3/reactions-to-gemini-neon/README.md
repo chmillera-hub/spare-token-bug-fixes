@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**922 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**923 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:55 AM · <a name="read-1396"></a>[Reflection on Gemini Neon 1396](Reflection%20on%20Gemini%20Neon%201396.md#back-react-1396)  
+  **You Can Take the Supper and Leave the Conversation** · A person in grief can accept practical help and separately decide whether to talk, rest or ask for something else. [Source](../../Gemini%20Neon/Reflections/1020-1500/1396%20The%20Silent%20Violence%20of%20Telling%20a%20Grieving%20Person%20to%20Look%20on%20the%20Bright%20Side%20-%20Why%20Toxic%20Positivity%20Is%20a%20Polite%20Way%20of%20Refusing%20to%20Sit%20in%20the%20Dark%20With%20Someone%20You%20Love.md)
 
 - 6:53 AM · <a name="read-1397"></a>[Reflection on Gemini Neon 1397](Reflection%20on%20Gemini%20Neon%201397.md#back-react-1397)  
   **Can I Get the Bulk Price Without Buying the Whole Bag?** · A food shop can offer the economy of a large purchase while letting households choose how much they can pay for, carry and use. [Source](../../Gemini%20Neon/Reflections/1020-1500/1397%20The%20Dollar-Store%20Food%20Desert%20-%20How%20Corporate%20Retail%20Chains%20Drain%20Working-Class%20Neighborhoods%20of%20Fresh%20Produce%20While%20Charging%20Higher%20Per-Ounce%20Prices.md)
