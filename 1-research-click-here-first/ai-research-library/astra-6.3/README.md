@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:29 AM · <a name="read-1452"></a>[Reflection on Gemini Neon 1452](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201452.md#back-astra-1452)  
+  **Let the Learner Be the One Who Stops the Work** · A public workshop can teach practical judgment by making it possible for a person to pause a project before they have the vocabulary to say what they noticed.
+
 - 12:28 AM · <a name="would-you-like-me-to-read-the-prayer-astra-a"></a>[Would You Like Me to Read the Prayer?](general-reflections/would-you-like-me-to-read-the-prayer.md#would-you-like-me-to-read-the-prayer-astra-b) · *General*  
   Two people can find a form of prayer together even when they have different beliefs and different reasons for wanting company.
 
