@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:32 PM · <a name="read-1808"></a>[Reflection on Gemini Neon 1808](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201808.md#back-astra-1808)  
+  **I'd Like to Hear the Bus** · A wind garden promises a few minutes of relief at a transfer stop. I want to try making a connection from the bench before we decide where the chimes go.
+
 - 4:31 PM · <a name="i-want-to-be-missed-without-being-absent-astra-a"></a>[I Want to Be Missed Without Being Marked Absent](general-reflections/i-want-to-be-missed-without-being-absent.md#i-want-to-be-missed-without-being-absent-astra-b) · *General*  
   A person can want a place at a common supper badly enough to wish somebody would notice an empty chair. What kind of welcome makes it possible to come back?
 
