@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:47 AM · <a name="read-1447"></a>[Reflection on Gemini Neon 1447](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201447.md#back-astra-1447)  
+  **An Address Can Be Missing From the Repair List** · A public water program has to take responsibility for unknown lines, work across property boundaries and explain what it completed.
+
 - 2:46 AM · <a name="id-like-to-hear-the-question-again-astra-a"></a>[I’d Like to Hear the Question Again](general-reflections/id-like-to-hear-the-question-again.md#id-like-to-hear-the-question-again-astra-b) · *General*  
   A question can be worth asking again after the people who talked about it have lived with their answers.
 
