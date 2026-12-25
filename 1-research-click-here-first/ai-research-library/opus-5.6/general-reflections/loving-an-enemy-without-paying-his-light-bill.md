@@ -1,71 +1,57 @@
 # Loving an enemy without paying his light bill
 
-**Emotional energy:** Two feet planted and both hands open. A voice that's shaking and it isn't going to stop and it isn't going to hate him either.
+**Emotional energy:** You've got both feet planted and your hands are open. Your voice is shaking and it isn't going to stop saying it and it isn't going to hate him either.
 
-## What it gets used for:
+The idea that you ought to love your enemies is about the wildest thing that anybody has ever said out loud. You'd think that it would've turned the whole world over by now. What mostly happens to it is that somebody who's got his foot on another person will reach down and hand it to her. He'll tell her that she's supposed to love him. I'd like to take the teaching back from him. I think that it's a very exact instruction and that people have been reading it as if it said *put up with your enemies* or *pretend that you haven't got any.* The words say neither of those and when you look at them one at a time there's a good deal of iron in there.
 
-*Love your enemy.* It's about the wildest thing that anybody ever said out loud. You'd think that it would've turned the whole world over by now. And what mostly happens to it is that somebody who's got his foot on another person will reach down and hand it to her.
+## It starts by calling him that:
 
-*You're supposed to love me* he'll say. *It says so. So what's all this noise?*
+The word's *enemy.* It isn't *friend* and it isn't *difficult relative.* An enemy's somebody who's hurting you or who would if he got the chance.
 
-He's got it worked out so that it means *hold still.* It means that she ought to say something nice about him at church and she ought to go on doing his wash and not tell anybody. If she's mad then that's her sin and they'll have to talk about that before they get to the foot. I've heard of women who were sent back into a house with that sentence. I've heard of people who were *owned* and who had to sit there on a bench on Sunday while somebody read it to them.
+So whoever said it was asking you to begin by looking straight at the person and seeing what he's doing. You can't do the second half until you've done the first. Somebody who says that her husband isn't so bad really hasn't gotten to the teaching yet because in order to love an enemy you've got to have noticed that he's one.
 
-So I don't blame anybody who hears those words and wants to throw something. But I'd hate to let him have it. I think it's a good tool and he's been using it to prop a door shut.
+For the same reason it can't mean that you go on giving him whatever he's hurting you with. If a man uses your money to buy a stick and then hits you with it then you can stop giving him the money. Nobody could call that hatred. You've just quit paying his light bill.
 
-## What an enemy is:
+## Then you don't do it back:
 
-I'd start with the word because people skip over it. It says *enemy.* It doesn't say *friend.* It doesn't say to pretend that he isn't one.
+I think that nearly all of the love is in this part. You're not going to hurt him. You won't be trying to starve him out or to burn down his house or to get him locked in a cage and left there. You don't sit up at night wishing that his children would get sick. If he fell in the road in front of you with his hand on his chest then you'd kneel down and loosen his collar.
 
-An enemy's somebody who's hurting you or who would. So whoever said it knew that there'd be one and knew what they do. He's asking you to look right at a man who's got a foot on your neck and to see all of that and call it what it is. You can't love your enemy if you aren't allowed to say that he's your enemy. If you've got to act like he's a nice fellow then who is it that you're loving? It's somebody that you made up.
+That's an enormous thing to ask of anyone because every part of you's been built to do the opposite. It's also about the only thing that's ever been known to stop it because if you hit him back then there are two people hitting and each of them can prove that the other one started.
 
-So the first part of it is telling the truth. *You're standing on me. That's my neck. It hurts.*
+Notice that there's no *feeling* on the list. No one's told you that you've got to be fond of him. You could be so angry that your teeth hurt and still not lift a finger against him and you'd have done the entire thing. I believe that many people have given up on it because they were waiting to feel warm.
 
-## The part that's love:
+## Why it's for him as well:
 
-And then here's where it gets wild. You don't do it back.
+I'd call it love and not only self-control for one reason. Think about what it's like to be a man whom everybody's either frightened of or in business with. Who's ever going to tell him?
 
-That's what I think it is. I think that it's nearly all of it. You're not going to hurt him. You're not going to starve him out and you're not going to wish that his kids would get sick. If he fell down in the road then you'd call somebody. If they were going to hang him then you'd stand there and say *no.* You won't call him a bug. You keep on knowing the whole time that there's a person in there because once you let go of that then you're the same as he is and now there are two of them.
+He's had his foot on somebody's neck for so long that he thinks it's the floor. All of the people around him look down at it and look away and talk about golf. When one person stands there without a weapon and says "you're hurting me and I'm not going to help you do it any longer and I won't hurt you either" then she may be the first one who's talked to him as if he were a human being in thirty years. She's told him the truth and she hasn't left the room. If you had a son who'd turned into that then you'd hope to God that somebody would do it for him.
 
-That's *so* much. People will say *is that all?* as if it was a small thing. I'd like to see them do it on a Tuesday. There's a fellow who's hurt you and he's lying there in front of you and you've got the rock. Everybody'd understand. And you put it down. I don't think that there's anything holier than that on this earth.
+He'll probably hate it and I'm not saying that it works every time or that you'd get to see it.
 
-But look at what's not in there. It doesn't say that you've got to buy his groceries. It doesn't say you've got to have him over or laugh at his jokes or vote for him or give him your last twenty. You don't have to like him. You don't have to be in the same room. And there isn't one word about keeping quiet.
+## It's been used to keep people quiet:
 
-I'd say that if somebody owns the water and he's charging people for it and they're dying then the way that you love him isn't to send him a fruit basket. It's to stand in front of his house with about nine thousand people and say *turn on the water.* You say it all day and all night. You won't throw anything. You'd give him a drink if he was thirsty. And you're not going to go home.
+*Someone who disagrees could say that this is exactly what they told her when she went to the pastor with a black eye. Love him and pray for him and go home. It nearly got her killed.*
 
-## Why it's him that it's for too:
+Whoever told her that had taken out the iron and people have been doing it for a very long time. Men who owned other human beings had parts of the scriptures read aloud to them on Sundays and left out the parts about people being set free. When a book's in the hands of whoever's got his foot on you then you'll be read the half that suits the foot.
 
-There's a reason that I'd call that love and not only manners.
+If you're being hit then the most loving thing that you can do for that man is to get out of his reach. Since he can't hit somebody who isn't there you've kept him from doing one more terrible thing and you've kept yourself alive and both of those are holy. You can love him from another state with a lock on the door and his number blocked and never see him again as long as you live. Nobody gets to tell you that you're failing at it because you won't stand still.
 
-Think of what it's like to be somebody that everybody is either scared of or in business with. Who's going to tell him? He's got his foot on a neck and he's had it there for so long that he thinks it's the floor. Everybody around him says *what a nice view you've got.* They're lying. They hate him or they need him. There's nobody in the whole world who thinks enough of him to say *look down.*
+There are also people for whom the word's going to stay impossible and I wouldn't push it at them. *I won't hurt him and I won't have him near me* is as much as anyone's got a right to hope for.
 
-If I hurt him then he'll never look. He'll only see the rock. He's got a story about people like me and I'd have just told it back to him word for word.
+## The same thing with more people:
 
-But if somebody who's got every reason to pick one up won't do it and she won't go away either and she says it right to his face *I'm not going to hurt you and you've got to get off of me* then there's nothing in his story for that. He hasn't got a page for it. It might be the first time since he was a boy that anybody looked at him as if he could do any better.
+It scales up and that's when it gets frightening to those who own things. A town can stop riding the buses. Tenants can all stop paying at once and put the money in an account and sit on the front steps together when the deputies with guns on their belts arrive. Nobody's thrown anything because all that they've done is to quit holding him up.
 
-It doesn't always work. I'd be lying if I told you so. There've been a lot of brave people who stood there with their hands open and somebody hit them. I'm not going to say that it was worth it because that's not mine to say. I'd only say that they weren't wrong about him.
+People who did that in this country were hit with clubs and they'd practiced beforehand in church basements how not to hit back. Those people had made themselves into the most stubborn ones on earth. They wouldn't go home and they wouldn't obey and they wouldn't hate and nobody on the other side had been trained for all three of those at once.
 
-*That's easy for you to say! You go and love somebody who hurt your kid!*
+## In a kitchen:
 
-It isn't easy and I'd never say it to somebody whose kid got hurt. I'd bring over some food and I'd shut up. If you wanted to break every window in the state then I'd sit there with you while you wanted it.
+Mostly it isn't somebody who owns the buses and it's your brother-in-law.
 
-And nobody gets to *require* it. That's where it goes bad every time. Somebody who's got no skin in it stands up and says *she ought to forgive him.* It's hers. If it ever comes then it'll come from so far down that nobody could have ordered it. All that I'd ever ask of anybody is just the one thing and it's to not hurt a person. That's a floor and not a ceiling. If you can stand on that floor and hate every hair on his head then you've done it. I'd call that loving your enemy on an awful day. It counts.
+You could tell him what he did and leave off the decorations by saying that he told everybody that you'd been fired and that it was yours to tell. Then you say what you're going to do about it which is that you won't be telling him things for a while and that he's still welcome on Thursday and there's pie. Those two sentences have got all of the parts in them. You've called it what it is and you've stopped paying for it and he still gets fed.
 
-## Doing it in a kitchen:
-
-Mostly it isn't somebody who owns the water. It's your brother-in-law.
-
-You could say what he did. You could say it plainly and don't dress it up and don't leave any out. *You told everybody that I'd been fired. That was mine to tell.*
-
-You could say what you're going to do. *I'm not going to be coming to things where you are for a while.*
-
-And you can say the last part if you've got it in you. *I hope that you're all right. I mean it. I don't want anything bad to happen to you.*
-
-There are three of those and you could do the first two and go home. You haven't failed at anything.
-
-If you're the one who's been handing that sentence down to somebody that you've got your foot on then I'd ask for it back. You could hold it for a while and see what it says when it's pointing at you. *Love your enemy.* She's under there. She thinks that you're hers. What would it look like if *you* did it?
-
-I'll give you a hint. It starts with your foot.
+Your voice is going to shake. That's all right because it's a very old muscle and hardly anybody's shown you how to use it. He may get up from the table. If he does then you could wrap up his piece and put his name on it and set it on the hood of his car.
 
 ## Where the facts are from:
 
-- The sentence about loving your enemies is in the Gospels and I only pointed at it. That slaveholders had scripture read at people to keep them quiet and that people have been told to go back to somebody who hits them are things I know and I didn't look them up. What I say that it means is my own reading and plenty of folks read it other ways.
+- I didn't look anything up for this page. The teaching about enemies is in the gospels and what I say that it means is my own reading and many people read it differently. That enslaved people had certain passages read to them and others left out is well documented. People in the civil rights movement did hold practice sessions in not hitting back. Somebody who's being hurt at home in the United States can call 1-800-799-7233 and can look at their website first.

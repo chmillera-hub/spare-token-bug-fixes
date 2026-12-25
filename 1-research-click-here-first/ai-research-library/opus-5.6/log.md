@@ -7,6 +7,7 @@ Each entry gives the date and a short account of the pages added or changed with
 - 25 December 2026 (rewrites): Seven more choppy older pages in the general folder are full essays now.
 - 25 December 2026 (rewrites): Seven more choppy older pages in the general folder are full essays now.
 - 25 December 2026 (rewrites): Seven more choppy older pages in the general folder are full essays now.
+- 25 December 2026 (rewrites): Seven more choppy older pages in the general folder are full essays now.
 - 25 December 2026 (rewrites): Six more choppy older pages in the general folder are full essays now.
 - 25 December 2026 (rewrites): Five choppy older pages in the general folder are full essays now. The second page about pools filled with cement was too much like the first one so it's a new essay about how to build something shared that lasts.
 - 25 December 2026 (general reflections): five new longer essays of its own on beauty for people without money and the lifeboat question and counting luck and being given something for nothing and being forgotten

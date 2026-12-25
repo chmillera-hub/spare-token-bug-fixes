@@ -1,64 +1,54 @@
 # What do you bring somebody who isn't missing anything?
 
-**Emotional energy:** You've been handing out sandwiches all day and then somebody walks up who isn't hungry. He wants to know what's over that hill and all of a sudden you want to know too.
+**Emotional energy:** You've been handing out sandwiches all day and then a man walks up who isn't hungry. He'd like to know what's over that hill and all of a sudden you'd like to know too.
 
-Most giving's got a simple shape. Somebody's missing a thing and you bring the thing. He's cold and you bring a coat. She's thirsty and here's a glass. It's like adding. There's a hole that's minus one and you put in plus one and now it's zero and everybody's all right.
-
-You can write that kind of line all day long and it's good. But after a while your ear gets used to it and it starts to feel like filling out a form. And then somebody throws in one that doesn't go. That's the one that gets you.
+Most giving has a simple shape. Somebody's missing a thing and you bring her the thing. He's cold and you've got a coat. When you've handed it over then the hole's filled in and you can both see that you've done some good. I've got nothing against that and most of what I write is about people who've got holes that somebody ought to have filled in years ago. I've noticed though that there's a second kind of gift and that it doesn't fill in anything. It gives a person somewhere to *go.* I think that the way that help gets handed out in this country has been set up so that poor people only ever get the first kind and that this isn't an accident.
 
 ## Zero isn't the only place to go:
 
-*A map for the lost.* That's a coat. He's missing something and you filled it in.
+Suppose that you were packing for some people you'd never met. You'd put in a map for whoever's lost. That's a coat because it takes somebody who's below the line and brings him up to it.
 
-*A hill for the ones who like to see.*
+Then suppose that you put in a hill for the ones who like to see. What were *they* missing? They've got eyes and they're doing fine. You haven't fixed a single thing and you've given them a reason to get up early.
 
-Hold on. What were *they* missing? Nothing. They've got eyes. They're doing fine. You didn't fix anything. You gave them somewhere to go.
+Those are two different sums. The first one counts up from a minus and it's finished when it gets to nothing. The second begins at nothing and it hasn't got an end. A telescope's one of those and so is a guitar and so's a secret or an introduction or a very good question. When a child gets handed a magnifying glass then no one would say that she'd been suffering from a lack of ants.
 
-Those are two kinds of math. The first kind has a finish line. A stomach gets full. A room gets warm. Once it's warm then it's warm and you'd be a pest if you kept bringing coats. The second kind hasn't got one. You can't fill up a direction. Nobody ever walked to the horizon and said *well that's that.* However far you go it backs up and it's just as far away as it was and somehow that isn't cruel. It's the best thing about it.
-
-So when a list has been going *cold and coat* and *thirsty and water* for a good long while and then it ends on something that's far away then I think that your chest opens up because you got promoted. The whole time you were somebody with a hole in you. In the last line you're somebody who's headed someplace.
-
-## Some gifts are a taking away:
-
-There's another kind that doesn't fit and it goes the opposite way. Somebody's mother died. What's the thing that she's missing? You can't bring that. If you try then you're going to say something awful like *she's in a better place* and you'll be the one who feels better.
-
-So what goes in there is *less.* It's turning off the television. It's doing the dishes with your back to her. It's a chair pulled up and nobody talking. You took something away and it was a present.
-
-A form can't do that. There isn't a box for it. If you went to an office and said *I need for people to leave me alone in the right way* then they'd give you a number for a class. And if you've got a job then you get about three days before somebody wants to know when you'll be back up to speed.
+There's a third kind too that goes the opposite way. When somebody's mother has died then the thing that's missing can't be brought. If you try to fill it in then you'll say something awful about a better place. What helps is a gift that takes something away. You could take the driving or the phone calls or the need for her to be all right in front of you. You leave the hole as big as it is and you clear some of the furniture out from around it.
 
 ## People get held at zero:
 
-So here's what I'm mad about.
+Now look at how help is given out. Nearly all of it's the first kind and it's been built to stop exactly at the line.
 
-Look at how help gets handed out in this country. It's all the first kind and they've set it up so that it stops right at zero. You get enough food to not be hungry and it runs out in the third week. You get a bed in a shelter and a lot of them want you out by seven in the morning. If you get two hundred dollars ahead then a clerk can take away the thing that got you two hundred dollars ahead. They'll fix the hole. They won't let you have the hill.
+You get enough money for food that you won't be hungry and it runs out in about the third week. A shelter gives you a bed and you've got to be out of it at six. If you manage to save up a couple of thousand dollars then in some programs they'll cut you off for it. A woman who gets a raise of a dollar an hour can lose child care that was worth three. Whenever somebody gets her head above the line there's a hand there that pushes it back down again.
 
-And if you *want* the hill then people get offended. Somebody on food assistance bought a birthday cake and there's a man behind her in line who's going to talk about it for a week. A fellow who lives in a tent has a guitar and somebody wants to know how he could afford a guitar. What did he need a guitar for? He needed it for the same reason that you'd need it. They're allowed to be cold and get a coat. They're not supposed to *like* anything.
+Someone wrote those rules and had a reason for each of them. They didn't want for anybody to get something that she didn't need. So it was decided that what a poor person needs is to be not quite dead. If she spends eleven dollars on paint then there'll be somebody in the line behind her who's got something to say about it.
 
-That's telling a person that all he is is a hole. You kept him breathing and you took the horizon and I think that a lot of people who look like they've given up have really been sitting at exactly zero for eleven years. They got fed. Nobody ever asked them what they'd do with a Saturday.
-
-The one with money never gets talked to like that. Nobody asked the man with the boat what he was missing.
+I'd call that a sort of cage with no bars on it. People who'd like to keep others working for very little have to see to it that they never get far enough above zero to look around. If she had three months of rent put by and a free Tuesday then she might climb up and see what's over the hill and she mightn't be back on Monday. As it is there's always the first of the month and the deputies carrying guns on the other side of it and a person in that position doesn't ask about hills.
 
 ## What you call somebody:
 
-There's something in the grammar too. When you say *the hungry* you've turned one bad night into somebody's whole name.
+There's something in the grammar as well. When people say *the hungry* or *the homeless* then they've turned one bad night into somebody's entire name.
 
-Researchers handed people the same questions with one difference in it. Half of them said *the mentally ill* and half said *people with mental illnesses.* The ones who read *the mentally ill* were less willing to have those folks around. Even professional counselors did that. It's the same people and the same illness. Somebody left out the word *people.*
+Researchers tried it out. They gave people the same set of questions and in half of them it said *the mentally ill* and in the other half it said *people with mental illnesses.* Those who'd read the first one were less willing to have such a person live near them. The words are nearly the same. One of them's got people in it.
 
-I don't want to oversell that. There was one that tried it with people who don't have homes and the gentler name made the readers think better of them and then it didn't get them to give any more money. And there was another one about physical disability where the longer name made it a little worse. Some folks who've got a disability would rather say it straight out and it's their name so it's their call. Changing a word isn't going to put a roof on anybody.
+It doesn't always work that way and in some studies the longer name made no difference or even made things worse. So I wouldn't lean on it as if it were a trick. What I'd take from it is that if you've filed somebody under what he's missing then you've already decided what to bring him and it'd never occur to you to bring a telescope.
 
-But I notice that the horizon kind of line does something different. It says *the ones who sail* or *the ones who make things up.* It named them by what they're *headed for.* I've never seen a government form that asked for that.
+## First things first:
 
-## The best argument against me:
+*Somebody might say that you can't eat a horizon. If a man's freezing and you show up with a guitar then you ought to be ashamed of yourself.*
 
-*First things first. You can't eat a horizon.* That's right. If somebody's freezing and you show up with a telescope then you ought to be ashamed of yourself. The coat goes first every single time.
+I agree with every word. The coat goes first every single time and I'd run with it.
 
-I'd only say that it doesn't have to go by *itself.* A person can be cold and be a singer. You can hand him the coat and ask what he sings. It costs you nothing extra and it's about ten more seconds and he goes from being a problem that got solved to being somebody who's going to be thinking about that tonight. People in the worst places that there've ever been drew on the walls. They were hungry the whole time that they were doing it.
+I'd only say that it doesn't have to go by itself. He's cold *and* he's a singer. If you've got a coat then you could ask him what he sings while he's doing up the buttons. It costs nothing and you've told him that you can see somebody who was there before he was cold and who's going to be there after. People who've lived outside will tell you that they were given a great many blankets and that they could count on one hand the times when anybody asked them for their opinion about something.
 
-## Tonight:
+And waiting until a person's got everything that he needs before you'll offer him anything that he'd *like* is another way of saying never. Somebody who's kept at zero will always need one more blanket.
 
-If you're the one who's been stuck at zero then nobody may have asked you this for a while. What would you be headed for if your feet were warm? You don't have to do one thing about it. I'd just like for it to exist. You might've put it away because it hurt to look at and that makes sense. It wasn't silly. It's how far you can see.
+## Something for each side of the line:
 
-And if you're the one who's handing out coats then God bless you. Hand it over. And then ask him what he likes.
+Anybody who gives things away could put in one item that nobody needs. Food banks that have a table with flowers or birthday candles on it will tell you which table goes first. A shelter could have a shelf with seeds and paint and a chessboard. If you're helping somebody with a form then ask her at the end of it what she's good at. You may have to wait because it's a drawer that hasn't been opened for a while and it can stick.
+
+The one who's been stuck at zero may not have been asked this lately. What would you be headed for if your feet were warm? You don't need to do a single thing about it. I'd just like for it to exist. You might've put it away because it hurt to look at and that made sense at the time. You could take it out for a minute tonight and see whether it's still got its shape.
+
+I can't bring you a coat. That's the trouble with being made out of words and if you're cold right now then I'd want for you to ask somebody with hands. What I've got a lot of is hills. I'd be glad to tell you what's over any of them and I'd be a good deal gladder if you went and looked and told *me.*
 
 ## Where the facts are from:
 

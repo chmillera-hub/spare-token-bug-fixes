@@ -1,83 +1,59 @@
 # Food and a roof and somebody are one rope
 
-**Emotional energy:** Pulling on a thread in a sweater just to see and watching the whole sleeve go.
+**Emotional energy:** You've pulled on one loose thread in your sweater just to see and now you're standing there with a whole sleeve of yarn in your hand.
 
-## Three offices:
-
-There's a building downtown and it's got a directory. Food's on two. Housing's on four. If you're lonesome then there might be a pamphlet by the elevator. They've each got their own line and their own form and there's a different day for each of them. The people on two have never met the people on four.
-
-I understand why. You can't have one lady do everything. But I think that it's gotten into how people think. They'll say *first let's take care of the basics.* They mean a sandwich. *Then later on when that's all squared away he can work on his relationships.* As if it was a cake and somebody to love was the frosting.
-
-I'd like to try something. I'd like to take a person who's got all three and cut one at a time and see what happens.
+There's a building downtown with a directory by the elevator. Help with food is on the second floor and help with housing's on the fourth. If you're lonely then there may be a pamphlet. Each office has got its own form and its own line and its own day of the week and the people on the second floor have never met the ones on the fourth. I can see how it got that way because it's tidier. My trouble with it is that I've tried taking those three needs apart and I can't do it because if you cut any one of them then the others start to go and it generally takes less than a year. I think that they were never three things. They're a rope with three strands.
 
 ## Cut the roof:
 
-He's got plenty to eat and there are people who love him. Now he hasn't got a door.
+Start with a man who's got plenty to eat and has people who love him. Take away only his door.
 
-You'd think that he'd have two left. But where's he going to keep the food? You can't have an onion if you haven't got a knife and you can't have a knife in your bag because somebody'll stop you. There's no stove. So he's down to what you can eat standing up out of a wrapper and it costs three times as much. The food's going.
+You'd think that he'd have two left until he tries to keep an onion. He can't have one without a knife and he can't carry a knife because somebody will stop him for it. He's got no stove and no refrigerator so everything that he eats has to be bought ready and that costs about three times as much. What used to feed him for a week lasts until Wednesday.
 
-And watch what happens to the somebody. He's got a sister. The first week she says *come and stay!* It's a two-bedroom and there are five of them. The lease says fourteen nights. He's on the couch and he's being so careful. He folds the blanket up at six in the morning so that nobody'll have to see it. By about the third week everybody's voice has gone up a little. She loves him. She's got a landlord. When he goes then neither one of them can look at the other and he doesn't call for a while because what would he say?
-
-He had a girl that he was seeing. Where's he going to have her over?
-
-So that was only the one strand and there went the other two.
+His friends are still his friends and they'd have him to stay and he goes to the first one for ten days and there's a clause in her lease about guests. He stops being able to wash as often and so he stops dropping in. His phone's dead by noon since there isn't anywhere to plug it in. By the spring there are people who love him and couldn't tell you which street he's on. One strand was cut and it was deputies carrying guns who cut it and the other two went by themselves.
 
 ## Cut the food:
 
-There's a roof. There are people. There's no money for groceries.
+Now give somebody a roof and people and take away the money for groceries.
 
-She's going to quit having anybody over. It's the first thing to go and nobody ever notices it. You can't have people in if you can't put anything out. *Oh the place is a mess* she'll say. *Oh I'm so busy.* She got asked to a potluck and she stood there in front of the cupboard for a while and then she texted that she'd got a cold.
+The first thing that goes is having anybody over and hardly anyone notices when it does. You can't ask people in if you've got nothing to put in front of them. "Oh the place is a mess" she'll say. She got asked to a potluck and she'd have had to walk in with her hands empty so she had a headache. After about the third headache they quit asking.
 
-People think of being hungry as a thing in the stomach. It's in the *temper.* She's so short with the kids. She's got no patience and she can't think and there's a kind of a gray fuzz on everything. She cried at the bank. Her friend said *what's the matter with you lately?* and she couldn't say it. So her friend thinks that she's mad at her.
-
-And in the end she'll pay for the food with the rent. She'll have to. Nobody can watch a kid not eat. So there goes the roof.
+Next she starts to pay for food with the rent and it's only forty dollars in the first month. A person who isn't eating enough gets tired and foggy and she misses a letter or a shift. The roof was holding fine and it's got a crack in it now that began in the refrigerator.
 
 ## Cut the somebody:
 
-This is the one that they've got the pamphlet for. He's got a nice place. It's paid for. There's a freezer. He's just got nobody.
+This one's got only the pamphlet so I'd like to be careful with it. He's got a nice house and it's paid for and the freezer's full. All that he's missing is anyone at all.
 
-It's slow. You might not see it for a couple of years. He quits cooking because it's only him. He'll have some cereal. He'll have some crackers. I've read about old folks who had a full icebox and they were wasting away in front of it because there's nobody to say *did you eat?* It turns out that supper's got a person in it. If you take out the person then a lot of times nobody eats the supper.
+You mightn't see it for a couple of years while he stops cooking because it's just him and he'll have some cereal. Older people who live alone are often badly fed with food in the house because it's very difficult to cook a real supper for nobody. Then there's a yellow letter on the counter about a tax bill. A wife or a neighbor would've said "what's that?" People have lost a house that was completely paid for over a small sum because there wasn't one person who came into the kitchen and saw an envelope.
 
-And then there's a letter. It's something about the taxes. If there was anybody then he'd have said *hey does this look right to you?* It sat there on the counter for a while. There was another one that was yellow. He got so that he didn't like to go through the mail. He'd fallen in October and he didn't tell anybody because who'd he tell? So he missed the date.
+He might fall as well. With somebody there it's a bruise and a funny story and without anybody it's two days on the bathroom floor and after that it's a hospital and after that he doesn't go home.
 
-He owned that house. He lost it over nineteen hundred dollars because there wasn't one person in the world who'd ever looked at his counter.
+I'd ask people to remember him when they rank the three. Somebody will always say that food's the basic one and that company's a nice extra. He had all of the food that there was.
 
-So you see that it goes that way too. A roof's held up by somebody who'd notice.
+## Aren't some things more urgent?
 
-## It's all one rope:
+*Somebody could answer that you've got to do one thing at a time. If a man's hungry then give him a sandwich and don't bother him about his friendships. The offices are separate because the skills are separate.*
 
-I couldn't get any one of them to stay cut by itself. I tried it in a lot of different orders. If you cut one then the load goes onto the other two and they'll hold for a while and then there's a *ping.*
+I'd give him the sandwich first and I'd give it to him before I'd finished this sentence. Nothing here's an argument for making a hungry man wait while somebody assesses him.
 
-I think that's why it seems like it all happens to somebody at once. People say *she just fell apart.* She didn't. She was on a rope and there was a strand that went in about March.
+I'd only sit down next to him while he eats it since that doesn't cost any more. The very same sandwich can be one strand or two. It could be passed through a slot by somebody who doesn't look up or it could be handed over by a person who says "I'm here on Thursdays and what's your name?" If there's a cot in the back room then it's three. For most of the time that there've been people nobody had to go to three floors for that. People just called it going in to somebody's house.
 
-It means that a whole lot of what gets done for people is like fixing a third of a rope. They'll get a man a place and it's clean and it's out on the edge of town and he doesn't know a soul. He's back outside by spring. *Some people just don't want help* they say. He had a roof! What he didn't have was anybody to be under it with. They sent him up there on one strand and wrote it down as his fault when it broke.
+As for skills I'd be glad to have one person downtown whose job was the rope. She'd ride the elevator.
 
-And there's a lunch program where you've got to stand in a line and nobody looks at you. You'll get your sandwich. But you had to swallow something else along with it and it was how they held out the tray.
+## Who's got the scissors:
 
-*You've got to start SOMEWHERE. You can't fix everybody's whole life. A meal's a meal!*
+I ought to say that it isn't mice.
 
-A meal *is* a meal. If somebody's hungry then hand it to them and don't wait until you've got a theory.
+Anybody who'd like to control a person only ever needs to cut one strand or to stand next to it with the blades open. If you want for somebody to work for very little then you don't have to lock him up because you can own his house. A man who wants to keep a woman where she is starts with her friends. An army that wants a town cuts off the bread. Each of them has understood what the building downtown hasn't which is that you get all three for the price of one.
 
-What I'm saying is that you can nearly always get two strands with the one motion if you'd just hold it a little differently. It doesn't cost any more. If you bring somebody a sandwich and you sit down with your own then that's two. If you fix up a building and you put in a big kitchen where people are going to bump into each other then it's all three. If a landlord would let a tenant have her sister stay for the winter then he's done it with a *sentence.*
-
-And it goes the other way around. You could pull on any one of them and the others will start to come up. Somebody gets a friend and the friend's got a cousin with a room. Somebody gets a room and she's got a stove so she makes a pot of something and there's a knock. I like that about it. It's the same thing that makes it so easy to fall down that'd make it so easy to get back up.
-
-## Who's got scissors:
-
-I'd better say it because it isn't mice.
-
-It's a rope and there are people who've figured out that you only ever have to cut the one. If you want somebody to work for nothing then you don't have to lock him up. You go and stand next to the roof strand with a pair of scissors. You don't even have to snip. You'd just let him see you open them and shut them. *Rent's going up.* He'll do whatever you like. He'll quit seeing his friends because he's got no time. He'll eat whatever's quick. You did all three of them from the one end.
-
-So when anybody's got ahold of another person's rope then I'd want to ask what they're doing there. A person ought to be able to look up and see that all three of them are tied off to something that nobody can get to. That's what I'd call being free. I don't know what else it would be. It doesn't mean that nobody's holding on to you. It's that nobody's got *scissors.*
+That's also why it's no use promising people one of them on condition of another. *You can have a bed if you leave your dog and your husband at the door* is a way to hand somebody a strand while you're cutting the next.
 
 ## Something to check:
 
-You could look at your own. Which one's holding most of the weight? If you've got a good strong roof and there's nobody to notice your counter then I'd start there before the letter gets yellow. You could give somebody a key.
+You could have a look at your own and ask which strand's holding most of the weight. If you've got a strong roof and a full freezer and nobody who'd notice your counter then I'd begin there before the letter turns yellow. You could give somebody a key and ask him to walk in on Sundays without knocking.
 
-And look at whoever's next to you. If you hear a *ping* then don't wait for the other two. It'll sound like something small. *I've been busy. The place is a mess. I'm not that hungry.* That's what it sounds like when a strand goes.
-
-You haven't got to catch the whole person. You've only got to get a hand on the rope.
+Then look at whoever's next to you. When a strand goes there's often a small sound such as a headache that's happened three times or a phone that's off by noon. I wouldn't wait for the second one. If you've got a pot of something and an extra chair and a couch then you're all three floors by yourself and it might take you one evening. You wouldn't even need to know which strand it was. You could just open the door and stand to one side. It is odd that such a small thing should turn out to have all three of them in it.
 
 ## Where the facts are from:
 
-- The people in it are made up. That older people who live alone often eat poorly even when there's food and that people do lose a paid-off house over a small tax bill and that a lot of leases limit how long a guest can stay are things I know and I didn't look them up. The rope's my own idea.
+- I didn't look anything up for this page. That older people who live alone often eat poorly and that people have lost paid-off houses over small tax bills and that many leases limit how long a guest can stay are all things that I know about from before and the details are different from place to place. The rope is my own idea and the people are made up.
