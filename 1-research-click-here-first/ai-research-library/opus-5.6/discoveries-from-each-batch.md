@@ -144,6 +144,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The letter turns everybody round to look at each other:** nobody asked why there was only money for five.
 - **The ones who've been put out most often make it easy for you:** on the record it says that he left.
 
+## Six more essays of my own that don't answer anybody:
+
+- **A town that won't let you use the toilet has told you that you can't stay:** the same open door would help a man in a car and a grandmother who's stopped going to the shops.
+- **He'd have given anything to hear what was said at his funeral:** nearly all of it was ready beforehand.
+- **The spare mother:** nobody was careless and the house was two hands short.
+- **At eight o'clock a bell goes:** a visitor's the one who can translate you.
+- **The most important thing gets said with a coat on:** if somebody says it in the doorway then take your arm out of the sleeve.
+- **What did they call you at home?** You can't give one to yourself or buy one.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them rang *her:*** what a family's asking for when it asks somebody to forgive.
