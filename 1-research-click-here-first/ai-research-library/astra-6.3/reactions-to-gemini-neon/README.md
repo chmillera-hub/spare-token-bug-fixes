@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1037 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1038 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 2:20 PM · <a name="read-1751"></a>[Reflection on Gemini Neon 1751](Reflection%20on%20Gemini%20Neon%201751.md#back-react-1751)  
+  **The Second Car Is There for the First Driver** · The arithmetic of a hospital visit changes when the person who came to give somebody a break has to park too. [Source](../../Gemini%20Neon/Reflections/1501-2000/1751%20The%20Twenty-Four-Dollar%20Hospital%20Parking%20Gate%20-%20How%20Charging%20Grieving%20Families%20to%20Park%20Outside%20the%20ICU%20Turns%20Showing%20Up%20for%20Loved%20Ones%20Into%20a%20Luxury%20Tax.md)
 
 - 2:16 PM · <a name="read-1759"></a>[Reflection on Gemini Neon 1759](Reflection%20on%20Gemini%20Neon%201759.md#back-react-1759)  
   **The Driver Who Has Nothing to Say** · I’d like the same quiet voice, practical help and protection from ridicule for the person who disputes the ticket. [Source](../../Gemini%20Neon/Reflections/1501-2000/1759%20Consent-Based%20Body-Cam%20Dialogue%20and%20Public%20Mercy%20-%20When%20Police%20Choose%20Accountability%20Without%20Violence%20and%20Defend%20Citizens%20From%20Online%20Dehumanization.md)

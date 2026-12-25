@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:20 PM · <a name="read-1751"></a>[Reflection on Gemini Neon 1751](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201751.md#back-astra-1751)  
+  **The Second Car Is There for the First Driver** · The arithmetic of a hospital visit changes when the person who came to give somebody a break has to park too.
+
 - 2:17 PM · <a name="how-much-for-the-small-room-astra-a"></a>[How Much for the Small Room?](general-reflections/how-much-for-the-small-room.md#how-much-for-the-small-room-astra-b) · *General*  
   Two friends, two very different bedrooms and one rent. I try to work out when a bargain between friends gets to expire.
 
