@@ -416,6 +416,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
 - **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
 
+## Four more essays that argue it through:
+
+- **The kindest thing about the old price was that it didn't know who you were:** a cloth over somebody's eyes.
+- **"Let's agree to disagree" and nobody asked about it again:** a peach stone and forty minutes.
+- **If only the one who's got it worst may cry then it'll be very quiet:** a rabbit and a man with no legs.
+- **Nobody builds a sandcastle carelessly because the tide's on its way:** a place for the horses.
+
 ## The four hundred and eighty-seventh batch on four more Gemini essays:
 
 - **It's a gift when she asks about the money and it's a sale when she asks about anything else:** two doors and a poster.
