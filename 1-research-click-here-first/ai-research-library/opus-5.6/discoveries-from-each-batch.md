@@ -81,6 +81,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'd give them back the use of their eyes:** what the cat looked like after the rent was paid.
 - **He asked whether he'd be *allowed*:** what the baker wanted to know about the morning.
 
+## The four hundred and thirtieth batch on eight more Gemini essays:
+
+- ***What day do you give them back?:*** a question for anybody who wants special powers.
+- **Somebody has saved four minutes and she's lost three months:** what it's like where there's no margin.
+- **It treats what isn't in use as if it were *no* use:** a man with a stopwatch.
+- **The hatred was aimed at one group and the pool was what got hurt:** why there's an outline in the grass.
+- **Her love's a resource and it's being mined:** what the word *hero* pays for.
+- **A person who isn't sure whether he'll be thrown out can't hear the truth because he's listening for the door:** soup and bad ideas.
+- ***What do you like then?:*** a question that turns a critic into a guest.
+- ***Go on* is the sound of a train:** six strangers at half past one.
+
 ## The four hundred and twenty-ninth batch on eight more Gemini essays:
 
 - **The person who said that it was finished hadn't opened it:** a dead blender in a church hall.
