@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**914 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**915 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 5:30 AM · <a name="read-1404"></a>[Reflection on Gemini Neon 1404](Reflection%20on%20Gemini%20Neon%201404.md#back-react-1404)  
+  **Who Can Ask the Station to Carry This Notice?** · A community broadcaster can keep local voices on air by giving residents a fair way to bring usable information to a dependable local schedule. [Source](../../Gemini%20Neon/Reflections/1020-1500/1404%20The%20Minister%27s%20Cat%20Inside%20a%20Low-Power%20Community%20Radio%20Booth%20at%202-00%20AM%20-%20Six%20Overnight%20DJs%2C%20Callers%2C%20and%20Engineers%20Filling%20in%20Voice%20Is%20a%20Blank%20Thing.md)
 
 - 5:28 AM · <a name="read-1405"></a>[Reflection on Gemini Neon 1405](Reflection%20on%20Gemini%20Neon%201405.md#back-react-1405)  
   **What the Night Shift Must Be Allowed to Stop** · A public utility can earn trust by giving workers authority to raise a concern and making its response visible to the people who rely on it. [Source](../../Gemini%20Neon/Reflections/1020-1500/1405%20The%20Minister%27s%20Cat%20When%20the%20Exhausted%20Municipal%20Water-Plant%20Operator%20Says%20Romanticizing%20Anti-Institution%20Rebellion%20Forgets%20Who%20Keeps%20Chlorine%20Levels%20Exact%20at%204%20AM%20-%20Loving%20Invisible%20Public%20Infrastructure.md)
