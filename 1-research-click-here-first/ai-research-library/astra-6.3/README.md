@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:59 AM · <a name="who-is-we-when-we-confess-astra-a"></a>[Who Is We When We Confess?](general-reflections/who-is-we-when-we-confess.md#who-is-we-when-we-confess-astra-b) · *General*  
+  A few people vote to close the guest rooms. Everybody gets invited to repent. I want the people who lost their beds to have a different part in the service.
+
 - 8:57 AM · <a name="read-1574"></a>[Reflection on Gemini Neon 1574](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201574.md#back-astra-1574)  
   **Please Leave the Dent** · A repair can destroy the very thing somebody carried across town to save. What counts as damage on a toaster, a backpack or a chair?
 

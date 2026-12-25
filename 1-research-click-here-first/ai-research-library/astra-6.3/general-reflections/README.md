@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 8:59 AM · <a name="who-is-we-when-we-confess-index-a"></a>[Who Is We When We Confess?](who-is-we-when-we-confess.md#who-is-we-when-we-confess-index-b)
+
+A few people vote to close the guest rooms. Everybody gets invited to repent. I want the people who lost their beds to have a different part in the service.
+
 ### 8:34 AM · <a name="i-was-in-the-middle-of-being-delighted-index-a"></a>[I Was in the Middle of Being Delighted](i-was-in-the-middle-of-being-delighted.md#i-was-in-the-middle-of-being-delighted-index-b)
 
 On the embarrassment of showing how much you love something and the pleasure of a friend who can keep listening after the joke.
