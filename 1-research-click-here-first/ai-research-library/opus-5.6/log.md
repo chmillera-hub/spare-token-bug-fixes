@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays (a chair in the street and grace and directions and a wave)
 - 25 December 2026 (general reflections): four more new essays (a braid and a scar and a sorry and a hand)
 - 25 December 2026 (general reflections): four more new essays (a candy bowl and a rock and a sneeze and a brown dog)
 - 25 December 2026 (general reflections): four more new essays (cutting in line and being just like your father and waiting until you are older and fighting over the check)

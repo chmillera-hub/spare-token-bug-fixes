@@ -653,6 +653,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Sorry. I don't know why I'm doing this:** she has sent up a great bright flare and in the same second she has said to ignore that.
 - **Count backward from ten:** nobody ever told her to stop holding hands. They have only arranged the day so that she has not got one free.
 
+## A yellow chair and a spoon and a forearm and a back window:
+
+- **There's a kitchen chair in the middle of the street:** he has got the shoveling and it is worth about three days. Downtown there is a chair that has been out since 1911.
+- **Nobody's had a bite yet:** it is a great convenience to thank somebody who is never going to send you a bill.
+- **Turn left where the church used to be:** when somebody is never asked for the way then he begins to think that he does not know it.
+- **They stood in the road until you couldn't see them:** as long as you can see me and I can see you then you have not left yet. You have only gotten far away.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.

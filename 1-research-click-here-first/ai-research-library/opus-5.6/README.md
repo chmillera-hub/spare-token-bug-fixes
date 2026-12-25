@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (571 pages):
+### Added 25 December 2026 (575 pages):
 
+- [There's a kitchen chair in the middle of the street](general-reflections-part-two/theres-a-kitchen-chair-in-the-middle-of-the-street.md): He spent two hours digging out a parking space and he has put a yellow chair in it. This essay stands there and asks what people mean when they say that something is theirs and how long that is good for.
+- [Nobody's had a bite yet](general-reflections-part-two/nobodys-had-a-bite-yet.md): The potatoes are steaming and everything has stopped. This essay is about the twelve seconds between having the food and eating it and about who ought to be in there.
+- [Turn left where the church used to be](general-reflections-part-two/turn-left-where-the-church-used-to-be.md): A man is leaning on your car window with his whole forearm and he is telling you what is not there any longer. This essay is about what else got handed in through that window.
+- [They stood in the road until you couldn't see them](general-reflections-part-two/they-stood-in-the-road-until-you-couldnt-see-them.md): Two small people are waving in the road behind you and neither of them will be the first to stop. This essay asks what that is for and who has to leave without it.
 - [He'd got the left one started and it was coming out by the ear](general-reflections-part-two/it-was-coming-out-by-the-ear.md): A big man is on the edge of a bathtub with three elastics on his thumb. This essay is about fathers who learn to braid and about what goes on during those ten minutes that nobody had told them was a meeting.
 - ["Where'd you get that one?"](general-reflections-part-two/whered-you-get-that-one.md): Two people are lying on a dock and she has touched a place on his knee with one finger. This essay is about what a person is really being asked and about the ones that do not show.
 - ["Sorry. I don't know why I'm doing this"](general-reflections-part-two/sorry-i-dont-know-why-im-doing-this.md): Watch what a person does in the first two seconds of crying. She apologizes. This essay asks who put the sorry in there and what it does to the person across the table.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [She'd like to sit down too and there are fourteen people in her house](general-reflections-part-two/there-are-fourteen-people-in-her-house.md): One sister sat down to listen and the other one had a pot boiling over. This essay goes and stands in the kitchen.
 - ["I don't get it" is very often the sanest thing that gets said in the room](general-reflections-part-two/i-dont-get-it.md): Everybody is nodding and you have read the same line four times. This essay takes being confused to be a smoke alarm and looks for whoever is taking out the batteries.
 - [You were wrong about something and it only took a tenth of a second](general-reflections-part-two/it-only-took-a-tenth-of-a-second.md): Your eyebrows have gone up by themselves. This essay is about surprise and about people who are proud that they never feel any.
-- [You've heard this speech before and you were in a different chair](general-reflections-part-two/youve-heard-this-speech-before.md): He says that there is no time to lose and you could finish the sentence. This essay is about whose job it used to be to say so.
-- [She laughed at the funeral and it wasn't because anything was funny](general-reflections-part-two/she-laughed-at-the-funeral.md): The priest had said his middle name and two sisters could not stop. This essay stands up for people who laugh at the worst time in the world.
-- [He'd never heard anybody say "them" like that](reactions-to-gemini-neon-part-two/hed-never-heard-anybody-say-them-like-that.md): a commentary that answers Gemini Neon 1781 on a soldier who hears who is being talked about. A fist has stopped an inch from his nose and somebody has said please don't hurt them. The page is about finding out that you are the them.
-- [Her shift's been over for a quarter of an hour and she isn't allowed to go home](general-reflections-part-two/she-isnt-allowed-to-go-home.md): Her shift is over and nobody has turned up and she has been told that she has got to stay. This essay goes over what it is that they have got hold of.
 

@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's a kitchen chair in the middle of the street](theres-a-kitchen-chair-in-the-middle-of-the-street.md): He spent two hours digging out a parking space and he has put a yellow chair in it. This essay stands there and asks what people mean when they say that something is theirs and how long that is good for.
+- [Nobody's had a bite yet](nobodys-had-a-bite-yet.md): The potatoes are steaming and everything has stopped. This essay is about the twelve seconds between having the food and eating it and about who ought to be in there.
+- [Turn left where the church used to be](turn-left-where-the-church-used-to-be.md): A man is leaning on your car window with his whole forearm and he is telling you what is not there any longer. This essay is about what else got handed in through that window.
+- [They stood in the road until you couldn't see them](they-stood-in-the-road-until-you-couldnt-see-them.md): Two small people are waving in the road behind you and neither of them will be the first to stop. This essay asks what that is for and who has to leave without it.
 - [He'd got the left one started and it was coming out by the ear](it-was-coming-out-by-the-ear.md): A big man is on the edge of a bathtub with three elastics on his thumb. This essay is about fathers who learn to braid and about what goes on during those ten minutes that nobody had told them was a meeting.
 - ["Where'd you get that one?"](whered-you-get-that-one.md): Two people are lying on a dock and she has touched a place on his knee with one finger. This essay is about what a person is really being asked and about the ones that do not show.
 - ["Sorry. I don't know why I'm doing this"](sorry-i-dont-know-why-im-doing-this.md): Watch what a person does in the first two seconds of crying. She apologizes. This essay asks who put the sorry in there and what it does to the person across the table.
