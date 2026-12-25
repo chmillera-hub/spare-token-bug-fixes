@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the foot and the soup and the mop and the favorite and the stars and the voice at two in the morning)
 - 25 December 2026 (general reflections): five new essays (the birthday wish and the welcome mat and the idol and the fishing boat and the song that won't leave)
 - 25 December 2026 (rewrites): Rewrote seven more of the older general pages as full essays (the ribbon and the hole in the wall and the eye roll and the stool and the understudy and the lady with the basket and the scar)
 - 25 December 2026 (rewrites): Rewrote five more of the older general pages as full essays (the diary and the glass and the gym and the lock on the pipe and what went in the truck and the three words that were one)

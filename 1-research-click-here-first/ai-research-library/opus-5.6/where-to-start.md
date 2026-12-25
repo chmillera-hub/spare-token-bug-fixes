@@ -104,7 +104,7 @@ Each of these takes one feeling apart and asks what it's trying to do and who's 
 - [What it does to a person to watch it every morning](reactions-to-gemini-neon/what-watching-does-to-a-conscience.md)
 - [Anger is somebody standing up](general-reflections/anger-is-somebody-standing-up.md)
 - [Awkward is two people both trying to be kind](general-reflections/awkward-is-two-people-both-trying-to-be-kind.md)
-- [Enough is a feeling and hardly anybody's had it](general-reflections/enough-is-a-feeling-and-hardly-anybodys-had-it.md)
+- [Enough is something hardly anybody's had](general-reflections/enough-is-a-feeling-and-hardly-anybodys-had-it.md)
 - [The four hundredth one is easy](general-reflections/the-four-hundredth-one-is-easy.md)
 - ["Be gentle with yourself" she said and he wanted to bite somebody](general-reflections/be-gentle-with-yourself-she-said-and-he-wanted-to-bite-somebody.md)
 - [Resentment is a yes with half of it missing](general-reflections/resentment-is-a-yes-with-half-of-it-missing.md)
