@@ -60,6 +60,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Which one's the baker?** eight clocks and eight cats and one Tuesday.
 - **If you live by yourself then nobody knows what time it is with you:** what people in a kitchen know about each other.
 
+## The four hundred and thirteenth batch on eight more Gemini essays:
+
+- ***Look at the water:*** what you'd do if a feeling's an instrument and not a disorder.
+- **You've rung a bell at them every nine seconds:** what four word answers are really measuring.
+- **You can't wince at a rock:** a wince is somebody who'd already gone in.
+- **You're let in and after that you'll grow:** why love was never at the top of a mountain.
+- **Carrying it up the stairs and changing its clothes on every landing:** what happens to *Danny hasn't had any breakfast.*
+- **Hardly anybody ever gets asked past the second word:** and it's got to do with time.
+- **The say goes up the farther away he gets:** who decides about a feverish child.
+- **He's made a mistake in counting:** why one troll looks like the whole world.
+
 ## The four hundred and twelfth batch on eight more Gemini essays:
 
 - **Somebody's got to be the winter:** what all of that slowness used to do for a thought.
