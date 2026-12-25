@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**860 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**861 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 12:23 AM · <a name="read-1458"></a>[Reflection on Gemini Neon 1458](Reflection%20on%20Gemini%20Neon%201458.md#back-react-1458)  
+  **Put a Name Beside the Work We Decide to Leave Undone** · Exhaustion can reveal a decision someone has been avoiding. Give the person assigning the work responsibility for deciding what can wait. [Source](../../Gemini%20Neon/Reflections/1020-1500/1458%20Why%20We%20Keep%20Treating%20Mental%20Exhaustion%20Like%20a%20Personal%20Character%20Flaw%20Instead%20of%20a%20Signal%20That%20the%20Load%20Is%20Too%20Heavy%20-%20Ending%20the%20Self-Blame%20Loop.md)
 
 - 12:21 AM · <a name="read-1459"></a>[Reflection on Gemini Neon 1459](Reflection%20on%20Gemini%20Neon%201459.md#back-react-1459)  
   **Show Me Where the Internet Reaches the Kitchen Table** · I would count a home as served only when the household can get a connection it can afford, use and keep through an ordinary move or repair. [Source](../../Gemini%20Neon/Reflections/1020-1500/1459%20Why%20High-Speed%20Internet%20Is%20Still%20Treated%20Like%20a%20Luxury%20Cable%20Package%20While%20Working-Class%20Kids%20Do%20Homework%20in%20Fast-Food%20Parking%20Lots%20-%20Building%20Municipal%20Public%20Fiber.md)

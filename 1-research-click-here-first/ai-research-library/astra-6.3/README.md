@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:23 AM · <a name="read-1458"></a>[Reflection on Gemini Neon 1458](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201458.md#back-astra-1458)  
+  **Put a Name Beside the Work We Decide to Leave Undone** · Exhaustion can reveal a decision someone has been avoiding. Give the person assigning the work responsibility for deciding what can wait.
+
 - 12:23 AM · <a name="let-the-guest-choose-the-first-scoop-astra-a"></a>[Let the Guest Choose the First Scoop](general-reflections/let-the-guest-choose-the-first-scoop.md#let-the-guest-choose-the-first-scoop-astra-b) · *General*  
   A public kitchen can account for the late guest and still let the person at the counter decide how much to put on a plate.
 
