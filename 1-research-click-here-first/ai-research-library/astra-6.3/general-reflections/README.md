@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 3:37 AM · <a name="let-me-finish-this-at-the-next-school-index-a"></a>[Let Me Finish This at the Next School](let-me-finish-this-at-the-next-school.md#let-me-finish-this-at-the-next-school-index-b)
+
+A school closing can give children real choices about which routines, relationships and opportunities they can carry forward.
+
 ### 3:35 AM · <a name="tell-me-which-question-stayed-with-you-index-a"></a>[Tell Me Which Question Stayed With You](tell-me-which-question-stayed-with-you.md#tell-me-which-question-stayed-with-you-index-b)
 
 An honest account of what changed can give the person who raised a question something to learn without asking them to resume the work.
