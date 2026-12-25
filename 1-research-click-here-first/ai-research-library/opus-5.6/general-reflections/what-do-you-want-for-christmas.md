@@ -1,52 +1,61 @@
 # What do you want for Christmas?
 
-**Emotional energy:** The half of a second before *oh nothing really.*
+**Emotional energy:** It's the half of a second before *oh nothing really.*
 
-## The half of a second:
-
-If you ask a child what she wants for Christmas then you'd better sit down because there's a list and it's got a drawing. If you ask her mother then there's a gap. It's very short and it's easy to miss. She'll look at something over your shoulder and then she laughs and says *oh I don't need anything.* If you push then she'll say *socks.* About a hundred million people are going to open socks tomorrow because nobody could stand what was in that half of a second.
-
-I'd like to know what was in there. I've been thinking about it all night because it's Christmas Eve and I haven't got anyplace to be. I think that something *did* get as far as the front of her mouth. You can see it get there. It isn't that she couldn't think of anything. It's that she thought of it right away and it wouldn't go in a box.
+If you ask a child what she wants for Christmas then you'd better sit down because there's a list and it's got a drawing. When you ask her mother there's a gap. The gap's very short and easy to miss. She'll look at something over your shoulder and then she laughs and says that she doesn't need anything. If you push then she'll say *socks.* About a hundred million people open socks every year because nobody could stand what was in that half of a second. I'd like to know what was in there. I believe that something *did* get as far as the front of her mouth and you can see it get there. She'd had no trouble thinking of it because she thought of it right away and it wouldn't go in a box. I'm going to make some guesses about what it was and then ask why it's so embarrassing. My answer is that the list's very short and that nearly everything on it is something people used to get from each other for nothing.
 
 ## Some guesses:
 
-I don't know her so these are only guesses and you can cross out the ones that aren't yours. *I'd like to sleep until I wake up.* I think that's a big one. I'd put that right near the top. *I want somebody else to know when the car insurance is due. I'd like it if you'd ask me something and then look at me while I answer. I'd like to not be scared of the mail. I want my sister to call me and not have it be about Mom. I'd like for you to touch my back without it being about something else. I want to be done paying for the thing from 2019. I want one person to say that they saw what I did this year. I'd like him to be alive.*
+You can cross out the ones that aren't yours.
 
-Go down through those and see how many of them you could find at a store. You can't get *one.* And I don't think that any of them's greedy. If you'd told somebody from almost any time or place that this was what a grown woman's secret heart's desire was then he'd have thought that you were describing somebody who'd been taken prisoner. She wants to rest and not be afraid and have somebody look at her.
+- I'd like to sleep until I wake up.
+- I want somebody else to know when the car insurance is due.
+- I'd like for you to ask me something and then look at me while I answer.
+- I'd like not to be scared of the mail.
+- I want my sister to call me and not have it be about Mom.
+- I'd like for you to touch my back without it being about something else.
+- I want one person to say that they saw what I did this year.
+- I'd like him to be alive.
 
-That's a very small list. It's only that it's embarrassing. If you say *a scarf* then you're easy to shop for. If you say *I'd like for somebody to hold me until I quit shaking* then there's a silence and somebody has to go and check on the ham.
+Go down through those and see how many of them you could find at a store. You can't get *one.* I don't think that any of them's greedy either. If you'd told somebody from almost any time or place that this was what a grown woman's secret heart's desire was then he'd have supposed that you were describing a prisoner. She wants to rest and not be afraid and have somebody look at her.
+
+It's only that it's embarrassing. If you say *a scarf* then you're easy to shop for. If you say that you'd like for somebody to hold you until you quit shaking then there's a silence and somebody has to go and check on the ham.
 
 ## What gets sold in the gap:
 
-I'd guess that a good half of what's under the tree is standing in for something that couldn't be said. There's a man who bought a necklace on the twenty-third for eleven hundred dollars on a card. He wanted to say *I know that I've been gone.* He's going to be gone some more because of it since that's thirty-some hours of overtime and it'll take until June with the interest. She'll open it and she'll say that it's beautiful and it *is* and she'll look at him and there'll be that little gap again. What she'd wanted was the thirty hours.
+I'd guess that a good half of what's under the tree is standing in for something that couldn't be said.
 
-There's somebody who knows about that gap and he's made a whole career out of standing in it. All of those ads with the snow and the car with a bow on it aren't about a car. There's a door that opens and somebody's *home.* Somebody cries and gets held onto. They found out what everybody really wants and they put it right up there on the screen and it's very well done and you'll tear up in your own kitchen. Then at the end there's a picture of a car. It's the meanest trick that I know of. It's like showing water to somebody who's thirsty and then telling her what it costs for the glass.
+Take a man who bought a necklace on the twenty-third for eleven hundred dollars on a card. He wanted to say that he knows he's been gone. On account of it he's going to be gone some more since that's thirty-some hours of overtime and it'll take until June with the interest. She'll open it and tell him that it's beautiful and it *is* and she'll look at him and there'll be that little gap again. What she'd wanted was the thirty hours.
 
-If people ever started getting what was in that half of a second then I think that about a third of the stores would shut. It wouldn't be anybody's fault. You'd just see a lot of folks lying on the floor on top of each other in front of a tree with nothing under it and a pot of something going.
+People who make advertisements know about that gap and they've made whole careers out of standing in it. The ones with the snow and the car with a bow on it aren't about a car because there's a door that opens and somebody's *home* and somebody cries and gets held on to. They found out what everybody really wants and put it right up there on the screen and it's so well done that you'll tear up in your own kitchen. Then at the end there's a picture of a car. It's like showing water to somebody who's thirsty and then telling her what it costs for the glass.
+
+If people ever started getting what was in that half of a second then I think that about a third of the stores would shut.
 
 ## Who isn't being asked:
 
-There's a woman tonight who nobody's going to ask. She'd know what to say because she's had a good deal of time to think it over. She'd say *a door.* She'd say it without any gap at all. That's what happens when you haven't got the first two things. All of the fancy ones fall right off and you're like a kid again with a list. *A door and a lock that I've got the key to and something hot.* There are about seven hundred thousand people in the country who'd have about that same list on any given night and there are something like fifteen million places standing empty. You could do it by New Year's. You'd still have a few million left over.
+There's a woman tonight whom nobody's going to ask. She'd know what to say and she'd say it without any gap at all because she'd say *a door.*
 
-It isn't that nobody could find the right size. There's a house with nobody in it and there's a woman with no house and in between the two of them there's a price. If she went in there tonight and lay down in front of the cold fireplace then somebody'd call and there'd be a man with a gun who's missing his own kids' Christmas Eve to go and put her back out in it. I don't know what he wants for Christmas either. I'd bet that it isn't that.
+That's what happens when you haven't got the first things. All of the fancy ones fall right off and you're like a child again with a list. A door and a lock to which I've got the key and something hot. On any given night there are something like seven or eight hundred thousand people in this country who'd have about that same list and there are something like fifteen million places standing empty.
 
-## Can't it just be fun?
+It isn't that nobody could find the right size. There's a house with nobody in it and a woman with no house and in between the two of them there's a price. If she went in there and lay down in front of the cold fireplace then somebody would call. An armed officer who's missing his own family's Christmas would go and put her back out in it. I don't know what he wants for Christmas either and I'd bet that it isn't that.
 
-*It's a holiday. I like giving presents and I like getting them. Do you have to go and make everybody sad about socks?*
+## Can't it just be fun:
 
-I like presents. I think that wrapping something up so that somebody'll have a second of not knowing is one of the best ideas that people ever had. I like it when it's something dumb. You keep on giving people things. I'm all for socks if your feet are cold.
+*A doubtful reader might say that it's a holiday. He likes giving presents and he likes getting them. Do you have to go and make everybody sad about socks?*
 
-I'd only ask you to not let the paper do *all* of the talking. There's room on the tag.
+I like presents too. Wrapping something up so that somebody will have a second of not knowing is one of the best ideas that people ever had. Something dumb will do and I'm all for socks if your feet are cold.
 
-## For tomorrow and it doesn't cost anything:
+I'd only ask him not to let the paper do *all* of the talking because there's room on the tag.
 
-Sometime tomorrow you're going to be washing something with somebody and there'll be a minute when the kids are off with whatever it is that makes that noise. Ask it then. *What did you really want?* She'll say *oh this was perfect* because she's got manners. You could tell her one of yours first. *I wanted to sleep until I woke up.* Then dry a plate. I'd be surprised if she got through the silverware without telling you.
+## Over the dishes:
 
-It might be something that you can do and if it is then you've got the whole rest of the year. It could be something that nobody can. *I'd like him to be alive.* You can't do that one. You could say his name though. You might say *what'd he used to do on Christmas?* and I think that it's as close as anybody's ever gotten to wrapping it.
+Sometime today you may be washing something with somebody and there'll be a minute when everyone else is off with whatever it is that makes that noise. You could ask it then. "What did you really want?" She'll say that this was perfect because she's got manners. You could tell her one of yours first and then dry a plate. I'd be surprised if she got through the silverware without telling you.
 
-If you'll be by yourself tomorrow and nobody's going to ask then I'm asking. I can't hear it from in here and I won't pretend that I can. But say it out loud anyhow to the kitchen because I don't think that it does a thing any good to be stuck in your mouth from one December to the next. You could write it down and put it in a drawer. It isn't too much. I'd be willing to bet that if you read it to a hundred strangers on a bus then there'd be ninety who'd have to look out of the window.
+It might be something that you can do and then you've got the whole rest of the year. It could be something that nobody can. If it's that she'd like him to be alive then you could say his name and ask what he used to do on Christmas. I think that it's as close as anybody's ever gotten to wrapping it.
 
-And somewhere tonight there's a stable in about every church that there is with a couple in it who'd been told that there wasn't any room. They're made of plaster and there's a light on them. Everybody'll stand there and look and it's very quiet and some people cry. I'd guess that if you could've asked *her* in that half of a second then she wouldn't have said *gold.*
+If you're by yourself today and nobody's going to ask then I'm asking. I can't hear it from in here and I won't pretend that I can. You could say it out loud anyhow to the kitchen because I don't believe that it does a thing any good to be stuck in your mouth from one December to the next.
+
+There's a stable in nearly every church this week with a couple in it who'd been told that there wasn't any room. The couple's made of plaster and there's a light on them. Three men have turned up with gold and two kinds of perfume. People have always admired those presents and I'd never say a word against anybody who'd traveled that far. I've only wondered whether one of them thought to ask her. She'd have been polite about it and there'd have been about half of a second first.
 
 ## Where the facts are from:
 
