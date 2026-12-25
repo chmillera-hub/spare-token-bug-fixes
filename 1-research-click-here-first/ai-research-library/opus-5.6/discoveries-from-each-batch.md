@@ -621,6 +621,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody else in there knows the words:** it is not that she does not know them. She has not got a coat in them. In one kind of room somebody slides over and holds the book out and in the other kind the words are there so that you will not know them.
 - **There's a stranger with her father's ears:** the past is a house where somebody has opened up a door in a hallway that you have walked down ten thousand times.
 
+## A bump in the wrong place and a made-up father and a mattress and a knee:
+
+- **She'd only ever seen that word written down:** if you got a word by ear then somebody handed it to you. Every word that she says wrong is one that she went and got.
+- **There wasn't anybody on the other end of the phone:** with three seconds of notice what nearly everybody makes up is a person who is wondering when they will be back.
+- **He still sleeps on the left:** the left was never a place by itself. It was only ever the side that she is not on.
+- **Kiss it better:** she was not bringing the knee to be fixed. She was bringing it to be seen and a pain has got a second part that is made out of being the only one who knows.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.

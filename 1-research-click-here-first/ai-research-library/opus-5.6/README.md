@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (555 pages):
+### Added 25 December 2026 (559 pages):
 
+- [She'd only ever seen that word written down](general-reflections-part-two/shed-only-ever-seen-that-word-written-down.md): She said it in front of six people and the bump was in the wrong place. This essay is about the two doors that a word can walk in by and what everybody at the table had just found out about her.
+- [There wasn't anybody on the other end of the phone](general-reflections-part-two/there-wasnt-anybody-on-the-other-end-of-the-phone.md): He saw the clipboard from half a block away and put his phone to his ear and said that he would be there by six. This essay asks what people are holding up in front of themselves.
+- [He still sleeps on the left](general-reflections-part-two/he-still-sleeps-on-the-left.md): There are three and a half feet of mattress behind him and he has not gone near it in two years. This essay asks what he is keeping over there.
+- [Kiss it better](general-reflections-part-two/kiss-it-better.md): She ran forty feet on it and held it up to your face. This essay asks whether a small child with a scraped knee is being fooled.
 - ["What happened to the other two points?"](general-reflections-part-two/what-happened-to-the-other-two-points.md): He ran all the way home with a ninety-eight and his father smiled and asked about the rest. This essay is about what the father thought that he was saying and about who does well out of a person who can never be finished.
 - ["Where are you *really* from?"](general-reflections-part-two/where-are-you-really-from.md): She told him Cincinnati and he tilted his head. This essay is about one word in a friendly question and about what he might have asked for.
 - [Everybody else in there knows the words](general-reflections-part-two/everybody-else-in-there-knows-the-words.md): They all stood up at the same time and she got to her feet half a second late with her lips moving. This essay is about what the words are doing and about two kinds of rooms.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [She thought that she could just touch his coat and nobody'd have to know](general-reflections-part-two/she-touched-the-edge-of-his-coat.md): She had spent all that she had on doctors and she made a plan that would be no bother to anyone. This essay asks why he stopped and made her say so.
 - [He was only trying to get warm](general-reflections-part-two/he-was-only-trying-to-get-warm.md): He is famous for saying three times that he did not know his friend. This essay puts in a word for him and it has to do with whose fire it was.
 - [They asked him to leave town because of the pigs](general-reflections-part-two/they-asked-him-to-leave-because-of-the-pigs.md): A man who had screamed in a graveyard was sitting there with a shirt on and the town begged the stranger to go. This essay adds up what they added up.
-- [He asked the tax man if he could have supper at his house](general-reflections-part-two/he-asked-the-tax-man-for-supper.md): A rich man who had squeezed his whole town was up a tree. This essay looks at what he was asked and at the order that things went in and at a woman who wanted her goats.
-- [Somebody else had to take the wrappings off](general-reflections-part-two/somebody-else-had-to-take-the-wrappings-off.md): He was alive and on his feet and he could not move his arms. This essay stays for the part right after the miracle when the neighbors were told to untie him.
-- [He was only on his way in from the country](general-reflections-part-two/he-was-on-his-way-in-from-the-country.md): He had stopped to see what the noise was. This essay is about the man who was grabbed out of a crowd and made to carry the beam.
-- [He asked for a bowl of water](general-reflections-part-two/he-asked-for-a-bowl-of-water.md): He knew that it was wrong and he had the only switch and he washed his hands. This essay goes down a hallway where everybody has got a bowl.
 

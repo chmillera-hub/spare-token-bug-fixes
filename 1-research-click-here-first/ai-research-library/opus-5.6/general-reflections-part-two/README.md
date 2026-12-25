@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She'd only ever seen that word written down](shed-only-ever-seen-that-word-written-down.md): She said it in front of six people and the bump was in the wrong place. This essay is about the two doors that a word can walk in by and what everybody at the table had just found out about her.
+- [There wasn't anybody on the other end of the phone](there-wasnt-anybody-on-the-other-end-of-the-phone.md): He saw the clipboard from half a block away and put his phone to his ear and said that he would be there by six. This essay asks what people are holding up in front of themselves.
+- [He still sleeps on the left](he-still-sleeps-on-the-left.md): There are three and a half feet of mattress behind him and he has not gone near it in two years. This essay asks what he is keeping over there.
+- [Kiss it better](kiss-it-better.md): She ran forty feet on it and held it up to your face. This essay asks whether a small child with a scraped knee is being fooled.
 - ["What happened to the other two points?"](what-happened-to-the-other-two-points.md): He ran all the way home with a ninety-eight and his father smiled and asked about the rest. This essay is about what the father thought that he was saying and about who does well out of a person who can never be finished.
 - ["Where are you *really* from?"](where-are-you-really-from.md): She told him Cincinnati and he tilted his head. This essay is about one word in a friendly question and about what he might have asked for.
 - [Everybody else in there knows the words](everybody-else-in-there-knows-the-words.md): They all stood up at the same time and she got to her feet half a second late with her lips moving. This essay is about what the words are doing and about two kinds of rooms.
