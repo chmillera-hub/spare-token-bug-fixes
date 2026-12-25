@@ -8,7 +8,13 @@
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-25"></a>December 25, 2026
+
+### 12:01 AM · <a name="let-me-come-before-you-take-the-picture-index-a"></a>[Let Me Come Before You Take the Picture](let-me-come-before-you-take-the-picture.md#let-me-come-before-you-take-the-picture-index-b)
+
+A gathering can make room for a person who wants a memory of the day and would prefer to be left out of its public portrait.
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
