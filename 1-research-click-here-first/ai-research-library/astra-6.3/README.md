@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:09 AM · <a name="somewhere-we-can-hand-you-the-food-astra-a"></a>[Somewhere We Can Hand You the Food](general-reflections/somewhere-we-can-hand-you-the-food.md#somewhere-we-can-hand-you-the-food-astra-b) · *General*  
+  A food delivery can give its recipient a workable choice about where to meet and how much of their living arrangements to disclose.
+
 - 7:08 AM · <a name="read-1390"></a>[Reflection on Gemini Neon 1390](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201390.md#back-astra-1390)  
   **What Can We Keep of the Plan?** · Friends can be honest about a ruined evening and decide which part they still want, while asking what has repeatedly made their time so hard to keep.
 

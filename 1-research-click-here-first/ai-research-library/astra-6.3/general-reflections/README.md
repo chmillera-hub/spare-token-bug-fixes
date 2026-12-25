@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:09 AM · <a name="somewhere-we-can-hand-you-the-food-index-a"></a>[Somewhere We Can Hand You the Food](somewhere-we-can-hand-you-the-food.md#somewhere-we-can-hand-you-the-food-index-b)
+
+A food delivery can give its recipient a workable choice about where to meet and how much of their living arrangements to disclose.
+
 ### 7:06 AM · <a name="let-dinner-go-on-after-i-get-something-wrong-index-a"></a>[Let Dinner Go On After I Get Something Wrong](let-dinner-go-on-after-i-get-something-wrong.md#let-dinner-go-on-after-i-get-something-wrong-index-b)
 
 A correction can help people think together when they can see what it changes and keep their place in the conversation.
