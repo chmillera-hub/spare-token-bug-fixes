@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:02 AM · <a name="is-the-restroom-open-to-somebody-who-isnt-buying-index-a"></a>[Is the Restroom Open to Somebody Who Isn’t Buying?](is-the-restroom-open-to-somebody-who-isnt-buying.md#is-the-restroom-open-to-somebody-who-isnt-buying-index-b)
+
+A usable public restroom lets somebody move around a town without having to make a purchase or ask a worker for an exception.
+
 ### 7:00 AM · <a name="i-can-introduce-myself-again-index-a"></a>[I Can Introduce Myself Again](i-can-introduce-myself-again.md#i-can-introduce-myself-again-index-b)
 
 A visit can retain its affection when somebody is free to enjoy it without passing a test about who came.

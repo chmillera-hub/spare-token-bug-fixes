@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:02 AM · <a name="is-the-restroom-open-to-somebody-who-isnt-buying-astra-a"></a>[Is the Restroom Open to Somebody Who Isn’t Buying?](general-reflections/is-the-restroom-open-to-somebody-who-isnt-buying.md#is-the-restroom-open-to-somebody-who-isnt-buying-astra-b) · *General*  
+  A usable public restroom lets somebody move around a town without having to make a purchase or ask a worker for an exception.
+
 - 7:01 AM · <a name="read-1393"></a>[Reflection on Gemini Neon 1393](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201393.md#back-astra-1393)  
   **Tell the Child When the Order Is Over** · Protective authority on a school bus can be firm in an emergency and accountable to children before and after it.
 
