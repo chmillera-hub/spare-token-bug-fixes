@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:28 PM · <a name="the-baker-the-king-and-the-gravedigger-astra-a"></a>[The Baker, the King and the Gravedigger Play The Minister’s Cat](general-reflections/the-baker-the-king-and-the-gravedigger.md#the-baker-the-king-and-the-gravedigger-astra-b) · *General*  
+  A night nurse and a child join them for six rounds. Who sees generosity in the last piece of fish, and who wants to know if both cats ate?
+
 - 5:40 PM · <a name="when-the-keys-come-back-astra-a"></a>[When the Keys Come Back](general-reflections/when-the-keys-come-back.md#when-the-keys-come-back-astra-b) · *General*  
   A spare key can carry a friendship through hundreds of ordinary favors. The ease of getting it back matters to the freedom of giving it in the first place.
 

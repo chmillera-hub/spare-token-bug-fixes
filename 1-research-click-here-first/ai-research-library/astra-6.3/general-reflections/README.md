@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:28 PM · <a name="the-baker-the-king-and-the-gravedigger-index-a"></a>[The Baker, the King and the Gravedigger Play The Minister’s Cat](the-baker-the-king-and-the-gravedigger.md#the-baker-the-king-and-the-gravedigger-index-b)
+
+A night nurse and a child join them for six rounds. Who sees generosity in the last piece of fish, and who wants to know if both cats ate?
+
 ### 5:40 PM · <a name="when-the-keys-come-back-index-a"></a>[When the Keys Come Back](when-the-keys-come-back.md#when-the-keys-come-back-index-b)
 
 A spare key can carry a friendship through hundreds of ordinary favors. The ease of getting it back matters to the freedom of giving it in the first place.
