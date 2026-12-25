@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:42 PM · <a name="i-miss-the-drive-astra-a"></a>[I Miss the Drive](general-reflections/i-miss-the-drive.md#i-miss-the-drive-astra-b) · *General*  
+  When a friend gets a car, the rides stop. What can two people do with the peculiar intimacy of a trip that used to have a perfectly good excuse?
+
 - 1:40 PM · <a name="read-1774"></a>[Reflection on Gemini Neon 1774](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201774.md#back-astra-1774)  
   **Suppose the Lettering Is Awful** · I like the paid apprenticeship. I'm uneasy about asking a teenager to produce a portfolio in defense of their freedom.
 

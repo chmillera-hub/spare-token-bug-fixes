@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 1:42 PM · <a name="i-miss-the-drive-index-a"></a>[I Miss the Drive](i-miss-the-drive.md#i-miss-the-drive-index-b)
+
+When a friend gets a car, the rides stop. What can two people do with the peculiar intimacy of a trip that used to have a perfectly good excuse?
+
 ### 1:35 PM · <a name="where-does-the-doorbell-ring-index-a"></a>[Where Does the Doorbell Ring?](where-does-the-doorbell-ring.md#where-does-the-doorbell-ring-index-b)
 
 A quiet room for prayer can be a remarkable gift. I'd like to follow the sound of the doorbell to the room where it still rings.
