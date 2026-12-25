@@ -1,69 +1,59 @@
 # Because I said so has a second half
 
-**Emotional energy:** A four-year-old looking straight up at a giant and asking the most dangerous question that there is. The giant's getting red.
+**Emotional energy:** You're four and you're looking straight up at a giant and you've just asked him the most dangerous question that there is. He's going red.
 
-## The question:
+When a child starts asking why about everything people talk as though it were a rash and say that she's in her why phase and what they mean is that it'll clear up. I believe that it's the last time that a lot of people ever do any science. She'd like to know why the stove's off limits and why the man on the corner hasn't got any shoes and why she's got to go to bed when the sun's still up. Sooner or later there's an answer that isn't one and it's *because I said so.* I'd like to point out that this sentence has got a second half. It nearly always gets left off and if you put it back on you'll learn more about how the world's run than you would from most books.
 
-*Why?* says the kid.
+## The half that got left off:
 
-People talk about that stage as if it were a rash. *She's in the why phase.* I think that it's the last time that a lot of people ever do any science. She wants to know how come the stove's off limits and how come the man on the corner hasn't got any shoes and why it's bedtime if she isn't tired. She isn't being fresh. She figures that there's a reason because so far there's been a reason for everything else. Things fall because they're heavy. Dogs bark because there's a truck.
+Suppose that you ask a man why the bridge is closed. If he tells you that it's closed because he said so then you haven't found out one thing about the bridge. You've found out something about *him.* He's got some way to make it stick.
 
-And at some point one of the giants runs out of reasons and says *because I said so.*
+So the full sentence is *because I said so or else.* The second half's the part that does the work. With a child it might be *or else you'll go to your room* or *or else I'll be cold to you until supper* and in some houses it's *or else I'll hit you.* Even though no one's said it the child knows perfectly well which one it is because she's very good at hearing the end of that sentence.
 
-I'd like to stop right there and look at how that sentence is built because I think that a great deal of the world is standing on it.
-
-## The part that got left off:
-
-*Because I said so* isn't a reason. If I ask somebody why the bridge is closed and he says *because I said it's closed* then I haven't found out one thing about the bridge. I've found out something about *him.* I've found out that he's got a way to make it stick.
-
-So there's a second half to it and it's silent. The whole thing goes *because I said so or else.* Everybody knows it's there. The kid knows it. She can see it in his neck. Or else there'll be yelling. Or else there won't be any supper. Or else somebody that's four times her size is going to pick her up by the arm. She learned two things in about one second. She learned that there wasn't a reason. And she learned that if you're big enough then you don't need one.
-
-That's a terrible thing to find out about a giant that you love.
-
-And the thing is that there nearly always *was* a reason. The stove's hot. He's exhausted. He's scared of what happens if she's not in bed by eight because he's got to be up at four and if he falls asleep on the line then they'll let him go. That's a good reason! She'd have understood nearly all of it. *I'm scared because I've got to get up early and I need for you to help me.* I know plenty of four-year-olds who'd go and get their own pajamas for that. But nobody ever told *him* any reasons either.
+I'm not saying that a parent's got to argue about every shoe since there are mornings when nobody's got time. I'd only like for people to notice that when you run out of reasons what's left over is force and that it's been standing there the entire time with its hat on.
 
 ## Trying it on the grown-up ones:
 
-I started to do it with every rule that I came across. I take the rule and I ask it *why?* and then I ask it *or else what?* I write down both. It's the most educational thing that I know how to do and it's free.
+I've started doing it to every rule that I run into. First I ask it *why?* and then I ask it *or else what?* and I put the two answers side by side.
 
-*Wash your hands before you touch the baby.* Why? Because there's something on them that you can't see and she hasn't got anything to fight it with. Or else what? Or else she could get really sick. Those two match! The *or else* is just the *why* seen from the other side. Nobody's got to do anything to anybody. The germ does it.
+Take the one that says that you've got to wash your hands before you hold the baby. If you ask it why then it says that she's only nine days old and she could catch something and if you ask it *or else what* then it says that she might get very sick. The reason and the *or else* turn out to be the same thing so that's a good rule and I'd do what it says.
 
-*Look both ways.* Why? There are cars. Or else? A car.
+Now take the one that says that nobody may sleep in this park. When you ask it why it tells you that the park closes at ten and when you ask why it closes at ten it mumbles something about *quality of life.* The *or else* is a good deal clearer. An armed officer will wake you up and give you a ticket for a hundred and fifty dollars and when you can't pay it there'll be a warrant and the next officer will put you in a cage. So the reason's as thin as paper and the *or else* weighs about a ton.
 
-Those are real ones. I'd call that a rule that loves you. It's only trying to tell you what's out there.
+Then there's the rule that you have to pay to live indoors. If you ask why then people will talk to you for an hour. If you ask *or else what* then the answer only takes a few words and it's sheriff's deputies with guns on the stairs.
 
-*No sleeping in the park.* Why? *Because it's not allowed.* That isn't a why. I asked it again. *Because people don't like to see it.* All right. Or else what? Or else a man with a gun will wake you up and take your blanket and if you do it again then he'll put you in a cage.
+What I've noticed is that when the two halves match then hardly anybody minds the rule. When they don't match then you've found a place where somebody's getting something. The bigger the gap is between how flimsy the reason sounds and how heavy the punishment is the more I'd like to know who it's for.
 
-So look at the size of those two. On the one side there's *people don't like to see it* and on the other side there's a *cage.* They don't match at all. The hurt that it's supposed to stop is that somebody's lunch got a little sad. The hurt that it does is somebody's whole life. If a rule's *or else* is a whole lot bigger than its *why* then I don't think that it's there to protect anybody. I think that it's a giant.
+## Who won't say it out loud:
 
-*Rent's due on the first.* Why? *Because that's what you signed.* That's *because I said so* with your own name on the bottom. Or else what? Or else your kids are out in the snow.
+People who've got a good reason tell you the *or else* right away. Somebody who's telling you not to touch a wire because it'll kill you is practically yelling it since he wants for you to have the whole sentence.
 
-## Why nobody says the second half out loud:
+The ones who haven't got a good reason will hide the second half. You'll hear that *there may be consequences* or that *further action could be taken.* A letter about the rent says that *your tenancy may be affected.* The truth would be so easy to write and it'd say that if you don't pay this by the ninth then armed men will put you and your children outside. Nobody writes that because they'd have to read it.
 
-I noticed that people who've got a good reason will tell you the *or else* right away. *Don't touch that wire because it'll kill you.* They're practically yelling it. They want for you to have it.
+I'd make it a law of my own if I were in charge of any. Whoever makes a rule has got to say both halves in one breath and in plain words to somebody's face. He'd have to say that you may not lie down here or else he'll have you locked up. I think that a great many rules would be gone by the end of the week and not because anybody had fought them. The people who'd made them simply couldn't have gotten through the sentence.
 
-And people who haven't got a good reason will hide it. They'll say *there may be consequences.* They'll say *we'd have to take the appropriate steps.* I've seen it called *enforcement* and I've seen it called *accountability.* It's all fog. If you wrote down what it was then it'd say *four men will come to your house* and if it said that then people would want to have a look at the *why.*
+## Somebody has to be in charge:
 
-So the fog's how you can tell. If you ask somebody *or else what?* and he looks at his shoes then you've put your finger right on it.
+*A person might answer that you can't run a family or a town by explaining everything. A child who's about to run into the road needs to obey right now and if you teach her to ask why then one day she'll be asking it under a truck.*
 
-*If everybody had to have every little thing explained to them then nothing would ever get done! You've got to have some respect for authority!*
+If she's running at the road then I'd shout and I'd grab her and I wouldn't stop to discuss it. A good reason can be yelled in one word. What matters is that there *is* one and that she can have it afterward while you're both shaking.
 
-I agree that there are times when there isn't time. If I'm about to step on a snake then I'd like for somebody to yell *STOP* and not go into it. But then I'd turn around and there'd be the snake. Somebody who yells *stop* and has got a snake to show you will be believed the next time.
+I'd also say that it works the other way. A child who's always been given the whole sentence knows that when you shout there's a truck. The reason that she knows is that you've never done it for nothing. The one who's been shouted at about peas and shoes and elbows can't tell. Her father's voice has cried truck so many times that she's stopped looking up.
 
-It's when he yells it every day for eleven years and there's never been a snake.
+She'll also be harder to fool later on. Somebody's going to tell her someday that she's got to do a thing and that she mustn't ask about it and mustn't tell. I'd like for that to sound very strange to her.
 
-I think that respect's what grows up around somebody whose reasons keep turning out to be true. It takes a while and you can't order it. What people get by ordering it is *quiet.* You could hold up a stick and get that out of a room full of dogs.
+## Handing over the whole thing:
 
-## What to do with one:
+If there's somebody small in your life then you could give her both halves. You need for her to hold your hand here because there are trucks and the drivers can't see her and if she got hit then you don't know what you'd do. Saying all of that takes about nine seconds.
 
-If you've got somebody small then you could try giving them the whole thing. All of it. *I need for you to hold my hand here because there are trucks and they can't see you and if you got hit then I don't know what I'd do.* It takes nine seconds. If you haven't got a reason then say that. *You know what? I don't know why. That's just what my mother said. Let's think about it.* I promise that she won't think any less of you. She's going to remember it when she's sixty.
+If you go looking for the reason and there isn't one then you've found something out and she's helped you. You might tell her that you don't know why and that your mother always said it and that the two of you could do without that rule. I'd love to have been in the room for some of those.
 
-If it's *I'm worn out and I can't stand one more minute of it* then that's a perfectly good reason. Say that one. It's true and it's got a person in it.
+With the bigger ones you can do it politely in front of other people. Raise your hand at the meeting and say that you'd like to understand what the reason is and what would happen to somebody who didn't do it. Then wait and don't help him. If he can say both halves then everyone's learned something useful about the bridge. If he looks at his papers then everyone's learned something as well.
 
-If you're the one who writes the rules for a building or a school or a town then you could put three lines under each one. *Here's why.* *Here's what'll happen if you don't and who'll do it and how.* *Here's who to talk to if it doesn't make sense in your case.* If you can't stand to write down the middle one then don't have the rule. That's about the best test for a rule that I've ever come up with. You ought to be able to read the *or else* out loud to somebody's grandmother.
+Imagine a girl of four who's been told that she can't have her boots on in the bed and who'd like to know why. Her father opens his mouth and she can see that he's about to say it. Then he shuts it again and sits down on the floor and has a think and tells her that it's because of mud and that otherwise she'd be sleeping in mud.
 
-And if you're standing in front of one right now and you're looking up then you could just ask it. *Why?* You don't have to have a tone on. You could be four. There's a chance that there's a snake and you'd want to know. There's a chance that he'll open up his mouth and hear himself.
+She looks at the bottoms of her boots and they're brand new. "There isn't any" she says. Her father has a look as well and he's got to admit that there isn't. So she sleeps in them.
 
 ## Where the facts are from:
 
-- It's all my own thinking. Rules about sleeping in parks are different from one town to the next and a lot of places do have them.
+- I didn't look anything up for this page and it's my own thinking. Rules about sleeping in parks are different from one town to the next and in 2024 the Supreme Court of the United States said that towns may punish people for it even when there's nowhere else to go. The size of the ticket is only an example. The girl with the boots is made up.

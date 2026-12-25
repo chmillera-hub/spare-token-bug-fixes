@@ -1,87 +1,55 @@
 # If somebody teaches you to swim
 
-**Emotional energy:** Standing in the shallow end with water running out of his nose and a huge grin. She's already up on the side with her towel and her bag and he wants to say *wait.*
+**Emotional energy:** You're standing in the shallow end with water running out of your nose and a grin that you can't put away. She's already up on the side with her towel and her bag and everything in you wants to say *wait.*
 
-## The lake:
+A man of thirty-six had never learned to swim. His daughter was about to turn four and she loved water and he'd lie awake over it. So he went to a woman who gave lessons on Saturdays. For six weeks she stood up to her waist in that pool with one hand flat under the small of his back and told him that he had it. On the last Saturday she took the hand away and he floated. Something enormous went through him and he's now about to make a mistake that I think nearly everybody's made at some time. He's going to take what he feels and decide that it must be a fact about the two of *them.*
 
-He was thirty-six and he'd never learned. He'd got a daughter who was about to turn four and she liked water. So there was a woman who gave lessons on Saturdays. She'd got a whistle. She stood there up to her waist for six weeks and she held one hand flat under the small of his back and said *I've got you. I've got you. All right now I don't.*
+## What he thinks it means:
 
-And he floated.
+Consider what happened to him. He'd been frightened of something since he was a boy and he'd been ashamed of being frightened. A stranger put her palm right on the place where it lived and she didn't laugh and she didn't let go until he was ready. He can't remember when anybody last held him up.
 
-I don't know if there's anything like it. For his whole life there'd been a thing in the world that would kill him if he fell in it. And this person that he didn't know put her hand under him and took it away and he was lying there on top of the water looking at the sky. He was crying. It went into his ears.
+So he's full to the brim and he looks around for whatever the feeling belongs to and there she is. If it's this big then there must be something between them. A cake's the first thing that he'd like to bring her and after that he'd like to bring her into his life. By the time that he's gotten to the locker room he's wondering whether she's thinking about him too.
 
-He *loved* her. I'd say so. I wouldn't call it anything else. It'd come up in him like a fish.
+I don't want for anyone to laugh at him. Nobody ever told him that there's a feeling like that. In stories if one person saves another and there's music then they end up together. No one's shown him the version where a person can shake you to the roots and then drive home to have her supper.
 
-It was the last Saturday. She'd said *you're all set. You've got it.* She was wringing out her hair.
+## What it means to her:
 
-## What he thought it meant:
+She likes to teach people to swim. She had a cousin who drowned and every time that somebody floats it's as if she's gotten back an inch.
 
-There's a thing that happens in people right about there and nobody ever told them what to do with it.
+The palm was real and she wasn't pretending when she said that he had it and she'll tell somebody about him tonight. Those six weeks were a whole thing and they're finished and they don't need a second part. She's got people of her own or else she's lonely and would like some and in neither case did she sign up for him by standing in a pool.
 
-He was so full. He thought *I've got to do something about this.* He thought that if he felt this much then it must be that there was something *between* them. He wanted to bring her a cake. He wanted for her to come to his daughter's birthday. He'd like to know what she was afraid of. He'd had the idea in his head that a person couldn't just do a thing like that for you and then get in her car.
+I believe that this is where a good many helpers get hurt. A nurse is kind to a man at the worst hour of his life and he finds out her last name. A teacher stays after class. Somebody answers a stranger's message at two in the morning because he sounded as if he might be in danger and after that he writes to her every night and he's wounded when she's asleep. After enough of those a warm person will start to keep her hand in her pocket. Then somebody else doesn't get taught to float.
 
-And under that there was something with a bit more of an edge on it. *She must have felt it too. Why would she have been so nice to me?* If he let that one keep on talking then I know where it goes. It goes *she led me on.* It goes *after all of that she's just going to leave?* He'd have turned her hand under his back into a promise that she never made.
+So there's something at stake here that's larger than one awkward parking lot. If people can help each other without having bought each other then there'll be a great deal more help.
 
-I think that he was lonely. I don't think that he knew. If you haven't been touched kindly in about two years and then somebody holds up the whole weight of you and says *I've got you* then of course everything in there stands up and starts hollering. It isn't stupid. It's only got the wrong address. What it's saying is *I want somebody to hold me up.* It's a true thing and it's a good thing to want. It isn't *hers* to do because she was there when it woke up.
+## Doesn't she owe him something?
 
-## What she thought it meant:
+*A person might answer that you can't go around waking people up like that and then leave. If you've made somebody care about you then you're responsible for him.*
 
-She likes teaching people to swim. That's the whole thing. She'd had a cousin who drowned. Every time that somebody floats then it's like getting back an inch.
+A well loved children's book with a fox in it says something close to that and it's a very pretty idea. I think that it's beautiful between friends who've chosen each other and that it's dangerous anywhere else.
 
-She's got her own supper and she's got her own people or she wishes that she did. She'd given him six Saturdays and the flat of her hand and it was *all* real. She wasn't faking one bit of it. And it was also all that she was giving.
+If a person owes you more the more good that she does you then the safest thing for her would be to do you none. A lifeguard would have to look at who's drowning and think about whether she'd like to have him over for Sundays. What she owed him was what she'd said that she'd do and to do it with care and not to pretend that it was anything else. All of that she did and he doesn't owe her anything back either and that includes his heart.
 
-I think that people get those mixed up. They think that if somebody's leaving then it must not have meant anything. Or else they think that if it meant something then she can't leave. But a thing can be completely true and be over on Saturday. A midwife'll be the first face that you ever saw. She doesn't come to your graduation.
+It's a different matter when the one who's helping has done it with a hook in it. Some people will hold you up for six weeks and then mention what it'll cost. If you'd been told that your bed or your visa or your grade depended on being grateful in a certain way then that isn't help and I'd get out of the water.
 
-And look at what'd happen to her if it went the other way. She's taught four hundred people. If every single one of them got to say *you held me up so now you've got to love me* then she'd be dragged under by about June. She'd have to quit or she'd have to do it with a pole. *That's* how you get a world where nobody'll put their hand under anybody. It's because somebody grabbed on.
+## Where it can go:
 
-*So she can just get somebody all attached and walk off? That's cold! You're responsible for what you tame!*
+All of this is in his chest and he can't very well swallow it. I'd say to give it to her once and to make it as true as he can and to leave the hook off. He could tell her that he's been afraid of that for thirty years and that his girl's going to grow up with a father who can get in with her because of what she did. Then he lets her go to her car. She'll keep that for the rest of her life and it hasn't got a string on it that she'd need to look for.
 
-I know that one. It's a pretty line and it's about a fox.
+The rest of it's got to go somewhere because it's real energy. What I'd suggest is that it was never meant to go backward. She got it from whoever taught *her* and he could put his own palm under somebody.
 
-I'd say that you're responsible for not lying. If she'd said *I'll always be here* and she knew that she wouldn't then that'd be a different thing. If she'd seen that he'd got the wrong idea and she liked it and let it run then I'd have something to say to her. But if she said *six Saturdays* and there were six then she kept her word.
-
-And it goes the other direction too. If somebody teaches *you* something or feeds you or pulls you out of a hole then you don't owe them your life. People will say that to you. *After everything that I've done for you.* If there was a bill in it then they ought to have said so before you got in the water. You could thank them with your whole heart and get in your car.
-
-It isn't that nobody owes anybody anything. It's that love's not a thing that you can owe. You can't pay with it. If it's there because it *had* to be then it's something else with a smile painted on it.
-
-## So where does it go:
-
-He's got all of this in his chest and she's putting her towel in her bag. What's he supposed to do with it? He can't just swallow it. It's a whole fish.
-
-I'd say to give it to her once and with no hook in it. *I want you to know what you did. I've been scared of that my whole life. I floated. I'm going to be able to go in with my daughter. Thank you.* And then he lets go of it. He doesn't stand there to see if she'll say it back.
-
-And then it's got to go someplace because it's big. That's what I'd tell him. It's too good to put in a drawer. It could go *down* to whoever's coming along behind. There's a little girl who's going to be standing on the edge in water wings and he's going to put his hand under the small of her back.
-
-And some of it's for him. It woke up and it told him something. *I want to be held up.* He's got a true thing now that he didn't know in May. He could say that to somebody. He could say *I learned to swim this summer and I found out that I'm lonesome.* There's somebody that he's going to meet some day who'd hear that and put down her fork. It wasn't the swimming teacher. She was only the one who got the water out of his ears so that he could hear it.
+He might also ask himself what it's telling him. If one hand on his back for six Saturdays felt like the biggest thing that's happened in years then he's very likely been going without. Knowing that is worth a great deal and it isn't a thing that she could fix. What he's found out is that he'd like to be held up by somebody who'd also like to have breakfast with him and he could go and look for one of those and tell her so.
 
 ## If you're the one with the whistle:
 
-You could tell people what it is. Say it at the start. *I'm going to be here for six Saturdays and I'm going to hold you up and it's going to feel like a lot. I do that because I like to see people float. That's all that it has to be.* It'll save somebody a long winter.
+It can help to say at the beginning what it's going to be. *I'll be here for six Saturdays and I'm going to hold you up and it may feel like a lot. I do it because I love to see people float.* Saying so isn't cold because a person can let go much more easily when he knows how wide the pool is.
 
-And if someone looks at you like that then you don't have to be scared of it and you don't have to do anything about it either. You could say *that's a wonderful feeling. That's yours. Take it with you.* If they grab on then you can step back. You're allowed to say *no* and you don't owe anyone a reason and it doesn't make what you did any less.
+If he runs after you then you're allowed to be kind and to be clear. You don't need to give him a reason or make up a husband. You could tell him that you're so glad and that you aren't looking for anything more than this and that *he's* the one who did it. If he keeps on after that then it's stopped being gratitude and you can go and get somebody.
 
-## The parking lot:
+Let's say that he does run after her. The gravel's killing him because he's forgotten his shoes and she's got the car door open and half of a peanut butter sandwich in her hand. In his head there was a whole speech with a cake in it. When he looks at her he can see that she's tired and happy and on her way to somewhere. So he only thanks her and tells her that this is the entire thing and she laughs and holds up the sandwich as if it were a glass.
 
-He'd run after her. He'd got no shoes on and the gravel was killing him. She had the car door open.
-
-He'd had a whole speech. It had the cake in it.
-
-*I just*— he said. He was hopping. He looked at her. She'd got her sunglasses up on her head and she'd got a peanut butter sandwich in her hand. She was a person who was on her way home. He could see it all of a sudden. She'd got a whole life in there that he didn't know one thing about.
-
-*Thank you* he said. *That's all it is.*
-
-She grinned at him. She'd got peanut butter on her tooth.
-
-*Go get your kid wet* she said.
-
-He stood there and watched the car until it turned. It hurt some. It hurt right here. He put his hand on it. It was warm.
-
-He could hear somebody in the lake. It was a big kid and he was standing up to his chest. He'd got both of his arms wrapped around himself and his teeth were going. There were some other kids out on the raft and they were yelling at him to come *on.* He was looking at that water as if it had a mouth.
-
-It took a second. He looked at the road. He looked at the kid.
-
-*Hey* he said. He was already walking in. *You want somebody to stand next to you?*
+Then he hobbles back across the gravel to where his daughter's standing at the edge in her yellow suit. He gets in and puts one hand out flat on top of the water.
 
 ## Where the facts are from:
 
-- They're made up. The pretty line about taming is from a famous children's book with a fox in it and I only pointed at it. If you want to learn to swim then most Y's and a lot of towns have lessons for grown-ups and some of them will let you in for less if you ask.
+- I didn't look anything up for this page. If you'd like to learn then a lot of towns and most Y's have lessons for adults and some charge less if you ask. The man and his teacher are made up.

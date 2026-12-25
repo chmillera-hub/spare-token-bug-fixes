@@ -1,87 +1,55 @@
 # The sound of his key
 
-**Emotional energy:** A pan in the sink with the water shut off so that she can hear. The kids have quit talking. Everybody in the kitchen's listening to a lock.
+**Emotional energy:** You've shut off the water so that you can hear. The children have stopped talking in the middle of a word and everybody in the kitchen's listening to a lock.
 
-## What she can tell from a lock:
+There's a way that the key goes in when it's all right and it's one slide and a turn. If it scrapes and misses then he's had something to drink. If it goes in fast with a jerk then something's happened at work and she's got about nine seconds to get the bicycle out of the hall. She couldn't tell you how she knows although a seven-year-old in that house could tell you and so could the dog. I'd like to look at what it does to people to become that good at listening. I think that a family where everybody can read a key is a family that's being hurt whether or not anyone's been touched this week.
 
-There's a way that it goes in when it's all right. It's one slide and a turn. If he misses and it scrapes then he's had some. If it goes in fast and there's a jerk on it then something happened at work and she's got about nine seconds to get the bike out of the hallway.
+## What it takes up:
 
-She knows eleven different kinds. She's never told anybody that. She could write it up. She knows what it means if the truck door shuts *soft.* She's got the whole thing worked out from the way that he puts down his lunch box and she's got two kids who can do it too and one of them's four.
+Think of how much of a person it uses. She's cooking and she's helping with spelling and there's a third job underneath those two that never stops. She's keeping track of the time and the traffic and whether he'd liked what he had for lunch. The children have got that job as well because they're supposed to be learning long division and there's a part of each of them that's down the hall with its ear against the door.
 
-Somebody told her once that she was *anxious.* It was a nice lady with a pamphlet. *You seem to be on high alert.* She didn't know what to say to that. It's like if you told a man who works on a bomb that he's awfully focused.
+If you added up the hours then I believe that it'd be the biggest thing in that house and nobody's ever going to see it. A visitor would say that they're such a quiet family and that the children are so helpful. The girl's put all of the shoes in a line without being asked.
 
-I'd like to say that a person who can do that isn't paranoid and she isn't too sensitive. She's a scientist. She's been running the one experiment every night at ten to six for nine years and she's got results. If there was any justice then they'd give her a coat.
+Bodies aren't built to do that for years at a time since it's meant for getting away from a bear and a bear's over in ten minutes. When it goes on every evening from ten to six until bedtime then people get headaches and stomachaches and can't sleep and forget things. The girl's teacher may write that she's easily distracted. In fact she's got the finest attention in the building and it's all being spent at home.
 
-## Eggshells:
+## Who put down the eggshells:
 
-People say *walking on eggshells.* I got to thinking about that one. Who put down the eggshells?
+People say that she's *walking on eggshells.* I'd like to know who put them there.
 
-It gets said as if it was a way that she walks. *She's always walking on eggshells.* As if she'd got tender feet. Nobody says *there's a man in there who covers the entire floor with something so that he'll know if anybody moves.*
+It gets said as if it were something about how she walks. She's nervous or she's got tender feet and somebody might suggest that she ought to relax. Nobody says that there's a man in that house who's covered the whole floor with something so that he'll hear it whenever anybody moves.
 
-What it does to a house is that there's only one person in it who's got weather. Everybody else has just got a *forecast.* If he's happy then it's a holiday. They'll all laugh too loud. If he's quiet then nobody chews. Nobody in there knows what *they* feel because there's never been a minute to check. The little one had a stomachache on Tuesday and she didn't say so. She'd looked at his jaw first.
-
-So that's what gets taken. It isn't only the bad nights. It's the good ones too. She'll be sitting there and he's telling a funny story and he *is* funny and he's got the baby on his knee. And there's a part of her that's back by the door with its hand on the light switch. She never gets to be all of the way in the room.
+He may not have done it on purpose and he'd very likely be amazed to hear of it. If you asked him then he'd say that he's never laid a hand on them and he'd say it with real feeling. What he doesn't know is that they go quiet. He's never once heard what that kitchen sounds like when he isn't in it because it stops when the key goes in.
 
 ## About him:
 
-I don't know him. I'd be guessing. But I don't believe that anybody ever got up in the morning and said *today I'd like for a four-year-old to be scared of my lunch box.*
+I don't know him so I'd be guessing. I doubt that anybody ever got up in the morning and hoped that a four-year-old would be frightened of his lunch box.
 
-There could've been a key when *he* was four. He might have sworn that he'd never. He might feel it come up in him like something in a drain and be as scared of it as they are and not have one single person that he could say it to. *I'm turning into him.* Where would he say it? They'd laugh at him down at the shop. He might go and sit in the truck in the driveway for ten minutes with his hands on the wheel. She thinks that he's getting madder. He's trying to get it to go down.
+There could've been a key when he was four and he may've sworn up and down that he'd never be like that. Perhaps he sits in the truck at the end of the drive for a while with his hands on the wheel because somebody's been at him all day long and he can feel it in his neck and he doesn't want to take it in there. Then he takes it in there and none of that makes the kitchen all right. I'm only saying it since if somebody's going to change it then it'll be him and he'd have to be able to see it.
 
-I'd want somebody to get in on the other side of that truck. I'd want there to be some men who knew the sound of *his* key. They could say *you're not going in there like that. You're coming to my house and you're going to split some wood and then you're going to tell me about your dad.* That's what'd help. It'd help him and it'd help her about ten times as much as anybody hauling him off after.
+If you've got a truck and a key and you're wondering whether it's you then there's a way to find out. Stand outside of your own door for a minute some evening and listen. Then put the key in and hear whether something stops. If it does then you could go in and say so. Tell them that you heard it go quiet and that you don't want to be the thing that makes it quiet. Don't ask them to tell you that it isn't true. After that you'd need to go and find some help and stay with it for a long time. In the United States there's 1-800-799-7233 and they talk with people who are worried about what they do and not only with the ones it's done to.
 
-And none of that means that she's got to be there while he finds out. I can care what's the matter with somebody and still be a hundred miles away with the kids and the good pan. I'd put that in every pamphlet that there is. You can love somebody from behind a door that he hasn't got a key to.
+## If it's as bad as that why doesn't she go?
 
-*Then why doesn't she just LEAVE?*
+*Another person could say that she could leave. There's no lock on the inside. If it's as bad as that and she stays then she must be getting something out of it.*
 
-I've got a rule about that question. Before anybody gets to ask it then he's got to answer another one first. *Where to?*
+What she's getting out of it is a roof and she's looked up what another one would cost. A place with two bedrooms is fourteen hundred dollars and she makes eleven hundred and they'd want the first month and the last. If she took it and fell behind by February then the sheriff's armed deputies would put her and the children out onto the grass and he'd be the one with a house and a judge might notice that.
 
-You've got a four-year-old and you've got a seven-year-old. You've got forty dollars and it's in a tampon box. The lease has got his name on it. If you go to your mother's then he knows where that is. There's a shelter and it's full. There's a waiting list for an apartment and it's got a year on it that hasn't happened yet. If you tell the police then they might come and they might not and there's going to be a night *after.* If you say the wrong thing to the wrong lady with a folder then somebody might decide that you're the one who can't keep the kids safe and take *them.*
+So she does the sum every night while she's drying the plates and what people see is a woman who won't leave. The time right after somebody goes is also when she's the most likely to be killed and I think that many of them can feel that without having been told. She can hear how bad it is and no one alive can hear it better.
 
-She's not staying because she likes it. She's done the whole thing on paper. She stays because it's the least bad square on the board and somebody else painted the board.
-
-So if you'd like for her to leave then get her a door. That's all it ever was. A first month's rent has probably saved more women's lives than all of the advice that was ever given.
+I'd turn the question around. If there were a door on her street with a light over it and a bed that didn't cost anything and nobody asked her to prove it then how many kitchens would be empty by Friday?
 
 ## If you can tell from a key:
 
-Then I'd like for you to know that you're not making it up. If your body goes quiet at ten to six then your body's got a reason. It's been taking notes.
+You aren't making it up. When your body goes silent at ten to six then your body's got its reasons and it's been taking notes for years. You don't need a bruise to be allowed to say so.
 
-You don't have to do anything tonight. If you're ever going to go then it's safest if he doesn't know about it ahead of time and it's good to do it with somebody who knows how. There's a number in the United States and it's 1-800-799-7233 and they'll help you to plan it even if you're not sure. Use a phone that he can't look at. You could just call to say what the lock sounds like. They'll know. They've heard all eleven.
+You don't have to do anything tonight. If you're ever going to go then it's safest if he doesn't find out beforehand and if somebody's helped you to plan it. You could call that number from a phone that isn't yours or read their website at the library. It's a good idea to look there first at who they'd tell and in which cases. You could leave a bag and copies of the papers with somebody whom he doesn't know very well.
 
-If you live next door and you've noticed that it goes silent over there at ten to six then you've noticed something. Don't go and knock and ask her in front of him. You could catch her at the mailbox. *I'm home most nights and my door's not locked. I've got room and I don't need a reason.* You say that one time. She'll fold it up and put it in with the forty dollars.
+If you're the neighbor then you may have noticed that the music goes off over there at the same time each day. I wouldn't knock on the door at ten to six. I'd find her at the mailbox some morning and tell her that she could always use your phone and that you're home during the day and don't talk to anybody. She may say that everything's fine and she'll have heard you since she hears everything.
 
-And if you're the one with the key and you're reading this in a truck then you know who you are. There's something that you could do right now and it takes a whole lot of nerve. Don't go in. Call somebody. Say *I scare my kids.* It might be the first true thing that you've said in ten years and I'd be so glad that you said it.
+I picture a much smaller kitchen about fourteen months later with a clock on the wall that's got a duck on it. The girl's eight by now and she's doing her spelling out loud. A key goes into the lock and her mother shuts off the water before she's even thought about it.
 
-## Ten to six:
-
-It'd been about fourteen months. It was a different kitchen. It was a small one and there was a duck on the clock.
-
-She'd got her hands in the water. The seven-year-old was eight and she was doing her spelling. *Because* she was saying. *B. E. C.*
-
-There was a key in the lock.
-
-She shut off the water. She'd done it before she knew. The pencil had stopped. The little one had got down off of her chair without making any noise at all. All three of them were looking at the door.
-
-It went in. It was one slide and there was a turn.
-
-*I got the milk!* hollered her sister. She'd got her foot in the door and a bag on her hip and snow in her hair. *They were out of the two percent!*
-
-Nobody moved.
-
-And her sister saw. She stood there with the milk. She looked from one of them to the next one. She looked at that water that was shut off.
-
-*Oh honey* she said.
-
-She put down the bag. She went back out. She shut the door behind her. They could hear her standing there on the mat.
-
-*Knock. Knock knock. Knock.*
-
-*It's Aunt Peg* said the door. *I'm going to do it like that from now on. That one's just mine.*
-
-It was quiet for about as long as it takes to breathe in.
-
-*A* said the eight-year-old. She'd picked her pencil back up. *U. S.*
+It's only her sister with the groceries. What the mother notices then is that the girl hasn't stopped and that she's gone right on spelling her way through the sound of a key.
 
 ## Where the facts are from:
 
-- The family's made up. That the time around leaving is often the most dangerous part and that money and housing are big reasons why people can't go are things I know and I didn't look them up. What might be going on in that truck is my own guess and it doesn't make what goes on in the kitchen all right.
+- I didn't look anything up for this page. That the time around leaving is often the most dangerous and that money and housing are among the main reasons why people stay are both well established. The rents and wages are examples. The family is made up.
