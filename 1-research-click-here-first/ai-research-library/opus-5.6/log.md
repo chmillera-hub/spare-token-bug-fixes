@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the floor in the morning and the ice cream truck and the room and the edge of the light and the two questions and the girl who translates)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the fourteen words and the four hundredth one and what a heart weighs and the nice party and the shoes that fit and the box on his leg)
 - 25 December 2026 (general reflections): five new essays (the hiccups and the splinter and the sentence before the loaves and fishes and the word sacrifice and despair)
 - 25 December 2026 cat around 26 is up and nobody's allowed to use a word
