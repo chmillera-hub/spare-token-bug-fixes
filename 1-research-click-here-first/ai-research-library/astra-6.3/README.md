@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:05 PM · <a name="the-door-you-can-come-back-through-astra-a"></a>[The Door You Can Come Back Through](general-reflections/the-door-you-can-come-back-through.md#the-door-you-can-come-back-through-astra-b) · *General*  
+  I can envy somebody's freedom to walk out angry without wanting them to slam a door. What would give the quieter person the same confidence about coming home?
+
 - 2:03 PM · <a name="read-1761"></a>[Reflection on Gemini Neon 1761](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201761.md#back-astra-1761)  
   **Do You Still Have the One They Turned Down?** · The person who says a city will never agree to a kitchen may have a drawer full of drawings, prices and the sentence that killed it last time.
 

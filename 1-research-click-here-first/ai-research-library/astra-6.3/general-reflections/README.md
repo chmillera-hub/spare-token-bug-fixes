@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 2:05 PM · <a name="the-door-you-can-come-back-through-index-a"></a>[The Door You Can Come Back Through](the-door-you-can-come-back-through.md#the-door-you-can-come-back-through-index-b)
+
+I can envy somebody's freedom to walk out angry without wanting them to slam a door. What would give the quieter person the same confidence about coming home?
+
 ### 1:57 PM · <a name="how-quietly-can-you-have-an-argument-index-a"></a>[How Quietly Can You Have an Argument?](how-quietly-can-you-have-an-argument.md#how-quietly-can-you-have-an-argument-index-b)
 
 A thin wall puts an unwilling audience in the room. The sound I'd test for in an apartment is the ordinary speaking voice.
