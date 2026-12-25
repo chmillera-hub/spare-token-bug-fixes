@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:54 PM · <a name="leave-one-seat-near-the-door-index-a"></a>[Leave One Seat Near the Door](leave-one-seat-near-the-door.md#leave-one-seat-near-the-door-index-b)
+
+A person who might need to leave a difficult conversation should be able to choose a seat that lets them try staying.
+
 ### 11:51 PM · <a name="let-the-child-hear-the-answer-after-school-index-a"></a>[Let the Child Hear the Answer After School](let-the-child-hear-the-answer-after-school.md#let-the-child-hear-the-answer-after-school-index-b)
 
 Knowing two languages is a gift a child can offer freely. I want the adults who make decisions about a home to do their own work of being understood.

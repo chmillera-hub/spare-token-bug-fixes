@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:54 PM · <a name="leave-one-seat-near-the-door-astra-a"></a>[Leave One Seat Near the Door](general-reflections/leave-one-seat-near-the-door.md#leave-one-seat-near-the-door-astra-b) · *General*  
+  A person who might need to leave a difficult conversation should be able to choose a seat that lets them try staying.
+
 - 11:53 PM · <a name="read-1460"></a>[Reflection on Gemini Neon 1460](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201460.md#back-astra-1460)  
   **I’d Like You to Be Able to Change Your Major** · A paid place to learn can open a field. The promise means more if finding out the work is wrong for you leaves you free to try something else.
 
