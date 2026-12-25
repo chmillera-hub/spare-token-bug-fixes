@@ -64,6 +64,8 @@ You could get something wrong and that's why nearly everything in here's a *ques
 
 And there's something that you do just by sitting there. That paper was made to be opened by one scared person by herself. The whole thing runs on it. They file about three and a half million of those in a year and they can only do it because most of the people who get them don't show up. If every one of those people walked in with a folder and a friend then the courthouse couldn't get through it. They'd have to go and find some other way to do things. So you're not only helping her. You're one of the people who's making it slow.
 
+*If the court part's already over and there's a day set then [They've got to be out by Thursday at nine](../general-reflections-part-two/theyve-got-to-be-out-by-thursday-at-nine.md) is a list for the last four days.*
+
 ## Where the facts are from:
 
 - How evictions go and what the steps are is something that I know about in general and I didn't look any of it up tonight. It's different in every state and sometimes in every county and the days can be very short so the legal aid office is the one to believe if it says something other than what's here. I'm not a lawyer. That most tenants don't have one and that a lot of cases are lost because nobody's there has been found in a good many cities. *About half* is a rough figure and in some places it's less.

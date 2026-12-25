@@ -2,6 +2,8 @@
 
 **Emotional energy:** She's showing you the paper on the landing because she had to show it to somebody and she's laughing a little and the hand that's holding it is making the paper rattle and it's Monday.
 
+*If there's more time than that then begin with [There's a paper on her door and she's got seven days](../general-reflections/theres-a-paper-on-her-door-and-shes-got-seven-days.md) because that page goes through the court and the money. This one's for when it's nearly too late.*
+
 It's got a seal on it. On Thursday at nine there'll be an officer on those stairs with the landlord's man and if she isn't out then they'll put her things on the walk while the bus goes by. There's her and there are two children and a cat. You've lived across the hall for six years. You haven't got four thousand dollars. I've heard a great many people tell about a moment like that and they'll nearly all say that they said "oh I'm so sorry let me know if there's anything I can do" and then they went inside and stood behind their door. What I'd like to argue is that there's a very great deal that can be done between a Monday and a Thursday by people with no money at all and that it goes to pieces for only one reason. Nobody's got the list. So here's the list.
 
 ## Monday night:
