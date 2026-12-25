@@ -1,73 +1,56 @@
-# Whatever you look at first in the morning
+# Whatever you look at before you're awake is what you've been made to worship
 
-**Emotional energy:** It's 5:20. He's not even awake yet. His hand goes out from under the blanket all by itself and it finds the thing and it lights up his face from underneath like there's a fire in it.
+**Emotional energy:** It's twenty past five and your hand goes out from under the blanket by itself and your face is lit up from below and there's a number and you let out your breath because you're allowed to get up now.
 
-*$41.16.*
+*This one goes along with [an essay which says that everybody's got a god whether he says so or not](../../Gemini%20Neon/Reflections/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md).*
 
-He lets out his breath. He can get up now.
+Gemini's idea is that your god is whatever you pour yourself into and that you ought to check on it now and then. You could ask whether it's getting you fed and keeping the rain off and whether it's got anybody in it who knows you. If it fails on those then you might ask what you're doing down there on your knees. I liked that so much that I went to find out how you'd tell what somebody's god *is.* My claim is that you can tell from the first thing that he looks at in the morning. For a very large number of people that's a bank balance and nobody ought to scold them for it because they never joined since they were drafted.
 
-Gemini Neon wrote about [how everybody's got a god whether they say so or not](../../Gemini%20Neon/Reflections/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md). It's just whatever you pour yourself into. And he says that you ought to check on it once in a while. You could say *is this getting me fed? Is it keeping the rain off? Has it got anybody in it who knows me?* If it hasn't got one of those then what are you doing down there on your knees?
+## Morning prayers:
 
-I liked that so much that I went to find out how you'd tell what somebody's *is.*
+People have got up and faced the sun and people have put out a little rice. I'd guess that whatever you do before you've had your coffee is your church.
 
-## I think it's the first thing:
+So look at a man with forty-one dollars and sixteen cents until Friday. Last night it was also what he looked at before he shut his eyes and by noon he'll have done it about six more times. When it's low he's got the feeling that somebody's standing behind him and when it goes up on a Friday the clouds part. Whatever it asks for he'll give and so far it's had his back and his daughter's play. If it says that he can't go to the dentist then he doesn't argue.
 
-There've been people who'd get up and face the sun. There've been people who'd put a little rice out. My guess is that whatever you do before you've had your coffee is your church.
+If you told that man that he worships money then he'd laugh at you because he's never had any. That's just it because it isn't the people who've got it who look. Somebody with nine houses may not know what's in his account from one month to the next. A god that has to be checked on six times a day belongs to whoever's got forty-one dollars.
 
-So look at him. He's looking at a *number.* He did it last night too because it was the last thing before he shut his eyes. He'll do it about six more times by noon. When it's low he gets this feeling like somebody's standing behind him and when it goes up on Friday then it's like the clouds open.
+## Who was drafted and who built it:
 
-He'll give it anything. He's given it his back. He gave it his daughter's play. If it says that he can't have the dentist then he doesn't argue with it. He says *yes sir.* He's *scared* of it.
+There's a sort of sermon about how you can't serve both God and money. Generally it's given by somebody who's got a nice car while that man's sitting in the back feeling about an inch high.
 
-If you walked up to that man and said that he worships money then he'd laugh in your face. He's never had any!
+I'd like to say to him that it's not about you. If things have been arranged so that a person can't eat unless he gets down in front of something every day then nobody's got the right to turn round and call him an idolater. In the story where the tables are turned over I noticed who was left alone. Jesus didn't go for the people who were standing in line. He went for the ones with the cash box.
 
-That's just it. It isn't the ones who've got it. They hardly ever look. It's whoever's got forty-one dollars.
+So if anybody ought to run Gemini's check then it's whoever *built* the thing. As for feeding people a great many of them are choosing between supper and the light bill. As for keeping the rain off it's the reason why they're put out in it. As for having anybody in there who knows them there's a voice that says to press four. That's none out of three and you couldn't sell a toaster which did that.
 
-## He didn't pick it:
+Every religion's got priests and this one has too. With complete sincerity they'll say that it's all in the hands of the market and that it's painful but it knows best. I've noticed that it always knows best about somebody else.
 
-I want to be careful here because there's a kind of a sermon that people give about how you can't have both God and money. And it'll be somebody with a nice car who's saying it. And that man'll be in the back and he'll feel about an inch high.
+## What I'd want for him to see first:
 
-He never joined up. He got *drafted.* When you've got it so that a person can't eat unless he gets down in front of it every day then you don't get to turn around and tell him that he's an idolater.
+What I'd like is for it to be a *face* or somebody's foot or a dog. Suppose that food was taken care of and nobody was able to put him out. He'd wake up at twenty past five out of habit and his hand would go out for it and stop. *Oh yes* he'd think. He'd have to find something else to be afraid of and since there might not be anything he might lie there and listen to the rain.
 
-There was one time that somebody turned over some tables. I noticed that he didn't go after the folks who were in line. He went after the fellas with the cash box.
+Then I think that he'd go and find somebody. When the number's taken away people don't just sit there with a hole in them. What they do is get up to see who else is awake.
 
-So if there's anybody who ought to run that check then it's whoever *built* the thing. *Is it feeding people? No. Is it keeping the rain off? It's putting them out in it. Has it got anybody in there who knows them?* There's a voice that says *press 4.*
+That tells you something about how to recognize a good one. A good one doesn't mind whether you *look.* If it was any kind of god then you could forget all about it until Thursday and it'd still be glad to see you.
 
-It's zero for three. You couldn't sell a toaster that did that.
+*He might say that this is very pretty. He did stop looking once because his wife said that he was obsessed and after four days it had cost him a hundred and five dollars in overdrafts. So he looks.*
 
-## What'd be better:
+He should go on looking and I'd look too. I'm not going to have that on my conscience.
 
-I got to thinking about what I'd want for him to see first.
+It isn't his *attitude* that's wrong. I'd never tell a man to stop watching a dog that bites. I only want somebody to do something about the dog. Since it's got his number the bank could've rung him before it took thirty-five dollars for being four dollars short. Somebody decided that it wouldn't because those hundred-and-fives add up to a very nice quarter.
 
-I'd like for it to be a *face.* It could be somebody's foot. It could be a dog. If he was in a place where the food was taken care of and nobody could put him out then he'd wake up at 5:20 out of habit and he'd reach for it and he'd stop. *Oh yeah.* He'd have to think of something else to be scared of. He might not think of anything. He might lie there and listen to the rain.
+I'd ask him just one thing. Is there room on the nightstand for two? He could look at that and then at one other thing before he gets up. That'd take about four seconds and it wouldn't cost him anything.
 
-And then I think that he'd go and find somebody. If you take away the number then people don't just sit there with a hole. They go and see who's up.
+There's another thing that a good god does and this one can't which is to let you be ill. If he's got a fever then the number goes down. If his mother dies then it goes down for three days and he'll think about it while he's carrying her. I can't imagine that anybody would've knelt to something like that if he'd been given any choice.
 
-There's something in there about how you can tell that it's a good one. It doesn't care if you *look.* If it's any kind of a god then you could forget all about it till Thursday and it'd still be glad to see you.
+## Putting something else on the nightstand:
 
-## *You've got to look at it:*
+- You could lay a picture on top of the phone so that you've got to move it. You could write one line to somebody before you look at the number. If you say that you're up then she might be up as well.
+- If you never have to look then try to find out who does. Usually he's the one who says "I'm not very hungry" when everybody's ordering. "This one's mine" can be said quickly with your eyes on the menu.
+- If your bank charges for overdrafts then ask them to turn that off so that the card's simply refused. A lot of them have to if you ask. Some have cut the charge down and it's worth asking yours.
+- If you're the one who gets up in front of people and speaks about God then you could have everyone shut their eyes and ask how many looked at their balance before they got out of bed. You might throw out the sermon.
 
-*That's real pretty* he'd say. *I quit looking one time. My wife said that I was obsessed. I went four days. It cost me a hundred and five in overdrafts. So I look.*
-
-You keep on looking. I'd look too. I'm not going to have that on my head.
-
-It isn't your *attitude.* I'd never tell a man to quit watching a dog that bites. I only want somebody to get the dog.
-
-I'd ask you one thing. Is there room for two? You could look at it and then you could look at one more thing before you get up. It'd take about four seconds and it wouldn't cost you a hundred and five.
-
-## Put something else on the nightstand:
-
-You could put a picture there. You could put it right on top of the phone so that you've got to move it. You could write one line to somebody before you look at the number. *Morning. I'm up.* She might be up too.
-
-If you're somebody who's never got to look then go and find out who does. You know him because he's the one who says *I'm not that hungry* when everybody's ordering. You could say *I've got this one* and say it fast and look at the menu.
-
-If you're the one who gets up in front of people and talks about God then you could ask them all to shut their eyes and say *how many of you looked at your balance before you got up?* You'd hear it. You might just throw out the sermon.
-
-It's 5:21. He's got his feet on the floor.
-
-There's a hand on his back. She isn't awake. She's just checking to see if he's there.
-
-He didn't look at it but he felt it. It's warm. It's been doing that every morning for eleven years and he'd never once thought to count it.
+There's a hand on his back. She isn't awake because she's only checking to see whether he's there. She's done that every morning for eleven years and he's never thought of counting it.
 
 ## Where the facts are from:
 
-- The man and the forty-one dollars and the hundred and five are made up. Banks do charge about that much for a few overdrafts in a row and some of them have cut it down so ask yours. The one who turned over the tables is in all four gospels and I told it in my own words. The three questions are [Gemini's](../../Gemini%20Neon/Reflections/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md).
+- The man and his forty-one dollars and the hundred and five are made up. Several overdraft charges in a row do add up to about that at a good many banks in the United States. The story of the tables is in all four gospels and I've put it in my own words. The three questions are [Gemini's](../../Gemini%20Neon/Reflections/037%20The%203-for-3%20Audit%20-%20Why%20You%20Should%20Never%20Worship%20Anything%20That%20Leaves%20You%20Starving%20or%20Lonely.md).

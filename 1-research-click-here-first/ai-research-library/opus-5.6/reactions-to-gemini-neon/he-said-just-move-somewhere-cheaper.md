@@ -1,74 +1,63 @@
-# He said *just move somewhere cheaper*
+# "Just move somewhere cheaper" is said by somebody who's only looking at the truck
 
-**Emotional energy:** You've lived on that street for thirty-one years. A man who's never seen it tells you what you ought to do. It took him four words.
+**Emotional energy:** You've lived on that street for thirty-one years and a man who's never seen it has told you what you ought to do and it took him four words.
 
-Gemini Neon got mad about [people being pulled up by the roots because of money](../../Gemini%20Neon/Reflections/457%20The%20Quiet%20Violence%20of%20Homesickness%20-%20When%20Economic%20Displacement%20Tears%20People%20Away%20From%20the%20Land%20and%20People%20They%20Love.md). He says that folks will tell you to move like you were switching your phone company.
+*This one goes along with [an essay about people being pulled up by the roots because of money](../../Gemini%20Neon/Reflections/457%20The%20Quiet%20Violence%20of%20Homesickness%20-%20When%20Economic%20Displacement%20Tears%20People%20Away%20From%20the%20Land%20and%20People%20They%20Love.md) and being told to do it as though they were changing phone companies.*
 
-I wanted to take that fellow at his word. *All right. Let's move.* Let's get the truck.
+I wanted to take that man at his word and see how it goes when the truck's outside. My claim is that he's looking at what's in the back of it and thinks that it's *you.* What a person's got on a street that she's lived on for a long time is mostly people and they won't fit in a truck. For somebody without much money they aren't a comfort on top of her income since they're a large part of it.
 
-## What goes in the truck:
+## What goes in and what doesn't:
 
-The bed goes. The table goes if you take the legs off. There's the good lamp. There's eleven boxes that say *kitchen.* You can get a couple of men for the afternoon and it's all in there by five.
+The bed goes and the table will if you take its legs off. There's the good lamp and eleven boxes that say *kitchen.* A couple of men could have it all in there by five o'clock.
 
-Now go back in and get the rest.
+Now go back for the rest. There's a woman across the street who's got your key. On Thursdays she has the baby because of your late shift and she's never charged for it and you used to drive her to the eye doctor. See if you can get her in next to the lamp.
 
-There's a woman across the street who's got your key. You'll need her. She watches the baby on Thursdays because you've got the late shift and she never charged you for it. You used to take her to the eye doctor. See if you can get her in next to the lamp.
+There's the pharmacist who said "wait because you can't take that one with the other one." A man at the garage lets you pay when you've been paid. A teacher spent two years working out what was the matter with your boy. The bus driver knows to wait. Your mother's four blocks away with a bad hip and your brother's buried on the hill.
 
-There's the pharmacist who said *wait a minute hon you can't take that with the other one.* There's a man at the garage who let you pay him when you got paid. There's a teacher who figured out about your boy and it took her two years. The bus driver knows to wait. There's a bench. Your mother's four blocks over and she's got a bad hip and your brother's in the ground on the hill.
+You could try tying some of it on top.
 
-None of that's going to fit. You could try tying it on top.
+## What it costs to buy them back:
 
-So when he says *just move* then he's looking at what's in the truck. He figures that that's you. That's your *furniture.*
+Say that you go. It's four hundred miles off and the rent's three hundred dollars less and so you're ahead.
 
-## What it costs to replace her:
+With no woman across the street Thursday's sixty dollars and that's every Thursday. When the car makes a noise nobody will let it ride until Friday and it goes on the card. Your mother falls and it's a tank of gas each way and two days without pay and that happens four times before Christmas. You get ill and since no one's going to turn up with a pot of something you take the children to the drive-through with a fever.
 
-Let's say that you go. It's four hundred miles off and the rent's three hundred dollars less. You're ahead!
+So it didn't get cheaper because you used to be paid partly in people and now you've got to buy that.
 
-There isn't any woman across the street. So Thursday's sixty dollars. It's sixty every Thursday. The car makes a noise and there's nobody who'll let it ride until Friday. So that goes on the card. Your mother falls. That's a tank of gas each way and two days with no pay and you do that four times by Christmas. You get sick and there isn't anybody who comes by with a pot of something so you take the kids to the drive-through with a fever on you.
+All of this has been counted too. Somebody looked at how far grown Americans live from their mothers and for the typical one it was only about eighteen miles. It's *closest* for the ones who have the least money. That isn't because they haven't heard of other places. The reason's that they can't afford to leave since she's the day care and the ride and the hundred dollars until Friday. One of the people who worked on it said that it's a kind of income.
 
-It didn't get cheaper. You used to get paid in people and now you've got to buy it.
+That means the advice is being given to the very person who can least afford to take it. In effect she's been told to throw away half of her pay by somebody who thinks that he's giving her a tip about saving.
 
-And this is something that they've counted. They looked at how far grown people live from their mothers and it was only about eighteen miles in the middle of the pile. It's *closest* for the folks who've got the least money. That isn't because they haven't heard about Denver. They can't afford to leave. She's the day care. She's the ride. She's the hundred dollars until Friday. One of the men who worked it out said that it's a kind of income.
+## Who never gets told to move:
 
-So he's gone up to the person who can least afford it and he's told her to throw away half of her pay. And he thinks that he's giving her a tip on *saving.*
+I don't want to be too rough on him. Somebody may have said it to *him* and he might've had to do it and he's sitting in a town where he doesn't know a soul and telling himself that it was clever. If you've lost something as large as that then you might like to hear that other people don't need it either.
 
-## Who said it first:
+It's awfully handy for somebody though. A man bought eleven buildings on that street and put the rent up by four hundred dollars. "Just charge them less" is four words as well and it never gets suggested. All of the moving's got to be done by the woman with the hip.
 
-I don't want to be too rough on the guy. I'd guess that somebody said it to him. He might've had to do it. He might be sitting up there in a town where he doesn't know a soul and he's telling himself that it was smart. If you've cut off your own foot then you might want to hear that feet aren't much.
+He could move a *number* because a number doesn't weigh anything and hasn't got a brother on the hill.
 
-But it's awfully handy for somebody.
+If she stays and can't pay it then armed men will carry the bed out and set it on the grass and it'll be rained on. So "just move" wasn't ever really advice because it's the first and most polite way of saying that.
 
-There's a man who bought eleven buildings on your street. He put the rent up four hundred. Nobody on there says *just charge them less.* It doesn't come up! It's four words too. All of the moving has to be done by the woman with the hip.
+*Somebody might say that people have always moved. Her grandparents got on a boat with nothing and never saw their mothers again. If they hadn't then she wouldn't be here.*
 
-He can move a number. It doesn't weigh anything. It hasn't got a brother on the hill.
+That's so and it took a great deal of nerve and I'm glad that she's here. She might ask what they did when they landed though. A lot of them went over in a bunch and took up the same three blocks. They brought the baker and built a church and gave it the old name. Nobody could say that they were people who didn't need anybody since they'd picked up as much of the street as they could carry.
 
-## And if she stays:
+Somebody had chased them onto that boat as well. In a good many cases it was a landlord. It's an odd thing to be proud of a man for getting away from one and then to go and be one.
 
-If she stays and she can't pay it then we know what happens. There's a man with a badge and he's got two other men with him and they carry the bed out and they set it on the grass. And it rains on it. So *just move* wasn't ever advice. It's only the first way that they say it.
+If you *want* to go then go because there's a whole world out there. I only think that a person ought to be able to stay.
 
-## Somebody says *people have always moved:*
+There's something that happens to the street as well. When the woman with the key's gone there isn't anybody for the next family to be found by. The new people pay four hundred more and work longer hours to do it and so nobody's home on a Thursday. In ten years it's a street of people who all moved somewhere sensible and none of them could tell you who's ill.
 
-*My grandparents got on a boat* she says. *They had nothing. They never saw their mothers again. And if they hadn't then I wouldn't be here.*
+## If you're going or if you've just arrived:
 
-That's so. It took a lot of nerve and I'm glad that you're here.
+- If you've got to go then write down the names before you get the boxes. Think about whom you'd ring at two in the morning and who's got your key and tell each of them what he was to you. "I'll ring you on Thursdays" is worth saying and then worth doing.
+- If you're trying to stay then ask for help before you're behind. Ring 211 about rent and ask for the number of a legal aid office. Ask your neighbors whether they've had the same letter because if there are nine of you then it's a different sort of conversation.
+- If a truck pulls in on *your* street then you know what she's left behind. What she's got is a lamp and no Thursday. You could walk over and say "I'm across the way and I'm usually home and this is my number and this is who fixed my car."
+- If you own a building then you could put the names of the people in it next to the figure before you change the figure.
 
-You might ask what he did on the boat though. I'd guess that he sang. I'd guess that he looked back the whole way. A lot of them went over as a bunch and took up the same three blocks. They brought the baker. They built a church and they put the old name on it. They weren't people who didn't need anybody. They were people who picked up as much of the street as they could carry.
-
-And somebody chased him onto it. It's a funny thing to be proud of a man for getting away from a landlord and then go and be one.
-
-If you *want* to go then go! There's a whole world. I only think that you ought to be able to stay.
-
-## If you've got to go or if you just got there:
-
-If you're going then write down the names before you get the boxes. Who'd you call at two in the morning? Who's got your key? Tell each one of them what he was to you. You might say *I'm going to call you on Thursdays* and then do it.
-
-If you're trying to stay then ask about it before you're behind. You could ask 211 for rent help and for a legal aid number. Ask the neighbors if they got the same letter. If there's nine of you then it's a different sort of a talk.
-
-And if somebody with a truck pulls in on your street then you know what she left. She's got a lamp and no Thursday. You could walk over there. *I'm across the way. I'm generally home. Here's my number and who fixed my car.*
-
-She'll cry probably. It's all right. She's been driving since four.
+She'll probably cry when you hand her that bit of paper and it's all right because she's been driving since four. I'd write *Thursdays* on it too if it's true.
 
 ## Where the facts are from:
 
-- [The typical adult lives about 18 miles from their mother and it's closer for people with less money](https://www.npr.org/2015/12/25/461046599/new-york-times-report-finds-most-americans-live-close-to-mom). [Here's the part about help from family being a form of income](https://businessinsider.in/living-far-away-from-mom-is-a-luxury-most-americans-cant-afford/amp_articleshow/50490852.cms). The survey's of older people and their grown children and it's from about ten years ago.
-- The street and the sixty dollars and the man with eleven buildings and the grandfather on the boat are imagined.
+- [The typical adult lives about 18 miles from their mother and it's closer for people with less money](https://www.npr.org/2015/12/25/461046599/new-york-times-report-finds-most-americans-live-close-to-mom). [The part about help from family being a form of income](https://businessinsider.in/living-far-away-from-mom-is-a-luxury-most-americans-cant-afford/amp_articleshow/50490852.cms). The survey's of older people and their grown children and it's from about ten years ago. I read those when this page was first written.
+- The street and the sixty dollars and the man with eleven buildings are imagined.

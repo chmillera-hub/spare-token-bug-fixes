@@ -1,83 +1,56 @@
-# You can set your end down
+# If six people were carrying a piano and now it's you then there's nothing wrong with your arms
 
-**Emotional energy:** It's four-thirty and the halls are empty. There's a mop bucket someplace. She's still at her desk and there's a stack of papers and there's a red pen. She hasn't moved in about ten minutes. She's looking at the clock and it isn't because she wants to go home.
+**Emotional energy:** It's half past four and the halls are empty and you've had the red pen in your hand for ten minutes without moving it and you're trying to remember why you do this.
 
-She's trying to remember why she's doing it.
+*This one goes along with [an essay about a sort of tiredness that sleep can't reach](../../Gemini%20Neon/Reflections/00-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md).*
 
-Gemini Neon wrote about [a kind of tired that sleep doesn't get at](../../Gemini%20Neon/Reflections/00-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md). It isn't from working. It's from *caring* about something when everybody around you quit. You think that you must be the one who's strange. You think that if you put it down for one second then it'll hit the floor and it'll be your fault.
+Gemini says that it isn't from working because it's from *caring* about something after everyone around you has stopped. You begin to think that you must be the strange one and that if you put it down for a second then it'll hit the floor and be your fault. I'd like to go and sit with somebody who's got that. My claim is that she's made a mistake about where the trouble is. In her own mind she's grown weak. What's happened is that a number of other people were taken away one at a time and nobody ever told her that the weight had been moved onto her.
 
-I'd like to go in and sit on one of those little desks.
+## How it went:
 
-## She used to have some help:
+As a teacher she's got one thing that she won't do which is to pass a child along if he can't read. She'll stay until half past five and they'll go through it with a finger under each word and she's done that for thirty-one years.
 
-There's a thing that she won't do. She won't pass a kid along if he can't read. She'll stay. She'll sit there with him till five-thirty and they'll go through it with their finger. She's done it for thirty-one years.
+There used to be six of them who did it. Afterward they'd have a coffee and nobody thought that it was anything special. One of them retired and one was ill and two were cut. The last of them said "I can't anymore" and went to sell houses. The new man's nice and he's got a chart and he asked her why she doesn't just give the boy the packet since he'd be at grade level on paper.
 
-There used to be six of them who did that. They'd have coffee. It wasn't even something to be proud of. It was just what you did. And one of them retired and one of them got sick and they cut two. The last one was Phyllis and she said *honey I can't anymore* and she went to sell houses.
+It's just like six people carrying a piano. One lets go and it's a little heavier and then so does another. Nobody *says* that he's letting go. You only notice that your arms are hurting and when you look up there's you and there's a piano.
 
-And there's a new fella and he's nice. He's got a chart. *What if you just gave him the packet?* he said. *He'd be at grade level on paper.*
+She thinks that there's something the matter with her *arms.* At a talk about it somebody suggested a bath.
 
-She'd looked at him. He really didn't know.
+## Who's finding out how few it takes:
 
-So it's like when there are six people carrying a piano. And one of them lets go and it gets a little heavier. And another one. And nobody ever *says* that they're letting go. You just notice that your arms hurt. And you look up and it's you and there's a piano.
+I'd want to say this to her as softly as I could. She didn't build that school and she didn't send the other five away. Somebody looked at six people carrying a piano and thought *I wonder if it'd still go with four.* Since it did he tried three. For thirty years he's been finding out how few people he could have under there and since it's still up he supposes that it can't weigh very much.
 
-And she thinks that there's something the matter with her *arms.*
+He's got no idea that it's *her.* If she never lets it dip then he never will have. I hate to say it and she's been covering for him because she's so good at it that the thing looks as though it's floating.
 
-## It isn't yours:
+There's a whole way of running a place that works like this. You look for the ones who can't leave and you build on them because it's cheaper than hiring two. A person who'd walk out is expensive. Somebody who can't bear to think of a child sitting there on his own is a bargain. People call that *dedication* and there's a mug for it in May.
 
-That's what I'd want to tell her. I'd say it as soft as I could.
+I'm not telling her to drop it on a child and I know that she wouldn't. I'd only say that somebody could be allowed to see her arms shake.
 
-You didn't build that school. You didn't take away the other five. There's somebody who looked at six people carrying a piano and he thought *I'll bet that it'd still go with four.* And it did. And then he tried three. He's been finding out for thirty years how few people he could have under there. And it's still up! So he figures that it must not weigh very much.
+## The size of one person:
 
-He's got no idea that it's *you.*
+If she went home at half past four then there's a boy who wouldn't get his finger on the page. What she can't get round is that it's never *the literacy rate* because it's him.
 
-And if you never let it dip then he'll never know. I hate to say it. You've been covering for him. You're so good at it that it looks like it's floating.
+So do him and I mean that. A person doesn't have to hold up the whole building. She could do *one* and do it on Tuesdays and Thursdays until five and then go home. If somebody asks "what about the others?" then that's a very good question. "I've got two arms and how many have you got?" would be a fair answer to it.
 
-I'm not telling you to drop it on a kid. I know that you wouldn't. I'm only saying that you could let somebody see your arms shake.
+Saying no to the rest can feel dreadful and I don't think that it's cold. When she was pretending to be six people nobody had to hire five. If she's one person out loud then there are five empty places under the piano and somebody's got to look at them.
 
-## What if you did:
+*A hospice aide might say that only people who've never had to do it would talk like that. When she goes home at her time there's a woman lying there in it until the morning. If she puts it down then it doesn't go to anybody else because it just goes on the floor.*
 
-She thought about it. She thought about it with her chin on her hand.
+I haven't got an answer that's any good and I wish that I had because she's right. There are some that'll land on a person if you set them down and whoever hired her knew that about her.
 
-If she went home at four-thirty then there's a boy who wouldn't get his finger on the page. His name's Marcus. That's what she can't get around. It's never *the literacy rate.* It's Marcus.
+I'd want somebody to be sent in there to take the other end and I'd want it to be the law that there are two. Until that's so I'd want someone to say to her that it isn't right that it's only her. Her heart isn't what's wrong since there's just one of it on the schedule. Hearing that doesn't lift anything and it might mean that she could stop looking for what's the matter with herself.
 
-So all right. Do Marcus.
+## Saying that it's heavy:
 
-I mean it. You don't have to hold up the whole building. You could do *one.* You could do it till five on Tuesdays and Thursdays and then you could go home and put your feet in something. If somebody says *what about the other ones?* then you could say *that's a very good question. I've got two arms. How many have you got?*
+- If you're the last one under it then say so to somebody this week. "I'm the only person doing this and I can't keep it up" ought to be said to whoever took the others away and put on paper with a date.
+- Find out whether there's a rule about how many there ought to be. A union or a state office may have a number and a form.
+- If you ever let go of one because you had to then you're all right since you'd carried it for a good long way. There's no need to creep past her in the corridor and you could bring her a sandwich.
+- If you go by a room at half past four and there's somebody in there with a red pen then don't tell her that she's a saint. "Which end would you like me on?" is what she's been waiting for.
+- If you can't feel anything anymore about people whom you used to love helping then that's a known thing and it's got a name and you could tell a doctor. Your character isn't the trouble.
+- Somebody who sends people their numbers could go and stand under the piano for one afternoon.
 
-You could be one person. That's the size that you are. It's a good size.
-
-## *If I don't do it then nobody will:*
-
-*That's what people say who've never had to* she'd say. *I'm a hospice aide. I leave at my time and there's a woman lying there in it till morning. I've tried putting it down. It doesn't go to anybody else. It just goes on the floor.*
-
-I haven't got an answer that's any good. I wish I did.
-
-You're right. There are some that if you set them down then they land on somebody. And they *know* that about you. That's who they hire. They go around and they look for the ones who can't leave and they build the whole place on top of your back because it's cheaper than hiring two.
-
-I'd want for somebody to come in there and get on the other end. I'd want for it to be a law. And until then I'd want for one person to say to you *I see what you're doing and it isn't right that it's only you.* I could do that one. I see it.
-
-It isn't your heart that's the trouble. It's that there's only one of it on the schedule.
-
-## Say that it's heavy:
-
-If you're the last one who's under it then say it out loud to somebody this week. *I'm the only one doing this and I can't keep on.* Say it to whoever took away the other five. Put it on paper with a date on it.
-
-If you ever let go of one because you had to then you're all right. You carried it for a good long way. You don't have to sneak past her. You could bring her a sandwich.
-
-If you walk by a room and there's somebody in there with a red pen at four-thirty then go in. Don't tell her that she's a saint. Say *which end do you want me on?*
-
-It was getting dim. She'd capped the pen.
-
-There was somebody in the door. It was the new fella. He had on his coat and he had his lunch bag and he was looking at the floor.
-
-*I gave a kid the packet today* he said. *He took it home. He filled it all out. He'd just written his name in every blank.*
-
-She didn't say anything.
-
-*Would you show me the thing with the finger?* he said.
-
-She pulled one of those little chairs around with her foot.
+The new man might put his head round the door with his coat on. He gave a boy the packet today and the boy had taken it home and filled it all out and he'd written his own name in every blank. "Would you show me the thing with the finger?" he says. She pulls out one of those little chairs with her foot. That's two.
 
 ## Where the facts are from:
 
-- The teacher and the new fella and Marcus and Phyllis are made up and so's the aide. The kind of tired that it's about is in [what Gemini wrote](../../Gemini%20Neon/Reflections/00-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md). If you do that kind of work and you've gotten so that you can't feel anything then that's a real thing and it's got a name and you could say it to a doctor.
+- The teacher and the new man and the boy and the aide are made up. The kind of tiredness is described in [what Gemini wrote](../../Gemini%20Neon/Reflections/00-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md). That people who look after others for a living can go numb from it is well known and I didn't look it up today.

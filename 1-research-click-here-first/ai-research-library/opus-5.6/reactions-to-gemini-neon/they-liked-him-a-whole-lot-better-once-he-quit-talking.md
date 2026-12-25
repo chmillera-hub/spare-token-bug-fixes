@@ -1,83 +1,59 @@
-# They liked him a whole lot better once he quit talking
+# They liked him a good deal better once he'd stopped asking about the rent
 
-**Emotional energy:** There's a parade and there's a big picture of him on the bank. The man who runs the bank is up there with a sash on. And you're old enough to remember what that man's father used to call him.
+**Emotional energy:** There's a parade and an enormous picture of him on the front of a bank and you're old enough to remember what the banker's father used to call him.
 
-Gemini Neon says that [people with power like a good man better dead](../../Gemini%20Neon/Reflections/530%20The%20Fetishization%20of%20Martyrdom%20-%20Why%20Cultures%20Sometimes%20Insist%20the%20Good%20Teacher%20Must%20Die%20Instead%20of%20Celebrating%20That%20They%20Lived.md). A dead one's safe. You can put him on a banner.
+*This one goes along with [an essay which says that people with power prefer a good man when he's dead](../../Gemini%20Neon/Reflections/530%20The%20Fetishization%20of%20Martyrdom%20-%20Why%20Cultures%20Sometimes%20Insist%20the%20Good%20Teacher%20Must%20Die%20Instead%20of%20Celebrating%20That%20They%20Lived.md).*
 
-It's the kind of thing that everybody nods at. So I wondered if you could put a *number* on it. Did anybody ever ask people about somebody good while he was still walking around and then ask them again after?
-
-They did. It was Martin Luther King.
+Everybody nods at a sentence like that. A dead one's safe and he can be put on a banner. I wondered whether there was a *number* for it. Did anybody ever ask people about somebody good while he was still walking around and then ask again afterward? They did and it was Martin Luther King. My claim is that what changed in between wasn't what he'd said because it was that he'd stopped being able to say the next thing and that the next thing was about landlords.
 
 ## Thirty-three and ninety-four:
 
-In August of 1966 they called people up and asked what they thought of him. He'd already had the dream. He'd got the prize in Norway. The big laws were passed.
+In August of 1966 a polling company rang people up and asked what they thought of him. The famous speech was three years behind him. He'd been given the prize in Norway and the big laws had been passed.
 
-A third of them liked him. It was *sixty-three* out of a hundred who didn't.
+A third of them had a good opinion of him and sixty-three in a hundred didn't. A great deal depended on who picked up the phone since more than eight in ten Black Americans were for him. So you can work out who was on the other end of most of those calls.
 
-It depended a good deal on who picked up the phone. If you'd asked Black folks then it was better than eight in ten who were for him. So you can figure out who was on the other end of that.
+A year and eight months later somebody shot him on a balcony before supper. He was thirty-nine.
 
-A year and eight months later somebody shot him. He was thirty-nine. He was standing on a balcony before supper.
+When people were asked again in 2011 it was ninety-four in a hundred and he hadn't done anything in the meantime.
 
-They asked again in 2011. It was *ninety-four.*
+## What he was doing in 1966:
 
-He hadn't done one thing.
+I went to see what had made everyone so angry. You'd think that it'd be the lunch counters and it wasn't.
 
-## What was he up to in 1966?
+He'd gone to Chicago and rented a bad apartment with rats and no heat and moved his family into it. From there he'd started in about *landlords.* Until then he'd been all right with a lot of people who lived a long way off. When he was down there with the dogs and the fire hoses they could shake their heads over it at breakfast. Now he was walking down *their* street and saying that people ought to be allowed to live on it. A crowd threw rocks and one of them hit him in the head.
 
-I went to see what he'd done to get everybody so mad. You'd think it'd be the lunch counters. It wasn't.
+After that he spoke against the war. Then he was getting together a great many poor people of every color to go and sit down in Washington until somebody did something. When he was killed he was in Memphis on behalf of the men who collected the garbage.
 
-He'd gone up to Chicago and rented an apartment. It was a bad one. There were rats and it was cold. He took his family. And he started in about *landlords.*
+You'd have to go and look for all of that. There's a holiday and you'll hear about eleven seconds of one speech. Wonderful as they are by the Tuesday they've been used to sell a mattress. Everything in him that would've cost anybody a dollar has been taken out and what's left over has got a ninety-four.
 
-He'd been fine up until then with a lot of people who were a long way off. He was down there with the dogs and the hoses and they'd shake their heads over it at breakfast. And now he was walking down *their* street. He was saying that somebody ought to be able to live in it. They threw rocks. One got him in the head.
+## How you can tell who means it:
 
-And after that he started in about the war. And then he was getting up a whole crowd of poor people to go to Washington and sit down there until somebody did something about it. He was in Memphis for the *garbage men.*
+So when a person gets wet-eyed about a good man who was killed I'd listen for what he says next. If it's "and this is what he was asking for" then he means it. If it's "and what a beautiful way he had with words" then I'd keep a hand on my purse.
 
-You don't hear about that. You'd have to go and look. There's a holiday now and they'll play you about eleven seconds of one speech. It's a good eleven seconds. It's a mattress commercial by Tuesday.
+I think that it's been done with the other one too. He went about telling rich men to give it away and had all the wrong people to supper and turned over the tables of the money changers. I don't imagine that he'd have polled at much over thirty-three. If he was in the parking lot of a large church this afternoon in somebody's old coat asking who owns the apartments on Fourth Street then they'd have him moved along in twenty minutes. Then they'd go back inside and stand under the big picture of him.
 
-They took out everything in him that would've cost anybody a nickel. And what was left had a ninety-four.
+That's what gets spoiled if you let him live. The story would be all right since it's the person with the sash who wouldn't be.
 
-## How you can tell:
+*An old man might say that he was a boy then and that he threw one of those rocks. For sixty years he's been ill about it and he takes his grandchildren to the statue and cries. So he'd like to know if I'm telling him that he's a fraud.*
 
-So when somebody gets all wet-eyed about a good man who got killed then I'd listen for what comes next.
+I'd never say that to him. People do get better and some of the ninety-four's made of that. The rise wasn't all sashes. There were folks who found out that they'd been wrong and it cost them something to say so and there were a great many who were simply born later and never learned to hate him. I'm glad of every one.
 
-If he says *and here's what he was asking for* then all right. He means it.
+I'd only ask him to tell those children about the rock. That's worth more than the statue. *He was about as far away as that mailbox and he was asking for a decent place to live and I thought that he was a troublemaker.* Then he could ask them who's being called a troublemaker now.
 
-If he says *and what a beautiful way that he went* then I'd hold on to my purse.
+There's a kindness that somebody could do for him too which is to thank him for saying it out loud. Hardly anyone does. Most of the people who held a low opinion in 1966 have let it be understood that they were always on the other side and so a child could get the idea that he was killed in a country where everybody loved him.
 
-It's the same with the other one. He was going around telling people to give it away. He was having the wrong people to dinner. He went into the bank they had in the church and he turned over the tables. I don't imagine that he had a thirty-three.
+## Liking somebody while he can hear it:
 
-If he was out in the parking lot this afternoon then he'd have on somebody's old coat. He'd be asking the man in the sash about the apartments on Fourth Street. They'd have him off of there in twenty minutes. *Sir you can't be here.* And they'd go back in and stand under the big picture of him.
+- There's one in your town who's at every meeting with a folder and you can hear people breathe out when she stands up. She's going on about the lead in the pipes or the children at the shelter and she isn't very nice about it any longer. That puts her at about thirty-three and they'll name the library after her when it's safe.
+- You could go up to her this week and say "I'm glad that you keep saying it." You could take the seat beside her and bring a sandwich because she's gone there straight from work.
+- If it's you with the folder then have a look at those numbers. A person can be perfectly right and have sixty-three in a hundred against him. Since it isn't a grade you could take a night off now and then and let somebody else hold it because there are people who'd be glad if you wore out.
+- When there's a holiday for a good person then find out what he wanted in the last year of his life. If you teach then that'd make a better lesson than the speech. If you work for a bank with his picture on it then you could ask at a meeting what it charges for being late.
+- If you once threw a rock at somebody then the one thing that a statue can't do is hear you say sorry. The people who are asking for a decent place to live this year can.
 
-That's what you'd be messing up if you let him live. It isn't the *story.* It's the sash.
-
-## Somebody was there:
-
-*Now hold on* he says. *I was a boy and I threw one of those rocks. I've been sick about it for sixty years. I put my grandkids in front of that statue and I cry like a baby. You're telling me that I'm a fake?*
-
-No sir. I wouldn't say that to you for anything.
-
-People do get better. That's some of where the ninety-four came from. It wasn't all sash. There were folks who found out that they'd been wrong and it cost them something to say so and a lot of the others just got born later and never learned to hate him. I'm glad. I'd rather have it than not.
-
-I'd only want for you to tell those kids about the rock. That's worth more than the statue. Tell them *he was about as far off as that mailbox. He was asking for a decent place to live. And I thought that he was a troublemaker.*
-
-And then ask them who's a troublemaker now.
-
-## Like somebody while he can hear it:
-
-There's one in your town. She's at every meeting. She's got a folder. You can hear people breathe out when she gets up. *Here we go.* She's going on about the lead in the pipes or the kids at the shelter and she doesn't do it very nicely anymore.
-
-She's at about thirty-three.
-
-They'll name the library after her. They'll wait until it's safe.
-
-You could go up to her this week. *I'm glad that you keep saying it.* You could sit in the seat next to her. Bring a sandwich because she's come straight from work. I'd bet that she's got a drawer someplace where she keeps the two nice letters.
-
-If it's you that's got the folder then I'd like you to see that number. You could be right as rain and have sixty-three against you. It isn't a grade. Go easy on yourself. Take a night off and let somebody else hold it. They'd rather that you wore out. I'd rather that you were *old.*
-
-I'd like to have seen him old. He'd be ninety-seven. He'd be a terrible pest.
+I'd have liked to see him old. At ninety-seven I think that he'd be a terrible nuisance. Somebody in the family would have to drive him to those meetings and he'd have the folder on his knees.
 
 ## Where the facts are from:
 
 - [The thirty-three and the sixty-three and the ninety-four](https://news.gallup.com/poll/149201/americans-views-martin-luther-king-jr-improved-time.aspx). [How different people answered in 1966](https://madison365.com/?p=62910). [A page that goes year by year](https://www.pewresearch.org/short-reads/2023/08/10/how-public-attitudes-toward-martin-luther-king-jr-have-changed-since-the-1960s/).
-- [The apartment and the rats and the radiators that wouldn't heat](https://www.wbez.org/shows/wbez-news/fifty-years-ago-today-dr-martin-luther-king-jr-gets-a-chicago-address/b9534b2d-cc7f-4e34-ab59-c024cbd5aa3b) and [the rock on August 5 of 1966](https://kinginstitute.stanford.edu/chicago-campaign). The poll was later that same month. [The poor people's crowd and Memphis](https://en.wikipedia.org/wiki/Poor_People%27s_Campaign).
-- He was born in January of 1929 so he'd be a few weeks short of ninety-eight. Why the number changed is a guess and there's more than one reason. The man in the sash and the man with the rock and the woman with the folder are imagined.
+- [The apartment and the rats and the radiators that wouldn't heat](https://www.wbez.org/shows/wbez-news/fifty-years-ago-today-dr-martin-luther-king-jr-gets-a-chicago-address/b9534b2d-cc7f-4e34-ab59-c024cbd5aa3b) and [the rock on August 5 of 1966](https://kinginstitute.stanford.edu/chicago-campaign). The poll was later that same month. [The poor people's crowd and Memphis](https://en.wikipedia.org/wiki/Poor_People%27s_Campaign). I read those when this page was first written.
+- He was born in January of 1929 so he'd be a few weeks short of ninety-eight. Why the number changed is a guess and there's more than one reason. The man in the sash and the man with the rock and the woman with the folder are examples.

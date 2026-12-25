@@ -1,97 +1,59 @@
-# He got up to the microphone at the shareholders meeting
+# The politest question at the shareholders meeting was the one that nobody could answer
 
-**Emotional energy:** There's a carpet with a pattern on it. There's water with cucumbers in it. There are about four hundred people in soft chairs and there's a microphone on a stand in the aisle and there's an old man walking up to it and his shoes squeak.
+**Emotional energy:** There's cucumber in the water and four hundred people in soft chairs and an old man's walking down the aisle toward the microphone and you can hear his shoes squeak.
 
-He owns one share. His sister gave it to him as a joke.
+*This one goes along with [an essay about one question that makes both a rich man and a preacher sweat](../../Gemini%20Neon/Reflections/035%20Why%20Empires%20Hate%20the%203-for-3%20Question%20-%20An%20Unfiltered%20Autopsy%20of%20Fake%20Gods.md).*
 
-Gemini Neon says that there's [one question that'll make a rich man and a preacher both break out in a sweat](../../Gemini%20Neon/Reflections/035%20Why%20Empires%20Hate%20the%203-for-3%20Question%20-%20An%20Unfiltered%20Autopsy%20of%20Fake%20Gods.md). It goes about like this. *Is this thing that you want me to give my life to helping me eat? Is it keeping a roof on me? Does anybody in it know who I am? Because if it isn't then what am I doing?* He says to go and ask it and watch what happens to the room.
+The question's roughly this. You ask whether this thing that you're supposed to give your life to is helping you to eat and keeping a roof over you and whether anybody in it knows who you are. Gemini says to go and ask it and to watch what happens to the room. I'd like to do that. I've made up a retired bus mechanic who owns one share because his sister gave it to him as a joke. My claim is that the question frightens people *because* it isn't rude. An insult can be shown to the door. A polite man who'd simply like to know leaves everybody alone with the answer and most of them have known it for years.
 
-So let's go and watch.
+## What he asks:
 
-## You've got two minutes:
+Since nine o'clock he's been listening and he's seen the slide that says they did better than anybody had expected. After saying that he's glad for them he says that he's just got a question. "Is anybody eating better because of it?"
 
-*Good morning* he says. *I'm Leonard. I've got one share.*
+The man on the stage has got very good teeth and a small microphone round his ear. He calls it a great question and says that the company's proud of its community partnerships and that it gives back.
 
-Some people laugh. It's a nice laugh.
+"What did it take?" says the old man.
 
-*I've been listening since nine* he says. *You've got a real nice slide up there. It says that you did better than anybody thought. I'm glad for you. I just had a question. Is anybody eating better because of it?*
+He isn't being clever because he's mended buses for forty years and if somebody says that he's putting a thing back then he'd like to know what it was.
 
-Nobody says anything. The man up on the stage has got a little microphone that goes around his ear. He's got very good teeth.
+So he's told that sixty-two thousand people work there. That's good he says and can they pay their rent? When he's told that the wages are competitive he'd like to know who's in the competition. Then he says why he's asking. His niece works in one of their stores and she's on food stamps and he'd thought that it must be a mistake until he looked into it and there were a great many of them. "I thought that perhaps you hadn't been told" he says. "So I thought I'd stop by and tell you."
 
-*Thank you Leonard* he says. *That's a great question. The company's very proud of its community partnerships.*
+There's a small red light on the stand and somebody says that his time's up.
 
-*I don't know what that is* says Leonard.
+## Why the room went still:
 
-*It gives back.*
+There are four hundred people in there and I don't suppose that there's a cruel one among them. A teacher's pension is some of what they own. What's happened to them is what happens when somebody drops a plate. Hardly anybody's surprised by what he said. What surprises them is that it was said in *there* where there's a carpet.
 
-*What'd it take?*
+A great deal of effort goes into keeping certain facts in separate rooms. The number on the slide lives in this one and the niece at the food stamp office lives in another one that's nine miles away. Everyone in the company's allowed to know about both as long as they're never in the same room at the same time. All that he did was to walk in with one of them in his pocket.
 
-It isn't that he's being smart. He's a retired bus mechanic. If somebody says that he's giving something back then he'd like to know what it was.
+I think that this is the reason why churches and companies and governments are all more afraid of a plain question than they are of a protest. There'll always be an answer to a protest since you can say that they've been misled or that they want something for nothing. Since he wants nothing there's no answer to him. He's only noticed that two numbers don't add up and he's asked the person who'd be likely to know.
 
-## A minute ten:
+## What the man on the stage could do:
 
-*Let me put it another way* says the man with the teeth. *There are sixty-two thousand people who work here.*
+He's got about three choices. He could say thank you and look at the next person and that's mostly what happens. He could have someone walk over and take the old man's elbow and help him to find his seat.
 
-*That's good* says Leonard. *Can they pay their rent?*
+He could also answer and I've tried to imagine it. He'd take the thing off his ear and say "no they can't pay their rent and I've looked at it and I could've paid them enough and it would've been about four percent and I decided not to because everybody in here would've sold."
 
-*The wages are competitive.*
+I'd give a good deal to be there for that. What would happen next I don't know. There'd be shouting I suppose and somebody would cry because it'd be the first time that all of those people had looked at it together with the lights on. As it stands each of them's been thinking that he was the only one who felt odd about it.
 
-*Who's in the competition?*
+*Somebody might say that his uncle did something like that at church. He got up and asked how there could be money for a new organ and people still talk about it. The church got the organ and all that he managed was that nobody would sit with his aunt.*
 
-There's a woman in the third row who puts her hand over her mouth.
+That's just how it's done. Nobody has to argue with you. What they do is let you go and sit down in the middle of a large circle of empty chairs and everybody else has seen what a question costs.
 
-*I only ask* he says *because my niece works for you. She's in the one out on Route 9. She's on food stamps. I thought there must be some mistake. So I looked and there's a whole lot of them that are. I thought well they must not know about it. I thought I'd stop by and tell you.*
+I'd like to go and sit with his aunt. I've wondered whether that isn't nearly all that it'd take. If *four* people had got up and moved over next to that man then he wouldn't have been a crank any longer. It'd have been a pew and the organ committee would've had to say something.
 
-*I've got it written down* he says. He's got a piece of paper out of his jacket and he's holding it way out because he hasn't got the right glasses.
+So I don't think that the brave one's the only person who matters in a room like that. A man like that generally turns up by himself about once in ten years. What decides it is whoever's sitting nearest.
 
-And I'd like you to look at that room. There are four hundred people in it and I don't know that there's a bad one. There's a teacher's retirement in there. They've all just gone kind of still. It's like when somebody drops a plate. It isn't that they didn't know. It's that nobody'd ever *said* it in there. It had a carpet!
+## Getting in line behind him:
 
-*Sir* says somebody. *That's time.*
+- When somebody's at the microphone and he's asking what you were thinking then you needn't say a word. If you go and stand behind him then there's one and before long there are nine.
+- If you're going to be the one who asks then keep it as plain as he did. You could write it down with one number in it and one person whom you know. Nobody has to be angry because you could truly want to be told.
+- A person who owns a single share is allowed into a lot of those meetings and there's usually time set aside for questions.
+- You could ask it about your own work on the way there. *Is anybody eating better because of this?* If the answer's yes then that's a good day's work and I'd be proud of it.
+- If you're ever the one on the stage then you could try the third choice. I'd guess that you'd sleep.
 
-There's a little red light.
-
-## What he could've said:
-
-I've thought about that man up on the stage. I think that he's got about three things that he could do.
-
-He could say *thank you Leonard* and look at the next person. That's what mostly happens.
-
-He could have somebody walk over and take him by the elbow. They'd be very nice about it. They'd say *let me help you find your seat.*
-
-Or he could just answer him. He could take the thing off of his ear. *No* he could say. *They can't. I looked at it. I could pay them enough and it'd be about four percent. And I decided not to because everybody here would've sold.*
-
-I'd pay money to see it. I don't know what would happen. I think that somebody'd cry.
-
-That's why it's such a scary question. It isn't mean. There's nothing in it that you could get mad at. It's just that there's only one true answer and everybody'd have to look at it together with the lights on.
-
-## *He's embarrassing himself:*
-
-*My uncle did something like that* he'd say. *At church. He got up and asked how come there was going to be a new organ. People still talk about it. You know what they did? They got the organ. All he did was make it so that nobody'd sit with my aunt.*
-
-That's how they do it. They don't have to argue with you. They just let you go and sit down in a big circle of empty chairs.
-
-I'd want to go and sit with your aunt.
-
-It might be that's all that it takes. If there'd been *four* people who got up and moved over and sat down next to him then it wouldn't have been a crazy old man. It'd have been a pew.
-
-## Get in line behind him:
-
-If somebody's at the microphone and he's asking what you were thinking then you don't have to say anything. Just go and stand behind him. There's one fella and then there are nine.
-
-If you're the one who's going to ask then keep it as plain as he did. Write it down. Put the one number in it and one person who you know. You don't have to be mad. You could really want to know.
-
-You could ask it about your own job on the way to work. *Is anybody eating better because of it?* If the answer's yes then that's a good day and I'd be proud of that.
-
-*That's time* she said again.
-
-He folded it up. *Well* said Leonard. *If you find out then would you let me know? I'm in the book.*
-
-He turned around. And there's a woman from the third row and she's standing there in the aisle. She'd left her purse on the chair.
-
-*I'd like to know too* she said into the microphone. *I've got eleven hundred shares.*
-
-There was a fella behind her.
+"If you find out" the old man says as he's folding up his paper "then would you let me know?" He turns to go back to his seat. A woman from the third row's standing in the aisle and she's left her purse on the chair. "I'd like to know too" she says. She's got eleven hundred shares and there's a man behind her.
 
 ## Where the facts are from:
 
-- It's a made up company and a made up meeting and I made up Leonard. That there are a lot of people who work for very big companies and still get help with groceries is something that the government's counted and I know about it and I didn't look it up today. The four percent is only there to show how it could go. If you own one share then a lot of places will let you show up and ask a question.
+- The company and the meeting and the mechanic are made up. That many people who work for very large companies get help with groceries has been counted by the government and the numbers and links are in [another page of mine](the-store-gets-it-both-ways.md). The four percent's only there to show how it might go.
