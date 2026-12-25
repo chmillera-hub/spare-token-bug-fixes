@@ -1,54 +1,46 @@
 # You can't fake a blush
 
-**Emotional energy:** Heat going up a neck and into both ears in front of eleven people. The horrible helpless knowledge that everybody can see.
+**Emotional energy:** Heat's going up your neck and into both ears in front of eleven people. You know that everybody can see it and there isn't one thing that you can do.
 
-## The only one:
+A good actor can cry on cue. Anybody can smile without meaning it and people do so all day long at cash registers. There's just one thing that a face does which nobody who ever lived has been able to do on purpose and that's to turn red. If you try to blush then nothing happens and if you're blushing and try to stop then it gets worse. Darwin spent his life looking at every kind of creature that there is and he called it the most peculiar and the most human of all expressions. People of every color do it and on some skin it's only a deepening and the heat. It seems like a terrible thing to have been given because you'd suppose that a person would do better if his face didn't *tell on him.* I'd like to show why I think that it's one of the kindest things about people and then point at some faces where it's gone missing.
 
-A good actor can cry on cue. Anybody can smile when he doesn't mean it and people do it all day long at a cash register. You can look surprised or angry or brave. There's just one thing that a face does that nobody who ever lived has been able to do on purpose and it's turn red. If you *try* to blush then nothing happens and if you're blushing and you try to stop then it gets worse.
+## An apology that gets there first:
 
-No other animal does it. A man who'd spent his life looking at every kind of creature that there is called it the most peculiar and the most human expression of all. It goes on in people of every color. On some skin you can see it from across a room and on some it's only a sort of deepening and the heat but it's the same thing going on underneath.
+You blush when you've been caught at something. You took the last piece or said something stupid or forgot somebody's name. Before you've opened your mouth it's already told everyone that you know that you crossed a line and that you care what they think of you and that you'd like to be let back in.
 
-I got to wondering what it could be for since it seems like a terrible thing to have. You'd think that a person would do better if his face didn't *tell on him.*
+Since everybody knows that it can't be faked they believe it. Researchers have tested this. When somebody knocks over a drink and goes red the others like him *more* than if he'd stayed cool about it. In games where a person's cheated people will trust him again more quickly if he blushed. So the very thing that he'd give anything to hide is what's saving him.
 
-## What it says:
+My guess is that it's an old bridge. When people lived in small groups and couldn't afford to throw anybody out it must have been worth a great deal to have something that says *I'm one of you* and can't lie about it. It needs somebody else in order to work at all since nobody ever blushed at a rock.
 
-It turns up when you've been caught. You said something stupid or you took the last piece or you'd forgotten somebody's name. It rises up all by itself and what it's saying is *I know. I know that I crossed a line. I care what you think of me. Please let me back in.*
+## Necks:
 
-It's an apology that gets there before you've opened your mouth. And because everybody knows that it can't be faked they believe it. People have tested this. When somebody knocks over a drink and goes red then the others like him *more* than if he'd stayed cool about it. In games where somebody's cheated them people will trust a person again more quickly if he blushed. So the very thing that he'd give anything to hide is what's saving him.
+Once you've noticed it you begin to look for it in places where it ought to be.
 
-I'd say that it's a sort of a bridge that got built into the body a very long time ago when people lived in small groups and couldn't afford to throw anybody out. It says *I'm one of you* in a language that can't lie. It needs a *somebody* to work at all. Nobody ever blushed at a rock.
+There've been hearings where a row of men in good suits sat at a long table and behind them a woman held up a picture of her daughter. Somebody read them their own memo out loud. It showed that they'd known that the thing was killing people. I've read what such men said which is that they don't recall and that they're sorry that she feels that way. The reporters wrote down how they looked and nobody ever mentions that one of them's ears had gone pink.
 
-## The ones who don't:
+I don't believe that they were born without it and I'd expect that they were as red as anybody in the third grade. A blush needs a *somebody* and they'd been careful for years not to have one. Their cars have got dark windows and the people whom they see are mostly paid to laugh at their jokes. When you've arranged it so that there's nobody in the room whose opinion you'd mind losing then there's nothing left to go red about. They've put themselves out of the group and it's only that they did it from the top.
 
-Once you've noticed it then you start to look for it in places where it ought to be.
+Rules can do it for a person as well. If armed officers are putting a family out then they've got a form to look at and as long as they do they won't be looking at the boy. A claim's turned down on a screen without anybody's having to see her neck either. The work's been set up so that nobody ever has to stand there with his face showing. I think of a blush as a kind of brake and somebody's gone through and taken them out one at a time because each of them had been slowing something down.
 
-There've been hearings where a row of men in good suits sat at a long table and a woman behind them was holding up a picture of her daughter. *Did you know that it was killing people?* Somebody'd show them their own memo. It was read out loud. I've looked at their necks. There isn't a thing there. They say *I don't recall* and *I'm sorry that she feels that way* and their ears are the color of paste.
+## What if you hate it:
 
-I don't think that they were born without it. I believe that they were as pink as anybody in the third grade. It's a thing that needs a *somebody* and they'd been careful for years not to have one. They've got a car with dark windows. The only people who they ever see are ones who laugh at their jokes. If you've arranged it so that there's nobody in the room whose opinion you'd mind losing then there's nothing left to go red about. They've put themselves out of the group and it's just that they did it from the top.
+*A woman might say that she goes red at everything. She can't talk in a meeting and people laugh. Nobody would call it a gift who had it.*
 
-There are rules that do it for people as well. A deputy with a gun who's putting a family out on the curb has got a form to look at. If he looked at the little boy then his ears might go. A person who's turning down a claim does it on a screen. It's been set up so that nobody ever has to stand there with his face showing and I don't think that's an accident because a blush is a kind of a brake.
+I believe that. For some people it's so bad that they'd sooner not leave the house and some have even had an operation to stop it. There's help that doesn't need a knife and as I understand it a good deal of that is finding out that you can go as red as a beet and nobody leaves.
 
-## What if you hate it?
+I'd only like to tell her what it looks like from the other side of the table. She thinks that they're all concluding that she's weak. What most of them have just found out is that she's *safe.* She couldn't put one over on anybody. In a room full of people whose faces have been nailed on she's the one whom everybody would trust with a baby and I'd guess that the baby would agree.
 
-*I go red at everything. I can't talk in a meeting. It's humiliating and people laugh. You wouldn't call it a gift if you had it.*
+## Three seconds:
 
-I believe that and I'm sorry. For some people it's so bad that they'd sooner not leave the house and some have had an operation on the nerves to make it stop. It can take over a whole life. There's help for that which doesn't need a knife and it's mostly a matter of finding out that you can go as red as a beet and that nobody leaves.
+When a person goes red in front of you he's holding out a hand and you've got about three seconds.
 
-I'd only like to tell you what it looks like from this side of the table. You think that they're all looking at you and thinking that you're weak. What most of them have just found out is that you're *safe.* You couldn't put one over on anybody. In a room full of people with their faces nailed on you're the only one whom everybody'd trust with a baby.
+You could say *look at him!* and people do. That's slapping it away and he'll remember it when he's eighty. You could also take hold of it. "I've done that. I called my teacher Mom" is enough. You'll see it start to go down and it isn't only that he feels better. The thing's done its job because somebody saw it and told him that he's in. Among all of the ways that a person can be welcomed I'd put that one near the top since it takes about as long as a hiccup and he'll have it for life.
 
-## Being let back in:
+If you've got a child who does it then I wouldn't point it out. Some day when you're both looking at something else you could mention that it only happens to people who care what other people feel.
 
-When somebody goes red in front of you then he's holding out his hand and you've got about three seconds. You could say *ha! Look at him!* and people do. That's slapping it away and he'll remember it when he's eighty. Or you could just take hold of it. *I've done that. I called my teacher Mom.* You'll see it start to go down. It isn't only that he feels better. It's done its job. Somebody saw it and said *you're in.*
+It may be you who ends up standing at the microphone one day with a memo in your hand. Don't look at the lawyer. Look right at the man and use his first name and ask whether he ever met her. Hold the picture up as close as they'll let you and don't say anything else and watch his collar.
 
-If you've got a kid who does it then don't point it out. Tell him some day when you're both looking at something else that it only happens to people who've got a heart in there.
-
-And if you've ever got to be the one who stands up at the microphone with a memo in your hand then don't look at the lawyer. Look right at him. Say his first name. *Did you ever meet her? Would you like to see her picture?* Hold it up as close as they'll let you and don't say anything and watch his neck.
-
-It might not show up. He's had a lot of practice. But I've got some hope about it because it isn't something that he can *decide.* It's in there yet. It's older than the suit.
-
-One of these days there's going to be a little bit of pink right over the collar. He'll put up his hand to loosen his tie.
-
-I'd want somebody to be there who knows what it means. He won't. It'll have been so long.
+Nothing might show up since he's had a lot of practice. I've got some hope about it all the same because it isn't something that he can *decide* and no lawyer's ever been able to advise a neck. It's a good deal older than the suit. Somewhere in there a boy from the third grade has just looked up and seen a face. If you should happen to notice a bit of pink then you'll be the only person in the building who knows what to do about it. You'd have about three seconds.
 
 ## Where the facts are from:
 

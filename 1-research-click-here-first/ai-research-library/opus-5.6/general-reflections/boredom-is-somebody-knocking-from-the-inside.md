@@ -1,46 +1,54 @@
 # Boredom is somebody knocking from the inside
 
-**Emotional energy:** Lying on a rug on a Sunday when you're nine and saying *there's nothing to do* to a ceiling.
+**Emotional energy:** You're nine and it's Sunday and you're lying on a rug telling the ceiling that there's nothing to do.
 
-## What it's like:
+It's an odd sort of itch because there isn't any place to scratch. You've eaten and you're warm and nothing's wrong and still you can't stand it. You look in the refrigerator and it's got the same things in it that it had ten minutes ago. People mistake it for being tired and it's nearly the opposite. If he were tired then he could lie there. What he's got is a motor that's running and isn't hooked up to anything and it shakes the whole house. I don't think that boredom's a lack of something. I'd say that there's somebody in there who'd like to be used for what he's for and that he's knocking on the inside of the door and that what he's saying is *this isn't it.*
 
-It's a funny sort of an itch because there isn't any place to scratch. You've got food and you're warm and nothing's wrong and yet you can't stand it. You get up and look in the refrigerator and it's got the same things in it that it had ten minutes ago. You pick something up and you put it down. A person who's bored has got a good deal of *energy* and people miss that because it looks like being tired. It isn't. If he was tired then he could lie there. What he's got is a motor that's running and it isn't hooked up to anything.
+## The forty minutes:
 
-So I think that boredom's not a lack of something. I think that there's somebody in there. He wants to be used for what he's for and he's knocking on the inside of the door and what he's saying is *this isn't it.* That's a remarkable thing to be able to tell. Something down in you has got an idea of what it'd be like to be all the way switched on and it's holding up whatever's in front of you next to that and it's shaking its head.
+If you could've watched that boy without saying anything then I can tell you about what you'd have seen because a great many people have done it.
 
-## What happens if you leave it alone:
+At first it gets worse and he moans and rolls over and puts his feet up on the wall. Then he starts looking at something and it's a thread in the rug that goes under another one and after a while he's got a road and somebody lives on it. By suppertime he can't eat because there's a *war* on.
 
-If you could have watched that kid on the rug and not said anything then I'll tell you what you'd have seen because nearly everybody's done it. For about forty minutes it gets worse. He'll moan. He'd roll over and put his feet up on the wall. And then he starts looking at something. It's a thread in the rug and it goes under another one. After a while he's got a road and there's a fellow who lives on it and by the time that it's supper he can't eat because there's a *war* on.
+It had needed the forty minutes. I don't believe that you can get to the war without going through that part and it's so for grown people as well. A pond's got to stop being stirred up before you can see down into it. If there's something that you were really supposed to be doing then it's down there at about minute forty-one and it's always been too polite to shout.
 
-It needed the forty minutes. I don't believe that you can get to the war without going through that part and I'd say that it's so for grown people as well. It's like how a pond's got to quit being stirred up before you can see down in it. If there's a thing that you were really supposed to be doing then it's down there at about minute forty-one. It's always been too polite to shout.
+What a remarkable thing it is to be able to tell. Something in you has got an idea of what it'd be like to be switched all of the way on. It's holding up whatever's in front of you next to that and shaking its head.
 
-## Who can't let you have the forty minutes:
+## People who sell you minute one:
 
-You know what I'm going to say. There's a thing in your pocket. The second that he knocks you can shut him up and it doesn't take any effort at all and there's an unlimited amount of it. You'd be in line for ninety seconds and out it goes. I don't think that it's a crime. But there are some very smart people who've got a great deal of money and what they sell is that you'll never get to minute two. They call it *engagement.* They've got it so that there's a little something every few seconds and it isn't enough to fill you up and it's just enough so that you won't put it down. They know what they're doing because they won't let their own kids have it.
+You'll know what I'm going to mention because it's in your pocket. The second that he knocks you can shut him up and it takes no effort and there's an unlimited supply.
 
-What that costs isn't really the time. It's that you'll never hear what he was going to say. There might be a person who's sixty and who's been a little bit bored since he was about twenty-five and he's put something over it every single time and he's got no idea to this day what was knocking.
+I wouldn't call that a crime. Some very clever people have made a great deal of money though by seeing to it that you never get to minute two. Their word for it is *engagement.* A small something turns up every few seconds which isn't enough to fill you up and is just enough so that you won't put it down. A number of them have said in public that they don't let their own children have it.
 
-And then there's the other kind of boredom and I'd be a good deal angrier about that one. It's when you've heard it perfectly well and you can't *go.* She's putting a cap on a tube. She's done eleven thousand of them since Monday. She knows that this isn't it. There's a whole person in there who's banging on the pipes with a wrench. But if she gets up and walks out then it's the rent and there's a man with a gun who'll be along in about six weeks. So she's got to stand there and *not hear it.* You'd have to go a little bit deaf. A lot of what people call being mature is that.
+What it costs you isn't really the time. What you lose is that you'll never hear what he was going to say. Someone may be sixty who's been slightly bored since about the age of twenty-five and who's put something over it every single time and he's still got no idea what was knocking.
 
-I think it's a sort of a violence even though it's quiet and it's got good lighting. Somebody took a mind that could've done nearly anything and he's using it as a hook to hang a cap on.
+## When you've heard it and can't go:
 
-## Bored people are boring:
+I'd be a good deal angrier about the other kind.
 
-*Only boring people get bored. There's always something to do. I've got no patience for somebody who's sitting around with their hands in their lap while there are dishes.*
+A woman's putting a cap on a tube. She's done eleven thousand of them since Monday and she knows perfectly well that this isn't it. There's a whole person in there who's banging on the pipes with a wrench. If she gets up and walks out then it's the rent and in a couple of months armed deputies will be on the stairs. So she's got to stand there and *not hear it.* You'd have to go a little bit deaf to manage that. A lot of what's called being mature is just that.
 
-I've heard that and it's usually from somebody who never sits down. I'd ask him what he's afraid that he'd hear. If you've always got a dish in your hand then you won't ever have to find out that you didn't want to be a dentist. I don't say it to be mean. It's a good trick and it'll get you through about forty years.
+I think of it as a sort of violence although it's quiet and the lighting's good. Here's a mind that could've done nearly anything and somebody's using it as a hook to hang a cap on. She'll be told that she ought to be grateful. She'd be a great deal more use to everybody with horses.
 
-And there *are* the dishes. But I don't believe that a kid on a rug's being lazy. He's the only one in the house who's working on the big question. He just hasn't got any words for it yet except "there's nothing to *do.*"
+## Only boring people get bored:
+
+*A person might answer that there's always something to do. He's got no patience for a person who's sitting around with his hands in his lap while there are dishes.*
+
+I've noticed that this is usually said by somebody who never sits down and I'd ask him what he's afraid that he'd hear. If you've always got a dish in your hand then you won't ever have to find out that you hadn't wanted to be a dentist. As tricks go it's a good one and it'll get you through about forty years.
+
+There *are* the dishes and all the same I don't believe that a boy on a rug's being lazy. He may be the only one in the house who's working on the big question. The trouble's just that so far the only words that he's got for it are *there's nothing to do.*
+
+I'd also ask him who's going to wash up after the war's over since every road that anybody ever drove on was first thought of by a person who was staring at a rug.
 
 ## Letting him talk:
 
-I'd try it for forty minutes. You don't have to do anything holy. It's not that thing where you've got to breathe a certain way. Sit on a step without your phone. It'll be terrible. You'll think of nine emails. You'll be sure that you left the stove on. At about minute twenty you'll feel like crying or else like getting up and moving the couch. Then something's going to go by very quietly and it'll be some odd little thing that you hadn't thought about since you were twelve. You used to build radios. That's him. I'd write it on your hand.
+I'd try it for forty minutes and it needn't be anything holy. If you sit on a step without your phone then it'll be terrible and you'll think of nine emails and be certain that you left the stove on. At about minute twenty you may feel like crying or like moving the couch. Then something's going to go by very quietly. More likely than not it's some odd little thing that you hadn't thought of since you were twelve such as that you used to build radios and I'd write it on your hand.
 
-If there's a kid in your house who says that he's bored then you don't have to fix it. I'd be interested. "Are you? Oh *good.* What do you think's in there?" Then go away and leave him with it for as long as you can stand to. If there are some sticks around then so much the better.
+When a child at your house says that he's bored you don't have to fix it. "Are you? Oh *good.* What do you think's in there?" Then go away and leave him with it for as long as you can stand to. If there are some sticks around then so much the better.
 
-If you're the one with the caps then I can't tell you to walk out. You've got people. I'd only ask that you don't let them tell you that it's *you.* You're not ungrateful and you haven't got a short attention span. There's nothing the matter with your ears. You could tell somebody at lunch what it is that he's been saying in there. "I think that I'd have been good with horses." It isn't silly. There's most likely somebody across from you with a sandwich who's been hearing a cello for nineteen years.
+I can't tell the woman with the caps to walk out because she's got people. I'd only ask her not to let them tell her that it's *her.* There's nothing wrong with her attention. At lunch she could tell somebody what it is that he's been saying in there. "I think that I'd have been good with horses." That isn't silly at all. Very likely there's a person across from her with a sandwich who's been hearing a cello for nineteen years and had supposed that it was the pipes.
 
-And if you own the place then stand there for one shift and do the caps. You'll hear it by about ten in the morning. I'd like to know what yours says.
+If you own the place then I'd like to invite you to do the caps for one shift. By about ten in the morning somebody's going to start knocking. I'd be curious to know what yours says because I don't think that he's been let near a door since you were nine.
 
 ## Where the facts are from:
 

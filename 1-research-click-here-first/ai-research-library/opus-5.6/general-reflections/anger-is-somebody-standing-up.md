@@ -1,60 +1,56 @@
 # Anger is somebody standing up
 
-**Emotional energy:** Your chair going back and you're on your feet and you don't remember deciding to.
+**Emotional energy:** Your chair's gone back and you're on your feet and you don't remember deciding to.
 
-## What happens first:
+He's said something to her in front of the whole table and it's a small thing and he was smiling when he said it. Before she's worked out what it meant something's gone up through the middle of her like a match. Her face is hot and her back's straight and there's a voice in there that's lower than hers and it's saying *no.* I'd like to stop it right there because that's all that anger is. So far it hasn't done anything. People talk about it as though it were whatever happens next and they mean the plate that gets thrown and that's another matter that I'll get to. What I've concluded is that the one who's just stood up is about the best friend that a person's got and that some people have gone to a great deal of trouble to have her sit down.
 
-Somebody says a thing to her in front of the whole table and it's a small thing and he's smiling when he says it. And before she's worked out what it meant there's something that's gone up through the middle of her like a match. Her face is hot. Her back's gone straight. It's in her hands and it's in her feet and there's a voice in there and it's lower than hers is and it's saying *no.*
+## Whom she's standing up for:
 
-I'd like to stop it right there because that's all that anger is. It hasn't done anything yet. People will talk about it as if it was whatever happens after it and they'll say that it's throwing a plate. That's something else and I'll get to that. This is only somebody inside of her who's gotten to her feet. She's got hold of one very plain idea and it's *that's not all right.*
+This woman had been told since she was small that she's not worth very much and she'd just about signed off on it. Whoever it was that stood up hadn't heard. She thinks that this is somebody worth getting out of a chair for.
 
-And I think it's one of the best friends that a person's got because you'd have to ask who it's standing up *for.* She'd been let to think that she's not worth very much. She's been told so since she was small and she'd just about signed off on it. But whoever that is who stood up hasn't heard. She thinks that this woman's worth getting out of a chair for. If you've ever known somebody who couldn't get angry at all then you've seen what it's like when there's nobody on duty. People will walk right in and take the lamp.
+If you've known a person who couldn't get angry at all then you've seen what it's like when there's nobody on duty. People will walk right in and take the lamp.
 
-## What it's asking for:
+Every feeling's after something and this one's got a bad name since hardly anybody's asked it what. What anger wants is for something to *stop.* There's a line and somebody put his foot over it and it doesn't have to be her own line either. You could be walking by a parking lot where a man's yanking on a child's arm and there it goes.
 
-Every feeling's after something and this one's got a very bad name on account of nobody asking it what. It wants for something to *stop.* There's a line and somebody put his foot over it. It could be her line or it might be somebody else's because it'll stand up for a stranger too. You'd be going by a parking lot and a man's yanking on a kid's arm and there it goes. It doesn't wait to be asked.
+When it's heard it's over so quickly that people are surprised. You tell him that it hurt and that you don't want him to say it again. If he looks at you and says that you're right and that he's sorry then it just *sits down.* Nobody'd wanted his head since all of that heat was only for getting up out of the chair.
 
-If it gets heard then it's over so fast. I've noticed that and I think that it surprises people. You'd say "that hurt and I don't want you to say it again" and he looks at you and he says "you're right. I'm sorry." And it just *sits down.* It doesn't want his head. It never did. It might want a glass of water. All of that heat was only for getting up out of the chair.
+So if somebody's been angry for years I don't conclude that she's got too much of it. I'd guess that nobody ever answered. The thing's been standing there since 1996 with its hand up and it's gotten louder because that was all that it could think of and by now it's so tired that it's forgotten what he said.
 
-So what you'd get when it goes on for years isn't that there's too much of it. It's that nobody ever answered. It never sat back down. It's been standing there since 1996 with its hand up and it's got louder because that's all that it could think of and it's gotten so tired that it's forgotten what it was that he said.
+## Who gets told to calm down:
 
-## Who takes the battery out:
+A big man in a good suit who slams a hand on a desk is *forceful.* If she does it then she's got a problem. A small boy who's mad is all boy and his sister hears that it isn't pretty. By the time that she's thirty she'll be furious and what gets out is that she cries. If you're Black and raise your voice in an office then somebody will look at the door. At a pharmacy counter a mother's just been told that her child's insulin isn't covered and she's said "are you *kidding* me?" There's a sign on the wall about abuse of the staff and an armed guard's standing under it.
 
-You'll notice who gets told to calm down. If a big man in a good suit slams his hand on a desk then he's *forceful.* If she does it then she's got a problem. A little boy can get mad and they'll say that he's all boy and a little girl gets told that it's not pretty and so by the time that she's thirty she'll be furious and all that gets out is that she *cries.* If you're Black and you raise your voice in an office then there are people who'll look at the door. There's a woman at a counter who's just been told that her kid's insulin isn't covered and she said "are you *kidding* me?" and there's a sign on the wall that says that they won't tolerate any abuse of the staff. He's got a gun and he's standing right under it.
+So it's got to do with who's allowed to have a line. If somebody's permitted to be angry then you're admitting that there's a place where people have got to stop. If each time that she stands up she's told to take a breath then what she's being told is that there isn't any line there. What she's got is just some floor.
 
-So it's got to do with who's allowed to have a line. That's what's at the bottom of it. If somebody's let to be angry then what you're saying is that there's a place there where people have got to stop. If every time that she stands up somebody says "now let's all take a breath" then what they're telling her is that there isn't any line. There's just some floor.
+For certain people it'd be a very good thing if nobody ever got angry. Before you did something to a great many others that they wouldn't stand for you'd want to teach them that it's *ugly.* You'd have them count to ten and you'd give them an app.
 
-It'd be an awfully good thing for some folks if nobody ever got mad. If you were going to do something to a lot of people that they wouldn't stand for then the first thing that you'd want to do is to teach them that it's *ugly.* You'd have them count to ten. You'd give them an app. I've looked and I can't find one good thing in all of history that ever got fixed by people who'd been able to stay calm about it.
+## When it's pointed at somebody else:
 
-## How it gets turned around:
+If they can't get rid of it then there's another thing that they can do with it and I think that it's the most wicked trick that there is.
 
-And if you can't get rid of it then there's another thing that you can do and I think that it's the most wicked trick that there is. You could *point* it. She's on her feet and she's shaking and there's no way to get at who did it because he's on the forty-first floor. So somebody leans down by her ear and says "you know whose fault that is?" and there's a family across the hall who talk funny. There's a woman in line in front of her with food stamps and a nice phone. It'll go. It'll go like a dog that's been hit because it's got to go *somewhere.* She'll holler at them and it even feels a bit better for about a minute.
+She's on her feet and shaking and there's no getting at whoever did it since he's on the forty-first floor. So somebody leans down by her ear and asks whether she knows whose fault that is. Across the hall there's a family who talk differently and in front of her in line there's a woman with food stamps and a nice phone. The anger will go because it's got to go *somewhere* and for about a minute it even feels better.
 
-It goes home too. He couldn't say it to the foreman. He's got it in his chest and he's driving with it and the kid's left a bike in the driveway. That boy's going to grow up thinking that it was about the bike.
+Anger goes home as well. A man couldn't say it to the foreman and he's driving with it in his chest and there's a bike in the driveway. That boy's going to grow up thinking that it was about the bike.
 
-So when you see somebody who's in a rage at someone who hasn't got any more than he has then I'd say that you're looking at a perfectly good anger that's been stolen. There's a real thing that got done to him. He's *right.* It's only that somebody's turned him around.
+When I see somebody in a rage at a person who hasn't got any more than he has I take it that I'm looking at a perfectly good anger that's been stolen. Something real was done to him and he's *right.* It's only that somebody's turned him around.
 
-## Anger only makes things worse:
+## Angry people hurt people:
 
-*Angry people hurt people. Look at road rage. Look at mobs. You can't solve anything when you're worked up like that. Nothing good was ever got by losing your temper.*
+*Somebody might say to look at mobs and road rage. Nothing good was ever gained by losing your temper.*
 
-People do get hurt and I'd be crazy to say that they don't. I'd just like to put a finger in between two things because they've been stuck together for so long. There's the standing up and there's the plate. You can have the one with not a speck of the other. There've been people who were so angry that their voices shook and what they did was to sit down at a lunch counter with their hands in their laps. They walked to work for a year. I don't think that there was ever anybody angrier than that and there wasn't one plate.
+People do get hurt and I won't pretend otherwise. I'd like to put a finger in between two things though because they've been stuck together for so long. There's the standing up and there's the plate. Some people have been so angry that their voices shook and what they did was to sit down at a lunch counter with their hands in their laps. Others walked to work for a year. I doubt that there was ever anybody angrier than that and there wasn't one plate.
 
-What throws the plate is when you're up on your feet and you've got no way to say it and there's nobody who'll hear it and you're scared. It isn't the anger. It's that it couldn't get out of the door. If you told a person from the time that he was three "oh you're *mad.* I can see that. What happened? What do you want to have stop?" then he'd have something to do with it besides break things. Nobody told him. They sent him to his room and there was a lamp in there.
-
-And I'd be careful of saying that it's no good for thinking with. It's no good for *chess.* But I've known it to be the only one in the whole house who saw what was going on.
+What throws the plate is being on your feet with no way to say it and nobody who'll hear it. If somebody had told a boy from the age of three "oh you're *mad.* I can see that. What do you want to have stop?" then he'd have something to do with it besides breaking things. What they did was to send him to his room and there was a lamp in there.
 
 ## While you're on your feet:
 
-So the next time that it stands up in you then I wouldn't tell it to sit. I'd say "all right. I see you. What is it?" and then give it a second because it's better at getting up than it is at talking. It'll say something and it'll be short. *He laughed at her. That's the third time. That's my name.* That's your line right there. You might not have known that you had one.
+The next time that she stands up in you I wouldn't tell her to sit. I'd ask what it is and give it a second since she's better at getting up than she is at talking. What she says will be short such as that he laughed at her and that it's the third time. There's your line and you may not have known that you had one.
 
-And then I'd ask it *who.* I'd do that before I opened my mouth. Is it him? Is it the one who's standing here or is this about somebody who isn't in the room? If it's the kid with the bike then I'd go and stand in the garage for a minute and I'd say to him afterward "I'm mad and it isn't at you." I think that's one of the kindest sentences there is and it takes about two seconds.
+Before opening your mouth you could also ask *who.* Is it whoever's standing here or somebody who isn't in the room? If it's about the foreman then stand in the garage for a minute first. "I'm mad and it isn't at you" is one of the kindest sentences that there is.
 
-When you've got the right one then say it with your feet planted and your hands down and don't put any frosting on it. "Don't do that." If he's somebody who might hurt you then you don't owe it to anyone to say it to his face. You could take that same heat and use it to get your coat on. That's just as good. It got you up.
+When you've got the right one then say it with your feet planted and your hands down. "Don't do that." If he might hurt you then you don't owe it to anybody to say it to his face and you could use the same heat to get your coat on. It got you up and that's just as good.
 
-If there's somebody across from you who's got hot like that and she isn't going to hurt anybody then don't tell her to calm down. I'd turn all the way around. "You're really angry" I'd say. "What happened?" You'll see her blink. She'd been all ready for the other thing.
-
-And if there's a whole street of them and you're the one up on the forty-first floor looking down at it and you're thinking of calling for some more men then I'd ask you to open the window. You could hear it from there. It isn't even words yet. It's only a lot of people who've all just gotten to their feet and what they're saying's *no.* You might want to find out what to before somebody hands them a plate.
+Across from you there may be somebody who's got hot like that and who isn't going to hurt anyone. I'd turn all of the way around and tell her that I can see that she's really angry and ask what happened. You'll see her blink because she'd been all ready for the other thing. Give her a moment. She's got a hand on the back of the chair and she's trying to remember what it was that he said.
 
 ## Where the facts are from:
 
