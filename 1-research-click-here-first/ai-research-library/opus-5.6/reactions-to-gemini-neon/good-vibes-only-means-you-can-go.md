@@ -1,51 +1,56 @@
-# Good vibes only means you can go
+# The word that does the damage on that poster is *only*
 
-**Emotional energy:** You said that you weren't doing so great and somebody handed you a slogan so fast that you'd have thought she had it in her sleeve.
+**Emotional energy:** You said that you weren't doing so great and somebody handed you a slogan so fast that you'd have thought she kept it in her sleeve.
 
-*This one goes along with [Emotional Intelligence vs. Forced Positivity](../../Gemini%20Neon/Reflections/729%20Emotional%20Intelligence%20vs.%20Forced%20Positivity%20-%20Why%20Telling%20the%20Truth%20With%20Warmth%20Heals%20While%20Good%20Vibes%20Only%20Silences%20Pain.md) which has somebody let her guard down for ten seconds under a poster about joy and then get hit with everything on it.*
+*This one goes along with [Emotional Intelligence vs. Forced Positivity](../../Gemini%20Neon/Reflections/729%20Emotional%20Intelligence%20vs.%20Forced%20Positivity%20-%20Why%20Telling%20the%20Truth%20With%20Warmth%20Heals%20While%20Good%20Vibes%20Only%20Silences%20Pain.md) in which somebody lets her guard down for ten seconds under a poster about joy and gets hit with everything that's printed on it.*
 
-I've been thinking about that word *only.* If the thing had said "good vibes" then I'd have no complaint. It'd be like a sign that says *pie.* It's the *only* that tells you what it's for. There's a bouncer in that word. It says that there's another sort of vibe and that if you've got one of those on you then you can leave it outside or you can stay out there with it.
+If the poster had said *good vibes* then I'd have no complaint because it would be like a sign that says *pie.* The word *only* is what tells you its job. It says that there's another kind of feeling and that if you've got one of those on you then you should leave it outside or stay out there with it.
 
-And the person who's got one has nowhere to leave it. It's a parent dying. It's a bill for nineteen thousand dollars. She can't check it like a coat. So what she's just read over the coffee maker is that they'd like for *her* to wait outside.
+The person who has one can't leave it anywhere. It's a parent who's dying or a bill for nineteen thousand dollars. So what she's just read over the coffee maker is that they'd like for *her* to wait outside. My claim is that a sign like that doesn't make a room happier. It makes it a room where nobody knows who's in trouble and that suits whoever would have to pay to fix the trouble.
 
-## What's up the sleeve:
+## Five sentences that close a door:
 
-There are only about five of them. *At least you've got a job. Everything happens for a reason. God never gives you more than you can handle. Have you tried being grateful? It could be worse.* I'd like to look at what each one of those does because they feel a bit like being hugged by a door.
+There are only about five things that people keep up that sleeve. *At least you've got a job. Everything happens for a reason. You're never given more than you can handle. Have you tried being grateful? It could be worse.*
 
-*At least* takes what she said and puts it on a scale next to somebody who's got it worse and tells her that she's lost. *A reason* says that somebody or other wanted this. If it's a child who's died then I don't know how a person can say that to a mother and go on standing there. *More than you can handle* says that if she's not handling it then she must be doing it wrong. *Grateful* says that the trouble's in her attitude. What they've all got in common is that when they've been said there's nothing left for her to say but "yeah. You're right." You can hear a latch.
+Look at what each of them does. The one about the job puts her pain on a scale beside somebody else's and tells her that she lost. The one about a reason says that somebody wanted this to happen and I don't know how a person could say that to a mother whose child has died. The one about what you can handle tells her that if she isn't handling it then she must be doing something wrong. The one about gratitude says that the trouble is her attitude.
 
-I don't think that hardly any of the people who say it are cruel. If you watched their hands you'd see it. They're scared. She just put something down on the counter that was alive and in pain and they've got one like it at home that they've been keeping a lid on since March. If hers gets to be out then theirs is going to start up. So it isn't really advice. It's somebody throwing a towel over a birdcage.
+What they've got in common is that nothing can be said afterward except that you're right. A sentence that ends a conversation can be polite and still be a door shutting.
 
-## Why a sad person gets sadder:
+Hardly any of the people who say them are cruel as far as I can tell. Here's a possibility about what's going on. She's just put something down on the counter that was alive and in pain and they've got one at home that they've been keeping a lid on since March. If hers gets to be out then theirs might start up. So it was never really advice. It was somebody throwing a towel over a birdcage.
 
-There's a kind of hurt that's from the thing itself. Then there's a second one that people add on and that's from finding out that nobody can stand to hear about it. The first one you can carry for a long time if somebody knows. It's the second one that'll put you on the floor.
+## Why a sad person gets sadder in that room:
 
-It teaches her something. She'll try it once or twice more. Then she learns to say "hanging in there!" with a little fist. She'll get so good at it that when things get really bad there won't be anyone who'd have guessed. Afterward everyone's going to stand around by the coffee maker and say that she was always *so positive.*
+There's the hurt from the thing itself. Then there's a second hurt that other people add which is finding out that nobody can stand to hear about it. A person can carry the first one for a surprisingly long time if somebody knows. The second one is what puts her on the floor because now she's got the trouble and she's alone with it.
 
-I'd like for somebody to say that part out loud when they're ordering the poster.
+She'll try once or twice more and then she'll learn to say that she's hanging in there. She'll get so good at it that when things turn dangerous there won't be anybody who'd have guessed. Some people die that way. Afterward everyone stands around by the coffee maker and says that she was always so positive and the poster is right there over their heads.
 
 ## Who bought it:
 
-It's cheap. I'd look at that. It's $14.99 for a poster. If a place is running with six people where there ought to be ten and they're all falling apart then you could hire four more. Or you could put up some joy. It's never the ones who've got plenty of help who get the poster. You'll see it in a clinic that's short of nurses. It'll be up in the back of a kitchen. There's one at the place where people go to ask for food stamps.
+A poster costs about fifteen dollars and I think that the price is the most important thing about it. If a clinic is running with six people where there ought to be ten then the owners could hire four more or they could put up some joy. You don't see these signs much in places that have plenty of help. You see them in a clinic that's short of nurses and in the back of a restaurant kitchen and in the office where people go to ask for food stamps.
 
-And look at what it does with whose job it is. She'd said that she's exhausted and what she'd meant is that she's done two people's work for a year. That's something that somebody could *fix.* If it turns into a question of whether she's choosing joy then nobody's got to hire a soul. She's the one with the problem. She's bringing everyone down. Next thing there'll be a talk about whether she's a good fit and she can't afford for there to be one of those because there's a rent and after the rent there's a deputy with a gun. So she'll choose joy. She'll choose it so fiercely that her teeth ache.
+Then notice whose job it turns into. When she said that she was exhausted she meant that she's been doing the work of two people for a year. That's something that somebody could fix by hiring a person. If the question becomes whether she's choosing joy then nobody has to hire anyone. She's the one with the problem now and she's bringing everybody down.
 
-*Being around somebody who's always negative is draining though. Moods are catching. Looking for the good in things has gotten people through wars. Is it so terrible to want one place where folks are cheerful?*
+The next step is a talk about whether she's a good fit. She can't afford for there to be one of those because if her pay stops then the rent stops and if the rent stops then armed deputies will empty her apartment. So she chooses joy. She chooses it so fiercely that her teeth ache and the owners get to say that morale is excellent.
 
-It isn't terrible at all and I'd want to be in that place. I believe that about wars. People in the worst spots that anybody's ever been in told jokes and planted window boxes. But look at who they told them *with.* It was somebody who was in there too and who knew exactly how bad it was. It didn't go over the top of the hurt. It grew right up through it like a weed in a parking lot. That's a different thing from a man with a full stomach telling you to smile.
+## Isn't it all right to want one cheerful place?
 
-And it's odd about draining. I've read over and over that what wears folks out isn't somebody else's sadness. It's sitting there next to it with a grin on and both of you knowing. When somebody finally says "this is awful isn't it" then the two of them will very often end up laughing. The good vibes were *behind* the other ones the whole time. You've got to let the first ones through the door.
+*Somebody might say that being around a person who's always negative is draining and that moods are catching. Looking for the good in things has gotten people through wars.*
 
-## Something else to say:
+I'd want to be in a cheerful place too and I believe that about wars. People in the worst spots that anybody has ever been in told jokes and planted window boxes. Look at whom they told them with though. It was somebody who was in there as well and knew exactly how bad it was. The joke grew up through the hurt the way that a weed grows through a parking lot. It's a very different thing when a man with a full stomach tells you to smile.
 
-If somebody tells you that she's hurting then you don't have to be wise. You could take it out of your sleeve and look at it and put it back. What works is very plain. "Oh no. That's a lot." Then stop talking. I'd count to ten. She'll go on or she won't and in either case she's found out that the roof didn't fall in.
+As for draining I'd question what's doing it. Sitting beside a person who's sad while both of you keep a grin on and both of you know is exhausting because it takes work every second. When one of them finally says that this is awful then the two of them often end up laughing. The good vibes were in line behind the other ones the entire time and somebody had to let the first ones through.
 
-If you've already said one of those then welcome to the club. Everybody has. You can go back. "You told me about your dad and I said that thing about reasons. I don't know why I said it. How is he?" I can't think of many things that somebody would be so glad to get on a Thursday.
+There's a fair point left over about a person who talks about her troubles for an hour every day and never asks about yours. You're allowed to say that you've got ten minutes today and that you'd like to give them to her properly. That's a boundary and it tells her the truth. The poster tells her that there are zero minutes and that it's her fault for asking.
 
-If you're the one who got the towel thrown over you then I'd want you to know that you didn't do it wrong. You weren't negative. You'd told the truth in a room that had a sign up against it. Find one other person who you think might have one at home and try it on her with a door shut. If what's under there's gotten to where you'd just as soon not be around then don't settle for anybody who tells you that it could be worse. Say it in those words to somebody who'll sit down. There's 988 and you could read about when they send somebody out before calling and if somebody there says *at least* then you can hang up and call again and get a different person.
+## Something else to keep up the sleeve:
 
-I wouldn't take the poster down in the night or anything like that. I'd just get a pen. I'd cross out one word. Then I'd stand there with my coffee and wait to see who's the first one to notice that it's gone.
+You don't have to be wise when somebody tells you that she's hurting. The thing that seems to work is very plain. You could say "oh no" and "that's a lot" and then stop talking for about ten seconds. She'll go on or she won't and in either case she's found out that the roof didn't fall in.
+
+If you've already said one of the five then you're in very large company and you can go back. You could tell him that when he told you about his father you said that thing about reasons and that you don't know why you said it and then ask how his father is. I can't think of many things that a person would be so glad to get on an ordinary Thursday.
+
+The one who got the towel thrown over her didn't do it wrong and if that's you then I'd like for you to know it. You told the truth in a room that had a sign up against it. Look for one other person who you think might have something under a towel at home and try it on her with the door shut. If what's under yours has gotten to where you'd just as soon not be alive then say it in those words to somebody who'll sit down with you. You can call or text 988 and it helps to read on their website beforehand about when they'd send somebody. If the person who answers tells you that it could be worse then you can hang up and call again and get somebody different.
+
+As for the poster I wouldn't steal it in the night. I'd ask whoever's in charge what the fifteen dollars was meant to fix and whether anybody has asked the six people. If nobody has then a pen will do for now because there's just one word on it that has to go.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. People who feel that they aren't allowed to be sad do tend to feel worse and it's been found in several studies. The price is an ordinary one for a poster.

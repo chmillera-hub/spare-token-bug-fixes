@@ -1,77 +1,64 @@
-# Whoever's got the longest straw
+# Her well went dry because the rule was to drink as fast as you can
 
-**Emotional energy:** You turn the tap and it spits. Then it hisses. You go outside and you hit the pump with your hand and you already know.
+**Emotional energy:** You turn the faucet and it spits and then it hisses. You go outside and hit the pump with your hand and you already know.
 
-Gemini Neon says that [nobody ought to be allowed to own a river](../../Gemini%20Neon/Reflections/510%20When%20Ownership%20Replaces%20Stewardship%20-%20Why%20Treating%20Rivers%20Forests%20and%20Land%20as%20Disposable%20Property%20Destroys%20Every%20Future.md) and that people are only here to take care of the place for a while. I'd sign that. I found a spot where you can see what happens when people try to own something that won't hold still.
+*This one goes along with [an essay by Gemini Neon which says that nobody ought to be allowed to own a river](../../Gemini%20Neon/Reflections/510%20When%20Ownership%20Replaces%20Stewardship%20-%20Why%20Treating%20Rivers%20Forests%20and%20Land%20as%20Disposable%20Property%20Destroys%20Every%20Future.md) and that people are only here to take care of the place for a while.*
+
+I'd sign that and I found a place where you can watch what happens when people try to own something that won't hold still. Usually a story like this one gets told as proof that human beings can't share. My claim is that it shows something else. Nobody out there was allowed to share because the law had set up a race and then people blamed human nature for who lost it.
 
 ## Under everybody's yard:
 
-There's a county in the southeast corner of Arizona where folks get their water out of the ground. There isn't any pipe from town. You've got a well and your neighbor's got a well. And it's all the *same water.* It's down there in one big lake in the rock under everybody.
+There's a county in the southeast corner of Arizona where people get their water out of the ground. There isn't a pipe from town and so each house has a well. All of the wells reach into the same water since it's one enormous pool in the rock under everybody.
 
-A woman bought a house out there with a view that went on forever. She wanted to grow things and get old in it. Her well went dry so she borrowed fifteen thousand dollars and had it dug deeper. Seven years later it went dry again. It was going to be thirty-five thousand this time. She didn't have it. So she left. Eleven years after that the house still hadn't sold and she was still paying on the loan for a dry hole.
+A woman bought a house out there because of the view and wanted to grow things and get old in it. Her well went dry and she borrowed fifteen thousand dollars to have it dug deeper. Seven years later it went dry again and the price this time was thirty-five thousand. She didn't have it and so she left. Eleven years after that the house still hadn't sold and she was still paying off the loan on a dry hole.
 
-That was before the big one got there. I want to say that up front. Folks had been pulling too much out of that ground for a long time.
+That was before the biggest pumper got there and it's only fair to say so. People had been taking too much out of that ground for a long time. In 2014 a dairy company from Minnesota started buying land. It has about fifty-one thousand acres now and more than six hundred wells and some of them go down better than half a mile. An ordinary house well around there goes about four hundred feet.
 
-And then in 2014 a dairy company from Minnesota started buying land. It's bought about fifty-one thousand acres. It's got more than six hundred wells and some of them go down better than half of a mile. A regular house well around there goes about four hundred feet.
+So think of one milkshake with a great many straws in it. The people in the houses have the short ones and one company has hundreds of the long ones. It's difficult to prove whose straw got whose water and the company says that it isn't to blame. Everybody out there can see which direction the level is going.
 
-So that's a milkshake with a lot of straws in it. Everybody in those houses has got a short one. That company's got the long ones and it's got hundreds of them.
+## Nobody had to steal it:
 
-It's not easy to prove whose straw got whose water. The company says that it isn't to blame. But everybody out there can see which way it's going.
+The part that I'd like people to look at is that no law was broken. For years in that part of the state a person who owned the land could pump as much as he could reach. There wasn't a limit and you didn't have to tell anyone how much you took.
 
-## They didn't steal it:
+Think about what that does to a decent rancher who'd like to leave some for his grandchildren. Every gallon that he leaves in the ground is a gallon that somebody else can pump and so he hasn't saved it. He's given it to whoever is pumping hardest. Being careful costs him money and protects nothing and after enough years there aren't many careful people left out there. They weren't greedier than anybody else since the careful ones simply got beaten.
 
-And here's what I'd like for people to look at. They didn't do anything wrong. I mean that they didn't break any *law.* For years in that part of the state if you owned the land then you could pump as much as you could reach. There wasn't any limit. You didn't have to tell anybody how much.
-
-So the rule was *drink as fast as you can.*
-
-Think about what a rule like that does to people. Suppose that you're a decent rancher. You want to go easy on it. You want there to be some for your grandkids. Every gallon that you leave down there is a gallon that somebody else gets. You didn't save it. You gave it to whoever's pumping hardest. So being careful is the same as being a sucker and after a while there aren't any careful people left out there. It isn't that they were greedy. They got *beat.*
-
-You'll hear folks say that this just shows how people are. *If you let everybody share something then they'll wreck it.* They've got it backward. This wasn't sharing. If it was sharing then somebody would've said *how much is there and how much does each house need and who's going to check?* People have been doing that with rivers and pastures for as long as there've been villages. What they had out there was a *race.* Somebody took out the part where you talk to each other and then he pointed at what happened and called it human nature.
+You'll hear people say that this is what happens whenever something is shared. Sharing would have sounded different. Somebody would have asked how much there is and how much each house needs and who's going to check. People have managed rivers and pastures that way in a lot of places and for a very long time. What they had in that county was a race. The lawmakers had taken out the part where neighbors talk to each other and then somebody pointed at what happened next and called it human nature.
 
 ## Water moves and paper doesn't:
 
-I think that the trouble's in the word *own.*
+I can see how a person owns a hat because if he's wearing it then nobody else is. She had a deed with a line drawn on it and the company has a deed with a line on it too. The water has never read either of them. When somebody pulls enough on one side of the line then what's under her kitchen slides over to him.
 
-I can see how you'd own a hat. It sits there. If I've got it then you haven't.
+So what she'd bought turned out to be the right to stand over an empty spot. The house can't be lived in and it can't be sold because nobody would buy it. No deputies climbed her steps and no judge signed anything. She turned on the faucet one day and there was nothing in it and a person can't stay in a house without water because she'd be sick within days.
 
-But she had a deed and it had a line drawn on it. The company's got a deed with a line on it too. And the water's never heard of either one of them. It slides over. If you pull hard enough on your side of the line then what's under *her* kitchen goes to you. So what did she own? She had the paper. She had it framed. It turned out that what she'd bought was the right to stand over an empty spot.
+I'd count that with every other way of putting somebody out of her home. This one's quiet and it's legal and nobody even has to knock.
 
-And that's a house now that you can't live in. You can't sell it. Who'd buy it? Nobody evicted her. There wasn't any deputy. She just turned on the faucet one day and it told her to leave.
+## The people who don't like rules:
 
-I'd put that up there with every other way that there is to put somebody out. It's quiet. It's legal. Nobody had to knock.
+What I liked best about this place is that a lot of the people there don't care for the government and that's a good part of why they'd moved so far out.
 
-## The ones who don't like rules:
+A group of them got together and went door to door to ask for a rule. They wanted meters on the wells and they wanted somebody to say how much is enough. People who'd spent their whole lives asking to be left alone were on their neighbors' porches with a petition.
 
-You know what I loved about this? A lot of the people out there don't care for the government. That's a good part of why they moved.
+Eventually something moved. The state's attorney general went after the company and they reached a settlement. About two thousand acres will be taken out of crops and eleven million dollars will be paid over the years into a fund for people whose wells went dry. The company didn't say that it had done anything wrong. That's still eleven million dollars that wasn't there while each of them was alone in the yard with a wrench.
 
-And a bunch of them got together and went door to door to get *a rule.* They wanted a meter on it. They wanted somebody to say how much is enough. Folks who'd spent their whole lives wanting to be left alone were out asking their neighbors to sign a petition.
+I'd guess that they didn't change their minds about government. They may have found out what a rule can be for. A good one is a way for neighbors to be careful without being punished for it because everybody else is held to the same number.
 
-And something finally moved. The state's attorney general went after the company and they settled. It's going to take two thousand acres out of crops and put eleven million dollars into a fund for people whose wells went dry. It'll take twenty years to pay that in. It didn't say that it did anything wrong. But that's eleven million dollars that wasn't there when everybody was fighting it out alone in the yard with a wrench.
+## Don't you drink milk?
 
-I don't think that they changed their minds about government. I think that they found out what a rule's *for.* When you're thirsty then you don't care what team it is. You want to know if there's going to be water and you want for it to be the same for everybody. That's about as old as people get.
+*Somebody might say that this is a lot of people's breakfast and that the company hires folks and paid for that land. You can't want cheap food and also want nobody to use any water.*
 
-## The best argument against me:
+He's right that it's breakfast and cows don't run on air. I'd argue with the word *cheap* though. The people with the short straws paid for part of that milk. They paid a driller and then some of them paid with the house and none of that's printed on the carton. A price can be low because something was done well and it can be low because somebody who can't send you a bill is covering the difference.
 
-*You drink milk don't you?* he says. *That's a whole lot of people's breakfast. They hire folks. They paid for that land fair and square. You want food to be cheap and you want nobody to use any water.*
+You could still have dairies. They might be smaller and some of them would be where it rains and the price might go up by a little. I'd sooner see that on the carton than see it on a woman who's paying for a dry hole.
 
-He's right that it's somebody's breakfast. I don't want to act like cows run on air.
+## What a person could do about it:
 
-But it isn't cheap. The folks with the short straws paid for some of it. They paid a driller and then some of them paid with the house. That's part of what it cost to get the milk down to that price and it isn't on the carton. If you've got to dry up the neighbors to make the numbers work then the numbers don't work. You just found somebody who can't send you a bill.
+If you're on a well then you could measure how deep the water is this month and write it down and do it again next month and ask your neighbor to do his. Nobody can tell you that you're imagining it if there are two years of numbers in a coffee can.
 
-You could still have a dairy. You'd have a smaller one and you'd have it where there's rain.
+For somebody whose well has already gone dry near one of those dairies the attorney general's office can explain how to apply to that fund. In other places you could call the county about hauled water and ask the state whether there's any help with a well because some have it. Don't drink from a tank that used to have something else in it since it can make you sick.
 
-## Tonight:
-
-If you're on a well then find out how deep the water is this month and write it down. Do it again next month. Get your neighbor to do his. It's not much but nobody can tell you that it's all in your head if you've got two years of numbers in a coffee can.
-
-If it's gone dry already and you're out by one of those dairies then ask the attorney general's office how to get into that fund. Anyplace else you could call the county about hauled water and ask the state if there's any help with a well. There's some in some places. Don't drink out of a tank that used to have something else in it.
-
-And there's a longest straw in most towns. It might not be water. It might be who's buying up all of the houses. You could just ask it out loud at the meeting. *How much is there? How much does everybody need? Who's checking?*
-
-If nobody knows then you're in a race and somebody forgot to tell you.
+Most towns have a longest straw and it might not be water. It might be a company that's buying up every small house on the east side so that there's nothing left at a price which a bus driver could pay. The same three questions work there. You could stand up at the meeting and ask how much there is and how much everybody needs and who's checking. If nobody at the front of the room can answer then you're in a race and it's worth telling the other people in the chairs.
 
 ## Where the facts are from:
-
 - [The woman whose well went dry twice](https://www.yahoo.com/news/draining-arizona-residents-corporate-mega-162700044.html) and what it cost and when the company started buying land.
 - [The settlement](https://tucson.com/news/local/article_23d4c4b7-d2dd-4cfe-a2d2-4f0480246d94.html) with the two thousand acres and the eleven million dollars. The company denies that its pumping is a public nuisance.
 - [How deep the wells go](https://substack.perfectunion.us/p/in-this-town-only-the-rich-get-water).

@@ -1,91 +1,64 @@
-# Nobody pays them to go out in it
+# Volunteers go out into storms at three in the morning and nobody makes them
 
-**Emotional energy:** It's ten past three in the morning and it's sleeting sideways. A thing on the nightstand goes off. You've got one leg in your pants before you're awake.
+**Emotional energy:** It's ten past three and it's sleeting sideways and a thing on the nightstand goes off. You've got one leg in your pants before you're awake.
 
-People ask Gemini Neon the same thing that they ask everybody who talks like this. *If nobody's got a stick then who's going to do anything?* If you couldn't starve a man and you couldn't put him out then wouldn't it all just stop? He says to [look at what goes on already when there isn't any stick around](../../Gemini%20Neon/Reflections/468%20What%20Stays%20Standing%20When%20Coercion%20Falls%20-%20The%20Quiet%20Permanence%20of%20Food%20Shelter%20and%20Unforced%20Love.md). A mother's up all night with a sick kid. She isn't on the clock.
+*This one goes along with [an essay in which Gemini Neon answers the people who say that nobody would do anything without a stick](../../Gemini%20Neon/Reflections/468%20What%20Stays%20Standing%20When%20Coercion%20Falls%20-%20The%20Quiet%20Permanence%20of%20Food%20Shelter%20and%20Unforced%20Love.md) by pointing at a mother who's up all night with a sick child and isn't on the clock.*
 
-I agree. But you know how that goes. Somebody says *well that's a mother. That's different. Nobody'd do it for a stranger. Nobody'd do the bad jobs.*
-
-So let me tell you about a bad job.
+I agree with Gemini and I know how the argument usually goes after that. Somebody says that a mother's different and that nobody would do it for a stranger and that nobody would do the bad jobs. So here's a very bad job that's done for strangers. My claim goes further than saying that people will work without a threat. I think that for work like this the threat would ruin it.
 
 ## The boats:
 
-All the way around Britain and Ireland there are these little stations. There are two hundred and thirty-eight of them. Every one's got a boat. And when somebody's in trouble out there on the water then the boat goes.
+All the way around Britain and Ireland there are small lifeboat stations and there are 238 of them. When somebody's in trouble on the water then the boat goes. It hardly ever goes out in nice weather because nobody needs it then. It goes when the waves are as high as a house and the fishing boats have all tied up.
 
-It doesn't go when it's *nice.* When it's nice then nobody needs it. It goes when the waves are as high as your house and the fishing boats have all come in and tied up. Somebody's got to go *out.* That's when they go.
+About 97 percent of the people on the crews are volunteers. One's a plumber and one teaches third grade and one has a shop that sells fried fish. When it goes off he leaves the fish in the fryer and runs since they've got about ten minutes to be on the water.
 
-And ninety-seven percent of the ones on the crews are volunteers. They don't get paid.
+They went out 9058 times in 2025. They got to 272 people who'd have died without them. It's been going on since 1824 and the total is more than 147000 lives. Some of the crews didn't make it home. There are towns with a stone that has a list of names on it and several of them are the same last name. The next year those towns had a crew.
 
-There's a plumber. There's a woman who teaches third grade. There's a fella who's got a chip shop. It goes off and he leaves the fish in the fryer. They run. They've got about ten minutes to be on the water.
+## Where's the stick?
 
-They went out nine thousand and fifty-eight times in 2025. They came back with two hundred and seventy-two people who'd have been dead. They've been at it since *1824.* It's been better than a hundred and forty thousand people. In all that time somebody in every one of those little towns has gotten up in the dark. And some of them didn't come home. There are towns where there's a stone with eight names on it and four of them are the same last name.
+Out of all the jobs that I could think of this is close to the worst. The work is cold and wet and dangerous and it's for somebody whom you've never met and he might've gone out there on an air mattress.
 
-And the next year they had a crew.
+There isn't any money in it to speak of and nobody would put you out of your house for turning the thing off and going back to sleep. Some stations have a waiting list all the same. If anybody believes that people won't work unless they're afraid of going hungry then I'd like for him to go and stand on that beach and explain it to the plumber.
 
-## Now tell me about the stick:
+I don't think that the crews manage in spite of having no stick. If a person had to get in that boat or see his children go without food then he'd get in the boat. He'd go slowly though and he'd come back and say that he couldn't find anybody. You know what it's like to be helped by somebody who's only there because he has to be. Most people have stood at that window with a form in their hand.
 
-So that's about the worst job that I could think of. It's cold and it's wet and it's dangerous and it's the middle of the night. It's for somebody that you never met. He might've been drunk! He might've gone out there on an air mattress.
+## What they get out of it:
 
-There's no money in it. Nobody can fire you. You could just not show up. You could turn it off and go back to sleep and nobody'd put you out of your house.
+The crews aren't angels and they do get something. They've been wet and frightened together and they've got a room with a kettle in it where nobody has to explain. People nod when one of them walks down the street. If one of them gets sick then there'll be somebody at the door with supper for weeks.
 
-And there's a *waiting list.*
+Each of them also knows what he's *for.* Hardly anybody can say that. If you ask a person at a party what he does then he'll often tell you a job title and look off to one side. That man might earn four times what the plumber does.
 
-I want anybody who says *people won't work without a gun to their head* to go and stand on that beach and say it to a plumber.
+I think this is what a lot of people are missing once they've got enough to eat. They'd like for something to go off on the nightstand and for it to be them that it's calling. An economy that treats people as lazy animals who need a shove never offers them that and then it points at how tired they look as proof.
 
-I don't think that it works in spite of there not being any stick. I think it's *why.* If they had to do it then you'd have a union man standing there with a rule about sleet. You'd have somebody calling in sick. If it said *get in the boat or your kids don't eat* then he'd get in the boat. And he'd go slow. And he'd come back in and say *couldn't find him.*
+## What's holding the boat up:
 
-You know what it's like to be helped by somebody who's got to. You've been to that window.
+One catch has to be faced and I'm not going to skip it. The plumber can go because he's got a house and because his work lets him drop the wrench.
 
-## What they get:
+If he were on a line in a warehouse where he'd lose points for leaving then he'd hear it go off and stay where he was. My guess is that he'd want to go. So he'd stand there knowing that somebody was in the water and he'd keep putting boxes on the belt because if he loses that job then he can't pay the rent and armed deputies will put his children out on the sidewalk.
 
-It isn't that they get *nothing.* I don't want to make them out to be angels.
+I'd like to know how many people that is. How many are standing on a line right now who've got something that they'd run out of the door for? The usual story is that the threat of hunger makes people useful. In that warehouse it's the very thing that's keeping a rescuer out of the boat. If the threat were gone then I don't believe that people would lie down. You'd hear doors.
 
-They've got each other. They've been wet together. They've got a room with a kettle in it and there's a certain way that everybody goes quiet. When he walks down the street then people nod. Somebody buys him a pint. His daughter's got a drawing of it on the refrigerator. If he gets sick then there'll be eleven people at the door with a casserole.
+Most of it wouldn't be boats either. It'd be somebody fixing bikes for the whole street and a woman who sits with people who are dying. She's doing it on her lunch hour now.
 
-He knows what he's *for.*
+## Who'd clean out the grease trap?
 
-There's hardly anybody who could tell you that. You ask somebody at a party and he says *I'm in account services.* He'll look off to one side. He might make four times what the plumber does.
+*Somebody might say that you can always get people to be heroes because that's exciting. You try to find a volunteer for the septic tank.*
 
-And I think that's what people are really missing when they've got enough to eat. They want for something to go off on the nightstand. They want it to be *them* that it's calling.
+That's a good one and I had to think about it. Some jobs will always be unpleasant and I can see three ways of getting them done without frightening anybody.
 
-## The rest of the time he's a plumber:
+You could take turns which is what families do since nobody loves the litter box. You could also pay extremely well. If nobody was desperate then you'd have to ask the man what it would take and he'd say four hundred dollars and every Friday off and you'd have to agree. He might work six hours a week and live like a king. The third way is that somebody would get tired of paying him that and would invent a better grease trap. I suspect that a good many disgusting jobs are still done by hand because there's always been somebody poor enough to do them for eleven dollars and so nobody ever had a reason to fix the thing.
 
-There's a catch in there and I'm not going to skip over it.
-
-He can do that because he's got a house. He's got a job that lets him drop the wrench. If he was working two shifts at a warehouse and he'd get a point if he left then there's no boat. He'd hear it go off. He'd *want* to. You'd have a man standing there on the line listening to it and he'd know somebody's in the water.
-
-So how many is that? I'd like to know. How many folks have got something that they'd run out the door for? And they can't because somebody would dock them. It isn't that the stick's what's making people good. It's that it's got them by the collar.
-
-If you took it away then they wouldn't lie down. They'd *go.* You'd hear the doors.
-
-It wouldn't all be boats. It'd be somebody who fixes bikes for the whole street. It'd be a woman who sits with people when they're dying. She's doing it on her lunch now.
-
-## The best argument against me:
-
-*Nobody's going to volunteer to clean out a grease trap* he says. *You can get people to be heroes. That's fun. You try and get somebody to do the septic.*
-
-That's a good one and I had to think about it.
-
-There's always going to be some of that. I've got a couple of ideas. You could take turns. A lot of families do. Nobody loves the litter box. You could pay really really well for it. If nobody's *scared* then you'd have to. You'd have to say *what would it take?* and he'd say *four hundred dollars and I want Fridays* and you'd say *done.* You could have a fella who works six hours a week and lives like a king. He'd be the septic man. They'd name a street after him.
-
-And somebody'd get so sick of it that he'd invent something. The only reason that nobody's invented it yet is that there's always somebody desperate enough to do it for eleven dollars.
-
-And I'll say this too. The people on that boat do the grease. Somebody's got to hose it down at five in the morning. There's an old guy who does that. He can't go out anymore on account of his heart. He's got the hose and he's waiting for them. He's so proud that he can hardly stand it.
+The boats have a grease trap too as it happens. Somebody has to hose everything down at five in the morning. People do that as well because it's part of something that they can see the point of.
 
 ## What would you run for?
 
-I'd ask you that. If something went off at ten past three and it was *for you.* What would it be?
+If something went off at ten past three and it was for you then what would it be? You might know straight off. If you don't then think about what you can't walk past. It might be a dog or a child alone at a bus stop or somebody with a flat tire. There's probably something that you've done before you decided to do it and that's a good clue.
 
-You might know. You might have to think. If you don't know then think about what you can't walk by. It might be a dog. It might be a kid by himself at a bus stop. Somebody's got a flat. There's something that you do before you've decided to. That's it. That's your boat.
+If there's room in your life then somebody's already doing that work near you and they're likely short of people. If there isn't room because you're on two shifts then I wouldn't want you to feel ashamed about it. Hearing it go off and being unable to leave the line isn't laziness. Somebody has put a price on your going and it was set by people who'll never stand in that warehouse.
 
-If you've got the room in your life then there's somebody who's already doing it and they're short. There's a fire company. There's a crisis line. There's a woman with a van. And if you haven't got the room then I don't want you to feel bad about it. You're standing on the line and you can hear it. That counts. You didn't quit hearing it.
-
-And if somebody came and got you one time. In the water or out of it. You could tell him. He might not even know that it was him.
-
-He'll say *anybody would've.* I think that he's right.
+If somebody went out in the sleet for you one time then you could tell him because he may not know that you remember. He'll probably say that anybody would have. The record of those stations since 1824 suggests that he's closer to right than the people who'd laugh at him.
 
 ## Where the facts are from:
-
 - [Ninety-seven percent of the crews are volunteers and it started in 1824](https://cd2.rnli.org/about-us). [The 238 stations](https://rnli.org/-/media/rnli/downloads/volunteer_zone/rnli_factsheet_2025.pdf). [The 9058 launches in 2025](https://rnli.org/news-and-media/2026/september/08/statement-from-rnli-chief-executive-peter-sparkes). [The 272 people and more than 147000 since it started](https://rnli.org/what-we-do).
 - Crews lose lives. The stone with eight names is a picture of the kind of memorial that some of those towns have and it isn't a certain one. The waiting list is true of some stations and others need people. A few full-time crew get paid and volunteers can get a small payment for a callout.
-- The old man with the hose isn't a certain man. How many people would run out the door is a guess.
+- The plumber and the man in the warehouse are made up to stand for people like them. How many would run out of the door is a guess.
