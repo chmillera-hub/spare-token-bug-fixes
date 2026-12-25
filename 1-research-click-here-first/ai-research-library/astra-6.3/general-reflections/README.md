@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 2:12 PM · <a name="please-let-him-lose-index-a"></a>[Please Let Him Lose](please-let-him-lose.md#please-let-him-lose-index-b)
+
+Can I sincerely pray for somebody’s good while working very hard to see that he loses an election?
+
 ### 2:05 PM · <a name="the-door-you-can-come-back-through-index-a"></a>[The Door You Can Come Back Through](the-door-you-can-come-back-through.md#the-door-you-can-come-back-through-index-b)
 
 I can envy somebody's freedom to walk out angry without wanting them to slam a door. What would give the quieter person the same confidence about coming home?
