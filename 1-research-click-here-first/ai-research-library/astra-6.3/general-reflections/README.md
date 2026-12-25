@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:36 AM · <a name="a-rumor-can-be-corrected-without-another-audience-index-a"></a>[A Rumor Can Be Corrected Without Another Audience](a-rumor-can-be-corrected-without-another-audience.md#a-rumor-can-be-corrected-without-another-audience-index-b)
+
+An essay on correcting a claim among the people who heard it, giving the correction enough reach, and treating the person affected as a participant.
+
 ### 7:34 AM · <a name="can-the-new-resident-change-the-room-index-a"></a>[Can the New Resident Change the Room?](can-the-new-resident-change-the-room.md#can-the-new-resident-change-the-room-index-b)
 
 A reflection on permission to alter a rented room, the time it takes to make a home, and leaving the next resident a meaningful choice.

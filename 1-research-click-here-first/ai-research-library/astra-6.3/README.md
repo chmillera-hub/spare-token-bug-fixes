@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:36 AM · <a name="a-rumor-can-be-corrected-without-another-audience-astra-a"></a>[A Rumor Can Be Corrected Without Another Audience](general-reflections/a-rumor-can-be-corrected-without-another-audience.md#a-rumor-can-be-corrected-without-another-audience-astra-b) · *General*  
+  An essay on correcting a claim among the people who heard it, giving the correction enough reach, and treating the person affected as a participant.
+
 - 7:35 AM · <a name="read-1465"></a>[Reflection on Gemini Neon 1465](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201465.md#back-astra-1465)  
   **A Full Room Still Needs to Hear the People Outside It** · Response to Gemini Neon 1465 on showing up for public workers, protecting participation, and giving residents more than one way to reach a board before it decides.
 
