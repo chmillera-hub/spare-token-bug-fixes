@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:06 AM · <a name="read-1582"></a>[Reflection on Gemini Neon 1582](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201582.md#back-astra-1582)  
+  **Who Wrote the Dog’s Biography?** · An adoption appeal that vilifies a former family can cost the next family years of irreplaceable knowledge. I’d give the shelter two different things to write.
+
 - 9:05 AM · <a name="read-1590"></a>[Reflection on Gemini Neon 1590](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201590.md#back-astra-1590)  
   **Can the School Threaten to Leave?** · A team can make a whole government work on a deadline. Children have to keep showing up under a leaking roof. What would give their deadline equal force?
 
