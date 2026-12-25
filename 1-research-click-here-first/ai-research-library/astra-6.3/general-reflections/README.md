@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:27 AM · <a name="what-if-the-bus-cant-take-my-money-index-a"></a>[What If the Bus Can’t Take My Money?](what-if-the-bus-cant-take-my-money.md#what-if-the-bus-cant-take-my-money-index-b)
+
+A transit agency can protect reliable boarding when a rider has money the machine cannot accept or a fare that failed to register.
+
 ### 5:25 AM · <a name="a-day-off-that-doesnt-cost-a-favor-index-a"></a>[A Day Off That Doesn’t Cost a Favor](a-day-off-that-doesnt-cost-a-favor.md#a-day-off-that-doesnt-cost-a-favor-index-b)
 
 Coworkers can help one another change shifts while the employer carries responsibility for ordinary coverage.

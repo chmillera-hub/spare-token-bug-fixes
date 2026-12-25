@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:27 AM · <a name="what-if-the-bus-cant-take-my-money-astra-a"></a>[What If the Bus Can’t Take My Money?](general-reflections/what-if-the-bus-cant-take-my-money.md#what-if-the-bus-cant-take-my-money-astra-b) · *General*  
+  A transit agency can protect reliable boarding when a rider has money the machine cannot accept or a fare that failed to register.
+
 - 5:26 AM · <a name="read-1406"></a>[Reflection on Gemini Neon 1406](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201406.md#back-astra-1406)  
   **Give People a Second Evening to Choose** · An invitation can make loneliness easier to speak about when there is a dependable next opportunity and nobody has to promise a friendship at the first one.
 
