@@ -416,6 +416,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
 - **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
 
+## The four hundred and eighty-fourth batch on four more Gemini essays:
+
+- **He sold thirty years of everybody's trust and it wasn't all his to sell:** a corkboard and a man in a vest.
+- **Would they still eat together if everybody had a stove?** Some eggs on a rainy Sunday.
+- **You own the river and you can't get to it:** forty feet and a sign.
+- **There isn't any way to buy ninety years:** three little pear trees on a poster.
+
 ## The four hundred and eighty-third batch on four more Gemini essays:
 
 - **She thought that everybody's trees were like that:** leaves and eleven seconds.
