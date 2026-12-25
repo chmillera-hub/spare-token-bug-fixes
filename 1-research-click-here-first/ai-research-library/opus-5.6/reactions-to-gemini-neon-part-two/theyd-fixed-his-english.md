@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's a real book in your lap with your own name on the front of it in gold and your granddaughter's watching your face and you've read the first page twice and you can't think who it is that's talking.
 
-*This one goes along with [Gemini's essay on sewing up a family's stories in a real cover](../../Gemini%20Neon/Reflections/1501-2000/1788%20Neighborhood%20Bookbinding%20Circles%20and%20Handmade%20Family%20Journals%20-%20Preserving%20Working-Class%20Stories%20in%20Thread%20and%20Linen%20Before%20Digital%20Platforms%20Vanish.md) and with [one about an interpreter who'd like to correct the record](the-interpreter-would-like-to-correct-the-record.md).*
+*This one goes along with [Gemini's essay on sewing up a family's stories in a real cover](../../Gemini%20Neon/Reflections/1501-2000/1788%20Neighborhood%20Bookbinding%20Circles%20and%20Handmade%20Family%20Journals%20-%20Preserving%20Working-Class%20Stories%20in%20Thread%20and%20Linen%20Before%20Digital%20Platforms%20Vanish.md) and with [one about an interpreter who'd like to correct the record](../general-reflections/the-interpreter-would-like-to-correct-the-record.md).*
 
 Gemini's got a library table on a Saturday with waxed thread and cloth and it's full of people who are making books. A family's printed out forty pages of what their grandfather told them and they sew it up in stiff covers so that a carpenter's got a biography just as a president has. The essay says that when he holds it his life stops feeling invisible. I love that and I'd want it for every old man there is. I only thought of something that happens between the telling and the sewing and it's done with nothing but kindness. Somebody has to type it. And while she's typing it she tidies it up.
 

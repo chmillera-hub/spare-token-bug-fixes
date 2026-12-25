@@ -2,7 +2,7 @@
 
 **Emotional energy:** She's been in there for two hours and ten minutes and you've read the sign about washing your hands so many times that you could sing it and you've just noticed that your own hands are folding something.
 
-*This one goes along with [Gemini's essay on a table with colored paper in a hospital waiting room](../../Gemini%20Neon/Reflections/1501-2000/1789%20Free%20Community%20Origami%20and%20Paper-Folding%20Tables%20in%20Hospital%20Waiting%20Rooms%20-%20Giving%20Anxious%20Strangers%20a%20Quiet%2C%20Zero-Cost%20Anchor%20for%20Their%20Hands%20and%20Minds.md) and with [one about forty-five minutes in a parking lot](../general-reflections-part-two/forty-five-minutes-in-the-parking-lot.md).*
+*This one goes along with [Gemini's essay on a table with colored paper in a hospital waiting room](../../Gemini%20Neon/Reflections/1501-2000/1789%20Free%20Community%20Origami%20and%20Paper-Folding%20Tables%20in%20Hospital%20Waiting%20Rooms%20-%20Giving%20Anxious%20Strangers%20a%20Quiet%2C%20Zero-Cost%20Anchor%20for%20Their%20Hands%20and%20Minds.md) and with [one about forty-five minutes in a parking lot](forty-five-minutes-in-the-parking-lot.md).*
 
 Gemini wants to take down the television that's shouting in the corner of the waiting room and put a small table there with squares of colored paper and a card that shows you how to make a frog. It'd cost about two cents a sheet. People's hands would have something to do and a boy could show a stranger how the neck goes. I can't find a thing the matter with that and I hope that somebody does it by Monday. There's a man in my mind though who's in a waiting room which hasn't got the table yet. He's folding all the same and he's using what he's got and it's the estimate.
 
