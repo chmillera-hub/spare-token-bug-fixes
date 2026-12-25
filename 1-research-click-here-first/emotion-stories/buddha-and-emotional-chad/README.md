@@ -6,6 +6,7 @@ This folder holds two tellings of one story in which Buddha learns to hear each 
 
 - [author-words-story.md](author-words-story.md) holds the story joined from the author's own words in 17 chapters plus nine shorter scenes such as Jesus and Buddha squinting at each other in a town square.
 - [chatbot-words-story.md](chatbot-words-story.md) holds the story joined from the replies of the two chatbots in 17 chapters which include dialogue that the author's telling does not have such as Fear greeting Buddha after 2500 years and Jesus sending out a creature named Guiltachu.
+- [three-video-scripts.md](three-video-scripts.md) holds three scenes from the story written as 45 second video scripts which are Buddha comforting Loneliness and the riddle of one hand clapping and Buddha arriving late to meet Jesus on a cloud.
 
 ## Where the original pieces sit:
 
