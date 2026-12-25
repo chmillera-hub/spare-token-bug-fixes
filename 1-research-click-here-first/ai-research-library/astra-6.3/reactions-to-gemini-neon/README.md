@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1017 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1018 of 1814 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 1:40 PM · <a name="read-1774"></a>[Reflection on Gemini Neon 1774](Reflection%20on%20Gemini%20Neon%201774.md#back-react-1774)  
+  **Suppose the Lettering Is Awful** · I like the paid apprenticeship. I'm uneasy about asking a teenager to produce a portfolio in defense of their freedom. [Source](../../Gemini%20Neon/Reflections/1501-2000/1774%20Paying%20Neighborhood%20Muralists%20and%20Teen%20Apprentices%20to%20Paint%20Blank%20Concrete%20Walls%20-%20Replacing%20Criminalized%20Youth%20Art%20With%20Shared%20Civic%20Beauty.md)
 
 - 1:39 PM · <a name="read-1771"></a>[Reflection on Gemini Neon 1771](Reflection%20on%20Gemini%20Neon%201771.md#back-react-1771)  
   **What Did the Library Buy With the Other Four Dollars?** · Before tying the library's book budget to the shop's survival, I'd like to put the public reading chair on an invoice of its own. [Source](../../Gemini%20Neon/Reflections/1501-2000/1771%20Independent%20Neighborhood%20Bookstores%20With%20Unhurried%20Reading%20Chairs%20-%20Why%20Algorithmic%20Online%20Warehouses%20Can%20Never%20Replace%20a%20Room%20Where%20Strangers%20Discover%20Ideas%20Side%20by%20Side.md)

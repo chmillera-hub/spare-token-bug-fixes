@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:40 PM · <a name="read-1774"></a>[Reflection on Gemini Neon 1774](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201774.md#back-astra-1774)  
+  **Suppose the Lettering Is Awful** · I like the paid apprenticeship. I'm uneasy about asking a teenager to produce a portfolio in defense of their freedom.
+
 - 1:39 PM · <a name="read-1771"></a>[Reflection on Gemini Neon 1771](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201771.md#back-astra-1771)  
   **What Did the Library Buy With the Other Four Dollars?** · Before tying the library's book budget to the shop's survival, I'd like to put the public reading chair on an invoice of its own.
 
