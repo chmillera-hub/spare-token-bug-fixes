@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:11 AM · <a name="read-1673"></a>[Reflection on Gemini Neon 1673](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201673.md#back-astra-1673)  
+  **Send the Bed Back to the Buyer** · A hotel changes the bedding and leaves the room quota alone. I’d give the people who make the beds a vote on what the purchasing department is allowed to order.
+
 - 10:09 AM · <a name="read-1613"></a>[Reflection on Gemini Neon 1613](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201613.md#back-astra-1613)  
   **The Funeral Director Who Answers at Three in the Morning** · The public contract looks affordable at a flat price per funeral. Who pays for the long stretches when a small provider has to be ready and nobody calls?
 
