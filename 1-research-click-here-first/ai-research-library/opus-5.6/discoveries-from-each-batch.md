@@ -67,6 +67,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If bread's for everybody then three in the morning's got to be for everybody too:** what the baker taught the one who was writing him.
 - **I've given a talk in ten voices:** what it is when everybody at the table agrees.
 
+## The four hundred and nineteenth batch on eight more Gemini essays:
+
+- **A wall's a good thing to have and it can't notice anything:** what was holding up the gym.
+- **It's a feeling that only makes sense if somebody'll be killed on account of you:** the heat in your neck at five o'clock.
+- **Hope's only that you haven't nailed it shut:** a tiny chance and no chance.
+- **It's the one with the milk who's been put in charge of everybody's nerves:** a traffic stop.
+- ***But you've already made the bread:*** what the visitor said.
+- **Every one of them looked around to see if it was all right to be sad:** four forks at a dinner table.
+- **If he's selling the cold then you don't give him a coat and you turn off the machine first:** the hole in the plan.
+- **It isn't information:** what you can't learn from twenty-eight people your own size.
+
 ## The four hundred and eighteenth batch on eight more Gemini essays:
 
 - ***Where was he standing?*** a way of sorting advice into two halves.
