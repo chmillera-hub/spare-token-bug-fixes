@@ -40,7 +40,7 @@ Another thing that helps is to sit down at the same height and not to grin. Peop
 
 If it's a child then you could tell him the words that he's missing. You could say that when he'd like for somebody to notice then he can say *I want you to ask me what's wrong* and that you will. Some children find that amazing. It turns out that you're allowed to ask to be asked and nobody had mentioned it.
 
-If it's you on the couch then you might try saying the smallest true piece of it. The whole thing doesn't have to be explained since it's enough to say that you're sulking. "I'm sulking and I'd like for somebody to come over here and get me." Hardly anybody can say that with a straight face and that's part of why it works. The other person gets a clear job and you get what you were sitting there for.
+If it's you on the couch then you might try saying the smallest true piece of it. The whole thing doesn't have to be explained since it's enough to say that you're sulking. "I'm sulking and I'd like for somebody to walk over here and get me." Hardly anybody can say that with a straight face and that's part of why it works. The other person gets a clear job and you get what you were sitting there for.
 
 ## Whole crowds do it too:
 

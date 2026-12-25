@@ -2,7 +2,7 @@
 
 **Emotional energy:** Everyone else is asleep. You go down in your socks and try the back door even though you already tried it and you stand there for a minute with your hand on the knob.
 
-If you lived with other people then you can probably say right away who it was. There's nearly always one. The rest of the house has gone to bed and you can hear that person's feet on the stairs and the click of a lock and a light going out. Nobody appointed them. My claim is that this small round is one of the oldest jobs that human beings do for each other and that we've mostly left one tired person to do it alone every night until he can't stop.
+If you lived with other people then you can probably say right away who it was. There's nearly always one. The rest of the house has gone to bed and you can hear that person's feet on the stairs and the click of a lock and a light going out. Nobody appointed them. My claim is that this small round is one of the oldest jobs that human beings do for each other and that most families have left one tired person to do it alone every night until he can't stop.
 
 ## What the round is for:
 

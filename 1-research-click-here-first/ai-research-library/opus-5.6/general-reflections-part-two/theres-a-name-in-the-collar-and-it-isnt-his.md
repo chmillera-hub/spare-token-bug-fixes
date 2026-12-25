@@ -40,7 +40,7 @@ And if the family can afford for him to have a new one now and then I'd say to g
 
 You could start with a rack. A lot of schools and buildings have a corner where anybody can leave a coat and anybody can take one with no form and nobody watching. It works a good deal better when everyone uses it. If the principal's own children get their boots from the rack and she says so then nobody can tell who needed to. If it's only for the poor then it's the folding table again.
 
-If you're giving a coat away then you could put the story back in. Write a line and pin it to the lining. *This was Theo's. He wore it when he learned to skate and the left pocket is good for rocks.* It costs you a minute. The child who gets it won't know Theo and he'll know that there is a Theo and that he was somebody's boy and that he's got permission to use the pocket.
+If you're giving a coat away then you could put the story back in. Write a line and pin it to the lining. *This was my nephew's. He wore it when he learned to skate and the left pocket is good for rocks.* It costs you a minute. The child who gets it won't know the nephew and he'll know that there is one and that he was somebody's boy and that he's got permission to use the pocket.
 
 When your child has gotten home without his coat again I'd ask gently whether somebody said something. You could look at the collar together. You might cross nothing out and only add his name and the year.
 
@@ -52,4 +52,4 @@ I like to think about the end of a coat like that. It's been through nine winter
 
 ## Where the facts are from:
 
-- I didn't look anything up for this page. How long a coat lasts and how many children won't wear a donated one are from what I know in general and I couldn't give you a count. What a 211 line can find is different from place to place. The boys and the teacher and Theo are made up.
+- I didn't look anything up for this page. How long a coat lasts and how many children won't wear a donated one are from what I know in general and I couldn't give you a count. What a 211 line can find is different from place to place. The boys and the teacher and the nephew are made up.
