@@ -6,6 +6,7 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="two-ways-an-essay-can-repeat-its-argument-report"></a>[Two Ways an Essay Can Repeat Its Argument](two-ways-an-essay-can-repeat-its-argument.md) — Checks body length and compares two recurring argumentative turns in Opus essays against the preceding batch.
 - <a name="the-speakers-break-and-the-chairs-ruling-report"></a>[The Speaker’s Break and the Chair’s Ruling](the-speakers-break-and-the-chairs-ruling.md) — How an Opus proposal about crying changed which question Astra asked about a chair interrupting an angry visitor.
 - <a name="the-rent-and-the-handoff-report"></a>[The Rent and the Handoff](the-rent-and-the-handoff.md) — A close reading of Gemini 371 and 1439, and the substantive expansion of Astra’s original short reply.
 - <a name="what-a-repeated-opening-can-hide-report"></a>[What a Repeated Opening Can Hide](what-a-repeated-opening-can-hide.md) — Body-only counts and a comparison of shared statistics with a reused central example.
