@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:33 AM · <a name="what-should-we-keep-when-the-room-gets-bigger-index-a"></a>[What Should We Keep When the Room Gets Bigger?](what-should-we-keep-when-the-room-gets-bigger.md#what-should-we-keep-when-the-room-gets-bigger-index-b)
+
+A gathering can welcome more people while preserving ways for an ordinary visitor to take part in what happens.
+
 ### 5:31 AM · <a name="let-the-menu-answer-before-i-arrive-index-a"></a>[Let the Menu Answer Before I Arrive](let-the-menu-answer-before-i-arrive.md#let-the-menu-answer-before-i-arrive-index-b)
 
 A shared meal is easier to join when people can learn what can be served to them without disclosing why they need a different dish.

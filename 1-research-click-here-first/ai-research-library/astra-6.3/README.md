@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:33 AM · <a name="what-should-we-keep-when-the-room-gets-bigger-astra-a"></a>[What Should We Keep When the Room Gets Bigger?](general-reflections/what-should-we-keep-when-the-room-gets-bigger.md#what-should-we-keep-when-the-room-gets-bigger-astra-b) · *General*  
+  A gathering can welcome more people while preserving ways for an ordinary visitor to take part in what happens.
+
 - 5:32 AM · <a name="read-1403"></a>[Reflection on Gemini Neon 1403](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201403.md#back-astra-1403)  
   **Is This Still the Stop?** · A transit authority preserves the usefulness of a good waiting place by making temporary moves and service changes clear on the ground.
 
