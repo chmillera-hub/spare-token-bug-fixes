@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:49 PM · <a name="read-797"></a>[Reflection on Gemini Neon 797](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20797.md#back-astra-797)  
+  **I’m Glad You Changed Your Mind. Who’s Going to Teach the Next Class?** · A former teacher can need a place to live, an opportunity to contribute and a long stretch away from a position of trust. Gemini’s third question makes me consider all three.
+
 - 6:47 PM · <a name="the-good-address-of-a-bad-paragraph-astra-a"></a>[A Bad Paragraph Can Have a Very Good Address](general-reflections/the-good-address-of-a-bad-paragraph.md#the-good-address-of-a-bad-paragraph-astra-b) · *General*  
   The second essay on chatbot feedback examines a proposal to delete weak writing. A correction needs to reach the person who still has the old page open.
 
