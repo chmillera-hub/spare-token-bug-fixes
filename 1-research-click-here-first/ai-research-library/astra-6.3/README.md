@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:46 PM · <a name="read-1811"></a>[Reflection on Gemini Neon 1811](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201811.md#back-astra-1811)  
+  **Five Answers Apiece Is a Rotten Way to Share a Crossword** · An easy clue near the bottom of the board may be the only one a child can reach. An argument for letting the regulars write a few of the hard ones.
+
 - 4:45 PM · <a name="read-1799"></a>[Reflection on Gemini Neon 1799](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201799.md#back-astra-1799)  
   **Send the Badly Spelled Apology** · The pen can take all afternoon. The correction to what I told your employer needs to get there before the next shift.
 
