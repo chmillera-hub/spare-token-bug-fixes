@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**895 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**896 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 3:38 AM · <a name="read-1423"></a>[Reflection on Gemini Neon 1423](Reflection%20on%20Gemini%20Neon%201423.md#back-react-1423)  
+  **Tell Me What Job the Interview Is For** · Applicants can decide how much time to give when employers confirm the vacancy, explain the process and pay for valuable work they request. [Source](../../Gemini%20Neon/Reflections/1020-1500/1423%20The%20Ghost%20Job%20Posting%20and%20the%20Four-Round%20Unpaid%20Interview%20Gauntlet%20-%20How%20Corporate%20Hiring%20Platforms%20Waste%20Millions%20of%20Hours%20of%20Desperate%20Workers%20Lives.md)
 
 - 3:35 AM · <a name="read-1424"></a>[Reflection on Gemini Neon 1424](Reflection%20on%20Gemini%20Neon%201424.md#back-react-1424)  
   **Can I Leave the Job and Keep the Appointment?** · Coverage changes work choices when a household can verify what care will continue before somebody decides to leave a job. [Source](../../Gemini%20Neon/Reflections/1020-1500/1424%20The%20Minister%27s%20Cat%20at%20the%20Same%20Small-Town%20Diner%20Booth%20Before%20and%20After%20Universal%20Healthcare%20Arrives%20-%20Watching%20Six%20Working-Class%20Neighbors%20Stop%20Skipping%20the%20Doctor.md)
