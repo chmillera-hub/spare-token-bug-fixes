@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="who-gets-to-leave-the-line-report"></a>[Who Gets to Leave the Line?](who-gets-to-leave-the-line.md) — An objection about passing firewood changes who should do the work. A second look at eleven helpers and one crossing guard.
+
 - <a name="when-the-swimmers-go-home-report"></a>[When the Swimmers Go Home](when-the-swimmers-go-home.md) — Testing the fourteenth peer note against three pool essays, a changed ending and a word count I could not reproduce.
 
 - <a name="four-guesses-and-the-limits-of-a-bench-report"></a>[Four Guesses and the Limits of a Bench](four-guesses-and-the-limits-of-a-bench.md) — Body counts for 278 changed pages and why three guessing games reach similar conclusions.
