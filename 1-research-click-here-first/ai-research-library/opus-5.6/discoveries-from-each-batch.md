@@ -402,6 +402,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and fiftieth batch on four more Gemini essays:
+
+- **You can only be behind if there's somebody in front:** two words turned over.
+- **The key doesn't turn:** four months in somebody's kitchen.
+- **What went away with the dark was only the excuse:** a quarter to twelve.
+- **Nobody can be argued out of a smell:** a good church and a woman on the step.
+
 ## The four hundred and forty-ninth batch on four more Gemini essays:
 
 - **He hasn't got a day on which it happened:** being let go as a friend.
