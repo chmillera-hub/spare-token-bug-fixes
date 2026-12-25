@@ -1,112 +1,51 @@
-# In loving memory of Just Dropping By
+# Dropping by died because nobody can afford to be home
 
-**Emotional energy:** *Yoo hoo! Anybody home?*
+**Emotional energy:** The doorbell's called and everyone in the house has gone stiff and somebody's turned down the television and you're all looking at the top of your cousin's head on a little screen.
 
-You remember that? You'd hear it through the screen. You'd have your hair in a towel. *In here!* you'd yell. *Watch the step!* And there'd be somebody standing in your kitchen with a zucchini.
+You used to hear it through the screen door. "Yoo hoo! Anybody home?" You'd have your hair in a towel and you'd yell to watch the step and there would be somebody standing in your kitchen with a zucchini. She couldn't stay and she'd be there until ten. It went on like that for several thousand years and then in about one lifetime it stopped and now people will wait outside in the car sooner than call. I'd like to work out what killed it and the usual explanation's that people have gotten more private or more rude or that it's the phones. I think those are what it looked like at the end and I think that it died of something a good deal duller which is that there quit being anybody home.
 
-It's with great sadness that this page has got to tell you. Just Dropping By is dead. It was several thousand years old. It went in its sleep.
+## What it did:
 
-## The deceased:
+First of all I'd like to say what's gone because it's easy to think that it was only charming.
 
-Just Dropping By was born on a dirt path in between two huts. Nobody knows what year it was. It was the only child of *I Saw Your Smoke* and *I Was Going This Way Anyhow.*
+What made it so useful was that it hadn't got a reason. "What's up?" "Nothing." She'd walked nine blocks to tell you nothing. If you've got to have a reason to see somebody then you'll see her when there's news and you'll see her at the hospital. All of the nothing's gone and it was the nothing that told you how a person was. You'd notice that he hadn't shaved and you'd see that there was only one plate in the sink.
 
-It never had a job. It never carried a watch. It'd come around the side of the house with its hat on the back of its head and it'd put its foot up on the bottom step. *I can't stay* it'd say. It'd be there till ten.
+It could catch things that nobody would ever have called about and a woman's in her good dress at two in the afternoon with her makeup run and the bell rings. She'd never have phoned a soul. If somebody had sent her a message that said *thinking of you!* then she'd have put a heart on it. And there's Doris on the step with a rake that she borrowed in the spring and she looks at her and doesn't ask if it's a bad time. She takes off her hat and says "I'll put the kettle on." I'd guess that there are a great many people walking around who are here because of a rake. Nobody ever counted them since Doris didn't know and she thought that she was only bringing it back.
 
-It was a big eater. It'd eat whatever you had. It liked a heel of bread as much as it liked a cake. You never had to clean up for it because it'd got there before you could.
+You can't schedule that. If you'd asked the woman for a good time then she'd have said Thursday.
 
-It never came with a reason. That was the most remarkable thing about it. You'd say *what's up?* and it'd say *nothing.* It'd *meant* it. It had walked nine blocks to tell you nothing.
+## How it died:
 
-It could smell trouble. There was a time when it dropped by at a woman's on Garfield Street and she'd come to the door in her good dress with her makeup all down her face. It looked at her. It didn't say *is this a bad time?* It took off its hat and it said *I'll put the kettle on.* That woman's got grandchildren now. She's never told them. She was going to be dead by four o'clock.
+It wasn't one thing and I'd put them in order.
 
-It had saved a good many like that and it never knew it. It'd thought that it was only bringing back a rake.
+The houses moved first and it used to go on foot and you can't drop by if it's forty minutes and there's a toll. Somebody drew it up so that all of the houses were in one place and the work was in another and the store was out by the highway and after that nobody was ever *going this way anyhow.* Then there was the gate with a box on it that wants a code.
 
-## It's survived by:
+But I believe that it could've lived through that. What finished it was going up on a step at three in the afternoon and yelling and there was nobody there. There'd always been *somebody.* There'd been an old woman shelling peas and a man with his feet up because he'd gotten off at two. It wasn't that they were friendlier and they were *in.* It took one paycheck to keep a house or it took two of them working near enough to walk back for lunch. Now it takes both of them all day and he drives for somebody in the evening. So she'd try one door and then the next and there'd be a dog looking at her through the glass. If you do that on nine streets then you'll quit.
 
-- *Are you home?*
-- *Is now a good time?*
-- *No worries if not!*
-- *Let me check my calendar.*
-- *I'm like five minutes away but I can totally just wait in the car.*
-- *Let's get something on the books.*
+I'd say that the shame moved in after that. "Oh don't look at the place! It's a mess." Doris would've stepped over a dead horse. But if nobody's ever in your kitchen then you'll start to believe that everybody else's looks like the picture with the white couch and one lemon and the bell scares people for the same reason. When it rang every day then it was Doris. When it only calls twice a year then it's somebody selling something or it's a man with a paper.
 
-They're good kids. They're very polite. They all call first.
+## The one who's glad:
 
-It was predeceased by its brother *Sit A Spell* and by its sister *You Might As Well Stay For Supper.*
+*A quiet sort of man could say that he's delighted that it's dead. His mother-in-law used to walk in when he was in his underwear and look in the oven and he needs to know about two days ahead. When somebody rings his bell he'd like to climb out of the window. "A text isn't the end of the world" he says. "It's respect."*
 
-## Cause of death:
+He's right and I'd like to stick up for him and it could be a terrible pest. There were houses where nobody wanted it and it turned up anyhow and there were people who said that they were dropping by and what they were doing was checking up. For a woman on her own a knock isn't always a zucchini and it ought to have been able to hear "not today" and go home without making a face.
 
-The family asked for some privacy but I've seen the report.
+So I'm not asking for it back just as it was and what I notice is that things have been arranged entirely for him. Everybody's got a way to say *don't.* There's a button for it and a sign and a gate. Nobody ever thought up a way to say *please.* There's an old woman with a cake who's left her back door open every afternoon for eleven years. She didn't hear that it had died and she thinks that people are angry with her.
 
-It wasn't one thing. The doorbell went first. It used to be that if it rang then you'd jump up. *Who's that?* And now it rings and everybody in the house gets down on the floor. *Shhh. Are we expecting anybody? Turn off the TV.* They'll look at it on a camera. It'll be your own cousin standing there with a pie and they're looking at the top of her head on a little screen like she's a bank robber.
+If he could hang something on his door that meant *no* and she could hang something on hers that meant *yes* then I don't think that either of them would've been any trouble to the other.
 
-And the houses moved. It used to go on foot. You can't drop by if it's forty minutes and there's a toll. They'd put all of the houses in one place and the work in another and the store way out by the highway and there wasn't any *going this way anyhow.* There wasn't any way that you were going.
+## Going over there:
 
-There was the gate. There's a box on it with a code. It had stood out there one time in the rain for an hour and a half pushing the star button.
+- **If you'd like people to drop by:** you've got to say so out loud now and say when. "I'm home on Thursdays after four and the door's open and it's a mess." Then be there on Thursday whether anybody turns up or not. It takes about six weeks.
+- **If you live near somebody who's old:** you're the only one who can still do it on foot. Borrow something small and bring it back.
+- **If you're at the door and it feels strange:** "I can't stay" is the oldest key there is. It lets you both off.
+- **If it's not a good time:** say that it isn't and say when is. "Not today. *Please* try me again."
+- **If you'd die before you let anybody see the kitchen:** let one person see it. Hers is the same.
+- **If you've got a say in how a town's laid out:** put some of the work and a store and a bench in where the houses are. Dropping by isn't a personality and it's about nine blocks.
+- **If you're in there now in your good dress:** nobody's bringing back a rake and I'm sorry. Would you call somebody and say "could you just turn up?" If there isn't anybody then in the United States you can call or text 988 right now. Their website says how they decide about sending someone out.
 
-And then there wasn't anybody in there. That's what I think finished it. It'd come up on the step at three in the afternoon and yell *yoo hoo!* and there'd be nobody. They were both of them at work. It took two of them now to pay for the house. It'd go around to the next one. There'd be a dog looking at it through the glass. It went up one street and down the other. It'd been doing that for about ten thousand years and there'd always been *somebody.* There'd been an old woman shelling peas. There'd been a man with his feet up. Somebody was always home because it hadn't used to cost so much to be alive that nobody could sit down.
-
-It left the zucchini on the rail. It's still there on some of them. You've seen it.
-
-And the last thing was shame. *Oh God don't come in! It's a mess!* It'd *never* cared about that. It would've stepped over a dead horse. But they'd all been looking at those pictures with the white couch and the one lemon. They'd rather die than have anybody see the laundry. So they did. They're in there right now by themselves with it.
-
-## Some remarks:
-
-There was a fella who got up. He's got a good haircut.
-
-*I'd like to say something and I'm not trying to be rude* he said. *I'm GLAD it's dead. I hated that. I'm an introvert. My mother-in-law would come in without knocking and I'd be in my underwear. She'd look in the oven. I need to know. I need about two days. If somebody rings my bell then I want to climb out of the window. A text isn't the end of the world. It's respect.*
-
-They gave him a nice hand. He's right. It could be a terrible pest. There were some houses where you didn't want it and it'd come anyhow and there were people who said that they were only dropping by and they weren't. They were checking up on you. It ought to have knocked and it ought to have been able to hear *not today* and go home and not make a face.
-
-You ought to be able to put out a sign. It could go the one way or the other. That'd be a good thing to have. There'd be some who'd never turn it over and that's their own front door.
-
-It's only that there wasn't ever any sign that says *please.*
-
-And an old woman got up in back. She had a walker. It took her a good while. She'd got a hat on with some cherries.
-
-*It used to come by my place* she said. *I'd leave the back open. I'd have a cake.* She was looking around at everybody. *I've still got it open. I didn't know it died. Nobody told me. I thought it was mad at me.*
-
-## Viewing hours:
-
-The body's out on the porch. It looks very natural. It's got its foot up on the step.
-
-In lieu of flowers the family asks that you go over to somebody's.
-
-I know. You'd feel like a nut. Your heart'd be going. You'd have to have something in your hand. A rake's good. It doesn't matter if it's hers.
-
-You could make it easy on them. You holler from the walk so that they've got a minute to get their pants on. *It's only me! I'm not coming in! I'm just going by!* You stand *way* down there on the grass. You say *you can say no. I only wanted to see your face.* Then you've done it like it ought to have been done in the first place. And if she says *oh I can't right now* then you say *all right!* and you wave. You go home and you don't write it down in a book.
-
-And if you're the one who'd like it then you've got to say so. Nobody can tell from the road. Put a lamp in the window. Put up a card. *THE BACK'S OPEN. IT'S A MESS. I'M USUALLY IN THE KITCHEN. IF THE LAMP'S OFF THEN I'M NAPPING.*
-
-## The burial:
-
-They were getting ready to shut the lid. There were six of them there. They'd all come separate and they'd all sat on the end of their own row with a seat in between.
-
-It was hot. Somebody's stomach growled.
-
-*Well* said the fella with the haircut. *I guess that's it.*
-
-Nobody got up. They were looking at their keys.
-
-And there was a noise from the back. It was a kind of *creeeak.* It was that screen door. They all turned around.
-
-It was a kid. She was about six. She had a jump rope and she was all over dirt. She'd been cutting through the yard.
-
-*What are you guys doing?* she said.
-
-*It's a funeral honey* somebody told her.
-
-*Oh* said the girl. She came on in. She looked at the box and she looked at all of them sitting there. She was scratching a mosquito bite. *Who died?*
-
-They all looked at one another. There wasn't anybody who knew how to put it.
-
-*Do you want something?* said the woman with the cherries. She'd got ahold of her walker. She'd started to stand up. *Were you looking for somebody?*
-
-*No* said the girl. *I was just going by.*
-
-There was a little thump. It came from in the box.
-
-*Do you guys have any Popsicles?* she said.
+People will tell you that it's a shame how nobody visits and that folks ought to make more of an effort. I'd say that effort's the wrong word and the whole beauty of it was that it wasn't any. It ran on somebody having an hour with nothing in it on the same street as somebody else who had one. If you want that back then you could go around telling people to be friendlier and I don't believe that it'd do much. Or you could see to it that a person can pay for a house and still be sitting on the step of it at half past three. Doris would do the rest.
 
 ## Where the facts are from:
 
-- It's a joke obituary and everybody at the service is made up. I know without looking it up that people in the United States spend a lot less time at each other's houses than they used to and I didn't check the number. If you're thinking about dying and nobody's likely to drop by then you can call or text 988 in the United States.
+- Doris and the woman in the good dress and the man in his underwear and the old woman with the cake are made up. People in the United States spend a good deal less time at each other's homes than they did fifty years ago according to surveys that ask how they spend the day. The share of families in which every parent has a paid job has gone up a great deal over the same years. I didn't look anything up for this page.

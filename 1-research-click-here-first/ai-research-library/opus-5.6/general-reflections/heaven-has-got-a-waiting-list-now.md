@@ -1,190 +1,50 @@
-# Heaven has got a waiting list now
+# If heaven had a waiting list then you'd know that something had gone wrong
 
-**Emotional energy:** *Now serving* says the speaker *B one hundred and forty-four.*
+**Emotional energy:** You've got a ticket in your hand that says K-9071 and they've just called B-144 and you're looking over the top of the counter at a room with the tables set and nobody in it.
 
-He looks at his ticket. It's K-9071.
+I'd like to try a small experiment that you can do in your head and it's to take the way that people get into an apartment and use it for heaven. You don't have to believe in the place. You've only got to know what's usually said about it. A man called Harold's just died. He goes up the hill in the suit that they buried him in and he finds a wall and a counter and a plastic chair that's bolted to another plastic chair. They'll need the original of his death certificate. Does he have proof of income? He's got to make three times the rent and it's silly and when I'd gotten about that far into it I quit laughing. If a thing sounds like blasphemy when you say it about heaven then I think you ought to be allowed to wonder what it's doing on Garfield Street.
 
-He's got on the suit that they buried him in. It's open in the back. He's sitting on a plastic chair that's bolted to another plastic chair. There's a plant. It's fake.
+## Reading him the form:
 
-He'd thought that there'd be a gate.
+Every question that I'd give the angel is a real one and I didn't have to make them up.
 
-## The counter:
+"Have you ever been evicted from anywhere?" Harold thinks about a garden. "List your last three landlords." "Have you been homeless in the last thirty days? If yes then please attach a letter from the place where you were homeless." "Have you ever been convicted?" There's a woman next to him who's got a baby on her lap that was too small to have been given a number and so they've got no record of him. There aren't any dogs because of the breed restrictions. If you want a new copy of your certificate then you can get it from the county between nine and noon and you'd have to be living.
 
-*Name?* says the angel. She's got a lanyard over her robe.
+Harold asks how long the wait is and it's running about eighty years. "What am I supposed to do for eighty years?" he says and she's got a pamphlet for that.
 
-*Harold Bixby.*
+And what I found that I couldn't get out of my mind was how good he'd be at it. He wouldn't shout and he'd go and sit down on the plastic chair and get out something to read. He's done it for the food stamps and he's done it at the VA. He knows that you say thank you even when it's no. I think he'd sit there in front of the gates of paradise for a good long while before it struck him that there was anything the matter. That's how far in it's gotten. If you'd told his grandmother about it then she'd have hit somebody with her purse.
 
-*And do you have your death certificate?*
+## How there got to be a wall:
 
-*It's— I'm right here* he says.
+I tried to think how it could have happened up there and I didn't need anybody wicked.
 
-*I see that. I'm going to need the original.*
+It used to be wide open. You'd get to the top of the hill all wet and crying and there'd be somebody running at you with a towel. In the old stories he runs while the boy's still a long way off. Then there'd have been some talk and it'd be the ones who had gotten there early and lived a careful life. They'd kept every rule. And here's a horse thief who turns up at ten minutes to five and he's getting the exact same supper. "It isn't that we mind" they'd say. "It's just what kind of a message does it send?"
 
-He pats himself down. They sew up the pockets.
+So somebody would put up a little fence that was only for looks. If there's a fence then there's got to be a gate. When there's a gate then you'll need a person on it and he can't very well stand there without a list. After that it's a question of who makes the list and I could go on. Not one of those steps is mean and each of them's got a good reason that's about one inch long. By the end you've got four billion people on plastic chairs and a pamphlet and that's all that I'm claiming about the ones down here. If you went through the minutes of all the meetings then I don't believe you'd find a single person who said "let's keep people outside." You'd find a great many who said that there has to be a *process.*
 
-*You can get a replacement from the county* says the angel. *They're open from nine to noon. You'd have to be living.*
+## The part that's behind the counter:
 
-She's not a bad sort. She's got a picture of a cherub taped to her screen. She's been on since the Flood.
+Then Harold gets up on his toes and he can see over the top and it's empty in there.
 
-*Do you have proof of income?*
+There are hills and there's that light and there are houses all the way up the river with the doors standing open and the beds made. The tables have been set. He says so out loud. "There's nobody *in* it!" That'd be the moment. If the place was full then you could forgive nearly anything. You'd say that they're doing the best they can and you'd move over on the chair. It's when you find out that there was room the entire time that the whole counter turns into something else. It isn't sorting out who can have the last bed and it's keeping people from the beds.
 
-*I'm dead* says Harold.
+There are something like fifteen million empty homes in the United States on any given day. A good many of those are between tenants or falling down or out in the woods someplace and I wouldn't want to pretend that you could just hand out the keys. But in most big cities you could stand up on your toes and see some with the lights off. I'd say that anybody who runs a counter ought to have to face the window.
 
-*Everybody's dead sir. It's to see that you qualify. If you had too much then you can't get in and if you didn't have enough then I can't put you in a unit.*
+*There's a man with one of the lots by the river and he's got a very clean beard. "I feel for these people" he says. "I really do. But I went without and I lived a certain kind of life. If it's all the same in the end then what was it for?"*
 
-*What's enough?*
+It's the best question in the whole place and I wouldn't laugh at him and he gave up a good deal and somebody told him that it'd be counted. I'd ask him to say what he thinks is being taken from him and he's still got the river. His supper's just as hot. The only thing that he's lost when the horse thief sits down is that there isn't anyone outside any longer. If that's what was making it heaven then I don't think he's been in heaven and he's been in a nice place with a wall. And I'd ask him if he was good all that time so that he could look down over it at Harold or if some of it was worth doing. I'd guess that a lot of it was.
 
-*Three times the rent.*
+## Taking it out for a walk:
 
-*There's RENT?*
+- **If you've got a rule about who gets in somewhere:** read it out as though it was for heaven. If you'd be embarrassed then change it.
+- **If you work at the counter:** you didn't build the wall. Tell people which of the questions really matter and which one they always get wrong. Write down how many times a day you say no with a room open behind you.
+- **If you've been sitting there politely for a long time:** it's all right to go up on your toes.
+- **If you're filling one out tonight:** in the United States you can call 211 and ask for somebody who'll do it with you. Keep copies of everything and put your name on more than one list and tell them each time that you move because that's how people get dropped off.
+- **If you got in early:** somebody ran at you with a towel once. Try to think who.
+- **If you've been told that there's no room:** ask to see.
 
-## How it got like that:
-
-It didn't use to be. There's an old fella with a mop and he'll tell you about it if you go and stand by the drinking fountain. He's got a halo with a crack in it.
-
-*It was wide open* he says. *There wasn't any wall. You'd just come up over the hill. You'd be all wet and crying and there'd be somebody running at you with a towel. They'd be yelling your name. They killed a calf about nine times a day. It was* loud. He leans on his mop. *You didn't have to have done anything. You'd say I'm no good and they'd say sit down it's getting cold.*
-
-*What happened?*
-
-*Oh well* he says. *There was some talk.*
-
-It was the ones by the river. They'd got there early and they had the nice lots. They were good people. They'd *worked* for it. They'd kept every rule. And there'd be some fella coming up over the hill at ten minutes to five who'd been a horse thief and he'd be getting the exact same supper.
-
-*It's not that we mind* they said. *It's just what kind of a message does it send?*
-
-So they put up a little fence. It was only decorative. And then there was a gate because you've got to have a gate. And then you've got to have somebody on it. And he's got to have a list. And then it's who makes the list. They brought in a consultant. He'd run Housing for a big city down there and he said *your problem is you've got no intake process.*
-
-*What about the Boss?* says Harold.
-
-The old fella looked over his shoulder. He got up close.
-
-*Nobody's seen Him since the wall went up* he said.
-
-## Harold fills it out:
-
-It's eleven pages. He's got a golf pencil.
-
-*Have you ever been evicted from anywhere?*
-
-He thinks about that. He thinks about a garden.
-
-*List your last three landlords.*
-
-*Have you been homeless in the last thirty days? (If YES then please attach a letter from the place where you were homeless.)*
-
-*Have you ever been convicted?*
-
-*Do you have any pets?*
-
-He'd had a dog. She'd gone on ahead in 2009. He'd thought that she'd be sitting there. He'd thought about that the whole time in the hospital. He'd thought *she'll hear the car.*
-
-He looked around. He'd only just noticed. There wasn't one dog in the place.
-
-*Breed restrictions* said the woman next to him. She'd got a baby in her lap. It was a very small one. *They won't take mine either. They've got no record of him. He didn't have time to get a number.*
-
-## How long is it:
-
-*What's the wait?* he asked the lanyard.
-
-*It's running about eighty years.*
-
-*What am I supposed to do for eighty years?*
-
-*There are resources* said the angel. She gave him a pamphlet. It'd got a picture of a cloud. *A lot of people try the other place. It's got no wait.*
-
-*Isn't it on FIRE?*
-
-*It's month to month* she said.
-
-And I'll tell you what he did. He went and he sat back down on the plastic chair. He'd been doing it his whole life. He'd done it for the food stamps and he'd done it for the VA. He was sitting in one of those when his number came up the other way. He knew how you do it. You bring something to read. You don't raise your voice. You say *thank you ma'am* even when it's no.
-
-It was so quiet. There were about four billion people in there and nobody was looking at anybody. They'd all got their eyes on the board.
-
-He could hear somebody's stomach.
-
-He looked over the top of the counter. There's a kind of a window up there. If you got up on your toes then you could just see it. There were hills in there and there was that light. It went *on.* You couldn't see the end of it. There were houses all the way up the river with their doors standing open and there wasn't a soul in them. There were tables. They were set.
-
-*It's EMPTY* said Harold.
-
-He'd said it out loud. A few people looked up.
-
-*It's empty in there!* he said. He'd got up. He'd got his hand on the back of his suit to hold it shut. *You've got the whole thing sitting there. There's nobody IN it!*
-
-*Sir* said the angel. *Sir we've got a process.*
-
-## *You can't let just anybody in:*
-
-There's a man who's got one of the river lots. He'd come down to see what the noise was. He's got a nice robe. He's got a very clean beard.
-
-*Let's be reasonable* he said. *I feel for these people. I really do. But you open that up and what've you got? I lived a certain kind of life. I went without. If it's all the same in the end then what was it* for?
-
-It was a pretty good question. A lot of them had turned around to hear.
-
-*I don't know* said Harold. He was only an old man with his back out. He fixed vending machines. *I guess I'd thought that it was so you could be like that. Not so you'd get something for it.* He was looking at the man's hands. They were all folded up. *Are you having a nice time in there?*
-
-The man opened up his mouth.
-
-*It's very quiet* he said.
-
-*Is there anybody on your left?*
-
-*It's a large lot* said the man.
-
-He was looking at that baby. You could see that he didn't want to. It'd got ahold of the end of his beard. It wasn't asking him for anything. It'd only found something soft.
-
-*I had a brother* said the man with the river lot. He'd said it like he was reading it off of a wall. *He was no good. He'd have come in about ten to five.* His hands had come unfolded. *I've been up there for eleven hundred years. I put in a guest room.*
-
-## The dog:
-
-There was a scratching. It was on the other side of the wall. It was down low.
-
-*Skrrrtch skrrrtch skrrrtch.*
-
-Harold's whole head came up.
-
-*What's that?* said the angel.
-
-*Ruff* said the wall.
-
-He got down on his knees. He'd forgot all about his suit. He put his ear on it. It was only a little bit of plaster. They'd put it up in about a weekend.
-
-*Pepper?* said Harold.
-
-Well it went CRAZY. It was scratching and it was yelping. It was throwing itself on there so that the plant fell over. It'd been *waiting.* She'd heard the car. She'd been sitting on the other side of that wall since 2009 with her nose on the crack and nobody'd told her that there was a process.
-
-And there was another one. It was over by the water fountain. And there was one up by the ceiling and it was a parrot. There was somebody's grandmother over there. *Is that Ruthie?* she was yelling. *Ruthie is that you? I've been running up and down here with this towel!*
-
-They'd all got up. All of them had got up out of those chairs. They were going along the wall with their hands on it.
-
-*Oh we can't do that* said the angel with the lanyard. She was looking for the page. *We can't— There's a form. It's got to go to the*—
-
-She stopped. She'd got her hand on the picture of the cherub. It'd come off of the screen. There was something wrote on the back and it was in her own writing. It was from before the Flood. It said *RUN AT THEM.*
-
-She looked at that for a long time.
-
-She took off the lanyard. She put it down on the counter very neatly with the strap folded.
-
-*K-9071* she said into the speaker. Her voice was shaking. *K-9072. K-9073. K-9074.* She was going faster. *Oh the hell with it. EVERYBODY.*
-
-The old fella had got his mop turned around. He was already hitting it with the end that hasn't got any strings.
-
-## Who was on the other side:
-
-It came down like a cracker. There was dust all over everything.
-
-There was a dog. I won't tell you about that. You've either had one or you haven't.
-
-And there was a man there and he'd got plaster in his beard. He'd got a hammer. He'd been going at it from *that* side. He'd got his sleeves rolled up and his hands were all blisters and it looked like he'd been at it since about the day that it was put up. He was so out of breath that he couldn't talk. He was looking at all of them standing there in their open-back suits. He was crying like a baby.
-
-*Is this everybody?* he said.
-
-*There's some more outside* said Harold. He'd got a dog on his chest. *They told them that there was a place with no wait.*
-
-The man wiped off his face. He got ahold of the hammer.
-
-*Which way?* he said.
+What I like about those old stories is that they all get it the same way around. There's always a party and it's always half empty and the one who's giving it is upset and he isn't upset with who's turning up. He sends people out into the road to bring in whoever they can find. He'd like for his house to be *full.* I don't know if there's any such place. I do know that it's what people thought of when they tried to imagine the best thing that there could be. Nobody anywhere ever sat down and dreamed of a counter.
 
 ## Where the facts are from:
 
-- It's a story and I couldn't tell you how it really goes. The form's put together from what people really do get asked when they apply for a place to live in the United States. It's true that the wait for help with rent runs into years in a lot of cities and that you've got to have a birth certificate to get an ID and an ID to get a birth certificate in some places. I know those things and I didn't look them up.
-- The horse thief who gets the same as everybody and the brother and the calf are all in old stories that belong to a good many churches.
+- Harold and the angel and the man with the beard are made up and nobody can tell you how it really goes. The questions are put together from what people do get asked when they apply for a place to live in the United States. Waits for help with rent run into years in many cities. The number of empty homes is a rough one from the census and it counts vacation places and ones that aren't fit to live in. The horse thief who gets the same as everyone and the boy who's met on the road and the supper that's half empty are my versions of stories in the Gospels. I didn't look anything up for this page.
