@@ -836,6 +836,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's learned eleven words so that he could talk to her mother:** a mistake is a door that somebody left open.
 - **It's only the noon whistle:** the first of the month would be a good day not to step to the left.
 
+## A good stick and a parking meter and a yellow stripe and fourteen purple legs:
+
+- **What do you want to be when you grow up?:** he was asking what you would like to be paid for.
+- **You've said goodbye and now you're both walking the same way:** some people are wonderful at the corner and it is the block that they cannot do.
+- **He sleeps with the hall light on and he's fifty-three:** the fear was never about the closet and it was that there is nobody in the room.
+- **You can't keep all of them:** she is not looking at the drawing and she is looking at you.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

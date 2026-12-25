@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (684 pages):
+### Added 25 December 2026 (688 pages):
 
+- [What do you want to be when you grow up?](general-reflections-part-two/what-do-you-want-to-be-when-you-grow-up.md): There is a large kind face about a foot from yours and you had been having a good time with a stick. This essay argues that the question has got a mistake in it and that the mistake is in the word be.
+- [You've said goodbye and now you're both walking the same way](general-reflections-part-two/youve-said-goodbye-and-now-youre-both-walking-the-same-way.md): It was a lovely goodbye and you have turned to go and there he is about eighteen inches to your left at exactly your speed. This essay argues that a goodbye is a sort of a lid.
+- [He sleeps with the hall light on and he's fifty-three](general-reflections-part-two/he-sleeps-with-the-hall-light-on-and-hes-fifty-three.md): The door is open by about the width of a hand and he would be ashamed if you knew. This essay argues that being afraid of the dark is correct.
+- [You can't keep all of them](general-reflections-part-two/you-cant-keep-all-of-them.md): There is a stack of drawings nine inches high and you have got the lid of the bin open with your foot. This essay says that she gave it to you to look at and not to keep.
 - [Everybody's got to lift on the same word](general-reflections-part-two/everybodys-got-to-lift-on-the-same-word.md): Sixty people are standing in a field with their hands under a wall and a man in a straw hat has got his mouth open. This essay argues that a barn raising is not a lesson in being nice and that it is a lesson in timing.
 - [There's a box of cables and nobody knows what any of them are for](general-reflections-part-two/theres-a-box-of-cables-and-nobody-knows-what-any-of-them-are-for.md): You have got the lid off and you are holding up a gray one with nine little pins in it. This essay argues that people have been left holding one half of something and nobody told them that they may put it down.
 - [He's learned eleven words so that he could talk to her mother](general-reflections-part-two/hes-learned-eleven-words-so-that-he-could-talk-to-her-mother.md): He has just told a woman of seventy-four that her donkey is delicious. This essay is about a grown man who was willing to be two years old in front of somebody.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [Whose garage was it?](general-reflections-part-two/whose-garage-was-it.md): There is a photograph of a door with peeling paint and a plaque and he is supposed to have started from nothing. This essay stands in the garage and notices that it is attached to a house.
 - [Who gave whom a job?](general-reflections-part-two/who-gave-whom-a-job.md): Somebody at the table has said that he gave you that job and there is something in the sentence that will not lie flat. This essay picks up one small word and looks underneath it.
 - [She's watching somebody else's kitchen](general-reflections-part-two/shes-watching-somebody-elses-kitchen.md): Her supper is on her knees and there is a woman on the screen opening a drawer that shuts by itself. This essay sits down on the other end of the couch to see what she is getting from it.
-- [Four minutes and there's somebody with a watch](general-reflections-part-two/four-minutes-and-theres-somebody-with-a-watch.md): She has had her hand up for eleven minutes like she did when she was six and she is forty-four. This essay says that you can tell who owns whom by finding out who has got to ask to go.
-- [There's pizza in the break room](general-reflections-part-two/theres-pizza-in-the-break-room.md): It was the best quarter in the history of the building and somebody on the ninth floor has sent down a flat warm box. This essay is about a present that is sitting exactly between two numbers.
-- [Whoever's on the bottom has got the couch](general-reflections-part-two/whoevers-on-the-bottom-has-got-the-couch.md): Two people are carrying a couch up the stairs and only one of them thinks that it is not so heavy. This essay stands on the landing and looks at the angle.
-- [He read it out loud to the whole class](general-reflections-part-two/he-read-it-out-loud-to-the-whole-class.md): It had been folded eleven times and it had gotten as far as the third row and now there is a big hand in the aisle. This essay is about four lines and six hands and somebody clearing his throat.
 
