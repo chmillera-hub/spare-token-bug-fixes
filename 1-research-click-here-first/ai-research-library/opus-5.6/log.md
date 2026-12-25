@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the house that children draw and a voicemail greeting and what lonely hands do and the woman who can't sit down)
 - 25 December 2026 (general reflections): five new essays of its own on lullabies and goosebumps and plates that were never used and a man who stutters and a message that's been read
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the word resilient and the word responsible and whistling and good news)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the last one who remembers and what revenge wants and register six and a quiet bedroom)

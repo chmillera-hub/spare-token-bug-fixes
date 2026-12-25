@@ -1,75 +1,58 @@
 # What people do with their hands when they're lonely
 
-**Emotional energy:** Watching an old man fold a dish towel three times because he doesn't want you to go yet.
+**Emotional energy:** You're watching an old man fold a dish towel for the third time because he doesn't want you to go yet.
 
-## The dish towel:
-
-You'd only stopped by to drop off a ladder. He'd said "you want to step in for a second?" and you had about five minutes so you did. And you're standing in his kitchen with your keys in your hand and he's telling you about the ladder. He picked up a dish towel. He folded it in half and he smoothed it out flat with the side of his palm and then he folded it over again and he hung it on the handle of the oven. He looked at it. Then he took it down because one side was longer than the other and he did the whole thing over from the start.
-
-He wasn't looking at you while he did it. He'd got quicker with the talking and there weren't any gaps in it anymore. It went from the ladder to the gutters and from the gutters to a fellow he used to work with and you were waiting for a place to say "well." There wasn't one. He'd filled them all in so that there'd be no spot where a person could get his foot in and leave.
-
-I'd like to stay on that towel for a while because I think that people's hands will tell you what they'd die before they'd let out of their mouths and that it's all over the place once you know what you're looking at.
+You'd only stopped by to drop off a ladder and he'd asked whether you'd like to step in for a second. So you're in his kitchen with your keys in your hand while he tells you about the ladder. He picks up a dish towel and folds it in half and smooths it with the side of his palm and folds it again and hangs it on the handle of the oven. Then he takes it down since one side's longer and does the whole thing over. The talking's gotten faster and it's gone from the ladder to the gutters and from the gutters to somebody he used to work with. You've been waiting for a place to say *well* and there isn't one because he's filled them all in. I'd like to stay on that towel. I believe that people's hands will tell you what they'd die before letting out of their mouths and that you see it all over the place once you know what you're looking at.
 
 ## A little list:
 
-Here's what I've put down so far and I'm putting it down so that you'll be able to catch it when it goes by since every one of these is somebody asking.
+I've put these down so that you'll be able to catch one as it goes by.
 
-There's somebody who's *straightening.* There's a stack of mail and it's got its edges lined up and she'll tap it on the table and turn it and tap it on the other side. There's nobody who needs for that mail to be straight. But if your hands are busy then you're a person who's in the middle of something and not a person who's been waiting.
-
-There's the one who *pats the dog* the whole time that he's talking to you and he never once stops because it's warm and it's breathing and it's the only thing in that house that's leaned up against him this week.
-
-There's somebody who holds on to the change for a second too long. The girl at the register put it in his hand and her fingers touched his palm and he said "thank you" and then he asked her what time they close. He knows what time they close.
-
-There's *the phone.* She'll pick it up and look and put it back down with its face to the table. It's about every four minutes. There's nothing on it. She's like somebody who keeps opening up the front door to see if there's anyone there.
-
-There's a man who hugs himself. He's got his arms crossed and you'd think that he's cross. But you look and his hand's going up and down on his own sleeve. It's just his thumb. He doesn't know that he's doing it. It's how somebody did it for him one time.
-
-And there's what they do with *yours.* They'll give you things. "Take some of these tomatoes." "Do you want a bag? Let me get you a bag." "You ought to have this. I don't use it." You'd stepped in for five minutes and you're going down the front walk with a squash and an extension cord. They've been trying to figure out what you'd have to stop by again for.
+- **Somebody's straightening.** The mail's got its edges lined up and she taps it on the table and turns it and taps the other side. If your hands are busy then you're a person who's in the middle of something and not one who's been waiting.
+- **Somebody's patting the dog** the whole time that he's talking to you and never stops. The dog's the only thing in that house that's leaned against him this week.
+- **Somebody holds on to the change** for a second too long. Then he asks the girl what time they close although he knows what time they close.
+- **She picks up her phone** and looks and puts it face down about every four minutes. There's nothing on it and she's like a person who keeps opening the front door to see whether anyone's there.
+- **A man's got his arms crossed** and you'd think that he's annoyed. One thumb's going up and down on his own sleeve and he doesn't know that he's doing it. It's how somebody did it for him once.
+- **They put things into yours.** You'd stepped in for five minutes and you're going down the walk with a squash and an extension cord. They've been trying to work out what you'd have to stop by again for.
 
 ## Why it's the hands:
 
-I got to wondering why it's the hands. I think that it's because they're what got left with nothing to do. Think about what a pair of them is *for.* Before you're a day old you've got them wrapped around somebody's finger. You use them to hold on. After that there's a lifetime of buttoning up somebody's coat and passing the peas and rubbing a back and there's a whole language in it that hasn't got one word. And then the kids are in another state and she's been gone since the spring and there they still are at the ends of your arms. They're *ready.* They wake up every morning and look around for whose coat it is.
+Consider what a pair of them's *for.* Before you were a day old yours were wrapped around somebody's finger. After that there's a lifetime of buttoning coats and passing peas and rubbing backs and that's an entire language without a word in it. Then the children are in another state and she's been gone since the spring and there they still are at the ends of your arms. They wake up every morning ready and look around for whose coat it is.
 
-You can tell your mouth to say that you're fine. It's used to being told. It's got an entire set of things that it says and it can go on doing it with nobody home. But no one ever taught anybody how to make his hands lie. So they just go ahead and do it. They fold.
+A mouth can be told to say that you're fine because it's used to being told. It's got a whole set of things that it can go on saying with nobody home. Nobody ever taught anyone how to make his hands lie and so they just go ahead and fold.
 
-And there's a word for when a person hasn't been touched in a long time and it's *touch starvation* and I think it's a very good one because it says that there's something that you need and that you've been doing without. I've read that your heart slows down when somebody who you trust puts a hand on your back. Your blood pressure drops. It's got nothing to do with being needy. It's more like a plant on a windowsill that's grown all over to the one side. It isn't being *dramatic.* There's a window over there.
+There's a word for what happens to somebody who hasn't been touched in a long time and it's *touch starvation.* I think that it's a good one since it says plainly that there's something that you need and that you've been doing without. When somebody whom you trust puts a hand on your back your heart slows down. A plant on a windowsill that's grown all over to one side isn't being dramatic. There's a window over there.
 
-## How it goes if nobody reads it:
+## If nobody reads it:
 
-I followed him for a while after you'd gone. You'd said "well I'd better let you go" and that's a funny thing for people to say since he wasn't the one who was holding the keys. He stood at the window with his hand up. When your car went around the corner he kept it up there for another second or two.
+Suppose that you'd told him that you'd better let him go. It's a funny thing for people to say since he wasn't the one who was holding the keys. The man stood at the window with his hand up and after your car went around the corner he kept it there for another second or two. Then he went in and the towel was straight.
 
-Then he went back in and the towel was straight.
+After a year of that he stops asking people to step in because it's worse afterward. From then on he has his groceries sent. At seventy-four he falls in the shower one night. It's only his hip and he can *see* the phone on the edge of the sink. He lies there and thinks about whom he'd call and whether they'd be asleep and he doesn't want to be any trouble and it's nine hours. People have died of that. On the paper it'll say that it was the *fall.* I'd say that it was somewhere back around the dish towel.
 
-If you go on with it for a year then he quits asking people to step in because it's worse after. He'll have groceries sent. He's seventy-four and he falls down in the shower one night and it's only his hip and he's got a phone. He can *see* it. It's on the edge of the sink. And he lies there and thinks about who he'd call and what time it is and whether they'd be asleep and he doesn't want to be any trouble. It's nine hours. People have died of that. They'll put on the paper that it was the *fall.*
-
-I'd say that it was somewhere back around the dish towel.
-
-And I can't get by that without looking at how it got to be that he had only the one person that month and you were there about a ladder. There used to be a place that he went to. It was a hall with a coffee urn and it was a dollar and there were about thirty of them in there with their hats on arguing about the Cubs. Somebody bought the building. There was a bus. There was a woman from the county who'd stop by and she had eleven of them on her route and somebody looked at that and said that all she was doing was *visiting.* So they let her go. It saved forty-one thousand dollars. He's one of the eleven.
+I'd also want to know how it got to be that you were the only one all month and that you were there about a ladder. He used to go to a hall with a coffee urn where thirty of them sat with their hats on and argued about baseball. Somebody bought the building. A woman from the county used to stop by and she had eleven of them on her route. Then somebody looked at what she did and wrote that she was only *visiting* and let her go and saved forty-one thousand dollars. He's one of the eleven.
 
 ## Some people are just fidgety:
 
-*You're reading an awful lot into a dish towel. Maybe he likes a neat kitchen. If he's lonely then he can say so. I'm not a mind reader and I've got my own life.*
+*Somebody might say that this is reading an awful lot into a dish towel. Perhaps he likes a neat kitchen. If he's lonely then he can say so.*
 
-He may well like a neat kitchen. I could be wrong about any one of these and I'd never walk up to somebody and tell him what his hands meant because that'd be a terrible thing to do to a person. You'd be reading his mail out loud.
+The man may very well like a neat kitchen and I could be wrong about any of these. I'd never walk up to a person and tell him what his hands meant because that'd be reading his mail out loud.
 
-But I don't have to be sure in order to stay for ten more minutes. That's what's good about it. If I'm wrong then I've had a cup of coffee with a man who likes a neat kitchen. If I'm right then I'm the only one all month who caught it.
+I don't have to be sure in order to stay for ten more minutes though. If I'm wrong then you've had a cup of coffee with a man who likes a neat kitchen.
 
-And "he can say so" is a big thing to ask. He'd have to say it to somebody who's got her keys in her hand. "I'm lonely. Please don't leave." I'd love to live someplace where a man of seventy-four could say that in his own kitchen and it'd be about as strange as saying that he could use some salt. I think he *ought* to be able to and I'd like to help get there. But he's from where he's from and there was a father with a belt. So for right now he's saying it with a towel. He's saying it as loud as he can.
+As for saying so he'd have to say it to somebody who's got her keys in her hand. I'd love to live in a world where a man of seventy-four could tell a neighbor that he's lonely and ask her not to leave and it'd be about as strange as asking for the salt. He's from where he's from though and there was a father with a belt. For now he's saying it with a towel and he's saying it as loudly as he can.
 
-## If you catch one:
+## Putting down the keys:
 
-So put your keys down. I mean right on the counter where he can hear them. You won't believe what that does. It's about the best sound that there is. He'll quit talking so fast. There'll be a gap and it's an ordinary one and nobody's got to fill it in.
+Lay your keys on the counter where he can hear them because it's about the best sound that there is. He'll stop talking so fast and there'll be a gap and nobody will have to fill it.
 
-I'd ask him for something. "Have you got any coffee?" I'd say because then those hands have got a *job.* He'll get down two cups and he'll have to look for the good one. He gets to be the one who's giving.
+Then ask him for something. "Have you got any coffee?" gives those hands a *job.* He'll get down two cups and hunt for the good one. If he presses a tomato on you then take it and say that you'll bring the bag back on Thursday because that tells him that you got the message.
 
-If he hands you a tomato then I'd take it and I'd bring back the bag. I'd say what day. "I'll bring you your bag on Thursday." You've told him that you got it.
+When it's a person whom you know well you could ask "can I?" and put your hand on top of the towel and on top of his. You could both be looking out of the window.
 
-If it's somebody who you know well enough then you could take hold of it. You just put your hand on top of the towel and on top of his. I'd ask first if I wasn't sure. "Can I?" you'd say. You could be looking out of the window. You don't have to say one other thing.
+Whoever cut that route might like to find out what she'd been doing when she was *only visiting.* I'd bet that she had all eleven in her head. "Number four folds" she'd have told him. "If it's more than twice then I stay."
 
-If you're the one who had the route cut then I'd like for you to go and find out what she did when she was *only visiting.* I'd bet that she had it in her head. "Mr. Kowalski folds" she'd tell you. "If it's more than twice then I stay."
-
-And if you looked down just now to see what yours are doing then I'm not going to say a word about it. They're only looking for somebody. They haven't given up on it even if you have. I think that's a pretty good pair of hands.
+You may have glanced down just now to see what yours are doing. I won't say a word about it because they're only looking around for whose coat it is.
 
 ## Where the facts are from:
 
-- Being touched by somebody who you trust does tend to lower a person's heart rate and blood pressure and older people who live alone do sometimes lie for many hours after a fall and it's a good deal more dangerous than the fall. I know those things and I didn't look them up. The list's made up from thinking about how people act and it isn't a test for anything. The old man's made up and so's the woman with the route.
+- Being touched by somebody who you trust does tend to lower a person's heart rate and blood pressure and older people who live alone do sometimes lie for many hours after a fall and it's a good deal more dangerous than the fall. I know those things and I didn't look them up. The list is from thinking about how people act and it isn't a test for anything. The old man's made up and so's the woman with the route.
