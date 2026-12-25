@@ -1,56 +1,50 @@
 # The other one who turned left
 
-**Emotional energy:** A train station in a dream for the four hundredth time. Tenderness toward somebody who doesn't exist.
+**Emotional energy:** You're at a train station in a dream for the four hundredth time and you're rather fond of somebody who doesn't exist.
 
-## She's got a balcony:
+Most people past the age of about thirty have got somebody else living in them. She's the one who took the other job or who said yes to that boy or no to him or who got on the train. In there she's got a whole life with an apartment in Lisbon and a balcony and she speaks some Portuguese. She finished the degree and she never had to sit in that hospital. A person can go for months without thinking about her. Then on a Tuesday she'll be scraping a plate into the trash and look up and there she is on the balcony with a glass of something. *I should have* she'll think. If you look at that other one closely then there's something odd about her which is that she's always having a good day. I'd like to go into why that is and then into a question that I think matters a good deal more. It's about who was holding the wheel.
 
-Most people past the age of thirty or so have got somebody else living in them. It's the one who took the other job. It's the one who said yes to that boy or who said no to him or who got on the train. She's got a whole life in there. She's got an apartment in Lisbon with a balcony and she speaks some Portuguese. She finished the degree. She never had to sit in that hospital.
+## It isn't a fair fight:
 
-A person can go for months without thinking about her. Then she'll be scraping a plate into the trash on a Tuesday and she'll look up and there she is on the balcony with a glass of something. *I should have* she'll think.
+She never got mugged in Lisbon and never found out that the boy drank. When people make up the other life they build it out of the best parts and there's nobody in there with a toothache. The life that you've got has got dishes in it.
 
-There's something odd about the other one if you look at her closely. She's always having a good day.
+The one who turned left would have somebody in there too. On a Tuesday she'd be out on the balcony thinking about a house with a child's drawing on the refrigerator and wishing that she'd stayed.
 
-## What she doesn't have:
+I don't say that in order to talk anybody out of it. Some turns were truly worse. If somebody got into a car with a drunk then it'd have been better if she hadn't and there's no use in being told that it all works out. She's got a leg to prove it.
 
-She never got mugged in Lisbon. She never found out that the boy drank. When people make up that other life then they build it out of the best parts and there's nobody in there who's got a toothache. It isn't a fair fight. The life that a person's really got has got dishes in it.
+## Yelling down the hall:
 
-And the one who turned left would have somebody in there too. She'd be out on the balcony on a Tuesday thinking about a house with a kid's drawing on the refrigerator. *I should have stayed.*
+*I should have known* takes for granted that she could have.
 
-I don't say that to talk anybody out of it. Some turns really were worse. If somebody got in the car with a drunk then it'd have been better if she hadn't and there's no use in being told that it all works out. It didn't all work out. She's got a leg to prove it. I'd just like to be careful about the *I should have* since there's something tucked in there that isn't so.
-
-## *I should have known:*
-
-It takes for granted that she knew. It's always the one who's standing here with twenty more years on her who's yelling back down the hall at somebody who's nineteen. *Don't get in the car!* The girl who's nineteen hadn't got any of that. She'd had a fight with her father and it was cold out and he'd said that he was fine. She did the best sum that she could with the numbers that she had. If somebody'd put you back in there with her coat on and without anything that you know now then you'd do exactly the same thing every time and that's because you did.
+It's always the one who's standing here with twenty more years on her who's yelling back down the hall at somebody of nineteen. The one who's nineteen hadn't got any of that. She'd had a fight with her father and it was cold out and the boy had said that he was fine. She did the best sum that she could with the numbers that she had. If somebody put you back in there with her coat on and without anything that you know now then you'd do exactly the same thing. That's certain because you did.
 
 People will beat that girl for thirty years. If they saw somebody doing it to a real one on the street then they'd call for help.
 
-When I look at regret I don't think that it's there to punish anybody. It hurts because it's got something in its hand. It's a piece of information that got there late. *That mattered to you.* If she's thinking about the boats after all of this time then there's something about boats. If it's that she never told her brother that she was sorry then there's a phone. It only turns to poison if nobody ever takes the thing out of its hand. It'll just keep standing there and knocking.
+I don't think that regret's there in order to punish anybody. It hurts because it's got something in its hand and what it's holding is a piece of information that got there late which says that *this mattered to you.* If you're still thinking about the boats after all of this time then there's something about boats. If it's that you never told your brother that you were sorry then there's a phone. It only turns to poison when nobody ever takes the thing out of its hand and it keeps on standing there and knocking.
 
 ## Whose choice was it:
 
-*You made your bed. Everybody's life is a result of the choices that they made.*
+*Somebody might say that you made your bed. Everybody's life is a result of the choices that he made.*
 
-I'd want to go back over that list of turns with a pencil and put a mark next to all of the ones where there really was a road.
+I'd want to go back over that list of turns with a pencil and put a mark next to each one where there was a road.
 
-She didn't go to Lisbon. Why not? It was that her mother was sick and there wasn't anybody else to look after her because a nurse cost more than the house did. She didn't finish school since it was that or the rent. She stayed with him for eleven years because of the insurance. A great many of the things that people lie there regretting weren't choices. They were a man with a hand on their collar. Somebody'd taken out all of the doors but one and then written *her decision* on it.
+She didn't go to Lisbon because her mother was sick and a nurse cost more than the house did. She didn't finish school since it was that or the rent. For eleven years she stayed with him on account of the insurance. A great many of the things that people lie there regretting were never choices. Somebody had taken out all of the doors but one and then written *her decision* on it.
 
-I'm not saying that to be nice. It's just what's on the paper. There are people who had every road open and drove off a cliff laughing and they don't seem to lose any sleep. And there's a woman who's never once in her life done anything but look after somebody and she's up at three in the morning apologizing to a balcony. If anybody ought to be up then it's whoever decided that a sick old woman's care should cost a daughter her whole twenties.
+I'm not saying that to be nice because it's just what's on the paper. Some people have had every road open and drove off a cliff laughing and don't seem to lose any sleep. Meanwhile a woman who's hardly done anything in her life except look after somebody is up at three in the morning apologizing to a balcony. If anybody ought to be up then it's whoever decided that a sick old woman's care should cost a daughter her whole twenties.
 
-That's a kind of theft that nobody's got a word for. They take a person's *other lives.* When officials close a college or put a price on it or lock up a boy of seventeen for a bag of weed then they've gone in and pulled up a lot of roads that he'd have gotten to stand and wonder about. There's a deputy with a gun at the head of some of those. He isn't lying awake thinking about what he should have done. He's thinking that there wasn't ever any *left.*
+I'd call that a kind of theft and I don't know of a word for it. What gets taken are a person's *other lives.* When officials close a college or put a price on it or lock up a boy of seventeen for a bag of weed they've gone in and pulled up a lot of roads. He'll never even get to stand there and wonder what was at the end of any one of them. He isn't lying awake over what he should have done because as far as he could ever see there wasn't any *left.*
 
 ## Having her in:
 
-I'd quit chasing her off. She doesn't mean any harm. You could ask her in.
+I'd quit chasing her off since she doesn't mean any harm. You might ask her what she's got there that you haven't got.
 
-*What've you got there that I haven't got?* you could say. See what she tells you. It probably isn't Lisbon. *I've got mornings* she might say. *Nobody needs me until ten.* All right. That's something that you can work with. Could you get one? Could it be one a month? People have found out that the whole other life was really about wanting to be asked to dance or wanting to have clay on their hands and there's a class on Wednesdays in the basement of the Y.
+It probably isn't Lisbon. *I've got mornings* she might tell you. *Nobody needs me until ten.* That's something with which you can work. Could you get one of those? Could it be one a month? People have found out that the whole other life was about wanting to be asked to dance or wanting to have clay on their hands and there's a class on Wednesdays in the basement of the Y.
 
-Some of it can't be gotten. The baby can't. The knee can't. Then she's the one who you grieve with. You could light a candle for that one the same as you'd do for anybody. *I'd have liked to have been you.* Somebody might say that it's silly to cry over a person who never was and I'd say that she's been with you for thirty years which is longer than most.
+Some of it can't be gotten. The baby can't and neither can the knee. Then she's somebody with whom you grieve and you could light a candle for that one as you'd do for anybody. It isn't silly to cry over a person who never was. She's been with you for thirty years and that's longer than most.
 
-You could tell a friend about her. It's a wonderful thing to be told. *Who are you when you turned left?* Every one of them's got one. That quiet man from accounting was going to be a priest. I like to picture a woman of eighty-eight who'll tell anybody who asks that she once turned down a trapeze artist and there isn't anything sad in how she says it. She's kept him up there swinging for sixty-six years.
+You could also tell a friend about her and ask who his is. Every one of them's got one. That quiet man from accounting was going to be a priest and the woman who does your taxes had a place at a school for clowns. It's a very odd sort of introduction to be given to the person whom somebody isn't and I've got a feeling that you'd know him better afterward than if he'd told you about his job.
 
-And when you go back to the plate and the trash and the Tuesday then look around a minute before you scrape it. There's a drawing on the refrigerator. That's what's *here.* It's the only one of all of those lives where anybody ever really made you a drawing.
-
-She's looking in from the balcony. She'd give a good deal to see it up close.
+What I wouldn't do is to go on believing that she got the life and you got what was left over. All that she's ever had is a view. Nobody's ever been late to meet her or burned her toast or made her a drawing with the arms on wrong. If it's true that everybody's always looking over at the other balcony then she's looking at yours and I'd think about what she can see from there.
 
 ## Where the facts are from:
 
