@@ -55,8 +55,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (47 pages):
+### Added 25 December 2026 (48 pages):
 
+- [Round twenty-three: if somebody knocked tonight](the-ministers-cat-game/round-twenty-three-if-somebody-knocked-tonight.md): Round twenty-three: everybody finishes the sentence if somebody knocked tonight then I'd hope that it was blank. Half of the table is waiting for a knock and the other half is dreading one and one of them hasn't got anything to knock on.
 - [The baby isn't the only one she's singing to](general-reflections-part-two/the-baby-isnt-the-one-shes-singing-to.md): Lullabies from all over the world are full of falling cradles and absent fathers and wolves. This essay asks why anybody would sing such things to a baby and decides that the baby was only half of the audience.
 - [Your arm heard it before you did](general-reflections-part-two/your-arm-heard-it-before-you-did.md): Goosebumps are left over from when people had fur and they still turn up for certain music and certain sentences. This essay asks what the skin thinks is happening and why it's nearly always something that nobody could do alone.
 - [Nobody ever ate off of the good plates](general-reflections-part-two/nobody-ever-ate-off-of-the-good-plates.md): In a cupboard there are plates that are being saved for something and in the end they're sold at a yard sale without a scratch on them. This essay asks what day people think that they're waiting for and who taught them that it wouldn't be today.

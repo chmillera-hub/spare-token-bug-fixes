@@ -266,6 +266,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's the one who can't bear the four seconds:** what gets taken when somebody finishes your word.
 - **A friend would never have walked in and said 9:14:** what a read receipt leaves out.
 
+## Round twenty-three of the Minister's cat:
+
+- **One small noise is the best sound in the world for some of them and the worst for others:** it depends on what's been on the other side of the door before.
+- **A knock is a question:** it asks whether this place is yours and it makes a wall out of whatever it's done on.
+- **The frying pan:** a man who sleeps in a tent hung one up by a string because nobody can knock on nylon.
+- **A second lap on your feet:** you go outside and knock for somebody else in the way that she'd hoped for.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
