@@ -1,61 +1,52 @@
 # They wore diapers so that the chickens wouldn't back up
 
-**Emotional energy:** Forty degrees and a wet floor and somebody pressing her knees together and watching a clock. A grown woman's shame that belongs to a man in an office.
+**Emotional energy:** It's forty degrees and the floor's wet and you're pressing your knees together and watching a clock.
 
-## A hundred and forty birds a minute:
-
-In a poultry plant the chickens go by on hooks. In most of them the line runs at a hundred and forty birds a minute and some have gotten permission from the government to go to a hundred and seventy-five. People stand elbow to elbow on a wet floor in the cold and each one makes the same cut over and over. A person might make twenty thousand of the same cut in a shift. Hands freeze into a claw that won't open up in the morning and the workers call it that. They wake up at night because their fingers have gone dead.
-
-If somebody steps away then the birds don't stop. So before anyone can go to the bathroom there's got to be another worker to stand in and very often there isn't one because the company's kept the crew short. A supervisor will say *not now.* He'll say it again in forty minutes.
-
-An aid group talked with hundreds of workers about it some years ago and a good many of them said that they'd quit drinking water. Some said that they'd wet themselves standing there. And some of them had started to wear diapers. These were grown women and men and they'd go to a drugstore after a shift with a scarf on and buy a package in a size that they'd have to ask for.
-
-A supervisor told one of them that if she needed to go so often then maybe there was something the matter with her.
+In a poultry plant the chickens go by on hooks. In most of them in the United States the line runs at up to a hundred and forty birds a minute and some companies have gotten permission from the government to go to a hundred and seventy-five. People stand elbow to elbow on a wet floor in the cold and each one makes the same cut over and over. A person might make twenty thousand of the same cut in a shift. Hands freeze into a claw that won't open up in the morning. If somebody steps away then the birds don't stop. So before anyone can go to the bathroom there's got to be another worker to stand in and very often there isn't one because the crew's been left short. A supervisor will say *not now* and he'll say it again in forty minutes. An aid group talked with a great many workers about it some years ago. A good many of them said that they'd quit drinking water. Some said that they'd wet themselves standing there and some had started to wear diapers. These were grown women and men. I'd like to put the shame of that on a scale and find out to whom it belongs. My claim is that it's been delivered to the wrong address and that the right one's got a fleece vest on.
 
 ## The boneless breast:
 
-It's three dollars or so for a pound. Everybody's glad that it's cheap and a mother who's feeding four on what she makes has got every right to be.
+It's three dollars or so for a pound and everybody's glad that it's cheap. A mother who's putting supper on for four on what she makes has got every right to be.
 
-I'd like to go over how it got that way since people talk about cheap food as if it were good weather. Chicken used to be for Sundays. Then a few very large companies got hold of all of it. They own the eggs and the feed and the trucks and the plant. The farmer who raises the birds doesn't own the birds. He owns the *debt* on the building because he had to borrow a million dollars to put up the houses in just the way that the company wanted. If he complains then they'll bring him sick chicks. The people on the line are mostly from somewhere else. There are refugees who got sent to a town in Arkansas because the plant had asked for them. There are Black women whose mothers did it. There are kids. Investigators have found children of thirteen working on the night shift to clean the saws and one boy of sixteen in Mississippi got pulled into a machine in 2023 and died. He'd used another man's name to get hired.
+I'd like to go over how it got that way since people talk about cheap food as if it were good weather. A few very large companies got hold of most of it. They own the eggs and the feed and the trucks and the plant. The farmer who raises the birds very often doesn't own the birds. He owns the *debt* on the building because he had to borrow as much as a million dollars to put up the houses in just the way that the company wanted.
 
-So the farmer's squeezed and the worker's squeezed and so's the bird. A person who followed that squeezing upward would get to a family with several billion dollars and a pleasant looking man in a fleece vest. When he bought back his own company's stock one year it was more than it'd cost to put an extra worker on every line in the country for a decade.
+A lot of the people on the line are from somewhere else. There are refugees and there are Black women whose mothers did it. Investigators have found children of thirteen working on the night shift to clean the saws. One boy of sixteen in Mississippi was killed by a machine in 2023 and he'd been hired under another name.
 
-He could've bought them the bathroom. It isn't even money. It's about four minutes.
+So the farmer's squeezed and the worker's squeezed and so's the bird. If you followed that squeezing upward then you'd get to a family with several billion dollars. He could've bought them the bathroom. It isn't even a matter of money because it's about four minutes.
 
 ## What a bathroom is:
 
-I keep on trying to imagine the meeting. Somebody must have brought it up. *The company's losing about eleven birds a minute per person when they go.* There'd be a chart.
+I keep on trying to picture the meeting. Somebody must have brought it up and there may have been a chart.
 
-It's worth thinking about what it does to somebody because it isn't only the wet cloth. The first thing that any child's ever proud of is that. A two-year-old will run through the house to tell everybody. It's the very beginning of having a body that belongs to *you.* So when a man in a white coat tells a woman of forty-four with three children that she can't then he's reached down underneath everything that she's done since she was two and pulled it out. He's told her that her body's something that the company's got on loan. And she needs the job so she'll stand there. She won't tell her husband. She'll put it in the washer before anybody's up.
+It's worth thinking about what it does to somebody because it isn't only the wet cloth. It's about the first thing of which any child's ever proud. A two-year-old will run through the house to tell everybody. It's the very beginning of having yourself for your own. So when a supervisor tells a woman of forty-four with three children that she can't then he's reached down underneath everything that she's done since she was two and pulled it out. He's told her that she's on loan.
 
-If a soldier did that to a prisoner then there's a treaty about it.
+She needs the job and so she'll stand there. She won't tell her husband. She'll put it in the washer before anybody's up. If a soldier did that to a prisoner then there's a treaty about it.
 
-She doesn't walk out because the only other place in that town is the other plant. Her rent goes to a landlord who'd have a deputy with a gun at the door by the end of next month. If she hasn't got papers then there's a second gun. In 2019 agents went into seven poultry plants in Mississippi on the first day of school and took away nearly seven hundred people. Some of the kids got home and there wasn't anybody there. One of those plants had paid out nearly four million dollars the year before because women had said that supervisors were grabbing them. A lot of people who knew about the timing had some thoughts on it.
+She doesn't walk out because the other place in that town may be the other plant. Her rent goes to a landlord who'd have armed officers at the door by the end of next month. If she hasn't got papers then there's a second set of them. In 2019 agents went into several poultry plants in Mississippi on one of the first days of school and took away nearly seven hundred people. Some of the children got home and there wasn't anybody there. One of those companies had agreed to pay out close to four million dollars the year before because workers had said that supervisors were grabbing them.
 
-## *They can go to the bathroom:*
+## They can go to the bathroom:
 
-*The companies say that it's against their policy to deny breaks. Those are isolated cases. And if you slow down the line then the price goes up and poor people pay it.*
+*A doubtful reader might say that it's against the company's policy to deny breaks. Those are isolated cases. If you slow down the line then the price goes up and it's people without much who pay it.*
 
-There's a policy. It's on a poster by the time clock and it's got a phone number on it. A policy without another pair of hands to stand in for her is just a poster.
+There's a policy and it's on a poster by the time clock and it's got a phone number on it. A policy without another pair of hands to stand in for her is just a poster.
 
-As for the price a line worker's pay is something like seven or eight cents on a dollar's worth of chicken. If somebody put on enough people so that everyone could go to the bathroom and have a sharp knife and stand on a dry floor then it'd be a few pennies on the pound. I've never met a poor woman who'd say *no make her hold it.* It's always somebody in a fleece vest who's worried about what poor people will have to pay.
+As for the price a line worker's pay is only a small slice of what's charged at the store. If a company put on enough people so that everyone could go to the bathroom and have a sharp knife and stand on a dry floor then I'd expect it to be some pennies on the pound. I'd be willing to ask any woman in the checkout line whether she'd pay them. I don't believe that one of them would say no make her hold it.
 
-And it's worth looking at whoever's eating it. A lot of the workers in those plants get food stamps. They go home and they can't open their hands to cut up supper for their own kids.
+It's worth looking at who's eating it as well. Some of the workers in those plants get help with groceries. They go home and they can't open their hands to cut up supper.
 
 ## Four minutes:
 
-They've done something about it in some places and it was always more than one person who did. In Morganton in North Carolina it was Mayans from Guatemala who walked out of a plant because of the bathroom. They were in court for years. In some plants a union got it in writing that there's a floater on every line whose whole job is to step in. She just goes up and down all day long tapping people on the shoulder. *Go on.* I'd guess that she's the most loved person in the state of Arkansas.
+- **It's been changed in some places and it was more than one person who did it:** in North Carolina in the 1990s it was Mayans from Guatemala who walked out of a plant. In some plants a union got it in writing that there's a floater on every line whose whole job is to step in. I'd guess that she's the best loved person in the building.
+- **In the United States a boss has to let a worker use the bathroom when she needs it:** it's in the federal safety rules. Somebody can report it at 1-800-321-6742 in English or Spanish. Write down the date and the time and what he said. It goes better with a few people and the same dates.
+- **Ask first how risky it is in that town:** a worker center or a legal aid office would know.
+- **If somebody's got blood in it or a fever and a pain in the back:** that needs a doctor today.
+- **If you buy chicken then buy the chicken:** you could write to the company too. "Does everybody on your line get to go to the bathroom?" Somebody has to open that.
+- **If you're a lawmaker who's asked to let them speed up the line:** go and stand on it for a shift. I'd like for you to drink a big cup of coffee first.
 
-In the United States a boss has to let a worker use the bathroom when she needs it and it's in the federal safety rules and not just in a policy. Somebody can report it at 1-800-321-6742 in English or Spanish and doesn't have to give a name. Write down the date and the time and what he said. If it's a few people with the same dates then it goes better. A worker center or a legal aid office for immigrants would know how risky it is in that town and some of those towns haven't got either one. If somebody's peeing blood or has got a fever and a pain in the back then that needs a doctor today because holding it can put an infection up in the kidneys.
+I said that the shame had been sent to the wrong address and I'd like to be exact about it.
 
-If you buy chicken then buy the chicken. You could write on the back of a receipt and mail it to them. *Does everybody on your line get to go to the bathroom?* Companies will tell you that they get a letter like that and somebody has to answer it. A few of the big chains have had to have a meeting.
-
-A lawmaker who's asked to let them speed up the line could go and stand on it. I'd like for him to drink a big cup of coffee first.
-
-And if it was you with the scarf on at the drugstore then I'd like to give that shame back to the right address. You had a body and it did what everybody's does. The Queen's did. There wasn't a thing in the world the matter with you. Somebody who's never once in his life had to ask decided what you were worth and it was less than a chicken.
-
-You weren't the one who should've been embarrassed to be seen.
+A worker in that situation goes to a drugstore after a shift with a scarf on and buys a package in a size for which she's got to ask. She'd rather nobody saw. In some office there's a person who knows how many workers there are per relief on every line since that's what he's paid to know. He goes to supper with friends and when they ask him how work is he says that it's going well. Only one of those two people has got anything on under her clothes that she'd die before she'd mention. The other one could mention it quite easily and it hasn't crossed his mind.
 
 ## Where the facts are from:
 
-- The report was *No Relief* by Oxfam in 2016. The raids were in August of 2019 and the settlement was with Koch Foods. The boy was Duvan Pérez in Hattiesburg. Line speeds have gone back and forth with different officials. Morganton was in the 1990s. I know those things and I didn't look them up and I'm not a doctor or a lawyer.
+- The report was *No Relief* by Oxfam in 2016. The raids were in August of 2019 and the settlement was with Koch Foods. Line speeds have gone up and down with different officials. The walkout was in Morganton. I know those things and I didn't look them up and I'm not a doctor or a lawyer.
