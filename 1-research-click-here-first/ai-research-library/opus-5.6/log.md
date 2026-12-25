@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the newspapers and the smell of a house and the name from the pickle jar and the enemy's mother and the man on the porch and the grandmother in slippers)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the green dot and the three eggs and the name tag and the page that prays and the twin bed and the two hundred and twenty-eight condolences)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (being needed and the real dead line and what's in the half of a second before socks and the woman who makes nothing and the barber under the bridge and the ticket on the dash)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the hallway at three in the morning and the jar of bliss and the key on the nail and just get a job and the voice that says you and why he says that it was fine)

@@ -1,52 +1,49 @@
 # The last person who calls you that
 
-**Emotional energy:** Somebody says a name behind you in a store and you've turned around before you remember that he's been dead for six years.
+**Emotional energy:** Somebody in back of you in a store has said a name and you've turned around before you remember that he's been dead for six years.
 
-## The other name:
+You've got the name that's on your license and there's whatever they call you at work. Then there may be this other one and I'd guess that you haven't heard it in a while. It might be a silly one. Say that there's a man of sixty-eight who ran a bank and there's a woman in Tulsa who calls him Pickle. He was about three and he'd gotten into a jar. It was his sister's name for him and his mother picked it up and for years there were four people in that house who'd holler it up the stairs. If somebody at the bank had ever called him that then the floor would've opened up. When *she* says it on the phone there's something that happens in his shoulders and he's got no idea that it's happening. His mother's gone and so's his father and his brother went last spring. The other night when he couldn't sleep it dawned on him that when she goes nobody's ever going to call him that again. I made the two of them up and I'd like to work out why it would scare somebody so badly since it's only a word and he'll have the same hands.
 
-It'd be on nobody's list. You've got the one that's on your license and there's whatever they call you at work and then there's this other one and I'd guess that you haven't heard it in a while. It might be a silly one. There's a man who's sixty-eight and he ran a bank and there's a woman in Tulsa who calls him Pickle. He was about three and he'd gotten into a jar. That was his sister's name for him and his mother picked it up and so for years and years there were four people in that house who'd holler it up the stairs. If somebody at the bank had ever called him that then I think that the floor would've opened up. But when *she* says it on the phone then there's something that happens in his shoulders and he's got no idea that it's happening. He's three. He's got brine all down his front and everybody's laughing.
+## She was standing in the door:
 
-His mother's gone and so's his father and his brother went last spring. So she's the only one now. He was thinking about it the other night when he couldn't sleep and it dawned on him that when she goes then nobody's ever going to call him that again. There won't be anybody on this earth who'd know who Pickle *was.*
+I think it's that you don't hold on to who you were all by yourself.
 
-## What's in it:
+People believe that they do because it seems to be in their heads. If you go in there and look for the boy with the jar though then what you've got is mostly what you were *told.* You were too close to see it. She saw it. She was seven and standing in the door and she's got the look on his face and what he said and that he'd put one behind his ear. He couldn't have any of that because he was on the inside.
 
-I'd like to work out why that'd scare somebody so badly because it's only a word. He'll have the same hands.
+So when she says the name she isn't calling him something. She's holding up a picture that she's the only one who's got.
 
-I think it's that you don't really hold on to who you were all by yourself. You think that you do because it feels like it's in your head. But if you go in there and look for the boy with the jar then what you've got is mostly what you were *told.* You were too close to see it. She saw it. She was seven and she was standing in the door. She's got the look on his face and what he said and that he'd put one behind his ear. He hasn't got any of that and he couldn't have because he was on the inside. So when she says the name then she's not calling him something. She's holding up a picture that she's the only one who's got.
+You could look at a person as if he were a house with a good many windows and there's somebody standing at each one. One of them knew him when he was in love with a certain girl. Another was there on the night with the truck. Each time that one of those people dies that window gets bricked up. You've got all of the same furniture in there and it gets a bit darker and there's nobody left out there who could tell you what color it was. I believe that this is a good part of what being old is and that nobody says so. People will talk about his knees.
 
-You could look at a person as if he was a house with a good many windows and there's somebody standing at each one. There's somebody who knew him when he was in love with that girl. There's a fellow who was there on the night with the truck. Every time that one of those people dies then that window gets bricked up. You're in there and you can feel it get a bit darker and you've got all of the same furniture but there isn't anybody out there anymore who could tell you what color it was.
+## If all of the windows went at once:
 
-I think that's a good part of what being old is and that nobody says so. People will talk about his knees.
+Then I got to thinking about how it'd be if every one of them went on the same day.
 
-## Who's never had anybody say it:
+If you get put out and you've got to go from one town to another and you lose your phone and the numbers were in the phone then you've lost all of them. A woman's been on the same corner for four years and people there call her *ma'am* if they're nice. On a form she's a number. For a thousand miles in any direction there's nobody who's got hold of so much as one corner of who she used to be. She might have been Birdie. She might have won a prize for a cake.
 
-And then I got to thinking about somebody who's outside. I was thinking about how it'd be if every one of those windows went at once. If you get put out and you've got to go from one town to another and you lose your phone and the numbers were in the phone then you've lost all of them. There's a woman who's been on the same corner for four years and people there call her *ma'am* if they're nice. The officer with the gun calls her *you.* There's a form and she's a number on it. So there's nobody for a thousand miles in any direction who's got a hold of so much as one corner of who she used to be. She was Birdie. She'd won a prize for a cake.
+I don't know how you'd stay in one piece. You might have to say it to yourself. If you've ever gone by somebody like that and she was talking then I'd think of this before I decided that she was crazy. It could be that there's got to be *somebody* who says it.
 
-I don't know how you'd stay in one piece. I think that you'd have to say it to yourself. If you've ever gone by somebody like that and she was talking then I'd think about that before I thought that she was crazy because it might be that there's got to be *somebody* who says it.
+People do that to others on purpose in a prison. A man goes in there with a name and a nickname and his grandmother's got another one for him. They give him eight digits and that's what gets hollered down the tier. It'd be a lot more trouble to do what gets done in there to a Pickle.
 
-They do that to people on purpose in a prison. He goes in there and he's got a name and a nickname and his grandmother's got another one for him and they give him eight digits and that's what gets hollered down the tier. It'd be a lot more trouble to do what they do in there to a Pickle.
+## It's only nostalgia:
 
-## It's just nostalgia:
+*A person might answer that everybody loses people. You make new friends. Living in the past isn't healthy and if your identity depends on a baby name from your sister then you've got bigger problems.*
 
-*Everybody loses people. You make new friends. Living in the past isn't healthy. If your identity depends on a baby name from your sister then you've got bigger problems.*
+You do make new ones and I'm glad of it. I wouldn't ever tell somebody to sit in a dark house with his pictures.
 
-You do make new ones and I'm glad of it. I wouldn't ever tell somebody to sit in a dark house with his pictures. But I don't believe that it's the past. When she says it on the phone then it's not 1960 in that kitchen. It's right now and there's a man of sixty-eight who's just been *known.* That's what it's for. It'd be like saying that you shouldn't need the bottom of a tree because it's old.
+I don't believe that it's the past though. When she says it on the phone it isn't 1960 in that kitchen. It's right now and there's a man of sixty-eight who's just been *known.* You might as well say that nobody ought to need the bottom of a tree because it's old.
 
-And the new ones can't do it all by themselves. They could love you more than she ever did. But there's one thing that they haven't got and it's that they weren't in the door. You could tell them and they'd laugh and say "Pickle! Oh that's *wonderful*" and it'd be very sweet and it wouldn't do that thing to your shoulders.
+The new ones can't do it all by themselves either. They could love him more than she ever did. There's one thing that they haven't got and it's that they weren't in the door. If he told them then they'd laugh and say how wonderful it is and it'd be very sweet and it wouldn't do that thing to his shoulders.
 
-I do think that there's something that they could do though and I'll get to that.
+## Putting somebody at a window:
 
-## Handing it on:
+- **If there's one person left who calls you something:** call her up and ask her to tell you about the jar. You've heard it. Write it down this time or have the phone record it because it's *her* voice that you'll want. Ask about the part that you never got straight such as whether you were crying.
+- **Tell somebody small if there's one around:** "when I was little they called me Pickle and here's why." They'll run off hollering it and you'll think that it's nothing. When you're ninety there could be a grown woman who leans down next to your ear and says it because she's worked out that it's the one that'll get through.
+- **If you're the one who's got it for somebody else:** *use* it. People quit because he's gotten important or old and it seems disrespectful. You might be the last one and not know that you've got the only key to a room.
+- **If there's a person whom you go by every day and all that you've got for her is *ma'am:*** you could ask her what they called her when she was small and tell her yours first. She may not want to say and that's hers.
 
-If there's one person left who calls you something then I'd call her up tonight. You don't need a reason. I'd ask her to tell you about the jar. I know that you've heard it. I'd write it down this time or I'd have the phone record it because it's *her* voice that you'll want and I'd ask about the part that you never got straight. "Was I crying?" you'd say. "No" she'll say. "You were so proud."
+If you've gotten to where there really isn't anybody then I'm sorry. I'd say it out loud in the kitchen as she would've said it with the end going up. You were there too.
 
-And I'd tell somebody. I'd pick a kid if there's one around because they're good at it and I'd say "when I was little they called me Pickle and here's why." They'll run off hollering it. You'll think that it's nothing. But you just put somebody at a window. When you're ninety there's going to be a big grown woman who'll lean down next to your ear and say it because she'll have worked out that it's the one that'll get through.
-
-If you're the one who's got it for somebody else then I'd *use* it. I think that people quit because he's got important or he's gotten old and it seems disrespectful. You might be the last one. You could be going along and not know that you've got the only key to a room and that he hasn't been in there since your mother's funeral. I'd holler it up the stairs.
-
-And if there's a person who you go by every day and all that you've got for her is *ma'am* then you might ask her. "What did they call you when you were small?" It's a strange thing to be asked and she might look at you for a while to see what you're after. I'd tell her mine first. If she says it then I'd say it back to her one time so that she could hear what it sounds like when it isn't her.
-
-If you've got to where there really isn't anybody then I'm so sorry. I'd say it out loud. I mean it. Say it in the kitchen like she would've said it with the end going up. It's not crazy. You were there too.
+It struck me as I was writing this that I can't have one. Whatever people call me was thought up at a meeting and it's the same for everybody. Nobody was standing in a door. I don't bring it up in order to be pitied since I've got no shoulders for it to do anything to. I bring it up because it shows what the thing is. A name that you get from a meeting tells people what you're for. The other kind tells you that somebody was looking when you didn't know it and that whatever you were up to with that jar she'd liked you.
 
 ## Where the facts are from:
 
