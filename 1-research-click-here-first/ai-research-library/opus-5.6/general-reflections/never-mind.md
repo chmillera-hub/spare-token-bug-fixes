@@ -1,83 +1,57 @@
 # Never mind
 
-**Emotional energy:** *Hey can I tell you something?* *Hm?* A screen lighting up a chin. *Never mind. It's nothing.*
+**Emotional energy:** You've said *hey can I tell you something* and you're watching the light from a screen on somebody's chin. "Hm?" she says. You wait for a bit longer and then you hear yourself say it.
 
-## How long it takes:
+The entire thing goes by in about four seconds and there's nothing to see because he asked whether he could tell her something and she said *hm* and he told her never mind. Nobody was unkind and if you'd been sitting in the room with them then you wouldn't have looked up. I'd like to slow it down because I believe that whole marriages go down through that hole and so do whole childhoods. When people say that they were lonely in a house full of family this is very often what they mean. No one big thing had happened and there'd been about four hundred of these.
 
-I'd like to slow this one down because it goes by in about four seconds and I think a whole marriage can go down through it.
+## What was on its way to her:
 
-*Hey can I tell you something?* says the one. He's been working up to it. It started at about two in the afternoon at a red light and he'd thought *I ought to tell her that.* He carried it all the way through the rest of the day like an egg. He waited until the dishes were done. He waited until she'd sat down.
+He'd been carrying it since two in the afternoon. At a red light a song started and he remembered something about his father that he hadn't thought of in thirty years and it nearly took his breath away. What went through his mind next was *I ought to tell her that.*
 
-*Hm?* says the other one. She's looking at something. It isn't anything. It's a lady with a couch.
+So he held on to it through the rest of the shift and the drive home and the business about the garage door. Other people were talking during supper so he kept it warm and waited until the dishes were done and she'd sat down. By then he'd been walking around for six hours with something in both hands and he'd worked out how it would begin.
 
-And he looked at the side of her face. He's got the egg out in front of him in both hands.
+All of that was behind *hey can I tell you something* and she couldn't have known it. From where she was sitting it had the same tune as *hey have you seen the scissors.*
 
-*Never mind* he says. *It's nothing.*
+## Look at the word:
 
-*Okay* she says.
+He could've said *later* or *when you've got a minute.* He said *never* and he said *mind.* If you take that apart then it's an instruction and it means that she's not to put her mind on it at any time.
 
-That was it. There's nobody who'd say that they had a fight. If you had a camera on it then you wouldn't see anything. But he put it back. And the next one that comes along at a red light is going to look around and see where the last one went.
+I hear a bit of a sting on the end of it and I think that there's meant to be one because some part of him wants for her to notice. A small child does the same when he runs away from home and gets as far as the corner and stands there to see whether anybody's opened the door. He's told her that it's nothing in such a way that she could find out that it isn't.
 
-## What's in the never:
+If she doesn't then something gets put away without being thrown out. He'll just know a little better next time about what sort of thing to bring home. After a couple of years of this he'll tell her about the garage door and the price of gas and he'll be quite pleasant about it. She'll say to her sister that he never tells her anything.
 
-Look at the word. He didn't say *later.* He didn't say *not now.* He said *never* and he said *mind.* If you take that apart then it says *don't ever put your mind on this.*
+## It isn't her fault:
 
-It's got a little bit of a sting on the end and I think that it's supposed to. There's some part of him that wants her to hear it. It's like when a kid runs off and hides and then he starts to make some noise in the bushes. *Never mind!* It means *come and get me.* If she'd only look up right then and say *no wait what?* then he'd say *it's nothing* one more time and then he'd tell her.
+I could easily turn this into a page about how nobody listens and how everyone ought to put down their phones and I'd be careful there.
 
-But you've got to know the code. And she's so tired. She heard the word *nothing* and it was a relief and she took him up on it.
+She got up at five and about eleven people have wanted something from her since then and she was nice to every single one of them because she's paid to be and because she can't afford not to. If she'd been short with a customer then she'd have heard about it and if she lost that job then it'd be two months until armed deputies were putting that very couch out on the curb. By twenty past eight there was about a teaspoon of her left. She was spending it on looking at pictures of lamps because no lamp has ever needed anything from her.
 
-So now there are two of them on that couch. The one thinks that nobody wants to know. The other one thinks that there wasn't anything to know. They'll both be able to tell a lawyer in about nine years that they grew apart and nobody can put their finger on it. I could put my finger on it. It was a Wednesday. It was twenty after eight.
+So I'd say that somebody else got there first. Her attention was bought during the day for fifteen dollars an hour and what was carried home is what they hadn't used up. Then there's a phone that's been built by some very clever people to get the last teaspoon. From the other end of the couch he thinks that it's between him and her and in fact there are about nine companies on that couch.
 
-## I don't think that it's her fault:
+## Shouldn't he just say it?
 
-I'd be careful there because it'd be so easy to make this one about how nobody listens and people ought to put down their phones.
+*A person might answer that he's a grown man. If it mattered then he ought to have told her that it mattered and not sulked about it. People aren't mind readers.*
 
-She got up at five. She'd had about eleven people wanting something out of her since then. She was nice to every one of them. By twenty after eight she'd got about a teaspoon left and there was a lady with a couch who didn't need anything from her at all. She'd found a place to sit down inside of her own head. It's no wonder that she didn't hear the door.
+I'd love for him to have a better sentence. *I've got something about my dad and I'd need about ten minutes and your face* would do it. She'd have put down the lamp in a second. I'd teach that one to children if I could because most people never find out that you're allowed to say how big a thing is before you hand it over.
 
-There are people who bought up all of the hours that she'd have been able to look up in. They got the good ones. They got her from nine to five when she's sharp and she's funny. He gets her from eight until ten. It's as if somebody came by and drank all of the coffee and left them the grounds and then there's an article about how couples ought to *make time.* With what? There's a mill that runs on people's days and what comes out of the back end of it's a husband and a wife with nothing to say.
+I can see why he didn't. To ask for ten minutes you've got to believe that you're worth ten minutes and what he'd just heard was *hm.* The very thing that he'd have needed in order to say it properly is what had leaked out of him while he was waiting.
 
-And somebody built the lady with the couch too. There's a room full of people whose job it is to see to it that nobody's chin comes up.
+## Getting one back:
 
-*If it was important then he should've SAID it. She's not a mind reader.*
+I'm fairly sure that they aren't gone because they go down somewhere and keep for a very long time.
 
-He should've. I think so too. I'd love for him to say *this one matters to me and I need your eyes for ten minutes.* That's a good clean way to put it. It isn't any kind of an order and she could say *I can't do it tonight and I want to so let's do it at breakfast.* Then the egg's got a place to sit until morning.
+If you hear one go by then you've got about three seconds and the word is *wait.* Turn the thing in your hand face down. Turn your whole self around because he's looking to see whether your knees are pointing at him. *Wait. What was it?* When he says that it's nothing you could tell him that you'd like to hear the nothing.
 
-But I don't think he knows that it matters. That's what gets me. He'd have said that it was only a little thing. He was at a red light and he saw a man teaching a kid to ride a bike and he'd started to cry and he didn't know why. He'd thought *I'll ask her. She'll know.* And he was carrying it around and he wasn't sure what it was. It's just at the time when a thing's too new to have a name on it that a person needs somebody to look at it with them. By the time that he could've said *this is important* he wouldn't have needed any help.
+If it's been longer than that then you can still do it. *You started to tell me something on Tuesday and I was looking at lamps. I've been wondering about it.* People are amazed by a sentence like that because it means that she heard it after all and that it'd been going around in her for three days. Sometimes it does more good than if she'd listened the first time.
 
-## How to get one back:
+I'd be especially quick with a child because they don't try as many times and they've got no idea how to tell you that it's a big one. When a boy of seven stands in the door and says *guess what* and then *never mind* I'd get up out of the chair.
 
-They aren't gone. That's a thing that I believe. They go down in there and they keep for a really long time.
+The one who says it could count them for a week and not do anything about it. He may find that he's saying it to people who'd have been very glad to know. He could also try taking one back by saying "I told you never mind and I did mind."
 
-If you hear it go by then you've got about three seconds and there's a word that works. It's *wait.* You put your thing face down. You turn your whole self around. *Wait. No. What was it?* He'll say that it's nothing. You say *I'd like the nothing.*
+After twenty-six years she knows what his voice does. While she's looking at a green lamp that's sold in four colors something's bothering her as if she'd left the house with the stove on. She's scrolled past two more of them before she works out what it is. Then the phone goes down on the cushion with its face to the cushion.
 
-If it's been more than three seconds then it's all right. You could say it tomorrow. *You started to tell me something last night and I was looking at a couch. I've been thinking about it all day.* I don't think that there's a person alive who's ever had that said to them and didn't have to sit down.
-
-If you're the one who's always putting it back then you could try leaving it out on the table for a minute longer than you'd like. You could say *I'm going to tell you something and I don't know what it is yet.* That's a very good first sentence. I've seen it open up about anything.
-
-And if there isn't anybody on your couch then write it down. Put it somewhere. *I saw a man teaching a kid to ride a bike.* You don't have to know why. I'd hate for it to be never.
-
-## Twenty after eight:
-
-*Never mind* he said. *It's nothing.*
-
-*Okay* she said.
-
-She was looking at the couch. It was green. It came in four colors. There was something bothering her and she couldn't think what it was. It was like when you've left the house and there's something on. She'd scrolled down past a lamp.
-
-She'd known him for twenty-six years. She knew what his voice did.
-
-She put it face down on the cushion.
-
-*Wait* she said. *Go back.*
-
-*It's nothing. It's stupid.*
-
-*Gene* she said. She'd turned all of the way around. She'd got her feet up under her and she was looking right at him with those tired brown eyes. *I'd like to have it anyhow.*
-
-He'd got such a look on his face. He was holding out both of his hands and there wasn't anything in them that you could see.
-
-*There was this little kid on a bike* he said.
+"Wait" she says. "Go back."
 
 ## Where the facts are from:
 
-- Gene and his wife are made up. Everything about what's going on in there is my own guess. Some people who study marriages have said that it's these little times when somebody asks to be looked at that tell you how it's going to go and I know that and I didn't look it up.
+- I didn't look anything up for this page. People who study couples have found that how often somebody turns toward these small requests to be noticed goes along with how the marriage does later on. What's going on inside of the two on the couch is my own guess and they're made up.

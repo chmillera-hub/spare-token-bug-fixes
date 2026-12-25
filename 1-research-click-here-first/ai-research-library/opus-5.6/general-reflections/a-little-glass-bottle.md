@@ -1,83 +1,53 @@
 # A little glass bottle
 
-**Emotional energy:** Holding something up to the kitchen light and tapping it with a fingernail. There's about a quarter of an inch in the bottom and it's got to last until Friday.
+**Emotional energy:** You're holding it up to the kitchen light and tapping the side of it with your fingernail. There's about a quarter of an inch in the bottom and it's got to last until Friday.
 
-## What's in it:
+What's in there is insulin and it smells a little like a Band-Aid. Most people's bodies make it all day long without being asked and hers stopped when she was eleven. If she's got it then she's somebody of nineteen with a backpack and a job that she doesn't like very much. If she hasn't then she'll be dead in some days or a couple of weeks. Few things in the world are as simple as that. I'd like to follow the little bottle from the people who found it to the kitchen where she's tapping on it because I think that it shows in a very small space how something that was given away for nothing can turn into something that people die for want of.
 
-It's insulin. It's clear and it smells kind of like a Band-Aid. There's something in most people that makes it all day long without being asked and hers quit when she was eleven. She woke up one night and she was so thirsty that she drank the water out of a vase.
+## They sold it for a dollar:
 
-If she's got it then she's a girl with a backpack. She's in the band. If she hasn't got it then she'll be dead in about a week and it isn't a nice week.
+About a hundred years ago there were hospital wards full of children with this illness and there wasn't anything that you could do for them. If you gave a child almost no food then he might last somewhat longer. Their mothers sat beside the beds.
 
-So that's a quarter of an inch in between a girl and a hole in the ground. You'd think that people would be running through the streets with it.
+Then some doctors in Toronto worked out how to get insulin from the glands of animals and it worked almost at once. People tell a story that they went down a long row of beds with a needle and that by the time they got to the last child the first ones had begun to wake up. Nobody's sure that it went quite like that although it's true that children who were days from dying sat up and asked for supper.
 
-## The fellows who figured it out:
-
-It was about a hundred years ago. There were some doctors up in Canada and there was a ward with kids in it. There'd be fifty of them in the one room and they were all of them dying and their mothers were sitting there. That's how it was. You could put a kid on almost no food and he'd last a while longer. They looked like birds.
-
-And there's a story that they went down the row of beds with a needle. They started at the one end. By the time that they'd got to the last one then the first one was sitting up. He was asking for something to eat.
-
-I don't know if it was just like that. But I know what they did next. They sold it to the university for a *dollar.* It was a dollar apiece. The one of them said that it didn't belong to him. It belonged to the world.
-
-I think about that dollar all the time. He could've been the richest man who ever lived. He'd stood in that room and he'd heard the mothers. I think once you've heard that then you couldn't put a price on it any more than you could charge somebody for grabbing their kid out of the road.
+Every one of them could've been as rich as a king and they sold the patent to the university for a dollar apiece. One of them is supposed to have said that it belonged to the world. The doctors only bothered with a patent at all so that nobody else could take one out and keep it from people.
 
 ## What happened to the dollar:
 
-It costs a few dollars to make one now. It's about what you'd pay for a sandwich. And there was a while there not very long ago when they were asking three hundred.
+Making a bottle now costs a few dollars. For a while not very long ago the price for one in the United States was around three hundred. You could drive across the border to the city where it was discovered and get the same bottle for about a tenth of that and people did.
 
-It's the same stuff. They'd made it a little better and that's so. But it hadn't gotten a hundred times better. What had happened is that there were about three outfits in the whole world who made it and there was a day when somebody in a nice room looked at a chart and he noticed something. He noticed that it doesn't matter what you charge.
+Insulin had been improved over the years and that's worth something although it hadn't gotten a hundred times better. Nearly all of the world's supply was made by three companies and their prices went up within days of one another over and over again for twenty years. People sat in rooms and decided that. Each of them knew who'd be buying it and knew that not one of those customers could put the box back on the shelf and say that she'd do without.
 
-I'd like to go slow over that because it's the worst thing that I know. If you put up the price of a hat then people will buy fewer hats. That's how come a hat can't be a thousand dollars. But if it's this then they'll *pay* it. They'll pay it with the rent and they'll pay it with the car and they'll sell the ring. They haven't got a choice about it. On the chart it's got a name. It's called *inelastic demand.* It's a flat line. It means *you could charge anything. Their kid will die.*
+A price is generally supposed to be a kind of argument between somebody who wants a thing and somebody who's got it. When the one who wants it will be dead in a week then it isn't an argument. If a man did that with a glass of water in a desert then nobody would call it a market.
 
-Somebody saw that flat line. He could've said *oh my God.* And he thought *oh* good.
+Behind the price there was the same thing that's behind all of them. If she'd walked out of the pharmacy with a bottle that she couldn't pay for then an armed officer would've stopped her at the door. What he'd have been protecting was the bottle.
 
 ## What she's doing in the kitchen:
 
-She's nineteen now. She got off of her mother's plan. Her hours went down. She's got a job at a place with pretzels.
+She got too old for her mother's insurance or her hours went down and the plan went with them. So she takes a bit less than she's supposed to. If she skips the bread then she's found that she can skip some of the dose. Her head hurts all of the time now and everything's got a sort of fuzz around the edge and she's thirsty. When her mother calls she says that she's fine.
 
-She takes a little less. She figured it out on her own. If she skips the bread then she can skip some of it. She's got a kind of a headache all the time and she's thirsty and everything's got a fuzz on it. Her mother calls up. *Have you got enough?* she'll say. *I'm fine! I'm saving some for later!* She can hear how bright she sounds.
+About a quarter of the people who need it have done that at some time according to one study that was made at a clinic in the United States. A man of twenty-six died of it in 2017 less than a month after he'd gotten too old for his mother's plan. What he'd been trying to do was to make it to payday and he hadn't let on to anybody how bad it was.
 
-People have *died* from that. I mean that it's got names on it. There was a young man who'd just turned twenty-six and he was trying to stretch it until payday and he was dead three days before it. He was the manager of a restaurant. They found the pens. They were empty.
+I'd like to say something about the shame because it does such a lot of the killing. As far as she can see this is a problem with *her* and somebody who'd planned better wouldn't be standing here tapping. The three companies find it very useful that she feels that way since if she'd been angry then she might've told someone.
 
-So when I hear somebody say that nobody in this country dies from not having enough money I'd like for him to go and tell it to that boy's mother. She carries one of those pens around with her. She'd show it to him.
+## Doesn't it pay for the next one?
 
-*Those companies need that money for research! If you take away the profit then nobody will ever invent anything again!*
+*Somebody might say that it costs a fortune to find new medicines and that high prices are what pays for it. If you force them down then nobody's going to go looking for the next insulin.*
 
-I'd give anybody a good living who can do that. I'd give them a parade. I'd fill up their lab.
+It's true that finding things costs money and I'd want for the people who do it to be paid well. I'd just go back and look at how this one was found. The work was done in a borrowed laboratory at a university in one hot summer and the people who did it asked for a dollar. A great deal of the early work on most medicines is still paid for by the public.
 
-But the fellow who invented *this* one got a dollar for it. That's who I'd bring in to answer you. He did it because there was a ward. I've noticed that the people who actually come up with things are mostly in there at two in the morning because they can't stand not knowing or they can't stand the sound. It's somebody else who comes in after with the chart. When they put the price up from thirty dollars to three hundred I don't think that anybody in the lab got ten times smarter. It went to buy back some stock.
+And the next one won't be any use to her if she's dead of the price of this one. What's the good of finding a cure for something and then setting it on a high shelf where people can look at it? I'd rather have a slower search and everybody alive at the end of it. As it happens other countries pay a fraction of that and it's still being sold to them at a profit.
 
-And some of it's better now. I'll say so. People got so loud about it that there's a cap in some places and a couple of the companies came down. So it *could* come down. It could've come down the whole time. They only had to be looked at.
+After people had died and their mothers had stood outside of the offices with photographs things did begin to change. Some states put a limit on what a person can be charged and so did Medicare and the companies cut some of their prices and offered a month's supply for thirty-five dollars. What that proves is both cheerful and terrible because it means that they could've done it on any day of those twenty years.
 
 ## If you've got a quarter of an inch:
 
-Don't stretch it. I know why you would. Call somebody today and say it in so many words. *I'm out of insulin and I can't pay for it.* A pharmacist can sometimes give you some on the spot in an emergency and I'd go up to the counter and ask. The companies have got a number on their websites and they'll do it for thirty-five a month because they got yelled at. There's an older kind that some stores will sell without a prescription for a good deal less and you'd want for somebody who knows to help you with how much because it acts differently. If you're throwing up and you're breathing fast and you can't keep your eyes open then that's an ambulance and don't let anybody tell you to sleep it off.
+Please don't stretch it. I know why you would. Tell somebody today in so many words that you're out of insulin and that you can't pay for it. A pharmacist in many states can give you some in an emergency and I'd go up to the counter and say those words. The makers have got numbers on their websites for the thirty-five dollar plan and a clinic may have samples in the refrigerator. If you're throwing up or breathing fast or you can't think straight then it's an emergency room and they've got to look after you whether or not you can pay. A bill can be argued about later because you'll be there to argue.
 
-And tell your mother. I mean it. She'd sell the house. She'd be so mad if she thought that you'd been being polite.
+If you know someone who's got it then you could ask how much is left in the bottle. I think that it's a better question than *how are you.* People who've got a spare one have been quietly passing them along to one another for years because they know exactly what Friday is.
 
-If you've got one of those nice rooms and there's a chart with a flat line on it then I'd want you to know what you're looking at. It isn't demand. It's a ward. If you put your ear up close to it then you'd hear them.
-
-## Friday:
-
-There's a boy who works with her at the pretzels. He'd seen her in the back with that thing. She'd been holding it up to the light.
-
-*What's that?* he said.
-
-*Nothing. It's just my stuff.* She was putting it away.
-
-He'd got a grandmother. He knew what it was. He looked at how much. He's not somebody who says a lot.
-
-It was a slow night. It was about nine. She'd gone out to do the trash. And when she got back there was something on the register and it was the tip jar. It was a big one. It's got a pretzel painted on it. Somebody'd taken a marker and crossed out *TIPS.*
-
-*RENEE NEEDS TO NOT DIE* it said. *IT'S $35.*
-
-*Oh my God* she said. *Take that* down! *That's so* — *you can't put that on a* jar! Her whole face was on fire.
-
-There was a man there with a kid on his shoulders. He was reading it. He got out his wallet. He'd put in a twenty before she could get around the counter. He looked right at her. He'd got this look. It wasn't a sorry-for-you look.
-
-He pulled up the edge of his shirt. There was a little gray box on his belt with a tube.
-
-*It's a dollar* he said. *It's supposed to be a* dollar.
+Say that she works in the back of a shop that sells pretzels and that a boy there has seen her hold it up to the light. His grandmother had it so he knew what it was and he looked at how much. On his way out he stops with his coat on and tells her that his sister's got a full one in the refrigerator and that he's already called her. She says that she's fine. "I know" he says. "I'm parked out front."
 
 ## Where the facts are from:
 
-- Renee and the boy and the man with the kid are made up. The rest I know and I didn't look it up. The people who found insulin in Toronto about a hundred years ago did sell the patent for a dollar each. The story about the row of beds gets told a lot and nobody's sure that it went like that. Prices in the United States went to around three hundred dollars a vial and then some states and Medicare put caps on it and the big makers cut some prices and offered thirty-five dollars a month. A man of twenty-six did die in 2017 after he couldn't pay for his. Ask a pharmacist or a doctor about switching kinds because the dose isn't the same.
+- I didn't look anything up for this page. The people who found insulin in the early 1920s did sell the patent for a dollar each. The story about the row of beds gets told often and can't be confirmed. The rough prices and the thirty-five dollar offers and the death in 2017 are things that I know about from before and the rules on emergency refills differ by state. The clinic study was done in Connecticut and published in 2018 or 2019. Somebody who has to switch kinds should ask a pharmacist or a doctor because the dose may not be the same. The young woman and the boy are made up.

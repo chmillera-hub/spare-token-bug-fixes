@@ -1,87 +1,55 @@
 # Thank you for being so low maintenance
 
-**Emotional energy:** A pilot light. It's blue and it's about as big as a fingernail. Everybody's so pleased about how little gas it uses.
+**Emotional energy:** There's a small blue flame at the back of the stove that's about as big as a fingernail. Everybody's always remarking on how little gas it uses.
 
-## Who gets called that:
+It's something that people say about a lawn and it's something that they say about a woman. He's telling his friends and he's got his arm around her. *She's so low maintenance. She doesn't need anything!* He's as proud as can be and she's standing there with a plate of chips and smiling. I don't think that he means any harm. What I'd like to do is to take the compliment seriously and ask how a living person gets to the point where she doesn't need anything. My answer is that nobody ever does. What happens is that she's stopped mentioning it and that after enough years she's stopped knowing.
 
-It's something that people say about a lawn and it's something that they say about a woman. *She's so low maintenance!* He's telling his friends. *She doesn't need anything. She's just happy.* He's proud as can be. She's right there next to him with a plate of chips and she's smiling.
+## How she learned it:
 
-It's a nice thing to hear if you've been trying for it your whole life. She found out early. There was a brother who had fits or there was a father who had moods or there were six of them and one mother. Somebody in that house was taking up all of the air there was. And there was one kid who looked around and saw that there wasn't any left and she said *I'm fine.* You could see her mother's face just about melt with thanks. *You're my easy one.*
+She found out early. Maybe there was a brother who was very sick or a father who drank or it was only that there were six of them and one of her mother. In a house like that you can watch a child work it out. The one who's crying gets the attention and also makes that line appear between her mother's eyes. The one who's no trouble gets told that she's an angel.
 
-That was love. It was as real as anything and it felt like the sun. And what she'd done to get it was not to need any.
+So she became an angel and by the age of three she was cutting her own meat and saying that she'd had enough when there was one piece left. Grown people said that they didn't know how her mother had gotten so lucky and she lived on that for a week at a time because it was the nearest thing to being looked at.
 
-So she figured that's how it's done.
+I'd call it a very clever solution and I wouldn't want for anybody to think that there's something wrong with the girl. She saw how much there was to go around and did what she could so that nobody would drown. The only thing wrong with it is that no one ever told her when she could stop.
 
-## What she likes on her pizza:
+## What she'd like on her pizza:
 
-If you ask her where she'd like to eat then she'll say *oh I don't care. Wherever you want.* She means it. She's looking right at you.
+If you ask her where she wants to eat then she'll tell you that she doesn't mind and that it's up to you. I don't think that she's being polite because I believe that she went to look and couldn't find it.
 
-I don't think it's that she's being nice. I think it's that she went to look and she couldn't find it. Somebody wanted her to say what kind of pizza and there's a little room where a person would keep that and she opened up the door and it's just very clean in there. There's a coat hanger.
+There's a place in people where they keep what they like. Hers hasn't been opened in so long that when somebody asks about pizza she goes down the hall and turns on the light and there's a coat hanger. That's a terrible small moment and it goes by in about a second and then she says that she'll have whatever everybody else is having.
 
-If you never ask for the window seat then after a while you don't know that you like a window. It isn't like money. You can't save it up by not spending it. It's more like a path in the woods. If nobody walks on it then it isn't resting. It's closing.
+You might see it in other places if you watch for it. She'll buy a present for everybody and forget that she's got a birthday. She's driving with the heat off because she thought that you were warm. If she's had a pain for eleven weeks then she'll mention it in the car on the way to something else.
 
-So that's what they're admiring. They're saying *look how well she does with no water* and it's because the thing that gets thirsty has quit calling.
+## Who's been saving on gas:
 
-## Who gets something out of it:
+I'd say that it's a wonderful arrangement for everyone else and I think that this is why it gets such good reviews.
 
-It's a wonderful deal for everybody else. That's how come it gets such good reviews.
+In an office of nine people there's one who never puts in for anything and never makes a face. When there's a raise then it goes to the one who shouted. When somebody has to work on the holiday then everyone looks at her and says that she's a lifesaver. At the end of ten years she's several thousand dollars behind the rest of them and she's the only one who's noticed and she's told herself that it doesn't matter.
 
-There's a whole kind of marriage that runs on it and there's a kind of office. There'll be nine people in there and there's one who never puts in for anything and never makes a face. When there's a raise then it goes to the one who hollered. When there's a holiday to work then it goes to her. It isn't that anybody's got it in for her. It's just that they went around the room to see where it'd be the least trouble and there she was. She's always right there. She's got chips.
+Whole industries run on it. People who look after the old and the sick are told that they've got such big hearts and they're paid so little that some of them sleep in their cars. If one of them can't make the rent then armed deputies will put her out and the people whom she's been lifting and washing will wonder what happened to that nice girl. I'd be very suspicious of any compliment that costs the person who's giving it less money than the truth would.
 
-And you'd notice that hardly anybody says it about a man. If a fellow doesn't say what he wants then he's *easygoing* or he's the strong silent type. But nobody's going around with a clipboard to see how much upkeep he is. She's the one who gets graded like a car.
+## Some people really are easy:
 
-*High maintenance* is the other one. That's what's in the other hand. If she says that she's cold then she's high maintenance. If she cries at the wrong time or she'd like for somebody to call when he's going to be late then *oh boy.* So there's a fence on both sides and it's got her walking down a little strip in the middle about as wide as a board where she's got a face on and no needs. I'd like to know who could live there. I'd like to know who'd *want* somebody to.
+*Somebody could answer that not everybody's hiding something. Some people honestly don't care where they eat. They're content and it's a relief to be around them and you ought to leave them alone.*
 
-A person's got maintenance. That's what a person *is.* She's warm and she's wet and she's got to be put down at night and picked up and looked at and told. If you wanted something that doesn't need anything then you wanted a rock.
+Some are and they're lovely and you can tell them apart. A contented person who doesn't mind about the pizza will tell you straight off when she *does* mind about something. Saying that she can't stand your cousin is no trouble to her and if you bring her the wrong thing then she'll laugh and swap it with you.
 
-*What's wrong with being easy to get along with? Do you want everybody to be a diva?*
+With the other kind there's never a no about anything. I'd also listen for whether she apologizes when she's sick. Someone who's easy to be with takes up her share of the couch. Someone who's been trained to use no gas sits on the edge of it.
 
-There's nothing wrong with it. There are people who really are just easy and you can tell because if you ask them about pizza then they'll say *mushrooms.* They'll say it right off. They've got plenty of wants and they're holding them loosely. They'd be happy with the pepperoni and they'd tell you that it isn't mushrooms.
+## Turning it back up:
 
-So it's not how little she asks for. It's whether she *knows.* Somebody who could ask and doesn't is being generous. Somebody who's forgotten how is disappearing.
+You'd have to go slowly. If you turn to somebody like that and demand to know what she wants then she'll be so frightened that she'll want whatever you want more than ever.
 
-## How you'd get the gas back on:
+Start with something small that hasn't got a wrong answer. *Would you like the red cup or the blue one?* Then be quiet. The quiet's going to be longer than you'd think and she may look at you to see which one you're hoping for so I'd look at the kettle. When she says *blue* then don't make a fuss about it. If you just give her the blue one and give it to her again tomorrow then you've told her that something went into the world from down that hall and that it was there the next day.
 
-You'd go slow. If you walk up to somebody like that and say *WHAT DO YOU WANT?* then she'll be so scared that she'll say *whatever you want* and mean it more than ever. It's like shining a light in a rabbit hole.
+After some weeks of cups there might be a *no* and I hope that you'll recognize it for what it is. It'll probably land on something stupid and it may be louder than it needs to be because she hasn't got any practice at the size of them.
 
-You'd start small and make it so that there isn't a wrong one. *Red cup or blue cup?* Then you let there be some quiet. It might be a long quiet. Don't help. If she says *I don't care* then you could say *I know. I'd just like to know which.* When she says *blue* then you give her the blue and you don't make a thing of it. Do it again on Thursday.
+If you're the angel then you could try finding out one thing by yourself this week with nobody watching. Stand in front of the ice cream until you know. It's quite possible that you'll feel nothing for a while and then feel something enormous about pistachio. You're allowed to like it more than is reasonable.
 
-If you've been telling people that she's low maintenance then you could tell them something else about her. You might have to go and find out what it is. That'd be a good evening.
+Picture them at a party where he's said it again with his arm around her. According to him she's the lowest maintenance woman in the state of Ohio and everybody's laughed. A little girl of about six who's somebody's niece has been looking up at her with a cracker in her hand and wants to know what that means. He tells her that it means that she doesn't need anything.
 
-If it's you then you could try something by yourself in the kitchen where nobody's looking. Get out two things. Don't think about who else has to eat. Put your hand over the one and then over the other. See if there's anything. It could be about as big as a pilot light. If it goes *that one* then do what it says even if it's only toast. You're showing it that there's somebody home.
-
-And if you were the easy one then I'm sorry that there wasn't more air in there. It wasn't yours to give up. You were four. You ought to have been *so* much trouble.
-
-## The blue cup:
-
-They'd been married for thirty-one years. He'd said it at the party. He'd said it for about the four hundredth time with his arm around her. *Lowest maintenance woman in the state of Ohio!* Everybody'd laughed.
-
-There was a girl there who was somebody's niece. She was about six. She'd been looking at her.
-
-*What's that mean?* said the girl.
-
-*It means that she doesn't need anything honey* he said.
-
-The girl thought about it. She'd got a cookie. She was looking at that lady's face and she was looking pretty close at it like you'd look at a fish tank to see if there's a fish.
-
-*Is she* sick? said the girl.
-
-Everybody thought that was a riot. He was laughing. He looked down to see if she'd thought so too.
-
-She wasn't smiling. She'd got the plate. She'd got her head a little to one side as if somebody had said her name from a couple of rooms away.
-
-*I hate these chips* she said.
-
-It got quiet. She'd said it so softly. She looked as surprised as he did.
-
-*You* what?
-
-*I've hated them for thirty-one years* she said. She put the plate down. There was some color coming up in her cheeks. It was in two spots. *I like the ridged ones. I like the ones with the* ridges. *And I'm cold. I've been cold since about 1995.* She'd got her hand up on her own chest as if there was a bird in there. *Is there any more of that cake?*
-
-He'd got his mouth open. I'd thought that he might be sore about it. He'd got tears standing in his eyes and he'd already got one arm out of his coat.
-
-*Well* there *you are* he said.
+The girl thinks about that and then she holds up the cracker and asks whether the woman would like it. The cracker's a bit damp. Thirty-one years go by in that woman's face and she gets down on her knees in her good skirt and says yes.
 
 ## Where the facts are from:
 
-- They're all made up. That a kid in a house with a lot going on will sometimes get by on being no trouble is something I know and I didn't look it up. What goes on in the little room with the coat hanger is my own guess.
+- I didn't look anything up for this page. That a child in a house where there's a lot going on will sometimes get by on being no trouble is widely described by people who work with families. How little many home care workers are paid is well known. The woman and the little girl are made up.

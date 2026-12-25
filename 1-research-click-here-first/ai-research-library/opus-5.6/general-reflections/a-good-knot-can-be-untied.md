@@ -1,105 +1,45 @@
 # A good knot can be untied
 
-**Emotional energy:** A rope that's holding a whole boat against the wind. Then a thumb pushes on one little bend and it falls open like a hand.
+**Emotional energy:** There's a rope that's been holding a whole boat against the wind all night. You put your thumb on one little bend in the back of it and push and it falls open like a hand.
 
-## What a sailor'd tell you:
+There's a famous book of knots with nearly four thousand of them in it and it took a man eleven years. If you read what sailors have to say on the subject then you'll find that a good one's got to do two things. Everybody knows the first which is that it has to hold. When you're up on a mast in the dark with your weight on a rope you don't want for it to have an opinion. The second one gets left out by people who don't sail. You've got to be able to undo it. A knot that jams is a bad knot however strong it is because one day the boat will be going down and somebody will have to get loose in four seconds. I'd say that people have remembered the first rule about their ties to one another and forgotten the second and that it's cost some of them their lives.
 
-There's a big book of knots. There are about four thousand of them in there and a man spent eleven years on it. If you read what he's got to say then you'll find out that there are two things that a good one's got to do.
+## *Nothing could ever pull them apart:*
 
-It's got to hold. Everybody knows that. You're up on a mast in the dark and it's blowing and you've got your life on it. It can't slip.
+People talk about tying the knot and about bonds and being attached. When they'd like to say that a marriage is a good one they say that nothing could ever pull those two apart. They mean it kindly. A sailor would want to walk around and have a look at the back of it.
 
-And it's got to come *undone.* That's the part that I hadn't thought about. When you want it off then it's got to let go easily even if it's been wet and even if it's had a ship hanging on it all night. They've got a name for it when it won't. They say that it's *jammed.* Nobody's proud of that. If you've got a jammed knot in a squall then you're down there with a knife sawing through a good rope and you might be too late.
+Think of two couples who've each been married for thirty years. In the first one she's never had any money of her own and he's always known where she was. If you asked her whether she'd ever thought of going then she'd laugh and look over at him first. In the second one each of them has got a bank account and a friend with a spare room. They had a bad year in 2009 and one of them went and stayed at the friend's for three weeks and then walked back in on a Sunday with some oranges.
 
-There's one called a bowline and they call it the king. It's a loop. You could hang a truck on it. And when you're done then there's a spot on the back and you push it with your thumb and it falls right open. It holds *because* of the pull. When there's no pull then it's got nothing to say. You're free to go.
+From the road both of those look the same and you could put the same card on the mantel. In one of them nobody can leave. In the other one either of them could've gone on any day of the past eleven thousand and each of them got up and stayed. I'd say that only the second is a knot. The other's a snarl.
 
-There's another kind and it's the easiest one in the world to tie. You see it all the time. It holds just fine and then the more you pull the tighter it gets and it goes right on getting tighter. That's a noose.
+## The kind that tightens when you pull:
 
-So they both hold. I'd like for everybody to know the difference.
+There's a sort of a tie that does nothing at all until you move. A job pays for somebody's training and if she leaves within three years then she owes them twenty-two thousand dollars. A gym lets you join in nine seconds with your thumb and to get out you've got to send a letter to another state. There's a church where you're welcome for as long as you agree and if you stop agreeing then your own mother won't answer the phone.
 
-## Two people and a piece of rope:
+You can test for it without knowing anything about the people involved. Just ask what would happen to someone if she quietly stood up. If the answer's that everyone would be sad then it's a good knot. If the answer's that she'd lose her children or her roof or her medicine then somebody has tied her down and is calling it love or loyalty.
 
-People talk about *tying the knot.* They talk about *bonds* and *ties* and being *attached.* And when they want to say that it's a good one they'll say *nothing could ever pull them apart!* They mean it kindly. There's a card with some calls on it.
+A great deal of what gets called stability is that. The strongest rope in most people's lives is that they've got to have somewhere to sleep. A woman who's being hurt looks at what an apartment costs and stays. If she goes and can't pay then sheriff's deputies with guns will put her out of the next place too. So he doesn't have to lock the door. It's already been done for him by people who've never met either of them and who set the rent.
 
-I always wonder what a sailor would say. He'd want to see the back of it.
+## Doesn't it make people careless?
 
-There's a pair that I'm thinking of. They've been together for forty years. She could've gone. She had her own money and she'd got a sister with a spare room and he told her on the day that they got married *if you ever need to go then I'll drive you.* There's been some weather. There was the year with the boy. If you'd seen the strain on that rope then you wouldn't have given a nickel for it. And it held. It held the *best* when it was blowing the worst. There's a spot on the back and they both know where it is. Neither one of them's ever pushed on it.
+*A reader might say that if it's easy to leave then everybody will leave. People need to be held to things sometimes. The whole point of a promise is that you can't get out of it when you feel like it.*
 
-And there's another pair and they've got forty years in too. He'd got her name off of the bank. She'd tried it once and he found her. Each time that she pulled it got tighter. She learned to hold very still. They got a plaque from the church.
+There's something in that and I wouldn't wave it off. Anybody who's stuck with something through a bad stretch knows that there were nights when she'd have gone if there'd been a bus. It's good that there wasn't one at two in the morning.
 
-From across the street you couldn't tell which was which. You'd say *isn't that wonderful. Forty years.*
+A bowline's got an answer to it. You can't undo one while there's weight on it. The load has to be off for a moment and then you can push on the back of it with your thumb. So it's never going to fall open in a storm by accident. You've got to be standing still and mean it. That's how I'd like for a promise to work. It holds when things are pulling and it doesn't let go because of a mood and if after thinking about it in good weather you've got to be out then you can.
 
-It isn't how long and it isn't how strong. You could only find out if you went around in back and saw if there's a place for a thumb.
+As for everyone leaving I'd look at who stays when they're free to. People will put up with an astonishing amount from somebody whom they've chosen. They get restless when they're tied. I've noticed that a dog that's been allowed off the leash tends to stay nearer than one who hasn't.
 
-## It's not only wedding rings:
+## Leaving a place for the thumb:
 
-I started turning things over to look.
+If you love somebody then you could show her where the bend is. It's best to do it when everything's calm. *If you ever wanted to go then here's the account number and here's how you'd do it. I'd cry my eyes out and I'd carry your boxes.* You could say something like it to a wife or a grown child or to somebody who works for you. It sounds as if you're inviting her to leave. What I'd expect is that she'll lean on it with her whole weight for the first time.
 
-There's a job where they paid for her training and if she leaves before three years then she owes them twenty-two thousand dollars. That's a rope that tightens when you pull.
+Anybody who's got a say over a lease or a contract or a membership could read it from the back and find out what happens to a person who's had enough. Whatever took nine seconds to get into ought to take about nine to get out of.
 
-There's a phone plan. There's a gym. You can sign up in about nine seconds with your thumb and to get out you've got to send a letter to Delaware.
+Somebody who's in one of the other kind shouldn't pull on it where he can see. It'll tighten. Loosen it from behind and a bit at a time with somebody on the outside who knows. In the United States there's a line at 1-800-799-7233 for people who are being hurt at home and they're good at working out which bend to push on. You could look at their website from a phone that isn't yours.
 
-There's a church where you're as welcome as can be. *It's a family here!* And if you quit then your own mother's not allowed to have lunch with you.
-
-There's a friend who says *you're the only one I've got.* You can feel it take up the slack.
-
-And there's a whole country where people say that they love it so much and there's a wall and it's got the guns pointing *in.*
-
-You could always tell one from the other by asking the same thing. *What happens to me if I'd like to go?* If somebody says *well I'd miss you like anything and here's your hat* then you could hang a truck on that. If he says *why would you even ASK that?* then I'd feel around for my knife.
-
-*If it's that easy to get out of then what's the point? Commitment MEANS that you can't just leave when it gets rough!*
-
-I thought about that for a good while because there's something true in it. Somebody who's gone at the first gust isn't any use. You couldn't moor a duck to that.
-
-But look at the bowline. It doesn't slip when it's blowing. It holds *tighter.* What makes it hold is the load that's on it and how the rope's laid against itself. It isn't that somebody glued it. You can have one that'll go through a hurricane and it'll open up in your hand on a calm day.
-
-I think that's what people mean when they say it right. *I'm here in the storm because I'm wrapped around you and you're wrapped around me.* It isn't *I'm here because I can't get my foot out.* The first one's a promise. You've got to make it over again every morning and it'd be no good if you couldn't break it. A promise that you can't break isn't a promise. It's a cage and there's a nice card on it.
-
-I'd go further. I'd say that you can't really hold on to somebody with a jammed one. You've got their *leg.*
-
-## Tying one:
-
-If you love somebody then you could leave a spot for their thumb. Put it where they can reach it. You could say so out loud when it's calm. *If you ever wanted to go then here's how. Here's the money. I'd cry my eyes out and I'd carry your boxes.* Say it to your wife. Say it to your grown kid. You'd be surprised at how they'll lean on it once they know.
-
-And if you're the one with something around your ankle and it gets tighter when you move then quit yanking on it. That's what it's made for. You want to get some slack first. You'd do it quietly. You'd get a little bit of money and somebody who knows and you'd pick your day. In the United States there's 1-800-799-7233 and they've gotten a whole lot of people out of a whole lot of ropes and they know that kind by heart.
-
-If you're a person who's never had anybody tie on to you at all and you've just been drifting out there then all of this probably sounds pretty good either way. *I'd take the noose* you might be thinking. I've heard somebody say so. I'd like to ask you not to. You're not a boat that nobody wanted. There've been a lot of folks who took the first rope that got thrown because the water was so cold. It wasn't dumb. They were cold. There ought to be a dock that you could hold on to for free while you look at who's got what in their hand.
-
-If you're holding one end of something and you've just had a funny feeling then go around in back. See if there's a place for a thumb. If there isn't then you could make one. You're the one who tied it. I'd do it tonight while it isn't blowing.
-
-## On the dock:
-
-There was an old man who was teaching a girl. She was eight and she had her tongue out.
-
-*The rabbit comes up out of the hole* he said. *He goes around the tree. He goes back down the hole.*
-
-She pulled on it. It was all right. It was lumpy.
-
-*Is it strong?*
-
-*Hang on to it* he said. He leaned back with his whole weight and he had about two hundred and twenty pounds. She'd got it hooked over a post. It creaked. It didn't give an inch.
-
-*It HOLDS!* yelled the girl.
-
-*It does* said the old man. *Now see if it's any good.*
-
-*You just did that.*
-
-*No* he said. He sat down next to her on the boards. *That's only the half of it. I said that it's strong. I want to see if it's any* good. He took her thumb. He put it on the back of it on a certain little bend.
-
-*Push* he said.
-
-It fell open. It just lay there in her hand. It was only a rope.
-
-She looked at it for the longest time.
-
-*It could've done that the whole* time? she said.
-
-*Yep.*
-
-*And it didn't?*
-
-*No* he said. He was looking out at the boats. He'd been married for fifty-one years. She'd be up at the house. She'd have the light on. *It didn't want to.*
+An old man was teaching a girl of eight to tie a bowline on a dock and she had her tongue out. She pulled on it and it was all right and a bit lumpy. He leaned back with his full two hundred and twenty pounds and it held. "Is it a good one?" she asked him. He told her that he didn't know yet and handed it back. "Now let me go" he said.
 
 ## Where the facts are from:
 
-- The book's by Clifford Ashley and it came out in 1944 and it's got something close to four thousand knots in it and took him about eleven years. Sailors really do say that a knot's got to come undone and a bowline really does open when you push on the back of it. It can shake loose if there's no load on it so climbers will back it up. Some jobs really do make people pay back their training if they quit and some states have started to stop that. I know those things and I didn't look them up. The two pairs and the girl on the dock are made up.
+- I didn't look anything up for this page. The book of knots was put together by a man named Ashley and was published in 1944. Climbers back up a bowline because it can shake loose when there's no load on it. Some employers do make people repay training costs if they leave and some states have begun to limit that. The couples and the girl on the dock are made up.

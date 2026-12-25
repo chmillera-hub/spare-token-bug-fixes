@@ -1,95 +1,59 @@
 # Peace and quiet aren't the same word
 
-**Emotional energy:** Two houses side by side at seven o'clock at night. You can't hear a thing out of the one. There's a racket coming out of the other. Somebody's got to pick which one to sleep in.
+**Emotional energy:** It's seven in the evening and the windows are up. One house on the street hasn't made a sound and there's a terrible racket from the one next to it and you've got to choose which of them to sleep in.
+
+People say the two words together so often that they've grown into one. *All I want is some peace and quiet.* I'd like to pull them apart because they mean very different things and because confusing them gets people hurt. Quiet's a fact about sound and you could measure it from the sidewalk with a machine. Peace is a fact about what happens to somebody when she says what's wrong. A place can have either of them without the other and a great many of the quietest places on earth are quiet for the same reason that a field goes silent when there's a hawk over it.
 
 ## Two houses:
 
-There's a white one and it's got a hedge. You could walk by it at supper and there's not a sound. The kids are at the table with their backs straight. Somebody asked for the salt. There's a clock. People on that street say *what a peaceful family.* They'd like to know how she does it.
+The white one's got a hedge. The children are at the table with their backs straight and somebody asks for the salt and you can hear a clock. People on that street say what a peaceful family it is and they'd love to know how she does it.
 
-And there's the one next door. Good Lord. Somebody's playing half of a trumpet. There are two of them having it out over whose turn it is and there's a man standing in the kitchen yelling *I'M NOT MAD I'M JUST LOUD.* There's a dog. A door slams and there's crying and then the same door opens and somebody's laughing. People have called about it.
+In the other house somebody's playing half of a trumpet. Two of them are fighting about whose turn it is and there's a door slamming and a child yells that she hates everybody. Somebody's laughing. The dog's got something that he shouldn't have. Then for no reason that you can make out from the road all of them are singing.
 
-I'd like to ask which one's got peace in it.
+If you'd like to know which of those has peace in it then drop a fork. In the second one nobody will even look up. In the white one every head lifts at once and then all of the eyes go to the same chair. That's all that you need to know about it. I'd rather sleep in the racket.
 
-Go up closer to the white one. Get right up under the window where the hedge is. Look at the little one's hands. They're under the table and she's got one of them holding on to the other one. She dropped her fork a minute ago and nobody breathed. Every single person in there is listening as loudly as they can. That's not peace. That's what a field sounds like when there's a hawk.
+## A way to tell:
 
-And in the other one somebody just told his father that he's *wrong.* He's fourteen. He said it right to his face with his mouth full. And there wasn't any quiet after that. There was just some more yelling and somebody passed the beans.
+If I had to say what peace is then I'd say that it's when anybody there could tell the truth about what's the matter and nothing would happen to her for it. It can be as loud as a train. There'll be crying in it and people who are furious with one another. Things go wrong there all the time and somebody says so and she's still got a bed that night.
 
-## So here's how you'd tell:
+Quiet by itself only tells you that nobody's talking. It could be because everyone's happy or asleep. It could also be because they've each worked out what it costs.
 
-If I had to say what peace is then I'd say it's when anybody in there could say what's the matter and nothing would happen to them for it.
-
-That's all. It could be as noisy as a train. It's got crying in it and it's got people who are furious. It isn't that there's nothing wrong. It's that you can *say* so and you'll still have a bed.
-
-And quiet's only that you can't hear anything. There are two ways to get it. It could be because everybody's all right. Or it could be because everybody found out what happens. They sound exactly the same from the sidewalk.
-
-You could find out in about one second. Drop a fork.
+So the question to ask about any place is never *is anybody complaining?* What you'd want to know is *what happened to the last person who did?* I'd ask it about a marriage and I'd ask it about a school or a nursing home. If nobody can think of anyone who ever did then I'd be more worried and not less.
 
 ## Who likes to mix them up:
 
-There's a kind of a person who's always calling for peace and I've learned to look at where he's standing.
+There's a certain kind of person who's always calling for peace and I've learned to look at where he's standing when he says it.
 
-There'll be some people in the street. They've been getting hurt for about thirty years and they've said so. They said so nicely. They wrote a letter. They came to the meeting and they had their three minutes. And now they're out there and they've got some pots and pans and they're making an unholy racket. And a man gets up in front of a flag and he says *I'm calling for peace.*
+Think of some people who've been getting hurt for about thirty years. They said so very nicely. They wrote a letter and they went to the meeting and each of them had three minutes. Now they're out in the street with some pots and pans and a man goes on television to say that what he wants is peace. He hadn't said a word about it in all of the years while they were being hurt because it was quiet. As far as he was concerned it had *been* peaceful.
 
-He never called for it last week. Last week there was a boy who got killed and there were people sleeping under a bridge and somebody's water was brown and it was all just as *quiet* as could be. He had a very nice week. So it wasn't the hurting that bothered him. It's that he could *hear* it.
+He'll send police officers with sticks and gas to restore it. By midnight the street's empty and he'll say that peace has returned. A tenant who organizes her building gets told that she's disturbing the peace and then she's put out by sheriff's deputies with guns and it's very quiet on that floor afterward. A great deal of what governments call peace is just this. It's the sound of people who've been shown what happens.
 
-I'd say that what he wants is his quiet back.
+There's an old complaint from somebody who'd watched an empire at work. He said that they make a desert and they call it peace. It's about nineteen hundred years old and I've never seen it improved on.
 
-I think that a lot of what gets called *order* is like that. *This used to be such a peaceful town.* I always want to know who for. There was somebody who had to be home before dark. There was somebody who took her black eye to church under a hat. It was peaceful like a graveyard's peaceful. It'd got plenty of people in it and nobody was making a fuss.
+## Isn't shouting just as bad?
 
-*So you're saying that people should just riot? That's not peace either! Somebody's going to get HURT!*
+*Another person could say that she grew up in a house where everybody screamed and that there wasn't anything peaceful about it. She'd have given her right arm for that white house and its clock.*
 
-I don't want anybody to get hurt. I mean anybody. I don't want one window broken over one person's head. If somebody picks up a rock then I'd go and stand in between and I'd ask them what they need. There isn't anything that you could get to by hurting somebody that's going to be what you wanted when you got there.
+I believe her and I'm not saying that noise is good. There's a kind of racket that's one person's anger filling up all of the rooms while everyone else is hiding under it. If you listen to that house carefully then you'll find that it's really a very quiet one with a single loud man in it.
 
-What I'm saying is that *loud* isn't the same as *hurt.* People have got them mixed up on purpose. A pot's a pot. Nobody ever died of a chant. You could have forty thousand people in the road who are hollering and crying and singing and sitting down so that nobody can get by and there's not one hand laid on anybody. That's got more peace in it than the white house ever had. It's the sound of a whole lot of people who quit holding on to their own hands under the table.
+What I liked about the other one was that *everybody* was making the noise. The smallest one in there could yell that she hates them all and then she got handed a plate. Somebody who needs less sound than that isn't wrong either. She may only want to live with people who can say *I didn't like that* in an ordinary voice and hear *all right* from the other end of the table. A house like that can be calm and you could drop a whole drawer of forks.
 
-## Inside of one person:
+## The one inside:
 
-I've been thinking that it works the same way in there.
+I think that it works in the same way in a person. Somebody will say that she's finally found some peace and I'm glad and I'd also like to go and stand under the window for a minute.
 
-Somebody'll say *I've finally found some peace.* And I'm glad and I'd kind of like to go up under the window and look. Sometimes it's so. Everything in there's allowed. She's got some sadness and it comes and goes and it's got a chair. She got mad on Tuesday. She isn't scared of any of it. It's a noisy old house and she sleeps like a log.
+Sometimes it's so. Everything's allowed in there. Her sadness has got a chair and she was angry on Tuesday and none of it frightens her. It's an old noisy house and she's at home in it.
 
-And sometimes it's that she's got them all sitting up straight. Nobody in there has said a word since about 2009. *I just don't let things bother me anymore.* It's so quiet. And there's something down under the table that's holding on to its own hand.
-
-You could tell by what happens when you drop a fork. If somebody cuts her off in traffic and she's got to pull over and shake then I'd say that it wasn't peace. It was a hawk.
-
-I wouldn't tell her that she's done it wrong. She got it quiet in there because one time it had to be. I'd just want for her to know that there's the other kind. It's messier. There's a trumpet.
+Other times it's the white one. She's got everything in there sitting up straight. She doesn't get upset any longer and she's let go of all of that. If you were to ask her about her brother then you'd see all of the eyes inside of her go to the same chair. I'd never pull at that because it may be how she's staying alive. I'd just not call it peace and I'd be around on the day when somebody in there drops something.
 
 ## If your house is very quiet:
 
-You could try a small fork. *I didn't like that.* Say it at supper about something that doesn't matter very much like the peas. See what everybody's face does. If somebody says *okay* and goes on eating then you've got a better house than you knew.
+You could try a small fork. Say at supper that you didn't care for the peas and watch what everybody's face does. If somebody says *more for me* then you've got a better house than you knew.
 
-If it isn't safe for you to drop one then you already know what you're living under and I wouldn't tell you to try it. I'd tell you that it isn't you. You're not too sensitive. There's a hawk. If you've got somebody that you could tell about it in some other house then go over there and be loud for an hour.
+If it isn't safe for you to drop one then you know already what you're living under and I wouldn't tell you to test it. I'd tell somebody outside of the hedge. If you're the chair that all of the eyes go to then you may be the last person to find out. Nobody's going to mention it. You could notice whether anyone's ever disagreed with you while you were tired. You could be the one who drops the fork and says "well listen to that" and laughs and picks it up by yourself.
 
-If you're the one that it goes quiet *for* then I'd think about that. When you walk in and the TV gets turned down then does anybody look glad? It might be a very long time since you've heard what your kids sound like. You could go and stand out by the hedge some night and just listen. You could ask. *Does anybody in here get scared of me?* And then whatever they say you've got to pass the beans.
-
-## Seven o'clock:
-
-It was summer and they'd got the windows up. There was that racket.
-
-She was nine. She lives in the white one. She'd been excused. She was in the side yard by the hedge and she'd got down on her stomach in the grass where there's a gap at the bottom. She does that. She'd lie there with her chin on her arms and listen to them like it was a ball game.
-
-*I HATE YOU!* somebody was yelling. *I HATE YOU YOU GOT IT ON MY* GOOD *ONE!*
-
-*I SAID I WAS SORRY!*
-
-*WELL I'M MAD ANYWAY!*
-
-*FINE! BE MAD! DO YOU WANT ANY OF THIS PIE?*
-
-It was a second.
-
-*YES* hollered the first one.
-
-The girl in the grass had both of her hands over her mouth. Her eyes were so round. It was the most wonderful thing that she'd ever heard in her life. You could say *that.* You could say it that loud. And there'd still be *pie.*
-
-The screen door banged. There was a woman on the back steps with a dish towel on her shoulder. She was fanning herself. She'd got a big wide face. She was looking at the hedge. She could see two sneakers.
-
-She didn't say anything about it. She only went back in. There was some clattering. And then she came out and she put a plate down on the bottom step on the side by the gap. It had a fork on it. She'd let it drop so that it clanked.
-
-*OOPS* said the woman as loud as anything.
-
-She waited to see if the shoes would move.
+There's a gap at the bottom of the hedge and a girl of nine from the white house lies on her stomach there on summer evenings with her chin on her arms. She listens to the people next door as if it were a ball game. The one with the trumpet's found out about her and he hasn't said anything. He's only started playing it nearer to the window.
 
 ## Where the facts are from:
 
-- Both of the houses are made up. What I say about fields and hawks is that birds and bugs often go quiet when there's something hunting and I know that and I didn't look it up. People who've studied it have found that movements without violence have worked more often than the ones with it and I know that and I didn't look that up either.
+- I didn't look anything up for this page. The line about making a desert and calling it peace was written by a Roman historian who put it into the mouth of a chief in Scotland. Birds and insects often do go quiet when something's hunting nearby. Both of the houses are made up.

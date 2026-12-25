@@ -1,93 +1,53 @@
 # The last two people who spoke it weren't speaking
 
-**Emotional energy:** A word that's the exact right word sitting on the tongue like a hot stone. There's one other person in the world who'd know what it means and he crosses the street.
+**Emotional energy:** There's a word that's exactly right sitting on your tongue like a hot stone. One other person in the world would know what it means and he crosses the street when he sees you.
 
-## Two old men:
+Some years ago a story went around the news about a village in Mexico. People there had been speaking a language since long before the Spanish arrived and it'd gotten down to two old men who lived near each other and weren't on speaking terms. The story turned out not to be quite so because there were more speakers than that and the two hadn't had that kind of a feud and somebody had used it to sell phones. Almost everyone who heard it believed it straight away though and I've wondered why. I think that it's because nearly everybody has been one of those two men. When two people who were close stop talking then a language does die and nobody writes it up.
 
-There's a story that went around the news some years ago. There was a village in Mexico and there was a language there that people had been speaking since before anybody'd thought of Spain. It'd gotten down to two. They were both old men. They lived in the same village. And the story was that they weren't talking to each other.
+## The one that you made together:
 
-It turned out that it wasn't quite so. There were some others who knew it and the feud got puffed up by an outfit that sells phones. I'm glad. But I can't get it out of my head because I think that there's a true one just like it and I think it's going on all over.
+I don't mean one with a dictionary. Any two people who've been close for long enough have made one. *Remember the woman with the ham* and they're both on the floor. One noise means that it's time to leave this party and one name is only ever used by her.
 
-Picture it. There's a word for the light that's on the hill right after the rain quits. There's a word for a cousin who's more like a brother and one for how your feet feel when you take off your shoes. There's a joke that's only funny in that. All of it's in there. There are nine thousand years of it. And it's in the heads of two old men and one of them's on his porch and he sees the other one go by with a bag of onions and he goes in and shuts the door.
+Nobody sat down to invent it because it built up like a path across a field from being walked on. Somebody else in the room couldn't follow it since it's got jokes in it that take eleven years to set up. If you tried to explain one of them to somebody then you'd watch it die in your hands and you'd have to say that you'd had to be there.
 
-It was about a goat. It might have been a goat. Neither one of them could tell you.
+It takes two to have one. When she's gone then you've still got every word and there's nowhere to use it. You'll be in a store and you'll see a very large ham and turn around.
 
-## Everybody's got one of those:
+## How the other kind goes:
 
-I don't mean something with a dictionary. I mean what two people make.
+Whole peoples lose their languages too and it very seldom happens by itself. Languages don't usually fade away like old wallpaper. Children were taken to boarding schools in this country and in Canada and Australia and they were hit for speaking the only words that they had. Their parents had been told what would happen if they hid them. Armed men went to get them. Fifty years later somebody's making a recording of an old woman because she's the last and people remark on how sad it is as if it had been the weather.
 
-If you've ever been close to somebody then you had a language. You had *remember the lady with the ham* and you'd both be on the floor. There was a noise that you'd make that meant *it's time to leave this party.* You had a name for him that nobody else in the world has got. You had forty years of half sentences. She'd say *it's like the* — and he'd say *no but worse* and they'd both know.
+A language can also be starved out. If you can't get a job in it or read a lease in it then a mother will decide not to teach it to her baby. Love's the reason that she'll do it since she's looked at who gets put out on the sidewalk and what language they were speaking when it happened.
 
-Nobody's ever written it down. There aren't any other speakers. There are *two.*
+I mention that next to the ham because I think that they're related. In both cases what's lost had existed only between people and so it can't be kept in a museum. A word that nobody will answer isn't a word any longer and it's only a sound that somebody's making.
 
-And then there's something about a will. There's something about what somebody said at the wedding. So here's a woman who's sixty-six and she's in the grocery store and she sees a lady with a ham. She turns around to say it. And there's nobody. She's standing there with her mouth open and a whole language in it.
+## What was the quarrel about?
 
-It's an awful kind of lonesome. It isn't that there's nobody to talk to. She could talk to anyone in that store. It's that there's only one person who'd *get* it and she's got his number and her thumb won't go.
+I always want to know that and in most families nobody can tell you. Perhaps it was a goat or a fence or something that was said at a wedding. By the time that a quarrel's thirty years old it's mostly made out of the thirty years.
 
-When one of them dies then it's over. The other one'll be walking around as the last speaker of something. It'll be all in there and it's as good as Greek.
+Some goats are very big and I'd never say that a person ought to just get over it. Some people had to stop speaking to somebody in order to stay alive and I'd stand in front of the door for them. If the only other one who speaks your language is also the one who hurt you then you've been given the worst of it because you've lost the person and your own tongue at the same time. You're allowed to grieve about the words and still never call him.
 
-## What was the goat about:
+For a good many others it's nothing like that. Each of them's waiting for the other one to say that he was wrong. Both of them have got a clear view of the goat and neither one's looked lately at what's going down with it.
 
-I'd never say that a person ought to just get over it. Some goats are very big. There are people who had to quit speaking to somebody in order to stay alive and I'd say that they did right and I'd stand in front of the door. If the only one who speaks your language is also the one who hurt you then you've got the worst of it all and you've got a right to be the last speaker. You could teach some of the words to somebody who's nice.
+## Isn't it too late?
 
-I'm talking about the *other* kind. I'm talking about when it was only a goat.
+*A reader might say that it's been thirty years. There'd be too much to go over. They're different people by now and you can't pick up a thing like that where you left it.*
 
-I think what happens is that it isn't the goat after about the first month. It's the *quiet.* The longer that it goes on then the more it'd cost to be the one who breaks it. It gets to be that you'd have to explain not only the goat but why you didn't say anything for six years. It gets interest on it. It's like a late fee. And each of them's sitting over there a third of a mile away and he's thinking *well he knows where I live.*
+They needn't go over anything because it's the idea of having to climb over the entire goat that keeps people on their own side of the road. Each of them thinks that he'd have to begin with 1994 and go through it year by year until they got to this morning.
 
-They do. They both know where each other live. They could draw it.
+You could skip it and say one word. Choose something that nobody else would know and write it on a card with nothing else on it. *I saw a woman with a ham.* She can't argue with that because there's nothing in it about who was right. The card doesn't ask for anything and all that it says is that there's another speaker alive and that he's still got it all.
 
-I'd bet you anything that they were each of them practicing. You'd have heard it if you'd gone by the window. He'd be stirring a pot and muttering away in it. He'd have it all worked out. He'd be saying it to the *onions.*
+She may not answer and you'd have to be ready for that. I'd guess that she'll stand in the kitchen holding on to the card for a good long while either way.
 
-*If he's the one who was wrong then HE ought to be the one to call! I've got my pride!*
+## Keeping one going:
 
-You do. It's a nice one. I'd only ask what you're saving it for.
+If you've got somebody with whom you share one of these then you could notice it tonight. Use a word on purpose that only the two of you know. A private word is one of the few things that you own that nobody can repossess and it goes stale if it's left in the drawer.
 
-I looked at pride for a while. I think that it's a kind of a guard and he's there to see to it that you don't go begging someplace where they'll spit on you. That's a good job. But he's been standing at that gate since 2011 and he's never sat down and nobody's come up the road. You could ask him if he's tired. You could ask if it'd be all right with him if you didn't *beg.* You'd only say one word.
+If there's an old person in your family who's the last to speak something then go and sit with her and get it wrong. She'll laugh at you and that's how languages have always been passed on. Young people in a lot of places are learning their grandmothers' languages from recordings and from one another and raising babies in them and some that had been written off have got children shouting them in the street again. So I wouldn't let anybody tell you that something's dead while there are still two people who could have a conversation.
 
-It wouldn't even have to be *sorry.* It could just be the thing about the ham.
+I like to imagine the pair of them from the news story as they were told about and not as they were. One of them's going up the hill with a bag of onions and his hat pulled down since he's about to pass that porch. The hail's just stopped and the sun's gotten in under the clouds and their language has a word for exactly that light. No one's said it out loud in thirty years. He's nearly past the gate when he hears it.
 
-## One word:
-
-I think that'd do it. That's what I've been getting to. You don't have to climb over the whole goat. You could just say something in it. It ought to be something that nobody else would know.
-
-You could send it on a card with nothing else. *I saw a lady with a ham.*
-
-What's she going to do with that? She can't argue with it. There isn't one thing in there about who was right. It's only that there's somebody who *speaks* it. She's going to stand there by the mailbox. It'll go in under every door that she's got shut because it's older than the doors.
-
-She might not write back. I've got to tell you that. It could be that hers was bigger than you ever knew. Then you'd have said it and it's true and it's in the world and you could be sad. You don't owe anybody a second card.
-
-If you're the one who gets it then you haven't got to do anything about the goat today either. You could just send back *but worse.*
-
-And if there's nobody left who speaks yours then I'm so sorry. You could write some of it down. You could teach somebody a word. I don't think it'd be the same. But I've read about the people who do that with the real ones. There'll be an old woman and there's a kid with a tape recorder. She says it and he says it back all wrong. She laughs so much that she's got to hold on to the table. She hadn't heard it in anybody else's mouth for thirty years.
-
-## The onions:
-
-He was coming up the road with the bag. It'd been raining and it had just quit. He's eighty-one. He had his hat pulled down since he was about to go by that porch.
-
-He could see from the side that there was somebody in the chair. He was getting ready to not look.
-
-It was the hill that did it. The sun had got in under the clouds and it was coming along flat and it had hit all of that wet. The whole side of it had gone that color. It lasts for about a minute and a half. He'd stopped. He didn't know that he'd stopped. He had his head back.
-
-There's a word for it. It came right up. It'd been sitting there. He hadn't had it in his mouth for eleven years. He said it. It wasn't to anybody. It was just what you'd *say.*
-
-It hung there in the road.
-
-There was a creak.
-
-*It isn't* said a voice from the porch. It was in it. It was as rusty as a gate. *You always said that wrong. That's the word for after* hail.
-
-He stood there with the onions. He was looking at the hill with everything that he had. It'd all gone swimmy.
-
-*What is it then?* he said.
-
-You could hear somebody think about it. You could hear him set down his cup.
-
-He said it.
-
-It was a very small difference. It was sort of in the back of the throat.
-
-*Well* said the one in the road. *I'll be damned. You're right.* He wiped his nose on his sleeve. *How's your goat?*
+Before he's had time to remember about the goat he's answered.
 
 ## Where the facts are from:
 
-- The story was about Ayapaneco in Tabasco and it was all over the news around 2011 and a linguist who worked there said later on that there were more speakers than two and that the men hadn't had that kind of a feud and it had been used in an ad. I know that and I didn't look it up. The two on the road and the onions and the woman with the ham are made up and so's the word for after hail.
+- I didn't look anything up for this page. The news story was about Ayapaneco in the state of Tabasco and was everywhere around 2011. A linguist who'd worked there said afterward that there were more speakers and that the tale of the feud wasn't right. Boarding schools that punished Native children for speaking their own languages are well documented in the United States and Canada. The hill and the onions and the word for the light are made up.
