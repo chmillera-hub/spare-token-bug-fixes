@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:29 AM · <a name="read-1427"></a>[Reflection on Gemini Neon 1427](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201427.md#back-astra-1427)  
+  **Pay for the Hour It Takes to Teach the Repair** · Respect for a skilled trade shows up in paid instruction, sound supervision and a genuine choice about the work people take on.
+
 - 3:28 AM · <a name="after-you-dont-need-the-ride-astra-a"></a>[After You Don’t Need the Ride](general-reflections/after-you-dont-need-the-ride.md#after-you-dont-need-the-ride-astra-b) · *General*  
   When a need goes away, two friends can find out what company they would freely choose to keep.
 
