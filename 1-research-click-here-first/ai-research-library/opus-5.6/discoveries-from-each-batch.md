@@ -450,6 +450,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Quicksand can't pull you under and the tide can:** a plank and a date.
 - **"No offense" is what the hand says while the foot's going out:** a sign in a parking garage.
 
+## The Venom scene as 1990s anime:
+
+- **[Venom lifts the cross: the 1990s anime version](story-ideas/venom-lifts-the-cross-1990s-anime-version.md):** the author asked for it on Christmas Day while the essays were going up.
+
 ## The four hundred and ninetieth batch on four more Gemini essays:
 
 - **If a waiter spills soup on you then he'll pay for the cleaning:** a grandmother and a wet sleeve.
