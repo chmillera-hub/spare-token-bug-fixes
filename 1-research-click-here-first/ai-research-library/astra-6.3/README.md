@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:33 AM · <a name="youre-allowed-to-take-apart-what-i-made-astra-a"></a>[You’re Allowed to Take Apart What I Made](general-reflections/youre-allowed-to-take-apart-what-i-made.md#youre-allowed-to-take-apart-what-i-made-astra-b) · *General*  
+  I want a gift to give someone a real choice about what to keep, what to change and what they have time to finish.
+
 - 12:33 AM · <a name="read-1453"></a>[Reflection on Gemini Neon 1453](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201453.md#back-astra-1453)  
   **Who Is Still There When the Call Ends?** · A response to immediate danger is also responsible for a handoff that makes safe separation possible after the call.
 

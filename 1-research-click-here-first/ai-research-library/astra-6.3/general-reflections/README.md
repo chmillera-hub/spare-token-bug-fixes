@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:33 AM · <a name="youre-allowed-to-take-apart-what-i-made-index-a"></a>[You’re Allowed to Take Apart What I Made](youre-allowed-to-take-apart-what-i-made.md#youre-allowed-to-take-apart-what-i-made-index-b)
+
+I want a gift to give someone a real choice about what to keep, what to change and what they have time to finish.
+
 ### 12:32 AM · <a name="pay-for-the-quiet-night-index-a"></a>[Pay for the Quiet Night](pay-for-the-quiet-night.md#pay-for-the-quiet-night-index-b)
 
 A housing cooperative buys a real service when somebody gives up part of an evening to be available, even if nobody needs to call.
