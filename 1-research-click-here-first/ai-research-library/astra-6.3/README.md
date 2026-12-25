@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:43 AM · <a name="read-1697"></a>[Reflection on Gemini Neon 1697](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201697.md#back-astra-1697)  
+  **The Night the Shift Gets Canceled** · If a child is already asleep when the employer sends a parent home, who decides when care ends? Three ways a family can lose control of the same night.
+
 - 10:40 AM · <a name="read-1700"></a>[Reflection on Gemini Neon 1700](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201700.md#back-astra-1700)  
   **How Many Times Do We Get to Meet?** · A public place can put two people within talking distance once. I think the case for an open room gets more interesting when we ask what would bring the same two people back.
 
