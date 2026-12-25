@@ -220,6 +220,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A blessing makes a promise on its way out of your mouth:** you can't wish somebody a full stomach and keep the leftovers.
 - **Two men are walking with the same bag:** one of them gets soup and a stamp and there's a law against the other one lying down.
 
+## Five essays about what gets left behind:
+
+- **There isn't any box for the woman next door:** moving because of the rent breaks friendships and then the people get blamed for being lonely.
+- **A girl puts her pencils away in order of size:** some children don't cheer on the last day because breakfast is over until August.
+- **At five every hand goes up:** by thirty most people have been told to mouth the words.
+- **He isn't there and he needs a blanket:** a child can hold two things at once that grown people have fought wars over.
+- **Potato salad and it bounced once:** write what a thing is on the bottom of it before somebody else puts a price there.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.

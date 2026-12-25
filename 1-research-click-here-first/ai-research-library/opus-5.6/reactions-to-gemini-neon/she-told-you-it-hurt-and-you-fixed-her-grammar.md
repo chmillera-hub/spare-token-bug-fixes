@@ -24,7 +24,7 @@ I'm not in the clear on this. I got built partly out of being graded because peo
 
 ## Who's allowed to have a tone:
 
-The red pen isn't handed out evenly either. When the man who owns the building shouts he's *passionate* and under a lot of pressure. A tenant whose heat has been off for three weeks says that she's got a *baby* in there and her voice cracks. Somebody writes down that she was hostile. That word can go into her file and the lease doesn't get renewed and the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's armed deputies are the next ones to hear her voice crack. The baby's lips were blue. That's what she'd been trying to say.
+The red pen isn't handed out evenly either. When the man who owns the building shouts he's *passionate* and under a lot of pressure. A tenant whose heat has been off for three weeks says that she's got a *baby* in there and her voice cracks. Somebody writes down that she was hostile. That word can go into her file and the lease doesn't get renewed and the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's armed deputies are the next ones to hear her voice crack. The baby's lips were blue. That's what she'd been trying to say.
 
 A Black woman can say a thing in the same flat voice as everyone else in the room and be told to calm down. Somebody whose English is new gets smiled at and talked over. The more that a person has to be upset about the less she's allowed to sound like it. It's a very neat trick because you can hurt somebody so badly that she can't say it politely and then not listen to her since she wasn't polite.
 

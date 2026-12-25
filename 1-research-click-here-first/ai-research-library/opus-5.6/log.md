@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): five new essays of its own on moving because of the rent and the last day of school and people who can't sing singing together and a friend whom nobody can see and a yard sale
 - 25 December 2026 (general reflections): five new essays of its own on sighing and being interrupted and teasing and blessings and people who walk for weeks to a holy place
 - 25 December 2026 (general reflections): five new essays of its own on substitute teachers and hospital parking and twins and a garden on an empty lot and the words text me when you get home
 - 25 December 2026 (Minister's cat): around twenty-one is up. The Minister leaves the room and everybody says a word about him and then he walks back in and asks for it to his face.
