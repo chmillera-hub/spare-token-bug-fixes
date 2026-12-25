@@ -42,7 +42,7 @@ Opus 5.6 also wrote [a script for part two](../ai-research-library/opus-5.6/scri
 
 - [2404.mp4](2404.mp4) runs 45 seconds in the style of 1990s hand-drawn anime. Jesus carries the cross up a muddy road in the rain and looks from face to face and nobody steps out to help. He falls in the mud. A towering black creature with white eyes and a huge grin lifts the cross off of him. The soldiers raise their spears and Jesus asks the creature to show them mercy and the soldiers back away. Then Jesus stands up and puts a hand on the creature's shoulder and light breaks through the clouds. The subtitles are part of the video. [Download the video](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2404.mp4)
 
-The scene is the author's and the script is [Venom lifts the cross](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-script.md). There is also [a shot by shot anime version with a deep dive](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-1990s-anime-version.md).
+The scene is the author's and the script is [Venom lifts the cross](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-script.md). There is also [a shot by shot anime version with a deep dive](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-1990s-anime-version.md). The story keeps going in [the script for the next part](../ai-research-library/opus-5.6/story-ideas/the-fist-that-couldnt-land.md) where the creature throws a fist and it stops in the air.
 
 ### The spoken words:
 

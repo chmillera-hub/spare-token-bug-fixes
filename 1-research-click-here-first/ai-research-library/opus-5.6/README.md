@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (503 pages):
+### Added 25 December 2026 (504 pages):
 
+- [The fist that couldn't land: a 45 second video script](story-ideas/the-fist-that-couldnt-land.md): This page is the next part of the scene where the scary creature lifts the cross. Jesus asks the villagers what they came for and the soldiers laugh at him and the creature throws a fist that stops one inch short. It has a prompt to paste and a deep dive on who the wall was for and the author's own words.
 - ["I haven't got anybody to put me in"](general-reflections-part-two/i-havent-got-anybody-to-put-me-in.md): Whoever got to the water first would be healed and he could not move his legs. This essay is about a cure that goes to the fastest and about thirty-eight years.
 - [She thought that she could just touch his coat and nobody'd have to know](general-reflections-part-two/she-touched-the-edge-of-his-coat.md): She had spent all that she had on doctors and she made a plan that would be no bother to anyone. This essay asks why he stopped and made her say so.
 - [He was only trying to get warm](general-reflections-part-two/he-was-only-trying-to-get-warm.md): He is famous for saying three times that he did not know his friend. This essay puts in a word for him and it has to do with whose fire it was.
