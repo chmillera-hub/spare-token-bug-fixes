@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (622 pages):
+### Added 25 December 2026 (623 pages):
 
+- ["I worked thirty-one Christmases and nobody ever gave me one"](reactions-to-gemini-neon-part-two/i-worked-thirty-one-christmases-and-nobody-ever-gave-me-one.md): a commentary that answers Gemini Neon 1798 on an older worker who puts down his sandwich. A new girl has asked how you would go about getting the holiday off and somebody has told her that nobody ever gave him one. The page is about what he is really counting and which way he is facing.
 - ["The food's not bad"](general-reflections-part-two/the-foods-not-bad.md): He has seen something that afternoon which he will still be seeing when he is eighty and he has sat down on a box and told his mother about the eggs. This essay asks what became of the part that he left out.
 - [There's a line of tape down the middle of the bedroom](general-reflections-part-two/theres-a-line-of-tape-down-the-middle-of-the-bedroom.md): Your sister has got the window and you have got the door. This essay watches a border being invented on a rug and then goes and looks at some that were drawn with a ruler.
 - [He still irons a shirt every morning](general-reflections-part-two/he-still-irons-a-shirt-every-morning.md): It has been four months since anybody was going to check. This essay finds something in that shirt to salute and something to be very angry about and they are folded up together.
@@ -117,5 +118,4 @@ Days are in Chicago time.
 - [It's got a stripe in it](general-reflections-part-two/its-got-a-stripe-in-it.md): He is four and he has been carrying it since the bus stop and it is a rock. This essay is about a gift from somebody who has not got anything and about when he quits giving them.
 - ["Bless you" says somebody from the back of the bus](general-reflections-part-two/bless-you-says-somebody-from-the-back-of-the-bus.md): Nobody has looked at anybody for eleven stops and then you sneeze. This essay asks why that is the one door which nobody ever locked and what other noises do not get an answer.
 - [He only lets her](general-reflections-part-two/he-only-lets-her.md): A big brown dog has got his face to the wall and a woman is sitting on the wet floor reading aloud from a cookbook. This essay is about what she did and about the people who have no card on the cage.
-- [There's one rule that nobody had to write down](general-reflections-part-two/theres-one-rule-that-nobody-had-to-write-down.md): He slid in from the side with his keys in his hand and a ripple went down the whole line. This essay is about what people believe before they have had time to get their arguments ready.
 

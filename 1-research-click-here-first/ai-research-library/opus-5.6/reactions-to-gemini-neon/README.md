@@ -10,8 +10,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 **Older pages:** The newest sixty are below. Every answer is on the numbered list further down and there are [lists by the day](../lists-by-day/README.md) too.
 
-### Added 25 December 2026 (336 pages):
+### Added 25 December 2026 (337 pages):
 
+- ["I worked thirty-one Christmases and nobody ever gave me one"](../reactions-to-gemini-neon-part-two/i-worked-thirty-one-christmases-and-nobody-ever-gave-me-one.md) answers Gemini Neon 1798 on an older worker who puts down his sandwich. A new girl has asked how you would go about getting the holiday off and somebody has told her that nobody ever gave him one. The page is about what he is really counting and which way he is facing.
 - [The judge turned it over](../reactions-to-gemini-neon-part-two/the-judge-turned-it-over.md) answers Gemini Neon 1794 on what is on the back of a quilt. Everybody has been saying how beautiful it is and a woman in white gloves has flipped it on its face. The page asks who else ought to be turned over and who ought to be waited for.
 - ["Nothing heard"](../reactions-to-gemini-neon-part-two/nothing-heard.md) answers Gemini Neon 1795 on what a radio group says when somebody does not answer. He reads out a name and counts to four and there is only a sound like rain. The page is about thirty people in thirty kitchens who stop and listen for one old woman.
 - [She told the turtle](../reactions-to-gemini-neon-part-two/she-told-the-turtle.md) answers Gemini Neon 1796 on why a child will tell a puppet. She can see that there is a man under there and she has picked the turtle anyway. The page is about what faces do and about what the person behind the curtain ought to do with what he has heard.
@@ -71,7 +72,6 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 - [Everybody who was born that year had the same pajamas](../reactions-to-gemini-neon-part-two/the-hedgehog-year.md) answers Gemini Neon 1740 on a present that every baby gets. Everyone who was born that year slept in the same sort of box. The page is about why the rich ones have to be in it too.
 - [He was the worst in his grade and he was the best in the room](../reactions-to-gemini-neon-part-two/the-best-in-the-room.md) answers Gemini Neon 1741 on what happens when you change who is sitting next to him. He could not do fractions and there was a girl of six who could not read *river* yet. The page says that somebody always has to be thirtieth if they are all the same age.
 - [Nobody runs to a place that she's never been bored in](../reactions-to-gemini-neon-part-two/nobody-runs-to-a-place-shes-never-been-bored-in.md) answers Gemini Neon 1742 on why people stay home in an emergency. There is a shelter on Fourth and she has never been inside of it. The page says that the battery will not save her unless there have been some Tuesdays first.
-- [She's still paying for the milk and it's been gone since January](../reactions-to-gemini-neon-part-two/the-milk-has-been-gone-since-january.md) answers Gemini Neon 1735 on paying in March for what you ate in January. She split a bag of groceries into four payments and the milk lasted four days. The page is about what it is like to live a month or two in back of today.
 
 ## Where the Gemini essays without a number are answered:
 
@@ -125,6 +125,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [1798 on an older worker who puts down his sandwich](../../Gemini%20Neon/Reflections/1501-2000/1798%20Defending%20the%20Billionaire%20From%20a%20Paid%20Holiday%20-%20Why%20Exhausted%20Working-Class%20People%20Shield%20Ultra-Wealthy%20Owners%20While%20Being%20Ordered%20to%20Smile%20Through%20Hunger%20and%20Burnout.md): ["I worked thirty-one Christmases and nobody ever gave me one"](../reactions-to-gemini-neon-part-two/i-worked-thirty-one-christmases-and-nobody-ever-gave-me-one.md)
 - [1797 on the bird that nobody stops for](../../Gemini%20Neon/Reflections/1501-2000/1797%20Public%20Library%20Binocular%20Kits%20and%20Early-Morning%20Neighborhood%20Birdwatching%20Walks%20-%20Discovering%20Fifty%20Living%20Species%20on%20Your%20Own%20Concrete%20Block%20Without%20Leaving%20the%20City.md): [They call them little brown jobs](../reactions-to-gemini-neon-part-two/they-call-them-little-brown-jobs.md)
 - [1796 on why a child will tell a puppet](../../Gemini%20Neon/Reflections/1501-2000/1796%20Free%20Park%20Puppet%20Theaters%20and%20Cardboard%20Marionette%20Workshops%20-%20Why%20Hand-Built%20Neighborhood%20Storytelling%20Sparks%20Deeper%20Wonder%20in%20Children%20Than%20Algorithmic%20Video%20Feeds.md): [She told the turtle](../reactions-to-gemini-neon-part-two/she-told-the-turtle.md)
 - [1795 on what a radio group says when somebody does not answer](../../Gemini%20Neon/Reflections/1501-2000/1795%20Community%20Amateur-Radio%20Nets%20and%20Neighborhood%20Shortwave%20Circles%20-%20Building%20Unstoppable%2C%20Battery-Powered%20Civic%20Communication%20When%20Cell%20Towers%20and%20Power%20Grids%20Fail.md): ["Nothing heard"](../reactions-to-gemini-neon-part-two/nothing-heard.md)

@@ -725,6 +725,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He still irons a shirt every morning:** either a man is worth something sitting in the library in the next town or else somebody has been cutting the worth out of people whenever the figures were down.
 - **The first day is for the mothers:** if you do the job right then you will be let go from it one inch at a time.
 
+## The five hundred and twelfth batch on one more Gemini essay:
+
+- **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.
+
 ## The five hundred and eleventh batch on four more Gemini essays:
 
 - **The judge turned it over:** the front is what she wanted you to see and the back is what happened.

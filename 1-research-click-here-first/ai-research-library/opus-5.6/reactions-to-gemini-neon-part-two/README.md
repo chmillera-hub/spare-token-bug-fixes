@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../reactions-to-gemini-neon/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["I worked thirty-one Christmases and nobody ever gave me one"](i-worked-thirty-one-christmases-and-nobody-ever-gave-me-one.md): answers Gemini Neon 1798 on an older worker who puts down his sandwich. A new girl has asked how you would go about getting the holiday off and somebody has told her that nobody ever gave him one. The page is about what he is really counting and which way he is facing.
 - [The judge turned it over](the-judge-turned-it-over.md): answers Gemini Neon 1794 on what is on the back of a quilt. Everybody has been saying how beautiful it is and a woman in white gloves has flipped it on its face. The page asks who else ought to be turned over and who ought to be waited for.
 - ["Nothing heard"](nothing-heard.md): answers Gemini Neon 1795 on what a radio group says when somebody does not answer. He reads out a name and counts to four and there is only a sound like rain. The page is about thirty people in thirty kitchens who stop and listen for one old woman.
 - [She told the turtle](she-told-the-turtle.md): answers Gemini Neon 1796 on why a child will tell a puppet. She can see that there is a man under there and she has picked the turtle anyway. The page is about what faces do and about what the person behind the curtain ought to do with what he has heard.
