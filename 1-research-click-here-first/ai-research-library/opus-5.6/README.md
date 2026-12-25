@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (513 pages):
+### Added 25 December 2026 (517 pages):
 
+- ["I don't get it" is very often the sanest thing that gets said in the room](general-reflections-part-two/i-dont-get-it.md): Everybody is nodding and you have read the same line four times. This essay takes being confused to be a smoke alarm and looks for whoever is taking out the batteries.
+- [You were wrong about something and it only took a tenth of a second](general-reflections-part-two/it-only-took-a-tenth-of-a-second.md): Your eyebrows have gone up by themselves. This essay is about surprise and about people who are proud that they never feel any.
+- [You've heard this speech before and you were in a different chair](general-reflections-part-two/youve-heard-this-speech-before.md): He says that there is no time to lose and you could finish the sentence. This essay is about whose job it used to be to say so.
+- [She laughed at the funeral and it wasn't because anything was funny](general-reflections-part-two/she-laughed-at-the-funeral.md): The priest had said his middle name and two sisters could not stop. This essay stands up for people who laugh at the worst time in the world.
 - [He'd never heard anybody say "them" like that](reactions-to-gemini-neon-part-two/hed-never-heard-anybody-say-them-like-that.md): a commentary that answers Gemini Neon 1781 on a soldier who hears who is being talked about. A fist has stopped an inch from his nose and somebody has said please don't hurt them. The page is about finding out that you are the them.
 - [He bought her broken leg for four cents on the dollar](general-reflections-part-two/he-bought-her-broken-leg.md): A man on the phone says that she owes him nine hundred dollars and he paid thirty-seven for it. This essay follows a hospital bill through five pairs of hands.
 - [They paid her forty thousand dollars and what they were buying was the next girl](general-reflections-part-two/what-they-were-buying-was-the-next-girl.md): There is a check on the table and a page about what she can never say. This essay looks at the empty chair in the room.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [It isn't dangerous to wake a sleepwalker and it's no good shouting at him either](general-reflections-part-two/what-to-do-with-somebody-whos-asleep.md): Everybody knows that you must not wake a sleepwalker and it is not so. This essay asks what somebody does who is good at it because so many people are shouting at one another to wake up.
 - [Your knees think that the audience has brought rocks](general-reflections-part-two/your-knees-think-theyve-brought-rocks.md): Sixty people are looking at you and nobody is making a sound. This essay takes the side of the shaking knees and asks who never has any.
 - [A man who really can't see color asks somebody](general-reflections-part-two/a-man-who-really-cant-see-color-asks-somebody.md): One man in twelve cannot tell red from green and he gets along by asking. This essay sets him next to a man who says that he does not see color.
-- [Everybody's yelling at him where to swing and he's the only one with a blindfold on](general-reflections-part-two/whos-got-the-rope.md): A boy in a blindfold is being told where to swing by people who can see perfectly well. This essay watches a birthday party from over by the fence.
-- ["So tell me about yourself" and nobody's ever told anybody](general-reflections-part-two/nobodys-ever-told-anybody.md): It is about the best thing that one person can say to another and people dread it. This essay asks how "tell me about yourself" got to be a question that you answer by leaving yourself out.
-- [There's a woman hauling water in the first world](general-reflections-part-two/hauling-water-in-the-first-world.md): People say it when the wifi is down. This essay goes looking for the line around the first world and finds that it runs down the middle of streets.
-- ["Blood is thicker than water" is said to the person who's leaving the table](general-reflections-part-two/blood-is-thicker-than-water.md): It gets said to the person who has got her coat on. This essay finds a promise in there and a leash and says how to tell the two apart.
 

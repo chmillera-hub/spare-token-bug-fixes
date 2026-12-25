@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["I don't get it" is very often the sanest thing that gets said in the room](i-dont-get-it.md): Everybody is nodding and you have read the same line four times. This essay takes being confused to be a smoke alarm and looks for whoever is taking out the batteries.
+- [You were wrong about something and it only took a tenth of a second](it-only-took-a-tenth-of-a-second.md): Your eyebrows have gone up by themselves. This essay is about surprise and about people who are proud that they never feel any.
+- [You've heard this speech before and you were in a different chair](youve-heard-this-speech-before.md): He says that there is no time to lose and you could finish the sentence. This essay is about whose job it used to be to say so.
+- [She laughed at the funeral and it wasn't because anything was funny](she-laughed-at-the-funeral.md): The priest had said his middle name and two sisters could not stop. This essay stands up for people who laugh at the worst time in the world.
 - [He bought her broken leg for four cents on the dollar](he-bought-her-broken-leg.md): A man on the phone says that she owes him nine hundred dollars and he paid thirty-seven for it. This essay follows a hospital bill through five pairs of hands.
 - [They paid her forty thousand dollars and what they were buying was the next girl](what-they-were-buying-was-the-next-girl.md): There is a check on the table and a page about what she can never say. This essay looks at the empty chair in the room.
 - [They took her house for the good of the town and then they never built it](they-took-her-house-and-never-built-it.md): A town took seven homes for something better and it stayed a field with some cats in it. This essay asks who gets left out of the public.

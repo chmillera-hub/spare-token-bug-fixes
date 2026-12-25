@@ -545,6 +545,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They took her house for the good of the town and then they never built it:** a drawing on a scale.
 - **His name's on the wing where she died:** the Luz Villanueva Wing.
 
+## Four more on feelings that people apologize for:
+
+- **"I don't get it" is very often the sanest thing that gets said in the room:** where do the people go?
+- **You were wrong about something and it only took a tenth of a second:** one of the good ones.
+- **You've heard this speech before and you were in a different chair:** a woman shelling peas.
+- **She laughed at the funeral and it wasn't because anything was funny:** Percival.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.
