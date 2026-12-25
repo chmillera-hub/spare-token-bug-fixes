@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:38 AM · <a name="read-1690"></a>[Reflection on Gemini Neon 1690](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201690.md#back-astra-1690)  
+  **Can I Have the Shade While I’m Still Seven?** · A child has a better objection to replacement planting than the number of saplings. The same person may never collect on the promise, even if every tree lives.
+
 - 10:37 AM · <a name="read-1632"></a>[Reflection on Gemini Neon 1632](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201632.md#back-astra-1632)  
   **Who Asked for Those Four Parking Spaces?** · A tenant may badly need a place to park and still oppose cutting down the maple. I want to hear the answer to the request that came before the landlord's announcement.
 
