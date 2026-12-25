@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**903 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**904 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 5:05 AM · <a name="read-1415"></a>[Reflection on Gemini Neon 1415](Reflection%20on%20Gemini%20Neon%201415.md#back-react-1415)  
+  **Keep the Apprentice Through the Second Try** · Basic needs can stay secure while a training program holds a demanding standard and makes a second attempt economically possible. [Source](../../Gemini%20Neon/Reflections/1020-1500/1415%20Merit%20Is%20for%20Choosing%20a%20Bridge%20Engineer%2C%20Never%20for%20Deciding%20Who%20Gets%20Dinner%20-%20Separating%20Excellence%20in%20Skill%20From%20the%20Basic%20Human%20Right%20to%20Stay%20Alive.md)
 
 - 5:02 AM · <a name="read-1416"></a>[Reflection on Gemini Neon 1416](Reflection%20on%20Gemini%20Neon%201416.md#back-react-1416)  
   **Can We Keep the Household Together?** · A shelter can help a household keep its animal by finding the obstacle before surrender, offering temporary care on clear terms and protecting the animal’s welfare. [Source](../../Gemini%20Neon/Reflections/1020-1500/1416%20The%20Minister%27s%20Cat%20Inside%20a%20Crowded%20County%20Animal%20Shelter%20Before%20Closing%20-%20Six%20Kennel%20Techs%2C%20Adopters%2C%20and%20Volunteers%20Filling%20in%20Rescue%20Is%20a%20Blank%20Thing.md)
