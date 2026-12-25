@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote five more of the older general pages as full essays (the diary and the glass and the gym and the lock on the pipe and what went in the truck and the three words that were one)
 - 25 December 2026 (rewrites): Rewrote five more of the older general pages as full essays (the three billion a day and the slice and the five tons and the expert and the thousand who started out even)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the cart and the hall with the urn and the man on the bus and the sandwich and the list and the nightgown)
 - 25 December 2026 (rewrites): Rewrote six more of the older general pages as full essays (the floor in the morning and the ice cream truck and the room and the edge of the light and the two questions and the girl who translates)
