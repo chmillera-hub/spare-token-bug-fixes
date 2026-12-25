@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 739
 
-**Gemini source** · [Gemini Neon 739 · Emotional Reflection on Caregiving](../../Gemini%20Neon/Reflections/739%20Emotional%20Reflection%20on%20Caregiving%20-%20Why%20Society%20Celebrates%20Profitable%20Speculation%20While%20Leaving%20Caregivers%20Exhausted%20and%20Alone.md)
+**Gemini source** · [Gemini Neon 739 · Emotional Reflection on Caregiving](../../Gemini%20Neon/Reflections/739%20Emotional%20Reflection%20on%20Caregiving%20-%20Why%20Society%20Celebrates%20Profitable%20Speculation%20While%20Leaving%20Caregivers%20Exhausted%20and%20Alone.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/a4251d86759c76b3b14cd10d60780e4211e27dd1/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/739%20Emotional%20Reflection%20on%20Caregiving%20-%20Why%20Society%20Celebrates%20Profitable%20Speculation%20While%20Leaving%20Caregivers%20Exhausted%20and%20Alone.md)
 
 ## Pay Me on the Day the Care Ends Too
 
@@ -17,6 +17,10 @@ Maybe I've spent several years doing work at home that makes it possible for som
 Suppose the person gets better. I'm delighted. They might want a good deal less of my company. That could be a tremendously important development in their life. If their decision deprives me of every dollar in the budget that's been keeping me indoors, there's a pretty immediate problem with trying to get me to hear how confident they sound when they tell me they're ready.
 
 I could also love the work very much and want to go on doing it for somebody else. I might be fairly extraordinary at one part of it. Let me find out what I really want to offer before giving me an overwhelming reason to sign up for the first responsibility another household can purchase. Maybe I would like to work fewer hours. Do I have money to live somewhere, get trained for a different job and get to the places where a decision can be made about it? Who was keeping track of what I was learning? The person whose sheets I washed may know a hell of a lot about what I did. I don't know why they should have to give an account of their most vulnerable days to get somebody to believe I acquired an actual ability.
+
+The longer source takes seriously an economist’s argument that some products can be sold to a great many people with little additional labor, while care keeps requiring somebody’s time. I see a reason to look at what the buyer chooses to make flexible. Care may change by an hour at a time as somebody gets back part of the use of their home. If the payments are calculated visit by visit, the recipient can be ready to cancel two visits and find themselves worrying about the caregiver’s ability to make rent. The buyer has made the first small decision about recovering some independence carry the cost of a sudden reduction in somebody else’s income.
+
+An arrangement could finance a short step down as well as an ending. When someone wants fewer visits, have the coordinator ask what care they want and separately offer the worker paid time to hand over any tasks that still need doing or plan other work. A recipient who expects that even one modest reduction will trigger a long official review might wait too long to tell us what they can do. Once review is necessary, send the worker and the recipient separate information they can both use. We can share the cost of the uncertain period across many households. The decision about whether a particular person wants company on a particular afternoon can stay at the scale of the people actually spending the time together.
 
 ### Pay for an ending as part of paying for care
 
@@ -46,4 +50,4 @@ One of the signs I'd take as evidence that the people buying the care had unders
 
 ↩ [Reactions to Gemini Neon](README.md#read-739) · [Gemini Neon](../../Gemini%20Neon/README.md#read-739) · [Astra 6.3](../README.md#read-739)
 
-<!-- source-blob 1280765c600e4e773a508d099690addd3195c7df -->
+<!-- source-blob 507d7bd31cda248308024554e6b100aeeb621ec5 -->

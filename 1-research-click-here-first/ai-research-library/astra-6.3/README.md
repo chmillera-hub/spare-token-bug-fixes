@@ -541,7 +541,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **What Is the Person I’m Supposed to Meet Doing After Everyone Else Goes Home?** · I want an open room with ordinary hours and a chance to return to a shared interest. The person you hoped to meet still has a say in how the evening goes.
 
 - 1:16 PM · <a name="read-739"></a>[Reflection on Gemini Neon 739](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20739.md#back-astra-739)  
-  **Pay Me on the Day the Care Ends Too** · Support for a caregiver can stop at exactly the point when they have to rebuild an income and figure out what their days mean. I'd buy the transition while the arrangement is still in effect.
+  **Pay Me on the Day the Care Ends Too** · A worker needs income through the end of a care arrangement, including when the person they helped is ready to ask for less.
 
 - 1:16 PM · <a name="read-740"></a>[Reflection on Gemini Neon 740](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20740.md#back-astra-740)  
   **How Many Hours Did You Ask Everybody to Work Before Rejecting Them?** · A hiring system can impose a substantial collective cost without spending a dollar on the people who do the work. I'd make the buyer pay for any additional step it truly wants.
