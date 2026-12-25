@@ -102,6 +102,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The politeness is how you know:** the words that frightened people give to the powerful.
 - **She's writing everything down:** what the landlord's afraid of.
 
+## The four hundred and fortieth batch on eight more Gemini essays:
+
+- **A sound needs somewhere to land:** two words for home by the mailboxes.
+- **A rule asks everybody for the same care and a wait asks everybody for the same time:** a carpenter's binder.
+- **Gentleness is about what happens to the other person:** a rule for council meetings.
+- **It's being taken from whoever's least able to say no and she's generally somebody's aunt:** who's holding the daycare teacher's baby.
+- **I'd like her to be put in charge of the rest of it:** a gardener and a map of people outside.
+- **The nearest thing he had to telling anyone:** a pair of shoes that could be seen.
+- **He's been standing in a crowded post office all day and there hasn't been a letter for him:** a test for sentences.
+- **She's the character:** what they wrote about her street in the reviews.
+
 ## The four hundred and thirty-ninth batch on eight more Gemini essays:
 
 - **A purchase brings something to an end and a loan makes an appointment:** what a tool library is for.
