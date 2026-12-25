@@ -304,6 +304,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She yells at the brother-in-law with the boat until he takes some ham:** what the arguing in the hallway is really for.
 - **You're the ninth one who's bought gum:** what a town finds out about itself on the day when everything's shut.
 
+## Five essays that end on an argument and not on a scene:
+
+- **Somebody's put out a cup before you've gotten there because it's Thursday:** seven words for the opposite of lonely and only one of them holds up.
+- **A piece's shape is a record of its neighbors:** why looking inside for a purpose may be looking in the wrong place.
+- **She's a good scientist:** what it means when somebody's told that she has trust issues.
+- **The word's *and:*** how to understand somebody all of the way and still tell him no.
+- **Whoever did this must have been expecting company:** what a great many creation stories say about the people who told them.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
