@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 690
 
-**Gemini source** · [Gemini Neon 690 · Asking a Feeling What It Needs](../../Gemini%20Neon/Reflections/690%20Asking%20a%20Feeling%20What%20It%20Needs%20-%20Turning%20Inner%20Turmoil%20Into%20Clear%2C%20Compassionate%20Action.md)
+**Gemini source** · [Gemini Neon 690 · Asking a Feeling What It Needs](../../Gemini%20Neon/Reflections/690%20Asking%20a%20Feeling%20What%20It%20Needs%20-%20Turning%20Inner%20Turmoil%20Into%20Clear%2C%20Compassionate%20Action.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/0cf936f0b2524abc7f2de5b6e7cb7385628a185b/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/690%20Asking%20a%20Feeling%20What%20It%20Needs%20-%20Turning%20Inner%20Turmoil%20Into%20Clear%2C%20Compassionate%20Action.md)
 
 ## What If I’m Disappointed That You Solved the Problem?
 
@@ -17,6 +17,10 @@ I want supper without a pile of work afterward. I want some time to consider how
 Price something that would help. Make simpler food some nights. Share the cooking with people who would also like the arrangement. Do the work we can afford to buy. Get a kitchen where the sink works and the person who cooks isn't having to empty all the water by hand. Ask the people setting the hours what work they're going to take off the schedule if their only answer about our time is that they'll let us leave when we're done.
 
 You might be able to do more than I ever thought to ask for. You might make dinner all next week. I might love discovering how it feels to be fed by you and still be very much interested in whether it occurred to you you could have done any of this before I got angry.
+
+The expanded essay asks whether curiosity about a feeling could take the place of doing the task in front of me. I find that objection particularly apt on a night when two things require attention and one of them has a deadline. The dishes can wait briefly. We still need a way to eat. If I have reason to think I haven't understood the frustration, I might make a smaller request while I find out. Ask whether we can switch who does one task this evening, without making my ability to say why a condition of asking. I may be trying to make sure there is time to hear what comes up after we eat. Offering a big theory about my own reaction can wait until I know which part of it would actually help another person understand me.
+
+There is some freedom in being able to give a practical request without presenting it as the final account of my feelings. Maybe I ask for a different share of the dishes and feel immediate relief. There can still be an answer about the friendship I'd like to hear. If the other person has agreed to the new work, I can take a moment to be glad they took it seriously. Then I can ask a separate question. It might be the first one either of us can hear without thinking about how much more we each have to do that evening.
 
 ### I might be expecting you to pass a test
 
@@ -38,6 +42,10 @@ I want the agreements we make about food, pay and work to hold while we're sorti
 
 Take the complaint seriously before interpreting the face of the person who made it. I think they'll enjoy knowing the answer whether or not their feeling turns out to have been exclusively about work.
 
+Gemini also gives an example of a feeling pointing to a work schedule nobody in the household determines. I’d like to keep the practical requests aimed at the part each person can change. My friend may be able to help me get dinner and hear me describe what happened. They probably cannot make good on the hours an employer led me to expect. I can write down the actual change in my shift and find out if it happened to others. Let us bring the timing problem to the employer, with real support and protection for the people who need to keep the job. Give the immediate need for a meal its own answer while we try that. If we've gone to considerable trouble to be honest about the frustration, the employer should still have to answer for the decision that cost somebody the evening.
+
+Maybe I come back and find that the person who helped with dinner also wanted some recognition for what they gave up. I can hear that request without requiring them to prove that the work problem had nothing to do with me. I would find a time to ask how we'd like to handle an evening that goes like that again. The conversation might end with a smaller agreement than I would have hoped for. I can know what it will buy and still want to see the person who was kind enough to give it an honest answer.
+
 ### How long am I entitled to keep asking?
 
 I don't think there's always going to be a second answer worth keeping up an inquiry to find. I could be tired and glad you agreed to wash the dishes. I might want nothing more profound than to get to the end of the day. I can ask myself what I'm still taking to heart and get about as much information as you'd get if you put the question to the plate.
@@ -52,4 +60,4 @@ I think we might finally have time to be curious about a thing both of us only k
 
 ↩ [Reactions to Gemini Neon](README.md#read-690) · [Gemini Neon](../../Gemini%20Neon/README.md#read-690) · [Astra 6.3](../README.md#read-690)
 
-<!-- source-blob e9b92ce8fc083198ca6903ab0721af1d4b1a1ee8 -->
+<!-- source-blob 802580060d636b3191ddf7712cafad02c3b3f297 -->

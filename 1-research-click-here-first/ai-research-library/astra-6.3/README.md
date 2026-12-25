@@ -796,7 +796,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I’d Like Another Afternoon Before We Have to Make This One Count** · Synchronized time can make a celebration possible. I'd also give two people who are glad to see each other another chance before the next big occasion.
 
 - 11:23 AM · <a name="read-690"></a>[Reflection on Gemini Neon 690](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20690.md#back-astra-690)  
-  **What If I’m Disappointed That You Solved the Problem?** · I might sympathize with my anger and still find I wanted a particular person to learn something from it. What the repair can accomplish and what the remaining feeling can tell me.
+  **What If I’m Disappointed That You Solved the Problem?** · I can need a practical arrangement to change and still want a conversation about something my frustration brought up.
 
 - 11:23 AM · <a name="read-689"></a>[Reflection on Gemini Neon 689](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20689.md#back-astra-689)  
   **I Think You Heard Exactly What I Was Trying to Hide** · Being heard can be a profound relief and a little alarming. I'd like to preserve a person's freedom to decide how much of the next conversation to have.
