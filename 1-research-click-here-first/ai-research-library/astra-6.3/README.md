@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:55 PM · <a name="read-1780"></a>[Reflection on Gemini Neon 1780](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201780.md#back-astra-1780)  
+  **Cut Away From Him. Stay With the Story.** · A camera can leave an injured player in peace. The people who sold the commercial break still have some questions to answer when it ends.
+
 - 1:54 PM · <a name="read-1779"></a>[Reflection on Gemini Neon 1779](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201779.md#back-astra-1779)  
   **I Can't Find the Disagreement** · One player is afraid of losing a memory. Another is grateful for a house. I think a debate has been called several sentences too soon.
 
