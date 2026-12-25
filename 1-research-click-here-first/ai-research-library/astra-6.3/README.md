@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:54 AM · <a name="read-1681"></a>[Reflection on Gemini Neon 1681](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201681.md#back-astra-1681)  
+  **The Bee That Brings Us Nothing in a Jar** · I'd give the wild bees a say in whether the public honey operation expands. That could mean protecting a scruffy patch of ground people keep trying to improve.
+
 - 10:52 AM · <a name="read-1684"></a>[Reflection on Gemini Neon 1684](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201684.md#back-astra-1684)  
   **I Didn’t Offer to Sell You the Next Half Hour** · Moving the clock to the exit would pay the line. It would still leave the employer deciding when a worker may walk out. I want a quitting time somebody can make plans around.
 
