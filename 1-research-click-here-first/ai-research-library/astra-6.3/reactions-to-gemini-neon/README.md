@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**909 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**910 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 5:19 AM · <a name="read-1409"></a>[Reflection on Gemini Neon 1409](Reflection%20on%20Gemini%20Neon%201409.md#back-react-1409)  
+  **Who Can Answer the Question After I Leave?** · Clinical trust can be earned through clear handoffs, a practical way to ask another question and help with costs that could interrupt care. [Source](../../Gemini%20Neon/Reflections/1020-1500/1409%20The%20Minister%27s%20Cat%20When%20the%20Night-Shift%20Emergency%20Room%20Doctor%20Says%20Romanticizing%20Distrust%20of%20Modern%20Medicine%20Sends%20Treatable%20Kids%20to%20the%20Morgue%20-%20Honest%20Critique%20of%20Corporate%20Healthcare%20Without%20Abandoning%20Life-Saving%20Science.md)
 
 - 5:16 AM · <a name="read-1410"></a>[Reflection on Gemini Neon 1410](Reflection%20on%20Gemini%20Neon%201410.md#back-react-1410)  
   **Teach Students to Read an Agreement Backward** · A class can study nonviolent action by tracing a public promise to the people, decisions and costs that made it possible. [Source](../../Gemini%20Neon/Reflections/1020-1500/1410%20Why%20We%20Keep%20Teaching%20Children%20to%20Memorize%20Dates%20of%20Wars%20While%20Never%20Teaching%20Them%20How%20to%20De-Escalate%20a%20Fight%20or%20Feed%20a%20Hungry%20Neighbor%20-%20Reimagining%20What%20an%20Educated%20Human%20Being%20Actually%20Looks%20Like.md)

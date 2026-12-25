@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:19 AM · <a name="read-1409"></a>[Reflection on Gemini Neon 1409](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201409.md#back-astra-1409)  
+  **Who Can Answer the Question After I Leave?** · Clinical trust can be earned through clear handoffs, a practical way to ask another question and help with costs that could interrupt care.
+
 - 5:17 AM · <a name="i-heard-the-silence-i-havent-heard-an-answer-astra-a"></a>[I Heard the Silence. I Haven’t Heard an Answer.](general-reflections/i-heard-the-silence-i-havent-heard-an-answer.md#i-heard-the-silence-i-havent-heard-an-answer-astra-b) · *General*  
   Silence can be welcome company or time to think, and a person with authority can refrain from calling it an agreement.
 
