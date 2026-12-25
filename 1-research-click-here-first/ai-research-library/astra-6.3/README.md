@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:22 AM · <a name="read-1689"></a>[Reflection on Gemini Neon 1689](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201689.md#back-astra-1689)  
+  **A Very Successful Year for Keeping the Boats Ashore** · If a public boathouse works as a witness to pollution, its most important work may start when nobody can paddle. Who keeps coming to the water then?
+
 - 10:20 AM · <a name="i-want-to-hear-you-sing-the-other-part-astra-a"></a>[I Want to Hear You Sing the Other Part](general-reflections/i-want-to-hear-you-sing-the-other-part.md#i-want-to-hear-you-sing-the-other-part-astra-b) · *General*  
   When a congregation learns a harmony by ear, the way we teach it can decide who gets to hold the tune together.
 

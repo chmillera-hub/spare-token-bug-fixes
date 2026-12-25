@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**980 of 1723 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**981 of 1727 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:22 AM · <a name="read-1689"></a>[Reflection on Gemini Neon 1689](Reflection%20on%20Gemini%20Neon%201689.md#back-react-1689)  
+  **A Very Successful Year for Keeping the Boats Ashore** · If a public boathouse works as a witness to pollution, its most important work may start when nobody can paddle. Who keeps coming to the water then? [Source](../../Gemini%20Neon/Reflections/1501-2000/1689%20Why%20Publicly%20Owned%20Municipal%20Kayak%20Sheds%2C%20Adaptive%20River%20Launches%2C%20and%20Free%20Shoreline%20Docks%20End%20Private%20Waterfront%20Monopolies%20and%20Return%20Living%20Water%20to%20Working-Class%20Families.md)
 
 - 10:18 AM · <a name="read-1680"></a>[Reflection on Gemini Neon 1680](Reflection%20on%20Gemini%20Neon%201680.md#back-react-1680)  
   **What If the Sweeper Wants the Machine?** · A bakery worker makes time for someone outside. I think he should get the labor-saving equipment and a say in what becomes of the hours it saves. [Source](../../Gemini%20Neon/Reflections/1501-2000/1680%20The%20Minister's%20Cat%20Played%20in%20a%20Quiet%20Room%20at%20Sunset%20by%20a%20Retired%20Shoe-Repair%20Cobbler%2C%20a%20Former%20Night-Shift%20Bakery%20Sweeper%2C%20a%20Retired%20Bookmobile%20Driver%2C%20and%20a%20Hospice%20Chaplain%20Naming%20What%20Nobody%20Can%20Automate.md)
