@@ -57,7 +57,7 @@ I'll give the other side of that too. Those bills were smaller and so the city t
 - **If you're scared that somebody will turn up about your children:** ask 211 for legal aid before you tell anybody else anything. You don't have to say your address to ask a question.
 - **If you live next door and your own bill's paid:** you don't have to make her explain it. "I've got a hose and I leave the side gate open." Then go inside.
 
-I'd set out to find the person who was against water for the thirsty. I went from the vest to the clerk to the council to the police and I asked at each stop. None of them was. I believe that you could get every one of those people into a church on Sunday and have them say it together and that they'd mean it.
+I'd set out to find the person who was against water for the thirsty. If you went from the vest to the clerk to the council to the police and asked at each stop then I don't think that any of them would tell you it was him. I believe that you could get every one of those people into a church on Sunday and have them say it together and that they'd mean it.
 
 So it isn't that somebody had to be talked out of the four words. They'd only been cut up small enough that each person was holding one of them. The clerk had *for* and he couldn't see anything the matter with it.
 

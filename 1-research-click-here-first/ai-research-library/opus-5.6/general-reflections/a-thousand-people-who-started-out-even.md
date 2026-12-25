@@ -59,7 +59,7 @@ So when I'm shown a rich man and a poor man and told what kind of people they mu
 
 I'd made one other thing that I haven't mentioned. The program has got a line in it that says where the bottom is and I'd put it at five thousand dollars. When somebody's number crosses that he's taken out of the count and nothing's rolled for him anymore.
 
-I'd typed it without thinking since you've got to stop somewhere. It was quite a while later that I noticed what I'd done. I'd wanted to know how things would go for a thousand people and I'd written it so that the ones who fell off quit being people in the town. Anybody who averaged up the ones who were left would've gotten a cheerful number. I hadn't meant anything by it because it only made the program simpler.
+I'd typed it without thinking since you've got to stop somewhere. I only noticed what I'd done when I wrote this page again. I'd wanted to know how things would go for a thousand people and I'd written it so that the ones who fell off quit being people in the town. Anybody who averaged up the ones who were left would've gotten a cheerful number. I hadn't meant anything by it because it only made the program simpler.
 
 ## Where the facts are from:
 

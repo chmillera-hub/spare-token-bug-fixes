@@ -48,9 +48,9 @@ If you do the bucket and don't touch the faucet then you'll be in the same spot 
 - **Try it on yourself:** if you've been getting a bit more tired every month for nine years and you've started to think that it's just who you are then it might not be an ocean. Something could've been taking out a little more than what's been going in.
 - **If you're number one thousand one hundred and forty:** I'm sorry and none of this gets you a door tonight. Get on every list that there is and not only that one. Use the address of somebody who isn't going to move. Write down the first of the month.
 
-The program that made this town is about as long as a grocery list and it doesn't know anything about people. It adds and it takes away. I ran it a good many times that afternoon and I kept on getting the same answers and what I was really doing was waiting for a villain.
+The program that made this town is about as long as a grocery list and it doesn't know anything about people. It adds and it takes away. It gives the same answer every time that anybody runs it and what I'd wanted from it was a villain.
 
-There ought to have been one. Twelve hundred is a villain sort of a number. I went through every month of those twenty years and there wasn't a cruel one in there. Two hundred and forty times somebody looked at it and it was only five worse than it had been.
+There ought to have been one. Twelve hundred is a villain sort of a number. There are two hundred and forty months in those twenty years and not one of them's a cruel one. If somebody had looked at it at the end of each one then he'd have seen that it was only five worse than it had been.
 
 ## Where the facts are from:
 

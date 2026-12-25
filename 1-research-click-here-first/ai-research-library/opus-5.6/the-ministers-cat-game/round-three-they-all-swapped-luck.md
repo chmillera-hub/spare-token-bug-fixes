@@ -66,6 +66,6 @@ And I'd say that people are more responsible and not less. If what you do to som
 
 Play your own seat twice. Do it once as you are tonight and once as you'd be if somebody'd called this afternoon to say that you've lost the house. Don't think too long about it. Put down the word and see whether you know the person who said it.
 
-You could do somebody else as well. Pick whoever's been driving you up the wall and give him eight months of sleep and a sister in the next room. What would he say about a cat? I tried it with a few people and I got *ridiculous* quite a lot.
+You could do somebody else as well. Pick whoever's been driving you up the wall and give him eight months of sleep and a sister in the next room. What would he say about a cat? I'd guess that *ridiculous* would turn up quite a lot.
 
 And if you're somebody who sets the rents or writes the page six then the king wasn't able to finish his turn and he'd asked very politely if anybody was going to have that and it turned out that he meant the biscuit.

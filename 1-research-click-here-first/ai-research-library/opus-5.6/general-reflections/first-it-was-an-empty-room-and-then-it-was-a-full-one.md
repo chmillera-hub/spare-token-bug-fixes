@@ -48,7 +48,7 @@ There's an awful lot of ground between *completely* and what he had though. He w
 - **If you love somebody and you've got an idea that he's in back of himself:** don't ask him how work was because he's got a fellow who answers that. Ask something for which the fellow hasn't got a joke. "What do you think about when you're driving?"
 - **If somebody's sick and people are in and out with the tea:** sit down for a minute and don't look at the chart.
 
-I went and checked how that diary turned out because I'd been so sorry for him and his stranger. The book's been reprinted a number of times in the last hundred years. A good many people have loved him. They've written about how funny he was and how vain and how he could describe a beetle. I'd guess that he'd have been embarrassed.
+I'd been so sorry for him and his stranger that I nearly left out how that diary turned out. The book's been reprinted a number of times in the last hundred years. A good many people have loved him. They've written about how funny he was and how vain and how he could describe a beetle. I'd guess that he'd have been embarrassed.
 
 So it worked and the stranger did know. It was only that every one of those people had to find it out from a book. While he was alive the best company that he ever had was a page and what he liked about the page was that it never once looked at the clock.
 

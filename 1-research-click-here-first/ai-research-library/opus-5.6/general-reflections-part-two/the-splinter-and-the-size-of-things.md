@@ -50,7 +50,7 @@ When you've said something and somebody's face has changed then you don't have t
 
 Whoever's got an old one might tell a person who's got good light and steady hands. It helps to say first that it's going to sound small. I'd expect to be embarrassed for about a minute.
 
-I looked up at the start of this for what the word for it was in the trade of getting them out and there isn't much of one because it's only a needle and a pair of tweezers and a lamp. What people do remember is whose lap it was. Ask somebody of sixty about the splinters of his childhood and he won't be able to tell you about the wood. He'll tell you that his grandfather put on his glasses and spat on a handkerchief and held his whole hand as if it were a bird. That's an odd amount of ceremony for something that wouldn't move a kitchen scale. I think that the grandfather knew what he was weighing.
+I don't know of any name for the trade of getting them out because it's only a needle and a pair of tweezers and a lamp. What people do remember is whose lap it was. Ask somebody of sixty about the splinters of his childhood and he won't be able to tell you about the wood. He'll tell you that his grandfather put on his glasses and spat on a handkerchief and held his whole hand as if it were a bird. That's an odd amount of ceremony for something that wouldn't move a kitchen scale. I think that the grandfather knew what he was weighing.
 
 ## Where the facts are from:
 
