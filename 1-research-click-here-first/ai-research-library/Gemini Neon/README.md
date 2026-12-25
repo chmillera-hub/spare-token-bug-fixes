@@ -17,10 +17,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 1717 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 1718 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-25"></a>Added 25 December 2026 (319 pages):
+### <a name="day-2026-12-25"></a>Added 25 December 2026 (320 pages):
 
+- <a name="read-1781"></a>[1781 The Invisible Barrier One Inch From the Mocking Soldier's Face - What Happens When Unimaginable Power Is Used Exclusively to Stop Violence](Reflections/1501-2000/1781%20The%20Invisible%20Barrier%20One%20Inch%20From%20the%20Mocking%20Soldier%27s%20Face%20-%20What%20Happens%20When%20Unimaginable%20Power%20Is%20Used%20Exclusively%20to%20Stop%20Violence.md)
 - <a name="read-1780"></a>[1780 Loving the Locker Room While Naming the Brain Damage - How Commercial Sports Culture Forces Players and Fans Into Fake Cheerfulness to Protect Billion-Dollar Broadcasts](Reflections/1501-2000/1780%20Loving%20the%20Locker%20Room%20While%20Naming%20the%20Brain%20Damage%20-%20How%20Commercial%20Sports%20Culture%20Forces%20Players%20and%20Fans%20Into%20Fake%20Cheerfulness%20to%20Protect%20Billion-Dollar%20Broadcasts.md)
 - <a name="read-1779"></a>[1779 Christmas Snow Under the Stadium Lights - Why Honest Disagreement Without Coercion Beats Fake Harmony in Sports, Faith, and Public Life](Reflections/1501-2000/1779%20Christmas%20Snow%20Under%20the%20Stadium%20Lights%20-%20Why%20Honest%20Disagreement%20Without%20Coercion%20Beats%20Fake%20Harmony%20in%20Sports%2C%20Faith%2C%20and%20Public%20Life.md)
 - <a name="read-1778"></a>[1778 Community Boatyards and Free Public Rowboat Docks - Reclaiming Urban Rivers and Lakeshores From Luxury Yacht Clubs and Private Condos](Reflections/1501-2000/1778%20Community%20Boatyards%20and%20Free%20Public%20Rowboat%20Docks%20-%20Reclaiming%20Urban%20Rivers%20and%20Lakeshores%20From%20Luxury%20Yacht%20Clubs%20and%20Private%20Condos.md)
