@@ -58,7 +58,7 @@ Days are in Chicago time.
 
 ### Added 25 December 2026 (546 pages):
 
-- [Round thirty-two: a penny a letter](the-ministers-cat-game/round-thirty-two-a-penny-a-letter.md): Round thirty-two: every letter costs a penny and nobody starts out with the same number of pennies. The man from the tent has got four and the thing that he needs to say has got ten letters in it.
+- [Round thirty-two: a penny a letter](the-ministers-cat-game/round-thirty-two-a-penny-a-letter.md): Round thirty-two: every letter costs a penny and nobody starts out with the same number of pennies. The man from the tent has got four and the thing that he needs to say has got thirteen letters in it.
 - [She gives wonderful advice and she can't use a word of it](general-reflections-part-two/she-gives-wonderful-advice-and-she-cant-use-a-word-of-it.md): Everybody calls her up at midnight and then she answers four more emails with a fever. This essay asks why the same words will not go in when they are her own.
 - [The coat's still got him in it](general-reflections-part-two/the-coats-still-got-him-in-it.md): She went to the closet for the vacuum cleaner and her sleeve brushed against his coat. This essay is about a smell that runs out and the bag that she has never told anyone about.
 - [People cry at the weddings of people they hardly know](general-reflections-part-two/people-cry-at-the-weddings-of-people-they-hardly-know.md): He was looking for a napkin in the ninth row and he had only met them in the parking lot. This essay is about which line it is that does it.

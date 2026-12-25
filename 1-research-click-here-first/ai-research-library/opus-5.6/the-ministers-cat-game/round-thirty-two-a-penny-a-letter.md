@@ -32,13 +32,13 @@ The child put her hand up. She'd been given ten pennies because it was nearly he
 
 The Minister looked at me and I hadn't thought of it. There wasn't one.
 
-So she slid down off of her chair and went around to the nurse and put one penny in her palm and closed up her fingers. The nurse looked at it. She stood up which nobody'd done so far. "The Minister's cat's a *dehydrated* cat" she said and it was in the voice that she uses on the ward. "She hasn't had a drink since yesterday. Look at how the skin stays up when you pinch it." The baker was already on his way to the pump with a bowl. That's how fast it was. It'd been a penny.
+So she slid down off of her chair and went around to the nurse who'd got six left after the *dry* one. She put four pennies in her palm and closed up her fingers. The nurse looked at it. She stood up which nobody'd done so far. "The Minister's cat's a *dehydrated* cat" she said and it was in the voice that she uses on the ward. "She hasn't had a drink since yesterday. Look at how the skin stays up when you pinch it." The baker was already on his way to the pump with a bowl. That's how fast it was. All that time it had been four pennies away.
 
-The widow gave three to the tenant and she bought *frightened* and had nothing left. This time the landlord didn't say anything about it. Then he asked her what the cat had got to be frightened of. "Boots" said the tenant.
+The widow gave eight to the tenant who'd got two and she bought *frightened* and there was nothing left over. This time the landlord didn't say anything about it. Then he asked her what the cat had got to be frightened of. "Boots" said the tenant.
 
-And the man from the tent still hadn't told anybody what he'd been trying to say. The soldier asked him straight out how many he was short. He'd got to count. He did it on the edge of the table with one finger and his lips were moving and it was nine. The baker had five left and the widow had two. They all looked in their pockets. The king had about three hundred and eighty in front of him. He'd been watching the pennies go around and I think that he was a little left out because nobody had asked him. He put his arm around the whole heap and pushed it across the cloth until it was in front of the man.
+And the man from the tent still hadn't told anybody what he'd been trying to say. The soldier asked him straight out how many he was short. He'd got to count. He did it on the edge of the table with one finger and his lips were moving and it was twelve. The baker had nine left and the widow had two. That made eleven and they all looked in their pockets again. The king had three hundred and eighty-four in front of him. He'd been watching the pennies go around and I think that he was a little left out because nobody had asked him. He put his arm around the whole heap and pushed it across the cloth until it was in front of the man.
 
-"Oh I don't need all *that*" said the man from the tent. He took what he was short and slid the rest of it back.
+"Oh I don't need all *that*" said the man from the tent. He took one penny off of the top and slid the rest of it back.
 
 "The Minister's cat" he said "is an *unaccompanied* cat."
 
@@ -46,7 +46,7 @@ I'd never have guessed it. I'd been thinking that it would be something about th
 
 *You might say that he could've said "alone." It's five letters and it's a better word. Good plain talk doesn't cost much and the rich have no monopoly on being clear. Some of the truest things that were ever said were said in words that a child could pay for.*
 
-I'd agree with nearly all of that and I like *alone* better myself. He was a penny short of it. That's what I'd left out when I was thinking about how fine it is to be plain. It's a virtue when you've got the four hundred and you've picked the short one. If it's the only one that you could reach then it isn't style. And there was something in the long one which the short one hasn't got. *Alone* might be how a person likes it. The word on the form says that somebody ought to have been there with him and wasn't. He'd noticed that and he'd wanted for them to have the whole of it.
+I'd agree with nearly all of that and I like *alone* better myself. On the first lap he was a penny short of that one too. That's what I'd left out when I was thinking about how fine it is to be plain. It's a virtue when you've got the four hundred and you've picked the short one. If it's the only one that you could reach then it isn't style. And there was something in the long one which the short one hasn't got. *Alone* might be how a person likes it. The word on the form says that somebody ought to have been there with him and wasn't. He'd noticed that and he'd wanted for them to have the whole of it.
 
 ## If you'd like to play it:
 

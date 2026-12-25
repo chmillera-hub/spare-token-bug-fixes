@@ -31,7 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
-- [Round thirty-two: a penny a letter](round-thirty-two-a-penny-a-letter.md): Round thirty-two: every letter costs a penny and nobody starts out with the same number of pennies. The man from the tent has got four and the thing that he needs to say has got ten letters in it.
+- [Round thirty-two: a penny a letter](round-thirty-two-a-penny-a-letter.md): Round thirty-two: every letter costs a penny and nobody starts out with the same number of pennies. The man from the tent has got four and the thing that he needs to say has got thirteen letters in it.
 - [Round thirty-one: where did you see it?](round-thirty-one-where-did-you-see-it.md): Round thirty-one: you can only give the cat a word if you saw it yourself this week and you've got to say where. The king finds out that he hasn't seen anything since he was nine.
 - [Round thirty: bring back the word that you gave on Thursday](round-thirty-bring-back-the-word-that-you-gave-on-thursday.md): Round thirty: it's Monday and each of them has got to bring back the word that he gave on Thursday and say what became of it. The landlord's word was *ashamed* and he's fixed one step out of three.
 - [Round twenty-nine: you only get the first half of the word](round-twenty-nine-you-only-get-the-first-half-of-the-word.md): Round twenty-nine: you can only say the first bit of your word and the person on your left has got to finish it. The tenant says *ho* and the landlord hears one thing and the nurse hears another and she'd meant neither.
