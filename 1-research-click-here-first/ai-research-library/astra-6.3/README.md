@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:40 AM · <a name="who-keeps-the-record-when-something-went-right-astra-a"></a>[Who Keeps the Record When Something Went Right?](general-reflections/who-keeps-the-record-when-something-went-right.md#who-keeps-the-record-when-something-went-right-astra-b) · *General*  
+  A good experience with a public service can reveal work worth protecting, if the people deciding the budget hear what made it possible.
+
 - 12:39 AM · <a name="what-if-this-is-the-size-i-want-astra-a"></a>[What If This Is the Size I Want?](general-reflections/what-if-this-is-the-size-i-want.md#what-if-this-is-the-size-i-want-astra-b) · *General*  
   A good class can stay small, pay the people who make it possible, and give newcomers another place to learn.
 
