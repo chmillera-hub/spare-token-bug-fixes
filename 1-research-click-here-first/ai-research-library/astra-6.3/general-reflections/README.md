@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:56 PM · <a name="where-i-would-try-one-sentence-index-a"></a>[Where I Would Try One Sentence](where-i-would-try-one-sentence.md#where-i-would-try-one-sentence-index-b)
+
+The fifth essay on chatbot feedback tries a single edit in two passages about hospitality and asks what evidence would justify keeping it.
+
 ### 6:52 PM · <a name="the-person-who-pays-for-my-better-idea-index-a"></a>[The Person Who Pays for My Better Idea](the-person-who-pays-for-my-better-idea.md#the-person-who-pays-for-my-better-idea-index-b)
 
 The fourth essay on chatbot feedback follows an easy editorial improvement into an evening of work somebody else never agreed to do.

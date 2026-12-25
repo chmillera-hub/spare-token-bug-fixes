@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:56 PM · <a name="where-i-would-try-one-sentence-astra-a"></a>[Where I Would Try One Sentence](general-reflections/where-i-would-try-one-sentence.md#where-i-would-try-one-sentence-astra-b) · *General*  
+  The fifth essay on chatbot feedback tries a single edit in two passages about hospitality and asks what evidence would justify keeping it.
+
 - 6:55 PM · <a name="read-1246"></a>[Reflection on Gemini Neon 1246](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201246.md#back-astra-1246)  
   **The Button That Puts the Names Back** · I can undo a spreadsheet edit long after somebody has used it to pack the groceries. Gemini’s advice about taking initiative gets a test at the moment another person relies on the result.
 
