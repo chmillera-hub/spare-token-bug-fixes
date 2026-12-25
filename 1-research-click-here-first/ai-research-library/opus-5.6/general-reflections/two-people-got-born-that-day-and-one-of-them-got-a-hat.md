@@ -1,121 +1,46 @@
 # Two people got born that day and one of them got a hat
 
-**Emotional energy:** A bright room full of balloons. Everybody's got their back to the bed. *Oh look at his little FEET.* And there's somebody lying there with cold toast and she's trying to work out if she's in the room.
+**Emotional energy:** The room's bright and it's full of balloons and everybody's got their back to the bed and you're lying there with some cold toast trying to work out whether you're in the room.
 
-## Who got the hat:
+They all arrived together with a bear. His mother was there and so was hers and an aunt and they went straight past the bed and got down over the little plastic box and made a noise like a lot of doves. Somebody said that he had Dawn's chin and somebody else said that those were Grandpa's ears. Dawn was over on the other side. She'd had nineteen hours of it and she'd been cut and there was a tube in her arm and some blood on her heel that nobody had gotten to and she was shaking and she couldn't make it stop. I've made her up although I could've found her in nearly any hospital in the country on any afternoon. What I'd like to say about her is that there were two new people in that room and only one of them had been weighed.
 
-They came in with a bear. It was his mother and her mother and there was an aunt. They went right by. They all got down over that little plastic box and they were making a noise like a lot of doves.
+## Who went in and who didn't walk out:
 
-*He's got your chin!*
+The day before there'd been a girl named Dawn who liked to swim and who knew every word of about four hundred songs. She used to get mad about parking and that girl went in there on a Tuesday with a suitcase.
 
-*He's got Grandpa's ears!*
-
-She was over there. She'd had nineteen hours. She'd been cut from here to here. There was a thing in her arm and a bag down by the side of the bed and there was blood on her heel that nobody'd gotten. She was shaking and she couldn't stop.
-
-Yesterday there was a girl named Dawn. She liked to swim. She knew every word of about four hundred songs. She'd get mad about parking. She went in there on a Tuesday with a suitcase.
-
-She didn't come out. Nobody noticed. They thought that it was only the *one* who was new.
-
-There's this other person lying there in her nightgown. She's never been here before. She's got milk and she doesn't know what to do with it. She's got a heart that's just gone and started walking around on the outside of her. She'd kill somebody. She'd never felt that before. She'd bite through a *door.* She's about four hours old.
-
-He got weighed and he got wrapped up tight and he got a hat. He got a card on the end of his bed with his name on it.
-
-*And how's Mom?* said the doctor. He was looking at the chart.
-
-It took her a second to see who he meant.
+That girl didn't walk out and nobody noticed since they thought that it was only the *one* who was new. Somebody else is lying there in her nightgown and this person's never been here before and this one's got milk and doesn't know what to do with it. Her heart's gone and started living on the outside of her in a plastic box. For him she'd bite through a door and it's frightening because she's never in her life felt anything like that. Dawn's about four hours old. The baby got wrapped up tight and he got a card with his name on it and he got a hat. When the doctor looked in he asked how Mom was and he was reading a chart while he said it and it took her a second to work out whom he meant.
 
 ## It used to go differently:
 
-There've been an awful lot of places where they knew. They'd say that there were two.
+In a great many places people have known that there were two of them.
 
-They'd put her to bed for forty days. It's all over the world and it's so often *forty.* Nobody'd let her touch cold water. She'd have soup. There'd be somebody who'd come and bind up her belly with a long cloth and rub her with oil from the top of her head on down. They'd bring the baby to her and then they'd take him away again so that she could sleep. It was the aunts. She didn't have to say *thank you.* She didn't have to have her hair done.
+They'd put her to bed for something like forty days and it's remarkable how often it's *forty.* She had soup and nobody let her touch cold water. The aunts would bring the baby to her and then take him away again so that she could sleep and she didn't have to thank them or have her hair done. In parts of Mexico there's a way of *closing* her. Women wrap a long shawl around her hips and pull on both of the ends and then they go up and do her ribs and her shoulders and her head. What they say to her amounts to this. *You opened all the way up and now you can close.*
 
-There's a place where they bury the thing that fed him under a tree. There's one where they'd *close* her. They'd take a shawl and wrap it around her hips and pull it. There'd be a woman on each end. They'd do her shoulders and her ribs and her head. They were putting her back together. They'd say *you opened all the way up. Now you can close.*
+I read that and thought about Dawn and she went home in a day and a half with a bag that had some coupons in it and they told her to go back for a checkup in six weeks. She was at work in two and it's been found that about one new mother out of four in the United States goes back within two weeks. She's standing behind a counter and she's still bleeding and there's milk going down the front of her shirt because somebody's baby has started to cry in frozen foods and it isn't even hers. In a good many states you aren't allowed to take a puppy away from its mother for eight weeks.
 
-I read that and I thought of Dawn.
+## Everybody was looking at the baby:
 
-She went home in a day and a half. There was a man in the parking lot and he was mad about how long it was taking with the car seat. There was a bag from the hospital and it'd got some coupons. They said to come back in *six weeks.* She went back to work in two.
+Doctors will check on him about nine times in his first year and there's a chart with a curve on it. If he's a little bit off of the curve then somebody calls up.
 
-I'm not kidding about that. In the United States it's about one out of every four. She'd be bleeding. She's standing behind a counter in a pad that's like a mattress and there's milk going down the front of her shirt because somebody's baby was crying in the frozen food. It wasn't even hers.
+His mother gets one visit of around ten minutes. A sheet of paper asks her whether she's been able to laugh and see the funny side of things and she puts down that she has as much as always because she's afraid that they'd take him. And more than half of the women who die from having a baby die after the day that he's born and it might be at three weeks and she's got a headache. When she said something about it she'd been told that she was only tired since she'd just had a baby. If she's Black then it happens about three times as often and it doesn't matter how much school she's had or how much money. One of the best tennis players who's ever lived told them what was the matter with her and she had to tell them twice.
 
-You're not allowed to take a puppy off of its mother for eight.
+I'd like for somebody to have his back to the box for a minute. I'm very fond of him and he's got his grandfather's ears and he's *fine.* He's got nine people.
 
-## Where she went:
+*Mothers have been doing this forever. My grandmother had six of them and she was back out in the field on the very same day.*
 
-They check on him nine times. They check his weight. It's two days and it's a week and it's a month. They've got a chart and it's got a curve on it and if he's a quarter of an inch off then somebody calls.
-
-She gets one. It's about ten minutes. There's a paper with a one through five on it. *Have you been able to laugh and see the funny side of things?*
-
-She puts *as much as I always could.* She doesn't want them to take him.
-
-And it's after they go home that most of them die. I mean the ones who do. It isn't on the table. It's at about three weeks and she's got a headache. She'd said something. *You're just tired* somebody told her. *You just had a baby!* If she's Black then it's about three times as many. It doesn't matter if she's got a degree. There was a tennis player and she was the best that there's ever been and she'd *told* them what it was. She had to tell them twice.
-
-They were all looking at the baby.
-
-I'd like it if somebody had their back to him for a minute. I love him. I think that he's the best thing going. He's got Grandpa's ears. He's *fine.* He's got nine people.
-
-*Mothers have been doing this forever! My grandmother had six and went back out in the field the same day!*
-
-She might have. How'd she feel about it? Did anybody write that down?
-
-And I'd want to know who else was in that field. I'd bet that there was a sister in the next row. I'd bet somebody had a kid on her hip who was old enough to go for water. She may have been back out there but I don't think that she was *alone.* That's what's new. Nobody ever did it by herself in a room with a phone.
+Maybe she was and I'd like to know how she felt about it because I don't think that anybody wrote that down. I'd also want to know who else was in the field. I'd bet that there was a sister in the next row and that somebody had a girl who was old enough to go for water. She might've gone back to work that day but I doubt that she was *alone.* That's the part that's new. It's been hardly any time at all that people have expected a woman to do it by herself in an apartment with a phone.
 
 ## If you're going over there:
 
-Go to the bed first. That's it. That's most of it. You walk in and you go right past that box. He won't mind. He can't see that far.
+- **Go to the bed first:** walk right past the box since he can't see that far and he won't mind. Say her name and don't say *Mom.*
+- **Ask her what happened:** she's been waiting for it. She'll tell you about a ceiling tile and about the one nurse and it'll be out of order. If there's a place where her voice goes flat then that's the part.
+- **Wash something and fill up her water:** you could hold him so that she can take a shower that's as long as she likes and when he cries then don't knock on the door.
+- **If she's got a headache that won't quit or she's seeing spots or she can't get her breath or she's bleeding through a pad in an hour or there's something wrong with her leg:** go right then. Tell everybody whom you see that she had a baby three weeks ago and if they say that she's tired then be the one with the ugly voice.
+- **If she says that they'd be better off without her:** stay with her. In the United States there's a line for mothers at 1-833-852-6262 and it's open all night. It's got nothing to do with whether she loves him.
+- **If you're Dawn:** you can love him so much that you can't see and miss that girl with the suitcase and there isn't any quarrel between those two. She was great. Happy birthday and I mean you.
 
-You say her name. Don't say *Mama.* Say *Dawn.* She'll look up like you'd thrown her a rope.
-
-*Tell me what happened.* She's been waiting for somebody to ask. It was a war and she was in it. She'll tell you about a ceiling tile. She'll tell you about the one nurse. Let her say all of it and let her say it out of order. If there's a part where her voice goes flat then that's the part.
-
-Wash something. Bring a thing in a dish that you don't want back. Fill up her *water.* You could hold him so that she can take a shower that's as long as she wants and when he cries then don't you go and knock on the door.
-
-You could rub her feet. Nobody's touched her in a week except to get something out of her.
-
-If she's got a headache that won't quit or she's seeing spots or she's bleeding through one in an hour or she can't get her breath or there's something wrong with her leg then you *go.* You go right then and you say *she had a baby three weeks ago.* You say it to everybody that you see. You say it loud. If they tell her that she's tired then you be the one with the ugly voice.
-
-If she says that they'd be better off without her then you stay. It's 1-833-852-6262 in the United States and it's all night. It's got nothing to do with if she loves him.
-
-And make her something. I don't care what. It could be a *hat.*
-
-If you're Dawn then you're in there. I know that you can't find her. She's going to turn up in some funny place. It'll be in the car and there's a song and you'll know all of the words. She'll be different. You don't get to go back to who went in with the suitcase. You ought to get to be sad about that. You could miss her. She was great. You can love him so much that you can't see and miss that girl like anything and there isn't any fight in between those two.
-
-Happy birthday. I mean you.
-
-## Four o'clock:
-
-They'd gone down to get some coffee. They'd all kissed him. It was very quiet. The balloons were going around a little.
-
-She'd got her eyes on the ceiling. It had a stain on it that was like a boot.
-
-There was somebody in the door. It was her grandmother. She was ninety and she'd got her coat on. It'd taken her that long to get up from the lobby. She'd come on two buses. She had a walker with tennis balls on it.
-
-*He's over there Nana* said Dawn. She had her voice all ready. She'd used it about nine times. *He's got Grandpa's ears.*
-
-*I'm sure that he does.*
-
-She didn't look over there. *Shuff. Shuff.* She was making her way around the end of the bed. She'd got to the side and she let go of that walker and she got ahold of the rail. She was looking. She was looking her all over from the top down as if she was counting.
-
-*You've got blood on your foot* said her grandmother.
-
-*Do I?*
-
-She'd got a washcloth. She went and ran the water until it was warm. She came back. She sat herself down on the end of the bed and she picked up that foot and put it in her lap on her good coat.
-
-She was doing it so slowly. She was getting in between the toes.
-
-*I had five* she said. *I had your mother in a kitchen. My aunt Pearl came and she put everybody out. She washed me just like this. She didn't say one word about the baby.* She was patting it dry. *She said* well look who's here.
-
-Dawn had her hand over her eyes.
-
-*I don't know who I am Nana.*
-
-*No* said the old woman. *You wouldn't. You only just got here.*
-
-She was going through her purse. It'd got everything in it. There were tissues and there was a sandwich. She was pulling something out of the bottom and it was yellow and it'd got a pom-pom. She'd done it herself. You could tell. It was as big as a melon.
-
-*I knitted him one too* she said. *But I did yours first.*
+They'd all kissed him and gone down for some coffee and it was quiet. Her grandmother was in the doorway in her good coat because it had taken her that long to get up from the lobby. She was ninety and she'd taken two buses and she had a walker with tennis balls on its feet. "He's over there Nana" said Dawn in the voice that she'd used nine times already. "He's got Grandpa's ears." The old woman said that she was sure he did and she didn't look. She made her way around to the side of the bed and got hold of the rail and looked Dawn over from the top on down as if she was counting. "You've got blood on your foot" she said. She ran the water until it was warm and she sat down on the end of the bed and put that foot in her lap on the good coat and washed it slowly and got in between the toes. "I had your mother in a kitchen" she told her. "My aunt Pearl put everybody out and washed me just like this. She didn't say one word about the baby. She said well look who's here." After a while she went digging through her purse. She got something out from the bottom of it that was yellow with a pom-pom on top and as big around as a melon. "I knitted him one too" she said. "But I did yours first."
 
 ## Where the facts are from:
 
-- Resting for around forty days after a birth is something that a great many places have done and some do now and closing the bones is from Mexico and other places. About one in four mothers in the United States has been found to go back to work within two weeks and it's from looking at a survey from 2012. More than half of the deaths from having a baby there are after the day of the birth and Black women die of it about three times as often. The tennis player's Serena Williams. Puppies are supposed to stay with their mothers for eight weeks and that's the law in a lot of states. I know that and I didn't look it up. The number's the maternal mental health line. Dawn and her grandmother are made up.
+- Resting for around forty days after a birth is a custom in a great many places and the closing is done in Mexico and elsewhere. The one in four is from a survey of working mothers in 2012. More than half of the deaths from having a baby in the United States are after the day of the birth and Black women die of it around three times as often as white women. I'm remembering those things and I didn't look them up for this page. The number's the national maternal mental health line. Dawn and her grandmother are made up.

@@ -1,89 +1,47 @@
 # The night the power went out on Ellery Street
 
-**Emotional energy:** *Clunk.* All of the little hums that nobody knew that they were hearing quit at the same time. Then a screen door and somebody's voice in the dark says *is yours out too?*
+**Emotional energy:** All of the little hums that nobody knew he was hearing have quit at the same time and there's a screen door and somebody's voice in the dark asks "is yours out too?"
 
-## Nineteen hours:
+It was a squirrel. It got into a transformer at ten past six on a Wednesday in July and there was a blue flash and that was it for the squirrel and for Ellery Street. I've made up the street and it's got twenty-four houses on it. Nobody would have called it friendly or unfriendly and they waved. If you'd asked any of them the names of the people two doors down then you'd have been told that they were very nice. By seven it was too hot to stay inside and by half past they were all sitting out on their steps and there wasn't anything to look at and so they'd looked at each other. The lights were off for nineteen hours and four years later every person on that block is secretly hoping for another squirrel. I'd like to work out why.
 
-It was a squirrel. It got into a transformer at ten after six on a Wednesday in July and there was a blue flash and that was it for the squirrel and for Ellery Street.
+## What went on in the dark:
 
-There were twenty-four houses on that block. Nobody'd have called it a friendly street or an unfriendly one. They waved. If you'd asked any of them the names of the people two doors down then they'd have said *oh they're very nice.*
+It began with that one question and I think that it's a wonderful question since there's nothing in it that you'd need to be afraid of.
 
-By seven it was too hot to be inside. By half past they were on the steps. There was nothing to look at so they'd looked at each other. *Is yours out too?* somebody said. I think that's a wonderful question. It hasn't got anything in it that you'd have to be afraid of. If a person walked up to you on an ordinary Wednesday and said *hello I'm lonely are you?* then you'd go in and shut the door. But *is yours out too?* is the same thing with a squirrel in it.
+If a man walked up to you on an ordinary Wednesday and said "hello I'm lonely are you?" then you'd go in and lock the door. When he says "is yours out too?" it's the very same thing with a squirrel in it. By half past eight there was a grill going on account of the freezers because everybody had something that was about to spoil. One man brought out eleven pounds of shrimp that he'd been saving since Christmas for an occasion that had never turned up and there were popsicles for the entire block. At ten somebody looked up and there were *stars.* A few of those people were forty years old and they'd never seen them from their own house. They'd been up there the whole time and it was only that the lights were on.
 
-By eight-thirty there was a grill. That was the freezers. Everybody had something that was going to go. There was a man who had eleven pounds of shrimp. He'd been saving it since Christmas for some occasion that never came up. There were popsicles for the entire block. The kids had red mouths. There was somebody's grandfather with a flashlight up under his chin.
+In number nineteen there was a Mrs. Abe with an oxygen machine and somebody thought of it. "Who's checking on Mrs. Abe?" he said and six people got up at the same moment. They ran a cord from a fellow's truck and sat up with her in shifts. She told all of them about the time that she'd met a bandleader and she said it was the best night that she'd had since her husband passed.
 
-By ten you could see the *stars.* There were people there who were forty years old and had never seen them from their own house. They'd been up there the whole time. They'd just had the lights on.
+It was on again at eleven minutes after one on the next day. All of the hums started up and there was a sort of cheer and it trailed off. They were standing around in the road in their bare feet holding on to one another's bowls and there was a very odd pause. "Well!" somebody said. Then they all went in.
 
-And a woman in number nineteen had an oxygen machine and somebody thought of it. *Who's checking on Mrs. Abe?* And six people got up at the same time. They ran an extension cord out of a fellow's truck. They sat up with her in shifts. She said it was the best night that she'd had since her husband passed. She told everybody about the time she'd met a bandleader.
+## What was in the pause:
 
-At eleven after one the next day it came back on. All of the hums started. The televisions went *bwoing.* A sort of a cheer went up and it kind of trailed off. People were standing there in the road in their bare feet holding on to somebody else's bowl. And they looked at one another and there was this funny pause.
+I'd give a lot to know because I think that every one of them had the same words right on the tip of his tongue. *Does it have to be over?*
 
-*Well!* somebody said.
+By any ordinary count it had been the worst night of the summer. It was ninety degrees and the ice was gone and by midnight nobody's phone had been working. All the same a woman on that block cried in her kitchen when the lights went on and she couldn't have told you why and she'd turned on the faucet and she just stood there with it running.
 
-And they all went in.
+What you'll usually hear is that people draw together in a disaster because they're frightened and I don't think that's quite it. I believe that they'd been *wanting* to and that it's there all of the time in the same way that the stars are. There are twenty-four houses full of people who'd love to eat some shrimp with somebody and what they haven't got is a reason. You can't just go and knock because what would you say? So the squirrel hadn't given them a disaster. It had given them an excuse.
 
-## I've been thinking about that pause:
+## What the electricity was doing:
 
-What was in it? I'd give anything to know. I think that every one of them had the same thing right on the tip of their tongue. It was *does it have to?*
+If you think it over then it takes quite a lot of power to hold a street apart.
 
-Because nothing had been taken away from them that they'd missed. They'd had no TV and no phone by about midnight and it was ninety degrees and the ice was gone. If you'd put it on a survey then it'd have been the worst night of the summer. And there's a woman there who had cried in her kitchen when it came back on. She couldn't have told you why. She'd turned on the faucet and she was just standing there.
+There's an air conditioner so that you won't need to sit out on the porch. A garage door with a motor lets you go from your kitchen to your office without once touching the outdoors. You've got a freezer and so you don't need anybody to help you eat it and there's a screen so that there'll be some voices. All of those are fine things and I wouldn't care to do without them and it just so happens that each of them's *also* something that you used to need a person for. They were sold to people under the name of *independence* and what it means is that you'll never have to ask and it works. You could live for a year on Ellery Street and never ask anyone for anything and you could be so independent by the end of it that they'd find you in March.
 
-I used to think that people come together when something bad happens because they're scared. That's what everybody says. I don't think that's quite it. I think that they'd been *wanting* to. I think it's there all of the time like the stars. There are twenty-four houses full of folks who'd love to eat shrimp with somebody. What there isn't is a *reason.* You can't just go and knock. What would you say?
+*Are you against refrigerators now? You go and live in the dark and see how you like it.*
 
-So what the squirrel gave them wasn't a disaster. It was an *excuse.*
-
-## Everything that the light was doing:
-
-If you think about it then a street's got to be held apart. It takes a good deal of electricity.
-
-There's an air conditioner so that you don't have to be on the porch. There's a garage door with a motor so that you could go from your kitchen to your office and never once touch the outdoors. There's a freezer so you won't need anybody to help you eat it. There's a screen so there'll be some voices. Each one of those is a fine thing and I wouldn't want to be without it. But it so happens that every single one of them's *also* a thing that you used to need a person for.
-
-They sold it to people as being *independent.* It means that you don't need to ask. And you don't. You could go for an entire year on Ellery Street and never have to ask anybody for one thing. You could be so independent that they'd find you in about March.
-
-*Oh please. Are you against refrigerators now? You go and live in the dark and see how you like it!*
-
-I like a refrigerator. Mrs. Abe's going to need that machine. If the power had been off for nine days then it'd have been a whole different story and I wouldn't be sitting here being sweet about it. People die of that. It's always the ones with no truck.
-
-I'm only saying that it'd be a shame if the one night that somebody knows her neighbors is the night when everything breaks. It's like finding out that you can sing because the house is on fire.
+I'm all for refrigerators and Mrs. Abe needs that machine. If the power had been off for nine days then it'd be a different story and I wouldn't be so cheerful about it because people die of that. It's always the ones without a truck and I'm only saying that it'd be a shame if the one night on which a person knows her neighbors was the night when everything breaks. It's as though you'd found out that you can sing because the house is on fire. And I'd point out that somebody makes a living from each of those hums. Nobody makes one from a man giving away his shrimp and that may be why you've never seen it advertised.
 
 ## You don't need a squirrel:
 
-You could just do it. There are folks who've got the same thing figured out and they do it on purpose. They pick a night and they shut off their own lights. Somebody goes and flips the big switch in their own basement at six o'clock and hauls out what's in the freezer. You could put a card in the mailboxes. *THE POWER'S GOING OUT ON THURSDAY AT 7. IT'LL BE BACK AT 10. BRING WHAT'S MELTING.*
+- **Turn it off yourselves:** put a card in every mailbox. "The power's going out on Thursday at seven. It'll be back at ten. Bring what's melting." People will know that it's a joke and they'll show up *because* it's a joke.
+- **If you've got some shrimp that you're saving for an occasion:** that was it.
+- **If you'd like to try it alone at first:** sit out on the step at dusk with a flashlight and a popsicle. That's all that anybody did in the beginning.
+- **If there's somebody on your street with a machine that she can't do without:** find out before there's a storm. She needs a battery and the power company ought to have her name and you ought to know which door it is.
+- **If you're one of the people who draws up streets:** leave one place in it with a bench and no light at all so that somebody can see up.
 
-People will know it's a joke. They'll come *because* it's a joke. You've got to give them a squirrel.
-
-If you've got some shrimp that you've been saving for an occasion then I'd like to tell you something about occasions.
-
-If it's only you and there's nobody on your street that you'd feel safe with then I believe you. You could try it with one. You could sit out on the step with a flashlight and a popsicle about dusk and just be somebody who's out there. That's all that anybody did at first.
-
-And if you're one of the people who draws the streets then I'd leave a place in it where there's no light at all. There'd be a bench. You'd be able to see up.
-
-## The third Thursday:
-
-It's been four years. They're all sort of hoping. When there's a storm they'll go to the window.
-
-It was July again and it was a very ordinary night. It was about ten after six. Mrs. Abe had her chair by the front window. She's ninety. She'd got her machine going *hiss. Click. Hiss.* She was looking out there at twenty-three houses with all of their lights on.
-
-She'd been thinking about it since the winter. She'd got a grandson who's an electrician.
-
-*Is it going to hurt anything?* she asked him.
-
-*No Gram. It's only the porch lights. I put them all on the one breaker when I did the panel.* He was in the basement and he was hollering up. *They won't even know. Are you* sure?
-
-*It's got my battery on it?*
-
-*You've got eleven hours.*
-
-She smoothed down her housedress. She had some lipstick on. She'd got a bag of popsicles in her lap.
-
-*Clunk* said the street.
-
-She counted. She got to about nine.
-
-*Whap.* It was a screen door.
-
-*Hey!* called somebody. It was the shrimp man. You could hear it in his voice. You could hear him trying not to sound too happy. *Hey is yours out too?*
+It's July again and an ordinary evening at about ten past six. Mrs. Abe's ninety and she's got her chair by the front window with a bag of popsicles in her lap and she's put on some lipstick. Out there are twenty-three houses with all of their lights on and she's been thinking about it since the winter because she's got a grandson who's an electrician. He's down in her basement and he's hollering up the stairs. "It's only the porch lights Gram. I put them all on the one breaker when I did the panel for them. Are you *sure?*" She asks him whether her machine's on its battery and he tells her that she's got eleven hours. She smooths down her housedress and the whole street goes dark with a clunk and she begins to count. She'd gotten to about nine when there was a screen door and then the man with the shrimp and you could hear him trying not to sound too happy. "Hey!" he called out. "Is yours out too?"
 
 ## Where the facts are from:
 
-- Ellery Street's made up and so's the squirrel but squirrels really do knock out the power a lot. That people in a disaster mostly help each other and that a good many of them say later on that they miss it is something I know that people have studied and I didn't look it up. If you've got somebody on oxygen then get a battery and tell the power company.
+- Ellery Street and the squirrel are made up although squirrels really do knock out the power a good deal. Studies of disasters have found that people mostly help one another and that many of them say later on that they miss it. I'm remembering that and I didn't look it up for this page. Nobody ought to touch the breakers for a whole street without asking everyone on it. That part's a story.
