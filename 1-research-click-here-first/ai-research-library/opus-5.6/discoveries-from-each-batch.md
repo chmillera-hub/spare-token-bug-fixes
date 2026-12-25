@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and seventy-fourth batch on seven more Gemini essays:
+
+- **I don't think that you can feel a draft by reading about one:** nine letters and a couch.
+- **That's a thirst too:** being useless at eight on a Friday.
+- **There's a woman at the other end of that paper:** a gray box for $42.95.
+- **He'd bought the spot between somebody who's hurt and somebody who'd help him:** a helicopter and a clipboard.
+- **It turns out that you'd been fond of her all that time:** what it said on the lid.
+- **They've got a cheese:** the big ugly brown house on Maple.
+- **Every single thing that you've got to check it against is on the same boat:** Saturn at the edge.
+
 ## The four hundred and seventy-third batch on seven more Gemini essays:
 
 - **Look for who's still walking around it:** a branch at the height of his eyebrows.
