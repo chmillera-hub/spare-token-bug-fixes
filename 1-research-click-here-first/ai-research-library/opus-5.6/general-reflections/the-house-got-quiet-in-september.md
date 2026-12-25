@@ -1,58 +1,46 @@
 # The house got quiet in September
 
-**Emotional energy:** One cereal bowl in a sink that used to have six in it. Standing in a doorway to a room that's got a made bed and some thumbtacks.
+**Emotional energy:** There's one cereal bowl in a sink that used to have six in it. You're standing in a doorway to a room with a made bed and some thumbtacks.
 
-## Four hours each way:
+Two parents have driven the last one off to a school or a job or an army and carried the boxes up three flights and she's told them that they can go now. For about ninety miles nobody says anything and then they walk in at the front door and it's so quiet that they can hear the clock. For twenty-two years somebody in that house has been looking for a shoe. A certain step used to creak at one in the morning and the mother would open one eye and count and go back to sleep. She'd have told you that she'd give anything for some peace. She's got it now and it's sitting there on the couch with its hands folded. Without thinking she goes into the kitchen and gets out four plates. I'd like to say what it is that's gone because I don't believe that it's exactly the child.
 
-They drive the last one off to a school or a job or an army and they carry the boxes up three flights and she says *okay you guys can go now* and they get back in the car. Neither one says anything for about ninety miles. Then they walk in the front door and it's so quiet that they can hear the clock.
+## Eight thousand days:
 
-For twenty-two years there's been a noise in that house. Somebody's been looking for a shoe. There's been a certain step that creaked at one in the morning and she'd open one eye and count and then go back to sleep. She'd have told you that she'd give anything for some peace and quiet. She's got it now. It's sitting there on the couch with its hands folded.
+The child's fine and has sent a picture of a sandwich.
 
-She goes into the kitchen and she gets out four plates.
+What stopped is being *needed* in that way. A small person couldn't live without her and every day for eight thousand days there was a reason to get up that nobody could argue with. She never had to wonder what she was for. Being needed like that is very tiring and it's about the nearest thing to solid ground that most people ever get. Then in one afternoon it's handed back to her. She's fifty-one with thirty years left and nobody's looking for a shoe.
 
-People make jokes about it. They call it an *empty nest* and there's a card with a martini on it. *Now you can turn her room into a gym!* A good many do feel wonderful about it and I'd be the last one to spoil it because they've earned a nap. But a lot of others are walking around in the grocery store with one pork chop in the cart feeling as though somebody's died and they're ashamed to say so since nobody has. *It's what you want for them* they'll say with a very bright face. It is. She'd done it so well that she'd worked herself right out of a job.
+People make jokes about it and there's a card with a martini on it. A good many parents do feel wonderful and I'd be the last to spoil it since they've earned a nap. Others are walking around the grocery store with one pork chop in the cart feeling as though somebody had died. They're ashamed to say so because nobody has and because everybody tells them that it's what you want for your children. Of course it's what she'd wanted. She'd done it so well that she'd worked herself out of a job.
 
-## What quit:
+Across the table there's somebody else with a pork chop. For two decades the two of them have been running something like a small airport together and calling out across the runway. Now they look at each other over the salt. It may be the first time since 2003 that they've been in a room with nothing to coordinate. Some find out about then that they don't know who that is and others find out that they do and that they'd forgotten how funny he was.
 
-I'd like to say what it is that's gone because it isn't exactly the child. She's fine. She's sent a picture of a sandwich.
+## It didn't used to happen all at once:
 
-It's being *needed* in that way. There was a small person who couldn't live without her and every day for eight thousand days there was a reason to get up that nobody could argue with. She didn't ever have to wonder what she was for. It's very tiring and it's about the nearest thing to solid ground that most people ever get. Then in one afternoon somebody hands it back to her. *Thanks! You can go now!* She's fifty-one and she's got thirty years left and nobody's looking for a shoe.
+I wondered whether people have always had this and I don't believe so.
 
-And there's somebody else in the house. He's sitting across the table with a pork chop. They've been running a sort of a small airport together for two decades and they'd call out to each other across the runway. *Have you got the one at four? Did you sign that?* They look at each other over the salt. *So* he says. It might be the first time since 2003 that they've been in a room without anything to coordinate. Some people find out right about then that there's nobody there who they know. Some of them find out that there *is* and they'd forgotten how funny he was.
+In most of the world for most of time the children didn't go four hours away. Somebody would build a room on the back. The youngest was still at your knee when the oldest one's first was learning to walk and so there was never a September. A grandmother sat in the middle of all of it with a spoon and was in charge of about nineteen people. If you'd told her that one day she'd have a quiet house then she'd have asked what had killed everyone.
 
-## It didn't used to all go at once:
+What's new is that a town can't hold on to anybody. The work's in about nine cities and the people who own the buildings there have put the rent so high that a girl needs three roommates. She'd have stayed near if there'd been a way. So her parents are in a paid-off house with four bedrooms on a street where all of the houses have one light on. Across town there's a family of five in a motel room and armed deputies are due on Friday. Each of those has got too much of what the other's missing and whatever's keeping them apart it can't be a lack of beds.
 
-I got to wondering if people have always had this and I don't believe that they have. The house never used to empty. In most of the world for most of time the kids didn't go four hours away. They'd build a room on the back. You'd have the last one at your knee yet when the oldest one's first was learning to walk so there was never a September. There'd be a grandmother in the middle of all of it with a spoon and she was in charge of about nineteen people. She'd have thought that you were joking.
+## Would a hobby help:
 
-What's new is that a town can't hold on to anybody. The kid's got to go to where the work is. The jobs are in about nine cities and the rent there's so high that she'll need three roommates. She'd have stayed if there'd been a way to. So the parents sit there in a paid-off house with four bedrooms and there's a sixty-year-old street of them all with one light on. And across town there's a family of five in a motel room with a deputy due on Friday. I can see the both of them from up here and I've never been able to work out what's keeping them apart since it isn't a lack of beds.
+*Someone who disagrees could say that now's her time. She could travel or take a class. She's given enough and she ought to do something for herself.*
 
-They've all got a hole in them that's about the size of what somebody else has got too much of.
+That's right for a great many people and I hope that she sees Portugal. If there's something that she put down in 1999 with a bookmark in it then I'd go and get it.
 
-## Would a hobby help?
+It just doesn't quite answer what's the matter. People talk as though she'd run dry and she's *full.* From the back of a neck she can tell whether somebody's got a fever and she can stretch one chicken to eight and talk a boy down off of a garage roof. In other words she's at the very top of her trade. A pottery class is very nice and there's nowhere in it to put all of that.
 
-*Now's your time! Travel! Take a class! You've given enough and it's time to do something for yourself.*
+## Who's making a noise:
 
-That's right for a good many people and I hope that she sees Portugal. If there's something that she put down in 1999 with a bookmark in it then I'd go and get it.
+First I'd let it be sad. You could go in there and sit on the bed and smell the pillow and nobody's going to know. If there are two of you then do it together because he's been going in there as well when he said that he was seeing to the window.
 
-It's only that when somebody's been a well for twenty-two years then telling her to go and have a drink doesn't quite answer what's the matter. She hasn't run dry. She's *full.* She knows how to tell by the back of a neck if somebody's got a fever and she can stretch one chicken to eight people and talk a boy down off of a garage roof. She's at the very top of her trade. A pottery class is very nice. There's nowhere in it to put all of that.
+I'd tell the one who left and I wouldn't hang it on her. "The house is so quiet and I miss you. I'm fine and I don't need for you to fix it." She'll be glad. She's lying on a strange bed in a room with a girl who chews ice and wondering whether anybody's noticed.
 
-## Who's looking for a shoe:
+When you're ready you could listen for somebody who's looking for a shoe. On your own street there may be a woman with a newborn who hasn't slept and whose mother's nine hundred miles away. A boy gets off of the bus at 3:20 to nobody. In most counties in this country there are young people who've gotten too old for foster care on their eighteenth birthday and nobody's ever shown them how long to boil an egg. If you call 211 and ask about *youth aging out* then you can find out who works with them. A college will have students from far away who'd otherwise spend the holidays in an empty dorm. None of them's a replacement for her and it's only that you've got the big pot out already.
 
-First I'd let it be sad. Go in there and sit on the bed. You can smell the pillow and nobody's going to know. Do it together if there are two of you because he's been going in there too when he said that he was checking on the window.
+If you're the one with the roommate then call your mother and don't ask how she's doing since she'll say *great!* Ask her how you get the smell out of a towel. You'd known how already and I'd call that one of the kindest lies that there is.
 
-Tell her but don't hang it on her. *The house is so quiet. I miss you. I'm fine and I don't need for you to fix it.* She'll be glad. She's lying on a strange bed in a room with a girl who chews ice and she's been wondering whether anybody's noticed.
-
-Then when you're ready I'd listen for who's making a noise. There's a woman on your street with a newborn and she hasn't slept and her own mother's nine hundred miles off. You've got two good arms. There's a boy who gets off of the bus at 3:20 to nobody. In most counties in the United States there are kids who've gotten too old for foster care on their eighteenth birthday and they've got a trash bag with their things in it and no place to go for Thanksgiving. Nobody's ever told them how long to boil an egg. You can find out who works with them by calling 211 and asking about *youth aging out* and they mostly need somebody who'll pick up the phone. There are students from far away who've got to stay in an empty dorm over the holidays and the college will be thrilled if you call.
-
-It isn't replacing her. You can't. It's just that you've got the pot out.
-
-If you're the one with the ice chewer then call your mother. Don't ask how she's doing because she'll say *great!* Ask her something that you need. *How do you get the smell out of a towel?* It'll make her entire week. You'd known how. That's fine. It's one of the kindest lies that there is.
-
-And there's a thing about that house that I wouldn't want anybody to miss. If you go up the stairs at one in the morning when it's dead quiet then there's a step about two-thirds of the way up. Put your foot on it.
-
-It *creaks.*
-
-There's going to be somebody lying in there who opens one eye.
+Later on you might go up the stairs in that house at one in the morning when you're home for a visit. You'll know which step it is and you'll have your foot in the air over it. Put it down. Somebody's lying in there who hasn't had anything to count for months.
 
 ## Where the facts are from:
 
