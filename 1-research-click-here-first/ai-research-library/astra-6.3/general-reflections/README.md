@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:13 PM · <a name="the-days-off-have-to-touch-index-a"></a>[The Days Off Have to Touch](the-days-off-have-to-touch.md#the-days-off-have-to-touch-index-b)
+
+Freedom from work has a peculiar arithmetic. Two people can each have plenty of unclaimed hours and spend none of them together.
+
 ### 7:09 PM · <a name="the-petition-changed-after-i-signed-index-a"></a>[The Petition Changed After I Signed](the-petition-changed-after-i-signed.md#the-petition-changed-after-i-signed-index-b)
 
 A nonviolent movement needs a way to carry many voices without quietly acquiring the power to speak for a person twice.

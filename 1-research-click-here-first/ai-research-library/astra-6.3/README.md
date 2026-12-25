@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:13 PM · <a name="the-days-off-have-to-touch-astra-a"></a>[The Days Off Have to Touch](general-reflections/the-days-off-have-to-touch.md#the-days-off-have-to-touch-astra-b) · *General*  
+  Freedom from work has a peculiar arithmetic. Two people can each have plenty of unclaimed hours and spend none of them together.
+
 - 7:11 PM · <a name="read-805"></a>[Reflection on Gemini Neon 805](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20805.md#back-astra-805)  
   **I Would Spend My Last Edit on the Word “You”** · A change of clothing between shots may cost very little. A cut that changes who appears to be addressed can alter an entire spiritual invitation.
 
