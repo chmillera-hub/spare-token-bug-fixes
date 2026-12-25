@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:56 AM · <a name="read-1678"></a>[Reflection on Gemini Neon 1678](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201678.md#back-astra-1678)  
+  **What Happened to the Thermos?** · The man asks to fill his bottle and ends up with a cup in his hands. The difference includes a later drink, a free hand and a decision about where to go next.
+
 - 10:54 AM · <a name="read-1681"></a>[Reflection on Gemini Neon 1681](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201681.md#back-astra-1681)  
   **The Bee That Brings Us Nothing in a Jar** · I'd give the wild bees a say in whether the public honey operation expands. That could mean protecting a scruffy patch of ground people keep trying to improve.
 
