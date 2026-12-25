@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (563 pages):
+### Added 25 December 2026 (567 pages):
 
+- ["Please take one"](general-reflections-part-two/please-take-one.md): There is a bowl on a chair with a piece of paper taped to it and there is nobody home. This essay asks what was on the other four hours of the film and what one boy with a pillowcase gets used for.
+- [It's got a stripe in it](general-reflections-part-two/its-got-a-stripe-in-it.md): He is four and he has been carrying it since the bus stop and it is a rock. This essay is about a gift from somebody who has not got anything and about when he quits giving them.
+- ["Bless you" says somebody from the back of the bus](general-reflections-part-two/bless-you-says-somebody-from-the-back-of-the-bus.md): Nobody has looked at anybody for eleven stops and then you sneeze. This essay asks why that is the one door which nobody ever locked and what other noises do not get an answer.
+- [He only lets her](general-reflections-part-two/he-only-lets-her.md): A big brown dog has got his face to the wall and a woman is sitting on the wet floor reading aloud from a cookbook. This essay is about what she did and about the people who have no card on the cage.
 - [There's one rule that nobody had to write down](general-reflections-part-two/theres-one-rule-that-nobody-had-to-write-down.md): He slid in from the side with his keys in his hand and a ripple went down the whole line. This essay is about what people believe before they have had time to get their arguments ready.
 - ["You're just like your father"](general-reflections-part-two/youre-just-like-your-father.md): He was fifteen and he had only slammed a door and his mother said five words. This essay is about what gets handed down and what does not and about a very calm man.
 - ["You'll understand when you're older"](general-reflections-part-two/youll-understand-when-youre-older.md): She asked a good question at the supper table and somebody smiled over her head. This essay asks what is behind that door when a person finally gets there.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [They took her house for the good of the town and then they never built it](general-reflections-part-two/they-took-her-house-and-never-built-it.md): A town took seven homes for something better and it stayed a field with some cats in it. This essay asks who gets left out of the public.
 - [His name's on the wing where she died](general-reflections-part-two/his-names-on-the-wing-where-she-died.md): A man looks at some brass letters for five weeks and begins to put up other names. This essay is about who gets thanked.
 - ["It isn't personal" is what you say to a person](general-reflections-part-two/it-isnt-personal.md): It only gets said on the day that something is being taken away. This essay goes through it slowly and finds three lies and one true thing.
-- [They told her to follow her passion and it led to a second job](general-reflections-part-two/they-told-her-to-follow-her-passion.md): A man who made a fortune says it to four thousand people in square hats. This essay asks who never gets to the microphone and what somebody does with a person who loves her work.
-- [The beaver only wanted a front door that was under water](general-reflections-part-two/the-beaver-only-wanted-a-front-door.md): He was not thinking about anybody else and a whole valley was living on what he had done. This essay asks which front doors do that.
-- [The bear isn't lazy and nobody's asked her to be cheerful about March](general-reflections-part-two/the-bear-isnt-lazy.md): She lies down for five months and nobody tells her that she has got a bad attitude. This essay speaks up for winter.
-- [The fist that couldn't land: a 45 second video script](story-ideas/the-fist-that-couldnt-land.md): This page is the next part of the scene where the scary creature lifts the cross. Jesus asks the villagers what they came for and the soldiers laugh at him and the creature throws a fist that stops one inch short. It has a prompt to paste and a deep dive on who the wall was for and the author's own words.
 

@@ -639,6 +639,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You'll understand when you're older:** it means that you have asked about the thing that everybody in here has agreed not to ask about.
 - **No no I insist:** splitting it leaves nothing lying between the two of you. What they are fighting over is who gets to tie the thread this time.
 
+## A pillowcase and a stripe and a number nine and a cookbook:
+
+- **Please take one:** fifty-eight of them kept a rule in the dark with nobody to enforce it. Then one boy got to be the news.
+- **It's got a stripe in it:** it has got *I was thinking of you at the drain* on it and there is no other thing on the earth which says that.
+- **Bless you says somebody from the back of the bus:** a stomach that is growling is the same sort of noise as a sneeze. No one has ever told people what the words are.
+- **He only lets her:** he had said no and it worked. You can't really let somebody touch you until you have found out that you could stop them.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.
