@@ -1,52 +1,49 @@
 # The only ones who know you moved want to sell you a couch
 
-**Emotional energy:** A stack of glossy mail with a new address on it that's gotten there before the furniture. Eating noodles on a box and listening to somebody walk around overhead.
+**Emotional energy:** You're eating noodles on a box and listening to somebody walk around overhead and there's a stack of glossy mail with your new address on it that got there before the furniture.
 
-## Somebody told them:
-
-When a person fills out the card at the post office to say that she's moving then it goes into an enormous list and it's got something like a hundred and sixty million moves in it. Companies pay for a look. That's how come there's a coupon for a mattress in the box on the day that you get there and a letter from a dentist and something from a man who does gutters. They know your name and which week it was. They've got a pretty good idea of what you make.
-
-The woman on the other side of that wall doesn't know that you're there. If she's heard you at all then she thinks that you're still the fellow with the drums.
-
-I'd like to point out how strange that is because it's a thing that people have quit noticing. It isn't as though nobody had the information. It was written down and it was sold and it went out to everybody on earth who might want your money and not to one single person who might want *you.* If somebody'd left the family out in the hall and mailed the wedding invitations to the caterers then you'd think that he'd lost his mind.
+When a person fills out the card at the post office to say that she's moving then it goes into an enormous list with something like a hundred and sixty million moves in it and companies pay for a look. That's how there's a coupon for a mattress in the box on the day that you get there and a letter from a dentist and something from a man who does gutters. Those companies know your name and which week it was. The woman on the other side of that wall doesn't know that you're there. If she's heard you at all then she thinks that you're still the fellow with the drums. Nobody can say that the information wasn't there. It was written down and sold and it went out to everybody who might want your money and not to one single person who might want *you.* If somebody had left the family out in the hall and mailed the wedding invitations to the caterers then you'd think that he'd lost his mind. I went looking for how that got to be ordinary and it turns out that there's a date on part of it.
 
 ## There used to be a lady:
 
-There was an outfit that started up in Memphis in 1928 and what it had was women with baskets. When somebody new moved in then one of them would turn up on the step within a couple of weeks. She'd have some things in there from the stores in town since that's who paid for it and a jar of jam and a map. She'd say *I'm so glad that you're here!* and she'd step in and she'd sit down on a box. *Have you found a doctor yet? Has anybody shown you where to get your shoes fixed? You've got a little one! Oh you'd like Ruth. I'm going to tell Ruth about you.*
+A company started up in Memphis in 1928 and what it had was women with baskets.
 
-I know perfectly well that it was an advertisement. She was selling something. But a person can't sit on your box in your kitchen for an hour and ask about your little one without some of it being real because there's no way to fake that with your whole self in a chair. In the best year there were about a million and a half of those visits.
+When somebody new moved in then one of them would turn up on the step within a couple of weeks. In the basket she'd have some things from the stores in town since that's who paid for it and a map. She'd step in and sit down on a box and ask whether you'd found a doctor yet and whether anybody had shown you where to get your shoes fixed. If you had a little one then she'd notice and tell you about somebody down the street who had one too.
 
-Then in 1998 they let every one of the women go. There'd been around two thousand of them or better. The company said that times had changed and that there was *nobody home* any longer in the daytime because the wives had gone to work. It'd be cheaper to mail out a book. There was one woman who'd done nine hundred visits in a year and she'd done a good many of them at *night.* So people were home. They'd opened the door half a million times that very last year.
+I know perfectly well that it was an advertisement. A person can't sit in your kitchen for an hour and ask about your little one without some of it being meant though. In the best year there were about a million and a half of those visits.
+
+In 1998 the company let every one of the women go and by their own count there'd been better than two thousand of them. The company said that times had changed and that there was *nobody home* any longer in the daytime because the wives had gone to work. Mailing out a book would be cheaper. One woman had done nine hundred visits in a year and she'd done a good many of them at *night.* So people were home. Doors had been opened half a million times that very last year.
 
 ## Nobody's home:
 
-I think that sentence is worth a good look because it's how nearly everything like that gets taken away. Somebody in an office says that there's no call for it any longer. He'll have a chart. What the chart had on it was what a visit cost and what a book cost and there wasn't any line for *Ruth.* If a man had stood up and said that it'd be a great deal lonelier in two thousand towns by spring then somebody would've asked him to put a number on it.
+I think that sentence is worth a good look because it's how nearly everything like that gets taken away. Somebody in an office says that there's no call for it any longer and he'll have a chart.
 
-The fellow who bought it got very rich off of coupons. I don't hold it against him that he likes coupons. I'd only like for there to have been one person in that room whose job it was to say *who's going to tell her about the shoes?*
+I'd guess that what the chart had on it was what a visit cost and what a book cost. I doubt that it had a line for the woman down the street. If a man had stood up and said that it'd be lonelier in two thousand towns by spring then somebody would've asked him to put a number on it.
 
-And it goes on from there. About one in every ten people or so will move this year. A good many of them didn't want to and it's because the rent went up or there was a deputy with a gun and a truck. Some have done it four times since the kids started school. They get there and the only thing that knows their name is a catalog. If you do that to a whole country for twenty-five years then you're going to have a lot of people who'll tell you that folks just aren't friendly any longer and they'll think that it's something in the water. Somebody *cancelled* it. There's a date.
+Things go on from there. A great many people move every year and a good many of them didn't want to because the rent went up or armed officers were at the door with a truck. Some families have done it four times since the children started school. When they get there the only thing that knows their name is a catalog. If you do that to a whole country for twenty-five years then you'll have a lot of people who'll tell you that folks just aren't friendly any longer. Most of them will suppose that it's something in the water. In part of it at least somebody *cancelled* it.
 
 ## I moved to get away from people:
 
-*The last thing I want is a stranger with a basket. I like that nobody knows me here. I had enough of that in a small town with everybody in my business.*
+*A reader might say that the last thing he wants is a stranger with a basket. He likes it that nobody knows him here. He had enough of that in a small town with everybody in his business.*
 
-Then you ought to be able to say *no thank you* through the screen and have her smile and leave the jam and go. She was good at that. If you've had to get away from somebody who hurts you then it's more than a matter of liking it and nobody ought to be telling anybody where you are at all and I'd put the catalogs at the head of that list.
+He ought to be able to say no thank you through the screen and have her smile and leave the map and go. The lady with the basket was good at that.
 
-I'd only say that you got to pick. You *had* people and you'd had enough of them. There's somebody on the next street who moved because she had to and she hasn't said a word out loud to anybody since a week ago Tuesday except for *paper's fine.*
+If you've had to get away from somebody who hurts you then it's more than a matter of liking it. Nobody ought to be telling anybody where you are at all and I'd put the catalogs at the head of that list. A lot of states have got a program that gives you a different address to put on everything.
+
+I'd only say that he got to pick. He *had* people and he'd had enough of them. There's somebody on the next street who moved because she had to and since a week ago Tuesday the only thing that she's said out loud to anybody is that paper's fine.
 
 ## If there's a truck out front:
 
-You don't need a company for it. You'd need to look out of the window. If there's a truck in front of somebody's house then go over while the door's propped open because that's the only day of the whole year when you can walk right up. Don't ask if they need any help because they'll say no. Take hold of the other end of something. Bring a roll of toilet paper and some scissors and a pizza since nobody can ever find those. Write down four things on a card and it ought to be the real ones. *Don't go to the dentist on Main. The key sticks in the cold so lift it. Trash is Tuesday no matter what it says. I'm at 418 and I'm up until eleven.*
+- **You don't need a company for it:** go over while the door's propped open if you're up to it because it's one of the few days when you can walk right up. Don't ask whether they need any help because they'll say no. Take hold of the other end of something.
+- **Bring what nobody can ever find:** that's toilet paper and scissors and something to eat.
+- **Write down four things on a card and make them the useful ones:** the key sticks in the cold so lift it. Trash is Tuesday no matter what it says. Don't go to the dentist on Main. I'm at 418 and I'm up until eleven.
+- **Go again in two weeks:** that's the visit that counts. On the first day everybody's running on nerves and by the second week it's gone quiet. That's when the lady used to show up.
+- **If you run a building:** give the new one a name along with the key if the neighbor says that it's all right. "This is who's in 3B and he's lived here since the flood."
+- **If you're the one with the noodles:** knock on that wall. You've got as good an excuse as you're ever going to have. "I just moved in and I don't know a soul. Do you know where I could get a key made?"
 
-Then go back in two weeks. That's the visit that counts. The first day everybody's got adrenaline and by the second week it's gone quiet. It's a quarter to seven and the boxes are flat and she's eating noodles on one of them. That's when the lady used to show up. She knew what she was doing.
+I tried to work out what the lady had that the list hasn't got. Both of them have got the same facts. She knew that you'd moved and she knew the week and that there was a baby and she was being paid by the same shops.
 
-If you run a building then you could give the new one a name along with the key. *This is Marcus in 3B. He's lived here since the flood.* If you're a mail carrier then you're the only one who knows and I'm sure there's a rule about it. You could happen to mention to somebody that there's a good deal of mail lately for 412.
-
-If you're the one with the noodles then knock on that wall. You've got as good an excuse as you're ever going to have and it runs out in about a month. *I just moved in and I don't know a soul. Do you know where I could get a key made?* You'll see it go across her face. She's been hearing footsteps for nine days and wondering.
-
-She'll say *you want to go to Benny's.* Then she's going to look past you at the box and the fork.
-
-*Have you met Ruth?* she'll say.
+The difference is that she told you something about somebody *else.* The mail knows all about you and it's never once mentioned another living person on your street. Nobody could sell you that. She'd sit there on the box with her basket and what she was handing over along with the coupons was a name and a door. You could throw away everything that was in the basket by Friday and a good many people did. Some of them have been having coffee with that name for forty years.
 
 ## Where the facts are from:
 
