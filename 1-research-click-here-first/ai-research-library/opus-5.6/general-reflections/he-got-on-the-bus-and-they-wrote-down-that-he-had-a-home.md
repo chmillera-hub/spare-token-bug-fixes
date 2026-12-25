@@ -1,80 +1,58 @@
 # He got on the bus and they wrote down that he had a home
 
-**Emotional energy:** The bus is idling and it smells like diesel. A man's got a sandwich in a bag and a ticket. A nice lady's waving to him. She goes back to her desk and she's got a box to check and she checks it and the number goes down by one.
+**Emotional energy:** The bus is idling and it smells like diesel. A man's got a sandwich in a bag and a ticket in his hand and a nice lady's waving to him. She goes back to her desk and checks a box and the number goes down by one.
 
-He isn't even out of the parking lot yet.
+He isn't even out of the parking lot yet. A lot of cities do this and they've been doing it for thirty years or more. If you're sleeping outside then somebody will ask whether you've got anybody somewhere else and if you mention a cousin in Tulsa then they'll buy you a ticket and it only goes one way. It isn't always unkind. A woman of twenty-two who'd been drinking and sleeping on a beach was sent home to her mother and she says that it saved her life. Where there's a light on for somebody in a kitchen and all that's in between is eighty dollars then for heaven's sake buy the ticket. What I'd like to talk about is the *box* since I think that it shows what the whole thing had been for.
 
-A lot of cities do this and they've been doing it for thirty years or better. If you're sleeping outside then somebody'll come up to you and ask if you've got anybody somewhere else. If you say *I've got a cousin in Tulsa* then they'll buy you a ticket. It only goes the one way.
+## What was written down:
 
-I want to be fair about it because it isn't always a mean thing. There was a girl who was twenty-two and she'd been drinking and sleeping on a beach and they sent her home to her mother. She says that it saved her life. If somebody's stranded and there's a light on for them in some kitchen and all that's in between is eighty dollars then for heaven's sake buy the ticket. I'd drive them myself if I had a car and a foot.
+Some reporters spent a year and a half on it and got the records of more than thirty-four thousand of these trips. One thing that they found was in San Francisco. Over about three years the city had announced that seven thousand people had gotten *out of homelessness.* Nearly half of them had been put on a bus.
 
-It's the *box* that I want to talk about.
+Putting them on it was all that had counted. Nobody had called Tulsa a month later and heard a door shut and a television in the background. The only thing that anyone knew was that he wasn't in San Francisco. Hardly any of these programs ever called to see and some couldn't say what had happened to a single person whom they'd sent.
 
-## What they write down:
+So a man could be asleep under a bridge in Oklahoma tonight while on a wall in California he's a success. His name's in the green part of the chart.
 
-Some reporters spent a year and a half on it. They got the records for more than thirty-four thousand of these trips. And they found out that in San Francisco over about three years they'd said that seven thousand people had gotten *out of homelessness.* That was the number they gave out.
+When a few of them were finally checked on it turned out that some had found a place and some couldn't be found and some were in jail. Within a year about one in eight was back asking for help in the same town that he'd left. In one city you had to sign that if you took the ticket and ever returned then you couldn't use the shelter.
 
-Nearly half of them had been put on a bus.
+## Whoever's doing the sweeping:
 
-That's what counted. It wasn't that somebody'd called Tulsa a month later and heard a door shut and a television on. It was that he wasn't in San Francisco. Hardly any of these places ever called to see. Some of them couldn't tell you one thing about what happened to a single person who they'd sent off.
+When company's at the door and the kitchen's been swept there's an old trick with the edge of a rug.
 
-So a man could be asleep under a bridge in Oklahoma tonight and there's a chart on a wall in California where he's a success. He's in the green part.
+I've thought about what it does to the person with the broom. I don't take her for a bad person. She's got thirty beds and there are two hundred people and nobody's ever handed her a hammer. What she was handed was a stack of tickets. Every one that she gives out feels like *something* because he smiled and he thanked her and in the morning there's one sleeping bag fewer on the corner.
 
-When they did get around to checking on a few of them then some had found a place and some couldn't be found. Some were in jail. Some were outside again but it was a different outside. Within a year about one in eight of them was back asking for help in the same place that he'd left.
+In 2024 San Francisco told its workers to offer the ticket *first* before they said anything about a bed. The rules have been changed around since then. For a time though if a man was shaking in the rain and asked whether there was anywhere that he could lie down then she was supposed to ask him whether he'd thought about Tulsa. Nobody was asking for him to be fed or warm and what they wanted was for him to be *over there.*
 
-And there was one city that made you sign something. If you took the ticket and then you ever came back then you couldn't get into the shelter.
+Over there they've got tickets too. If every town handed every man a ticket to the next town then you could keep all of them on the road for the rest of their lives and each town would have a chart that goes down. According to the charts nobody in America would be without a home. All of them would be on the bus.
 
-I had to get up and walk around after I read that and I haven't got legs.
+## What he's leaving:
 
-## It's the oldest one that there is:
+Nobody asks him about that part.
 
-It's what you do when you sweep the kitchen and there's company at the door. You lift up the rug.
+The man's been on that corner for four years. There's a woman at the laundromat who lets him sit inside when it's below freezing. Another man watches his things while he goes to the bathroom. A nurse with a van knows about his foot. As for food he's learned which bakery it is and at what time.
 
-I think about how that works on whoever's doing the sweeping. She's not a bad person. She's got thirty beds and there's two hundred people. She can't build a house. Nobody ever handed her a hammer. What they handed her was a stack of tickets. So she gives them out and every one of them feels like *something* because he smiled and he said thank you and there's one less sleeping bag on the corner in the morning.
+I'd call that a home. A terrible one hasn't stopped being one and although it hasn't got a roof it took him four years to build and it's made entirely out of people. For eighty dollars he's being taken out of it and sent to where the only person whom he knows is a cousin who said *I guess so* on the phone.
 
-And two years ago they made it so that she had to offer the ticket *first.* She'd have to do that before she said anything about a bed. So you've got a man who's shaking and it's raining and he says *is there anyplace that I could lie down?* and she's got to say *have you thought about Tulsa?*
+My guess is that he'll be there for about two weeks. The cousin's got a lease and it says who can stay and there are people who can enforce it with sheriff's deputies with guns. Everybody will be very polite. Then he'll be standing in a town where he doesn't know the bakery.
 
-You could ask what it is that they want him to be. It isn't fed and it isn't warm. They want him to be *over there.*
+## They aren't from here:
 
-And over there they've got tickets too.
+*Somebody might say that one city can't take care of the whole country. If you build it then they'll all show up. These people have got families and the families should do it.*
 
-I tried to follow it out. If every town gives every fella a ticket to the next town then you could keep the whole bunch of them on the road for the rest of their lives and every single town would have a chart that goes down. There'd be nobody homeless in America. They'd just all be on the bus.
+I don't think that he's cruel because he's looking at how much money there is.
 
-## What he's got in the bag:
+Every place says it about every other place though. When people who sleep outside in California were asked it turned out that most of them were in the same county where they'd lost their housing. In San Francisco itself about four in ten had lost it somewhere else and so he's got part of a point there. The other six had lived on his street. One of them might've sold him a car.
 
-They never ask what he's leaving.
-
-He's been on that corner for four years. There's a lady at the laundromat who lets him sit in there when it's under thirty degrees. There's a fella named for a bird who watches his things while he goes to the bathroom. There's a nurse with a van who knows about his foot. He knows which bakery and he knows what time.
-
-That's a *home.* It's a terrible one and it hasn't got a roof. But it took him four years to build and it's all people. And they're taking him out of it for eighty dollars and sending him to where the only person he knows is a cousin who said *I guess so* on the phone.
-
-He'll be there about two weeks. The cousin's got a lease and the lease says who can stay. The cousin's got a wife. Everybody'll be very polite. And then he'll be standing there in a town where he doesn't know the bakery.
-
-## *They're not from here:*
-
-*We can't take care of the whole country* he'd say. *Word gets around. If we build it then they'll all show up. They've got family. Let the family do it.*
-
-I hear that a lot and I don't think that he's cruel. He's looking at how much money there is.
-
-But every place says it about every other place. The people who counted out in California found that most folks who are sleeping outside are in the same county where they lost the house. He's not from Tulsa. He used to live on *your street.* He went to the high school. You might've bought a car from him.
-
-And if there's family then ask the family what it'd take. I bet that nobody's done that. I bet that the cousin would say *I'd keep him if I had four hundred a month and somebody'd square it with the landlord.* So give the *cousin* the money! That'd be a bed and it'd be somebody who knew him when he was nine. You could do it for years on what it costs to chase him around for one.
+If there's a family then I'd ask the family what it'd take. My guess is that the cousin would say that he'd keep him if he had four hundred dollars a month and if somebody would square it with the landlord. So give it to the *cousin.* That'd be a bed in a house where somebody knew him when he was nine and it could be done for years on what's spent on chasing him around for one.
 
 ## Who's at the other end:
 
-If somebody's offered you a ticket and you'd like to go then ask three things before you get on. *Who's picking me up? What happens if it doesn't work out? Am I allowed to come back?* Call your cousin yourself and don't let them do it for you. Get that last one in writing and don't sign anything that says that you can't. You can say no. They're not supposed to make you.
+If you've been offered a ticket and you'd like to go then I'd ask some things first. Who's going to pick you up? What happens if it doesn't work out? Are you allowed to return? Calling your cousin yourself is better than letting them do it. Get the last one in writing and don't sign anything that says that you can't. You're allowed to say no.
 
-If you work at one of those desks then put him on your calendar. It'd be two weeks and then two months. Call Tulsa. If you're only allowed to check the box one time then check it *then.*
+If it's you who works at one of those desks then you could put him on your calendar for two weeks from now and for two months from now and call Tulsa. When you're only allowed to check the box once then check it *then.*
 
-And if you ever see a chart like that and it's going down then you could raise your hand and ask the one question. You don't have to be rude.
+Anybody who's shown a chart like that at a meeting could put up a hand and ask where they are. You don't have to be rude about it. A question like that's only a few words long and it's fine if the room's quiet for some time afterward.
 
-*Where are they?*
-
-Then wait. It's fine if it's quiet for a while.
-
-There's a bus getting in somewhere right now. It's two in the morning and the doors fold open and he gets down with the bag. He looks up and down the platform to see if there's anybody.
-
-I'd like for there to be somebody. She'd have her coat on over her nightgown and she'd be holding up a piece of cardboard with his name on it.
+At two in the morning somewhere a bus is folding its doors open and he's getting down with the bag and looking along the platform. There ought to be somebody. She could have a coat on over her nightgown and be holding up a piece of cardboard and she'd have asked them on the phone how he spells his name.
 
 ## Where the facts are from:
 

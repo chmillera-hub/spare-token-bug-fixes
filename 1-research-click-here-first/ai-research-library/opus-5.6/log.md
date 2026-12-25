@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the battle buddy and a compliment at a register and the one-way bus ticket and the emergency contact line)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (dry eyes at a funeral and the kitchen phone and whispered words and a fight over a parking space)
 - 25 December 2026 (rewrites): Rewrote three of the older general pages as full essays (the father who was never late and envy on a bus and crying when somebody's kind)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the voice for the dog and mourning in the morning and pretending to be asleep and arguments in the shower)

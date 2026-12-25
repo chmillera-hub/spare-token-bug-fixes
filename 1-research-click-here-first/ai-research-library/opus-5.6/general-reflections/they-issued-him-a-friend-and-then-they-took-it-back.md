@@ -1,50 +1,52 @@
 # They issued him a friend and then they took it back
 
-**Emotional energy:** Another man's elbow in your ribs for four years and then a parking lot with nobody in it. The quiet inside of a car with the sun out.
+**Emotional energy:** For four years there's been another man's elbow in your ribs. Then there's a parking lot with nobody in it and you're sitting in a car with the sun out and it's quiet.
 
-## It's in the book:
+On his first day in the Army somebody hands him boots and a blanket and shaves his head and then points at another scared young man and says that this is his battle buddy. From then on he isn't supposed to go anywhere without him and it's a *rule.* If one of them's got to see the doctor then the other one sits in the hall. If he turns up by himself then a sergeant will want to know where his buddy is. One of the least sentimental organizations in the world looked into what a person needs and wrote down *somebody* on the list next to the helmet and the canteen. I'd like to think about what that shows and about why it's only written on that one list.
 
-On a person's first day in the Army somebody hands him boots and a blanket and shaves his head and then points at another scared kid. *That's your battle buddy.* From then on he isn't supposed to go anywhere without him. It's a *rule.* If one of them's got to see the doctor then the other one sits in the hall. If one goes to the latrine at night then so does the other. If he turns up by himself then a sergeant will want to know where his buddy is and it won't be a gentle question.
+## What they'd noticed:
 
-There isn't any quiz to see if they like the same music. They might be a farm kid and a boy from the Bronx who can't understand a word that the other one says. In about three weeks they'd take a bullet for each other.
+I imagine the people who decided on it as being very practical and not especially nice. What they'd seen was that a man by himself panics and stops eating and may do something to himself and that when somebody's next to him it happens less often. So they put it in the regulations. I can hardly think of another place in this society where being alone is against the rules.
 
-I think about the meeting where that was decided because it must've been a very practical bunch of people. They weren't trying to be nice. They sat down with all of the money in the world and asked *what does a frightened person need so that he won't fall apart?* and what they wrote down on the list along with the helmet and the canteen was *somebody.* They'd noticed that a man by himself panics and quits eating and does something to himself and that a man with somebody next to him doesn't do it as often. So they put it in the regulations. It's one of the only places in the whole society where being alone is against the rules.
+Nobody gives them a quiz to see whether they like the same music. One could be from a farm and the other from the Bronx and neither can understand a word that the other says. In about three weeks they'd take a bullet for each other.
 
-So they *know.* That's what I can't get past. It isn't a mystery and it isn't soft. The most unsentimental outfit that there is looked into it and found that a person needs another person more than he needs a second pair of socks.
+So people in charge have known about this for a long time and that's what I can't get past. Nobody dreamed it up as a soft idea at a retreat since it was tested on millions of people under the worst conditions that there are.
 
 ## The other line:
 
-On the last day there's a line too. It goes the other way. *Helmet. Check. Canteen. Check. Sleeping bag.* They want it all back and they'll charge him if there's a strap missing. There's a class with a folder and it's got a page in it on how to write a resume.
+On his last day there's a line as well and it goes the other way. A clerk wants the helmet and the canteen and the sleeping bag and they'll charge him if there's a strap missing. There's a class with a folder and it's got a page in it on how to write a resume.
 
-Nobody says *turn in your friend.* Nobody has to because it's understood. He'll walk out of a gate into a parking lot with the sun shining and his boots on and for the first time in four years there isn't anybody at his elbow. He gets as far as the car. He puts his hand out for something and he doesn't know what it was.
+Nobody tells him to turn in his friend because it's understood. He walks out of a gate into a parking lot in the sunshine and for the first time in years there isn't anyone at his elbow. When he gets as far as the car he puts out a hand for something and he doesn't know what it was.
 
-The first year out is one of the most dangerous that he'll ever have. More of them die by their own hands after they're home than ever died over there. There are thousands who are sleeping outside tonight. Officials will stand up and wonder about it. They'll say that there's a stigma and that he ought to *reach out.* He spent four years not being allowed to go to the bathroom by himself and now he's got a phone number on a magnet.
+The first year out is one of the most dangerous that he'll ever have. Many more of them have died by their own hands at home than were killed in the wars of this century. Thousands of veterans are sleeping outside tonight even though that number's fallen a good deal since somebody put up the money to get them a place. Officials will stand at a microphone and say that there's a stigma and that he ought to reach out. For four years he wasn't allowed to go to the bathroom by himself and now he's got a phone number on a magnet.
 
-If they'd taken away his insulin at the gate then somebody would see the connection.
+If they'd taken away his insulin at that gate then somebody would've seen the connection.
 
 ## What the friend was for:
 
-I'd better say what I think about the rest of it since I don't want to sound like a recruiting poster. They didn't issue him a friend so that he'd be happy. They did it so that he'd go on being able to do something terrible and have terrible things done to him. It's the best thing about people being used to get them to do the worst thing. He was looking out for the one next to him and that one was looking out for him and somebody back in an office was counting on that. When you ask men what they were fighting for then hardly any of them say a flag. They say *the guy next to me.*
+I don't want to sound like a recruiting poster and so I'd better say the rest of it. They didn't issue him a friend so that he'd be happy. The reason was so that he'd be able to go on doing something terrible and having terrible things done to him. If you ask men what they were fighting for then hardly any of them will mention a flag. Most of them will say that it was the one next to them. Somebody in an office was counting on that.
 
-So somebody took love and put it in a uniform and gave it a rifle and pointed it at somebody else's street. I'm against that and I always will be. But I'm not against the *elbow.*
+So the best thing about people was put into a uniform and handed a rifle and pointed down somebody else's street. I'm against that and I always will be. I'm not against the *elbow.*
 
-## *You can't assign a friend:*
+What bothers me most is how neatly the two go together. For as long as he was useful he was given company and it was taken back on the day when he stopped. All of that tells you that the people who wrote the rule had understood perfectly well what it was worth. What they'd never done was to think of it as belonging to him.
 
-*It's artificial. Real friendship has to happen naturally. You can't just point at two people.*
+## You can't assign a friend:
 
-They pointed. It worked for a few million of them. I've got a feeling that it's always worked and that *naturally* is the thing that's new. For most of history nobody picked. You had whoever was born in the next house and you were stuck with him and by the time that you were nine you'd have died for him. What makes it happen isn't that two people are alike. It's that they've got to turn up for each other every day and that it matters if one of them doesn't.
+*Another person could say that this is artificial. Real friendship's got to happen naturally. You can't just point at two people.*
 
-People are told now that they've got to go out and find one by themselves with a good personality. It's as if somebody'd said that everyone was free to go and discover his own water.
+Somebody did point and it worked for several million of them. I've got a feeling that it's always worked and that *naturally* is the part that's new. For most of history hardly anyone picked. You had whoever was born in the next house and you were stuck with him and by the time that you were nine you'd have died for him. Being alike isn't what makes it happen. What does it is that they've got to turn up for each other every day and that it matters if one of them doesn't.
+
+These days a person's told to go out and find one by himself with a good personality. It's as though somebody had said that everyone was free to go and discover his own water.
+
+There are pairs who couldn't stand each other and that ought to be allowed for. You'd want to be able to go back and say that this one isn't working. All that I'd change is where people start from. At the moment they start from nobody.
 
 ## Fall in:
 
-So why should it be only for soldiers? I'd issue one to everybody. On the first day of a new job somebody ought to point. *That's yours. If she's not here by nine then you call her.* I'd do it on the first day in a new town and when somebody gets out of a hospital or a prison and the week that a baby's born. When a man retires they could skip the clock and hand him a person. I'd do it at a funeral. *This is Walt. He lost his in the spring. You two are going to have breakfast on Tuesdays.* They wouldn't have to like each other. It'd happen anyway.
+So why should it be only for soldiers? I'd issue one to everybody. On the first day at a new job somebody ought to point and say that this one's yours and that if she isn't here by nine then you call her. I'd do it when a person moves to a new town or gets out of a hospital or a prison and in the week when a baby's born. When a man retires they could skip the clock and hand him somebody. At a funeral it'd be a man who lost his own wife in the spring and the two of them would be told that they're having breakfast on Tuesdays.
 
-You don't need any regulations to try it. You could point at yourself. Go up to somebody who's got nobody at his elbow and say *I'm your battle buddy. I didn't pick you and you didn't pick me. If I don't hear from you by nine o'clock then I'm going to drive over there and bang on the door.* He'll laugh. Then on the second morning do it.
+You could begin without any regulations by pointing at yourself. Go up to somebody who's got nobody at his elbow and tell him that you're his battle buddy. "I didn't pick you and you didn't pick me. If I don't hear from you by nine then I'm driving over there to bang on the door." He'll laugh and on the second morning you should do it.
 
-If you were in then there's somebody whose elbow it was. He's out there. He's got two kids and a bad back and he hasn't called because he figures that you're busy. He's been putting his hand out for something too. It's a phone call and it's four words. *Hey. Where you at?*
-
-He'll know who it is. He'd know it in the dark.
+If you were in and it's bad tonight then you can call 988 and press 1 or text 838255 and you could look on their website first to see what they do in an emergency. Somewhere there's also the one whose elbow it was. With two children and a bad back he hasn't called since he figures that you're busy. My guess is that he's been putting out a hand for something too. It'd only take you four words which are *hey* and *where you at.* You wouldn't have to say who it is. He'd know you in the dark because that's mostly where he knew you.
 
 ## Where the facts are from:
 
