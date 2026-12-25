@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He asked the tax man if he could have supper at his house](he-asked-the-tax-man-for-supper.md): A rich man who had squeezed his whole town was up a tree. This essay looks at what he was asked and at the order that things went in and at a woman who wanted her goats.
+- [Somebody else had to take the wrappings off](somebody-else-had-to-take-the-wrappings-off.md): He was alive and on his feet and he could not move his arms. This essay stays for the part right after the miracle when the neighbors were told to untie him.
+- [He was only on his way in from the country](he-was-on-his-way-in-from-the-country.md): He had stopped to see what the noise was. This essay is about the man who was grabbed out of a crowd and made to carry the beam.
+- [He asked for a bowl of water](he-asked-for-a-bowl-of-water.md): He knew that it was wrong and he had the only switch and he washed his hands. This essay goes down a hallway where everybody has got a bowl.
 - [He had the month ready](he-had-the-month-ready.md): A football player gets asked what month it is and he has been ready for that question since August. This essay is about every job where a person has to say that he's fine and what would have to change before he could give a real answer.
 - [Nobody asks how you vote during a touchdown](nobody-asks-how-you-vote-during-a-touchdown.md): A stadium is one of the last places where strangers hug. This essay asks what the ticket is really for and why it takes somebody to be against and how a room could let people say true things without making anybody do it.
 - [If half of the room feels like a fraud then it isn't a syndrome](it-isnt-a-syndrome.md): She has gotten the job and she is waiting for somebody to ask who let her in. This essay takes the feeling to be a report about the room and goes looking for the people who have never had it.

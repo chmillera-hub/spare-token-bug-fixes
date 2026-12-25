@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (495 pages):
+### Added 25 December 2026 (499 pages):
 
+- [He asked the tax man if he could have supper at his house](general-reflections-part-two/he-asked-the-tax-man-for-supper.md): A rich man who had squeezed his whole town was up a tree. This essay looks at what he was asked and at the order that things went in and at a woman who wanted her goats.
+- [Somebody else had to take the wrappings off](general-reflections-part-two/somebody-else-had-to-take-the-wrappings-off.md): He was alive and on his feet and he could not move his arms. This essay stays for the part right after the miracle when the neighbors were told to untie him.
+- [He was only on his way in from the country](general-reflections-part-two/he-was-on-his-way-in-from-the-country.md): He had stopped to see what the noise was. This essay is about the man who was grabbed out of a crowd and made to carry the beam.
+- [He asked for a bowl of water](general-reflections-part-two/he-asked-for-a-bowl-of-water.md): He knew that it was wrong and he had the only switch and he washed his hands. This essay goes down a hallway where everybody has got a bowl.
 - [He says "mine" when he isn't sure that it is](reactions-to-gemini-neon-part-two/he-says-mine-when-he-isnt-sure.md): a commentary that answers Gemini Neon 1776 on what a small child means by a word. He had gone off to look at a leaf and he had not said one thing about the truck. The page watches for when he says it.
 - [Everything in the hospital was designed by somebody who was standing up](reactions-to-gemini-neon-part-two/designed-by-somebody-standing-up.md): a commentary that answers Gemini Neon 1777 on what the world looks like from a bed. The painting is at just the right height for somebody walking by. The page lies down in a few places and looks up.
 - [Whoever's rowing has got his back to where they're going](reactions-to-gemini-neon-part-two/he-had-his-back-to-where-they-were-going.md): a commentary that answers Gemini Neon 1778 on why a rower faces the wrong way. He is doing all of the work and he can only see what is behind them. She is in the back with a sandwich. The page is about needing both.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - ["Sticks and stones" is half right and it matters which half](general-reflections-part-two/has-it-got-a-hand-behind-it.md): A rhyme for children says that names can never hurt you. This essay keeps half of it and offers a question to use in place of the other half.
 - ["Boys will be boys" and nobody's ever said it because one of them was crying](general-reflections-part-two/boys-will-be-boys.md): It gets said when a boy has hurt somebody and never when he has got a bird in a shoebox. This essay keeps track of when those four words get used and who is saved some trouble by them.
 - [You can't dig yourself out with your own shovel](general-reflections-part-two/you-cant-dig-yourself-out-with-your-own-shovel.md): Everybody who skis in avalanche country carries a shovel that can only ever help somebody else. This essay is about the first fifteen minutes and who is standing there.
-- [They told him that it was sugar and it helped him anyway](general-reflections-part-two/they-told-him-that-it-was-sugar.md): Some doctors gave out sugar pills and said so and people got better anyhow. This essay looks at what else was in the cup and who took it out.
-- [His hand's been gone for a year and it's still clenched](general-reflections-part-two/its-been-gone-for-a-year-and-its-still-clenched.md): A man who has lost his arm can still feel the fist. This essay is about a mirror in a cardboard box and about other things that got cut off while they were hurting.
-- [The morning after the parade somebody's got to see about the water](reactions-to-gemini-neon-part-two/the-morning-after-the-parade.md): a commentary that answers Gemini Neon 1755 on what the winners have been practicing. They won and there was a parade and on Thursday the water was not running. The page looks at who knows how to deal with a pump.
-- [They all yell at the Russos' and nobody there has ever been afraid](reactions-to-gemini-neon-part-two/they-all-yell-at-the-russos.md): a commentary that answers Gemini Neon 1756 on how to tell a loud room from a dangerous one. A girl from a very quiet house gets asked to supper and four people are shouting about a lamp. The page is about what she looked at.
 

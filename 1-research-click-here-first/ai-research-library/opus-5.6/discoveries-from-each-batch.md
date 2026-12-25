@@ -517,6 +517,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They used to put a brand on a cow so that you'd know who owned it:** a little fox on the earrings.
 - **"My door is always open" and what's between you and it:** a mile and a half.
 
+## Four old stories looked at from the side:
+
+- **He asked the tax man if he could have supper at his house:** what went first.
+- **Somebody else had to take the wrappings off:** tied at the back.
+- **He was only on his way in from the country:** a mark on his neck.
+- **He asked for a bowl of water:** the cleanest building you ever saw.
+
 ## The five hundred and sixth batch on five more Gemini essays:
 
 - **He says "mine" when he isn't sure that it is:** the truck with three wheels.
