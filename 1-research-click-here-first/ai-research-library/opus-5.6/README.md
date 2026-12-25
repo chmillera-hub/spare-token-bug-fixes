@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (525 pages):
+### Added 25 December 2026 (529 pages):
 
+- [She sat down where she couldn't hear him](general-reflections-part-two/she-sat-down-where-she-couldnt-hear-him.md): A rich man felt terrible and he sent her into the desert with lunch. This essay sits down next to Hagar a hundred yards from her boy.
+- [Somebody has to say it first](general-reflections-part-two/somebody-has-to-say-it-first.md): There are two people in a parked car and each of them is hiding the best news there is from the only other one who would like to hear it. This essay is about who goes first.
+- [A house that's made out of everybody who ever lived in it](general-reflections-part-two/a-house-thats-made-out-of-everybody-who-ever-lived-in-it.md): A coral reef is what is left when each small animal leaves a stone cup behind. This essay is about who builds a place and about what happens when the water gets too warm.
+- [Nine of them didn't go back to say thank you](general-reflections-part-two/nine-of-them-didnt-go-back-to-say-thank-you.md): The story of the ten gets read out loud to people who are standing in line for groceries. This essay says something for the nine.
 - [What does it cost to run you?](general-reflections-part-two/what-does-it-cost-to-run-you.md): She asked for a text when he got home and he told the table that she was high maintenance. This essay asks who gets called that and who has got thirty people to look after him.
 - [There were two mothers and only one of them got looked at](general-reflections-part-two/there-were-two-mothers-and-only-one-of-them-got-looked-at.md): A king settled whose baby it was with a sword and everybody was very impressed. This essay goes back for the woman whose own had died in the night.
 - [She never found out why he quit writing back](general-reflections-part-two/she-never-found-out-why-he-quit-writing-back.md): The last message on the screen is hers and it has been there for twelve days. This essay is about what a person does with a blank and about the offices that are run on it.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [They used to put a brand on a cow so that you'd know who owned it](general-reflections-part-two/whose-brand-is-it.md): A brand is a piece of hot iron. This essay is about telling a girl of nineteen that she needs one and about the difference between that and a name.
 - ["My door is always open" and what's between you and it](general-reflections-part-two/my-door-is-always-open.md): He really means it and nobody has walked through it in two years. This essay measures the hallway from the other end.
 - [Everybody hated the vultures and then there weren't any](general-reflections-part-two/everybody-hated-the-vultures.md): People in India hardly gave them a thought and then they were gone and half a million people died. This essay is about who gets a curled lip for cleaning up.
-- [She's blinking at a porch light because it's the brightest thing out there](general-reflections-part-two/blinking-at-a-porch-light.md): Two fireflies can be ten feet apart and each of them is saying the right thing and it is too bright to see. This essay thinks that a great many people are in that lawn.
-- [The little bird's killing herself to feed something that threw her own out](general-reflections-part-two/its-mouth-is-still-open.md): A small bird wears herself out feeding a cuckoo that threw out her own eggs. This essay takes her side and asks who found the string to her heart.
-- [She went down the hall to Human Resources and she thought that it meant her](general-reflections-part-two/she-thought-that-it-meant-her.md): There are two words on a door at work and nearly everybody reads them wrong. This essay is about a kind woman with a pen and whom she works for.
-- [There's a picture of a man being killed over your grandmother's bed](general-reflections-part-two/the-picture-over-your-grandmothers-bed.md): The most looked-at picture of violence in the world helps people get to sleep. This essay asks what makes it different from a cruel picture and why a machine or a mayor might not want you to look.
 

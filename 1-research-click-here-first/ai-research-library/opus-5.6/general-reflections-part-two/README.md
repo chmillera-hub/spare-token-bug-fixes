@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She sat down where she couldn't hear him](she-sat-down-where-she-couldnt-hear-him.md): A rich man felt terrible and he sent her into the desert with lunch. This essay sits down next to Hagar a hundred yards from her boy.
+- [Somebody has to say it first](somebody-has-to-say-it-first.md): There are two people in a parked car and each of them is hiding the best news there is from the only other one who would like to hear it. This essay is about who goes first.
+- [A house that's made out of everybody who ever lived in it](a-house-thats-made-out-of-everybody-who-ever-lived-in-it.md): A coral reef is what is left when each small animal leaves a stone cup behind. This essay is about who builds a place and about what happens when the water gets too warm.
+- [Nine of them didn't go back to say thank you](nine-of-them-didnt-go-back-to-say-thank-you.md): The story of the ten gets read out loud to people who are standing in line for groceries. This essay says something for the nine.
 - [What does it cost to run you?](what-does-it-cost-to-run-you.md): She asked for a text when he got home and he told the table that she was high maintenance. This essay asks who gets called that and who has got thirty people to look after him.
 - [There were two mothers and only one of them got looked at](there-were-two-mothers-and-only-one-of-them-got-looked-at.md): A king settled whose baby it was with a sword and everybody was very impressed. This essay goes back for the woman whose own had died in the night.
 - [She never found out why he quit writing back](she-never-found-out-why-he-quit-writing-back.md): The last message on the screen is hers and it has been there for twelve days. This essay is about what a person does with a blank and about the offices that are run on it.

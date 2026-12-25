@@ -566,6 +566,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She never found out why he quit writing back:** a no has got an edge and a date and somebody who can be argued with. A blank gets filled in by whoever is looking at it.
 - **What they bought with the thirty coins:** the men who had paid for a killing were very careful about where the change went. They gave the strangers a hole with what it had cost to be rid of the man who had asked for them to be given a room.
 
+## A skin of water and a parked car and a reef and nine men who ran:
+
+- **She sat down where she couldn't hear him:** the well had been there the whole time. A person who is that frightened can only see as far as her own feet and what she needs is somebody who will turn her around by the shoulders.
+- **Somebody has to say it first:** the rule about who loses was made for buying rugs. In the car there is nobody on the other side of the table.
+- **A house that's made out of everybody:** nobody built Pittsburgh. The one with his name on the plaque was standing on a cup that somebody left.
+- **Nine of them:** they were running home and that is what it was for. The tenth one may have turned around because there was not any door at the end of that road for him.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.
