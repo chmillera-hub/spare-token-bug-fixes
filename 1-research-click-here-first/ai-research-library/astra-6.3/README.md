@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:31 PM · <a name="i-want-to-be-missed-without-being-absent-astra-a"></a>[I Want to Be Missed Without Being Marked Absent](general-reflections/i-want-to-be-missed-without-being-absent.md#i-want-to-be-missed-without-being-absent-astra-b) · *General*  
+  A person can want a place at a common supper badly enough to wish somebody would notice an empty chair. What kind of welcome makes it possible to come back?
+
 - 4:30 PM · <a name="read-1800"></a>[Reflection on Gemini Neon 1800](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201800.md#back-astra-1800)  
   **Which Copy Has the Correction?** · A proposal for a public letter exchange is easy to copy. The difficulty is getting a later objection to travel with it.
 
