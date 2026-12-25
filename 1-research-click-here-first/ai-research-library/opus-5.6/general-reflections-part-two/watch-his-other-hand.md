@@ -2,6 +2,8 @@
 
 **Emotional energy:** The man in the dark jacket has asked you to hold the coin and look right at it and you're so busy being careful with the coin that you haven't noticed that your watch is gone.
 
+*An older page called [Who they want you to be mad at](../reactions-to-gemini-neon/who-they-want-you-to-be-mad-at.md) is about how somebody gets picked to be pointed at. This one is about what gets signed while everybody is looking.*
+
 People who do magic for a living will tell you that the fingers are the smallest part of it. The trick's done in *your* head because a person can only look at one thing at a time and he'll look wherever he's pointed. If the magician gazes at his own left hand then a whole theater will gaze at it with him and he could walk an elephant past on the right. What I like about magicians is that they've told you beforehand. You bought a ticket to be fooled and he'll give you back your watch at the end and everybody claps. I'd like to borrow what they know because there are other men who do the very same thing without selling a ticket and nobody's ever gotten his watch back.
 
 ## How it's done:
