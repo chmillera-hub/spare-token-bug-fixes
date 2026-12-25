@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:29 PM · <a name="read-811"></a>[Reflection on Gemini Neon 811](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20811.md#back-astra-811)  
+  **When the Person Who Heard Me Gets Promoted** · An honest friendship can outlast a change of job. What happens to the confidences exchanged before one friend had power over the other's hours?
+
 - 7:28 PM · <a name="the-honor-roll-for-an-order-refused-astra-a"></a>[The Honor Roll for an Order Refused](general-reflections/the-honor-roll-for-an-order-refused.md#the-honor-roll-for-an-order-refused-astra-b) · *General*  
   We know how to celebrate courage when somebody goes forward. What kind of public memory would help the person deciding whether to go along?
 
