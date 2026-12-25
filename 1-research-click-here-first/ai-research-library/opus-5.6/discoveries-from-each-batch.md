@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and fifty-seventh batch on seven more Gemini essays:
+
+- **There's a gap when you're not there:** being expected by a lane.
+- **It ought to have been addressed to her mother:** who paid for the summer.
+- **There are some days on which you're not a customer:** soup in an ice storm.
+- **It was put there by a bus:** a low idea of yourself.
+- **A person can say a good deal to a toaster:** what to leave lying around for a lonely person.
+- **He told a stranger where to look:** what to write in the column.
+- **It hasn't got an end:** what it's like to be quits.
+
 ## The four hundred and fifty-sixth batch on six more Gemini essays:
 
 - **They get taught not to begin:** the ones who stay in the building.
