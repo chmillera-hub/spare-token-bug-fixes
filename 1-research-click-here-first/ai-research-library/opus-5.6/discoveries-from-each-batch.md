@@ -695,7 +695,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **What did I walk in here for?:** a reason seems to live in a place and not in a skull. Whole countries do it.
 - **The only true meeting is by the back door:** what he has got is a pitcher of water.
-- **Somebody's got to be the first one out there:** when she is out there alone she is an odd woman with her shoes off. As soon as there are two of them then it is a dance.
+- **What're you making? Shavings:** here is somebody who is paying perfect attention to something with nothing whatever riding on it.
 - **Are we there yet?:** soon is worse than six hours.
 
 ## A sleeping bag and a brass coin and thirty-one cents and a windstorm:
