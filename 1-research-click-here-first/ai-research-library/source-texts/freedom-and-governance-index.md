@@ -62,3 +62,18 @@ These were copied from Project Gutenberg and each one is described in [the folde
 - [Narrative of the Life of Frederick Douglass by Frederick Douglass (1845)](./narrative-of-frederick-douglass.txt)
 - [On Liberty by John Stuart Mill (1859)](./on-liberty.txt)
 - [The Souls of Black Folk by W. E. B. Du Bois (1903)](./souls-of-black-folk.txt)
+
+---
+
+## Freedom Without Hurting Anybody
+
+Each one is described in [the folder's README](README.md#freedom-without-hurting-anybody).
+
+- [The Journal of John Woolman (1774)](./john-woolman-journal.txt)
+- [Against War by Erasmus (1515)](./erasmus-against-war.txt)
+- [Perpetual Peace by Immanuel Kant (1795)](./perpetual-peace.txt)
+- [The novel Lay Down Your Arms by Bertha von Suttner (1889)](./lay-down-your-arms.txt)
+- ["Bethink Yourselves!" by Leo Tolstoy (1904)](./bethink-yourselves.txt)
+- [Newer Ideals of Peace by Jane Addams (1906)](./newer-ideals-of-peace.txt)
+- [A Letter to a Hindu by Leo Tolstoy (1908) with an introduction by M. K. Gandhi](./letter-to-a-hindu.txt)
+- [The Moral Equivalent of War by William James (1910)](./moral-equivalent-of-war.txt)
