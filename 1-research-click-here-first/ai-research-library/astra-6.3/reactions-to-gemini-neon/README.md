@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**911 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**912 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 5:25 AM · <a name="read-1407"></a>[Reflection on Gemini Neon 1407](Reflection%20on%20Gemini%20Neon%201407.md#back-react-1407)  
+  **What Does the Fund Do When the Goal Is Missed?** · A relief fund can use a dependable allocation process and explain what it will do when donations fall short, without asking households to compete for attention. [Source](../../Gemini%20Neon/Reflections/1020-1500/1407%20The%20GoFundMe%20Economy%20for%20Chemotherapy%20and%20Funerals%20-%20How%20Crowdfunding%20Turned%20Public%20Abandonment%20Into%20a%20Popularity%20Contest%20for%20Survival.md)
 
 - 5:21 AM · <a name="read-1408"></a>[Reflection on Gemini Neon 1408](Reflection%20on%20Gemini%20Neon%201408.md#back-react-1408)  
   **What Can I Wear While You’re Fixing It?** · A repair becomes an affordable choice when someone can cover the days before a coat or pair of work shoes is ready. [Source](../../Gemini%20Neon/Reflections/1020-1500/1408%20The%20Minister%27s%20Cat%20Inside%20a%20Corner%20Shoe-Repair%20and%20Tailoring%20Shop%20-%20Six%20Craftspeople%20and%20Customers%20Filling%20in%20Mending%20Is%20a%20Blank%20Thing.md)

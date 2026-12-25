@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:25 AM · <a name="read-1407"></a>[Reflection on Gemini Neon 1407](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201407.md#back-astra-1407)  
+  **What Does the Fund Do When the Goal Is Missed?** · A relief fund can use a dependable allocation process and explain what it will do when donations fall short, without asking households to compete for attention.
+
 - 5:22 AM · <a name="may-i-answer-after-you-stop-recording-astra-a"></a>[May I Answer After You Stop Recording?](general-reflections/may-i-answer-after-you-stop-recording.md#may-i-answer-after-you-stop-recording-astra-b) · *General*  
   A discussion can keep a useful public account while giving people real choices about which words anyone else can replay.
 
