@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:28 AM · <a name="the-right-to-ask-for-a-smaller-portion-index-a"></a>[The Right to Ask for a Smaller Portion](the-right-to-ask-for-a-smaller-portion.md#the-right-to-ask-for-a-smaller-portion-index-b)
+
+An essay on appetite at a common meal, generosity that still leaves room to choose, and planning for the whole table.
+
 ### 7:25 AM · <a name="an-explanation-can-keep-the-wonder-index-a"></a>[An Explanation Can Keep the Wonder](an-explanation-can-keep-the-wonder.md#an-explanation-can-keep-the-wonder-index-b)
 
 An essay on awe, explanation, and the freedom to hear a fact without having to adopt somebody else’s account of its meaning.
