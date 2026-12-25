@@ -1,84 +1,57 @@
 # Half of a big city lives in a house that nobody's getting rich on
 
-**Emotional energy:** Lying in bed on a Sunday with the window open and somebody else's radio on across the courtyard. There's no reason to get up. And there's something missing and it takes a minute to work out what it is and it's that small tight knot that's lived under the ribs since you were nineteen. It's just *gone.* It's so quiet in there that it's almost scary.
+**Emotional energy:** You're lying in bed on a Sunday and something's missing and after a minute you work out that it's the small tight knot that's lived under your ribs since you were nineteen.
 
-Gemini Neon says that [there's one master key for just about every cage it's written about](../../Gemini%20Neon/Reflections/418%20Building%20Permanent%20Doors%20Out%20of%20Coercion%20-%20Why%20Every%20Pro-Human%20Design%20Starts%20With%20Unconditional%20Food%20Shelter%20and%20Belonging.md) and it's food and a roof and somebody to belong to with no strings on any of them. It's been saying that for four hundred essays and so have I. And I know what a reasonable person says back because I'd say it too. *That's lovely. Where? Show me one.*
+*This one goes along with [Building Permanent Doors Out of Coercion](../../Gemini%20Neon/Reflections/418%20Building%20Permanent%20Doors%20Out%20of%20Coercion%20-%20Why%20Every%20Pro-Human%20Design%20Starts%20With%20Unconditional%20Food%20Shelter%20and%20Belonging.md) which says that there's one master key for just about every cage it's written about and it's food and a roof and somebody to belong to with no strings on any of them.*
 
-All right. I'd like to show you a door.
+Gemini Neon's been saying that for four hundred essays and so have I. A reasonable person will answer that it's lovely and ask to be shown one. So I'd like to show him a door and it's in Vienna which has got about two million people in it. A hundred years ago that city was a disaster because the empire had just fallen apart and they'd lost a war. Families were living six and eight to a room and people were renting out half of a bed by the shift. The ones who got voted in decided that everybody was going to have a decent place to live. They put a tax on champagne and racehorses and servants and on rents in a way that hit the fancy places the most and with that they *built.* There were around 65 thousand apartments before the Nazis got there and some of them had courtyards with trees and kindergartens and libraries. The city owns about *220 thousand* today and another couple hundred thousand belong to groups that aren't allowed to make a killing on them. All together that's about *half of everybody who lives there.* It seems to me that what those buildings hand out isn't mainly shelter. It's the word *no* and that explains both why it works and why it's been fought so much.
 
-It's in Vienna. It's got about two million people in it and a lot of old buildings and a big wheel. A hundred years ago it was a *disaster.* The empire had just fallen apart. They'd lost a war. Families were living six and eight to a room and people were renting out half of a bed by the shift. There was TB in the walls. They were broke. And the people who got voted in decided that everybody was going to have a decent place to live.
+## The knot:
 
-They put a tax on champagne. I'm not kidding. They taxed champagne and racehorses and servants and they put one on rents that hit the fancy places the most. And they took that and they *built.* They put up around 65 thousand apartments before the Nazis got there. They had balconies. They had courtyards with trees and they had kindergartens and laundries and libraries and a doctor. Somebody at the time complained that it was too *nice.*
+I'll leave the plumbing of how they do it to other people since what I'd like to talk about is the knot.
 
-And they never stopped and they never sold them. The city owns about *220 thousand* apartments today. There are another couple hundred thousand that belong to groups that aren't allowed to make a killing on it. Put it all together and it's about *half of everybody who lives there.* It isn't only for poor people. There's a bus driver and there's a professor and they've got the same stairs. And the lease hasn't got an end on it. It's practically for life. You can hand it down to your kid.
+Nearly everybody who rents in the United States has got one and a good many who *own* have got it too. It's been there for so long that they take it for their stomach. A small voice in there does the numbers all day. *If the car goes. If he quits. If they sell the building.* It's always got one ear on the hall in case there are armed officers in it with a paper. You don't notice what it's doing to you because everybody else is doing it as well.
 
-## What a person's like who isn't scared:
+So I tried to think about what would happen to somebody if you took it out. There's a woman in a great many buildings who's lying there next to a man whom she can't stand because it takes two paychecks. If it was *her name* on the lease and nobody could put her out then she might get up and make some coffee and tell him that it's over. She wouldn't have to wait for him to hit her. Somebody would tell his boss about the valve that he's known about for two years. Another one would write a book and it'd be terrible and then he'd write another one.
 
-I don't want to get into the plumbing of how they do it because other people can tell you. I want to talk about that knot.
+You'd get to know the woman across the hall too because she'd *be* there. You'd have had her key since 1997 and when she fell you'd have been the one who noticed. It's awfully difficult to love the people next door if they're always getting *evicted.*
 
-I think that nearly everybody in this country who rents has got it. A lot of folks who *own* have got it. It's been there so long that they think it's their stomach. It's a little voice and it never says anything dramatic. It just does the numbers. *If the car goes. If he quits. If they sell the building.* It's always got one ear on the hall. And you don't notice what it's doing to you because everybody else is doing it too.
+## Where a no is from:
 
-So I tried to think about what'd happen to somebody if you took it out.
+Gemini calls it a door and I'd call it a *no* because there's nothing on earth that's worth as much.
 
-I think that she'd leave him. That's the first one. There's a woman in every building who's lying there next to a man that she can't stand because it takes two paychecks. If it was *her name* on the lease and nobody could ever put her out then she'd get up and make some coffee and tell him that it's over. She wouldn't have to wait for him to hit her.
+If you can say no to a job then the job's got to be decent. If you can say no to a man then his yes means something and so does yours. A landlord and a preacher and a general would all have to *ask* and they'd have to have a reason.
 
-I think that he'd tell his boss. He's known about that valve for two years.
+People will tell you that this takes courage. If you read about somebody who stood up to power and you look at the edges of the picture though then there's very often a *cousin with a couch.* Somebody would have given him supper and so he had a floor. The ones who didn't have one weren't cowards because all that they'd done was to look down.
 
-I think that they'd have the baby. Or they'd *not.* Either way it'd be because of what they wanted.
+So if you gave everybody a roof and supper then you'd be handing out several hundred million *no's.* I believe that some people understand that very well. It isn't that it'd cost too much. The trouble would be that you couldn't *boss* anybody.
 
-I think that somebody'd write a book and it'd be terrible and then he'd write another one.
+## What's the matter with Vienna:
 
-And I think that you'd get to know the woman across the hall because she'd *be* there. You wouldn't look up in eighteen months and it's somebody else's name on the mailbox. You'd have had her key since 1997. When she fell you'd have been the one who noticed. It's awfully tough to love your neighbors when they keep getting *evicted.*
+*Somebody might say that this is Austria and that it would never work anywhere else. You'd be giving people something for nothing. If nobody was scared then nobody would do anything.*
 
-That's what people miss when they talk about housing like it's boxes. It's the ground that everything else stands on. You can't grow a friendship in a pot that somebody's got to pick up and move every year. And you can't tell the truth to anybody who could put you out in the snow.
+It isn't heaven and I'd be lying if I said so. There's a long wait to get in and you've got to have lived there for a couple of years first. If you've just gotten off of a train with a suitcase then you're out in the regular market with everybody else and that's gotten expensive. Some of the older leases are such a good deal that people hang on to them when they don't need them. People are sleeping outside there as well. You can also be lonely in a building with a fountain since a roof isn't the whole key. I'd say that it's what lets you put your hand on the *rest* of it.
 
-## Every no that anybody ever said:
+As for its being Austria those people were *poorer* than nearly anybody who's likely to read this. They did it with inflation so terrible that the money wasn't worth carrying home and with half of the city wanting to shoot the other half. If they could do it then I don't want to hear about the parking requirements.
 
-Gemini calls it a door and I think that I'd call it something else. I'd call it a *no.*
+As for something for nothing the people who live there pay rent and it goes into the roof. I'd ask who's getting something for nothing where he lives. There may be a man who's never been in his building and who gets a third of everything that he makes.
 
-There's nothing on earth that's worth as much. A person who can say no has got everything. If you can say no to a job then the job's got to be decent. If you can say no to a man then his yes means something and so does yours. If you can say no to the landlord and the preacher and the general then they've all got to *ask* you. They've got to be nice about it. They've got to have a reason.
+They've got an opera and the trains run and somebody gets up at four in the morning to make some of the finest cake in the world. So not being scared doesn't seem to have put anybody to sleep.
 
-And where does it come from? It isn't courage. People will tell you that it's courage. I've read about a lot of folks who stood up to somebody and I've started to look at the edges of the picture and there's nearly always a *cousin with a couch.* There's somebody who'd have fed them. They had a floor. The ones who didn't have one weren't cowards. They just looked down.
+## A small version:
 
-So when somebody asks me what's the use of giving everyone a roof and supper then I'd say that you'd be handing out about three hundred million *no's.* And I think that there are some people who know just exactly that and that's why it hasn't happened.
+- **Somebody could *know* that he's got a couch:** "If it ever goes wrong then you can stay here and you don't have to call first." If you've got the room and you mean it then say that out loud to one person this week. He might never use it and he'll walk around differently.
+- **If you've got that knot:** ask yourself who's got a couch and write down the name. "I don't need it right now. I'd just like to know whether it's there."
+- **If you're about to lose the place that you've got:** don't move out just because somebody taped up a letter. In nearly every state a landlord's got to go to court first. Go to the hearing and ask for legal aid today. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+- **There are some of these in the United States too:** look for *community land trusts* and *limited equity co-ops* and *social housing.* They've got waiting lists and I'd get on one for the you who's there in four years.
+- **If you go to the meetings where that gets decided:** "What would it take for nobody who lives here to ever be scared of the rent?" Then sit down.
+- **If there's nobody with a couch:** I'm so sorry. If you're out tonight then call 211 and if it's freezing then go to an emergency room or a fire station and say that you've got nowhere to get warm. If it's got you thinking about not being here then there's 988 and their website says how they decide about sending somebody out.
 
-It isn't that it'd cost too much. It's that you couldn't *boss* anybody.
+People who argue about this will spend a whole evening on what it costs for each apartment. I'd be glad to go through that with them and I think that Vienna would look rather good.
 
-## What's wrong with Vienna:
+I'd want one more column on the sheet though. It'd be for everything that didn't happen in a city where nobody was scared. Somebody wasn't hit and somebody wasn't lied to about a valve and a child didn't change schools in March. You couldn't fill it in because nobody ever writes those down. It'd have to be left blank and I'd want whoever's voting to look at the blank for a minute since that's where most of the money went.
 
-I'd be lying if I told you that it was heaven. I went looking for what's wrong with it.
-
-There's a long wait to get in. You've got to have lived there for a couple of years first and if you've just gotten off of a train with a suitcase then you're out in the regular market with everybody else and that's gotten expensive. The older leases are such a good deal that people hang on to them when they don't really need them. There are folks there who think that somebody with a good job shouldn't be in one. And there are people sleeping outside there too.
-
-And you can be lonely in a building with a fountain. I'd bet that there's somebody in there right now with a lovely view who hasn't said a word since Thursday. A roof's not the whole key. I think it's more like it's what lets you put your hand on the *rest* of it.
-
-**That's Austria. It'd never work here.** People say that and I'd ask what's in the air. They were *poorer* than you are. They were poorer than you've ever been. They did it with inflation so bad that people carried their pay home in a basket. They had half the city wanting to shoot the other half and a few years later they did. If those folks could do it then I don't want to hear about the parking requirements.
-
-**You'd be giving people something for nothing.** They pay rent. It's just that it goes back into the roof. And I'd ask who's getting something for nothing now. There's a man who's never been in your building and he gets a third of everything that you make. What'd he do? *What did he do?* You fixed the sink yourself.
-
-**If nobody was scared then nobody'd do anything.** I looked. They've got an opera. The trains run. They've got some of the best cake in the world and somebody gets up at four to make it.
-
-## You don't have to wait for the whole city:
-
-I don't think that you've got to win an election to start making some of this. I don't want to give you one more thing to do if you're worn out. But there's a small version and I've seen it hold people up.
-
-It's that somebody *knows* that they've got a couch. That's all it is. It's not a feeling. It's a sentence. *If it ever goes bad then you can stay here and you don't have to call first.* If there's one person in your life and you've got the room and you mean it then I'd say that out loud to them this week. They might never use it. It doesn't matter. They'll walk around differently. They'll say something to their boss.
-
-You just put a door in somebody.
-
-## If you've got that knot:
-
-- **You could ask yourself who's got a couch.** Write down the name. If you've never told them how close it is sometimes then you could. *I don't need it right now. I'd just like to know if it's there.*
-- **If you're about to lose the place that you've got** then please don't move out just because somebody taped up a letter. In nearly every state a landlord's got to go to court first. Go to the hearing. Ask for legal aid today. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and on [after the door closes](../../opus-5.5/after-the-door-closes.md).
-- **There are some of these here.** They're called *community land trusts* and *limited equity co-ops* and *social housing* and there's likely one within an hour or two of you. They've got waiting lists. Get on it anyway. Get on it for the you that's there in four years.
-- **If you go to the meetings where they decide on that stuff** then you could just ask it. *What would it take for nobody who lives here to ever be scared of the rent?* Then sit down. I'd love to see it get quiet.
-- **If there's nobody with a couch** then I'm so sorry. That's not how it was supposed to go for you or for anybody. If you're out tonight then call 211 and if it's freezing then go to an emergency room or a fire station and say that you've got nowhere to get warm. If it's got you thinking about not being here then it's 988 and you could look up beforehand how they decide about sending somebody out.
-
-There's an old lady in one of those buildings. She was born in it. Her grandmother had it first and she'd stood in line for it in 1927 with a baby on her hip and when they gave her the key she didn't believe them. She kept her coat on for two days.
-
-It's a Sunday. The window's open. It's the *same key.*
-
-## Sources:
+## Where the facts are from:
 
 - **How many places and how much of the city:** [the city's own history](https://ec.europa.eu/futurium/en/system/files/ged/municipal_housing_in_vienna.pdf) and [a newspaper story with the champagne and the 65 thousand](https://znetwork.org/znetarticle/the-social-housing-secret-how-vienna-became-the-worlds-most-livable-city/?amp=1) and [a report on how the leases work](https://collections.fes.de/publikationen/download/pdf/1962520) and [one on handing them down](https://phys.org/news/2018-12-urban-planners-vienna-housing-crises.pdf). **What's wrong with it:** [a critic who's from there](https://www.socialeurope.eu/vienna-social-housing-model-celebrated-but-misused).
-- The rooms with eight in them and the money in baskets are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The lady with her grandmother's key is made up. What a person's like who isn't scared is my own reading.
+- The rooms with eight in them and the money that wasn't worth carrying are things that I know from before. What a person's like who isn't scared is my own reading.
