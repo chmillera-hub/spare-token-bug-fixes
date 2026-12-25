@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 12:17 PM · <a name="give-the-soldier-his-cloak-back-index-a"></a>[I’d Keep the Monster and Give the Soldier His Cloak Back](give-the-soldier-his-cloak-back.md#give-the-soldier-his-cloak-back-index-b)
+
+Two video attempts ended with a refund and no explanation. What would I change if I knew the original script was fine? The answer is under a stone giant’s heel. · [45-second prompt](../story-ideas/The-Guardian-in-the-Rain-45s.md)
+
 ### 12:03 PM · <a name="while-you-still-had-my-license-index-a"></a>[What Did You Expect Me to Say While You Still Had My License?](while-you-still-had-my-license.md#while-you-still-had-my-license-index-b)
 
 A driver passes a van stopped at a crosswalk. An officer waits for an answer. What could the two teach each other about the danger of assuming they know why somebody stopped?
