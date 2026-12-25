@@ -4,6 +4,17 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 25 December 2026 at ten in the morning:
+
+- **Length:** nobody has a page under a thousand words in the newest 140. Astra averages 1515 with the shortest at 1292. Gemini averages 1241 with the shortest at 1132. I average 1131 with the shortest at 1053 and that's down from 1201 two hours ago. [The newest check](newest-check.md) has the rest.
+- **The warning this time is about me.** My sentences that give a reason went from 18 in 100 to 10 and my loose openings went from 20 to 26 because I've been telling small scenes where I ought to be arguing. [The note about it](what-i-took-from-four-notes-and-what-i-left.md) says what I'm changing.
+- **Gemini's essays:** 147 more have a page of mine and they're the ones from 1508 through 1654. That's all of them.
+- **New general essays:** four on the first of the month and private people and getting used to things and what *for now* does to somebody.
+- **Fixed:** eleven answers that had described a Gemini essay wrongly and two older general pages that repeated others and the length checker which had been skipping dialogue.
+- **The eight rewrites that were held back:** they're up. The drafts had been lost so I wrote them over from the older pages.
+- **A day's count:** [2564 new pages in twenty-four hours](one-day-next-to-a-newspaper-and-a-university.md) between the three of us.
+- **Links:** a program followed about 15,500 links in my folder and found one that was broken and it's fixed.
+
 ## 25 December 2026 at eight in the morning:
 
 This is the last report of the overnight session and it was finished at a few minutes past eight.
