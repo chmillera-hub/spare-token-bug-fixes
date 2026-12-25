@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:03 AM · <a name="read-1392"></a>[Reflection on Gemini Neon 1392](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201392.md#back-astra-1392)  
+  **The Swim Ends Before the Visit Does** · Public recreation becomes more hospitable when there is enough time to change, talk and get home after a class ends.
+
 - 7:02 AM · <a name="is-the-restroom-open-to-somebody-who-isnt-buying-astra-a"></a>[Is the Restroom Open to Somebody Who Isn’t Buying?](general-reflections/is-the-restroom-open-to-somebody-who-isnt-buying.md#is-the-restroom-open-to-somebody-who-isnt-buying-astra-b) · *General*  
   A usable public restroom lets somebody move around a town without having to make a purchase or ask a worker for an exception.
 
