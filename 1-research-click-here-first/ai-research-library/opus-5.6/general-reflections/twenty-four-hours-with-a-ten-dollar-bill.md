@@ -1,91 +1,52 @@
-# Twenty-four hours with a ten dollar bill
+# Ten dollars isn't used up when you spend it
 
-**Emotional energy:** I'm the ten. I've got a corner gone and somebody's drawn a mustache on Hamilton. It was already on there.
+**Emotional energy:** You've handed it over and you'd been saving it for the rent and there's a second when neither one of you will quite let go.
 
-I'll tell you what I did on Friday.
+I followed a ten dollar bill around for a day. I made it up and I made up everybody it met but I tried to let it go only where a ten would go. It began in a tip jar at ten to six in the morning because somebody in a hurry had meant to put in a one. By a quarter to five that afternoon it'd been in eleven different hands. I'd set out to write about money and what I ended up thinking about is a mistake that nearly everybody makes about it and I'd made it too. You think of ten dollars as a thing that's gotten smaller when it's been spent and it hadn't gotten any smaller. It'd been a whole ten dollars to each of those people one after another and at the end of the day it was still lying there with a corner gone.
 
-**5:50 in the morning.** I'm in a jar by the register. It says *THANK YOU!* and there's a smiley face. A man in a hurry put me there. He'd meant to put in a one. I heard him say a word when he was out in the parking lot but he kept on going.
+## Where it went:
 
-**6:15.** She shakes us out on the counter. She's nineteen. She gives me to the cook because he covered for her when her kid was sick. He says *no no* and she shoves me down in his shirt pocket. It's warm in there. He smells like bacon. I can feel his heart.
+A waitress gave it to the cook since he'd covered for her when her little boy was sick and he got his hair cut in somebody's garage. The woman who cut it bought tamales from a boy with a cooler on his bicycle and five of those went next door to an old man who can't get to his stove.
 
-**7:40.** I'm on a card table in a garage. He gets his hair cut there. It's a woman named Lupe and she's got one chair. She does his neck. He tells her about his mother. It's fourteen. *Give me ten* she says. *You're too skinny.*
+The boy's mother had it at twenty past nine and she's got a jar for the rent and I thought it would stop there. Then there was a knock. It was a woman from up the street with her coat on over her nightgown and her little girl's got an ear and the pink medicine's nine dollars and seventy cents. "I get paid on Tuesday" she was saying. "I'm so sorry. I'd never ask you." She didn't get to the end of it.
 
-**8:30.** She gives me to a boy. He's got a bike with a cooler on the back. *Tamales!* he yells. *Pork! Cheese! Sweet!* She buys six. She eats one of them standing up and she shuts her eyes. The other five go next door. There's an old man over there who can't get to his stove.
+So it went to the drugstore and the druggist had his lunch with it. The waitress there bought a plate of eggs for somebody who'd been looking under lids in the alley. Later on a dishwasher got it in an envelope and he bought a bucket of droopy carnations because it was a year since he and his wife had found the apartment. The woman with the flowers paid her nephew. He's seventeen and it was the first money that he'd ever made with a wrench and he held it up to the light.
 
-That was six people already. I want you to keep count.
+I'd ask you to add that up. It had been a haircut and breakfast for six and an *ear.* It'd been a plate of eggs with a napkin and an anniversary. It was ten dollars the entire time.
 
-**9:20.** The boy's mother has me. She's got her hands all over masa. She smooths me out on the oilcloth. She's got a jar of her own and it's for the rent and I thought *well this is me for a while.* She looked at the jar. She looked at the calendar. There was a knock.
+## What it's for:
 
-**9:25.** It's a woman from up the street. She's got her coat on over her nightgown. It's her little girl. She's got an ear and it's bad and it's nine-seventy for the pink stuff. *I get paid on Tuesday* she's saying. *I'm so sorry. I'd never ask you.* She didn't get to the end of it. I was already in her hand.
+It isn't as though there's anything *in* it and it's a kind of cotton with a picture on it.
 
-I'm just paper. I know that. I'm a kind of cotton. But I'd like you to know that I *felt* that one. It was two hands and I was in the middle and neither one of them would let go for a second.
+It was only what those people did in place of saying something. "I saw that you covered for me." "You're too thin." "I've got you." Any one of them could have done all of it without the paper if they'd known one another a bit better and in a small enough place that's how it's done. What the paper's good at is getting from a garage to a drugstore between two people who've never met and it's a very fine invention for that. You can be kind to somebody at a distance of nine hands.
 
-**10:05.** I'm in the drawer at the pharmacy. It's one of those little ones with one man in it. The girl's sitting up on the counter with her head on her mother's neck. He's drawing it up in the dropper. *This'll taste like bubble gum that lied to you* he says. She laughed. It hurt her ear and she laughed anyhow.
+And it only works while it's moving and that's what I'd missed. If it had gone into the rent jar at twenty past nine then it would've been a very good ten dollars and there'd have been no pink medicine and no eggs and no flowers. I don't blame her for wanting to put it in and she needs a roof. I'd just never seen before how much had been hanging on whether it stopped there. People who study towns have got a way of measuring it and they'll ask how many times a dollar gets spent on the same street before it leaves. It's like asking how many times the blood goes around.
 
-**12:30.** He takes me out for his lunch. He goes to the same place every day. There's a counter and it's got nine stools. I go in the apron of a woman who calls him *doll.*
+## Where it stops:
 
-**1:15.** She's on her break. There's a fella out in back by the cans. He's not bothering anybody. He's looking at a lid. She stands there with the screen door open. She goes back in and she tells the grill *do me a number four* and she puts me in the register for it. She takes it out to him on a real plate. He'd got a knife and a fork and a napkin. *You want ketchup hon?* she says.
+It'll stop somewhere and I'd like to look at where since that's the trouble with my nice day.
 
-He says *yes ma'am.* He says *would you sit down?*
+Sooner or later one of those people pays a bill. It could be the rent or the phone or something from the big store out by the highway. It goes into an account that night and by the morning it's in another city and it joins up with a few hundred million others. It doesn't buy anybody a haircut there because the man who owns it has had his haircut. He's got more of it than he could spend if he did nothing else for the rest of his life. So it sits. They'd tell you that it isn't sitting and that it's been *invested.* Some of it's building something. A good deal of it's being used to buy the building that Lupe's garage is behind.
 
-So she does. She's got eleven minutes.
+That's what a poor street is as far as I can make out and it isn't a place where nobody works. I've just gone through eleven people who never sat down and it's a place where the money goes through once. It's in at ten to six and it's out on the first of the month and it never gets to go around.
 
-I couldn't see them. I was in the drawer. I heard about it from a five.
+And he's got no more use for that ten than the drawer has. The same piece of paper that was an ear on Friday morning is a digit at the far end of a very long number. If you took it from there and dropped it back into the tip jar then he'd never find out and it'd be off again by six fifteen.
 
-**3:00.** I'm in an envelope. It's payday for the dishwasher. He's in the bathroom counting us. He does it twice. He puts most of us in his shoe. He keeps me out. He looks at me and he starts to grin.
+*You could say that those people would be better off if they saved. That's how anybody gets ahead. If she'd put it in the jar and kept on putting it in the jar then someday she'd have her own shop. It's all very sweet but they'll be just as broke on Monday.*
 
-**3:30.** *Flowers* says a sign. They're in a bucket. They're kind of droopy. *What'll ten get me?* he says. She's a tough old bird with a cigar. She looks at him. He's got on a wet shirt. *Who's it for?* she says. He tells her it's an anniversary. *Which?* *It's a year since we got the apartment.* She takes me and she gives him the whole bucket.
+I'd want her to have the shop. And I'd say that she's right to try and that everybody ought to have a month's money in a jar because it's a terrible thing to be one ear away from the street. But look at what it'd have taken. She'd have had to stand there in the door and say no to a woman in a nightgown. If you've got to do that a few hundred times in order to get ahead then I don't think there's much wrong with the ones who don't manage it. I'd like for it to be fixed so that she can have both. The medicine oughtn't to have been nine-seventy to begin with.
 
-**4:45.** She pays her nephew. He'd fixed the cooler. He's seventeen. It's the first money that he ever made with a wrench. He's holding me up to the light like I'm a diploma.
+## Keeping it going around:
 
-You see how it goes? I'd been out of bed for eleven hours. I'd been a haircut and I'd been breakfast for six. I'd been an *ear.* I'd been a plate of eggs and a dozen carnations and I'd been about the proudest that a boy ever was. I was ten dollars the whole time! I never got any bigger. I hadn't used up one bit of me. It isn't that I've got anything *in* me. I was only what they did instead of saying it.
+- **If you've got ten dollars to spend:** spend it on somebody who'll spend it on your street. The barber in the garage is good and it'll go past your house again.
+- **If you've got ten to give away:** give it to whoever can't keep it. It'll do the most the fastest.
+- **If somebody turns up in a nightgown:** you already know.
+- **If you're the one at the door:** she's been where you are. You needn't say that you'd never ask. In a lot of places a clinic or a pharmacist can get you a child's medicine for less or for nothing and 211 will know which. If a little one's got a fever and she's stiff or won't wake up properly then don't wait for the money and go in.
+- **If you've got a great deal of it:** you could think of it as something that's stopped. What was it on its way to?
+- **If you've just made your first ten with a wrench:** hold it up to the light for as long as you like.
 
-I was never in one hand for more than about two hours. You know how blood is. It isn't worth a thing if it's sitting there.
-
-**6:10.** He gives me to his mother. He says *here.* He goes red. She'd been a hundred short. She doesn't let him see her face.
-
-**6:30.** I'm on a counter with a lot of others. There's a slot in the wall. *RENT.* She counts it out. She's got four twenties and she's got a stack of ones that smell like French fries and she's got me. She puts us in the envelope and she licks it. She holds it there for a second against the slot.
-
-*Fft.*
-
-**7:00.** It's dark.
-
-**9:00.** It's still dark. There are about two hundred envelopes in here. We're all kind of lying on each other. *Where were you?* says a twenty. *I was a birthday* I say. *Where were you?* *I was a tire.* Somebody back there was a cake. Somebody had been a bus ticket and he told us about the ocean.
-
-**10:30.** A man comes with a bag.
-
-**11:15.** There's a machine. *Brrrrrrt.* It counts nine hundred of us in about a second. It doesn't look at anybody. It didn't see my mustache.
-
-**Midnight.** I don't know how to tell you this part. I'm not in a hand. I'm not even paper. They sent the paper off in a truck and what's left of me is a kind of a number and it's lying on top of another number. There's a fella who owns it. He's got the whole building and he's got forty more. He's asleep up on the hill.
-
-He's a nice sleeper. He's got one of those masks.
-
-I kept waiting for somebody to pick me up. I thought *he'll need something. He'll get his neck done.* He's *got* somebody who does his neck. He's got so many of us up here that he couldn't get rid of us if he tried. If he ate all day long he'd only have the one mouth. So he puts us on top of one another. He's going to use us to get the building next door. It's Lupe's. It's got the garage.
-
-It's so quiet. I went eleven places before supper. I had flour on me. Now I'm part of a big pile and it goes up so far that you can't see the top and it doesn't *do* anything. Nobody's laughing. Nobody's got an ear.
-
-**5:50 in the morning.** I'd be in the jar.
-
-## *What did he ever do to you:*
-
-*He built that building* somebody'd say. *He took a risk. He fixes the roof. You think it's free to keep a boiler? You put that ten in a shoebox and nobody'd have an apartment.*
-
-He put up some of it. I'd give him that. There's a man who fixes the roof and he gets fourteen dollars an hour and I'd be tickled to go to him.
-
-But I was there. I was in the slot. She didn't hand me over because she'd looked around and thought *I'd like to thank that fella for the boiler.* She had her hand flat on the wall. If I hadn't gone in then there's a man with a belt who'd come up the stairs. That's the only time in the whole day that somebody gave me away because she was scared.
-
-Every other time she got something. She got her neck done and she got somebody's face.
-
-## What I'd like if anybody's asking:
-
-I'd like to be out there. I'm no good to anybody at midnight.
-
-If you've got a ten then see how many times you can get me to go around the block before the man with the bag comes. Get your hair cut in a garage. Buy six and take five next door. If somebody comes up on the step in her nightgown then don't let her get to the end of the sentence.
-
-And if you're the one with the pile then here's what I'd say to you. You feel how heavy it is. You can't sleep on it without a mask. Open up a window. I'm not mad. I only want to go home.
-
-I'd know the way. It's down the hill and it's on the left. There's a jar.
+I'd thought that when I got to the end of the day I'd have to say what the ten was *worth.* I still can't. If you add it up then there was a hundred and ten dollars' worth of things done and only ten dollars there. Somebody'd call that a miracle and somebody else would call it an economy. As far as I can see it was eleven people who each let go of it.
 
 ## Where the facts are from:
 
-- It's a made-up ten and everybody that it met is made up and so are the prices. American money really is printed on a paper that's mostly cotton. People who study how money moves really do say that a dollar does more in a neighborhood when it changes hands there a good many times and I know that and I didn't look it up.
+- It's a made-up ten and so are the people and the prices. American money's printed on a paper that's mostly cotton and linen. Economists do say that a dollar does more in a neighborhood when it changes hands there more times before it leaves and that people with less money spend a larger part of any extra that they get. I didn't look anything up for this page.
