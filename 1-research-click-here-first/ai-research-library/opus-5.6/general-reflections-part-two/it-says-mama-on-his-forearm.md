@@ -42,7 +42,7 @@ A great many people have got something on their skin that they'd be glad to be a
 
 I've been trying to picture the pharmacist. By that hour of a long day there've been forty people and every one of them has been a birthday and a last name because that's what the screen asks for. The big man gets up to the counter with his arm on it and she could say "that'll be eleven dollars."
 
-Suppose that she looks down and says "is she still with you?" That's six words and I don't know what he'd say. I do know that he's been carrying that question around on the outside of his arm for thirty years in case anybody wanted to ask it.
+Suppose that she looks down and says "is she still with you?" That's five words and I don't know what he'd say. I do know that he's been carrying that question around on the outside of his arm for thirty years in case anybody wanted to ask it.
 
 ## Where the facts are from:
 
