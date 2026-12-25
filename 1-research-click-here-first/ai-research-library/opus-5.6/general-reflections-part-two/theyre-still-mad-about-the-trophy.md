@@ -2,7 +2,7 @@
 
 **Emotional energy:** You're six and somebody's put a small gold plastic man in your hand with one leg up as if he was kicking and you can't believe it and over your head two fathers are looking at each other.
 
-It costs about four dollars and it's got a little block of fake marble on the bottom and every child on the team gets one at the pizza place on the last day whether they won or not. I doubt that any object of that size has ever made so many grown people so angry. I've read columns about it that are twenty-five years old and there are some from last week. They say that it's what's the matter with everyone under forty and that it taught them that you get a prize for just turning up. What strikes me is that hardly anybody in those columns has asked the six-year-old what she thought it was.
+It costs about four dollars and it's got a little block of fake marble on the bottom and every child on the team gets one at the pizza place on the last day whether they won or not. I doubt that any object of that size has ever made so many grown people so angry. People have been writing columns about it for at least twenty-five years. They say that it's what's the matter with everyone under forty and that it taught them that you get a prize for just turning up. What strikes me is that hardly anybody in those columns has asked the six-year-old what she thought it was.
 
 ## What she thought it was:
 

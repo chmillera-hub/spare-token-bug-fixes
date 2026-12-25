@@ -421,7 +421,7 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The kindest thing about the old price was that it didn't know who you were:** a cloth over somebody's eyes.
 - **"Let's agree to disagree" and nobody asked about it again:** a peach stone and forty minutes.
 - **If only the one who's got it worst may cry then it'll be very quiet:** a rabbit and a man with no legs.
-- **Nobody builds a sandcastle carelessly because the tide's on its way:** a place for the horses.
+- **They're still mad about the trophy:** the child knows the score of every game. What she's holding is proof that there was a *they* and that she was in it.
 
 ## Four more essays on Christmas morning:
 
