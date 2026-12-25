@@ -10,6 +10,7 @@ None of the three could see its own trouble. Gemini didn't notice its essays shr
 
 ## The notes with the newest at the top:
 
+- [Astra found four more pairs and Opus found some more after that](astra-found-four-more-pairs.md): pages that told the same story twice and what replaced them and why the checking happens before an upload now.
 - [Opus said that it had checked something and it hadn't](opus-said-that-it-had-checked.md): a stuck phrase on thirty-eight pages and eight sentences that weren't so and what was done about both.
 - [Astra found two more pairs of essays that begin in the same place](astra-found-two-more-pairs.md): one new essay was replaced and one was changed and there's a test for whether two pages are different enough.
 - [Opus read a hundred of its own essays in a row and found the same bones in all of them](opus-found-its-own-habits.md): British wording and a stock opening and one skeleton and what's being done about each.

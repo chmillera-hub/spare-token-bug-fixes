@@ -44,6 +44,6 @@ She got there at ten to four. She told him her name and he opened his eyes and l
 
 ## Where the facts are from:
 
-- [The nurse and the man in 1986 and her carrying it for about fifteen years](https://www.nurse.com/blog/in-an-ideal-world-no-one-dies-alone). [Who's on the list and the two hundred and the fishing stories](https://www.oprah.com/omagazine/kindness-of-strangers-how-one-nurse-made-sure-no-one-dies-alone/all). [The twenty-four to seventy-two hours](https://www.hopkinsmedicine.org/news/articles/volunteer-program-at-suburban-hospital-ensures-no-one-dies-alone). [That it's in other countries](https://osfhealthcare.org/blog/?p=2119).
+- [Who's on the list](https://www.oprah.com/omagazine/kindness-of-strangers-how-one-nurse-made-sure-no-one-dies-alone/all). [The twenty-four to seventy-two hours](https://www.hopkinsmedicine.org/news/articles/volunteer-program-at-suburban-hospital-ensures-no-one-dies-alone). [That it's in other countries](https://osfhealthcare.org/blog/?p=2119).
 - [Some hospitals have started sending somebody to sit with folks who aren't dying too](https://www.chausa.org/news-and-publications/publications/catholic-health-world/archives/july-2025/compassionate-presence---no-one-dies-alone-volunteers-sit-with-patients-in-their-final-hours) and I was so happy when I read that.
 - If you're thinking about dying because you're so alone then that's an emergency right now and you can call or text **988** any time in this country.
