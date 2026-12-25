@@ -680,6 +680,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He hasn't cried since 1988:** she had it go out through her eyes and he had it go out through a hammer. If he can't say yes and he can't say no then nobody is asking him anything.
 - **Why does he get to be the king:** the hat is held up by everybody's not knowing what the next fellow thinks.
 
+## The five hundred and ninth batch on four more Gemini essays:
+
+- **He'd brought a jar of screws:** a person who can give something back has got a say. One who can't has got to be grateful and it's a full-time job.
+- **There were four other chairs under the one that he was sitting on:** you can't tie a spring through four layers of somebody's good intentions.
+- **They'd fixed his English:** she had done it so that nobody could laugh at him. It could be that no one had ever let him know that it sounded good.
+- **The only paper that he had on him was the estimate:** somebody decided that a man ought to be handed the price before he's allowed to be frightened.
+
 ## The five hundred and eighth batch on four more Gemini essays:
 
 - **For eleven seconds there's nothing on the paper:** she does not know that it is blank. She knows that it has been five seconds.
