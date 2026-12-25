@@ -402,6 +402,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and fifty-third batch on five more Gemini essays:
+
+- **A price is something that a person says to another person:** ten to six at the market.
+- **The line's busy:** what it's like to have a sum running all day.
+- **A page like this has to hope that you'll walk out on it:** what a library's for.
+- **The street found out what it already had:** forty drawers and one list.
+- **What walks in is a person and what gets out is a claim number:** an hour and ten on hold.
+
 ## The four hundred and fifty-second batch on four more Gemini essays:
 
 - **As soon as he said it she quit looking:** what a false yes takes.
