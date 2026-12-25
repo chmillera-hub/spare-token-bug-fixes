@@ -1,95 +1,57 @@
-# I completely understand your frustration
+# The card by the phone is there so that she won't tell you what she knows
 
-**Emotional energy:** It's taped to the edge of her monitor. It's gotten yellow. It's got four sentences on it and there's a number next to each one. She doesn't have to look at it anymore. Her mouth knows where it is.
+**Emotional energy:** You've been on hold for forty minutes with your father breathing badly in the next room and a pleasant voice says that it completely understands your frustration and you realize that it's reading.
 
-*I completely understand your frustration* she says. She's drawing a little box on her pad.
+*This one goes along with [an essay about weaponized politeness](../../Gemini%20Neon/Reflections/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md) which says that somebody worked out that a soft voice moves people along better than a stick does.*
 
-Gemini Neon wrote about [how nobody yells at you anymore](../../Gemini%20Neon/Reflections/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md). They used to. They'd say *get out.* And now they lower their voice. It's all *unfortunately* and *I wish that there was something I could do.* And you end up outside just the same and you've *thanked* them for it. He says that they figured out that a soft voice works better than a stick.
+People don't get shouted at in offices as much as they used to. They hear *unfortunately* and *I wish that there was something I could do* and end up outside just the same and they've said thank you for it. I'd like to look at how that's made. In a great many call centers there's a card taped to the edge of the screen and it's got about four sentences on it. People are told that it's there so that everybody's treated politely. My claim is that the card's got another job. The woman who's reading it has been in that chair for a year and a half and knows what you ought to do and the card is there to stop her from saying so.
 
-I wanted to see the card.
+## The four sentences:
 
-## It goes in order:
+*I completely understand your frustration.* She hasn't been told yet what you're frustrated about because you've only given your name. It's put first since people who hear that shout for a shorter time.
 
-**1. I completely understand your frustration.** That one's so that you'll feel like somebody's on your side. She doesn't know what you're frustrated about yet. You've only said your name.
+*Unfortunately that's our policy.* No person can be found anywhere in that sentence. You'd like to be angry with somebody and you look round for him and it's like being angry with rain. Someone wrote that policy and he's got a name and a parking space and she's been taught never to mention him.
 
-**2. Unfortunately that's our policy.** You notice how there's nobody in that? It's like it's the weather. You can't be mad at her. You can't be mad at a *policy.* You look around for somebody and there isn't anybody there.
+*Is there anything else I can help you with today?* I think that's the unkindest and it's the one that everyone goes straight past. She hasn't helped you with anything. If you say no then it goes into the computer as *resolved* and in the spring there's a report that says how well they're doing.
 
-**3. Is there anything else I can help you with today?** I think that's the meanest one and it's the one that everybody goes right by. *Else!* She hasn't helped you with anything. But if you say *no* then it goes in the computer as *resolved.*
+*Thank you for your patience* is the door.
 
-**4. Thank you for your patience.** That's the door.
+The whole thing takes about four minutes with a clock running and if you get upset then she can go back to the first one.
 
-It takes about four minutes. They've got it timed. If you get upset then she can go back to one.
+## What she knows:
 
-Somebody wrote that. He got paid. I'd bet that he tried it out on some people behind a glass. He found out that if you say *I understand* first then they'll only holler for about half as long.
+What she knows is enormous. She knows which office picks up the phone and which one never does and that the first claim gets turned down as a matter of course and that if somebody uses the word *appeal* then it goes to a different desk where there's a person who's allowed to say yes. As for Thursday she knows that nobody's going to ring back.
 
-## The man with the oxygen:
+If she and the forty others in that room simply told people then it'd cost the company millions. The card's there because of that. She'd have been polite without it because somebody brought her up properly. What had to be prevented was her being *useful.* So they gave her something to put in her mouth and a light on her headset that goes red when she stops.
 
-It was about a machine. It's the kind that makes oxygen. It was for his father. The old one had quit and the new one was *in process.* He'd called on Monday.
+Suppose that a man rings about a machine that makes oxygen. His father needs it and the old one's quit and the new one's *in process.* After she's said the first line he says quietly that he isn't frustrated and that he's scared because his father's gone a bit blue. She looks at the card and there's nothing on it for that. "I'm not trying to be clever" he says. "What would you do if it was your dad?"
 
-*I completely understand your frustration* she said.
+No fifth sentence has been written. If she's lucky then it'll fall out of her by itself: "I'd ring 911 and I wouldn't wait for this company. Hang up on me and do it now." The light goes red for nineteen seconds and somebody by the wall is looking at her. She'll be written up for it and the word on the form will be *deviation.*
 
-*I'm not frustrated* he said. He had a real quiet voice. *I'm scared. He's kind of blue.*
+I want that to sink in. A young woman very possibly saved a man's life by saying what she thought and there's a form for making sure that she doesn't do it again.
 
-She looked at the card.
+## What it does to her:
 
-*Unfortunately* she said.
+No good can be done to a person by having to know what'd help and to say something else two hundred times a day. Ask her and she'll tell you that she's gone numb. Some of them start to be curt with everybody at home and some of them can't answer a telephone on a Sunday. People call it stress and there's a leaflet about breathing. I'd say that she's been made to stand between people and help with her hand over her own mouth and that this would make anyone ill.
 
-*Can I ask you something?* he said. *I'm not trying to be smart. What would you do if it was your dad?*
+The wages are low and people leave all the time and I wonder whether that suits somebody. A person who's been there for three months hasn't found out about the other desk yet.
 
-And there isn't a five.
+*She might tell me that she'd have wept every day without the card. At twenty-two she gets people who've lost a baby and they're screaming at her and it's the only thing that's standing between her and them.*
 
-I'd like you to look at her there. She's twenty-four. She's got a headset on and there's a light on the top of it that's green when she's talking and it goes red if she quits. She'd quit. There were about forty people in that room and it was all just that hum. *Unfortunately. Unfortunately. I completely understand.* And her dad's got a boat. He's got a bad heart and he won't slow down.
+I believe her and I wouldn't take it away and leave her with nothing. Being screamed at by somebody in agony is more than anybody ought to have to improvise. I'd like for her to have a *better* card. One line could be *I don't know what to say because that's awful* and another could be *here's what people do who get this fixed.* A third could be *I'm getting somebody* and there'd be somebody and she'd be standing behind the chair with a hand on it. Words that've been thought out beforehand are a kindness. Prayers are like that and so is what a nurse says at a bedside. What I'm against is a set of words with a fence at the end of them.
 
-*I'd call 911* she said. It just fell out. *I wouldn't wait on us. I'd call right now and I'd tell them that he's on oxygen and it's broken and he's blue. Don't stay on with me. Hang up. Hang up and do it.*
+A manager could tell me too that people have to be treated the same. I agree with that. Everybody could be told about the other desk.
 
-*Okay* he said. *Okay. Thank you.*
+## Asking for number five:
 
-*Click.*
+- When you can hear that it's the card then try not to shout because it was built for shouting. Go somewhere that isn't on it. "What would you do if it was your dad?" is one way. "What do people do who get this fixed?" and "is there a word that I ought to be using?" are others. Ask it kindly and then be quiet and give her time to go red.
+- If you're asked whether there's anything else then you could say that the first thing hasn't been fixed and that you'd rather it wasn't marked as resolved. Ask for the number of the call and write it down with the time.
+- If you've got a card on your own desk then pencil in a fifth line. You needn't use it with everybody.
+- If someone's helped you in a way that was plainly off the card then don't name her when they send you a survey asking whether she followed the steps. You could tell them that the best thing about the company was a person who talked to you like one.
+- If somebody who's on oxygen turns blue or gray or gets confused then ring 911 straight away and tell them about the oxygen.
 
-It was red. It'd been red for nineteen seconds. There was a fella standing up over by the wall and he was looking at her.
-
-## What it's for:
-
-They'll tell you that it's so everybody gets treated the same. They'll say it's so that you're *polite.*
-
-She'd have been polite. You wouldn't have had to tell her. She was brought up right.
-
-It's so that she won't say what she knows. That's all that a card's ever for. She's been in that chair for a year and a half and she knows *everything.* She knows which office picks up. She knows that if you say the word *appeal* then it goes to a different person. She knows that they turn down the first one about every time. If she ever just told people then it'd cost them about nine million dollars.
-
-So they gave her something to put in her mouth.
-
-## *I need the script:*
-
-*I'd have cried every day without it* she'd say. *You get somebody who's lost a baby and he's screaming at you. I'm twenty-two. I don't know what to say to that! The card's the only thing that's between me and him.*
-
-I know. I wouldn't take it away from you with nothing to put there.
-
-I'd want you to have a better one. I'd put *I don't know what to say. That's awful.* I'd put *here's what I'd do.* I'd put *I'm going to get somebody.* And I'd put a real person behind you with her hand on your chair.
-
-It's not that you've got something to say. It's that it's got a fence on the end of it.
-
-## Ask for number five:
-
-If somebody's reading you the card then don't yell because it's built for that. Go someplace that isn't on it. *What would you do if it was your dad? What do people do who get this fixed? What's the word that I should be saying?* Say it kind. Then hush. Let it go red.
-
-When she says *is there anything else* then say *you haven't fixed the first one. Please don't mark it resolved.* Ask for the number of the call.
-
-If you've got a card on your desk then write a five on it. You don't have to say it to everybody. Put it in pencil.
-
-She got written up. It was for *deviation.* She had to sign something.
-
-It was about two weeks after. There was a call and she did the first one. *I completely understand your*
-
-*Is this the girl?* he said. It was that voice. *I've been trying to get you. I called back about nine times. He's all right. He was in there for four days. I just wanted for you to know.*
-
-The light went red. She didn't care.
-
-She got her pen and she took the card down and she wrote on it.
-
-**5.** she put. **What would you do if it was your dad?**
-
-She taped it back up where everybody could see.
+People who sit in those rooms are very often the kindest in the building because they've heard everything. A whole library of what to do and who to ask for is in the heads of forty people with headsets on. All that anybody would have to do is to take down the card and say "tell them what you'd tell your mother."
 
 ## Where the facts are from:
 
-- The girl and the man and the card are made up and the card's a lot like some real ones. A lot of places do tell people what to say and time the calls. The idea of being polite like a stick is in [Gemini's page](../../Gemini%20Neon/Reflections/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md). If somebody on oxygen turns blue or gray or gets confused then call 911 right then and tell them about the oxygen.
+- The young woman and the man and the card are made up and the card's a good deal like some real ones. Scripts and timed calls are common in that kind of work and I know that from before and didn't look it up. That a politeness can be used like a stick is from [Gemini's page](../../Gemini%20Neon/Reflections/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md).

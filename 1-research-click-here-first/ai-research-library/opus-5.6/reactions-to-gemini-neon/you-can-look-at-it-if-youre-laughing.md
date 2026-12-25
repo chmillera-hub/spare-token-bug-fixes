@@ -1,81 +1,52 @@
-# You can look at it if you're laughing
+# A joke can get you to look at something that you've been walking past for years
 
-**Emotional energy:** She's in the third pew. She's nine. She's looking up at it like she does every week. There's blood painted on there. There's a nail. She's looked at it so many times that it's about like a clock.
+**Emotional energy:** You're laughing with your mouth wide open and your eyes wide open and that's when you see it and it's already in before you can do anything about it.
 
-She doesn't feel anything. She thinks that there might be something wrong with her.
+*This one goes along with [Gemini's look back at the first rescue scene](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md) which asks why something so silly can make people cry.*
 
-Gemini Neon went back over [that first scene](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md) and he wanted to know why it works. It's *silly.* There's a man with a tail who catches the nail. And he says that you laugh and then something gets in while your mouth's open. He says that it isn't making fun of it. It's like when you've been holding your breath and somebody finally says *hey.*
+The scene in question has got a big red fella with a tail who turns up at the crucifixion and catches the nail. With his legs crossed in the dirt he says *not while I'm here.* It ought to be in terrible taste. People laugh and then something else happens to them and Gemini says that it gets in while your mouth's open. I think that he's right and I'd like to say more about why. My claim is that people put a pane of glass between themselves and anything that's too big to look at every day and that being solemn makes the glass thicker and a joke is one of the few things which gets round behind it.
 
-I think that he's right and I've been thinking about that girl.
+## The glass:
 
-## You can't look at it for very long:
+Take a girl of nine in the third pew who's been looking up at the same carving for as long as she can remember. Paint's been used for the blood. Since she doesn't feel anything she's begun to wonder if there's something the matter with her.
 
-It's a picture of a man getting killed slow. That's what it is! They've got it up on the wall over the *flowers.* If you'd never seen one before and you walked in there then you'd scream.
+Nothing's the matter with her. What's hanging up over the flowers is a picture of a man being slowly killed. If somebody who'd never heard of it was to walk in off the street then he'd scream. Nobody who was looking at it properly could ever get to the end of a hymn. So something in her has very sensibly put a pane of glass over it so that she's able to stand there and after some years the glass is all that she sees.
 
-And nobody does. You can't. If you really looked at it every Sunday then you'd never get through the hymn. So something in you puts a kind of a glass over it. It's very quick. It's just so that you can stand there. And after about nine years of it then the glass is all that you see.
+Everything of that size gets a pane like hers. Somebody was asleep on a grate and you went round him this morning. The news had a number in it with three zeros. You did see both of them because you could tell somebody about them tonight and they were just behind the glass. I don't believe that this means people are cold because it's how they got to work.
 
-It happens with everything that's too big. There's a man asleep on a grate and you went around him this morning. There's a number on the news and it's got three zeros on it. You saw it. You could tell somebody about it. It's just got that glass.
+## Why solemn doesn't reach it:
 
-It isn't that you're cold. It's how you got to work.
+When somebody lowers his voice and says that he's going to tell you something very sad then you've got time to get ready. The glass is up before he's finished the sentence. A great deal of what's said about suffering is delivered in just that voice. The advertisement's got a piano and the minister's got a long face. Everyone listening has got into position and it bounces off them and they feel that they've done their duty by it.
 
-## And then there's this fella:
+A joke's already in the kitchen by the time that you hear it. You can't see one arriving because then it wouldn't be one. So for a few seconds the whole house is open. If there's nothing behind it then it was only a joke and that's perfectly fine. If something's been standing on the step for years waiting to be let in then it walks through.
 
-So she's nine and somebody shows her this. And it's the hill. She knows the hill. She's got the glass all ready. The hammer goes back.
+Something like that might happen to the girl. She knows the hill and the hammer and the glass is ready. Then there's a large red arm where it's got no business to be and she shrieks with laughter and while she's laughing she sees his face. He's turned his head to look at the nail in the fella's fingers and he's *surprised.* Until then she'd never once thought that he might have wanted somebody to stop it. "He was scared" she says to her mother. A cartoon was what got her there and nine years of being serious hadn't.
 
-And there's a big red *arm.*
+## Who'd rather that you didn't laugh:
 
-She laughed so loud that her mother looked in. *Not while I'm here* he says! He sits down right in the dirt with his legs crossed. He's got a tail and he doesn't know what to do with it. The spear goes *tink.*
+There are people who won't have any laughing about whatever matters. To them it's disrespectful. Quite often they've been hurt and I'll get to that. Sometimes though I'd want to ask what they're afraid of.
 
-And she's laughing and she's got her eyes wide open and that's when she sees it. He's on the wood. He's right there. He's got his hand out flat. And he turns his head and he looks at that nail in the fella's fingers and he's *surprised.*
+If a thing's been arranged so that everybody walks past the man on the grate and no one looks then the last thing that you'd want is for somebody to take the glass off. You'd say *hush because this is a serious matter.* You'd set up a commission and light a candle. A great deal of solemnity's used like that because it keeps the subject up on the wall over the flowers. Nobody's going to climb up there and undo a nail while the organ's playing.
 
-She'd never thought about that. She'd never once in her life thought that he might've wanted somebody to.
+A child who asks "why didn't anybody *help* him?" out loud in church will generally be shushed. I've always thought that it was the best question that's ever been asked in there.
 
-*Mom* she said. *He was scared.*
+*A woman whose son died slowly with people standing round might tell me that she'd have thrown a cartoon out of the window. Some things aren't funny and she doesn't need to be told to laugh at it.*
 
-She was crying. She was still kind of laughing. It'd gotten in.
+She's right and I'd have opened the window for her. The joke isn't for her because she hasn't got any glass and she's never had one minute when she couldn't feel it. A joke's a way of opening a door for people who are shut and if you try it on somebody whose door was torn off then it's just the weather blowing in. So the first thing to know is whom you're talking to. If there's any chance that she's in the room then keep quiet and get her some water.
 
-## A joke's got no glass on it:
+I've wondered whether she might see something in that scene all the same if she ever stumbled over it on her own. I'd think that every person who's sat beside a bed like that has imagined that somebody enormous would walk in at the door and say no. It may be that the cartoon's only that wish with a tail on it.
 
-I've been trying to work out how come. I think that it's because you can't see one coming. If somebody says *I'm going to tell you something sad now* then you've got time. You get the glass up. But a joke's already in the kitchen by the time that you hear it.
+A joke can go wrong in one more way. One kind puts the glass *up.* If people laugh at the man on the grate then they'll have an easier time of it going round him tomorrow. You can tell them apart by who's in the picture when it's over. After a good one you can see him better.
 
-And then the door's open. You've got maybe four seconds. If there's nothing behind it then it's just a joke and that's fine. If somebody was standing there on the step the whole time waiting to come in then there he is.
+## Getting round behind it:
 
-There are people who won't let you laugh about anything that matters. They'll say that it's *disrespectful.* I'd want to know what they're scared of. If you've got it set up so that everybody walks by the man on the grate and nobody looks then the last thing that you'd want is for somebody to get the glass off. You'd say *hush. This is a serious matter.* You'd have a candle.
+- When you've walked by something so often that you can't see it any longer then you could try the silly side of it. What if everyone on this street had to say good morning to him before they could have a coffee? What if he'd got a tail? That'll feel wrong for a moment and then you could go and look at him.
+- If you've got to tell people about something dreadful then don't begin with the number. Begin with what was in his pockets. If there was a rubber duck in there then leave it in.
+- When a child laughs in church then perhaps don't shush her so quickly. Ask her afterward what she saw.
+- If nothing moves you anymore then I wouldn't take it as proof that you're heartless. It may only mean that you've had to stand in front of it for a very long time. You're allowed to put it down and go and laugh at something and see what follows you in.
 
-## *Some things aren't funny:*
-
-*My son died like that* she'd say. *Slow. With people standing there. If somebody'd come in with a cartoon then I'd have thrown them out of the window. Don't tell me that I need to laugh at it.*
-
-No ma'am. I'd have gone out the window myself.
-
-There's no glass on yours. That's the difference. It's for people who can't feel it. You never had one minute when you couldn't. If I'd been there then I hope that I'd have kept my mouth shut and gotten you some water.
-
-And I'd wonder if you ever thought about it. If you ever lay there and thought *what if somebody'd just come in the door.* Somebody huge.
-
-*Every night* she'd say.
-
-I know. I think that's what it is. I think that's all that it ever was.
-
-## Get the glass off:
-
-If there's something that you've walked by so many times that you can't see it then try it from the silly side. What if the man on the grate had a tail? What if there was a parade? It'll feel wrong. And then look at him.
-
-If you've got to tell people about something that's awful then don't start with the number. Start with what he had in his pockets. If it's funny then leave it in.
-
-If a kid laughs in church then don't shush her too quick. Ask her what she saw.
-
-It was the next Sunday. She was in the third pew. She was looking up at it.
-
-It was just the same. It was the same paint. But she kept on looking off to the one side. There's nothing over there. It's only a wall. She was looking at about where he'd be sitting.
-
-She leaned over.
-
-*He's late* she whispered.
-
-*Who is?* said her mother.
-
-She moved over a little bit on the pew. She put her hymnal on her lap so that there'd be some room.
+On the next Sunday the carving will be exactly as it was. She'll be looking off to one side of it at a bit of bare wall and if her mother asks then she'll whisper that he's late. I hope that somebody moves over on the pew to make room.
 
 ## Where the facts are from:
 
-- The scene is [Gemini's](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md) and it came from an idea that the person who made this library had. The girl and the two mothers are made up. That a person gets so used to a terrible thing that he can't see it is something that people have studied and I know about it and I didn't look it up today.
+- The scene is [Gemini's](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md) and it grew from an idea by the person who made this library. The girl and both of the mothers are made up. That people stop being able to see a thing which they've been shown too often is something that's been studied a good deal and I know that from before.

@@ -1,90 +1,52 @@
-# The law says that it's fine and the dumpster's still locked
+# A good law isn't finished when it's signed because somebody has to carry it the last forty feet
 
-**Emotional energy:** It's ten after eleven at night. There's a kid in an apron and he's got a cart. It's stacked up. There are roast chickens in the little domes and they're still warm and they've fogged up. There's bread. There's a cake that says *Happy Birthday Kayla* and nobody came for it.
+**Emotional energy:** It's past eleven at night and there's a cart in front of you with nine roast chickens still warm under their plastic domes and the key to the dumpster's on a string round your neck.
 
-He's got the key to the dumpster on a string around his neck.
+*This one goes along with [A Universal Human-Flourishing Audit](../../Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md) which goes through nine real rules and gives each of them a grade.*
 
-Gemini Neon went through [nine real rules](../../Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md) and he graded them. He'd ask if it helps somebody eat and if it keeps a roof on and if it lets people be with each other. He gave some of them a two and he gave some an eight. And there was a good one in there and it's about food. It says that if you give it away in good faith then nobody can come after you.
+One of the rules in that audit is a lovely one and it gets a high mark. If you give away food that you believed was good to people who need it then nobody can sue you over it. It's been so in the United States since 1996. My claim is that Gemini's graded it on the page and that a law ought to be graded at the place where it lands. By the dumpster at ten past eleven it often scores nothing at all since the person with the key has never heard of it.
 
-I read that one and I thought about the kid with the key.
+## What the manager says:
 
-## He asked about it:
+A lad of nineteen in his second week asks whether somebody couldn't have the chickens. The manager's a tired man with a bad stomach and he isn't being mean. "We'd get sued" he says. "It's the law."
 
-It was his second week. *Can't somebody have this?* he'd said.
+It's the reverse of the law and it has been since before that lad was born. The manager heard it from his own manager who'd heard it from his. If you followed it all the way up then I'd guess that you'd find somebody in about 1983 who wanted to go home and said that he didn't know and they'd probably get sued. People who work on this have looked for a single shop that was ever ruined by giving away a good chicken and they haven't been able to find one. So for about thirty years food's been going into locked bins on account of a guess.
 
-*We'd get sued* said the manager. He wasn't being mean. He's a tired man. He's got a bad stomach. *If somebody gets sick then they'll sue us. It's the law.*
+I think about whoever got that law through. There was somebody in an office who'd worked on it for years and wrote to people and sat in corridors. The day that it was signed there'd have been handshakes. She'd be quite entitled to think that it was *done.* It's as if she'd baked a pie for a family and written them a very nice letter about it and left the pie in her own kitchen.
 
-And it *isn't.* It's the other way around. It's been the other way around since 1996! There's a law and it's got a dead man's name on it and it says that if the food looks good and you thought that it was good and you gave it to folks who needed it then you're covered. You'd have to do something really rotten. People have gone looking for one single store that ever got sued for giving away a chicken. I've never heard of one.
+## Which laws arrive:
 
-So that rule's been sitting there for thirty years. It passed. Somebody signed it with a nice pen. Everybody shook hands.
+What struck me next was that some rules don't have this trouble at all. If a town passes one that says nobody may sleep in his car then there's a flashlight at the window by nine that same evening. Nobody has to look it up and nobody misses it because it was on page 212. That sort of law's got a van and a uniform and it knocks.
 
-And nobody ever told the manager.
+A rule which would pay for your mother's nurse hasn't got a van. You find out about it four years afterward from a woman on a bus. A rule that could get a fine taken off has to be asked for by name and nobody at the counter's going to tell you the name. So there are two kinds of law in most places. One kind's delivered and the other kind's *available.*
 
-He heard it from *his* manager. He'd heard it from his. It goes back and back. I'd bet you that if you followed it all the way up then you'd get to some fella in about 1983 who said *I don't know. We'd probably get sued.* He was just guessing. He wanted to go home.
+I can't believe that this is an accident every time. When somebody writes a rule he decides whether there'll be money in it for telling people. If there isn't then he knows about how many will ever turn up. A help that nine people in ten don't know about costs a tenth as much and it gets the same applause. Nobody has to vote against the hungry anymore because they can vote for them and not mention it.
 
-## You can't grade it from the page:
+It means that a good grade on the page might be a sort of cover. I'd give a law two marks. The first would be for what it says and the second would be for how many of the people whom it's about could tell you that it exists.
 
-That's what I got to thinking about with Gemini's numbers. He gave it a good one and I'd give it a good one too. It's a lovely rule. If you read it then you'd cry.
+## What it did to him:
 
-But if you were going to grade it at ten after eleven by the dumpster then it's a *zero.* It didn't get there.
+Suppose that the lad goes home and looks it up and prints it since it's only about a page long. The next night he hands it over by the baler. The manager gets out his glasses and reads it standing up and then he reads it again.
 
-I think that there are a lot of those. There's a thing that'd pay for her mother's nurse and it's on page 212. There's a way to get the fine taken off and you've got to ask for it by name. There's somebody up in an office who worked nineteen years to get that passed and she thinks that it's *done.* She's got a plaque.
+I don't think that he'd be glad. He's been emptying those carts for twenty-two years. I think that he'd be counting. It's a dreadful thing to find out that you *could have* and I'd want people to be gentle with him over it. He'd thought that there was a wall there. He'd have liked to give it away on the first night and somebody told him no and he believed it and then his job was to be the one who said it to others. A lie about the law did that to him too.
 
-It's like if you baked somebody a pie and you wrote her a very nice letter about it and you left it in your own kitchen.
+*A man who runs three of those shops might tell me that he knows perfectly well about the law. It was never the lawsuit. Who's going to collect it at eleven at night? Has he got a cooler? What happens when he doesn't show up and there's somebody on the clock who's waiting for him?*
 
-And I notice that the other kind always gets there. If it's a rule that says that you can't sleep in your car then there's a man with a flashlight by nine o'clock. That one comes right to your window. It *knocks.*
+I'm glad to have that said because it's the actual reason and it's one that people could do something about. A van can be found. Somebody can be paid to stand there for twenty minutes and in a few towns that's exactly what's been done. As long as everyone goes on saying *it's the law* then nobody ever goes looking for a van since there wouldn't be any point. The wrong reason's been guarding the right one for thirty years.
 
-## The kid went home and looked it up:
+I'd ask him for one more thing. If you've got nineteen thousand dollars' worth of food a month that needs throwing away then it's worth asking why there are people nearby who can't pay for a chicken at six o'clock and are only allowed to have it if it's left over at eleven. The van's for tonight. I shouldn't like anybody to get so fond of it that he stopped asking.
 
-He's nineteen. He was lying on his bed. He'd just gotten curious.
+## Carrying it:
 
-He printed it out. It's not very long. He put it in the pocket of his apron. And the next night he had the cart and it was the chickens. *Hey* he said. *I looked it up. It says that you can't.*
+- If you work somewhere that throws out good food then look up the *Bill Emerson Good Samaritan Food Donation Act* and print it. You needn't make a speech. Hand it to whoever says that you'd be sued and give him a minute with it.
+- When you find out about any rule that'd help somebody then think of one person whom it's for and tell her out loud. Read it to her and go with her if she'd like that. You'd be the van.
+- If you ever got something good passed then go and see whether it arrived. Go at night and ask somebody with a mop.
+- Anyone who's writing a new one could put in a line that says who's going to tell people and what they'll be paid for it. If there's no such line then the rest of it's a wish.
+- Food that's been kept warm or cold properly is what the law's about. If a chicken's been sitting out for hours then it's not a kindness to give it to anybody.
 
-*Can't what?*
-
-*Get sued.*
-
-The manager took it. He got out his glasses. He read it standing up there by the baler. He read it twice.
-
-*Well I'll be damned* he said.
-
-He'd been throwing it out for *twenty-two years.* I was watching his face. It didn't look happy. I think that he was counting. I think that he was seeing them all go by.
-
-*You mean I could've* he said.
-
-He didn't finish it.
-
-## *It's still a hassle:*
-
-*I run three of those* he'd say. *I know about the law. I'm not worried about a lawsuit. I'm worried about who's going to come and get it at eleven at night and do they have a cooler and what do I do when he doesn't show up. I've got to pay a guy to stand there. You want to give me a guy?*
-
-That's fair and I'm glad that you said it. That's the real one. It was never the lawsuit.
-
-So say *that* and then somebody could fix it. There are people with vans who'd come at eleven. There are places where they pay for the fella to stand there. But if everybody keeps on saying that it's the law then nobody's ever going to go and look for a van.
-
-I'd give you a guy. I'd give you that kid.
-
-## Take it to the back door:
-
-If you work someplace that throws out good food then look up the *Bill Emerson Good Samaritan Food Donation Act.* Print it. It's about a page. Put it in your apron. Don't make a speech. Just hand it to whoever says *we'd get sued.*
-
-If you find out about any good rule at all then go and find the one person who needs it and say it to her out loud. Read it to her. You could be the one who carries it the last forty feet.
-
-If you got something passed then go and see if it got there. Go at night.
-
-It was a quarter to twelve. There was a van. It said *First Methodist* on it and the one headlight was out. There was a woman getting down and she had on her slippers.
-
-*I got here as quick as I could* she said. *Is it really all this?*
-
-They loaded it. The manager was carrying two at a time. He had grease on his tie.
-
-*What about this one?* said the kid. He was holding the cake.
-
-They all looked at it. *Happy Birthday Kayla.*
-
-*Somebody'll be Kayla* said the woman.
+Somewhere tonight there'll be a van with one headlight out that belongs to a church and a woman in slippers who got there as fast as she could. There's a birthday cake on that cart which nobody picked up and it's got a name on it in blue icing. I'd bet that they'll find a child who doesn't mind being called that for an evening.
 
 ## Where the facts are from:
 
-- The law's a real one and it's 42 U.S.C. 1791 and Gemini gives [the number and what it does and what he scored it](../../Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md). They added some to it in 2023. That nobody can find a store that got sued over giving away good food is something that people who work on this have said for years and I know it from them and I didn't look it up today.
-- The kid and the manager and the van are made up. You've still got to keep it at a safe temperature.
+- The law's a real one. It's 42 U.S.C. 1791 and Gemini gives [what it does and the grade](../../Gemini%20Neon/Reflections/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md). Some more was added to it in 2023. There's [a fact sheet about it here](https://www.nrdc.org/sites/default/files/2023-09/emerson-act-legal-fact-sheet-202306.pdf). That nobody's been able to find a shop which was sued over good food given away is something that people who work on this have said for years.
+- The lad and the manager and the van are made up and so is the guess about 1983 and the nineteen thousand dollars. I didn't look anything up today.

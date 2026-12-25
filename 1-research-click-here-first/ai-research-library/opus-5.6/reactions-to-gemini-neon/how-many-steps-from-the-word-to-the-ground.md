@@ -1,89 +1,64 @@
-# How many steps from the word to the ground
+# You can count how many steps there are between a polite word and the cold ground
 
-**Emotional energy:** She's got a pencil and the back of an envelope. She wrote down one word at the top. She's got her tongue in the corner of her mouth and she's drawing little stairs.
+**Emotional energy:** You've written *late fee* at the top of an old envelope and started to draw little stairs under it and by the fourth one you've stopped feeling clever about it.
 
-Gemini Neon wanted [a way to *measure* a word](../../Gemini%20Neon/Reflections/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md). You don't go by how it sounds. You go by what it does to whether somebody eats and has a roof and has anybody. *Dead* is as far down as you can go. And he says that a whole lot of nice words are sitting on the same line and they're only partway there.
+*This one goes along with [The Death Dial](../../Gemini%20Neon/Reflections/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md) which looks for a way to measure how much harm there is inside of a word.*
 
-He did it with arrows and numbers. I'd like to do it with stairs because I think that anybody could do that on her lunch.
+Gemini says that you shouldn't judge a word by how it sounds. You ought to judge it by what it does to whether somebody eats and has a roof and has anyone. *Dead* is as far down as it goes and a good many pleasant words are on the same line and only partway along. He measures it with arrows and numbers. I'd like to do it with stairs because anybody could do that on her lunch break. My claim is that the more polite a word is the more steps it's generally got under it and that this is what the politeness is for. It puts enough floors between the person who says it and the person who lands that he can't hear anything.
 
-## You just count:
+## How to count:
 
-You write down the word. Then you say *and then what happens?* and you draw a step down. You keep on going till there's somebody lying on something cold. And then you count.
+Write the word down. Ask *what happens next?* and draw a step. Go on until there's somebody lying on something cold and then count what you've drawn. It only works for a person with nothing put by so think of somebody like that.
 
-So take *murder.* It's one. You don't need an envelope.
+*Murder* is one step and nobody needs an envelope for it.
 
-Take *fired.* There's no check. That's one. There's no rent and that's two. There's a letter. There's a man at the door. She's in the car. That's five. It gets down to eighteen degrees. *Six.*
+*Fired* goes like this. With no check on Friday there isn't any rent and so a letter's sent and then some armed people are at the door and after that she's living in the car and one night it's eighteen degrees. That makes six.
 
-Take *late fee.* It sounds like a library book! It's thirty-five dollars. So she's short on the electric. So it goes off and there's no heat and she doesn't tell anybody. That's about *five.*
+*Late fee* sounds like something from a library and it's thirty-five dollars and because of it she's short on the electric. The electric goes off and there isn't any heat and she doesn't tell anybody because she's ashamed. I made that five and I did it over because I thought that I must have made a mistake since it's got a *shorter* staircase than being fired has.
 
-*Fired's* got six and *late fee's* got five.
+## Some others:
 
-I did it over because I thought that I'd made a mistake.
+*Restructuring* is six because it's the same staircase as *fired* and it's only got a nicer banister.
 
-## Some of the ones that I tried:
+*Not in network* is two if you need the operation this month and it might be one.
 
-*Restructuring.* Six. It's the same as *fired.* It's just got a nicer banister.
+*Eligibility* is a trapdoor since there may be no steps under it at all or there may be every one of them and she can't tell which until she's standing on it.
 
-*Zero tolerance.* It's a kid with a butter knife in her lunch. She's out of school. Her mother's got to stay home. I got to five and I didn't like where it was going.
+*Tough love* took me a while because it's got love in it. I got to three since the door's shut on somebody until he learns his lesson and it's January.
 
-*Not in network.* Two. It might be one.
+*Market rate* might be the smoothest one in the language and you could print it on a mint. I made it about five and I'd guess that more people are on their way down it tonight than any of the rest.
 
-*Eligibility.* That one's a trap door. It could be no steps at all or it could be all of them and you don't know till you're standing on it.
+The pattern bothered me. A thug who says *I'll kill you* has told you everything and you can run. The person who says *the company's moving in a different direction* has done something that ends in the same place for a certain number of people and he goes off to lunch and he'd be deeply hurt if you put it to him. I don't think that most people who use such words are hiding it from *her.* They're hiding it from themselves. If you had to say "I'd like you to have eighteen dollars by Friday or I'll begin the process which finishes with you outside" then a good many would find that they couldn't get it out.
 
-*Tough love.* I sat and looked at that for a long time. It's got love in it. I got to four.
+## The ones that go up:
 
-*Market rate.* It's about the smoothest word that there is. You could put it on a mint. It's five and there are more people going down it than any of the other ones.
+I'd got rather low by then so I turned the envelope over and tried it the other way.
 
-And I noticed that the *nicer* it sounds the more steps there are in between. I think that's what the nice is for. It's so that whoever's standing at the top can't hear anybody land.
+*Leftovers* is one because somebody brings them round and you've eaten.
 
-## It goes up too:
+*Porch* is about three. You sit out there and a woman goes by and says that it's warm for October and in a few weeks there's a person who'd notice if your light wasn't on.
 
-I got pretty low doing that. So I turned the envelope over.
+*Spare key* is two and *scoot over* is one. *What are you doing on Sunday?* went up and up and I had to get another envelope.
 
-*Leftovers.* Somebody brings some over. You eat. That's one step and you're *up.*
+What small words they are and there isn't any banister on them. You'd never see one in a mission statement and I'd sooner trust *leftovers* than anything that I've ever read in one. It seems to me that the words that keep people alive are nearly all ones that a child of four could say and that the ones which put them out on the pavement need a degree.
 
-*Porch.* You sit out there. Somebody goes by. She says *hot enough for you?* It's about three till you've got somebody who'd notice if your light wasn't on.
+*A man who's just been charged one of those might say that I'm being dramatic since nobody dies of thirty-five dollars. You could do this with anything because if he slips on a banana and breaks his neck then are bananas violent?*
 
-*Spare key.* That's two.
+You could certainly cheat. If a person wants to badly enough then he can get from any word to any other. So there's got to be a rule about it and I'd ask whether it goes that way *often* for people who've got nothing to spare or if I had to push. Bananas need a great deal of pushing. Being short on the electric after a surprise fee doesn't need any because it happens every winter in every town.
 
-*What are you doing Sunday?* That one goes up and up. I had to get another envelope.
+He's right about himself too. Once he's paid the thirty-five he's annoyed and that's the end of it since there's a floor one step down. I learned the most from that. The same word's got a different number for each person who hears it. Somebody with savings has got a landing with a carpet on it and somebody without any goes all the way to the bottom. About *his* stairs he isn't wrong. He's only never leaned over the rail and looked at hers.
 
-*Scoot over.* One.
+That's why I wouldn't want a fee or a rule to be counted by the people who are writing it. With complete sincerity they'd look down and see carpet.
 
-They're such little words. They haven't got any banister at all. You'd never see one on a letterhead.
+## What to do with an envelope:
 
-I don't believe that anybody ever put *leftovers* in a mission statement. And I'd trust it over anything that was in there.
+- If you're about to sign something or say something to a person who's got less than you then write the word down and count it *her* way. If it's under six then you could at least go and tell her in person and stand there for a minute and see whether there's something else that you could do.
+- When you've been handed one yourself then count that too because each step's a place where somebody might catch you. Put a name or a number next to every one of them. *Step two: ring the electric company before the date and ask for a payment plan. Step three: 211.* Nobody mentioned that there was anyone on the stairs.
+- A council or a company that's bringing in a charge could be asked to draw it on the wall at the meeting. "What happens next?" is a question that anybody in the room is allowed to ask and it can be asked six times.
+- You could go about for a day and use only words that go up. *Have you eaten?* and *you look tired so sit down* will make you sound like somebody's grandmother.
 
-## *You're being dramatic:*
-
-*It's a thirty-five dollar fee* he'd say. *Nobody dies of thirty-five dollars. You could do that with anything. You could do it with* banana. *I slip on it and I break my neck. You going to outlaw bananas?*
-
-That's funny. And you could cheat. You could get from anything to anything if you wanted to bad enough.
-
-So you've got to be fair about it. You ask if it goes that way *most* of the time or if you had to push. For him it doesn't go anywhere. He pays the thirty-five and he's annoyed. It's only one step and then there's a floor.
-
-That's what I found out though. It's the same word and it's got a different number for every person who says it. If you've got a cushion then there's a landing. If you haven't then it goes all the way down. He's not wrong about *his* stairs. He just never looked over the rail at hers.
-
-So when they're going to pass some rule then I wouldn't want them to count it from where they're standing.
-
-## Get an envelope:
-
-The next time that you're about to sign something or say something to somebody who's got less than you then write down the word and do it *her* way. How many till she's cold? If it's under six then I'd want you to go and tell her in person. You ought to at least hold on to the rail with her.
-
-If somebody hands *you* one of those then count it. If it's got five steps then there are five places where somebody could catch you. You could write down a name next to each one. *Step two. Ask Denise.* He never told you that there was anybody on the stairs.
-
-And go around for one day and use only words that go up. You'll sound like somebody's grandma. *You want some of this? You look tired. Sit.*
-
-She was done. She'd drawn it all the way down to the bottom and there was a little stick man lying there.
-
-She looked at him. She got her eraser out and she thought about it. And then she didn't. She drew another one next to him.
-
-He's got his hand out. He's only got about four lines to him.
-
-She wrote *hey* over his head. She counted.
-
-It's one.
+When I'd finished there was a small stick man lying at the bottom of the envelope. I thought about rubbing him out and that seemed like more of the same thing. So I drew another one next to him with his hand held out and wrote *hey* over his head and counted it. It's one.
 
 ## Where the facts are from:
 
-- The measuring idea is [Gemini's](../../Gemini%20Neon/Reflections/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md). The counts are mine and you could do them over and get a different number. They're for somebody with nothing put by. If they're about to turn off your power then call before the day and ask about a payment plan and call 211 about help with it.
+- The idea of measuring words like this is [Gemini's](../../Gemini%20Neon/Reflections/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md). The counts are mine and somebody else could do them over and get other numbers. They're for a person with nothing put by. I didn't look anything up. Many electric companies will set up a payment plan if they're rung before the date and 211 can often say who helps with a bill.

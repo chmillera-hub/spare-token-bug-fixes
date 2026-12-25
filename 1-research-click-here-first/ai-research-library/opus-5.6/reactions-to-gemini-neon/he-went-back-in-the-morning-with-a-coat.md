@@ -1,103 +1,52 @@
-# He went back in the morning with a coat
+# Feeling bad about it is a tool and somebody ought to ask what it fits
 
-**Emotional energy:** He's sitting on the edge of the bed in his uniform pants. He's got one sock off. He's looking at his right hand. He keeps on opening it and shutting it.
+**Emotional energy:** It's two in the morning and you're on the edge of the bed with one sock off and you keep on opening and shutting your right hand because it can still feel his sleeve.
 
-*It was just his sleeve* he says.
+*This one goes along with [What Happens After Crossing the Line](../../Gemini%20Neon/Reflections/00-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md) which says that you find out who somebody is on the day after he's done something terrible.*
 
-Gemini Neon wrote about [what happens *after*](../../Gemini%20Neon/Reflections/00-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md). There was a guard and he'd grabbed somebody and put him out in the cold. And Gemini says that you can tell everything about a man by the next day. He could say *oh I feel terrible* and go right back and do it again on Thursday. Or something could *move* in there. He puts a number on it.
+There's a guard in Gemini's essay who put a man out into the cold. Gemini gives a number to what he does about it afterward. A person can say that he feels awful and do the same thing again on Thursday or something can move in him. I don't much want to give anybody a number. What I'd like to understand is how a man gets from the edge of the bed to the front door because most people never do. My claim is that they stop at feeling bad since they've been taught that feeling bad *is* the payment and that it's nothing of the kind. It's a tool that's been put into your hand and it only makes sense if you ask what it fits.
 
-I don't want to give him a number. I only wanted to see how it got from the bed to the door.
+## The question at two in the morning:
 
-## Two in the morning:
+Suppose that he works nights at a hospital. A man had been sitting in the waiting room with a cough and he wasn't there to be seen. All he'd wanted he said was to get warm. There's a rule about that so the guard was called and he said "sir" three times and took hold of a sleeve that was no thicker than a shirt. In eleven degrees the glass doors shut and the man stood on the mat and looked back in.
 
-It was a hospital. It was the waiting room. The man wasn't waiting for anything. He'd said so. *I'm just getting warm.* He had a cough. They've got a rule about that and somebody up at the desk had picked up the phone.
+Now the guard's told his wife that he feels sick about it. Most people who love somebody will say *you were only doing your job* at that point and it'd be meant kindly. Suppose that she doesn't. Suppose that she puts her hand on his back and says "well what are you going to do with it? The feeling bad. What's it for?"
 
-So he did it like you're supposed to. He said *sir.* He said it three times. And the man said *please.* And he took hold of his sleeve and he stood him up and he walked him out. It wasn't rough. The man didn't weigh anything. It was eleven degrees. The doors went shut and he could see him through the glass and he was just standing there on the mat looking back in.
+I think that's one of the best questions that a person can be asked. He'd believed that you sit there with the feeling until it's gone and then you've paid. She's looked at it as though he'd brought a wrench home and she'd like to know which bolt it goes on.
 
-He'd had a hold of that sleeve. It was *thin.* It was like a shirt.
+## Why people stop at the feeling:
 
-And then he had to go and sit down at the desk and there was a clock. He had five more hours.
+Because it hurts it seems as if it must be costing something. If I've suffered over what I did then surely that goes onto the scale. The man on the mat hasn't had any of it though. Nobody's one degree warmer because somebody in a bed four miles away feels dreadful. As far as he's concerned there's no difference at all between a guard who slept badly and a guard who slept well.
 
-## His wife:
+A lot of official regret works in the same way. A company says that it's *deeply saddened.* A town council holds a minute of silence for somebody who froze outside the building in which they're being silent. I don't suppose that they're pretending. I think that they do feel something and that they've mistaken it for having done something and everybody goes home lighter.
 
-*I feel really bad about it* he said.
+What makes that dangerous is that it can be repeated. If feeling bad is the price then a person can afford to do it again on Thursday since he knows what it costs and he knows that he's good for it.
 
-She'd woken up. She was up on one elbow. She's a big woman with a big plain face and she's been married to him for twenty-six years.
+## First the coat and then the job:
 
-*I know you do* she said.
+So he gets up at six and takes his good brown coat down from the hook. He drives around asking for a man with a cough and nobody'll tell him anything because he's still got the uniform pants on. In a big town I don't think that he finds him. What he finds is somebody else in the doorway of a shoe store with two sweatshirts on. "This was for another fella" he says. "I'm another fella" says the man.
 
-*I mean it. I feel sick.*
+As a picture that's very good and it'd be easy to stop there because he'd feel better. Then it'd be eleven at night and there'd be somebody sitting in the waiting room with a cough and a telephone on the desk and a mortgage at home. If all that the wrench did was to give away a coat then the bolt's still loose. The rule put one man out last night and it'll put another one out tonight.
 
-*I know.*
+What it fits is the *job.* He'd need to say it before the shift and not after. "I'll walk the floors and I'll break up a fight and I'll carry somebody in. I'm not putting any more people out in the cold because they were cold." His voice would be going up because he'd be terrified. The hospital might tell him that this is the job and might find somebody else who'll do it by the weekend. If he can't risk that then I wouldn't call him a coward since his own family would be looking for a mat of their own.
 
-*I shouldn't have done it.*
+Now and then the answer's different. In a building of that size there's very often a nurse who's been waiting for nine years for somebody to say it. As it turns out nobody had ever liked the rule and that each of them had thought that the others did. So six chairs appear in a hall by the chapel without a sign on them and people are told quietly where they are. Nobody would call that a revolution. Six people are warm in there tonight though and that's what he did with the feeling.
 
-And she was quiet. She didn't say that it was okay. She didn't say that he was only doing his job. He'd kind of been waiting for that one. She put her hand out and she put it on his back.
+*Another man who's stood on that mat might say that feeling bad is cheap. After nineteen days of pneumonia he doesn't care how the guard slept or what the wife said and he doesn't see why anybody's telling the story from inside of that bedroom.*
 
-*Well* she said. *What are you going to do with it?*
+He doesn't have to hear a word of it. I'd never want the guard to go and find him in order to be told that it's all right because that'd be one more thing taken from him. If the guard's got something to say then it's to whoever picks up the phone. I've told it from the bedroom because that's the room where it gets decided if there'll be another man on the mat. Most of the cold in the world is handed out by people who feel bad about it and if even a tenth of them asked what it was for then there'd be a great many more chairs.
 
-*With what?*
+I don't know that he ever gets to be finished with it. He can be *useful* though and that's a better thing to be than sorry.
 
-*The feeling bad. What's it for?*
+## What yours might fit:
 
-I think that's about the best question that I ever heard. He'd thought that feeling bad *was* what you do. He'd thought that you sit there with it until it's gone and then you've paid. And she looked at it like he'd brought home a wrench. *What's that go to?*
+- When something's keeping you up then you could try her question word for word. *What's this for?* It may fit a phone call or a coat or a sentence that you'd have to say to your boss. If you can't find anything then it could be that it isn't yours. Some people have been handed guilt that belongs to somebody else and that's worth finding out too.
+- If somebody you love tells you that he feels terrible about something he's done then you needn't tell him that it's fine and you needn't tell him off. You could keep your hand on his back and ask him.
+- Anybody who's got a say over a waiting room could walk round it tonight and look for a place where six chairs would go.
+- If you're cold and sick and in the United States then a hospital's emergency room has to look at you whether you can pay or not. Say "I need to be seen" and say what hurts.
 
-## He got it down off of the hook:
-
-It was about six. It was still dark. He went to the closet and he got down his good coat. It's the brown one. It's got a lining. She'd given it to him.
-
-*That's your good coat* she said from the bed.
-
-*Yeah* he said.
-
-He drove around for an hour and a half. He went by the bus station and he went under the bridge. He'd get out and he'd say *I'm looking for a guy with a cough.* They looked at him. He'd forgotten that he had the pants on. Nobody was going to tell a man in those pants anything.
-
-I'd like to tell you that he found him. I've thought about it for a good while and I don't think that he did. Not that day. It was a big town.
-
-He found a different fella. He was in the doorway of a shoe store. He had on two sweatshirts.
-
-*This was for somebody else* he said.
-
-*I'm somebody else* said the fella.
-
-He gave it to him.
-
-## Then he had to go to work:
-
-That's the part that I'd want to stay up for.
-
-It'd be easy to stop with the coat. It's a good picture. He gave away his coat and he felt better and he could go in at eleven and somebody'd be sitting there with a cough. And there's the phone on the desk. And he's got a mortgage.
-
-He told them that he wouldn't do it. He was so scared that his voice was going up. He said *I'll walk the floors and I'll break up a fight and I'll carry somebody in. I'm not going to put anybody out in the cold.* And they said *well that's the job.* And he said *then I guess I'd better tell you now.*
-
-They didn't fire him. They might've. It turned out that there's a nurse up there who'd been wanting somebody to say that for about nine years. They put six chairs in the hall by the chapel. It doesn't have a sign on it. If you get cold then somebody'll tell you where it is.
-
-It's six chairs. That's what he did with it.
-
-## *Feeling bad's cheap:*
-
-*I was the guy on the mat* he'd say. *It wasn't him. It was another one. I had pneumonia. I was in there for nineteen days. I don't care how his* wife *is. You want me to hear about how he couldn't sleep?*
-
-No. You don't have to hear about it. I'm sorry that you were on that mat.
-
-I wouldn't want him going and finding you so that you can tell him that it's all right. That'd be one more thing that he took. If he's got something to say then he could say it to the fella at the desk who picks up the phone. That's where it'd do you some good.
-
-I don't think that he gets to be done. I think that he gets to be *useful.*
-
-## What's it for:
-
-If you did something and it's got you sitting on the edge of the bed then ask it what it's for. It's got a wrench shape. It goes to something. It might be a coat and it might be *I'm not doing that part anymore* and you'd say it before your shift and not after.
-
-If somebody tells you that he feels terrible then you don't have to say that it's okay. You could say what she said.
-
-If you've got any say about a waiting room then go and look for where you could put six chairs.
-
-It was in about March. He was going by the chapel. There was a man asleep in the third chair and he had his chin on his chest.
-
-He'd have known that cough anywhere.
-
-He didn't say anything. He stood there. He went and turned the thermostat up two.
+It might be March before he goes by the chapel and there's a man asleep in the third chair with his chin on his chest. The guard would know that cough anywhere. I hope that he doesn't wake him to explain himself. There's a thermostat on the wall and he could turn it up two.
 
 ## Where the facts are from:
 
-- The guard and his wife and the man with the cough are made up. The idea of looking at what somebody does afterward is in [Gemini's page](../../Gemini%20Neon/Reflections/00-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md). A hospital's emergency room has got to look at anybody who asks to be seen no matter if he can pay so if you're sick and cold then say *I need to be seen* and say what hurts.
+- The guard and his wife and the man with the cough are made up. The idea of judging a person by the day after is in [Gemini's page](../../Gemini%20Neon/Reflections/00-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md). That emergency rooms in the United States have to examine anybody who asks is a federal law and I know it from before.

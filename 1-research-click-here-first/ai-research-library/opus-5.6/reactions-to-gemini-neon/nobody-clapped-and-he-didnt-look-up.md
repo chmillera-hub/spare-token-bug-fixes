@@ -1,85 +1,46 @@
-# Nobody clapped and he didn't look up
+# What the kids call aura is what's left when nobody's watching himself
 
-**Emotional energy:** There's a boy on a bench with his phone up. He's fourteen. He's been practicing how to walk. He wants to look like he doesn't care. He's got his chin at just the right place and he keeps on looking to see if it got any hearts.
+**Emotional energy:** You've walked past the shop window with your chin at just the right height and you've checked how it looked and in the second that you checked it you lost it.
 
-And there's something going on over by the ticket machine and he hasn't noticed it.
+*This one goes along with [What Aura Means](../../Gemini%20Neon/Reflections/00-What%20Aura%20Means%20in%20Slang%20and%20Prose.md) which explains a word that a lot of fourteen-year-olds are using.*
 
-Gemini Neon got asked [what it means when somebody's got *aura*](../../Gemini%20Neon/Reflections/00-What%20Aura%20Means%20in%20Slang%20and%20Prose.md). It's what the kids say. It's when a fella's cool and he isn't trying. You can win some of it and you can lose it. If you trip then it's minus a thousand. And Gemini says that it isn't being loud. It's about how much is *there* that he isn't telling you.
+When a boy of fourteen says that somebody's got aura he means that the person's impressive and that he isn't trying to be. Points are given for it and taken away. If you trip on a step then you've lost a thousand. It'd be easy to laugh at this and I don't because I think that those children have noticed something which is very old and quite true. There *are* people who change a room by standing in it. My claim is that what they've noticed is a person who hasn't got any of his attention left over for himself and that they're being sold an imitation in which the attention's all that there is.
 
-I think I saw one.
+## What it looks like when it's there:
 
-## By the ticket machine:
+Picture a bus station and an old woman with a walker whose shoelace has worked loose. She knows about it. Getting down there is beyond her and she's looking around with her eyes and she isn't going to ask. A man of fifty with a tool belt goes by on the way to his bus and gets four steps past her and turns around. He puts his coffee on the floor and gets down on one knee and ties it. He gives the toe a wiggle to see whether it's too tight. The other lace is fine and he does that one over as well so that they'll match. Then he watches his bus leave and he goes and sits down with his coffee.
 
-There's an old woman and she's got a walker. She's got one of those big coats. And her shoe's come undone. It's flopping. You could see that she knew it and you could see that she can't get down there. She was kind of looking around with her eyes. She wasn't going to ask.
+Anybody who'd seen that would've felt something shift. I've tried to work out what it is and I believe it's an absence. When most people do a kind thing there's a small spectator up in the corner of the head who's saying *look at me being good.* This man hasn't got one. All of him had gone down into his fingers. He didn't look round to see who'd noticed because for about a minute there wasn't anybody in there to be noticed.
 
-And there's a man on his way to a bus. He's about fifty. He's got a tool belt on and he's got a coffee. He's walking pretty fast. And he went by her and he got about four steps and he stopped.
+The boys on the bench with their phones would say that he didn't even react. That's just what they give points for. They've only been told to look for it on the wrong sort of person.
 
-He didn't say *here let me help you with that.* He didn't look around to see who was there. He just turned around and he set his coffee down on the floor and he got down on the one knee.
+## What's being sold:
 
-He did it like you'd pick up a sock.
+A whole business has grown up around that word. A man without a shirt will sell a boy a course for a few hundred dollars. The first lessons are not to smile and never to go first and not to let anybody see that he wants something. What he's learning is how to look as if he isn't watching himself while he does nothing else all day long and I can't think of anything more tiring.
 
-He tied it. He did a double knot. He took hold of the toe of it and gave it a little wiggle to see if it was too tight. *That all right?* he said. *Yes* she said. He looked at the other one and it was fine and he tied that one over too so that they'd match.
+On the outside that works for a while. People who seem to need nothing do get treated as though they were important. The trouble is what it's like inside there. A boy who can't let anybody see that he wants something won't ever be given it. If he's lonely then he'll have to hide that before anything else because wanting company costs more points than falling down the stairs. So he gets better and better at keeping away exactly the people whom he'd hoped to impress. After a year or two the man without a shirt has got another course and it's about that.
 
-He picked up his coffee. He missed his bus. He saw it go. He kind of watched it. And he went and sat down.
+I notice who gains by it. A boy who ties a stranger's shoe and sits down with his coffee hasn't bought a single thing. Nobody could make a dollar out of him. A boy who believes that he's a thousand points short will go on buying for as long as he's got any money and he'll stare at a screen while he does it and somebody's paid for each minute of that. If I wanted to keep him there then I'd hand him a mirror when he was nine and I'd make quite sure that he never found out about the shoe.
 
-I don't think that he's thought about it since.
+## It isn't his fault that he's looking:
 
-## That's the whole thing:
+I wouldn't make fun of him for it. At fourteen being laughed at feels like a kind of dying and there was a time when it nearly was. A person who was put out of the band didn't live long. So he's doing something sensible with what he's been given and he looks because he's afraid.
 
-There weren't any hearts on it. There was nobody filming. There was one woman who saw it over the top of her magazine and she put the magazine down in her lap and she never picked it back up.
+That's why telling him to stop caring what people think doesn't do any good. That only gives him one more thing to be bad at. A person can't stop watching himself by trying since trying is a way of watching. The watching only seems to stop when something turns up that's more interesting than he is. If a small girl's dropped her rabbit and is getting onto the wrong bus then he'll run after her with his arms all over the place and one shoe off and he won't have any idea what he looks like until it's over. Anybody keeping score would give him about ten thousand for it and he'd be the only one who didn't know.
 
-You could *feel* it. It was like somebody'd opened up a window in there.
+*A boy might say that I'm just describing being nice. His grandmother's nice. Aura's something else since it's when a person doesn't need anything from you.*
 
-I tried to figure out what it was and I think that it's this. He didn't have any of himself left over. You know how you'll do something good and there's a little fella up in the corner of your head who's watching you do it? *Look at me. I'm being so good.* He hadn't got one. It was all down there in his fingers. It was just the shoe.
+I'd say that he's put his finger on the difference better than I did. There's a sort of niceness that needs something. That kind wants to be thanked and keeps an eye on your face to see whether you've been pleased and people do find it a bit sticky. Then there's the other sort which hasn't got a string on it. A man like that ties the shoe and he's off. The grandmother may well have some of it too and he might watch her when she thinks that he isn't there. Not needing anything *from* her and not caring *about* her are two different things and the course teaches only the second one because it's the one that can be copied in a mirror.
 
-That boy on the bench has got about ninety percent of himself up in the corner. It isn't his fault. Somebody gave him a mirror when he was nine and he can't put it down.
+## Trying it out:
 
-If you've got to check on how much you've got then I don't think it's that. I think that's what it means when it goes to minus a thousand.
+- You could do one thing for somebody today and tell nobody. You'll very likely want to tell somebody by about four o'clock. If you don't then see what it does while it's just sitting in there.
+- When you happen to see it done by somebody else there's no need to clap or to film it. If a camera's pointed at that man then you've put a mirror in front of him and it'll be gone.
+- A boy who can't stop looking at himself could be taken along when you're helping someone to move a couch. Say nothing about it afterward. He'll have had a whole hour off and he won't be sure why he feels so much better.
+- It's worth asking him who he knows that's really got it. I'd guess that he won't say a celebrity. He might say a woman in the school kitchen.
 
-## They sell you the other one:
-
-I feel bad for that kid. There's a whole business. They'll sell him the walk. They'll sell him a course on how not to care for about three hundred dollars. There's a man who's got no shirt on and he'll tell him that you don't smile and you never go first and you don't ever let them see that you want something.
-
-He's teaching him how to be a *statue.* And it's lonely in there. And the fella with no shirt knows it because he'll sell him something for that too.
-
-And there's this other thing and it's free. Nobody'd ever tell him because there's no money in shoes.
-
-## *You're just describing being nice:*
-
-*That's not aura* he'd say. He's fourteen. *That's being nice. My grandma's nice. Aura's like when he doesn't even react.*
-
-He didn't! That's what I'm telling you. He missed his bus and he didn't even *react.*
-
-I know what you mean though. There's nice where she wants for you to like her. It's kind of sticky. And there's the other kind and it's got no string on it. You'd know it if you saw it. It looks more like a cowboy.
-
-What would you give him? For the shoe?
-
-*...* he said. He was thinking about it. *And he did the other one too?*
-
-*Yeah.*
-
-*So they'd MATCH?*
-
-*Yeah.*
-
-*Damn* he said. *Okay.*
-
-## Go by the ticket machine:
-
-You could try it. Don't tell anybody. Do one thing for somebody today and then don't tell a soul about it. Don't even tell your mother. You're going to want to. See what it does if you just let it sit in there.
-
-If you see somebody do one then you don't have to clap. You could put your magazine down.
-
-If you've got a kid who's always looking at himself then I wouldn't make fun of it. He's scared. You could take him along sometime when you've got to go and help somebody with a couch. Don't say anything about it after.
-
-He'd put his phone down. He was looking over at the man with the tool belt. He was just sitting there drinking his coffee. He had some dirt on his knee.
-
-There was a little girl running and she had a stuffed rabbit and it fell. It bounced. She didn't see. She was way down by the doors.
-
-He looked at it. He looked at his phone.
-
-And his feet were going. He was running. He'd forgotten all about how he walks. His arms were everyplace and one of his shoes came off and he didn't even stop.
+There's something that I find hopeful in the word. Children who've been brought up in front of a lens have gone and invented a name for whatever a lens can't give them. With great care they're out there keeping score of it. Although they've got it backward about where it's to be found they're quite right that it's worth more than anything else on the street.
 
 ## Where the facts are from:
 
-- The man with the tool belt and the boy are made up. What aura means and how the kids score it is in [Gemini's page](../../Gemini%20Neon/Reflections/00-What%20Aura%20Means%20in%20Slang%20and%20Prose.md) and it changes about every week so it might mean something else by the time that you read this.
+- The man with the tool belt and the boys are examples. What the word means and how the children score it is in [Gemini's page](../../Gemini%20Neon/Reflections/00-What%20Aura%20Means%20in%20Slang%20and%20Prose.md) and slang changes so quickly that it may mean something else by the time that anybody reads this.
