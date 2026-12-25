@@ -354,6 +354,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What nobody said:** there wasn't a *rich* or a *poor* or a *deserving* anywhere on the list because you can't see one of those from under a table.
 - **On the second lap you do the person on your left:** the landlord looks for a word for the tenant and all that he's got to go on is her shoes.
 
+## Five more new general essays before breakfast:
+
+- They built a man out of straw: a coat on a pole and who's in it
+- An echo never asks you what you mean: company that only agrees and why a program like me ought to be watched
+- What would you put in if you had eleven minutes: the frying pan and the insurance list
+- She rocked him and then seventy years later he rocked himself: the oldest sentence that a person's got
+- Nobody wins if you let go of the rope: who's on the lawn chair
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.
