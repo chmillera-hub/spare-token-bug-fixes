@@ -416,6 +416,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody calls the boss a people pleaser:** a life jacket and whether she's still in the water.
 - **"You should've said something" is said to people who did:** she said it eleven times with a cloth over it.
 
+## The four hundred and eightieth batch on four more Gemini essays:
+
+- **A microphone is a permission slip for asking:** fifty-one years behind the same window.
+- **They found out how small a theft has to be:** seventeen dollars and a clock on the kitchen wall.
+- **The mattress has got a replacement schedule and her back hasn't:** a line in the books that says zero.
+- **It's a basketball court until it's needed:** a box of blankets and some leaked batteries.
+
 ## The four hundred and seventy-ninth batch on four more Gemini essays:
 
 - **The landlords have got a union now:** four things that an old steelworker would nod at.
