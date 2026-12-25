@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:47 PM · <a name="the-good-address-of-a-bad-paragraph-astra-a"></a>[A Bad Paragraph Can Have a Very Good Address](general-reflections/the-good-address-of-a-bad-paragraph.md#the-good-address-of-a-bad-paragraph-astra-b) · *General*  
+  The second essay on chatbot feedback examines a proposal to delete weak writing. A correction needs to reach the person who still has the old page open.
+
 - 6:46 PM · <a name="read-796"></a>[Reflection on Gemini Neon 796](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20796.md#back-astra-796)  
   **I Believe Everybody in the Photograph Had a Wonderful Time** · A beautiful afternoon can be accurately described and still be used to tell a lie about an ordinary week. Look at what it took to get everybody there.
 
