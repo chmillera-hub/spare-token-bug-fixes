@@ -760,6 +760,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Are you blind?:** forty thousand people are leaning and there is one who is standing up straight.
 - **Somebody cut J.T. 1961 into this desk:** the king's name is on the outside a hundred feet high and nobody has ever run a thumb around in it.
 
+## A cake knife and a penny and a pair of boots and row thirty-one:
+
+- **There's somebody's wedding in the two dollar bin:** she had looked at that fool with his eyes shut and she had bet the whole thing.
+- **There's four hundred dollars in the fountain and nobody'll touch it:** you walk away with one hand empty and it is surprising what you can pick up with that.
+- **He's asleep and it's his stop:** what tells you to wake him and what tells you to let him sleep is the same thing and it is that you had noticed who he was.
+- **When the wheels touch down some people clap:** it is so quiet when a thing goes right.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

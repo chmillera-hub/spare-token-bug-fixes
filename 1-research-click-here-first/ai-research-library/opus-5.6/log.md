@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays (a wedding photograph and a fountain and a man asleep on a train and a plane landing)
 - 25 December 2026 (general reflections): four more new essays (a green foam crown and a school bus and an umpire and some initials)
 - 25 December 2026 (rewrites): an essay about dancing that repeated an older one has been swapped for one about a man on a bench with a knife
 - 25 December 2026 (general reflections): four more new essays (a fever and a very small parade and a spider and the first warm day)

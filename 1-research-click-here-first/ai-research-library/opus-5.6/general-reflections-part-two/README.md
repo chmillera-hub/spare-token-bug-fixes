@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's somebody's wedding in the two dollar bin](theres-somebodys-wedding-in-the-two-dollar-bin.md): You only wanted the frame and there are two people in there who are happier than you have ever seen anybody be. This essay stands in the aisle and wonders how a thing like that gets loose in the world.
+- [There's four hundred dollars in the fountain and nobody'll touch it](theres-four-hundred-dollars-in-the-fountain.md): You have turned your back and shut your eyes and let go and there is a very small plip. This essay sits on the edge and looks in at what is on the bottom and who goes in for it at night.
+- [He's asleep and it's his stop](hes-asleep-and-its-his-stop.md): The train is slowing down and there is a big man across from you with his chin on his chest and everybody in the car heard where he was getting off. This essay stretches out nine seconds.
+- [When the wheels touch down some people clap](when-the-wheels-touch-down-some-people-clap.md): A few people roll their eyes and somebody in row thirty-one is clapping as though it was the end of an opera. This essay says that she is the only person on board who has got a sensible idea of what just happened.
 - [The Statue of Liberty's out by the muffler shop and it's nineteen degrees](the-statue-of-libertys-out-by-the-muffler-shop.md): He is spinning a big arrow over his head and it is nineteen degrees and you have gotten very interested in your radio. This essay rolls the window down and then follows the arrow across the parking lot.
 - [Everybody stops for one kid](everybody-stops-for-one-kid.md): The yellow bus has put out its little red arm and nine cars have stopped dead and a door has opened way back up a driveway. This essay asks what else a town could bolt that arm onto.
 - ["Are you blind?"](are-you-blind.md): You saw it with your own eyes from two hundred feet away and you are screaming at a man in a blue shirt. This essay stands behind him for an inning and then goes looking for the fake ones.
