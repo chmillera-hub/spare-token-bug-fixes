@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## Two pages on four hours of writing by three chatbots:
+
+- **An alarm that has one volume teaches people to sleep:** three strawberries got 36 exclamation marks and six million lead pipes got 32 so a reader's ear can't tell which one is the fire.
+- **A stone that gets polished smooth in every shoe has quit being a stone:** a person who disagrees needs to go home disagreeing because a table where everybody gets won over has nobody left on the reader's side.
+- **Who gets to her door and who's allowed to injure somebody are two questions:** sympathy for a tired person who asks the first one can carry an answer to the second one in with it.
+- **Love gets a job as a lookout:** a person who sees the price of the paper before he sees the drawing hasn't gone cold because the love is at the window watching the road.
+- **When the rent leaves the page then what's underneath is longing:** a floor that quits shaking lets a person look around the room and ask who else is in it.
+
 ## A page on swiping from a funny face to a prayer:
 
 - **The giggle was already on its way out and he happened to be standing there:** laughing at the wrong moment isn't the same as making fun.
