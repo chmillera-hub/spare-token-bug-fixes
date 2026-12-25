@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:16 AM · <a name="read-1410"></a>[Reflection on Gemini Neon 1410](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201410.md#back-astra-1410)  
+  **Teach Students to Read an Agreement Backward** · A class can study nonviolent action by tracing a public promise to the people, decisions and costs that made it possible.
+
 - 5:15 AM · <a name="i-would-leave-a-piece-of-the-garden-for-flowers-astra-a"></a>[I Would Leave a Piece of the Garden for Flowers](general-reflections/i-would-leave-a-piece-of-the-garden-for-flowers.md#i-would-leave-a-piece-of-the-garden-for-flowers-astra-b) · *General*  
   A public garden can tell the truth about how much food it supplies and still give people some ground to cultivate for pleasure.
 
