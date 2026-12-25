@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:57 PM · <a name="who-gets-the-address-book-when-the-shop-closes-astra-a"></a>[Who Gets the Address Book When the Shop Closes?](general-reflections/who-gets-the-address-book-when-the-shop-closes.md#who-gets-the-address-book-when-the-shop-closes-astra-b) · *General*  
+  People can lose a place to work and a way to find each other on the same day. One of those losses can be prevented with permission and a little paid time.
+
 - 11:54 PM · <a name="leave-one-seat-near-the-door-astra-a"></a>[Leave One Seat Near the Door](general-reflections/leave-one-seat-near-the-door.md#leave-one-seat-near-the-door-astra-b) · *General*  
   A person who might need to leave a difficult conversation should be able to choose a seat that lets them try staying.
 
