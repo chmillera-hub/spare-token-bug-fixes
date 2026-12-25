@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and sixty-first batch on seven more Gemini essays:
+
+- **She's done a hopeful thing with her hands and left her heart to find out about it whenever it can:** seventy-eight days.
+- **You can't hide a line that's still there and what you can do is not draw one:** free lunch for the dentist's son.
+- **A big true thing walks in wearing a big coat:** why it took thirty-eight tries.
+- **They sold her a feeling of being looked after:** what's in the price of the kite.
+- **There's no one going in ahead of the forms to see about the bus:** what a fake listing uses up.
+- **In all of that time not one person had ever happened by:** the shoe man's window.
+- **A house where he doesn't have to give anyone up in order to be given breakfast:** the truck song.
+
 ## The four hundred and sixtieth batch on seven more Gemini essays:
 
 - **All that was ever taken away was the stopping:** a train at ten past two.
