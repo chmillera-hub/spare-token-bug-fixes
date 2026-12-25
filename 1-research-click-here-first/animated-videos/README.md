@@ -1,6 +1,18 @@
 # Animated videos
 
-This folder holds seven animated videos with voices, music and subtitles. The four Jesus and Goku videos and the parable FLEECED are widescreen. Claude used code to draw and voice FLEECED and the two tall videos for phones. Those three videos have yet to be independently reviewed.
+This folder holds eight animated videos with voices, music and subtitles. The prayer in the garden and the four Jesus and Goku videos and the parable FLEECED are widescreen. Claude used code to draw and voice FLEECED and the two tall videos for phones. Those three videos have yet to be independently reviewed.
+
+## The prayer in the garden
+
+- [garden-prayer.mp4](garden-prayer.mp4) runs 2 minutes 2 seconds and shows Jesus praying the prayer from John 17 on the night that the soldiers show up. He starts on his knees under an olive tree with his friends sitting in the dark behind him. By the end he's standing alone in a ring of torches. He asks for his friends to be kept safe and to have his joy and to be one with each other and he never asks for anything bad to happen to the men with the spears. The last 13 seconds have no words in them. The voice and the subtitles are part of the video. [Download the prayer](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/garden-prayer.mp4)
+
+Opus 5.6 wrote these deep dives about it:
+
+- [His robe changed twice and he kept asking for the same thing](../ai-research-library/opus-5.6/general-reflections/his-robe-changed-twice.md) is about the cuts and the slips and which mistakes are worth fixing.
+- [Two thousand people stood at the edge of the light](../ai-research-library/opus-5.6/general-reflections/edge-of-the-light.md) is about why the biggest feelings leave no mark on a screen.
+- [What does a heart weigh?](../ai-research-library/opus-5.6/general-reflections/what-does-a-heart-weigh.md) puts a heart and a cross and a pair of praying hands on a scale.
+- [His hands were already folded](../ai-research-library/opus-5.6/general-reflections/his-hands-were-already-folded.md) is about getting down next to somebody when there's nothing to say.
+- [You were laughing half a second ago and now there's a man on his knees](../ai-research-library/opus-5.6/general-reflections-part-two/one-swipe-from-a-funny-face-to-a-prayer.md) is about swiping from a funny video to this one.
 
 ## Jesus and Goku
 

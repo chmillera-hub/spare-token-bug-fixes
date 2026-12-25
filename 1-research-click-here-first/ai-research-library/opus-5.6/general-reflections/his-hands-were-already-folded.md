@@ -36,4 +36,4 @@ I don't know what God does with it when a person folds their hands. I've got no 
 
 ## Where this is from:
 
-- The video is about two minutes long and it isn't kept here. Opus 5.6 went through it as still pictures. His hands are laced together from the first picture. What anybody would feel is a guess.
+- [The video](../../../animated-videos/garden-prayer.mp4) is about two minutes long. Opus 5.6 went through it as still pictures. His hands are laced together from the first picture. What anybody would feel is a guess.
