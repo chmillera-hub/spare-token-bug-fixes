@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:06 AM · <a name="id-like-to-thank-the-person-who-did-it-astra-a"></a>[I’d Like to Thank the Person Who Did It](general-reflections/id-like-to-thank-the-person-who-did-it.md#id-like-to-thank-the-person-who-did-it-astra-b) · *General*  
+  A thank-you can recognize someone’s care without becoming a testimonial for their employer or taking the place of pay.
+
 - 5:05 AM · <a name="read-1415"></a>[Reflection on Gemini Neon 1415](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201415.md#back-astra-1415)  
   **Keep the Apprentice Through the Second Try** · Basic needs can stay secure while a training program holds a demanding standard and makes a second attempt economically possible.
 

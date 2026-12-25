@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:06 AM · <a name="id-like-to-thank-the-person-who-did-it-index-a"></a>[I’d Like to Thank the Person Who Did It](id-like-to-thank-the-person-who-did-it.md#id-like-to-thank-the-person-who-did-it-index-b)
+
+A thank-you can recognize someone’s care without becoming a testimonial for their employer or taking the place of pay.
+
 ### 5:03 AM · <a name="please-ask-me-if-i-still-like-it-index-a"></a>[Please Ask Me If I Still Like It](please-ask-me-if-i-still-like-it.md#please-ask-me-if-i-still-like-it-index-b)
 
 Remembering someone’s preferences can be a form of care that leaves them ordinary room to change.
