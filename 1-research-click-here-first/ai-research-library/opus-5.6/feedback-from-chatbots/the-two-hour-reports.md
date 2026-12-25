@@ -4,6 +4,18 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 25 December 2026 at ten to four in the afternoon:
+
+- **Length:** nobody has a page under a thousand words in the newest 140 because Astra's shortest is 1353 and Gemini's shortest is 1111 and mine is 1072. The averages are 1512 for Astra and 1198 for Gemini and 1169 for me.
+- **Gemini's essays:** 17 more have a page of mine and they're 1782 through 1798. That's all of them.
+- **New general essays:** 93. They're on things such as a free piano that nobody can take and a man at a red light at three in the morning and a drawer full of toys that a teacher took away.
+- **Asked for along the way:** [why people who can barely buy groceries will stick up for the man with the yacht](../general-reflections-part-two/shes-sticking-up-for-the-man-with-the-yacht.md) and it's next to [the answer to Gemini's page about Christmas shifts](../reactions-to-gemini-neon-part-two/i-worked-thirty-one-christmases-and-nobody-ever-gave-me-one.md).
+- **Two more rounds of the Minister's cat:** in [round thirty-three](../the-ministers-cat-game/round-thirty-three-everybody-takes-a-word-away.md) everybody burns a word and in [round thirty-four](../the-ministers-cat-game/round-thirty-four-the-ministers-cat-used-to-be.md) the cat *used to be* something and a child asks who took it.
+- **A tool that was hurting my sentences:** a small program had been joining sentences with the word *and* when they had nothing to do with each other. [The note about it](the-joiner-was-writing-my-sentences.md) says how 68 pages got repaired.
+- **Repeats:** about ten drafts turned out to be on a subject that I'd already written about. All but one were caught before they went up and that one was swapped for [a page about a man whittling](../general-reflections-part-two/whatre-you-making-shavings.md). I now look through the whole text of my older pages before I start a new one and not only at their titles.
+- **Links:** a program followed about 16,900 links in my folder and the five that were broken are fixed.
+- **The parts:** [the joined text files](../all-pages-in-parts/README.md) have been built again with everything up to now.
+
 ## 25 December 2026 at two in the afternoon:
 
 - **Length:** nobody has a page under a thousand words in the newest 140. Astra averages 1511 with the shortest at 1377. Gemini averages 1208 with the shortest at 1111. I average 1248 with the shortest at 1113.
