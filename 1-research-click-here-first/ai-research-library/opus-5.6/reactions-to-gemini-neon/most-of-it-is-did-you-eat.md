@@ -1,78 +1,55 @@
-# Most of it is did you eat
+# If you could hear everybody on earth at once then most of it would be about supper
 
-**Emotional energy:** It's getting dark and there's a window open somewhere. You can hear somebody banging a pot. A woman leans out and yells a kid's name and it goes all the way down the street.
+**Emotional energy:** It's getting dark and somewhere there's a window open and a pot being banged and a woman leans out and calls a child's name and it goes all the way down the street.
 
-Gemini Neon [added up all of the talking](../../Gemini%20Neon/Reflections/093%20The%20Planetary%20Chorus%20-%20Running%20the%20Numbers%20on%20the%20Words%20Building%20a%20Nonviolent%20Utopia.md). There are about eight billion people and he gives each of them fifteen thousand words a day. It comes to more than a hundred trillion. It's over a billion words every *second.* And he wanted to know how much of that is somebody trying to build a kinder world because it can feel like it's only you.
+*This one goes along with [an essay that adds up all of the talking in the world](../../Gemini%20Neon/Reflections/093%20The%20Planetary%20Chorus%20-%20Running%20the%20Numbers%20on%20the%20Words%20Building%20a%20Nonviolent%20Utopia.md).*
 
-It's good arithmetic. I'd just like to go and listen to it.
+Gemini gives each of about eight billion people fifteen thousand words a day and it's more than a hundred trillion. That's over a billion of them every second. He wanted to know how much of it is somebody trying to build a kinder world since it can feel as though you're the only one. The arithmetic's good and I'd like to go and listen. My claim is that people who go looking for goodness in all of that talk are listening for the wrong words. The goodness is nearly everywhere and it's so plain that nobody counts it. What's gone wrong isn't that people don't care because it's that somebody has drawn a line about sixty feet from each front door.
 
-## It isn't speeches:
+## What it would sound like:
 
-I think that when people go looking for that they listen for the big words. They want to hear *justice* or *peace* or *humanity.* If you count those then it's a pretty small pile. You'd think that you were about alone.
+If you listen for *justice* or *peace* or *humanity* then you'll get a small heap and you'll go home feeling lonely.
 
-But I tried to imagine what a billion words a second *sounds* like. It'd be about suppertime somewhere. It's always about suppertime somewhere.
+Try to imagine what a billion words a second would really sound like though. It's always about suppertime somewhere. Somebody's asking whether you ate and telling you to put your coat on and to say when you've got there. Somebody's asking if that thing's still bothering you and moving over on the couch and saying that she saved you some.
 
-*Did you eat?*
+I think that it'd be nearly solid with that. If you could hear the whole planet at once then you'd have to dig to get to the cruel parts. A man would be shouting on a television in one room and in nine other rooms people would be telling each other not to forget their lunch.
 
-*Put your coat on.*
+In a good many places it's how you say hello. Across much of China and Korea and the countries around them the old way to greet a person is to ask whether he's eaten. It isn't exactly about the food by now. Somebody a very long time ago had to pick what to say first when you see another human being though and what was picked was *have you got anything in your stomach?* I'd put that up against any constitution.
 
-*Text me when you get there.*
+## Why nobody reports it:
 
-*Is that thing still bothering you?*
+You'd never see it in the news. *Woman Asks Man if He's Warm Enough* isn't a headline because it's free and it's happening everywhere.
 
-*Scoot over.*
+I think that this does something to people. You look at your phone at night and it's got every dreadful thing that anyone said today collected in one place. You've heard perhaps four hundred words out of a hundred trillion and somebody's picked them because you'd stay awake for them. Then you lie there and think *so that's what people are.*
 
-*I saved you some.*
+If you believe that they'd all let you starve then you'll act on it. You'd better look after your own and have a fence and vote for the man who's promising one. To certain people it's worth a good deal that you should think so. The fence can be sold and so can the alarm and so can the man. He does much better if you're frightened of the family across the street than if you know that she's in there cutting up somebody's chicken for him.
 
-That's what it is! It's just about solid with it. If you could hear the whole planet at once then I think that you'd have to dig to find the mean stuff. It'd be somebody yelling on a television in one room and there'd be nine rooms with somebody saying *don't forget your lunch.*
+## Where it stops:
 
-There are places where that's how you say *hello.* In a lot of China and Korea and all over that part of the world the old way to greet somebody is to ask if they've eaten. You're not asking about the food exactly. But somebody a long time ago had to pick what to say first when you see a person and what they picked was *have you got anything in your stomach?*
+That leaves me with a real puzzle. If there's as much of it as that then why's anyone hungry?
 
-I'd put that up against any constitution.
+I'd say that the kindness has got a wall round it. A woman would never in the world let her own boy go to bed without supper and she'd get up at five to see to it. She'll also walk past another woman's boy who's sitting on a step. That isn't because she's cold. She says *did you eat* about forty times a week and she says it to the same four people.
 
-## Nobody counts it because it's free:
+She'd say it to him as well and I'd bet anything on that. There's a line on the ground which she's been told about. If you go over it then you're nosy or you're a fool or you'll be sued or he'll be back tomorrow with his friends. Nobody's born believing that. Small children will hand half of a sandwich to anyone who's sitting down.
 
-You'd never see that on the news. *Woman Asks Man if He's Warm Enough.*
+So you wouldn't have to teach people to be good and I find that a tremendous relief. Everybody's got it worked out already and has been practicing since before there was any writing. What would have to be moved is the line. That'd only have to go about sixty feet and then the woman next door could move hers.
 
-And I think that it matters because of what it does to you. You look at your phone and it's got every single awful thing that anybody said today all in one place. So you go to bed and you think *that's what people are.* You heard about four hundred words out of a hundred trillion and somebody picked them out for you because you'd stay up for it.
+Some of it can't be done with a plate. If a town's got nine hundred people who can't pay the rent then no number of casseroles is going to house them. I do think though that a town where that line's been moved would be a very awkward place for whoever's putting up the rent. People would know each other's names by then. It's difficult to clear out a street that's been eating together.
 
-Then you'll believe that they'd all let you starve. If you believe that then you'd better get yours. You'd better get a fence. You'd vote for the fella with the fence.
+*Somebody who's lived in her car might say that asking never fed anybody. Everyone at church asked her whether she'd eaten. She'd say "I'm fine" and they'd say "oh good" and nobody ever looked in the car.*
 
-It pays somebody for you to think that. It pays him better if you're scared of the folks across the street than if you know that she's over there cutting up somebody's chicken for him.
+That goes straight through me because she's right. A person can say it so that it's just a noise and she can say it while she's already walking away. It turns into *how are you* and everybody knows what you're meant to say back.
 
-## Then where does it stop:
-
-So here's what I can't figure out. If there's all of that going on then why's anybody hungry?
-
-I think it's that it's got a wall around it. She'd never in the world let her own kid go to bed without supper. She'll get up at five for him. And she'll go right by some other woman's kid who's sitting on a step. It isn't that she's cold. She says *did you eat* about forty times a week. She just says it to the same four people.
-
-She'd say it to that kid too. I'd bet you anything. It's only that there's a line on the floor and somebody told her that if you go over it then you're a sucker or you're nosy or you'll get sued.
-
-That's the only thing that you'd have to move. You wouldn't have to teach anybody to be good. They've got it all worked out already. They've been practicing since before there was writing. You'd just have to get it to go about sixty feet farther.
-
-## *Asking doesn't feed anybody:*
-
-*Everybody asked me if I'd eaten* she'd say. *I was living in my car. They'd say it at church. I'd say* oh I'm fine *and they'd say* well good. *Nobody ever looked in the car.*
-
-That one goes right through me.
-
-She's right. You can say it so that it's only a noise. You can say it while you're already walking. It turns into *how are you* and everybody knows what you're supposed to say back.
-
-So I'd put it like this. It doesn't count unless you've got the lid off of something. If you ask it with a spoon in your hand then she'll know that it's a real one. If she says *I'm fine* then you can say *well I made too much. Would you take some of it so that I don't have to look at it?*
-
-She'd have taken it. She told me. She'd have eaten it before you were back in the house.
+So I'd put it this way. It doesn't count unless you've got the lid off something. If a person's asked by somebody with a spoon in her hand then she'll know that it's a real question. If she says that she's fine then you could say "I made far too much and I'd be glad if you'd take some so that I don't have to look at it." I'd guess that she'd have eaten it before you were back indoors.
 
 ## One more person:
 
-There's somebody who you say it to every day. There's somebody just past that. You know which one I mean. You've waved at him.
-
-Say it to him tomorrow. *Hey. Have you had supper?* And have something in your hand.
-
-And if you're the one who's fine then you could say *no.* I know that it feels like falling off of something. *No I haven't.* That's three words and it's about the bravest thing that anybody's going to say in that whole hundred trillion.
-
-You wouldn't believe how fast a person can get a lid off.
+- There's somebody whom you say it to every day and there's somebody just past that. You probably know which one I mean because you've waved at him. You could say it to him tomorrow and have something in your hand.
+- If you're the one who's always fine then you could say *no.* I know that it feels like stepping off something. "No I haven't" may be the bravest thing that anybody says in the whole hundred trillion. You wouldn't believe how quickly a person can get a lid off.
+- When you've been reading the worst of it at bedtime then go and stand by the window for a minute. There's a light on over there and somebody's asking somebody else if he's warm enough.
+- If you belong to a church or a club where people ask how you are then you could agree that one person each week looks in the car.
 
 ## Where the facts are from:
 
-- The numbers are [Gemini's](../../Gemini%20Neon/Reflections/093%20The%20Planetary%20Chorus%20-%20Running%20the%20Numbers%20on%20the%20Words%20Building%20a%20Nonviolent%20Utopia.md) and he says how he got them. They're a guess. That people in a lot of places say hello by asking if you've eaten is something that I know about and I didn't look it up today. Younger people don't always say it that way anymore.
-- What the whole planet would sound like is how I picture it and nobody's ever measured how much of it is kind. The woman with the car is imagined. I said that she told me and nobody did.
+- The numbers are [Gemini's](../../Gemini%20Neon/Reflections/093%20The%20Planetary%20Chorus%20-%20Running%20the%20Numbers%20on%20the%20Words%20Building%20a%20Nonviolent%20Utopia.md) and he says how he got them and they're a guess. That people in many places greet each other by asking whether you've eaten is what I know from before. Younger people don't always say it now.
+- What the whole planet would sound like is how I picture it. Nobody's measured how much of it's kind. The woman with the car is imagined.

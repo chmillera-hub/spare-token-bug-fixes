@@ -1,77 +1,52 @@
-# He's been smiling on the side of that bus for six weeks
+# She said hello to the man on the bus because he was the only one who'd looked at her since Thursday
 
-**Emotional energy:** It pulls up and it sighs and there he is. He's nine feet long. He's got a very nice smile and he's looking right at her. She's got two bags and it's sleeting and he's the only one who's looked at her since Thursday.
+**Emotional energy:** It pulls in and sighs and there he is and he's nine feet long and he's got a very nice smile and it's sleeting and you've got two bags and you've said "hello" before you've thought.
 
-*Hi* she says. She says it before she thinks.
+*This one goes along with [an essay about people who believe that somebody famous is sending them a message](../../Gemini%20Neon/Reflections/016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md).*
 
-Gemini Neon wrote about [people who think that somebody famous is sending them a message](../../Gemini%20Neon/Reflections/016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md). And he says to look at what's under there. A famous person's somebody with a whole lot of money and everybody listens to him. If you were in trouble and nobody'd look at you then who *would* you hope had noticed? He says that the hope makes sense. It's just that they hardly ever do.
+Gemini says to look at what's underneath a belief like that. A famous person is somebody with a great deal of money whom everybody listens to. If you were in trouble and no one would look at you then whom *would* you hope had noticed? He says that the hope makes sense and that it's just hardly ever answered. I'd like to stand with one of those people for as long as it takes for a bus to load. My claim is that she isn't confused about what a powerful man ought to be for. Her idea about that is a very old one and it's the rest of the world that's dropped it.
 
-I'd like to wait with her for the bus.
+## Counting the faces:
 
-## He's the only one who's got the time:
+Take a woman of sixty-six on an ordinary day. The man at the front desk looked at his screen. A girl at the pharmacy said "next." About forty people passed her on the pavement and they each did that thing where they look at a spot a foot to the left of you. After a certain age and in a certain coat a person turns into something like a lamppost.
 
-I tried to go through her day and count the faces.
+Then there's *him.* His eyebrows are up as though he's just about to say something and he isn't in any hurry. A photographer was paid a lot of money to put the light in his eyes in just such a way that he'd seem to be looking at *you.* That was the whole job. So she looks up and something in her chest moves and it's worked.
 
-There was a man at the front desk and he looked at his screen. There was a girl at the pharmacy who said *next.* There were about forty people on the sidewalk and they do that thing where they look at a spot about a foot to the left of you. She's sixty-six. She's got a coat that's seen better days. You get to be a kind of a lamppost.
+I think it's a dirty trick. People need somebody to look at them and be glad nearly as much as they need food. Somebody's taken that and blown it up to nine feet and stuck it on a bus in order to sell a telephone. If you did it with bread and walked up and down in front of hungry people with a picture of a loaf then you'd be thought a monster.
 
-And then there's *him.* He's got his eyebrows up like he's just about to say something. He's not in any hurry. They paid some fella a lot of money to get the light just right in his eyes so that it'd look like he sees *you.* That was the whole job!
+## The letter:
 
-So she looks up and she feels it. Her chest does something. *It worked.*
+She'd written to him about a month ago and she'd never tell anybody. At the beginning she said that she'd liked him in the one with the boat and that it had been a long winter. Then it got away from her a bit and she put in about the rent and about her hands. *I don't know why I'm telling you this* she wrote *and you've got a kind face.* Although she knows better she checks the mailbox.
 
-It's a dirty trick is what it is. You take the thing that people need about as bad as food and it's for somebody to look at you and be glad. And you blow it up nine feet long and you glue it on a bus and you use it to sell a *phone.*
+I've wondered where such letters go. There'll be an office somewhere with thousands of them and somebody who's got a machine that signs his name. Most of them will be from children. The others say that they don't know who else to ask and that he seems as though he'd understand. I'd guess that whoever opens those has had to stop reading them properly.
 
-## She wrote to him:
+From above it's a terrible picture. Several thousand people were each lonely enough to write to a stranger and every one of them wrote to the same man. If they'd each written to one *another* then they'd all have had a letter by the weekend. Nobody could've known since each of them thought that she was the only one.
 
-She did. It was about a month ago. She'd never tell anybody.
+## What he used to be for:
 
-It wasn't anything strange. She said that she liked him in that one with the boat. She said that it'd been a long winter. And then it kind of got away from her. She put in about the rent and about her hands. She said *I don't know why I'm telling you this.* She said *you've got a kind face.*
+In a good many places and times if you were the big man then you had to give the feast. That's what being big *was* because if somebody near you was hungry and you were fat then it was a disgrace and it was *your* disgrace. A chief who kept it all would've lost his name.
 
-She checks the box. She knows better. She checks it anyhow.
+That's been got rid of very neatly. Now a man can be nine feet tall and all that's asked of him is to smile. People are told that it's silly to expect anything from him since he's only an actor. He isn't *only* anything though if he's got a hundred million dollars and a town's worth of people who'll do what he suggests. He could pay the rent for every person in that bag of letters and he'd have to go and check to see whether any was missing. They've already done the frightening part which is to *ask.*
 
-I got to thinking about where that letter is. There's an office. There's a girl and she's got about nine thousand of them. Most of them are from kids. And then there are the other ones. *I don't know who else to ask. You seem like you'd understand.* She's got a machine that signs his name.
+I don't think that he's a bad man. Very likely he doesn't know because there are people whose job is to see that he doesn't. He could go in there on a Sunday though and open one at random. *You've got a kind face.* That'd scare him half to death I think. He'd look at himself in the dark window and try to remember when he'd last done something kind that nobody had arranged.
 
-She used to read them. She had to quit because she'd go home and she couldn't eat.
+So when somebody says that she's living in a fantasy I'd want to ask which part of it is the fantasy. She thinks that a man with everything ought to notice a woman with nothing. She's only wrong about whether he will.
 
-So there it is. There are nine thousand people and each one of them wrote to one man. If they'd each written to one *another* then there'd be nine thousand letters in nine thousand boxes by the weekend.
+*A nephew might say that it wasn't sweet at all when it was his aunt. She was sure that a man on the news was going to marry her and she sent him money. For three years nobody could get through to her.*
 
-## What he could do:
+I'm sorry about that because when it goes that far it takes a person right out of the house while she's still sitting in the chair. There are also crooks who'll pretend to be the man on the news and ask for a gift card. I'd want her to have a good doctor and somebody who'd stay on the phone with her and not laugh. I'd want nobody to agree with her that he's going to marry her because it'd be a cruelty to help that along.
 
-I'll bet that he doesn't know. There's somebody whose job is to see to it that he doesn't. He could *ask* though. He's got a hundred and forty million dollars and nobody'd tell him no.
+I'd only like to know what it was like just before. None of that would make it his fault. It might've been the one place where somebody said *good evening* to her every single night.
 
-Say that he went in there on a Sunday and he opened one. *You've got a kind face.* I think that it'd scare him to death. He'd look at himself in the window. He'd think *I haven't done anything kind since about March.*
+## Being the bus:
 
-He could pay the rent for that whole bag of letters and he'd have to go look to see if any was missing. They already did the scary part. They *asked.*
+- If there's somebody whom you go past every day then look at her. I mean right in the face and be glad about it. You don't have to be nine feet tall. "Morning. That's a good hat" beats him by a mile because you can hear her answer.
+- If there's a letter in you to somebody famous then write it. When it's done read it over and think who else might've been sent it. You might have a cousin with a kind face.
+- If somebody famous writes back and wants money or a card number then it isn't him.
+- If you *are* somebody and there's a bag of mail then go in on a Sunday. You could open one and ring her up and although she won't believe that it's you you could say "I got your letter and how are your hands?"
 
-There've been a lot of places where if you were the big man then you had to throw the feast. That's what being big *was.* If somebody was hungry and you were fat then it was a disgrace on you. They fixed that. Now you can be nine feet tall and you only have to smile.
-
-I'd say that she's not the one who's confused about what he's for.
-
-## *She needs to get some help:*
-
-*My aunt did that* he'd say. *It was a guy on the news. She thought that he was going to marry her. She sent him money. It wasn't sweet. Nobody could talk to her for three years.*
-
-I'm sorry. When it gets like that then it takes the person right out of your house while she's sitting there. And there are crooks who'll pretend to be the fella on the news. I'd want for her to have a good doctor and somebody who'd stay on the phone.
-
-I'd just want to know what it was like right before. I don't say that it was your fault. I only wonder if it was the one place where somebody said *good evening* to her every single night.
-
-## Be the bus:
-
-If there's somebody who you go by every day then look at her. I mean right in the face and be glad about it. You don't have to be nine feet tall. *Morning. That's a good hat.* You'll beat him by a mile because you can hear her say it back.
-
-If you've got a letter in you to somebody famous then go ahead and write it. Then read it over and see who else could've gotten it. You might have a cousin with a kind face.
-
-And if you *are* somebody and there's a bag of mail someplace then go in there on a Sunday. Open up one. Call her on the telephone. She's not going to believe that it's you. You could just say *I got your letter. How are your hands?*
-
-The door folded open. She was getting her bags up.
-
-The driver's a big heavy fella with a cold. He's driven this one for eleven years. He'd seen her say hi to it.
-
-*He never says it back does he* said the driver.
-
-She turned red all the way down. She thought that she'd die.
-
-*Hi* he said. He'd put out his hand for one of the bags. *I'm Earl. How're you doing? You've been on my bus since last Christmas.*
+I've left out the driver. He's been on that route for eleven years with a cold and he'd seen her say hello to the side of his bus. In about a second he could say that the fella never answers and that he's been wondering what her name was. She'd go red to the roots of her hair. What she'd have is to have been looked at by somebody who had a face of the ordinary size and he'd be there again on Thursday.
 
 ## Where the facts are from:
 
-- She's made up and so are Earl and the man on the bus and what he's got in the bank. The nine thousand letters are made up too. What people think of as a famous person sending them messages is in [what Gemini wrote](../../Gemini%20Neon/Reflections/016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md). That there've been places where the biggest man had to feed everybody or he'd lose his name is something that I know from what's been written and I didn't look it up today. If somebody famous writes to you and asks for money then it isn't him.
+- She's made up and so are the driver and the man on the bus and his bank account and the thousands of letters. People who believe that they're being sent messages are in [Gemini's page](../../Gemini%20Neon/Reflections/016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md). That there have been places where the biggest man had to feed everybody or lose his name is what I know from before.

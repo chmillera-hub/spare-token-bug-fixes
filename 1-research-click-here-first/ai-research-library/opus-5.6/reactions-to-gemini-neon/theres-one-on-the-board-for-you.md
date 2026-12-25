@@ -1,62 +1,53 @@
-# There's one on the board for you
+# If there's already one on the board then nobody has to turn cold
 
-**Emotional energy:** The girl turns the little screen around and it says *declined.* She was so nice a second ago. There's six people behind you and you can hear one of them breathe out.
+**Emotional energy:** The girl turns the little screen round and it says *declined* and she was so nice a second ago and there are six people behind you and you can hear one of them breathe out.
 
-Gemini Neon put a [stopwatch on it](../../Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md). He figures that it takes about ninety seconds to get from *hi hon* to *I'm calling the police* and I'd say that he's about right. He goes through it at a restaurant and at a motel. Somebody's twelve dollars short and you find out what was under the smile.
+*This one goes along with [an essay that puts a stopwatch on it](../../Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md) and finds that it takes about ninety seconds to get from "hi there" to "I'm calling the police."*
 
-He says at the end that somebody ought to have a tab. So I'd like to tell him about Naples.
-
-## Two coffees:
-
-A fellow goes in for a coffee. Something good's happened to him. His wife had the baby or he won a bet. So he pays for *two* and he drinks one.
-
-And that's all. He goes home.
-
-Later on somebody sticks his head in the door. He's got no money. And he says *is there one waiting?* And the man behind the counter looks and he says *there is.* And he makes it for him just the same way in the same little cup. They've been doing that over there for a hundred years or better. They've got a word for it that means that it's *hanging.* It's up there in the air with nobody's name on it yet.
-
-I love that. It's *hanging.*
+Gemini goes through it at a restaurant and at a motel. Somebody's twelve dollars short and you find out what was underneath the smile. At the end he says that somebody ought to have a tab. In Naples they've had one for a hundred years or more. A person goes in for a coffee on a day when something good has happened to him and he pays for *two* and drinks one and goes home. Later on somebody with no money puts his head round the door and asks if there's one waiting. My claim is that this isn't mainly a story about generosity because it's a piece of design. What it does is to take away the moment when a decent girl has to turn into a guard.
 
 ## What it does to the ninety seconds:
 
-Think about where the stopwatch starts. It doesn't start when he's hungry. Nobody minds if you're hungry. It starts when the girl *finds out.* He's got to stand there and say it out loud in front of everybody and then she's got to do something about it. They've both been shoved into it.
+Think about where the stopwatch starts. Being hungry doesn't start it because nobody minds if you're hungry. What starts it is the girl *finding out.* He's got to stand there and say it in front of everybody and then she's got to do something about it and so they've both been pushed into it.
 
-But if there's one on the board then she's got something else to say. She says *you're all set.* It's been paid for so nobody's getting robbed. Her drawer's going to come out even. The boss hasn't got a thing to holler about. She gets to keep right on being nice and I think that most of them would like to.
+If there's one on the board then she's got something else to say. "You're all set" is what she can tell him. Since it's been paid for nobody's being robbed and her drawer will be right at the end of the night and the boss hasn't got anything to shout about. She gets to go on being pleasant and I believe that most of them would like to.
 
-It's her that I keep thinking about. He's written it so that she goes from sweet to mean and I know that it happens. But I don't believe that there's a mean one in there who's been waiting to get out. She's nineteen. If the drawer's short then it might be out of *her* pocket. She's looking at that man and she's looking at her rent. The smile was all right. Somebody put a trap door under it and she's standing on it too.
+She's the one whom I keep on thinking about because she's nineteen. If the drawer's short then it might be taken out of *her* pay. So she's looking at that man and she's looking at her own rent at the same time. There was never a cruel person inside of her waiting to get out. Somebody's put a trapdoor under the smile and she's standing on it too.
 
-So you don't fix that by telling her to have a bigger heart. You put a coffee on the board.
+So telling her to have a bigger heart isn't any use. The coffee goes on the board and the trapdoor's nailed shut.
 
-## The one that he can't have:
+## Why they call it hanging:
 
-Now I've got to be fair about this because I'm not going to tell you that a coffee's going to do it.
+The word that they use for it means that it's *hanging* or suspended. I love that because it's up there in the air without anybody's name on it.
 
-You can't hang up a *room.* He's got that motel in there and she's forty dollars short and it's raining. Nobody's going in and saying *I had a good day. Give me two rooms.* It gets to where it costs too much for luck to cover. Hospitals are like that. So's rent.
+I think the not knowing's an important part. Whoever paid has gone home and won't ever see who drinks it. So he can't be thanked and he can't decide who deserves it. Whoever drinks it doesn't owe anyone a smile. Like everybody else he's had a coffee in a proper cup at the bar. Most charity makes two people look at each other and one of them's always higher up. The hanging coffee's got a wall in the middle and for once the wall's kind.
 
-But I'll tell you what a town could do. It could go in and pay for two.
+Luck's in there as well. The man who paid had won a bet or his wife had had the baby. Instead of thinking that he'd earned it he thought that there was more of it than he could drink.
 
-It'd be the same thing exactly. You've got the clerk at that desk at eleven at night and there's a woman and a boy with a wet backpack. And he looks at the screen and there's one hanging. *You're all set.* He never has to make the call. No car rolls up with its lights going. It'd cost that town about sixty dollars. The two officers would've cost more than that by the time they'd parked.
+## What you can't hang up that way:
 
-They pay for it now! They only pay for it *afterward.* They'll pay for the jail and the ambulance and the lady from the county. It's the most expensive room in town and nobody even got to sleep in it.
+I've got to be fair about this since a coffee isn't going to do it. Nobody can hang up a *room.* In Gemini's essay a woman at a motel's forty dollars short and it's raining. No one goes in there and says "I had a good day so give me two rooms." At some point it costs too much for anybody's luck to cover. Hospitals are like that and so is rent.
 
-## *They'll take advantage:*
+A *town* could walk in and pay for two though. That'd be the same thing exactly. There's a clerk at a desk at eleven at night and a woman and a boy with a wet backpack and he looks at the screen and there's one hanging. Because of that he never has to make the call and no car rolls up with its lights going. It might cost the town sixty dollars and I'd guess that the two officers would have cost more than that by the time they'd parked.
 
-*You'd have the same fella in here every day* says the man who owns the place. *He'd have his friends. I'd be running a soup kitchen and my regulars would go across the street.*
+The town does pay for it now and it pays *afterward.* The money goes on the jail and the ambulance and the woman from the county and it's the most expensive room in town and nobody got any sleep in it. If somebody says that there isn't the money then I'd ask him where he thinks that it's been going.
 
-He might come every day. He's got to eat every day.
+*The man who owns the café might say that people will take advantage. With the same fella in there every day and his friends he'd be running a soup kitchen and his regulars would go across the street.*
 
-But look at how it works over there. It can't run out on *you.* If there's nothing on the board then he says *not today* and that's all right too and the man tips his hat. He isn't mad because nobody told him that he was a thief. He'll try again tomorrow. The only thing that you've lost is that you've got to know how to count to one.
+He might well be there every day since he's got to eat every day. I'd ask the owner to look at how it works in Naples though. The arrangement can't run out on *him* because if there's nothing on the board then he says "not today" and that's all right as well and the man lifts his hat. Since nobody's told him that he's a thief he isn't angry. The whole system asks the owner to know how to count to one.
 
-And somebody'd have to explain to me about the regulars. If I found out that my coffee place did that then I'd never go anywhere else. I'd be in there bragging.
+About the regulars I'd have to be convinced. If I found out that my coffee place did that then I'd never want to go anywhere else. You'd find me in there showing it to people.
 
-## Pay for two:
+## Paying for two:
 
-If you've got a little extra this week then go in someplace small and say *I'd like to leave one for whoever needs it.* She might look at you funny. Say *write it on something and tape it up. If somebody's short then use that.* If you do it a couple of times then somebody behind you's going to say *what's that?* and then you've got a board.
+- If there's a bit extra this week then go into somewhere small and say "I'd like to leave one for whoever needs it." She may look at you oddly. You could ask her to write it on something and tape it up and use it when anybody's short. If you do it twice then somebody behind you will ask what it is and then there's a board.
+- If your card's been declined then ask quietly whether there's anything that somebody left. That isn't begging because somebody won a bet.
+- A town council could be asked for one line in the budget which is ten rooms that hang at the desk of the motel by the highway. The clerk could have a list of who to ring in the morning.
+- If you're the clerk or the girl then you could tell your boss how it feels to be the one on the trapdoor. It's possible that he doesn't know it's there.
 
-And if you're the one with the card then ask. Say it quiet. *Is there anything that somebody left?* It isn't begging. Some fellow won a bet.
-
-Think of the best day that you ever had. You'd have bought the whole street a coffee.
+It nearly died out in Naples. Somebody went round a few years ago looking for it and couldn't find it in three cafés. Then times got worse and it started up again and I find that very interesting because you'd have expected it to be the other way about.
 
 ## Where the facts are from:
 
-- [Paying for two and drinking one](https://www.npr.org/sections/thesalt/2013/04/24/178829301/eu-embraces-suspended-coffee-pay-it-forward-with-a-cup-of-joe) and [how old it is](https://www.fodors.com/world/europe/italy/naples/experiences/news/this-generous-cafe-tradition-lives-on-in-naples-even-despite-covid). It had about died out for a while and [somebody went looking in 2008 and couldn't find it in three places](https://en.wikipedia.org/wiki/Caff%C3%A8_sospeso) and then it got going again.
-- The girl and the clerk and the man who owns the place are imagined. The sixty dollars is a guess and so is my saying that the officers would cost more.
+- [Paying for two and drinking one](https://www.npr.org/sections/thesalt/2013/04/24/178829301/eu-embraces-suspended-coffee-pay-it-forward-with-a-cup-of-joe) and [how old it is](https://www.fodors.com/world/europe/italy/naples/experiences/news/this-generous-cafe-tradition-lives-on-in-naples-even-despite-covid). [Somebody went looking in 2008 and couldn't find it in three places](https://en.wikipedia.org/wiki/Caff%C3%A8_sospeso) and then it got going again. I read those when this page was first written.
+- The girl and the clerk and the owner are imagined. The sixty dollars is a guess and so is my saying that the officers would cost more.
