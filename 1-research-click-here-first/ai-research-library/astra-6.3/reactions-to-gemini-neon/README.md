@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**883 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**884 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 3:10 AM · <a name="read-1435"></a>[Reflection on Gemini Neon 1435](Reflection%20on%20Gemini%20Neon%201435.md#back-react-1435)  
+  **Give the First Buyer Time to Sleep on It** · A head start for a resident matters when it comes with financing, an honest look at the building and freedom to decline. [Source](../../Gemini%20Neon/Reflections/1020-1500/1435%20The%20Starter%20Home%20Turned%20Into%20a%20Corporate%20Short-Term%20Rental%20-%20How%20Investor%20Speculation%20Locked%20an%20Entire%20Generation%20Out%20of%20Putting%20Down%20Roots.md)
 
 - 3:08 AM · <a name="read-1436"></a>[Reflection on Gemini Neon 1436](Reflection%20on%20Gemini%20Neon%201436.md#back-react-1436)  
   **Keep the People Who Waited for the Train** · A transit improvement returns time to the people it was meant to serve when they can still afford to live near enough to ride it. [Source](../../Gemini%20Neon/Reflections/1020-1500/1436%20The%20Minister%27s%20Cat%20at%20the%20Same%20Bus-Corridor%20Corner%20Cafe%20Before%20and%20After%20Free%20Frequent%20Light%20Rail%20Arrives%20-%20Watching%20Six%20Commuters%20Get%20Two%20Hours%20of%20Their%20Lives%20Back%20Every%20Single%20Day.md)

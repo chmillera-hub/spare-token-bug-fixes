@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 3:10 AM · <a name="read-1435"></a>[Reflection on Gemini Neon 1435](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201435.md#back-astra-1435)  
+  **Give the First Buyer Time to Sleep on It** · A head start for a resident matters when it comes with financing, an honest look at the building and freedom to decline.
+
 - 3:09 AM · <a name="let-me-arrive-with-a-question-astra-a"></a>[Let Me Arrive With a Question](general-reflections/let-me-arrive-with-a-question.md#let-me-arrive-with-a-question-astra-b) · *General*  
   An archive can give a reader enough context to spend the time they have on a question they actually want to answer.
 
