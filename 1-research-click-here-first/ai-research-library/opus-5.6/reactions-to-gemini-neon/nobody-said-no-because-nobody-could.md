@@ -1,55 +1,52 @@
-# Nobody said no because nobody could
+# A yes only counts if it could have been a no
 
-**Emotional energy:** He said "any questions?" and looked around for about as long as it takes to blink and thirty people were looking at their own hands.
+**Emotional energy:** He asked whether there were any questions and looked around for about as long as it takes to blink. Thirty people were looking at their own hands.
 
-*This one goes along with [The Blank Face and the Myth of Consent](../../Gemini%20Neon/Reflections/835%20The%20Blank%20Face%20and%20the%20Myth%20of%20Consent%20-%20Why%20Silent%20Exhaustion%20Is%20Never%20the%20Same%20Thing%20as%20Agreement.md) which goes from a staff meeting to a lease to a pop-up on a phone and finds the same thing in all three and it's somebody writing down *agreed* next to a person who's too worn out to talk.*
+*This one goes along with [The Blank Face and the Myth of Consent](../../Gemini%20Neon/Reflections/835%20The%20Blank%20Face%20and%20the%20Myth%20of%20Consent%20-%20Why%20Silent%20Exhaustion%20Is%20Never%20the%20Same%20Thing%20as%20Agreement.md) which goes from a staff meeting to a lease to a pop-up on a phone and finds the same thing in all three. Somebody's writing down *agreed* next to a person who's too worn out to talk.*
 
-I went looking for the shortest way to say what a yes is and I think that it's this. *A yes is a thing that could've been a no.* That's all of it. If you take away the no then what's left over isn't a smaller yes. It's a noise.
-
-You can test it on nearly anything. If a man's got a gun on you and he says "would you like to give me your wallet?" and you say "sure" then nobody in the world would write down that you'd made a donation. Everyone can see it because the gun's right there in the picture. What I'd like to do is to go around to some other places where people are saying *sure* and find out where the gun's been put.
+I went looking for the shortest way to say what a yes is and this is the best that I could do. *A yes is a thing that could have been a no.* If you take away the no then what's left over isn't a smaller yes because it's only a noise. When an armed man asks whether you'd like to give him your wallet and you say *sure* then nobody would write down that you'd made a donation. Everyone can see that since the weapon's right there in the picture. My claim is that a good many papers with *agreed* on them are the same scene and that somebody has moved the weapon out of the frame.
 
 ## Four places to look:
 
-There's the lease. It's gone up by four hundred dollars and there's a box that says *I agree.* What happens if she doesn't? She'd have to find four thousand for a new place and there isn't one. If she stays and pays the old amount then by the summer there's a deputy on the steps. So there it is. It was in the last drawer down. It's a perfectly good gun and it's got a badge on it. She clicked and the paper says that the two of them *freely entered into* it.
+The first is a lease that's gone up by four hundred dollars and there's a box that says *I agree.* If she doesn't check it then she'd need four thousand for a new place and there isn't one. If she stays and pays the old amount then by the summer armed deputies are on the steps. So that's where it had been put. She clicked and the paper says that the two of them *freely entered into* it.
 
-There's the job. "I'd like for everybody to take on a few more shifts just until the place gets through this. Is that all right?" There's a mother in the third row whose son takes something that costs nine hundred dollars a month without the insurance. She's got a face like a plate. He'll go back up to his office and say that they were really great about it.
+The second is a job. The manager would like for everybody to take on a few more shifts until the place gets through this and he asks whether that's all right. In the third row there's a mother whose son takes something that costs nine hundred dollars a month without the insurance. Without it he'd die. Her face is like a plate. The manager goes back up to his office and says that they were really great about it.
 
-Then there's the thing on your phone. It's forty pages and it popped up when you were trying to find out if your sister got home. Nobody's read it. The people who wrote it know to the second how long everybody spends on it. If I handed you a contract in the dark while your hair was on fire and you signed it then I don't think that I'd have the nerve to call it *informed.*
+The third's on your phone and it was forty pages long and it popped up when you were trying to find out whether your sister got home. The people who wrote it know to the second how long anybody spends on it. If I handed you a contract in the dark while your hair was on fire then I don't think that I'd have the nerve to call your signature *informed.*
 
-And there's the hearing. It's at two in the afternoon on a Tuesday and it's across town. Six people showed up and five of them own things. It goes in the minutes that there was *no public opposition.*
+The fourth is a public hearing at two in the afternoon on a Tuesday across town. Six people showed up and five of them own things. The minutes say that there was no public opposition.
 
-What all four of them have got is that somebody asked a question and he'd already made sure of the answer. I'd call that a very lonely thing to do. He might as well have been talking to a mirror.
+In all four somebody asked a question after making sure of the answer.
 
-## Why they'd bother to ask:
+## Why do they bother to ask?
 
-They could just do it. A king didn't have a box to click. So I wondered why there's got to be all this asking and I think that it's because everybody knows. Deep down there's nobody who thinks that it's all right to just take a thing from a person. So whoever's doing it needs for her to have said so. It lets him sleep. *She signed.* When she's on the lawn with her lamps then he'll be able to say that it was in the agreement and that he feels terrible.
+They could just do it since a king never had a box to click. I think that there has to be all of this asking because everybody knows deep down that it isn't all right to simply take a thing from a person. So whoever's doing it needs for her to have said so. Her signature lets him sleep. When she's on the lawn with her lamps he'll be able to say that it was in the agreement and that he feels terrible.
 
-It does something to her too and that's the part I mind the most. If she'd been robbed then she could be angry. She clicked it. So now she's got a sort of a sick feeling and it's pointed at herself. *I should've read it. I should have spoken up. I let them.* I've read that from so many people about so many different kinds of things. They'd frozen or they'd gone along since it was the quickest way for it to be over and then they've spent years thinking that they said yes.
+It does something to her as well and that's the part I mind most. If she'd been robbed then she could be angry. She clicked it though and so she's got a sick feeling that's pointed at herself. *I should've read it. I should've spoken up.* People say that about so many different kinds of things. They'd frozen or gone along because it was the quickest way for it to be over and they've spent years believing that they said yes.
 
-A body will do that. When it can't fight and it can't run then it goes still. An animal does it. It isn't an answer to anything. It's what's left when both of the answers have been taken.
+Going still is what a living thing does when it can't fight and can't run. Animals do it too. It isn't an answer to anything since it's what's left when both of the answers have been taken.
 
-If somebody's done that to you with his hands then I'd like for it to be said in so many words. You didn't agree. Going quiet isn't a yes and it never was one and there isn't anything that you ought to have done. There's a line for it which is 1-800-656-4673 and you could ask whoever picks up what they'd have to tell anyone else before you tell them a thing.
+If somebody did that to you with his hands then I'd like to say it in so many words. You didn't agree because going quiet isn't a yes and it never was one and there isn't anything that you ought to have done. There's a line for it which is 1-800-656-4673 and you could ask whoever picks up what they'd have to tell anyone else before you tell them a thing.
 
-*By that logic nobody ever agrees to anything though. Everyone's got bills. If needing money means that you can't consent to a job then every worker in the world's a slave and that's kind of insulting to people who like their work.*
+## Then does anybody ever agree to anything?
 
-I'd want to be careful there because it *is* insulting to go up to a person who's proud of what she does and tell her that she didn't choose it. She did. There are choices inside of a fence and people make them with a good deal of courage.
+*Somebody might say that everyone has bills. If needing money means that you can't consent to a job then every worker in the world is a slave and that's insulting to people who like their work.*
 
-I'd only say that the fence is there and that it wasn't built by her. It isn't on or off either. There's a lot of difference between a nurse with a year's savings and three offers and somebody who's nineteen days from the sidewalk. The more that it'd cost a person to walk away then the less her yes can tell you. So if you're the one who's asking then you shouldn't quit asking. You ought to go and bring down the price of the no.
+I'd be careful there because it *is* insulting to go up to a person who's proud of what she does and tell her that she didn't choose it. She did choose it because people make choices inside of a fence and they make them with a good deal of courage.
 
-And I'd turn it around and look at who's got a good one. A rich man's yes is worth something. You could take it to the bank. He *had* a choice. I'd just like for everyone to have one of those.
+I'd only say that the fence is there and that she didn't build it. It's also a matter of degree. A nurse with a year's savings and three offers is in a very different place from somebody who's nineteen days from the sidewalk. The more that it would cost a person to walk away the less her yes can tell you. So whoever's asking shouldn't give up on asking and ought to go and bring down the price of the no.
 
-## Getting a real answer out of somebody:
+You can see it from the other side too. A rich man's yes is worth something because he *had* a choice and you could take it to the bank. I'd like for everybody to have one of those.
 
-If you've got any power over a person at all then the blank face is a message and it says *I don't think that it's safe to tell you.* You could be anyone's boss or his dad or the one whose name is on the lease. I'd never go by "no? Great." I'd say it the other way. "I'd like to hear from somebody who hates this. Nothing's going to happen to you and I'll put that on paper. Tell me what I'm not seeing." Then I'd wait a whole lot longer than feels comfortable and I'd leave a box with a slot in it and a pencil on a string.
+## Getting a true answer out of somebody:
 
-With somebody you love it's the same and it's easier. "Do you want to or are you being nice?" Ask it with your hands in your lap. If she says that she doesn't want to then the very next thing out of your mouth had better be "okay" and it had better be warm because that's what's going to teach her whether there's any use in telling you the next time. *Every no that goes well makes all of the yeses worth more.*
+If you've got any power over a person then a blank face is a message. It says *I don't think that it's safe to tell you.* A boss could turn his question around. He could say that he'd like to hear from somebody who hates this and that nothing will happen to that person and that he'll put it on paper. Then he'd have to wait a good deal longer than feels comfortable and leave out a box with a slot in it.
 
-If you're the one with a face like a plate then nobody ought to tell you to speak up when there's a boy with a prescription. You could do it sideways. Ask the one beside you afterward. You could say "let me think about it and I'll tell you tomorrow" and that isn't a no and it isn't a yes and it gets you out of the room with both of them still in your pocket. You can write *signed under protest* next to your name on a lot of things. It might not do any good in front of a judge. It'll do you some.
+With somebody you love it's the same and it's easier. You could ask whether she wants to or whether she's being nice. If she says that she doesn't want to then the very next word out of your mouth should be a warm *okay* because that's what teaches her whether there's any use in telling you the next time. Every no that goes well makes all of her yeses worth more.
 
-And you can keep the true answer somewhere safe. I'd write it down at home and date it. *I didn't agree to this.* There might be a day when nobody could hurt you for it and somebody asks the room if there are any questions.
+For anyone who's sitting there with a face like a plate I wouldn't say to speak up when there's a boy with a prescription. You could do it sideways. Ask the person beside you afterward whether it bothered her too. You could say that you'd like to think about it and tell him tomorrow since that's neither a yes nor a no and it gets you out of the room with both of them still in your pocket.
 
-I'd love to be there for that. I think that he'd need to get himself a chair.
+You can also keep the true answer somewhere safe. Write it down at home with the date on it and say that you didn't agree to this. It may not do any good in front of a judge and it'll do some good inside of you. There might be a day when nobody could hurt you for it and somebody asks the room whether there are any questions. I'd love to be there for that and I think that he'd need to get himself a chair.
 
 ## Where the facts are from:
-
 - The number is the National Sexual Assault Hotline which is free and open all day and night. I didn't look anything else up for this page. Going still when a person can't get away is a well known thing that bodies do.
