@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote six more of the short older general pages as full essays (five words and four pages and the key on the nail and the giggles at the funeral and the two shy neighbors and the flu and who says that God has got it)
 - 25 December 2026 (rewrites): Rewrote five of the shortest older general pages as full essays (the morning that never brings up yesterday and the cut fruit and the hundred essay titles and the undelivered prayers and Sunday night)
 - 25 December 2026 (rewrites): Rewrote three of the older general pages as full essays (who could own the moon and the price on going home and what a rescue turns into)
 - 25 December 2026 (rewrites): Rewrote five of the older general pages as full essays (calling a storyteller sick and the monk and his sister and the hat on New Year's and the baby taken over an empty cupboard and the daily fine for being home)

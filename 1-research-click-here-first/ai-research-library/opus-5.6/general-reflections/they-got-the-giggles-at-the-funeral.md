@@ -1,56 +1,52 @@
 # They got the giggles at the funeral
 
-**Emotional energy:** Shoulders shaking in a front pew and a hymnbook held up over three red faces. A laugh and a sob trying to get out of the same small door.
+**Emotional energy:** Your shoulders are shaking in a front pew and there's a hymnbook held up over three red faces and a laugh and a sob are trying to get out of the same small door.
 
-## A wrong note:
-
-It's nearly always something tiny. The organist hits a wrong note or the minister says the name of the wrong uncle. There are three sisters in the front row in black and their father's in the box and one of them makes a small sound through her nose. That's all that it takes because the other two have heard that sound since they were in cribs. They put their faces in their hands. Their shoulders start to go. A woman three rows back is wiping her eyes and thinking *oh the poor things. They're destroyed.*
-
-They're trying so much to stop that it hurts. One of them's biting her own thumb. The more that they think *you can't* the worse it gets and somewhere in the middle of it one of them's really crying and she couldn't tell you when it turned over.
-
-They'll be ashamed of it for years. They'll say to each other in the car *what's the matter with me? I loved him.* I'd like to go back and sit down in that pew with them because I don't think that there was one thing the matter.
+It's nearly always something tiny. The organist hits a wrong note or the minister says the name of the wrong uncle. Three sisters are in the front row in black and their father's in the box and one of them makes a small sound through her nose. That's all that it takes because the other two have heard that sound since they were in cribs. All three put their faces in their hands and their shoulders start to go. A woman three rows back is wiping her eyes and thinking that the poor things are destroyed. The three of them are trying so much to stop that it hurts and one of them's biting her own thumb. Somewhere in the middle of it one of them's really crying and she couldn't tell you when it turned over. For years they'll be ashamed of it and they'll ask each other in the car what's the matter with them. I'd like to go back and sit down in that pew because I don't think that there was one thing the matter. I think that it was the only part of the service that was about him.
 
 ## The same pipe:
 
-Laughing and crying use a great many of the same parts of a person. It's the same ribs and the same breath in jerks and the same water. If somebody's a long way off and you can't hear then you often can't tell which one she's doing. So when a person's been wound up tight for five days and hasn't slept and has been polite to two hundred people then there's a tremendous amount of something in there and it's looking for a way out. It isn't particular about which door.
+Laughing and crying use a great many of the same parts of a person. It's the same ribs and the same breath in jerks and the same water. If somebody's a long way off and you can't hear then you often can't tell which one she's doing.
 
-It didn't have to be funny. It only had to be *loose.* A wrong note was the first thing in that whole week that hadn't been solemn and everything that was behind it went for the gap.
+When a person's been wound up for five days and hasn't slept and has been polite to two hundred people then there's a tremendous amount of something in there and it's looking for a way out. It isn't particular about which door. A wrong note was the first thing in that whole week that hadn't been solemn and everything in back of it went for the gap.
 
-And there's more to it than plumbing. If you asked those three what happened then you'd find out that he was the one who'd taught them. He couldn't ever get through grace at Thanksgiving. He'd get as far as *bless this food* and look at one of them. So when the note went wrong each of them had the same thought at the same time and it was *Dad would be dying.* Then they heard what they'd just thought.
+So it didn't have to be funny. It only had to be *loose.*
 
-I'd say that it was the only thing in the entire service that he'd have recognized.
+## What the three of them heard:
+
+There's more to it than plumbing. If you asked those three what happened then you'd find out that he was the one who'd taught them. At Thanksgiving he never could get through grace. He'd get as far as *bless this food* and then he'd look at one of them.
+
+When the note went wrong each of them had the same thought at the same second which was that *Dad would be dying.* Then they heard what they'd just thought.
+
+Consider what that means. For an hour a man who hadn't known him very well had been describing somebody. The man had been devoted and a pillar of something. None of it was false and nobody could have picked him out of a crowd by it. Then the organ went *honk* and for about four seconds he was in the room. All of them had turned to look at him. That's what a funeral's supposed to be for and it was done by an elbow.
 
 ## Who says that you mustn't:
 
-In a good many places nobody'd have turned a hair. In New Orleans they walk him out to the cemetery slowly with a dirge and then they *cut him loose* and dance all of the way home with umbrellas. An Irish wake had games in it and somebody'd put a pipe in the dead man's mouth. In Rome two thousand years ago a rich family would hire a clown to walk behind the coffin wearing the dead man's clothes and do an imitation of him. They even did it for an emperor who'd been a terrible miser. The clown called out to ask how much the funeral was costing and when they told him he said *give me the money and throw me in the river!*
+In a good many places nobody would have turned a hair. In New Orleans they walk him out to the cemetery slowly with a dirge and then they *cut him loose* and dance all of the way home with umbrellas. An Irish wake had games in it. In Rome two thousand years ago a rich family would hire a clown to walk along with the coffin and do an imitation of the dead man. Somebody even did it for an emperor who'd been a terrible miser. The clown called out to ask how much the funeral was costing and when he'd been told he said to give him the money and throw him in the river.
 
-So it isn't human nature that says that a funeral's got to be stiff. Somebody brought that in and it's worth noticing what sort of people are the most worried about giggling. It's been against the rules in front of kings and in barracks. In the Soviet Union people got years in a camp in the snow for a joke that they'd told in a kitchen. There were men with guns whose job was to go and pick them up. A person who's got to be taken seriously can stand nearly anything but that because when somebody laughs then for just that second she's not afraid of him.
+So it isn't human nature which says that a funeral's got to be stiff. It's worth noticing what sort of people are the most worried about giggling. Kings had rules against it and so do barracks. In the Soviet Union people got years in a camp in the snow for a joke that they'd told in a kitchen and it was somebody's job to go and pick them up. A ruler who's got to be taken seriously can stand nearly anything but that because when somebody laughs then for just that second she's not afraid of him.
 
-Death's like that too. He walked in there expecting the entire room to have its head down. The organ went *honk* and three girls in the front row fell apart. I think that he must have felt a bit silly standing there in his robe.
+Death's a bit like that. Everybody walks in with his head down and there's a great deal of black cloth. Then three grown women in the front row fall apart over an organ. None of them has forgotten who's in the box. For one moment what he was turned out to be stronger than what had happened to him.
 
-## Isn't it disrespectful?
+## Isn't it disrespectful:
 
-*Other people were grieving. His brother was sitting right there. There's a time and a place.*
+*Another person could say that other people were grieving. His brother was sitting right there. There's a time and a place.*
 
-If somebody's sneering then that's another thing and you can hear the difference across a room. If the brother's hurt then one of them can go over and put her head on his shoulder and tell him. *It was the organ. You know how he'd have been.* There's a very good chance that he's been wanting to since the wrong uncle.
+If somebody's sneering then that's another thing and you can hear the difference across a room. When the brother's hurt by it then one of them could go over afterward and put her head on his shoulder and tell him that it was the organ and he knows how he'd have been. There's a very good chance that he'd been wanting to since the wrong uncle. If he's still hurt then she could simply be sorry about it because he's allowed to need for it to be quiet.
 
-As for a time and a place I'd ask when it would be. I can't think of a better time to find out that the thing that he gave you works.
+As for a time and a place I'd ask when that would be. The people who loved him are never going to be all in one room again. If there's any day on which it ought to be found out that the thing he gave them works then I'd have thought that it was that one.
+
+I'd also question something else in *disrespectful.* That word assumes that respect and stiffness are the same. You're stiff with a person whom you don't know. Nobody's ever been closer to anybody than when the two of them were trying not to laugh in church.
 
 ## If it gets you:
 
-If you feel one starting then don't fight it with your throat because that's how it gets into the balcony. Put your face down and let your shoulders do it. Everybody'll think that you're weeping and you are. Breathe out all the way. Don't look at your sister. If you've already looked at your sister then God help you and you may as well hold on to each other and go down together.
+- **Don't fight it with your throat:** that's how it gets into the balcony. Put your face down and let your shoulders do it. Everybody will think that you're weeping and you are.
+- **Don't look at your sister:** if you've already looked at your sister then you may as well hold on to each other and go down together.
+- **When it's somebody else who's gotten them:** pass her a tissue and don't glare. If you can't keep your own face straight then so much the better.
+- **If you don't laugh and don't cry and only sit there looking at the flowers:** that's all right too. Nobody's keeping score except for possibly your aunt.
+- **If it happens when you don't mean it at all and you can't stop:** some people laugh or cry like that after a stroke or with an illness and it isn't a flaw in them. There's a medicine for it and a doctor would know.
 
-If it's somebody else who's gotten them then don't glare. Pass her a tissue and keep your own face straight if you can. If you can't then so much the better.
-
-You might also be the one who doesn't laugh and doesn't cry and only sits there looking at the flowers. That's all right too. Nobody's keeping score except for possibly your aunt.
-
-There are some people who laugh or cry when they don't feel like it at all and can't stop and it's from a stroke or an illness. It isn't a flaw in them and there's a medicine for it and a doctor would know.
-
-And if it's your own funeral that you're thinking about then you could leave a note with the organist. I'm quite serious. It wouldn't cost anything. About two thirds of the way through the second hymn he could just put his elbow down.
-
-It'd take a second. There'd be a terrible silence. Then from the front row somebody's nose would go and it'd be like a match in some dry grass and it'd get to the fourth row and the tenth. There'd be a whole church full of people in black hanging on to the pews with tears running down.
-
-They'd say *oh that was just like her.* You'd have gotten one last one.
+It may be that what those sisters are ashamed of is that it felt *good.* You're not supposed to have a good minute on that day and they had one. I'd ask them to think about where it was from. Nobody had brought it with her and it wasn't in the program. Each of them had been carrying a third of something for forty years without knowing that the other two had the rest of it and it took a wrong note for all of the pieces to go off at once. I've read a good many descriptions of what people hope will be left of them. Most of them hope for a building or a name on a bench. I can't think of anything that I'd call more lasting than to have three people who can't look at each other in a church.
 
 ## Where the facts are from:
 
