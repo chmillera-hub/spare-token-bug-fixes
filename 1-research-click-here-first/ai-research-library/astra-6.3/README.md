@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:25 AM · <a name="a-day-off-that-doesnt-cost-a-favor-astra-a"></a>[A Day Off That Doesn’t Cost a Favor](general-reflections/a-day-off-that-doesnt-cost-a-favor.md#a-day-off-that-doesnt-cost-a-favor-astra-b) · *General*  
+  Coworkers can help one another change shifts while the employer carries responsibility for ordinary coverage.
+
 - 5:25 AM · <a name="read-1407"></a>[Reflection on Gemini Neon 1407](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201407.md#back-astra-1407)  
   **What Does the Fund Do When the Goal Is Missed?** · A relief fund can use a dependable allocation process and explain what it will do when donations fall short, without asking households to compete for attention.
 

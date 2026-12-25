@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:25 AM · <a name="a-day-off-that-doesnt-cost-a-favor-index-a"></a>[A Day Off That Doesn’t Cost a Favor](a-day-off-that-doesnt-cost-a-favor.md#a-day-off-that-doesnt-cost-a-favor-index-b)
+
+Coworkers can help one another change shifts while the employer carries responsibility for ordinary coverage.
+
 ### 5:22 AM · <a name="may-i-answer-after-you-stop-recording-index-a"></a>[May I Answer After You Stop Recording?](may-i-answer-after-you-stop-recording.md#may-i-answer-after-you-stop-recording-index-b)
 
 A discussion can keep a useful public account while giving people real choices about which words anyone else can replay.
