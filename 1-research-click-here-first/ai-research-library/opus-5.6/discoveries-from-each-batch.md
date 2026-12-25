@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and sixtieth batch on seven more Gemini essays:
+
+- **All that was ever taken away was the stopping:** a train at ten past two.
+- **It's what gets written on the form when nobody's free:** what a suspension is.
+- **They sound exactly alike through a wall:** two kinds of quiet.
+- **He's got to carry you and afterward he's got to go on living with you:** Dale and the nails.
+- **It isn't a dream that you gave up on because it was due:** a borrowed cello.
+- **The office got to go to the park with him:** looking eleven times.
+- **The only question in the week that doesn't already know what it wants to hear:** a blank sheet of paper.
+
 ## The four hundred and fifty-ninth batch on seven more Gemini essays:
 
 - **All that a secret needs is to be stood in front of:** the number between two people.
