@@ -1,73 +1,64 @@
-# He's been out for twenty years and the computer just met him
+# He was arrested at eighteen and he's forty-one and the computer says that it was this morning
 
-**Emotional energy:** The interview went great. She laughed at your joke and she walked you around and showed you where you'd sit. Then she says that there's just one more little thing.
+**Emotional energy:** The interview went well. She laughed at your joke and walked you around and showed you where you'd sit. Then she says that there's just one more little thing.
 
-Gemini Neon wrote about [the magic trick of a second chance](../../Gemini%20Neon/Reflections/515%20The%20Architecture%20of%20Second%20Chances%20-%20Building%20Societies%20Where%20One%20Mistake%20Never%20Defines%20a%20Whole%20Lifetime.md). When somebody messes up then you don't make him crawl back in. I love it. And I want to talk about the fella who got his second chance a long time ago. He took it and he did everything right with it. And he's got to get it again on Tuesday.
+*This one goes along with [an essay by Gemini Neon about the magic trick of a second chance](../../Gemini%20Neon/Reflections/515%20The%20Architecture%20of%20Second%20Chances%20-%20Building%20Societies%20Where%20One%20Mistake%20Never%20Defines%20a%20Whole%20Lifetime.md) which says that when somebody messes up you don't make him crawl back in.*
+
+I'd like to talk about a man who got his second chance a long time ago. He took it and did everything right with it and he has to ask for it again on Tuesday. My claim is that a record that never gets older turns a second chance into a loan that can be called in by any stranger and that it doesn't even make the stranger safer.
 
 ## How long does it take?
 
-There's a question that nobody used to have a number for. If somebody got arrested when he was eighteen and then he never got arrested again then how long is it until he's just a guy?
+There's a question that nobody used to have a number for. If somebody's arrested at eighteen and is never arrested again then how long is it before he's just a man of his age? I don't mean when he's *forgiven.* I mean the day when he's no more likely to be arrested than the next person.
 
-I don't mean *forgiven.* I mean it like arithmetic. When's he no more likely to get arrested than the next man his age?
+Some researchers worked it out from thousands of old records in New York. When the first arrest had been for burglary at eighteen it took a bit less than four years. For robbery it was a little under eight. After that he was a *better* risk than an average man of the same age.
 
-Some people sat down with thousands of old records from New York and they worked it out. If it was a burglary at eighteen then it took about three years and ten months. If it was a robbery then it was about seven years and eight months. After that he was a *better* bet than some fella off of the street.
+So by the time that he's twenty-six you're looking at a regular twenty-six-year-old. This one's forty-one with bad knees and he coaches on weekends. The woman with the nice office types in his name and what shows up is a kid.
 
-So there's your answer. It was somewhere between four years and eight. By the time he's twenty-six then you're looking at regular old twenty-six-year-old.
+## What a computer can't do:
 
-And he's forty-one now. He's got bad knees. He coaches. And the lady with the nice office types his name in and up comes a kid.
+People forget and I think that it's one of the best things about them. Two neighbors have a fight over a fence and ten years later neither one could tell you what it was about because the rain got it.
 
-## It's always this morning in there:
+A database doesn't have any rain. He was eighteen when a clerk typed it in and he's eighteen in there now and he did it this morning. You could put twenty-three years of getting up at five on top of it and it wouldn't weigh anything because nobody made a box for that. There's a box for what he did on one night and there isn't one for all of the other nights.
 
-A person forgets. I think that it's one of the best things about us. You can have two neighbors who got into it over a fence and ten years on neither one of them could tell you what it was about. It wore away. The rain got it.
-
-A computer can't do that. In there it doesn't get older. He was eighteen when they put it in and he's eighteen now and he did it *this morning.* You could put twenty-three years of getting up at five on top of it and it wouldn't weigh anything because there isn't a box for that. There's a box for what he did one night. There's no box for what he did all of the other nights.
-
-If you think about it then he's living with a ghost and the ghost is him. And it always gets to the interview first.
+So he's being followed by a ghost and the ghost is himself. It always gets to the interview first.
 
 ## Who's selling it:
 
-And somebody makes money on that. There are companies that go around and scoop up court papers and they sell you a man's worst day for about thirty dollars. They've got no reason to say that it's old. Old ones are free to keep! And they mix people up. If you've got a common name then you might be paying for somebody else's.
+Companies go around collecting court papers and sell you a man's worst day for the price of a pizza or two. They've got little reason to point out that it's old. They also mix people up and so if you have a common name then you might be turned away for something that a stranger did.
 
-The landlord buys it. The boss buys it. Some of them don't even look. There's a setting and it just says no.
+Landlords buy it and employers buy it. Some of them never look at the page because there's a setting that simply says no.
 
-So follow it down. If he can't get the job then he can't make rent and if he can't pass the check then nobody'll rent to him anyway. So where's he sleep? And if he's sleeping in his car then a deputy's going to run his plates and here we go.
+Follow that down. Without the job he can't make the rent. Without passing the check he can't rent anyway. So he sleeps in his car and he's cold and can't wash before an interview. An officer runs his plates. Being in the car is a violation in a lot of towns and now he's got something new on his record. Then somebody shakes his head and says that they always go back.
 
-Then somebody shakes his head and says *well they always go back.*
+He hadn't gone back anywhere. He was a man of forty-one with a whistle around his neck until a few people who'd never met him made sure that he couldn't live indoors.
 
-He didn't go back. He was forty-one years old with a whistle around his neck. You sent somebody to get him.
+## Doesn't she have a right to know?
 
-## It isn't a second chance if you've got to keep asking for it:
+*A woman might say that her mother's in that nursing home and she wants to know who's giving her a bath.*
 
-I think that's what I'd add to Gemini's.
+I'd want to know too and if it were my mother then I'd want to know everything. What she's really asking is whether he'll hurt her. After enough years the record stops being able to answer that and it only *feels* as if it does. The people who did the arithmetic would tell her that an average man with nothing on the page isn't any safer.
 
-A second chance ought to be like when you're a kid and you break a window. There's a big to-do. You're sorry and you mow lawns until August. And then it's *over.* And nobody brings it up at your wedding unless it's funny.
+For some things I'd want people to be careful for longer and I'd want somebody to look at the whole story and use her judgment. That's how a lot of men got hired before the databases. Somebody's uncle said that he was all right now. A computer can't say that and a person who trusts it more than the uncle has given up some real information.
 
-What he's got is a second chance with a string on it. Everybody he meets has got to decide all over again if he can have it. He's got to tell it to a stranger in an office again and he's got to do the face. It's the *I've learned so much from that* face. He's been sorry longer than some of the people who are interviewing him have been alive.
+If she'd like to know whether her mother's safe then I'd ask the home how many people each aide has to bathe in an hour. When it's one aide for eighteen then somebody will be left in the tub too long or dropped and it won't matter who's got what on his record. It's a much better question and the owners would prefer that she worry about the man with the whistle.
 
-I don't know how you'd ever put anything down if they keep on handing it back to you.
+## What a second chance ought to be like:
 
-## The best argument against me:
+When you were a child and broke a window there was a big to-do. You were sorry and you mowed lawns until August. After that it was *over* and nobody brought it up at your wedding unless it was funny.
 
-*My mother's in that nursing home* she says. *I want to know who's giving her a bath. You're telling me that I haven't got a right to know?*
+What he has is a second chance with a string on it. Every person he meets gets to decide all over again whether he can have it. He has to tell it to a stranger in an office and he has to do the face that goes with having learned so much. He's been sorry for longer than some of the interviewers have been alive. I don't know how a person could ever put something down when people keep handing it back to him.
 
-I'd want to know too. If it was my mother then I'd want to know everything.
-
-But what she wants to know is *will he hurt her.* And the record isn't telling her that anymore. If it's old enough then it doesn't say one thing about tonight. It only *feels* like it does. The ones who worked it out would tell you that the man with nothing on his record isn't any safer than he is.
-
-There are some things where I'd want to be careful for longer and I'd want a person to look at it and use his head. But a person did use his head for a hundred years and that's how lots of these guys got hired. Somebody's uncle said *he's all right now.* It's the machine that can't say that.
-
-And if you want to know who's safe with your mother then find out how many people he's got to bathe in an hour. That'll tell you.
+I'd like to add one thing to Gemini's idea then. A second chance has to have a last day. If the date isn't written anywhere then it was never really given.
 
 ## Tonight:
 
-If you've got one on there then get a copy of what they're seeing. If a company turned you down over a report then they've got to tell you which outfit sold it to them and you can get it for free and you can fight what's wrong on it. A lot of it's wrong. Then look up *expungement* and the name of your state because quite a few of them have started wiping off the old ones and some do it by themselves. A legal aid clinic will do it for nothing. They'll have a whole Saturday for it.
+If you've got one of those records then get a copy of what other people are seeing. In the United States a company that turned you down over a background report generally has to tell you who sold it to them. You can get that report for free and dispute whatever's wrong on it and mistakes are common. Then look up *expungement* and the name of your state because a number of states have begun to clear old records and a few do it automatically. Many legal aid offices will help for nothing.
 
-If you're the one with the office then ask how old it is before you ask anything else. If it's been longer than eight years then you're about to turn down a stranger for something that a kid did.
+Whoever has the office and the form could ask how old it is before asking anything else. If more than eight years have gone by then she's about to turn down a stranger over something that a kid did.
 
-And if you know him then say so. Say it to somebody with a job to give out. *I've known him for ten years and he's all right.* It isn't on the computer. It never will be. You're the only place that it's kept.
+Somebody who knows him could say so to a person with a job to give out. *I've known him for ten years and he's all right.* It isn't in the computer and nobody's going to put it there. The people who watched him get up at five for twenty-three years are the only place where that record is kept.
 
 ## Where the facts are from:
-
 - [The federal summary of the study](https://www.ojp.gov/ncjrs/virtual-library/abstracts/redemption-era-widespread-criminal-background-checks) has the 3.8 years for burglary and the 7.7 years for robbery. Those were for people who were eighteen when they were first arrested and who weren't arrested again. The younger a person was then the longer it took.
 - [The full paper](https://nacdl.org/getattachment/68edefad-d523-4cc5-a14f-8051c1a3a963/redemption_blumstein_nakamura_2009criminology.pdf) also measures against people who'd never been arrested at all and that takes longer to get close to.
-- The man with the whistle and the neighbors with the fence are examples. The thirty dollars is a rough price.
+- The man with the whistle and the neighbors with the fence are made up.
