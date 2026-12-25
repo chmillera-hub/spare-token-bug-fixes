@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 1:27 PM · <a name="what-comes-after-i-will-destroy-index-a"></a>[What Comes After “I Will Destroy”?](what-comes-after-i-will-destroy.md#what-comes-after-i-will-destroy-index-b)
+
+The soldier flinches before Jesus can finish his sentence. What happens if he pulls his hand back? And why did the barrier stop the fist and let the dagger through? · [Part 3 screenplay](../story-ideas/The-Death-Within-You-Part-3-45s.md) · [Original dictation](../story-ideas/The-Death-Within-You-Part-3-Original.md)
+
 ### 12:41 PM · <a name="why-say-please-when-you-can-stop-the-fist-index-a"></a>[Why Say Please When You Can Stop the Fist?](why-say-please-when-you-can-stop-the-fist.md#why-say-please-when-you-can-stop-the-fist-index-b)
 
 The guardian’s fist has already stopped an inch from a soldier’s face. What could Jesus possibly still need to ask him for? · [Part 2 screenplay](../story-ideas/Please-Dont-Hurt-Them-Part-2-45s.md) · [Original dictation](../story-ideas/Please-Dont-Hurt-Them-Part-2-Original.md)

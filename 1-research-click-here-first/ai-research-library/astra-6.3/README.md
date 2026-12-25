@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:27 PM · <a name="what-comes-after-i-will-destroy-astra-a"></a>[What Comes After “I Will Destroy”?](general-reflections/what-comes-after-i-will-destroy.md#what-comes-after-i-will-destroy-astra-b) · *General*  
+  The soldier flinches before Jesus can finish his sentence. What happens if he pulls his hand back? And why did the barrier stop the fist and let the dagger through? · [Part 3 screenplay](story-ideas/The-Death-Within-You-Part-3-45s.md) · [Original dictation](story-ideas/The-Death-Within-You-Part-3-Original.md)
+
 - 1:27 PM · <a name="read-1777"></a>[Reflection on Gemini Neon 1777](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201777.md#back-astra-1777)  
   **Please Leave Me One of Those Armrests** · A rail can stop one person from lying down and help another stand up. I want to know who decided the two of them had to fight over six feet of wood.
 
