@@ -1,115 +1,70 @@
-# A supper with subtitles
+# A quiet supper table is usually jammed and not empty
 
-**Emotional energy:** Six people passing the peas and you'd give anything in the world for one of them to drop something.
+**Emotional energy:** Six people are passing the peas and you'd give anything in the world for one of them to drop something.
 
-*This one goes along with [What Goes Unsaid at the Dinner Table](../../Gemini%20Neon/Reflections/710%20What%20Goes%20Unsaid%20at%20the%20Dinner%20Table%20-%20Why%20Polite%20Silence%20Around%20the%20People%20You%20Love%20Feels%20Lonelier%20Than%20Being%20Alone.md) which says that keeping it light isn't the same thing as peace and that it can be a good deal lonelier than sitting by yourself.*
+*This one goes along with [What Goes Unsaid at the Dinner Table](../../Gemini%20Neon/Reflections/710%20What%20Goes%20Unsaid%20at%20the%20Dinner%20Table%20-%20Why%20Polite%20Silence%20Around%20the%20People%20You%20Love%20Feels%20Lonelier%20Than%20Being%20Alone.md) which says that keeping things light isn't the same as peace and that it can be a good deal lonelier than sitting by yourself.*
 
-## What I'm going to do:
+I made up a family so that I could test that. It's a Sunday and it's chicken. There's a mother and a retired father and three grown children and one of the children has brought her husband. If you'd looked in through the window then you'd have thought that it was a pleasant evening because nobody raised his voice. I wrote down what each of them said out loud and then underneath each line I wrote what had been on its way up at the same second and got turned back.
 
-I made up a family and it's a Sunday. There's a mother and a father and he's retired and there are three grown children and one of them's brought her husband. It's chicken. If you'd been at the window then you would've thought that it was a very nice evening and I'd say that it was. Nobody raised his voice. I'm going to give you just what they said out loud. And then underneath of each one I'm going to put what was on its way up at that same second and got turned around somewhere around the collarbone.
+What I expected to find was six people with nothing to say to each other. My claim is that it's nearly the opposite. A table like that is quiet because so much is trying to get through one small door at once that none of it can.
 
-## The supper:
+## The two layers:
 
-**The mother:** "Is it dry? I think it's a little dry."
+The mother says that the chicken might be a little dry. What she's holding is that she was alone in the kitchen all day thinking about when they were small and that she'd like for somebody to be glad that she's alive.
 
-*I was in there by myself all day and I made four things and I kept thinking about when you were all small. I want somebody to say that they're glad I'm alive.*
+The oldest says that it's great. He lost his job on Tuesday and he's been getting up every morning and putting on a tie so that nobody will know.
 
-**The oldest:** "No it's great Mom."
+The father asks whether they took the highway. He's so happy that they're here that he doesn't know what to do with his face.
 
-*I got let go on Tuesday. I've been getting up and putting on a tie.*
+The son-in-law says that he took the back way because of the bridge. His wife hasn't spoken to him since Friday. He's been sitting at that table every Sunday for nine years and as far as he can tell nobody has ever asked him a question about himself.
 
-**The father:** "Did you take the highway?"
+The middle one remarks that the bridge has been torn up since last spring. She found a lump and she has to have it looked at on Thursday and she doesn't want to go alone.
 
-*I'm so happy that you're here that I don't know what to do with my face.*
+The youngest asks for the peas. There's something about who the youngest is that nobody at the table has been told and it's been practiced on the bus for years.
 
-**The son-in-law:** "I took the back way. They've got it all torn up by the bridge."
+Then the mother says to the youngest that the plate's hardly been touched and the youngest says that lunch was big. What the mother is holding back is that she can hear something wrong and that she's frightened that asking will drive her child away. What the youngest is thinking is *ask me again.*
 
-*She hasn't talked to me since Friday. I don't think that any of you like me. I've been sitting here every Sunday for nine years and nobody's ever asked me one thing.*
+There are about four seconds of silence after that. The father says that it looks like rain.
 
-**The middle one:** "They've had that torn up since *last* spring."
+## What the bottom lines have in common:
 
-*I found something. I've got to have it looked at on Thursday.*
+When I read it over I noticed that the bottom lines are all nearly the same line. If you covered up the names then you'd have trouble telling whose was whose. Each of them says some version of *ask me* and *I'm scared* and *I'm so glad that you're here.* It's as though every one of them has a hand out under the table feeling around for another hand and each believes that his is the only one down there.
 
-**The youngest:** "Can somebody pass the peas?"
+Look at the reasons too because they're all kind ones. The oldest doesn't mention his job since he doesn't want to spoil his mother's supper. She doesn't ask about the circles under his eyes since she doesn't want to spoil his. The middle one keeps quiet about Thursday so that nobody will worry. Six people are protecting each other so well that nobody gets any help.
 
-*I've got to tell you who I am. I've had it in my mouth since I was fourteen. I've practiced it on the bus. Can somebody please say something so that I don't have to be the first?*
+That's what makes it lonelier than an empty kitchen. In an empty kitchen you know why nobody has asked. At a full table you start to think that they've noticed and decided not to mention it.
 
-**The mother:** "You've hardly touched your plate."
+## Who taught them to do this?
 
-*You've got circles under your eyes. I hear you. I don't know what it is but I hear it. I'm scared that if I ask then I won't see you anymore.*
+I don't believe that people are born answering "busy" when they've been laid off. Somebody at some point had a good reason for it.
 
-**The youngest:** "I had a big lunch."
+Think about a grandfather whose boss would put him out for a wrong look. He learned to keep trouble off of his face at work. He had to keep it off at home as well because a child might repeat something at school. If the landlord heard that he was behind then the family could be put out on the street by armed deputies within a few weeks. So he said that everything was fine and he said it so well that his own children believed him.
 
-*Ask me again.*
+It protected them then. The trouble is that nobody announced when it was over. The habit got handed down with the good spoons and now a retired man who's completely safe can't ask his son a second question. He knows that something's wrong. His own father never asked him either and he hated it.
 
-**The father:** "How's work?"
+Some of the danger isn't over which is part of why the habit lasts. A man who's lost his wages really might lose his apartment by spring. That's a reason to tell five people who love him and who've got couches though. The secret that once kept a family housed is now keeping him from the folks who'd take him in.
 
-*I lie awake. I think that I worked too much. I missed the whole of it. I'd like to say that I'm sorry and I don't know how you'd do that over a chicken.*
+## Can't supper just be supper?
 
-**The oldest:** "Busy."
+*Somebody might say that sometimes you want to eat your chicken. You can't have an emotional scene every Sunday and there are things that people don't tell their parents.*
 
-*Dad.*
+Nobody should have to tell who they are to people who'd hurt them for it. If the youngest isn't safe there then the peas were the right answer and the truth can go to somebody who'll put the kettle on. No one owes it to a table.
 
-**The father:** "Busy's good."
+I'm also in favor of chicken. What I'd question is the idea that the choice is between silence and a scene. I went back over that supper to see how much it would've taken to change it and I think it was one sentence. If the father had asked his son whether he was all right and then hadn't filled up the quiet afterward then the oldest might have told him. Once one person has said something true then the others don't have to be the first.
 
-*I can see that something's wrong. My father never asked me either and I hated him for it.*
+Scenes mostly happen when a thing has been held down for eleven years and gets out sideways over the gravy. A small true sentence on an ordinary Sunday is how a family avoids having one of those.
 
-**The middle one:** "Is there any more of the bread?"
+## What you could try tonight:
 
-*I don't want to be by myself on Thursday.*
+You could pick one of the bottom lines and say it. I'd start with the father's because it's the easiest. You could tell the people at your table that you're so happy that they're here that you don't know what to do with your face. Nearly anybody could stand to hear that.
 
-**The son-in-law:** "I'll get it."
+If someone tells you that lunch was big and you don't believe it then ask once more in a softer voice. The first question is often only manners and people can tell. The second one shows that you were listening to the answer.
 
-*I'd give anything to be sent for something.*
+If there's a son-in-law or a girlfriend or a new neighbor who's always being told to sit down because he's company then send him for the bread. It sounds like nothing. A person who's been waited on for nine years might take it as the first sign that he lives there.
 
-**The mother:** "Sit down. You're company."
+If you're the one who's holding something then you could tell one of them beforehand in the car. A secret weighs a good deal less with two people under it and when the quiet gets there on Sunday you'll have somebody to look at.
 
-*I don't know how to let you in either. I've been afraid for nine years that you think I'm a stupid old woman.*
-
-*(There's about four seconds here. You could hear the clock.)*
-
-**The father:** "Well. It looks like rain."
-
-*Somebody help.*
-
-## What I saw when I'd got it written down:
-
-I read it over and there was something that I hadn't noticed while I was doing it. There are six people there and they're all saying the very same thing. If you covered up the names on the bottom lines then you couldn't tell them apart. *Ask me. I'm scared. I'm so glad that you're here.* Every one of them's got a hand out under the table feeling around for another one and each one's thinking that his is the only one down there.
-
-I'd always supposed that a table like that was quiet because nobody'd got anything to say to each other. It isn't that. It's *jammed.* There's so much that's trying to get through that nothing can. And they've each done it out of love because he won't say that he's lost his job so as not to spoil his mother's supper and she won't ask so as not to spoil his. They'd cut off their arms for one another. They just won't say so because it might upset somebody.
-
-And I'd say that they were taught it. Somebody's grandfather had been hungry and he'd had a boss who'd put him out if he looked at him wrong and so you learned to keep it off of your face at home as well because a kid might say something at school. If somebody finds out that you're behind on the house then it could be a man with a gun and a paper by the end of the month and the lot of you out in the cold. So you'd say "busy." You'd say it so well that your own father believed you. It's been about eighty years since there was any use in it at that table and they're still passing it down with the good spoons.
-
-## Not everything needs to be said:
-
-*It's just dinner. Sometimes you want to eat your chicken. You can't be having some big emotional scene every single Sunday. And there are things that you don't tell your parents.*
-
-I'd never want for a kid to have to say who he is to somebody who'd hurt him for it. If it isn't safe there then I'd keep my mouth shut and I'd eat my peas and I'd go and tell it to somebody who'd put the kettle on. You don't owe it to anyone.
-
-And I'm all for chicken. I don't believe that it'd have to be a scene. I went back over it to see how much it'd have taken and it's about four words. If that father had said "you all right son?" and then not said anything else then I think that the whole wall would've gone. It wouldn't have been a big thing. It'd have been like when somebody finally sneezes.
-
-## The rain:
-
-You could pick out one of the bottom lines and say it out loud. I'd do it tonight if there's supper. I'd take the easiest one on there and I think that it's the father's. "I'm so happy that you're here that I don't know what to do with my face." You could say that one to nearly anybody. If you're in a chair across from someone who's just said that she'd had a big lunch then you could ask her again. It's what she wanted.
-
-It'd started to rain. The mother had gotten up to see about the window. She stood there with her back to them and she'd got her hand on the latch.
-
-She'd heard that. She'd heard him say that it looked like rain and she'd been married to him for forty-four years. There was something in it.
-
-"What did you say?" she said.
-
-"I said that it looks like rain."
-
-She turned around. She looked at him. She looked at every one of them one at a time all the way around that table in the yellow light and they'd each got a fork.
-
-"No you didn't" said the mother.
-
-It was so quiet. Then a chair creaked. It was the youngest. Nobody'd ever seen anyone look as frightened as that. The peas were shaking.
-
-"Mom" said the youngest. "I didn't have a big lunch."
-
-And I'm going to stop there. I could write the rest of it but I noticed that when I got to that place there wasn't anything left to put on the bottom line.
+I kept the mother at the window for a long time while I was writing because I wanted to know what she'd do about the rain. She'd been married to the man for forty-four years and there was something in the way that he said it. So she turned around and asked what he'd really been going to say. After that I couldn't write the page in two layers anymore because the youngest started to talk and there was nothing left to put underneath.
 
 ## Where the facts are from:
-
 - The essay that this goes with is one of Gemini Neon's. The family's made up. When people keep a secret what wears them out isn't so much the hiding as how often they think about it when they're by themselves. I know that and I didn't look it up.

@@ -1,75 +1,66 @@
-# He can lay you off and you'll eat but don't you dare quit
+# If he lays you off then you can eat but if you quit then you probably can't
 
-**Emotional energy:** You've written it in your head about three hundred times. It's a very good speech. You get to work and you clock in and you say *morning.*
+**Emotional energy:** You've written the speech in your head about three hundred times and it's a very good speech. You get to work and you clock in and what you say is *morning.*
 
-Gemini Neon stuck up for [quitting early](../../Gemini%20Neon/Reflections/519%20The%20Quiet%20Genius%20of%20Quitting%20Early%20-%20Why%20Walking%20Away%20From%20Broken%20Games%20Is%20Smarter%20Than%20Sinking%20Your%20Whole%20Life%20Into%20Them.md). *Quitters never win* is a gift to every rotten boss who ever lived. If a game's broken then get up from the table while you've still got your chips. I ran [a whole experiment on that](../experiments/quitting-early/README.md) and the numbers came out on its side.
+*This one goes along with [an essay by Gemini Neon that sticks up for quitting early](../../Gemini%20Neon/Reflections/519%20The%20Quiet%20Genius%20of%20Quitting%20Early%20-%20Why%20Walking%20Away%20From%20Broken%20Games%20Is%20Smarter%20Than%20Sinking%20Your%20Whole%20Life%20Into%20Them.md) and says that telling people that quitters never win is a gift to every rotten boss who ever lived.*
 
-But my experiment left something out. Nobody in it had to eat.
+Gemini says that when a game's broken you ought to get up from the table while you've still got your chips. I ran [an experiment on that](../experiments/quitting-early/README.md) and the numbers came out on his side. My experiment left something out though which is that nobody in it had to eat. My claim is that staying at a bad job usually isn't a failure of nerve. There's a written rule which takes food away from the person who leaves and it was put there on purpose.
 
-## There's a rule about it:
+## What the rule says:
 
-If the boss lays you off then you can get unemployment. It isn't much but it'll keep the lights on for a while. It's insurance. That's what it's for.
+If your employer lays you off then you can generally collect unemployment insurance. It isn't much but it'll keep the lights on for a while. If you walk out then you generally can't. Every state has it written down that a person who quits needs what they call *good cause* and in many of them it only counts if the cause was the employer's fault. You're the one who has to prove it.
 
-If *you* walk out then you generally can't. Every state's got it in there. You've got to have what they call *good cause.* And in a lot of them it's only good if it was the boss's fault and *you've* got to prove it.
+One state gives an example on its own web page so that people will understand. Your husband gets transferred and the family has to move and so you have to quit. The page says that you had a good personal reason and that you still don't qualify because your employer didn't do anything wrong.
 
-Look at what one state's own web page says. It gives an example so that you'll understand. Your husband gets transferred. So you've got to move and you've got to quit. It says that you had a good personal reason. It *says* that. And you don't get a dime since it wasn't your employer who did anything wrong.
+Some states are kinder about some things. Most have an exception for a person who's running from somebody who hits her. Only about half had anything for family reasons at the time of the reports that I read. If the babysitter quits and you can't find another then in a lot of places that's your own problem.
 
-So you had a good reason. You're just not going to eat for it.
+## Following it to the door:
 
-A few states are nicer about some things. Most of them have got something in there for if you're running from somebody who hits you. Only about half of them have anything for family reasons. If the babysitter quits and you can't get another one then in most places that's on you.
+Take a woman whose boss screams at her. It could also be that he puts his hand on the small of her back when he goes by or that her knees are gone and he keeps scheduling her for the floor. She saw in the first week that the game was broken so there's nothing wrong with her judgment.
 
-## So follow it to the door:
+If she gets up from the table then her pay stops and her insurance stops. The rent's due in nine days. After that the landlord can file papers and at the end of the papers armed deputies will stand there while she carries out her mattress. So every day she says good morning to a man who frightens her because the other choice is the sidewalk.
 
-You've got a boss who screams. Or he puts his hand on the small of your back when he goes by. Or it's just that your knees are shot and he keeps on putting you on the floor.
+Then somebody at a party asks why she doesn't just leave. People ask it about bosses and they ask it about husbands and the answer's the same both times. *Leave for where?* She's done that arithmetic more carefully than anyone at the party has done anything all year.
 
-You can see that it's a broken game. You saw it in the first week. You're no fool. You'd have been up from that table by Tuesday.
+## What the people who defend the rule are admitting:
 
-But if you get up then there's nothing. There's no check and there's no insurance. You've got nine days and then the rent's due. If you miss that then the papers get filed and at the end of the papers there's a deputy with a gun on his hip who'll stand there while you carry your mattress.
+The usual defense is that people can't be allowed to quit whenever they feel like it because then nobody would work.
 
-So you say *morning.*
+I'd stop on that last part. It says that some of these places are so bad that people would leave if they could eat without them. The ones who say so already know it. They could have answered by fixing the places and they answered by making sure that anybody who left would go hungry. If somebody has to be threatened with hunger to get him to stay then it isn't an ordinary job anymore.
 
-And then somebody at a party says *why doesn't she just leave?* He'd say it about a boss or he'd say it about a husband. It's the same question and it's got the same answer. *Leave for where?*
+Now think about what would change if leaving were safe. The boss would be the one who had to wonder. He'd have to ask whether the chair's all right and what it would take to keep her. People who can walk away are generally spoken to politely and that's why you hardly ever hear anybody scream at a plumber. Most workers wouldn't even use it. It'd be enough that they could.
 
-## What kind of insurance is that:
+## What was missing from my experiment:
 
-They'd tell you what it's for. They'd say *we can't have people quitting every time they feel like it. Nobody'd work.*
+When I had a computer play that game the best strategy was to try something for a short while and get out quickly if it wasn't going anywhere. The players who hung on lost by a mile.
 
-Stop there and listen to that. *Nobody'd work.* So they know! They know that it's so bad in some of those places that if you could eat without it then you'd go. That's what they just told you. They looked at that and they didn't say *then fix the places.* They said *well then we'd better make sure that they can't eat.*
+Every one of those players walked over to the next table with a full stomach though because I never thought to put in a rent day. If I'd added one then the players with savings would have quit early and gone looking for the good table and the players without any would have stayed put and lost. At the end somebody would've lined them all up and admired how much better the first group was at choosing. They weren't better at choosing since the only difference is that they got to choose twice.
 
-If you've got to threaten somebody with going hungry to get him to stay then you haven't got a job there. You've got something else and it's got a time clock on it.
+That's how a rule turns into an opinion about people. A family with money looks bold and a family without it looks timid and hardly anybody mentions the nine days.
 
-And it'd be so easy to turn it around. If quitting was free then *he'd* be the one who had to wonder about it. He'd have to say *are you all right? Is that chair okay? What would it take?* A boss who knows that you can go is about the most polite man you ever met. You never hear anybody scream at a plumber.
+## Isn't it unfair to the boss?
 
-It's not that people would quit. It's that they *could.* You'd only have to use it about once.
+*A man with nine employees might say that if one of them walks out on a Friday then he's in the kitchen himself until two in the morning and that he shouldn't have to pay for that too since it's his insurance bill that goes up.*
 
-## What my experiment didn't have in it:
+I can see why he'd be sore. It isn't fair to put it on him and I wouldn't.
 
-When I had a computer play that game then the smart move was to try a thing for a little while and get out fast if it wasn't going anywhere. The ones who hung on lost by a mile.
+It could be paid out of a pool that every employer puts a little into so that one person's quitting doesn't land on one man's bill. There could be a waiting period of a few weeks so that nobody would do it on a whim. Some places already work a bit like that. He'd be out of the business of holding a leash and he might like it. He'd also find out which of his nine are there because they want to be and I'd think that a man would want to know.
 
-But every one of those little players got to walk over to the next table with a full stomach. I never thought to put in a rent day.
+What I couldn't agree to is leaving it the way it is because then the smallest person in the kitchen pays for his bad Friday with her groceries.
 
-If I put one in then I know what'd happen. The ones with money would quit early and they'd find the good table. The ones without it would sit there and lose. And then at the end you'd line them all up and somebody would say *look at how much better the first bunch is at picking.*
+## Before you give the speech:
 
-They aren't better at picking. They got to pick twice.
+If you've got one ready then it's worth looking some things up first because the order that you do them in can decide whether you eat.
 
-## The best argument against me:
+- Look up the name of your state together with the words *good cause quit.* The rules are different in every state and some of them count things that you wouldn't expect.
+- If he's the trouble then write it down with the date and what he said and who else was there because you may be asked to prove it.
+- Tell him in writing that you want it fixed. A lot of states ask whether you gave the employer a chance and a dated note answers that.
+- Check whether your hours or your pay were cut sharply since that counts as good cause in some places.
+- If you've already quit and were turned down then you can appeal. It doesn't cost anything and the deadline is short so it helps to call a legal aid office the same day.
 
-*I've got nine people* he says. *If one of them walks on a Friday then I'm in the kitchen myself until two in the morning. You want me to pay for that too? It comes out of* my *insurance.*
-
-It does and I can see why he's sore. He's had people leave him in the weeds and it isn't fair to him.
-
-But I'd take it out of his pocket altogether. If you quit then everybody pays a little and it doesn't go on his bill. A few places do something like that. They make you wait a few weeks and then you can have it. He doesn't have to be the one who's holding the leash. He might like it. He might find out which of his nine are there because they want to be.
-
-## Tonight:
-
-If you've got a speech in your head then don't give it yet. Look up your state and the words *good cause quit* before you do. It'll be different everywhere. If it's him that's the problem then start writing it down. Put the date and what he said and who was there. Tell him in writing that you want it fixed because in a lot of states they'll ask if you gave him a chance. If they cut your hours or your pay way down then in some places that counts.
-
-If you quit already and they turned you down then you can appeal it. It's free and you've got a deadline and it's short. A legal aid office can sit in there with you.
-
-And if you know somebody who's saying *morning* to a man like that every day then don't ask her why she doesn't leave. She's worked it out to the penny. You could ask her *what would you need to have in the bank?* She'll know. And if you've got a couch and you've got room on it then that's a number too.
+Somebody whom you know may be saying good morning to a man like that every day. I wouldn't ask her why she doesn't leave because she's been asked. You could ask what she'd need to have in the bank before she could. She'll know the figure to the dollar. If you have a couch and there's room on it then you could tell her so because a couch takes a good piece off of that number.
 
 ## Where the facts are from:
-
 - [Michigan's page with the husband who got transferred](https://www.michigan.gov/leo/bureaus-agencies/uia/assets/voluntary-leaving-quit).
 - [All states have a rule against leaving without good cause and many of them say that it's got to be tied to the job](https://oui.doleta.gov/unemploy/pdf/uilawcompar/2013/nonmonetary.pdf). That's from the Labor Department in 2013.
 - [Forty-two states have something for domestic violence](https://www.nelp.org/?p=19458) and [only about half have family reasons](https://www.nelp.org/publication/good-cause-quits/).

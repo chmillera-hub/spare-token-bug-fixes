@@ -1,57 +1,56 @@
-# The lawyer and the stomach
+# Your stomach should get to testify but it shouldn't get to decide
 
-**Emotional energy:** Her name lit up on your phone and you said "oh good!" out loud to an empty car and there was something under your ribs that'd already rolled up in a ball.
+**Emotional energy:** Her name lit up on your phone and you said "oh good" out loud to an empty car. Something under your ribs had already rolled itself up into a ball.
 
-*This one goes along with [Body Sensations and Unspoken Truth](../../Gemini%20Neon/Reflections/870%20Body%20Sensations%20and%20Unspoken%20Truth%20-%20Why%20Your%20Tight%20Chest%20Knows%20Something%20Is%20Wrong%20Long%20Before%20Your%20Mouth%20Admits%20It.md) which says that your mind can argue you into nearly anything in ten minutes and that all of that time your jaw hasn't believed a word of it.*
+*This one goes along with [Body Sensations and Unspoken Truth](../../Gemini%20Neon/Reflections/870%20Body%20Sensations%20and%20Unspoken%20Truth%20-%20Why%20Your%20Tight%20Chest%20Knows%20Something%20Is%20Wrong%20Long%20Before%20Your%20Mouth%20Admits%20It.md) which says that your mind can argue you into nearly anything in ten minutes and that your jaw hasn't believed a word of it for any of that time.*
 
-There are two of them in there. One's a lawyer. He's very quick and he's got a nice voice and he can take either side. You'd say "should I sign this?" and he's on his feet. *Well there are a number of factors. It's not a perfect lease. But the market being what it is and one could argue that the clause on page nine...* You'll be nodding. He's so *good.*
+I think of it as two people who sit at the same table inside of you. One of them's a lawyer. He's quick and he has a pleasant voice and he can take either side. If you ask whether to sign a lease then he's on his feet with a number of factors to consider. The other one's a stomach and she hasn't got any words at all. She sits at the far end with her arms wrapped around herself and shakes her head.
 
-The other one's a stomach. She's got no words at all. She's sitting there at the end of the table with her arms wrapped around herself and she's shaking her head.
-
-And what I've noticed is that nearly everyone's been taught to only talk to him.
+Nearly everybody has been taught to talk only to him. My claim is that she ought to be heard every time and that she shouldn't ever be handed the wheel. Both halves of that matter since people get badly hurt by ignoring her and other people get badly hurt by obeying her.
 
 ## What she's got to go on:
 
-You'd think that she's just nervous. But consider what she's doing. She's been watching the entire time that he's been talking. He's looking at the paper and she's looking at the *man.* She saw that his smile got there a bit late. She noticed that he'd said "honestly" three times. It's the same smell as the office where that other thing happened. She's got every room that you've ever been in filed away back there with a tag on it that says *okay* or *get out* and she went through forty thousand of them in the time that it took for you to say hello.
+People treat a feeling like that as nerves. Consider what she's been doing though. While the lawyer was reading page nine she was watching the man across the desk. She noticed that his smile got there a little late and that he'd said "trust me" three times. The room smells like an office where something bad happened to you once. She has an enormous pile of old rooms to compare this one with and she went through them before you'd finished saying hello.
 
-She can't tell you any of it. If you ask her why then she hasn't got a why. She's only got the one way to say anything and it's to grab hold of something and squeeze. So she'll squeeze your throat or she'll sit on your chest. When you don't listen she'll do your back. There's a woman I read about whose neck would go out every single Sunday for four years and she'd tried three kinds of pillow.
+She can't tell you any of that. If you ask her for a reason then she hasn't got one because she isn't the part of you that does reasons. She has one way of speaking which is to take hold of something and squeeze. She'll squeeze your throat or she'll sit on your chest and if you go on not listening for long enough then she may start on your neck or your back.
 
-It was the job. She quit it and she can turn her head all the way around like an owl.
+So a knot in your stomach is a conclusion that's arrived without its paperwork. That doesn't make it right. It does make it evidence and a person who throws out evidence because it's badly dressed isn't being logical.
 
 ## Why the lawyer always gets the floor:
 
-He can be written down. That's most of it. You go to a meeting and say "I've got a bad feeling about this" and somebody's going to want to know what it's *based* on. You haven't got it with you. You'd have to bring a chart. So people learn to leave her at home.
+The main reason is that he can be written down. If you go to a meeting and say that you've got a bad feeling then somebody will ask what it's based on and you didn't bring a chart. After a few of those people learn to leave her at home.
 
-It starts early. A little girl won't kiss her uncle. She's gone all stiff. "Don't be silly" somebody says. "Go on. You'll hurt his feelings." What she's just been told is that when everything in her's saying *no* then she's to walk right on past it with her face up. She's going to be very good at that by the time that she's twenty.
+It starts a long time before meetings. A little girl won't kiss her uncle and she's gone stiff all over. She's told not to be silly and that she'll hurt his feelings. What she's learned is that when everything in her says no then she's supposed to walk right past it with her face up. By twenty she'll be extremely good at that and there'll be a car and a man who's told her the same thing in the same tone.
 
-And I'd say that there's a good deal of business that depends on it. If everybody'd stop at the exact second that her stomach turned over then there are leases that'd never get signed. There'd be a lot of empty chairs on a Monday. Nobody'd be on page three of a forty page agreement. It's a great convenience to have a customer who thinks that feeling sick is a matter of not getting enough fiber.
+There's also money in it. If everybody stopped at the second when their stomach turned over then a lot of leases with a trap on page nine wouldn't get signed. When one does get signed the tenant finds out later that the landlord can add fees whenever he likes and that she'll be put out by armed deputies if she can't pay them. The man who wrote page nine is better off with a customer who thinks that feeling sick means that she ate lunch too fast.
 
-So they'll sell you something to settle her down. It's very often pink.
+## Isn't the body wrong all the time?
 
-*The body gets it wrong all the time though. I've felt terrified before job interviews that turned out great. People's gut feelings about strangers can just be prejudice. You can't treat every stomachache as wisdom.*
+*Somebody might say that he's felt terrified before interviews that turned out beautifully and that people's gut feelings about strangers can simply be prejudice.*
 
-I'd say so as well and I think it's the most important thing on this page. She's only got what's in the files. If somebody put it into her when you were three that people who look a certain way are dangerous then she's going to squeeze when one of them gets on the elevator and she'll be *wrong* and somebody could get hurt over it. She doesn't know where she got it. She's never once checked a source.
+That's true and I'd call it the reason for the second half of my claim. She only knows what's in the files. If somebody taught you at three that people who look a certain way are dangerous then she'll squeeze when one of them steps onto the elevator. She'll be wrong and she won't know it because she's never once checked where a thing was learned. People have been killed over a squeeze like that. Somebody called the police about a man who was standing on his own porch.
 
-And she can't tell *new* from *bad.* You'd feel nearly the same in there before you jumped off of a cliff as before you told somebody that you loved her.
+She also can't tell what's new from what's bad. You'd feel much the same just before jumping off of a cliff as you would just before telling somebody that you love her.
 
-So I wouldn't let her drive. I'd let her *testify.* She gets to say that something's up and he's got to stop talking until you find out what. "I'm squeezed. Is this one of the ones where I'm scared since it matters? Or is it one where I'd like to be out of here?" There's a way that I've read about that seems to help and it's to picture that it's all over with and it went well. If you feel your chest let go and you're *glad* then you were scared and it's a yes. If you picture it going just right and you've got the job and the knot's sitting there bigger than ever then she's telling you about the job.
+So she's a witness and not a judge. She gets to say that something's up and then the lawyer has to stop talking until you've found out what it is. A witness gets questions and there are three that seem to me to be worth asking.
 
-With the fellow in the elevator you'd say "I got that from Uncle Pete" and you'd tell him good morning.
+The first is where you've felt it before. If the answer is an uncle who used to say ugly things about the neighbors then you've found an old recording and you can tell the man in the elevator good morning.
 
-## Getting the two of them to talk:
+The second is whether it's fear of losing or fear of having. Picture that the thing is finished and that it went well. If your chest lets go and you're glad then you were frightened because it matters and that usually points toward yes. If you picture getting the job and the knot is bigger than ever then she's telling you about the job.
 
-You could just ask her a few times a day. It's a strange thing to do if you've never done it. Stop at a red light. *What's my jaw doing? Where are my shoulders?* You'll find out that you've been holding up something that isn't there. Let it down and see what you'd been bracing for.
+The third is whether it repeats. A single bad morning could be anything. If the same name on your phone makes you curl up four times out of four then that's a steady witness.
 
-When a name makes you curl up then I'd write it on the back of an envelope and not do anything about it. Then see if it does it again on Thursday. You needn't take it to court. If it's four out of four then that's a pretty good witness.
+## Letting the two of them talk:
 
-You don't have to tell somebody your reasons either. "I don't feel right about it so I'm going to say no." The lawyer'll want to die. He's got nine more pages. You could tell him to sit. Anybody who's any good will say "all right" and if somebody starts in on you to prove it then you'll notice that she's got hold of your throat again.
+Asking gets easier if you do it when nothing's at stake. You could stop at a red light and notice what your jaw is doing and where your shoulders are. Many people find that they're holding up something which isn't there.
 
-If you've got a kid who won't kiss her uncle then I'd say "you don't have to. Do you want to wave?" It'd be about the best thing that you ever did for her. She's going to be nineteen in a car with somebody someday and there'll be a squeeze.
+You don't owe anybody the paperwork either. You can say that you don't feel right about it and so you're going to say no. The lawyer will be embarrassed because he has nine more pages. A decent person across the desk will say all right. If he starts pressing you to prove it then you've learned something about him that wasn't on any of the pages.
 
-And if it's your *chest* and it goes down your arm or your jaw or you can't get your breath and it's not like anything that you've ever had then I don't care what it's trying to tell you about your marriage. You call an ambulance. She does that as well.
+If a child doesn't want to kiss somebody then you could tell her that she doesn't have to and ask whether she'd like to wave. That takes about four seconds and it teaches her that a no is allowed to be the end of the conversation. She may need that at nineteen more than anything else that you ever gave her.
 
-It's quiet in there right now. He's stopped to look for something in his notes. You've got the pen in your hand and the paper's in front of you and there's a man across the desk who's smiling and looking at his watch. You put your hand down flat on the front of your shirt. "Okay" you say. You aren't talking to him. "What?"
+There's one time when you shouldn't hold a hearing at all. If your chest hurts and the pain goes into your arm or your jaw or if you can't get your breath and it isn't like anything that you've had before then call an ambulance. She does that job as well and she isn't talking about your marriage.
+
+The next time that somebody slides a paper across a desk to you there'll be a short quiet while the lawyer looks for something in his notes. You could put your hand on the front of your shirt during that quiet and ask her what she's got. It'll cost you half a minute and a man who can't spare you half a minute has just testified too.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page and I'm not a doctor. That people's bodies can react to a bad bet before they're able to say why has been found in some well known experiments that are argued about. Chest pain that spreads or trouble breathing ought to be treated as an emergency.
