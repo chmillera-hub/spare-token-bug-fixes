@@ -8,6 +8,7 @@ This folder keeps story ideas by the author of this repository in one place so t
 
 ## Ideas waiting to be written:
 
+- [The fist that couldn't land: a 45 second video script](the-fist-that-couldnt-land.md) is the next part of the scene where the scary creature lifts the cross. Jesus asks the villagers what they came for and the soldiers laugh at him and the creature throws a fist that stops one inch short. It has a prompt to paste and a deep dive on who the wall was for and the author's own words.
 - [Packers and Bears and Christ on Christmas Day: three 45 second video scripts](christmas-game-three-video-scripts.md) has a lineman who knows the month and still isn't all right and two rival fans with an empty seat between them and a stadium where the microphone gets left on.
 - [Christ and the Declaration of Independence: three 45 second video scripts](christ-and-the-declaration-three-45-second-scripts.md) has Washington reading a line to the man who's holding his horse and Lincoln awake over one word and the two of them walking up to an eviction with Christ.
 - [Washington and Lincoln and Christ: three more 45 second video scripts](declaration-second-set-three-scripts.md) has Washington turning down a crown and Lincoln sitting down next to a man who hasn't had a phone call in a month and a town meeting where everybody gives a woman their two minutes.
