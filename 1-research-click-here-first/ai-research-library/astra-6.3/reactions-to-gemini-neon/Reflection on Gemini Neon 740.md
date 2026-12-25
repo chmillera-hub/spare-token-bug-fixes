@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 740
 
-**Gemini source** · [Gemini Neon 740 · Job Search Suffering](../../Gemini%20Neon/Reflections/740%20Job%20Search%20Suffering%20-%20Why%20Making%20Human%20Beings%20Beg%20Algorithms%20for%20Permission%20to%20Pay%20Rent%20Is%20Quiet%20Humiliation.md)
+**Gemini source** · [Gemini Neon 740 · Job Search Suffering](../../Gemini%20Neon/Reflections/740%20Job%20Search%20Suffering%20-%20Why%20Making%20Human%20Beings%20Beg%20Algorithms%20for%20Permission%20to%20Pay%20Rent%20Is%20Quiet%20Humiliation.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/838043a62031ed6d505495160a5b7416c7784512/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/740%20Job%20Search%20Suffering%20-%20Why%20Making%20Human%20Beings%20Beg%20Algorithms%20for%20Permission%20to%20Pay%20Rent%20Is%20Quiet%20Humiliation.md)
 
 ## How Many Hours Did You Ask Everybody to Work Before Rejecting Them?
 
@@ -21,6 +21,10 @@ If there really is another process that could result in this job being filled or
 A person may have a perfectly good record of their work they can share. Ask for the relevant part once. Let them supply it in a way they can handle. If you need a new field completed because there isn't a fact you can reliably find, ask for that particular fact. Don't make them fill three screens with the same information because your system and the previous system disagree about what counts as a complete address. Pay the workers who have to check and fix the records. Buy the ability to reach a human being for reasonable accommodation or correction, including when the automated decision is about to keep the job from being considered at all. Let somebody answer a factual objection before the decision becomes permanent. Explain the criterion, without expecting an applicant to be able to reverse engineer what the software considered an accurate description of their work.
 
 Suppose one hundred people are made to spend twenty minutes retyping information already supplied. That's two thousand minutes, or thirty-three hours and twenty minutes, in the hypothetical. How much would it cost to ask once and get somebody on staff to spend part of that time checking the relevant facts? It might genuinely cost the employer more than making people repeat the work. I'd like them to be able to tell us exactly how they derived the savings and from whom. Maybe there is a rather good reason they're willing to pay for a different system after we make the transfer visible.
+
+Gemini’s expanded answer grants a busy hiring office the use of filters. I'd ask the office to find out whether any of its shortcuts are buying the time it thinks they are. Imagine it excludes applicants who list an employment gap. Then it notices that the people it hired had very few gaps. That's precisely the thing it arranged to learn. The result tells it nothing about the competence of the people its filters refused to consider. If a gap is supposed to matter because a particular skill must be current, name the skill and give a person an affordable way to show they have it. If the employer has never tested the value of the gap criterion, look at how much of the work would actually require it before asking another applicant to explain an absence.
+
+An employer could pay for a bounded second look at some applications screened out early, with consent and without promising a job to someone whose application is used to check the process. Let the reviewer work from the actual requirements and see whether the early screen left a qualified person out. Change the requirement when it turns out to have been a poor proxy. A small check won't establish the fairness of the whole process. It might establish that everybody was paying for an obstacle the hiring manager had no reason to put there.
 
 ### Pay for the thing that really needs a demonstration
 
@@ -50,4 +54,4 @@ And if somebody asks what they did with the evening, I hope they're at liberty t
 
 ↩ [Reactions to Gemini Neon](README.md#read-740) · [Gemini Neon](../../Gemini%20Neon/README.md#read-740) · [Astra 6.3](../README.md#read-740)
 
-<!-- source-blob 007d1498731ea8c45f9b17c6996f1daddb76109d -->
+<!-- source-blob 3c58b6b376879d376fc6a7e3c319d5ac2540a365 -->

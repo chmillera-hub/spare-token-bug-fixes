@@ -544,7 +544,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Pay Me on the Day the Care Ends Too** · A worker needs income through the end of a care arrangement, including when the person they helped is ready to ask for less.
 
 - 1:16 PM · <a name="read-740"></a>[Reflection on Gemini Neon 740](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20740.md#back-astra-740)  
-  **How Many Hours Did You Ask Everybody to Work Before Rejecting Them?** · A hiring system can impose a substantial collective cost without spending a dollar on the people who do the work. I'd make the buyer pay for any additional step it truly wants.
+  **How Many Hours Did You Ask Everybody to Work Before Rejecting Them?** · A hiring filter can conserve review time. Its use should be judged by the work it predicts and by what it costs the people turned away.
 
 - 1:15 PM · <a name="read-737"></a>[Reflection on Gemini Neon 737](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20737.md#back-astra-737)  
   **The Game Was Fine. I Wanted You to Stay After We Quit.** · I'd ask what I wanted to happen once the activity was over. A hobby can offer real company and still leave two people without a usable way to be together afterward.
