@@ -12,7 +12,7 @@ You know how it goes. The wood's over here and the truck's over there. You could
 
 If you do that then you've got thirty people going back and forth in the mud and getting in each other's way. So somebody says "make a line." You stand about an arm apart. Then nobody walks at all and the wood does and it's a good deal faster. I don't think that anybody ever had to invent it and people have done it with water whenever there was a fire.
 
-But look at what it asks of you. You can't choose who's next to you and you ended up there. On your left there's a man with a sticker on his truck which made you feel sick when you pulled in. He's turning toward you with twelve pounds of oak. If you don't take it then it goes on your foot. So you've got to look at his hands. You're watching for when he's going to let go and he's watching to see that you've got it. For about half of a second you've both got hold of the same thing and he won't drop it until he feels you take the weight.
+But look at what it asks of you. Whoever's running it ought to say in the parking lot before the first log's been lifted that people can stand by whomever they like and that anybody can go home. Most of them won't think twice about it and they'll fill in wherever there's a gap. That's how you ended up where you are. On your left there's a man with a sticker on his truck which made you feel sick when you pulled in. He's turning toward you with twelve pounds of oak. If you don't take it then it goes on your foot. So you've got to look at his hands. You're watching for when he's going to let go and he's watching to see that you've got it. For about half of a second you've both got hold of the same thing and he won't drop it until he feels you take the weight.
 
 Then you turn and do it to a woman from the church and it's nine hundred times in a morning.
 
@@ -43,6 +43,7 @@ She doesn't have to go and I'd never send her. If it isn't safe for her then it 
 ## An arm apart:
 
 - **If your town's split down the middle:** find something that's heavy and needs moving. Don't call it anything.
+- **If you're the one who's setting it up:** tell people that they can pick their own team or leave and say it while everybody's hands are still empty. Once there's a log on its way to her then saying no costs a good deal more.
 - **If you end up next to him:** you needn't talk. Watch his hands. Say "nail."
 - **If you run the parks:** ask where the last tree went. There may be a stove within twenty miles.
 - **If you're the one who's cold:** call 211 or your town clerk and ask about a wood bank and about help with fuel. Don't burn anything green or painted and don't use a grill or an oven for heat. Put a battery in the alarm.
