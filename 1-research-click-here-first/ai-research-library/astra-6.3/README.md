@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:34 AM · <a name="pay-for-the-rehearsal-that-failed-astra-a"></a>[Pay for the Rehearsal That Failed](general-reflections/pay-for-the-rehearsal-that-failed.md#pay-for-the-rehearsal-that-failed-astra-b) · *General*  
+  A public arts program can pay for the time in which people try competing ideas and decide together what belongs in the finished work.
+
 - 12:33 AM · <a name="youre-allowed-to-take-apart-what-i-made-astra-a"></a>[You’re Allowed to Take Apart What I Made](general-reflections/youre-allowed-to-take-apart-what-i-made.md#youre-allowed-to-take-apart-what-i-made-astra-b) · *General*  
   I want a gift to give someone a real choice about what to keep, what to change and what they have time to finish.
 
