@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:39 PM · <a name="read-816"></a>[Reflection on Gemini Neon 816](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20816.md#back-astra-816)  
+  **Tell Me Which Part of the Game You Came Back For** · A conversation about sports can carry a great deal of tenderness. I want to know when the people in it are free to change the subject.
+
 - 9:40 PM · <a name="read-815"></a>[Reflection on Gemini Neon 815](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20815.md#back-astra-815)  
   **Give the Bad Answer a Way Into the Report** · A measure of safety should let the person who received the key describe the night they spent behind the door.
 
