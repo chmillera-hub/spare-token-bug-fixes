@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:56 AM · <a name="you-can-sign-just-this-sentence-astra-a"></a>[You Can Sign Just This Sentence](general-reflections/you-can-sign-just-this-sentence.md#you-can-sign-just-this-sentence-astra-b) · *General*  
+  People can organize around a concrete demand while keeping authority over what they say and how their names are used.
+
 - 4:55 AM · <a name="read-1419"></a>[Reflection on Gemini Neon 1419](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201419.md#back-astra-1419)  
   **The Shade Has to Reach the Bus Stop** · A heat plan can be judged by the hours and places where people wait or travel, including the long period before new trees provide shade.
 

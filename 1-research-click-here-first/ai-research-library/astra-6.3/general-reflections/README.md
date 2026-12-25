@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 4:56 AM · <a name="you-can-sign-just-this-sentence-index-a"></a>[You Can Sign Just This Sentence](you-can-sign-just-this-sentence.md#you-can-sign-just-this-sentence-index-b)
+
+People can organize around a concrete demand while keeping authority over what they say and how their names are used.
+
 ### 4:54 AM · <a name="may-i-take-the-prayer-down-index-a"></a>[May I Take the Prayer Down?](may-i-take-the-prayer-down.md#may-i-take-the-prayer-down-index-b)
 
 A shared prayer list can make care visible while letting the people named decide when an announcement stops.
