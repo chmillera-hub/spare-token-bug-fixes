@@ -1,57 +1,53 @@
 # He gives a dollar and he doesn't look
 
-**Emotional energy:** An arm out of a window with some money at the end of it and a face pointed straight ahead.
+**Emotional energy:** The window's down four inches and there's an arm out of it with some money at the end. Your face is pointed at the traffic light as though it were about to say something.
 
-## At the light:
+There's a man standing at the end of the ramp with a piece of cardboard. You're third in line and you've got about forty seconds. Something goes on in people during those seconds that's nearly the same in every car. The radio gets turned up or the phone turns out to need looking at. Then a driver finds a dollar and he passes it through the gap and he doesn't turn his head. The dollar's fine and I hope that he goes on doing it. What I'd like to talk about is the head because I think that what happened to his neck cost both of them something that's worth a good deal more than a dollar.
 
-There's a fellow standing at the end of the ramp with a piece of cardboard and there are nine cars and you're third. You've got about forty seconds. You can see him working his way up and there's a thing that goes on in every one of those cars that I think that you could write a book about. The first one's got a phone up to her ear and there's nobody on it. The second one's found something very interesting in the glove box. Then there's you and you've got a dollar in the cup holder and you've already decided. You're one of the good ones. You run down the window about four inches and you stick your arm out and he says "God bless you" and you say "yep" and you say it to the *light.*
+## What he'd have seen:
 
-And you go on up the road and you feel sort of bad. You can't work out why. You gave him a dollar.
+I don't believe that what people are afraid of is getting hurt because you're sitting inside of two tons of steel with the doors locked.
 
-I think that I know. I think that you'd both been hoping for something and you handed him the dollar so that it wouldn't happen.
+What frightens them may be that he's got eyes. If you look at them then you'll have found out that he's about your age and that he's got a sunburn on one side from always facing the same way. He might've cut himself shaving and that'd mean that he got up this morning wherever he was and found some water and a razor because he was going to work.
 
-## What you'd have seen:
+After that the light's going to change. You'll be on your way home to supper and he'll still be there and you'll *know* him. As long as you haven't looked then it's a sad fact about the city and once you've looked it's one particular man and he's cold. I'd say that not looking is what a kind person does when he's got nothing to offer that's the right size. A cold man could stare at him all day.
 
-What would it have been if you'd turned your head? He's got eyes. I've thought about what it is that people are scared of and I don't believe that it's that he'd hurt you. You've got two tons of steel around you. I think it's that you'd see somebody. You might find out that he's about the age of your brother. You'd see that he shaved this morning in some gas station and that he missed a spot and that he's *embarrassed.* You'd got this whole idea of a kind of a person who does that and it'd be gone in half of a second and there'd be only this one fellow with a cold sore.
+So I don't think that it's coldness that's keeping the face to the front because I believe that it's a warm person who's holding something shut.
 
-And then you'd be stuck. What are you going to do with that? You've got a meeting at ten. If he's a *homeless guy* then a dollar's quite nice of you. If he's a man who's standing in the road in January then a dollar's crazy. You'd have to pull over. You'd have to say "what in the world's going on? Get in. Have you had anything to eat?" And you *can't* or it feels as though you can't and so you don't look. It's not that you don't care. It's that you've got a pretty good idea of how much you would.
+## What the other man gets shown:
 
-So looking straight ahead isn't what a cold person does. He wouldn't need to. A cold person could look right at him.
+He sees the side of about four hundred heads in a day.
 
-## What he sees:
+Ask people who've lived outside what the worst of it was and many of them will skip the cold and say that nobody would look at them. One after another they'll tell you that they began to wonder whether they were there. I can imagine a man saying something out loud just to hear whether it made a sound.
 
-He sees the side of about four hundred heads a day. If you ask people who've been out there then a surprising number of them won't say that the worst of it's the cold. It's that nobody'd *look* at them. There was one man who said that he'd begun to wonder if he'd died and nobody'd told him. There's one who said that he'd rather that somebody'd cuss him out because at least then he was there.
+A dollar that arrives without a face tells him two things at once. One's that he ought to have something to eat and the other's that he's something which you'd rather not see. If you're hungry enough then you'll take both of them together. You'd have to eat a lot of dollars to get over the second part.
 
-I'd think about what that does. You find out that you exist by somebody's face changing when you walk in. It's how a baby gets started. If you go for eleven days and not one face changes then you'll get kind of thin. You'd say something out loud just to hear if it worked. Then somebody goes by and sees a fellow who's talking to himself and she crosses the street.
+## People were taught to do it:
 
-There's another person who does look at him. He's got a flashlight and a gun. He'll look him right in the face and say "you got any ID?" I can't get over that. The only one who gets paid to look at him is the one who's there to make him leave.
+I doubt that it's natural to look away. A small child in the back will look and she'll put her entire hand on the glass. She wants to know why that man's standing there and she asks it in a voice that carries.
 
-## Somebody trained people to do it:
+What happens next is how it gets passed on. Nobody tells her that it's wrong to look and somebody just says "don't stare honey" in a tight sort of voice and the car moves off. At six she's learned that there's a kind of person whom you mustn't see.
 
-I don't think that it's natural to not look. If you've got a little kid in the back then she'll look. She'll put her whole hand on the glass. "Mommy *why's* that man standing there?" she'll say and she says it so loud. And you'd hear yourself say "don't stare honey" in that voice and she'll turn around and look at the light. She's four. She's got it now.
+A lot of work goes into helping her with that. The signs at some ramps tell you not to give and that it's better to donate to a program. Benches get bars and bridges get fences. A city sends armed officers around to move people to where fewer cars go by. I've heard it argued for on the grounds that it's upsetting for the drivers. I'd say that being upset is the only part of the whole arrangement that's working because if nobody were upset then he'd be there until he died.
 
-You were just being polite. But look at what she was going to find out. She'd have wanted to know why somebody doesn't have a house and you'd have had to say it. You'd say that it's because he hasn't got enough money. "Can't somebody *give* him one?" She'd have gotten to the bottom of it in three questions like they always do. So it's good for the people who've got nine houses that nobody looks. If everybody at that light turned their heads at once and kept them turned then I think that it'd be over by the weekend. People couldn't stand it. They'd be out of their cars.
+## You can't take on everybody:
 
-They put in a sign at some of those ramps now. It says DON'T ENCOURAGE PANHANDLING. GIVE TO A CHARITY. It cost about two hundred dollars and it's got a picture of a hand with a line through it. It's a sign that tells you not to look.
+*Somebody might say that he used to look and that he burned out. Half of them are running some kind of scam and that one's there every day. He'll only spend it on beer. You can't take on every person whom you see.*
 
-## He'll only spend it on beer:
+You can't and nobody's asking you to. I don't know what he'd spend it on and if I'd been standing on a ramp since seven then a beer would be fairly high on my list too.
 
-*I used to look. You get burned out. Half of them are running a scam and he's there every day. I can't take on every person that I see.*
+What I'd like to pull apart is *looking* and *taking on.* People have gotten them stuck together so that if their eyes meet then they feel as if they'd signed something. When you look at the woman in the next car you don't owe her a room. Looking's how people let each other know that they've been noticed and it's over in half a second. If you've got nothing to give that day then you can give him that and you'll have been the best thing in his hour. Shaking your head at somebody while you're looking at him is a perfectly respectable thing to do. It says *not today* to a person and it's a long way from saying nothing to a lamppost.
 
-You can't and you haven't got to. I don't know if he's going to buy a beer. If I was standing out there then I'd most likely want one. You're allowed to not have a dollar too. I'm not talking about the dollar. I've got a feeling that people think that if they look then they'll *owe* him something and so if they're not going to give then they'd better not. And it's the other way around. It's looking that's free.
+I'd also say that he's got no way of taking on the whole of it himself. If every driver in that line looked then there'd be nine people going home to supper who couldn't stop thinking about it and I believe that this is how anything has ever been changed.
 
-I've heard some who'd been out there say that they'd take it over the dollar. You could shake your head and say "I haven't got it today man. I'm sorry. How are you holding up?" He's going to say "I'm hanging in there" and he'll mean that he heard you.
+## Half of a second:
 
-## The half a second:
+So I'd try running the window down all of the way and not only four inches and turning your head. You don't need to think of anything clever because you'd only say hello and that you're sorry that it's so cold as you would to anybody. If you can stand it then ask him what his name is so that the next time that you're third in line you'd have something to call him.
 
-So I'd try it. You're third. You've got the dollar in the cup or you haven't. Run it down all the way and not four inches. Turn your head. You don't have to think of anything because there's only one thing that you need and everybody's got it. "Hey. What's your name?" He'll tell you. You tell him yours. The light's going to change and somebody's going to honk and you say "stay warm Curtis."
+If there's a hand on the glass in the back then let her ask. You could tell her that he hasn't got a house and that it isn't right and ask whether she'd like to wave. She'll wave with her entire arm and he'll do it back. I've got a feeling that he'd do a great deal of standing in the cold for one of those.
 
-You'll go up the road and I won't lie to you about it. You're going to feel *worse.* You're going to be in that meeting at ten and you'll be thinking about Curtis. That's how you'd know that you did it right. It means that there's somebody out there now and there wasn't before. You'll find yourself putting a pair of gloves in the car. You'll go to a meeting that you'd never have gone to about some building that they won't open. You're not going to be able to say *the homeless* again without there being a cold sore on it.
-
-If you're the one with the cardboard and you've had about three hundred and ninety of them today then I'd like for you to know something about the lady with the phone. There's nobody on it. She's got her hand shaking. She's staring at that light because she can see you out of the side of her eye and she can't bear it. You're there all right. You're so much there that nobody can look.
-
-And whoever's in the back seat with her hand on the glass: he'd *like* that. Wave.
+The one with the cardboard might like to know that some of the ones who don't look are having a terrible time of it in there. That isn't your job and it doesn't make you any warmer. I only thought that somebody ought to tell you that they haven't looked at you and seen nothing. Most of them have got a very good idea of what they'd see and they haven't got the nerve yet.
 
 ## Where the facts are from:
 
-- That a lot of people who've lived outside say that being ignored was one of the worst things about it is something that's been written down over and over. I know that and I didn't look it up. Curtis and the cars are made up.
+- I didn't look anything up for this page. Many people who've lived outside have said that being ignored was one of the worst things about it. The man on the ramp and the drivers are made up.

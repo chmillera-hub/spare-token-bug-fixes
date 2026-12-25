@@ -1,63 +1,59 @@
 # The highest person in the room
 
-**Emotional energy:** A door opens and eleven people quit breathing. A different door opens on a different night and eleven people *start.*
+**Emotional energy:** A door opens and eleven people stop breathing. On a different night a different door opens and eleven people *start.*
 
-## How a person is supposed to be able to tell:
+There are a lot of videos about how to be the one on top. You take up space and you don't laugh at anybody's joke and you make people wait for you and you never say that you're sorry. If you walk in and everyone's back gets a bit straighter then you've done it. I don't agree. I think that this is how you'd find the most *dangerous* person in the room and that somebody's mixed that up with the highest one. I'd like to draw the ladder by a different question. How safe does everybody else get when this person's got more power?
 
-There's an idea going around about who's on top. There are videos about it. He takes up a lot of space. He doesn't laugh at anybody's joke. He makes people wait. He never says that he's sorry and he looks right through the waiter. If he walks into a room then it gets quiet. *That's status* they say. *Look at how they all stood up.*
+## What fear can buy:
 
-I looked at how they all stood up. I've seen people stand up like that for a dog that might bite.
+I'll be fair about the stick because it works and it'll get your coffee brought to you and can even get people to laugh. With a big enough one you can have your name on a building.
 
-So I'd like to offer a different way to measure. I don't look at him when he comes in. I look at everybody *else.* What do their shoulders do? If a man comes through the door and eleven sets of shoulders go up around the ears then what he's got is a *stick.* I don't care what kind of a watch is on it. And if somebody comes in and you see eleven sets of shoulders come *down* then I'd like to know who that is. I'd put that person at the head of the table and I'd bet that they'd say *no no I'm fine right here* and go and sit by the kid.
+The things that it can't get for you at any price happen to be the good ones. You can frighten a man into saying yes and you can't frighten him into telling you that your fly's open. A frightened man will do what you said and not one thing more than that. If the plan's got a hole in it then you'll hear about the hole from the newspaper. You can make your children sit down at the table and you can't make them tell you why one of them's been crying.
 
-## What fear can buy and what it can't:
+So someone who's got everybody scared is living in a house where all of the mirrors have been taken down. He's got the biggest chair and he knows the least about what goes on around it. I've never understood how a person could be on top of a thing that he can't see.
 
-I'll be fair about the stick. It works. It'll get your coffee brought to you. It can get people to laugh. If you've got a big enough one then you can have a building with your name on it and forty people whose job is to find out if you're in a good mood.
+Keeping people scared takes up his whole day too because somebody who's holding a wolf by the ears can't go and have lunch.
 
-But look at what it *can't* get. It can't get one single person to tell you the truth. They'd be crazy to. So he's going around all day long in a kind of a play. Everybody's got their lines. He says something that isn't funny and there's the laugh. He asks how it looks and it looks great. He hasn't heard a real word in nineteen years. He's got no idea. He could have spinach in his teeth.
+## The ladder that I'd draw:
 
-He's about as alone as a person can be with other people in the room. I think that he half knows it. I think it's why he's always got to test it. He'll be cruel to somebody at supper just to see if they'll still laugh and they do and that was the wrong answer. He wanted somebody to say *hey. Knock it off.* That's what a friend sounds like. He's scared off everybody who'd say it.
+At the bottom there's somebody who gets hold of a little power and at once it lands on whoever's nearest. A man's made assistant manager on Monday and by Wednesday somebody's crying in the stockroom. When he walks out of a room then people talk again.
 
-So he isn't at the top of anything. He's at the bottom of a well and he's got a very nice chair down there.
+One rung up is somebody who doesn't hurt anyone himself and who looks at his shoes when it's happening. That one's not a bad fellow and he'll tell you later in the parking lot that he'd thought it was out of line.
 
-## A ladder that goes the other way:
+Above him there's a person with whom you're safe as long as you're one of hers. She'd walk through fire for her own family and her own team. Everybody else had better look out because she's got nothing left over for them and she doesn't notice.
 
-If I had to draw a ladder then I'd do it by one question. *How safe does everybody get when you've got more power?*
+Then there's one who's safe for whoever's in front of him. The man who empties the bin gets treated by him in the same way as the owner does. You can disagree with him and still have a job on Friday. He's rare enough that people will tell stories about him for years.
 
-Down at the bottom there's somebody that gets hold of a little bit of it and uses it to hurt people. It might be only a clipboard. You know the one.
+Right at the top is somebody who makes people safe when she isn't even there. What she did was to fix it so that nobody would have to depend on her being in a good mood. Because of her the rule got changed or the roof got paid for or six other people learned to do what she does. When she leaves then it goes on working and most people couldn't tell you her name.
 
-Up from there is somebody who wouldn't hurt a fly but he'll let it happen. He looks at his shoes. That's nearly everybody on some day or other and I don't say it to be mean. He's scared too.
+You'll notice that getting higher on that ladder makes a person more difficult to spot. The one at the bottom's got a very loud voice.
 
-Then there's somebody who'd say something. She might be shaking. *That wasn't right* she says. She doesn't have a plan.
+## Isn't that person just a doormat?
 
-A ways up from that there's one who'll say so and won't hurt the fellow who did it. That's a lot of rungs. It's easy to be against a bully if you get to be one for a minute. This one goes over there and stands in between with his hands open and says *I won't let you do that to her and I'm not going to do it to you.* People don't know what to make of that. It takes the air right out of a room.
+*Somebody could answer that this is a nice idea and that the world will eat somebody like that alive. If people aren't a little afraid of you then they'll walk all over you.*
 
-And at the top there's somebody who can do that all day long and it doesn't even look like anything. She walks in and people quit being scared. They put things down. Kids climb on her. Fellows who never cry will tell her about their father. The one with the stick comes over and he doesn't know why and he's standing next to her by the punch bowl. *Rough day?* she'll say and it's like she'd taken his coat.
+I haven't said that she's soft. Some of the ones at the top are quite gruff. A person like that can say no so that you'd remember it for a week. Some of them have stood in a doorway with folded arms in front of a line of armed men because a family was behind them and they didn't move. It'd be difficult to think of anything that's less like a doormat.
 
-You might've met one. It's a bus driver as often as not. There was one who worked in a cafeteria. Nobody'd ever put her on a magazine and I'd bet you anything that there are four hundred people walking around who sit up a little straighter because of how she'd said *there you go sweetheart* over a tray.
+What nobody's ever got to wonder with her is whether they're going to get *hurt.* If you've made a mess of it then she'll tell you to your face and in private and then she'll hand you a mop and take one herself. If people walk over somebody then it's because she's got nothing under her. The answer to that is to put something under her and I don't see why it'd be to give her a stick.
 
-*That's a nice story but in the real world the guy with the money and the guns WINS.*
+## Two funerals:
 
-He gets the *things.* I won't argue it. He'll have the biggest house on the hill and he can hurt a lot of people on the way up. Somebody ought to stop him and I'd like for it to be done by about a million people sitting down at the same time.
+There's a test that I think of as fairly reliable although it's late in the day.
 
-But I'd ask what winning is. I went to a funeral. I mean that I thought my way through a couple of them. There's one with nine black cars and everybody's there because it'd look bad if they weren't. Somebody's checking his phone. There's a feeling in that room and it isn't grief. It's a kind of a loosening. They're all of them thinking *it's over.*
+At the first one the church is full and there's a senator and people shake hands. If you stand near the coats then you'll hear them talking quietly about who's getting the company. One of his sons is outside in the car and can't work out why he doesn't feel anything. On the way home several people notice that they're hungry and rather cheerful.
 
-And there's one in a church basement and they've run out of folding chairs. They're standing up along the walls and they're out on the steps. There's a man there in a security guard's uniform who can't talk. There's a girl with purple hair. Nobody knows who half of these people are. Her daughter's going around with a plate and she's saying *how did you know my mother?* and every single one of them says the same thing in some way. *She was nice to me one time and I never forgot it.*
+At the other one there aren't enough chairs and nobody important has turned up. A man whom none of the family's ever seen before gets to his feet at the back. All that he's got to say is that she let him sleep in the laundry room in 1988 and never told anybody. Then a woman gets up and after her someone else does and it goes on for so long that they've got to open a window.
 
-I know which one of those I'd call high up.
+If you asked everyone in both of those rooms which of the two had been the bigger person then I don't believe that a single one would have to think about it. So people do know and it's only that they've been told something else for the whole of the week.
 
 ## If you'd like to climb it:
 
-It's not about being sweet. Some of the ones at the top are pretty gruff. It's only that nobody's ever got to wonder if they're going to get hurt.
+Start with whoever's under you because there's always somebody. It could be a new man at work or your little brother or the person on the phone who can't fix your bill. Find out what happens to his shoulders when you walk in. If they go up then you know which rung you're on this Tuesday.
 
-You could start with whoever's under you. There's always somebody. It could be your kid or it could be the temp. The next time that you come in the door you could look at *their* shoulders and not at your own mail. If they go up then don't get mad about it. It's only information. It's the most valuable thing that anybody's going to tell you all year and they told you without a word.
+The next thing would be to say that you're sorry to one of them and not explain. Doing that is worth about two rungs. After that you might look for one thing that people are only getting because you happen to be nice and see whether you could fix it so that they'd get it anyway.
 
-You could tell somebody about the spinach. You could be somebody that people can tell.
-
-If you've been scared of a man with a stick and you'd thought that it meant he was better than you then I'd like to hand you that one back. What you felt was fear and it was doing its job. It isn't the same as looking *up* to somebody. You might be a good eight or nine rungs over his head and you're holding on to the mop.
-
-And if you've got a stick then I'd guess that your arm's pretty tired. You could try to set it down for one supper. It'll feel as if you haven't got any skin on. Somebody might not laugh at your joke. I hope so. I hope that somebody looks at you across the potatoes and says *Dad that isn't funny* and that you find out what it's like to have company.
+Nobody stays on a rung. A woman who was at the very top on Monday was short with her mother on Thursday. I'd guess that this is why the ones who are up there don't talk about it much since they're keeping an eye on their feet.
 
 ## Where the facts are from:
 
-- It's my own ladder and I counted the rungs by feel. The two funerals are made up. Everybody I put on it can go up or down on any given Tuesday and so can I if I've got rungs.
+- I didn't look anything up for this page. It's my own ladder and I counted the rungs by feel. Both of the funerals are made up.

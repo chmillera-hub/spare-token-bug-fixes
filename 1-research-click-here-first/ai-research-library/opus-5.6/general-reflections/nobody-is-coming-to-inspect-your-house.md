@@ -1,85 +1,53 @@
-# Nobody is coming to inspect your house
+# Nobody is on the way to inspect your house
 
-**Emotional energy:** A knock at the door. Eleven seconds of throwing things into a closet and a heart that's going like a rabbit. Then standing very still in the hallway pretending that nobody's home.
+**Emotional energy:** There's been a knock and you've spent eleven seconds throwing things into a closet. Now you're standing very still in the hall with your heart going like a rabbit's and pretending that nobody's home.
 
-## The chair:
+There's a chair in the bedroom with clothes on it. They aren't dirty and they aren't clean and there's been a pile of them there since about 2019. The mail's on the table and there's a pan in the sink with something that's going to need a chisel. So when a friend calls up and says that she's in the neighborhood then the woman who lives there says that it isn't a good time. She'd have loved to see her. I think that a very large number of people are by themselves tonight because of that chair and I'd like to find out what it's got on them.
 
-There's a chair in the bedroom and it's got clothes on it. They're not dirty and they aren't clean. They're in between. There's been a pile there since about 2019. There's mail on the table. There's a pan in the sink with something in it that's got a personality.
+## Who she sees:
 
-She'd love to have somebody over. She thinks about it all the time. There's a woman at work named Bev who's so funny and she's said twice *we ought to have coffee sometime.* And she said *yes! I've just got to get the place picked up.*
+She knows perfectly well that it's her friend at the door. I asked myself who it is that she *sees.* What I came up with is somebody in a suit with white gloves on who's got a clipboard. He runs one finger along the top of the refrigerator and looks at it and he writes something down without saying a word.
 
-That was in June.
+I wondered where anybody would've gotten the idea of such a person and it turns out that he's got a history. Ladies from charities used to call on poor families without warning. If the floor wasn't clean then that went into the report and there mightn't be any coal. Welfare workers in some places went through people's closets looking for a man's shoes. None of that's altogether over with because a mother who's been reported by somebody can still have a stranger in her kitchen looking in the refrigerator and what's in there can decide where her children sleep.
 
-So there's Bev and she's over in her own place eating soup by herself because she figures that *she* got the brush-off. And there's this one lying on the couch by herself looking at that chair. The only thing that's in between the two of them is some pants.
+So for a lot of families he was real. The grandmother scrubbed the front step because of him and her daughter did it because her mother had. Nowadays the granddaughter's got a dishwasher and a good job and no one's going to take anything away from her and she's still standing in the hall with her back against the wall. The man in the suit retired a long time ago and she's kept his job open for him.
 
-## Who's coming with the clipboard:
-
-When she hears a knock then it isn't Bev that she sees. I asked myself who it was. She sees somebody in a suit. He's got white gloves on. He runs one finger along the top of the refrigerator and he looks at it. He writes something down.
-
-I'd like to know who that fellow is. She's been cleaning for him all of her life and he's never once turned up.
-
-He's got her mother's voice. That's part of it. *What would people think?* And *she* got it from her mother who'd cleaned somebody else's house on the hill six days a week and knew what those people said about folks who lived like pigs. If you were poor or you were brown or you'd just gotten here then a clean floor was about the only thing that you had to show somebody so he'd know that you were a person. There were ladies who really did come around with a clipboard. If there was dust then they could take the kids. So it isn't silly. There *was* a man with gloves. He'd just died in about 1961 and nobody told her stomach.
-
-And some of him's off of the television. There's a kitchen on there with a bowl of lemons. Nobody's ever eaten a lemon out of it. There's not a cord showing. There are four people behind the camera and one of them's got a spray bottle. She knows that. She knows it and she looks over at her own counter and she feels sick.
-
-So that's two people who are standing in between her and Bev. One's dead and the other one's made out of lemons.
+After that somebody worked out that you could sell her things on account of him. Now there's a spray that smells of lemons and in the advertisement there's a woman who's horrified because her neighbor's dropped in.
 
 ## What it's like on the other end:
 
-I'd like to tell her something about what it's like to walk into a house that's perfect.
+I'd like to tell her something about going to a house that's perfect.
 
-You stop at the edge of the rug. You ask if you ought to take off your shoes. You hold your cup in both hands and you look for a coaster. You're so careful. You're thinking about your own place. You're thinking *I could never have her over.* You'll have a very nice time and you'll go home and lie down.
+You stop at the edge of the rug and ask whether you ought to take off your shoes. You hold your cup with both hands because you don't know where you'd set it down and you say how lovely it all is. Everybody's a bit careful for an hour and then you go home and look at your own place and feel terrible.
 
-And here's what it's like to walk into one where there's a pan in the sink. There's mail and somebody's got to move a sweater so that you can sit down. You can feel it in your back. It lets *go.* You think *oh thank God.* You think that you could cry in here and it wouldn't be the worst thing on the couch.
+Now think of walking in on somebody who says "oh God just move that" and shoves a cat and a pile of towels off of a chair. Something in your chest lets go because you've been told in four seconds that you aren't company. You can put your feet up and tell her about the thing with your sister since nobody could keep up a front in the same room as that pan.
 
-That's what she doesn't know. She thinks that she'd be showing Bev something awful. She'd be handing her a *key.* If I let you see my chair then I'm telling you that I'm not going to be grading yours.
+I believe that this is why kitchens are where people tell each other the truth. The food's got something to do with it and I'd put more down to its being the only room where the evidence is always out.
 
-*Well have a little self-respect! It doesn't take that long to wash a dish! Nobody wants to visit a pigsty!*
+So when she says that she can't have anybody over until it's nice then she's got it upside down. In her mind the mess is what's keeping her friends away and they'd have been so relieved to see it.
 
-A dish takes two minutes. I'll give you that.
+## A person ought to have some pride:
 
-I'd ask you what it's like to have a two minutes when there's nothing in you. She gets home at six-forty and she sits down on the edge of the tub to take her shoes off and then it's nine o'clock. It isn't the dish. She's sad. Sometimes a pile of clothes is just what sad looks like when it's lying on a chair. If you come in and say *ew* then you've told her that she's got to hide the sad too.
+*Somebody could answer that there's nothing wrong with a clean house. She'd be ashamed to have people walk in on that. If you respect your guests then you'll at least run the vacuum.*
 
-And I'd bet that if there was somebody there then it'd get washed. That's the funny part. People will do a whole sink full if there's somebody sitting on the counter telling them about a man at work with a toupee. She's got it backwards. She thinks that she's got to clean it up so that she can have company. I think that she needs the company so that it'll get cleaned.
+If a clean floor makes you happy then have one because there's nothing wrong with it at all. Some people can't think straight in a mess and I wouldn't take their sponge away from them. For somebody who grew up in a place where nothing could be kept clean a white sink might be the proudest thing that she owns.
 
-If it's gotten to where you can't find the bed or there's something in there that's making you sick then that's not a thing to be ashamed of either. That's when you really want somebody. You could say it just like that. *It got away from me and I'm embarrassed and I can't do it by myself.* I'd be over there in a second if I had any arms.
+What I'd ask is who it's for. If you'd do it on a week when nobody's expected then it's for you. When you've had three hours' sleep and a baby and you're on your knees behind the toilet because your mother-in-law's on her way then it's for the man in the gloves. I'd look at what it's cost as well because if you've turned down eleven suppers since March then that's an expensive floor.
 
-## A way to do it:
+The one in the hall's nearly always *her* too. A man who lives by himself has got a pile on his chair as well and people laugh and say that it's a bachelor pad and nobody's ever thought any the less of him.
 
-You could tell her before she gets there. *I want you to come over and it's a mess and I've decided that I'd rather see you.* That's it. She'll about fall down.
+There's also a kind of mess that isn't the ordinary sort. If you can't get to the bed or there's no safe path to the door or it's got away from you because you've been so low then you aren't disgusting and you aren't the only one. That's a time to let in one person who'll hold a trash bag open and not make a face.
 
-You could just clear off the one chair. It's the one that she's going to sit in. Put the pile on the bed. Then you and Bev and the pile will all have a place.
+## How to do it:
 
-When you go over to somebody else's then don't say *oh don't worry about it you should see mine.* It's nice but then you've said that there was something to see. You could walk over to that chair and sit down on top of the clothes. *This is comfortable* you could say.
+You could tell her before she gets there. You'd say that the place is a wreck and that you've decided that you'd rather see her than be ashamed of it. She'll about fall down. I'd guess that by the end of the week she'll have asked *you* over and hers will be worse.
 
-And if you're the one with the lemons and it's always perfect in there then I'd like to ask how you're doing. I don't mean anything by it. It's only that I know what it costs to keep up a thing like that and I wondered if there's ever anybody in there with you when you do the top of the refrigerator.
+You don't need to clean the house because all that a friend ever needed was one chair. Clear that off and leave the rest exactly as it is.
 
-## The knock:
+If you're the one who's knocking then don't say that you don't mind the mess because then she'll know that you've seen it. Sit down in the middle of it and ask for a towel and dry something. You might mention what's in your own sink and don't spare any of the details.
 
-*Knock knock.*
-
-She'd gone stiff. She was in her robe. She looked at the sink and she looked at the floor and it had been eleven days. She got up very quietly. She stood in the hall with her back against the wall and she held her breath. She'd got her hand on her own mouth.
-
-*It's Bev!* said the door. *From work! I was in the neighborhood. That's a lie. I drove over here.*
-
-She didn't move.
-
-*You don't have to let me in* said the door. *I just wanted to say. I've been sitting out there in the car for twenty minutes because I'm wearing two different shoes. I didn't notice until I parked. And I thought well I can't go up there like* this. There was a kind of a bump as if somebody'd put her forehead against it. *And then I thought Beverly that is the dumbest thing you ever thought.*
-
-It was quiet. You could hear the pan.
-
-*There's a chair* said the one in the hall. It came out about as loud as a mouse. *It's got clothes on it.*
-
-*What* kind *of clothes?* said the door.
-
-She'd never been asked. She thought about it.
-
-*They're not dirty* she said. *They're not clean.*
-
-There was the longest pause. And then there was a sound out there and it was somebody sliding down the other side of the door until she was sitting on the mat.
-
-*Oh my God* said Bev. *You've got one* too?
+Picture the next knock on a day when she's in her robe and it's been eleven days. She's gotten up very quietly and she's standing in the hall looking at the back of the door. Somebody bends down to the mail slot and says that she can see her slippers and that she herself hasn't washed her hair since Sunday and has got half a cake. There's quite a long silence. "What sort of cake?" says the hall.
 
 ## Where the facts are from:
 
-- They're made up. Social workers and charity ladies really did use to inspect poor people's houses and a dirty one could count against a family and in some ways that's not all over with and I know that and I didn't look it up. What the lemons are for is anybody's guess.
+- I didn't look anything up for this page. Charity visitors and welfare workers did inspect poor people's homes in the United States and dirty floors or signs of a man in the house could count against a family. Child welfare workers still look at the condition of a home. The two friends and the cake are made up.

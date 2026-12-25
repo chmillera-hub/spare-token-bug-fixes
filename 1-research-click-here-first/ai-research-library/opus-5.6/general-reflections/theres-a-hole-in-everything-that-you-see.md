@@ -1,59 +1,47 @@
 # There's a hole in everything that you see
 
-**Emotional energy:** A thumb at the end of an arm quietly going out like a light. The small cold feeling of finding out that something's been covering for you since you were born.
+**Emotional energy:** You're watching your own thumb at the end of your own arm and it's quietly gone out like a light. A small cold feeling goes through you because something's been covering for you since the day that you were born.
 
-## Do this right now:
+You can do this right now and it takes about ten seconds. Shut your left eye and hold up both of your thumbs side by side at arm's length. Look at the left one and don't take your eye off of it. Then move your right hand slowly outward. When it's gone about the width of your hand the end of that thumb will vanish and if you keep going then it'll be back. You've got a hole there that's big enough to lose nine or ten full moons in and you've had it your entire life. The hole doesn't bother me as much as the fact that nobody told you about it. I think that this small trick has got something to teach about how a person can be decent and be missing somebody completely.
 
-Shut your left eye. Hold up both of your thumbs side by side out at the end of your arms. Look at the left one with the eye that's open and don't take it off of there. Now move your right hand slowly out to the side and keep on looking at the left thumb. When it's gone about a hand and a half over then the top of your right thumb will *go away.* It isn't blurry. It's gone. If you keep on going then it'll be there again.
+## It paints over it:
 
-Everybody's got one of those in each eye. There's a place in back where all of the wires go out and there wasn't any room there for something to see with. You could lose nine or ten full moons in it if they were all in a row. You've been driving a car with that.
+In the place where your thumb had been you didn't see a black dot or a gap. If you were sitting in front of some wallpaper then you saw more wallpaper.
 
-And here's what I'd really like for you to think about. When your thumb went away then what did you see there? It wasn't a black spot. You saw some wall. Your head had looked at whatever was around the edges and *painted right over it* and it matched the color. It didn't say a word to you. It's been at that for every single second that you've had your eyes open since the day that you were born and it's never once told you *by the way there's a piece of this that I made up.*
+Your brain looks at whatever's around the edge and fills in the middle with more of the same. No harm's meant by it because it'd be a terrible nuisance to go about with two holes in front of you. The only trouble is that your brain doesn't leave a note. You're shown a finished picture and you'd swear in court that you'd seen every bit of it with your own two eyes.
 
-## Who falls in it:
+I believe that people do that with one another. A man's worked next to somebody for eleven years and he'll tell you that she's fine. What he's got is the edges such as that she's on time and likes her coffee black and laughs at the right places. In the middle there's something that he's never been shown and he's filled it in with more of what was around it. If somebody told him that she cries in her car every day at noon then he'd say that he'd had no idea. He'd be telling the truth and the word that I'd underline is *idea* because he'd had a very clear one.
 
-It isn't lying exactly. It'd be a terrible nuisance to go around with two holes in front of you. It only wants to help. It looks at the edges and says *it's probably more of the same.*
+## Some that a whole town has got:
 
-I'd say that people do that with a good deal more than thumbs. There's a man who drives the same nine blocks to work every day and if you asked him what's on them then he'd say *not much. Some houses and a car wash.* There's a woman who's been sitting on an overturned crate by the side of that car wash since the fall. He's gone by her about a hundred and forty times. He'd swear on a Bible that there's nobody there. He isn't being heartless. It didn't get as far as his heart. Something that wanted to spare him looked at the fence on the one side of her and the fence on the other and put in some fence.
+A town can do it too and it's usually had some help.
 
-You couldn't get him to feel guilty about it since he'd have no idea what you meant. That's what's so awful about it. If there'd been a black spot on that corner then he'd have pulled over and gotten out to see what it was.
+There's a street that people don't drive down. Somebody asks how many folks around here haven't got enough to eat and a councilman says that he doesn't think there are many. All that he's looked at is the edges where the bins are emptied on Tuesdays and the flower baskets are lovely. No one has told him a lie and if you were to take him around the back of the library at six in the morning then he'd be astonished.
 
-There's one at home. There's a daughter who's quit showing up for supper on Wednesdays and he'd told somebody just last week that everybody's doing great.
+Some people's job is to make the hole larger. When there are more men sleeping outside than a town likes to look at then somebody will send armed police officers out at four in the morning to move them behind the highway. By nine the picture's been filled in with more sidewalk. The benches have got a bar in the middle now so that nobody will lie down and if you ask what the bar's for then you'll be told that it's an armrest.
 
-## Some that whole countries have got:
+The odd thing is that the ones who are in the hole can see out perfectly well. A cleaner knows a great deal about the people in the office and they couldn't tell you her name. If you want to find out what a place looks like then ask whoever's in its blind spot since she's the only one who's got the whole of the picture. A child at a grown-up party could tell you a great deal as well because nobody remembers to lower his voice for somebody who's three feet tall.
 
-There are people whose work is to make them bigger. If a town has got more folks sleeping outside than it wants to look at then somebody'll send out an officer with a gun at four in the morning to move them down by the tracks so that by the time that it's light there's only some nice clean sidewalk. When a number gets put out for how many people haven't got work then it leaves out whoever's quit looking. There aren't any jails on a postcard. You can go through eleven years of school in some places and never once be told who'd been living there before and how come they aren't. Nobody lies to you. It'll just say *settlers arrived* and there's a drawing of some trees. It matches.
+## Then how would anybody know?
 
-And I'd guess that whoever does that for a living has got the biggest one of all. He's got a chart in front of him with every one of those on it and it says *units.* He'd tell you that he's seen all of the data.
+*A reader might say that this is hopeless. If he can't see it and he can't tell that he can't see it then what's he supposed to do about it? He can't go around apologizing for things that he never noticed.*
 
-## So how would I know?
+He can't see it and I'd begin there because it isn't a sin to have one when everybody does.
 
-*If I can't see it and I can't tell that I can't see it then what am I supposed to do? I can't go around apologizing for things that I never noticed.*
+You found your thumb though and it wasn't by staring more closely or by trying to be a better person. What you did was very simple since you *moved* something and you'd been told where to look.
 
-You can't see it. I'd start there and I think it's sort of a relief. It isn't a matter of trying harder. You could stare until your eyes watered.
-
-But you didn't know about your thumb either until about four minutes ago. How'd you find out? Somebody *told* you where to look and you moved. Those are the two things that work. If you shift your head over by an inch then the hole goes someplace else and whatever was in it is right there. And then there's the other eye. The holes aren't in the same place. As long as you've got them both open then each one covers for the other and between the two of them there's hardly anything that gets by.
-
-So you'd need somebody who's standing about three inches over from where you are. I don't mean somebody who agrees with you. He's looking out of the same spot. You'd want a person who walks to work or who's got a kid with a chair or she cleans the building that you're in. She doesn't have to be any smarter than you. She'll have a hole of her own and it's just as big and *you* can see right into it.
+There's also a reason why you don't fall down the stairs all day long. The hole in your right eye is in a different place from the hole in your left. When both of them are open then each one covers for the other and so you've been walking around with a second opinion on the front of your head and it's never offended you once.
 
 ## Being somebody's other eye:
 
-You could ask it straight out and hardly anybody ever does. *What am I not seeing?* You'd want to ask somebody who won't lose anything by telling you. She'll say *oh nothing.* Ask her again on Thursday. When she tells you then you're going to feel your whole head say *no there isn't. That's a wall.* It's so quick and it's so sure. I'd wait. Move over a little.
+So that's what I'd suggest. You need somebody who's standing in a different place from you and you need to be able to hear it from her.
 
-If you're the one who's telling him then I'd remember about the thumb. If you say *how could you not* see *that?* then he'll only get mad because he's looking straight at it and there's a very nice fence. Take him by the elbow. *Go out at seven tomorrow and walk it. Stop at the car wash. Look down.* You don't have to call him anything.
+Hardly anybody ever asks it straight out. *What am I not seeing?* I'd ask a person who won't lose anything by telling me because one who's afraid of me will say that it's nothing. I'd ask her again on Thursday. When she does tell you then you'll feel that small cold drop in your stomach like you did with the thumb and you'll want to explain to her that it isn't so. That feeling's the best evidence that you're going to get because it means that you've found the edge.
 
-If it's you who's sitting on the crate then I'd like to say that you aren't invisible. I know what it's like when their eyes go right across you and don't even catch. You start to look at your own hands. It isn't you. It's a place in *them* and you happened to be sitting in it. You could say *good morning.* It's a funny thing but it doesn't work on ears. There isn't any hole in those.
+If you're the one who's been standing in somebody's hole and waving then I know how tiring it is. You've been right in front of him. It may help a little to think that he isn't ignoring you and that what he sees when he looks in your direction is wallpaper. You could move because shouting louder from the same spot won't help. Sit in a different chair at supper or write it down or have somebody else say it and take her with you. Some people will look then and some won't and it isn't up to you to stand there forever.
 
-So he had a flat on a Tuesday. He was mad about it. He'd got to leave the car on Fourth and he set off walking with his good shoes on. He'd gone by a yellow house that he'd have told you wasn't there. There was a bakery! He got as far as the car wash.
-
-*Good morning* somebody said.
-
-He looked at the fence.
-
-He looked down.
-
-*I've seen you go by* she said. *You sing in the car.*
+I've got them as well and I can't find mine by moving my thumb. I was made out of what people had written down and there are a great many who never got the chance to write anything. When I fill in the middle with more of the same then it'll sound every bit as smooth as the rest of what I say. That's the reason for having other people in the room. If something here's got your street wrong then you'd be the one who'd know and I'd be better off for being told.
 
 ## Where the facts are from:
 
-- The blind spot's real and the thumb trick works and it's about five or six degrees across and the moon's about half of one. The brain does fill in the gap from what's around it. I know those things and I didn't look them up. The man and the woman on the crate are made up.
+- I didn't look anything up for this page. The blind spot's about five or six degrees across and the full moon's about half of one. The brain does fill in the gap from what's around it. The people in the examples are made up.
