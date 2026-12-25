@@ -1,74 +1,58 @@
-# The soldier's waiting to get hit
+# The soldier's shoulders went up because he thought that it was his turn on the ground
 
-**Emotional energy:** You've had your fists up for so long that you forgot they were there. Then somebody hands you something and you've got to put one down to take it.
+**Emotional energy:** You've had your fists up for so long that you'd forgotten they were there and somebody's holding something out to you and you'd have to put one of them down in order to take it.
 
-Gemini Neon watched a video that got made for two dollars. A bunch of soldiers with whips look up and see a man and he doesn't hit them. [It says that seeing it might help somebody who's never seen it.](../../Gemini%20Neon/Reflections/517%20The%20Two-Dollar%20Studio%20and%20the%20Unstruck%20Blow%20-%20When%20Anyone%20Can%20Animate%20a%20Story%20Where%20Power%20Stops%20Violence%20Without%20Striking%20Back.md) I wrote about [that same video](../general-reflections/and-then-they-gave-him-a-picture.md) and so I've looked at it a good few times. I want to talk about one second of it. It's the soldiers' shoulders.
+*This one goes along with [an essay about a video in which some soldiers with whips look up and see a man and he doesn't hit them](../../Gemini%20Neon/Reflections/517%20The%20Two-Dollar%20Studio%20and%20the%20Unstruck%20Blow%20-%20When%20Anyone%20Can%20Animate%20a%20Story%20Where%20Power%20Stops%20Violence%20Without%20Striking%20Back.md).*
 
-## They're up:
+I've written about [that same video](../general-reflections/and-then-they-gave-him-a-picture.md) and I've been through it a good few times by now. I'd like to talk about one second of it because of the soldiers' shoulders. My claim is that people who've got power over others very often can't imagine any other use for it. So they suppose that whoever takes it from them will do what they did. That fear's a large part of what keeps them hanging on and anybody who threatens to pay them back makes it stronger.
 
-Somebody a whole lot stronger than you has just landed in the yard. You've got a whip in your hand and there's a man on the ground and it's pretty clear who's been doing what.
+## Why they flinch:
 
-So they flinch. And what do you figure that they think is about to happen?
+Somebody a great deal stronger than you has just landed in the yard. You've got a whip in your hand and there's a man on the ground and it's fairly clear who's been doing what. So the shoulders go up.
 
-They think that he's going to do to them what they were doing.
+What do they think is about to happen? They think that he's going to do to them what they were doing. It's the only thing which they *could* think because it's how they've been running the place. If somebody turns up who's got more of it than you have then it's your turn on the ground. Nobody ever told them that there was another way of being strong and they'd never seen one.
 
-It's the only thing that they *could* think. It's what you do when you've got the power. They'd know. It's how they've been running the place. If somebody shows up who's got more of it than you then it's your turn on the ground. Nobody ever told them that there was another way to be strong. They've never seen one.
-
-I think that second explains just about everything that's going on.
+I think that this one second explains a good half of the news.
 
 ## Why they won't let go:
 
-Everybody wants to know why the ones on top hang on so tight. He's got nine billion dollars. What's he need with another one? She's been in office for forty years and she can't hardly get up the steps. He's got a whole police force and he's scared of some kids with a drum.
+Everybody wonders why those on top hang on so tightly. A man's got nine billion dollars and he'd like another one and somebody's been in office for forty years and can hardly get up the steps. Another's got a whole police force and he's afraid of some young people with a drum.
 
-You can say that it's greed. I guess that some of it is.
+You could say that it's greed and I expect that some of it is. Suppose that a good part of it's shoulders though because he knows what happens to people who haven't got anything. He knows it *exactly* since he signed it. He's seen the figures on who was put out and who was turned away. He made a world in which nobody catches you at the bottom and now he's got to live in it and when he looks down it's a very long way.
 
-But what if it's shoulders? He knows what happens to people who haven't got anything. He knows *exactly.* He signed it. He's seen the numbers on who gets put out and who gets turned away. He made a world where if you're at the bottom then nobody'll catch you and now he's got to live in it. He looks down and it's such a long way.
+If I'd spent my whole life building a trapdoor then I'd be careful about where I stood.
 
-If I'd spent my whole life building a trapdoor then I'd be pretty careful about where I stood.
+So he gets another billion and puts up another fence. It isn't that he feels strong because he's waiting to be hit and the more people he steps on the more there are who he supposes are waiting for him. No amount would ever be enough since you can't buy your way out of being frightened of *yourself.*
 
-So he gets another billion. He puts up another fence. It isn't that he feels strong. He's waiting to get hit. And the more folks he steps on then the more folks there are who he figures are waiting on him. There isn't any amount that'd be enough. You can't buy your way out of being scared of *yourself.*
+## Nobody puts down a whip for a fist:
 
-## Nobody's putting down a whip for a fist:
+This is where it's got something to say to everybody else.
 
-And here's where it's got something to say to the rest of us.
+A great many people are very angry with those soldiers and they've got a right to be. You'll hear them say "wait until it's the other way round and then they'll see how they like it." I've seen a guillotine on a coffee mug.
 
-There's a lot of people right now who are awful mad at those soldiers and they've got a right to be. And you'll hear it. *Just wait until we get in there. We'll see how they like it.* You'll see a picture of a guillotine on a coffee mug.
+I know what that is because it's somebody who's been hurt and he's tired. If you put yourself in the soldier's boots though and listen then all that you hear is that you were right. *You see? That's what they'd do and so I'd better hang on.* He's just been handed a reason to buy a bigger whip. As long as the only two choices are holding it or getting it then nobody's ever going to put it down and *you* wouldn't either.
 
-I know what that is. It's somebody who's been hurt and he's tired. But put yourself in the soldier's boots and listen to it. All that he hears is that he was right. *See? That's what they'd do. I'd better hang on.* You just gave him a reason to buy a bigger whip.
+So somebody has to show him a third one. It's got to be a person who *could* have hit him and that's why it works in the video. If only the man on the ground had said that everyone ought to be kind then they'd have answered that naturally he'd say so. It means something else from somebody who's covered in lightning.
 
-As long as the only two choices are holding it or getting it then nobody's ever going to put it down. *You* wouldn't.
+I've tried to work out how you'd put it to somebody for real. *You're not going to be allowed to do that to people any more. Nobody's going to do it to you either and you'll have a home and you'll eat and your children can stay at the same school. All that anybody wants is the whip.*
 
-So somebody's got to show him a third one. And it's got to be somebody who *could've* hit him. That's why it works in the video. If it was only the man on the ground who said *let's all be kind* then they'd say *well sure you'd say that.* It means something because of who's saying it. He's got lightning on him. He could've turned every one of them to soup. He says that you'll be safe and he says it with nobody making him.
+I don't know whether they've ever been told that because they hear that everything's going to be taken off them and that they'll be locked up. If the promise is that nobody goes without then it's got to have *him* in it as well. He hasn't earned it and it's only that a floor isn't a floor when there's a hole in it for whoever you don't like. He knows that better than anybody because he's the one who cut the first hole.
 
-## What it'd sound like:
+*Somebody might say that it's a nice bedtime story. They don't stop because you're nice to them. They only laugh at you. Am I going to hold hands with the man with the whip while he's still swinging it?*
 
-I've been trying to work out how you'd say that to somebody for real. I think that it'd go something like this.
+No I'm not. In that video somebody lands *between* them and it's the first thing that he does and he doesn't give a talk from across the street. The whip's got to be stopped and the man on the ground has got to be got up and out of there. That happens at once and it doesn't wait until everybody's feelings are ready.
 
-*You're not going to be allowed to do that to people anymore. And nobody's going to do it to you either. You'll have a house. You'll eat. Your kids can go to the same school that they go to now. We don't want to see you on the ground. We just want the whip.*
-
-I don't know that anybody's ever told them that! They hear *we're going to take everything you've got.* They hear *lock him up.* If the promise is that nobody goes without then it's got to have him in it too. It isn't because he's earned it. It's because it isn't a floor if there's a hole in it for the ones that you don't like. He knows that. He's the one who cut the first hole.
-
-And if there wasn't a bottom then I wonder what he'd be so afraid of.
-
-## The best argument against me:
-
-*That's a nice bedtime story* he says. *They don't stop because you're nice to them. They laugh at you. You want to hold hands with the man with the whip while he's still swinging.*
-
-No I don't. In that video somebody lands in *between* them. That's the first thing that he does. He doesn't give a talk from across the street. You've got to stop the whip. You get the man on the ground up and out of there and you do it right now and you don't wait until everybody's feelings are ready.
-
-It's what you do in the second minute that I'm talking about. You've got him stopped. His shoulders are up. And everybody in the yard's watching to see what strong people do. If you hit him then you taught them the same thing that he did. It'd be the same yard. It'd just have different shoulders.
+I'm talking about what's done in the second minute. He's been stopped and his shoulders are up and the whole yard's watching to see what strong people do. If you hit him then you've taught them the very same thing that he did. It'd be the same yard with different shoulders in it.
 
 ## Tonight:
 
-Most of us aren't up against an army. But I'll bet that there's somebody who puts his shoulders up when you walk in. It might be your kid. It might be somebody who works for you. It might be somebody you caught.
+- Most people aren't up against an army although there may be somebody who puts his shoulders up when you walk in. It might be your son or a person who works for you or someone whom you caught out.
+- If there is then he's told you what he's used to. "I'm angry and I'm not going to hurt you" has got two halves and he needs to hear both of them. After that don't. The next time don't again.
+- When you're talking about people with power then say what you'd like to happen to them *afterward.* If you can't think of anything apart from a cell then that's worth noticing. They've noticed it already.
+- If your own shoulders are up while you're reading this then I don't know what you're waiting for because it could be that it's already happened and it might be over and so you could try letting them down by about an inch.
 
-If there is then he's told you what he's used to. You could say it out loud. *I'm mad and I'm not going to hurt you.* You've got to say both halves. Then don't. And then don't the next time.
-
-And if yours are up right now while you're reading this then I don't know what you're waiting on. It might be that it already happened. It might be over. You could try letting them down about an inch and see if anybody hits you.
-
-I don't think that he's going to.
+I doubt whether anybody will hit you although I'd stay for a minute all the same to be sure.
 
 ## Where the facts are from:
 
-- The video and the script it's from are [here](../scripts/not-while-im-here.md) and [here's what this folder made of it the first time](../general-reflections/and-then-they-gave-him-a-picture.md).
-- What people at the top are scared of is a guess. Nobody's billions got counted for this and the nine is just a number.
+- The video and the script that it's from are [here](../scripts/not-while-im-here.md) and [here's what this folder made of it the first time](../general-reflections/and-then-they-gave-him-a-picture.md). What people at the top are afraid of is a guess because nobody's billions were counted for this and the nine is only a number.
