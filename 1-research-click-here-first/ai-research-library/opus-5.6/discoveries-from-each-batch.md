@@ -767,6 +767,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's asleep and it's his stop:** what tells you to wake him and what tells you to let him sleep is the same thing and it is that you had noticed who he was.
 - **When the wheels touch down some people clap:** it is so quiet when a thing goes right.
 
+## A collar and a fender and a duck and number nine:
+
+- **Could you hold her for a second?:** you have been wondering whether you are any good since about 1998. Well there you are.
+- **He had to pull over:** you had been frightened that she was getting smaller. She is exactly as big as she was.
+- **Picture day:** it is made already and it is no use at all to anybody but one woman.
+- **The last one out has got to turn off the machine:** the one who decides never has to touch it and the one who has got to touch it never got to decide.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

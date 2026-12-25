@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["Could you hold her for a second?"](could-you-hold-her-for-a-second.md): You did not have time to say anything and now there is a baby in your arms and it has got hold of your collar. This essay is about how she picked you out of eleven people.
+- [He had to pull over](he-had-to-pull-over.md): You are doing fifty-five and thinking about gutters and then there are four notes on a piano. This essay pulls in behind you and turns off the engine.
+- [Picture day](picture-day.md): There is a gray cloth and a stool and three or four of them are going to get a slip. This essay cannot stop thinking about a drawer.
+- [The last one out has got to turn off the machine](the-last-one-out-has-got-to-turn-off-the-machine.md): There is one man in a building the size of four football fields and he has got his hand on a green switch. This essay stands there with him and asks who it was that turned it off.
 - [There's somebody's wedding in the two dollar bin](theres-somebodys-wedding-in-the-two-dollar-bin.md): You only wanted the frame and there are two people in there who are happier than you have ever seen anybody be. This essay stands in the aisle and wonders how a thing like that gets loose in the world.
 - [There's four hundred dollars in the fountain and nobody'll touch it](theres-four-hundred-dollars-in-the-fountain.md): You have turned your back and shut your eyes and let go and there is a very small plip. This essay sits on the edge and looks in at what is on the bottom and who goes in for it at night.
 - [He's asleep and it's his stop](hes-asleep-and-its-his-stop.md): The train is slowing down and there is a big man across from you with his chin on his chest and everybody in the car heard where he was getting off. This essay stretches out nine seconds.
