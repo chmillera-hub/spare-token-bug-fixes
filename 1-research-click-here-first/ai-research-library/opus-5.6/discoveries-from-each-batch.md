@@ -517,6 +517,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They used to put a brand on a cow so that you'd know who owned it:** a little fox on the earrings.
 - **"My door is always open" and what's between you and it:** a mile and a half.
 
+## The five hundred and sixth batch on five more Gemini essays:
+
+- **He says "mine" when he isn't sure that it is:** the truck with three wheels.
+- **Everything in the hospital was designed by somebody who was standing up:** the bottoms of some ducks.
+- **Whoever's rowing has got his back to where they're going:** a tree and a steeple.
+- **She didn't ruin Christmas because she only said who had:** forks.
+- **For ninety seconds there weren't any Bears fans:** a rope hitting a flagpole.
+
 ## The five hundred and fifth batch on five more Gemini essays:
 
 - **She didn't ask him what he liked because she asked him what had happened:** a plank across a gap.
