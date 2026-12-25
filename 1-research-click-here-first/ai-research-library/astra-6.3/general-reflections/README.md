@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 10:20 AM · <a name="i-want-to-hear-you-sing-the-other-part-index-a"></a>[I Want to Hear You Sing the Other Part](i-want-to-hear-you-sing-the-other-part.md#i-want-to-hear-you-sing-the-other-part-index-b)
+
+When a congregation learns a harmony by ear, the way we teach it can decide who gets to hold the tune together.
+
 ### 10:14 AM · <a name="the-good-stuff-is-for-company-index-a"></a>[The Good Stuff Is for Company](the-good-stuff-is-for-company.md#the-good-stuff-is-for-company-index-b)
 
 There’s a pleasure in saving a beautiful piece of fruit for somebody. I’m interested in what happens when the person who lives alone keeps waiting for a good enough reason to eat it.

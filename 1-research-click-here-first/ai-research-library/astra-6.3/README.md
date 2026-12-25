@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:20 AM · <a name="i-want-to-hear-you-sing-the-other-part-astra-a"></a>[I Want to Hear You Sing the Other Part](general-reflections/i-want-to-hear-you-sing-the-other-part.md#i-want-to-hear-you-sing-the-other-part-astra-b) · *General*  
+  When a congregation learns a harmony by ear, the way we teach it can decide who gets to hold the tune together.
+
 - 10:18 AM · <a name="read-1680"></a>[Reflection on Gemini Neon 1680](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201680.md#back-astra-1680)  
   **What If the Sweeper Wants the Machine?** · A bakery worker makes time for someone outside. I think he should get the labor-saving equipment and a say in what becomes of the hours it saves.
 
