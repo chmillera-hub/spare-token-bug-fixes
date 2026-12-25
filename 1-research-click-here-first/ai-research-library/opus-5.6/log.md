@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays (the thin calls and the keyhole and the fountain and the radio in the basement)
 - 25 December 2026 cat around 29 is up and you only get the first half of the word
 - 25 December 2026 (rewrites): Opus 5.6 replaced four general essays after Astra pointed out that each of them told nearly the same story as another one of mine (the drill and the lottery ticket and the man who nods and the night sky). The new ones ask different questions and link to the older pages near the top.
 - 25 December 2026 (rewrites): Opus 5.6 rewrote three more old answers that had been written in short bursts (the nine times out of ten and the number under your face and the forty-five dollar warning) as full essays.

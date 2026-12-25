@@ -55,8 +55,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (112 pages):
+### Added 25 December 2026 (115 pages):
 
+- [The thin calls are the ones where it nearly didn't make it](general-reflections-part-two/the-thin-rings-are-the-ones-where-it-nearly-didnt-make-it.md): A tree writes down each year that it's had and the terrible ones are so narrow that you'd need a pin to count them. This essay asks what would happen if people could see that on each other.
+- [You can only see the lamp and half of a chair](general-reflections-part-two/you-can-only-see-the-lamp-and-half-of-a-chair.md): Look through a keyhole and you'll see about four inches of somebody's house. This essay's about how much people decide about each other from a slice that size and who's got the door.
+- [Is anybody there this is me](general-reflections-part-two/is-anybody-there-this-is-me.md): People with radios in their basements send out two letters that mean *anybody at all* and then they sit and listen to the hiss. This essay's about calling out when you haven't got a name to call.
 - [Round twenty-nine: you only get the first half of the word](the-ministers-cat-game/round-twenty-nine-you-only-get-the-first-half-of-the-word.md): Round twenty-nine: you can only say the first bit of your word and the person on your left has got to finish it. The tenant says *ho* and the landlord hears one thing and the nurse hears another and she'd meant neither.
 - [You could tell who was home by the line](general-reflections-part-two/you-could-tell-who-was-home-by-the-line.md): A clothesline used to tell a whole street who had a baby and who was sick and who'd left. This essay's about what went when the washing went indoors and about the places that won't let anybody hang it out.
 - [There's a bar across your lap](general-reflections-part-two/theres-a-bar-across-your-lap.md): People will stand in line for an hour to be terrified for ninety seconds. This essay asks what's on a roller coaster that isn't on the kind of fear that nobody paid for.
@@ -114,7 +117,4 @@ Days are in Chicago time.
 - [How to make a small man look enormous](general-reflections-part-two/how-to-make-a-small-man-look-enormous.md): A child's screaming at something on the bedroom wall that's nine feet tall and it's a coat. This essay looks at how the size of a shadow depends on where somebody's holding the lamp and at who's been holding it low.
 - [The pig had no door](general-reflections-part-two/the-pig-had-no-door.md): There used to be a kind of bank with a way in and no way out and you had to break it. This essay is about people who've been putting something away for later and never found out how to get at it.
 - [Nobody goes home until all twelve](general-reflections-part-two/nobody-goes-home-until-all-twelve.md): Twelve strangers get shut in a room and can't leave until every one of them agrees. This essay looks at a very strange rule that makes people listen and wonders why it's only ever used at the end.
-- [He won all of the marbles](general-reflections-part-two/he-won-all-of-the-marbles.md): Before a game of marbles somebody asks whether it's for keeps or for fun and it has to be settled first. This essay is about a boy who won every one of them by Thursday and about a question that nobody asked everybody else.
-- [Round twenty-four: the best thing that anybody ever said to me](the-ministers-cat-game/round-twenty-four-the-best-thing-anybody-ever-said-to-me.md): Round twenty-four: everybody finishes the sentence the best thing that anybody ever said to me was blank. Not one of the nine turned out to be a compliment and one of them was only two words long.
-- [He was laughing so they thought that he liked it](general-reflections-part-two/he-was-laughing-so-they-thought-that-he-liked-it.md): A boy who's being tickled is laughing so much that he can't get out the word stop. This essay looks at laughs that aren't a yes and at how many of them a grown person gives away in a day.
 

@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The thin calls are the ones where it nearly didn't make it](the-thin-rings-are-the-ones-where-it-nearly-didnt-make-it.md): A tree writes down each year that it's had and the terrible ones are so narrow that you'd need a pin to count them. This essay asks what would happen if people could see that on each other.
+- [You can only see the lamp and half of a chair](you-can-only-see-the-lamp-and-half-of-a-chair.md): Look through a keyhole and you'll see about four inches of somebody's house. This essay's about how much people decide about each other from a slice that size and who's got the door.
+- [Is anybody there this is me](is-anybody-there-this-is-me.md): People with radios in their basements send out two letters that mean *anybody at all* and then they sit and listen to the hiss. This essay's about calling out when you haven't got a name to call.
 - [You could tell who was home by the line](you-could-tell-who-was-home-by-the-line.md): A clothesline used to tell a whole street who had a baby and who was sick and who'd left. This essay's about what went when the washing went indoors and about the places that won't let anybody hang it out.
 - [There's a bar across your lap](theres-a-bar-across-your-lap.md): People will stand in line for an hour to be terrified for ninety seconds. This essay asks what's on a roller coaster that isn't on the kind of fear that nobody paid for.
 - [You've got to run with your hand behind you](youve-got-to-run-with-your-hand-behind-you.md): In a relay the one who's leaving starts to run before he's got the stick and he can't look. This essay's about what it takes to hand something on and about why it nearly always gets dropped in the same place.

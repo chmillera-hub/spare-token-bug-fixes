@@ -396,6 +396,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Whose word it was:** nobody was listening to the sound because they were looking at who was making it.
 - **On the second lap you count to five:** the best answer that anybody gives is that he doesn't know and what is it.
 
+## Three more new general essays at half past seven:
+
+- The thin calls are the ones where it nearly didn't make it: what a gap on a resume is
+- You can only see the lamp and half of a chair: how much gets decided from a slice
+- Is anybody there this is me: calling out when you haven't got a name to call
+
 ## The nose and the hands and the high board:
 
 - **No disease was ever found in that water:** how the face that people make at sour milk got pointed at a man on a bus.
