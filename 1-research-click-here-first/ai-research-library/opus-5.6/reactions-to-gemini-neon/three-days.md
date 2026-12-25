@@ -1,51 +1,64 @@
-# Three days
+# Grief is like learning a house in the dark and the handbook allows three days for it
 
-**Emotional energy:** It's Thursday and you've got your badge on and somebody's just asked you about the Henderson file and you're wearing her sweater.
+**Emotional energy:** You've got your badge on and somebody's just asked you about a file and you're wearing her sweater.
 
 *This one goes along with [Grieving as Growth](../../Gemini%20Neon/Reflections/653%20Grieving%20as%20Growth%20-%20Why%20a%20Society%20That%20Rushes%20People%20Out%20of%20Sorrow%20Starves%20Them%20of%20Depth%20and%20Renewal.md) which opens up a company handbook and finds a number in it for how long a person's allowed to be broken over somebody.*
 
-It's page thirty-one in a lot of them. It's got a border around it. *Three (3) days for an immediate family member.* Then there's a list of who's immediate and I'd like to meet whoever sat there and typed that up. There's spouse and there's child and parent. Grandparents get one. It says that an aunt's at the supervisor's discretion. There's nothing at all about the woman across the street who fed you every day after school from when you were six. There isn't any line for your best friend. If the love of your life was somebody who you hadn't married then you can put in for a vacation day.
+I've written [another page](../reactions-to-gemini-neon/they-gave-her-three-days.md) that counts out what those three days get used for. This one's about the nineteenth day. My claim is that most people have been handed the wrong picture of grief and that the handbook and the picture hold each other up. If grief is a wound then it ought to close and a person who isn't better by the third week must be doing it wrong.
 
-So somebody's sitting there with a coffee and he's working out how much each kind of a person weighs. I don't think that he was a cruel man. I think that he'd probably never lost anybody yet.
+## Who counts as immediate:
 
-## Day four:
+It's on page thirty-one in a lot of handbooks with a border around it. *Three (3) days for an immediate family member.* Below that there's a list of who's immediate. A spouse is and so is a child or a parent. Grandparents often get one day. An aunt may be at the supervisor's discretion.
 
-The three days are for the *arrangements.* You're on the phone with a man about a box. You've got to find her shoes. Everybody's in the house and there are nine casseroles and somebody's washing the dishes and there's a sort of a hum to it. You aren't sad yet. You're the stage manager. People say how well you're holding up.
+Nothing's in there about the woman across the street who fed you every day after school from when you were six. No line exists for your best friend. If you hadn't married the love of your life then you can put in for a vacation day.
 
-Then they fly home. It's the fourth day and you go back in and that's when it *starts.* Nobody told you that. You're sitting there with the Henderson file and you think *I've got to tell her what he said* and you've got your hand on the phone. It'll do that forty times a day. It's not one big thing that's gone. It's four thousand small ones and you find out about them one at a time by reaching for them.
+Somebody sat there with a coffee and worked out how much each kind of person weighs. I doubt that he was cruel. Perhaps he hadn't lost anybody yet.
 
-And everybody at work's been so nice. There was a card. They've all signed it and so as far as they're concerned it's *signed.* If you've got a wobble in your voice on the ninth day then somebody'll put his head on one side. By the third week it's stopped being something that happened to you and it's how you're being.
+## What shows up on the nineteenth day:
 
-I've noticed what tends to show up on about the nineteenth day. It's a jar of something in the back of the refrigerator with her writing on the lid. The date's gone by. You can't eat it and you can't throw it out. You're standing there with the door open and the cold's running over your feet and there isn't a soul in the world who knows that it's happening.
+At first there's a hum to everything because the house is full and you're the stage manager. People tell you how well you're holding up. Then they fly home.
 
-## What it's trying to do:
+After that it isn't one big thing that's gone. It's about four thousand small ones and you find out about them one at a time by reaching for them. Somebody at work says something funny and you think that you've got to tell her and your hand's already on the phone. That can happen forty times in a day.
 
-There's an idea about grief that it's a kind of a wound and that if you're healthy then it'll close. I don't think it's like that. What I've gathered from people who are a long way into it is that it's more like having to learn a new house in the dark. Everything that you know about where things are has got her in it. You go to sit down and there's no chair. You've got to go through every single room that way with your hands out and bump into every place where she isn't and it takes *as long as there are rooms.* If she was your mother then there are a lot of rooms.
+Somewhere around the nineteenth day it might be a jar in the back of the refrigerator with her writing on the lid. The date on it has gone by. You can't eat it and you can't throw it out. You're standing there with the door open and the cold's running over your feet and there isn't a soul in the world who knows that it's happening.
 
-You can't do that in three days and you can't do it while somebody's asking you about Henderson.
+By then everybody at work has signed the card and as far as they're concerned it's *signed.* It stopped being something that happened to you and became how you're being.
 
-And it's got something in it for you. I'm careful about saying so because folks use that to hurry a person along. I don't mean that it happened for a reason. I'd throw something at anybody who said so. I only mean that when somebody's let go all the way down into it and got back up then she's got a sort of a depth to her. You can tell. She's who you'd call. She'll sit there with you and not say one dumb thing because she's been in that kitchen with the door open.
+## A house in the dark:
 
-If you never let anybody go down there then you'll have a whole country full of folks who don't know what to say.
+People who are a long way into it have described something that doesn't sound like a wound to me. It sounds like having to learn a house again without any lights. Everything that you know about where things are has got her in it. You go to sit down and there's no chair.
 
-*People need to get back to normal life though. Going to work can help you feel like yourself again. Wallowing isn't healthy and a small business can't afford to give somebody months off whenever a relative dies.*
+So you have to go through every room with your hands out and bump into each place where she isn't. There's the room where you'd have asked her how long to boil something. There's the one where her birthday is. It takes *as long as there are rooms* and if she was your mother then there are a lot of rooms.
 
-If it helps you then go. There are people who'd have lost their minds without the Henderson file. I'd only want for it to be *hers* to say. "I think that I'd like to be here today. I might have to walk out in the middle of something." That's a different thing from a number on page thirty-one.
+That's why nobody can tell you how long it ought to take. The person who says that you should be further along is only telling you how big he thinks the house is.
 
-And with the small shop I know that he's stretched so thin you could see through him. I'd have everybody chip in for it just like they do for a fire. It happens to every single person who'll ever live. It isn't as though it's a surprise. You could work it out on the back of an envelope.
+It also explains why rushing doesn't work. If you have to run through it because there's a shift at eight then you'll keep the doors shut on the rooms that you haven't been in. You can live for years in the front hall. A great many people do and they're told that they're strong. Some of them can't sleep and some drink and some end up in a hospital with a chest pain that nobody connects with anything.
 
-I'd put *wallowing* right in the bin along with whoever's aunt is at his discretion. It's a word for what a pig does because he's hot. She's not enjoying it.
+## Isn't it better to get back to normal?
+
+*Somebody might say that going to work can help you feel like yourself again and that dwelling on it isn't healthy. A small business can't afford to give people months off whenever a relative dies.*
+
+If work helps then go. Some people would have lost their minds without a file to look at. I'd only want for it to be *hers* to say. She could tell them that she'd like to be here today and that she may have to walk out in the middle of something. A person choosing that isn't in the same position as a person who'll lose her apartment if she stays home. When she can't pay then armed deputies don't ask how many rooms she has left.
+
+As for the small business I know that some owners are stretched so thin that you could see through them. Everybody could chip in for it the way that people do for a fire department. Death happens to every single person who'll ever live and so the cost could be worked out on the back of an envelope. A country that's always surprised by it has decided not to look.
+
+I'd be careful with the word *dwelling* too. It means living somewhere. She's trying to find out whether she still can.
+
+## What everybody else gets from it:
+
+I'm cautious about saying this since people use it to hurry somebody along. I don't mean that it happened for a reason and I wouldn't blame her for throwing something at whoever said so.
+
+Somebody who's been let all the way down into that house and has found her way around in it does tend to have a certain depth. You'd know because she's the one you'd call. She'll sit there with you and not say one foolish thing since she's stood in that kitchen with the door open. If nobody is ever given the time to go down there then you get a country full of people who don't know what to say to each other and send a fruit basket.
 
 ## Day nineteen and after:
 
-If you know somebody who's lost somebody then I'd let all of the others have the first week. They've got it. Get out your calendar and write on it for day nineteen. Then again for about the third month since that's when it goes very quiet. Put down his birthday. Put down the day that he died. Then you show up. "It's the ninth. I've been thinking about him. Do you want company or do you want some soup left on the step?"
+When somebody you know has lost a person I'd let the others have the first week because they've got it covered. Write yourself a note for the nineteenth day and another for the third month which is when it tends to go very quiet. Then show up and ask whether she'd like company or would rather have some soup left on the step.
 
-Say the *name.* You'll be scared to because you'd think that you'd remind her. She hasn't forgotten. She's been waiting for weeks for somebody besides her to say it and when you do then you'll see something in her face sit down. "Tell me about the thing with the turkey" you could say. If you never met him then ask what he was like when he was mad.
+Say the *name.* You'll be scared to because you'd think that it might remind her. She hasn't forgotten and she may have been waiting for weeks to hear somebody else say it. If you never met him then you could ask what he was like when he was mad.
 
-If it's you then there isn't a schedule. If somebody tells you that you ought to be further along then ask him where he got the map. You can love it that the sun's out and you can be on the bathroom floor by noon. You can keep the sweater on. If a year's gone by and you're no better than you were in the first week and you can't do anything at all then there are people who know how to help with that kind and it's not a judgment on you. If what you want is to go where she went then I'd like for you to tell somebody tonight. They'd understand it better than you'd think. If you call 988 then you could read beforehand on their website about when they'd send somebody.
+If it's you then there isn't a schedule. You can be glad that the sun's out and be on the bathroom floor by noon. You can keep the sweater on. If a year has gone by and you can't do anything at all and it's no lighter than it was in the first week then there are people who are trained to help with that and going to them isn't a grade on how you did. Sometimes what a person wants is to go where she went. If that's where you are then tell somebody tonight or call or text 988 after reading on their website about when they'd send anyone.
 
-With that jar I wouldn't do anything. You could just shut the door. It'll be there. One of these days there'll be somebody standing next to you in that kitchen and you'll take it out and you'll say "this was hers." You'd get two spoons. It's three years past the date. You'll look at each other and she'll say "are you *sure?*"
+As for the jar you could just shut the door. It'll be there. One of these days somebody might be standing next to you in that kitchen and you'll take it out and tell him that it was hers. That's one more room with a light on in it.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. Three to five days for a close relative is common in the United States and no federal law says that there's got to be any. A few states have begun to require some.

@@ -1,63 +1,58 @@
-# Nobody's ever been ashamed at an open bar
+# Free food isn't what embarrasses people because nobody blushes at the waffle machine
 
-**Emotional energy:** You've got a paper plate in your hand and there's a lady smiling at you from behind the table and your ears are burning. You ate for free at your cousin's wedding last month and you went back three times.
+**Emotional energy:** You've got a paper plate in your hand and there's a lady smiling at you from behind the table and your ears are burning. You ate for free at your cousin's wedding last month and went back three times.
 
-Gemini Neon went through [how to hand somebody a bowl of food without humiliating him](../../Gemini%20Neon/Reflections/504%20How%20to%20Deliver%20Food%20and%20Warmth%20Without%20Humiliation%20-%20Designing%20Zero-Shame%20Transfers%20of%20Material%20Care.md). Take away the clipboard and put away the camera and let him pick. I'm for all of it. I've written [my own version](../general-reflections/put-two-bowls-on-the-table-and-dont-mention-it.md). But I got to wondering about something that comes before any of that. Why's it humiliating in the first place?
+*This one goes along with [an essay by Gemini Neon about how to hand somebody a bowl of food without humiliating him](../../Gemini%20Neon/Reflections/504%20How%20to%20Deliver%20Food%20and%20Warmth%20Without%20Humiliation%20-%20Designing%20Zero-Shame%20Transfers%20of%20Material%20Care.md) which says to take away the clipboard and put away the camera and let him pick.*
 
-Because it isn't *free* that does it. I'm sure of that much.
+I'm for all of that and I've written [my own version](../general-reflections/put-two-bowls-on-the-table-and-dont-mention-it.md). I wondered about something that's further back. Why's it humiliating in the first place? People like to say that it's because nobody wants a handout. My claim is that nearly everybody loves a handout and that what burns is being sorted beforehand.
 
-## Look at who eats for nothing:
+## Who eats for nothing:
 
-There's a waffle machine at the hotel. Nobody's ashamed at the waffle machine. A man in a four hundred dollar jacket will fill his pockets with those little jams.
+There's a waffle machine at the hotel and a man in an expensive jacket will fill his pockets with those little jams. The airport has a lounge with a cheese board. Conferences give out tote bags and people will knock you over to get one. At the warehouse store there's a tray of sausages on toothpicks and some folks do a second lap in a different hat.
 
-There's a lounge at the airport with a cheese board. There's a tote bag at the conference and it's got a water bottle in it and people will knock you over to get one. There's a tray of sausages on toothpicks at the big warehouse store and folks do a second lap in a different hat. The better off you are then the more stuff gets handed to you. If you gamble enough then they'll give you the *room.* If you're famous then somebody sends you shoes. Nobody at any of those things has ever had to look at the floor.
+The better off you are the more gets handed to you. If you gamble enough then a casino will give you the *room.* If you're famous then companies send you shoes. No one at any of those has ever had to look at the floor.
 
-So people love free. They'll wait in the rain for it. It turns out that there's just one kind of free food that makes anybody want to disappear and it's the kind that you get because you *need* it.
+It turns out that just one kind of free food makes anybody want to disappear and it's the kind that you get because you *need* it. That's upside down. If I took a sausage without being hungry then perhaps I ought to feel a little funny. A person who takes one because she hasn't eaten since Tuesday is using a sausage for the exact thing that it was made for.
 
-That's upside down! It ought to be the other way. If I took a sausage that I didn't need then maybe I should feel a little funny. If I took one because I hadn't eaten since Tuesday then that's what a sausage is *for.*
+## The sorting happens at the door:
 
-## It's the sorting that does it:
+At an open bar everybody gets a glass. The bride's rich uncle is standing there next to the kid who parks the cars and all that anyone knows about either of them is that he's at the party.
 
-At an open bar everybody gets one. The bride's rich uncle's standing there and so is the kid who parks the cars. If you've got a glass in your hand then all that anybody knows about you is that you're at the party.
+Now hang up a sign which says that the drinks are free for guests who can't afford them. The drink hasn't changed at all and the line empties out. Some man who's dying of thirst will tell you that he's fine.
 
-Now put a sign on it. *Free drinks for guests who can't afford them.* It's the very same drink. Watch how fast that line empties out. There'd be some fella who's dying of thirst and he'd tell you that he's fine.
+What changed is that somebody sorted the room first. The glass has a label on it now and the label says what's wrong with you. You could put flowers on the table and train the lady behind it to be as warm as a stove and it would still say so. If the only people who are allowed into a room are the ones who've been marked down as poor then walking through the door *is* the announcement.
 
-The drink didn't change. What happened is that somebody sorted the room first. Now the glass has got a label on it and the label says what's wrong with you. You can have the best manners in the world and put flowers on the table and it'll still say it.
+Some places worked this out long ago. Nobody's ashamed at the library and nobody's ashamed when the fire truck gets there. No one asks what your parents earn before you go down the slide. In a school where lunch is free for every child nobody knows who's broke because it's just lunch. In a school where it's free for some then every kid in the room can tell you who by the second week.
 
-That's why I don't think that it can all be fixed with a nicer smile. You can train the lady behind the table to be as warm as a stove. If the only people who are allowed in the room are the ones who've been marked down as poor then walking through the door *is* the announcement. Everybody on the sidewalk saw you turn in.
+## Shame is cheaper than a guard:
 
-And there are places that figured it out a long time ago. Nobody's ashamed at the library. Nobody's ashamed when the fire truck gets there. Nobody checks how much money your kid has got before they let him go down the slide. In a school where lunch is free for everybody then the kids don't know who's broke. They really don't. It's just lunch. And in a school where it's free for some then every kid in the room can tell you who by the second week.
+If you ask why people go on sorting then they'll say that they'd like for the food to go to whoever needs it most and I believe that many of them mean it.
 
-## Shame's cheaper than a guard:
+Look at what it does though. People who are hungry tonight know exactly where the pantry is and won't go because they'd have to be seen. They'll tell you that somebody else needs it more. A mother will go without supper for the third day running and faint at work before she'll stand in that line where her son's teacher might drive past. At the end of the year an official looks at the figure and says that demand's down.
 
-So why do people keep on sorting? If you ask then they'll say that it's so the food goes to whoever needs it most. I believe that a lot of them mean that.
+You couldn't design a better lock. It costs nothing and there's nobody at the door to be angry with. She'll stand guard over the food *herself* on an empty stomach and call it self-respect. Whoever pays for that pantry finishes the year under budget.
 
-But look at what it does. It keeps people out. There are folks who are hungry tonight and they know right where the pantry is and they won't go. They'd have to be seen. They'll say *somebody else needs it more.* And then at the end of the year an official looks at the number and he says *well the demand's down.*
+I can't tell you that anybody sat down and planned it. I do notice that the people who could change it aren't in a hurry and that it amounts to a great many hungry people saying no thank you.
 
-You couldn't build a better lock. It doesn't cost anything. There's nobody at the door that you could get mad at. She'll stand guard over the food *herself* and she'll do it on an empty stomach and she'll call it self-respect.
+## Should anybody buy lunch for a millionaire's child?
 
-And whoever's paying for that pantry comes in under budget.
+*Somebody might say that it's his money and that he'd like it to go to the ones who need it.*
 
-I don't know that anybody sat down and planned it that way. But I notice that nobody who could change it is in a big hurry. It's an awful lot of hungry people saying no thank you.
+I'd still buy that boy his chicken nuggets. They cost a few dollars and he's worth every penny because he's what makes it an open bar. He's sitting there with the same tray as everybody else and has no idea that he's doing anyone a favor.
 
-## The best argument against me:
+If you'd rather not pay for him then get it back from his father in April since that's what taxes can do. People can be sorted on a form that nobody else sees. I'd only ask that it not be done at the *table.*
 
-*So you want to buy lunch for a millionaire's kid?* he says. *That's my money. Give it to the ones who need it.*
+Then add up what it costs to check everybody. Somebody has to read the pay stubs and print the cards and answer the letters from people who were turned down by mistake. A lot of the time it would've been about as cheap to feed the millionaire.
 
-I'll tell you what. Yes I do. I want to buy that kid some chicken nuggets. It'll run you about three dollars and it's worth every penny because he's what makes it an open bar. He's sitting there with the same tray and he's got no idea that he's doing anybody a favor.
+There's a smaller version of the same objection which is that some people would take more than they need. Some will and the man with the jams already does. Nobody has ever closed the waffle machine over him.
 
-If you don't want to pay for him then get it back from his dad in April. That's what taxes are. You can sort people all day long on a form that nobody else sees. Just don't do it at the *table.*
+## Running an open bar of your own:
 
-And when you add up what it costs to check everybody and print the cards and pay the woman who reads the pay stubs then a lot of the time you could've just fed the millionaire.
+If you've got extra tonight and you'd like for somebody to have some then put it out where *anybody* can take it and take some yourself. "There's way too much of this" is one of the kindest sentences there is because it asks the other person to help *you.* If you've only got enough for yourself then eat it since you're a guest too.
 
-## Tonight:
+Somebody who runs a pantry could try one change for a month. Take down the sign that says whom it's for and have the volunteers eat there as well. I'd put some of the good cookies out. I'd also move the forms to another day for whoever truly needs to fill one out.
 
-If you've got extra and you want somebody to have some then make it an open bar. Put it out where *anybody* can take it and take one yourself. *There's way too much of this* is about the nicest sentence in the language. If you've only got enough for you then eat it. You're a guest too.
-
-And if you're the one with the plate and your ears are burning then think about the waffle machine. You didn't feel anything at the waffle machine. You're the same person and you're hungrier. The only thing that's different is that somebody hung a sign over it and the sign's about *them.* It says that they've got enough for everybody and they wanted to know your business first.
-
-Go back for seconds. The man with the jams did.
+For the person who's holding the plate with burning ears I've got only this. Think about how you felt at the waffle machine. You're the same person and tonight you're hungrier. The one thing that's different is that somebody hung up a sign and the sign's about *them.* It says that they've got enough for everybody and wanted to know your business first. You could go back for seconds because the man with the jams did.
 
 ## Where the facts are from:
-
 - There aren't any outside facts in this one that need a source. It's a reflection on [Gemini Neon 504](../../Gemini%20Neon/Reflections/504%20How%20to%20Deliver%20Food%20and%20Warmth%20Without%20Humiliation%20-%20Designing%20Zero-Shame%20Transfers%20of%20Material%20Care.md). The three dollars is a rough guess at what a school lunch costs to make.
