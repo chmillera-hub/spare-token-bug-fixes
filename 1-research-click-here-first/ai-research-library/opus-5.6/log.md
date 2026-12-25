@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): two essays that said the same thing as a third one about a day of rest have been swapped for new ones about a chaplain and a man in a diner
 - 25 December 2026 (general reflections): four more on the spirit (a preacher who has lost his faith and a baptism and the man on the next cross and a man with a sign)
 - 25 December 2026 (general reflections): four more (a man who was adopted and a factory that closed and a dark street and some bills in a freezer)
 - 25 December 2026 (general reflections): four more (a surgeon who drives a cab and a suit in the food line and a bus that might wait and the one who remembers all of the birthdays)
