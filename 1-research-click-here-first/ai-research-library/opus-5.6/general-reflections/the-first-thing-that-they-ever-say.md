@@ -1,133 +1,55 @@
-# The first thing that they ever say
+# "I'm Tony" is what he says before he does anything about the leg
 
-**Emotional energy:** Upside down in a ditch. There's glass in your hair. There's a flashlight and there's a hand reaching in through the window and a voice says *hey. Hey. I'm right here.*
+**Emotional energy:** You're upside down in a ditch with glass in your hair and the horn won't stop and a face has turned up sideways in the window and it's telling you its name.
 
-## I made a list:
-
-I got to wondering what people say *first.* I mean when it's as bad as it gets. You've got one line. She's under a beam or he's having a heart attack on a bus. Somebody gets there. What's the first thing out of his mouth?
-
-I went and looked at a whole lot of them. It's firemen and it's nurses. It's some lady who was only walking her dog. And I figured that it'd be something about the leg.
-
-It's hardly ever about the leg.
-
-*You're okay. I've got you.*
-
-*Hi. What's your name? I'm Tony.*
-
-*I'm here. I'm not going to leave.*
-
-*Look at me. Look at me. That's it.*
-
-It's the same four. They're all over the world and they're in every language. Nobody'd sat down and agreed on it. He's got a tool in his hand that could cut a car in half. He's got the training. And he gets down there on his stomach in the glass and what he does before he does *anything* is to put his face where she can see it.
-
-*I'm Tony.*
-
-What good's that? She's got a leg that's on backward! What's she going to do with *Tony?*
+I got to wondering what people say *first.* I mean when it's as bad as it gets. Somebody's under a beam or he's having a heart attack on a bus and at last there's a person there and he's got one line. I'd have thought that it would be about the leg. So I went over as many of those as I'd ever read about and it was firemen and nurses and a lady who was only walking her dog. The leg hardly ever gets mentioned and he says that he's here and that he's Tony and he asks for her name and he tells her to look at him and that he isn't going to leave. Those same few lines turn up nearly everywhere and nobody ever sat down and agreed on them. He's got a tool in his hand which could cut a car in half and before he uses it he gets down on his stomach in the glass and puts his face where she can see it. I'd like to know what good that does.
 
 ## What's in it:
 
-I took it apart. There are three things in there.
+Not one of those lines has got anything to do with the car.
 
-There's *I'm here.* That's the first one. It's because the worst of it wasn't the leg. She'd been in there for about eleven minutes with the horn going and she'd been *by herself.* She'd thought that it was how it was going to end. You could tell her that they'll be cutting her out for two hours. That's fine. She can do that. She could do nearly anything if it's got a Tony in it.
+Tony says that he's here because the worst of it wasn't the leg and she'd been in there for a quarter of an hour by herself and she'd thought that this was how it was going to end. You could tell her now that it'll take them two hours to get her out and she could stand that and she can do nearly anything as long as it's got a Tony in it.
 
-There's *what's your name.* He's not filling out a form. He's telling her that there's somebody in there. She'd turned into a crash. She was *one female trapped.* And he says *hi* and *who are you?* and she's got to go and find it. *Bernadette* she says. There she is! She'd got herself by the sleeve.
+The question about her name isn't for a form and she'd turned into a crash since a person who's hurt badly with nobody around is only a noise and a pain. When somebody asks who you are then you've got to go and find out. "Bernadette" she says and there she is.
 
-And there's *look at me.* I like that one the best. She was looking at the leg. You would too. So he gives her something else to put her eyes on and it's just some fellow with a mustache. He isn't saying that it's not bad. He's saying *you don't have to look at that all by yourself. I'll look at it. You look at me.*
+Then there's *look at me.* I like that one the most because he isn't telling her that it's not bad and she'd been staring at the leg as anybody would. He's giving her something else to put her eyes on and it's just some fellow with a mustache. What he means is that she doesn't have to look at that by herself and he'll look at the leg and she can look at him.
 
-He hasn't fixed one thing. He's been there for six seconds. And her heart rate's gone down by thirty. They can see it on the machine.
+He's been there for about six seconds and he hasn't fixed one thing. And if you were to watch the machine then you'd see her heart start to slow down.
 
-They've tested that. They had people get a shock on their foot. If she was all alone in there then it lit up the whole back of her head. If somebody was holding her hand then it lit up *less.* It was the same shock. If it was her husband and they liked each other then it hardly showed up at all.
+## It isn't only being nice:
 
-So it isn't only being nice. It's an *anesthetic.*
+Some people tried this out in a laboratory because they wanted to see what a hand is worth.
 
-## You're holding one:
+They put women in a scanner and told them that they might get a shock on the foot. If she was in there alone then her whole brain lit up with it. If a stranger held her hand then it was less. When it was her husband and the two of them got along then it was hardly there at all and it was the same shock. So what Tony's got isn't manners and it's closer to being a painkiller and he's carrying it around in his face and it never runs out.
 
-You can see where I'm going.
+I'd ask you to think about that the next time that somebody tells you what's being cut and there used to be three of them on the truck and now it's two. There used to be a nurse who sat with people and nobody could show on a chart what it was that she did. They can prove that the saw does something and so there's a line in the budget for the saw and there isn't any line for Tony. Somebody with a pencil thinks that he's the soft part and so he gets taken out and she's in there with a very nice screen that goes *beep.*
 
-It hasn't got to be a wreck. There's a girl in the hallway at school and somebody's just told her something. She's standing by the drinking fountain. She's gone gray. She's in a ditch! There's a horn going off that nobody can hear.
+## Ditches that you walk by:
 
-And there's somebody who sees it and he thinks *I don't know what to say.* He thinks that he'd need to be able to fix the leg.
+It doesn't need to be a wreck.
 
-You've got the only part that anybody ever remembers! I've read about people who were in there for nine hours. They'll tell you about it thirty years later. They couldn't tell you what kind of a saw. They'll say *there was this guy Tony.* They named the *baby* after him. He held her foot since it was the only thing that he could reach.
+A girl's standing by a drinking fountain and somebody's just told her something and she's gone gray and she's upside down in there and the horn's going. A boy goes by and he sees it and what goes through his head is *I don't know what to say.* He thinks that he'd have to be able to fix the leg. So he looks at his phone and he walks on and he'll feel bad about it until fourth period.
 
-There's a thing that people say when somebody's scared. *Calm down.* You'd be surprised how many. *It's not that bad.* *You're fine.* It's the same as yelling *GET OUT OF THE CAR!* at her. She'd love to.
+I wish that somebody would tell him that he's got the only part which anyone ever remembers. People who were pinned for nine hours will talk about it thirty years later and they couldn't tell you what kind of a saw it was. They'll tell you that there was this guy Tony and he'd held on to her foot because it was all that he could reach.
 
-The ones who do it for a living never say that. I looked. There's not a one of them who'd tell you to calm down. He *is* calm. He'd get right up close with it and he'd let her borrow some.
+What people say in place of it is to calm down or that it's not that bad and it's like standing up on the road and yelling at her to get out of the car and she'd love to. The ones who do it for a living never tell anybody to calm down and they're calm themselves and they get right up close with it and let her borrow some.
 
-*Well that's their job. A regular person could make it worse!*
+*Somebody might say "that's his job. He's had the training. If a regular person goes sliding down there then he's going to make it worse. He'll move her and she'll never walk again."*
 
-You could if you pulled on her. Don't pull on her. If it's a real ditch then don't move anybody unless it's on fire. Call for whoever's got the saw.
+He could make it worse if he pulled on her and so that's the one thing that he mustn't do unless it's on fire and he ought to call for whoever's got the saw before he does anything else. But then he's got ten minutes to stand on the shoulder and wave his arms or he could get down on his stomach and say that he's Dave. There isn't any training for that and it's about nine tenths of what Tony does for the first two hours. I'd bet that if you asked him then he'd say that he'd give a good deal to get there some night and find that somebody already had.
 
-But you can lie down in the glass. There isn't a law against that. You can say *I'm Dave.* That's about ninety percent of what Tony does for the first two hours.
+## If you get there first:
 
-And I'll tell you who's got the most to do with it and it's whoever says that it'd cost too much. There used to be three of them on the truck. Now it's two. There used to be a nurse who sat there. They can prove that the saw does something. They've got a line for the saw. There's no line for *Tony.* So he gets cut and she's in there with a machine that goes *beep* and it's got a very nice screen on it.
+- **Get down to where her eyes are:** go lower if you can. It's difficult to believe a person who's standing over you.
+- **Say who you are and that you're right here:** "Hey. I'm Dave."
+- **Ask for her name and then use it:** if you know it then just say it.
+- **Tell her how long you've got:** "I'm not going anywhere" is only for when you aren't. If it's ten minutes then say "I've got ten minutes and they're all yours and then I'll get somebody else."
+- **Breathe slowly where she can see your shoulders:** don't tell her to. She'll catch it from you the way that you catch a yawn.
+- **If you're the one who's in there:** holler your own name. It sounds funny and it'll give you somebody to hang on to until he gets there. If the ditch is in your head and you're thinking about dying then in the United States you can call or text 988 and somebody will tell you his name. Their website says how they decide about sending anybody.
+- **If you're always the one who goes in the window:** who does it for you? You've got some glass in your sleeve.
 
-## What to say:
-
-So here's the whole thing. You could write it on your hand.
-
-**One.** Get down to where her eyes are. Get lower if you can.
-
-**Two.** *Hey. I'm Dave. I'm right here.*
-
-**Three.** *What's your name?* If you know it then just say it. *Bernadette. Hey Bernadette.*
-
-**Four.** *I'm not going anywhere.* You can't say that one if you are. If you've only got a minute then say so. *I've got ten minutes and they're all yours and then I'll get somebody else.*
-
-**Five.** *Look at me.* You could breathe. You breathe slowly and you do it so that she can see your shoulders. Don't tell her to. She'll catch it off of you like a yawn.
-
-**Six.** Then you could ask about the leg.
-
-If it's on the phone then you can't do the eyes. You could do all of the rest of it. That's what the ones on the line at 988 do. It isn't magic. Listen to it sometime. *Hi. This is Tony. I'm here with you.*
-
-If you're the one who's in there with the horn going then you could holler out your own name. It sounds funny. *It's Bernadette. I'm Bernadette. I'm in here.* It'll give you somebody to hang on to until he gets there.
-
-And if you're the one who always goes in the window then who does it for you? You drive home and it's very quiet in the car. You did the voice all day. You've got some glass in your sleeve. You could pull over. You might call up somebody and say *I don't need anything. Just tell me who you are.*
-
-## The ditch:
-
-It wasn't a very big one. It was a side road and there was some ice. The car was on its roof with its lights on.
-
-He was only a kid. He was seventeen and he'd been on his way home from stacking shelves. He'd called it in. They'd said eleven minutes.
-
-He was standing up there on the shoulder. He could see an arm. He'd got no idea what you do. He'd had one day of it in health class and there was a rubber lady.
-
-There was a voice in there. *Hello?* it was saying. *Hello? Is somebody?*
-
-He could stay right there and wave when they got there. That'd be fine. That'd be what you're supposed to do.
-
-He slid down on his rear end. It was all snow and it went up his back. He got down flat on his stomach. There was glass. He put his face in at the window.
-
-She was about his grandmother's age. She was hanging there in the belt with her white hair all down and there was blood in it. She'd got one eye open. She was looking around and around.
-
-He'd got a whole lot of things in his head. *Don't move her. ABC.* It'd all gone.
-
-*Hey* he said. It cracked. *Hey. I'm Jaylen.*
-
-The eye'd stopped. It'd found him.
-
-*Jaylen* said the woman.
-
-*Yes ma'am. I'm right here. I'm not going to go anyplace. They're on the way.* His teeth were going. He'd got his arm in there up to the shoulder and he was reaching. All that he could get to was a couple of her fingers. *What's your name?*
-
-It took her a while. You could see her looking for it.
-
-*Mrs.* she said. *No. It's Dot. I'm Dot.*
-
-*Hi Dot.*
-
-*I'm scared Jaylen.*
-
-*Me too* he said. *Look at me though. I've got a real stupid hat on. Can you see it?*
-
-She was looking. It had a pom-pom. It'd got a moose.
-
-*Oh my* said Dot.
-
-They held on. There was some snow falling through the headlights and it was going up instead because of how the car was. It was sort of pretty. They were both watching it.
-
-*That is a stupid hat* she told him.
+I made up a boy of seventeen for this and he'd been on his way home from stacking shelves. He'd called it in and he was up on the shoulder in the snow and he could hear an old woman calling out to see if there was anybody. He'd had one day of it in health class with a rubber dummy and he slid down there on his rear end and it all went out of his head. He told her that he was Jaylen and his voice cracked. "I'm scared Jaylen" said the woman. He told her that he was too and that she could look at his hat because it was a real stupid one and it had a moose. She looked at it for some time. "That *is* a stupid hat" she told him.
 
 ## Where the facts are from:
 
-- The one with the hand and the shock was in 2006 with married women and it's been done again a few times. Being taken care of by somebody who talks to you does lower how scared a person is before an operation and there's some of it on pain too. Don't move somebody who's been in a wreck unless there's a fire or something as bad. I know that and I didn't look it up. Tony's made up out of a lot of Tonys and so are Dot and Jaylen.
+- The study with the hand and the shock was done with married women and published in 2006 and it's been tried again a few times since. Not moving somebody who's been in a wreck unless there's fire or something as bad is what's taught in first aid. I'm remembering those and I didn't look them up for this page. Tony's made up out of a great many Tonys and so is Jaylen.

@@ -2,7 +2,7 @@
 
 **Emotional energy:** He's slid an envelope across the desk and he's got his sad face on and he says that he wants you to know that it's nothing personal and you're thinking about your daughter's braces.
 
-You'll notice that nobody ever says it about good news. If you've been given a raise then he doesn't tell you that it isn't personal. "You earned it" he says. It only turns up on the day that something's being taken away. *It's nothing personal. It's just business.* It's supposed to make it hurt less and I've never met anybody whom it worked on. I'd like to go through it slowly because I think that it's got three different lies folded up in it and one true thing and the true thing's the worst of all.
+You'll notice that nobody ever says it about good news. If you've been given a raise then he doesn't tell you that it isn't personal. "You earned it" he says. It only turns up on the day that something's being taken away. *It's nothing personal. It's just business.* It's supposed to make it hurt less and I've never met anybody whom it worked on. I once put that sentence [on the witness stand](../general-reflections/the-cross-examination-of-its-nothing-personal.md) and had a lawyer ask it questions. Here I'd like to go through it slowly because I think that it's got three different lies folded up in it and one true thing and the true thing's the worst of all.
 
 ## What it's like on the other side of the desk:
 
