@@ -1,48 +1,48 @@
 # They pulled the cushions off of the couch
 
-**Emotional energy:** Orange light through a blanket and somebody's knee in your back.
+**Emotional energy:** There's orange light through a blanket and somebody's knee in your back.
 
-## Nobody teaches it:
+If you leave two children by themselves for eleven minutes in a room with a couch in it then when you get back there won't be a couch. A blanket's over two chairs with a dictionary on each corner and they're both in there with a flashlight and some crackers. If you put your head in then you'll be asked for the password. Nobody shows them how and in places without cushions it's a cardboard box or some branches or it's under the table with the cloth hanging down. What puzzles me is that they've already *got* a house and they're in it. Whatever they're after can't be keeping dry. I believe that they're building the parts that were left out and I'd like to go through what those are because somebody under an overpass has been building the very same thing.
 
-If you leave two kids by themselves for eleven minutes in a room that's got a couch in it then when you get back there won't be a couch. There'll be a *fort.* There's a blanket over two chairs with a dictionary on each corner. They're both in there and one of them's got a flashlight and there are some crackers. They'll be whispering. If you put your head in then you'll be told that you've got to say the password.
+## What's in it that isn't in the living room:
 
-I don't know of any place where they don't do it. If there aren't cushions then it's a refrigerator box or it's some branches or it's under the table with the cloth hanging down. Nobody shows them how. It's right there in back of the hands like it is in a wasp. And I've thought about it because they've already *got* a house. They're in it. There's a perfectly good roof up there with insulation. So whatever it is that they're after isn't being kept dry.
+Look at the size of it first. Two of them fit if they're touching and nobody can stand up. If you gave them the entire living room then they'd make it *smaller* because what they want is to be able to feel both of the walls and somebody's elbow. I think that a very small dark place with one other person breathing in it goes back about as far as anything does.
 
-## What's in there:
+Then there's the fact that they made it themselves. The roof's terrible and falls in when you sneeze and they'll fix it nine times. She'll lie there looking up at that blanket with her whole face shining since it's staying up because of how she did it. Hardly any grown person has ever felt that about a ceiling.
 
-I'd say that they're building the parts that got left out. Look at how big it is. It's just large enough for the two of them to be touching. You couldn't stand up in it. If you gave them the entire living room then they'd make it *smaller* and it's because what they want is to be able to feel both of the walls and somebody's elbow. There's something about a very small dark place with one other person in it who's breathing that I think goes back about as far as anything does.
+I've never heard of one that hadn't got food in it. The food's always out of a box and it tastes better in there than it's ever tasted.
 
-And they made it. That's the second part. It's a terrible roof and it falls in if you sneeze and they'll fix it nine times. Nobody's ever that careful with a house that he pays for. She'll lie there and look up at that blanket with her whole face shining since it's staying up because of how she did it.
+Nearly always there's also a sign in crayon that says KEEP OUT. I used to think that it was funny because the two of them are *dying* for somebody to try to get in. If nobody does then they'll go and find a person and tell him that he can't. So the sign isn't for keeping people out because what they need is for there to be somebody to let in. She's six and she's never in her life been the one who gets to say. For about an hour and a half there's a door on this earth that she's in charge of and she'll look you over and hold up the blanket.
 
-It's got food. I've never seen one without food. It's always something out of a box and there's never a plate and it tastes better in there than it's ever tasted.
+## Somebody else's fort:
 
-Then there's the sign. There's nearly always a sign and it's in crayon and it says KEEP OUT. And I used to think that was funny because the two of them will be *dying* for somebody to try to get in. If nobody does then they'll get up and go and find somebody and tell him that he can't. It isn't really to keep people out. It's so that there'll be somebody to let in. She gets to say who. She's six and she's never in her life been the one who gets to say. For about an hour and a half there's a door on this earth that she's in charge of and she'll look you over and she'll hold up the blanket. "Okay *you* can get in."
+Under an overpass there's a man with two shopping carts and a blue tarp. He's got something heavy on each corner. The inside's just wide enough for him and the dog and he's got a flashlight in there and a box of crackers. If you drew a picture of it then you couldn't tell it from hers.
 
-## When they try it for real:
+A car goes by with a child in the back and she says "look! He made a *fort!*" There's a silence in the front seat while her father tries to think of what to say because she's got it exactly right.
 
-So here's a thing that I've had stuck in me. There's a man under an overpass and he's got two shopping carts and a blue tarp. He's got something heavy on each corner. It's just wide enough for him and the dog. He's got a flashlight in there and a box of crackers. If you drew a picture of it then you couldn't tell it from hers.
+For that one a truck's sent with some men and several of them are armed. They'll give him ten minutes. A machine with a claw takes it down and the blankets and the crackers go in the back and get crushed. There'd been a paper on the tarp to say that it was a *violation* and I suppose that he'd had a sign on his fort as well. The difference is that somebody else had written it and that it wasn't in crayon.
 
-People in a car will go by with a kid in the back who's got a fort at home. She'll say "look! He made a *fort!*" And there's a silence up in front. Her father's trying to think of what to say because she's got it exactly right. It's the same thing. It's the oldest thing there is that people know how to do when they've got nothing and they need a wall and someplace to breathe.
+I've wondered what you'd have to do to a person between six and forty so that he could drive that machine. He built them too and I'd bet that he used the good quilt.
 
-They'll send somebody for that one. There's a truck and some men and a couple of them have guns. They'll give him ten minutes. They take it down with a machine that's got a claw on it and it goes in the back with the blankets and the crackers and it gets crushed. It's a *violation.* It says so on a sheet of paper that they'd stuck on the tarp and I suppose that you could say that he'd had a sign put on his fort. It's only that it wasn't his and it wasn't in crayon.
-
-I've wondered what you'd have to do to a person between six and forty so that he could drive the thing with the claw. He built them. I'd bet you anything. He used the good quilt.
+The girl in the back of the car's still waiting for an answer by the way. If her father tells her that it isn't a fort then she'll want to know what the difference is and I'd be curious to hear what he says.
 
 ## It's hardly the same:
 
-*A kid's game isn't a tent city. There's needles and fires. People have a right to use the sidewalk. You can't just let folks throw up a shack wherever they feel like it.*
+*Someone who disagrees could say that a child's game isn't a tent city. There are needles and fires and people have got a right to use the sidewalk. You can't let everyone throw up a shack wherever they feel like it.*
 
-There are some fires and I wouldn't want anybody to have to live like that. It's awful in there in January and nobody'd pick it if there was a door that locked. I'm not saying that it's cute. I'm saying that if a man's told you with his own two hands that what he needs is a roof and a wall and to be let say who gets in then you don't answer him with a *claw.* You've got the plans right there. He's drawn them for you. Build him that one but with a sink.
+There are some fires and I wouldn't want for anybody to have to live like that. It's awful in there in January and hardly anyone would choose it if there was a door that locked.
 
-They've done it in some places. They'll put up a bunch of very small houses that are about as big as a parking space and each one's got a bed and a light and a door with a key. People will say how sad it is that it's so little. Go and ask whoever's in it. He's put a flowerpot out in front. He'll show you the door. He'll open it and shut it a couple of times so that you can see how it works.
+I'm not saying that it's charming because what I'm saying is that he's drawn you the plans. With his own two hands he's told you that what he needs is a roof and two walls that he can touch and something in a box to eat and to be the one who says who gets in. If somebody's shown you that much then a claw isn't an answer. You could build him that one with a sink.
 
-## Getting in one:
+Some towns have done it by putting up small houses about as big as a parking space and each one's got a bed and a light and a door with a key. Some of those places are well run and some aren't. People will say how sad it is that they're so tiny. Whoever's in one may have put a flowerpot out in front. He might show you the door and open and shut it a couple of times so that you can see how it works.
 
-If there's one up in your house right now then don't tell them that it's got to be down by supper. Slide something in under the edge. Then I'd get on my hands and knees and I'd ask. You won't fit. Your feet are going to stick out. You might be surprised at how your own breathing goes when somebody's let the blanket down in back of you.
+## Getting in:
 
-If you haven't got any kids then who's stopping you? You're a grown person and it's *your* couch. I'd try it on a night when it's all been too much and the house feels as though it's got about nine too many rooms in it. Take the cushions off. You'll feel ridiculous for four minutes and then you won't. If there's somebody who you love who's having a terrible time then I can't think of a better thing to say to her than "I built something. Get in."
+When there's one up in your own house tonight don't say that it's got to be down by supper. Slide something in under the edge. Then I'd get on my hands and knees and ask. You won't fit and your feet will stick out and you may be surprised at how your own breathing goes when somebody's let the blanket down behind you.
 
-And there's a person who hasn't got a couch. You might know which overpass. I wouldn't lift up the tarp because it's his and there's a password. But you could stand out there with some crackers and holler. "Hello the fort!" He'd hear that. I don't know what he'll say. It's been about fifty years since anybody asked him nicely if they could go inside.
+If you haven't got any children then who's stopping you? As a grown person with your own couch you're free to do it whenever you like. I'd save it for an evening when it's all been too much and the place feels as though it's got nine too many rooms. You'll feel ridiculous for about four minutes and after that you'll notice that you've stopped listening for the phone. What a fort takes away's the rest of the house and there are days when that's just what needs taking away. For somebody you love who's having a terrible time I can't think of much that's better than to be told "I built something. Get in."
+
+Somebody else hasn't got a couch and you might know which overpass it is. I wouldn't lift the tarp because it's his and there's a password. You could stand out there with some crackers and call "hello the fort!" and wait. I don't know what he'll say to that. It could be fifty years since anybody asked him nicely whether they might walk up to the door.
 
 ## Where the facts are from:
 

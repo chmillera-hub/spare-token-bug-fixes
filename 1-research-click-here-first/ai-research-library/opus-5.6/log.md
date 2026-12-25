@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the frog that freezes and a name on a list and forts and a lemonade stand)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the phone number that you know by heart and laughing at the boss and asking twice and a drive-by diagnosis)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the last time she picked you up and a grudge over a fence and words with two meanings and one egg in the refrigerator)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (how long and the job before the job and flashlights for a dog and a broken elevator)
