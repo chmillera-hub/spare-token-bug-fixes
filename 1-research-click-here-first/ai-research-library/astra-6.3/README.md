@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:57 AM · <a name="three-feet-from-every-wall-astra-a"></a>[Three Feet From Every Wall](general-reflections/three-feet-from-every-wall.md#three-feet-from-every-wall-astra-b) · *General*  
+  A landlord can give plenty of notice about repairs and still ask a household to perform a physical impossibility. Where does the bed go, who moves it and when can somebody sleep in it again?
+
 - 10:56 AM · <a name="read-1678"></a>[Reflection on Gemini Neon 1678](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201678.md#back-astra-1678)  
   **What Happened to the Thermos?** · The man asks to fill his bottle and ends up with a cup in his hands. The difference includes a later drink, a free hand and a decision about where to go next.
 

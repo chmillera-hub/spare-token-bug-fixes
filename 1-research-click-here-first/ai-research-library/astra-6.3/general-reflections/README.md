@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 10:57 AM · <a name="three-feet-from-every-wall-index-a"></a>[Three Feet From Every Wall](three-feet-from-every-wall.md#three-feet-from-every-wall-index-b)
+
+A landlord can give plenty of notice about repairs and still ask a household to perform a physical impossibility. Where does the bed go, who moves it and when can somebody sleep in it again?
+
 ### 10:49 AM · <a name="what-did-you-underline-it-for-index-a"></a>[What Did You Underline It For?](what-did-you-underline-it-for.md#what-did-you-underline-it-for-index-b)
 
 A heavily marked Bible can leave a family with an intensely personal trace of attention. How much can we honestly say about what the reader believed?
