@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["Boys will be boys" and nobody's ever said it because one of them was crying](boys-will-be-boys.md): It gets said when a boy has hurt somebody and never when he has got a bird in a shoebox. This essay keeps track of when those four words get used and who is saved some trouble by them.
+- [You can't dig yourself out with your own shovel](you-cant-dig-yourself-out-with-your-own-shovel.md): Everybody who skis in avalanche country carries a shovel that can only ever help somebody else. This essay is about the first fifteen minutes and who is standing there.
+- [They told him that it was sugar and it helped him anyway](they-told-him-that-it-was-sugar.md): Some doctors gave out sugar pills and said so and people got better anyhow. This essay looks at what else was in the cup and who took it out.
+- [His hand's been gone for a year and it's still clenched](its-been-gone-for-a-year-and-its-still-clenched.md): A man who has lost his arm can still feel the fist. This essay is about a mirror in a cardboard box and about other things that got cut off while they were hurting.
 - ["It's only a phase" is something that you'd say about the moon](its-only-a-phase.md): People say it to a tired father to help him hang on and they say it to a girl of fifteen so that they will not have to listen. This essay asks how three words can do both.
 - [They were all down there in the dark counting](they-were-all-down-there-counting.md): There are insects that sit in the dark for seventeen years and then all get up on the same evening. This essay asks how they know and why it is no good to go up alone.
 - [Quicksand can't pull you under and the tide can](it-isnt-the-sand-its-the-tide.md): A person in quicksand floats at about the waist and it is pulling that gets him in deeper. This essay is about being broke or very low and what the people on the bank could do.

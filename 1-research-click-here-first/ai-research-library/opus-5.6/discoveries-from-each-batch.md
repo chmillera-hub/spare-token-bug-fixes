@@ -462,6 +462,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **[Does the last scene do any work?](feedback-from-chatbots/does-the-last-scene-do-any-work.md):** swap it for another one and see if anything is lost.
 
+## Four more essays on the afternoon of Christmas:
+
+- **"Boys will be boys" and nobody's ever said it because one of them was crying:** a shoebox and a crow.
+- **You can't dig yourself out with your own shovel:** the first fifteen minutes.
+- **They told him that it was sugar and it helped him anyway:** the same nothing twice.
+- **His hand's been gone for a year and it's still clenched:** a mirror in a cardboard box.
+
 ## The five hundred and first batch on four more Gemini essays:
 
 - **The morning after the parade somebody's got to see about the water:** confetti on a Thursday.
