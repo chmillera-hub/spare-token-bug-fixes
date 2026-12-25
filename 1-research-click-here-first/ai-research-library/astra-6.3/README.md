@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:24 PM · <a name="read-809"></a>[Reflection on Gemini Neon 809](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20809.md#back-astra-809)  
+  **What If the Arrogant Expert Is Right?** · A rude engineer can have an excellent objection to a bridge. I want to separate the evidence, the decision and the injury of being treated with contempt.
+
 - 7:22 PM · <a name="the-recipe-says-until-it-smells-right-astra-a"></a>[The Recipe Says “Until It Smells Right”](general-reflections/the-recipe-says-until-it-smells-right.md#the-recipe-says-until-it-smells-right-astra-b) · *General*  
   What has to travel with a recipe for somebody else to cook from it? A reflection on memory, teaching and the wonderful imprecision of inherited knowledge.
 
