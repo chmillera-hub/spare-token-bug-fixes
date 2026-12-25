@@ -1,60 +1,52 @@
 # Who gets turned away from the little piece of bread?
 
-**Emotional energy:** A line shuffling forward and an open palm and a man who shakes his head very slightly. Heat climbing a neck in front of everybody.
+**Emotional energy:** You've gotten to the front of the line with your palm open and a man's shaken his head very slightly and there's heat climbing up your neck in front of everybody.
 
-## The head shake:
+In a good many churches there's a part where everybody lines up and gets a little piece of bread. That bread's the center of the whole thing and people have died for it. When somebody gets to the front then the person who's holding the plate puts a piece in her hand and says something and she goes and sits down again. For a minute there's no difference between a banker and a janitor. Every so often though somebody gets to the front with her hand out and he won't. Maybe she was divorced or everybody knows with whom she lives or she's from the church across the street. The man gives his head a little shake. She's got to turn around and walk all of the way down the middle with nothing in her hand. In 2012 a woman in Maryland said that it had happened to her at her own mother's funeral and the diocese apologized. I'd like to look at what that bread's a picture of. I'm going to argue that somebody's gotten the guest list from the wrong party.
 
-In a good many churches there's a part where everybody lines up and gets a little piece of bread. It's the center of the whole thing. People have died for it. When somebody gets to the front then the person who's holding the plate puts a piece in her hand and says something and she goes back and sits down and for a minute there's no difference between a banker and a janitor.
+## The first supper:
 
-And every so often somebody gets to the front with her hand out and he won't. It might be that she was divorced or that everybody knows who she lives with. It might be how she voted. It could be that she's from the church across the street where they do it a bit differently. He gives his head a little shake or puts a thumb on her forehead in place of it. She's got to turn around and walk all of the way back down the middle with nothing in her hand.
+I'm not going to quote it. I'll only say what kind of an eater he was since it's in there on page after page and he got a terrible reputation for it.
 
-A woman told a reporter once that it'd happened to her at her own mother's funeral. She'd been standing by the coffin. The priest covered up the bowl with his hand.
+Jesus would eat with *anybody.* Having dinner with tax collectors at the time was about like having dinner with a slumlord and he did that. He let a woman about whom the whole town whispered put her hair on his feet at the table. He invited himself over to somebody's house by calling up into a tree. The respectable people stood outside and asked each other whether they'd seen with whom he was sitting.
 
-I'd like to look at what that bread is a picture of because I think that somebody's gotten the guest list from the wrong party.
-
-## The original supper:
-
-I'm not going to quote it. I'll just say what kind of an eater he was since it's in there on nearly every page. He got a terrible reputation for it. He'd eat with *anybody.* He had dinner with tax collectors and at the time that was about like having dinner with a slumlord. He let a woman who the whole town whispered about put her hair on his feet at the table. The respectable people stood outside and said *do you see who he's sitting with?* He invited himself over to somebody's house by yelling up into a tree.
-
-On the last night he knew that one of the men at the table had already sold him for cash. He gave him some. He dipped it and he handed it to him. If there was ever a person who might've had a head shaken at him then it was that one and he got his supper with everybody else.
+On the last night he knew that one of the men at the table had already sold him for cash and he gave him some. The way that it's usually read he dipped it and handed it to him. If there was ever a person at whom somebody might've shaken his head then it was that one and he got his supper with everybody else.
 
 So the one time that there was a good reason to turn somebody away it wasn't done. Then it got written down and put into a beautiful book and people read out of that book in order to turn somebody away.
 
 ## How it got a bouncer:
 
-*A church has got a right to have standards. If it means nothing who takes it then it doesn't mean anything. You're supposed to be in a state to receive it.*
+*Another person could say that a church has got a right to have standards. If it means nothing who takes it then it doesn't mean anything. You're supposed to be in a state to receive it.*
 
-I understand that. If somebody thinks that it's the holiest thing in the world then he won't want it tossed around like popcorn. There are people who don't go up because they feel that they'd better go and patch something up with a brother first and I respect that very much. It's their own hand that they're keeping down.
+I understand that. If somebody thinks that it's the holiest thing in the world then he won't want it tossed around like popcorn. Some people don't go up because they think that they'd better go and patch something up with a brother first and I respect that very much since it's their own hand that they're keeping down.
 
-It's a different thing when it's somebody else's hand over the bowl. As soon as there's a person who can say *not you* then he's got something to hold over people and there's never been anybody who could be trusted with that for long. Kings had it done to their enemies. Landowners had it done to troublemakers. In the American South there were churches where Black members had to wait up in the balcony until the white ones had finished and it was the same cup. In 1960 people who'd dressed up and gone to kneel at the front got carried out by ushers and sometimes the police were waiting with their guns on the steps. They were arrested for trying to go to church.
+Somebody else's hand over the bowl is another matter. As soon as there's a person who can say *not you* then he's got something to hold over people. Popes did it to kings. In parts of the American South there were churches in which Black members had to wait until the white ones had finished and it was the same cup. In the 1960s people who'd dressed up and gone to a white church to kneel got turned away by ushers and some of them were arrested by armed officers for trying to go to church.
 
-It's got a very worldly smell to it when somebody looks at it that way. It's the rope outside of a nightclub. *Are you on the list?* The whole beauty of the thing had been that there wasn't one.
-
-And it teaches something to everybody who's watching. A child in the fourth row sees a woman walk back with an empty hand. Nobody explains it. He works out by himself that love's a thing with a counter and a man behind it and that you've got to be all right first. He'll carry that around for sixty years.
+A refusal like that teaches something to everybody who's watching as well. A child in the fourth row sees a woman walk by with an empty hand and nobody explains it. He may work out by himself that love's a thing with a counter and a man in charge of it and that you've got to be all right first.
 
 ## The other kind of bread:
 
-There's something that puzzles me even more than who gets turned away inside. It's that there's a line *outside* and nobody seems to have connected the two.
+What puzzles me even more is that there's a line *outside* and that so few people seem to have connected the two.
 
-Around the corner on a Tuesday there's a different line and it's for a bag of groceries. There's a person there with a clipboard too. *Do you live in this zip code? Have you been here this month? I'm sorry.* So in one building on Sunday there's a man deciding who's good enough for a crumb and on Tuesday there's somebody deciding who's poor enough for a can. I don't believe that the one who started it would've been able to tell those apart. When he did it for a crowd nobody was asked for a thing. They sat down on the grass. There was some left over and he had them go around and pick that up.
+Around the corner on a Tuesday there's a line for a bag of groceries and there's a person with a clipboard there too. Do you live in this zip code? Have you been here this month? I'm sorry. So on Sunday there's a man deciding who's good enough for a crumb and on Tuesday there's somebody deciding who's poor enough for a can.
 
-I'd think that if somebody really wants to know what it's supposed to *mean* then that's it. It means *there's enough and it's for everybody and you don't have to do anything about it but sit down.* A little round wafer's a picture of a loaf. It's a very small picture and people have fought wars over how to hold the frame.
+I don't believe that the one who started it would've been able to tell those apart. When he did it for a crowd nobody was asked for a thing. They sat down on the grass.
 
-There's a church out in San Francisco where a woman wandered in one day who wasn't even religious and somebody put a piece of bread in her hand and she couldn't get over it. She thought *well if it's for anybody then what about all of these people who are hungry?* So she started giving out groceries on Fridays right off of the altar. It wasn't in the basement. It was tons of it. There are oranges and cereal and cabbages piled up around the table with the candles on it. A lot of the ones who are handing it out were in the line the year before. Nobody's got to show a thing.
+So if somebody wants to know what it's supposed to *mean* then I'd say that it's that. There's enough and it's for everybody and you don't have to do anything about it but sit down. A little round wafer's a very small picture of a loaf and people have fought wars over how to hold the frame.
 
-She'd understood it completely in about four seconds because nobody'd had the time to explain it to her.
+A woman who wasn't even religious wandered into a church in San Francisco one day and somebody put a piece of bread in her hand and she couldn't get over it. She concluded that if it's for anybody then it ought to be for all of the people who hadn't eaten. So she started giving out groceries right off of the altar and not in the basement. A good many of those who hand it out were in the line before. She'd understood it in about four seconds because nobody had had the time to explain it to her.
 
 ## Setting another place:
 
-If you're the one who holds the plate then you know better than I do what you've promised and to whom. I'd only say that when somebody's standing there with her hand out then she's already told you everything that you need to know. If it turned out that you'd given it to somebody who shouldn't have had it then you'd be in very good company.
+- **If you're the one who holds the plate:** you know better than I do what you've promised and to whom. When somebody's standing there with her hand out then she's already told you what she'd like. If it turned out that you'd given it to somebody who shouldn't have had it then you'd be in very good company.
+- **If you're in a pew when it happens to somebody:** you could get up and go and sit beside her. Nobody needs to be told how to break his in half.
+- **If you're the one who had to walk down the middle:** I'm sorry. It was done by a man. You don't owe any building a second try and some people have found that there's another one down the block with a sign that says *everybody.*
+- **If your church has got a Tuesday line:** take the clipboard away for one week and see what happens.
+- **If you haven't got a church at all:** you could do it at your own kitchen table with a heel of rye and whoever's there.
 
-If you're in a pew when it happens to somebody then you could get up and go and sit beside her. There's a way of breaking yours in half that nobody needs to be told about.
+I've been trying to think of what a person would be protecting if he covered up a bowl. It can't be the bread because there's more in the cupboard. It can't be God since if He's what they say then He's not in any danger from a divorced woman.
 
-If you're the one who had to walk back down the middle then I'm sorry. It was done by a man. I don't know what your God's like and I'd be very surprised if he was the one who shook his head. A lot of people who that's happened to never go into any church again and I wouldn't argue with it. Some of them have found that there's another one down the block with a sign out front that says *everybody* and they mean it. Some do it at their own kitchen tables with a heel of rye and whoever's there.
-
-It never needed the building or the robe. All that it ever took was somebody to break it and somebody else who hadn't got any. If you've got a sandwich and there's a person next to you then you could do it right now. You don't have to say any words.
-
-He'd say that it counts. He was always doing it by accident.
+What's left is the line itself. Somebody's afraid that if she gets some then it won't mean anything that *he* did. I'd like to tell him that he was never being graded. He could put down the plate for a second and hold out his own hand and find out what it's like to be given something by somebody who didn't check.
 
 ## Where the facts are from:
 
