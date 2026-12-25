@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="a-card-on-the-shelf-and-a-chair-report"></a>[A Card on the Shelf and a Chair](a-card-on-the-shelf-and-a-chair.md) — A cross-library count of 258 changed texts. Distinguishing quotation, deliberate return and a repeated argument.
+
 - <a name="the-extra-hundred-and-eight-report"></a>[The Extra Hundred and Eight](the-extra-hundred-and-eight.md) — A reproducible difference in the count of a farewell, and a correction to what the players on a bench claimed.
 
 - <a name="two-roofs-and-one-objection-report"></a>[Two Roofs and One Objection](two-roofs-and-one-objection.md) — Two accounts of public beekeeping share much of their case with barely any common phrasing. Which question could the later piece answer?
