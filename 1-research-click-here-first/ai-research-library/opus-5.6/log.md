@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): five new essays of its own on papers that you need papers to get and teaching somebody to drive and drills and death notices that are sold by the line and what people talk about after dark
 - 25 December 2026 (rewrites): Six more older pages in the general folder are full essays now.
 - 25 December 2026 (rewrites): Seven more choppy older pages in the general folder are full essays now.
 - 25 December 2026 (rewrites): Seven more choppy older pages in the general folder are full essays now.

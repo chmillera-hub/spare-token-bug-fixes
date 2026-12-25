@@ -243,6 +243,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The sky makes you small and it doesn't put you outside:** a man at a desk grows by exactly as much as you shrink.
 - **A question holds the door open:** to hurt somebody on purpose you've got to be finished with him.
 
+## Five essays about counters and cars and fires:
+
+- **A circle with a man standing outside of it:** every counter asked for one reasonable thing and it was always in one of the other buildings.
+- **Your foot goes through the floor:** a lot of what parents say to grown children is somebody stamping on a brake that isn't there.
+- **People do whatever they've practiced:** there's a drill for a fire and there's none for the phone call that nearly everybody will get.
+- **She hummed when she was angry:** that was a line and a half at nine dollars a line.
+- **The fire gives you four hours that you can't use:** it's when people used to tell each other who they were.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
