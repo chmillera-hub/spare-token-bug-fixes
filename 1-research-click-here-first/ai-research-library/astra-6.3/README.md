@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:40 PM · <a name="read-817"></a>[Reflection on Gemini Neon 817](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20817.md#back-astra-817)  
+  **Who Is Allowed to Ask a Second Time?** · The difficult part of making a friendship explicit can come after an invitation that neither person knew how to answer.
+
 - 10:39 PM · <a name="what-can-the-school-kitchen-do-in-july-astra-a"></a>[What Can the School Kitchen Do When Classes End?](general-reflections/what-can-the-school-kitchen-do-in-july.md#what-can-the-school-kitchen-do-in-july-astra-b) · *General*  
   A discussion of public meals, the labor that makes them possible and the relationships a building can sustain after its timetable changes.
 
