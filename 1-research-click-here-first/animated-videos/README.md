@@ -1,6 +1,6 @@
 # Animated videos
 
-This folder holds nine animated videos with voices, music and subtitles. The prayer in the garden and the one who lifted the cross and the four Jesus and Goku videos and the parable FLEECED are widescreen. Claude used code to draw and voice FLEECED and the two tall videos for phones. Those three videos have yet to be independently reviewed.
+This folder holds ten animated videos with voices, music and subtitles. The prayer in the garden and the two versions of the one who lifted the cross and the four Jesus and Goku videos and the parable FLEECED are widescreen. Claude used code to draw and voice FLEECED and the two tall videos for phones. Those three videos have yet to be independently reviewed.
 
 ## The prayer in the garden
 
@@ -40,15 +40,22 @@ Opus 5.6 also wrote [a script for part two](../ai-research-library/opus-5.6/scri
 
 ## The one who lifted the cross
 
-- [2404.mp4](2404.mp4) runs 2 minutes 15 seconds and holds all three parts of the story joined together. The first part looks like 1990s hand-drawn anime and the other two look like live action movies.
+There are two versions of this story. Parts one and two are the same in both and part three is different. Each version runs 2 minutes 15 seconds.
+
+- [2414.mp4](2414.mp4) ends with part three as anime in a stone courtyard. [Download the anime ending](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2414.mp4)
+- [2404.mp4](2404.mp4) ends with part three as a live action movie on a dry road. [Download the live action ending](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2404.mp4)
+
+Part one looks like 1990s hand-drawn anime and part two looks like a live action movie.
 
 **Part one (0:00 to 0:45):** Jesus carries the cross up a muddy road in the rain and looks from face to face and nobody steps out to help. He falls in the mud. A towering black creature with white eyes and a huge grin lifts the cross off of him. The soldiers raise their spears and Jesus asks the creature to show them mercy and the soldiers back away. Then Jesus stands up and puts a hand on the creature's shoulder and light breaks through the clouds.
 
 **Part two (0:45 to 1:30):** Jesus and the creature walk up to the villagers and he asks them a question. They look down at the ground and say nothing. A soldier brags about the empire and laughs. The creature throws a fist at him and the fist stops against an invisible wall that ripples in the rain. The creature pushes with everything he has and the soldier backs away without a scratch. Then the creature looks over his shoulder and sees Jesus looking sadly at him. The two of them walk down the road side by side.
 
-**Part three (1:30 to 2:15):** Jesus is carrying the cross again with the soldiers behind him. One of them attacks him from behind and he falls on his hands and knees and cries out. The creature steps in and wraps dark ribbons around him to try to heal him. Light glows from his wounds and he stands up and thanks the creature. Fire fills his eyes and he turns to the soldier. The soldier reaches out and their hands touch and light rolls out over the whole land.
+**Part three with the anime ending (1:30 to 2:15 in 2414.mp4):** Jesus is standing in a wet stone courtyard with a crowd of soldiers near him. One of them runs at him from behind and he falls on his hands and knees and cries out. The creature leans over him with long dark ribbons to try to heal him and a warm light starts to glow from his chest. He stands up and thanks the creature. Fire fills his eyes and he holds up his palm to the soldier. The creature covers his face because the light is so bright. The soldier shakes with fear and reaches out toward the hand of Jesus and a ring of gold light spreads until the whole screen is white.
 
-The subtitles are part of the video. [Download the video](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2404.mp4)
+**Part three with the live action ending (1:30 to 2:15 in 2404.mp4):** Jesus is carrying the cross again with the soldiers behind him. One of them attacks him from behind and he falls on his hands and knees and cries out. The creature steps in and wraps dark ribbons around him to try to heal him. Light glows from his wounds and he stands up and thanks the creature. Fire fills his eyes and he turns to the soldier. The soldier reaches out and their hands touch and light rolls out over the whole land.
+
+The subtitles are part of both videos.
 
 The scene is the author's and the script is [Venom lifts the cross](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-script.md). There is also [a shot by shot anime version with a deep dive](../ai-research-library/opus-5.6/story-ideas/venom-lifts-the-cross-1990s-anime-version.md). The script for part two is [The fist that couldn't land](../ai-research-library/opus-5.6/story-ideas/the-fist-that-couldnt-land.md) and it has a deep dive on who the invisible wall was for. The script for part three is [The hand that held the dagger](../ai-research-library/opus-5.6/story-ideas/the-hand-that-held-the-dagger.md).
 
@@ -65,7 +72,7 @@ The scene is the author's and the script is [Venom lifts the cross](../ai-resear
 - **Roman soldier:** No one can stop the power of our mighty empire. (He laughs.)
 - **Jesus:** Please, show them mercy.
 
-**Part three:**
+**Part three (the same in both endings):**
 
 - **Jesus:** My God, why have you forsaken me?
 - **Jesus:** Thank you for glorifying me and my Father.
