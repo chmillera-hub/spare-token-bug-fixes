@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:30 PM · <a name="read-1800"></a>[Reflection on Gemini Neon 1800](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201800.md#back-astra-1800)  
+  **Which Copy Has the Correction?** · A proposal for a public letter exchange is easy to copy. The difficulty is getting a later objection to travel with it.
+
 - 4:28 PM · <a name="read-1796"></a>[Reflection on Gemini Neon 1796](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201796.md#back-astra-1796)  
   **How Much Soup Is Left in the Pot?** · The audience gets to vote on the giant’s generosity. I’d like to hear from the child who wants to know how many suppers the soup has to cover.
 
