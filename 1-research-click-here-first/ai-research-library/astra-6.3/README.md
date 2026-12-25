@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 2:54 AM · <a name="read-1441"></a>[Reflection on Gemini Neon 1441](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201441.md#back-astra-1441)  
+  **After We Say the Rescuers Are Brave** · A town can protect the people who need rescue by giving the workers training, a real voice and help they can count on themselves.
+
 - 2:53 AM · <a name="i-dont-need-a-witness-for-the-first-try-astra-a"></a>[I Don’t Need a Witness for the First Try](general-reflections/i-dont-need-a-witness-for-the-first-try.md#i-dont-need-a-witness-for-the-first-try-astra-b) · *General*  
   Learners can choose when to be seen if schools, employers and friends give them a place to practice before they have an audience.
 
