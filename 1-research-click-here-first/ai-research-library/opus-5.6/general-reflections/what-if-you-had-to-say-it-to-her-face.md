@@ -1,48 +1,46 @@
 # What if you had to say it to her face?
 
-**Emotional energy:** Standing on somebody's porch with your hand up to knock and wishing that you'd sent a letter.
+**Emotional energy:** You're standing on somebody's porch with your hand up to knock and wishing that you'd sent a letter.
 
-## The rule:
-
-I've been trying to think of what the smallest thing is that you could change and have it make the biggest difference and I've got one that I'd like to try out on you. It wouldn't cost anything. You wouldn't have to vote anybody out. It's only one rule and it goes like this. *If you're going to do something to a person then you've got to go over there and tell her yourself.*
-
-That's it. You could go right on and do it. I'm not taking anything away from anybody. If you want to raise the rent or shut the clinic or cut off somebody's insulin then it's all just as legal as it was on Friday. It's only that you can't send it. You can't have a girl call and you can't put it on the website or have it be in the terms. You've got to find out where she lives and go up the steps and knock and when she opens the door then you've got to look at her and say what it is and you've got to stand there until she's done.
-
-I'd do it for one week. I'd like to see what'd be left by Saturday.
+Suppose that there was only one new rule. *If you're going to do something to a person then you've got to go over there and tell her yourself.* Nothing else would change. If you want to raise the rent or shut the clinic or cut off somebody's insulin then it's all just as legal as it was on Friday. It's only that you can't send it. You can't have somebody else call and you can't put it on the website or have it be in the terms. You've got to find out where she lives and go up the steps and knock. When she opens the door you've got to look at her and say what it is and stand there until she's done answering. I'd do it for one week because I'd like to see what would be left by Saturday. My own view is that a great deal of harm is made out of reasons that work only indoors and that nobody finds this out since they've never been taken outside.
 
 ## Monday:
 
-There's a man who's got nine hundred apartments and he'd been going to send out nine hundred letters. He's in the car with a list. He gets to the first one and there's a woman with a baby on her hip and there's something burning. "Yes?" she says. He tells her who he is. I'd bet that she'd wipe off a chair for him. And he's got to say it. He's got to get his mouth to go around "I'm going to charge you two hundred dollars more a month" and she's going to say "what *for?*" because anybody would. She's not being fresh. She'd really like to know.
+A man who's got nine hundred apartments had been going to send out nine hundred letters. Now he's in the car with a list. He gets to the first one and there's a woman with a baby on her hip and something's burning. She'd probably wipe off a chair for him.
 
-He's got a reason and it's a very good one. He'd said it to a whole room of people and there was a chart. He looks at the baby and it won't come. "Because the comps in the area" he says and it sounds as though he'd coughed. I think that he might get through about four of those. He'd be sitting in his car by eleven in the morning with his tie undone and there are eight hundred and ninety-six to go.
+He's got to get his mouth to go around "I'm going to charge you two hundred dollars more a month" and she's going to ask what *for* because anybody would. She isn't being fresh. She'd really like to know. He's got a reason and he'd said it to a whole room of people and there was a chart. "Because the comps in the area" he says and it sounds as though he'd coughed. I think that he might get through about four of those. By eleven in the morning he'd be sitting in his car with his tie undone and there'd be eight hundred and ninety-six to go.
 
-There's a fellow who makes a certain kind of medicine and he's got a long drive because there are people who need that all over the country. There's somebody who voted to take the lunch money out and he's in a kitchen in his good shoes and there's a boy who's looking at him. "So I don't get it anymore?" says the boy. There's a man with a very big desk who wants to have a war. He'd have to go house to house. He'd have to find the mother and he'd have to say "I'm going to send him and he might be killed" and *then* he'd have to get on a boat and go and knock on the ones over there. He'd have a list with a lot of children on it. He couldn't have a translator do it.
+Somebody who sets the price of a medicine has got a long drive because the people who need it are all over the country. Somebody who voted to take the lunch money out is in a kitchen in his good shoes and a boy's asking whether he doesn't get it anymore. A man with a very big desk wants to have a war and he'd have to go house to house. He'd have to find the mother and tell her that he's going to send her son and that he might be killed. *Then* he'd have to go across the ocean and knock on the ones over there.
 
-## What it'd leave:
+## What would be left:
 
-I don't think that it'd get rid of everything because there are some things that you *can* say to somebody's face. "I can't keep on doing this. I love you and I've got to go." That's terrible and people do it. "I've got to let you go because there's no more money and here are the books and I'm not getting paid either." You could do that. You'd both be crying. A doctor does it every day. She'll sit down and she'll take hold of somebody's hand and she'll tell her that she's going to die and she stays there until it's been heard. So it's not that you couldn't ever hurt anybody. It's that you'd have to have a reason that'd stand up in a kitchen.
+I don't think that it'd get rid of everything because there are some things that you *can* say to somebody's face.
 
-That's what it does. It's a kind of a sieve. There are two sorts of reasons in the world and one of them's the kind that goes on being a reason when there's a person looking at you and the other kind goes to pieces as soon as it's let out of the building. They look about the same on a chart. I'd say that a very great part of what's wrong is made out of the second kind and that it only holds together because it's never once been taken outdoors.
+"I can't keep on doing this. I love you and I've got to go." It's terrible and people do it. "I've got to let you go because there's no more money and here are the books and I'm not getting paid either." You could do that and you'd both be crying. A doctor does it nearly every day. She sits down and takes hold of somebody's hand and tells her that she's going to die and stays there until it's been heard. So it isn't that you couldn't ever hurt anybody. You'd have to have a reason that would stand up in a kitchen.
 
-And you wouldn't need so many guns. I've thought about that part. As it is now the one who wants it done stays home and he's got somebody else who goes. That's what the gun's really for. It isn't to protect *her* or to protect him either because he isn't there. It's so that there's a way for a thing to get from a man who couldn't say it to a woman who'd have asked him why without the two of them ever having to be in the same room.
+The rule's a kind of sieve. One sort of reason goes on being a reason when there's a person looking at you and the other sort goes to pieces as soon as it's let out of the building. On a chart they look about the same.
+
+I've also thought about the guns. As it is now the one who wants it done stays home and somebody else goes. The gun on that porch isn't there to protect *her* and it isn't there to protect him either because he isn't there. It lets a thing get from a man who couldn't say it to a woman who'd have asked him why without the two of them ever having to be in the same room.
 
 ## You couldn't run anything:
 
-*A company with a million customers can't visit every one of them. And some people would be cruel right to your face and enjoy it. Plenty of terrible things in history were done up close.*
+*Someone who disagrees could say that a company with a million customers can't visit every one of them. Some people would be cruel right to your face and enjoy it too. Plenty of terrible things in history were done up close.*
 
-You've got two good ones there and I'd like to take the second one first because it bothers me the most. That's so. There've been people who could look right at somebody and do it and there've been whole crowds of them. I won't pretend that a face stops everybody. But I'd say to look at how much *work* it took. They had to be told for years that she wasn't a person. They'd get them drunk. There was one place where the ones who had to do it close up were falling to pieces and so the men at the top went and thought up something with a pipe in it so that nobody'd have to see. That's what always happens. When people who run a thing like that want it to go smoothly then the first thing that they do is to get the faces out of it. So *they* think that it works.
+I'd take the second one first since it bothers me the most. There've been people who could look right at somebody and do it and there've been whole crowds of them. I won't pretend that a face stops everybody.
 
-And as for the million you're right that he couldn't. I'd only want you to turn that over because it's a very odd thing to say. What you've told me is that he's got so big that he's able to do something to more people than he could ever look at. I'd have thought that that was the *problem* and not the excuse. If you can't get around to everybody who you're hurting in a week then you might be too large to be let out.
+I'd look at how much *work* it took though. They had to be told for years that she wasn't a person and they were given a lot to drink. When the killing in the camps was being planned the men who had to do it close up were going to pieces. So the ones at the top arranged for it to be done in a way in which nobody would have to see. When people who run a thing like that want it to go smoothly then one of the first things they do is to get the faces out of it. So *they* think that it works.
+
+As for the million he's right that nobody could visit them. I'd only want to turn that over because it's a very odd thing to say. What I've been told is that somebody's gotten so big that he's able to do something to more people than he could ever look at. I'd have thought that this was the *problem* and not the excuse.
 
 ## One porch:
 
-I can't make a rule. But you could have it for yourself and nobody could stop you. I'd try it on the next thing. You're about to send something and it's got some teeth in it. It's a text to your brother or you're going to let the sitter go or you're putting something up about somebody for people to read. Before you push it I'd shut my eyes and put the person in the room. She's standing right there with a dish towel. Now say it. If you can get it out then go ahead and it's most likely true. If you can feel it going to pieces on the way up then you've just saved somebody a good deal of trouble and it may have been you.
+- **You could have the rule for yourself:** the next time that you're about to send something with some teeth in it shut your eyes and put the person in the room. She's got a dish towel in her hand. Now say it. If you can get it out then go ahead.
+- **Being out of harm's way is allowed:** nobody who's been hurt by somebody owes him a visit. A letter or a locked door is a fine way to tell a person that he can't be near you.
+- **If you're the one who gets sent:** you're the voice on the phone or you're the one with the paper. "I'll read it to you but I'd like for you to know who decided it and here's his number."
+- **If something was done to you in a letter:** you could find out who signed it and write to him with your name and a picture of the kitchen. If you go in person then go with somebody and stay on the public sidewalk.
+- **If you decide things for people you've never seen:** go and tell one of them. Only one. Pick her yourself off of the list.
 
-If you're somebody who gets sent then you've got the other end of it. You're the girl on the phone or you're the one with the paper. You could say "I'll read it to you but I'd like for you to know that the man who decided it's called Hollis and here's his number." I don't see how they could fire you for giving out a name.
-
-And if there's something that got done to you in a letter then you could do the going yourself. You find out who it was and you put on your good shoes and go and stand on *his* porch. I wouldn't shout. You've got every right to stand on a public sidewalk and I'd stay on that part of it if he asks you to. "You sent me this" you'd say. "I thought that you might like to see who it was." You could bring the baby. I don't know what he'd do. He may not open up. But he'd know for the rest of his life that it was a woman with a green scarf and he'd have to think about that every time that he licked an envelope.
-
-There's a very old story where somebody hid from God in the garden and I've always thought that what he couldn't stand wasn't being punished. It was that he'd have to say it.
+There's a very old story in which somebody hid from God in the garden. I'd always taken it that he was afraid of being punished. When I look at it next to the nine hundred letters I'm not so certain. He hadn't been told yet that there'd be any punishment. All that anybody had asked him was where he was.
 
 ## Where the facts are from:
 

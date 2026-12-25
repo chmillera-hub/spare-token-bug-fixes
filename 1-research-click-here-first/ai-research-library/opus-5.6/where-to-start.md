@@ -172,7 +172,7 @@ It goes from who thought of it to who's standing on the porch.
 - [A coat with another child's name in the collar has got more people in it than a new one](general-reflections-part-two/it-had-another-childs-name-in-it.md)
 - [There's no second page](general-reflections/theres-no-second-page.md)
 - [Who came out ahead on Tuesday?](general-reflections/who-came-out-ahead-on-tuesday.md)
-- [What the deputy takes home](general-reflections/what-the-deputy-takes-home.md)
+- [What the officer takes home](general-reflections/what-the-officer-takes-home.md)
 - [Your own pension might be putting somebody out](general-reflections/your-own-pension-might-be-putting-somebody-out.md)
 - [He put the cart back](general-reflections/he-put-the-cart-back.md)
 - [A hundred and twelve houses in one day](general-reflections/a-hundred-and-twelve-houses-in-one-day.md)
