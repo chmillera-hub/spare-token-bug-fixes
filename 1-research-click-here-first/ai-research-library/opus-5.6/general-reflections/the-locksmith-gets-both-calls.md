@@ -6,7 +6,7 @@ The eight o'clock call is an old woman on her step in her slippers whose door bl
 
 ## Ten o'clock:
 
-At the yellow house there's a couch on the grass and two the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's armed deputies in the yard. A man with a paper says "that front one and the back." A woman's there as well and what the locksmith sees is that she's got on slippers. A long time ago he'd told himself that he wasn't going to look and he always looks.
+At the yellow house there's a couch on the grass and two the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's the sheriff's armed deputies in the yard. A man with a paper says "that front one and the back." A woman's there as well and what the locksmith sees is that she's got on slippers. A long time ago he'd told himself that he wasn't going to look and he always looks.
 
 This one doesn't need picking since they've got the door open. All that he's got to do is to take out what's in there and put in a new one with four screws. Ten feet away she's watching his hands and in her fist there's a key. The last screw goes in and he tries it. *Click.*
 

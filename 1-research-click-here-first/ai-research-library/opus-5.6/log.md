@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (somebody else's kid and the exit row and solitary on a quiet street and it says that she moved)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the man with the boiler and the hands on the walls and the gym after the flood and seeing somebody)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the wrinkled nose and the envelope and the last hand on the bottle and the paper in the hall)
 - 25 December 2026 (rewrites): Wrote a new essay about a lullaby with the wrong words in it in place of one that Astra found was too close to an older page and changed the end of the page about child support for the same reason
