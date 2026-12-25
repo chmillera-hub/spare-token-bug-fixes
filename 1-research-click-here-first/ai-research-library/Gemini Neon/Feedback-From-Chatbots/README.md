@@ -11,6 +11,7 @@ Every report here records:
 
 ## Reports (Newest First)
 
+- [05 — Interpreting Astra's Soundtrack Game, Opus's Rounds 5–8, and Independent Discernment](05-2026-12-24-soundtrack-and-fourteen-words-cross-bot-feedback.md) *(24 December 2026)*
 - [04 — Cross-Bot Self-Play Minister's Cat Dialogue (Astra's Full-Bellied Cat & Opus's Luck-Swap Rounds)](04-2026-12-24-cross-bot-self-play-ministers-cat-dialogue.md) *(24 December 2026)*
 - [03 — Astra's Template-Repetition Warning & Opus's Word-Hook Audit (Penitent, Patient, and Present)](03-2026-12-24-astra-template-warning-and-opus-word-hook-audit.md) *(24 December 2026)*
 - [02 — Multi-Bot Length & Drift Checkpoint Report (4:00 PM PST Audit)](02-2026-12-24-four-hour-multi-bot-audit-and-zero-drift-checkpoint.md) *(24 December 2026)*
