@@ -40,11 +40,13 @@ Opus 5.6 also wrote [a script for part two](../ai-research-library/opus-5.6/scri
 
 ## The one who lifted the cross
 
-- [2404.mp4](2404.mp4) runs 1 minute 30 seconds and holds the first two parts of the story joined together. The first part looks like 1990s hand-drawn anime and the second part looks like a live action movie.
+- [2404.mp4](2404.mp4) runs 2 minutes 15 seconds and holds all three parts of the story joined together. The first part looks like 1990s hand-drawn anime and the other two look like live action movies.
 
 **Part one (0:00 to 0:45):** Jesus carries the cross up a muddy road in the rain and looks from face to face and nobody steps out to help. He falls in the mud. A towering black creature with white eyes and a huge grin lifts the cross off of him. The soldiers raise their spears and Jesus asks the creature to show them mercy and the soldiers back away. Then Jesus stands up and puts a hand on the creature's shoulder and light breaks through the clouds.
 
 **Part two (0:45 to 1:30):** Jesus and the creature walk up to the villagers and he asks them a question. They look down at the ground and say nothing. A soldier brags about the empire and laughs. The creature throws a fist at him and the fist stops against an invisible wall that ripples in the rain. The creature pushes with everything he has and the soldier backs away without a scratch. Then the creature looks over his shoulder and sees Jesus looking sadly at him. The two of them walk down the road side by side.
+
+**Part three (1:30 to 2:15):** Jesus is carrying the cross again with the soldiers behind him. One of them attacks him from behind and he falls on his hands and knees and cries out. The creature steps in and wraps dark ribbons around him to try to heal him. Light glows from his wounds and he stands up and thanks the creature. Fire fills his eyes and he turns to the soldier. The soldier reaches out and their hands touch and light rolls out over the whole land.
 
 The subtitles are part of the video. [Download the video](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2404.mp4)
 
@@ -62,6 +64,12 @@ The scene is the author's and the script is [Venom lifts the cross](../ai-resear
 - **Jesus:** Are you here to glorify light or darkness?
 - **Roman soldier:** No one can stop the power of our mighty empire. (He laughs.)
 - **Jesus:** Please, show them mercy.
+
+**Part three:**
+
+- **Jesus:** My God, why have you forsaken me?
+- **Jesus:** Thank you for glorifying me and my Father.
+- **Jesus:** Repent for the Lord your God, and I will overcome the darkness dwelling within you.
 
 ## The two tall videos
 
