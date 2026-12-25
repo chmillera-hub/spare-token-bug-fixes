@@ -680,6 +680,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He hasn't cried since 1988:** she had it go out through her eyes and he had it go out through a hammer. If he can't say yes and he can't say no then nobody is asking him anything.
 - **Why does he get to be the king:** the hat is held up by everybody's not knowing what the next fellow thinks.
 
+## The five hundred and eleventh batch on four more Gemini essays:
+
+- **The judge turned it over:** the front is what she wanted you to see and the back is what happened.
+- **Nothing heard:** for four whole seconds everybody stopped and listened for one old woman.
+- **She told the turtle:** he stays the same size. Never promise that you won't tell. Promise that you'll tell her first.
+- **They call them little brown jobs:** he had learned to look for what's scarce and so he can't see what's there.
+
 ## The five hundred and tenth batch on four more Gemini essays:
 
 - **He's been cutting that coat in half since 1911:** it isn't a picture of somebody being nice. It's instructions.
