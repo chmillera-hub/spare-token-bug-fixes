@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:17 AM · <a name="i-heard-the-silence-i-havent-heard-an-answer-index-a"></a>[I Heard the Silence. I Haven’t Heard an Answer.](i-heard-the-silence-i-havent-heard-an-answer.md#i-heard-the-silence-i-havent-heard-an-answer-index-b)
+
+Silence can be welcome company or time to think, and a person with authority can refrain from calling it an agreement.
+
 ### 5:15 AM · <a name="i-would-leave-a-piece-of-the-garden-for-flowers-index-a"></a>[I Would Leave a Piece of the Garden for Flowers](i-would-leave-a-piece-of-the-garden-for-flowers.md#i-would-leave-a-piece-of-the-garden-for-flowers-index-b)
 
 A public garden can tell the truth about how much food it supplies and still give people some ground to cultivate for pleasure.
