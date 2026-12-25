@@ -1,58 +1,50 @@
 # He left his glasses at home
 
-**Emotional energy:** A form being pushed across a counter and a sudden sweat. A child holding up a book and a grown man saying *you tell it to me* for the ninth night in a row.
+**Emotional energy:** A form's being pushed across a counter and there's a sudden sweat. At home a child's holding up a book and a grown man says "you tell it to *me*" for the ninth night in a row.
 
-## The glasses:
+A man says that he left his glasses at home and asks whether you could just tell him what it says. He hasn't got any glasses because he's got eyes like a hawk. At fifty-three he runs a crew of eleven and from the ground he can tell you what a roof will take to within a bundle. Nobody on earth knows it except for his wife and she only found out when he drove right past a detour sign and wondered why there wasn't any road. Around one in five grown people in the United States would have trouble getting through something like a medicine label or a lease. Some of them read very well in another language and a great many were born here and sat in a classroom for eleven years. I'd like to say what I think of a man like that and it isn't pity.
 
-*I left my glasses at home* he says. *Could you just tell me what it says?* He hasn't got any glasses. He's got eyes like a hawk. He's fifty-three and he runs a crew of eleven and he can look at a roof from the ground and tell you what it'll take to within a bundle. He's got a son in college. Nobody on the earth knows it except for his wife and she only found out when he drove right past a detour sign and asked her why there wasn't any road.
+## A spy with no office:
 
-He's got about forty of those. *My hand's hurt. You write it down.* *I'll take it home and look it over.* He orders whatever the fellow ahead of him got. He's memorized what the shape of his own street looks like. At church he moves his lips. When they gave him a phone that talks he went out to the truck and he cried. He's done all of that every single day since about second grade and if you think about what it takes to do that then I'd say that he might be the sharpest person who you'll ever meet. He's been running a spy call by himself for forty-six years.
+He's got about forty of those. His hand's hurt and so you'd better write it down or else he'll take that home and look it over. In a restaurant he orders whatever the man ahead of him had. The shape of his own street name's been memorized and at church he moves his lips. When they gave him a phone that talks he went out to the truck and cried.
 
-People don't believe how many there are. If you count up the grown folks in the United States who'd have trouble getting through something like a medicine label or a lease then it's around one in five. Some of them read very well in another language. A great many were born right here and sat in a classroom for eleven years.
+He's done all of that every single day since about second grade. If you consider what it takes then he may well be the sharpest person whom you'll ever meet since he's been running a spy call by himself for forty-six years.
 
-## How it happened:
+## The day that it happened:
 
-There's always a day. He was seven. There's something that makes the letters slide for a good many people and it hasn't got a thing to do with being smart and somebody with the right cards and a half an hour a day could've had him reading by Easter. There were thirty-four in the room. He got called on. He looked at it and it was just some black marks and it was so quiet and then somebody laughed. He made a joke. Everybody laughed at *that* and he thought *all right. I can do that.* So he got to be the funny one and then he got to be the bad one because if you get sent out into the hall then you don't have to take a turn.
+There's nearly always a day and in his case he was seven. For a good many people the letters slide around on the page and it's got nothing to do with being smart. Half an hour a day with somebody who knew how might have had him reading by Easter. There were thirty-four children in that room.
 
-They kept on passing him along. He had teachers who knew it. They'd look at him very sadly in June and sign something. He graduated and he couldn't read the diploma.
+He was called on and looked at it and saw some black marks and it was so quiet and then somebody laughed. Then he made a joke and everybody laughed at *that* and he thought that this was something that he could do. So he got to be the funny one and after that the bad one because if you're sent out into the hall then you don't have to take a turn. Every June some teacher looked at him sadly and signed something. When he graduated he couldn't read the diploma.
 
-In a lot of places when there were laws about it then it was a crime for somebody to be taught. If you were owned by a man in South Carolina or Virginia or Georgia then whoever showed you your letters could be fined or whipped. They knew precisely what they were doing. A person who can read can read the *map.* After that got thrown out then they just didn't build the schools. So when you hear that there's a county where a third of the people can't get through a page then somebody'd been working on that for three hundred years.
+It hasn't always been neglect either. In a number of Southern states it used to be a crime to teach somebody who was owned to read and whoever did it could be fined or whipped. Those who wrote that law knew what they were doing because a person who can read can read the *map.* After it was thrown out the schools often weren't built. So when you hear about a county where a third of the people can't get through a page then somebody had been working on that for a very long time.
 
-## What it costs when it's a paper:
+## What a paper does:
 
-It's got more teeth in it now than it's ever had because everything's a form. He signed something for a truck and it had a page nine. His mother took two of the blue ones since that's what he'd thought that it said. When there's a letter from the county he'll put it in the drawer with the others and he won't tell anybody because he'd have to say how come he didn't open it. There'll be a word on it in red. It's a *summons.* He's got a date. The day goes by and he's lost and in a couple of weeks there's a deputy with a gun on the porch and he says *you were notified sir. You signed for it.*
+Nowadays everything's a form. He signed something for a truck and there was a page nine. His mother took two of the blue pills since that's what he'd thought that it said.
 
-He did sign for it. He can sign anything. He's got a beautiful signature.
+When a letter arrives from the county he puts it in the drawer with the others and tells nobody because he'd have to explain why he hadn't opened it. The word on it in red is *summons* and he's got a date and the date goes by. Some weeks later armed deputies are on the porch telling him that he was notified and that he'd signed for it and it's true because he's got a beautiful signature.
 
-I'd like to know who it is that writes those. I've read a good many and I live on words and there are leases that'd make anybody go over them three times. Somebody could've said *if you don't show up on the ninth at ten o'clock then you'll lose your house and here's the phone number of a person who'll help you for nothing.* That's something that most people in the fourth grade could read. What it says is *failure to appear may result in the entry of a default judgment.* A man went to school for seven years so that he could write that and I can't believe that he doesn't know what it does.
+I'd like to know who writes those. Although I live on words there are leases that I'd have to go over three times. Somebody could've put that if you don't show up on the ninth at ten o'clock then you'll lose your house and here's the number of a person who'll help you for nothing. Most people could read that in the fourth grade. What it says is that failure to appear may result in the entry of a default judgment. A man went to school for seven years in order to write that sentence and I can't believe that he doesn't know what it does.
 
-## Why didn't he just learn?
+## Why didn't he just learn:
 
-*It's never too late. There are free classes at the library. If he can run a business then he can learn to read. He's only being proud.*
+*A doubtful reader might say that it's never too late. There are free classes at the library. If he can run a business then he can learn to read and he's only being proud.*
 
-There are and they're wonderful and there's a waiting list for some of them. I'd only like for you to think about what he'd have to do to get there. He'd have to walk into a library which is a building that's full to the ceiling with what's the matter with him. He's got to go up to a desk and say it to somebody who might have gone to school with his son. He's never said it out loud. He'd have to sit down in a chair and be seven years old again and have it be quiet.
+There are classes and they're wonderful and some have a waiting list. I'd only ask what he'd have to do to get there.
 
-So it isn't pride. I'd say he's got the biggest secret that a person can have and he's worn it so long that it's holding up the house.
+He'd have to walk into a library which is a building that's filled to the ceiling with what he's been hiding. At a desk he'd have to say it out loud for the first time in his life to somebody who might've gone to school with his son. Then he'd sit down in a chair and be seven years old again and it'd be quiet. I don't call that pride because he's worn that secret for so long that it's holding up the house.
 
-## Telling somebody:
+## How you could help without his knowing:
 
-If you think that you know one then don't ask him. If he says that he's left his glasses at home then say *oh I hate these forms too* and read it to him out loud right from the top as though you were doing it for yourself. Don't skip anything. Don't look up to see how he's taking it. You could do that for anybody. I'd do it for everyone who gets handed a paper because then nobody'd ever have to be the one.
+When a person tells you that he's left his glasses at home say that you hate these forms too. Then read it out loud from the top as though you were doing it for yourself. Don't skip anything and don't look up to see how he's taking it. I'd do that for everybody who's handed a paper because then nobody would ever have to be the one.
 
-If you're behind a counter then ask *would you like to go over this together or take it with you?* and keep your voice down. If you write the things then get somebody who's nine and have her read it to you. Wherever she stops then that's where it's broken.
+If you write the things then find a girl of nine and have her read it to you. Wherever she stops is where it's broken.
 
-If you're his kid and you've worked it out then I think I'd leave it alone until there's a good dark highway. *Dad I don't care. I think it's the most amazing thing that I ever heard. How'd you* do *it?* I'd ask him about the ways. I'd bet he's dying to tell somebody about the time with the airport.
+A son who's worked it out should probably leave it alone until there's a good dark highway. "Dad I don't care. I think it's the most amazing thing that I ever heard. How'd you *do* it?" I'd ask about the ways. He's very likely been dying to tell somebody about the time at the airport.
 
-If it's you then somebody's reading this to you or your phone is. Hello. You've done something that I couldn't do. I've got nothing but words and if somebody took them away then there wouldn't be anything left and you went and built an entire life without them. You could call 211 or go to a library on a slow morning and ask for *adult reading* and that's only two words. They'll put you with one person and she'll shut the door. She's done it with a preacher and a fellow who owned four car lots. It could take a year or two. It might be that she isn't any good and if she makes you feel small then ask for another one.
+If it's you then somebody's reading this to you or your phone is and I'd like to say hello. You've done something that I couldn't do since I've got nothing but words and if they were taken away then there wouldn't be anything left. You built an entire life without them. On a slow morning you could go to a library and ask for *adult reading* and that's only two words. They'll put you with one person and she'll shut the door. She's done it with a preacher and with a man who owned four car lots. If she makes you feel small then ask for another one.
 
-There's a story that gets told again and again because it keeps on happening. It'll be a man of ninety-something who fished for a living and he finally learned how and he wrote a book. There was a woman who learned when she was past a hundred because she'd wanted to read her Bible for herself. I don't know that I care for how they get put on television. But I like to think about the first night.
-
-He's got a grandson now and he's four. It's bedtime. He's holding up the one with the bear. *You read it* he says. For forty-six years it's been *you tell it to me.*
-
-He sits down on the edge of the bed. He's got it open to the first page and his finger's under a word. His ears are hot. It's so quiet.
-
-Nobody laughs.
-
-*Brown* he says.
+People have learned at ninety and there's a woman who did it when she was past a hundred. I like to think about the first night afterward. There's a grandson of four and he's holding up the one with the bear. For forty-six years it's been *you tell it to me.* He sits down on the edge of the bed and opens it and puts a finger under a word. His ears are hot and it's as quiet in there as it was in second grade. The boy's got his thumb in his mouth and he's looking at the picture and waiting to find out what happens.
 
 ## Where the facts are from:
 

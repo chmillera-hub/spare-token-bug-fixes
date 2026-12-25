@@ -1,56 +1,56 @@
 # The young elephants quit when the old ones got there
 
-**Emotional energy:** A huge frightened animal who's fourteen and has never seen anybody his size be gentle. The ground shaking a little as something older walks up and stands next to him.
+**Emotional energy:** He's fourteen and enormous and frightened and he's never seen anybody of his own size be gentle. The ground shakes a little as something older walks up and stands next to him.
 
-## Pilanesberg:
+In the 1990s the people who ran a park in South Africa began to find dead rhinoceroses and supposed that it was poachers. The horns were still on them though and they'd been gored and in the end there were around forty. Somebody stayed up to watch and it turned out to be *elephants.* Some young bulls were knocking the rhinos down and kneeling on them for no reason that anyone could make out since elephants don't do that. When their history was looked up it was found that there'd been too many elephants in another park. Men in helicopters had shot the grown ones and kept the calves because they were small enough to go in a truck. What happened next is the best news about frightened young creatures that I've ever read and I'd like to go slowly over what it does and doesn't say about people.
 
-There's a park in South Africa and in the 1990s the people who ran it began to find dead rhinoceroses. They figured that it was poachers. But the horns were on them and they'd been gored. There were around forty before it was over. Somebody stayed up to watch and it was *elephants.* It was some young bulls and they'd knock a rhino down and kneel on it and they were doing it for no reason that anybody could make out since elephants don't do that.
+## Everything on the list:
 
-They looked up where those boys were from. There'd been too many elephants in another park and so some men had gone up in helicopters and shot the grown ones and they'd kept the babies because they were small enough to go in a truck. A lot of those calves had been standing right there. Some had been tied to the bodies of their mothers so that they'd hold still. Then they were driven off to a place with a fence and plenty of grass and let go and there wasn't one single grown elephant in there to tell them anything.
+Many of those calves had been standing right there and some were tied to the bodies of their mothers to hold them still. Afterward they were driven to a place with a fence and plenty of grass and let go. Not one grown elephant was in there to tell them anything.
 
-They'd had everything that an elephant needs if you go by a list. They had water and food and nobody was shooting at them. They'd grown up big. And when they got to be about the age when it all starts to boil in a young bull then it stayed boiling for months and there was no one around who was bigger than they were and they went out and found something to kill.
+If you go by a list then they had everything that an elephant needs. They'd got water and food and nobody was shooting at them and they grew up big. When they reached the age at which it all begins to boil in a young bull it stayed boiling for months. Nobody around was larger than they were. So they went out and found something to kill.
 
-## What they tried:
+The worst of them were shot since that's what usually gets thought of first and it didn't help because there was always another one.
 
-Some of the worst ones got shot. That's what usually gets thought of first. It didn't help because there'd be another one.
+## Six old bulls:
 
-Then somebody had an idea and it was so simple that I'd like to have met him. They trucked in six old bulls. That's all that they did. Nobody trained them for it and they didn't have a program. They just walked around. When one of those boys walked up all full of himself with his ears out then there'd be something standing there that was half again as big as he was and forty-some years old and it wasn't scared of him and it wasn't mad at him either. It'd look at him. It might give him a shove. And there's a thing that happens in their bodies when a bigger one's nearby and it's that the boiling just goes *down.* In a few weeks it had quit. There weren't any more dead rhinos.
+Then somebody had an idea that was so simple that I wish I could thank him. Six old bulls were trucked in and that was the whole of it. Nobody trained them and there wasn't a program. All that they did was to walk around.
 
-I think about that all of the time. They hadn't been bad. They'd been by themselves.
+When one of the young ones went at them with his ears out he found something standing there that was half again as big as he was and more than forty years old. It wasn't scared of him and it wasn't angry with him either. An old bull would look at him and perhaps give him a shove. In their bodies something happens when a bigger one's nearby and it's that the boiling simply goes *down.* After that there weren't any more dead rhinos.
 
-## You know where this is going:
+I think about this a great deal. Those boys hadn't been bad. What they'd been was by themselves.
 
-I'd like to be careful because people aren't elephants and it's been an ugly habit to talk about somebody's sons as if they were animals. I'm not saying that anybody's an animal. I'm saying that if it's true of *elephants* then what in the world did people think was going to happen?
+## What it does and doesn't say about people:
 
-Go into a neighborhood where there's been some shooting and ask where the grown men are. Somebody'll say it as though they'd wandered off. They were *taken.* For fifty years there've been men with guns going up and down those streets and carting off the ones between about eighteen and forty-five and a great deal of it was for something that a boy at a good college would've been sent to his room for. There are blocks where they've got more of the fathers in cages than in kitchens. Then there was the plant that closed and the ones who had to go three states off for work. The old couple on the corner got put out by a deputy in the spring. A good many of the rest were shot.
+I want to be careful here because people aren't elephants and it's been an ugly habit to talk about somebody's sons as though they were animals. All that I'm asking is what anyone had expected would happen if it's so even for *elephants.*
 
-So there's a boy who's fourteen and it's starting to boil. He's seen somebody die on a sidewalk. He's got shoes and there's a school lunch and if you go down the list then he's fine. There's nobody on that whole street who's bigger than he is and isn't afraid of him.
+In certain neighborhoods where there's been shooting you'll be told that the grown men aren't around and it'll be said as though they'd wandered off. They were *taken.* For fifty years armed officers have gone up and down those streets carrying off men between about eighteen and forty-five and a good deal of it was for something that a boy at an expensive college would've been sent to his room for. When the plant closed others had to go three states away for work. The old couple on the corner were put out by deputies in the spring.
 
-And what gets sent in? It's another helicopter. It's an officer with a gun who *is* afraid of him. They've got a word that they used back then and it was *superpredator* and it was on the news and there were professors who said it and it was about children. They built more cages. There'd always be another one.
+So there's a boy of fourteen who's seen somebody die on a sidewalk and it's beginning to boil. He's got shoes and a school lunch and if you go down the list then he's fine. On that whole street there isn't anybody who's bigger than he is and who isn't afraid of him.
 
-## Isn't it up to the parents?
+What gets sent in is another helicopter. In the 1990s there was even a word for boys like him that made them sound like a species and professors used it on television and it was about children. Then more cages were built and there was always another one.
 
-*Where's his mother in all of this? She ought to be teaching him right from wrong. You can't just go and blame everybody else for what these kids do.*
+## Isn't it up to the parents:
 
-She's at work. She's been teaching him right from wrong since he could stand up and she does it on the phone from the bus. She's five foot two. She's magnificent and she can't be nine people and she can't be a man who's fifty-five. It was never supposed to be *her* job to be all of the elephants.
+*Somebody might ask where his mother is in all of this. She ought to be teaching him right from wrong. You can't go and blame everyone else for what these boys do.*
 
-I wouldn't say that a boy's got to have a father and I'd be sorry if anybody took it like that. A lot of fine people were raised by two women or by a grandmother and an aunt. It isn't that it's got to be Dad. I'd say that it's got to be *several.* It ought to be a few people who are big and slow and have already gotten over being fourteen and aren't going anywhere. If what he did was wrong then he's got to know that it was wrong. He'll hear it from one of them. He can't hear it from a cage.
+His mother's at work. She's been teaching him right from wrong since he could stand up and she does it over the phone from the bus. She's five foot two and magnificent and she can't also be nine other people. Being all of the elephants was never supposed to be the job of one woman.
 
-## They've tried it with people:
+I wouldn't say that a boy's got to have a father because a great many fine people were raised by two women or by a grandmother and an aunt. What I'd say is that it's got to be *several.* There ought to be some people around who are big and slow and who've already gotten over being fourteen and aren't going anywhere. If what he did was wrong then he's got to find that out and he can hear it from one of them. From a cage he can't hear anything.
 
-There are places where it's been done and it works about like you'd think. They'll go and find some fellows who used to run those same streets and did ten or fifteen years and they're forty-eight now and their knees are bad. They pay them something. They hang around. When there's a thing brewing they hear about it from somebody's cousin and they'll walk right in between and say *put that up. Get in the car. You eat yet?* He knows them. He knows what they did. There isn't anybody else on earth who could say that to him. In a good many of those towns the shootings went down by a third or a half and then somebody cut the money for it because it was difficult to say exactly what those men *did* all day.
+## It's been tried with people:
 
-I could tell him what they did. They walked around.
+In some cities they've hired men who used to run those same streets and who did ten or fifteen years and are forty-eight now with bad knees. When there's trouble brewing they hear about it from somebody's cousin and walk right in between and tell him to put that up and get in the car and ask whether he's eaten. Nobody else on earth could say that to him. How much good it's done has differed from one place to the next and in several of them the shootings fell by a great deal. Then somebody cut the money for it because it was difficult to say exactly what those men *did* all day. I could tell him. They walked around.
 
-In a school in Louisiana there was a run of fights and about two dozen boys had been arrested in three days. Some fathers got together and made up some T-shirts and took shifts. They stand in the halls and tell terrible jokes. *Your shoe's untied. Made you look.* The fights just about quit. One of the girls said that you couldn't very well fight with somebody's dad standing there looking at your shoes.
+At a school in Louisiana there was a run of fights and about two dozen students were arrested in three days. Some fathers got together and had T-shirts made and took shifts. They stand in the halls and tell terrible jokes and point out that your shoe's untied when it isn't. The fights very nearly stopped. As one of the students explained it you can't really fight with somebody's dad standing there looking at your shoes.
 
-So if you're somebody who's fifty-five and you've been told that nobody's got any use for you then I'd like to tell you what you weigh. You might be sitting there looking at a wall and you've got no job and your hip hurts. There's a boy about two streets over who's never seen anyone be big and gentle at the same time. You don't have to have been good. It'd be better if you weren't. You don't need a program. You could be on that corner at a quarter after three with a bag of oranges and be there again tomorrow.
+## If you're fifty-five:
 
-He'll go at you with his ears out. They do. *What are you looking at old man?*
+You may have been told that nobody's got any use for you anymore. Perhaps you're sitting there with a hip that hurts looking at a wall. I'd like to tell you what you weigh.
 
-You could just stand there. You've got all day. You can let him have a good long look at somebody who isn't scared of him and isn't mad at him.
+About two streets over there's a boy who's never seen anyone be big and gentle at the same time. You don't need to have been good and it may be better if you weren't. You don't need a program either. If you were on that corner at a quarter past three with a bag of oranges and again the next day then you'd be about a sixth of what was in the truck.
 
-*You eat yet?* you could say.
+He'll walk at you with his ears out because they do. "What are *you* looking at old man?" You've got all day and so you could just stand there and let him have a good long look at somebody who isn't scared of him and isn't angry with him. I'd hold out an orange. He won't take it on the first day.
 
 ## Where the facts are from:
 

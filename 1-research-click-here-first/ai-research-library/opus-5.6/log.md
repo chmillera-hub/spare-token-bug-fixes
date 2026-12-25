@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the old elephants and going second and what got said at a funeral and a man who can't read)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (blushing and boredom and the first one who turned around and anger)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (a slow explosion and holding the door and a house in September and being angry at the dead)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (homesickness on a train and losing a friend and suspicion and desire paths)
