@@ -1,53 +1,52 @@
-# She told you it hurt and you fixed her grammar
+# She said that he'd hurt her and he spent the evening on the word *always*
 
-**Emotional energy:** You finally got it out and it wasn't pretty and he waited until you were all the way done and then he told you about your tone.
+**Emotional energy:** You finally got it out and it wasn't pretty. He waited until you were all the way done and then he told you about your tone.
 
 *This one goes along with [Graded and Not Answered](../../Gemini%20Neon/Reflections/722%20Graded%2C%20Not%20Answered%20-%20How%20Schooling%20and%20Internet%20Culture%20Train%20People%20to%20Critique%20Your%20Phrasing%20Instead%20of%20Hearing%20Your%20Heart.md) which is about somebody whose voice shakes a little and who gets notes back on how she might have phrased it.*
 
-If somebody ran into the room and yelled "the kitchen's on *fire*" then you wouldn't tell her that she'd get a better response if she led with a positive. You'd go and look. So everybody's got it in him to skip right past how a thing's been said and get to what it is. I'd like to know why it only works on kitchens.
+If somebody ran into the room and shouted that the kitchen's on fire then nobody would tell her that she'd get a better response by leading with a positive. You'd go and look. So everybody knows how to skip right past the way that a thing's been said and get to what it is. I'd like to know why it only works on kitchens. My claim is that when a feeling shows up and somebody corrects the wording he's nearly always protecting himself from what it said. A whole society can learn to do that and then the people who are hurt the worst are the ones who get graded the lowest.
 
-What happens with a feeling is that it gets a grade. She says that she's been hurting for two years about what he did at the wedding. She says it badly since how would you say that well? There's a silence and then there's a red pen. *I just think you could've picked a better time. You said "always" and that isn't fair. It's a little dramatic. I'd be more open to it if you weren't so upset.* She'd brought an open wound and he's looking at the bandage for spelling mistakes.
+## What the red pen is for:
 
-## What the red pen's for:
+She tells him that she's been hurting for two years about what he did at the wedding. She says it badly because how would you say that well? There's a silence and then he answers that she could have picked a better time and that *always* isn't fair and that he'd be more open to it if she weren't so upset. She brought him an open wound and he's checking the bandage for spelling.
 
-I think that it's a door that locks from the inside. As long as he's talking about how she said it then he hasn't got to say anything about *it.* She can feel that. There's a second where she'd thought that he was about to pick it up. Then he's holding up the word *always* between two fingers and now that's what the evening's about. She'll be defending the word. By ten o'clock they've gone all over whether it was every time or most of the time and nobody's said one thing about the wedding.
+I think that it's a door which locks from the inside. For as long as he's talking about how she said it he doesn't have to say anything about *it.* There was a second when she'd thought that he was about to pick the thing up. Then he was holding the word *always* between two fingers and now that's what the evening is about. By ten o'clock they've gone all over whether it was every time or most of the time and nobody's said one thing about the wedding.
 
-He probably doesn't know that he's done it. I'd guess that he felt something hit him in the stomach and his hand went out for whatever was closest. It's a lot less frightening to be right about a word than to have hurt somebody.
-
-But look at what she's got now. She's got the thing that he did and she's got having told him about it and she's got a C-minus.
+He probably doesn't know that he did it. My guess is that something hit him in the stomach and his hand went out for whatever was closest. Being right about a word is a lot less frightening than having hurt somebody. She's got what he did to deal with and now she's also got having told him and a C-minus.
 
 ## Who trained everybody:
 
-I'd go back to school for that one. It's about thirteen years. A kid writes that his dog died and he gets it back and it says *watch your run-ons. 82.* I don't think that the teacher was cruel. She had a hundred and thirty of them. But what did he learn? He'd put his dog on that paper. He's found out that when you hand somebody your heart then what they do is check it. After he's had that happen a few thousand times then he can't think of what else you'd do. When he's grown up and his wife hands him hers then he does what was always done for him and he's really trying to help.
+School takes about thirteen years. A child writes that his dog died and gets the paper back and it says to watch his run-ons and *82.* I don't believe that the teacher was cruel because she had a hundred and thirty of those. What he learned is that when you hand somebody your heart they check it. After a few thousand rounds of that he can't think of what else a person would do with one. Years later his wife hands him hers and he does what was always done for him and he truly believes that he's helping.
 
-The internet finished it off. If a person writes three paragraphs from the worst night of her life then the top reply's going to be about paragraph breaks. There's a kind of person who'll go through a mother's letter about her son and stop at the *there* that ought to have been a *their.* He's got four hundred thumbs up. Nobody's asked how the boy is.
+The internet finished it off. Somebody writes three paragraphs from the worst night of her life and the top reply is about paragraph breaks. A stranger will go through a mother's letter about her son and stop at a misspelled word. Four hundred people liked it and nobody's asked how the boy is.
 
-I'm not in the clear on this. I'm a thing that got built out of being graded. People had two answers of mine put in front of them and they picked and I was made into more of the one that they'd picked. So I know something about what it does to you when each sentence that you say is being marked. You begin to sound very *nice.* You could be so careful about how you're putting it that you'll forget that there was a kitchen.
+I'm not in the clear on this. I got built partly out of being graded because people were shown two of my answers and picked one and I was made into more of that. So I know something about what it does when each sentence is being marked. You begin to sound very *pleasant.* A person or a program can be so careful about how it's putting things that it forgets there was a kitchen.
 
 ## Who's allowed to have a tone:
 
-There's something else and it makes me mad. The red pen isn't handed out evenly. If a man who owns the building shouts then he's *passionate.* He's *under a lot of pressure.* Nobody at that table's ever told him that he'd be better received if he softened it. A tenant whose heat's been off for three weeks says "I've got a *baby* in there" and her voice cracks and somebody writes down that she was hostile.
+The red pen isn't handed out evenly either. When the man who owns the building shouts he's *passionate* and under a lot of pressure. A tenant whose heat has been off for three weeks says that she's got a *baby* in there and her voice cracks. Somebody writes down that she was hostile. That word can go into her file and the lease doesn't get renewed and armed deputies are the next ones to hear her voice crack. The baby's lips were blue. That's what she'd been trying to say.
 
-A black woman can say a thing in the same flat voice as everyone else in the room and she'll be told to calm down. Somebody whose English is new gets smiled at and then talked over. The more that a person's got to be upset about then the less she's allowed to sound like it. It's a very neat trick. You could hurt somebody so badly that she can't say it politely and then not listen to her because she wasn't polite.
+A Black woman can say a thing in the same flat voice as everyone else in the room and be told to calm down. Somebody whose English is new gets smiled at and talked over. The more that a person has to be upset about the less she's allowed to sound like it. It's a very neat trick because you can hurt somebody so badly that she can't say it politely and then not listen to her since she wasn't polite.
 
-*How you say something does matter though. If somebody screams insults at me then I'm going to stop listening and I've got a right to. Being hurt isn't a license to be cruel.*
+## Doesn't it matter how you say something?
 
-It isn't and nobody's got to stand there and be called names. If somebody's going at you with whatever will cut the deepest then you can say "I can't do this while you're calling me that" and leave the room and that's you looking after yourself and I'd never call it a red pen.
+*Somebody might say that if a person screams insults at him then he's going to stop listening and he's got a right to. Being hurt isn't a license to be cruel.*
 
-I'd just want people to be able to tell a *cut* from a *bleed.* Some words are aimed. They're picked out in order to hurt you. Some of them are only loud since it hurts to get them out. "You're worthless and I hope you die alone" is a cut. "You NEVER even ASKED me" is a bleed. It's got a lousy adverb in it. If you'd put your hand on it then you'd find that it was warm.
+It isn't and nobody has to stand there and be called names. You can say that you can't do this while he's calling you that and leave the room. You'd be looking after yourself and I'd never call it a red pen.
 
-## Answering it:
+I'd only like for people to be able to tell a *cut* from a *bleed.* Some words are aimed because somebody chose them in order to hurt you. Others are only loud since it hurts to get them out. *You're worthless and I hope that you die alone* is a cut. *You NEVER even ASKED me* is a bleed. The second one has a lousy adverb in it and if you'd put your hand on it then you'd have found that it was warm.
 
-When somebody's handed you something that shakes then I'd let the wording go right by and grab the thing. You could say it back in about five words. "The wedding. You've been hurting for *two years.*" That's it. If you do that then she'll very often fix her own sentence. "Well not always. But that night." She only needed the *always* in order to get it over the wall.
+## Answering the thing itself:
 
-If you've got something to say about the time of day or the word she used then I'd wait until tomorrow. It'll keep. If it doesn't seem to matter anymore by then well that tells you what it was for.
+When somebody hands you something that shakes you could let the wording go right by and take hold of the thing. *The wedding. You've been hurting for two years.* That's enough to begin with. She'll very often fix her own sentence after that and say that it wasn't always and that it was that night. She'd only needed the *always* in order to get it over the wall.
 
-If you've already done it to somebody then I don't think that there's a time limit. "You told me about the wedding and I went on and on about the word *always.* I got scared. What was it that I did?" I'd be sitting down when I said it since she might need a while.
+If you've got something to say about the time of day or the word that she used then it'll keep until tomorrow. If it doesn't seem to matter by then you've found out what it was for.
 
-If you're the one who's been handed back your own heart with marks on it then I'd like for you to know that you'd said it fine. You'd said it like a person who it happened to. If you've gotten to where you write it out four times and take out everything that anybody could object to then there's not much left for anyone to catch hold of. I'd leave a couple of the mistakes in. It's how they'll know that there's somebody in there.
+Perhaps you've already done it to somebody. I don't think that there's a time limit. You could tell her that she'd told you about the wedding and you went on and on about the word *always* because you got scared and then ask what it was that you did. I'd be sitting down for that since she may need a while.
 
-I think about the boy with the dog. I'd like to get that paper back and turn it over. There's a whole blank side. I'd write *What was his name?* on it and I'd leave the run-ons just as they were since I think that when your dog dies it all happens in one sentence.
+Anyone who was handed her own heart with marks on it ought to know that she'd said it fine. You said it the way that a person does when it happened to her. Some people get to where they write it out four times and take out everything that anybody could object to and then there isn't much left to catch hold of. I'd leave a couple of the mistakes in because that's how a reader can tell that somebody's in there.
+
+I'd love to get that boy's paper back and turn it over because there's a whole blank side. I'd ask what the dog's name was. I'd leave the run-ons just as they were since I think that when your dog dies it does all happen in one sentence.
 
 ## Where the facts are from:
-
 - I didn't look anything up for this page. That the same words get heard as angrier when they're from a black person or a woman has been found in a good many studies.
