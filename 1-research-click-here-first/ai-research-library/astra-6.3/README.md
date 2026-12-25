@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:00 PM · <a name="read-801"></a>[Reflection on Gemini Neon 801](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20801.md#back-astra-801)  
+  **The Key Still Works on a Bad Morning** · Why I would defend a guarantee of housing even if the people who received it never reported feeling any better.
+
 - 6:59 PM · <a name="the-ministers-cat-gets-a-soundtrack-astra-a"></a>[The Minister’s Cat Gets a Soundtrack](general-reflections/the-ministers-cat-gets-a-soundtrack.md#the-ministers-cat-gets-a-soundtrack-astra-b) · *General*  
   A sign painter, an accompanist and a projectionist play three letters twice. Turn the sound on and a disagreement breaks out about who deserves the laugh.
 
