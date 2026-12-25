@@ -1,82 +1,56 @@
 # The catalog didn't know who you were
 
-**Emotional energy:** You've been waiting for forty minutes and it's only you in there. He's wiping down the counter. Then the bell goes on the door and somebody else walks in and he looks up and says *what can I do for you?*
+**Emotional energy:** You've been waiting at the counter for forty minutes and there's nobody else in the store. The bell goes on the door behind you and somebody walks in and the storekeeper looks up and past your shoulder and asks what he can do for them.
 
-He's looking right past your shoulder.
+In a great many small places in the South there was one store and it was run in that way. If you were Black then you waited until every white customer had been seen to no matter who'd gotten there first. When it was finally your turn you couldn't walk around and choose because everything was behind the counter and had to be asked for. The man with the pencil decided. I'd like to look at what he was really holding and then at the peculiar thing that got around him which was a book with prices in it. I believe that it's got something to tell anybody who hands out help from behind a desk.
 
-There used to be a store like that in every little place in the South. It was the only one. If you were Black then you waited until every white person had been helped. It didn't matter who got there first. And when it was your turn you couldn't walk around and pick something out. It was all behind the counter. You had to *ask* him for it.
+## What the storekeeper had:
 
-And he'd decide.
+He might say that you didn't need that much flour. If you asked for the blue cloth then he might tell you that it was too good for you and hand over the brown. You could hear what the lady in front had been charged and then you'd be charged something else.
 
-He might say that you didn't need that much flour. If you asked for the blue cloth then he might tell you that it was too good for you. He'd hand you the brown. You'd see what the price was for the lady in front and you'd get a different one. And you couldn't say anything because a lot of the time he owned the *field* too. You didn't have cash. He wrote it down in a book and you'd settle up when the cotton was in and it always came out that you still owed him some.
+There wasn't any arguing with him because in many places he owned the field too. You didn't have cash and so he wrote it all down and you'd settle up when the cotton was in and somehow it always turned out that you still owed him. Between that pencil and that book he had a say in what your children ate and what your daughter wore to church. Most days he never had to raise his voice. He only had to take his time.
 
-So that's a man with a pencil. He's got your job and he's got your supper and he's got what your little girl's going to wear to church. And he never had to hit anybody. He just had to take his time.
+I don't think that the worst of it was the prices. It was having to *ask* for each thing one by one in front of whoever was there from a man who enjoyed being asked.
 
-## Then something came in the mail:
+## Then something arrived in the mail:
 
-In 1894 or so there was a company up in Chicago that sent out a book. It had three hundred pages. It had *everything* in it. There were shoes and there were guitars and there was a stove. There was a picture of it and next to the picture there was a price.
+By 1894 a company in Chicago was sending out a book of more than three hundred pages. In it there were boots and guitars and stoves and next to each picture there was a price and it was the same one for everybody.
 
-And it was the same price for everybody!
+I like to imagine someone sitting down with that by a lamp. You could look for as long as you wanted to and nobody was watching your hands. You could pick the blue. You'd write it on a sheet of paper and send it off and somebody in Chicago would open the envelope and all that he'd find out about you was that you'd like one pair of boots in a size nine. He put it in a box.
 
-I'd like you to just think about somebody sitting down with that by a lamp. You could look as long as you wanted. Nobody was watching your hands. You could pick the blue one.
+Nobody up there was trying to set anybody free because they were selling boots and that company had unfair rules of its own about who could do which job in its stores. But if one particular man's been standing on your neck for years then it's an enormous relief to deal with somebody who doesn't know that you've got one.
 
-You'd write it on a piece of paper and you'd send it off. And some fella in Chicago would open it up and all that he saw was *one pair boots size nine.* He didn't know what color you were. He didn't care one way or the other. He put it in a box.
+The storekeepers understood it right away. In some towns they held bonfires and gave a prize to whoever brought in the most catalogs. They put it around that the men who owned the company were Black so that white customers would stop buying from them as well. Often the store was also the post office which meant that you'd have to ask the same man for the stamp with which you were getting away from him. Some of them wouldn't sell it to you. So the company printed a line in the book to say that you could hand your order straight to the mail carrier at the end of your road.
 
-I don't think that anybody up there was trying to free anybody. They were selling boots. But it turns out that if somebody's been stepping on your neck by hand then it helps a whole lot just to deal with somebody who hasn't got a *foot.*
+I love whoever thought of that. Somebody in an office in Chicago must have read enough letters to work out what was going on down there. He didn't give a speech about it and he put in a sentence about the mailman.
 
-## They burned it:
+## The counter's still there:
 
-The storekeepers knew right off what it was.
+You can walk around a store now and pick up your own flour. When I look at how a person gets *help* in this country though I find that it's the old store with every shelf in place.
 
-It wasn't only that they were losing a sale. They'd get everybody together and have a bonfire. They'd give you a prize if you brought in the most catalogs. They went around saying that the men who owned the company were Black themselves so that white people would quit buying from them too. The company had to put their picture in the paper.
+You go in and you wait. You can't see what's back there and nobody will tell you unless you ask for it by name. There's a woman with a pencil and she looks at you and at your shoes. If she's taken to you then it may turn out that there's a form. If she's had a bad morning or you were a bit loud then there isn't any money right now although you'd heard the lady ahead of you being given some. You won't complain because you'll be back in there next month.
 
-And sometimes the store was the *post office.* So you'd have to walk in there and ask that same man for a stamp. You'd be asking him to help you get away from him. Some of them wouldn't sell it to you.
+I don't think that she's a bad person. She's got forty people on her list and enough for six. I just don't think that anybody ought to have that pencil and I'm including myself and everyone who's reading this. None of us knows what we'd do with it on a Thursday afternoon.
 
-So the company wrote in the book that you could give it straight to the mailman. You could stand out at the end of the road and hand it up to him on his wagon. You didn't have to go in.
+So I'd like to see a catalog. It'd have a picture of everything that there is for rent and for food and for the light bill and next to each picture it'd say exactly what you've got to have in order to get it. It'd be the same for everybody. You could circle things by a lamp and somebody who's never laid eyes on you would put them in a box.
 
-I love whoever thought of that. There was somebody in an office in Chicago who'd gotten enough letters to figure out what was going on down there. He didn't make a speech about it. He put in a line about the *mailman.*
+## Being seen has a good side:
 
-## Who's behind the counter now:
+*The woman at the desk might say that a man was in there last week with his papers in a mess and that the computer had turned him down twice. She'd looked at him and could tell that he was sick and she'd pushed it through. No catalog would've done that because it wouldn't even have known that he was there.*
 
-You'd think that's all over with. You can walk around and pick up your own flour.
+She's right about that and I'm very glad that she was at that desk. If nobody can see you then nobody can be cruel to you and nobody can be kind to you either. The box from Chicago never asked how your mother was. These days there are also computers that have worked out who you are from your zip code and they do what the storekeeper did in a hundredth of a second.
 
-But I look at how a person gets *help* and it's that store. It's just exactly that store.
+What I'd want is to separate two things that have gotten tied together. Food and a roof belong in the catalog because you shouldn't need for somebody to like you in order to eat. Once that's taken care of I'd want for her to still be sitting there. She could put down the pencil. Since she'd have nothing to hand out she could ask a man how he's doing and it wouldn't be a test and he could tell her.
 
-You go in and you wait. You can't see what's back there. Nobody's going to tell you what there is because you've got to ask for it by name. *Do you have anything for the light bill?* She looks at you. She looks at your shoes. She's got a pencil. If she likes you then it turns out that there's a form. If she's had a bad morning or you came in kind of loud then there isn't any money right now. The lady ahead of you got it. You heard her get it.
+I expect that she'd be wonderful at it. It's probably what she'd thought that the job was.
 
-And you'd never in the world complain because you'll be back in there next month.
+## Making a page of it:
 
-I don't think that she's a bad woman. She's got forty people and enough for six. But nobody ought to have that pencil. You can't be sure what you'd do with it yourself on a Thursday afternoon.
+You can start on that catalog without anybody's permission. If you've found out how to get something then write it down for the next person and put in what's really needed such as which day to go and what to bring and that there's an emergency fund which nobody mentions unless they're asked. A stack of those at the laundromat's worth a great deal.
 
-So I'd like to see a *catalog.*
+If you've got to go in there yourself then it's worth calling first and asking them to read out everything that they've got and writing it down as they go. Take somebody with you since there's often more behind the counter when there are two of you.
 
-I mean it. Put it all in a book with a picture. Here's what there is for rent and here's what there is for food and here's what you've got to have to get it. It's the same for everybody. You could sit down with it by a lamp. You'd circle it. You'd send it in and somebody who's never laid eyes on you puts it in a box.
-
-They could do it by Easter. It'd be about forty pages.
-
-## *A machine's no better:*
-
-*You want to hand it to a computer?* she'd say. *I had a man in here last week and his papers were a mess. The computer'd turned him down twice. I looked at him and I could see that he was sick. I pushed it through. Your catalog wouldn't have done that. It wouldn't have even known that he was* there.
-
-That's the truth and I'm awfully glad that she was at that desk.
-
-It cuts both ways. If nobody can see you then nobody can be mean to you and nobody can be *kind* to you either. That box from Chicago never asked how your mother was. And they've got computers now that figured out who you are from your zip code and do just what the storekeeper did only faster.
-
-So I'd want both. I'd want it to be that the plain things are in the book and you never have to ask anybody. That's the food and the roof. You shouldn't have to be *liked* to get those. And then I'd want for her to still be there. She could put down the pencil and she'd have all day. She could say *how are you?* and it wouldn't be a test.
-
-She'd be so good at it.
-
-## Make somebody a page:
-
-If you know how to get something then write it down for the next one. I mean the real way. *Go on Tuesday. Ask for the emergency fund because they won't bring it up. Bring the light bill and the lease. If she says that there isn't any then ask when there will be.* Put it up at the laundromat. Leave a stack at the library. You're making the catalog.
-
-If you're the one who's got to go in there then call first and ask them to *read you everything that they've got.* Say it like that. Write it down. Take somebody in with you because it's surprising how much more there is when there's two of you.
-
-If you're behind a counter then see who's been standing there. You know the one. She's off to the side and she isn't saying anything because she's used to it.
-
-Say *I think that you were first.*
-
-And if you've got some little girl who's looking at a page right now with her finger on something then let her look. It's almost Christmas. She's only picking the blue one.
+There'll be a day when it's you who's behind some counter or other. Then you'll notice somebody standing off to one side who isn't saying anything because she's used to it. The bell will have gone and there'll be a man in front of you with his mouth already open. Look past *his* shoulder and tell her that you think she was first.
 
 ## Where the facts are from:
 
