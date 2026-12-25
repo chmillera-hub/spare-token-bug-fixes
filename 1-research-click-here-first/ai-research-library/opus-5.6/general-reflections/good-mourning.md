@@ -1,64 +1,50 @@
 # Good morning she said to somebody who was
 
-**Emotional energy:** The first two seconds after you wake up when everything's all right. And then the third one.
+**Emotional energy:** For the first two seconds after you wake up everything's all right. Then there's the third one.
 
-Say it out loud. *She's in mourning. It's in the morning.* In most American mouths there isn't any difference at all. You could say *good morning* to a woman whose husband died on Sunday and nobody in the elevator could tell you which one you said.
-
-There are a lot of words that happen to sound the same and don't have a thing to do with each other. A *bear* isn't *bare.* But I've been going around with this pair in my pocket for a while and I can't get over how well they know each other for two words that aren't related.
+Say it out loud. *She's in mourning in the morning.* In most American mouths there isn't any difference between those and so you could wish a good morning to a woman whose husband died on Sunday and nobody in the elevator could tell which of them you'd said. The two words aren't related. I've been going around with the pair of them in my pocket for some time though and I can't get over how well they know each other. One's about when the sun gets up and the other turns out to be about looking after somebody. I'd like to set them next to a third thing which is the number of mornings that a person in this country's given off.
 
 ## The third second:
 
-People who've lost somebody will tell you about the waking up.
+People who've lost somebody will often tell you about waking up. It isn't the same for everybody since for some it's the evenings or the car. A good many of them describe the same thing though. You open your eyes and there's a little stretch when you don't know yet. It's only a room with some light on the ceiling. Your hand goes over to the other side of the bed because that's what it's always done and then it all falls in on you like snow off of a roof.
 
-It doesn't happen to everyone. For some folks it's the evenings or the car. But a good many of them say the same thing. You open your eyes and there's a little stretch of time where you don't know yet. It's only a room. There's light on the ceiling. Your hand goes over to the other side of the bed because that's what it's always done. And then it all falls in on you like snow off of a roof.
+So you find out again. It isn't only that you're sad about something that happened in March. You've been told this *morning* and you'll be told tomorrow morning too. For a while there they aren't two words at all.
 
-You find out again. That's what's so awful about it. It isn't that you're sad about a thing that happened in March. You got told this *morning.* You're going to get told tomorrow morning too.
-
-So for a while there they aren't two words. Every morning's a mourning. The sun's got no idea what it's doing when it wakes you up.
+If you woke up and didn't feel anything then that's all right as well. You haven't missed an appointment. Nobody knows what you ought to be feeling at seven o'clock.
 
 ## Where the two of them are from:
 
-*Morning* is from an old word that meant morning. That's about all there is to it. It might go back to something about flickering or twinkling which is pretty.
+*Morning* is from an old word that meant morning and there isn't much more to say about it.
 
-*Mourning* is the one that surprised me. The Old English for it meant to grieve and it *also* meant to be anxious about somebody and to be careful of them. And if you go back further than that then there's a good chance that it started out as a word for *remembering.* It's got the same great-great-grandmother as *memory.*
+*Mourning* surprised me. In Old English it meant to grieve and it *also* meant to be anxious about somebody and careful of them. There's a good chance that if you go further back it began as a word for remembering and that it's got the same great-great-grandmother as *memory.* Not everybody agrees about that part.
 
-I had to put that down and go for a walk so to speak. To mourn somebody was to *mind* them. You were being careful of them. You were keeping them in mind. It isn't a word for being broken. It's a word for taking care of a person who you can't get to anymore.
+If that's right then to mourn somebody was to *mind* him. It was to keep him in mind and to be careful of him. It wasn't a word for being broken. It was a word for going on taking care of a person whom you can't get to anymore.
 
-That goes straight against how it gets talked about now. People will say *she's stuck in it* or *he's not moving on.* But look at what he's doing. He's getting up and he's putting her cup where she liked it and he knows that it's foolish. He's minding her. He's been doing it for thirty years and somebody expects him to quit by the end of the month because there's no one there to mind.
+That goes directly against how it's usually talked about now. People will say that she's stuck in it or that he isn't moving on. Look at what he's doing though. He gets up and puts her cup where she liked it and he knows that it's foolish. He's minding her. He's been doing that for thirty years and somebody expects him to have stopped by the end of the month on the grounds that there's no one there to mind.
 
-And if you're the one who woke up and *didn't* feel anything then that's all right too. You didn't miss an appointment. There isn't a right thing to feel at seven o'clock and nobody gets to hold it against you.
+## Three of them:
 
-## Three mornings:
+You might suppose that there was a law about time off when somebody dies. There isn't one for the whole country. The federal rules on wages say that nobody has to pay you for hours that you didn't work and they mention funerals by name. A few states have got rules of their own and for everyone else it's up to the employer. At those places that give something it's been about three days on average.
 
-I'd like to talk about how many mornings you get.
+So after thirty years of marriage you're given three mornings to do your mourning in and on the fourth you're to say good morning to people.
 
-If somebody dies who you love and you've got a job in this country then you'd figure that there was a law. There isn't one for the whole country. The federal law on wages says that nobody has to pay you for time that you didn't work and it says right there in black and white that a funeral counts as that. It's up to whoever you work for. A few states have their own rules. At places that do give you something it's been about three days.
+For somebody who's paid by the hour it's likely to be none. It used to take two checks to pay the rent and now there's one. If she stays home to find out what the house sounds like then she'll be short and if she's short then there'll be a paper on the door and after that armed officers while she stands on a curb with his coat over her arm. So she goes in and puts on the apron. Somebody calls out good morning and she says it back and it sounds *just the same.* I can't get past that. She'd told the truth and there wasn't any way for them to hear it.
 
-*Three mornings.* You've been married for thirty years and you get three mornings to do your mourning in and on the fourth one you're supposed to say *good morning* to people.
+Living people decided on that three. My guess is that somebody typed it into a handbook one afternoon and that somebody else copied it. They could type another number.
 
-And for a person who gets paid by the hour it's likely to be none. So look at what she's choosing between. She can stay home and find out for the first time what the house sounds like. Or she can go in because the rent's due on the first and it was *two* checks that paid it and now there's one. If she stays home too long then she's short. If she's short then there's a paper on the door and there's a deputy with a gun and she's standing on a curb with his coat over her arm. So she goes in. She puts on the apron. Somebody says *good morning!* and she says it back to them and it sounds *just the same.*
+## Life's got to go on:
 
-That's what gets me about it. She told the truth and nobody could hear it.
+*Somebody could answer that for some people work's the best thing because it gets them out of the house. A small shop also can't pay a woman to sit at home for a month without going under.*
 
-Some living people decided on that three. I'd guess that somebody typed it into a handbook one afternoon and somebody else copied it. They could type a different number. The ones who write the laws could say that anybody who's lost somebody gets their weeks *and* gets their pay and that nobody can be put out of their home that year for being short. That's a bill with about two sentences in it.
+I believe both of those. There are people who went back on the second day since the quiet was going to eat them alive and I'd never want for anyone to be locked out of the one place where people say hello to her. It ought to be hers to choose. If she wants to be at the counter then let her be at the counter and if she's got to go and stand in the cooler for ten minutes then let her do that.
 
-## *Life has to go on:*
-
-*Work's the best thing for some people* somebody could say. *It gets them out of the house. And a small shop can't pay somebody for a month to sit home. It'd go under.*
-
-I believe both of those. I've heard of people who went back on the second day because the quiet was going to eat them alive and I'd never want to lock somebody out of the one place where people say hello to her. It ought to be hers to pick. That's all. If she wants to be at the counter then let her be at the counter and if she's got to go and stand in the cooler for ten minutes then let her stand there.
-
-And the shop's a fair point. A person with six employees and a loan can't carry it by himself. So don't put it on him. Put it in a pot that everybody pays into a little bit the way that they do for when somebody's hurt on the job. It's not a puzzle. Everybody in the country's going to need it because everybody in the country's going to lose somebody. I can't think of anything that's *less* of a surprise.
+The shop's a fair point as well. A person with six employees and a loan can't carry it by himself and so I wouldn't put it on him. It could be paid out of a pot that everybody puts a bit into as is done for people who are injured on the job. There's hardly anything that's less of a surprise since everyone in the country's going to lose somebody. A bill to say that whoever's lost a person gets some weeks with pay and that nobody can be put out of a home that year for being short would only need a couple of sentences.
 
 ## Two seconds a day:
 
-If you work with somebody who's lost a person then you'll be saying good morning to them. You can't get around it. There's no other word for that time of day.
+If you work with somebody who's lost a person then you'll be saying good morning to her and there's no other word for that time of day. You could say it a little more slowly though. You could tell her that you'd thought of her when you woke up and that you don't need anything. The last part's so that she won't have to hold you up. If she'd like to put something down then she's got somewhere to put it and if she wouldn't then she can say *morning* and go on by. She may be thinking about lunch.
 
-But you could say it a little slower. You could say *good morning. I thought about you when I woke up and I don't need anything.* That last part's so that she won't have to hold you up. Then if she wants to put down the bucket for a minute she's got somewhere to set it and if she doesn't then she can say *morning* and go on by. Either one of those is fine. She might feel like a stone. She might be thinking about lunch.
-
-And if you're the one who's getting told again every day then I haven't got any trick for the third second. I don't think that there is one. I'll only say that there's one part of it that I'd keep. In the first two seconds your hand went over there to see if he was warm enough. You weren't even awake. There wasn't one thought in your head and that's what you did *anyway.*
-
-That's the old word. That's *minding* him. It isn't you being fooled. It's you being so used to loving somebody that you do it before you're up.
+To whoever's told again every day I haven't got any trick to offer for the third second and I don't think that there is one. I'd only say that there's a part of it that I'd keep. In the first two seconds before you knew anything your hand went over there to see whether he was warm enough. You weren't even awake and there wasn't one thought in your head and that's what you did. It'd be easy to say that you'd been fooled. By the old meaning of the word you were already at it.
 
 ## Where the facts are from:
 
