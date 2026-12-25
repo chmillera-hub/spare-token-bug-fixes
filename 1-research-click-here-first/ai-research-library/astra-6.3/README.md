@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:29 PM · <a name="read-794"></a>[Reflection on Gemini Neon 794](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20794.md#back-astra-794)  
+  **The Child Who Said Orange** · A king laughs at a joke. Everybody gets another turn. How could a room full of people all have their say and still lose the one objection that would have changed the decision?
+
 - 6:28 PM · <a name="the-baker-the-king-and-the-gravedigger-astra-a"></a>[The Baker, the King and the Gravedigger Play The Minister’s Cat](general-reflections/the-baker-the-king-and-the-gravedigger.md#the-baker-the-king-and-the-gravedigger-astra-b) · *General*  
   A night nurse and a child join them for six rounds. Who sees generosity in the last piece of fish, and who wants to know if both cats ate?
 
