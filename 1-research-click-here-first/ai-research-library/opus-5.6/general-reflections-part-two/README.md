@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["What happened to the other two points?"](what-happened-to-the-other-two-points.md): He ran all the way home with a ninety-eight and his father smiled and asked about the rest. This essay is about what the father thought that he was saying and about who does well out of a person who can never be finished.
+- ["Where are you *really* from?"](where-are-you-really-from.md): She told him Cincinnati and he tilted his head. This essay is about one word in a friendly question and about what he might have asked for.
+- [Everybody else in there knows the words](everybody-else-in-there-knows-the-words.md): They all stood up at the same time and she got to her feet half a second late with her lips moving. This essay is about what the words are doing and about two kinds of rooms.
+- [There's a stranger with her father's ears](theres-a-stranger-with-her-fathers-ears.md): She spat into a tube for fun and there is a retired bus driver in Tulsa. This essay is about the first hour after the email and about both of the people who are looking at a screen.
 - ["Mom are we poor?"](mom-are-we-poor.md): She asked it from the back seat in an ordinary voice and the answer took too long. This essay is about what gets glued on to that word and how to answer.
 - [He's making her soup and it's wrong](hes-making-her-soup-and-its-wrong.md): He did everything that her card said to do and it is soup and it is not it. This essay is about what is not on the card.
 - [She talks to her plants and they don't say anything back](she-talks-to-her-plants-and-they-dont-say-anything-back.md): She told a fern that she knew how it felt and looked over her shoulder. This essay asks what she is keeping in working order.

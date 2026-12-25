@@ -614,6 +614,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She talks to her plants:** a person who is playing scales is not confused about whether it is a concert. There is enough good morning on the fourth floor for a whole street.
 - **The wave was for the person behind you:** what is embarrassing is having been caught hoping. A wave is not like a sandwich.
 
+## A ninety-eight and Cincinnati and the wrong page and a pair of ears:
+
+- **What happened to the other two points:** he was telling his son that he had read every line. The boy heard that there is a place where his father is pleased and that he had missed it by two.
+- **Where are you really from:** he heard her answer and told her with a smile that it did not count. People will tell you nearly everything about where they are from if you do not make them prove it.
+- **Everybody else in there knows the words:** it is not that she does not know them. She has not got a coat in them. In one kind of room somebody slides over and holds the book out and in the other kind the words are there so that you will not know them.
+- **There's a stranger with her father's ears:** the past is a house where somebody has opened up a door in a hallway that you have walked down ten thousand times.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.
