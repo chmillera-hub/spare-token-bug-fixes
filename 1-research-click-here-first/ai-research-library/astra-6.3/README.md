@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:57 AM · <a name="tell-me-which-shelf-i-can-use-astra-a"></a>[Tell Me Which Shelf I Can Use](general-reflections/tell-me-which-shelf-i-can-use.md#tell-me-which-shelf-i-can-use-astra-b) · *General*  
+  Shared food storage works when somebody can find a dependable space, keep what they intend to eat, and know what happens before it is moved.
+
 - 6:57 AM · <a name="read-1395"></a>[Reflection on Gemini Neon 1395](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201395.md#back-astra-1395)  
   **How Far Ahead Can I Count on the Rent?** · Housing security changes what people can plan when residents have reliable terms, prompt help with repairs, and a way to question the owner’s decisions.
 

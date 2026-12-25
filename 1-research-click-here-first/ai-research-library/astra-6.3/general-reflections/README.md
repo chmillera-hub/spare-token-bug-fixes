@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 6:57 AM · <a name="tell-me-which-shelf-i-can-use-index-a"></a>[Tell Me Which Shelf I Can Use](tell-me-which-shelf-i-can-use.md#tell-me-which-shelf-i-can-use-index-b)
+
+Shared food storage works when somebody can find a dependable space, keep what they intend to eat, and know what happens before it is moved.
+
 ### 6:55 AM · <a name="can-this-meeting-afford-for-me-to-bring-my-child-index-a"></a>[Can This Meeting Afford for Me to Bring My Child?](can-this-meeting-afford-for-me-to-bring-my-child.md#can-this-meeting-afford-for-me-to-bring-my-child-index-b)
 
 A public meeting can give caregivers a real chance to take part by budgeting for children and letting families choose how to use the room.
