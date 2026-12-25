@@ -22,7 +22,7 @@ The nurse breathed. That's all that it was. She breathed in and stopped and ther
 
 The widow put down a cup. It was only a cup on a saucer. She turned it until the handle was toward the chair next to her where nobody was sitting. I don't know whether that counts as a noise about the cat. The Minister let it go by.
 
-The soldier wouldn't. He shook his head. When somebody dropped a spoon a minute later we all found out what his noise would have been from what his shoulders did.
+The soldier wouldn't. He shook his head. When somebody dropped a spoon a minute later everybody found out what his noise would have been from what his shoulders did.
 
 The man from the tent did rain. He did it with his fingernails and it was very light and quick and then he slowed it down until it was a drip and then he stopped and looked up. You could nearly see him looking to find out whether it was over.
 
@@ -80,4 +80,4 @@ There was one left over that nobody'd wanted to take. The landlord had been sitt
 - **It's good for a table where people don't share a language:** it's good with somebody who's lost her words to a stroke and with somebody who hasn't got them yet. For somebody who can't hear do it with hands on the wood so that it can be *felt.*
 - **On the second lap give a noise to the one who made it:** nearly everybody shuts his eyes.
 
-I'd always thought of the cat as what the adjectives were for. It's gone on for twenty-six rounds and he's been lovely and lonely and late with the rent. Only one of us ever said what he says. She was under the table by then with her chin on the floor and he was on the other side of the leg. "*Mrrp*" she told him and he looked at her as though it was about time.
+I'd always thought of the cat as what the adjectives were for. It's gone on for twenty-six rounds and he's been lovely and lonely and late with the rent. Only one person ever said what he says. She was under the table by then with her chin on the floor and he was on the other side of the leg. "*Mrrp*" she told him and he looked at her as though it was about time.
