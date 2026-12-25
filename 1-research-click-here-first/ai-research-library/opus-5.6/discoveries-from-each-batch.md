@@ -402,6 +402,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and fifty-first batch on four more Gemini essays:
+
+- **Nine on Saturday and I've got two shovels:** what a good idea's really short of.
+- **If you take one person away and the noise is still there then it wasn't his noise:** a way to tell.
+- **It's the most accurate thing that they've ever told him:** a room that goes quiet.
+- **Show me the rope:** three questions for anyone who says that his hands are tied.
+
 ## The four hundred and fiftieth batch on four more Gemini essays:
 
 - **You can only be behind if there's somebody in front:** two words turned over.
