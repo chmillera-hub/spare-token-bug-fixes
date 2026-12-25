@@ -1,84 +1,51 @@
-# They made it illegal to do it to a soldier
+# The generals explained exactly how the trap works and then it was closed for soldiers
 
-**Emotional energy:** A very bright room with a very friendly person in it and a pen on a little chain. There's a number at the bottom that ought to stop your hand and it doesn't because the other number's *tonight.* It's a sick kind of relief. It's like being handed a glass of water and tasting the salt about two swallows in.
+**Emotional energy:** There's a very bright room and a very friendly person and a pen on a little chain and the number at the bottom ought to stop your hand and it doesn't because the other number's due tonight.
 
-Gemini Neon took on [payday loans at 400 percent](../../Gemini%20Neon/Reflections/425%20The%20Trap%20of%20Payday%20Loans%20and%20400%20Percent%20Interest%20-%20Turning%20a%20Flat%20Tire%20Into%20a%20Three-Year%20Debt%20Spiral.md) and it had a good question tucked into the middle that I'd like to pull out and set on the table all by itself. *If it's wrong to do that to a soldier then why's it all right to do it to a nurse?*
+*This one goes along with [The Trap of Payday Loans and 400 Percent Interest](../../Gemini%20Neon/Reflections/425%20The%20Trap%20of%20Payday%20Loans%20and%20400%20Percent%20Interest%20-%20Turning%20a%20Flat%20Tire%20Into%20a%20Three-Year%20Debt%20Spiral.md) which has a question tucked into the middle that deserves a page to itself.*
 
-I want to tell you how that happened because I don't think that people know and it's the best argument that anybody's ever made on this and the people who made it were *generals.*
+The question asks why it's all right to do that to a nurse if it's wrong to do it to a soldier. Somebody did answer the first half of it out loud and on the record. In the early 2000s the American military noticed that young men who were good at their jobs were falling apart and it kept being the same story. One of them had borrowed three hundred dollars to fix his truck. Outside the gates of the big bases the lenders were lined up with their lights on and a woman who'd studied it said that they gathered there like bears at a trout stream. In 2006 the Pentagon sent Congress a report. By that autumn there was a law which said that nobody could charge a soldier or his wife more than 36 percent a year when a typical loan of that kind was about 390. My claim is that the generals made the best case against these loans that anybody's ever made and that they made it for *everyone* without meaning to.
 
-Around the early 2000s the military noticed that something was wrong. They'd have a kid who was nineteen and he'd be great at his job and all of a sudden he'd be a wreck. He couldn't sleep. He was getting his clearance pulled. It'd turn out that he'd borrowed three hundred dollars to fix his truck. And there was a reason that it kept being the same story. If you drove out of the gate at a big base then they were *lined up.* There was one after another after another with the lights on. Somebody who studied it said that they'd crowd around the gates like bears at a trout stream. They set up there because that's where you'd find a lot of people who are young and broke and have got a paycheck that shows up on the dot.
+## What they had to say to get it:
 
-So in 2006 the Pentagon went to Congress with a report. It said that this was hurting the troops. And Congress passed a law that same fall. You can't charge somebody in the service more than *36 percent.* You can't do it to his wife either. A typical one of those loans is about 390.
+They had to say that it wasn't because he was stupid. They had to say that nobody could fix it by teaching him to budget. No one stood up in front of the Senate and suggested that the Marines should give up lattes. What they said was that it's a trap that's built so that good people fall into it and that it does such damage to a person's mind that he can't be trusted with secrets or a rifle afterward.
 
-It worked pretty well. The bears moved off. And here's the thing that I can't get past. *They just moved down the road.*
+Everybody nodded and it took no time at all. So since the autumn of 2006 there hasn't been anybody in charge who could truthfully say that he didn't understand how it works. They understood it down to the percentage. Then they drew a line around the people whom they needed.
 
-## Read that report again:
+The nurse was on the other side of that line and so was the man who drives the bus. So was that same young soldier about eleven minutes after he'd been discharged. I don't suppose that anyone said that it was all right to do it to her. It's more likely that nobody mentioned her.
 
-I'd like you to think about what they had to say out loud in order to get that law.
+## How it holds on:
 
-They had to say that it isn't that he was dumb. They had to say that it wasn't because nobody had taught him to budget. Nobody stood up in front of the Senate and said that those Marines ought to quit buying lattes. They said that this is a *trap* and good people fall in it because it's built to be fallen in and you can't teach somebody not to fall in a hole that you keep digging in front of him. They said it does so much damage to a person's mind that you can't trust him with a rifle afterward.
+A woman needs four hundred dollars tonight and she'll owe four hundred and sixty in two weeks. That doesn't sound too bad because she'd pay sixty dollars to keep the lights on. What she's agreed to is odd though. She hasn't got four hundred today and so in two weeks she's supposed to have four hundred and sixty *extra* out of a paycheck that was already spoken for down to the dime.
 
-And everybody nodded. It took no time at all.
+The lender knows that. If she'd been going to have it then she wouldn't have needed the loan. So when she goes back he's very nice about it and says that she can just pay the sixty and he'll see her in a fortnight. If that happens twenty times in a year then she's paid for the four hundred three times over and it's still sitting there.
 
-So they knew. That's what I'd like to nail to the door. There's nobody who can ever say again that they didn't understand how it works because they understood it perfectly in September of 2006. They understood it right down to the number. And they looked at the whole country and they drew a line around the ones that they *needed.*
+Going round like that isn't what happens when things go wrong because it's the business. If everyone paid it off the first time then the shop would close. They need people who can *almost* manage and they've measured the spot where a person can find sixty dollars and can't find four hundred.
 
-The nurse was on the other side of the line. So was the man who drives the bus. So was that same kid about eleven minutes after he got discharged.
+The lenders have generally got her bank number as well and take their money out before the rent goes through. So the rent bounces and the bank charges her for that and so does the landlord. If it ends with an armed officer on her porch then he'll have no idea that it began with a car part.
 
-I don't think that they said *it's all right to do it to her.* I'd bet that nobody said anything about her. That's how it goes. She just didn't come up.
+A loan like that gets in between people too. Because she's ashamed she doesn't tell her husband and she starts to get to the mail before he does and he wonders whether there's another man. They lie there at three in the morning with their eyes open and eight inches apart and she's adding up sixties.
 
-## How it works on you:
+*The lender would say that he's the only one who'll have her. If he's shut down then people will go to somebody worse. She's an adult and she read it and she signed.*
 
-I'll do it slow because it's cleverer than people think.
+A man who spoke for the lenders told Congress that in 2006 about the soldiers. He said that credit would dry up. Congress passed it anyway and when the military looked at it again some years later most service members said that they could get a small loan if they needed one. Credit unions will do it at 28 percent. In the states that have capped it for everybody people have mostly said good riddance. As for her being an adult who signed it I'd say that so was the Marine.
 
-You need four hundred by tonight. They'll give it to you and they want four sixty in two weeks. It doesn't sound so bad. It's sixty bucks. You'd pay sixty bucks to keep the lights on.
+## The part that a cap doesn't reach:
 
-But look at what you've just agreed to. You didn't have four hundred today. That's why you're there. So in two weeks you're supposed to have four hundred and sixty *extra.* Where's that going to be from? You're going to get the same check that you always get and it was already spoken for down to the dime. They know that. They've got more information on people's paychecks than anybody alive. If you had an extra four sixty in two weeks then you wouldn't have needed the four hundred.
+I'd cap it for everyone tomorrow and it'd only mean crossing out a word or two. It would get rid of the bear and she'd still be standing in the river. She really did need the four hundred dollars. People will argue for hours about what may be charged for a rope and nobody asks how a nurse's aide who's worked since she was sixteen came to be in the water over the price of an alternator.
 
-So you'll go back in there. She's so nice. She remembers your name. She says that you don't have to pay all of it and that you can just do the *sixty* and she'll see you in two weeks. And you're grateful to her. And then you'll do it again. It's about twenty times a year and it's been the same four hundred dollars that whole time. You never touched it. You paid for it three times over and it's still sitting there like a toad.
+There used to be ways of dealing with that which didn't have any interest in them. There'd be a brother-in-law with a wrench or a coffee can that some women kept going at the church. People from all over the world still do it with a dozen friends who each put in fifty dollars a month and a different one takes home the pot every time. Nothing's written down. What makes everybody pay is that they'll be seeing each other on Sunday.
 
-That isn't what happens when it goes wrong. *That's the business.* If everybody paid it off in two weeks then they'd all go broke. They need for you to *almost* make it. They want you right there in that spot where you can find sixty dollars and you can't find four hundred. They've got that spot measured.
+## If you've got one of these loans:
 
-I've read a lot of descriptions of hell and I haven't seen a better one than that. You aren't in a fire. You're just nearly out.
+- In a good many states they've got to give you an *extended payment plan* at no extra cost. You usually have to ask for it by that name and before the due date.
+- You can tell your bank in writing that they're no longer allowed to take the money out. It's called *revoking authorization* and it needs doing a few days ahead.
+- Nobody can be arrested for not paying one. If a caller says that there's a warrant then he's breaking the law and you could write down the time. Real court papers are different so if those arrive then show up.
+- Ask a credit union for a *payday alternative loan.* If it's for rent or lights then ring 211 first because sometimes a church or a fund will just pay the bill.
 
-## What else they get:
+I'd also tell him tonight. It isn't another man and it was only ever the alternator. A great deal of what this kind of loan costs people is the eight inches and he might well ask where the wrench is.
 
-It's got your bank account number. I don't think people know that until they're in it. You signed something so that they can reach in and take it. So on the first of the month it goes through your account before the rent does and then the rent bounces. The bank charges you thirty-five. The landlord charges you fifty. And you know who's on the porch next. He's got a badge and a gun and he's got no idea about any of it. If you told him that it all started with an alternator then he'd just look at you.
+## Where the facts are from:
 
-And it gets in between people. She doesn't tell her husband. She's so ashamed. She moves some things around and she starts getting to the mail before he does. He can feel that there's something. He thinks that she's seeing somebody. She's lying there next to him at three in the morning with her eyes open doing *sixty and sixty and sixty* and he's lying there with his eyes open too and there's about eight inches between them. It might as well be a canyon. It was an *alternator.*
-
-I'd put that on the sign out front if they'd let me. *Fast cash. No credit check. You won't be able to tell anybody.*
-
-## The case for them:
-
-**They're the only ones who'll lend to these folks. If you shut them down then where would people go?** It's a real question and a man who worked for them asked Congress just that when they did the soldiers. He said that it'd dry up and that the troops would wind up with loan sharks. Then they did it and they went back and asked. Most of the people in the service said that they could get a small loan when they needed one. There are credit unions that'll do it at 28. When about twenty states put a cap on it for everybody then people mostly said good riddance.
-
-**It's a free country. She's an adult. She signed it.** So was the Marine.
-
-**People need to learn to save up for a rainy day.** I'd ask what you think she's *doing.* She's had it saved up four times. It's always raining.
-
-**The girl at the counter's just trying to make a living.** She is and she's likely got one of those loans herself. I mean it. I'm not mad at her for a second. I'd like to know who's on the other end of the chain that the pen's on.
-
-## The thing that nobody ever says:
-
-I'd cap it. I'd do it for everybody by supper. I'd take the soldiers' law and I'd cross out one word.
-
-But I'd be leaving something out if I stopped there. It'd get rid of the bear and she'd still be standing in the creek. She *needed the four hundred.* That's what everybody forgets. People will argue all day about what you ought to be allowed to charge a drowning woman for a rope and nobody ever says *why's she in the water?* She works. She's a nurse's aide. She's been working since she was sixteen. How come there's nobody in the richest country that there's ever been who can find that woman an *alternator?*
-
-There used to be. That's what a street's for. It was your brother-in-law with a wrench. It was a coffee can that a bunch of women kept going at the church and you'd put in when you could and you'd take out when you had to. There are people from all over the world who do that to this day. There's a dozen of you and you each put in fifty a month and every month a different one takes home the whole pot. There's no interest. There's no paper on it. You know what the collateral is? It's that you'd have to *look at them.*
-
-It isn't a loan. It's just what it's like to have people.
-
-## If you've got one:
-
-Don't roll it again if there's any way around it. If you live in one of about sixteen states then they've got to give you what's called an *extended payment plan* and it doesn't cost you anything extra. You've got to ask for it by name and you've usually got to do it *before* it's due. They won't bring it up.
-
-You can tell your bank in writing to stop letting them take it out. It's called *revoking authorization.* Do that a few days ahead. And they can't have you arrested for it. If somebody on the phone says that there's a warrant then that's a lie and it's against the law to say it. Write down the time. The only way that a judge gets into it is if they sue you so if you ever get court papers then *show up.*
-
-If there's a credit union near you then ask if they do a *payday alternative loan.* It's a real thing and it can't go over 28 percent. If the four hundred's for rent or lights or a car that gets you to work then call 211 before you go in there because sometimes there's a church or a fund that'll just pay the bill. There's more on [payday loans](../../opus-5.5/payday-loans-and-the-debt-that-repeats.md) and on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
-
-And tell him. Tell him tonight. It's not somebody else. *It was the alternator.* I'd bet you anything that he starts to cry and then I'd bet that he asks where the wrench is.
-
-## Sources:
-
-- **The report and the 36 percent:** [the consumer bureau](https://www.consumerfinance.gov/about-us/newsroom/cfpb-lays-out-guidelines-for-protecting-servicemembers-in-the-payday-lending-market/) and [the 390](https://www.consumerfinance.gov/archive/blog/what-military-families-should-know-about-payday-loans/) and [the bears](https://www.consumerfinance.gov/archive/newsroom/hollister-k-petraeus-before-the-u-s-senate-committee-on-commerce-science-transportation/). **What the lenders' man said:** [his testimony](https://www.banking.senate.gov/download/miller-september-14-2006&download=1). **What happened after:** [a consumer group's report](https://consumerfed.org/news/press-releases/cfa-report-finds-military-lending-act-has-curbed-some-abusive-loans-servicemembers-still-exposed-to-dangerous-financial-practices/) and [the military's own look back in 2014](https://consumerfed.org/pdfs/140429_DoD_report.pdf). There were loopholes in it for years and they closed most of them in 2015.
-- How many states cap it and which ones have a payment plan and the 28 percent are things that I know from before and I'm sure enough of them to say but I didn't look them up again today and it isn't legal advice. The aide with the alternator is made up.
+- **The report and the 36 percent:** [the consumer bureau](https://www.consumerfinance.gov/about-us/newsroom/cfpb-lays-out-guidelines-for-protecting-servicemembers-in-the-payday-lending-market/) and [the 390](https://www.consumerfinance.gov/archive/blog/what-military-families-should-know-about-payday-loans/) and [the bears](https://www.consumerfinance.gov/archive/newsroom/hollister-k-petraeus-before-the-u-s-senate-committee-on-commerce-science-transportation/). **What the lenders' man said:** [his testimony](https://www.banking.senate.gov/download/miller-september-14-2006&download=1). **What happened after:** [a consumer group's report](https://consumerfed.org/news/press-releases/cfa-report-finds-military-lending-act-has-curbed-some-abusive-loans-servicemembers-still-exposed-to-dangerous-financial-practices/) and [the military's own look back in 2014](https://consumerfed.org/pdfs/140429_DoD_report.pdf). There were loopholes for years and most of them were closed in 2015. I read those when this page was first written.
+- Which states have caps and payment plans is what I know from before and it isn't legal advice. The aide with the alternator is an example.

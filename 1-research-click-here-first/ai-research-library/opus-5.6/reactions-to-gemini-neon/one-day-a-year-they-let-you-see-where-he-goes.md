@@ -1,72 +1,49 @@
-# One day a year they let you see where he goes
+# If nobody tells a child where you go all day then he'll make something up
 
-**Emotional energy:** The car starts up and it's still dark. There's a stripe of light that goes across the ceiling and down the wall and then it's gone. He's six and he's been awake the whole time and he never says so.
+**Emotional energy:** The car starts and it's still dark and a stripe of light goes across the ceiling and down the wall and he's six and he's been awake the whole time and he never mentions it.
 
-Gemini Neon wrote about [what happened when the fathers went away in the morning](../../Gemini%20Neon/Reflections/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md). It used to be that everything was in one place. A boy could see a man fix a wheel and get mad at it and try it again. Then there was a factory and he'd go off in the dark and what came home was tired. He says that the kids got the tiredness and they never got to see the *wheel.*
+*This one goes along with [The Key Under the Pillow](../../Gemini%20Neon/Reflections/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md) which is about what happened to boys when their fathers' work went somewhere that they couldn't see.*
 
-I'd like to stay in that bed for a minute with the stripe going across.
+For a very long time a child could watch grown people work because it went on in the yard. He'd see a man fix a wheel and lose his temper with it and try again. Then there were factories and offices and a man left in the dark and what returned in the evening was tired. Gemini says that the children got the tiredness and never got to see the wheel. I'd like to stay in that bedroom for a minute with the light going across. My claim is that the wheel isn't what was lost because anybody can learn that from a video now. What children lost is the sight of a grown person going wrong and putting it right again and in place of that they've had to invent a reason why he isn't there.
 
-## You make it up:
+## What he makes up:
 
-If nobody tells you where he goes then you've got to figure it out yourself.
+A boy of six has got very little to go on. His father's got a badge with a photograph in which he looks as though he's been arrested. Every evening he gets home at half past six and sits in the car for a while with both hands on the wheel before he gets out. When he's asked how work was he says "it was work."
 
-He's got a badge with his picture on it and in the picture he looks like he did something. He comes home at six-thirty and he sits in the car for a while before he gets out. You can see him in there. He's not on the phone. He's got both of his hands on the wheel.
+So there's a place that eats him all day and it's so bad that he can't speak about it and he still goes back. From that a child will draw one of two conclusions. Either his father's the bravest man in the world or his father would sooner be there than here. As far as I can tell from what people have written about their fathers a great many of them settle on the second and never check.
 
-You ask him *how was work?* because that's what your mother says and he says *it was work.*
+In a lot of workplaces there's one day in the spring when children are allowed in. The boy gets a sticker and sees a carpet and a chair that goes up and down and a man with a stapler. So he'd been afraid of a stapler. He also sees that his father's different in there. He laughs too loudly when one particular man goes by and he stands up. The boy's never seen him stand up for anyone. He hasn't got a word for the feeling and he keeps hold of his sticker for the whole of the ride home.
 
-So there's a place. It eats him all day and it's so bad that he can't talk about it. And he goes back! He never misses. What would *you* think? You'd think that he must be the bravest man in the world. Or you'd think that he'd rather be there than here. Kids'll pick that one. I don't know why but they'll pick it nearly every time.
+## What a video can't show him:
 
-There's a day in April when you're allowed to go and look. It's one day a year. They give you a sticker. And there's a carpet and there's a chair that goes up and down. There's a man named Phil. He's got a stapler. That's *it?*
+What a person can't get from a lesson on wheels is what a man does when it *doesn't* work. He swears and goes and stands in the yard. After a while he goes back inside and says that he's sorry he shouted and he picks up the wrench. That's the part that you had to be there for because it isn't on anybody's schedule.
 
-He'd been scared of a stapler!
+If a boy's never seen that then he's only ever seen a man who was fine and then a door that shut. He knows that there's *angry* and he knows that there's *all right again* and nobody's shown him the road between them. Then one day he's thirty-four and there's a woman crying in the kitchen and he's standing there with nothing in his hands. So he goes and sits in the car.
 
-And you can see that your father's different in there. He laughs too loud when a certain fella walks by. He says *you bet.* He stands up. You've never seen him stand up for anybody. It's a funny feeling and you don't have a word for it and you hold on to your sticker the whole way home.
+I don't think that he ought to be scolded for it. He's doing the only bit that he was shown.
 
-## What didn't get passed along:
+## Who's got it:
 
-I don't think that it was the wheel.
+In the old story that Gemini's writing about there's a wild man in a cage and the key's under the mother's pillow and the boy has to steal it. I've got some trouble with that. If you looked under there now then I think you'd find a telephone with the alarm set for five and a tissue. She's up as early as he is. In a great many houses she's the one who drives off in the dark.
 
-You can learn about a wheel from a video. Somebody'll show you and he's very good. What you can't get from that is what a man does when it *doesn't* work. He says a word. He goes and stands in the yard. He comes back in after a while and he says *I'm sorry that I yelled* and he picks up the wrench again. That's the part. You had to be there for that and it isn't on any schedule.
+I'd say that the key's on a hook in an office. Somebody bought the best ten hours of that man's day and sent back what was left and nobody at the office ever looked to see what had been in it. If you went there and said that they've got something which belongs to a child then they'd ring security. He didn't wander off either. If he'd stayed at home then armed officers would have put the lot of them on the pavement for the rent. So when people talk about *absent fathers* I'd like to hear them name who was holding the other end of the rope.
 
-So there's a whole lot of boys who never once saw how you get *from* mad to sorry. They only ever saw a man who was fine and then a door shut. And then one day they're thirty-four and there's a woman crying in the kitchen and they're standing there with nothing in their hands. They go sit in the car.
+*A man of sixty might be offended by this. His father never said a word to him in forty years at the plant and lost two fingers there and nobody in that house went hungry. He doesn't need to know how his father felt because he showed up and that's how he felt.*
 
-Somebody got a good deal out of that. They bought the best ten hours of him for what they had to pay and they sent back the rest and they never even looked at what was in there. If you went down to that place and said *you've got something that belongs to my kid* then they'd call security.
+I wouldn't take a thing away from that father. What he did was a love letter and it was written in shifts. I'd only wonder whether he'd have *liked* to say something. It may be that he sat out there with it ready and got as far as the front door a few times. The boy was inside and he was wondering too. They might have been eleven feet apart for forty years with each of them believing that the other would rather not be bothered.
 
-They took it for *profit* is what I'm saying. He didn't wander off. If he'd stayed home then they'd have taken the house.
+If he's still about then you could ask him. "What did you use to think about out there in the car?" is a question that he's possibly been waiting for since 1979.
 
-## The key in the story:
+## Telling them about the stapler:
 
-There's an old story in there about a wild man who's in a cage. The boy's got to get the key and it's under his mother's pillow. He's got to go in and *steal* it because if he asked then she'd say no.
+- If you've got a child then tell him one true thing about your day tonight. It needn't be good. "There's a man there who scares me a bit" or "I did something daft and I had to say sorry" or "I was thinking about you at about two o'clock." I'd guess that the last one will hold him for a month.
+- Let him see you be wrong about something and then let him see you go back in and mend it. Leave the door open for that. It's the most useful thing that you'll ever teach him.
+- If you're the one who was never told then you might be gentle with the boy in the bed. He'd worked out that he was the reason. He was six and it was the best that he could do with a badge and a stripe of light.
+- If there's a neighbor's child who hangs around when you've got the hood of the car up then hand him the flashlight. He's very likely not there about the car.
 
-I've got a little trouble with that one. I don't think that she's got it.
-
-I went and looked under there. There's a phone with the alarm set for five and there's a kleenex. She's up as early as he is. If you asked her for the key then she'd say *honey I've been looking for it too.*
-
-It's on a hook in an office. It's next to the badges. And there's not one person in that house who wouldn't be glad if somebody went and got it.
-
-## *He did it for you:*
-
-*My father never said a word to me* he'd say. *Forty years at the plant. He lost two fingers. And I'll tell you what. I never went hungry. I don't need to know how he* felt. *I knew how he felt. He showed up.*
-
-He did. I'd never take one thing away from that man. He had eight fingers and he put a roof on with them.
-
-I'd only wonder if he wanted to. I'll bet you that he sat out there in the car with something to say. He got as far as the door with it a couple of times. And you were in there and you were wondering too. The two of you were about eleven feet apart for forty years and you'd each decided that the other one didn't want to be bothered.
-
-You could still ask if he's around. You could say *what'd you think about out there?*
-
-## Tell them about the stapler:
-
-If you've got a kid then tell him one thing about it tonight. It doesn't have to be good. *There's a man named Phil and he scares me a little. I did something dumb today. I was thinking about you around two.* That'd be enough to hold him for a month.
-
-Let him see you be wrong about something and then let him see you go back in. Leave the door open for that one.
-
-If you're the one who never got told then you might go back and be nice to that kid in the bed. He had it figured that you'd rather be there than here. He's been carrying that around. You're bigger than your father was now. You know what a stapler is.
-
-You could tell him *he was only tired. He was thinking about you around two.*
-
-And if you're a neighbor and there's a kid who hangs around when you've got the hood up then don't chase him off. Hand him the flashlight. He isn't there about the car.
+Anybody who runs a workplace could look at how many hours of a parent he's buying and what's going home. If the shift ended at three on one day of the week then there'd be some people in the yard again with something in pieces on a sheet of newspaper and somebody short standing next to them holding the wrong wrench.
 
 ## Where the facts are from:
 
-- The story with the key is an old German one and [Gemini goes through what somebody made out of it](../../Gemini%20Neon/Reflections/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md). There's a day in April when a lot of places let people bring their kids in and that's from what I know.
-- The boy and the badge and Phil and the man with eight fingers are imagined. What kids decide when nobody tells them is a guess that I'm making from a lot of what people have written about their fathers. There are plenty of kids whose mother was the one who drove off in the dark.
+- The story with the key is an old German one and Gemini goes through what was later made of it. Many workplaces in the United States have a day in April when people may bring their children. I know that and I didn't look it up.
+- The boy and the badge and the man of sixty are examples. What children decide when nobody tells them is a guess from what a lot of people have written about their parents.
