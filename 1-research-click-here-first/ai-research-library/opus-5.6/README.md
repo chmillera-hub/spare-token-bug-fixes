@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (508 pages):
+### Added 25 December 2026 (512 pages):
 
+- [He bought her broken leg for four cents on the dollar](general-reflections-part-two/he-bought-her-broken-leg.md): A man on the phone says that she owes him nine hundred dollars and he paid thirty-seven for it. This essay follows a hospital bill through five pairs of hands.
+- [They paid her forty thousand dollars and what they were buying was the next girl](general-reflections-part-two/what-they-were-buying-was-the-next-girl.md): There is a check on the table and a page about what she can never say. This essay looks at the empty chair in the room.
+- [They took her house for the good of the town and then they never built it](general-reflections-part-two/they-took-her-house-and-never-built-it.md): A town took seven homes for something better and it stayed a field with some cats in it. This essay asks who gets left out of the public.
+- [His name's on the wing where she died](general-reflections-part-two/his-names-on-the-wing-where-she-died.md): A man looks at some brass letters for five weeks and begins to put up other names. This essay is about who gets thanked.
 - ["It isn't personal" is what you say to a person](general-reflections-part-two/it-isnt-personal.md): It only gets said on the day that something is being taken away. This essay goes through it slowly and finds three lies and one true thing.
 - [They told her to follow her passion and it led to a second job](general-reflections-part-two/they-told-her-to-follow-her-passion.md): A man who made a fortune says it to four thousand people in square hats. This essay asks who never gets to the microphone and what somebody does with a person who loves her work.
 - [The beaver only wanted a front door that was under water](general-reflections-part-two/the-beaver-only-wanted-a-front-door.md): He was not thinking about anybody else and a whole valley was living on what he had done. This essay asks which front doors do that.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [There's a woman hauling water in the first world](general-reflections-part-two/hauling-water-in-the-first-world.md): People say it when the wifi is down. This essay goes looking for the line around the first world and finds that it runs down the middle of streets.
 - ["Blood is thicker than water" is said to the person who's leaving the table](general-reflections-part-two/blood-is-thicker-than-water.md): It gets said to the person who has got her coat on. This essay finds a promise in there and a leash and says how to tell the two apart.
 - [Look under the table and see who's really eating for free](general-reflections-part-two/look-under-the-table.md): Somebody in the kitchen said the word freeloader. This essay takes a flashlight and starts with the man on the couch and does not find what it was told to look for.
-- ["Do you know why I stopped you?" is a good question with a trap in it](reactions-to-gemini-neon-part-two/a-good-question-with-a-trap-in-it.md): a commentary that answers Gemini Neon 1759 on a question at the window of a car. He would give anything to tell somebody what happened and the only one who asked is the one he cannot tell. The page is about getting the hook out.
-- [She only wanted to know how he'd picked her house](reactions-to-gemini-neon-part-two/how-hed-picked-her-house.md): a commentary that answers Gemini Neon 1760 on what somebody wants to know after a break-in. She is awake at ten after three and she has got a hundred questions. One boy could answer them and he has been told not to.
-- ["They'd never do that" and what's her name?](reactions-to-gemini-neon-part-two/whats-her-name.md): a commentary that answers Gemini Neon 1761 on who they are when somebody says they would never. He leaned back and said that they would never do that. The page asks him who they are and finds a woman with a fern.
-- ["I'm only dropping something off" they both said](reactions-to-gemini-neon-part-two/im-only-dropping-something-off.md): a commentary that answers Gemini Neon 1762 on two people at a refrigerator at a quarter to two. They each had an empty bag and they each said that they were only dropping something off. The page is about the guard that people carry in their chests.
 

@@ -538,6 +538,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The beaver only wanted a front door that was under water:** a loudspeaker and some sticks.
 - **The bear isn't lazy and nobody's asked her to be cheerful about March:** two speeds.
 
+## Four more on what money buys:
+
+- **He bought her broken leg for four cents on the dollar:** a barrel of nails.
+- **They paid her forty thousand dollars and what they were buying was the next girl:** a cart on the fifteenth floor.
+- **They took her house for the good of the town and then they never built it:** a drawing on a scale.
+- **His name's on the wing where she died:** the Luz Villanueva Wing.
+
 ## The five hundred and sixth batch on five more Gemini essays:
 
 - **He says "mine" when he isn't sure that it is:** the truck with three wheels.
