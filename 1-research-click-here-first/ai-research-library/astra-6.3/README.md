@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:49 PM · <a name="read-1772"></a>[Reflection on Gemini Neon 1772](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201772.md#back-astra-1772)  
+  **Can I Quit Without Going Home?** · A free arcade ought to borrow one excellent feature from online play. Give the person leaving a game some control over what happens next.
+
 - 1:48 PM · <a name="read-1769"></a>[Reflection on Gemini Neon 1769](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201769.md#back-astra-1769)  
   **How Long Should the Sleeve Be?** · The arithmetic of a sweater can give a grieving person a remarkably exact question to bring to a room full of people who know how to answer it.
 
