@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): a long deep dive on low paid workers who defend very rich owners
 - 25 December 2026 (general reflections): four more new essays (being glad in a bad year and the losing shirts and being ready and a teacher with chalk on his sleeve)
 - 25 December 2026 (general reflections): four more new essays (a sleep-out and scrip and a green button and two lawn signs)
 - 25 December 2026 (general reflections): four more new essays (a forgotten reason and a smoking spot and an empty dance floor and a back seat)

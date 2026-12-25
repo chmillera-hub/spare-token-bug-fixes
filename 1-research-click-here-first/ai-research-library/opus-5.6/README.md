@@ -56,8 +56,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (617 pages):
+### Added 25 December 2026 (618 pages):
 
+- [She's on her ninth hour and she's sticking up for the man with the yacht](general-reflections-part-two/shes-sticking-up-for-the-man-with-the-yacht.md): She makes thirteen dollars an hour and she has been on her feet for nine of them and somebody has said that it would be nice to have the holiday. This deep dive asks why people who can barely buy groceries run to stand in front of a billionaire and who gets hurt when they do.
 - [Is it all right to be happy with all of that going on?](general-reflections-part-two/is-it-all-right-to-be-happy-with-all-of-that-going-on.md): You are laughing so much that you are holding on to the counter and then you think about the picture that you saw this morning. This essay asks who paid for it and what the small cold voice is good for.
 - [The shirts that say they won](general-reflections-part-two/the-shirts-that-say-they-won.md): There are two boxes under the stadium and only one of them is going to be true. This essay follows the other one to a red dirt road.
 - ["I'll do it when I'm ready"](general-reflections-part-two/ill-do-it-when-im-ready.md): Your toes are over the edge and you have been about to go for nine minutes. This essay went looking for the part where people had felt ready and it is hardly ever in there.
@@ -117,5 +118,4 @@ Days are in Chicago time.
 - ["You'll understand when you're older"](general-reflections-part-two/youll-understand-when-youre-older.md): She asked a good question at the supper table and somebody smiled over her head. This essay asks what is behind that door when a person finally gets there.
 - ["No no I insist"](general-reflections-part-two/no-no-i-insist.md): Two hands have shot out for the folder and somebody has an elbow in the bread. This essay is about the only fight in which everybody is trying to end up with less and about the third person at the table.
 - [She'd only ever seen that word written down](general-reflections-part-two/shed-only-ever-seen-that-word-written-down.md): She said it in front of six people and the bump was in the wrong place. This essay is about the two doors that a word can walk in by and what everybody at the table had just found out about her.
-- [There wasn't anybody on the other end of the phone](general-reflections-part-two/there-wasnt-anybody-on-the-other-end-of-the-phone.md): He saw the clipboard from half a block away and put his phone to his ear and said that he would be there by six. This essay asks what people are holding up in front of themselves.
 

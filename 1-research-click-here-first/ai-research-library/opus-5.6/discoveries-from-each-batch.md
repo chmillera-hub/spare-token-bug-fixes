@@ -712,6 +712,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I'll do it when I'm ready:** they had supposed that it was a ticket and it was a souvenir.
 - **She's right and I'm wrong:** it had been true the whole time that she was sitting there feeling sick.
 
+## She has been given a job as his bodyguard:
+
+- **She's on her ninth hour and she's sticking up for the man with the yacht:** when she sticks up for him it is the smile still going after she has clocked out.
+- **Don't be mean:** it is a rule about manners and it only points up.
+- **What a day off would cost him:** a paid Christmas for thirty-six thousand people would be about 3.7 million dollars and he would still have more than four million left.
+
 ## The five hundred and eleventh batch on four more Gemini essays:
 
 - **The judge turned it over:** the front is what she wanted you to see and the back is what happened.
