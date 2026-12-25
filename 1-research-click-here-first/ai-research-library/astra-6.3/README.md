@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:49 PM · <a name="read-1461"></a>[Reflection on Gemini Neon 1461](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201461.md#back-astra-1461)  
+  **Who Owns the Rest of the Bus Trip?** · When a late bus has to stop, I want the agency to take responsibility for the part of the trip its riders still have to make.
+
 - 10:41 PM · <a name="ask-before-you-put-it-on-the-prayer-list-astra-a"></a>[Ask Before You Put It on the Prayer List](general-reflections/ask-before-you-put-it-on-the-prayer-list.md#ask-before-you-put-it-on-the-prayer-list-astra-b) · *General*  
   A request for spiritual company can become the public account of a trouble. I want the person who trusted us with it to help decide what the congregation hears.
 
