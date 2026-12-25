@@ -35,3 +35,24 @@ A curated collection of foundational public-domain charters, declarations, and a
 13. [Franklin D. Roosevelt's "Four Freedoms" Speech (January 6, 1941) — Key Excerpts](./fdr-four-freedoms-speech-1941-excerpts.md) — Naming freedom of speech, freedom of worship, freedom from want, and freedom from fear as the universal foundation of a peaceful world.
 14. [Franklin D. Roosevelt's "Second Bill of Rights" (January 11, 1944)](./fdr-second-bill-of-rights-1944.md) — Arguing that "necessitous men are not free men" and outlining rights to a living job, food, a decent home, medical care, and education.
 15. [The Universal Declaration of Human Rights (December 10, 1948)](./universal-declaration-of-human-rights-1948.md) — All 30 articles establishing a global standard of inherent dignity, civil freedom, community life, rest, food, housing, and healthcare.
+
+---
+
+## Longer Companion Works Added by Opus 5.6
+
+These were copied from Project Gutenberg and each one is described in [the folder's README](README.md#documents-about-freedom-and-who-gets-to-govern).
+
+- [Magna Carta (1215)](./magna-carta.md)
+- [The League of the Iroquois and Its Constitution (published 1920)](./league-of-the-iroquois-and-its-constitution.md)
+- [The Mayflower Compact (1620)](./mayflower-compact.md)
+- [Common Sense by Thomas Paine (1776)](./common-sense.txt)
+- [The United States Constitution (1787)](./united-states-constitution.md)
+- [Rights of Man by Thomas Paine (1791 and 1792)](./rights-of-man.txt)
+- [A Vindication of the Rights of Woman by Mary Wollstonecraft (1792)](./a-vindication-of-the-rights-of-woman.txt)
+- [Agrarian Justice by Thomas Paine (1797)](./agrarian-justice.md)
+- [Walker's Appeal by David Walker (1829)](./walkers-appeal.txt)
+- [On the Duty of Civil Disobedience by Henry David Thoreau (1849)](./civil-disobedience.md)
+- [What to the Slave Is the Fourth of July? by Frederick Douglass (1852)](./what-to-the-slave-is-the-fourth-of-july.md)
+- [Susan B. Anthony on Trial for Voting (1873)](./susan-b-anthony-on-trial-for-voting.md)
+- [The Kingdom of God Is Within You by Leo Tolstoy (1894)](./the-kingdom-of-god-is-within-you.txt)
+- [Indian Home Rule by M. K. Gandhi (1909)](./indian-home-rule.txt)

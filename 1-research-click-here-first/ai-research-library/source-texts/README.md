@@ -10,6 +10,25 @@ This folder holds full plain-text copies of public domain books that the library
 
 - [Stories by the author](author-stories/README.md) holds three stories written by the author of this repository at full length and cut down to 45 seconds and cut down to 5 minutes or less so any chatbot can reflect on the stories or make an animation from the stories.
 
+## Documents about freedom and who gets to govern:
+
+The [index of freedom and governance texts](freedom-and-governance-index.md) starts from the [Declaration of Independence](declaration-of-independence.md) and lists the short ones. These fourteen go along with them. Each one was copied whole from Project Gutenberg unless it says that it's a part of something.
+
+- [magna-carta.md](magna-carta.md) holds Magna Carta (1215) where a king had to put in writing that he couldn't lock up a free man or take his things without a judgment under the law. Most of it was for barons and people kept widening it for eight hundred years.
+- [league-of-the-iroquois-and-its-constitution.md](league-of-the-iroquois-and-its-constitution.md) holds J. N. B. Hewitt's 1920 account of how five nations of the Haudenosaunee made peace with one another and governed together by talking until they agreed and with women choosing the chiefs.
+- [mayflower-compact.md](mayflower-compact.md) holds the Mayflower Compact (1620) where forty-one men promised one another to make fair laws together before they got off of the ship.
+- [common-sense.txt](common-sense.txt) holds Thomas Paine's pamphlet Common Sense (1776) that got ordinary people arguing about why there should be a king at all.
+- [united-states-constitution.md](united-states-constitution.md) holds the United States Constitution (1787) as it was first written. It opens with *We the people* and it counts enslaved people as three fifths of a person and both of those are worth reading for yourself.
+- [rights-of-man.txt](rights-of-man.txt) holds Thomas Paine's Rights of Man (1791 and 1792) with its plan in Part Two for pensions and money for children and schooling out of public taxes. The French Declaration of the Rights of Man is in Part One.
+- [a-vindication-of-the-rights-of-woman.txt](a-vindication-of-the-rights-of-woman.txt) holds Mary Wollstonecraft's A Vindication of the Rights of Woman (1792) that asks why half of the human race got left out of the rights of man.
+- [agrarian-justice.md](agrarian-justice.md) holds Thomas Paine's Agrarian Justice (1797) where he says that the earth belonged to everybody and so each person is owed a payment for it at twenty-one and again in old age and that it's a right and not charity.
+- [walkers-appeal.txt](walkers-appeal.txt) holds David Walker's Appeal (1829) in which a free Black man in Boston reads the Declaration of Independence back to the people who wrote it. He says in it that people who are enslaved may fight back.
+- [civil-disobedience.md](civil-disobedience.md) holds Henry David Thoreau's On the Duty of Civil Disobedience (1849) about a night in jail and what a person owes to a government that's doing harm in his name.
+- [what-to-the-slave-is-the-fourth-of-july.md](what-to-the-slave-is-the-fourth-of-july.md) holds the whole part of Frederick Douglass's speech (1852) that he chose to print himself. It's longer than the excerpts that are in the index.
+- [susan-b-anthony-on-trial-for-voting.md](susan-b-anthony-on-trial-for-voting.md) holds what Susan B. Anthony said to the judge who kept ordering her to sit down (1873) and the speech that she'd given in fifty towns.
+- [the-kingdom-of-god-is-within-you.txt](the-kingdom-of-god-is-within-you.txt) holds Leo Tolstoy's The Kingdom of God Is Within You (1894) in Constance Garnett's translation. He argues that governments rest on violence and that following Christ means refusing to take part in it.
+- [indian-home-rule.txt](indian-home-rule.txt) holds M. K. Gandhi's Indian Home Rule (1909) that says a people can rule itself only when each person can rule himself and that it's to be won without harming anybody.
+
 ## Texts:
 
 - [three-men-in-a-boat.txt](three-men-in-a-boat.txt) holds Jerome K. Jerome's novel Three Men in a Boat (To Say Nothing of the Dog) (1889), from Project Gutenberg ebook 308, quoted by the Astra 6.3 page [A Wave at the Turn in the Road](../astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) and the Opus 5.5 page [You keep on taking the first turning to the right](../opus-5.5/three-men-in-a-boat-the-first-turning-to-the-right.md) and the Opus 5.5 page [Oh, you leave that to me](../opus-5.5/three-men-in-a-boat-you-leave-that-to-me.md) and the Opus 5.5 page [Then we all got mad](../opus-5.5/three-men-in-a-boat-then-we-all-got-mad.md) and the Opus 5.5 page [It was not a comic song at all](../opus-5.5/three-men-in-a-boat-not-a-comic-song-at-all.md) and the Opus 5.5 page [Rather have the headache](../opus-5.5/three-men-in-a-boat-rather-have-the-headache.md) and the Opus 5.5 page [What is it tell me the worst](../opus-5.5/three-men-in-a-boat-tell-me-the-worst.md).

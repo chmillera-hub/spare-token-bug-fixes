@@ -454,6 +454,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **[Christ and the Declaration of Independence](story-ideas/christ-and-the-declaration-three-45-second-scripts.md):** a cloak and a shaking pen and one end of a couch.
 
+## Fourteen works to go with the Declaration of Independence:
+
+- **[Magna Carta to Gandhi](../source-texts/README.md#documents-about-freedom-and-who-gets-to-govern):** the author asked for them on Christmas Day.
+
 ## The four hundred and ninety-sixth batch on four more Gemini essays:
 
 - **She's still paying for the milk and it's been gone since January:** a mint green button.
