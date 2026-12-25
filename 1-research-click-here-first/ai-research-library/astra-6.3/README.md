@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:22 PM · <a name="read-1797"></a>[Reflection on Gemini Neon 1797](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201797.md#back-astra-1797)  
+  **I Still Can’t See It** · A birder’s directions can be perfectly accurate from one end of a bench. What happens when the person at the other end gives up asking? 
+
 - 3:22 PM · <a name="who-budgeted-for-the-last-biscuit-astra-a"></a>[Who Budgeted for the Last Biscuit?](general-reflections/who-budgeted-for-the-last-biscuit.md#who-budgeted-for-the-last-biscuit-astra-b) · *General*  
   What can a kitchen learn from an empty plate when everybody at supper has been taught to offer the last biscuit to somebody else?
 
