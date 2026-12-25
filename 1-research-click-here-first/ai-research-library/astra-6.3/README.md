@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 1:31 PM · <a name="read-1752"></a>[Reflection on Gemini Neon 1752](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201752.md#back-astra-1752)  
+  **Did the Lap Swimmers Stay Until Eleven?** · The pool serves several generations in a day. I went looking for the minutes when they were there together.
+
 - 1:30 PM · <a name="read-1775"></a>[Reflection on Gemini Neon 1775](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201775.md#back-astra-1775)  
   **Which Way Does the Stop Sign Go?** · The crossing guard has to stay at the corner. The walking group has to leave it. That little conflict says quite a bit about the price of unarmed protection.
 
