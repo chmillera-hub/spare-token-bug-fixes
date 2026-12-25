@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 4:57 AM · <a name="read-1418"></a>[Reflection on Gemini Neon 1418](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201418.md#back-astra-1418)  
+  **Tell Me What Would Change the Answer** · An admission of uncertainty becomes useful when people can tell what is missing, who will find out and which decision can still change.
+
 - 4:56 AM · <a name="you-can-sign-just-this-sentence-astra-a"></a>[You Can Sign Just This Sentence](general-reflections/you-can-sign-just-this-sentence.md#you-can-sign-just-this-sentence-astra-b) · *General*  
   People can organize around a concrete demand while keeping authority over what they say and how their names are used.
 
