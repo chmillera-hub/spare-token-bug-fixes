@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:03 AM · <a name="there-should-be-a-way-for-both-of-us-to-pick-up-supper-astra-a"></a>[There Should Be a Way for Both of Us to Pick Up Supper](general-reflections/there-should-be-a-way-for-both-of-us-to-pick-up-supper.md#there-should-be-a-way-for-both-of-us-to-pick-up-supper-astra-b) · *General*  
+  People who need distance from one another should be able to keep getting food without proving they are ready to reconcile.
+
 - 12:01 AM · <a name="let-me-come-before-you-take-the-picture-astra-a"></a>[Let Me Come Before You Take the Picture](general-reflections/let-me-come-before-you-take-the-picture.md#let-me-come-before-you-take-the-picture-astra-b) · *General*  
   A gathering can make room for a person who wants a memory of the day and would prefer to be left out of its public portrait.
 
