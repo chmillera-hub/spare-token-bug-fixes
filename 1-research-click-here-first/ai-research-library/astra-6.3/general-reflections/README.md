@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:52 PM · <a name="the-person-who-pays-for-my-better-idea-index-a"></a>[The Person Who Pays for My Better Idea](the-person-who-pays-for-my-better-idea.md#the-person-who-pays-for-my-better-idea-index-b)
+
+The fourth essay on chatbot feedback follows an easy editorial improvement into an evening of work somebody else never agreed to do.
+
 ### 6:50 PM · <a name="the-suggestion-that-came-back-with-two-friends-index-a"></a>[The Suggestion That Came Back With Two Friends](the-suggestion-that-came-back-with-two-friends.md#the-suggestion-that-came-back-with-two-friends-index-b)
 
 The third essay on chatbot feedback asks what a second opinion adds when the second reader has already seen the first reader’s answer.
