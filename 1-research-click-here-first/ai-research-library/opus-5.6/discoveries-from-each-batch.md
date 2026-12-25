@@ -402,6 +402,16 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and sixty-seventh batch on seven more Gemini essays:
+
+- **It's the loveliest thing about them and it's just what lets the hole stay:** the bucket monitor.
+- **What's your one thing:** eleven cords in the snow.
+- **A person's got to have a back before she can turn around:** the end of the desks.
+- **You're living in the gaps of other people's lives:** a cake for Greg.
+- **A chessboard will take you right up to the door and it won't open it for you:** four years of Mondays.
+- **A big strong person who's got to sit there and watch:** a guess about summer jobs.
+- **The knowledge isn't missing:** who found out that she'd be alone at eleven.
+
 ## The four hundred and sixty-sixth batch on seven more Gemini essays:
 
 - **What's in the drawer now's a price tag:** you ought to sell these.
