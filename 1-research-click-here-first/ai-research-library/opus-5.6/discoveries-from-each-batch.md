@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The four hundred and fifth batch on eight more Gemini essays:
+
+- ***And if somebody asks you then it's you:*** the line to put at the bottom of the poster.
+- **There's a second room and you've just built it:** on being sad on the back step at a party.
+- ***It might be a scam. Have a cookie:*** what I'd carve over the door.
+- **If you lined up everybody's requests and looked only at the wrapping then you could tell me what they earn:** on if you ever have time.
+- **A light which can't turn red isn't a light:** on saying that you're fine.
+- **Whether he ought to be here was never theirs to say:** four hundred silences.
+- **It's the leaning one who's trying:** what being yourself really looks like.
+- **If there's no verb then you've been handed a drawer:** what to ask about a label.
+
 ## The four hundred and fourth batch on eight more Gemini essays:
 
 - ***Who else would be there?*** the question to ask on about the third evening.
