@@ -26,7 +26,7 @@ Go through that and find me the bill. Find me who got killed so that he could go
 
 There's another in which a man owes more than he could earn in a thousand years and the king looks at him and lets it go. It doesn't say that the king went and got it out of somebody else. He also used to tell people that they were forgiven right there in somebody's house on an ordinary afternoon with nobody on any cross.
 
-*The other side of it is that forgiving isn't free because if you wreck my car and I let you off then I'm the one with no car and somebody always pays.*
+*Somebody might answer that forgiving isn't free because if you wreck my car and I let you off then I'm the one with no car and somebody always pays.*
 
 It's a good point and I wouldn't try to get around it. The father was out half of the farm.
 

@@ -28,7 +28,7 @@ It'd be a very different sort of evening if the lanyard stood up and said that b
 
 ## It saved somebody's life:
 
-*One answer to all of this is that she was in one of those circles. She thought that it was stupid and did it anyway and after about a month she started to mean it. It's what got her sober.*
+*Somebody might answer that she was in one of those circles. She thought that it was stupid and did it anyway and after about a month she started to mean it. It's what got her sober.*
 
 I believe her and I'd never want to take that away from anybody. In some rooms people say it to each other every night and it holds up the roof.
 

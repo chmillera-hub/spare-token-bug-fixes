@@ -24,7 +24,7 @@ That's a pity because upkeep's the one job that keeps all the others going and i
 
 ## Couldn't everyone just do his own bit?:
 
-*It could be said that the answer's a rule. Everybody cleans what he's used and gives it back as he found it. If people were brought up properly then you wouldn't need anybody at an oilstone and you could spend the money on more tools.*
+*Somebody who knows the subject might say that the answer's a rule. Everybody cleans what he's used and gives it back as he found it. If people were brought up properly then you wouldn't need anybody at an oilstone and you could spend the money on more tools.*
 
 I like that rule and I'd put it on the door. It doesn't reach far enough because a borrower can wipe a chisel and he can't sharpen it. Sharpening takes a good while to learn and if he does it wrong then he'll ruin the edge. A good many shared things are like that. People can pick up their own litter in a park and they can't prune the elm.
 

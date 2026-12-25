@@ -30,7 +30,7 @@ People who run shelters have seen the other half of it over and over. Workers ge
 
 ## Shouldn't she be grateful:
 
-*The argument against this is that other people would give anything to have what she's got now. She's got her health and a roof and here she is crying on the floor about a lid.*
+*A friend might object that other people would give anything to have what she's got now. She's got her health and a roof and here she is crying on the floor about a lid.*
 
 Of course she's grateful and it isn't one or the other. She's lying there on her own rug so grateful that it hurts and all of the nights are going out through her at the same time. I don't know that a person can hold that much good news until she's put some of the other down.
 

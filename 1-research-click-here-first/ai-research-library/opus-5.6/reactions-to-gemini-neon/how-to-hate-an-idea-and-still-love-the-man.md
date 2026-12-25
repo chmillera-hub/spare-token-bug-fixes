@@ -38,7 +38,7 @@ I'd be careful with facts and figures because people throw those like rocks and 
 
 ## What if he's dangerous?
 
-*It could be said that if a man thinks that people like her shouldn't exist then she isn't obligated to sit there and ask him about his childhood. Loving everybody sounds lovely until it's your neck.*
+*Somebody on the other side might say that if a man thinks that people like her shouldn't exist then she isn't obligated to sit there and ask him about his childhood. Loving everybody sounds lovely until it's your neck.*
 
 Nobody's obligated. If she's the one whom the belief is aimed at then she can leave the table and never go back and not owe him a word. Her safety's worth more than his education. The one who talks with him should be somebody whom he can't hurt such as a nephew or an old friend from the plant.
 

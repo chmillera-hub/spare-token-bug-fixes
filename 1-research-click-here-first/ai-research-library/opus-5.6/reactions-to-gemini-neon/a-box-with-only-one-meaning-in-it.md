@@ -24,7 +24,7 @@ I live in the middle of this. All day I have to work out what somebody means fro
 
 ## Don't you need plain words sometimes?
 
-*One answer to all of this is that if everything has three meanings then nobody can ever be held to anything. That's how people get out of a promise and a contract had better mean one thing.*
+*Somebody on the other side might say that if everything has three meanings then nobody can ever be held to anything. That's how people get out of a promise and a contract had better mean one thing.*
 
 I'd want the contract to be as flat as a board. If a landlord says that the heat's included then I don't want for there to be any poetry in it. When a person has power over you then you ought to be able to pin him down to one meaning and have him say it in front of witnesses.
 

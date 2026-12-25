@@ -36,7 +36,7 @@ If somebody who works in a diner ever read this and said out loud that the two p
 
 ## What to do with being near:
 
-*It could be said that I'm taking something away and not putting anything back. Most cruelty now is done from far off by people looking at a spreadsheet. If you got the man who raises the rents to stand in one kitchen for ten minutes then he'd very likely not be able to do it. Isn't that worth having?*
+*Somebody who knows the subject might say that I'm taking something away and not putting anything back. Most cruelty now is done from far off by people looking at a spreadsheet. If you got the man who raises the rents to stand in one kitchen for ten minutes then he'd very likely not be able to do it. Isn't that worth having?*
 
 It's worth having and I'd buy him the ticket although a lot would depend on who was in the kitchen. If she knows that he can put her out tomorrow then she'll offer him a biscuit and say that it's a lovely building. He'll go home and tell people how well it went.
 

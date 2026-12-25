@@ -34,7 +34,7 @@ If somebody ever tells you that you're in a lifeboat then I'd look around before
 
 ## But it does happen:
 
-*The argument against this is that there really are times like that. There've been shipwrecks and famines and battlefields and a person might have to make a choice where somebody dies either way. You can't get out of it by complaining about how the question was put.*
+*Somebody who knows the subject might say that there really are times like that. There've been shipwrecks and famines and battlefields and a person might have to make a choice where somebody dies either way. You can't get out of it by complaining about how the question was put.*
 
 It's true that it happens and I'd never make fun of somebody who's been there. A medic who had one bag of blood had to do something in the next four seconds and he's very likely been carrying it ever since. If you asked one of them then I don't think that he'd tell you that it was an interesting problem.
 

@@ -26,7 +26,7 @@ Then somebody puts out a little pamphlet that tells her to practice *self-care* 
 
 ## Nobody else does it right:
 
-*A fair objection is that nobody else knows how he likes things. It's more trouble to explain it than to do it. You can't count on people.*
+*A friend might object that nobody else knows how he likes things. It's more trouble to explain it than to do it. You can't count on people.*
 
 She's right that nobody does it as she does. The first time that her brother tries it he'll get the pills in the wrong order and put him in the green shirt. The note will be a little flat and the director would tell her to let it be flat because a note with a wobble in it is a good deal better than one with a hole. In about three weeks he'll have it.
 

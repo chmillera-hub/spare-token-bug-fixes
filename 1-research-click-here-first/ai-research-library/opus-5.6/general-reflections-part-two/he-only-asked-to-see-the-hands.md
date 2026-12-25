@@ -38,7 +38,7 @@ It's struck me as well that the people with the most to hide are generally the o
 
 ## You can doubt anything to death:
 
-*The other side of it is that some people hide behind their questions. They'll never commit to anything because there's always one more thing to check. You can doubt a marriage to death. At some point you've got to jump.*
+*Somebody who knows the subject might say that some people hide behind their questions. They'll never commit to anything because there's always one more thing to check. You can doubt a marriage to death. At some point you've got to jump.*
 
 He's describing something real and I wouldn't call it the same thing. One kind of doubting is looking for the door and another kind is looking for the hands. You can tell them apart by what would satisfy them.
 

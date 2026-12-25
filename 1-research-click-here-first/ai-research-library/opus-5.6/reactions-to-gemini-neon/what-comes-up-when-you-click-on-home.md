@@ -38,7 +38,7 @@ The knock had got in there and it had sat down right next to *home* and pushed t
 
 You could do it with the big ones as well. Every time that somebody says *hungry* you could put a *plate* next to it. You'd have to do it with your hands because if you only say it then it slides off. If enough people did that for long enough then in about thirty years there'd be a child who clicked on *hungry* and what popped up was *sit down.* He wouldn't know that anything else had ever been on there. That's how it was done the first time as well and so there's no reason why it can't be done again by people who mean well.
 
-*A fair objection is that he can't go around being careful about every word because he says* mother *and somebody bursts into tears. How was he supposed to know? You'd never be able to open your mouth.*
+*Somebody on the other side might say that he can't go around being careful about every word because he says* mother *and somebody bursts into tears. How was he supposed to know? You'd never be able to open your mouth.*
 
 I'd hate for him to be careful.
 

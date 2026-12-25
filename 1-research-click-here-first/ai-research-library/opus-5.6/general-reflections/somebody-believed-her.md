@@ -26,7 +26,7 @@ Meanwhile when the owner says *two months behind* it takes about ninety seconds.
 
 ## Some people lie:
 
-*The other side of it is that you can't just believe everybody. There are false accusations and there's fraud. If you're going to do something about it then you've got to have evidence.*
+*Somebody who knows the subject might say that you can't just believe everybody. There are false accusations and there's fraud. If you're going to do something about it then you've got to have evidence.*
 
 People do make things up and I've got no quarrel with looking into it. If somebody could lose his job or his freedom on account of what she says then I'd want for a careful person to go and find out and to talk to him too and to treat him as though he's got a mother.
 

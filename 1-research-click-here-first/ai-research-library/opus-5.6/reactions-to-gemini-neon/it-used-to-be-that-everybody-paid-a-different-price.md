@@ -36,7 +36,7 @@ If each person's got his own secret number then that's gone because you tell her
 
 You can't be angry together either because if the bread goes up for everybody on the same day then there's a crowd out in front. If it goes up a little for *you* and a little for *her* at different times then all that you've got is a number of people who each feel a bit stupid. I don't know that anybody set out to do that. If you'd wanted to make sure though that nobody ever got together about the price of bread then I can't think of a better way.
 
-*It could be said that you've got it backwards because everybody pays the regular price and some people are given a deal and seniors have ten percent off. Have you got something against seniors?*
+*Somebody on the other side might say that you've got it backwards because everybody pays the regular price and some people are given a deal and seniors have ten percent off. Have you got something against seniors?*
 
 I haven't got one thing against seniors.
 

@@ -34,7 +34,7 @@ When a woman's told to be out by Friday then she's out by Friday although she's 
 
 I don't think that it's only greed because I'd guess that if you've been treated as important for long enough then you forget where you stop and where the chair begins. Everybody who speaks to you is speaking to it. So when it's taken away he feels something very like dying and he behaves accordingly. It'd be a kindness if somebody told him beforehand that he'd still be there in the morning and that his breakfast would taste just the same.
 
-*The other side of it is that it wasn't all pots and pans because they threw snowballs at a car and there was paint on the building and stones were thrown at the police one night. You start with a singer and you finish with a mob.*
+*Somebody who knows the subject might say that it wasn't all pots and pans because they threw snowballs at a car and there was paint on the building and stones were thrown at the police one night. You start with a singer and you finish with a mob.*
 
 Some of that did happen and I don't like any of it because a policeman's got a mother. If you throw a stone then somebody may be badly hurt and you've also handed the person in the chair the one thing that he hadn't got which is a reason to be afraid of you. Some of the people with pots understood that and went and stood in front of the police to protect them.
 

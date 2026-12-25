@@ -32,7 +32,7 @@ A great many people get moved in together by the rent. She's fourteen weeks into
 
 ## It takes the romance out of it:
 
-*A fair objection is that you can't go around inspecting people. Love's a leap. If you're sitting there with a pencil then you'll never let yourself feel anything.*
+*A friend might object that you can't go around inspecting people. Love's a leap. If you're sitting there with a pencil then you'll never let yourself feel anything.*
 
 I'd want for her to feel everything. The one with the pencil isn't there to stop it. She sits at the back and she lets the rest of the room dance. It's a good deal easier to let yourself go when you know that somebody sober's watching the door.
 

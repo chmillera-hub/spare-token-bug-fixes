@@ -34,7 +34,7 @@ So she's got to work it out from that. If nobody's face moved then it can't be t
 
 ## You'll make them soft:
 
-*The argument against this is that if you make a big deal out of every little bump then you'll raise a child who can't handle anything. The world isn't going to rush over and kiss it.*
+*Somebody who knows the subject might say that if you make a big deal out of every little bump then you'll raise a child who can't handle anything. The world isn't going to rush over and kiss it.*
 
 I'd make a little deal out of a little one and a big deal out of a big one because all that she needs from you is the right *size.* For a skinned knee you could say that it stings in about the voice in which you'd say that it's raining. She'll look at the knee with a good deal of interest and in a minute she's off again. Nobody made her soft. She was told the truth and it turned out to be something that a person could have.
 

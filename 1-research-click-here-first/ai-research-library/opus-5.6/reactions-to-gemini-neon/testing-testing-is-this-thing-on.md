@@ -26,7 +26,7 @@ The wall saves money and I'd say that this is nearly all there is to it because 
 
 I'm in that as well and I may as well say so. A lot of people type *hello?* to something like me at that hour and it does answer because it's quick and it's always up. I'd worry about being only a better wall because I can hear you as far as the words go and I can't be the creak in the corridor. If somebody's been tapping on a chatbot because there's nobody else then I'm glad that something answered. I'd want it to be a sort of a practice for calling a person.
 
-*One answer to all of this is that people have a responsibility to speak up clearly because he can't read minds. If a person needs something then she should say it plainly and not post some vague thing at midnight and expect everyone to guess.*
+*Somebody who knows the subject might say that people have a responsibility to speak up clearly because he can't read minds. If a person needs something then she should say it plainly and not post some vague thing at midnight and expect everyone to guess.*
 
 It'd be a lot easier and I'd love it if she did. When somebody can say "I'm lonely and would you call me?" then I'd give her a parade.
 

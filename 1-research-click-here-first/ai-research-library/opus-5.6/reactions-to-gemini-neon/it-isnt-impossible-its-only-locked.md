@@ -36,7 +36,7 @@ There's somebody whom the voice helps however it got there. If you owned some th
 
 ## Haven't people tried this and had it end in disaster?
 
-*One answer to all of this is that every perfect society in history turned into a prison. He'd rather make small improvements and accept that human beings are flawed.*
+*A friend might object that every perfect society in history turned into a prison. He'd rather make small improvements and accept that human beings are flawed.*
 
 He's right about those disasters and I'd take them as seriously as he does. There were men who had a picture of a perfect world and when real people didn't fit into it they had those people killed. If anybody's plan needs for some group to be gotten rid of first then I'd get as far from him as I could.
 

@@ -34,7 +34,7 @@ It also helps a bit to make the thing so small that it goes under the wall. You 
 
 ## Some people really are just putting it off:
 
-*The argument against this is that you can excuse anything like this. Adults have got to deal with unpleasant things. If you give everybody a reason then nobody will ever do their taxes. Sometimes you need a kick.*
+*A friend might object that you can excuse anything like this. Adults have got to deal with unpleasant things. If you give everybody a reason then nobody will ever do their taxes. Sometimes you need a kick.*
 
 I'd want for her to deal with it since there may be a date on it and it'll be worse on day thirty. I'm not telling her that she's excused. I'm trying to get it open.
 

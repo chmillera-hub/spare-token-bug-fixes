@@ -34,7 +34,7 @@ It's worth asking about any group that you've been taught to wrinkle your nose a
 
 ## Isn't it telling you something:
 
-*One answer to all of this is that you can't help it. A smell's a smell. It's cruel to tell people that they're bad for a reflex and sometimes that reflex is right.*
+*Somebody on the other side might say that you can't help it. A smell's a smell. It's cruel to tell people that they're bad for a reflex and sometimes that reflex is right.*
 
 I agree with him about the reflex. The face gets there before you do and nobody ought to be ashamed of what his nose does. I'd also never tell somebody to override it when she's alone with a man who makes her skin crawl. Her body may have noticed something and she's allowed to leave first and work out why later or never.
 

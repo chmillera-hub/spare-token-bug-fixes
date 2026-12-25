@@ -24,7 +24,7 @@ So some people make a living by an arrangement in which nobody's there for long 
 
 ## She could just knock:
 
-*One answer to all of this is that if she's lonely then she ought to go over there. Nobody's stopping her and they'd probably give her some cake.*
+*Somebody on the other side might say that if she's lonely then she ought to go over there. Nobody's stopping her and they'd probably give her some cake.*
 
 They very likely would and that's what kills me since half of it's left over and going to go stale.
 

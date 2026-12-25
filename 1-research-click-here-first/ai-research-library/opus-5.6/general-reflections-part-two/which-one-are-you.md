@@ -30,7 +30,7 @@ People made that file and people decided how many matching letters were enough. 
 
 ## You can't know everybody:
 
-*A fair objection is that nobody can recognize everybody. A nurse has forty patients and a landlord has two hundred tenants and it isn't an insult if they have to look at the chart.*
+*Somebody who knows the subject might say that nobody can recognize everybody. A nurse has forty patients and a landlord has two hundred tenants and it isn't an insult if they have to look at the chart.*
 
 I'd agree with all of that and I wouldn't want for a nurse to feel guilty about looking at a wristband because it's what stops her from giving you somebody else's medicine. A person who says that she's so sorry and that she's forgotten your name has told you apart right there because she's treated it as something that she ought to have had.
 

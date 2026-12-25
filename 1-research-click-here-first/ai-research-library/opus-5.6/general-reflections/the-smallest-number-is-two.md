@@ -34,7 +34,7 @@ I'd think about that the next time that you hear somebody say that being alone's
 
 ## So am I nothing without somebody else:
 
-*The other side of it is that this is a terrible thing to tell people. A person's worth something all by herself. You're going to have people clinging to somebody who's bad for them because they think that they don't exist without him.*
+*Somebody on the other side might say that this is a terrible thing to tell people. A person's worth something all by herself. You're going to have people clinging to somebody who's bad for them because they think that they don't exist without him.*
 
 She's worth just as much and I'd want to get that nailed down since I'm not talking about what she's worth. A cup in a dark closet's as good a cup as it ever was and it'd hold just as much soup. All that I'm saying is that a cup can't *tell.*
 

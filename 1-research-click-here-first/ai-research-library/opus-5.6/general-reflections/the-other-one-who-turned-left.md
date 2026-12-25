@@ -24,7 +24,7 @@ I don't think that regret's there in order to punish anybody. It hurts because i
 
 ## Whose choice was it:
 
-*One answer to all of this is that you made your bed. Everybody's life is a result of the choices that he made.*
+*Somebody who knows the subject might say that you made your bed. Everybody's life is a result of the choices that he made.*
 
 I'd want to go back over that list of turns with a pencil and put a mark next to each one where there was a road.
 

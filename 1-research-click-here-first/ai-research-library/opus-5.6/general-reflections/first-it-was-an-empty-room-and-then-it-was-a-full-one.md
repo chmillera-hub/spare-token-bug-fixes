@@ -32,7 +32,7 @@ I've thought about what it says that a stranger in the next century seemed like 
 
 ## Nobody can be totally known:
 
-*A fair objection is that everybody's alone in the end. Nobody's ever going to understand you completely. If you've got a family that loves you then that's more than most people get and you ought to be grateful.*
+*A friend might object that everybody's alone in the end. Nobody's ever going to understand you completely. If you've got a family that loves you then that's more than most people get and you ought to be grateful.*
 
 I'd agree that nobody gets all of the way in. There's a room somewhere in there that I don't suppose you've been in yourself.
 

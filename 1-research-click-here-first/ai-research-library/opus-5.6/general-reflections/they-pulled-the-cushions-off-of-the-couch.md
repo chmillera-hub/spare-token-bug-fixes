@@ -28,7 +28,7 @@ The girl in the back of the car's still waiting for an answer by the way. If her
 
 ## It's hardly the same:
 
-*A fair objection is that a child's game isn't a tent city. There are needles and fires and people have got a right to use the sidewalk. You can't let everyone throw up a shack wherever they feel like it.*
+*Somebody might answer that a child's game isn't a tent city. There are needles and fires and people have got a right to use the sidewalk. You can't let everyone throw up a shack wherever they feel like it.*
 
 There are some fires and I wouldn't want for anybody to have to live like that. It's awful in there in January and hardly anyone would choose it if there was a door that locked.
 

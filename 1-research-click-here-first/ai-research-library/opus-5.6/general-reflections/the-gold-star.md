@@ -26,7 +26,7 @@ If she's put out of her apartment that winter then I don't think that the sidewa
 
 ## The teacher who said that she could write:
 
-*It could be said that you can't just say nothing. Children need to hear that they did a good job. She remembers a teacher even now who told her that she could write.*
+*Somebody might answer that you can't just say nothing. Children need to hear that they did a good job. She remembers a teacher even now who told her that she could write.*
 
 I'd never want for anybody to say nothing and I'm glad about that teacher. I'd only like to know what she did because I've got a hunch that it wasn't a star. I'd bet that she'd *read* it. After class she'd stopped her and said something such as "that part about your grandfather's hands. I had to put it down for a minute."
 

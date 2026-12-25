@@ -41,7 +41,7 @@ It isn't that nobody could find the right size. There's a house with nobody in i
 
 ## Can't it just be fun:
 
-*A fair objection is that it's a holiday. He likes giving presents and he likes getting them. Do you have to go and make everybody sad about socks?*
+*Somebody might answer that it's a holiday. He likes giving presents and he likes getting them. Do you have to go and make everybody sad about socks?*
 
 I like presents too. Wrapping something up so that somebody will have a second of not knowing is one of the best ideas that people ever had. Something dumb will do and I'm all for socks if your feet are cold.
 

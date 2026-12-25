@@ -32,7 +32,7 @@ So I'd be glad to be the thing that you talk to while you're waiting for the ket
 
 ## Who'll listen to it?:
 
-*It could be said that nobody needs a radio station anymore. The driver has a phone and a thousand podcasts and he could call his brother. A little transmitter that covers seven miles is a hobby for people who like old records.*
+*Somebody who knows the subject might say that nobody needs a radio station anymore. The driver has a phone and a thousand podcasts and he could call his brother. A little transmitter that covers seven miles is a hobby for people who like old records.*
 
 He's got a thousand podcasts and he called *them.* His brother's asleep. That's the entire trouble with two in the morning because everyone whom you'd call is asleep and you'd feel dreadful for waking them. The booth is a place where somebody has agreed to be awake so that no one has to feel guilty.
 

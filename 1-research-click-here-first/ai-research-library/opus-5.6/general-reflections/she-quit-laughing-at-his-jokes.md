@@ -26,7 +26,7 @@ Under certain governments it's been like that for a whole country. In a story th
 
 ## Isn't it only good manners:
 
-*A fair objection is that everybody does this. His wife's told him the same one forty times and he laughs. It's a kindness. You don't want people sitting around with faces like stones.*
+*A friend might object that everybody does this. His wife's told him the same one forty times and he laughs. It's a kindness. You don't want people sitting around with faces like stones.*
 
 I love that and it's a completely different thing. He's *giving* it to her. He can see her getting up to the good part with her eyes shining and he's got it all ready and he hands it over because he likes to see her get it. If he didn't then nothing would happen to him apart from a pillow.
 

@@ -26,7 +26,7 @@ I'd like to go over that again since I had trouble believing it. There's a law a
 
 ## If it was cheaper then nobody would build it:
 
-*The other side of it is that land's expensive and so are lumber and labor. A builder can't lose money on every apartment. You need more housing of any kind and then the prices will drop.*
+*A friend might object that land's expensive and so are lumber and labor. A builder can't lose money on every apartment. You need more housing of any kind and then the prices will drop.*
 
 A person can't rent out a new place for six hundred dollars and pay a bank at seven percent and I believe the builder when he says that the numbers don't work. In a good many towns there aren't enough homes because of rules that say nobody can put up anything but one big house on a big lot. If those were loosened then it'd help.
 

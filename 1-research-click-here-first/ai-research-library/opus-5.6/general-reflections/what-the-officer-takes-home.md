@@ -36,7 +36,7 @@ I'm not saying this so that anybody will forget about the woman with the coffee.
 
 ## He could quit:
 
-*It could be said that nobody's making him do it. If it bothers him that much then he should find another job. I'm not going to cry for a guy who throws families in the street and then goes home to a nice house.*
+*Somebody on the other side might say that nobody's making him do it. If it bothers him that much then he should find another job. I'm not going to cry for a guy who throws families in the street and then goes home to a nice house.*
 
 Nobody has to cry for him. I'd go along with the idea that he could put it down and I hope that he does and I think he might live longer.
 

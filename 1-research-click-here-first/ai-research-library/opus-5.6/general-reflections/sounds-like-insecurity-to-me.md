@@ -26,7 +26,7 @@ She *is* insecure of course. She hasn't got any security. If the desk in the bed
 
 ## Sometimes it helps to hear it:
 
-*The argument against this is that certain people need to be told. If you're always blaming the world for how you feel then it's a kindness for someone to point out that it's your own self-esteem. He only wishes that he'd heard it sooner.*
+*A neighbor might say that certain people need to be told. If you're always blaming the world for how you feel then it's a kindness for someone to point out that it's your own self-esteem. He only wishes that he'd heard it sooner.*
 
 I believe that somebody said it to him and that it helped. I'd bet that it wasn't a person who was on his way to look at a boat. More likely it was somebody who knew him and who said it and then stayed there while he was angry about it. You could tell nearly anything to a person if you're going to be there for what happens next. What he's been thankful for all of these years may not have been the word and it may have been who was holding the other end.
 

@@ -26,7 +26,7 @@ So I've got two feelings about it. I'd like for there to be a whole lot more cla
 
 ## They're just doing their jobs:
 
-*One answer to all of this is that this is what they're paid for. You don't get a parade for showing up. If you clap for everything then it doesn't mean anything.*
+*Somebody who knows the subject might say that this is what they're paid for. You don't get a parade for showing up. If you clap for everything then it doesn't mean anything.*
 
 I hear that a good deal and it's nearly always said about the same sort of people. Nobody says that the singer was only doing her job although she *was* and she's got a contract. When it's her everyone understands that a person can do a thing for money and that it can be a wonder at the same time.
 

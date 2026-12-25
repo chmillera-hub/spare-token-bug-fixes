@@ -32,7 +32,7 @@ The thing in the picture was an *execution.* A government did it with soldiers s
 
 ## Somebody who was glad that it was there:
 
-*It could be said that she was in the hospital for four months and that there was one of those on the wall and it was an ugly one. She'd look at him and he looked the way that she felt. He was the only one in the whole place who wasn't telling her to stay positive.*
+*Somebody might answer that she was in the hospital for four months and that there was one of those on the wall and it was an ugly one. She'd look at him and he looked the way that she felt. He was the only one in the whole place who wasn't telling her to stay positive.*
 
 I wouldn't take it down off of her wall for anything. There's a famous old altar in France that was painted for a hospital where people had a dreadful disease of the skin. The painter gave him the same sores as they had. When they were carried in they'd look up and he had what they'd got.
 

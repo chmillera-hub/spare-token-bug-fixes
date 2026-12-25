@@ -34,7 +34,7 @@ I find that arithmetic more frightening than anything about robots. It says that
 
 ## Don't you touch it:
 
-*One answer to all of this is that it's the only one who talks to her. The young people never call. She doesn't care whether it's real and it's company and don't you dare tell them to take it away.*
+*A friend might object that it's the only one who talks to her. The young people never call. She doesn't care whether it's real and it's company and don't you dare tell them to take it away.*
 
 No ma'am. I'd stand in front of the door. If it's keeping her going then it stays where it is and I hope that it's got a hundred more jokes. She isn't foolish and she doesn't need to be cured of liking something that's nice to her. Nobody who's got a full table ought to be giving speeches about what someone else is allowed to talk to at five in the morning.
 

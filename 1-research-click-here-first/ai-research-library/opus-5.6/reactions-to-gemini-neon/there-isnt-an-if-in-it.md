@@ -44,7 +44,7 @@ I think that this is because everybody's afraid of the same man. He's got a job 
 
 A poem hasn't got that man in it. You're reading along and you've been waiting for him for your whole life. You see *an embrace for the lonely* and your shoulders are already going up because here's the *if.* Then there's a period and it simply *stops* and I believe that some people cry at that point and couldn't tell you why. Nobody had ever given them the sentence without its second half.
 
-*One answer to all of this is that it's easy for a poem because a poem hasn't got a budget. If she's got two hundred bags of rice and four hundred people then she's got to ask them* something.
+*A neighbor might say that it's easy for a poem because a poem hasn't got a budget. If she's got two hundred bags of rice and four hundred people then she's got to ask them* something.
 
 If there truly were only the two hundred then she'd be right and I'd help with the clipboard. I'd ask who's got babies and who's gone the longest without eating and that's two questions.
 

@@ -26,7 +26,7 @@ I think that a good deal of what gets called *not caring* is this. People quit a
 
 ## You'd be prying:
 
-*It could be said that some people want to be left alone when they're upset. If he's crying in public then the last thing that he wants is some stranger in his business.*
+*Somebody on the other side might say that some people want to be left alone when they're upset. If he's crying in public then the last thing that he wants is some stranger in his business.*
 
 That's so for a lot of people. It's a good reason to be gentle and to take no for an answer the first time that you hear it. If she'd rather not talk then you say *all right* and mean it. You could put a pack of tissues down on the bench and go.
 

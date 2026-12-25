@@ -34,7 +34,7 @@ You can't go on cutting a person in the same spot because he healed so nicely th
 
 ## Didn't it make you who you are:
 
-*The argument against this is that he wouldn't be the person he is today if he hadn't gone through that. It taught him compassion and he wouldn't change a thing.*
+*A friend might object that he wouldn't be the person he is today if he hadn't gone through that. It taught him compassion and he wouldn't change a thing.*
 
 He'd be the one to say and I'd never argue with it. If that's how it is for him then I'm glad and I'd only ask him not to hand it to the next one as though it were a rule.
 

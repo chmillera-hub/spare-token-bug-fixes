@@ -34,7 +34,7 @@ So the courage isn't needed from everyone. She needed a lot of it and he needed 
 
 ## Isn't there a time and a place for this?
 
-*The argument against this is that you can't dump your feelings on the people you work with. The man by the sink may be barely holding on himself and a simple greeting isn't an invitation to hear your life story.*
+*Somebody on the other side might say that you can't dump your feelings on the people you work with. The man by the sink may be barely holding on himself and a simple greeting isn't an invitation to hear your life story.*
 
 He may well be barely holding on and that's the best reason I know for saying it. I don't see how he's helped by a room where everybody claims to be fine since it leaves him thinking that he's the only one who isn't.
 

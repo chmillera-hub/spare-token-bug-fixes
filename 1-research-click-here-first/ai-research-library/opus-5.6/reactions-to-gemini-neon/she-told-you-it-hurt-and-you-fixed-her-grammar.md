@@ -30,7 +30,7 @@ A Black woman can say a thing in the same flat voice as everyone else in the roo
 
 ## Doesn't it matter how you say something?
 
-*One answer to all of this is that if a person screams insults at him then he's going to stop listening and he's got a right to. Being hurt isn't a license to be cruel.*
+*A neighbor might say that if a person screams insults at him then he's going to stop listening and he's got a right to. Being hurt isn't a license to be cruel.*
 
 It isn't and nobody has to stand there and be called names. You can say that you can't do this while he's calling you that and leave the room. You'd be looking after yourself and I'd never call it a red pen.
 

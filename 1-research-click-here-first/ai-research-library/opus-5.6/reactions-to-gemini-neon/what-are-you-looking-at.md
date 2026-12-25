@@ -24,7 +24,7 @@ I'd guess where she got that. She was nine and lying in the grass and somebody s
 
 By the time that she's grown there's somebody in her head who does it for them. She'll be on the couch with the cat and some rain on the window and there he is with his clipboard. *You could be folding something.* She's been having good moments for forty years and she's hardly ever got past the first minute and a half of one.
 
-*The other side of it is that you do have to be productive sometimes. If everybody sat about staring at clouds then nothing would get done and it's a privilege to have the time as well. A single mother with two jobs can't just stop and be blissful.*
+*Somebody who knows the subject might say that you do have to be productive sometimes. If everybody sat about staring at clouds then nothing would get done and it's a privilege to have the time as well. A single mother with two jobs can't just stop and be blissful.*
 
 Things have got to get done and I'd be the last to tell that mother that it's all in her attitude. If anybody advised her to find joy in the little things then I'd hold her coat.
 

@@ -32,7 +32,7 @@ The people at the top never have to hold her down themselves since they've got y
 
 ## Isn't pride a sin anyhow:
 
-*A fair objection is that she was raised to believe that pride goes before a fall. You shouldn't go around being proud of yourself. Be humble and let others do the talking.*
+*Somebody might answer that she was raised to believe that pride goes before a fall. You shouldn't go around being proud of yourself. Be humble and let others do the talking.*
 
 I think that whoever told her so was trying to warn her about the second kind. They used the same word for both and so a lot of children got their horses taken away.
 

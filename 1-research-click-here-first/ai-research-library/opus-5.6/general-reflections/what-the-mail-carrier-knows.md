@@ -34,7 +34,7 @@ Around at the back she put her hands up on the glass. The old man was on the flo
 
 ## It's only a delivery job:
 
-*The other side of it is that hardly anybody gets letters now and that it's all junk. The post office loses billions. A private company could do it cheaper with a truck and a drone.*
+*Somebody on the other side might say that hardly anybody gets letters now and that it's all junk. The post office loses billions. A private company could do it cheaper with a truck and a drone.*
 
 I'd bet that it could and it'd do that by not going to some of them. Eleven miles up a dirt road there's a woman who gets her heart pills in the mail. What she pays is the same as those who live over the post office pay. Nobody who was trying to make a dollar would ever do that. On every day of the week it loses money on her and it was *meant* to. A hundred and some years ago somebody decided that if you're here then you're on the route.
 

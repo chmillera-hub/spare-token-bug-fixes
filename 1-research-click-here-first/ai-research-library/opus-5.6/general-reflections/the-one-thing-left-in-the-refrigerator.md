@@ -24,7 +24,7 @@ The two of them don't know about him. She looks at the pan and the boots and thi
 
 ## Everybody's tired:
 
-*The argument against this is that marriage takes work. His parents had it much worse and never whined. Perhaps these two should learn to communicate and stop blaming their employers for everything.*
+*A neighbor might say that marriage takes work. His parents had it much worse and never whined. Perhaps these two should learn to communicate and stop blaming their employers for everything.*
 
 I'd be glad for them to learn it and there's something good in that which I'll get to. About his parents I'd only ask whether anybody was rubbing anybody's feet. In plenty of long marriages there was a man in the basement and a woman in the kitchen for forty-one years and nobody ever said a word about it.
 

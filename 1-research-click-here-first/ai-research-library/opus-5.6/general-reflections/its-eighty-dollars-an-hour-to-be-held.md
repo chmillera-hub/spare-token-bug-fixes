@@ -24,7 +24,7 @@ At that point it can be sold back. I want to be fair to the woman with the couch
 
 ## Some people have had enough of it:
 
-*It could be said that she's had quite enough of being touched. Her boss is a hugger and her uncle was worse and not one of them ever asked. She'd pay eighty dollars to live in a world where people kept their hands to themselves.*
+*A friend might object that she's had quite enough of being touched. Her boss is a hugger and her uncle was worse and not one of them ever asked. She'd pay eighty dollars to live in a world where people kept their hands to themselves.*
 
 Anybody who says that has put her finger on the best part of the whole business. What he was paying for wasn't only an arm. It was *would it be all right if I put my arm here?* He'd been grabbed in his life and he'd been hit and he'd been bumped into. It's quite possible that nobody had ever held out a hand to him and waited.
 

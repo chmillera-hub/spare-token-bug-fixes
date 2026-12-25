@@ -28,7 +28,7 @@ I'd only like to be sure that a person who's got fourteen or forty years left ha
 
 ## Don't a lot of people love their work?
 
-*A fair objection is that work's where people have their friends and where they get to be good at something. It's a little insulting to say that they're wasting their one life on it.*
+*Somebody on the other side might say that work's where people have their friends and where they get to be good at something. It's a little insulting to say that they're wasting their one life on it.*
 
 I wouldn't say that to a nurse or a baker or somebody fixing engines who gets up and wants to go. I hope that she gets to do it until she's ninety. She isn't giving her life away because she's *spending* it on something that she can see.
 

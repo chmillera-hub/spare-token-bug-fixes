@@ -38,7 +38,7 @@ So it isn't the holding that was wrong. It's that there was nobody to hand him t
 
 I notice who gets the praise as well. "She's such a help" everybody says because it's cheaper than sending a second grown-up. If a town told the truth about it then it'd have to put down that it had been relying for years on the unpaid work of people who weren't tall enough to see over the counter.
 
-*The argument against this is that it did her no harm because it made her capable. Children used to do a good deal more than that and they were better for it. These days they can't boil an egg. She'd tell you herself that she wouldn't change it.*
+*Somebody who knows the subject might say that it did her no harm because it made her capable. Children used to do a good deal more than that and they were better for it. These days they can't boil an egg. She'd tell you herself that she wouldn't change it.*
 
 She may well say so and I'd believe her because there's real good in being needed and I'd never want to take that away from a child. One who's got a job to do in the house generally walks a bit taller.
 

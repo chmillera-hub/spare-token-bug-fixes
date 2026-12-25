@@ -26,7 +26,7 @@ The hundred and ten is in the landlord's account by Tuesday. He's a company with
 
 ## It's just a thing:
 
-*It could be said that they ought to have been saving. If it meant that much to her then she wouldn't have pawned it. People make choices.*
+*Somebody might answer that they ought to have been saving. If it meant that much to her then she wouldn't have pawned it. People make choices.*
 
 She did make one and I'd say that it was a pretty good one. There were three children asleep in the next room and she traded a ring for a roof. That call's got more marriage in it right there under that glass than it ever had on her hand.
 

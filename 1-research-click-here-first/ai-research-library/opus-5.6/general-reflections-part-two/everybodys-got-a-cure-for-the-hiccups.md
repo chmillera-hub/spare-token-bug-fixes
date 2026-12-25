@@ -34,7 +34,7 @@ When something does have an owner then people learn to keep their hands in their
 
 ## You can't fix a life with a glass of water:
 
-*It could be said that this is silly. People help with hiccups because it's easy and it's over in a minute. Real troubles are long and expensive and you can't jump out at poverty from around a corner.*
+*Somebody on the other side might say that this is silly. People help with hiccups because it's easy and it's over in a minute. Real troubles are long and expensive and you can't jump out at poverty from around a corner.*
 
 He's right that it's easy and I don't want to slide past that. If it took eleven years to get rid of the hiccups then the woman with the sugar would have gone home. Some things that are wrong with people need money and a great many hands for a long time and nobody ought to be told that a kind face will do instead.
 

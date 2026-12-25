@@ -24,7 +24,7 @@ I'd put it on the plans. An architect's got to show where the fire exits are and
 
 ## Some people like it in there:
 
-*The other side of it is that he's run a line for twenty-two years and that the walk-in's the only place where nobody wants anything from him. He doesn't want a feelings room. He'd never set foot in one. All that he wants is a door.*
+*Somebody on the other side might say that he's run a line for twenty-two years and that the walk-in's the only place where nobody wants anything from him. He doesn't want a feelings room. He'd never set foot in one. All that he wants is a door.*
 
 I'd build him the door and it doesn't need a poster in it or a beanbag chair. I'd guess that a lot of kindness from employers gets spoiled by somebody standing there wanting to see it work.
 

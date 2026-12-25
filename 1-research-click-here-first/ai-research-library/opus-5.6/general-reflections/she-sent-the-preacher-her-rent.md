@@ -30,7 +30,7 @@ The giving's got something true in it too. People who've got next to nothing oft
 
 ## Telling them apart:
 
-*A fair objection is that plenty of churches do a lot of good. You're going to make people quit giving altogether.*
+*A neighbor might say that plenty of churches do a lot of good. You're going to make people quit giving altogether.*
 
 Plenty of them do and I'd hate for that to happen. On nearly every bad corner there's a little place with a leaky roof and a pastor who drives a school bus during the week. If somebody turned up there and said that she had six hundred and forty dollars and it was her rent and she wanted to give it to God then I believe that most of those pastors would close her fingers over it. She'd be told to go and pay her rent and asked whether she'd eaten.
 

@@ -32,7 +32,7 @@ This costs lives in some rooms. A nurse sees the surgeon reach for the wrong sid
 
 ## Don't children have to learn to obey?
 
-*A fair objection is that if a child runs toward the road then he has to stop right now and not have a discussion about it. A classroom or a ship can't work if everybody questions everything.*
+*Somebody who knows the subject might say that if a child runs toward the road then he has to stop right now and not have a discussion about it. A classroom or a ship can't work if everybody questions everything.*
 
 If there's a truck then I'd yell and I'd want him to stop on a dime. He will if he trusts me and that's what this turns on. When a kid's yelled at forty times a day about shoes and tone and elbows then the forty-first sounds like all the rest. If you hardly ever raise your voice then he'll freeze because he knows that there must be a truck. A good captain's the same way. Nobody argues with her in a storm because they've all argued with her in the harbor and she listened.
 

@@ -28,7 +28,7 @@ I think about how that looks from inside of it. She'll go over what she said at 
 
 ## You just grow apart:
 
-*A fair objection is that people are in your life for a reason or a season. Not every friendship's meant to last and you make new ones.*
+*Somebody might answer that people are in your life for a reason or a season. Not every friendship's meant to last and you make new ones.*
 
 Some of them are done and it's a kindness to let them be. If a person was cutting her down each time that they talked then I'd be glad that she's out from under it.
 

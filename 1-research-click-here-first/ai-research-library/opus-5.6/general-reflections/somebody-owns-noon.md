@@ -22,7 +22,7 @@ And it's enforced like any other property. Being late three times will lose her 
 
 ## Somebody has to be on time:
 
-*The argument against this is that you can't run a hospital by the sun. If the surgeon's still asleep because his little clock says so then people die. Everybody's got to agree on what time it is.*
+*A friend might object that you can't run a hospital by the sun. If the surgeon's still asleep because his little clock says so then people die. Everybody's got to agree on what time it is.*
 
 I'm all for agreeing and I'd want the surgeon there. If two friends say noon by the fountain then it's a lovely thing to have a noon that they can both find.
 

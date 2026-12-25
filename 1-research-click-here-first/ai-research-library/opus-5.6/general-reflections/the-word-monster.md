@@ -30,7 +30,7 @@ It's what *he'd* done as well. If you go and read what such people write in thei
 
 ## What else would you call him:
 
-*A fair objection is that he murdered people and here you are worrying about his feelings. Some people are just evil. When you try to make him human you do the families a disservice.*
+*Somebody on the other side might say that he murdered people and here you are worrying about his feelings. Some people are just evil. When you try to make him human you do the families a disservice.*
 
 I'm not worried about his feelings. I'd be thinking of whoever he killed and of the ones who've got to go home without them. What he did was as terrible as anything can get and I wouldn't put one *but* after that.
 

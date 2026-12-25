@@ -14,7 +14,7 @@ I'd want to look at which stores have got it as well. You could drive eleven min
 
 ## They were being robbed blind:
 
-*One answer to all of this is that they didn't do this for fun. People were walking out with whole shelves of the stuff and selling it on the corner. If they can't stop it then they'll close and nobody will have any soap.*
+*Somebody on the other side might say that they didn't do this for fun. People were walking out with whole shelves of the stuff and selling it on the corner. If they can't stop it then they'll close and nobody will have any soap.*
 
 Some of that's so. There's been a man with a trash bag who'd clear off an entire row and somebody was paying him to. The girl with the keys was scared of him and I'd want for somebody to look out for her.
 

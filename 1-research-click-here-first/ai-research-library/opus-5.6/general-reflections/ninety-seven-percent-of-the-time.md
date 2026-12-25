@@ -38,7 +38,7 @@ I also don't think that you could say that it's all an accident because somebody
 
 ## They've got to check somehow:
 
-*It could be said that you can't just take people's word for it. Things change. People get jobs or move away and somebody's got to update the file.*
+*Somebody might answer that you can't just take people's word for it. Things change. People get jobs or move away and somebody's got to update the file.*
 
 They do and I'd have it checked. I only want to know who ought to do the *carrying.*
 

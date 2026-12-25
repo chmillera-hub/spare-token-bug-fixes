@@ -32,7 +32,7 @@ A lot of work goes into helping her with that. The signs at some ramps tell you 
 
 ## You can't take on everybody:
 
-*A fair objection is that he used to look and that he burned out. Half of them are running some kind of scam and that one's there every day. He'll only spend it on beer. You can't take on every person whom you see.*
+*Somebody might answer that he used to look and that he burned out. Half of them are running some kind of scam and that one's there every day. He'll only spend it on beer. You can't take on every person whom you see.*
 
 You can't and nobody's asking you to. I don't know what he'd spend it on and if I'd been standing on a ramp since seven then a beer would be fairly high on my list too.
 

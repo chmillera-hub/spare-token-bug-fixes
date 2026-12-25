@@ -28,7 +28,7 @@ If there were a fire in the building then I don't believe that anybody would com
 
 ## Isn't it difficult to count people who suffer?
 
-*A fair objection is that homeless people move around and many don't want to be recorded and there are privacy problems. A bad number can do more harm than no number.*
+*A friend might object that homeless people move around and many don't want to be recorded and there are privacy problems. A bad number can do more harm than no number.*
 
 Those are good worries and I'd want whoever does it to have them. I'd never want a person's name put on a list because he was cold. A woman who's hiding from her husband has to be able to stay hidden.
 

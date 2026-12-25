@@ -28,7 +28,7 @@ Gemini has added up where the sixty hours went and it's a fair account. The rent
 
 It strikes me as a very neat trick. The hours were taken by an employer who isn't sorry and by a landlord who isn't sorry and by a council that never built the train. The only two people in the story who apologize are the two who were robbed and they do it to each other.
 
-*It could be said that this lets people off too easily. She watched four hours of television on Saturday. Everyone makes time for what matters to them. If she'd really wanted to see her then she would've.*
+*Somebody might answer that this lets people off too easily. She watched four hours of television on Saturday. Everyone makes time for what matters to them. If she'd really wanted to see her then she would've.*
 
 People say that about themselves in the middle of the night as well. If she watched television then it was lying on the couch and she couldn't have held up her end of a conversation. A person needs rest in the way that he needs water and it takes a certain amount before anything else is possible. It's true that she'd have felt better afterward if she'd gone. Going would also have meant a shower and half an hour's drive and forty-five dollars and having to be interesting.
 

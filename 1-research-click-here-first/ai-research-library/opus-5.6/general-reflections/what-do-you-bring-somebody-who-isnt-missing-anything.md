@@ -34,7 +34,7 @@ It doesn't always work that way and in some studies the longer name made no diff
 
 ## First things first:
 
-*A fair objection is that you can't eat a horizon. If a man's freezing and you show up with a guitar then you ought to be ashamed of yourself.*
+*A friend might object that you can't eat a horizon. If a man's freezing and you show up with a guitar then you ought to be ashamed of yourself.*
 
 I agree with every word. The coat goes first every single time and I'd run with it.
 

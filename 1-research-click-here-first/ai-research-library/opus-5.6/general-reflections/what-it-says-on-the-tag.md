@@ -32,7 +32,7 @@ People who study it have found that somebody who gets visits is less likely to e
 
 ## Is it covering for him:
 
-*The argument against this is that he did something to get in there. Why should strangers cover for him and let that child think that he's a good father?*
+*A friend might object that he did something to get in there. Why should strangers cover for him and let that child think that he's a good father?*
 
 He may have done something terrible. I don't know what it was and I don't want for whoever he hurt to be forgotten.
 

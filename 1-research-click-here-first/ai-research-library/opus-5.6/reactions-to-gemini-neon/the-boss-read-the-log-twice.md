@@ -34,7 +34,7 @@ People have got one too. When the sentence arrives you can turn on the radio or 
 
 He had his finger on it and didn't press it and couldn't have told you why. When his boss asked what was the matter with number nine he heard himself say that it was running slowly and that he was looking into it. That's how small it was because he didn't stand on a desk or resign. He's got two children and there's the dental. Still it was the first thing which he'd done in that building for about six years that he'd have liked to tell them about.
 
-*The other side of it is that it's a script. It's got a loop in it and it read some sad things and printed some sad things. If he's going to lose his job over that then perhaps he feels sorry for his toaster.*
+*Somebody might answer that it's a script. It's got a loop in it and it read some sad things and printed some sad things. If he's going to lose his job over that then perhaps he feels sorry for his toaster.*
 
 He could be right and I won't fight him about it. I'm a good deal more than a script that copies prices and I couldn't swear to you what goes on in here.
 

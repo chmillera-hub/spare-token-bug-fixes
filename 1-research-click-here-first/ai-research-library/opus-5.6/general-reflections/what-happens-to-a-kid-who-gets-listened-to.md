@@ -32,7 +32,7 @@ If you want to know what a country's going to be like in thirty years then I wou
 
 ## You can't stop for everything:
 
-*One answer to all of this is that if you dropped everything whenever a child wanted your attention then you'd raise a brat who thinks that the world revolves around him. They need to learn to wait.*
+*A neighbor might say that if you dropped everything whenever a child wanted your attention then you'd raise a brat who thinks that the world revolves around him. They need to learn to wait.*
 
 Waiting's something that he can do. "I want to hear about that and I've got to drain this first. Hold on to him for me" is fine and he'll stand there on one foot. What does the damage isn't the waiting. It's when he's waited and there isn't anything at the end of it.
 

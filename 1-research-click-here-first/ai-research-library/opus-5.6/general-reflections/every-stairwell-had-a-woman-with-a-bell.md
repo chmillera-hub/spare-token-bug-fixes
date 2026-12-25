@@ -34,7 +34,7 @@ If you look at who'd actually been defeated then you'll notice that it wasn't by
 
 ## Some of the owners weren't rich:
 
-*It could be said that a good many of those owners were nobodies. It'd be a widow with three apartments and that was all that she had to live on. The price of coal had gone up and so had slates and you've frozen her income.*
+*A friend might object that a good many of those owners were nobodies. It'd be a widow with three apartments and that was all that she had to live on. The price of coal had gone up and so had slates and you've frozen her income.*
 
 I'd agree that there were widows like that and I'd have felt for her. She was a neighbor too and I'd hope that somebody on that stair had carried up her coal.
 

@@ -36,7 +36,7 @@ I can't read about that without thinking of the podium. Everything's there but t
 
 ## Some things do need to be given up:
 
-*It could be said that nothing good ever got done without sacrifice. Parents do it and soldiers do it and so do people who build things that they'll never live to see. If everybody waited to be asked nicely then there'd be no fire department.*
+*Somebody might answer that nothing good ever got done without sacrifice. Parents do it and soldiers do it and so do people who build things that they'll never live to see. If everybody waited to be asked nicely then there'd be no fire department.*
 
 He's right and I'd be sorry if anybody took this page as being against giving things up. Some of what's worth having in the world was carried there by people who went without.
 

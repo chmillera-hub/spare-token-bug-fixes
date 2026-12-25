@@ -26,7 +26,7 @@ I think that's a pretty low thing to do with somebody's love. If her back goes o
 
 ## Then she ought to let go:
 
-*It could be said that she needs to set some boundaries. You can't pour from an empty cup. Nobody's forcing her and if she drops it then other people will step up.*
+*A friend might object that she needs to set some boundaries. You can't pour from an empty cup. Nobody's forcing her and if she drops it then other people will step up.*
 
 She can put it down whenever she needs to and she wouldn't owe anybody a reason. I'd want for her to hear that before anything else. If she's done then she's done and whoever's got something to say about it can go and stand there himself.
 

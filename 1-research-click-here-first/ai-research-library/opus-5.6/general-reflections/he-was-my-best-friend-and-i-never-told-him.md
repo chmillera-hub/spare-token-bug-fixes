@@ -26,7 +26,7 @@ What you get at the end of it is somebody of fifty-three with nobody. He may hav
 
 ## Men just do it differently:
 
-*The other side of it is that not everything has to be a circle with feelings in it. Men show that they care by helping you to move. His friends don't need to talk about it because everybody just knows.*
+*A neighbor might say that not everything has to be a circle with feelings in it. Men show that they care by helping you to move. His friends don't need to talk about it because everybody just knows.*
 
 There's a lot to that and I wouldn't take one couch out of it. Whoever's helped you to carry a piano is somebody about whom you know something.
 

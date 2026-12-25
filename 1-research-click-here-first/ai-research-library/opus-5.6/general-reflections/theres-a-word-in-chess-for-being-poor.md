@@ -32,7 +32,7 @@ Each of those was only one small square. The people who took them had good dull 
 
 ## Some people get out of it:
 
-*It could be said that he was broke once and worked his way up. It was a matter of making the right choices and he doesn't see why she can't make them.*
+*Somebody on the other side might say that he was broke once and worked his way up. It was a matter of making the right choices and he doesn't see why she can't make them.*
 
 I'm glad that he got out and I'd really like to go back over his game with him.
 

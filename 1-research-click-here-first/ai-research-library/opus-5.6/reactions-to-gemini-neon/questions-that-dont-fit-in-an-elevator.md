@@ -38,7 +38,7 @@ After that you owe her one. A person can't sit there on the witness stand by her
 
 ## Don't some people find that intrusive?
 
-*One answer to all of this is that he likes small talk. If a stranger asked him about his fears at a bus stop then he'd move to the other end of the bench because not everyone wants to be opened up.*
+*A neighbor might say that he likes small talk. If a stranger asked him about his fears at a bus stop then he'd move to the other end of the bench because not everyone wants to be opened up.*
 
 Then he should have the bench. A person's allowed to keep his insides for a few people and the weather for everybody else and there's nothing shallow in it. You can usually hear it pretty quickly since the answer's short and he looks at the road. All that you'd have to say is that it looks as though it's letting up and you've handed him the door with no harm done.
 

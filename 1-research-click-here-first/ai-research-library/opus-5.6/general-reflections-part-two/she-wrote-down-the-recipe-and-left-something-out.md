@@ -32,7 +32,7 @@ I've got some sympathy for whoever says "it's lovely but it isn't hers." He isn'
 
 She isn't. I'd go a bit further though since hers wasn't her mother's either. If you could've asked the one before her then she'd have told you that the girl always did put in too much butter and none of them ever got it right. It's been wrong in a slightly different way for a hundred and fifty years and each time it was somebody's favorite.
 
-*It could be said that some people truly do keep it secret. His aunt told everybody that she'd given them the recipe and she'd left out the vinegar and she laughed about it. She took it to her grave.*
+*Somebody might answer that some people truly do keep it secret. His aunt told everybody that she'd given them the recipe and she'd left out the vinegar and she laughed about it. She took it to her grave.*
 
 I'm sure that she did and there are people like that although I'd wonder about her a little.
 

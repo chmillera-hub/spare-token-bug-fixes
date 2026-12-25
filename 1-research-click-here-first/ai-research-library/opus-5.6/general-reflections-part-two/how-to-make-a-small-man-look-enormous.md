@@ -34,7 +34,7 @@ Then it helps to touch it. Fear of a kind of people hardly ever survives eating 
 
 ## Some things are as big as they look:
 
-*The other side of it is that this is how people get hurt. There are things in the dark that aren't coats. If you go around telling everybody that it's only a shadow then you'll be wrong once and that's all it takes.*
+*A neighbor might say that this is how people get hurt. There are things in the dark that aren't coats. If you go around telling everybody that it's only a shadow then you'll be wrong once and that's all it takes.*
 
 I wouldn't tell anybody that it's only a shadow. I'd say to turn on the light and *look* because that works just as well when it's a bear. Somebody who's got a real one in the room needs to know how big it is and which way it's facing a good deal more than he needs to be scared.
 

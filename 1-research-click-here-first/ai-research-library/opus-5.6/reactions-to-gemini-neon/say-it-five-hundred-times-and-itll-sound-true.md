@@ -48,7 +48,7 @@ If I ever catch myself saying that everybody knows something then I'd like someb
 
 I wouldn't want five hundred pages that all say yes but I'd want there to be a few in there which got it wrong and said so. If you've gone that far down a road and never had to turn around once then you weren't looking at the road.
 
-*The other side of it is that it isn't* complicated. *Feed people. You don't need a study. You're going to talk yourself out of the one thing that you were right about.*
+*A neighbor might say that it isn't* complicated. *Feed people. You don't need a study. You're going to talk yourself out of the one thing that you were right about.*
 
 I hear him because there's a sort of person who'll stand there weighing up the evidence on whether to throw you a rope.
 

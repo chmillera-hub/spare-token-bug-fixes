@@ -26,7 +26,7 @@ Those who take in the sick kept the other half and it's over the door in letters
 
 ## You can't let just anybody in:
 
-*It could be said that this was fine for a village three thousand years ago. Today you open your door to a stranger and you could get killed. She's got children in there.*
+*Somebody on the other side might say that this was fine for a village three thousand years ago. Today you open your door to a stranger and you could get killed. She's got children in there.*
 
 I wouldn't have her throw it open. I'd have it open about four inches with a foot behind it or with the chain on. You're allowed to ask through the crack what he needs and that's all that I'm after. If his car's dead and he wants for somebody to call his wife then you could do that with the door shut and hand him out an umbrella. You'd have settled it with an umbrella.
 

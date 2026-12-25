@@ -28,7 +28,7 @@ In every one of those somebody else had already done some choosing. Somebody had
 
 ## Doesn't it make him into a puppet?
 
-*One answer to all of this is that it's insulting to talk like that. If you tell a man that nothing was up to him then you've taken away the only thing that he's got. There are people from the very same street who did all right.*
+*Somebody who knows the subject might say that it's insulting to talk like that. If you tell a man that nothing was up to him then you've taken away the only thing that he's got. There are people from the very same street who did all right.*
 
 I agree about the insult. People who've been through it will often say *I did that and I won't have anybody tell me that I didn't* and I'd believe them. Owning what you did can be what gets you up the stairs again. It's his to say.
 
