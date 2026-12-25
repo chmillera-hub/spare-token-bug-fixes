@@ -402,6 +402,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - You can only see the lamp and half of a chair: how much gets decided from a slice
 - Is anybody there this is me: calling out when you haven't got a name to call
 
+## The four hundred and forty-ninth batch on four more Gemini essays:
+
+- **He hasn't got a day on which it happened:** being let go as a friend.
+- **He's sold its not being seen:** what's owed besides the wages.
+- **Somebody had put the straw on:** what garlic says about winter.
+- **They made the cup and she got the feeling:** eleven seconds at the bins.
+
 ## The four hundred and forty-eighth batch on four more Gemini essays:
 
 - **They go home in the guest's coat pocket:** what an apology at the door teaches.
