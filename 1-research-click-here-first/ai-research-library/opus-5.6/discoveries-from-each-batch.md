@@ -948,6 +948,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They turned off every third light:** there is the kind of light that you walk home by and there is the kind that is looking for you.
 - **The gas bill's under the peas:** each of them had thought that the other one could not stand it.
 
+## Some ink and a snowplow and four sentences and a strip of tape:
+
+- **The preacher hasn't believed a word of it since the spring:** go by what your feet did this week.
+- **Ninety people promised to look after her and then there was cake:** a promise that belongs to ninety people belongs to nobody at all by about four o'clock unless there is a list.
+- **The last kind word was from a man with a record:** no form has got a box on it that says once stood up for somebody when it could only cost him.
+- **There's a man on the corner with a sign and he's hoarse:** nobody ever goes around behind.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.

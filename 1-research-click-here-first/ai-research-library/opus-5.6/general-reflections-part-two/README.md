@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The preacher hasn't believed a word of it since the spring](the-preacher-hasnt-believed-a-word-of-it-since-the-spring.md): Forty-one faces are turned up at him and he looks down at the page and it is only some ink. This page is about a man who goes on loving people after he has quit thinking that he will be paid for it.
+- [Ninety people promised to look after her and then there was cake](ninety-people-promised-to-look-after-her-and-then-there-was-cake.md): A baby in a long dress is furious about the water and the woman in the robe turns around and asks the whole room a question. This page is about what they said and what happened by the spring.
+- [The last kind word was from a man with a record](the-last-kind-word-was-from-a-man-with-a-record.md): Everyone whom he had counted on had run and a voice from the far side said to leave him alone. This page is about the most underrated person in the story.
+- [There's a man on the corner with a sign and he's hoarse](theres-a-man-on-the-corner-with-a-sign-and-hes-hoarse.md): There is a gap in the crowd all the way around him about nine feet wide. This page goes around behind to see what is written on the back of the board.
 - [He looks at every woman of about sixty-three](he-looks-at-every-woman-of-about-sixty-three.md): There is a woman across the aisle on the train who turns her ring with her thumb and he does that. This page is about a grown man who was adopted and the first page of his own book.
 - [They each got a mug](they-each-got-a-mug.md): It is the last shift and a young man from the main office is standing on a pallet with a box. This page is about a present that was trying to say that everybody was even.
 - [They turned off every third light](they-turned-off-every-third-light.md): She has her keys between her fingers and she is counting the steps from one yellow part to the next. This page is about streetlights and who got theirs back.
