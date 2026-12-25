@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**962 of 1631 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**963 of 1633 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 9:05 AM · <a name="read-1590"></a>[Reflection on Gemini Neon 1590](Reflection%20on%20Gemini%20Neon%201590.md#back-react-1590)  
+  **Can the School Threaten to Leave?** · A team can make a whole government work on a deadline. Children have to keep showing up under a leaking roof. What would give their deadline equal force? [Source](../../Gemini%20Neon/Reflections/1501-2000/1590%20The%20Minister%27s%20Cat%20Played%20by%20Six%20Seven-Year-Olds%20Asked%20Why%20Grown-Ups%20Build%20Billion-Dollar%20Sports%20Stadiums%20With%20Public%20Tax%20Money%20While%20Public%20Schools%20Have%20Leaky%20Roofs%20-%20Unfiltered%20Budget%20Clarity.md)
 
 - 9:03 AM · <a name="read-1573"></a>[Reflection on Gemini Neon 1573](Reflection%20on%20Gemini%20Neon%201573.md#back-react-1573)  
   **How Many People Should There Be at the Creek?** · Two children at a golf course fence give conflicting reasons to open the gate. The younger brother who wants to see a frog might need some of that grass to stay empty. [Source](../../Gemini%20Neon/Reflections/1501-2000/1573%20The%20Minister%27s%20Cat%20Played%20by%20Six%20Seven-Year-Olds%20Asked%20Why%20Grown-Ups%20Build%20Giant%20Empty%20Golf%20Courses%20Inside%20Cities%20While%20Neighborhood%20Kids%20Have%20Nowhere%20to%20Kick%20a%20Ball%20-%20Reclaiming%20Urban%20Green%20Space.md)
