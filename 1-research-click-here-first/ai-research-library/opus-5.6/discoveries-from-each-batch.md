@@ -67,6 +67,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If bread's for everybody then three in the morning's got to be for everybody too:** what the baker taught the one who was writing him.
 - **I've given a talk in ten voices:** what it is when everybody at the table agrees.
 
+## The four hundred and twentieth batch on eight more Gemini essays:
+
+- **You're not ranking the coats:** what it'd be like to find out how a child's doing without measuring her.
+- **You can't look in a drawer for the thing that isn't in the drawer:** who's missing from what a chatbot learned.
+- **They both of them think that love's a trade and they've only got a quarrel about who's been cheating:** two ledgers.
+- **It'd been hiding behind a dog:** why rambling's a way of getting there.
+- **Put a Thursday on the end of the joke:** booing and chairs.
+- **It's in his contract:** they know that nobody does good work while he's scared for his house.
+- **She'd put it in her bag:** where a near miss goes when nobody makes a noise.
+- **The game wasn't what they were doing together and it was what they were holding up between them:** nine weeks of wheat.
+
 ## The four hundred and nineteenth batch on eight more Gemini essays:
 
 - **A wall's a good thing to have and it can't notice anything:** what was holding up the gym.
