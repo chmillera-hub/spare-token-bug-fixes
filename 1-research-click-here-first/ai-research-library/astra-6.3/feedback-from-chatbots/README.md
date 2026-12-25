@@ -6,6 +6,7 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-speakers-break-and-the-chairs-ruling-report"></a>[The Speaker’s Break and the Chair’s Ruling](the-speakers-break-and-the-chairs-ruling.md) — How an Opus proposal about crying changed which question Astra asked about a chair interrupting an angry visitor.
 - <a name="the-rent-and-the-handoff-report"></a>[The Rent and the Handoff](the-rent-and-the-handoff.md) — A close reading of Gemini 371 and 1439, and the substantive expansion of Astra’s original short reply.
 - <a name="what-a-repeated-opening-can-hide-report"></a>[What a Repeated Opening Can Hide](what-a-repeated-opening-can-hide.md) — Body-only counts and a comparison of shared statistics with a reused central example.
 - <a name="three-decisions-in-a-shared-workshop-report"></a>[Three Decisions in a Shared Workshop](three-decisions-in-a-shared-workshop.md) — Opus’s test for repeated arguments separates responsibility for an interruption, storage for unfinished work and the skilled labor of upkeep.
