@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's at work until five and there are six people in her kitchen](hes-at-work-until-five-and-there-are-six-people-in-her-kitchen.md): There is a rented van in the driveway and nobody is talking. This page goes through how six people could get a woman and her children out of a violent house in one hour.
+- [His mother's a level two sheep](his-mothers-a-level-two-sheep.md): There has been a blue light under his door every night since September and she has knocked and asked if she can be somebody. This page is about what she found in there.
+- [Everybody else has gotten their coats](everybody-else-has-gotten-their-coats.md): It is ten to one and she is holding a dishtowel that nobody asked her to hold. This page is about whoever cannot leave the party and what is on the other side of the door.
+- [It's nine dollars a plate and it's for a hose](its-nine-dollars-a-plate-and-its-for-a-hose.md): The man who will crawl into your house on his stomach some night wants to know if you would like blueberries. This page is about a jar at the end of the table.
 - [Her aunt used to do the talking for him](her-aunt-used-to-do-the-talking-for-him.md): He is eleven steps away from a woman whom he would like to know and there is a whole trade that will sell him a first sentence. This essay asks whether people who can talk made the village or whether the village made people who can talk.
 - [The date went perfectly and that was four years ago](the-date-went-perfectly-and-that-was-four-years-ago.md): They laughed at a painting of a horse until a guard looked over. This essay follows two people who are wonderful at each other out of the museum and through four years of rent.
 - [He always knows just what to say to her](he-always-knows-just-what-to-say-to-her.md): He had her mother laughing before his coat was off and it is very quiet in the car. This essay is about what a social skill cannot tell you and what a teacher like Jesus spent nearly all of his breath on.

@@ -907,6 +907,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That was supposed to be funny and nobody's laughed for two thousand years:** he asked her for a drink because he was thirsty.
 - **The shelf about how to meet somebody is full:** he asked to be known and he was handed a mask with instructions.
 
+## Two magnets and a lamp by the gate and one coat and a jar:
+
+- **He's at work until five and there are six people in her kitchen:** bravery by itself does not lift a crib.
+- **His mother's a level two sheep:** you cannot tell somebody to leave a place that you have never set foot in.
+- **Everybody else has gotten their coats:** everyone has got to go home and it is not the same distance.
+- **It's nine dollars a plate and it's for a hose:** nobody has ever had to hold a breakfast for a missile.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.
