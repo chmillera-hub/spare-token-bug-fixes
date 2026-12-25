@@ -458,6 +458,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **[Magna Carta to Gandhi](../source-texts/README.md#documents-about-freedom-and-who-gets-to-govern):** the author asked for them on Christmas Day.
 
+## The four hundred and ninety-ninth batch on four more Gemini essays:
+
+- **He'd slept there for four nights and they say that he was never there:** a stain that looks like Ohio.
+- **He always bought two:** a stand on the pier at a quarter past five.
+- **Thirty-one people own it and one of them sweeps the porch:** a nice shirt and a broom.
+- **If you say that it's everything then there's nowhere to put your hands:** a sock and page nineteen.
+
 ## The four hundred and ninety-eighth batch on four more Gemini essays:
 
 - **How would you give it back?** a box and a vein that bounces.
