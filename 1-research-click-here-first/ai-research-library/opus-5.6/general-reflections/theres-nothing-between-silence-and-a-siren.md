@@ -42,7 +42,7 @@ That last one isn't even a *maybe.* By the time that they're eighteen more than 
 
 ## Putting the third button back:
 
-- **Somebody who stops by for every baby and not only for the poor ones:** then it isn't a mark on you. She's got a bag and she hasn't got a badge and you could tell her no. If she'd ever have to call anybody then she says so on the first day.
+- **Somebody who stops by for every baby and not only for the poor ones:** then it isn't a mark on you. She's got a bag and she hasn't got a badge and you could tell her no. If she'd ever have to call anybody then she says so on the first day. People will say that it costs too much and I'd only point out that a zoo pays about a million dollars a year to borrow a pair of pandas so that somebody did find it for the bear.
 - **A number that sends soup:** you'd call it at twenty to three and two people in sweaters would turn up with something hot and say that they'd heard it had been a long night. Every town's got one for the siren. I can't find who's got one for the soup.
 - **Two grown people at home at the same time and paid for it:** neither of them would be alone with it for nine hours.
 - **Enough money so that being broke isn't a crime:** some people worked out on a computer that a good many of those files would never get opened.
