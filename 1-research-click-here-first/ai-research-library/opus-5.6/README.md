@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (668 pages):
+### Added 25 December 2026 (672 pages):
 
+- [He's practicing her name on the back of an envelope](general-reflections-part-two/hes-practicing-her-name-on-the-back-of-an-envelope.md): He is ten and he has written her name eleven times under the covers and the H still looks like a ladder. This essay holds up the envelope to the light and then it holds up the report card.
+- [Somebody left this in the bottom of the cart](general-reflections-part-two/somebody-left-this-in-the-bottom-of-the-cart.md): There is a scrap of paper stuck to the wire and the third thing down says the good butter and it is underlined twice. This essay reads a stranger grocery list as if it was a letter.
+- [Put your money away](general-reflections-part-two/put-your-money-away.md): Six hands have started toward six pockets and one got there first and it is flat on top of the bill. This essay stays at the table to find out what would happen to him if somebody else picked it up.
+- [That's my bicycle](general-reflections-part-two/thats-my-bicycle.md): It has been gone for five weeks and there it is with the red tape on the handlebars and there is a boy on it. This essay follows the bicycle backward to see where it stops.
 - [The milk's going across the table](general-reflections-part-two/the-milks-going-across-the-table.md): Somebody has caught the glass with an elbow and nobody at the table is looking at the milk because all of them are looking at your father. This essay stops the glass there and goes around the chairs.
 - [She's lost her voice and nobody can find anything](general-reflections-part-two/shes-lost-her-voice-and-nobody-can-find-anything.md): She has got a scarf around her neck and a pencil on a string and four people are walking from room to room with their hands out. This essay listens to a house with the sound of her taken out.
 - [You're both going to the north side so you might as well](general-reflections-part-two/youre-both-going-to-the-north-side-so-you-might-as-well.md): There was one cab and two of you had a hand on the door and now the windows have gone white. This essay asks how eighty minutes with a stranger could do what thirty years of Thanksgivings had not.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - ["I'll do it when I'm ready"](general-reflections-part-two/ill-do-it-when-im-ready.md): Your toes are over the edge and you have been about to go for nine minutes. This essay went looking for the part where people had felt ready and it is hardly ever in there.
 - [The teacher put down the chalk and said "she's right and I'm wrong"](general-reflections-part-two/shes-right-and-im-wrong.md): He stood with his back to them for so long that she had begun to feel sick and then he rubbed it out with the side of his fist. This essay is about four seconds that somebody remembers fifty years later.
 - [He slept outside for one night and it was in the paper](general-reflections-part-two/he-slept-outside-for-one-night-and-it-was-in-the-paper.md): A banker in a new sleeping bag says that it has opened his eyes. This essay follows him home to the hot shower and asks what he could have signed while he was still cold.
-- [It was only good at the one store](general-reflections-part-two/it-was-only-good-at-the-one-store.md): They counted his wages out in brass with a hole in the middle. This essay turns out a present-day pocket and looks for the hole.
-- ["Would you like to round up for hungry children?"](general-reflections-part-two/would-you-like-to-round-up.md): It is thirty-one cents and there is a line behind you and your ears have gone hot. This essay stands at the counter and looks at who is asking whom.
-- [What the sign on the lawn is for](general-reflections-part-two/what-the-sign-on-the-lawn-is-for.md): Two families have each spent eighteen dollars to tell strangers what is in their hearts. This essay asks one question of both of the boards.
-- [What did I walk in here for?](general-reflections-part-two/what-did-i-walk-in-here-for.md): Your hand is still on the light switch and there is a pile of socks. This essay is about reasons that got left behind with the kettle and about who would like for you not to go back.
 

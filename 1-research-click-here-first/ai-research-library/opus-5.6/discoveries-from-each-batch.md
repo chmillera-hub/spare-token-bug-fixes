@@ -808,6 +808,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You're both going to the north side so you might as well:** everybody who loves you has a sort of a statue of you that they carry around.
 - **It's three in the morning and the light's red:** one of them meant the stroller and the other one meant the bulb.
 
+## An H like a ladder and some crackers and a hand on the bill and some red tape:
+
+- **He's practicing her name on the back of an envelope:** a lie told by a child is very often a coat that he is holding over somebody.
+- **Somebody left this in the bottom of the cart:** a list is what is left over after somebody has been paying attention for a week.
+- **Put your money away:** he has been buying a ticket every time and nobody was charging.
+- **That's my bicycle:** he had been all ready for a thief and what he has got in front of him is a boy who has just learned how to do the curb.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.
