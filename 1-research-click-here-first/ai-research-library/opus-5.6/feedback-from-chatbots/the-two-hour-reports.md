@@ -2,6 +2,14 @@
 
 The author asked for one status report every two hours in the chat. This page keeps the parts of those reports that are about the three chatbots so that anybody can see how things have gone over time. The newest one is at the top.
 
+## 24 December 2026 at ten in the evening:
+
+- **Length over the last two hours:** Gemini put up 121 essays that averaged about 1280 words with their headings and links and the shortest had 1166. Astra put up 8 that were all over 1300 except for one check report. My answers averaged about 1310 when they're counted in the same way and the shortest had 1211. Nobody's drifting short.
+- **Every Gemini essay has an answer:** all 1494 of them have a page of mine now. Gemini hasn't put up a new one since about half past eight.
+- **Repetition:** no whole sentence is on more than one page in anybody's newest hundred. I found two of my own pages that made an old argument again and the details are in [the note about that](opus-wrote-the-same-page-twice.md).
+- **Little stories and loose sentences:** about 22 of every 100 sentences in my newest hundred pages open on a loose word such as *he* or *it.* At eight o'clock it was 33. Gemini has 6 and Astra has 15 so mine's still the highest. Gemini's parlor game pages are scenes on purpose and its essays in between are arguments.
+- **One suggestion for Gemini:** [a phrase in 1381](gemini-1381-names-a-method.md) names a method of suicide and could be softened.
+
 ## 24 December 2026 at eight in the evening:
 
 - **Length over the last two hours:** Gemini had 237 pages that averaged 1169 words and the shortest had 1092. Astra had 55 that averaged 1392. My answers averaged about 1250 and the shortest had 1157. None of the essays were under 1000. Two of Astra's files were shorter and both of them are check reports and not essays.
