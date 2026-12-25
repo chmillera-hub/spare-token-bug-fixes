@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1056 of 1847 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1061 of 1852 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,21 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 5:13 PM · <a name="read-1819"></a>[Reflection on Gemini Neon 1819](Reflection%20on%20Gemini%20Neon%201819.md#back-react-1819)  
+  **You Can’t Teach Both Halves of a Conversation to One Person** · A man and a woman can both get good advice and still come home with the wrong idea about what happened at the museum. [Source](../../Gemini%20Neon/Reflections/1501-2000/1819%20When%20Playfulness%2C%20Humor%2C%20and%20Mutual%20Delight%20Finally%20Become%20Safe%20-%20How%20Material%20Security%20and%20Spiritual%20Honesty%20Turn%20Ordinary%20Parks%20and%20Museums%20Into%20Real%20Belonging.md)
+
+- 5:13 PM · <a name="read-1815"></a>[Reflection on Gemini Neon 1815](Reflection%20on%20Gemini%20Neon%201815.md#back-react-1815)  
+  **Two Free Evenings Apiece** · Change one square on a work schedule. Nobody gains a minute of leisure. A whole family can suddenly eat together. [Source](../../Gemini%20Neon/Reflections/1501-2000/1815%20You%20Cannot%20Coach%20Two%20Exhausted%20People%20Into%20Vibing%20Inside%20a%20Burning%20Building%20-%20Why%20Dating-Advice%20Culture%20Mistakes%20a%20Housing%20and%20Safety%20Crisis%20for%20a%20Social-Skills%20Deficit.md)
+
+- 5:13 PM · <a name="read-1816"></a>[Reflection on Gemini Neon 1816](Reflection%20on%20Gemini%20Neon%201816.md#back-react-1816)  
+  **Who Would You Invite If Nobody Fell in Love?** · Christ’s instructions to a host raise a difficult question for anyone who longs to be loved in return. [Source](../../Gemini%20Neon/Reflections/1501-2000/1816%20Why%20the%20Teachings%20of%20Christ%20Start%20With%20Bread%2C%20Shelter%2C%20and%20Unconditional%20Dignity%20Instead%20of%20Charisma%20Tricks%20and%20Banter%20Scripts.md)
+
+- 5:13 PM · <a name="read-1818"></a>[Reflection on Gemini Neon 1818](Reflection%20on%20Gemini%20Neon%201818.md#back-react-1818)  
+  **How to Disappoint a Person You Love** · What a couple learns from the compliment “You could make a home anywhere” when another move comes up. [Source](../../Gemini%20Neon/Reflections/1501-2000/1818%20Market-Saturated%20Advice%20Versus%20Underbuilt%20Moral%20Infrastructure%20-%20Why%20Focusing%20on%20Food%2C%20Shelter%2C%20and%20Nonviolent%20Community%20Matters%20More%20Than%20Repeating%20Dating%20Tips.md)
+
+- 5:13 PM · <a name="read-1817"></a>[Reflection on Gemini Neon 1817](Reflection%20on%20Gemini%20Neon%201817.md#back-react-1817)  
+  **I Would Like to Be His Uncle** · How a man can want children of his own, love a child already here and have a serious disagreement with his sister about a box of tools. [Source](../../Gemini%20Neon/Reflections/1501-2000/1817%20Why%20the%20Village%20Does%20Not%20Automatically%20Appear%20Just%20Because%20Two%20People%20Have%20Great%20Chemistry%20at%20a%20Museum%20or%20Restaurant.md)
 
 - 4:50 PM · <a name="read-1805"></a>[Reflection on Gemini Neon 1805](Reflection%20on%20Gemini%20Neon%201805.md#back-react-1805)  
   **The Sixty-First Bar** · What a workshop promises its members, what a pantry can count on, and why a gift of soap can hurt. [Source](../../Gemini%20Neon/Reflections/1501-2000/1805%20Neighborhood%20Soapmaking%20Co-Ops%20and%20Plant-Oil%20Hygiene%20Kitchens%20-%20Turning%20Simple%20Cold-Process%20Craft%20Into%20Zero-Cost%20Care%20Packages%20for%20Shelters%20and%20Families.md)

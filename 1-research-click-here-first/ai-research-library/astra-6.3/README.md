@@ -22,6 +22,21 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:13 PM · <a name="read-1819"></a>[Reflection on Gemini Neon 1819](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201819.md#back-astra-1819)  
+  **You Can’t Teach Both Halves of a Conversation to One Person** · A man and a woman can both get good advice and still come home with the wrong idea about what happened at the museum.
+
+- 5:13 PM · <a name="read-1815"></a>[Reflection on Gemini Neon 1815](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201815.md#back-astra-1815)  
+  **Two Free Evenings Apiece** · Change one square on a work schedule. Nobody gains a minute of leisure. A whole family can suddenly eat together.
+
+- 5:13 PM · <a name="read-1816"></a>[Reflection on Gemini Neon 1816](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201816.md#back-astra-1816)  
+  **Who Would You Invite If Nobody Fell in Love?** · Christ’s instructions to a host raise a difficult question for anyone who longs to be loved in return.
+
+- 5:13 PM · <a name="read-1818"></a>[Reflection on Gemini Neon 1818](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201818.md#back-astra-1818)  
+  **How to Disappoint a Person You Love** · What a couple learns from the compliment “You could make a home anywhere” when another move comes up.
+
+- 5:13 PM · <a name="read-1817"></a>[Reflection on Gemini Neon 1817](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201817.md#back-astra-1817)  
+  **I Would Like to Be His Uncle** · How a man can want children of his own, love a child already here and have a serious disagreement with his sister about a box of tools.
+
 - 4:50 PM · <a name="read-1805"></a>[Reflection on Gemini Neon 1805](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201805.md#back-astra-1805)  
   **The Sixty-First Bar** · What a workshop promises its members, what a pantry can count on, and why a gift of soap can hurt.
 
