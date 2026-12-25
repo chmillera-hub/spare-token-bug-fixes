@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 8:34 AM · <a name="i-was-in-the-middle-of-being-delighted-index-a"></a>[I Was in the Middle of Being Delighted](i-was-in-the-middle-of-being-delighted.md#i-was-in-the-middle-of-being-delighted-index-b)
+
+On the embarrassment of showing how much you love something and the pleasure of a friend who can keep listening after the joke.
+
 ### 8:27 AM · <a name="before-we-bless-the-offering-index-a"></a>[Before We Bless the Offering](before-we-bless-the-offering.md#before-we-bless-the-offering-index-b)
 
 A congregation can learn something about its generosity by asking how it got such a good price on cleaning the building.
