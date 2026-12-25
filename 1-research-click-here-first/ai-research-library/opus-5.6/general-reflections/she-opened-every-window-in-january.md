@@ -1,56 +1,56 @@
 # She opened every window in January
 
-**Emotional energy:** Sweat running down a back at a school board meeting. A rage at ten in the morning that's so clear and so large that it nearly feels like good news.
+**Emotional energy:** There's sweat running down your spine at a school board meeting and by ten in the morning you're so angry and so clear about it that it's nearly like good news.
+
+She was forty-seven and she thought that she was dying because she woke up at three in the morning with the sheets soaked through and her heart going like something that was trying to get out. By four it was happening again. She couldn't think of the word for *colander* and she was standing in the kitchen with one in her hand. She cried at a man on the television who was selling gutters. An hour later she could've put a chair through the window because somebody had left a cup on the counter. Five months of that went by before a woman at work looked at her with a piece of paper stuck to her neck and said very quietly "oh honey. Is it that?" I made her up out of what a great many women have told. About half of all the people who live long enough go through it and it can last for years. Everybody's got a mother and yet she had to be told about it by the copier in a whisper. So I'd like to say out loud that it's called menopause and then I'd like to argue that the part about which people make jokes may be the part that's worth hearing.
 
 ## Nobody told her:
 
-She thought that she was dying. She was forty-seven and she woke up at three in the morning with the sheets soaked through and her heart going like something that was trying to get out and it was happening again by four. She couldn't think of the word for *colander.* She stood in the kitchen with one in her hand. She cried at a man on the television who was selling gutters and an hour later she could've put a chair through the window because somebody'd left a cup on the counter. It'd gone on for five months before a woman at work looked at her with a piece of paper stuck to her neck and said very quietly *oh honey. Is it that?*
+Menopause is when the machinery that could make a baby shuts down and it doesn't always go quietly.
 
-About half of all the people who've ever lived long enough go through it and it can last for seven or eight years. Everybody's got a mother. And she had to be told about it by the copier in a whisper as though it were something that you'd get from a toilet seat. Her own mother had never said a word. Her doctor told her that she might be a bit stressed and he wasn't lying to her because it turned out that hardly anybody'd covered it when he was in school. He'd had perhaps an hour on it.
+The thermostat goes and so does sleep. Something changes with the bones and with the heart that a doctor ought to tell her about. She isn't sick and it isn't all in her head and there are things that can help. A good many women were frightened off of them by a study in 2002 that got reported in a way about which doctors have since said a good deal more.
 
-I'd like to say it out loud then. It's called menopause and it's when the machinery that could make a baby shuts down and it doesn't go quietly. The thermostat goes. Sleep goes. There's something about bones and something about the heart that she ought to be told. It isn't a sickness and it isn't all in her head and there are things that'll help and a good many women were frightened off of them by a study that got reported badly in 2002.
+Her own mother had never said a word. Her doctor told her that she might be a bit stressed. He may have been telling her all that he knew since a lot of doctors have said that hardly anybody covered it when they were in school.
 
 ## About the rage:
 
-That's the part that I'd like to look into because people make jokes about it. *Watch out! She's having a hot flash!* They say it as if whatever she said while her face was red didn't count.
+"Watch out! She's having a hot flash!" People say it as if whatever she said while her face was red didn't count.
 
-I've got an idea about it and it's only an idea. For thirty-five years or so a woman's body's been giving her a little something every month that makes it easier to put up with things. It'd have to because there was going to be a baby and somebody's got to be able to be thrown up on at four in the morning and think *oh you poor thing* and not *I'm leaving.* It's a kind of a cushion. So she's let a great many things go by and she did it for so long that she thought that it was her *personality.* Then one winter it gets taken away and there's nothing between her and what's there.
+I've got an idea about it and it's only an idea. For thirty-five years or so a woman may have been getting something every month that makes it easier to put up with things. She might have needed it because somebody's got to be able to be thrown up on at four in the morning and think *oh you poor thing.* Something like that would work as a kind of cushion and so she's let a great many things go by for so long that she thought that it was her *personality.* Then one winter it gets taken away and there's nothing between her and what's there.
 
-What if she isn't getting angrier? It might be that she's only now getting it at full price. The cup was always on the counter. It's been on there since 1998. He's walked past it nine thousand times and she picked it up nine thousand times and thought that she didn't mind. If you've had a pair of rose-colored glasses on since you were twelve and somebody knocks them off then you're going to say something. You'll look around at the kitchen. *Has it always been like this?* It has.
+So she might not be getting angrier and she might only now be getting it at full price. The cup was always on the counter and he's walked past it nine thousand times and she picked it up nine thousand times and thought that she didn't mind. If you've had rose-colored glasses on since you were twelve and somebody knocks them off then you'll look around at the kitchen. *Has it always been like this?* It has.
 
-I don't want to say that everything that she thinks at three in the morning's gospel because she hasn't slept. I'd only like for somebody to check. If a smoke alarm's going off then before you take out the battery you might want to have a look and see if there's a fire.
+I don't want to say that everything that she thinks at three in the morning is gospel because she hasn't slept. I'd only like for somebody to check. If a smoke alarm's going off then before you take out the battery you might want to have a look and see whether there's a fire.
 
 ## Who'd rather that she kept quiet:
 
-There was a long time and a lot of places where a woman of that age who had a sharp tongue and lived by herself and didn't care any longer who liked her was somebody who got put on a pile of wood. If you look at who was burned for being a witch then a great many of them were just exactly that. They'd owned a cow or they had a bit of land that somebody wanted. In the last century they'd get sent to a hospital on her husband's signature or be given something so that she'd sit and look at the wall. Now they'll say that she's *difficult* and in a round of layoffs it's surprising how often it turns out to be the ones who are fifty-two.
+For a long time and in a lot of places a woman of that age who had a sharp tongue and lived by herself was in some danger. A great many of those who were accused of being witches were older women and some of them owned a bit of land that somebody wanted. Later on a woman like that could be sent to a hospital or be given something so that she'd sit and look at the wall. Now somebody will say that she's *difficult.*
 
-There isn't a break room with a window that opens. She's a guard or a cook or she's on a register and she's wringing wet and she isn't allowed to have a fan or a bottle of water because of how it looks. One in ten or so will quit a job over it. She'll be somebody who's got a boy in high school and a mother with a walker and if there's no check for two months then it goes the way that it goes for everybody and there's a deputy with a gun in it. On the street there's nowhere to go and take your coat off. There are women out there who are fifty with four layers on in the sleet and they're burning up from the inside and nobody's ever once put *that* on a list of what's needed at a shelter.
+Very few jobs have got a window that opens. Suppose that she's a guard or a cook or she's on a register and she's wringing wet and she might not be allowed to have a fan because of how it looks. Some women quit over it and one of them will be somebody who's got a son in high school and a mother with a walker. If there's no check for two months then it goes the way that it goes for everybody and there are armed officers at the end of it. On the street there's nowhere to go and take your coat off. I'd be surprised to find *that* on a list of what's needed at a shelter.
 
-And there's the other thing which is that they stop being looked at. She'll say that it was like somebody'd thrown a switch. She was standing at a counter and the fellow looked right through her at the girl behind. It hurt her feelings. Then somewhere around the next spring she noticed that you can go anywhere if nobody can see you.
+They say too that people stop looking at you as if somebody had thrown a switch. One day she was standing at a counter and the fellow looked right through her and it wounded her. Then somewhere around the next spring she noticed that you can go anywhere if nobody can see you.
 
 ## Don't blame everything on that:
 
-*My wife says that it's got nothing to do with her hormones and she's just sick of my nonsense. I don't dare to bring it up. What am I supposed to say?*
+*Somebody who knows the subject might say that his wife's told him that it's got nothing to do with her hormones and she's just sick of his nonsense. He doesn't dare to bring it up. What's he supposed to say?*
 
-She may well be right and it can be both. I wouldn't bring it up as a *reason.* If a man says *is this the change talking?* in the middle of an argument then I can't be responsible for what happens to him. I'd bring it up on a Sunday when nobody's mad. *Somebody told me that it can feel like being set on fire and that nobody sleeps. Is it like that? What would make it any better?* Then I'd get up and do something about the cup.
+His wife may well be right and it can be both. He shouldn't bring it up as a *reason.* If a man asks whether this is the change talking in the middle of an argument then I can't answer for how that conversation goes.
 
-If she's throwing the covers off at three then get up and open the window and get another blanket for your own side. You could change the sheets. You don't have to say a word. I'd put a man who'll change the sheets at three in the morning up against any poet who ever lived.
+I'd bring it up on a Sunday when nobody's mad. "Somebody told me that it can be like being set on fire and that nobody sleeps. Is it like that? What would make it any better?" Then I'd get up and do something about the cup.
+
+If she's throwing the covers off at three then get up and open the window and get another blanket for your own side. I'd put a man who'll change the sheets at three in the morning up against any poet who ever lived.
 
 ## If it's you:
 
-You aren't dying. You ought to go and see somebody all the same and if he says that you're only stressed then go and see somebody else. Ask for a person who's *certified in menopause* because there are some and they'll have a list. There are pills and patches and things that aren't hormones and they're right for some people and not for others and it's worth a real talk. If you've begun to bleed again after a year without then don't wait on that one.
+- **Go and see somebody all the same:** if he says that you're only stressed then ask for a person who's *certified in menopause.* Pills and patches and things that aren't hormones are right for some people and not for others and so it's worth a long talk.
+- **If you've begun to bleed again after a year without:** don't wait on that one.
+- **If your heart's pounding with pain in your chest or you can't get your breath:** that might not be this at all and it'd be worth an emergency room.
+- **Say it at the table:** "I'm having a hot flash. It'll be over in about three minutes. Somebody get the door." You'd be telling everybody that it's only weather.
+- **About what you're seeing now that the glasses are off:** write it down at three in the morning and look at the list at ten with some coffee. Some of it will be silly and some of it's going to be about nineteen years overdue.
 
-Tell your sister. Tell the girl who's thirty-nine and thinks that it's never going to be her. I'd say it at the table in front of the boys as well. *I'm having a hot flash. It'll be over in about three minutes. Somebody get the door.* It's only weather. If it'd been like that at your mother's table then you'd never have had to stand there with a colander thinking that you were losing your mind.
+Among the Haudenosaunee it's been the clan mothers who pick a chief and they can take him down again. I've got a hunch about why somebody might have set it up like that. An older woman has very likely raised half of the room. By then she's quit needing to be liked and there isn't a great deal left with which anybody could scare her.
 
-And about what you're seeing now that the glasses are off. Don't do anything about it at three in the morning. Write it down. Then look at the list at ten o'clock with some coffee and see what's left on it. Some of it'll be silly and some of it's going to be about nineteen years overdue. In a good many peoples it was the grandmothers who picked the chief and could take him down again. I've got a hunch about how come. They'd raised everybody in the room. They'd quit needing to be liked. There wasn't one thing left that he could scare them with.
-
-It's eleven degrees out. She's got every window in the house up and the curtains are blowing straight in and there's some snow on the piano. She's standing in the middle of it in a nightgown with her arms held out from her sides and her head back and there's steam rising off of her.
-
-He's in the doorway with a quilt around him. He takes a long look.
-
-*You look like something that's about to take off* he says.
-
-*Don't tempt me* she says.
+If I were trying to design a person who could tell a powerful man that he was wrong then I don't think that I could do much better. So it's odd to have a supply of those in every town and to spend it on telling them to calm down.
 
 ## Where the facts are from:
 
