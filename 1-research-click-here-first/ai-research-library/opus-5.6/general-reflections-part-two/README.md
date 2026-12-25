@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Somebody's hand on your forehead](somebodys-hand-on-your-forehead.md): You are seven and you have got a temperature and there is a palm on your forehead as cool as a plate. This essay asks why so many people remember that as the day when they knew they were loved and what happens to the same person at forty-one.
+- [There were more people in the parade than there were watching it](there-were-more-people-in-the-parade-than-there-were-watching-it.md): The tuba is flat and the second grade is dressed up as vegetables and there is nobody on the curb but you. This essay says that it is a much better parade than the big kind.
+- [There's been a spider over the bathtub since June](theres-been-a-spider-over-the-bathtub-since-june.md): You had climbed up on the edge of the tub with a shoe and then for some reason you did not. This essay asks how something that you had gotten a shoe for turned into somebody whom you would stand in front of.
+- [It's the first warm day and everybody's lost his mind](its-the-first-warm-day.md): It is fifty-eight degrees and a woman whom you have never seen smile has just called out to you from across the street. This essay follows a town around for an afternoon.
 - [Don't look at the coin](dont-look-at-the-coin.md): Somebody has lost patience with you and thrown a quarter up toward the ceiling light. This essay is about the second and a half before it lands.
 - [There's a trumpet on the other side of the wall](theres-a-trumpet-on-the-other-side-of-the-wall.md): It is twenty past six and there is a noise like a goose being stepped on. This essay says that you are hearing something which hardly anybody ever gets to hear.
 - ["Is this Wendell?"](is-this-wendell.md): You do not know the number and there is an old voice on the other end that has said it all in one breath. This essay stays on the line.

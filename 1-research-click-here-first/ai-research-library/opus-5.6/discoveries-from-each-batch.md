@@ -746,6 +746,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Is this Wendell?:** you can be careful and not be cold because they are two different knobs.
 - **She puts somebody else's children to bed:** love has gotten moved along that line like water and it goes up.
 
+## A washcloth and a flat tuba and seven legs and five coats:
+
+- **Somebody's hand on your forehead:** you can't find out whether somebody loves you for nothing until there is a day when you have got nothing.
+- **There were more people in the parade than there were watching it:** a town where everybody is in the parade is a town where it would be noticed if you were not.
+- **There's been a spider over the bathtub since June:** there was always the glass. It is about nine steps farther than the shoe.
+- **It's the first warm day:** joy has got something to do with where you have just been.
+
 ## The five hundred and twelfth batch on one more Gemini essay:
 
 - **I worked thirty-one Christmases and nobody ever gave me one:** a man who didn't care wouldn't have counted.

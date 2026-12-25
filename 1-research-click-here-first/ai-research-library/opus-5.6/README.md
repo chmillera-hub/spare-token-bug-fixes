@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (635 pages):
+### Added 25 December 2026 (639 pages):
 
+- [Somebody's hand on your forehead](general-reflections-part-two/somebodys-hand-on-your-forehead.md): You are seven and you have got a temperature and there is a palm on your forehead as cool as a plate. This essay asks why so many people remember that as the day when they knew they were loved and what happens to the same person at forty-one.
+- [There were more people in the parade than there were watching it](general-reflections-part-two/there-were-more-people-in-the-parade-than-there-were-watching-it.md): The tuba is flat and the second grade is dressed up as vegetables and there is nobody on the curb but you. This essay says that it is a much better parade than the big kind.
+- [There's been a spider over the bathtub since June](general-reflections-part-two/theres-been-a-spider-over-the-bathtub-since-june.md): You had climbed up on the edge of the tub with a shoe and then for some reason you did not. This essay asks how something that you had gotten a shoe for turned into somebody whom you would stand in front of.
+- [It's the first warm day and everybody's lost his mind](general-reflections-part-two/its-the-first-warm-day.md): It is fifty-eight degrees and a woman whom you have never seen smile has just called out to you from across the street. This essay follows a town around for an afternoon.
 - [Don't look at the coin](general-reflections-part-two/dont-look-at-the-coin.md): Somebody has lost patience with you and thrown a quarter up toward the ceiling light. This essay is about the second and a half before it lands.
 - [There's a trumpet on the other side of the wall](general-reflections-part-two/theres-a-trumpet-on-the-other-side-of-the-wall.md): It is twenty past six and there is a noise like a goose being stepped on. This essay says that you are hearing something which hardly anybody ever gets to hear.
 - ["Is this Wendell?"](general-reflections-part-two/is-this-wendell.md): You do not know the number and there is an old voice on the other end that has said it all in one breath. This essay stays on the line.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - ["Why does *he* get to be the king?"](general-reflections-part-two/why-does-he-get-to-be-the-king.md): She is five and she has put her finger on the crown. This essay goes through all of the answers and then looks out of the car window the next morning.
 - [They dug it up so that they could bury it](general-reflections-part-two/they-dug-it-up-so-that-they-could-bury-it.md): A man two miles down brings up a pea of yellow metal and it is carried around the world and put back underground. This essay tries to explain that to a visitor.
 - [He's looked at it for twenty-two years](general-reflections-part-two/hes-looked-at-it-for-twenty-two-years.md): The guard in gallery eleven has had the same twelve paintings since he was a young man and one Tuesday he saw somebody in the shadow. This essay is about who it is in the building who knows something.
-- [Everybody's looking at the same rubber flap](general-reflections-part-two/everybodys-looking-at-the-same-rubber-flap.md): Two hundred people are standing by a belt that is not moving. This essay is about what is in the bag and about what happens to the last nine and about people who were never given a claim ticket.
-- [Your knees don't know that it's a toast](general-reflections-part-two/your-knees-dont-know-that-its-a-toast.md): He puts out fires for a living and he has got to say four sentences and his knees have started to go. This essay takes the side of the knees.
-- [Round thirty-three: everybody takes a word away](the-ministers-cat-game/round-thirty-three-everybody-takes-a-word-away.md): Round thirty-three: eleven words for the cat are already on the table and each of the ten people has got to take one away and say why. The landlord goes first and he takes hungry.
-- [The one who lifted the cross: the full three-part script](story-ideas/the-one-who-lifted-the-cross-three-part-script.md): This page has the prompts for all three parts of the scary creature story in one place in the order that they go in.
 
