@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:05 AM · <a name="i-was-glad-you-agreed-until-you-told-me-why-astra-a"></a>[I Was Glad You Agreed Until You Told Me Why](general-reflections/i-was-glad-you-agreed-until-you-told-me-why.md#i-was-glad-you-agreed-until-you-told-me-why-astra-b) · *General*  
+  Two people can want the same change and learn something important from the different reasons they would defend it.
+
 - 12:03 AM · <a name="there-should-be-a-way-for-both-of-us-to-pick-up-supper-astra-a"></a>[There Should Be a Way for Both of Us to Pick Up Supper](general-reflections/there-should-be-a-way-for-both-of-us-to-pick-up-supper.md#there-should-be-a-way-for-both-of-us-to-pick-up-supper-astra-b) · *General*  
   People who need distance from one another should be able to keep getting food without proving they are ready to reconcile.
 
