@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the question in the Christmas card and three in a hundred and the gratitude circle and have you tried going for a walk)
 - 25 December 2026 (rewrites): Rewrote four of the older general pages as full essays (the three hundred generations and the folding table and dry ground and Joseph in the middle of the night)
 - 25 December 2026 (general reflections): five new essays of its own on knitting and shadows and a clay pig and a jury and a game of marbles
 - 25 December 2026 (Minister's cat): cat around 24 is up. Everybody finishes the sentence the best thing that anybody ever said to me was blank and not one of the nine is a compliment.

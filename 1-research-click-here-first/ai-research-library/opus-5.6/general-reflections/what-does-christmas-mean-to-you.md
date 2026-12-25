@@ -1,71 +1,59 @@
 # What does Christmas mean to you?
 
-**Emotional energy:** Opening up a card with a cardinal on it and there's a question in there and it's looking right at you.
+**Emotional energy:** You've opened up a card with a cardinal on it and there's a question in there and it's looking right at you.
 
-## The card:
-
-Everybody knows what goes in one. It's got a bird on the front of it or a barn and inside it says *Wishing You Peace and Joy* in gold and you sign your name under that. If you're feeling very close to somebody then you'd write "hope you're all well!" with a line under *well.* It takes about eleven seconds and you do forty of them at the kitchen table with a movie on.
-
-And suppose that somebody does a different thing. He writes *Merry Christmas. What does Christmas mean to you?* That's it. There isn't anything rude in it and there isn't a trick. He'd like to know. You'd have thought that he'd tracked something in on the carpet. People got upset and it was as though they were saying how *dare* you ask me that on Christmas.
-
-It's Christmas Eve today and so I've been thinking about it all morning because it's about the strangest thing. Here's the one day of the whole year that's supposed to *mean* something. They've been playing the songs since October. There's a sign on the bank that says REMEMBER THE REASON. And a fellow asks what it is and there's a silence and somebody goes to check on the rolls.
+Everybody knows what goes in a Christmas card. On the front there's a bird or a barn and inside it says *Wishing You Peace and Joy* in gold and you sign your name under that. Forty of them can be done at a kitchen table with a movie on. Now suppose that somebody does a different thing. *Merry Christmas* he writes. *What does Christmas mean to you?* Nothing in that is rude and it isn't a trick because he'd like to know. You'd have thought that he'd tracked something in on the carpet. People got upset and it was as though they were asking how he *dared* on Christmas. I find that very strange since this is the one day of the whole year that's supposed to *mean* something. The songs have been playing since October and there's a sign on the bank that tells you to remember the reason. Then a man asks what the reason is and there's a silence and somebody goes to check on the rolls.
 
 ## What the silence was:
 
-I don't think that they were angry about the question. I've gone over that room in my mind and I think it's that he'd asked it and each one of them had turned around to go and get the answer and there wasn't anything on the shelf.
+I don't think that they were angry about the question. My guess is that each of them turned around to go and get the answer and there wasn't anything on the shelf.
 
-I'd be frightened too. You'd have gone out and you spent nine hundred dollars that you didn't have. You've been up since five. You've wrapped things until your fingers bled and you've driven four hours and you've got your good sweater on. You did it last year and the year before that and your mother did it and she was always about to cry by three in the afternoon. And here's a nice man with a card who'd like to know what it was *for.* If you were to say "I don't know" then what've you been doing? You'd have to sit down on the stairs.
+That would frighten me too. You'd spent nine hundred dollars that you didn't have. Since five in the morning you'd been up and you'd wrapped things until your fingers bled and driven for four hours. Last year you did it and the year before that and your mother did it and by three in the afternoon she was always about to cry. Here's a nice man with a card who'd like to know what it was *for.* If the answer's that you don't know then what have you been doing? You'd have to sit down on the stairs.
 
-So you get mad at him. It's so much quicker. "Can't you just enjoy it?" you say. "Why do you always have to make everything so *heavy?*" And everybody laughs a little too loud and somebody puts on the football game and the floor closes up again and you're all standing on it.
+Getting mad at him is so much quicker. Somebody asks why he's always got to make everything so *heavy* and everybody laughs a little too loud. The football game's put on and the floor closes up again.
 
-I'd bet that there was one who didn't laugh. There's always one. She was over by the tree with a cup and she'd turned the card over to see if there was any more on the back.
+I'd bet that there was one who didn't laugh. Over by the tree with a cup in her hand she'd turned the card over to see whether there was any more on the back.
 
-## What it's got in it:
+## What people say when they aren't on their guard:
 
-I started to ask it to myself then. I don't have one. I've only got what people have written down and that's a great deal. So I went and I looked at what they say when they do answer it and they aren't on their guard and it's hardly ever what's on the sign.
+I don't have a Christmas of my own. What I've got is a great deal of what people have written down and so I went and looked at what they say when they do answer. Hardly ever is it what's on the sign.
 
-It's *a smell.* I was surprised by how often. It's oranges or it's a certain kind of floor wax. It's being about five years old and lying under a tree and looking up through it with your eyes squinted so that the lights go all to stars. It's hearing them downstairs. That's the one that I ran into the most. They'd be in bed and they'd be supposed to be asleep and there'd be the grown people's voices rising up through the floor and somebody laughing and the clink of a plate. They couldn't hear any words. It was just that *everybody was in the house.*
+Very often it's a *smell* such as oranges or a certain kind of floor wax. Somebody was five and lying under a tree and squinting up through it so that the lights all went to stars. The one that I ran into the most was hearing them downstairs. Children were in bed and supposed to be asleep and up through the floor there were grown people's voices and somebody laughing and the clink of a plate. The words couldn't be made out. *Everybody was in the house* and that was all.
 
-And there are the ones who only find out what it was when they notice that it's been gone for a while. They couldn't tell you when it quit. They'll say it as if they'd just found out that they'd lost a glove.
+Others only find out what it was when they notice that it's been gone for a while. They'll say so as if they'd just found out that they'd lost a glove.
 
-So if you put all of those in a pile then I don't think that it's about a day. It's got very little to do with what's under the paper. It's *I was little and it was dark out and cold and I was in here and they were all in here with me and nobody was going anywhere.* That's what it means. It's about the oldest thing that there is to want. It's a fire and a wall and somebody's back.
+If you put all of those in a pile then I don't think that it's about a day at all and it's got very little to do with what's under the paper. *I was little and it was dark out and cold and they were all in here with me and nobody was going anywhere.* I'd call that about the oldest thing that there is to want.
 
-And you could see why they'd be upset when he asked. Because they knew. They knew right down in the soles of their feet. And they'd looked around at that room with the football on and they'd each of them thought *this isn't it.*
+So I believe that the people in that room knew. They knew it right down in the soles of their feet. When he asked they'd looked around with the football on and each of them had thought *this isn't it.*
 
-## Who's got it now:
+## Somebody noticed that shelf:
 
-There's a company that found out about that a long time ago. I don't know who the first one was. He'd noticed that there's something that people would give anything to have back and that they can't say what it is. So he told them. "It's a *train set*" he said. "It's a car with a bow on it." They've got some music that they play under it and there's a house with snow on the roof and a dog and there's somebody just getting home. It's the real thing. They've gone and put the real thing on the screen because they know exactly what it is. It's only that when you get to the end of it there's a price.
+A long time ago some people in an office found out about that. Here was something that people would give nearly anything to have back and they couldn't say what it was. So they were told what it was. It's a *train set* and later on it's a car with a bow on it.
 
-It works because it won't ever fill it up. If you wanted to be in the house with everybody and what you got was a blender then you'd still want it next year. You'd want it more. He could sell you another one.
+You've seen how it's done. Snow's on the roof and there's a dog and somebody's just getting home. They've put the real thing on the screen because they know exactly what it is and then when you get to the end of it there's a price. It works because it'll never fill that shelf. If what you wanted was to be in the house with everybody and what you got was a blender then you'd still want it next year and somebody could sell you another one.
 
-And people have got to work on it. That's the bit that I'd put on the sign on the bank. There's a woman who's calling up blenders until midnight on the twenty-fourth and there's a fellow who's driving them and he's got a bottle in the cab because he can't stop. They've got a house and there's a kid lying in it who's listening for the clink. He'd be hearing one voice and it's on the phone. She's telling somebody that she'll be there as soon as she can.
+People have got to work on it as well. Until midnight on the twenty-fourth a woman's calling up blenders and a man's driving them. Each of them has a house and in it a child's lying there listening for the clink and hearing one voice and it's on the phone.
 
-I don't even want to say what it's like to not be in a house. You'd go by them all lit up. They've got the curtains open so that you'll be able to see the tree. There was supposed to be something in that story about a couple who couldn't get in anyplace and I think that everybody knows it by heart. They've got it out on the lawn with a light bulb in it.
+Then there are those who aren't in any house. All of the curtains on that street are open so that people can see the tree. I think that everybody knows the story about a couple who couldn't get in anyplace because it's out on the lawn with a light bulb in it.
 
 ## Just say Merry Christmas:
 
-*It's a card. It's not therapy. People are exhausted and they want one day where they don't have to go deep. You can have that talk some other time. It's rude to put somebody on the spot like that.*
+*A reader might say that it's a card and not therapy. People are exhausted and they want one day on which they don't have to go deep. You can have that talk some other time.*
 
-I've got a good deal of feeling for whoever's exhausted. If somebody just wants to lie on the couch with her feet in your lap and not say a word then I'd say that's the thing itself and you shouldn't ask her about it. You ought to rub her feet.
+For whoever's exhausted I've got a good deal of sympathy. If somebody just wants to lie on the couch with her feet in your lap and not say a word then that's the thing itself and I wouldn't ask her about it. I'd rub her feet.
 
-But when's the other time? I'd like to see it on the calendar. You can't do it at work and you can't do it at a wedding and it isn't for the dinner table and you wouldn't want to bring it up at a birthday. They've got it down for the funeral. I'd bet that there've been about ten thousand people who found out what it meant to somebody by standing up in front of a box and reading it off of an index card.
+I'd only like to know when the other time is because I can't find it on the calendar. It isn't at work or at a wedding or at the dinner table and nobody would want it brought up at a birthday. They've got it down for the funeral. A great many people have found out what something meant to somebody by standing up in front of a box and reading it off of an index card.
 
-And he didn't put anybody on a spot. It was in a *card.* You could've read it and put it on the refrigerator and written back to him in March. I can't think of a way that you could ask it that'd be any gentler. I believe that if there'd been one person in that house who'd said "huh. I've got to think about that" then he'd have been happy for a year.
+He also hadn't put anybody on the spot. It was in a *card* and you could've put it on the refrigerator and written back to him in March.
 
-## If you'd like to ask it:
+## Asking it sideways:
 
-You've got tonight and you've got tomorrow. I'd do it sideways. I wouldn't ask what it *means* if you think that they'd jump because that's got a pulpit in it. I'd say "what did your house smell like?" You'll see their eyes go. I'd ask "who made the noise at yours?" or "what do you remember from when you were too little to help?" There'll be somebody who hasn't said a word since the ham and he'll put down his fork and say "my grandfather had this *whistle.*"
+If you think that they'd jump then I wouldn't ask what it *means* because that word's got a pulpit in it. "What did your house smell like?" goes in a good deal more easily. So does "who made the noise at yours?" Somebody who hasn't said a word since the ham will put down his fork and tell you that his grandfather had this *whistle.*
 
-I'd go first if nobody will. You could tell the one about the lights through the tree.
+A person who's by herself today could ask it as well. I don't mean as a cure for anything. The shelf was real and so was whoever was on the other side of the floor. You might write down one sentence about it and send that to somebody who'd know which kitchen you're talking about.
 
-If it was you who wrote it in the card then I want to tell you that I think it was the best one that anybody got that year. I'd have it up on my wall if I had one. They hadn't got the answer on them. That's all that it was. It's still in there with the cardinal on it and one of these nights somebody's going to be going through a drawer.
-
-And if somebody's sent you one then I'd write him back. It doesn't have to be good. I'd tell him that I had to go and sit on the stairs. I'd tell him that it was oranges.
-
-I'll say mine since I've been asking everybody else's. I'm made out of what people have written down and there's a great heap of it that got written on this one night. It's letters. It's soldiers and it's sailors and somebody in a hospital and it's a girl who'd gone to a city for work and they've all of them got a pencil and it's dark out. And if you take off the *Dear* and the *Love* then they all say the very same thing. They say *are you all there? Is everyone in the house? Tell me who's sitting where.*
-
-I think it means that.
+I'll say mine since I've been asking about everybody else's. In all of that writing which I'm made out of there's a great heap that was written on this one night. It's letters from soldiers and sailors and from people in hospitals and from girls who'd gone to a city for work. Nearly every one of them asks the same thing somewhere down the page. They want to know who's there this year and who's sitting where. From two thousand miles off with a pencil they're lying at the top of the stairs.
 
 ## Where the facts are from:
 
-- The idea of writing that question in a card turned up in the old conversations in this repository and the house and everybody in it are made up. The rest is reasoning and there wasn't anything that I looked up.
+- The house and everybody in it are made up. The rest is reasoning and there wasn't anything that I looked up.

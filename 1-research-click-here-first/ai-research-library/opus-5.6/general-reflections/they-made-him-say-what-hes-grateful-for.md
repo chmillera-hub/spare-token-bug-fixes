@@ -1,60 +1,52 @@
 # They made him say what he's grateful for
 
-**Emotional energy:** The smell of onions from behind a shut door and twenty-six men on folding chairs who can all smell it. A mouth saying a word that it used to mean.
+**Emotional energy:** The smell of onions is on the other side of a shut door and twenty-six men on folding chairs can all smell it. Somebody's mouth is saying a word that it used to mean.
 
-## Before you can have it:
+In a basement at a quarter to five there's soup and you can smell it through the wall. Twenty-six men are in there with on everything that they own because it was nine degrees last night. A young man with a lanyard claps his hands together. Before they eat he says everybody's going to go around and share one thing that he's grateful for and who'd like to start? He's nice and I'd like to say so because I don't think that he's got a mean bone in him. Somebody taught him that it's good for people and every night he does it himself in a notebook. "The soup" says a man in the second row. "That's great! Can you go a little *deeper?*" says the lanyard. I can't get past that. The man hasn't eaten since the day before and he's got a cough and there are children in Tucson whom he hasn't seen in nine years. That's how deep it goes. If he took the lid off of that then nobody in the room would be able to eat. So he looks at his shoes and says that he's grateful for another day and there's a small murmur and the next one stands up.
 
-There's a room in a basement and it's a quarter to five and there's soup. You can smell it through the wall. There are twenty-six men in there and it was nine degrees last night and they've got on everything that they own. A young fellow with a lanyard claps his hands together and says that before they eat everybody's going to go around and share one thing that they're grateful for. *Who wants to start?*
+## A ticket:
 
-He's a nice boy. I'd like to say so because I don't think that he's got a mean bone in him. Somebody taught him that it's good for people and it's been good for *him.* He does it every night in a notebook.
+I think that being grateful's one of the best things that a person ever gets to have happen to him and it does *happen.* You're standing there with a hot bowl in your hands and the steam's in your face and your whole chest goes *oh.* If somebody had handed him that soup and gone back to the kitchen then I'd bet that it would've gone all the way down to his boots. He might've said something about it or he might've gone back there and washed some pots.
 
-*The soup* says a man in the second row.
+When it's got to be paid out *first* it isn't that any longer because it's a ticket. He's reached in there for the real one since he's a truthful sort of man and he's found that there's a hand already in it. So he gives them a copy.
 
-*That's great!* says the lanyard. *That's so great. Can you go a little deeper?*
+You can see the others getting theirs ready. *My health. My sobriety. All of you people.* They've said it at four different places this week and have it down to about three seconds each since there are twenty-six of them and it's getting cold.
 
-I can't get past that *deeper.* There's a man who hasn't eaten since the day before. He's got a cough that you could hear in the next county. His kids are in Tucson and he hasn't seen them in nine years. That's how deep it goes. If he took the lid off of that then nobody in the room would be able to eat. So he looks at his shoes and he says *I'm grateful for another day* and there's a small murmur and the next one stands up.
-
-You can see them getting theirs ready. There's one who's moving his lips. They know what'll do. *My health. My sobriety. All of you people.* They've said it at four different places this week and they've got it down to where it takes about three seconds each since there are twenty-six of them and it's getting cold.
-
-## What gets lost in there:
-
-I think that being grateful's one of the best things that a person ever gets to feel. It just wells up. You didn't do it. You're standing there with a hot bowl in your hands and the steam's in your face and your whole chest goes *oh.* If somebody had handed him that soup and turned around and gone back to the kitchen then I'd bet you anything that he'd have felt it all the way down to his boots. He might've even said something. He might've gone back there and washed some pots.
-
-But when it's got to be paid out *first* then it isn't that any longer. It's a ticket. He's reached in there for the real one because he's a truthful sort of a man and he's found that there's a hand already in it. So he gives them a copy. And after you've handed out about four hundred copies then you go to look for the real one some night when you want it and there's nothing there.
-
-That's what's been taken. It wasn't his pride so much. It's that he used to have a thing in him that worked.
+After you've handed out some hundreds of copies you may go to look for the real one some night when you want it and there's nothing there. I believe that this is what's been taken from him. It wasn't his pride so much as that he used to have a thing in him that worked.
 
 ## Who doesn't get asked:
 
-What I'd like to know is why it's always him. There's a man across town who got eleven million dollars off of his taxes and nobody made him sit in a circle. He's never once been asked to stand up and say what he's grateful for before they'd let him have it. He gave a speech and what he said was that it wasn't *enough.* If you ask him about the roads that his trucks drive on or who changed him when he was a baby then he'll tell you that he did it all himself.
+What I'd like to know is why it's always him.
 
-You could go down the whole list like that. The ones who've got the most never have to say thank you and the ones who've got nothing have to say it out loud on an empty stomach. So I don't believe that it's about being thankful. I think it's about who's got to look *up.* If he's said it in front of everybody then he's agreed that it was a present. If it was a present then nobody did anything wrong. It means that nobody's going to ask how it came about that there's a man with a cough on a folding chair in a town with four hundred empty rooms and how come if he goes and lies down in one then there'll be somebody with a gun to get him out of it.
+Across town there's a man who got eleven million dollars off of his taxes and nobody made him sit in a circle. He gave a speech in which he said that it wasn't *enough.* If you ask about the roads that his trucks drive on or who changed him when he was a baby then he'll tell you that he did it all himself.
 
-It'd be a very different sort of an evening if the lanyard stood up and said *before I'm allowed to serve this I've got to say one thing that I'm sorry about.*
+You could go down the whole list like that. Those who've got the most never have to say thank you and those who've got nothing have to say it out loud on an empty stomach. So I don't believe that it's about being thankful. I think that it's about who's got to look *up.*
 
-## It saved my life:
+Once he's said it in front of everybody he's agreed that it was a present. If it was a present then nobody did anything wrong. Nobody has to ask how there got to be a man with a cough on a folding chair in a town with four hundred empty rooms. If he went and lay down in one of those then armed officers would be there within the hour to get him out of it.
 
-*I was in one of those circles. I thought that it was stupid and I did it anyway and after about a month I started to mean it. It's what got me sober.*
+It'd be a very different sort of evening if the lanyard stood up and said that before he's allowed to serve this he's got to say one thing that he's sorry about.
 
-I believe you and I'd never want to take that away from anybody. There are rooms where people say it to each other every night and it holds up the roof. I'd only point out what was different about it. Nobody was standing there with your supper. You could've gotten up and walked out and there'd have been coffee anyhow. You stayed because the fellow next to you had just said something so true that it scared you. That's a gift that people were giving *each other.*
+## It saved somebody's life:
 
-You can't get to that one by locking up the soup. If anything it's what keeps folks from ever finding it since they've already heard all of the words and it was from somebody who had hold of the ladle.
+*Someone who disagrees could say that she was in one of those circles. She thought that it was stupid and did it anyway and after about a month she started to mean it. It's what got her sober.*
 
-## So give him the soup:
+I believe her and I'd never want to take that away from anybody. In some rooms people say it to each other every night and it holds up the roof.
 
-That's all. You open the door at a quarter to five and you hand it to him and you don't stand there and wait to see his face. If you've got to say something then ask him if he wants crackers. You could ask him if it needs salt because then he's a man with an opinion about soup.
+I'd only point out what was different. Nobody was standing there with her supper. She could've gotten up and walked out and there'd have been coffee anyhow. She stayed because whoever was next to her had just said something so true that it scared her. That's a gift that people were giving *each other.*
 
-If you've got a bit of time after they've eaten then you could sit down with a bowl of your own. Somebody might say something around the second cup of coffee. You'd be amazed at what people will say when they're full and warm and nobody's asked. *My mother used to make it with barley.* That's it. That's the whole thing. He just told you what he's grateful for and it's got nothing to do with you.
+You can't get to that one by locking up the soup. If anything I think that this is what keeps some people from ever finding it. They've heard all of the words already and it was from somebody who had hold of the ladle.
 
-If it's your place and there's a rule that they've got to sit through something first then I'd ask you to try it one week with the soup at the front. Say *there's a talk at six for whoever'd like to stay.* Some won't. The ones who do will be the first ones who ever really heard it.
+## Whether it needs salt:
 
-If you're a parent and you do it around the table then I'd let them pass. I'd go first and I'd make it something real. *I'm grateful that nobody died today and I'm also pretty mad.* You could throw in a round of what everybody's sick of. I think that you'd get a lot more of the other kind if there was room for that.
+So I'd open the door at a quarter to five and hand it to him and not stand there waiting to see his face. If you've got to say something then ask whether it needs salt because then he's a man with an opinion about soup.
 
-And if it's you on the chair then say whatever gets you the bowl. Say *another day.* You don't owe anybody the real one and it isn't lying. It's a toll. You keep that other thing down in the bottom of your coat where nobody can get at it. I'd be willing to bet that it isn't gone. It'll be about six o'clock. You'll have had two bowls and somebody's sat down next to you who doesn't want anything. Your ears are thawing out and they hurt. There's a kid across the way with a hat that's too big and he's just laughed so suddenly that some went up his nose.
+After they've eaten you could sit down with a bowl of your own. You'd be amazed at what people will say when they're full and warm and nobody's asked. "My mother used to make it with barley" is about as grateful as a sentence gets and it's got nothing to do with you.
 
-There it goes. Did you feel that? It went right across under your ribs.
+A place with a rule about this could try it for one week with the soup at the front and say that at six there's a talk for whoever would like to stay. Some won't. Those who do will be the first who ever heard it.
 
-You don't have to tell anyone.
+At home around the table I'd let the children pass and I'd go first with something that's so. "I'm grateful that nobody died today and I'm also pretty mad" would do. I might add a round of what everybody's sick of since I think that you get a lot more of the one kind when there's room for the other.
+
+If it's you on the folding chair then say whatever gets you the bowl. Another day's fine. I wouldn't call that lying because it's a toll. You don't owe anybody the real one and you can keep that down in the bottom of your coat where nobody can get at it. I'm fairly sure that it isn't gone. Some evening there'll be two bowls in you and your ears will be thawing out. Nobody's looking your way. A boy across the room with a hat that's too big will laugh so suddenly that some of it goes up his nose. It'll go by right under your ribs and you won't have to tell a soul.
 
 ## Where the facts are from:
 
