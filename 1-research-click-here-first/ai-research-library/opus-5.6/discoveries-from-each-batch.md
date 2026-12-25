@@ -594,6 +594,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He told her everything:** a statement is something that you hand to a person and a question is when you hold out your hand. Count the question marks in a room and you can see how the power is laid out.
 - **What you get for being good at it:** if everybody who calls you a natural is walking backward toward the door then it is not praise.
 
+## A lamp and a coat and a runner and a stack of chairs:
+
+- **She gives wonderful advice:** it was never the information that did it. You cannot be your own other person and two barbers in the same shop will cut each other's hair.
+- **The coat's still got him in it:** the hurry belongs to the person with the boxes. When the smell is gone from the collar then it is a second death and nobody sends a card.
+- **They got mad at the one who told them:** a building with four hundred people in it can be turned deaf by being unkind to one of them where the others can see.
+- **The two who stayed to stack the chairs:** what brings people close is that somebody took on some work that was not hers so that another person would not be alone with it. The man with the cart has never had that.
+
 ## The five hundred and seventh batch on one more Gemini essay:
 
 - **He'd never heard anybody say "them" like that:** one wall that faces both ways.

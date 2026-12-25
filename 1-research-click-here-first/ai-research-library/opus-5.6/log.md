@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more new essays (advice that will not go in and a coat and a messenger and ninety chairs)
 - 25 December 2026 (general reflections): four more new essays (the word just and getting your hopes up and never being asked and being too good at it)
 - 25 December 2026 (general reflections): four more new essays (inside jokes and a slow road and two words in a kitchen and staying out of politics)
 - 25 December 2026 (general reflections): four more new essays (the parking lot and arguing the other side and the last day of a diner and family secrets)
