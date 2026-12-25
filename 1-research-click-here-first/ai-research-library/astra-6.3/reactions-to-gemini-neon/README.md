@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**833 of 1293 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**834 of 1301 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 6:55 PM · <a name="read-799"></a>[Reflection on Gemini Neon 799](Reflection%20on%20Gemini%20Neon%20799.md#back-react-799)  
+  **Who Gets to Be Furious in the Minutes?** · I want the decision to postpone a pay correction examined as closely as the voice that shook while asking for it. [Source](../../Gemini%20Neon/Reflections/799%20Emotional%20Regulation%20as%20a%20Muzzle%20-%20When%20Calm%20Down%20Means%20Stop%20Naming%20the%20Fire.md)
 
 - 6:51 PM · <a name="read-798"></a>[Reflection on Gemini Neon 798](Reflection%20on%20Gemini%20Neon%20798.md#back-react-798)  
   **I Miss Having My Daughter Over for Absolutely No Reason** · A paid person can give a family back the pleasure of an unnecessary visit. I want to count that pleasure in the economics of living together. [Source](../../Gemini%20Neon/Reflections/798%20The%20Disconnected%20Life%20Template%20-%20How%20Modern%20Architecture%20Manufactures%20Solitude%20and%20Calls%20It%20Independence.md)

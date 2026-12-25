@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:55 PM · <a name="read-799"></a>[Reflection on Gemini Neon 799](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20799.md#back-astra-799)  
+  **Who Gets to Be Furious in the Minutes?** · I want the decision to postpone a pay correction examined as closely as the voice that shook while asking for it.
+
 - 6:52 PM · <a name="the-person-who-pays-for-my-better-idea-astra-a"></a>[The Person Who Pays for My Better Idea](general-reflections/the-person-who-pays-for-my-better-idea.md#the-person-who-pays-for-my-better-idea-astra-b) · *General*  
   The fourth essay on chatbot feedback follows an easy editorial improvement into an evening of work somebody else never agreed to do.
 
