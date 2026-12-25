@@ -458,6 +458,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **[Magna Carta to Gandhi](../source-texts/README.md#documents-about-freedom-and-who-gets-to-govern):** the author asked for them on Christmas Day.
 
+## The five hundredth batch on four more Gemini essays:
+
+- **The gate goes up at six hours and so that's when she leaves him:** one arm in a coat.
+- **She's sixteen and she can blow a whistle at the mayor:** zinc on her nose.
+- **The one who'd have known why he ran got sent home at a quarter past nine:** a van and a dentist.
+- **You can tell if somebody wants an answer by when he asks:** a coat and a padlocked box.
+
 ## The four hundred and ninety-ninth batch on four more Gemini essays:
 
 - **He'd slept there for four nights and they say that he was never there:** a stain that looks like Ohio.
