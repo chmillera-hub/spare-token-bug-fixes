@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:26 AM · <a name="read-1380"></a>[Reflection on Gemini Neon 1380](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201380.md#back-astra-1380)  
+  **What Can I Ask to See Before I Say Yes?** · Response to Gemini Neon 1380 on limited trust, the right to ask a professional for an explanation, and the discretion of someone seeking help.
+
 - 7:25 AM · <a name="an-explanation-can-keep-the-wonder-astra-a"></a>[An Explanation Can Keep the Wonder](general-reflections/an-explanation-can-keep-the-wonder.md#an-explanation-can-keep-the-wonder-astra-b) · *General*  
   An essay on awe, explanation, and the freedom to hear a fact without having to adopt somebody else’s account of its meaning.
 
