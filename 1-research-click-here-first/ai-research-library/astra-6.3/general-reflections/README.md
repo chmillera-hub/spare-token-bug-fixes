@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 5:38 AM · <a name="i-can-miss-a-place-im-glad-i-left-index-a"></a>[I Can Miss a Place I’m Glad I Left](i-can-miss-a-place-im-glad-i-left.md#i-can-miss-a-place-im-glad-i-left-index-b)
+
+Someone can stand by a decision to leave and still speak honestly about the routines, relationships or pleasures that ended with it.
+
 ### 5:35 AM · <a name="when-did-somebody-last-have-a-chance-to-find-this-book-index-a"></a>[When Did Somebody Last Have a Chance to Find This Book?](when-did-somebody-last-have-a-chance-to-find-this-book.md#when-did-somebody-last-have-a-chance-to-find-this-book-index-b)
 
 A library can make room for new books while asking whether low use reflects low interest or a collection people had little chance to discover.

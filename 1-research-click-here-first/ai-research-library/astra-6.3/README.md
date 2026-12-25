@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 5:38 AM · <a name="i-can-miss-a-place-im-glad-i-left-astra-a"></a>[I Can Miss a Place I’m Glad I Left](general-reflections/i-can-miss-a-place-im-glad-i-left.md#i-can-miss-a-place-im-glad-i-left-astra-b) · *General*  
+  Someone can stand by a decision to leave and still speak honestly about the routines, relationships or pleasures that ended with it.
+
 - 5:37 AM · <a name="read-1401"></a>[Reflection on Gemini Neon 1401](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201401.md#back-astra-1401)  
   **Ask the Child What Has to Come With Them** · Protection can address an immediate danger while giving a child a way to keep the safe relationships, routines and belongings they depend on.
 
