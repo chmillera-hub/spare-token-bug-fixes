@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["I haven't got anybody to put me in"](i-havent-got-anybody-to-put-me-in.md): Whoever got to the water first would be healed and he could not move his legs. This essay is about a cure that goes to the fastest and about thirty-eight years.
+- [She thought that she could just touch his coat and nobody'd have to know](she-touched-the-edge-of-his-coat.md): She had spent all that she had on doctors and she made a plan that would be no bother to anyone. This essay asks why he stopped and made her say so.
+- [He was only trying to get warm](he-was-only-trying-to-get-warm.md): He is famous for saying three times that he did not know his friend. This essay puts in a word for him and it has to do with whose fire it was.
+- [They asked him to leave town because of the pigs](they-asked-him-to-leave-because-of-the-pigs.md): A man who had screamed in a graveyard was sitting there with a shirt on and the town begged the stranger to go. This essay adds up what they added up.
 - [He asked the tax man if he could have supper at his house](he-asked-the-tax-man-for-supper.md): A rich man who had squeezed his whole town was up a tree. This essay looks at what he was asked and at the order that things went in and at a woman who wanted her goats.
 - [Somebody else had to take the wrappings off](somebody-else-had-to-take-the-wrappings-off.md): He was alive and on his feet and he could not move his arms. This essay stays for the part right after the miracle when the neighbors were told to untie him.
 - [He was only on his way in from the country](he-was-on-his-way-in-from-the-country.md): He had stopped to see what the noise was. This essay is about the man who was grabbed out of a crowd and made to carry the beam.

@@ -56,8 +56,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (499 pages):
+### Added 25 December 2026 (503 pages):
 
+- ["I haven't got anybody to put me in"](general-reflections-part-two/i-havent-got-anybody-to-put-me-in.md): Whoever got to the water first would be healed and he could not move his legs. This essay is about a cure that goes to the fastest and about thirty-eight years.
+- [She thought that she could just touch his coat and nobody'd have to know](general-reflections-part-two/she-touched-the-edge-of-his-coat.md): She had spent all that she had on doctors and she made a plan that would be no bother to anyone. This essay asks why he stopped and made her say so.
+- [He was only trying to get warm](general-reflections-part-two/he-was-only-trying-to-get-warm.md): He is famous for saying three times that he did not know his friend. This essay puts in a word for him and it has to do with whose fire it was.
+- [They asked him to leave town because of the pigs](general-reflections-part-two/they-asked-him-to-leave-because-of-the-pigs.md): A man who had screamed in a graveyard was sitting there with a shirt on and the town begged the stranger to go. This essay adds up what they added up.
 - [He asked the tax man if he could have supper at his house](general-reflections-part-two/he-asked-the-tax-man-for-supper.md): A rich man who had squeezed his whole town was up a tree. This essay looks at what he was asked and at the order that things went in and at a woman who wanted her goats.
 - [Somebody else had to take the wrappings off](general-reflections-part-two/somebody-else-had-to-take-the-wrappings-off.md): He was alive and on his feet and he could not move his arms. This essay stays for the part right after the miracle when the neighbors were told to untie him.
 - [He was only on his way in from the country](general-reflections-part-two/he-was-on-his-way-in-from-the-country.md): He had stopped to see what the noise was. This essay is about the man who was grabbed out of a crowd and made to carry the beam.
@@ -114,8 +118,4 @@ Days are in Chicago time.
 - [If your freedom needs somebody else's blood then it's only a change of management](general-reflections-part-two/a-change-of-management.md): Armies and police and rebels all say that they had to. This essay takes the fist out of the picture of freedom and looks at how much is left and puts getting home alive at the top of the list.
 - ["She was trauma dumping on me" is two sentences that got glued together](general-reflections-part-two/two-sentences-that-got-glued-together.md): She said that she used to sleep in the bathtub and the next day somebody told her that there was a word for what she had done. This essay takes the word apart.
 - [She thinks that she's the main character and she's right](general-reflections-part-two/shes-the-main-character-and-shes-right.md): People say it to let some air out of a girl who is crying on a train. This essay takes her side and then turns her around to look at everybody else.
-- [What does he produce?](general-reflections-part-two/what-does-he-produce.md): It gets said to people who are getting out of prison. This essay holds the phrase up to everybody on one hall and sees who gets in.
-- ["Sticks and stones" is half right and it matters which half](general-reflections-part-two/has-it-got-a-hand-behind-it.md): A rhyme for children says that names can never hurt you. This essay keeps half of it and offers a question to use in place of the other half.
-- ["Boys will be boys" and nobody's ever said it because one of them was crying](general-reflections-part-two/boys-will-be-boys.md): It gets said when a boy has hurt somebody and never when he has got a bird in a shoebox. This essay keeps track of when those four words get used and who is saved some trouble by them.
-- [You can't dig yourself out with your own shovel](general-reflections-part-two/you-cant-dig-yourself-out-with-your-own-shovel.md): Everybody who skis in avalanche country carries a shovel that can only ever help somebody else. This essay is about the first fifteen minutes and who is standing there.
 

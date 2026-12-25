@@ -524,6 +524,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was only on his way in from the country:** a mark on his neck.
 - **He asked for a bowl of water:** the cleanest building you ever saw.
 
+## Four more old stories looked at from the side:
+
+- **"I haven't got anybody to put me in":** a race for the sickest people in the country.
+- **She thought that she could just touch his coat and nobody'd have to know:** a quarter of an hour in the road.
+- **He was only trying to get warm:** the ones who were under a blanket.
+- **They asked him to leave town because of the pigs:** good morning.
+
 ## The five hundred and sixth batch on five more Gemini essays:
 
 - **He says "mine" when he isn't sure that it is:** the truck with three wheels.
