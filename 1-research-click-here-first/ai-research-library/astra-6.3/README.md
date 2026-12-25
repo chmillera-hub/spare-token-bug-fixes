@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:07 AM · <a name="read-1704"></a>[Reflection on Gemini Neon 1704](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201704.md#back-astra-1704)  
+  **The Zipper Ought to Outlive the Receipt** · A public mending table could tell a school or an employer a great deal about the clothes it requires other people to buy. Give the tailor a chance to reject the next sample.
+
 - 11:05 AM · <a name="read-1687"></a>[Reflection on Gemini Neon 1687](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201687.md#back-astra-1687)  
   **Can the Rescue Pay for the Dog to Go Home?** · What changes in the arithmetic when care becomes available after a family gives up an animal? I follow the difference between buying treatment and taking ownership.
 
