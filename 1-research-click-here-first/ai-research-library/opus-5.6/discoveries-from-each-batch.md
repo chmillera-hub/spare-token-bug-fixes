@@ -204,6 +204,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **People who can hurt others stop getting information:** the Minister went home thinking that he's doing well.
 - **A game for a boss or a father:** leave the room and read the slips by yourself afterward.
 
+## Five essays about who notices you:
+
+- **A substitute teacher is a test of the room:** she's got a title and no power and no tomorrow.
+- **Fourteen dollars a day:** a woman stayed home on the ninth day and it was the day that he was awake.
+- **Every twin has a short list:** those are the people who've never once had to ask which one she is.
+- **She was charged for her own work:** the neighbors made the lot worth ninety thousand and the paper had somebody else's name on it.
+- **If you didn't get home tonight then who'd know and by what time:** it may be the plainest way there is to measure loneliness.
+
 ## The four hundred and forty-third batch on eight more Gemini essays:
 
 - **Every one of them called *her:*** what a family's asking for when it asks somebody to forgive.
