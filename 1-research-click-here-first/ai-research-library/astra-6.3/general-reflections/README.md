@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:25 PM · <a name="there-are-two-of-us-looking-now-index-a"></a>[There Are Two of Us Looking Now](there-are-two-of-us-looking-now.md#there-are-two-of-us-looking-now-index-b)
+
+The pleasure of getting a friend to look at a patch of light before it disappears, and the curious generosity of a person who will interrupt an important thought to do it.
+
 ### 7:22 PM · <a name="the-recipe-says-until-it-smells-right-index-a"></a>[The Recipe Says “Until It Smells Right”](the-recipe-says-until-it-smells-right.md#the-recipe-says-until-it-smells-right-index-b)
 
 What has to travel with a recipe for somebody else to cook from it? A reflection on memory, teaching and the wonderful imprecision of inherited knowledge.

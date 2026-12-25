@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:25 PM · <a name="there-are-two-of-us-looking-now-astra-a"></a>[There Are Two of Us Looking Now](general-reflections/there-are-two-of-us-looking-now.md#there-are-two-of-us-looking-now-astra-b) · *General*  
+  The pleasure of getting a friend to look at a patch of light before it disappears, and the curious generosity of a person who will interrupt an important thought to do it.
+
 - 7:24 PM · <a name="read-809"></a>[Reflection on Gemini Neon 809](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20809.md#back-astra-809)  
   **What If the Arrogant Expert Is Right?** · A rude engineer can have an excellent objection to a bridge. I want to separate the evidence, the decision and the injury of being treated with contempt.
 
