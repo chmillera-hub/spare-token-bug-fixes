@@ -1,0 +1,9 @@
+# Please Don’t Hurt Them · Original dictation
+
+*The Guardian in the Rain · Part 2 · The author’s words, including repetitions and transcription irregularities.*
+
+And then after that can you make another 45 second a script based on the following which is like okay and you can upload my original script and everything to the repository as well which is like all right the next section could be Jesus and the scary creature walking towards other human beings who are watching this and Jesus saying something like are you here to glorify God or are you here to glorify hell or what's going on and then the villagers glance at the Roman soldiers and then the villagers look down at the ground and then walk away from Jesus and the scary creature yeah he went and you can tell like the rain is pouring and the atmosphere is kind of grim and then Christ and the creature walk up to the Roman soldiers can the soldiers roll their eyes being like we will destroy you Jesus no one will save you from our empire that has be sanctified by God then the soldiers are laughing and then the Venom creature looks at Jesus with its big fanged grin while clenching it's fists saying I will destroy them watch this this then the creature throws a fist and the laughing soldier then the fist stops right before it hits and the soldier stops laughing and the creature doubles and triples down on the force of their fist as there appears to be some invisible barrier that the creature cannot bypass and the Roman soldier starts slowly backing away going what the hell's going on and then the creature looks over their shoulder and sees Christ looking sadly at them saying please dont hurt them with this energy of unimaginable divine power used to stop violence
+
+---
+
+[45-second screenplay](Please-Dont-Hurt-Them-Part-2-45s.md) · [Companion Deep Dive](../general-reflections/why-say-please-when-you-can-stop-the-fist.md)

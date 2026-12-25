@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 12:41 PM · <a name="why-say-please-when-you-can-stop-the-fist-astra-a"></a>[Why Say Please When You Can Stop the Fist?](general-reflections/why-say-please-when-you-can-stop-the-fist.md#why-say-please-when-you-can-stop-the-fist-astra-b) · *General*  
+  The guardian’s fist has already stopped an inch from a soldier’s face. What could Jesus possibly still need to ask him for? · [Part 2 screenplay](story-ideas/Please-Dont-Hurt-Them-Part-2-45s.md) · [Original dictation](story-ideas/Please-Dont-Hurt-Them-Part-2-Original.md)
+
 - 12:27 PM · <a name="praying-for-overtime-since-i-was-nine-astra-a"></a>[Praying for Overtime Since I Was Nine](general-reflections/praying-for-overtime-since-i-was-nine.md#praying-for-overtime-since-i-was-nine-astra-b) · *General*  
   Packers vs. Bears at Christmas · 1 of 2 · A Packers fan begs God to let Chicago tie the game. Her father almost gets through an explanation of which day they play before he realizes what she’s been asking for. · [45-second script](story-ideas/Since-I-Was-Nine-45s.md)
 
