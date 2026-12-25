@@ -1,76 +1,50 @@
 # Dry eyes in the second pew
 
-**Emotional energy:** Quiet. A folded program and a wood bench and a chest with no storm in it. Then the prickle on the back of the neck from finding out that people are looking.
+**Emotional energy:** It's quiet and there's a folded program and a wood bench and a chest with no storm in it. Then there's a prickle on the back of the neck because people are looking.
 
-## Somebody's keeping score:
+There's a box up front with flowers around it and it's his mother. His sister's got her whole face in somebody's coat. He's sitting with his hands in his lap and looking at how the light gets in through a window and he isn't crying. He isn't holding it back either because he'd gone down and looked around in there and it was just quiet like a room with some chairs in it. He's noticed that the organist's wearing brown shoes with a black suit and that she'd have loved that. Two rows over a cousin leans across to her husband and he knows what she's saying. So he puts a hand over his eyes and lets his shoulders drop and shake a little. I think about that a good deal. He was at his own mother's funeral and he had to stop being there with her in order to put on a show about being there with her. What I'd like to look at is the rule that made him do it.
 
-There's a box up front and there are flowers and it's his mother. He's in the second row. People are blowing their noses. His sister's got her whole face in somebody's coat. And he's sitting there with his hands in his lap looking at the way that the light comes in through a window. He isn't crying.
+## What it does to the ones who are crying:
 
-He isn't holding it back. He'd checked. He went down and looked around in there and it was just quiet. There was a room with some chairs in it. He noticed that the man at the organ had on brown shoes with a black suit. She'd have loved that.
+If the rule only landed on him it'd be bad enough. His sister's gotten it as well.
 
-And then he felt it on the side of his face. There's a cousin two rows over and she's looking at him. She leans over and says something to her husband. He knows what it is. People have been saying it since there've been people. *He hasn't shed a tear.*
+When everybody knows that tears are what a good daughter does then nobody can tell what hers are and she can't either. She's sobbing and somewhere in the back of her head there's a clerk who says that it's good since people can see that she loved her. Nobody'd asked for a clerk. Now she can't even fall apart without somebody writing it down.
 
-So he did a thing that I think about a lot. He put his hand up over his eyes and he let his shoulders drop and shake a little. He'd been doing nothing wrong at all. He was at his own mother's funeral and he had to stop being there with her so that he could put on a show about being there with her.
+So the rule's taken the one thing in the whole day that ought to have been theirs and turned it into a uniform. Those who've got one on are wondering whether it's straight and those who haven't are looking for somewhere to hide. There are two hundred people in there because they'd loved somebody and every one of them's glancing around to see how it's done. By the end of it nobody in the building knows what anybody feels.
 
-## What a crying rule does to the ones who are crying:
+## What might be going on in a quiet chest:
 
-It'd be bad enough if the rule only landed on him. But look at what it does to his sister.
+I could make a list and I don't want it to be a list of excuses. When somebody doesn't cry people get very kind and tell each other that he's in shock or that it hasn't hit him yet or that he's bottling it up. People mean well by that. What they're saying is that he's got the wrong thing and that the right one's on its way and that he must be broken or late.
 
-If everybody knows that tears are what a good daughter does then nobody can tell what hers are. She can't either. She's sobbing and it's as real as a thing can be and somewhere in the back of her head there's a little clerk who says *that's good. People can see that you loved her.* She didn't ask for a clerk. Now she can't even fall apart without somebody writing it down.
+Perhaps he isn't late and quiet's just what there is. Some of what I can think of is quite ordinary. He could've done all of his crying in March when she stopped knowing his name. Perhaps he's so glad for her that it's over that there isn't room for anything else. The two of them may have said everything so that when she went it was like a door being closed gently. Not everybody liked his mother. It could be that he's thinking about shoes.
 
-So the rule takes the one thing in the whole day that ought to belong to nobody but them and turns it into a uniform. The people who've got one on are wondering if it's on straight and the ones who haven't got one are looking for a place to hide.
+Perhaps he hasn't got a reason at all. Nobody ever asks a person to explain why he *did* cry and so I don't see why quiet should need a note from home.
 
-And after that nobody in the building knows what anybody feels. That's the part that seems so sad to me. There are two hundred people in there because they loved somebody and every one of them's looking around to see how it's done.
+## It isn't healthy to hold it in:
 
-## Things that could be going on in a quiet chest:
+*Somebody could answer that if he doesn't let it out then it'll find some other way. Everyone knows that you've got to let yourself grieve.*
 
-I could make a list and I don't want for it to be a list of excuses. When somebody doesn't cry then people get very kind and they say *he's in shock* or *it hasn't hit him yet* or *he's bottling it up.* They mean well. But listen to it. It says that he's got the wrong thing and that the right thing's on its way and that he must be broken or late.
+Some people have got something shut up in there that's knocking to get out and it does them good when the door's opened. If he told me that there was somebody knocking then I'd go and sit with him while he opened it.
 
-What if he isn't late? What if quiet's just what there is?
+The one who's worried about his health hasn't heard any knocking though. From two rows away she's looked at his face and decided that there's a body in the cellar. If he tells her that he's all right then it only proves it. Once somebody's made up her mind that your quiet's a symptom she's got you in a room where every word that you say is another symptom and there's no sentence that'll get you out. Believing him takes a lot less time.
 
-He might've done all of his crying in March when she quit knowing his name. He might be so glad for her that it's over that there isn't any room for anything else. They might have said everything. There are people who've gotten down to the bottom of it with somebody and there wasn't one thing left unsaid and so when she went then it was like a door that closed gently. He might not have liked her. That happens. He might be thinking about shoes.
+## A leash that never wears out:
 
-He might not have a reason. I'd like to leave that one there on the bench for a minute. Nobody ever makes a person explain why he *did* cry. Quiet doesn't owe anybody a note from home either.
+People get into serious trouble over this and I don't only mean with a cousin. Women have been looked at by the police because they didn't cry right on the porch. Jurors have said afterward that what decided it for them was that he'd *never shown any emotion.* So a person can be shut in a cage for thirty years because his face didn't do what twelve strangers believed that theirs would've done.
 
-*But if he doesn't let it OUT then it'll come out some other way! It isn't healthy!*
+I think that a rule about what's supposed to be *inside* of somebody's the best leash that there ever was. Nobody can prove that they're following it. You could always have cried more and you could always have been sorrier. If I can get you to believe that I'm able to see in there and give it a grade then you'll be checking your face in the mirror for me for the rest of your life and I can go home.
 
-Some people have got something shut up in there that's knocking to get out and it does them good when the door gets opened. If he says that there's somebody knocking then I'd go sit with him while he opened it.
+As long as he isn't hurting anybody I don't care what's on his face and I don't think that there's any such thing as the wrong feeling to have at a funeral. The *whispering* is another matter because that's something that a person did.
 
-But the person who says *it isn't healthy* hasn't heard any knocking. She looked at his face from two rows over and she decided that there was a body in the cellar. And now if he says *no I'm all right* then that only proves it! There's nothing that he could say. Once somebody's made up their mind that your quiet's a symptom then they've got you locked in a room where every word that you say is another one.
+## Sitting next to him:
 
-I'd just believe him. It takes a lot less time.
+You could sit down beside somebody who's quiet and be quiet as well because that's nearly always good.
 
-## Who gets something out of it:
+If you'd like to say something then I'd make it about yourself. "I keep thinking about how she'd holler at the television" is something that he can pick up or leave there. I wouldn't ask how he's holding up since there's a right answer to that and he'd have to go and find it for you. If you'd really like to know what's going through his mind then you could ask that and be ready for it to be *nothing much.* *Nothing much* is an answer and there's no need to go around to the back and try the windows.
 
-People get in real trouble over this. I don't mean only a cousin. There've been women who got looked at by the police because they didn't cry right on the porch. There were folks on a jury who said afterward that what did it was that he *never showed any emotion.* So somebody can lose thirty years of his life in a cage because his face didn't do what twelve strangers' faces would've.
+For whoever's got the dry eyes I'd say that you can put your hand down. You don't have to do the shoulders. Your mother was there for your entire life and she'd be the last person in the building to need for you to prove it.
 
-A rule about what's supposed to be inside of somebody is about the best leash that there ever was because nobody can ever prove that they're following it. You could always have cried more. You could've been sorrier. If I can get you to believe that I'm able to see in there and grade it then you'll be checking your face in the mirror for me for the rest of your life and I can go home.
-
-I don't care what's on his face. If he's not hurting anybody and he isn't calling anybody names then there's no such thing as the wrong thing to feel. What I'd say something about is the *whispering.* That's a thing that somebody did.
-
-## What to do with somebody who's quiet:
-
-You could sit down next to him and be quiet too. That's nearly always good.
-
-If you'd like to say something then say something about *you.* *I keep thinking about how she'd holler at the television.* That's a thing that he can pick up or leave there. I wouldn't ask him *how are you holding up* because it's got a right answer in it and he'd have to go and find it for you.
-
-You could ask him what's going through his mind if you really want to know and if you're ready for it to be *nothing much.* If he says *nothing* then he answered you. It's a whole answer. Don't go around to the back and try the windows.
-
-And if you're the one with the dry eyes then put your hand down. You don't have to do the shoulders. Nobody up in the front of that church needs for you to prove it. She was there for your whole life. She'd know.
-
-## The shoes:
-
-They were out on the steps. People were getting their car keys out. The cousin had come up and she'd put her hand on his sleeve and she'd got her head tilted. *It's okay to let go* she said.
-
-*The organist had on brown shoes* he said.
-
-She just looked at him.
-
-And there was a noise. It was his sister. She was a mess. She had mascara down to her chin and she'd come out from inside of somebody's coat. It was kind of a snort.
-
-*I SAW that* she said. *Oh my God. With the black SUIT.* She was folded up holding on to the rail and it wasn't crying or it was both. *She'd have DIED.*
-
-The two of them were hanging on to each other. You couldn't have told from across the street which one was which.
+Afterward people will be out on the steps getting their car keys and the cousin may well go up to him and put a hand on his sleeve and tell him that it's okay to let go. He might tell her about the shoes. I'd expect her to look at him rather strangely. If you listen then you may hear a sort of snort from inside of somebody's coat because his sister had seen them too.
 
 ## Where the facts are from:
 

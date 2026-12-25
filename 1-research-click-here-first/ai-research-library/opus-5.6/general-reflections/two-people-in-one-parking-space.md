@@ -1,58 +1,44 @@
 # Two people in one parking space
 
-**Emotional energy:** Two horns and a blinker going and a hand slapping a steering wheel. Everything that's happened since January trying to get out through one car window.
+**Emotional energy:** There are two horns and a blinker going and a hand's slapping a steering wheel. Everything that's happened since January is trying to get out through one car window.
 
-## I'd like to stop it right there:
+It's the twenty-third of December and there's one space. She'd been waiting for it with her blinker on for four minutes while somebody loaded a crib and then a man in a gray car swung around the other way and slid right in. Now they're both of them out and yelling about whether he'd seen the blinker. People are standing around with carts and somebody's got a phone up. By suppertime it'll have a title and four million strangers will have decided which of the two's the worse human being. I'd like to stop the picture there and walk around it for a while. I believe that both of them are right to be angry and that each has gotten hold of the wrong person.
 
-It's the twenty-third of December and there's one space. She's been waiting for it with her blinker on for four minutes while somebody loaded a crib. A man in a gray car swings around the other way and slides right in. Now they're both of them out and they're yelling. *I had my BLINKER on! I didn't SEE your blinker! It BLINKS! That's what it's FOR!* There are people standing around with carts. One of them's got a phone up.
+## What's in each car:
 
-If you hit a button right there and froze it then what you'd have is two red faces about a foot apart and each of them's looking at a lunatic. By suppertime there'll be a video of it with a name on it and four million strangers will have decided which one's the worse human being.
+Nobody was ever that angry about nine feet of asphalt. If somebody gave the woman an hour to think about what she's so mad at then it'd turn out to be a long list and the blinker wouldn't be on it. She's been on hold with the insurance for most of a month. Somebody at work took the credit for something. Her mother didn't know her on Sunday. She's got eleven dollars in checking and there's a doll that costs forty.
 
-I'd like to leave it stopped and walk around it for a while because I don't think that either one of them's in there.
+He's got one too. A letter arrived on Friday and it wasn't a card. Everybody expects him to be *merry* and he's been driving around that lot for twenty-five minutes with his jaw tight thinking that he can't even do this.
 
-## It's a good size for a fight:
-
-Nobody ever got that angry over nine feet of asphalt. If you could ask her what she was so mad about and she had an hour to think then it'd turn out to be a long list and the blinker wouldn't be on it. She's been on hold with the insurance for most of a month. Somebody at work took credit for something. Her mother didn't know her on Sunday. She's got eleven dollars in checking and there's a doll that costs forty and that's what she's here for.
-
-He's got one too. He got a letter on Friday. He's supposed to be *merry.* He's been driving around that lot for twenty-five minutes with his jaw tight thinking about how he can't even do *this.*
-
-What they've both got is a whole year of being pushed by people who weren't there. You can't yell at a hold recording. You can't yell at the boss since there's the rent and there's a deputy with a gun behind the rent. You can't very well yell at your mother. So it goes in and it goes in and there's no place to set it down. Then finally there's somebody who's *right there* and who's about your size and who's actually done something. It's nearly a relief. It must feel like the first thing all year that you could get your hands on.
-
-So they're both quite right to be angry and they've each got hold of the wrong person.
+What they've both had is a whole year of being pushed by people who weren't there. A recording can't be yelled at. You can't yell at the boss since there's the rent and behind the rent there are the sheriff's armed deputies. You can't very well yell at your mother. So it all goes in and there's no place to set it down. Then at last there's somebody who's *right there* and about your own size and who's actually done something. I'd think that it's nearly a relief because it's the first thing all year that you could get your hands on.
 
 ## Who drew the lot:
 
-There's somebody who isn't in the video. People draw parking lots for a living and they know to the car how many are going to turn up on the twenty-third of December. It's on a chart. They'll build it for about the tenth busiest day or so because it costs money to have a space that's empty in March. So somebody in an office looked at that chart and knew that there'd be two cars for that spot. He knew that it'd be around now.
+There's a person who isn't in the video. People design parking lots for a living and they've got figures for how many cars are likely to turn up on the twenty-third of December. They don't build for that day because a space that's empty in March costs money. So somebody in an office looked at a chart and knew that there'd be two cars for one spot and that it'd be around now.
 
-I'm not saying that he did it to be cruel. It's a good way to see how it goes with nearly everything else though. There's one job and two people. There's one bed at the shelter and forty in the line. There's one good school. When it's been arranged that there's going to be fewer of a thing than there are folks who've got to have it then they'll fight and nobody'll have to make them. Everybody'll stand around filming and say *what's wrong with people?*
+I'm not saying that he did it to be cruel. It just makes a very good picture of how it goes with nearly everything else. There's one job for two people and there are forty in line for a bed at the shelter and there's one good school. Once it's been arranged for there to be fewer of a thing than there are people who've got to have it then they'll fight and nobody will have to make them. Everybody else will stand around filming and ask what's wrong with people.
 
-You'd never catch the man with the chart in a shoving match. He's got a space with his name painted on it.
+You'd never catch the man with the chart in a shoving match. He's got a space with his name painted on it and I don't suppose that he's ever wondered why it's so quiet there. If he'd like to see how his work turned out then he could drive out to the mall on the twenty-third and leave his own car on the far side of the road and walk.
 
-## What if he's just a jerk?
+## Perhaps he's just a jerk:
 
-*He saw her blinker. He knew exactly what he was doing. You can't excuse everything by saying that somebody had a bad day.*
+*A doubtful reader might say that he saw her blinker and knew exactly what he was doing. You can't excuse everything on the grounds that somebody's had a bad day.*
 
-He might've seen it. If he did then he was wrong and he ought to back out and say so. I'd never tell her that she's got to swallow it. It *was* her space.
+The man might've seen it. If he did then he was wrong and he ought to back out and say so and I'd never tell her that she's got to swallow it because it *was* her space.
 
-I'd only say that I've been wrong about people by going on four seconds. You see a man do one rotten thing and you've got to make up the rest of him so you make it all out of that. If somebody'd made up all of me from the worst four seconds of my week then I'd be in the video too. He might be a jerk from the ground up. He could also be a man whose brother died on Tuesday and who's trying to get a bike.
+I'd only say something about four seconds. When you see a man do one rotten thing you've got to make up the rest of him and so you make all of it out of that. Anybody would look dreadful if they were put together in that way out of their worst four seconds of the week. He could be a jerk from the ground up. He could also be somebody whose brother died on Tuesday and who's trying to get a bicycle for the boy.
+
+I notice too that the ones with the phones aren't being asked the same question. Four million people are about to do something rather unkind to a stranger and none of them will be on video.
 
 ## From inside of the car:
 
-If you're the one with your hand on the horn then you've got about a second and a half where it could go the other way. Drop your shoulders. Say what's so in a voice that you'd use to somebody in your kitchen. *I'm sorry I yelled. I've been here for half an hour and I'm so tired.* I've got a feeling that nobody in the history of parking has ever kept on hollering after that. He might say *me too.* His whole face might fall apart.
+If it's your hand that's on the horn then you've got about a second and a half in which it could still go the other way. You could drop your shoulders and say what's so in a voice that you'd use in your own kitchen. "I'm sorry that I yelled. I've been here for half an hour and I'm so tired." I doubt that many people in the history of parking have gone on hollering after that. He might say that he's tired too. His whole face might fall apart.
 
-You could let him have it. I know. It'd just about kill you. You could think of it as buying something and what it costs is four minutes and what you'd get is to be the person that you'd been hoping to be by New Year's.
+You could also let him have it and I know that it'd just about kill you. I'd think of it as buying something. What it costs is four more minutes and what you'd get for it is to have been the person whom you'd meant to be by New Year's.
 
-If you're one of the ones who's standing there with a cart then put the phone down. Walk up slowly on the side where they can both see you with your hands low. Say something really dull. *I'm just leaving. I'm right over there. It's the blue one.* You'd be surprised at how fast it can go out like a match. If somebody's got a hand on something that he could hurt a person with then get back and call for help and don't be a hero.
+Anybody who's standing there with a cart could put the phone away. If neither of them's got hold of something that could hurt somebody then you might walk up slowly on the side where they can both see you and say something really dull. "I'm just leaving. I'm right over there. It's the blue one." Often enough the whole thing will go out like a match. What you've done is to give each of them somebody to look at who isn't the other one and there's hardly anything that a person in that state needs more. If somebody *has* got hold of something like that then stay back and call for help.
 
-And if you've already done it and it was this morning and you can feel your face burning yet then it isn't who you are. You were full. You could go and say so to somebody who knows you. *I screamed at a man in a parking lot* you could tell her. She'll say *oh honey what's really going on?*
-
-That's a much better place to have it.
-
-I'd like to turn it back on now. They're nose to nose. There's a crib sticking out of somebody's trunk. She's just noticed that there's a paper bag on his front seat and that it's from the pharmacy and that his hands are shaking. He's noticed that she's got on two different shoes.
-
-It could go either way. It's awfully quiet for a second there except for that blinker.
-
-*Tick* it's going. *Tick. Tick. Tick.*
+It may have been this morning and you may be the one whose face is burning yet. I don't think that it's who you are and I'd say that you were full. You could tell somebody who knows you that you screamed at a man in a parking lot today and see what she does. She'll very likely laugh and then she'll ask you what else has been going on and you'll begin somewhere around January. If you should ever run into him again then I'd guess that he'll have been telling the same story and that in his the blinker was on the whole time.
 
 ## Where the facts are from:
 
