@@ -450,6 +450,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Quicksand can't pull you under and the tide can:** a plank and a date.
 - **"No offense" is what the hand says while the foot's going out:** a sign in a parking garage.
 
+## The four hundred and ninety-second batch on four more Gemini essays:
+
+- **He was out of network with eleven people holding on to him:** a coat that she never got back.
+- **You can see your own window from up there:** a dish towel and a line along Ninth Street.
+- **Somebody used to tape a diagram inside the back:** nine screws and a man in Ohio.
+- **The heat stayed on because he lived upstairs from it:** 2C and Tampa.
+
 ## The four hundred and ninety-first batch on four more Gemini essays:
 
 - **The only person who'd ever asked what she wanted to be was working on commission:** a stairwell and a copier.

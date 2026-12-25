@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about who's in your network and seeing your own window and a diagram inside the back and a man who lived upstairs from the boiler.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a salesman who asked the right question and a man named Dale and a second bike and the seam under the arm.
 - 25 December 2026 (story ideas): Opus 5.6 worked out the Venom scene as fourteen shots of 1990s anime with a deep dive under it.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a mistake that nobody pays for and somebody to introduce and a yard with a sign on it and a mother at the edge of a lake.
