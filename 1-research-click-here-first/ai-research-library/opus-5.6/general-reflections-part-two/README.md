@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [It isn't dangerous to wake a sleepwalker and it's no good shouting at him either](what-to-do-with-somebody-whos-asleep.md): Everybody knows that you must not wake a sleepwalker and it is not so. This essay asks what somebody does who is good at it because so many people are shouting at one another to wake up.
+- [Your knees think that the audience has brought rocks](your-knees-think-theyve-brought-rocks.md): Sixty people are looking at you and nobody is making a sound. This essay takes the side of the shaking knees and asks who never has any.
+- [A man who really can't see color asks somebody](a-man-who-really-cant-see-color-asks-somebody.md): One man in twelve cannot tell red from green and he gets along by asking. This essay sets him next to a man who says that he does not see color.
+- [Everybody's yelling at him where to swing and he's the only one with a blindfold on](whos-got-the-rope.md): A boy in a blindfold is being told where to swing by people who can see perfectly well. This essay watches a birthday party from over by the fence.
 - ["So tell me about yourself" and nobody's ever told anybody](nobodys-ever-told-anybody.md): It is about the best thing that one person can say to another and people dread it. This essay asks how "tell me about yourself" got to be a question that you answer by leaving yourself out.
 - [There's a woman hauling water in the first world](hauling-water-in-the-first-world.md): People say it when the wifi is down. This essay goes looking for the line around the first world and finds that it runs down the middle of streets.
 - ["Blood is thicker than water" is said to the person who's leaving the table](blood-is-thicker-than-water.md): It gets said to the person who has got her coat on. This essay finds a promise in there and a leash and says how to tell the two apart.

@@ -483,6 +483,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **"Blood is thicker than water" is said to the person who's leaving the table:** some ham and a woman named Dot.
 - **Look under the table and see who's really eating for free:** four eggs.
 
+## Four more on things that go on with your eyes shut:
+
+- **It isn't dangerous to wake a sleepwalker and it's no good shouting at him either:** a shoe in the toaster.
+- **Your knees think that the audience has brought rocks:** one face in the fourth row.
+- **A man who really can't see color asks somebody:** a chicken and fourteen apartments.
+- **Everybody's yelling at him where to swing and he's the only one with a blindfold on:** a donkey's ear.
+
 ## The five hundred and second batch on four more Gemini essays:
 
 - **"Do you know why I stopped you?" is a good question with a trap in it:** what pilots get to do.
