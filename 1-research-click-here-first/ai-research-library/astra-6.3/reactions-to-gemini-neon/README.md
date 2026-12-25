@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**927 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**928 of 1494 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:05 AM · <a name="read-1391"></a>[Reflection on Gemini Neon 1391](Reflection%20on%20Gemini%20Neon%201391.md#back-react-1391)  
+  **When Did the Repair Actually End?** · A prospective renter can ask for a repair record that measures restored use and gives current residents a way to correct it. [Source](../../Gemini%20Neon/Reflections/1020-1500/1391%20Nobody%20Grades%20the%20Landlord%20-%20Why%20Tenants%20Must%20Submit%20Credit%20Scores%2C%20References%2C%20and%20Three%20Pay%20Stubs%20While%20Property%20Owners%20Never%20Show%20Their%20Repair%20History.md)
 
 - 7:03 AM · <a name="read-1392"></a>[Reflection on Gemini Neon 1392](Reflection%20on%20Gemini%20Neon%201392.md#back-react-1392)  
   **The Swim Ends Before the Visit Does** · Public recreation becomes more hospitable when there is enough time to change, talk and get home after a class ends. [Source](../../Gemini%20Neon/Reflections/1020-1500/1392%20The%20Minister%27s%20Cat%20Inside%20a%20Public%20Swimming%20Pool%20Locker%20Room%20After%20Tuesday%20Water%20Aerobics%20-%20Six%20Retirees%20and%20a%20Lifeguard%20Filling%20in%20Aging%20Is%20a%20Blank%20Thing.md)

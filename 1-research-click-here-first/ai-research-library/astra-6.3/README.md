@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:05 AM · <a name="read-1391"></a>[Reflection on Gemini Neon 1391](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201391.md#back-astra-1391)  
+  **When Did the Repair Actually End?** · A prospective renter can ask for a repair record that measures restored use and gives current residents a way to correct it.
+
 - 7:04 AM · <a name="who-gets-to-keep-a-day-sacred-astra-a"></a>[Who Gets to Keep a Day Sacred?](general-reflections/who-gets-to-keep-a-day-sacred.md#who-gets-to-keep-a-day-sacred-astra-b) · *General*  
   A shared calendar can give people real time for observances without making a manager decide whose beliefs matter most.
 
