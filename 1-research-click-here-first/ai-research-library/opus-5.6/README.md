@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (454 pages):
+### Added 26 December 2026 (457 pages):
 
+- [It doesn't stand for anything and that's why they'd picked it](general-reflections-part-two/it-doesnt-stand-for-anything-and-thats-why-theyd-picked-it.md): SOS was picked because nobody could take it for anything else and a woman sent hers for six days in a code with nine other meanings. It has got how to choose a word on a dry day
+- [You can sit a three hundred pound man across from a six year old](general-reflections-part-two/you-can-sit-a-three-hundred-pound-man-across-from-a-six-year-old.md): Nobody has to lose weight for a seesaw to go level because the big one only has to scoot in and it works for a light bill too and the sums are here
+- [The one in front has got to say bump](general-reflections-part-two/the-one-in-front-has-got-to-say-bump.md): On a bicycle for two the one in back pedals and cannot see and so there is a rule that nobody may hit a pothole in silence and most people who are in charge have never heard of it
 - [They got there because somebody had said by when](general-reflections-part-two/they-got-there-because-somebody-had-said-by-when.md): There was a date for the moon and you could tell if it was done and nobody could say that it was not his department. Here is the same card with supper next to it and a way to do it for eleven blocks
 - [They've sold a seat that isn't there and so they've got to ask nicely](general-reflections-part-two/theyve-sold-a-seat-that-isnt-there-and-so-theyve-got-to-ask-nicely.md): A woman at a gate with three too many people pays whoever stays behind and a man upstairs with three too many people gets out a list
 - [Her mouth's moving and it's somebody else's voice](general-reflections-part-two/her-mouths-moving-and-its-somebody-elses-voice.md): A man told a girl with a form about his dog and by March it had turned into a sentence about structure and daily routine
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [Don't shine a light at somebody who's in the fog](general-reflections-part-two/dont-shine-a-light-at-somebody-whos-in-the-fog.md): There is a white tower on a rock and it has got a lamp and a horn. The essay is about how come they have got both
 - [A street will stand up over nothing for a good long while](general-reflections-part-two/a-street-will-stand-up-over-nothing-for-a-good-long-while.md): It was a perfectly nice street until Thursday at ten past six. The essay is about somebody that you have been thinking of
 - [It got as far as her and there wasn't anything to burn](general-reflections-part-two/it-got-as-far-as-her-and-there-wasnt-anything-to-burn.md): On the one side it is cinders and on the other there is somebody hanging out the washing. The essay is about where a fight stops
-- [Nobody's ever seen the same rainbow as you](general-reflections-part-two/nobodys-ever-seen-the-same-rainbow-as-you.md): Two sisters are out on a fire escape and they are both pointing. The essay is about how you could give somebody a thing that cannot be given
-- [When's the last time that anybody asked to see what's in your pocket?](general-reflections-part-two/whens-the-last-time-that-anybody-asked-to-see-whats-in-your-pocket.md): A boy is up on his toes in front of the rug with a rock behind his back. The essay is about when it was that they rolled up the rug
-- [There isn't a side of the card that says please do](general-reflections-part-two/there-isnt-a-side-of-the-card-that-says-please-do.md): The card on the doorknob is red on one side and green on the other and a man in 614 has been turning it over. The essay is about what you would put on a third one
 

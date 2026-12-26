@@ -2039,6 +2039,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've sold a seat that isn't there and so they've got to ask nicely:** the number goes up until it suits somebody.
 - **Her mouth's moving and it's somebody else's voice:** the thing that would help him was in the part that didn't fit.
 
+## SOS and a seesaw and a tandem:
+
+- **It doesn't stand for anything and that's why they'd picked it:** a word that you'd never say by accident.
+- **You can sit a three hundred pound man across from a six year old:** twenty-six cents on each dollar.
+- **The one in front has got to say bump:** what's going to happen and when and what you don't know and what they can do.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
