@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [God's reading the comments and he's been at it since supper](gods-reading-the-comments-and-hes-been-at-it-since-supper.md): There is a kitchen with one lamp on and somebody very old is going down four thousand comments with one finger. The page is about hearing a thing at both of its ends
+- [The last question on the application was who'd notice](the-last-question-on-the-application-was-whod-notice.md): He has filled in eighteen of them and his pen has stopped. The page is about a warehouse form that asks who would notice first if you did not show up for three days
+- [The museum of what people were too ashamed to ask for](the-museum-of-what-people-were-too-ashamed-to-ask-for.md): It is in an old bank and it is free and there is one glass case with a light on it. The page walks through two floors and then into the gift shop
+- [They pay her nineteen dollars an hour to wait for the cable man](they-pay-her-nineteen-dollars-an-hour-to-wait-for-the-cable-man.md): Lucille is sitting on a lawn chair in an apartment that is not hers. The page adds up what waiting is worth and makes out a bill
 - [Your policy covers one broken heart per calendar year](your-policy-covers-one-broken-heart-per-calendar-year.md): She bought it from a man at a folding table outside of the grocery store. The seven sections of an insurance policy and what the premium is and why it might really work
 - [There's a van in the driveway and it says SILENCES REPAIRED](theres-a-van-in-the-driveway-and-it-says-silences-repaired.md): It has been in the den since about 2009. The page follows a man with a lamp on his head who goes at a father and a son as if it were plumbing
 - [He'd like to report that he's lost 1994](hed-like-to-report-that-hes-lost-1994.md): There is a window in a basement corridor with a brass bell on it. A man in a raincoat fills in the form for a year that was sort of orange in the evenings

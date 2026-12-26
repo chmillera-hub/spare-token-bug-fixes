@@ -1477,6 +1477,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd like to report that he's lost 1994:** where did you last have it?
 - **The word sorry has walked off of the job:** I don't work with BUT.
 
+## An undershirt and a clipboard on a chain and a slice of bread and number 141:
+
+- **God's reading the comments and he's been at it since supper:** what size shoes are the kids.
+- **The last question on the application was who'd notice:** nobody yet.
+- **The museum of what people were too ashamed to ask for:** she'd had her hand on the phone.
+- **They pay her nineteen dollars an hour to wait for the cable man:** my mother's owed about a million dollars.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?

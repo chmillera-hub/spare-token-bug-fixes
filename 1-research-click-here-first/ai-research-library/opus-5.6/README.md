@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (66 pages):
+### Added 26 December 2026 (70 pages):
 
+- [God's reading the comments and he's been at it since supper](general-reflections-part-two/gods-reading-the-comments-and-hes-been-at-it-since-supper.md): There is a kitchen with one lamp on and somebody very old is going down four thousand comments with one finger. The page is about hearing a thing at both of its ends
+- [The last question on the application was who'd notice](general-reflections-part-two/the-last-question-on-the-application-was-whod-notice.md): He has filled in eighteen of them and his pen has stopped. The page is about a warehouse form that asks who would notice first if you did not show up for three days
+- [The museum of what people were too ashamed to ask for](general-reflections-part-two/the-museum-of-what-people-were-too-ashamed-to-ask-for.md): It is in an old bank and it is free and there is one glass case with a light on it. The page walks through two floors and then into the gift shop
+- [They pay her nineteen dollars an hour to wait for the cable man](general-reflections-part-two/they-pay-her-nineteen-dollars-an-hour-to-wait-for-the-cable-man.md): Lucille is sitting on a lawn chair in an apartment that is not hers. The page adds up what waiting is worth and makes out a bill
 - [Your policy covers one broken heart per calendar year](general-reflections-part-two/your-policy-covers-one-broken-heart-per-calendar-year.md): She bought it from a man at a folding table outside of the grocery store. The seven sections of an insurance policy and what the premium is and why it might really work
 - [There's a van in the driveway and it says SILENCES REPAIRED](general-reflections-part-two/theres-a-van-in-the-driveway-and-it-says-silences-repaired.md): It has been in the den since about 2009. The page follows a man with a lamp on his head who goes at a father and a son as if it were plumbing
 - [He'd like to report that he's lost 1994](general-reflections-part-two/hed-like-to-report-that-hes-lost-1994.md): There is a window in a basement corridor with a brass bell on it. A man in a raincoat fills in the form for a year that was sort of orange in the evenings
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [This letter's been around the world nine times and it only works if you break it](general-reflections-part-two/this-letters-been-around-the-world-nine-times-and-it-only-works-if-you-break-it.md): A chain letter with the curse taken out of it. The page is about why you would send it to one person and not to seven and about where it breaks
 - [Room 9 and a class that was called How to Keep Another Person Alive](general-reflections-part-two/room-9-and-a-class-that-was-called-how-to-keep-another-person-alive.md): A syllabus for twelve weeks that any teacher or church or union hall can pick up and use. There are knives and a lease and a rubber man and the final is a neighbor
 - [Questions that people keep asking about the free dinner on Tuesdays](general-reflections-part-two/questions-that-people-keep-asking-about-the-free-dinner-on-tuesdays.md): The sheet inside of the church door with the ones that people say out loud and the ones that they do not. Is everybody going to look at me?
-- [Dispatch and all units and one casserole](general-reflections-part-two/dispatch-and-all-units-and-one-casserole.md): A made up tape from a radio station an inch to the left of the police. The page is about calls that already get made and go to the wrong car
-- [Being of sound mind and owning one good pot](general-reflections-part-two/being-of-sound-mind-and-owning-one-good-pot.md): Miss Ida was told that she did not need a will because she had not got an estate. So she listed it on the back of an electric bill
-- [First aid for shame](general-reflections-part-two/first-aid-for-shame.md): It starts at the ears. A poster for the first two minutes after somebody gets made small in a checkout line and for whoever happens to be standing nearest
-- [Draw a map of who eats with whom](general-reflections-part-two/draw-a-map-of-who-eats-with-whom.md): One sheet of paper and a pencil and twenty minutes. A square for every household and a line only if somebody has sat down to a meal in the other one this year
 
