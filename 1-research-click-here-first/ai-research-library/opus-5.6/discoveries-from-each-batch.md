@@ -1346,6 +1346,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She couldn't get a doctor for eleven years and now she's got four of them every Tuesday:** I don't know her name.
 - **He clicked on the part that you're supposed to skip and he's reading it to the whole diner:** I only want some pie.
 
+## Some Latin and one shoe and a feather and a bell called Margaret:
+
+- **The prince didn't do his Latin and so they've sent for Tobias:** what's Tobias learning?
+- **He's gone off a six story building nineteen hundred times and nobody's asked him if it hurt:** that one looked like it hurt.
+- **He's sawn her in half and he's asked if there are any questions:** does it get lonesome in the front half?
+- **The bells and the call to prayer have gone off at the same time:** you were flat!
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
