@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There were two shovels and it took until dark](there-were-two-shovels-and-it-took-until-dark.md): A machine would have done it in eleven minutes and two old men said that they would do it. The page is about grief that gets into the arms
+- [Two angels are out in back on their break](two-angels-are-out-in-back-on-their-break.md): One has got a clipboard and one has got her shoe off. The page is about how often the thing that somebody prayed for is standing right next to him
+- ["Okay everybody sit down for a second"](okay-everybody-sit-down-for-a-second.md): There are pancakes on a Wednesday and that is how the oldest knew. The page is about how to tell children that the family has got to move and it has the words in it
+- [She does her shopping at six so that nobody'll have to see her](she-does-her-shopping-at-six-so-that-nobodyll-have-to-see-her.md): Everybody in town knows who she is because of what her son did on a Thursday. The page is about where a town puts what it feels
 - [There's a jar of hours on the counter at the laundromat](theres-a-jar-of-hours-on-the-counter-at-the-laundromat.md): A pickle jar is a third full of buttons and every button is an hour. The page is a plan for a street that has got more than it knows about
 - ["Hi yeah I'm almost home" she says to nobody](hi-yeah-im-almost-home-she-says-to-nobody.md): It is eleven at night and there are footsteps and the phone that she is laughing into is off. The page is about being waited for
 - [His window looks out on a swing set](his-window-looks-out-on-a-swing-set.md): Nineteen men have got their faces against a wall at a quarter past ten in the morning. The page is about two buildings that are two hundred feet apart

@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (872 pages):
+### Added 25 December 2026 (876 pages):
 
+- [There were two shovels and it took until dark](general-reflections-part-two/there-were-two-shovels-and-it-took-until-dark.md): A machine would have done it in eleven minutes and two old men said that they would do it. The page is about grief that gets into the arms
+- [Two angels are out in back on their break](general-reflections-part-two/two-angels-are-out-in-back-on-their-break.md): One has got a clipboard and one has got her shoe off. The page is about how often the thing that somebody prayed for is standing right next to him
+- ["Okay everybody sit down for a second"](general-reflections-part-two/okay-everybody-sit-down-for-a-second.md): There are pancakes on a Wednesday and that is how the oldest knew. The page is about how to tell children that the family has got to move and it has the words in it
+- [She does her shopping at six so that nobody'll have to see her](general-reflections-part-two/she-does-her-shopping-at-six-so-that-nobodyll-have-to-see-her.md): Everybody in town knows who she is because of what her son did on a Thursday. The page is about where a town puts what it feels
 - [There's a jar of hours on the counter at the laundromat](general-reflections-part-two/theres-a-jar-of-hours-on-the-counter-at-the-laundromat.md): A pickle jar is a third full of buttons and every button is an hour. The page is a plan for a street that has got more than it knows about
 - ["Hi yeah I'm almost home" she says to nobody](general-reflections-part-two/hi-yeah-im-almost-home-she-says-to-nobody.md): It is eleven at night and there are footsteps and the phone that she is laughing into is off. The page is about being waited for
 - [His window looks out on a swing set](general-reflections-part-two/his-window-looks-out-on-a-swing-set.md): Nineteen men have got their faces against a wall at a quarter past ten in the morning. The page is about two buildings that are two hundred feet apart
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [She's got bugs and she hasn't told a soul](general-reflections-part-two/shes-got-bugs-and-she-hasnt-told-a-soul.md): She is in the bathtub with a flashlight and all of her clothes are in bags in the hall. The page is about what a bug does to a person and her friends and it has a plan in it
 - [Shower fourteen is ready](general-reflections-part-two/shower-fourteen-is-ready.md): A trucker is on a plastic bench at ten to eleven with a ticket in his hand. The page is about the people who sleep in parking lots so that everybody else can have breakfast
 - [It's three nights and never four](general-reflections-part-two/its-three-nights-and-never-four.md): There is a calendar in the back of his chemistry notebook and every square has got a letter in it. The page is about a boy of sixteen who is no trouble at all and what five mothers could do
-- [It's pointing at where the wind is from](reactions-to-gemini-neon-part-two/its-pointing-at-where-the-wind-is-from.md): a commentary that answers Gemini Neon 1832 on a weather vane and a girl who threw her shoe. Your daughter has thrown her shoe at the wall and you are already working out what she will turn into. The page is about looking upwind.
-- [It's down on the city's list as VEGETATION](reactions-to-gemini-neon-part-two/its-down-on-the-citys-list-as-vegetation.md): a commentary that answers Gemini Neon 1833 on what one word lets a person do. There is a man in paper overalls with a tank on his back and a woman of seventy has got her hand up. The page is about how learning a name can stop a hand.
-- [The white part's where she was](reactions-to-gemini-neon-part-two/the-white-parts-where-she-was.md): a commentary that answers Gemini Neon 1834 on a sun print and somebody who is gone. There is a fern in the middle of all that blue and it is not there. The page is about looking at the edge.
-- [It's supposed to rain at four](reactions-to-gemini-neon-part-two/its-supposed-to-rain-at-four.md): a commentary that answers Gemini Neon 1835 on drawing something that will be washed off. She has been down there since breakfast and there is a cloud as big as a county behind the water tower. The page is about what people make when it cannot be kept.
 

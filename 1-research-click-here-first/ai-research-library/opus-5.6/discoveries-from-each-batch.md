@@ -1072,6 +1072,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **His window looks out on a swing set:** the whole of the third tier has been pulling for him since September.
 - **They've given him six months and he's bought a puppy:** he's hiring his replacement.
 
+## Somebody lying down in the wrong hole and a smoke alarm in 3C and a stick and a box of candles:
+
+- **There were two shovels and it took until dark:** you can't be sad very well while you're trying to get a rock out.
+- **Two angels are out in back on their break:** he's asking God for a sign. He's got a forklift.
+- **Okay everybody sit down for a second:** it wasn't the towel bar.
+- **She does her shopping at six so that nobody'll have to see her:** people think of kindness as if it was a pie.
+
 ## The five hundred and twenty-third batch on two more Gemini essays:
 
 - **There's one book that the same sum would tell you to burn:** it isn't *keep things.* It says *keep people alive.*
