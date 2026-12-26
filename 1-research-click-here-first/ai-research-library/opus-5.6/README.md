@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (922 pages):
+### Added 25 December 2026 (926 pages):
 
+- [Twenty people and ten dollars and it's your turn in March](general-reflections-part-two/twenty-people-and-ten-dollars-and-its-your-turn-in-march.md): Twenty people put in ten dollars on a Friday and one of them takes home the two hundred. The page shows how the can works and what to do if somebody does not pay and how to start one next Friday with eight
+- [They sent her home at nine at night with a bag that says PATIENT BELONGINGS](general-reflections-part-two/they-sent-her-home-at-nine-at-night-with-a-bag-that-says-patient-belongings.md): She is on her front walk and the house is fifty-four degrees. The page is about the most dangerous day of being sick and what a neighbor could do about it in forty minutes
+- [There are four families and one car and it's never been late](general-reflections-part-two/there-are-four-families-and-one-car-and-its-never-been-late.md): She hands him the key and it is still warm. The page has the calendar and the dull part and the seven steps for sharing one car
+- ["And who's taking you home today?"](general-reflections-part-two/and-whos-taking-you-home-today.md): The nurse has got her pen over the last line and it is the only one that is empty. The page is about the rule that says you have got to have somebody and about nine people with a sign-up sheet
 - [Round thirty-seven: somebody in a hood takes the empty chair](the-ministers-cat-game/round-thirty-seven-somebody-in-a-hood-takes-the-empty-chair.md): Round thirty-seven: they've gone around once and then Death sits down in the empty chair and asks if he can play. So they go around again and nearly everybody's word is a different one.
 - [The plan says to go and stay with a friend](general-reflections-part-two/the-plan-says-to-go-and-stay-with-a-friend.md): Every county has got a sheet about what to do in a flood. The page reads it one line at a time and asks at each line what a person would have had to have already
 - [Suppose that a town went at the speed of its slowest person](general-reflections-part-two/suppose-that-a-town-went-at-the-speed-of-its-slowest-person.md): She is eighty-four and she goes two feet in a second. The page works out what would happen to everybody else if the whole place was built so that she could keep up
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [They've given him six months and he's bought a puppy](general-reflections-part-two/theyve-given-him-six-months-and-hes-bought-a-puppy.md): There is a cardboard box crying on the kitchen floor and his wife still has her coat on. The page is about what he saw when he looked at seven in the morning
 - [There's one bed left and there's somebody behind him](general-reflections-part-two/theres-one-bed-left-and-theres-somebody-behind-him.md): It is four above zero and the man at the table is holding up one finger. The page is about a choice that somebody else made in September
 - [There's a bread crust under her pillow and three more in the shoe](general-reflections-part-two/theres-a-bread-crust-under-her-pillow-and-three-more-in-the-shoe.md): She is eight and she has been in that house for six weeks and she is waiting to be hit. The page is about what a girl knows about refrigerators and it has a basket in it
-- ["Okay" she says and neither one of them hangs up](general-reflections-part-two/okay-she-says-and-neither-one-of-them-hangs-up.md): There is not one thing left to say and somebody is breathing. The page is about the last nine minutes of a phone call
-- [There's one house on the street that's dark](general-reflections-part-two/theres-one-house-on-the-street-thats-dark.md): It is Christmas night and there is a gap like a tooth that has been pulled. The page is about nine windows and what people say about number 31
-- [There's one good suit and it's been to forty-one interviews](general-reflections-part-two/theres-one-good-suit-and-its-been-to-forty-one-interviews.md): It hangs in the basement of a union hall and there is a pocket sewn over the heart. The page is a plan for sharing what a person only needs for three hours
-- [They've got the keys and there's nothing in there but an echo](general-reflections-part-two/theyve-got-the-keys-and-theres-nothing-in-there-but-an-echo.md): She said hello to an empty apartment and it said it back. The page is a plan for eleven people and a pickup and a yellow bowl
 

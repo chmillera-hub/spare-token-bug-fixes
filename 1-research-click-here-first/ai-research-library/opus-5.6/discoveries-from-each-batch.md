@@ -1128,6 +1128,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He told it to me twice:** the widow asks him whether her husband was all right.
 - **What surprised me:** nobody's word got sadder. They'd all gotten closer.
 
+## Somebody goes ahead of somebody else and an old woman keeps on saying her birthday:
+
+- **Twenty people and ten dollars and it's your turn in March:** ten dollars isn't anything and two hundred's a *thing.*
+- **They sent her home at nine at night with a bag that says PATIENT BELONGINGS:** they'd count that as her heart. I'd count it as the slipper.
+- **There are four families and one car and it's never been late:** hand the key over in person.
+- **And who's taking you home today?** *I couldn't think of who to ask and I thought of you.*
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
