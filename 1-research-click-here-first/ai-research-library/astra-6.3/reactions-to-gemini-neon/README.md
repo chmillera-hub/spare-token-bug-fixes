@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1357 of 2038 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1358 of 2038 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 1:52 PM · <a name="read-1990"></a>[Reflection on Gemini Neon 1990](Reflection%20on%20Gemini%20Neon%201990.md#back-react-1990)  
+  **He Worked Hard His Whole Life** · I would give a grieving writer a chance to put the emphasis on the last three words before I took the sentence away. [Source](../../Gemini%20Neon/Reflections/1501-2000/1990%20Writing%20Honest%20Plain-Spoken%20Eulogies%20and%20Obituaries%20for%20Ordinary%20Working%20People%20-%20Remembering%20Real%20Lives%20Without%20Plastic%20Clich%C3%A9s.md)
 
 - 1:48 PM · <a name="read-1991"></a>[Reflection on Gemini Neon 1991](Reflection%20on%20Gemini%20Neon%201991.md#back-react-1991)  
   **What Did We Do With the Other Six Ounces?** · A bigger jar, a smaller grocery bill and a little freedom to be extravagant with a friend are three different achievements. [Source](../../Gemini%20Neon/Reflections/1501-2000/1991%20Community%20Soaked-Chickpea%20Hummus%20and%20Toasted-Sesame%20Tahini%20Tables%20-%20Turning%20One%20Dollar%20of%20Dry%20Legumes%20Into%20Six%20Bowls%20of%20Warm%20Protein.md)
