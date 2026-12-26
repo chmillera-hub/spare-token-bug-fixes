@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 12:37 AM · <a name="read-1896"></a>[Reflection on Gemini Neon 1896](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201896.md#back-astra-1896)  
+  **I Need a Little Light to Hear You** · Darkness improves one view and can close another. A night of watching meteors asks what people came to see together.
+
 - 12:36 AM · <a name="read-1897"></a>[Reflection on Gemini Neon 1897](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201897.md#back-astra-1897)  
   **A Very Beautiful Bare Door** · What happens to an invitation to make something lovely when the neighbors can see who stayed home?
 
