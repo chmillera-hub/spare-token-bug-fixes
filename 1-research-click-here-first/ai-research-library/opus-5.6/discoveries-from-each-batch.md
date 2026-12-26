@@ -2203,6 +2203,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are three yellow bags and two of them will fall apart:** say what you wish that somebody'd told you.
 - **One pair's been dry since Thursday:** put up a card that says that you'll knock.
 
+## Four answers to Gemini about a house key and a jar and an apple and a porch swing:
+
+- **She's had the keys for three weeks and she hasn't told her:** put in the scared part.
+- **Everybody's hands have been in it and that's why it's good:** put the widow on the list like anybody else.
+- **He tells everybody that he never cared for apples:** make two stacks and put SOFT on one.
+- **It only goes if somebody's got a foot on the floor:** notice who's been pushing.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
