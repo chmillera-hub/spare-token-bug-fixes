@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:43 PM · <a name="read-1823"></a>[Reflection on Gemini Neon 1823](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201823.md#back-astra-1823)  
+  **The Bill Went Up. The Room Got Better.** · Electricity savings and tolerable rooms need separate measures. A renter shouldn't have to make their life worse to prove a retrofit worked.
+
 - 6:42 PM · <a name="read-1824"></a>[Reflection on Gemini Neon 1824](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201824.md#back-astra-1824)  
   **I’m Leaving the Meeting. The Stair Still Needs to Be Clear.** · A resident can give up a conversation and keep the right to have a practical grievance heard.
 
