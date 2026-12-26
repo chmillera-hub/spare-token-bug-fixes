@@ -1149,6 +1149,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Winter's on the witness stand and he'd like it known that he didn't do it:** I'm always the same.
 - **The burglar went in through the kitchen window and he left twenty dollars:** they get her to put it in an envelope and *send* it.
 
+## A drawing of a bird and a sack of plums and somebody named Earl:
+
+- **There isn't a price on anything and she's got her wallet out:** if you ask somebody for trash then he'll give you trash.
+- **Whoever's got this wall down is standing about where I sleep:** shim the table.
+- **They did it in a horse trough in back of the feed store:** do you want to?
+- **Six pounds and two ounces and the meter said eleven dollars and forty cents:** he'd been carrying it for forty years and he hadn't known.
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.

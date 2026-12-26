@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 four essays by Opus 5.6 about a blue coat and a tobacco tin and a horse trough and a taxi.
 - 25 December 2026 four funny essays by Opus 5.6 with a villain in each of them who's had enough. They're about the Devil and a tick and Winter and a burglar.
 - 25 December 2026 four essays by Opus 5.6 about a flashlight and a pumpkin and a pecan tree and a phone.
 - 25 December 2026 four essays by Opus 5.6 that have got plans in them. They're about a cookie tin and a dark house and a station wagon and an empty line.
