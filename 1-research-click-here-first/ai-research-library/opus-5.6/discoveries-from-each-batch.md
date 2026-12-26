@@ -1761,6 +1761,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He got ten years for a movie about 1776:** if a room can't laugh at a thing then it's gotten scared of it.
 - **A black rabbit married a white rabbit and somebody called the legislature:** give people an answer and not a label.
 
+## A marked bill and a scrapbook and a plate of food:
+
+- **Life in a cage for twenty dollars' worth of a plant:** if the cage hurts more than the plant ever could then the cage is the thing that wants a rule against it.
+
 ## The five hundred and forty-eighth batch on one more Gemini essay:
 
 - **The picture's already on the lid and they did the puzzle anyhow:** when somebody walks in with nothing then hand him a piece.

@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (254 pages):
+### Added 26 December 2026 (255 pages):
 
+- [Life in a cage for twenty dollars' worth of a plant](general-reflections-part-two/life-in-a-cage-for-twenty-dollars-worth-of-a-plant.md): A deep dive on a hungry man on a corner in Louisiana and on some doctors in 1944 who said hold on and got asked if they were on it themselves
 - ["Why are you so interested in the finger?"](general-reflections-part-two/why-are-you-so-interested-in-the-finger.md): A deep dive on what happens when a silly rule has got a gigantic punishment and asking about it counts as doing it. It starts in a gym and it goes to Salem in 1692
 - [They passed a rule that nobody could bring up the rule](general-reflections-part-two/they-passed-a-rule-that-nobody-could-bring-up-the-rule.md): A deep dive on the years when Congress would not let anybody read a letter about slavery out loud and what it cost to say that it was wrong
 - [He got ten years for a movie about 1776](general-reflections-part-two/he-got-ten-years-for-a-movie-about-1776.md): A deep dive on a costume man who cried every time that he saw the flag go by and on a joke in a tavern in Newark
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [The whole line stopped and it was for something the size of a pea](general-reflections-part-two/the-whole-line-stopped-and-it-was-for-something-the-size-of-a-pea.md): An essay about forty people walking to a holy place in the sun. A woman with gray braids has quit singing and she says that she is fine
 - [Round forty-two: she asked them what a cat is](the-ministers-cat-game/round-forty-two-she-asked-them-what-a-cat-is.md): Round forty-two: a woman's joined them who has been blind since she was born and has never met a cat. Everybody's got to tell her what one is and they can't say how it looks.
 - [Nobody'd go out since nobody would go out (the great popsicle stick depression)](general-reflections-part-two/nobodyd-go-out-since-nobody-would-go-out-the-great-popsicle-stick-depression.md): An essay about a coffee can on a refrigerator. A woman in a good dress has got one earring in and she is counting the sticks again
-- [They won't put him under unless somebody's going to drive him home](general-reflections-part-two/they-wont-put-him-under-unless-somebodys-going-to-drive-him-home.md): A plan that needs nineteen people and a sign-up sheet. A man in a paper hat has got to the last line on the clipboard and it asks who is driving him home
 

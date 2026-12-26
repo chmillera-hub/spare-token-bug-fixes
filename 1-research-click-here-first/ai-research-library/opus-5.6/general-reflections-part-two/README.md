@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Life in a cage for twenty dollars' worth of a plant](life-in-a-cage-for-twenty-dollars-worth-of-a-plant.md): A deep dive on a hungry man on a corner in Louisiana and on some doctors in 1944 who said hold on and got asked if they were on it themselves
 - ["Why are you so interested in the finger?"](why-are-you-so-interested-in-the-finger.md): A deep dive on what happens when a silly rule has got a gigantic punishment and asking about it counts as doing it. It starts in a gym and it goes to Salem in 1692
 - [They passed a rule that nobody could bring up the rule](they-passed-a-rule-that-nobody-could-bring-up-the-rule.md): A deep dive on the years when Congress would not let anybody read a letter about slavery out loud and what it cost to say that it was wrong
 - [He got ten years for a movie about 1776](he-got-ten-years-for-a-movie-about-1776.md): A deep dive on a costume man who cried every time that he saw the flag go by and on a joke in a tavern in Newark
