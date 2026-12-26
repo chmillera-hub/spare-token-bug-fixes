@@ -1870,6 +1870,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's a very nice living room and it hasn't got a fourth wall:** they don't carry the six.
 - **The meter's for an hour and the drip takes three:** look for the small thing with the arm on it.
 
+## a plane and a school kitchen and a red coat and some stairs:
+
+- **They've got hold of each other's hands and neither of them's going to say so:** lower the price.
+- **You can tell what kind of a weekend it was by what's on the trays:** ask whoever's in the hairnet.
+- **There's one coat so nobody's ever seen the both of them:** look for the checkerboard.
+- **They're both holding their breath on the same stairs:** say your number out loud.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.
