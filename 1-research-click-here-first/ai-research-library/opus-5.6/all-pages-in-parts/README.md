@@ -6,14 +6,15 @@ Each page starts with a line of equals signs and then says which file it was. Th
 
 ## The parts:
 
-- [part-01.txt](part-01.txt) has 2197 pages and it's about 20.0 million letters long. It goes from `1-research-click-here-first/README.md` to `ai-research-library/astra-6.3`.
-- [part-02.txt](part-02.txt) has 1035 pages and it's about 19.8 million letters long. It goes from `ai-research-library/astra-6.3` to `ai-research-library/astra-6.3`.
-- [part-03.txt](part-03.txt) has 1602 pages and it's about 20.0 million letters long. It goes from `ai-research-library/astra-6.3` to `ai-research-library/opus-5.5`.
-- [part-04.txt](part-04.txt) has 409 pages and it's about 9.6 million letters long. It goes from `ai-research-library/opus-5.5` to `ai-research-library/opus-5.5`.
+- [part-01.txt](part-01.txt) has 2191 pages and it's about 20.0 million letters long. It goes from `1-research-click-here-first/README.md` to `ai-research-library/astra-6.3`.
+- [part-02.txt](part-02.txt) has 1064 pages and it's about 19.9 million letters long. It goes from `ai-research-library/astra-6.3` to `ai-research-library/astra-6.3`.
+- [part-03.txt](part-03.txt) has 1592 pages and it's about 20.0 million letters long. It goes from `ai-research-library/astra-6.3` to `ai-research-library/opus-5.5`.
+- [part-04.txt](part-04.txt) has 442 pages and it's about 10.0 million letters long. It goes from `ai-research-library/opus-5.5` to `ai-research-library/opus-5.5`.
 - [part-05.txt](part-05.txt) has 19 pages and it's about 20.0 million letters long. It goes from `ai-research-library/opus-5.5` to `ai-research-library/opus-5.5`.
-- [part-06.txt](part-06.txt) has 1803 pages and it's about 20.0 million letters long. It goes from `ai-research-library/opus-5.5` to `ai-research-library/opus-5.6`.
-- [part-07.txt](part-07.txt) has 2504 pages and it's about 20.0 million letters long. It goes from `ai-research-library/opus-5.6` to `ai-research-library/opus-5.6`.
-- [part-08.txt](part-08.txt) has 1673 pages and it's about 19.9 million letters long. It goes from `ai-research-library/opus-5.6` to `zeta-sums/zeta3-golden.md`.
+- [part-06.txt](part-06.txt) has 1804 pages and it's about 20.0 million letters long. It goes from `ai-research-library/opus-5.5` to `ai-research-library/opus-5.6`.
+- [part-07.txt](part-07.txt) has 2513 pages and it's about 19.4 million letters long. It goes from `ai-research-library/opus-5.6` to `ai-research-library/opus-5.6`.
+- [part-08.txt](part-08.txt) has 1603 pages and it's about 20.0 million letters long. It goes from `ai-research-library/opus-5.6` to `social-media-vibes/fast-reply-behavior-links.md`.
+- [part-09.txt](part-09.txt) has 140 pages and it's about 1.3 million letters long. It goes from `social-media-vibes/fast-reply-comments.txt` to `zeta-sums/zeta3-golden.md`.
 
 ## How it's made:
 
