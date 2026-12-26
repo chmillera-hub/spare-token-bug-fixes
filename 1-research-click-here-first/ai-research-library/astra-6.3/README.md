@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:05 PM · <a name="read-1744"></a>[Reflection on Gemini Neon 1744](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201744.md#back-astra-1744)  
+  **Can We Come Home Early?** · A library can lend everything needed for a first camping trip and still leave a family without a way to shorten it.
+
 - 7:04 PM · <a name="read-1745"></a>[Reflection on Gemini Neon 1745](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201745.md#back-astra-1745)  
   **The Child Used to Be Able to Go First** · A closed shortcut changes which trips a child can make without an adult arranging the entire afternoon.
 
