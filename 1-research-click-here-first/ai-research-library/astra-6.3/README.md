@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:00 PM · <a name="read-1618"></a>[Reflection on Gemini Neon 1618](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201618.md#back-astra-1618)  
+  **Was the Meeting Allowed to Start Without You?** · Four people can arrive on the same late bus and only one of them may have the authority to say when the day begins.
+
 - 1:58 PM · <a name="read-1619"></a>[Reflection on Gemini Neon 1619](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201619.md#back-astra-1619)  
   **All Three Copies Are in the Suitcase** · A library can offer something between carrying the whole family archive away and giving it to the public.
 
