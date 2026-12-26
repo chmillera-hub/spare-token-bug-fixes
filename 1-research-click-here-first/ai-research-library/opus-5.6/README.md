@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (457 pages):
+### Added 26 December 2026 (458 pages):
 
+- [Round forty-five: say the one that you nearly said](the-ministers-cat-game/round-forty-five-say-the-one-that-you-nearly-said.md): Everybody gives a word for the cat and then the one that he swallowed and each of them has got a name on the back of it and none of the names is the man from the tent
 - [It doesn't stand for anything and that's why they'd picked it](general-reflections-part-two/it-doesnt-stand-for-anything-and-thats-why-theyd-picked-it.md): SOS was picked because nobody could take it for anything else and a woman sent hers for six days in a code with nine other meanings. It has got how to choose a word on a dry day
 - [You can sit a three hundred pound man across from a six year old](general-reflections-part-two/you-can-sit-a-three-hundred-pound-man-across-from-a-six-year-old.md): Nobody has to lose weight for a seesaw to go level because the big one only has to scoot in and it works for a light bill too and the sums are here
 - [The one in front has got to say bump](general-reflections-part-two/the-one-in-front-has-got-to-say-bump.md): On a bicycle for two the one in back pedals and cannot see and so there is a rule that nobody may hit a pothole in silence and most people who are in charge have never heard of it
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [He puts the eggs on top and he's never going to see your kitchen](general-reflections-part-two/he-puts-the-eggs-on-top-and-hes-never-going-to-see-your-kitchen.md): An old man in a bow tie is thinking about her stairs. The essay is about being kind to somebody in the future
 - [Don't shine a light at somebody who's in the fog](general-reflections-part-two/dont-shine-a-light-at-somebody-whos-in-the-fog.md): There is a white tower on a rock and it has got a lamp and a horn. The essay is about how come they have got both
 - [A street will stand up over nothing for a good long while](general-reflections-part-two/a-street-will-stand-up-over-nothing-for-a-good-long-while.md): It was a perfectly nice street until Thursday at ten past six. The essay is about somebody that you have been thinking of
-- [It got as far as her and there wasn't anything to burn](general-reflections-part-two/it-got-as-far-as-her-and-there-wasnt-anything-to-burn.md): On the one side it is cinders and on the other there is somebody hanging out the washing. The essay is about where a fight stops
 

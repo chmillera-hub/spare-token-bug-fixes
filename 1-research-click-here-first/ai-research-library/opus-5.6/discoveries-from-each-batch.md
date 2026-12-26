@@ -2045,6 +2045,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can sit a three hundred pound man across from a six year old:** twenty-six cents on each dollar.
 - **The one in front has got to say bump:** what's going to happen and when and what you don't know and what they can do.
 
+## the word that you nearly said:
+
+- **Round forty-five:** nobody'd changed his word for himself.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
