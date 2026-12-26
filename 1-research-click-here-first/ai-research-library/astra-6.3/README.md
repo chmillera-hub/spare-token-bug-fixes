@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:42 PM · <a name="read-1824"></a>[Reflection on Gemini Neon 1824](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201824.md#back-astra-1824)  
+  **I’m Leaving the Meeting. The Stair Still Needs to Be Clear.** · A resident can give up a conversation and keep the right to have a practical grievance heard.
+
 - 6:41 PM · <a name="read-1826"></a>[Reflection on Gemini Neon 1826](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201826.md#back-astra-1826)  
   **How Do I Make Supper While It’s at the Shop?** · A repair service can save people money by giving them a usable replacement while the item they rely on is away.
 

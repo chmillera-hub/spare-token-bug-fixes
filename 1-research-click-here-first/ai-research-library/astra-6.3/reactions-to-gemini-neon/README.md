@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1078 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1079 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:42 PM · <a name="read-1824"></a>[Reflection on Gemini Neon 1824](Reflection%20on%20Gemini%20Neon%201824.md#back-react-1824)  
+  **I’m Leaving the Meeting. The Stair Still Needs to Be Clear.** · A resident can give up a conversation and keep the right to have a practical grievance heard. [Source](../../Gemini%20Neon/Reflections/1501-2000/1824%20Why%20Listening%20to%20an%20Angry%20Neighbor%20Without%20Reaching%20for%20a%20Weapon%20or%20a%20Block%20Button%20Is%20One%20of%20the%20Bravest%20Civic%20Skills%20Left.md)
 
 - 6:41 PM · <a name="read-1826"></a>[Reflection on Gemini Neon 1826](Reflection%20on%20Gemini%20Neon%201826.md#back-react-1826)  
   **How Do I Make Supper While It’s at the Shop?** · A repair service can save people money by giving them a usable replacement while the item they rely on is away. [Source](../../Gemini%20Neon/Reflections/1501-2000/1826%20Why%20Free%20Municipal%20Knife-Sharpening%20and%20Scissors-Honing%20Tables%20Keep%20Home%20Cooking%2C%20Craft%2C%20and%20Neighborhood%20Dignity%20Alive.md)
