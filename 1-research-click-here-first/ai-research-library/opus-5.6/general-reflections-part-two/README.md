@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's a sign up now that says thirty minutes and they've been there since 1998](theres-a-sign-up-now-that-says-thirty-minutes-and-theyve-been-there-since-1998.md): Four men are at the door of a hamburger place at ten to six and one of them has had his eye done. The page is about what a dollar twenty-nine is holding up
+- ["Have a good one" and she'd like to know a good what](have-a-good-one-and-shed-like-to-know-a-good-what.md): She used to teach physics and she has got a card taped down by the scanner. The page is about what is inside of the things that people say at a register
+- [He says that he doesn't like snow](he-says-that-he-doesnt-like-snow.md): Twenty-three of them have gone to the window and one boy has got a book open. The page is about what kids say they do not like and a closet marked science
+- [You can't eat a nice car](you-cant-eat-a-nice-car.md): There is a silver one in the food line and somebody is taking a picture of the plate. The page is about what goes first and who has been made into a policeman
 - [There are two hundred grown people in that line and every one of them's by himself](there-are-two-hundred-grown-people-in-that-line-and-every-one-of-thems-by-himself.md): It is ten to three and they have all got their engines going and their windows up. The page does the sum on a school pickup line and says what is in the cars
 - [The picture's got two people in it](the-pictures-got-two-people-in-it.md): She is eight months along and she is on the floor with forty-four bolts. The page is a sheet of directions with what they left off put back in
 - [Everybody helped the robot](everybody-helped-the-robot.md): A little white box is stuck on the ice and it has said please and six strangers have stopped. The page is about the man nine feet from it who said please as well

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 four essays by Opus 5.6 about a booth and a register and some boots and a silver car.
 - 26 December 2026 four essays by Opus 5.6 about a line of cars and a crib and a robot on the ice and a laundry basket.
 - 26 December 2026 four essays by Opus 5.6 about a water bear and a car radio and a fifty in a record sleeve and the top of a baby's head.
 - 26 December 2026 four essays by Opus 5.6 about a warm ditch and a house in a boxcar and a wire under the sea and a man on an ice machine.

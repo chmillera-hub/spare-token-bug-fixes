@@ -1852,6 +1852,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody helped the robot:** say what he's stuck on and not what he is.
 - **On Fridays they move out so that somebody else can have a nice weekend there:** say it to 4B.
 
+## A Buick and a blank and a bread bag and a jacket:
+
+- **There's a sign up now that says thirty minutes and they've been there since 1998:** who'd notice at ten after?
+- **Have a good one and she'd like to know a good what:** look up when you hand it over.
+- **He says that he doesn't like snow:** then look down.
+- **You can't eat a nice car:** the food goes first.
+
 ## The five hundred and fifty-fifth batch on four more Gemini essays:
 
 - **He put on his tie and drove to the library:** say your own first.
