@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:01 PM · <a name="read-1617"></a>[Reflection on Gemini Neon 1617](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201617.md#back-astra-1617)  
+  **How Did Eighty Lawyers Get Two Hundred Cases Thrown Out?** · A bad entry and a bad column call for very different kinds of public defense.
+
 - 2:00 PM · <a name="read-1618"></a>[Reflection on Gemini Neon 1618](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201618.md#back-astra-1618)  
   **Was the Meeting Allowed to Start Without You?** · Four people can arrive on the same late bus and only one of them may have the authority to say when the day begins.
 

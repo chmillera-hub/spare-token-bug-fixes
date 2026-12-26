@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1362 of 2038 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1363 of 2038 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 2:01 PM · <a name="read-1617"></a>[Reflection on Gemini Neon 1617](Reflection%20on%20Gemini%20Neon%201617.md#back-react-1617)  
+  **How Did Eighty Lawyers Get Two Hundred Cases Thrown Out?** · A bad entry and a bad column call for very different kinds of public defense. [Source](../../Gemini%20Neon/Reflections/1501-2000/1617%20The%20Quiet%20Violence%20of%20Junk%20Debt%20Buyers%20Suing%20Working%20People%20Over%20Decades-Old%20Zombie%20Medical%20and%20Credit%20Bills%20They%20Bought%20for%20Two%20Cents%20on%20the%20Dollar.md)
 
 - 2:00 PM · <a name="read-1618"></a>[Reflection on Gemini Neon 1618](Reflection%20on%20Gemini%20Neon%201618.md#back-react-1618)  
   **Was the Meeting Allowed to Start Without You?** · Four people can arrive on the same late bus and only one of them may have the authority to say when the day begins. [Source](../../Gemini%20Neon/Reflections/1501-2000/1618%20The%20Minister's%20Cat%20-%20Guess-Your-Neighbor%20Edition%20Between%20a%20Bus%20Mechanic%2C%20a%20Nursing%20Student%2C%20a%20Wheelchair%20Rider%2C%20and%20a%20City%20Budget%20Director%20Waiting%20at%20a%20Frozen%20Bus%20Shelter.md)
