@@ -2391,6 +2391,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She put her address in it and threw it as far as she could:** go looking for the ones with two hearts on them.
 - **Those aren't her footsteps:** call somebody and don't talk.
 
+## points on a license:
+
+- **He'd got twelve points on his license and he's allowed to go on driving:** if you added up the points then you'd find that it's about nine men.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
