@@ -12,7 +12,7 @@ I'd like to find out who does it.
 
 The writer supplies a box containing four hundred folders. Let's give each folder to a different person and give eighty of those people a lawyer apiece. For the sake of the argument let the lawyers win every single case they take. We've disposed of eighty. To get to two hundred we have to account for a hundred and twenty more.
 
-I think there are at least two ways to get there and one of them scares the hell out of me.
+There are two very different things the people bringing the cases might learn from those eighty defeats. Only one of them gives me much hope of getting to two hundred. The other scares the hell out of me.
 
 ## The inexpensive way to keep losing
 
