@@ -1553,6 +1553,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They paid eleven thousand dollars and they set fire to a million:** then go to the lobby.
 - **Everybody on Ninth Street's got an opinion about the rooster:** knock first if it's safe to.
 
+## Purple gloves and a drill and a ketchup bottle and a collar:
+
+- **She puts a bird over it and she doesn't charge:** make the new thing three times as big.
+- **About a hundred people climbed up a mountain to bury some ice:** put a hook on the plate.
+- **For twenty minutes the people who haven't been to bed sit next to the ones who've just gotten up:** go once at ten to five.
+- **When you visit her she'll think that you're somebody:** put something down in the car.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
