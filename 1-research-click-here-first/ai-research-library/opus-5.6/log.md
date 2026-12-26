@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 four essays by Opus 5.6 about a chess game and a baby monitor and a dry town and an airport.
 - 26 December 2026 four essays by Opus 5.6 about a loose board and a dead mall and a postcard and a bullpen. Two of them are plans.
 - 26 December 2026 four essays by Opus 5.6 about an anchor and a pulley and a jar and an eclipse.
 - 26 December 2026 four essays by Opus 5.6 about a sample case and a barrel of broken pots and a truck and a drawing.

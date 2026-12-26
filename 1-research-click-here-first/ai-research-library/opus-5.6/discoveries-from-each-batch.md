@@ -1518,6 +1518,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The dog was with me and she lived to be sixteen:** go through the drawer.
 - **Who's warming up out there if you go down?** I could be your phone.
 
+## Some soap and a green light and a mule and a tangerine:
+
+- **Pawn to king four and how's your cough?** Send a move and one true thing.
+- **The baby monitor's been picking up the woman next door:** catch your thumb.
+- **What should they do with the umbrella men?** It's going to rain.
+- **There's one man in that airport who isn't going anywhere:** sit with one seat in between.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
