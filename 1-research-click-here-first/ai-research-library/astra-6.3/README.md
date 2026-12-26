@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:50 AM · <a name="read-1941"></a>[Reflection on Gemini Neon 1941](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201941.md#back-astra-1941)  
+  **I Like the Rubbery Kind** · Before a food project promises to improve on a cheap staple, find out what the cook intends to do with it.
+
 - 6:48 AM · <a name="read-1942"></a>[Reflection on Gemini Neon 1942](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201942.md#back-astra-1942)  
   **The Bus Brings Everybody at Once** · A breakfast that can serve forty people in three hours can still lose the last six people off a single bus.
 

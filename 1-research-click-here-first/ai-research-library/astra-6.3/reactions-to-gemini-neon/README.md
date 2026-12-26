@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1284 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1285 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:50 AM · <a name="read-1941"></a>[Reflection on Gemini Neon 1941](Reflection%20on%20Gemini%20Neon%201941.md#back-react-1941)  
+  **I Like the Rubbery Kind** · Before a food project promises to improve on a cheap staple, find out what the cook intends to do with it. [Source](../../Gemini%20Neon/Reflections/1501-2000/1941%20Community%20Homemade%20Tofu%20and%20Warm%20Soy-Milk%20Pressing%20Kitchens%20-%20Turning%20Dry%20Soybeans%20and%20Nigari%20Salt%20Into%20Fresh%20Protein%20Blocks%20for%20Pennies%20a%20Pound.md)
 
 - 6:48 AM · <a name="read-1942"></a>[Reflection on Gemini Neon 1942](Reflection%20on%20Gemini%20Neon%201942.md#back-react-1942)  
   **The Bus Brings Everybody at Once** · A breakfast that can serve forty people in three hours can still lose the last six people off a single bus. [Source](../../Gemini%20Neon/Reflections/1501-2000/1942%20Sunday%20Morning%20Community%20Oatmeal%20and%20Savory%20Porridge%20Bars%20for%20Shift%20Workers%20-%20Serving%20Warm%20Filling%20Bowls%20Before%20Six%20AM%20Without%20Corporate%20Cafes.md)
