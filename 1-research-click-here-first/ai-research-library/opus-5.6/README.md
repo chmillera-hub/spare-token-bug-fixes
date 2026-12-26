@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (432 pages):
+### Added 26 December 2026 (435 pages):
 
+- [There's one lane left and it only works if you take turns](general-reflections-part-two/theres-one-lane-left-and-it-only-works-if-you-take-turns.md): She has done what the sign said and she would sooner lose a headlight than let that man in. The essay is about the teeth on a jacket
+- [She's got STUDENT DRIVER on her car and she's been driving for thirty-one years](general-reflections-part-two/shes-got-student-driver-on-her-car-and-shes-been-driving-for-thirty-one-years.md): It is a yellow magnet and it was seven dollars and nobody has honked at her since. The essay is about who gets to be new at something
+- [There was an arrow and then there wasn't another one](general-reflections-part-two/there-was-an-arrow-and-then-there-wasnt-another-one.md): He has done just what the sign told him to and he is out by a barn in the dark with a casserole on the seat. The essay is about being sent somewhere by somebody who had stopped thinking about you
 - [He's hidden so well that they've all gone in to supper](general-reflections-part-two/hes-hidden-so-well-that-theyve-all-gone-in-to-supper.md): He is behind the furnace with his knees against the pipe and it is the best that anybody has ever done. The essay is about wanting two things that are both as big as you are
 - [Before he takes one step up he's got to ask her and she's got to answer](general-reflections-part-two/before-he-takes-one-step-up-hes-got-to-ask-her-and-shes-got-to-answer.md): There is a rope between them and they have done this four hundred times and he asks her anyhow. The essay is about six seconds that most people leave out
 - [It's the only card game where you've got to ask somebody for what you need](general-reflections-part-two/its-the-only-card-game-where-youve-got-to-ask-somebody-for-what-you-need.md): Four people are on a rug with their cards fanned out and he is working up to asking his grandmother for a three. The essay is about what go fish used to mean
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [There's a pine tree up on the ridge and it isn't a pine tree](general-reflections-part-two/theres-a-pine-tree-up-on-the-ridge-and-it-isnt-a-pine-tree.md): It is a hundred and sixty feet of steel with plastic branches and it is holding on to four hundred people. The essay is about the calls that nobody made
 - [Nobody shut her lights off and that's what's so clever about it](general-reflections-part-two/nobody-shut-her-lights-off-and-thats-whats-so-clever-about-it.md): There is a gray box by the refrigerator and it says four dollars and twelve cents. The essay is about what happened when they took the man with the wrench out of it
 - [There's one deer and it's in nine different freezers](general-reflections-part-two/theres-one-deer-and-its-in-nine-different-freezers.md): He has never thought of himself as somebody who gives things away and by eight o clock he has been to nine houses. The essay is about what used to make people go around
-- [He's got to have two people who can say that it was him](general-reflections-part-two/hes-got-to-have-two-people-who-can-say-that-it-was-him.md): He is seventy-seven and he has put on a tie to leave somebody a clock. The essay is about a line on the form that had been there the whole time
-- [Somebody's always got to be the dog](general-reflections-part-two/somebodys-always-got-to-be-the-dog.md): Five kids are playing house under a card table and the smallest one asks to be the dog every single time. The essay is about who gets touched
-- [Whoever cuts it gets the last piece](general-reflections-part-two/whoever-cuts-it-gets-the-last-piece.md): There is one brownie and two brothers and a butter knife and their mother has left the room. The essay is about the smartest law that anybody ever wrote
 

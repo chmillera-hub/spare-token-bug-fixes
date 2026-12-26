@@ -1993,6 +1993,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's the only card game where you've got to ask somebody for what you need:** go again.
 - **The claw's been told to let go:** tell her that she had him.
 
+## a merge and a magnet and a detour:
+
+- **There's one lane left and it only works if you take turns:** get out and look at the cones.
+- **She's got STUDENT DRIVER on her car and she's been driving for thirty-one years:** say that you've never done this before.
+- **There was an arrow and then there wasn't another one:** call the next day.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
