@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:29 PM · <a name="read-2020"></a>[Reflection on Gemini Neon 2020](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202020.md#back-astra-2020)  
+  **I Was Hoping You'd Introduce Me to Somebody Else** · What a host can do after a friendly introduction goes nowhere, including the case where the guest was quite clear.
+
 - 3:28 PM · <a name="read-2021"></a>[Reflection on Gemini Neon 2021](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202021.md#back-astra-2021)  
   **Four Ounces of Each** · Dividing two bags of seed into eight perfectly equal shares can cost the building eight plantings. What would it take to get them back?
 
