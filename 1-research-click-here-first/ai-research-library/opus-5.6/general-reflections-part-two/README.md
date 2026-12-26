@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Everybody dove at once and the little one's got a wrapper](everybody-dove-at-once-and-the-little-ones-got-a-wrapper.md): There were four pounds of candy in the donkey and it came down on all nineteen of them and they all started at the same time and Emeline is three
+- [He's out there at dawn with his headphones on listening for what other people lost](hes-out-there-at-dawn-with-his-headphones-on-listening-for-what-other-people-lost.md): He has found thirty-one calls on that beach and sent back nineteen and there is one patch of sand by the third post that he goes around
 - [It's an honor and it comes to eleven hundred and forty dollars](its-an-honor-and-it-comes-to-eleven-hundred-and-forty-dollars.md): She would rather be thought of as a bad friend than as a poor one and nobody is ever going to say that number out loud
 - [They've got to cut it off or he'll lose the finger](theyve-got-to-cut-it-off-or-hell-lose-the-finger.md): There is nothing the matter with the ring and it is just what it was on the day that she put it on him and it is going to take his finger off
 - [The Bobcats have got to use the Rams' gym](the-bobcats-have-got-to-use-the-rams-gym.md): Two towns have hated each other for sixty-eight years over a goat and they have been told that they are all pumas now and there is a stripe of empty floor that nobody will walk out on

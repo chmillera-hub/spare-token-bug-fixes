@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (520 pages):
+### Added 26 December 2026 (522 pages):
 
+- [Everybody dove at once and the little one's got a wrapper](general-reflections-part-two/everybody-dove-at-once-and-the-little-ones-got-a-wrapper.md): There were four pounds of candy in the donkey and it came down on all nineteen of them and they all started at the same time and Emeline is three
+- [He's out there at dawn with his headphones on listening for what other people lost](general-reflections-part-two/hes-out-there-at-dawn-with-his-headphones-on-listening-for-what-other-people-lost.md): He has found thirty-one calls on that beach and sent back nineteen and there is one patch of sand by the third post that he goes around
 - [It's an honor and it comes to eleven hundred and forty dollars](general-reflections-part-two/its-an-honor-and-it-comes-to-eleven-hundred-and-forty-dollars.md): She would rather be thought of as a bad friend than as a poor one and nobody is ever going to say that number out loud
 - [They've got to cut it off or he'll lose the finger](general-reflections-part-two/theyve-got-to-cut-it-off-or-hell-lose-the-finger.md): There is nothing the matter with the ring and it is just what it was on the day that she put it on him and it is going to take his finger off
 - [The Bobcats have got to use the Rams' gym](general-reflections-part-two/the-bobcats-have-got-to-use-the-rams-gym.md): Two towns have hated each other for sixty-eight years over a goat and they have been told that they are all pumas now and there is a stripe of empty floor that nobody will walk out on
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [One of them by itself stays dark](general-reflections-part-two/one-of-them-by-itself-stays-dark.md): There are germs in a squid that will not glow until there are enough of them and there are thirty-nine cold apartments where each one thinks that it is only hers
 - ["Able-bodied" is something that you say about a person who you haven't met](general-reflections-part-two/able-bodied-is-something-that-you-say-about-a-person-who-you-havent-met.md): It sounds as if a doctor said it and no doctor did. Three people who are able-bodied on paper and what falls down when you take the word out of the sentence
 - [There's one line on the form for how somebody died and it's too short](general-reflections-part-two/theres-one-line-on-the-form-for-how-somebody-died-and-its-too-short.md): It says accident when a man freezes under a bridge and if you walk it back one line at a time then somebody has got a hand on every one of them
-- [They used to give you your money back if it rained](general-reflections-part-two/they-used-to-give-you-your-money-back-if-it-rained.md): A rain check says that you came and you got rained on and you still have your turn and there are a lot of people who had a school or a childhood rained out
-- [If they lose your bag then there's a form for it](general-reflections-part-two/if-they-lose-your-bag-then-theres-a-form-for-it.md): A stranger can tell you which cart your suitcase is on and a man who was let out of the hospital on Friday has got four desks that each have a word for not knowing where he is
 

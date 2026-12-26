@@ -2146,6 +2146,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've got to cut it off or he'll lose the finger:** the ring's for the hand.
 - **The Bobcats have got to use the Rams' gym:** have the funeral first.
 
+## a paper donkey and a metal detector:
+
+- **Everybody dove at once and the little one's got a wrapper:** it's the go that wants fixing.
+- **He's out there at dawn with his headphones on listening for what other people lost:** what's over by that post.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
