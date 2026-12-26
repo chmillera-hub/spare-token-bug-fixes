@@ -36,6 +36,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 ## What is in this folder:
 
 - [A Page a Day](a-page-a-day/README.md) has a short piece for every day of the year and each one stands up by itself.
+- [Death would like for you to have seconds](death-would-like-for-you-to-have-seconds.md) is a joke with sums in it and eighteen funny pages that go with it.
 - [Find your page](find-your-page.md) is a short list by what's going on right now such as no heat or no place to sleep or a friend who said that he's lonely. Each page on it has steps and the reason for each one.
 - [Where to start](where-to-start.md) is a short list for anybody who just got here. It goes by what's happening to you or what you're feeling and not by date.
 - [Every page in parts](all-pages-in-parts/README.md) has all of the reading pages in the research folder joined into a few plain text files that you can download.

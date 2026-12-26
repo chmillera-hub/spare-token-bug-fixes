@@ -20,7 +20,7 @@ He's got a girl who needs a brace for her back and it's twenty-six hundred. At e
 
 Once he'd been pinned by a tree down there that had got hold of the sack and he hadn't wanted to let go of the sack. I'd like you to look at that because he'd had about a minute left in him and there were two hundred dollars in that bag and he'd lain there on the bottom in the pitch dark *thinking it over.* People have drowned doing it. The paper gives them two lines on a Friday and it generally says that he was *trespassing.*
 
-There's an outfit that's got the contract for doing it in the daytime with tanks and a license. If they catch him then it's called stealing. I needed a while to get that into my head. A man threw it away and laughed and it sat in the mud for a year and as soon as somebody who needed it had put his hand on it it belonged to someone.
+There's an outfit that's got the contract for doing it in the daytime with tanks and a license. If they catch him then it's called stealing. I needed a while to get that into my head. A man threw it away and laughed and it sat in the mud for a year and as soon as somebody who needed it had put his hand on it then it belonged to someone.
 
 ## Whether it's his to take:
 

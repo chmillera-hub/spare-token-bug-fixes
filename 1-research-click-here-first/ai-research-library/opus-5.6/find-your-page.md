@@ -24,6 +24,9 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **The power's out and everything's thawing:** [There's a tub in the freezer that says SAUCE](reactions-to-gemini-neon-part-two/theres-a-tub-in-the-freezer-that-says-sauce.md)
 - **Somebody just got let out of jail in the middle of the night:** [They let him out at ten past two in the morning](general-reflections-part-two/they-let-him-out-at-ten-past-two-in-the-morning.md)
 - **I can't see any way out of this:** [There's a string and it goes all the way out](general-reflections-part-two/theres-a-string-and-it-goes-all-the-way-out.md)
+- **I'm walking home alone at night and somebody's behind me:** ["Hi yeah I'm almost home" she says to nobody](general-reflections-part-two/hi-yeah-im-almost-home-she-says-to-nobody.md)
+- **There's one bed left at the shelter and two people:** [There's one bed left and there's somebody behind him](general-reflections-part-two/theres-one-bed-left-and-theres-somebody-behind-him.md)
+- **A mechanic or a nurse or anybody who's just noticed his own mistake:** ["Don't drive it" he says "I left something loose"](reactions-to-gemini-neon-part-two/dont-drive-it-he-says-i-left-something-loose.md)
 
 ## This week:
 
@@ -60,6 +63,16 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **I want to say no to my mother:** [He told his mother no and the sky stayed up](general-reflections-part-two/he-told-his-mother-no-and-the-sky-stayed-up.md)
 - **She's losing her English and going back to her first language:** [Nobody on the hall knows what she's asking for](general-reflections-part-two/nobody-on-the-hall-knows-what-shes-asking-for.md)
 - **It's my dog's last day:** [The dog had a cheeseburger and then they went for a ride](general-reflections-part-two/the-dog-had-a-cheeseburger-and-then-they-went-for-a-ride.md)
+- **I've got to tell the kids that the family's moving again:** ["Okay everybody sit down for a second"](general-reflections-part-two/okay-everybody-sit-down-for-a-second.md)
+- **He's gotten the keys and there's nothing in the apartment:** [They've got the keys and there's nothing in there but an echo](general-reflections-part-two/theyve-got-the-keys-and-theres-nothing-in-there-but-an-echo.md)
+- **The child who's staying with me hides food:** [There's a bread crust under her pillow and three more in the shoe](general-reflections-part-two/theres-a-bread-crust-under-her-pillow-and-three-more-in-the-shoe.md)
+- **There's a word on my first paycheck that I don't understand:** [They took the shoes out of his first check](reactions-to-gemini-neon-part-two/they-took-the-shoes-out-of-his-first-check.md)
+- **My father says that he's just fine and I don't believe him:** [He's been holding it since two o'clock](reactions-to-gemini-neon-part-two/hes-been-holding-it-since-two-oclock.md)
+- **I signed something that I couldn't read:** [He'd signed it because he couldn't see it](reactions-to-gemini-neon-part-two/hed-signed-it-because-he-couldnt-see-it.md)
+- **The kids' room is freezing and the landlord says to wear a sweater:** [In the picture the wall's purple and the children are orange](reactions-to-gemini-neon-part-two/in-the-picture-the-walls-purple-and-the-children-are-orange.md)
+- **Somebody died and nobody'll let me do anything:** [There were two shovels and it took until dark](general-reflections-part-two/there-were-two-shovels-and-it-took-until-dark.md)
+- **Two kids are going to two different homes:** [They cut it in two so that each of them would have a half](reactions-to-gemini-neon-part-two/they-cut-it-in-two-so-that-each-of-them-would-have-a-half.md)
+- **A student's tired all of the time and I think that he's sleeping at the school:** [There's somebody asleep under the stage and he knows all of the songs](general-reflections-part-two/theres-somebody-asleep-under-the-stage-and-he-knows-all-of-the-songs.md)
 
 ## Something that a few people could start by Friday:
 
@@ -77,6 +90,12 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **An old person with a spare room and a student who's sleeping in his car:** [She's got three bedrooms and he's got a backpack](general-reflections-part-two/shes-got-three-bedrooms-and-hes-got-a-backpack.md)
 - **A wedding for sixty people on two hundred and ten dollars:** [Sixty people and two hundred and ten dollars](general-reflections-part-two/sixty-people-and-two-hundred-and-ten-dollars.md)
 - **Apples for a whole street off of one old woman's lawn:** [She pays a man forty dollars to take away the apples](reactions-to-gemini-neon-part-two/she-pays-a-man-forty-dollars-to-take-away-the-apples.md)
+- **Supper down the middle of the street on the day that the rent's due:** [They eat together on the first because that's when nobody's got a dime](general-reflections-part-two/they-eat-together-on-the-first-because-thats-when-nobodys-got-a-dime.md)
+- **A jar where neighbors keep hours for one another:** [There's a jar of hours on the counter at the laundromat](general-reflections-part-two/theres-a-jar-of-hours-on-the-counter-at-the-laundromat.md)
+- **One good suit that a whole street can borrow for interviews:** [There's one good suit and it's been to forty-one interviews](general-reflections-part-two/theres-one-good-suit-and-its-been-to-forty-one-interviews.md)
+- **A folding ramp that goes from house to house:** [She's got a ramp now and it goes to the sidewalk and that's as far as it goes](reactions-to-gemini-neon-part-two/shes-got-a-ramp-now-and-it-goes-to-the-sidewalk-and-thats-as-far-as-it-goes.md)
+- **Air cleaners for the people who've got to work out in the smoke:** [The man who brought the filters was out in it all day](reactions-to-gemini-neon-part-two/the-man-who-brought-the-filters-was-out-in-it-all-day.md)
+- **Watching the creek below the pipe:** [There wasn't anything in the pan](reactions-to-gemini-neon-part-two/there-wasnt-anything-in-the-pan.md)
 
 ## If yours isn't here:
 
