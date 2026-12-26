@@ -1504,6 +1504,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bookmobile's making its last run and nobody's let it leave:** they're all due back in two weeks.
 - **He went back in for the picture off of the refrigerator:** that's us on the grass.
 
+## A long loose chain and an iron arm and a teacup and some sweet tea:
+
+- **An anchor doesn't hold you by being heavy:** when it's blowing then let out more.
+- **How four small people got a piano up to the third floor:** what's it going to hang from?
+- **You've got to give away half of it every day or it dies:** keep your cup.
+- **At ninety-nine percent it's still daytime:** ask if it's dark yet.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?

@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [An anchor doesn't hold you by being heavy](an-anchor-doesnt-hold-you-by-being-heavy.md): A boat that weighs eight tons is being held by a thing that you could carry down the dock under your arm. The page is about what to do with the line when it starts to blow
+- [How four small people got a piano up to the third floor](how-four-small-people-got-a-piano-up-to-the-third-floor.md): There is an upright piano on the sidewalk and a girl of eleven is looking up. The page is about where the extra strength is from and about what the wheel is hanging on
+- [You've got to give away half of it every day or it dies](youve-got-to-give-away-half-of-it-every-day-or-it-dies.md): There is a jar on top of a refrigerator that has been alive for a hundred and nineteen years. The page is about what happens if you keep it all
+- [At ninety-nine percent it's still daytime](at-ninety-nine-percent-its-still-daytime.md): There are four hundred people in a bean field with paper glasses on. The page is about the last one percent and about help that stops sixty miles from the line
 - [He's selling hope door to door and he's got one sample left](hes-selling-hope-door-to-door-and-hes-got-one-sample-left.md): She has got a baby on her shoulder and an eviction notice in her hand. The page goes through everything that the others had sold her and then he opens the case
 - [Every year they vote on somebody and it isn't what you'd think](every-year-they-vote-on-somebody-and-it-isnt-what-youd-think.md): Everybody has got a broken piece of a flowerpot and a nail to scratch with. The page is about how a crowd puts somebody out and about a town that turned the thing around
 - [The bookmobile's making its last run and nobody's let it leave](the-bookmobiles-making-its-last-run-and-nobodys-let-it-leave.md): It should have been gone by four. The page is about what else was riding around in a green truck for twenty-two years and about a man who was taking out nine westerns at a time
