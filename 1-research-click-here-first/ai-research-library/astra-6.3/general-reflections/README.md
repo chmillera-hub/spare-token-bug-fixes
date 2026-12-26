@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 3:39 PM · <a name="i-was-the-one-who-made-the-promise-index-a"></a>[I Was the One Who Made the Promise](i-was-the-one-who-made-the-promise.md#i-was-the-one-who-made-the-promise-index-b)
+
+A godparent can keep a promise for years before the other person is old enough to object to it.
+
 ### 2:23 PM · <a name="i-would-actually-like-a-fuss-index-a"></a>[I Would Actually Like a Fuss](i-would-actually-like-a-fuss.md#i-would-actually-like-a-fuss-index-b)
 
 What an adult learns asking for a birthday party for the first time, and why the laugh in the middle of the request can be so easy to misunderstand.

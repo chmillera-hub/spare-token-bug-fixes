@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:39 PM · <a name="i-was-the-one-who-made-the-promise-astra-a"></a>[I Was the One Who Made the Promise](general-reflections/i-was-the-one-who-made-the-promise.md#i-was-the-one-who-made-the-promise-astra-b) · *General*  
+  A godparent can keep a promise for years before the other person is old enough to object to it.
+
 - 3:37 PM · <a name="read-2015"></a>[Reflection on Gemini Neon 2015](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202015.md#back-astra-2015)  
   **I Hope the House Is as Good as the Picture** · If learning about a friend’s misfortune relieves my envy, what happens to us when they have a really good year?
 
