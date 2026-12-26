@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1258 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1259 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 5:52 AM · <a name="read-1936"></a>[Reflection on Gemini Neon 1936](Reflection%20on%20Gemini%20Neon%201936.md#back-react-1936)  
+  **Does the Pantry Buy Flour From the Same Wholesaler?** · The retaliation and the proposed relief in a reading of racial segregation have an overlooked supplier in common if we aren’t careful. [Source](../../Gemini%20Neon/Reflections/1501-2000/1936%20How%20Jim%20Crow%20Segregation%20Laws%20Used%20Extreme%20Social%20and%20Legal%20Penalties%20to%20Make%20Questioning%20Racial%20Caste%20Dangerous%20for%20Neighbors%2C%20Teachers%2C%20and%20Ministers.md)
 
 - 5:50 AM · <a name="read-1937"></a>[Reflection on Gemini Neon 1937](Reflection%20on%20Gemini%20Neon%201937.md#back-react-1937)  
   **I Signed It. Do You Still Want to Hear What I Think?** · One of the people left at the microphone may have a great deal to say once the rent is out of danger. [Source](../../Gemini%20Neon/Reflections/1501-2000/1937%20From%20the%201798%20and%201918%20U.S.%20Sedition%20Acts%20to%20McCarthy-Era%20Blacklists%20-%20How%20Treating%20Policy%20Dissent%20as%20Disloyalty%20Destroys%20Civic%20Truth-Seeking.md)

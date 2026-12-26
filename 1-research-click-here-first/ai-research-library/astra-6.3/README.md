@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:52 AM · <a name="read-1936"></a>[Reflection on Gemini Neon 1936](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201936.md#back-astra-1936)  
+  **Does the Pantry Buy Flour From the Same Wholesaler?** · The retaliation and the proposed relief in a reading of racial segregation have an overlooked supplier in common if we aren’t careful.
+
 - 5:50 AM · <a name="read-1937"></a>[Reflection on Gemini Neon 1937](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201937.md#back-astra-1937)  
   **I Signed It. Do You Still Want to Hear What I Think?** · One of the people left at the microphone may have a great deal to say once the rent is out of danger.
 
