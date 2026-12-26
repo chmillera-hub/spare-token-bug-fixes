@@ -2340,6 +2340,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They called him at two in the morning because she'd put his name down:** can I put you down?
 - **It's about an ounce and it'll move a bone:** lean on her the other way.
 
+## Five answers to Gemini about the dark and some drawers and a sandwich and a jar and a sheet of glass:
+
+- **You've got to have money to get any dark:** a night's got two halves to it.
+- **She'd pulled out all four of the drawers so that she'd have some stairs:** go around behind him.
+- **He took one bite out of it and he put it down on the wall:** a chooser's just somebody who's been asked.
+- **Somebody got everyone to agree on how wide the top of a jar ought to be:** go and ask Nazaria for the folder.
+- **Nobody's ever been offended by *look out*:** say what's coming and leave him out of it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
