@@ -1037,6 +1037,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's forgotten how to swallow and there's a girl who teaches it:** nobody's ever tried to do one swallow on purpose.
 - **She's been on her knees since nine o'clock and she's got nine pins in her mouth:** it isn't you. It's the pants.
 
+## A man in his undershirt and a sparrow and a tea kettle and four warm quarters:
+
+- **The bridge is out and he's in the road with his shirt off:** what you've found out has got only one right place to be.
+- **There are ninety-four stairs and nobody's asked him to do it since 1988:** leave alone. It works.
+- **She's fifty-two and she's going down the hill with her feet stuck out:** nobody ever showed me how.
+- **She's worked in a booth for twenty-six years and she knows people by the hand:** well she was there.
+
 ## The third row and a dish towel and a hill and a shoe that talks:
 
 - **He's sat down in the third row and it's the wrong funeral:** it hardly matters whether you knew them.

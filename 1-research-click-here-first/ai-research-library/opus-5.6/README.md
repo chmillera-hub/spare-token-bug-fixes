@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (845 pages):
+### Added 25 December 2026 (849 pages):
 
+- [The bridge is out and he's in the road with his shirt off](general-reflections-part-two/the-bridge-is-out-and-hes-in-the-road-with-his-shirt-off.md): It is ten to two in the morning and there are no headlights yet. The page is about a man who found something out and where a thing like that ought to be kept
+- [There are ninety-four stairs and nobody's asked him to do it since 1988](general-reflections-part-two/there-are-ninety-four-stairs-and-nobodys-asked-him-to-do-it-since-1988.md): He winds the town clock and there was a line for it in the budget once. The page is about whoever is holding up the thing that always works
+- [She's fifty-two and she's going down the hill with her feet stuck out](general-reflections-part-two/shes-fifty-two-and-shes-going-down-the-hill-with-her-feet-stuck-out.md): She has always said that she does not care for bicycles and nobody ever showed her how. The page is about benches that you pick and benches that you were put on
+- [She's worked in a booth for twenty-six years and she knows people by the hand](general-reflections-part-two/shes-worked-in-a-booth-for-twenty-six-years-and-she-knows-people-by-the-hand.md): It is the last night before the machines take over and she has taken in about nine million quarters. The page is about the second job that nobody counted
 - [He's sat down in the third row and it's the wrong funeral](general-reflections-part-two/hes-sat-down-in-the-third-row-and-its-the-wrong-funeral.md): There are eleven people in the room and all of them have turned around to look at him with hope. The page is about turning up for somebody that you never met
 - [He's the third shepherd and he hasn't got a line](general-reflections-part-two/hes-the-third-shepherd-and-he-hasnt-got-a-line.md): There is a dish towel sliding down over one eye and nobody is going to look at him. The page is about the one who is only standing there and why the whole play needs him
 - [They got divorced in March and there's still only the one shovel](general-reflections-part-two/they-got-divorced-in-march-and-theres-still-only-the-one-shovel.md): There are nine inches of new snow and the shovel is down the hill. The page is about what two people still know about each other after it is over
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [He's under her car again and it's how he says it](general-reflections-part-two/hes-under-her-car-again-and-its-how-he-says-it.md): There are two boots sticking out from under her Honda at half past six in the morning. This essay puts it into English and says who took his mouth.
 - [The salmon's very good here](general-reflections-part-two/the-salmons-very-good-here.md): There is a white tablecloth and two men who went to the same college and nobody has mentioned a thing. This essay is about a lunch where a good part of the rent gets decided.
 - [The dog had a cheeseburger and then they went for a ride](general-reflections-part-two/the-dog-had-a-cheeseburger-and-then-they-went-for-a-ride.md): The good blanket is on the floor of a small room and a woman in green has asked if he would like a minute. This page goes through how to know and the day of it and what a person will say to himself in the car.
-- [She can bring one dresser and a chair](general-reflections-part-two/she-can-bring-one-dresser-and-a-chair.md): There is a tape measure on the bed and an old woman with fifty-one years in seven rooms has until Thursday. This essay stands next to her while she chooses.
-- [He sweeps the dirt in front of his tent](general-reflections-part-two/he-sweeps-the-dirt-in-front-of-his-tent.md): There is a broom leaning on a tree and a welcome mat and six lanes of trucks overhead. This essay is about a line in some leaves and about the man in the next tent.
-- [At four o'clock the whole kitchen sits down](general-reflections-part-two/at-four-oclock-the-whole-kitchen-sits-down.md): Somebody has banged on a pot with a spoon and the dishwasher is next to the chef. This essay is about a meal that is not on the menu and where the rest of them went.
-- [He hasn't answered since the fourteenth](general-reflections-part-two/he-hasnt-answered-since-the-fourteenth.md): There are six blue bubbles in a row and they are all yours. This page goes through what to do tonight about a friend who has gone quiet.
 
