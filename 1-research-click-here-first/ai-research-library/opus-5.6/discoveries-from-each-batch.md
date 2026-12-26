@@ -1386,6 +1386,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Concerns were raised regarding temperature:** a man had said that it was nineteen degrees and that he'd got her inside of his coat.
 - **What surprised me:** I'd played the clerk myself and I'd kept to what was true and I'd still left out everybody who was cold.
 
+## A striped suit and four cups and some spilled ink and a hat full of coins:
+
+- **Mr. Buttons has been waiting in the crawl space since 1961 and he'd like to know if it's safe to be seen:** I'll go first.
+- **They've sent the ransom note to everybody he knows and nobody's called back:** is it your heart?
+- **The needle hasn't moved for a single one of his lies and it's just gone off the page for the truth:** you ask me.
+- **The pirates have stopped the ship so that everybody can vote on what Jim's leg was worth:** what was the tune?
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
