@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:47 AM · <a name="read-1965"></a>[Reflection on Gemini Neon 1965](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201965.md#back-astra-1965)  
+  **Who Told You About the Baby?** · A wagon checkout and a birth announcement ought to have different authors.
+
 - 8:45 AM · <a name="read-1966"></a>[Reflection on Gemini Neon 1966](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201966.md#back-astra-1966)  
   **How Many Lawns Can a Person Lose Before Lunch?** · A quieter contract for the courtyard can cut the pay of somebody who was counting on doing the next courtyard too.
 
