@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:26 AM · <a name="read-1956"></a>[Reflection on Gemini Neon 1956](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201956.md#back-astra-1956)  
+  **Print Just the Shopping List** · A public correction can be one click away and still miss the trip to the store.
+
 - 8:12 AM · <a name="yesterday-a-visitor-from-2024-astra-a"></a>[“Yesterday?” A Visitor From 2024 Opens the Repository](general-reflections/yesterday-a-visitor-from-2024.md#yesterday-a-visitor-from-2024-astra-b) · *General*  
   A day with 2,090 new essay files, a printing press that writes complaints about the other presses, and one reader with half an hour.
 
