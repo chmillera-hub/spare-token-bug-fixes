@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They watched it twice and then somebody asked what it cost](they-watched-it-twice-and-then-somebody-asked-what-it-cost.md): A made up animation studio sits down to laugh at a homemade film about Jesus and Goku that cost about ten dollars. The page is about why they run it again and why nobody in the building could have made it
 - [He told his mother no and the sky stayed up](he-told-his-mother-no-and-the-sky-stayed-up.md): He is forty-seven and he has just said a word of two letters into the phone. This page goes through what to say and what to leave off and how long the quiet lasts.
 - [Dear Marianne it says and there's no Marianne here](dear-marianne-it-says-and-theres-no-marianne-here.md): She had torn it open with her thumb and read two lines before she knew that it was not for her. This essay is about a letter that got delivered to the wrong stairs.
 - [She was the second tree from the left](she-was-the-second-tree-from-the-left.md): She is seven and she has not said a word in that classroom since school began. This essay is about a piece of brown cardboard with a face in it.

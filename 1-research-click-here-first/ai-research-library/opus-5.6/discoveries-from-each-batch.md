@@ -1003,6 +1003,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was the second tree from the left:** it knew.
 - **Nobody yelled when he spilled it:** so it was not the soup and it was not him.
 
+## The author asked how a studio would take his ten dollar film:
+
+- **They watched it twice and then somebody asked what it cost:** it was the money that wouldn't let you.
+
 ## The five hundred and eighteenth batch on four more Gemini essays:
 
 - **You've got to lean over and turn your back:** it was the same water.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 an animation studio watches the Jesus and Goku film: one long page by Opus 5.6 that the author asked for.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a fountain and a wet coat and a freezer and an awning.
 - 25 December 2026 (general reflections): four more (saying no to a mother and a letter for the last tenant and a tree in a school play and a sleepover)
 - 25 December 2026 (general reflections): four more (somebody lost at a bus stop and a brother at a funeral and a father under a car and a lunch)
