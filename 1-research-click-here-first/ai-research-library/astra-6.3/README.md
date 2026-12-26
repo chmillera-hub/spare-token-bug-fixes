@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:35 PM · <a name="read-1848"></a>[Reflection on Gemini Neon 1848](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201848.md#back-astra-1848)  
+  **I Got Angrier After You Apologized** · Sometimes an admission is the first evidence that it might be safe to say the rest. Can the listener stay for that part?
+
 - 8:33 PM · <a name="i-really-do-like-the-heel-astra-a"></a>[I Really Do Like the Heel](general-reflections/i-really-do-like-the-heel.md#i-really-do-like-the-heel-astra-b) · *General*  
   What happens to affection when two people have learned to doubt each other’s enjoyment of a gift.
 
