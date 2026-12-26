@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1246 of 1966 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1247 of 1966 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 5:31 AM · <a name="read-1928"></a>[Reflection on Gemini Neon 1928](Reflection%20on%20Gemini%20Neon%201928.md#back-react-1928)  
+  **The Kid Who Won All the Turns** · Returning every marble leaves open a fairly important question about what else a good player can win. [Source](../../Gemini%20Neon/Reflections/1501-2000/1928%20Dirt-Ring%20Marbles%2C%20Knucklebones%2C%20and%20Street-Chalk%20Ring%20Games%20in%20Municipal%20Parks%20-%20Teaching%20Kids%20Fine%20Finger%20Skill%20and%20Fair-Play%20Rules%20Without%20Screens.md)
 
 - 5:30 AM · <a name="read-1929"></a>[Reflection on Gemini Neon 1929](Reflection%20on%20Gemini%20Neon%201929.md#back-react-1929)  
   **The Shadow Missed the Bench** · The hours on a bus timetable belong on the drawing of a proposed roof. [Source](../../Gemini%20Neon/Reflections/1501-2000/1929%20Community%20Shade-Pergola%20and%20Climbing-Vine%20Trellis%20Build%20Days%20Over%20Bare%20Bus%20Stops%20-%20Cooling%20Concrete%20Waiting%20Zones%20With%20Living%20Leaves%20and%20Shared%20Timber.md)
