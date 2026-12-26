@@ -1252,6 +1252,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mermaid never wanted the ship and she only wanted to ask him how it was going:** I can stay an hour.
 - **The zombies have sent back the brains:** it's *all* rent.
 
+## The five hundred and thirty-fourth batch on four more Gemini essays:
+
+- **He's worn somebody else's name on his chest for thirty-one years:** you're the *ears.*
+- **There's something in the hall closet that hums when she sings:** mine had a *ramp.*
+- **He's drawn the same town and there isn't one store on it:** what's the star?
+- **There isn't one footprint going up to number twelve:** somebody's been here.
+
 ## The five hundred and thirty-third batch on four more Gemini essays:
 
 - **You've got about twenty minutes before it sets:** it'd look better with two.
