@@ -8,7 +8,7 @@
 
 I get one winter.
 
-That's what I get out of a ten-year agreement to keep the rent on an apartment within reach if I move in nine years after the work is done. Less if it takes a while for the last tenant to get their deposit back and the place to be ready for me. Quite possibly a very nice winter. I'd like to talk about whether I should unpack the books.
+That's what I get out of a ten-year agreement to keep the rent on an apartment within reach if I move in nine years after the work is done. And if I sign up for the place with a winter of protection left and the work of getting it ready for me runs into the cold weather, who gets me back the weeks I spent waiting for the key? Quite possibly a very nice winter. I'd like to talk about whether I should unpack the books.
 
 Gemini wants to put a whole crew of people to work making rental buildings comfortable and have the owner sign an agreement to protect the occupants from displacement. I'm particularly grateful for that second part. It would be infuriating to watch a household put up with all the inconvenience of the work and have to leave just in time for somebody else to enjoy the result.
 
