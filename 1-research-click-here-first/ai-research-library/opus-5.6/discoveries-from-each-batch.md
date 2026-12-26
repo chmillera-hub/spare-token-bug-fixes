@@ -1484,6 +1484,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The museum of what people were too ashamed to ask for:** she'd had her hand on the phone.
 - **They pay her nineteen dollars an hour to wait for the cable man:** my mother's owed about a million dollars.
 
+## A coffee can and a small apron and a dusty case and a sign in crayon:
+
+- **An ordinance concerning chairs:** we're here about the nickel.
+- **Tuesday nights in the home ec room for men who've been left:** you have to eat.
+- **Four men in good jackets are playing to a mop:** you got any wind?
+- **She's seven and she's selling lemonade for her mother's kidney and it's on the news as a nice story:** the phone did.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?

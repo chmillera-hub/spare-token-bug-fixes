@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [An ordinance concerning chairs](an-ordinance-concerning-chairs.md): From the first of March there will be a nickel owed on every empty chair. The seven sections of a very small law and what happened when the clerk went around with a coffee can
+- [Tuesday nights in the home ec room for men who've been left](tuesday-nights-in-the-home-ec-room-for-men-whove-been-left.md): There are eleven of them at the little stoves and the board says that you have to eat. The page is about a man who had been getting his whole supply of other people through one pipe
+- [Four men in good jackets are playing to a mop](four-men-in-good-jackets-are-playing-to-a-mop.md): It is ten past eleven on a Tuesday and there are nine tables and not a soul. The page is about everything that has ever been done well with nobody watching
+- [She's seven and she's selling lemonade for her mother's kidney and it's on the news as a nice story](shes-seven-and-shes-selling-lemonade-for-her-mothers-kidney-and-its-on-the-news-as-a-nice-story.md): There is a card table and a pitcher and a woman with perfect hair. The page looks at it again with the sound off
 - [God's reading the comments and he's been at it since supper](gods-reading-the-comments-and-hes-been-at-it-since-supper.md): There is a kitchen with one lamp on and somebody very old is going down four thousand comments with one finger. The page is about hearing a thing at both of its ends
 - [The last question on the application was who'd notice](the-last-question-on-the-application-was-whod-notice.md): He has filled in eighteen of them and his pen has stopped. The page is about a warehouse form that asks who would notice first if you did not show up for three days
 - [The museum of what people were too ashamed to ask for](the-museum-of-what-people-were-too-ashamed-to-ask-for.md): It is in an old bank and it is free and there is one glass case with a light on it. The page walks through two floors and then into the gift shop
