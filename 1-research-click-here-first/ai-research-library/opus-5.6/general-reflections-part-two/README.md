@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [When's the last time that anybody asked to see what's in your pocket?](whens-the-last-time-that-anybody-asked-to-see-whats-in-your-pocket.md): A boy is up on his toes in front of the rug with a rock behind his back. The essay is about when it was that they rolled up the rug
+- [There isn't a side of the card that says please do](there-isnt-a-side-of-the-card-that-says-please-do.md): The card on the doorknob is red on one side and green on the other and a man in 614 has been turning it over. The essay is about what you would put on a third one
+- [Everybody hold on to your buddy](everybody-hold-on-to-your-buddy.md): Forty kids are getting off of a bus at the museum and a woman with a whistle is going to bring back forty. The essay is about whose job it is to yell
+- [There's a tax on being by yourself and nobody ever voted on it](theres-a-tax-on-being-by-yourself-and-nobody-ever-voted-on-it.md): The buns are in eights and it says that it serves four. The essay does the sum on what it costs to be one person
 - [He built a house ten feet wide just to block his brother's light](he-built-a-house-ten-feet-wide-just-to-block-his-brothers-light.md): You could stand in the middle of the room and lay both of your palms flat on the wallpaper. The essay is about spite and what it is good for and what it is not
 - [Your legs want to go somewhere and they won't say where](your-legs-want-to-go-somewhere-and-they-wont-say-where.md): It is nine at night and you have looked in the refrigerator again. The essay is about a polar bear and a fire and being restless
 - [The butterflies are only there for the ones that matter](the-butterflies-are-only-there-for-the-ones-that-matter.md): You have got your hand up to knock and everything below your ribs has gone up in the air. The essay is about wings and a stone

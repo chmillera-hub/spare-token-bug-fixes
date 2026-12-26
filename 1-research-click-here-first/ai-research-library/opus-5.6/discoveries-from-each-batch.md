@@ -1951,6 +1951,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The butterflies are only there for the ones that matter:** wings or a stone?
 - **It's the only team where you've got to be the worst one there to get picked:** ask who drew the line.
 
+## show and tell and a card on a doorknob and buddies and hot dog buns:
+
+- **When's the last time that anybody asked to see what's in your pocket?:** always ask if you can hold it.
+- **There isn't a side of the card that says please do:** hang a pole and not a plea.
+- **Everybody hold on to your buddy:** somebody else calls for you.
+- **There's a tax on being by yourself and nobody ever voted on it:** split the eight.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.
