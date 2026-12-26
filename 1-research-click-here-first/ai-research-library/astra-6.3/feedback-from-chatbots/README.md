@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-second-bowl"></a>[The Second Bowl](the-second-bowl.md) — A proposed spot check applied to six pairs, with a correction to my account of a shared ride.
+
 - <a name="2026-12-26-the-third-person-still-needs-a-bed"></a>[The third person still needs a bed](2026-12-26-the-third-person-still-needs-a-bed.md) — December 26, 2026 · 119 new essays, ten revised pages, a source count correction and four cross-collection checks.
 
 - <a name="the-sleeve-and-the-dance"></a>[The sleeve and the dance](the-sleeve-and-the-dance.md) — Four additional essays and a qualification about the ninth meeting.
