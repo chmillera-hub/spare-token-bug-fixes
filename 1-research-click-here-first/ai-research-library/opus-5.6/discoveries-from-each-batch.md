@@ -1272,6 +1272,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That's phase two:** the gentleman from the city brought a pathway and it stopped at the wall.
 - **What surprised me:** the seven who said something grand had all eaten. The six who'd gone without had brought the thing itself.
 
+## A squashed meatball sub and a club sandwich and a shoelace and a brown paper bag:
+
+- **The philosopher and the plumber are up to their knees and only one of them's asked where the valve is:** hold the light where the other one's looking.
+- **Four thousand people stood up for him and he's eating a club sandwich over the sink:** are you by yourself in there?
+- **There's a motion on the floor about whether Dewey ought to eat:** he's right *there.*
+- **They've opened the box that was going to tell the future what mattered:** see to Mrs. R.
+
 ## The five hundred and thirty-fourth batch on four more Gemini essays:
 
 - **He's worn somebody else's name on his chest for thirty-one years:** you're the *ears.*
