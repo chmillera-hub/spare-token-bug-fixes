@@ -1449,6 +1449,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's somebody in the vent:** first one's the longest.
 - **Two girls who are nine traded houses for a week and nobody's been the same since:** I don't know if they've met.
 
+## Some tape and a phone number and two paper cups and a dozen mirrors:
+
+- **There's a freezer in the lobby and it's got nineteen suppers in it with people's names on:** not spicy whatever she tells you.
+- **He's got the money for the rent and he's got a record and eleven people have told him no:** hire Gwen first.
+- **Somebody's going to walk in there with you on Monday:** Ray yells at everybody.
+- **Nobody in that room can tell whose coat it was:** how many could you use?
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?

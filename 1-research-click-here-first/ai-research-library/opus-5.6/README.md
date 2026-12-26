@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (50 pages):
+### Added 26 December 2026 (54 pages):
 
+- [There's a freezer in the lobby and it's got nineteen suppers in it with people's names on](general-reflections-part-two/theres-a-freezer-in-the-lobby-and-its-got-nineteen-suppers-in-it-with-peoples-names-on.md): A plan for a yellow chest freezer between the mailboxes and the radiator. The page is about who lifts up the lid at midnight and why nobody has to say which kind of a bad week it was
+- [He's got the money for the rent and he's got a record and eleven people have told him no](general-reflections-part-two/hes-got-the-money-for-the-rent-and-hes-got-a-record-and-eleven-people-have-told-him-no.md): A plan with a jar and a phone number. The page is about an owner who is afraid of a bill and a man who sleeps in his truck with a folder on his knees
+- [Somebody's going to walk in there with you on Monday](general-reflections-part-two/somebodys-going-to-walk-in-there-with-you-on-monday.md): A plan for people who have just been hired. The page is about nine small things that nobody told the man in the squeaking boots
+- [Nobody in that room can tell whose coat it was](general-reflections-part-two/nobody-in-that-room-can-tell-whose-coat-it-was.md): A plan for nine long tables in a school gym with twelve mirrors. The page is about what happens to a perfectly good coat when you pass it over a counter
 - [Forty people climbed a mountain in the dark for a man in sneakers](general-reflections-part-two/forty-people-climbed-a-mountain-in-the-dark-for-a-man-in-sneakers.md): They know that he is a fool and nobody has slowed down. The page is about three things that a rescue team does in order and a town does backward
 - [Heads it's him and tails it's her and there's only the one bed left](general-reflections-part-two/heads-its-him-and-tails-its-her-and-theres-only-the-one-bed-left.md): Isaac is twenty-four and he has tried all of the fair ways and thrown up in the sink. The page is about why he took out a quarter
 - [There's somebody in the vent](general-reflections-part-two/theres-somebody-in-the-vent.md): A kid of nineteen is standing in eight feet by ten and somebody says hey. The page is about a box that was drawn so that nobody could get in and about the duct
