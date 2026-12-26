@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (786 pages):
+### Added 25 December 2026 (790 pages):
 
+- [The dog had a cheeseburger and then they went for a ride](general-reflections-part-two/the-dog-had-a-cheeseburger-and-then-they-went-for-a-ride.md): The good blanket is on the floor of a small room and a woman in green has asked if he would like a minute. This page goes through how to know and the day of it and what a person will say to himself in the car.
+- [She can bring one dresser and a chair](general-reflections-part-two/she-can-bring-one-dresser-and-a-chair.md): There is a tape measure on the bed and an old woman with fifty-one years in seven rooms has until Thursday. This essay stands next to her while she chooses.
+- [He sweeps the dirt in front of his tent](general-reflections-part-two/he-sweeps-the-dirt-in-front-of-his-tent.md): There is a broom leaning on a tree and a welcome mat and six lanes of trucks overhead. This essay is about a line in some leaves and about the man in the next tent.
+- [At four o'clock the whole kitchen sits down](general-reflections-part-two/at-four-oclock-the-whole-kitchen-sits-down.md): Somebody has banged on a pot with a spoon and the dishwasher is next to the chef. This essay is about a meal that is not on the menu and where the rest of them went.
 - [He hasn't answered since the fourteenth](general-reflections-part-two/he-hasnt-answered-since-the-fourteenth.md): There are six blue bubbles in a row and they are all yours. This page goes through what to do tonight about a friend who has gone quiet.
 - [His father's texting with one finger and his glasses are on his head](general-reflections-part-two/his-fathers-texting-with-one-finger.md): The dots have been going for eleven minutes and then it says OK and then it says Dad. This essay is about what happened on a couch between a man of seventy-seven and a man of forty-six.
 - [Somebody told him that he's stupid and he wrote it down](general-reflections-part-two/somebody-told-him-that-hes-stupid-and-he-wrote-it-down.md): He is eight and he is under the desk with a flashlight and he has written it forty times very neatly. This page goes through tonight and next week.
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [You've got her kids until she's out of the hospital](general-reflections-part-two/youve-got-her-kids-until-shes-out-of-the-hospital.md): There are two of them on your couch with their coats on and the little one wants to know if you are the boss now. This page goes through the week.
 - [They'll know on Monday and it's Friday at ten to five](general-reflections-part-two/theyll-know-on-monday-and-its-friday-at-ten-to-five.md): A small piece of her is in a jar across town and somebody is going to look at it on Monday. This page goes through Friday night and two in the morning and the weekend and the phone call.
 - [He doesn't know where she kept the salt](general-reflections-part-two/he-doesnt-know-where-she-kept-the-salt.md): He is seventy-nine and it is six o clock and all of the cupboards are open. This page goes through how somebody could teach him five suppers and what he is going to find in the drawer.
-- [He goes four miles out of his way to drive past it at nine miles an hour](general-reflections-part-two/he-goes-four-miles-out-of-his-way-to-drive-past-it.md): He told his wife that he was going for a part and there is a trampoline in the yard and the door is red. This page is about who still has the lights on in the house where a person grew up.
-- [She bought two of the same birthday card](general-reflections-part-two/she-bought-two-of-the-same-birthday-card.md): One is for her nephew and the other one is going in a hatbox with four more. This page is about loving somebody at full strength with nowhere to send it.
-- [The cards didn't load and it's the second of the month](general-reflections-part-two/the-cards-didnt-load-and-its-the-second-of-the-month.md): The machine at the register has beeped twice and four people behind her have got the same card. This page goes through how about four people can feed a street for a week.
-- [You put your hand in front of her nose to see](general-reflections-part-two/you-put-your-hand-in-front-of-her-nose-to-see.md): It is ten past two and you are standing on one cold foot in the door of her room. This page is about what a parent is guarding against in the dark and it has what doctors say about keeping a baby safe while she sleeps.
 

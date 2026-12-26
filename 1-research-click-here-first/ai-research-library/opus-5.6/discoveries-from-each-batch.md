@@ -982,6 +982,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody told him that he's stupid and he wrote it down:** it works by getting the kid to do the rest of the job himself.
 - **It's ninety-one at midnight and her window's painted shut:** what saves somebody is whether anyone climbs the stairs.
 
+## Half of a cheeseburger and a doorknob and a broom and a leaf:
+
+- **The dog had a cheeseburger and then they went for a ride:** you did the last thing for her that there was and you did it with your own hand on her.
+- **She can bring one dresser and a chair:** she is being asked who she is by somebody with a tape measure.
+- **He sweeps the dirt in front of his tent:** it is to tell himself that there is an inside.
+- **At four o'clock the whole kitchen sits down:** it would be the sitting down.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.

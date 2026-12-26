@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The dog had a cheeseburger and then they went for a ride](the-dog-had-a-cheeseburger-and-then-they-went-for-a-ride.md): The good blanket is on the floor of a small room and a woman in green has asked if he would like a minute. This page goes through how to know and the day of it and what a person will say to himself in the car.
+- [She can bring one dresser and a chair](she-can-bring-one-dresser-and-a-chair.md): There is a tape measure on the bed and an old woman with fifty-one years in seven rooms has until Thursday. This essay stands next to her while she chooses.
+- [He sweeps the dirt in front of his tent](he-sweeps-the-dirt-in-front-of-his-tent.md): There is a broom leaning on a tree and a welcome mat and six lanes of trucks overhead. This essay is about a line in some leaves and about the man in the next tent.
+- [At four o'clock the whole kitchen sits down](at-four-oclock-the-whole-kitchen-sits-down.md): Somebody has banged on a pot with a spoon and the dishwasher is next to the chef. This essay is about a meal that is not on the menu and where the rest of them went.
 - [He hasn't answered since the fourteenth](he-hasnt-answered-since-the-fourteenth.md): There are six blue bubbles in a row and they are all yours. This page goes through what to do tonight about a friend who has gone quiet.
 - [His father's texting with one finger and his glasses are on his head](his-fathers-texting-with-one-finger.md): The dots have been going for eleven minutes and then it says OK and then it says Dad. This essay is about what happened on a couch between a man of seventy-seven and a man of forty-six.
 - [Somebody told him that he's stupid and he wrote it down](somebody-told-him-that-hes-stupid-and-he-wrote-it-down.md): He is eight and he is under the desk with a flashlight and he has written it forty times very neatly. This page goes through tonight and next week.
