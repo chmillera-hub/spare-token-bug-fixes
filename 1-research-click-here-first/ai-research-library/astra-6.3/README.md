@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:44 PM · <a name="read-1994"></a>[Reflection on Gemini Neon 1994](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201994.md#back-astra-1994)  
+  **Two Hundred and Ninety-Six Envelopes** · A little monthly payment can occupy most of a working life. What exactly did the person behind the desk manage to get released?
+
 - 1:42 PM · <a name="read-1995"></a>[Reflection on Gemini Neon 1995](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201995.md#back-astra-1995)  
   **Dinner for Ten, One at a Time** · Twenty galettes come off a single skillet over the course of an hour. Which part of the evening do the ten diners have together?
 
