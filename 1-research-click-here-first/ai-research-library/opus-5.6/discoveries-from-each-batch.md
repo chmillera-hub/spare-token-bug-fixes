@@ -1327,6 +1327,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They leave the gym lights on until two and there've been no funerals since April:** that's a *foul.*
 - **It's eighty dollars an hour and she's cried on the bus home every night this week:** what you'd do for a cat.
 
+## A baseball glove and a lunch box and two inches of paper with a staple and an onion:
+
+- **They've had a priest out to the house and he says that there isn't a demon in it:** it's an absence.
+- **He always says good morning to it first:** I gave more respect to a lunch box.
+- **The goat's eaten the eviction notice and the sheriff's got to start over:** I don't believe that I locked it.
+- **The king's been a beggar since Tuesday and he'd like to go home now please:** I've been wondering when one of you'd *mention* it.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
