@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's a jar of hours on the counter at the laundromat](theres-a-jar-of-hours-on-the-counter-at-the-laundromat.md): A pickle jar is a third full of buttons and every button is an hour. The page is a plan for a street that has got more than it knows about
+- ["Hi yeah I'm almost home" she says to nobody](hi-yeah-im-almost-home-she-says-to-nobody.md): It is eleven at night and there are footsteps and the phone that she is laughing into is off. The page is about being waited for
+- [His window looks out on a swing set](his-window-looks-out-on-a-swing-set.md): Nineteen men have got their faces against a wall at a quarter past ten in the morning. The page is about two buildings that are two hundred feet apart
+- [They've given him six months and he's bought a puppy](theyve-given-him-six-months-and-hes-bought-a-puppy.md): There is a cardboard box crying on the kitchen floor and his wife still has her coat on. The page is about what he saw when he looked at seven in the morning
 - [There's one bed left and there's somebody behind him](theres-one-bed-left-and-theres-somebody-behind-him.md): It is four above zero and the man at the table is holding up one finger. The page is about a choice that somebody else made in September
 - [There's a bread crust under her pillow and three more in the shoe](theres-a-bread-crust-under-her-pillow-and-three-more-in-the-shoe.md): She is eight and she has been in that house for six weeks and she is waiting to be hit. The page is about what a girl knows about refrigerators and it has a basket in it
 - ["Okay" she says and neither one of them hangs up](okay-she-says-and-neither-one-of-them-hangs-up.md): There is not one thing left to say and somebody is breathing. The page is about the last nine minutes of a phone call

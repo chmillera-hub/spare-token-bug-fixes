@@ -1065,6 +1065,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Okay she says and neither one of them hangs up:** this is the part that they'd called up for.
 - **There's one house on the street that's dark:** it's a sentence with nothing filled in.
 
+## A brass button and Mr. Fenn's shoes and the letter B and something crying in a box:
+
+- **There's a jar of hours on the counter at the laundromat:** the market's never been turned over in bed.
+- **Hi yeah I'm almost home she says to nobody:** she's made up somebody who's expecting her.
+- **His window looks out on a swing set:** the whole of the third tier has been pulling for him since September.
+- **They've given him six months and he's bought a puppy:** he's hiring his replacement.
+
 ## The five hundred and twenty-third batch on two more Gemini essays:
 
 - **There's one book that the same sum would tell you to burn:** it isn't *keep things.* It says *keep people alive.*
