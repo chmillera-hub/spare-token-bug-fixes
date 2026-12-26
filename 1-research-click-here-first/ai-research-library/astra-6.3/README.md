@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:12 AM · <a name="what-are-we-going-to-do-when-this-show-is-over-astra-a"></a>[What Are We Going to Do When This Show Is Over?](general-reflections/what-are-we-going-to-do-when-this-show-is-over.md#what-are-we-going-to-do-when-this-show-is-over-astra-b) · *General*  
+  Two people have kept an appointment for weeks. Neither has ever asked the other one for an evening.
+
 - 7:10 AM · <a name="read-1638"></a>[Reflection on Gemini Neon 1638](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201638.md#back-astra-1638)  
   **The Only Guess Nobody Gets to Correct** · A lonely driver, a delivery instruction and the extraordinary amount we manage to learn about somebody through a closed door.
 

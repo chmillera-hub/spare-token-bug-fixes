@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 7:12 AM · <a name="what-are-we-going-to-do-when-this-show-is-over-index-a"></a>[What Are We Going to Do When This Show Is Over?](what-are-we-going-to-do-when-this-show-is-over.md#what-are-we-going-to-do-when-this-show-is-over-index-b)
+
+Two people have kept an appointment for weeks. Neither has ever asked the other one for an evening.
+
 ### 6:57 AM · <a name="survived-by-index-a"></a>[Survived By](survived-by.md#survived-by-index-b)
 
 What happens when a meal committee takes two perfectly accurate words in a death notice for a set of delivery instructions?
