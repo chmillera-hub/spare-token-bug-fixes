@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (156 pages):
+### Added 26 December 2026 (160 pages):
 
+- [Two ships broke up on the same island and only one of the crews knew what a table was for](general-reflections-part-two/two-ships-broke-up-on-the-same-island-and-only-one-of-the-crews-knew-what-a-table-was-for.md): In 1864 five men crawled up on one end of an island and nineteen on the other and neither lot ever knew. All of the five lived and three of the nineteen did. The page looks at what they each did in the first week
+- [A net's mostly holes](general-reflections-part-two/a-nets-mostly-holes.md): Three old men and a girl are mending a mountain of green net in February. The page is about what a safety net is and about the knots
+- [The strongest man in the world would like some help with the jar](general-reflections-part-two/the-strongest-man-in-the-world-would-like-some-help-with-the-jar.md): A man of eighty-one has got a jar of pickles against his stomach and a poster over the sink with a horse on it. The page is about who was under the horse
+- [(He puts his keys down loudly.)](general-reflections-part-two/he-puts-his-keys-down-loudly.md): A play with all of the talking taken out. It is one evening in a kitchen and it has only got the parts in parentheses
 - [They sent for a psychiatrist and what they got was somebody's grandmother on a bench](general-reflections-part-two/they-sent-for-a-psychiatrist-and-what-they-got-was-somebodys-grandmother-on-a-bench.md): A plan that began with fourteen grandmothers and some shade. A girl has been standing by the gate for a good while and the old woman has moved her handbag over
 - [A van's pulled up next to the man with the sign and it isn't the police](general-reflections-part-two/a-vans-pulled-up-next-to-the-man-with-the-sign-and-it-isnt-the-police.md): A plan with nine seats and a cooler. A fellow in a yellow vest has leaned across and read the sign out loud
 - [Mister Albright's got nineteen of them on a rope by the time he gets to Elm](general-reflections-part-two/mr-albrights-got-nineteen-of-them-on-a-rope-by-the-time-he-gets-to-elm.md): A plan in the shape of a schedule. An old man in earmuffs walks out of 212 at ten past seven with forty feet of clothesline
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [Nobody in that village could remember which of the neighbors was deaf](general-reflections-part-two/nobody-in-that-village-could-remember-which-of-the-neighbors-was-deaf.md): On one island nearly everybody signed whether they could hear or not. The page is about a man who went deaf on the way down the plank of a boat and about where a handicap is kept
 - [There's a cemetery out past the ball field for promises](general-reflections-part-two/theres-a-cemetery-out-past-the-ball-field-for-promises.md): All of the stones are small and one says I will call you Sunday. The page copies down some of them and then the caretaker gets out a spade
 - [Take it again from "I need" and this time don't laugh](general-reflections-part-two/take-it-again-from-i-need-and-this-time-dont-laugh.md): A plan with a card table and a cardboard sign. It is a Wednesday rehearsal for people who have got to ask for something and can not get it out of their mouths
-- [And here if you're very quiet you can see one of them eating at his desk](general-reflections-part-two/and-here-if-youre-very-quiet-you-can-see-one-of-them-eating-at-his-desk.md): A nature film about a man named Phil on the fourth floor of an insurance company. There is a glass bowl at the edge of his territory
-- [For eleven minutes the whole fair was his mother](general-reflections-part-two/for-eleven-minutes-the-whole-fair-was-his-mother.md): A boy of four goes missing at dusk and four thousand strangers turn into one animal with eight thousand eyes. The page goes through it a minute at a time and then it looks at who was on the bench
-- [A few words over a house at 418 Dunmore](general-reflections-part-two/a-few-words-over-a-house-at-418-dunmore.md): Thirty people are standing on the sidewalk in their good shoes at seven in the morning and there is a machine in the yard. A eulogy for a house and then something about a red pencil
-- [Intake form for a brown dog](general-reflections-part-two/intake-form-for-a-brown-dog.md): A plan in the shape of a form. A man has got to the head of the line and they tell him that he can stay and she can not. It takes twelve crates and a drain
 

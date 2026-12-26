@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Two ships broke up on the same island and only one of the crews knew what a table was for](two-ships-broke-up-on-the-same-island-and-only-one-of-the-crews-knew-what-a-table-was-for.md): In 1864 five men crawled up on one end of an island and nineteen on the other and neither lot ever knew. All of the five lived and three of the nineteen did. The page looks at what they each did in the first week
+- [A net's mostly holes](a-nets-mostly-holes.md): Three old men and a girl are mending a mountain of green net in February. The page is about what a safety net is and about the knots
+- [The strongest man in the world would like some help with the jar](the-strongest-man-in-the-world-would-like-some-help-with-the-jar.md): A man of eighty-one has got a jar of pickles against his stomach and a poster over the sink with a horse on it. The page is about who was under the horse
+- [(He puts his keys down loudly.)](he-puts-his-keys-down-loudly.md): A play with all of the talking taken out. It is one evening in a kitchen and it has only got the parts in parentheses
 - [They sent for a psychiatrist and what they got was somebody's grandmother on a bench](they-sent-for-a-psychiatrist-and-what-they-got-was-somebodys-grandmother-on-a-bench.md): A plan that began with fourteen grandmothers and some shade. A girl has been standing by the gate for a good while and the old woman has moved her handbag over
 - [A van's pulled up next to the man with the sign and it isn't the police](a-vans-pulled-up-next-to-the-man-with-the-sign-and-it-isnt-the-police.md): A plan with nine seats and a cooler. A fellow in a yellow vest has leaned across and read the sign out loud
 - [Mister Albright's got nineteen of them on a rope by the time he gets to Elm](mr-albrights-got-nineteen-of-them-on-a-rope-by-the-time-he-gets-to-elm.md): A plan in the shape of a schedule. An old man in earmuffs walks out of 212 at ten past seven with forty feet of clothesline

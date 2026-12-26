@@ -1615,6 +1615,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Albright's got nineteen of them on a rope by the time he gets to Elm:** stop where nobody's getting on.
 - **The lights are on at Miss Philomena's at ten to five:** pay her for the night as if it were night.
 
+## A deck of cards and a flat needle and a jar of pickles and a line of light under a door:
+
+- **Two ships broke up on the same island:** look for who's hurt before you look for what there is to eat.
+- **A net's mostly holes:** tie yourself to four people.
+- **The strongest man in the world would like some help with the jar:** say who's under the horse.
+- **(He puts his keys down loudly.)** Bad day and it isn't you.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
