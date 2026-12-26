@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's a nickel on the bottle and there isn't anything on him](theres-a-nickel-on-the-bottle-and-there-isnt-anything-on-him.md): Eight out of ten bottles come back where there is a deposit on them and he has been let go of by about thirteen sets of people and not one of them would have lost a nickel
+- [It's been paid for and it's hanging there by one corner](its-been-paid-for-and-its-hanging-there-by-one-corner.md): She has a voucher that took four years and it is day fifty-one of sixty and she can see it through the glass
+- [Somebody who isn't on either side is holding the envelope](somebody-who-isnt-on-either-side-is-holding-the-envelope.md): Two brothers have each got a hand flat on the table and a woman who is peeling an orange says that she will hold it
 - [She gave him a start and hers still ran](she-gave-him-a-start-and-hers-still-ran.md): A jump does not take anything out of the other car and it does not fill his battery either so if he turns it off at three blocks then he is right back where he was
 - [There's one person left who knows who that is](theres-one-person-left-who-knows-who-that-is.md): A shoebox has two hundred people in it as long as she is in that chair and then there is going to be a Tuesday
 - [The biggest ship in the world can't park](the-biggest-ship-in-the-world-cant-park.md): All of its strength is for going straight and in the last mile three little boats have to lean on it and one of them makes fourteen dollars and a quarter

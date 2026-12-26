@@ -2105,6 +2105,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's one person left who knows who that is:** do ten and not two hundred.
 - **The biggest ship in the world can't park:** who's going to turn you over.
 
+## a bottle and a vending machine and an envelope:
+
+- **There's a nickel on the bottle and there isn't anything on him:** you're the deposit.
+- **It's been paid for and it's hanging there by one corner:** how many of these are a door.
+- **Somebody who isn't on either side is holding the envelope:** I'll hold it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

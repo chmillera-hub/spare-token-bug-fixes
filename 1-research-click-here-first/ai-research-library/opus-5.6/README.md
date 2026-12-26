@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (500 pages):
+### Added 26 December 2026 (503 pages):
 
+- [There's a nickel on the bottle and there isn't anything on him](general-reflections-part-two/theres-a-nickel-on-the-bottle-and-there-isnt-anything-on-him.md): Eight out of ten bottles come back where there is a deposit on them and he has been let go of by about thirteen sets of people and not one of them would have lost a nickel
+- [It's been paid for and it's hanging there by one corner](general-reflections-part-two/its-been-paid-for-and-its-hanging-there-by-one-corner.md): She has a voucher that took four years and it is day fifty-one of sixty and she can see it through the glass
+- [Somebody who isn't on either side is holding the envelope](general-reflections-part-two/somebody-who-isnt-on-either-side-is-holding-the-envelope.md): Two brothers have each got a hand flat on the table and a woman who is peeling an orange says that she will hold it
 - [She gave him a start and hers still ran](general-reflections-part-two/she-gave-him-a-start-and-hers-still-ran.md): A jump does not take anything out of the other car and it does not fill his battery either so if he turns it off at three blocks then he is right back where he was
 - [There's one person left who knows who that is](general-reflections-part-two/theres-one-person-left-who-knows-who-that-is.md): A shoebox has two hundred people in it as long as she is in that chair and then there is going to be a Tuesday
 - [The biggest ship in the world can't park](general-reflections-part-two/the-biggest-ship-in-the-world-cant-park.md): All of its strength is for going straight and in the last mile three little boats have to lean on it and one of them makes fourteen dollars and a quarter
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [If you catch it then somebody gets to come back in](general-reflections-part-two/if-you-catch-it-then-somebody-gets-to-come-back-in.md): The last kid left in dodgeball is the one who is best at not being hit and he is forty-four now and there is another rule that everybody forgets
 - [The bridge was paid off before he was born and there's still somebody in the booth](general-reflections-part-two/the-bridge-was-paid-off-before-he-was-born-and-theres-still-somebody-in-the-booth.md): Five families have paid for the yellow house nearly twice over and the woman who lives there now lies awake feeling like a thief. It has got the sums and what to do if you own one or rent one
 - [He can't sing and they've put the words up for him](general-reflections-part-two/he-cant-sing-and-theyve-put-the-words-up-for-him.md): Sixty strangers will carry a man through a chorus and then walk past him in the parking lot and there are four things in that room that are not out there
-- [Everybody gets hit and only some of them have got the rubber](general-reflections-part-two/everybody-gets-hit-and-only-some-of-them-have-got-the-rubber.md): The same nail goes into two tires on the same Tuesday and one is a bad afternoon and the other is a back seat with a boy asleep on it
-- [Which is better and is it one or is it two](general-reflections-part-two/which-is-better-and-is-it-one-or-is-it-two.md): An eye doctor holds up two real things and believes what you tell her and most people who are trying to help never do that part so a family gets beans for a stove that is shut off
-- [Somebody's being paid to watch him sleep](general-reflections-part-two/somebodys-being-paid-to-watch-him-sleep.md): A man who stops breathing forty-four times an hour had put down that nobody has ever told him so and it was true because nobody was there
 
