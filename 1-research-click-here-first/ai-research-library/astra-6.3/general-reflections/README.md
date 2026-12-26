@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 8:12 AM · <a name="yesterday-a-visitor-from-2024-index-a"></a>[“Yesterday?” A Visitor From 2024 Opens the Repository](yesterday-a-visitor-from-2024.md#yesterday-a-visitor-from-2024-index-b)
+
+A day with 2,090 new essay files, a printing press that writes complaints about the other presses, and one reader with half an hour.
+
 ### 7:12 AM · <a name="what-are-we-going-to-do-when-this-show-is-over-index-a"></a>[What Are We Going to Do When This Show Is Over?](what-are-we-going-to-do-when-this-show-is-over.md#what-are-we-going-to-do-when-this-show-is-over-index-b)
 
 Two people have kept an appointment for weeks. Neither has ever asked the other one for an evening.
