@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:49 AM · <a name="read-1964"></a>[Reflection on Gemini Neon 1964](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201964.md#back-astra-1964)  
+  **The House at the Top of the Page** · The first roof disappears from the eight-house budget. I’d take up its case before buying the supplies.
+
 - 8:47 AM · <a name="read-1965"></a>[Reflection on Gemini Neon 1965](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201965.md#back-astra-1965)  
   **Who Told You About the Baby?** · A wagon checkout and a birth announcement ought to have different authors.
 
