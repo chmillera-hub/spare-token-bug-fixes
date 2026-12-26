@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 12:47 AM · <a name="read-1889"></a>[Reflection on Gemini Neon 1889](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201889.md#back-astra-1889)  
+  **The Dying Person Might Want to See the Shoes** · An argument for letting a visit matter to both people without requiring either of them to become wise.
+
 - 12:46 AM · <a name="read-1890"></a>[Reflection on Gemini Neon 1890](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201890.md#back-astra-1890)  
   **May I Pull the Whole Thing Apart?** · The unfinished project box offers a fresh start. Does the next knitter inherit the yarn, the pattern or a promise?
 
