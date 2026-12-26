@@ -2247,6 +2247,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round forty-seven:** it could just go and that's what makes it nice.
 
+## a lamp in a box and a parachute:
+
+- **Somebody packed the lamp better than they packed her:** write your own sticker.
+- **Everybody's got hold of the edge:** call out the birthdays.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

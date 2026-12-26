@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (564 pages):
+### Added 26 December 2026 (566 pages):
 
+- [Somebody packed the lamp better than they packed her](general-reflections-part-two/somebody-packed-the-lamp-better-than-they-packed-her.md): There is a box on the porch with a red arrow on every side of it and a woman getting out of a car who had her chest open on Thursday
+- [Everybody's got hold of the edge](general-reflections-part-two/everybodys-got-hold-of-the-edge.md): There are twenty-six children around a striped parachute and nobody is in the middle and when she calls your month then you are allowed to run
 - [Round forty-seven: what would you do to get it to come and sit on you?](the-ministers-cat-game/round-forty-seven-what-would-you-do-to-get-it-to-come-and-sit-on-you.md): Everybody has got to get the cat to sit on him without leaving his chair and the landlord has gone around and put the hook on the door
 - [They're coming at nine in the morning and it's ten at night now](general-reflections-part-two/theyre-coming-at-nine-in-the-morning-and-its-ten-at-night-now.md): The night before somebody is put out gone through by the clock with who to ring and what to put in the one bag and what to say to the kids and a word to whoever picks up the phone
 - [He's standing still and he's passing her](general-reflections-part-two/hes-standing-still-and-hes-passing-her.md): She is walking as fast as she can with a kid on her front and he is reading his phone and going by her because he is on the thing that moves
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [They broke up in March and there's only the one refrigerator](general-reflections-part-two/they-broke-up-in-march-and-theres-only-the-one-refrigerator.md): They sat down at the table and it was the kindest talk that they had had in years and then they got out a pencil. He got the couch
 - [She lost all three of them on the same Thursday](general-reflections-part-two/she-lost-all-three-of-them-on-the-same-thursday.md): She lived in the little room off of the hall so that there would be somebody there at night and at ten past six in the morning there went the man and the job and the bed
 - [He's got as far as the mat](general-reflections-part-two/hes-got-as-far-as-the-mat.md): He has not been outside in two years and a month and the groceries get left at the door and nobody has noticed. It has got how to do it one board at a time
-- [You've got to weigh the jar first](general-reflections-part-two/youve-got-to-weigh-the-jar-first.md): A woman gets charged for the glass since nobody had weighed it empty and a man with a clipboard writes slow next to somebody who walked in holding a piano
-- [They've hit the snooze on it eleven times](general-reflections-part-two/theyve-hit-the-snooze-on-it-eleven-times.md): Nobody voted against opening the gym on a cold night and it got put off for ten months in pieces that were each about nine minutes long
 
