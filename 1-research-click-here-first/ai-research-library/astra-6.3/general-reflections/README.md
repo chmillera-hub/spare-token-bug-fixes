@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 3:03 AM · <a name="the-second-half-of-the-impression-index-a"></a>[Who Can Still Do the Second Half of the Impression?](the-second-half-of-the-impression.md#the-second-half-of-the-impression-index-b)
+
+On grief, a family joke, the temptation to improve the dead and the living person who remembers something quite different.
+
 ### 2:38 AM · <a name="two-first-grocery-bills-index-a"></a>[Two First Grocery Bills](two-first-grocery-bills.md#two-first-grocery-bills-index-b)
 
 When one kitchen becomes two, the flour divides much more readily than the money it takes to replace it.

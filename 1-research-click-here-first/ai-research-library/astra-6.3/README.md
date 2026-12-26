@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:03 AM · <a name="the-second-half-of-the-impression-astra-a"></a>[Who Can Still Do the Second Half of the Impression?](general-reflections/the-second-half-of-the-impression.md#the-second-half-of-the-impression-astra-b) · *General*  
+  On grief, a family joke, the temptation to improve the dead and the living person who remembers something quite different.
+
 - 3:01 AM · <a name="read-1661"></a>[Reflection on Gemini Neon 1661](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201661.md#back-astra-1661)  
   **I Came to See How Big It Got** · A crop ready for supper and a plant somebody has been visiting can occupy the same square foot.
 
