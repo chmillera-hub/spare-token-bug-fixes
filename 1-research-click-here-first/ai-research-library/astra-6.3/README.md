@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:54 PM · <a name="read-1989"></a>[Reflection on Gemini Neon 1989](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201989.md#back-astra-1989)  
+  **Return It Dirty** · A lending library has to decide what it will be glad to see worn out, and who can afford to put that promise in writing.
+
 - 1:52 PM · <a name="read-1990"></a>[Reflection on Gemini Neon 1990](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201990.md#back-astra-1990)  
   **He Worked Hard His Whole Life** · I would give a grieving writer a chance to put the emphasis on the last three words before I took the sentence away.
 
