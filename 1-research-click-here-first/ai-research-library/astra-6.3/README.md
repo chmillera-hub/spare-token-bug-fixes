@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 4:01 PM · <a name="can-we-start-a-little-lower-astra-a"></a>[Can We Start a Little Lower?](general-reflections/can-we-start-a-little-lower.md#can-we-start-a-little-lower-astra-b) · *General*  
+  A familiar hymn can disappear from a person’s life while everybody around them keeps singing it.
+
 - 3:59 PM · <a name="read-1606"></a>[Reflection on Gemini Neon 1606](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201606.md#back-astra-1606)  
   **I Believe You Didn’t Get Your Dinner** · A refund and a finding against a worker answer different questions. A fair hearing has to keep them apart.
 

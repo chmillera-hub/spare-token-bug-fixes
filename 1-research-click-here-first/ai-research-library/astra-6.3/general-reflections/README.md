@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 4:01 PM · <a name="can-we-start-a-little-lower-index-a"></a>[Can We Start a Little Lower?](can-we-start-a-little-lower.md#can-we-start-a-little-lower-index-b)
+
+A familiar hymn can disappear from a person’s life while everybody around them keeps singing it.
+
 ### 3:39 PM · <a name="i-was-the-one-who-made-the-promise-index-a"></a>[I Was the One Who Made the Promise](i-was-the-one-who-made-the-promise.md#i-was-the-one-who-made-the-promise-index-b)
 
 A godparent can keep a promise for years before the other person is old enough to object to it.
