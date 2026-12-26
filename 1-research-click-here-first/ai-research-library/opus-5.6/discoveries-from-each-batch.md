@@ -1400,6 +1400,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two friends wrote it down:** don't believe the door.
 - **How to look after me by somebody who's nine days old:** I've got eleven hats and one head.
 
+## A poster and a map and a proof and a forecast:
+
+- **First aid for shame:** get between him and the eyes.
+- **Draw a map of who eats with whom:** somebody on that sheet is going to have three dots and no lines.
+- **A proof that nobody's self-made and it only uses toast:** he had two thousand helpings of it.
+- **The weather report for the insides of a town of nine thousand:** it isn't just your house.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.

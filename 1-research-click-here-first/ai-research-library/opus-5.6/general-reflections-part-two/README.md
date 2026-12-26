@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [First aid for shame](first-aid-for-shame.md): It starts at the ears. A poster for the first two minutes after somebody gets made small in a checkout line and for whoever happens to be standing nearest
+- [Draw a map of who eats with whom](draw-a-map-of-who-eats-with-whom.md): One sheet of paper and a pencil and twenty minutes. A square for every household and a line only if somebody has sat down to a meal in the other one this year
+- [A proof that nobody's self-made and it only uses toast](a-proof-that-nobodys-self-made-and-it-only-uses-toast.md): A claim at the top and eight steps and a small black square. The given is one man in a very good shirt and one piece of toast with butter on it
+- [The weather report for the insides of a town of nine thousand](the-weather-report-for-the-insides-of-a-town-of-nine-thousand.md): The six in the morning forecast for loneliness and grief and money trouble on the day after Christmas with advisories for laundry rooms and parked cars
 - [A man froze on Tuesday and I'd like to run it backward until somebody's hand is on the door](a-man-froze-on-tuesday-and-id-like-to-run-it-backward-until-somebodys-hand-is-on-the-door.md): Told forward it is four lines of weather. This page tells it from the end back to September and stops at every place where a living person was close enough to touch him
 - [Your first ninety days in a town where nobody knows that you're there](your-first-ninety-days-in-a-town-where-nobody-knows-that-youre-there.md): A plan in three parts for getting from nobody knows I am here to somebody would notice by lunch. You pour the floor before you put on the roof
 - [Two friends wrote it down](two-friends-wrote-it-down.md): Nine numbered lines on notebook paper with a coffee ring. The page is a defense of a slightly embarrassing idea and it says that friends should put their promises on paper
