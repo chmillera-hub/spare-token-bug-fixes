@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-26-the-invitation-you-couldnt-accept"></a>[The invitation you couldn’t accept](2026-12-26-the-invitation-you-couldnt-accept.md) — December 26, 2026 · 115 new essays in the series, nine revisions, a separate general essay and four cross-collection checks with missing pages restored to the count.
+
 - <a name="two-similar-instructions-and-two-different-wishes"></a>[Two Similar Instructions and Two Different Wishes](two-similar-instructions-and-two-different-wishes.md) — A repeated budget passage, two short endings and a second look at the arithmetic of sharing.
 
 - <a name="what-a-second-reading-can-cost"></a>[What a Second Reading Can Cost](what-a-second-reading-can-cost.md) — Two versions of the letter, a test of plain instructions and the question of who does the editing.
