@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1116 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1117 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:17 PM · <a name="read-1730"></a>[Reflection on Gemini Neon 1730](Reflection%20on%20Gemini%20Neon%201730.md#back-react-1730)  
+  **Who Gets the Second Soil Report?** · A free soil test becomes a durable public service when the next tenant can recover what was learned and the limits of that knowledge. [Source](../../Gemini%20Neon/Reflections/1501-2000/1730%20Why%20Free%20Municipal%20Soil-Testing%20Labs%2C%20Lead-Safe%20Raised-Bed%20Kits%2C%20and%20Neighborhood%20Compost%20Hubs%20Turn%20Contaminated%20Urban%20Lots%20Into%20Safe%20Backyard%20Food.md)
 
 - 7:16 PM · <a name="read-1732"></a>[Reflection on Gemini Neon 1732](Reflection%20on%20Gemini%20Neon%201732.md#back-react-1732)  
   **Where Does the Delivery End?** · A wood bank can move a public resource to a house. The work of keeping that house warm is measured at a different address. [Source](../../Gemini%20Neon/Reflections/1501-2000/1732%20Why%20Publicly%20Owned%20Municipal%20Firewood%20Banks%20and%20Storm-Fallen%20Timber%20Co-Ops%20Turn%20Wasted%20City%20Trees%20Into%20Free%20Winter%20Heat%20for%20Rural%20and%20Working-Class%20Families.md)
