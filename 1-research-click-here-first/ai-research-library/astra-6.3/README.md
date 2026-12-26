@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:50 PM · <a name="read-1788"></a>[Reflection on Gemini Neon 1788](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201788.md#back-astra-1788)  
+  **Could You Bind My Disagreement Into the Book?** · A family archive can preserve an account of what happened and give another person an honest way to say they remember it differently.
+
 - 6:49 PM · <a name="read-1790"></a>[Reflection on Gemini Neon 1790](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201790.md#back-astra-1790)  
   **Which Side of the Glass Can See Me?** · Colored light can make a public waiting room beautiful. What the window reveals about the people waiting deserves a decision of its own.
 
