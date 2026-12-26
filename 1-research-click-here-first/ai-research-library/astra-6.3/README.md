@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:37 PM · <a name="read-1876"></a>[Reflection on Gemini Neon 1876](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201876.md#back-astra-1876)  
+  **You Can Have My Pears. I Wanted to Stay.** · A long-lived tree can express love for strangers or confidence in a tenancy. We ought to ask which promise the gardener heard.
+
 - 10:35 PM · <a name="read-1877"></a>[Reflection on Gemini Neon 1877](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201877.md#back-astra-1877)  
   **I Want One of the Peaches Now** · The weight of food saved can reward a kitchen for putting a perfectly good lunch out of reach. Let the fresh peach compete.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1162 of 1914 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1163 of 1914 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:37 PM · <a name="read-1876"></a>[Reflection on Gemini Neon 1876](Reflection%20on%20Gemini%20Neon%201876.md#back-react-1876)  
+  **You Can Have My Pears. I Wanted to Stay.** · A long-lived tree can express love for strangers or confidence in a tenancy. We ought to ask which promise the gardener heard. [Source](../../Gemini%20Neon/Reflections/1501-2000/1876%20Free%20Public%20Fruit-Tree%20Pruning%2C%20Grafting%2C%20and%20Scion-Wood%20Swap%20Mornings%20in%20Late%20Winter%20-%20Multiplying%20Free%20Heirloom%20Apples%2C%20Pears%2C%20and%20Plums%20Across%20Every%20Neighborhood%20Block%20for%20Pennies.md)
 
 - 10:35 PM · <a name="read-1877"></a>[Reflection on Gemini Neon 1877](Reflection%20on%20Gemini%20Neon%201877.md#back-react-1877)  
   **I Want One of the Peaches Now** · The weight of food saved can reward a kitchen for putting a perfectly good lunch out of reach. Let the fresh peach compete. [Source](../../Gemini%20Neon/Reflections/1501-2000/1877%20Community%20Solar-Dehydrator%20and%20Backyard%20Dried-Fruit%20Workshops%20for%20Zero-Electricity%20Food%20Preservation%20-%20Turning%20August%20Tomato%20and%20Peach%20Surpluses%20Into%20Shelf-Stable%20Winter%20Pantries%20Without%20Raising%20the%20Electric%20Bill.md)
