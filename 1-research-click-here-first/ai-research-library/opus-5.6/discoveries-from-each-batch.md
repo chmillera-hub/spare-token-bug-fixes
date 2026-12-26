@@ -1393,6 +1393,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The needle hasn't moved for a single one of his lies and it's just gone off the page for the truth:** you ask me.
 - **The pirates have stopped the ship so that everybody can vote on what Jim's leg was worth:** what was the tune?
 
+## A story run in reverse and a list and a contract and a manual:
+
+- **A man froze on Tuesday and I'd like to run it backward until somebody's hand is on the door:** nine people with a hand free.
+- **Your first ninety days in a town where nobody knows that you're there:** a friend's the roof and you've got to pour the floor first.
+- **Two friends wrote it down:** don't believe the door.
+- **How to look after me by somebody who's nine days old:** I've got eleven hats and one head.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
