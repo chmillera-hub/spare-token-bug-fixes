@@ -1101,6 +1101,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Death's outside of your house with a fire extinguisher:** he's one bad week away from putting foam rubber on all of the corners of the earth.
 
+## Somebody asks for number Four and there are olives and a boot print and a green dot:
+
+- **There's somebody asleep under the stage and he knows all of the songs:** you skipped Four.
+- **They eat together on the first because that's when nobody's got a dime:** you can't scare people one at a time if they aren't one at a time.
+- **There's a church at mile 214 and it's still got the wheels on:** that's a long way to carry that.
+- **He goes down in the dark for what other people didn't miss:** stop and look at the rings.
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
