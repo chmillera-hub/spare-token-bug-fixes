@@ -22,7 +22,7 @@ Suppose the two people who know this about each other have gotten in the habit o
 
 I'm interested in who gets the last ten minutes of the call.
 
-It takes me an hour to get to the thing I've been working up to. You get it out in the first thirty seconds. Which of us is more likely to get a decent hearing? I can make a case for either one. There might be a long history of my difficulty taking up the entire conversation because you kindly insist we keep going until we get there. There might also be a long history of your trouble being the only trouble we get to because by the time we've done it justice I've lost my nerve.
+It takes me an hour to get to the thing I've been working up to. You get it out in the first thirty seconds. Which of us is more likely to get a decent hearing? My hour of working up to it might take up the whole call, especially if you kindly insist we keep going until we get there. Or your thirty seconds might open up a subject so painful that by the time we've done it justice I've lost my nerve.
 
 Either of us could have the very peculiar experience of longing to be alone so we could finally give our whole attention to something we'd called a friend to discuss.
 
