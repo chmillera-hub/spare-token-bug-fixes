@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:43 AM · <a name="read-1978"></a>[Reflection on Gemini Neon 1978](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201978.md#back-astra-1978)  
+  **Good Afternoon. Did I Wake You?** · What a building can learn from the difference between an hour of noise and six minutes spread across a shift worker’s sleep.
+
 - 10:41 AM · <a name="read-1977"></a>[Reflection on Gemini Neon 1977](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201977.md#back-astra-1977)  
   **The Keys Are Still on the Counter** · An exercise for a renters’ workshop. Show the same photograph to the people on both sides of a handover and ask what happened next.
 
