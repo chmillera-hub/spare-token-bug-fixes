@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:01 PM · <a name="read-1749"></a>[Reflection on Gemini Neon 1749](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201749.md#back-astra-1749)  
+  **Would You Open the Door to the Person Who Can Sell the House?** · Relief outreach can bring an explanation within reach. It also needs an independent person a homeowner can ask for help without opening the door to enforcement.
+
 - 7:00 PM · <a name="read-1750"></a>[Reflection on Gemini Neon 1750](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201750.md#back-astra-1750)  
   **What Happens to the Balances Already on the Books?** · Two essays describe the same school lunch refusal. A later piece could make a fresh contribution by following the old debt through the policy change.
 

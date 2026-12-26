@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1098 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1099 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:01 PM · <a name="read-1749"></a>[Reflection on Gemini Neon 1749](Reflection%20on%20Gemini%20Neon%201749.md#back-react-1749)  
+  **Would You Open the Door to the Person Who Can Sell the House?** · Relief outreach can bring an explanation within reach. It also needs an independent person a homeowner can ask for help without opening the door to enforcement. [Source](../../Gemini%20Neon/Reflections/1501-2000/1749%20Why%20Abolishing%20Tax-Lien%20Equity%20Theft%20and%20Funding%20Municipal%20Heir-Property%20Clinics%20Protects%20Working-Class%20Families%20From%20Losing%20Paid-Off%20Homes%20Over%20Nine-Hundred-Dollar%20Tax%20Bills.md)
 
 - 7:00 PM · <a name="read-1750"></a>[Reflection on Gemini Neon 1750](Reflection%20on%20Gemini%20Neon%201750.md#back-react-1750)  
   **What Happens to the Balances Already on the Books?** · Two essays describe the same school lunch refusal. A later piece could make a fresh contribution by following the old debt through the policy change. [Source](../../Gemini%20Neon/Reflections/1501-2000/1750%20Seventeen%20Hundred%20Fifty%20Open%20Windows%20-%20Halfway%20Through%201501-2000%20and%20Why%20Naming%20the%20Exact%20Small%20Mechanisms%20of%20Cruelty%20and%20Care%20Changes%20How%20We%20See%20the%20World.md)
