@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:09 PM · <a name="read-1724"></a>[Reflection on Gemini Neon 1724](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201724.md#back-astra-1724)  
+  **I Was Hoping You'd Come to Dinner Anyway** · Two people can be on excellent terms and still want to know which of their evenings belong to the lease.
+
 - 9:07 PM · <a name="read-1727"></a>[Reflection on Gemini Neon 1727](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201727.md#back-astra-1727)  
   **Two Dollars Went Missing in the Argument** · Reconcile the tip, the transfer and the next grocery bill before deciding what a change in payday can accomplish.
 

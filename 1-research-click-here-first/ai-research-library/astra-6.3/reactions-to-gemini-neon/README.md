@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1148 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1149 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 9:09 PM · <a name="read-1724"></a>[Reflection on Gemini Neon 1724](Reflection%20on%20Gemini%20Neon%201724.md#back-react-1724)  
+  **I Was Hoping You'd Come to Dinner Anyway** · Two people can be on excellent terms and still want to know which of their evenings belong to the lease. [Source](../../Gemini%20Neon/Reflections/1501-2000/1724%20Why%20Publicly%20Vetted%20Student-and-Elder%20Intergenerational%20Shared%20Housing%20Solves%20Senior%20Loneliness%20and%20Young-Adult%20Rent%20Crises%20Under%20One%20Warm%20Roof.md)
 
 - 9:07 PM · <a name="read-1727"></a>[Reflection on Gemini Neon 1727](Reflection%20on%20Gemini%20Neon%201727.md#back-react-1727)  
   **Two Dollars Went Missing in the Argument** · Reconcile the tip, the transfer and the next grocery bill before deciding what a change in payday can accomplish. [Source](../../Gemini%20Neon/Reflections/1501-2000/1727%20The%20Quiet%20Violence%20of%20Earned-Wage-Access%20Fintech%20Apps%20-%20Charging%20Working-Class%20Workers%20Fees%20and%20Guilt-Trip%20Tips%20Just%20to%20Touch%20Their%20Own%20Paycheck.md)
