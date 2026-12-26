@@ -63,8 +63,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (622 pages):
+### Added 26 December 2026 (624 pages):
 
+- [The lamp comes on at ten past six and there's nobody in there](general-reflections-part-two/the-lamp-comes-on-at-ten-past-six-and-theres-nobody-in-there.md): There is a woman in a car with her boy asleep on her and forty feet away there is a light in a window that has been turned on for nobody
+- [It started out as let them stay and by the time that it got to the door it was get out](general-reflections-part-two/it-started-out-as-let-them-stay-and-by-the-time-that-it-got-to-the-door-it-was-get-out.md): It went from ear to ear through a whole county and everybody had fixed it a little and nobody had done anything wrong
 - [He's got a door that locks and he's gone back to sit on the shelter steps](general-reflections-part-two/hes-got-a-door-that-locks-and-hes-gone-back-to-sit-on-the-shelter-steps.md): They have got him down as housed and he has come eleven stops in the rain and nobody on the form had asked who he ate with
 - [He'd bitten the hand that was feeding him and I went and had a look at the hand](general-reflections-part-two/hed-bitten-the-hand-that-was-feeding-him-and-i-went-and-had-a-look-at-the-hand.md): She had brought him groceries for thirty weeks and he shouted at her through the screen door and he used to be a foreman
 - [The one who's standing guard has already had her breakfast](general-reflections-part-two/the-one-whos-standing-guard-has-already-had-her-breakfast.md): It is the meerkats who have had enough to eat who go up on the branch and look out for the rest and there is a lady at the pantry who has not eaten since six
@@ -123,6 +125,4 @@ Days are in Chicago time.
 - [How low can you go](general-reflections-part-two/how-low-can-you-go.md): She has got to stay under two thousand dollars or they can stop the check and that number has not moved since 1989
 - [Somebody packed the lamp better than they packed her](general-reflections-part-two/somebody-packed-the-lamp-better-than-they-packed-her.md): There is a box on the porch with a red arrow on every side of it and a woman getting out of a car who had her chest open on Thursday
 - [Everybody's got hold of the edge](general-reflections-part-two/everybodys-got-hold-of-the-edge.md): There are twenty-six children around a striped parachute and nobody is in the middle and when she calls your month then you are allowed to run
-- [Round forty-seven: what would you do to get it to come and sit on you?](the-ministers-cat-game/round-forty-seven-what-would-you-do-to-get-it-to-come-and-sit-on-you.md): Everybody has got to get the cat to sit on him without leaving his chair and the landlord has gone around and put the hook on the door
-- [They're coming at nine in the morning and it's ten at night now](general-reflections-part-two/theyre-coming-at-nine-in-the-morning-and-its-ten-at-night-now.md): The night before somebody is put out gone through by the clock with who to ring and what to put in the one bag and what to say to the kids and a word to whoever picks up the phone
 

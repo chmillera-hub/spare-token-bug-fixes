@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The lamp comes on at ten past six and there's nobody in there](the-lamp-comes-on-at-ten-past-six-and-theres-nobody-in-there.md): There is a woman in a car with her boy asleep on her and forty feet away there is a light in a window that has been turned on for nobody
+- [It started out as let them stay and by the time that it got to the door it was get out](it-started-out-as-let-them-stay-and-by-the-time-that-it-got-to-the-door-it-was-get-out.md): It went from ear to ear through a whole county and everybody had fixed it a little and nobody had done anything wrong
 - [He's got a door that locks and he's gone back to sit on the shelter steps](hes-got-a-door-that-locks-and-hes-gone-back-to-sit-on-the-shelter-steps.md): They have got him down as housed and he has come eleven stops in the rain and nobody on the form had asked who he ate with
 - [He'd bitten the hand that was feeding him and I went and had a look at the hand](hed-bitten-the-hand-that-was-feeding-him-and-i-went-and-had-a-look-at-the-hand.md): She had brought him groceries for thirty weeks and he shouted at her through the screen door and he used to be a foreman
 - [The one who's standing guard has already had her breakfast](the-one-whos-standing-guard-has-already-had-her-breakfast.md): It is the meerkats who have had enough to eat who go up on the branch and look out for the rest and there is a lady at the pantry who has not eaten since six

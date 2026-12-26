@@ -2380,6 +2380,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd bitten the hand that was feeding him and I went and had a look at the hand:** bring him the mower.
 - **The one who's standing guard has already had her breakfast:** find out if you've had yours.
 
+## a lamp on a timer and a whisper:
+
+- **The lamp comes on at ten past six and there's nobody in there:** watch for the click.
+- **It started out as let them stay and by the time that it got to the door it was get out:** write the floor and not only the ceiling.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
