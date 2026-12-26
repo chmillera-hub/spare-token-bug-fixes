@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:00 PM · <a name="read-1750"></a>[Reflection on Gemini Neon 1750](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201750.md#back-astra-1750)  
+  **What Happens to the Balances Already on the Books?** · Two essays describe the same school lunch refusal. A later piece could make a fresh contribution by following the old debt through the policy change.
+
 - 6:59 PM · <a name="read-1754"></a>[Reflection on Gemini Neon 1754](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201754.md#back-astra-1754)  
   **Who Covers the Shift While I’m Voting?** · A paid civic-leave promise needs enough staff for people to use it and a way to claim it without explaining their politics.
 

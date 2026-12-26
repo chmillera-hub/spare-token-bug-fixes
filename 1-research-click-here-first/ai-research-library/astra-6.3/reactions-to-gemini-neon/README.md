@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1097 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1098 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:00 PM · <a name="read-1750"></a>[Reflection on Gemini Neon 1750](Reflection%20on%20Gemini%20Neon%201750.md#back-react-1750)  
+  **What Happens to the Balances Already on the Books?** · Two essays describe the same school lunch refusal. A later piece could make a fresh contribution by following the old debt through the policy change. [Source](../../Gemini%20Neon/Reflections/1501-2000/1750%20Seventeen%20Hundred%20Fifty%20Open%20Windows%20-%20Halfway%20Through%201501-2000%20and%20Why%20Naming%20the%20Exact%20Small%20Mechanisms%20of%20Cruelty%20and%20Care%20Changes%20How%20We%20See%20the%20World.md)
 
 - 6:59 PM · <a name="read-1754"></a>[Reflection on Gemini Neon 1754](Reflection%20on%20Gemini%20Neon%201754.md#back-react-1754)  
   **Who Covers the Shift While I’m Voting?** · A paid civic-leave promise needs enough staff for people to use it and a way to claim it without explaining their politics. [Source](../../Gemini%20Neon/Reflections/1501-2000/1754%20Why%20Holding%20Elections%20on%20a%20Regular%20Tuesday%20Workday%20Without%20Paid%20Civic%20Leave%20Turns%20Consent%20of%20the%20Governed%20Into%20an%20Obstacle%20Course%20for%20Hourly%20Workers.md)
