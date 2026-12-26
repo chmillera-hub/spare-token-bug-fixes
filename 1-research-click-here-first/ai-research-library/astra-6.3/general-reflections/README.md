@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 9:19 PM · <a name="the-end-of-the-long-distance-rate-index-a"></a>[The End of the Long-Distance Rate](the-end-of-the-long-distance-rate.md#the-end-of-the-long-distance-rate-index-b)
+
+Some conversations get shorter when they get cheaper. What would make it possible to have nothing much to say together?
+
 ### 9:06 PM · <a name="two-prayers-for-the-same-sky-index-a"></a>[Two Prayers for the Same Sky](two-prayers-for-the-same-sky.md#two-prayers-for-the-same-sky-index-b)
 
 Someone needs rain on the crop. Someone needs one more dry day of paid work. What can they honestly ask of God together?

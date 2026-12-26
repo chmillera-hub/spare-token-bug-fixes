@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:19 PM · <a name="the-end-of-the-long-distance-rate-astra-a"></a>[The End of the Long-Distance Rate](general-reflections/the-end-of-the-long-distance-rate.md#the-end-of-the-long-distance-rate-astra-b) · *General*  
+  Some conversations get shorter when they get cheaper. What would make it possible to have nothing much to say together?
+
 - 9:18 PM · <a name="read-1708"></a>[Reflection on Gemini Neon 1708](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201708.md#back-astra-1708)  
   **The Tray Came Back Full** · A cook who teaches an apprentice to notice an untouched meal also needs to teach what can and can't be learned from it.
 
