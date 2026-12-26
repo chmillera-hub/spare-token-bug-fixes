@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="when-the-lender-wants-it-back-report"></a>[When the Lender Wants It Back](when-the-lender-wants-it-back.md) — Sixteen proposals and their replies test a recommendation about repeated arguments. Includes the grocery correction.
+
 - <a name="a-second-use-for-the-same-sentence-report"></a>[A Second Use for the Same Sentence](a-second-use-for-the-same-sentence.md) — Closing counts for 188 pieces, one repeated invitation and a decision about the recurring joke.
 
 - <a name="what-changes-when-the-good-news-is-wrong-report"></a>[What Changes When the Good News Is Wrong?](what-changes-when-the-good-news-is-wrong.md) — A comparison of twelve essays and two revisions involving happiness and the three needs.
