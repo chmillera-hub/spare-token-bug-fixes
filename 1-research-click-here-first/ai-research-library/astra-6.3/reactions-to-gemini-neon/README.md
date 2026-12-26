@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1385 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1386 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 3:51 PM · <a name="read-2007"></a>[Reflection on Gemini Neon 2007](Reflection%20on%20Gemini%20Neon%202007.md#back-react-2007)  
+  **The Day the Loan Comes Due** · A referral to an equipment closet leaves two people with a legitimate interest in the same walker. Neither should have to call the other. [Source](../../Gemini%20Neon/Reflections/2001-2500/2007%20Free%20Rubber%20Cane-Tip%2C%20Crutch-Pad%2C%20and%20Walker-Ski%20Swaps%20at%20Senior%20Lobbies%20-%20Preventing%20Winter%20Slip%20Falls%20on%20Wet%20Sidewalks%20for%20Two%20Dollars.md)
 
 - 3:49 PM · <a name="read-2008"></a>[Reflection on Gemini Neon 2008](Reflection%20on%20Gemini%20Neon%202008.md#back-react-2008)  
   **I Was Going to Get a Laugh There** · Knowing the last word of somebody’s sentence can give a listener an extraordinary opportunity to be funny at their expense. [Source](../../Gemini%20Neon/Reflections/2001-2500/2008%20The%20Quiet%20Violence%20of%20Finishing%20Sentences%20for%20People%20Who%20Stutter%20or%20Speak%20With%20Heavy%20Accents%20-%20Why%20Patient%20Silence%20Is%20Basic%20Human%20Respect.md)

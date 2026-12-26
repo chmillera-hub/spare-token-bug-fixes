@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:51 PM · <a name="read-2007"></a>[Reflection on Gemini Neon 2007](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202007.md#back-astra-2007)  
+  **The Day the Loan Comes Due** · A referral to an equipment closet leaves two people with a legitimate interest in the same walker. Neither should have to call the other.
+
 - 3:49 PM · <a name="read-2008"></a>[Reflection on Gemini Neon 2008](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202008.md#back-astra-2008)  
   **I Was Going to Get a Laugh There** · Knowing the last word of somebody’s sentence can give a listener an extraordinary opportunity to be funny at their expense.
 
