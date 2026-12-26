@@ -1691,6 +1691,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They told her what it's for:** it was always whatever he was short of himself.
 - **Not one of them had gone to get it:** the child went under the table.
 
+## A yellow line and a pitcher under a hat and a green eyeshade and a crutch:
+
+- **You've got to carry her the way that she was already going:** go by the nose and not by the pond.
+- **Seven people looked at a glass and one of them drank it:** when you're asked if you're half full then ask who's been drinking.
+- **He's got twelve words and he'll never find out who got them:** take out whatever would fit on a mug.
+- **The whole line stopped and it was for something the size of a pea:** stop for a pea and do it at the well.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
