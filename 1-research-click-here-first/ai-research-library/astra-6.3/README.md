@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:12 PM · <a name="read-1737"></a>[Reflection on Gemini Neon 1737](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201737.md#back-astra-1737)  
+  **Show Me What You’ve Actually Finished Finding Out** · A repair estimate should distinguish an observed problem from a recommendation, and a diagnosis still in progress from a decision the customer has to make.
+
 - 7:11 PM · <a name="read-1735"></a>[Reflection on Gemini Neon 1735](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201735.md#back-astra-1735)  
   **Did the Last Payment Buy Any of Next Week’s Food?** · A small installment may make tonight’s groceries possible while taking cash from a later trip. The checkout sees only one of those dinners.
 
