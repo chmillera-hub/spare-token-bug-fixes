@@ -1170,6 +1170,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You'd be right and there'd be nobody there:** I still think that you're wrong and I miss you.
 - **In praise of nobody getting anything done:** neither of you'd gotten bored and so neither of you had gotten *in.*
 
+## A hump of sand and a roast with the lamp off and a frog:
+
+- **It's forty miles off and she's never seen it:** it's got a noise in it and a Tuesday and a hat and a towel.
+- **Number fourteen on his list's the house that he grew up in:** he'd had seconds.
+- **The city's paying her to ask how you are:** what are you good at?
+- **He's running away and he's not allowed to cross the street:** move the chair with your foot.
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
