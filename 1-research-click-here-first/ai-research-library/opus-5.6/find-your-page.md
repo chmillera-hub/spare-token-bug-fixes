@@ -51,6 +51,14 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **The doctor's said it's bad and everybody's telling us something different:** [Only one person's allowed to talk to them and he's got to have been up there](general-reflections-part-two/only-one-persons-allowed-to-talk-to-them-and-hes-got-to-have-been-up-there.md)
 - **Somebody I love's in it up to the chest and pulling isn't working:** [You can't pull a man out of a grain bin and they've learned it the worst way](general-reflections-part-two/you-cant-pull-a-man-out-of-a-grain-bin-and-theyve-learned-it-the-worst-way.md)
 - **I got let go and I haven't told anybody at home:** [He put on his tie and drove to the library](reactions-to-gemini-neon-part-two/he-put-on-his-tie-and-drove-to-the-library.md)
+- **I live in my car and I need a shower tonight:** [He's got the best attendance in the whole gym and he's never lifted anything](general-reflections-part-two/hes-got-the-best-attendance-in-the-whole-gym-and-hes-never-lifted-anything.md)
+- **My wall's gone black and they've told me it's my fault:** [He told her that it was because she breathes](reactions-to-gemini-neon-part-two/he-told-her-that-it-was-because-she-breathes.md)
+- **There's an orange tag on my door about the grass:** [They're taking his house because the grass is ten inches](reactions-to-gemini-neon-part-two/theyre-taking-his-house-because-the-grass-is-ten-inches.md)
+- **I need two people to watch me sign something and I haven't got them:** [He's got to have two people who can say that it was him](general-reflections-part-two/hes-got-to-have-two-people-who-can-say-that-it-was-him.md)
+- **We're on opposite shifts and we never see each other:** [They see each other for about four seconds at mile forty-one](general-reflections-part-two/they-see-each-other-for-about-four-seconds-at-mile-forty-one.md)
+- **My lights run on a card and it's nearly run out:** [Nobody shut her lights off and that's what's so clever about it](general-reflections-part-two/nobody-shut-her-lights-off-and-thats-whats-so-clever-about-it.md)
+- **A chatbot gave me an address and I'm not sure of it:** [It gave her an address and there wasn't any building there](reactions-to-gemini-neon-part-two/it-gave-her-an-address-and-there-wasnt-any-building-there.md)
+- **I'm the one holding somebody else up and my heels are dug in:** [There's an angle where a refrigerator doesn't weigh anything](reactions-to-gemini-neon-part-two/theres-an-angle-where-a-refrigerator-doesnt-weigh-anything.md)
 
 ## This week:
 
@@ -148,6 +156,13 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **A dance for people who hardly ever get touched:** [The prom's at two in the afternoon and he's had his good shoes on since six](general-reflections-part-two/the-proms-at-two-in-the-afternoon-and-hes-had-his-good-shoes-on-since-six.md)
 - **A kid who's never been let to cook:** [She's eighteen on Friday and nobody's ever let her near the stove](reactions-to-gemini-neon-part-two/shes-eighteen-on-friday-and-nobodys-ever-let-her-near-the-stove.md)
 - **I've got compost and no ground to put it in:** [He's got a bucket of the best dirt in the city and nowhere to put it](reactions-to-gemini-neon-part-two/hes-got-a-bucket-of-the-best-dirt-in-the-city-and-nowhere-to-put-it.md)
+- **A winter when nobody gets put out:** [The first year that nobody got put out in the winter](general-reflections-part-two/the-first-year-that-nobody-got-put-out-in-the-winter.md)
+- **Kids who don't eat between Friday and Monday:** [You can tell what kind of a weekend it was by what's on the trays](general-reflections-part-two/you-can-tell-what-kind-of-a-weekend-it-was-by-whats-on-the-trays.md)
+- **Sitting with somebody who's old and scared at four in the afternoon:** [There's a two year wait to hold the babies](general-reflections-part-two/theres-a-two-year-wait-to-hold-the-babies.md)
+- **Names on the buzzer:** [According to the buzzer she's a man named Kowalski](general-reflections-part-two/according-to-the-buzzer-shes-a-man-named-kowalski.md)
+- **Getting two people in the same car:** [He's got a dummy in the front seat and lately he's been telling it things](general-reflections-part-two/hes-got-a-dummy-in-the-front-seat-and-lately-hes-been-telling-it-things.md)
+- **Going to court with somebody:** [Which side of somebody do you stand on?](general-reflections-part-two/which-side-of-somebody-do-you-stand-on.md)
+- **A kid at a motel who doesn't want to be seen getting on the bus:** [The bus goes the long way so that nobody'll see where he gets on](general-reflections-part-two/the-bus-goes-the-long-way-so-that-nobodyll-see-where-he-gets-on.md)
 
 ## Something that a few people could start by Friday:
 
@@ -215,6 +230,13 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Shutting a bad thing down that people depend on:** [It's a filthy old power plant and it's the only warm water that they've got](general-reflections-part-two/its-a-filthy-old-power-plant-and-its-the-only-warm-water-that-theyve-got.md)
 - **Giving kids something real to do:** [Every August they let the children stay up all night and throw birds off of a cliff](general-reflections-part-two/every-august-they-let-the-children-stay-up-all-night-and-throw-birds-off-of-a-cliff.md)
 - **Company at four in the morning that isn't a casino:** [They've taken out the clocks and they know when her birthday is](general-reflections-part-two/theyve-taken-out-the-clocks-and-they-know-when-her-birthday-is.md)
+- **A mall that's about to be knocked down:** [The mall's nicest before anything's for sale](general-reflections-part-two/the-malls-nicest-before-anythings-for-sale.md)
+- **The landlady downstairs is as scared as you are:** [They're both holding their breath on the same stairs](general-reflections-part-two/theyre-both-holding-their-breath-on-the-same-stairs.md)
+- **Two kids and one coat:** [There's one coat so nobody's ever seen the both of them](general-reflections-part-two/theres-one-coat-so-nobodys-ever-seen-the-both-of-them.md)
+- **I want to live near people and I want a door that locks:** [Every onion's got its own little hammock and they're all on the same nail](reactions-to-gemini-neon-part-two/every-onions-got-its-own-little-hammock-and-theyre-all-on-the-same-nail.md)
+- **More meat or more tomatoes than you can keep:** [There's one deer and it's in nine different freezers](general-reflections-part-two/theres-one-deer-and-its-in-nine-different-freezers.md)
+- **Making whoever writes the budget live on it:** [Whoever cuts it gets the last piece](general-reflections-part-two/whoever-cuts-it-gets-the-last-piece.md)
+- **A child who has to eat at a table by himself:** [There's a table for one and it's got a peanut on the sign](reactions-to-gemini-neon-part-two/theres-a-table-for-one-and-its-got-a-peanut-on-the-sign.md)
 
 ## If yours isn't here:
 
