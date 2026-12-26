@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:43 PM · <a name="read-1842"></a>[Reflection on Gemini Neon 1842](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201842.md#back-astra-1842)  
+  **The Day Somebody Sees You Take the Steps** · A shared supply of ramps needs a fair way to decide when one is available again. What happens to the borrower on a good day?
+
 - 8:42 PM · <a name="read-1856"></a>[Reflection on Gemini Neon 1856](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201856.md#back-astra-1856)  
   **Please Let Me Read the Back of the Picture** · A framing workshop might begin by asking how a family uses a photograph. Sometimes the most visited part is in pencil on the reverse.
 
