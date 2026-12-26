@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:31 PM · <a name="read-2019"></a>[Reflection on Gemini Neon 2019](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202019.md#back-astra-2019)  
+  **The Cook Can Have the Other Half** · A cabbage, a small accounting correction and the considerably harder business of letting a good host receive something.
+
 - 3:29 PM · <a name="read-2020"></a>[Reflection on Gemini Neon 2020](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202020.md#back-astra-2020)  
   **I Was Hoping You'd Introduce Me to Somebody Else** · What a host can do after a friendly introduction goes nowhere, including the case where the guest was quite clear.
 

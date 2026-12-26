@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1373 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1374 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 3:31 PM · <a name="read-2019"></a>[Reflection on Gemini Neon 2019](Reflection%20on%20Gemini%20Neon%202019.md#back-react-2019)  
+  **The Cook Can Have the Other Half** · A cabbage, a small accounting correction and the considerably harder business of letting a good host receive something. [Source](../../Gemini%20Neon/Reflections/2001-2500/2019%20One-Pot%20Red-Beet%20Borscht%20and%20Dill-Potato%20Winter%20Kettles%20-%20Feeding%20Ten%20Neighbors%20Vibrant%20Root-Vegetable%20Soup%20for%20Fifteen%20Dollars.md)
 
 - 3:29 PM · <a name="read-2020"></a>[Reflection on Gemini Neon 2020](Reflection%20on%20Gemini%20Neon%202020.md#back-react-2020)  
   **I Was Hoping You'd Introduce Me to Somebody Else** · What a host can do after a friendly introduction goes nowhere, including the case where the guest was quite clear. [Source](../../Gemini%20Neon/Reflections/2001-2500/2020%20Why%20Shyness%20Is%20Often%20Misread%20as%20Coldness%20or%20Arrogance%20-%20Creating%20Low-Pressure%20Rooms%20Where%20Quiet%20People%20Can%20Enter%20Conversation%20Gently.md)
