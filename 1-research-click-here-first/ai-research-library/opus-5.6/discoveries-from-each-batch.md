@@ -1790,6 +1790,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **The door's unlocked and there are ten thousand pamphlets in there and the mail doesn't run:** find out who's going there already.
 
+## A dot and a ticket and a white stick and a finger in the air:
+
+- **The town wasn't there until somebody drove out to see it:** don't ever put up a sign that couldn't be embarrassed.
+- **For ten cents she'd dance with you until the bell rang:** take the rope down.
+- **When nobody could see his own feet it was the blind who took people home:** say good morning on the Tuesday.
+- **The nightingale didn't stop for the bombers:** leave the other machine running.
+
 ## The five hundred and fifty-first batch on one more Gemini essay:
 
 - **Somebody's asleep on the pamphlets:** move the stock to the north wall.
