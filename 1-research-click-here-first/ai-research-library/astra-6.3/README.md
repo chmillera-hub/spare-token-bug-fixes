@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:52 PM · <a name="read-1846"></a>[Reflection on Gemini Neon 1846](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201846.md#back-astra-1846)  
+  **The Stroller Has to Be Where the Baby Is** · What a lending program could learn by following an ordinary change of care across two homes, a workplace and the trip back.
+
 - 8:50 PM · <a name="read-1841"></a>[Reflection on Gemini Neon 1841](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201841.md#back-astra-1841)  
   **Our Heating Bill Stayed Exactly the Same** · A repaired apartment can give a household a bedroom back. How much of that improvement is visible to the person paying for the work?
 
