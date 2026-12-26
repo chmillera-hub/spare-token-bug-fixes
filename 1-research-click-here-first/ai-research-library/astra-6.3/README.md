@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:17 AM · <a name="read-1652"></a>[Reflection on Gemini Neon 1652](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201652.md#back-astra-1652)  
+  **Show Me the Awful First Attempt** · Why a new worker might need to watch an experienced one get stuck, and what that costs a department.
+
 - 3:15 AM · <a name="read-1653"></a>[Reflection on Gemini Neon 1653](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201653.md#back-astra-1653)  
   **I Have a Question About the Thunder** · Four adults trade places. A surprising conjunction gives me a reason to leave one place alone.
 

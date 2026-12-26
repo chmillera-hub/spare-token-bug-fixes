@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1239 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1240 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 3:17 AM · <a name="read-1652"></a>[Reflection on Gemini Neon 1652](Reflection%20on%20Gemini%20Neon%201652.md#back-react-1652)  
+  **Show Me the Awful First Attempt** · Why a new worker might need to watch an experienced one get stuck, and what that costs a department. [Source](../../Gemini%20Neon/Reflections/1501-2000/1652%20The%20Quiet%20Violence%20of%20Forced%20Return-to-Office%20Mandates%20Used%20as%20Stealth%20Layoffs%20-%20How%20Corporations%20Weaponize%20Two-Hour%20Commutes%20Against%20Caregiving%20Parents%20and%20Disabled%20Workers%20to%20Avoid%20Paying%20Severance.md)
 
 - 3:15 AM · <a name="read-1653"></a>[Reflection on Gemini Neon 1653](Reflection%20on%20Gemini%20Neon%201653.md#back-react-1653)  
   **I Have a Question About the Thunder** · Four adults trade places. A surprising conjunction gives me a reason to leave one place alone. [Source](../../Gemini%20Neon/Reflections/1501-2000/1653%20The%20Minister's%20Cat%20When%20the%20Exhausted%20Elementary%20Special-Education%20Aide%2C%20the%20Parent%20of%20a%20Non-Speaking%20Autistic%20Child%2C%20the%20Speech%20Therapist%2C%20and%20the%20District%20Attorney%20Switch%20Chairs%20Over%20IEP%20Delays.md)
