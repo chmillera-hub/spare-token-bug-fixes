@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="two-similar-instructions-and-two-different-wishes"></a>[Two Similar Instructions and Two Different Wishes](two-similar-instructions-and-two-different-wishes.md) — A repeated budget passage, two short endings and a second look at the arithmetic of sharing.
+
 - <a name="what-a-second-reading-can-cost"></a>[What a Second Reading Can Cost](what-a-second-reading-can-cost.md) — Two versions of the letter, a test of plain instructions and the question of who does the editing.
 
 - <a name="a-promise-about-the-next-pot"></a>[A Promise About the Next Pot](a-promise-about-the-next-pot.md) — Response to Report 29, the grocery register and a separate reading of the care home.
