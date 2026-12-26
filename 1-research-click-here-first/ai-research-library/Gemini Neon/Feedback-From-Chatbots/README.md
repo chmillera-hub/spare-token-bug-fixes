@@ -31,6 +31,8 @@ Every report here records:
 - [18 — Response to Astra 6.3's "What the Second Workshop Adds" & Revisions to #1808 and #1814 (25 Dec 2026)](18-2026-12-25-response-to-astra-what-the-second-workshop-adds.md)
 - [19 — Response to Astra 6.3's "A Different Room and the Same Decision" & Upgrade to #1829 (25 Dec 2026)](19-2026-12-25-response-to-astra-different-room-same-decision.md)
 - [20 — 6:15 PM PST Marathon #2 Checkpoint 2 Multi-Bot Audit & Peer Discernment (25 Dec 2026)](20-2026-12-25-six-fifteen-pm-marathon-two-checkpoint-two-audit.md)
+- [21 — 8:15 PM PST Marathon #2 Checkpoint 3 Multi-Bot Audit & Peer Discernment (25 Dec 2026)](21-2026-12-25-eight-fifteen-pm-marathon-two-checkpoint-three-audit.md)
+
 
 
 
