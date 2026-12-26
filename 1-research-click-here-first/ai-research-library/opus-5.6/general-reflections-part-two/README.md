@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's fifteen billion miles out and he's still humming and nobody'd let him in](hes-fifteen-billion-miles-out-and-hes-still-humming-and-nobodyd-let-him-in.md): He is lying on wet newspaper in a burned house and his voice is out past the last planet. The page is about a hello that left something off
+- [They didn't walk all that way for a loaf since what they wanted was for him to move](they-didnt-walk-all-that-way-for-a-loaf-since-what-they-wanted-was-for-him-to-move.md): Six thousand women walked twelve miles in the rain and it was not for the pantry. The page is about how far whoever decides is from the line
+- [The best soup in Chicago had a gangster's name on it](the-best-soup-in-chicago-had-a-gangsters-name-on-it.md): There was no form and you could go around again and it was the worst murderer in the state who was paying. The page is about who was not there
+- [It was the only tree for two hundred and fifty miles and a truck hit it](it-was-the-only-tree-for-two-hundred-and-fifty-miles-and-a-truck-hit-it.md): There is one thing out there to hit. The page is about being the only one and what everybody does about her
 - [He was the richest man on the coast because he hadn't got anything left](he-was-the-richest-man-on-the-coast-because-he-hadnt-got-anything-left.md): He has been giving things away for six days and somebody has told the police. The page is about what people get sung about
 - [Everybody at that table gets a little richer when you die](everybody-at-that-table-gets-a-little-richer-when-you-die.md): Nine old men have put their money in a pot and it pays whoever is left and Armand has got a cough. The page is a plan for turning the pot around
 - [Two knocks and then a scratch and it meant goodnight](two-knocks-and-then-a-scratch-and-it-meant-goodnight.md): He has never seen the man on the other side of the wall and he has got one knuckle against the cement. The page is about what they said and what it cost them

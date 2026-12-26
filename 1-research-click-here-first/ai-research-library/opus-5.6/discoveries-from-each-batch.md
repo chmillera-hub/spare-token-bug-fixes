@@ -1810,6 +1810,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two knocks and then a scratch and it meant goodnight:** who's on the other side of your wall?
 - **You've got to holler to find out where the walls are:** let there be something for it to hit.
 
+## A gold record and a drum and a doughnut and a truck:
+
+- **He's fifteen billion miles out and he's still humming and nobody'd let him in:** say all of it when you say hello.
+- **They didn't walk all that way for a loaf since what they wanted was for him to move:** how far is he from the line?
+- **The best soup in Chicago had a gangster's name on it:** get there first.
+- **It was the only tree for two hundred and fifty miles and a truck hit it:** plant one next to her.
+
 ## The five hundred and fifty-fifth batch on four more Gemini essays:
 
 - **He put on his tie and drove to the library:** say your own first.
