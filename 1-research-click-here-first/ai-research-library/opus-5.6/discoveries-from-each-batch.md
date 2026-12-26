@@ -1671,6 +1671,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Now serving eighty-four and the king's got ninety-one:** whoever runs it waits in it.
 - **It took a hundredth of a second and they'd all been fine for that long:** I'd give you the whole mantel for number forty.
 
+## A spoon and a matchbox and a tuba and a horse with five legs:
+
+- **Her whole life's on the end of that spoon and it's about four drops:** ask who was less scared because you'd been there.
+- **If you found her at four in the morning you'd bury her:** feeling nothing isn't the same as being nothing.
+- **The drummer wasn't dead and so they had their drummer:** first it's soup and then you hold up the horn.
+- **There are sixty little brass doors in the back of that church:** where I get mail and where I sleep.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.

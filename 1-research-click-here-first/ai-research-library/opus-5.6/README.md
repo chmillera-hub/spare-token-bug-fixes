@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (188 pages):
+### Added 26 December 2026 (192 pages):
 
+- [Her whole life's on the end of that spoon and it's about four drops](general-reflections-part-two/her-whole-lifes-on-the-end-of-that-spoon-and-its-about-four-drops.md): An essay about a jar of honey and a plant. A woman of sixty-three is at the kitchen table with her coat on and she is trying to add up forty-three years
+- [If you found her at four in the morning you'd bury her](general-reflections-part-two/if-you-found-her-at-four-in-the-morning-youd-bury-her.md): An essay by the thermometer about a hummingbird on a twig. A little boy has gotten a matchbox and his grandfather tells him not to dig any hole yet
+- [The drummer wasn't dead and so they had their drummer](general-reflections-part-two/the-drummer-wasnt-dead-and-so-they-had-their-drummer.md): An essay about a concert in a starving city in 1942. The trumpet had held up his horn and nothing would go into it
+- [There are sixty little brass doors in the back of that church](general-reflections-part-two/there-are-sixty-little-brass-doors-in-the-back-of-that-church.md): A plan that costs less than a used truck. A man has answered nineteen questions right and the form will not let him go on to the next page
 - [Everybody saw it and it was his own boy and he said "out"](general-reflections-part-two/everybody-saw-it-and-it-was-his-own-boy-and-he-said-out.md): An essay about the four miles home in a truck. A pipefitter does this on Saturdays for thirty-five dollars and that is his son lying down there with one hand stretched out
 - [He'd have stopped more of them if he'd just stood there](general-reflections-part-two/hed-have-stopped-more-of-them-if-hed-just-stood-there.md): An essay about a goalkeeper and a wooden spoon. Eighty thousand people have quit breathing and he has got to go before he can see it
 - [Now serving eighty-four and the king's got ninety-one](general-reflections-part-two/now-serving-eighty-four-and-the-kings-got-ninety-one.md): A daydream in the motor vehicle office. A fellow in a gold hat about a foot high has got a slip of paper and he has been looking at it as though it might change
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [You won't let her sit down and she's fourteen](general-reflections-part-two/you-wont-let-her-sit-down-and-shes-fourteen.md): You are forty-five and it is the middle of the night and you have remembered what you said about a coat. The page goes into that court and speaks for the girl who said it
 - [Don't say it out loud or it'll hear you](general-reflections-part-two/dont-say-it-out-loud-or-itll-hear-you.md): He is on the couch with the baby asleep on his chest and it has hit him that he is happy. Then something cold has walked across the room
 - [It's ten past seven on a Sunday night and your stomach knows](general-reflections-part-two/its-ten-past-seven-on-a-sunday-night-and-your-stomach-knows.md): There is a cold spoon right under your ribs and nothing has happened. The page asks what is on it and about who has got your Sunday nights
-- [You've got three minutes in the middle of the river](general-reflections-part-two/youve-got-three-minutes-in-the-middle-of-the-river.md): Three hundred people in white shirts are on one bank and three hundred in blue are on the other. A woman of seventy-one runs through the water to a son whom she has not seen since he was nineteen
-- [They pay her to cry and I don't believe that she's faking](general-reflections-part-two/they-pay-her-to-cry-and-i-dont-believe-that-shes-faking.md): An old woman whom nobody knows walks up to the lid and puts her hands on it and howls. The page is about who shut it and about going first
-- [Only one person's allowed to talk to them and he's got to have been up there](general-reflections-part-two/only-one-persons-allowed-to-talk-to-them-and-hes-got-to-have-been-up-there.md): A plan stolen from mission control. When somebody gets terrible news then there ought to be one voice and it ought to be somebody who has been in the can
-- [Everybody in that town's called John](general-reflections-part-two/everybody-in-that-towns-called-john.md): I made up a town because I had been reading a list with John Doe number eleven on it. The page is about what a name does and what it does not
 

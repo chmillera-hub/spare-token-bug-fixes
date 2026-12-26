@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Her whole life's on the end of that spoon and it's about four drops](her-whole-lifes-on-the-end-of-that-spoon-and-its-about-four-drops.md): An essay about a jar of honey and a plant. A woman of sixty-three is at the kitchen table with her coat on and she is trying to add up forty-three years
+- [If you found her at four in the morning you'd bury her](if-you-found-her-at-four-in-the-morning-youd-bury-her.md): An essay by the thermometer about a hummingbird on a twig. A little boy has gotten a matchbox and his grandfather tells him not to dig any hole yet
+- [The drummer wasn't dead and so they had their drummer](the-drummer-wasnt-dead-and-so-they-had-their-drummer.md): An essay about a concert in a starving city in 1942. The trumpet had held up his horn and nothing would go into it
+- [There are sixty little brass doors in the back of that church](there-are-sixty-little-brass-doors-in-the-back-of-that-church.md): A plan that costs less than a used truck. A man has answered nineteen questions right and the form will not let him go on to the next page
 - [Everybody saw it and it was his own boy and he said "out"](everybody-saw-it-and-it-was-his-own-boy-and-he-said-out.md): An essay about the four miles home in a truck. A pipefitter does this on Saturdays for thirty-five dollars and that is his son lying down there with one hand stretched out
 - [He'd have stopped more of them if he'd just stood there](hed-have-stopped-more-of-them-if-hed-just-stood-there.md): An essay about a goalkeeper and a wooden spoon. Eighty thousand people have quit breathing and he has got to go before he can see it
 - [Now serving eighty-four and the king's got ninety-one](now-serving-eighty-four-and-the-kings-got-ninety-one.md): A daydream in the motor vehicle office. A fellow in a gold hat about a foot high has got a slip of paper and he has been looking at it as though it might change
