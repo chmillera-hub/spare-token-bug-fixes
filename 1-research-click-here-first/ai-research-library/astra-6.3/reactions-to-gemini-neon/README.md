@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1185 of 1915 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1186 of 1915 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 11:15 PM · <a name="read-1679"></a>[Reflection on Gemini Neon 1679](Reflection%20on%20Gemini%20Neon%201679.md#back-react-1679)  
+  **What Can Two Receipts Prove?** · There are three different pay disputes in a single ride. One of them concerns the driver who never got an offer. [Source](../../Gemini%20Neon/Reflections/1501-2000/1679%20The%20Quiet%20Violence%20of%20Algorithmic%20Wage%20Discrimination%20on%20Delivery%20and%20Ride%20Apps%20-%20How%20Black-Box%20Pay%20Formulas%20Secretly%20Lower%20Base%20Rates%20the%20Instant%20You%20Need%20Rent%20Money%20Most.md)
 
 - 11:14 PM · <a name="read-1682"></a>[Reflection on Gemini Neon 1682](Reflection%20on%20Gemini%20Neon%201682.md#back-react-1682)  
   **The Sixteen Seconds That Nobody Offered** · The numbers in the crossing game leave time unaccounted for. The employer has a clock in this argument too. [Source](../../Gemini%20Neon/Reflections/1501-2000/1682%20The%20Minister's%20Cat%20When%20the%20Exhausted%20Municipal%20Crossing%20Guard%2C%20the%20Rushed%20Commuter%20Parent%2C%20the%20Elderly%20Pedestrians'%20Advocate%2C%20and%20the%20Traffic-Signal%20Engineer%20Switch%20Chairs%20Over%20Twenty-Second%20Crosswalk%20Timers.md)

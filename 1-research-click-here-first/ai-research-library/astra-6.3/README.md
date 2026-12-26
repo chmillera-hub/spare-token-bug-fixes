@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:15 PM · <a name="read-1679"></a>[Reflection on Gemini Neon 1679](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201679.md#back-astra-1679)  
+  **What Can Two Receipts Prove?** · There are three different pay disputes in a single ride. One of them concerns the driver who never got an offer.
+
 - 11:14 PM · <a name="read-1682"></a>[Reflection on Gemini Neon 1682](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201682.md#back-astra-1682)  
   **The Sixteen Seconds That Nobody Offered** · The numbers in the crossing game leave time unaccounted for. The employer has a clock in this argument too.
 
