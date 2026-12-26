@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1257 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1258 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 5:50 AM · <a name="read-1937"></a>[Reflection on Gemini Neon 1937](Reflection%20on%20Gemini%20Neon%201937.md#back-react-1937)  
+  **I Signed It. Do You Still Want to Hear What I Think?** · One of the people left at the microphone may have a great deal to say once the rent is out of danger. [Source](../../Gemini%20Neon/Reflections/1501-2000/1937%20From%20the%201798%20and%201918%20U.S.%20Sedition%20Acts%20to%20McCarthy-Era%20Blacklists%20-%20How%20Treating%20Policy%20Dissent%20as%20Disloyalty%20Destroys%20Civic%20Truth-Seeking.md)
 
 - 5:49 AM · <a name="read-1938"></a>[Reflection on Gemini Neon 1938](Reflection%20on%20Gemini%20Neon%201938.md#back-react-1938)  
   **I Want to Be the Second Voice for Both of You** · Why the person who first reported an injury might have a very good reason to fear a meeting about mercy. [Source](../../Gemini%20Neon/Reflections/1501-2000/1938%20How%20Disproportionate%20Mandatory-Minimum%20Sentences%20and%20Modern%20Call-Out%20Panics%20Still%20Weaponize%20Suspicion%20Against%20Anyone%20Asking%20Whether%20a%20Punishment%20Fits%20the%20Harm.md)
