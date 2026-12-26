@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Nobody's ever been asked if he deserves the sidewalk](nobodys-ever-been-asked-if-he-deserves-the-sidewalk.md): There was a slab of concrete under your foot this morning and nobody stopped you at the edge of the yard. The page is about the things that a person gets just by being there and why supper could be one of them
+- [It takes three because somebody's got to go to sleep](it-takes-three-because-somebodys-got-to-go-to-sleep.md): How small can a village be and still be one? The page works out what two people can never do for each other and how to find the one that you are short
+- [You'd be right and there'd be nobody there](youd-be-right-and-thered-be-nobody-there.md): You have found the message that proves it and you have turned the phone around. The page is about being right and being close and how nobody ever tells you that you are picking
+- [In praise of nobody getting anything done](in-praise-of-nobody-getting-anything-done.md): It has been charged with being a waste of time. The page defends an afternoon on the back steps with a dog and some cherries
 - [He can't ask for the salt but he can sing it](he-cant-ask-for-the-salt-but-he-can-sing-it.md): A stroke took the part of him where talk is kept and it did not touch the songs. The page is about people who get written down as gone because nobody tried the other door
 - [They cut down their own bridge every June and make another one out of grass](they-cut-down-their-own-bridge-every-june-and-make-another-one-out-of-grass.md): It has been there for five hundred years and none of it is older than twelve months. The page is about what holds a place together and about a town that is all bridge and no rope
 - [There's a cooler on her porch and it's got eleven ounces of herself in it](theres-a-cooler-on-her-porch-and-its-got-eleven-ounces-of-herself-in-it.md): Her baby was buried on Saturday and her body has not gotten the news. The page follows one small bottle of milk to somebody who is as long as your hand

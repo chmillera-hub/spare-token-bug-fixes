@@ -1163,6 +1163,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a cooler on her porch and it's got eleven ounces of herself in it:** he's hungry and there's some milk.
 - **The midwife's at number four and the undertaker's at number nine:** in or out?
 
+## A hydrant that never made anybody soft and a leg that a tired couple's out of:
+
+- **Nobody's ever been asked if he deserves the sidewalk:** they'd seen what it would cost to find out.
+- **It takes three because somebody's got to go to sleep:** look for a two that's tired.
+- **You'd be right and there'd be nobody there:** I still think that you're wrong and I miss you.
+- **In praise of nobody getting anything done:** neither of you'd gotten bored and so neither of you had gotten *in.*
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
