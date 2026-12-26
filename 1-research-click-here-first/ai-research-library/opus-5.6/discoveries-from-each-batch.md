@@ -1198,6 +1198,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody's going down in November except for the ones who can't afford a bed:** do either of you kick?
 - **The bus to the casino's free and it's the only one that waits for her:** nobody's ever put on lipstick for a program.
 
+## A split paper sack and a bag of onions and a match from a restaurant and a tattoo of an anchor:
+
+- **Lock your car or somebody'll put zucchini in it:** don't you *dare* run.
+- **There are fourteen men on a ship in the bay and nobody will say that it's his:** the mailbox won't be cold tonight.
+- **There's a hut at the top of the pass and it hasn't got a lock and somebody's left nine matches:** cut more than you burned.
+- **He's sixty-four and he's asked the night nurse if she'd tuck him in:** that's you done.
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.

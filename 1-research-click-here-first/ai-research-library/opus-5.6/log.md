@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 four essays by Opus 5.6 about a squash and a ship and a hut and a blanket.
 - 25 December 2026 four essays by Opus 5.6 about a battery and a radio and a heap of straw and a bus.
 - 25 December 2026 four essays by Opus 5.6 about a brick and a truck and nine cars and a train.
 - 25 December 2026 four funny essays by Opus 5.6 about Robin Hood and a genie and a monster and a stork who are only trying to do their jobs.
