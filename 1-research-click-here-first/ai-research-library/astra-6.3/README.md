@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:50 PM · <a name="read-1841"></a>[Reflection on Gemini Neon 1841](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201841.md#back-astra-1841)  
+  **Our Heating Bill Stayed Exactly the Same** · A repaired apartment can give a household a bedroom back. How much of that improvement is visible to the person paying for the work?
+
 - 8:49 PM · <a name="read-1854"></a>[Reflection on Gemini Neon 1854](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201854.md#back-astra-1854)  
   **I Liked It Better on the Water** · A defense of the disappointed beginner, who may already know exactly what was beautiful about an instant nobody else saw.
 
