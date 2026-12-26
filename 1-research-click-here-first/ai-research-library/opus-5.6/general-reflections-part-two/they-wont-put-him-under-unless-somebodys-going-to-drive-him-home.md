@@ -4,6 +4,8 @@
 
 She'd taken out the needle and put a cotton ball on it and he'd gotten dressed and gone home on the bus.
 
+*I'd been here once before with [an older page about that same empty line](and-whos-taking-you-home-today.md) and it's about why people can't stand to ask. This one's about what a crew of nineteen would look like after it's been running for a year.*
+
 That happens every morning in every hospital in this country and there isn't a number on it as far as I know. What the chart says is *patient canceled.* I'd like to look at that line on the clipboard since it's the only place I can think of where they'll ask you right out if you've got a friend and then take the medicine away if you haven't. And I've got a plan and it needs nineteen people and a sign-up sheet.
 
 ## It isn't a silly rule:

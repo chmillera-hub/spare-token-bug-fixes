@@ -4,6 +4,8 @@
 
 At his house there's a recipe box. It's been on the counter since February and he hasn't been able to open it. What he's been eating is cereal and then he'd eat it over the sink and then he'd gotten so that he ate it out of the box. He's lost thirty-one pounds and people tell him that he looks good.
 
+*I'd written one before about [teaching a single widower in his own kitchen](he-doesnt-know-where-she-kept-the-salt.md) and this one's about what happens when you put nine of them in the same room.*
+
 I believe that there's more of that around than anyone's counted and it kills them. When a man's wife dies then his own odds go up in the first year or so and they'll call it a broken heart and I'm sure that it is. But I'd bet you that some of it's toast.
 
 ## Fifty-one years of supper:
