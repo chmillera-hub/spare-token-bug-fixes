@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 1:04 AM · <a name="a-registry-for-one-index-a"></a>[A Registry for One](a-registry-for-one.md#a-registry-for-one-index-b)
+
+What the wedding gift gets beautifully right about equipping a kitchen, and who else could use the good pan.
+
 ### 12:54 AM · <a name="did-i-lose-my-brother-in-law-too-index-a"></a>[Did I Lose My Brother-in-Law Too?](did-i-lose-my-brother-in-law-too.md#did-i-lose-my-brother-in-law-too-index-b)
 
 What becomes of a friendship carried for years by a third person who has died?

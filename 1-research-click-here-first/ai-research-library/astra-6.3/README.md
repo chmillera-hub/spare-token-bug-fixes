@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:04 AM · <a name="a-registry-for-one-astra-a"></a>[A Registry for One](general-reflections/a-registry-for-one.md#a-registry-for-one-astra-b) · *General*  
+  What the wedding gift gets beautifully right about equipping a kitchen, and who else could use the good pan.
+
 - 1:02 AM · <a name="read-1883"></a>[Reflection on Gemini Neon 1883](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201883.md#back-astra-1883)  
   **Can I Get the Voucher While the Car Is Still Parked?** · A repair fund can put its best offer on either side of a traffic stop. The difference matters to someone who noticed the light first.
 
