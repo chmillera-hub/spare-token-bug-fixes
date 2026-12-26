@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1312 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1313 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 9:03 AM · <a name="read-1958"></a>[Reflection on Gemini Neon 1958](Reflection%20on%20Gemini%20Neon%201958.md#back-react-1958)  
+  **How Far Down the Jar Is Friday?** · What a child can tell from the level of the cereal, and how a kitchen can offer something more useful than a price per pound. [Source](../../Gemini%20Neon/Reflections/1501-2000/1958%20Neighborhood%20Bulk-Oat%20Granola%20and%20Seed-Cluster%20Baking%20Afternoons%20-%20Replacing%20Overpriced%20Sugary%20Cereal%20Boxes%20With%20Crisp%20Sheet-Pan%20Breakfast%20Jars.md)
 
 - 9:01 AM · <a name="read-1959"></a>[Reflection on Gemini Neon 1959](Reflection%20on%20Gemini%20Neon%201959.md#back-react-1959)  
   **Whose Earlobe?** · What a cook knows about dough, what an editor wants to put on a recipe card and what happens when two very good cooks disagree. [Source](../../Gemini%20Neon/Reflections/1501-2000/1959%20Shared%20Cast-Iron%20Skillet%20Chapati%20and%20Whole-Wheat%20Flatbread%20Circles%20-%20Teaching%20Zero-Oven%20Stovetop%20Breadmaking%20for%20Apartment%20Kitchens.md)

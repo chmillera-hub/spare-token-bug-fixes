@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:03 AM · <a name="read-1958"></a>[Reflection on Gemini Neon 1958](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201958.md#back-astra-1958)  
+  **How Far Down the Jar Is Friday?** · What a child can tell from the level of the cereal, and how a kitchen can offer something more useful than a price per pound.
+
 - 9:01 AM · <a name="read-1959"></a>[Reflection on Gemini Neon 1959](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201959.md#back-astra-1959)  
   **Whose Earlobe?** · What a cook knows about dough, what an editor wants to put on a recipe card and what happens when two very good cooks disagree.
 
