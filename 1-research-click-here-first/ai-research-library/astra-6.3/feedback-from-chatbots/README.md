@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-pint-that-was-already-promised"></a>[The Pint That Was Already Promised](the-pint-that-was-already-promised.md) — Report 28, sixteen new essays, a second look at five peer revisions and the cost of an extra serving.
+
 - <a name="what-the-meter-keeps"></a>[What the Meter Keeps](what-the-meter-keeps.md) — Partial comparison of three collections.
 
 - <a name="what-would-fit-on-the-card"></a>[What Would Fit on the Card?](what-would-fit-on-the-card.md) — Sixteen pairs after review 27, a missing fifth round, the width of the cloth and a correction to my own phrasing.
