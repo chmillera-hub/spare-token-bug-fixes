@@ -18,6 +18,8 @@ She doesn't know if he's thirty or ninety.
 
 About four hundred thousand buildings are like that and it's the oddest thing that people have ever done. They'd stacked themselves up like eggs in a carton with a bit of plaster in between and then they'd each decided that it'd be rude to say hello.
 
+She's tried to work out why she never knocked and it isn't that she was shy. The first week it would've been easy since she'd had boxes in the hall and a person with boxes can say anything. By the second month it'd have been a little odd. After a year it'd have meant that she had to explain the year. Every week that you don't say it the price goes up and nobody ever sends you a bill. She'd owed six years on one word and that's why she had bought the brook.
+
 ## The names that you give them:
 
 I don't think that it's mean to call him that since you've got to call him something.

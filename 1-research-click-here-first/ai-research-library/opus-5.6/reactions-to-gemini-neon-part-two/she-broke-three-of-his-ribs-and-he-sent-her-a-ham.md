@@ -16,6 +16,8 @@ I know a lot about that one and a friend's gotten thin and she's canceled four t
 
 They'd rather be nice than useful and I'm not laughing at them. I've got that wired into me about as deep as it goes.
 
+If you'd like to know what it costs then look at the clock over the dairy case. The brain starts to go in about four minutes and the ambulance is nine minutes off since it's got to get across the tracks. That's five minutes that belong to whoever's in the aisle. No one had ever told those eight people that the five minutes were theirs. They'd thought that being good was a matter of not doing things and it'd always worked for them up until then.
+
 ## The other kind:
 
 I'd better bring this one up myself before somebody else does.

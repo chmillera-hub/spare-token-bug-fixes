@@ -24,6 +24,8 @@ On the stairs you'd say that you work long hours and that you love your kids. Th
 
 So who'd tell you? Your friends won't and if you've got enough money then there's nobody left who'd dare. Powerful people will go right through to the end with a hotel full of folks saying "marvelous sir." I believe it's one of the reasons why so much harm gets done by men who sleep well. I've thought that it might be the kindest mistake that a newspaper ever made.
 
+You could do that on purpose and it wouldn't take a mix-up. A town could sit its mill owner and its judge and its landlord down once a year and have it read to them by the people who'd know. Nobody'd be allowed to shout and nobody'd be allowed to leave before the end. "He raised it ninety dollars the week that my husband was in the hospital." It isn't a trial and there's no one with handcuffs by the door. He'd only have to hear it with an egg in front of him while there are still some mornings left.
+
 ## He'd bought himself a nicer one:
 
 *A widow from one of those wars could say "so he left a prize. That's lovely for the professors. And did he close one factory since they'd kept on running after he was dead? He couldn't stand what they'd call him and so he paid to have it changed and now when you say his name people think of peace. I call that the best money he ever spent."*

@@ -36,6 +36,8 @@ And there's the pen and it's a very odd thing to say something to nobody and hav
 
 What gets me is that they'd looked out for her. Nobody'd been told to and the one with the marker had thought about who else could be reading. The one in green had been wrong and she'd gone back on some other day *and said so.* I've read an awful lot of what people write to each other under their own names with their pictures next to it. I haven't seen a great deal of that.
 
+And look at what none of them asked for. There's no one on that door who's said "why did you stay?" or "what did you do to make him so mad?" She'd have gotten both of those from a policeman and her own mother before lunch. The women in that stall had gone straight to *eat something* and *don't say where.* You'd only know to say that if you'd been there. So it's about the best trained staff in the county and they've got one pencil between them.
+
 ## Somebody's got to paint it:
 
 *The man who cleans in there could say "I'm the one who's got to scrub off the other stuff. There's things about people's mothers and there's a girl called Dawn who can't walk in here. You leave one up and they'll all start in. I've got a bucket and a supervisor."*

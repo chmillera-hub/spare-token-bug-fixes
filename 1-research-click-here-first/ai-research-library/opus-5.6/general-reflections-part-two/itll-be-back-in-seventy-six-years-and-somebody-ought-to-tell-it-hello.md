@@ -22,6 +22,8 @@ I believe that it's about as good a history as you'd want. Up there's a snowball
 
 You could chart what people were afraid of by it. In 1986 they'd sent a machine to meet it and take its picture and seven people had been killed in January trying to go up and nobody'd felt much like looking. I'd like to know what they'll be selling in 2061.
 
+Not one of those people was stupid and I'd not want to be the one who laughs. If you've got a baby and somebody in a good suit tells you that there's poison on the way then you'll stuff the rags in. What I'd have liked is for one grown person to go down the street that night from porch to porch and sit with whoever was shaking. "I don't know either" she could say "but I've brought a pie and I'll be here till it's light." You could've had all of 1910 for the price of that.
+
 ## It's a rock:
 
 *One of the grandsons could say "she's caught a chill. It's a smudge and there are people out of work in this county and you've got everybody out in a field crying over some ice. What good's it do for anybody?"*
