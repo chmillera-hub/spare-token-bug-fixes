@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's turning seven on a cot and there's no open flame allowed](hes-turning-seven-on-a-cot-and-theres-no-open-flame-allowed.md): He said that he was good when she asked him what he wanted. There is a sheet of rules on the wall and nobody had noticed that it outlaws a seventh birthday
+- [They look at his shoes](they-look-at-his-shoes.md): He went back into a fire for a dog and people have not let their eyes land on him for as long as it takes to say good morning. It only takes one second
+- [There's nobody left who calls him Skip](theres-nobody-left-who-calls-him-skip.md): He is ninety-four and he got to be Skip in about 1938 because of how he used to walk and the last one who knew it was Bud
 - [They gave her back her shoelaces in an envelope](they-gave-her-back-her-shoelaces-in-an-envelope.md): She told somebody that she wanted to die and they kept her alive for nine days. Now a man is holding the door open with his foot and the next thirty days are the most dangerous ones there are
 - [He's asleep in second period since he's the one who pays the light bill](hes-asleep-in-second-period-since-hes-the-one-who-pays-the-light-bill.md): He is sixteen and he clocked out at ten past one and there is a line on the form for activities and he left it blank
 - [The little room's been yellow for six years](the-little-rooms-been-yellow-for-six-years.md): There is an ironing board in there now and somebody is standing with her hand on a light switch that has got a duck on it

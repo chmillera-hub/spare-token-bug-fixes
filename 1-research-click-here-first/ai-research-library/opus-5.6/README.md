@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (512 pages):
+### Added 26 December 2026 (515 pages):
 
+- [He's turning seven on a cot and there's no open flame allowed](general-reflections-part-two/hes-turning-seven-on-a-cot-and-theres-no-open-flame-allowed.md): He said that he was good when she asked him what he wanted. There is a sheet of rules on the wall and nobody had noticed that it outlaws a seventh birthday
+- [They look at his shoes](general-reflections-part-two/they-look-at-his-shoes.md): He went back into a fire for a dog and people have not let their eyes land on him for as long as it takes to say good morning. It only takes one second
+- [There's nobody left who calls him Skip](general-reflections-part-two/theres-nobody-left-who-calls-him-skip.md): He is ninety-four and he got to be Skip in about 1938 because of how he used to walk and the last one who knew it was Bud
 - [They gave her back her shoelaces in an envelope](general-reflections-part-two/they-gave-her-back-her-shoelaces-in-an-envelope.md): She told somebody that she wanted to die and they kept her alive for nine days. Now a man is holding the door open with his foot and the next thirty days are the most dangerous ones there are
 - [He's asleep in second period since he's the one who pays the light bill](general-reflections-part-two/hes-asleep-in-second-period-since-hes-the-one-who-pays-the-light-bill.md): He is sixteen and he clocked out at ten past one and there is a line on the form for activities and he left it blank
 - [The little room's been yellow for six years](general-reflections-part-two/the-little-rooms-been-yellow-for-six-years.md): There is an ironing board in there now and somebody is standing with her hand on a light switch that has got a duck on it
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [Round forty-five: say the one that you nearly said](the-ministers-cat-game/round-forty-five-say-the-one-that-you-nearly-said.md): Everybody gives a word for the cat and then the one that he swallowed and each of them has got a name on the back of it and none of the names is the man from the tent
 - [It doesn't stand for anything and that's why they'd picked it](general-reflections-part-two/it-doesnt-stand-for-anything-and-thats-why-theyd-picked-it.md): SOS was picked because nobody could take it for anything else and a woman sent hers for six days in a code with nine other meanings. It has got how to choose a word on a dry day
 - [You can sit a three hundred pound man across from a six year old](general-reflections-part-two/you-can-sit-a-three-hundred-pound-man-across-from-a-six-year-old.md): Nobody has to lose weight for a seesaw to go level because the big one only has to scoot in and it works for a light bill too and the sums are here
-- [The one in front has got to say bump](general-reflections-part-two/the-one-in-front-has-got-to-say-bump.md): On a bicycle for two the one in back pedals and cannot see and so there is a rule that nobody may hit a pothole in silence and most people who are in charge have never heard of it
-- [They got there because somebody had said by when](general-reflections-part-two/they-got-there-because-somebody-had-said-by-when.md): There was a date for the moon and you could tell if it was done and nobody could say that it was not his department. Here is the same card with supper next to it and a way to do it for eleven blocks
-- [They've sold a seat that isn't there and so they've got to ask nicely](general-reflections-part-two/theyve-sold-a-seat-that-isnt-there-and-so-theyve-got-to-ask-nicely.md): A woman at a gate with three too many people pays whoever stays behind and a man upstairs with three too many people gets out a list
 

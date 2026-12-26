@@ -2129,6 +2129,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's asleep in second period since he's the one who pays the light bill:** move the test and don't let him off.
 - **The little room's been yellow for six years:** quit saying at least.
 
+## cot thirty-one and a gallon of milk and a nickname:
+
+- **He's turning seven on a cot and there's no open flame allowed:** I can't get it and I want to know anyhow.
+- **They look at his shoes:** give him the one second.
+- **There's nobody left who calls him Skip:** ask what they called him.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
