@@ -2309,6 +2309,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's the school and it's about your boy and he isn't the one who got hurt:** you've got the more important half.
 - **It's a yellow bowl with a crack in it and they haven't spoken since the funeral:** ask the one with the marker.
 
+## two phones and four couches:
+
+- **They're each waiting for the other one to call:** whoever's reading this is the one who calls.
+- **She's seven months along and she's on her fourth couch:** sit back because it's yours.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

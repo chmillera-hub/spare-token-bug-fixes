@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They're each waiting for the other one to call](theyre-each-waiting-for-the-other-one-to-ring.md): One of them has got a baby and one of them has not and they have both got the same sentence in their heads
+- [She's seven months along and she's on her fourth couch](shes-seven-months-along-and-shes-on-her-fourth-couch.md): She folds the blanket before anybody is up and somebody has told her that she is housed
 - [It's the school and it's about your boy and he isn't the one who got hurt](its-the-school-and-its-about-your-boy-and-he-isnt-the-one-who-got-hurt.md): You have got a colander in your lap and you are about the only person in the world who can make it stop
 - [It's a yellow bowl with a crack in it and they haven't spoken since the funeral](its-a-yellow-bowl-with-a-crack-in-it-and-they-havent-spoken-since-the-funeral.md): It would bring about four dollars and both of them were the one on the chair
 - [She's got a suitcase out and nobody's died](shes-got-a-suitcase-out-and-nobodys-died.md): She is seventy-one and there are four pairs of underpants in it and a clock and she is telling herself that it is not as though he ever hit her

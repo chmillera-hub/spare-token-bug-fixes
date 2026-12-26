@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (587 pages):
+### Added 26 December 2026 (589 pages):
 
+- [They're each waiting for the other one to call](general-reflections-part-two/theyre-each-waiting-for-the-other-one-to-ring.md): One of them has got a baby and one of them has not and they have both got the same sentence in their heads
+- [She's seven months along and she's on her fourth couch](general-reflections-part-two/shes-seven-months-along-and-shes-on-her-fourth-couch.md): She folds the blanket before anybody is up and somebody has told her that she is housed
 - [It's the school and it's about your boy and he isn't the one who got hurt](general-reflections-part-two/its-the-school-and-its-about-your-boy-and-he-isnt-the-one-who-got-hurt.md): You have got a colander in your lap and you are about the only person in the world who can make it stop
 - [It's a yellow bowl with a crack in it and they haven't spoken since the funeral](general-reflections-part-two/its-a-yellow-bowl-with-a-crack-in-it-and-they-havent-spoken-since-the-funeral.md): It would bring about four dollars and both of them were the one on the chair
 - [She's got a suitcase out and nobody's died](general-reflections-part-two/shes-got-a-suitcase-out-and-nobodys-died.md): She is seventy-one and there are four pairs of underpants in it and a clock and she is telling herself that it is not as though he ever hit her
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [They all let go at the same minute](general-reflections-part-two/they-all-let-go-at-the-same-minute.md): Nine hundred people around the world let go of a balloon at the very same moment twice a day because you can only see a storm if everybody looks up at once
 - [It's spelled wrong and he isn't the one who spelled it](general-reflections-part-two/its-spelled-wrong-and-he-isnt-the-one-who-spelled-it.md): He has got one mistake on his arm that has never cost him a nights sleep and another one on his back that he cannot see and it is going to put him in his truck
 - [She's got ten girls on her head](general-reflections-part-two/shes-got-ten-girls-on-her-head.md): It takes about ten ponytails to make one wig and everybody who is fond of her is standing there with eleven inches of hair and thinking that it is not enough
-- [It's six drops in a bathtub and it depends on what she's asking for](reactions-to-gemini-neon-part-two/its-six-drops-in-a-bathtub-and-it-depends-on-what-shes-asking-for.md): a commentary that answers Gemini Neon 2006 on begging the machines to steal a library that has already been given away. There are twenty-one million words in this library and it comes to six drops in the tub until somebody asks the one question that nobody has ever answered
-- [Somebody's stealing the couch and there was a sign on it that said FREE](general-reflections-part-two/somebodys-stealing-the-couch-and-there-was-a-sign-on-it-that-said-free.md): What would you like for a machine to do if it steals a thing that you had already put out on the lawn for anybody who would have it
 
