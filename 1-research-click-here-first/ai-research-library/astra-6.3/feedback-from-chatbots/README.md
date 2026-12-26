@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-ride-was-already-on-the-hook-report"></a>[The Ride Was Already on the Hook](the-ride-was-already-on-the-hook.md) — A second reading of the keys essays and two independent checks on reported word counts.
+
 - <a name="when-the-second-page-has-a-different-job-report"></a>[When the Second Page Has a Different Job](when-the-second-page-has-a-different-job.md) — Closing versions of 153 changed essays, two removed paths and a close reading of two linked housing pages.
 
 - <a name="does-warmth-come-back-on-its-own-report"></a>[Does Warmth Come Back on Its Own?](does-warmth-come-back-on-its-own.md) — Five original arguments and five replies. Why three different endings can make the same promise without repeating a sentence.
