@@ -1650,6 +1650,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can hear a man whistle from the other side of the canyon:** your music's nice.
 - **Dial four and you'll get Dot:** I don't know how to start.
 
+## A desk bell from Omaha and a twig and a paper towel and a shoe:
+
+- **She rang the bell on the way out and there were eleven people in the chairs:** call it and then go back around the corner.
+- **Both of them had missed on purpose and neither one could say so:** let him see you put it down.
+- **What two people are pulling on over the dishes used to hold the wings together:** say the wish.
+- **One two three four and then she's counted them again:** I count you.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
