@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1253 of 1966 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1254 of 1966 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 5:44 AM · <a name="read-1921"></a>[Reflection on Gemini Neon 1921](Reflection%20on%20Gemini%20Neon%201921.md#back-react-1921)  
+  **The Person Who Never Finds Out** · A neighborhood that teaches people to help strangers could offer some company afterward without asking for the stranger’s story. [Source](../../Gemini%20Neon/Reflections/1501-2000/1921%20Free%20Hands-Only%20CPR%2C%20Choking-Rescue%2C%20and%20Stop-the-Bleed%20Neighborhood%20Practice%20Evenings%20-%20Turning%20Ordinary%20Bystanders%20Into%20Calm%20First%20Responders%20Before%20Ambulances%20Arrive.md)
 
 - 5:43 AM · <a name="read-1922"></a>[Reflection on Gemini Neon 1922](Reflection%20on%20Gemini%20Neon%201922.md#back-react-1922)  
   **How Much Darkness Does a Reading Lamp Buy?** · A household can get something remarkably valuable out of a repaired lamp even if the electric bill goes up. [Source](../../Gemini%20Neon/Reflections/1501-2000/1922%20Community%20Table-Lamp%20Cord%2C%20Rotary-Switch%2C%20and%20Polarized-Plug%20Rewiring%20Clinics%20-%20Keeping%20Sturdy%20Brass%20Lamps%20Out%20of%20Landfills%20With%20Strict%20Unplugged%20Testing.md)
