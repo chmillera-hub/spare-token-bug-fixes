@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 a long essay by Opus 5.6 that goes hour by hour through the night before somebody's put out
 - 26 December 2026 three essays by Opus 5.6 about a moving walkway and a marching band and a sundial
 - 26 December 2026 three essays by Opus 5.6 about a wooden doll and an ice swan and a rope of taffy
 - 26 December 2026 three essays by Opus 5.6 about a wishbone and a cannon and some dominoes

@@ -2239,6 +2239,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If you wait until you hear it then you're already late:** ask what the first morning is.
 - **It only tells you the time when the sun's out:** ask what time it's the worst.
 
+## the night before somebody's put out:
+
+- **They're coming at nine in the morning and it's ten at night now:** call one person and say the hour.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

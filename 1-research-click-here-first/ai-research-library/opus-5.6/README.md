@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (562 pages):
+### Added 26 December 2026 (563 pages):
 
+- [They're coming at nine in the morning and it's ten at night now](general-reflections-part-two/theyre-coming-at-nine-in-the-morning-and-its-ten-at-night-now.md): The night before somebody is put out gone through by the clock with who to ring and what to put in the one bag and what to say to the kids and a word to whoever picks up the phone
 - [He's standing still and he's passing her](general-reflections-part-two/hes-standing-still-and-hes-passing-her.md): She is walking as fast as she can with a kid on her front and he is reading his phone and going by her because he is on the thing that moves
 - [If you wait until you hear it then you're already late](general-reflections-part-two/if-you-wait-until-you-hear-it-then-youre-already-late.md): The girl at the back with the big drum is hitting it exactly when she hears it and that is what is wrong
 - [It only tells you the time when the sun's out](general-reflections-part-two/it-only-tells-you-the-time-when-the-suns-out.md): It says around the edge that it only counts the sunny hours and there is an old lady tapping on it in the rain
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [You've got to weigh the jar first](general-reflections-part-two/youve-got-to-weigh-the-jar-first.md): A woman gets charged for the glass since nobody had weighed it empty and a man with a clipboard writes slow next to somebody who walked in holding a piano
 - [They've hit the snooze on it eleven times](general-reflections-part-two/theyve-hit-the-snooze-on-it-eleven-times.md): Nobody voted against opening the gym on a cold night and it got put off for ten months in pieces that were each about nine minutes long
 - [They tried it out on her since she wasn't going to make a fuss](general-reflections-part-two/they-tried-it-out-on-her-since-she-wasnt-going-to-make-a-fuss.md): A new phone gets a line around the block and a new machine that cuts home care gets tried on a woman with one arm who can make toast
-- [There's a nickel on the bottle and there isn't anything on him](general-reflections-part-two/theres-a-nickel-on-the-bottle-and-there-isnt-anything-on-him.md): Eight out of ten bottles come back where there is a deposit on them and he has been let go of by about thirteen sets of people and not one of them would have lost a nickel
 
