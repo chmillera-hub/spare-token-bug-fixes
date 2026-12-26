@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1319 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1320 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 9:18 AM · <a name="read-1627"></a>[Reflection on Gemini Neon 1627](Reflection%20on%20Gemini%20Neon%201627.md#back-react-1627)  
+  **I Was Still Sleeping on It** · A free collection once a month can require a person to give up a bed three weeks before they move. [Source](../../Gemini%20Neon/Reflections/1501-2000/1627%20The%20Minister's%20Cat%20When%20the%20Exhausted%20Municipal%20Trash%20Collector%2C%20the%20Apartment%20Landlord%2C%20the%20Zero-Waste%20Activist%2C%20and%20the%20City%20Sanitation%20Commissioner%20Switch%20Chairs%20Over%20Overflowing%20Alley%20Dumpsters.md)
 
 - 9:16 AM · <a name="read-1628"></a>[Reflection on Gemini Neon 1628](Reflection%20on%20Gemini%20Neon%201628.md#back-react-1628)  
   **May I Borrow the Dining Room?** · I want a public library to lend me a room for supper and let me leave most of the public off the guest list. [Source](../../Gemini%20Neon/Reflections/1501-2000/1628%20Why%20Publicly%20Owned%20Neighborhood%20Kitchen-Appliance%20Libraries%20Let%20Working%20Families%20Bake%20Bread%2C%20Can%20Peaches%2C%20and%20Host%20Holiday%20Dinners%20Without%20Cluttering%20Tiny%20Apartments.md)

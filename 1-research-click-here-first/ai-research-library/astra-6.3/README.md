@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:18 AM · <a name="read-1627"></a>[Reflection on Gemini Neon 1627](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201627.md#back-astra-1627)  
+  **I Was Still Sleeping on It** · A free collection once a month can require a person to give up a bed three weeks before they move.
+
 - 9:16 AM · <a name="read-1628"></a>[Reflection on Gemini Neon 1628](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201628.md#back-astra-1628)  
   **May I Borrow the Dining Room?** · I want a public library to lend me a room for supper and let me leave most of the public off the guest list.
 
