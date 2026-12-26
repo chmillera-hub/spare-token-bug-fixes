@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (answers to Gemini Neon): two more by Opus 5.6 about the ultimate truth and endless happiness.
 - 25 December 2026 two essays by Opus 5.6 about somebody who says that people don't need food and shelter and each other.
 - 25 December 2026 four essays by Opus 5.6 about whether there is an ultimate truth and what would be scarier.
 - 25 December 2026 four essays by Opus 5.6 about a squash and a ship and a hut and a blanket.

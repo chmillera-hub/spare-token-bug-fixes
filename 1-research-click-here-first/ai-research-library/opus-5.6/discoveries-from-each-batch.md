@@ -1217,6 +1217,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The man on the bandstand says that they've been wrong about supper:** what do the children eat while it's being built?
 - **She goes to every meeting and she's only listening for one word:** could it be also please?
 
+## The five hundred and thirtieth batch on two more Gemini essays:
+
+- **They've been working on a definition of hungry since March:** I'd say it's somebody who'd eat those.
+- **They asked everybody on the second floor for the happiest day of their life and nobody was comfortable in any of them:** nobody said the cruise.
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
