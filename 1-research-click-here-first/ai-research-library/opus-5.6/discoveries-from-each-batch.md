@@ -1435,6 +1435,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody in a yellow scarf will meet you at the bottom of the courthouse steps:** who do you work for?
 - **Four chairs and a box of tissues and nobody in charge of getting you over it:** Frank put ketchup on eggs.
 
+## The five hundred and thirty-ninth batch on four more Gemini essays:
+
+- **She's made a wreath and she hasn't got a door:** who's it for?
+- **There's a new deal every nine minutes:** I'm your partner.
+- **It says that it serves ten and there's one of her:** it wants salt.
+- **Nineteen hundred blueprints and nobody's written back to say that the roof leaked:** don't use that door.
+
 ## The five hundred and thirty-eighth batch on five more Gemini essays:
 
 - **The word that a brewery's got for what's left after they've taken the sweet part:** what do you know that they never asked you about?
