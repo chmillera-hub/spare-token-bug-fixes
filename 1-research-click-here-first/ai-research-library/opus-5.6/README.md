@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (442 pages):
+### Added 26 December 2026 (445 pages):
 
+- [The bridge was paid off before he was born and there's still somebody in the booth](general-reflections-part-two/the-bridge-was-paid-off-before-he-was-born-and-theres-still-somebody-in-the-booth.md): Five families have paid for the yellow house nearly twice over and the woman who lives there now lies awake feeling like a thief. It has got the sums and what to do if you own one or rent one
+- [He can't sing and they've put the words up for him](general-reflections-part-two/he-cant-sing-and-theyve-put-the-words-up-for-him.md): Sixty strangers will carry a man through a chorus and then walk past him in the parking lot and there are four things in that room that are not out there
+- [Everybody gets hit and only some of them have got the rubber](general-reflections-part-two/everybody-gets-hit-and-only-some-of-them-have-got-the-rubber.md): The same nail goes into two tires on the same Tuesday and one is a bad afternoon and the other is a back seat with a boy asleep on it
 - [Which is better and is it one or is it two](general-reflections-part-two/which-is-better-and-is-it-one-or-is-it-two.md): An eye doctor holds up two real things and believes what you tell her and most people who are trying to help never do that part so a family gets beans for a stove that is shut off
 - [Somebody's being paid to watch him sleep](general-reflections-part-two/somebodys-being-paid-to-watch-him-sleep.md): A man who stops breathing forty-four times an hour had put down that nobody has ever told him so and it was true because nobody was there
 - [Everybody's scared of the tag and it isn't even talking to them](general-reflections-part-two/everybodys-scared-of-the-tag-and-it-isnt-even-talking-to-them.md): The mattress tag was written to hold back a crook and it scares everybody else and there are other false rules that keep people hungry and out of the emergency room
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [Everything that helps is open until four-thirty and nothing hurts before six](general-reflections-part-two/everything-that-helps-is-open-until-four-thirty-and-nothing-hurts-before-six.md): Two clocks are hanging side by side and one lights up when there is help and the other one lights up when it gets bad. The essay is about how seldom they are lit at the same time
 - [They've tested it eleven times now and it turns out that supper works](general-reflections-part-two/theyve-tested-it-eleven-times-now-and-it-turns-out-that-supper-works.md): There is a shelf of binders in a basement and the last page is always the same. The essay is about who has to prove it and who never does
 - [The number went up every time that something broke](general-reflections-part-two/the-number-went-up-every-time-that-something-broke.md): A country goes by one big number and the essay follows it around for a day with a pencil and writes down up and down and nothing
-- [It wants her to prove that she's a person by finding all of the buses](general-reflections-part-two/it-wants-her-to-prove-that-shes-a-person-by-finding-all-of-the-buses.md): She is seventy-four and there are nine gray pictures and she only wanted to say that she has not got any heat. The essay is by a machine and it is about who is asking whom
-- [Ten people had let it go by before it ever got to her](general-reflections-part-two/ten-people-had-let-it-go-by-before-it-ever-got-to-her.md): There is a red light on and eighteen thousand people are looking at the one with the big pads. The essay runs it backward
-- [The whole highway stops for one little boat](general-reflections-part-two/the-whole-highway-stops-for-one-little-boat.md): Four lanes are standing up on end so that an old man in a yellow hat can go by. The essay is about who has got no other way around
 

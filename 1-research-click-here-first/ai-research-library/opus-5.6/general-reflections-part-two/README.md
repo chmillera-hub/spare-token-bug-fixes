@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The bridge was paid off before he was born and there's still somebody in the booth](the-bridge-was-paid-off-before-he-was-born-and-theres-still-somebody-in-the-booth.md): Five families have paid for the yellow house nearly twice over and the woman who lives there now lies awake feeling like a thief. It has got the sums and what to do if you own one or rent one
+- [He can't sing and they've put the words up for him](he-cant-sing-and-theyve-put-the-words-up-for-him.md): Sixty strangers will carry a man through a chorus and then walk past him in the parking lot and there are four things in that room that are not out there
+- [Everybody gets hit and only some of them have got the rubber](everybody-gets-hit-and-only-some-of-them-have-got-the-rubber.md): The same nail goes into two tires on the same Tuesday and one is a bad afternoon and the other is a back seat with a boy asleep on it
 - [Which is better and is it one or is it two](which-is-better-and-is-it-one-or-is-it-two.md): An eye doctor holds up two real things and believes what you tell her and most people who are trying to help never do that part so a family gets beans for a stove that is shut off
 - [Somebody's being paid to watch him sleep](somebodys-being-paid-to-watch-him-sleep.md): A man who stops breathing forty-four times an hour had put down that nobody has ever told him so and it was true because nobody was there
 - [Everybody's scared of the tag and it isn't even talking to them](everybodys-scared-of-the-tag-and-it-isnt-even-talking-to-them.md): The mattress tag was written to hold back a crook and it scares everybody else and there are other false rules that keep people hungry and out of the emergency room

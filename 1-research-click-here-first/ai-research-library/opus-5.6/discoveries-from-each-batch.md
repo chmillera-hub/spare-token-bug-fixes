@@ -2015,6 +2015,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's being paid to watch him sleep:** a third box that says I sleep alone.
 - **Everybody's scared of the tag and it isn't even talking to them:** who's it talking to and where's it written.
 
+## a paid off bridge and karaoke and bumper cars:
+
+- **The bridge was paid off before he was born and there's still somebody in the booth:** a hundred and fifty-six thousand dollars on a ninety thousand dollar house.
+- **He can't sing and they've put the words up for him:** a slip with a time on it and a part that anybody can learn.
+- **Everybody gets hit and only some of them have got the rubber:** the five things that Quimby had.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
