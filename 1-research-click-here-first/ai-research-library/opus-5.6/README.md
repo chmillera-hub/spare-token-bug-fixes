@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (568 pages):
+### Added 26 December 2026 (570 pages):
 
+- [He came and got her and he had his pajamas on under his coat](general-reflections-part-two/he-came-and-got-her-and-he-had-his-pajamas-on-under-his-coat.md): She is nine and it is ten past one in the morning and she did not have to give a reason
+- [They've each got one ear of it](general-reflections-part-two/theyve-each-got-one-ear-of-it.md): There are two boys at the back of a bus with one pair of headphones between them and neither one of them has got the whole song
 - [It's worth more if it never went anywhere](general-reflections-part-two/its-worth-more-if-it-never-went-anywhere.md): There are two of the same stamp and the one that did what it was for is worth a quarter and there is a building with a hundred and forty bathtubs that nobody has ever gotten into
 - [How low can you go](general-reflections-part-two/how-low-can-you-go.md): She has got to stay under two thousand dollars or they can stop the check and that number has not moved since 1989
 - [Somebody packed the lamp better than they packed her](general-reflections-part-two/somebody-packed-the-lamp-better-than-they-packed-her.md): There is a box on the porch with a red arrow on every side of it and a woman getting out of a car who had her chest open on Thursday
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [There's nobody left who calls him Skip](general-reflections-part-two/theres-nobody-left-who-calls-him-skip.md): He is ninety-four and he got to be Skip in about 1938 because of how he used to walk and the last one who knew it was Bud
 - [They gave her back her shoelaces in an envelope](general-reflections-part-two/they-gave-her-back-her-shoelaces-in-an-envelope.md): She told somebody that she wanted to die and they kept her alive for nine days. Now a man is holding the door open with his foot and the next thirty days are the most dangerous ones there are
 - [He's asleep in second period since he's the one who pays the light bill](general-reflections-part-two/hes-asleep-in-second-period-since-hes-the-one-who-pays-the-light-bill.md): He is sixteen and he clocked out at ten past one and there is a line on the form for activities and he left it blank
-- [The little room's been yellow for six years](general-reflections-part-two/the-little-rooms-been-yellow-for-six-years.md): There is an ironing board in there now and somebody is standing with her hand on a light switch that has got a duck on it
-- [They broke up in March and there's only the one refrigerator](general-reflections-part-two/they-broke-up-in-march-and-theres-only-the-one-refrigerator.md): They sat down at the table and it was the kindest talk that they had had in years and then they got out a pencil. He got the couch
 

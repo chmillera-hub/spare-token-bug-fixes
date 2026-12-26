@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He came and got her and he had his pajamas on under his coat](he-came-and-got-her-and-he-had-his-pajamas-on-under-his-coat.md): She is nine and it is ten past one in the morning and she did not have to give a reason
+- [They've each got one ear of it](theyve-each-got-one-ear-of-it.md): There are two boys at the back of a bus with one pair of headphones between them and neither one of them has got the whole song
 - [It's worth more if it never went anywhere](its-worth-more-if-it-never-went-anywhere.md): There are two of the same stamp and the one that did what it was for is worth a quarter and there is a building with a hundred and forty bathtubs that nobody has ever gotten into
 - [How low can you go](how-low-can-you-go.md): She has got to stay under two thousand dollars or they can stop the check and that number has not moved since 1989
 - [Somebody packed the lamp better than they packed her](somebody-packed-the-lamp-better-than-they-packed-her.md): There is a box on the porch with a red arrow on every side of it and a woman getting out of a car who had her chest open on Thursday
