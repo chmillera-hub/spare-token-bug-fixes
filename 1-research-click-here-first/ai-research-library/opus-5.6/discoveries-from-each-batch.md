@@ -1366,6 +1366,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've only been telling you the first half of the thing about the oxygen mask:** who's my others?
 - **He's holding a place in line for a man who's still asleep:** I've been first since yesterday.
 
+## A bowling shirt and a fat yellow dog and a squash and a quarter:
+
+- **Everybody brings a casserole on the first day and nobody calls on the thirty-first:** would you take a day in March?
+- **She won't go to the hospital because of the dog:** he's still yours.
+- **There's one burner and a motel sink and five people and it's got to be supper:** how much is a fistful?
+- **He's got a fever of a hundred and one and she's got four hours until they fire her:** do the thing with the quarter.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
