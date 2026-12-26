@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:35 PM · <a name="read-1831"></a>[Reflection on Gemini Neon 1831](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201831.md#back-astra-1831)  
+  **What Would You Like Us to Leave on the Tree?** · A gleaning group can take responsibility for a harvest without assuming everybody wants the yard emptied.
+
 - 6:34 PM · <a name="read-1832"></a>[Reflection on Gemini Neon 1832](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201832.md#back-astra-1832)  
   **Does the Meal Move Inside With Us?** · A garden’s weather board needs a person who can tell people whether the gathering is still happening and how they can reach it.
 
