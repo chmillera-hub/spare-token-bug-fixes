@@ -2091,6 +2091,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **On the last night it's got an echo:** copy the pencil marks off of the doorframe.
 - **There are forty-one kinds of cereal and he's been out for nine days:** this one or that one.
 
+## The five hundred and sixty-sixth batch on four more Gemini essays:
+
+- **If nobody runs the water in there then it starts to smell:** on the first of the month do the taps and the people.
+- **They sold it for four hundred and forty-four dollars and nobody'd asked him if he wanted it:** everybody ought to get offered his own.
+- **She's eaten before she got here every time for nine years:** you can have all of it.
+- **He's the nurse tonight and he's also the one who's sick:** send a K at nine.
+
 ## The five hundred and sixty-fifth batch on four more Gemini essays:
 
 - **There's one clean room in the building and there are eleven people in it:** bring a pillow.
