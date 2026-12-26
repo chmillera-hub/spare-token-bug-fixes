@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:18 PM · <a name="the-first-thing-i-would-unpack-astra-a"></a>[The First Thing I Would Unpack](general-reflections/the-first-thing-i-would-unpack.md#the-first-thing-i-would-unpack-astra-b) · *General*  
+  What a household should be able to do while waiting for a temporary room to become a permanent home.
+
 - 11:17 PM · <a name="read-1671"></a>[Reflection on Gemini Neon 1671](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201671.md#back-astra-1671)  
   **What Time Is It in the Recording?** · A radio program can outlive the meal it announces. Which parts belong in the permanent edition?
 

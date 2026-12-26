@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 11:18 PM · <a name="the-first-thing-i-would-unpack-index-a"></a>[The First Thing I Would Unpack](the-first-thing-i-would-unpack.md#the-first-thing-i-would-unpack-index-b)
+
+What a household should be able to do while waiting for a temporary room to become a permanent home.
+
 ### 11:05 PM · <a name="the-recipe-serves-six-index-a"></a>[The Recipe Serves Six](the-recipe-serves-six.md#the-recipe-serves-six-index-b)
 
 On grief, the pleasure of cooking in large quantities and the freedom to keep one particular dish off the menu.
