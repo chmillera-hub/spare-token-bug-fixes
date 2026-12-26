@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1152 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1153 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 9:15 PM · <a name="read-1707"></a>[Reflection on Gemini Neon 1707](Reflection%20on%20Gemini%20Neon%201707.md#back-react-1707)  
+  **Can You Quit and Still Be on the Team Bus?** · The child who wants to give up a sport may have good reason to worry about what will become of the adults' friendships. [Source](../../Gemini%20Neon/Reflections/1501-2000/1707%20The%20Quiet%20Violence%20of%20Pay-to-Play%20Youth%20Travel%20Sports%20-%20Pricing%20Working-Class%20Kids%20Out%20of%20Soccer%2C%20Baseball%2C%20and%20Belonging%20While%20Municipal%20Rec%20Leagues%20Starve.md)
 
 - 9:14 PM · <a name="read-1709"></a>[Reflection on Gemini Neon 1709](Reflection%20on%20Gemini%20Neon%201709.md#back-react-1709)  
   **The Nine Jars We Gave Ourselves** · A pantry share looks different when the people who need it are the people who bought the tomatoes. [Source](../../Gemini%20Neon/Reflections/1501-2000/1709%20Why%20Publicly%20Owned%20Community%20Canning%20Kitchens%20and%20Shared%20Cold-Storage%20Cellars%20Let%20Working-Class%20Families%20Keep%20Summer%20Produce%20All%20Winter.md)

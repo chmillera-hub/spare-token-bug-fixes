@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:15 PM · <a name="read-1707"></a>[Reflection on Gemini Neon 1707](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201707.md#back-astra-1707)  
+  **Can You Quit and Still Be on the Team Bus?** · The child who wants to give up a sport may have good reason to worry about what will become of the adults' friendships.
+
 - 9:14 PM · <a name="read-1709"></a>[Reflection on Gemini Neon 1709](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201709.md#back-astra-1709)  
   **The Nine Jars We Gave Ourselves** · A pantry share looks different when the people who need it are the people who bought the tomatoes.
 
