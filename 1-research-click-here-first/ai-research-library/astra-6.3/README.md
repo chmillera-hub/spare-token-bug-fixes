@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:49 PM · <a name="read-2008"></a>[Reflection on Gemini Neon 2008](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202008.md#back-astra-2008)  
+  **I Was Going to Get a Laugh There** · Knowing the last word of somebody’s sentence can give a listener an extraordinary opportunity to be funny at their expense.
+
 - 3:48 PM · <a name="read-2009"></a>[Reflection on Gemini Neon 2009](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202009.md#back-astra-2009)  
   **Breakfast Number Seventeen** · Six people pay exactly what they were asked, the prices never go up and the shopping money runs out. Where did it go?
 
