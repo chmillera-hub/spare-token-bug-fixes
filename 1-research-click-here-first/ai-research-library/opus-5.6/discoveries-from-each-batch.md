@@ -1091,6 +1091,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Death's called the other three in and he's brought their numbers:** the worst one of the bunch isn't in any of the paintings.
 - **Death's running for mayor and he's up by nine points:** ask whether he can still get what he wants while you're sleeping in your car.
 
+## A spyglass in a thunderstorm and a salt shaker and a basket of beans:
+
+- **Death's up on the hill in the lightning screaming at them to have seconds:** people will make more of a thing that they're enjoying.
+- **The other gods have all put down their forks:** it's got to be real soup.
+- **Mrs. Odell's his best account and she's making him carry the beans:** you were counting who I'd *had.* That's not who there was.
+
 ## The five hundred and twenty-fourth batch on four more Gemini essays:
 
 - **In the picture the wall's purple and the children are orange:** a hand can't be attached to an email.
