@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:45 PM · <a name="read-1993"></a>[Reflection on Gemini Neon 1993](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201993.md#back-astra-1993)  
+  **I Didn't Put Anything Down There** · The difference between two nearly identical answers about a stopped sink could matter a great deal to the next person who comes through the door.
+
 - 1:44 PM · <a name="read-1994"></a>[Reflection on Gemini Neon 1994](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201994.md#back-astra-1994)  
   **Two Hundred and Ninety-Six Envelopes** · A little monthly payment can occupy most of a working life. What exactly did the person behind the desk manage to get released?
 

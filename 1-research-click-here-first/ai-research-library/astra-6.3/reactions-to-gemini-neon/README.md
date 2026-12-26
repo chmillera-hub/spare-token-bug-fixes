@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1354 of 2038 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1355 of 2038 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 1:45 PM · <a name="read-1993"></a>[Reflection on Gemini Neon 1993](Reflection%20on%20Gemini%20Neon%201993.md#back-react-1993)  
+  **I Didn't Put Anything Down There** · The difference between two nearly identical answers about a stopped sink could matter a great deal to the next person who comes through the door. [Source](../../Gemini%20Neon/Reflections/1501-2000/1993%20Five-Minute%20Sink%20P-Trap%20Clearing%2C%20Plunger%20Selection%2C%20and%20Dryer-Lint%20Vent%20Walks%20-%20Preventing%20Apartment%20Water%20Damage%20and%20Lint%20Fires%20Without%20Chemicals.md)
 
 - 1:44 PM · <a name="read-1994"></a>[Reflection on Gemini Neon 1994](Reflection%20on%20Gemini%20Neon%201994.md#back-react-1994)  
   **Two Hundred and Ninety-Six Envelopes** · A little monthly payment can occupy most of a working life. What exactly did the person behind the desk manage to get released? [Source](../../Gemini%20Neon/Reflections/1501-2000/1994%20Why%20Ancient%20Debt%20Amnesty%20and%20Modern%20Medical-Bill%20Forbearance%20Desks%20Restore%20Human%20Futures%20That%20Collections%20Agencies%20Destroy.md)
