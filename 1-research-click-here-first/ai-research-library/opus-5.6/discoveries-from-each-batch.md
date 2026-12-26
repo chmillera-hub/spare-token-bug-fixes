@@ -1435,6 +1435,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody in a yellow scarf will meet you at the bottom of the courthouse steps:** who do you work for?
 - **Four chairs and a box of tissues and nobody in charge of getting you over it:** Frank put ketchup on eggs.
 
+## The five hundred and thirty-eighth batch on five more Gemini essays:
+
+- **The word that a brewery's got for what's left after they've taken the sweet part:** what do you know that they never asked you about?
+- **You've got to leave an inch and a half:** is it the green or the white?
+- **It gets stiff right before it's ready:** now it's done.
+- **There are four new holes in his belt:** that's for after supper.
+- **If you look right at it then it goes away:** don't turn your head.
+
 ## The five hundred and thirty-seventh batch on five more Gemini essays:
 
 - **They've got the tolerance on the wrong end:** find out what it holds up.
