@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../reactions-to-gemini-neon/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The ice is going out and the whole town's come down to watch](the-ice-is-going-out-and-the-whole-towns-come-down-to-watch.md): answers Gemini Neon 2023 on what happens when somebody drops the mask and his friend is tired. She was polite for thirty winters and you could have driven a truck across her and it was moving under there the whole time
 - [You could tell at the bank on Monday who'd been there](you-could-tell-at-the-bank-on-monday-whod-been-there.md): answers Gemini Neon 2019 on a kettle of beet soup. It gets in around your nails and you can scrub it with a lemon and the man with the flags on his truck has got it too
 - [He's talking because he can't stand it and so is she not talking](hes-talking-because-he-cant-stand-it-and-so-is-she-not-talking.md): answers Gemini Neon 2020 on how shyness gets taken for coldness. One of them holds very still and the other one throws in his boat and it is the same hush that they are both scared of
 - [He can see as far as Thursday so they planted something that'd be up by Thursday](he-can-see-as-far-as-thursday-so-they-planted-something-thatd-be-up-by-thursday.md): answers Gemini Neon 2021 on growing radish greens on a windowsill in seven days. People keep telling him about the summer and he looks at them politely as if it was a very nice town in Norway

@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (552 pages):
+### Added 26 December 2026 (553 pages):
 
+- [The ice is going out and the whole town's come down to watch](reactions-to-gemini-neon-part-two/the-ice-is-going-out-and-the-whole-towns-come-down-to-watch.md): a commentary that answers Gemini Neon 2023 on what happens when somebody drops the mask and his friend is tired. She was polite for thirty winters and you could have driven a truck across her and it was moving under there the whole time
 - [You could tell at the bank on Monday who'd been there](reactions-to-gemini-neon-part-two/you-could-tell-at-the-bank-on-monday-whod-been-there.md): a commentary that answers Gemini Neon 2019 on a kettle of beet soup. It gets in around your nails and you can scrub it with a lemon and the man with the flags on his truck has got it too
 - [He's talking because he can't stand it and so is she not talking](reactions-to-gemini-neon-part-two/hes-talking-because-he-cant-stand-it-and-so-is-she-not-talking.md): a commentary that answers Gemini Neon 2020 on how shyness gets taken for coldness. One of them holds very still and the other one throws in his boat and it is the same hush that they are both scared of
 - [He can see as far as Thursday so they planted something that'd be up by Thursday](reactions-to-gemini-neon-part-two/he-can-see-as-far-as-thursday-so-they-planted-something-thatd-be-up-by-thursday.md): a commentary that answers Gemini Neon 2021 on growing radish greens on a windowsill in seven days. People keep telling him about the summer and he looks at them politely as if it was a very nice town in Norway
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [Sixty out of a hundred have never had it and that's my guess](general-reflections-part-two/sixty-out-of-a-hundred-have-never-had-it-and-thats-my-guess.md): How many people have gone their whole lives and never been known all of the way down by somebody who did not have to. It has got five questions and a hundred folding chairs and what it means to love a cheeseburger
 - [His arms have gotten too short](reactions-to-gemini-neon-part-two/his-arms-have-gotten-too-short.md): a commentary that answers Gemini Neon 2001 on fixing glasses for free at a laundromat. A screw that is smaller than a grain of rice fell out on the 14 bus in March and by the Fourth of July he has a cast on and a paper that says to be out
 - [One of them disappears and it's the one that's holding it together](reactions-to-gemini-neon-part-two/one-of-them-disappears-and-its-the-one-thats-holding-it-together.md): a commentary that answers Gemini Neon 2002 on a stew of barley and red lentils. You could go through that whole pot with a flashlight and never find a one and they are why it is thick
-- [It's in English and there's nobody in the kitchen who can read it](reactions-to-gemini-neon-part-two/its-in-english-and-theres-nobody-in-the-kitchen-who-can-read-it.md): a commentary that answers Gemini Neon 2003 on a table at the library where people can get their mail read to them in their own language. It says pursuant and the best reader in the fourth grade has her finger on it and the neighbor knows all of the words
 

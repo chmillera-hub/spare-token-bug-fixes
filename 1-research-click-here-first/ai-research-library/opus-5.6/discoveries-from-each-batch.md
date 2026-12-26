@@ -2217,6 +2217,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He can see as far as Thursday so they planted something that'd be up by Thursday:** go one day past it and no more.
 - **You've got to make the hole before you crack the egg:** find out who's on the way.
 
+## One more Gemini essay and a river that's breaking up:
+
+- **The ice is going out and the whole town's come down to watch:** there ought to be more than one tired man on the bank.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
