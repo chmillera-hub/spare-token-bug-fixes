@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:08 PM · <a name="read-1740"></a>[Reflection on Gemini Neon 1740](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201740.md#back-astra-1740)  
+  **Who Writes After the Welcome Box?** · A town that offers infant gear can keep the offer of support open when a family’s circumstances change in ways the box could never anticipate.
+
 - 7:07 PM · <a name="read-1741"></a>[Reflection on Gemini Neon 1741](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201741.md#back-astra-1741)  
   **The Older Child Still Gets to Ask for Help** · A mixed-age room can offer the pleasure of teaching without making a child spend their own learning time on someone else’s instruction.
 
