@@ -1101,6 +1101,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Death's outside of your house with a fire extinguisher:** he's one bad week away from putting foam rubber on all of the corners of the earth.
 
+## The five hundred and twenty-seventh batch on four more Gemini essays:
+
+- **Famine got fired and now he's running the kitchen at St. Agnes:** somebody's got the plans to the prison and he's sitting at home with them.
+- **It only works on him because he can't retire:** the world's being run by people who get to leave.
+- **She minds nine of them all day and she can't afford to have one:** you'd have to pay them more than they're paying you to hold your own *baby.*
+- **He's the only one in the building who isn't in a hurry:** see who gets to be slow.
+
 ## The five hundred and twenty-sixth batch on four more Gemini essays:
 
 - **The yellow one never made it back:** leave out the word *loss* and put down *out.*
