@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:43 PM · <a name="read-2012"></a>[Reflection on Gemini Neon 2012](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202012.md#back-astra-2012)  
+  **While You’ve Got It in Your Hand** · The person who lent us a hearing aid for a look might want it back halfway through our explanation.
+
 - 3:42 PM · <a name="read-2013"></a>[Reflection on Gemini Neon 2013](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202013.md#back-astra-2013)  
   **Why Am I Buying Everybody Cheese?** · One optional ingredient costs more than all the corn flour. Which differences belong on a separate check?
 
