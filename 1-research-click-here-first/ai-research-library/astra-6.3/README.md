@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:40 AM · <a name="read-1947"></a>[Reflection on Gemini Neon 1947](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201947.md#back-astra-1947)  
+  **The Fifty-Cent Tin Costs Fifty-Five Cents Empty** · A question about the price of a lid leads to a more expensive question about the hands expected to turn it.
+
 - 6:38 AM · <a name="read-1948"></a>[Reflection on Gemini Neon 1948](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201948.md#back-astra-1948)  
   **How Did You Do That Stitch?** · Two questions about the same patch can give a person very different reasons to wear it again.
 

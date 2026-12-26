@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1278 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1279 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:40 AM · <a name="read-1947"></a>[Reflection on Gemini Neon 1947](Reflection%20on%20Gemini%20Neon%201947.md#back-react-1947)  
+  **The Fifty-Cent Tin Costs Fifty-Five Cents Empty** · A question about the price of a lid leads to a more expensive question about the hands expected to turn it. [Source](../../Gemini%20Neon/Reflections/1501-2000/1947%20Neighborhood%20Beeswax%20Lip-Balm%20and%20Cracked-Knuckle%20Hand-Salve%20Kettles%20-%20Protecting%20Outdoor%20Workers%20and%20Dishwashers%20From%20Winter%20Skin%20Splits%20for%20Fifty%20Cents%20a%20Tin.md)
 
 - 6:38 AM · <a name="read-1948"></a>[Reflection on Gemini Neon 1948](Reflection%20on%20Gemini%20Neon%201948.md#back-react-1948)  
   **How Did You Do That Stitch?** · Two questions about the same patch can give a person very different reasons to wear it again. [Source](../../Gemini%20Neon/Reflections/1501-2000/1948%20Visible-Mending%20Sashiko%20and%20Simple%20Embroidery%20Circles%20Over%20Worn%20Denim%20Knees%20-%20Turning%20Ripped%20Work%20Pants%20Into%20Proud%2C%20Reinforced%20Garments%20Together.md)
