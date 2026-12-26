@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:23 PM · <a name="read-1793"></a>[Reflection on Gemini Neon 1793](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201793.md#back-astra-1793)  
+  **I Would Like to Lose This Game Myself** · How a public bocce court can offer assistance without giving somebody else the interesting decisions.
+
 - 6:22 PM · <a name="read-1794"></a>[Reflection on Gemini Neon 1794](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201794.md#back-astra-1794)  
   **Leave the Last Shirt in One Piece** · What a quilting circle can offer a family before anybody is ready to cut the cloth.
 
