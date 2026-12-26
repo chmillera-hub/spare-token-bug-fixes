@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's one bed left and there's somebody behind him](theres-one-bed-left-and-theres-somebody-behind-him.md): It is four above zero and the man at the table is holding up one finger. The page is about a choice that somebody else made in September
+- [There's a bread crust under her pillow and three more in the shoe](theres-a-bread-crust-under-her-pillow-and-three-more-in-the-shoe.md): She is eight and she has been in that house for six weeks and she is waiting to be hit. The page is about what a girl knows about refrigerators and it has a basket in it
+- ["Okay" she says and neither one of them hangs up](okay-she-says-and-neither-one-of-them-hangs-up.md): There is not one thing left to say and somebody is breathing. The page is about the last nine minutes of a phone call
+- [There's one house on the street that's dark](theres-one-house-on-the-street-thats-dark.md): It is Christmas night and there is a gap like a tooth that has been pulled. The page is about nine windows and what people say about number 31
 - [There's one good suit and it's been to forty-one interviews](theres-one-good-suit-and-its-been-to-forty-one-interviews.md): It hangs in the basement of a union hall and there is a pocket sewn over the heart. The page is a plan for sharing what a person only needs for three hours
 - [They've got the keys and there's nothing in there but an echo](theyve-got-the-keys-and-theres-nothing-in-there-but-an-echo.md): She said hello to an empty apartment and it said it back. The page is a plan for eleven people and a pickup and a yellow bowl
 - [They haven't said one word since the soup](they-havent-said-one-word-since-the-soup.md): A girl of twenty-six has leaned over and whispered promise me that we will never be like that. The page is about two kinds of quiet that look exactly alike

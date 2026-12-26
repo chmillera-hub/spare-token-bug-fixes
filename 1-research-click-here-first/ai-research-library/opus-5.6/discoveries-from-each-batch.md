@@ -1058,6 +1058,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They haven't said one word since the soup:** good quiet or bad quiet?
 - **The phone's rung at ten past four and it's a kidney:** say what you had for breakfast.
 
+## One finger and a napkin with a rubber band and a clock in Duluth and an orange bulb:
+
+- **There's one bed left and there's somebody behind him:** excuse me but who's got the other beds?
+- **There's a bread crust under her pillow and three more in the shoe:** she's been lied to by a cupboard.
+- **Okay she says and neither one of them hangs up:** this is the part that they'd called up for.
+- **There's one house on the street that's dark:** it's a sentence with nothing filled in.
+
 ## The five hundred and twenty-third batch on two more Gemini essays:
 
 - **There's one book that the same sum would tell you to burn:** it isn't *keep things.* It says *keep people alive.*
