@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He only ever calls me from the car](he-only-ever-calls-me-from-the-car.md): A friend calls on his way home and in twenty-two minutes there is a garage door going up. The page is about what he gave you and what is not in it
+- [She's got bugs and she hasn't told a soul](shes-got-bugs-and-she-hasnt-told-a-soul.md): She is in the bathtub with a flashlight and all of her clothes are in bags in the hall. The page is about what a bug does to a person and her friends and it has a plan in it
+- [Shower fourteen is ready](shower-fourteen-is-ready.md): A trucker is on a plastic bench at ten to eleven with a ticket in his hand. The page is about the people who sleep in parking lots so that everybody else can have breakfast
+- [It's three nights and never four](its-three-nights-and-never-four.md): There is a calendar in the back of his chemistry notebook and every square has got a letter in it. The page is about a boy of sixteen who is no trouble at all and what five mothers could do
 - [They watched it twice and then somebody asked what it cost](they-watched-it-twice-and-then-somebody-asked-what-it-cost.md): A made up animation studio sits down to laugh at a homemade film about Jesus and Goku that cost about ten dollars. The page is about why they run it again and why nobody in the building could have made it
 - [He told his mother no and the sky stayed up](he-told-his-mother-no-and-the-sky-stayed-up.md): He is forty-seven and he has just said a word of two letters into the phone. This page goes through what to say and what to leave off and how long the quiet lasts.
 - [Dear Marianne it says and there's no Marianne here](dear-marianne-it-says-and-theres-no-marianne-here.md): She had torn it open with her thumb and read two lines before she knew that it was not for her. This essay is about a letter that got delivered to the wrong stairs.

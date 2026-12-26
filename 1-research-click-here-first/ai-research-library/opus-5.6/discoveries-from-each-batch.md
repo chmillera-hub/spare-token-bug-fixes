@@ -1003,6 +1003,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was the second tree from the left:** it knew.
 - **Nobody yelled when he spilled it:** so it was not the soup and it was not him.
 
+## A friend on the freeway and three red dots and shower fourteen and a calendar in pencil:
+
+- **He only ever calls me from the car:** he pushed your name.
+- **She's got bugs and she hasn't told a soul:** what this bug really eats is a person's friends.
+- **Shower fourteen is ready:** it's him that they haven't got room for.
+- **It's three nights and never four:** when a boy's no trouble at all then you're looking at trouble.
+
 ## The five hundred and twenty-first batch on four more Gemini essays:
 
 - **It's pointing at where the wind is from:** what have you been through before you got here?
