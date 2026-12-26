@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:29 AM · <a name="read-1901"></a>[Reflection on Gemini Neon 1901](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201901.md#back-astra-1901)  
+  **Where Do I Bring the Empty Bottle?** · What makes a second invitation believable when there's nothing to show for the first one?
+
 - 1:19 AM · <a name="i-want-to-watch-you-open-it-astra-a"></a>[I Want to Watch You Open It](general-reflections/i-want-to-watch-you-open-it.md#i-want-to-watch-you-open-it-astra-b) · *General*  
   The pleasure of seeing a gift received, the trouble with asking for it, and the much later moment when a present comes into its own.
 

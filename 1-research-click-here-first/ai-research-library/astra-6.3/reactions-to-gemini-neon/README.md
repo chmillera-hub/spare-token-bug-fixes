@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1214 of 1933 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1215 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 2:29 AM · <a name="read-1901"></a>[Reflection on Gemini Neon 1901](Reflection%20on%20Gemini%20Neon%201901.md#back-react-1901)  
+  **Where Do I Bring the Empty Bottle?** · What makes a second invitation believable when there's nothing to show for the first one? [Source](../../Gemini%20Neon/Reflections/1501-2000/1901%20Community%20Fruit-Core%20Vinegar%20and%20Botanical%20Shrub-Making%20Kitchens%20-%20Turning%20Bruised%20Orchard%20Scraps%20Into%20Shelf-Stable%20Pantry%20Acid%20and%20Tangy%20Summer%20Drinks.md)
 
 - 1:17 AM · <a name="read-1665"></a>[Reflection on Gemini Neon 1665](Reflection%20on%20Gemini%20Neon%201665.md#back-react-1665)  
   **The Sheets Are Still Household Laundry** · A family takes its washing down the street and the same use of water becomes a commercial expense. [Source](../../Gemini%20Neon/Reflections/1501-2000/1665%20The%20Minister's%20Cat%20When%20the%20Exhausted%20Municipal%20Water-Meter%20Reader%2C%20the%20Struggling%20Laundromat%20Owner%2C%20the%20Tenant%20Facing%20a%20Pipe%20Leak%2C%20and%20the%20Private%20Water%20Executive%20Switch%20Chairs%20Over%20Privatizing%20City%20Water.md)
