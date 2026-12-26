@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (506 pages):
+### Added 26 December 2026 (509 pages):
 
+- [They broke up in March and there's only the one refrigerator](general-reflections-part-two/they-broke-up-in-march-and-theres-only-the-one-refrigerator.md): They sat down at the table and it was the kindest talk that they had had in years and then they got out a pencil. He got the couch
+- [She lost all three of them on the same Thursday](general-reflections-part-two/she-lost-all-three-of-them-on-the-same-thursday.md): She lived in the little room off of the hall so that there would be somebody there at night and at ten past six in the morning there went the man and the job and the bed
+- [He's got as far as the mat](general-reflections-part-two/hes-got-as-far-as-the-mat.md): He has not been outside in two years and a month and the groceries get left at the door and nobody has noticed. It has got how to do it one board at a time
 - [You've got to weigh the jar first](general-reflections-part-two/youve-got-to-weigh-the-jar-first.md): A woman gets charged for the glass since nobody had weighed it empty and a man with a clipboard writes slow next to somebody who walked in holding a piano
 - [They've hit the snooze on it eleven times](general-reflections-part-two/theyve-hit-the-snooze-on-it-eleven-times.md): Nobody voted against opening the gym on a cold night and it got put off for ten months in pieces that were each about nine minutes long
 - [They tried it out on her since she wasn't going to make a fuss](general-reflections-part-two/they-tried-it-out-on-her-since-she-wasnt-going-to-make-a-fuss.md): A new phone gets a line around the block and a new machine that cuts home care gets tried on a woman with one arm who can make toast
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [Her mouth's moving and it's somebody else's voice](general-reflections-part-two/her-mouths-moving-and-its-somebody-elses-voice.md): A man told a girl with a form about his dog and by March it had turned into a sentence about structure and daily routine
 - [They killed the ones that rattled](general-reflections-part-two/they-killed-the-ones-that-rattled.md): A boy of nine had said about two hundred times that he was getting mad and when he threw the chair there were five grown people who said that there was no warning
 - [Everybody who's ever done it finished on a miss](general-reflections-part-two/everybody-whos-ever-done-it-finished-on-a-miss.md): In the pole vault they raise the bar until you cannot clear it and that is fine for a girl with chalk on her hands and it is an awful way to run a job or a food program
-- [She got a seven and they're housing eights](general-reflections-part-two/she-got-a-seven-and-theyre-housing-eights.md): A woman who has kept herself clean for two years at a library sink gets a zero for it and there are nine rooms for four hundred people and somebody decided on nine
-- [There's a watch and there's a warning and for the rent there isn't either one](general-reflections-part-two/theres-a-watch-and-theres-a-warning-and-for-the-rent-there-isnt-either-one.md): Four people each saw a piece of it for eleven weeks and the first noise that anybody made was a paper on the door. It was ninety dollars in the third week and five thousand by the end
-- [It's nice and dry down here since we put it in his](general-reflections-part-two/its-nice-and-dry-down-here-since-we-put-it-in-his.md): A pump does not get rid of a gallon of water and a mayor does not get rid of eleven people and somebody chose where to put the end of the pipe
 

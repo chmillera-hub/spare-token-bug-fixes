@@ -2117,6 +2117,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've hit the snooze on it eleven times:** and what happens until then.
 - **They tried it out on her since she wasn't going to make a fuss:** whoever makes it goes through it first.
 
+## one refrigerator and a pillowcase and a mat:
+
+- **They broke up in March and there's only the one refrigerator:** have a jar that's only for the moving.
+- **She lost all three of them on the same Thursday:** go to the back of the church and get her.
+- **He's got as far as the mat:** the smallest one every day.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

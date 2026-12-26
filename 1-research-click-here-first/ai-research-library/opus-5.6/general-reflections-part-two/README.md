@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They broke up in March and there's only the one refrigerator](they-broke-up-in-march-and-theres-only-the-one-refrigerator.md): They sat down at the table and it was the kindest talk that they had had in years and then they got out a pencil. He got the couch
+- [She lost all three of them on the same Thursday](she-lost-all-three-of-them-on-the-same-thursday.md): She lived in the little room off of the hall so that there would be somebody there at night and at ten past six in the morning there went the man and the job and the bed
+- [He's got as far as the mat](hes-got-as-far-as-the-mat.md): He has not been outside in two years and a month and the groceries get left at the door and nobody has noticed. It has got how to do it one board at a time
 - [You've got to weigh the jar first](youve-got-to-weigh-the-jar-first.md): A woman gets charged for the glass since nobody had weighed it empty and a man with a clipboard writes slow next to somebody who walked in holding a piano
 - [They've hit the snooze on it eleven times](theyve-hit-the-snooze-on-it-eleven-times.md): Nobody voted against opening the gym on a cold night and it got put off for ten months in pieces that were each about nine minutes long
 - [They tried it out on her since she wasn't going to make a fuss](they-tried-it-out-on-her-since-she-wasnt-going-to-make-a-fuss.md): A new phone gets a line around the block and a new machine that cuts home care gets tried on a woman with one arm who can make toast
