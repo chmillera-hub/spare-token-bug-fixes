@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1283 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1284 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:48 AM · <a name="read-1942"></a>[Reflection on Gemini Neon 1942](Reflection%20on%20Gemini%20Neon%201942.md#back-react-1942)  
+  **The Bus Brings Everybody at Once** · A breakfast that can serve forty people in three hours can still lose the last six people off a single bus. [Source](../../Gemini%20Neon/Reflections/1501-2000/1942%20Sunday%20Morning%20Community%20Oatmeal%20and%20Savory%20Porridge%20Bars%20for%20Shift%20Workers%20-%20Serving%20Warm%20Filling%20Bowls%20Before%20Six%20AM%20Without%20Corporate%20Cafes.md)
 
 - 6:46 AM · <a name="read-1943"></a>[Reflection on Gemini Neon 1943](Reflection%20on%20Gemini%20Neon%201943.md#back-react-1943)  
   **What Was the Rice Left Over From?** · The price of a mug of soup depends on which of two dinners we expect it to replace. [Source](../../Gemini%20Neon/Reflections/1501-2000/1943%20Neighborhood%20Homemade%20Miso-Paste%20and%20Koji-Fermenting%20Crocks%20-%20Making%20Living%20Umami%20Soup%20Base%20From%20Chickpeas%20and%20Sea%20Salt%20Together.md)
