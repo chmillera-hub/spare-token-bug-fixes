@@ -1747,6 +1747,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She hasn't got an engine so she's got to know where it's warm:** be a warm lot with the sun on it.
 - **He told nineteen grown people that they couldn't lift up their hands and they couldn't:** say no to something small.
 
+## A quill and a seven iron and a blue glove and a green olive:
+
+- **How do porcupines hug (and other questions from the third row):** it depends on whether she's scared.
+- **He's carried it for eleven thousand miles and he's never been let in by the front:** bring the map and a green pen.
+- **They're all in a line on the snow a step apart and nobody's allowed to hurry:** take your eighteen inches.
+- **It only says TILT when you're the one who shoves:** put a level on it.
+
 ## The five hundred and forty-eighth batch on one more Gemini essay:
 
 - **The picture's already on the lid and they did the puzzle anyhow:** when somebody walks in with nothing then hand him a piece.

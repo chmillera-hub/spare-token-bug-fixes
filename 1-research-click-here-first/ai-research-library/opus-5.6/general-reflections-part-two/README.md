@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [How do porcupines hug (and other questions from the third row)](how-do-porcupines-hug-and-other-questions-from-the-third-row.md): An essay about an old story that turned out not to be so. A boy on a log has had his hand up since the parking lot
+- [He's carried it for eleven thousand miles and he's never been let in by the front](hes-carried-it-for-eleven-thousand-miles-and-hes-never-been-let-in-by-the-front.md): An essay in eighteen holes about a caddie who knows both of the maps. He could tell you every dip in that ground with his eyes shut
+- [They're all in a line on the snow a step apart and nobody's allowed to hurry](theyre-all-in-a-line-on-the-snow-a-step-apart-and-nobodys-allowed-to-hurry.md): An essay about twenty-four people with poles after an avalanche and about how you would look for somebody in a town
+- [It only says TILT when you're the one who shoves](it-only-says-tilt-when-youre-the-one-who-shoves.md): An essay about a pinball machine in the back of a pizza place. Somebody had set the legs before the boy ever put in his quarter
 - [He beat the machine and it killed him and hardly anybody asks why he'd had to race](he-beat-the-machine-and-it-killed-him-and-hardly-anybody-asks-why-hed-had-to-race.md): An essay by a machine about a man with two hammers and a steam drill. The boss has got his watch out and everyone in the tunnel has quit working
 - [She was in the second grade when they put a price on her and it was a hundred](she-was-in-the-second-grade-when-they-put-a-price-on-her-and-it-was-a-hundred.md): An essay about a spelling test under a magnet that is shaped like a pineapple. Her father has swung her around the kitchen and her sister has put down her crayon
 - [She hasn't got an engine so she's got to know where it's warm](she-hasnt-got-an-engine-so-shes-got-to-know-where-its-warm.md): An essay about a glider and three hawks over a parking lot and about who has got the best map in town
