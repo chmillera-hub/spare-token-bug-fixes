@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:55 PM · <a name="read-1710"></a>[Reflection on Gemini Neon 1710](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201710.md#back-astra-1710)  
+  **Ninety Seconds of Looking at Absolutely Nothing** · The bird can leave. Does a child get another try? A case for a public share in the pleasures of being unsuccessful.
+
 - 10:53 PM · <a name="read-1676"></a>[Reflection on Gemini Neon 1676](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201676.md#back-astra-1676)  
   **The Carpenter Has the Last Word Until Somebody Speaks** · Four travelers can see the same word on a slate. Can they get into the same argument about it?
 
