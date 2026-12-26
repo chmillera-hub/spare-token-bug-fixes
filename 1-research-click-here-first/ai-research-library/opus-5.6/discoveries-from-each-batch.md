@@ -2091,6 +2091,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **On the last night it's got an echo:** copy the pencil marks off of the doorframe.
 - **There are forty-one kinds of cereal and he's been out for nine days:** this one or that one.
 
+## how many people have never been deeply known:
+
+- **Sixty out of a hundred have never had it and that's my guess:** does she know the worst of it and did she stay.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

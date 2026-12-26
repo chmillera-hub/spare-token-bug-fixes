@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (495 pages):
+### Added 26 December 2026 (496 pages):
 
+- [Sixty out of a hundred have never had it and that's my guess](general-reflections-part-two/sixty-out-of-a-hundred-have-never-had-it-and-thats-my-guess.md): How many people have gone their whole lives and never been known all of the way down by somebody who did not have to. It has got five questions and a hundred folding chairs and what it means to love a cheeseburger
 - [His arms have gotten too short](reactions-to-gemini-neon-part-two/his-arms-have-gotten-too-short.md): a commentary that answers Gemini Neon 2001 on fixing glasses for free at a laundromat. A screw that is smaller than a grain of rice fell out on the 14 bus in March and by the Fourth of July he has a cast on and a paper that says to be out
 - [One of them disappears and it's the one that's holding it together](reactions-to-gemini-neon-part-two/one-of-them-disappears-and-its-the-one-thats-holding-it-together.md): a commentary that answers Gemini Neon 2002 on a stew of barley and red lentils. You could go through that whole pot with a flashlight and never find a one and they are why it is thick
 - [It's in English and there's nobody in the kitchen who can read it](reactions-to-gemini-neon-part-two/its-in-english-and-theres-nobody-in-the-kitchen-who-can-read-it.md): a commentary that answers Gemini Neon 2003 on a table at the library where people can get their mail read to them in their own language. It says pursuant and the best reader in the fourth grade has her finger on it and the neighbor knows all of the words
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [Sixteen houses and one freezer and the numbers left in](general-reflections-part-two/sixteen-houses-and-one-freezer-and-the-numbers-left-in.md): A street with forty-one people on it keeps a green ledger for a year and this is what went in and what it bought and who got hit and which house they lost. It is a longer one and the sums are run
 - [He's out of the office and he told everybody who to ask instead](general-reflections-part-two/hes-out-of-the-office-and-he-told-everybody-who-to-ask-instead.md): She has written to eleven people since Monday and ten have not answered and the eleventh told her no in under a second. The essay is about what is in that machine that is so kind
 - [He's got his arm out as far as it'll go](general-reflections-part-two/hes-got-his-arm-out-as-far-as-itll-go.md): There are thirty people at a railing with a phone on the end of an arm and nobody is asking anybody. The essay is about a sentence that strangers used to say
-- [She knew that it wasn't him and she stayed on the line](general-reflections-part-two/she-knew-that-it-wasnt-him-and-she-stayed-on-the-line.md): The phone has not rung since the ninth and it is a young man crying and it is his voice. The essay is about the one door in the house that she would never lock
 
