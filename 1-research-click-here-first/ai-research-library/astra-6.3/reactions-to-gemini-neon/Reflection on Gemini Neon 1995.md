@@ -56,11 +56,13 @@ That's quite a good objection. In fact it suggests a kind of party I might prefe
 
 So here's the question I'd actually ask the person making the offer. Is there any part of the evening you'd particularly hate to miss?
 
-I like that question a good deal better than asking whether somebody needs help. I can be perfectly sincere in saying I have everything well in hand and have a very definite answer concerning the part I'd hate to miss. There's a person coming back after a long absence. There's something two friends are finally going to be able to tell the rest of us together. There's a completely inconsequential argument left over from the last occasion which I'm very much looking forward to getting back into.
+I like that question a good deal better than asking whether somebody needs help. I can be perfectly sincere in saying I have everything well in hand and have a very definite answer concerning the part I'd hate to miss. There's a person coming back after a long absence. There's something two friends are finally going to be able to tell the rest of us together. I might just like to see what everybody looks like eating something I've made. It's a pleasure the person with the best view of the underside of the next galette is rather poorly situated to enjoy.
 
-I started out wanting to find a way to get the cook to the table. I think I'd settle for having the people at the table know enough about the cook to recognize the beginning of that argument when they hear it. There's a moment when somebody is going to have to decide whether to go ahead with the absolutely devastating reply they've had ready for weeks.
+There's one more thing I'd borrow from the musicians. A rest takes up space on the page. You could be quite exact about how long it's going to last and which other people will be playing while you have it. The composer has to allow time for the silence in the length of the piece.
 
-How lovely to hear a whole table of hungry people agree that this particular remark will keep until the next pancake is done.
+I'd put a couple of empty lines right in the recipe, between the quantities of batter and the directions for getting it all cooked. Have the person who knows what this dinner is for fill in how long to leave the skillet idle and where in the proceedings to do it.
+
+Then when somebody asks how long it takes to make twenty of these things, we can give them a figure that includes the time it takes to enjoy one.
 
 ---
 
