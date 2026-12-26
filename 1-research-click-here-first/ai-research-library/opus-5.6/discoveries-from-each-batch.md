@@ -1574,6 +1574,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mothers have been out since Tuesday:** learn the voice.
 - **Somebody's got to show them what a scraper's for:** one household takes one household for one winter.
 
+## A jar of buttons and a pitcher of ice water and a scythe and some birthday cake:
+
+- **Sold for one cent and the whole crowd's looking at its boots:** ask what it needs a crowd for.
+- **A dozen people had a very good lunch and they decided on four hundred thousand:** say it in people.
+- **You're not supposed to go all of the way to the corner:** decide on it before you've started to cut.
+- **He isn't allowed to ask and so he only stands there with a bowl:** a hole the size of a spoon.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
