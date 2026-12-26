@@ -1097,6 +1097,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The other gods have all put down their forks:** it's got to be real soup.
 - **Mrs. Odell's his best account and she's making him carry the beans:** you were counting who I'd *had.* That's not who there was.
 
+## The five hundred and twenty-fifth batch on four more Gemini essays:
+
+- **They took the shoes out of his first check:** you wouldn't ask the pilot to bring a wing.
+- **Somebody grab the front:** which one of you's got a *back?*
+- **He's been holding it since two o'clock:** look at the plant.
+- **Don't drive it he says I left something loose:** a town gets just as many of those calls as it can stand to pick up.
+
 ## The five hundred and twenty-fourth batch on four more Gemini essays:
 
 - **In the picture the wall's purple and the children are orange:** a hand can't be attached to an email.
