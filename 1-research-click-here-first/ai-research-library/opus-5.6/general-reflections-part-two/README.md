@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [That phone's got no wire on it and there's somebody waiting for his turn](that-telephones-got-no-wire-on-it-and-theres-somebody-waiting-for-his-turn.md): A man put an old phone booth in his garden and never hooked it up to anything and there is an electrician in there telling his brother about the boat
+- [She put her address in it and threw it as far as she could](she-put-her-address-in-it-and-threw-it-as-far-as-she-could.md): She is nine and it is a ginger beer bottle and it is just what people are doing when they put something up online at one in the morning
+- [Those aren't her footsteps](those-arent-her-footsteps.md): There is a man in ladies heels in a tray of pebbles and there is somebody who puts on the television before he has got his coat off
 - [The lamp comes on at ten past six and there's nobody in there](the-lamp-comes-on-at-ten-past-six-and-theres-nobody-in-there.md): There is a woman in a car with her boy asleep on her and forty feet away there is a light in a window that has been turned on for nobody
 - [It started out as let them stay and by the time that it got to the door it was get out](it-started-out-as-let-them-stay-and-by-the-time-that-it-got-to-the-door-it-was-get-out.md): It went from ear to ear through a whole county and everybody had fixed it a little and nobody had done anything wrong
 - [He's got a door that locks and he's gone back to sit on the shelter steps](hes-got-a-door-that-locks-and-hes-gone-back-to-sit-on-the-shelter-steps.md): They have got him down as housed and he has come eleven stops in the rain and nobody on the form had asked who he ate with

@@ -2385,6 +2385,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The lamp comes on at ten past six and there's nobody in there:** watch for the click.
 - **It started out as let them stay and by the time that it got to the door it was get out:** write the floor and not only the ceiling.
 
+## a phone and a bottle and some footsteps:
+
+- **That phone's got no wire on it and there's somebody waiting for his turn:** put a bench by the gate.
+- **She put her address in it and threw it as far as she could:** go looking for the ones with two hearts on them.
+- **Those aren't her footsteps:** call somebody and don't talk.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

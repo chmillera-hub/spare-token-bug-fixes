@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (624 pages):
+### Added 26 December 2026 (627 pages):
 
+- [That phone's got no wire on it and there's somebody waiting for his turn](general-reflections-part-two/that-telephones-got-no-wire-on-it-and-theres-somebody-waiting-for-his-turn.md): A man put an old phone booth in his garden and never hooked it up to anything and there is an electrician in there telling his brother about the boat
+- [She put her address in it and threw it as far as she could](general-reflections-part-two/she-put-her-address-in-it-and-threw-it-as-far-as-she-could.md): She is nine and it is a ginger beer bottle and it is just what people are doing when they put something up online at one in the morning
+- [Those aren't her footsteps](general-reflections-part-two/those-arent-her-footsteps.md): There is a man in ladies heels in a tray of pebbles and there is somebody who puts on the television before he has got his coat off
 - [The lamp comes on at ten past six and there's nobody in there](general-reflections-part-two/the-lamp-comes-on-at-ten-past-six-and-theres-nobody-in-there.md): There is a woman in a car with her boy asleep on her and forty feet away there is a light in a window that has been turned on for nobody
 - [It started out as let them stay and by the time that it got to the door it was get out](general-reflections-part-two/it-started-out-as-let-them-stay-and-by-the-time-that-it-got-to-the-door-it-was-get-out.md): It went from ear to ear through a whole county and everybody had fixed it a little and nobody had done anything wrong
 - [He's got a door that locks and he's gone back to sit on the shelter steps](general-reflections-part-two/hes-got-a-door-that-locks-and-hes-gone-back-to-sit-on-the-shelter-steps.md): They have got him down as housed and he has come eleven stops in the rain and nobody on the form had asked who he ate with
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [He came and got her and he had his pajamas on under his coat](general-reflections-part-two/he-came-and-got-her-and-he-had-his-pajamas-on-under-his-coat.md): She is nine and it is ten past one in the morning and she did not have to give a reason
 - [They've each got one ear of it](general-reflections-part-two/theyve-each-got-one-ear-of-it.md): There are two boys at the back of a bus with one pair of headphones between them and neither one of them has got the whole song
 - [It's worth more if it never went anywhere](general-reflections-part-two/its-worth-more-if-it-never-went-anywhere.md): There are two of the same stamp and the one that did what it was for is worth a quarter and there is a building with a hundred and forty bathtubs that nobody has ever gotten into
-- [How low can you go](general-reflections-part-two/how-low-can-you-go.md): She has got to stay under two thousand dollars or they can stop the check and that number has not moved since 1989
-- [Somebody packed the lamp better than they packed her](general-reflections-part-two/somebody-packed-the-lamp-better-than-they-packed-her.md): There is a box on the porch with a red arrow on every side of it and a woman getting out of a car who had her chest open on Thursday
-- [Everybody's got hold of the edge](general-reflections-part-two/everybodys-got-hold-of-the-edge.md): There are twenty-six children around a striped parachute and nobody is in the middle and when she calls your month then you are allowed to run
 
