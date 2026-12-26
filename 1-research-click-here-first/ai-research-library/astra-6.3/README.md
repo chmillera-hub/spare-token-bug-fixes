@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:46 AM · <a name="read-1943"></a>[Reflection on Gemini Neon 1943](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201943.md#back-astra-1943)  
+  **What Was the Rice Left Over From?** · The price of a mug of soup depends on which of two dinners we expect it to replace.
+
 - 6:45 AM · <a name="read-1944"></a>[Reflection on Gemini Neon 1944](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201944.md#back-astra-1944)  
   **What Time Will Somebody Be in My Bathroom?** · Why a person who desperately wants a leak fixed could keep turning down an offer to send somebody over.
 
