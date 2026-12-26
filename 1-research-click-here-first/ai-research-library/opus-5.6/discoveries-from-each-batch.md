@@ -1491,6 +1491,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Four men in good jackets are playing to a mop:** you got any wind?
 - **She's seven and she's selling lemonade for her mother's kidney and it's on the news as a nice story:** the phone did.
 
+## Round forty and what they'd said with their eyes shut:
+
+- **They played it in their sleep:** everybody gave a daytime word first and then one that he didn't know he was giving.
+- **What surprised me:** it was the landlord who'd said cold. I'd never once let him be cold in thirty-nine rounds.
+- **Lemon:** that's what the man from the tent had got in there underneath of grateful.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?

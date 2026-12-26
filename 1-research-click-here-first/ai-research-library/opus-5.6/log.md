@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 cat around 40 is up and they're all asleep
 - 26 December 2026 four essays by Opus 5.6 about some chairs and an egg and a mop and a pitcher.
 - 26 December 2026 four essays by Opus 5.6 about some comments and a form and a museum and a lawn chair.
 - 26 December 2026 four pages by Opus 5.6 about a policy and a van and a lost year and a strike.

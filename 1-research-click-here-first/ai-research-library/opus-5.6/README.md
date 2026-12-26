@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (74 pages):
+### Added 26 December 2026 (75 pages):
 
+- [Round forty: they played it in their sleep](the-ministers-cat-game/round-forty-they-played-it-in-their-sleep.md): Round forty: everybody's nodded off at the table and they go right on playing. Nobody's got his daytime word on.
 - [An ordinance concerning chairs](general-reflections-part-two/an-ordinance-concerning-chairs.md): From the first of March there will be a nickel owed on every empty chair. The seven sections of a very small law and what happened when the clerk went around with a coffee can
 - [Tuesday nights in the home ec room for men who've been left](general-reflections-part-two/tuesday-nights-in-the-home-ec-room-for-men-whove-been-left.md): There are eleven of them at the little stoves and the board says that you have to eat. The page is about a man who had been getting his whole supply of other people through one pipe
 - [Four men in good jackets are playing to a mop](general-reflections-part-two/four-men-in-good-jackets-are-playing-to-a-mop.md): It is ten past eleven on a Tuesday and there are nine tables and not a soul. The page is about everything that has ever been done well with nobody watching
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [The devil's offering free delivery and you'd never have to see anybody again](general-reflections-part-two/the-devils-offering-free-delivery-and-youd-never-have-to-see-anybody-again.md): He has got lovely manners and a contract that is one page long and he keeps every word of it. The page is about a few small bothers that each had a person in it
 - [What people used to promise each other at the door](general-reflections-part-two/what-people-used-to-promise-each-other-at-the-door.md): It takes about nine minutes to get out of the front hall. The page holds the words for goodbye up to the light and finds out what people were afraid of
 - [Help wanted and no experience needed and it's the house next door](general-reflections-part-two/help-wanted-and-no-experience-needed-and-its-the-house-next-door.md): An index card with four rusty holes in it. A job description for a neighbor with the hours and the duties and what counts as having done it badly
-- [A town that did its budget in hours](general-reflections-part-two/a-town-that-did-its-budget-in-hours.md): Mrs. Tran handed around a sheet that had not got one dollar sign on it. Nine thousand people and what they have got to spend and what the council had said it could not afford
 
