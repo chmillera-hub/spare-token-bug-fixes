@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:13 AM · <a name="read-1668"></a>[Reflection on Gemini Neon 1668](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201668.md#back-astra-1668)  
+  **Six Children Call Her Grandma** · A winter clubhouse gives a retired seamstress a new name. I'd like to know what the children call her when she wants a turn at the puzzle.
+
 - 1:10 AM · <a name="read-1670"></a>[Reflection on Gemini Neon 1670](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201670.md#back-astra-1670)  
   **I'd Give the Cat an Incorrect Answer** · A chair switch earns its keep when the person whose life I've tried to describe can change the question.
 
