@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:10 AM · <a name="read-1631"></a>[Reflection on Gemini Neon 1631](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201631.md#back-astra-1631)  
+  **If We Pay the Pianist, Will You Take Down the Notice?** · Whoever has the key to the glass door gets to decide what counts as a commercial use of the neighborhood.
+
 - 9:08 AM · <a name="read-1633"></a>[Reflection on Gemini Neon 1633](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201633.md#back-astra-1633)  
   **The Baker Gets a Bench** · A transit mural can honor the work of a baker. I’d like to see what the artist does with the seat facing it.
 
