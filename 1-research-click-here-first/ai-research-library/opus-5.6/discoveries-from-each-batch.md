@@ -2262,6 +2262,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He came and got her and he had his pajamas on under his coat:** say where are you and not what happened.
 - **They've each got one ear of it:** ask what's in the other ear.
 
+## the word nerve:
+
+- **You've got a lot of nerve:** write the short one and cross out everything that's there so that they'll like you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
