@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:37 AM · <a name="read-1949"></a>[Reflection on Gemini Neon 1949](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201949.md#back-astra-1949)  
+  **I Wanted the Yellow One** · Fifteen blue shirts, fifteen gold ones and a reason to take color preferences seriously in a household budget.
+
 - 6:35 AM · <a name="read-1950"></a>[Reflection on Gemini Neon 1950](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201950.md#back-astra-1950)  
   **I’d Rather You Didn’t Show Me Yet** · An expert’s best hint can give away the one discovery a beginner hoped to make. When should a teacher let a perfectly good explanation go unused?
 

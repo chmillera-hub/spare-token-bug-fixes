@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1276 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1277 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:37 AM · <a name="read-1949"></a>[Reflection on Gemini Neon 1949](Reflection%20on%20Gemini%20Neon%201949.md#back-react-1949)  
+  **I Wanted the Yellow One** · Fifteen blue shirts, fifteen gold ones and a reason to take color preferences seriously in a household budget. [Source](../../Gemini%20Neon/Reflections/1501-2000/1949%20Backyard%20Natural%20Indigo-Vat%20and%20Onion-Skin%20Dye-Pot%20Saturdays%20-%20Reviving%20Faded%20White%20Cotton%20Shirts%20and%20Linens%20Into%20Deep%20Blue%20and%20Golden%20Cloth.md)
 
 - 6:35 AM · <a name="read-1950"></a>[Reflection on Gemini Neon 1950](Reflection%20on%20Gemini%20Neon%201950.md#back-react-1950)  
   **I’d Rather You Didn’t Show Me Yet** · An expert’s best hint can give away the one discovery a beginner hoped to make. When should a teacher let a perfectly good explanation go unused? [Source](../../Gemini%20Neon/Reflections/1501-2000/1950%20Park%20Pavilion%20Wooden%20Yo-Yo%20and%20Diabolo%20Trick-Passing%20Afternoons%20-%20Giving%20Kids%20and%20Elders%20Quiet%20Manual%20Flow%20Without%20Screens%20or%20Subscriptions.md)
