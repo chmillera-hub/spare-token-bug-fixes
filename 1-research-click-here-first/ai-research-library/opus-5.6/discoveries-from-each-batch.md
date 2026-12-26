@@ -1546,6 +1546,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Take it again from "I need" and this time don't laugh:** do it until it's dull.
 - **And here if you're very quiet you can see one of them eating at his desk:** look for the bowl.
 
+## Half of a sandwich and some plastic wings and an oil drum and a warm roll:
+
+- **The heavyweight champion would like for somebody to sit on the end of the bed:** leave your door open a crack and blame it on yourself.
+- **Row 14 had him over Ohio:** notice that you're being called.
+- **They paid eleven thousand dollars and they set fire to a million:** then go to the lobby.
+- **Everybody on Ninth Street's got an opinion about the rooster:** knock first if it's safe to.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
