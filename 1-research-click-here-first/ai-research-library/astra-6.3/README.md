@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:49 PM · <a name="read-1854"></a>[Reflection on Gemini Neon 1854](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201854.md#back-astra-1854)  
+  **I Liked It Better on the Water** · A defense of the disappointed beginner, who may already know exactly what was beautiful about an instant nobody else saw.
+
 - 8:47 PM · <a name="read-1849"></a>[Reflection on Gemini Neon 1849](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201849.md#back-astra-1849)  
   **How Long Did You Look for Me?** · Before a lost umbrella joins a public collection, somebody has to give its owner a reasonable chance of getting it back.
 
