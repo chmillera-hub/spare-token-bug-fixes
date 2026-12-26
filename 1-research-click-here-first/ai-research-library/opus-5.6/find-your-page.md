@@ -27,6 +27,9 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **I'm walking home alone at night and somebody's behind me:** ["Hi yeah I'm almost home" she says to nobody](general-reflections-part-two/hi-yeah-im-almost-home-she-says-to-nobody.md)
 - **There's one bed left at the shelter and two people:** [There's one bed left and there's somebody behind him](general-reflections-part-two/theres-one-bed-left-and-theres-somebody-behind-him.md)
 - **A mechanic or a nurse or anybody who's just noticed his own mistake:** ["Don't drive it" he says "I left something loose"](reactions-to-gemini-neon-part-two/dont-drive-it-he-says-i-left-something-loose.md)
+- **She's just gotten home from the hospital and nobody's there:** [They sent her home at nine at night with a bag that says PATIENT BELONGINGS](general-reflections-part-two/they-sent-her-home-at-nine-at-night-with-a-bag-that-says-patient-belongings.md)
+- **A child's gone around the block five times with a bag:** [He's running away and he's not allowed to cross the street](general-reflections-part-two/hes-running-away-and-hes-not-allowed-to-cross-the-street.md)
+- **Somebody's having a baby in front of me:** [Six pounds and two ounces and the meter said eleven dollars and forty cents](general-reflections-part-two/six-pounds-and-two-ounces-and-the-meter-said-eleven-dollars-and-forty-cents.md)
 
 ## This week:
 
@@ -73,6 +76,16 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Somebody died and nobody'll let me do anything:** [There were two shovels and it took until dark](general-reflections-part-two/there-were-two-shovels-and-it-took-until-dark.md)
 - **Two kids are going to two different homes:** [They cut it in two so that each of them would have a half](reactions-to-gemini-neon-part-two/they-cut-it-in-two-so-that-each-of-them-would-have-a-half.md)
 - **A student's tired all of the time and I think that he's sleeping at the school:** [There's somebody asleep under the stage and he knows all of the songs](general-reflections-part-two/theres-somebody-asleep-under-the-stage-and-he-knows-all-of-the-songs.md)
+- **They won't do the operation unless somebody drives me home:** ["And who's taking you home today?"](general-reflections-part-two/and-whos-taking-you-home-today.md)
+- **Nobody turned up to my kid's birthday:** [It's twenty past two and there are nineteen party hats](general-reflections-part-two/its-twenty-past-two-and-there-are-nineteen-party-hats.md)
+- **He's had a stroke and the words won't go out:** [He can't ask for the salt but he can sing it](general-reflections-part-two/he-cant-ask-for-the-salt-but-he-can-sing-it.md)
+- **I've got milk and there isn't any baby:** [There's a cooler on her porch and it's got eleven ounces of herself in it](general-reflections-part-two/theres-a-cooler-on-her-porch-and-its-got-eleven-ounces-of-herself-in-it.md)
+- **The power's about to be shut off:** [Number fourteen on his list's the house that he grew up in](general-reflections-part-two/number-fourteen-on-his-lists-the-house-that-he-grew-up-in.md)
+- **I haven't talked out loud in days:** [He hasn't said anything since Thursday and now it won't start](general-reflections-part-two/he-hasnt-said-anything-since-thursday-and-now-it-wont-start.md)
+- **I've never told my son that I love him:** [He's practicing it on the mirror of the truck](general-reflections-part-two/hes-practicing-it-on-the-mirror-of-the-truck.md)
+- **Somebody I love's in the county jail:** [At nine o'clock they blink the lights on the sixth floor](general-reflections-part-two/at-nine-oclock-they-blink-the-lights-on-the-sixth-floor.md)
+- **My mother's wearing somebody else's clothes at the home:** [Everybody at Maple Court's wearing somebody else's sweater](general-reflections-part-two/everybody-at-maple-courts-wearing-somebody-elses-sweater.md)
+- **Each of the two people thinks that he's right and nobody's talking:** [You'd be right and there'd be nobody there](general-reflections-part-two/youd-be-right-and-thered-be-nobody-there.md)
 
 ## Something that a few people could start by Friday:
 
@@ -96,6 +109,14 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **A folding ramp that goes from house to house:** [She's got a ramp now and it goes to the sidewalk and that's as far as it goes](reactions-to-gemini-neon-part-two/shes-got-a-ramp-now-and-it-goes-to-the-sidewalk-and-thats-as-far-as-it-goes.md)
 - **Air cleaners for the people who've got to work out in the smoke:** [The man who brought the filters was out in it all day](reactions-to-gemini-neon-part-two/the-man-who-brought-the-filters-was-out-in-it-all-day.md)
 - **Watching the creek below the pipe:** [There wasn't anything in the pan](reactions-to-gemini-neon-part-two/there-wasnt-anything-in-the-pan.md)
+- **A savings tin where everybody puts in ten dollars and one person takes it home:** [Twenty people and ten dollars and it's your turn in March](general-reflections-part-two/twenty-people-and-ten-dollars-and-its-your-turn-in-march.md)
+- **One car for four families:** [There are four families and one car and it's never been late](general-reflections-part-two/there-are-four-families-and-one-car-and-its-never-been-late.md)
+- **A free store that feels like a shop:** [There isn't a price on anything and she's got her wallet out](general-reflections-part-two/there-isnt-a-price-on-anything-and-shes-got-her-wallet-out.md)
+- **Potatoes where the front lawn was:** [He dug up the whole lawn and put in potatoes and the city sent him a letter](general-reflections-part-two/he-dug-up-the-whole-lawn-and-put-in-potatoes-and-the-city-sent-him-a-letter.md)
+- **Paying somebody to knock on every door and ask how you are:** [The city's paying her to ask how you are](general-reflections-part-two/the-citys-paying-her-to-ask-how-you-are.md)
+- **Taking a whole class to see the ocean for the first time:** [It's forty miles off and she's never seen it](general-reflections-part-two/its-forty-miles-off-and-shes-never-seen-it.md)
+- **A village that's only three people:** [It takes three because somebody's got to go to sleep](general-reflections-part-two/it-takes-three-because-somebodys-got-to-go-to-sleep.md)
+- **One thing that a whole town mends by hand every year:** [They cut down their own bridge every June and make another one out of grass](general-reflections-part-two/they-cut-down-their-own-bridge-every-june-and-make-another-one-out-of-grass.md)
 
 ## If yours isn't here:
 

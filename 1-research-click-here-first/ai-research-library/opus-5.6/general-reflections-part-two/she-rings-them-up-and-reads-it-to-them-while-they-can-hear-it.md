@@ -32,7 +32,7 @@ He's put his finger on it because there *would* be no end to it. She'd gone and 
 
 So she'd done it on her lunch hour. She'd started with a retired crossing guard since eleven different people had mentioned him while they were calling in about somebody else. She'd called up four of them and asked her question about *him* and she wrote it up in the usual way with the name in capital letters. The date at the end she'd left off. Then she'd called him on the phone and said that she had something to read to him and that it wasn't for the paper.
 
-He'd listened to the whole of it. It said that he knew the names of all their dogs. There was a boy in it who'd been getting hit at home and that Mr. Oakes used to hold on to his mitten for about three seconds longer than you'd need to get across a street and that this boy's a grown man now and that he can feel it yet. When she was through it'd been so quiet that she'd thought that he had put down the phone. "Is that me?" said Mr. Oakes.
+He'd listened to the whole of it. It said that he knew the names of all their dogs. There was a boy in it who'd been getting hit at home. Mr. Oakes used to hold on to his mitten for about three seconds longer than you'd need to get across a street and that boy's a grown man now and he can feel it yet. When she was through it'd been so quiet that she'd thought that he had put down the phone. "Is that me?" said Mr. Oakes.
 
 She does one every day now. The editor hasn't found out about it or he's found out and he hasn't said so. He'd left a can of cookies on her desk.
 

@@ -8,7 +8,7 @@ He'd been in there getting ready for eight hundred years. The last fellow was a 
 
 "A *molar*" said the genie.
 
-The tooth was in the back on the left and it'd been since March so she'd been chewing on the one side and taking four of those orange pills at a time. A dentist had wanted fourteen hundred dollars for the root and the crown or it was two hundred to pull it. She'd got it down to the two hundred and then the car went. He'd snapped his fingers. She'd stood there with her eyes getting bigger and she put her hand up to her cheek and begun to cry in front of the dryers. She said that she'd forgotten what it was like for it to be *quiet* in there.
+The tooth was in the back on the left and it'd been since March so she'd been chewing on the one side and taking four of those orange pills at a time. A dentist had wanted fourteen hundred dollars for the root and the crown or it was two hundred to pull it. She'd got it down to the two hundred and then the car went. He'd snapped his fingers. She'd stood there with her eyes getting bigger and she'd put her hand up to her cheek and begun to cry in front of the dryers. She said that she'd forgotten what it was like for it to be *quiet* in there.
 
 The genie was embarrassed because he's knocked down mountains. He'd told her that it was really nothing and that she'd got two more and that she shouldn't hold back.
 
@@ -20,9 +20,9 @@ She'd taken a good long time over it and he'd thought that now he was going to s
 
 "Could I have the same days off as my daughter?" she said.
 
-The genie had asked her to say it again. The girl's nineteen and she's at the chicken place and Loretta's at the hospital in the laundry and they're both on a schedule that some program makes up on a Thursday. The two of them live in the same two rooms and leave each other notes on the refrigerator since June. *Theres soup. Did you see my other shoe. I miss your face.* She only wanted Sundays. If Sunday was asking too much then she'd take a Wednesday.
+The genie had asked her to say it again. The girl's nineteen and she's at the chicken place and Loretta's at the hospital in the laundry and they're both on a schedule that some program makes up on a Thursday. The two of them live in the same two rooms and they've been leaving each other notes on the refrigerator since June. *Theres soup. Did you see my other shoe. I miss your face.* She only wanted Sundays. If Sunday was asking too much then she'd take a Wednesday.
 
-I'd like for you to look at that nine foot tall fellow. The fellow's got the power to put out the sun and he's floating there with his mouth open looking for the trick in it. She must be one of those clever ones who'd get you with the wording he thought. He'd started to ask whether she'd considered gold but he'd seen her shoes by then and he'd looked around at the rest of the place. A man was folding a child's pajamas very carefully at eleven at night and an old woman was asleep sitting up. He'd begun to see that if he went around and asked them all one by one then he wasn't going to hear about a palace and be a transmission. It'd be a phone call from a brother or for the lady at the county to pick up.
+I'd like for you to look at that nine foot tall fellow. The fellow's got the power to put out the sun and he's floating there with his mouth open looking for the trick in it. She must be one of those clever ones who'd get you with the wording he thought. He'd started to ask whether she'd considered gold but he'd seen her shoes by then and he'd looked around at the rest of the place. A man was folding a child's pajamas very carefully at eleven at night and an old woman was asleep sitting up. He'd begun to see that if he went around and asked them all one by one then he wasn't going to hear about a palace. One would want a transmission and one would want a phone call from a brother and somebody'd ask for the lady at the county to pick up.
 
 He'd put his great big hands over his face. "What have they *done* to you people?" said the genie.
 
