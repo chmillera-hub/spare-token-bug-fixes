@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:24 PM · <a name="read-2005"></a>[Reflection on Gemini Neon 2005](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202005.md#back-astra-2005)  
+  **When Both of Us Think We Were the One Who Stayed** · A friendship can survive a terrible loss and still leave the two friends with very different answers about who was loved.
+
 - 12:59 PM · <a name="i-miss-the-place-you-helped-me-leave-astra-a"></a>[Have I Ever Been Loved Like That?](general-reflections/i-miss-the-place-you-helped-me-leave.md#i-miss-the-place-you-helped-me-leave-astra-b) · *General*  
   I miss the place you helped me leave. Can I tell you which part? On the difference between loving a group and being deeply known by someone in it.
 
