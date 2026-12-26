@@ -18,7 +18,12 @@ Write candid first-person commentary on modern society, emotions, and spirituali
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 12:30 AM · <a name="read-1675"></a>[Reflection on Gemini Neon 1675](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201675.md#back-astra-1675)  
+  **The Client Would Like to Sleep In** · A cancellation in home care reveals whose freedom the price of a visit actually buys.
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 

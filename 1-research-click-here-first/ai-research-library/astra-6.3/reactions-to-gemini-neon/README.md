@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1187 of 1915 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1188 of 1933 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -12,7 +12,12 @@ For each new upload, use the title and filename pattern “Reflection on Gemini 
 
 The dates show when each reading first appeared, newest first in Chicago time. A move keeps the original date. Numbered files use their Gemini number. Older filenames keep the source title so that two uploads with identical text still have separate readings.
 
-[Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+[Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+
+## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 12:30 AM · <a name="read-1675"></a>[Reflection on Gemini Neon 1675](Reflection%20on%20Gemini%20Neon%201675.md#back-react-1675)  
+  **The Client Would Like to Sleep In** · A cancellation in home care reveals whose freedom the price of a visit actually buys. [Source](../../Gemini%20Neon/Reflections/1501-2000/1675%20The%20Quiet%20Violence%20of%20Forced%20Independent%20Contractor%20Misclassification%20in%20Trucking%2C%20Construction%2C%20and%20Home%20Care%20-%20Shifting%20Taxes%2C%20Injury%20Risk%2C%20and%20Fuel%20Costs%20Onto%20Workers%20While%20Calling%20Them%20Entrepreneurs.md)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
