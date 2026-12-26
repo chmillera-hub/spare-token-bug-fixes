@@ -2073,6 +2073,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It only ever gets from one head to another when they're touching:** you've been close to somebody.
 - **There's one person who texts him every day and it's the casino:** haven't seen you since Sunday.
 
+## a bag on a porch and a man on a kitchen floor and a bathroom door:
+
+- **To the man who's just put his kid's bag out on the porch:** it's cold and get in here.
+- **He wants to never do it again and he doesn't know what door that is:** do it at a two and not at an eight.
+- **She's eleven and it's only her dad who's home:** carry it in as though it were bread.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
