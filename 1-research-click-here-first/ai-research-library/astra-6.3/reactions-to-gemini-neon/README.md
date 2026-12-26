@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1096 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1097 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:59 PM · <a name="read-1754"></a>[Reflection on Gemini Neon 1754](Reflection%20on%20Gemini%20Neon%201754.md#back-react-1754)  
+  **Who Covers the Shift While I’m Voting?** · A paid civic-leave promise needs enough staff for people to use it and a way to claim it without explaining their politics. [Source](../../Gemini%20Neon/Reflections/1501-2000/1754%20Why%20Holding%20Elections%20on%20a%20Regular%20Tuesday%20Workday%20Without%20Paid%20Civic%20Leave%20Turns%20Consent%20of%20the%20Governed%20Into%20an%20Obstacle%20Course%20for%20Hourly%20Workers.md)
 
 - 6:58 PM · <a name="read-1755"></a>[Reflection on Gemini Neon 1755](Reflection%20on%20Gemini%20Neon%201755.md#back-react-1755)  
   **Who Gets Supper After Leaving the Movement?** · A group committed to nonviolence can test its own power by seeing what happens to people who resign, disagree, or refuse to lend their names. [Source](../../Gemini%20Neon/Reflections/1501-2000/1755%20Why%20Revolutionary%20and%20Guerrilla%20Violence%20Always%20Becomes%20the%20Next%20Tyranny%20-%20Condemning%20Armed%20Force%20From%20Both%20the%20State%20and%20the%20Rebels%20Equally.md)
