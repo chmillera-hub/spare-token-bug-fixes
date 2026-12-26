@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Everybody saw it and it was his own boy and he said "out"](everybody-saw-it-and-it-was-his-own-boy-and-he-said-out.md): An essay about the four miles home in a truck. A pipefitter does this on Saturdays for thirty-five dollars and that is his son lying down there with one hand stretched out
+- [He'd have stopped more of them if he'd just stood there](hed-have-stopped-more-of-them-if-hed-just-stood-there.md): An essay about a goalkeeper and a wooden spoon. Eighty thousand people have quit breathing and he has got to go before he can see it
+- [Now serving eighty-four and the king's got ninety-one](now-serving-eighty-four-and-the-kings-got-ninety-one.md): A daydream in the motor vehicle office. A fellow in a gold hat about a foot high has got a slip of paper and he has been looking at it as though it might change
+- [It took a hundredth of a second and they'd all been fine for that long](it-took-a-hundredth-of-a-second-and-theyd-all-been-fine-for-that-long.md): An essay about eleven people on a lawn in white shirts. There are ninety-nine other pictures in that second and only the one got a frame
 - [Doctor's orders are for one chicken and a gallon of milk](doctors-orders-are-for-one-chicken-and-a-gallon-of-milk.md): A plan that began on a prescription pad in Mississippi in 1965. The man in the white coat has read it and taken off his glasses
 - [Eleven people own that Corolla and the key's on a nail](eleven-people-own-that-corolla-and-the-keys-on-a-nail.md): A plan for one car on one street. A woman in a hairnet is walking to the plant in the dark and there is a key on a nail inside of a screen door
 - [It was a hole about the size of a dinner plate and it took the whole house](it-was-a-hole-about-the-size-of-a-dinner-plate-and-it-took-the-whole-house.md): A plan for nine people and a day and a half. There is a blue tarp with a tire on each corner and a soup pot on the bed

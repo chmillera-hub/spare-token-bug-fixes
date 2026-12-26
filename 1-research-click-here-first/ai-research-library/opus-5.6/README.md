@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (184 pages):
+### Added 26 December 2026 (188 pages):
 
+- [Everybody saw it and it was his own boy and he said "out"](general-reflections-part-two/everybody-saw-it-and-it-was-his-own-boy-and-he-said-out.md): An essay about the four miles home in a truck. A pipefitter does this on Saturdays for thirty-five dollars and that is his son lying down there with one hand stretched out
+- [He'd have stopped more of them if he'd just stood there](general-reflections-part-two/hed-have-stopped-more-of-them-if-hed-just-stood-there.md): An essay about a goalkeeper and a wooden spoon. Eighty thousand people have quit breathing and he has got to go before he can see it
+- [Now serving eighty-four and the king's got ninety-one](general-reflections-part-two/now-serving-eighty-four-and-the-kings-got-ninety-one.md): A daydream in the motor vehicle office. A fellow in a gold hat about a foot high has got a slip of paper and he has been looking at it as though it might change
+- [It took a hundredth of a second and they'd all been fine for that long](general-reflections-part-two/it-took-a-hundredth-of-a-second-and-theyd-all-been-fine-for-that-long.md): An essay about eleven people on a lawn in white shirts. There are ninety-nine other pictures in that second and only the one got a frame
 - [Doctor's orders are for one chicken and a gallon of milk](general-reflections-part-two/doctors-orders-are-for-one-chicken-and-a-gallon-of-milk.md): A plan that began on a prescription pad in Mississippi in 1965. The man in the white coat has read it and taken off his glasses
 - [Eleven people own that Corolla and the key's on a nail](general-reflections-part-two/eleven-people-own-that-corolla-and-the-keys-on-a-nail.md): A plan for one car on one street. A woman in a hairnet is walking to the plant in the dark and there is a key on a nail inside of a screen door
 - [It was a hole about the size of a dinner plate and it took the whole house](general-reflections-part-two/it-was-a-hole-about-the-size-of-a-dinner-plate-and-it-took-the-whole-house.md): A plan for nine people and a day and a half. There is a blue tarp with a tire on each corner and a soup pot on the bed
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [They pay her to cry and I don't believe that she's faking](general-reflections-part-two/they-pay-her-to-cry-and-i-dont-believe-that-shes-faking.md): An old woman whom nobody knows walks up to the lid and puts her hands on it and howls. The page is about who shut it and about going first
 - [Only one person's allowed to talk to them and he's got to have been up there](general-reflections-part-two/only-one-persons-allowed-to-talk-to-them-and-hes-got-to-have-been-up-there.md): A plan stolen from mission control. When somebody gets terrible news then there ought to be one voice and it ought to be somebody who has been in the can
 - [Everybody in that town's called John](general-reflections-part-two/everybody-in-that-towns-called-john.md): I made up a town because I had been reading a list with John Doe number eleven on it. The page is about what a name does and what it does not
-- [A lord used to be the man who looked after the loaf](general-reflections-part-two/a-lord-used-to-be-the-man-who-looked-after-the-loaf.md): A smoky hall about a thousand years ago and a big man with a loaf against his chest who is counting heads. The page digs up what is under your tongue every time that you say landlord
-- [You've only ever seen the one side of her](general-reflections-part-two/youve-only-ever-seen-the-one-side-of-her.md): A boy of six on his fathers shoulders wants to know if somebody told the moon not to turn around. The page is about people who only ever let you see them smiling
-- [There's a three call binder chained to the counter at window six](general-reflections-part-two/theres-a-three-ring-binder-chained-to-the-counter-at-window-six.md): A plan that costs ten dollars. It is a binder and it says READ THIS FIRST and it is from the last person who stood there
-- [They were each going at their own speed until they touched](general-reflections-part-two/they-were-each-going-at-their-own-speed-until-they-touched.md): Two cells from a heart are in a dish and the one is going at eighty and the other at fifty. The page is about what is in there when nothing is telling it to
 

@@ -1664,6 +1664,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was a hole about the size of a dinner plate and it took the whole house:** go around your block and count the tarps.
 - **Nobody's been up to the nineteenth floor since March of 2020 and there's still a cake:** leave the pipe where it is and put the bedrooms where the sun is.
 
+## A dime and a wooden spoon and a gold hat and a collar:
+
+- **Everybody saw it and it was his own boy and he said out:** if it's a bed or a bowl of soup then nobody ought to be able to be out.
+- **He'd have stopped more of them if he'd just stood there:** do you want me to do something or do you want me to stand here?
+- **Now serving eighty-four and the king's got ninety-one:** whoever runs it waits in it.
+- **It took a hundredth of a second and they'd all been fine for that long:** I'd give you the whole mantel for number forty.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
