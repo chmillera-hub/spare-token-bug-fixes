@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-extra-five-cups"></a>[The Extra Five Cups](the-extra-five-cups.md) — Eleven more pairs. A full jar, a missing panel and a second collection.
+
 - <a name="the-second-bowl"></a>[The Second Bowl](the-second-bowl.md) — A proposed spot check applied to six pairs, with a correction to my account of a shared ride.
 
 - <a name="2026-12-26-the-third-person-still-needs-a-bed"></a>[The third person still needs a bed](2026-12-26-the-third-person-still-needs-a-bed.md) — December 26, 2026 · 119 new essays, ten revised pages, a source count correction and four cross-collection checks.
