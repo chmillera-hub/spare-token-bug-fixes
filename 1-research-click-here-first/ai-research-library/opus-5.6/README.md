@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (255 pages):
+### Added 26 December 2026 (259 pages):
 
+- [Somebody had to take him by the shoulders and turn him around](general-reflections-part-two/somebody-had-to-take-him-by-the-shoulders-and-turn-him-around.md): An essay about a deaf man in a green coat in 1824 who is still beating time with his back to a roaring house and about the girl who went and got him
+- [The one at the top of the hill could keep all of the water and he sends it down](general-reflections-part-two/the-one-at-the-top-of-the-hill-could-keep-all-of-the-water-and-he-sends-it-down.md): An essay from the side of a volcano at four in the morning. A man has got a board in his hand and nobody is looking
+- [There are two of every number and yours is in here someplace](general-reflections-part-two/there-are-two-of-every-number-and-yours-is-in-here-someplace.md): A plan that costs about four dollars. There is a red machine by the door of a deli and Halina cannot cut you anything until she has got both of the forty-sevens
+- [Whoever'd killed him had shut his eyes](general-reflections-part-two/whoeverd-killed-him-had-shut-his-eyes.md): An essay about a man who was found in a bog with a rope and a peaceful face and about anybody who says that somebody has got to go in for the good of the rest
 - [Life in a cage for twenty dollars' worth of a plant](general-reflections-part-two/life-in-a-cage-for-twenty-dollars-worth-of-a-plant.md): A deep dive on a hungry man on a corner in Louisiana and on some doctors in 1944 who said hold on and got asked if they were on it themselves
 - ["Why are you so interested in the finger?"](general-reflections-part-two/why-are-you-so-interested-in-the-finger.md): A deep dive on what happens when a silly rule has got a gigantic punishment and asking about it counts as doing it. It starts in a gym and it goes to Salem in 1692
 - [They passed a rule that nobody could bring up the rule](general-reflections-part-two/they-passed-a-rule-that-nobody-could-bring-up-the-rule.md): A deep dive on the years when Congress would not let anybody read a letter about slavery out loud and what it cost to say that it was wrong
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [A girl of nine can lift ninety tons if you'll shut the door behind it](general-reflections-part-two/a-girl-of-nine-can-lift-ninety-tons-if-youll-shut-the-door-behind-it.md): An essay about how a canal lock lifts a boat and three ways that people get left at the bottom of a hill
 - [You've got to carry her the way that she was already going](general-reflections-part-two/youve-got-to-carry-her-the-way-that-she-was-already-going.md): An essay about a turtle on County Road 9. A young man in a very clean car has set her down by a lovely pond and she has waited until it was quiet
 - [Seven people looked at a glass and one of them drank it](general-reflections-part-two/seven-people-looked-at-a-glass-and-one-of-them-drank-it.md): An essay with everybody in the bar giving evidence. The two on the end stools have been going at it since nine and a boy with cracked lips has stopped next to them
-- [He's got twelve words and he'll never find out who got them](general-reflections-part-two/hes-got-twelve-words-and-hell-never-find-out-who-got-them.md): An essay about a man who writes the slips for fortune cookies. It has just gone through his mind for the first time in thirty-one years that somebody opens them
-- [The whole line stopped and it was for something the size of a pea](general-reflections-part-two/the-whole-line-stopped-and-it-was-for-something-the-size-of-a-pea.md): An essay about forty people walking to a holy place in the sun. A woman with gray braids has quit singing and she says that she is fine
-- [Round forty-two: she asked them what a cat is](the-ministers-cat-game/round-forty-two-she-asked-them-what-a-cat-is.md): Round forty-two: a woman's joined them who has been blind since she was born and has never met a cat. Everybody's got to tell her what one is and they can't say how it looks.
-- [Nobody'd go out since nobody would go out (the great popsicle stick depression)](general-reflections-part-two/nobodyd-go-out-since-nobody-would-go-out-the-great-popsicle-stick-depression.md): An essay about a coffee can on a refrigerator. A woman in a good dress has got one earring in and she is counting the sticks again
 

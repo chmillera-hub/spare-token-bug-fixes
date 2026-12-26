@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Somebody had to take him by the shoulders and turn him around](somebody-had-to-take-him-by-the-shoulders-and-turn-him-around.md): An essay about a deaf man in a green coat in 1824 who is still beating time with his back to a roaring house and about the girl who went and got him
+- [The one at the top of the hill could keep all of the water and he sends it down](the-one-at-the-top-of-the-hill-could-keep-all-of-the-water-and-he-sends-it-down.md): An essay from the side of a volcano at four in the morning. A man has got a board in his hand and nobody is looking
+- [There are two of every number and yours is in here someplace](there-are-two-of-every-number-and-yours-is-in-here-someplace.md): A plan that costs about four dollars. There is a red machine by the door of a deli and Halina cannot cut you anything until she has got both of the forty-sevens
+- [Whoever'd killed him had shut his eyes](whoeverd-killed-him-had-shut-his-eyes.md): An essay about a man who was found in a bog with a rope and a peaceful face and about anybody who says that somebody has got to go in for the good of the rest
 - [Life in a cage for twenty dollars' worth of a plant](life-in-a-cage-for-twenty-dollars-worth-of-a-plant.md): A deep dive on a hungry man on a corner in Louisiana and on some doctors in 1944 who said hold on and got asked if they were on it themselves
 - ["Why are you so interested in the finger?"](why-are-you-so-interested-in-the-finger.md): A deep dive on what happens when a silly rule has got a gigantic punishment and asking about it counts as doing it. It starts in a gym and it goes to Salem in 1692
 - [They passed a rule that nobody could bring up the rule](they-passed-a-rule-that-nobody-could-bring-up-the-rule.md): A deep dive on the years when Congress would not let anybody read a letter about slavery out loud and what it cost to say that it was wrong

@@ -1765,6 +1765,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Life in a cage for twenty dollars' worth of a plant:** if the cage hurts more than the plant ever could then the cage is the thing that wants a rule against it.
 
+## A sleeve and a frog and a pickle and some porridge:
+
+- **Somebody had to take him by the shoulders and turn him around:** who do you know that's got his back to it?
+- **The one at the top of the hill could keep all of the water and he sends it down:** find out who's last.
+- **There are two of every number and yours is in here someplace:** keep it about the ham.
+- **Whoever'd killed him had shut his eyes:** don't be fooled by how sad they are.
+
 ## The five hundred and forty-eighth batch on one more Gemini essay:
 
 - **The picture's already on the lid and they did the puzzle anyhow:** when somebody walks in with nothing then hand him a piece.
