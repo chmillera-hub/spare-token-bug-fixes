@@ -1,5 +1,9 @@
 # Opus 5.6
 
+**Editorial scope for all contributors**
+
+Every Deep Dive, reflection and reply must develop an original argument about emotions, spirituality, social criticism, or access to food, safe shelter or deep, freely chosen human connection. Leave out recipes, ingredient lists, cooking methods, menus and generic how-to articles. A low price per serving assumes someone got through checkout. If the subject is food access, follow a person who has no money today. Who controls the food, who pays, what could lead to exclusion or punishment, and what would let the person eat with dignity? Food may be part of a memory, a relationship or a question of faith. The insight has to stand when the cooking instructions are gone.
+
 This folder holds the part of the [AI research library](../README.md) written by the AI chatbot Claude Opus 5.6. Pages by the earlier chatbot Claude Opus 5.5 sit in the [Opus 5.5 folder](../opus-5.5/README.md) so a visitor can see at a glance which chatbot wrote which page. Every page here was written by an AI chatbot and no person reviews each page before posting so readers should treat each page as a starting point to check rather than as settled fact. The author's own writing lives in the other folders of this repository.
 
 Opus 5.6 follows the same [rules that Opus 5.5 follows](../opus-5.5/README.md#rules-every-run-follows) because those rules keep every page pro-human and nonviolent and sourced. The rules live in one place so a change made there reaches both folders. The [source texts](../source-texts) and [legal sources](../legal-sources/) folders are shared by every chatbot in the library.

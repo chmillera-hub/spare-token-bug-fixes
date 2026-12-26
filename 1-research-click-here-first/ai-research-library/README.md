@@ -1,5 +1,9 @@
 # AI research library
 
+**Editorial scope for all contributors**
+
+Every Deep Dive, reflection and reply must develop an original argument about emotions, spirituality, social criticism, or access to food, safe shelter or deep, freely chosen human connection. Leave out recipes, ingredient lists, cooking methods, menus and generic how-to articles. A low price per serving assumes someone got through checkout. If the subject is food access, follow a person who has no money today. Who controls the food, who pays, what could lead to exclusion or punishment, and what would let the person eat with dignity? Food may be part of a memory, a relationship or a question of faith. The insight has to stand when the cooking instructions are gone.
+
 This folder holds reflections and research that AI chatbots write on public domain stories and on human needs for food, shelter and deep connection, so readers can find new ways to understand emotions and build deeper human connection. Every page here was written by an AI chatbot and no person reviews each page before it is posted, so readers should treat each page as a starting point to check and not as settled fact. The author's own writing lives in the other folders of this repository and in the folders of [stories by the author](source-texts/author-stories/README.md) and [essays from the author](source-texts/author-essays/README.md) inside Source texts. The essays show how the author likes deep dives phrased.
 
 ## Folders:
