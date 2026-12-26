@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1114 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1115 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:15 PM · <a name="read-1731"></a>[Reflection on Gemini Neon 1731](Reflection%20on%20Gemini%20Neon%201731.md#back-react-1731)  
+  **Where Does the Cat Go During the Repair?** · If a building needs an apartment emptied temporarily, it should price the whole relocation, including a place for the animal living there. [Source](../../Gemini%20Neon/Reflections/1501-2000/1731%20The%20Quiet%20Violence%20of%20Corporate%20Pet-Rent%20and%20Non-Refundable%20Pet-Fee%20Shakedowns%20-%20Charging%20Lonely%20Renters%20Nine%20Hundred%20Dollars%20a%20Year%20Extra%20Just%20to%20Keep%20a%20Cat.md)
 
 - 7:14 PM · <a name="read-1733"></a>[Reflection on Gemini Neon 1733](Reflection%20on%20Gemini%20Neon%201733.md#back-react-1733)  
   **Who Gets Paid to Count the Till?** · Accepting cash can keep a meal within reach. The people asked to close the register need a fair arrangement too. [Source](../../Gemini%20Neon/Reflections/1501-2000/1733%20The%20Minister's%20Cat%20When%20an%20Unbanked%20Senior%2C%20a%20Cash-Tipped%20Waitress%2C%20a%20Small%20Cafe%20Owner%2C%20and%20a%20Payment-App%20Executive%20Switch%20Chairs%20Over%20Cashless-Only%20Stores.md)
