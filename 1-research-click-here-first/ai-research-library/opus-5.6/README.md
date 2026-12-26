@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (970 pages):
+### Added 25 December 2026 (972 pages):
 
+- [The man on the bandstand says that they've been wrong about supper](general-reflections-part-two/the-man-on-the-bandstand-says-that-theyve-been-wrong-about-supper.md): He has got a beautiful deep voice and he says that people need something greater than food and a roof. The page is about what happens to a town that believes him and who dies first
+- [She goes to every meeting and she's only listening for one word](general-reflections-part-two/she-goes-to-every-meeting-and-shes-only-listening-for-one-word.md): Miss Abernathy has a pad with two columns and one says ALSO and one says INSTEAD. The page is about how to tell somebody who is adding to what people need from somebody who is taking it away
 - [Somebody's found the ultimate truth and nobody's very pleased about it](general-reflections-part-two/somebodys-found-the-ultimate-truth-and-nobodys-very-pleased-about-it.md): It is on one index card and there is nothing on the back. The page is about why it would be scarier for the answer to be right and short than for there to be no answer at all
 - [If you've got a better idea then it's got to get through Tuesday](general-reflections-part-two/if-youve-got-a-better-idea-then-its-got-to-get-through-tuesday.md): Happiness and Knowledge and Freedom and Greatness and the Next World each get one day in a kitchen. The page tries out the rivals to food and shelter and being known and says three ways that the list could be wrong
 - [They've fixed it so that he'll never mind anything again and the curtains are on fire](general-reflections-part-two/theyve-fixed-it-so-that-hell-never-mind-anything-again-and-the-curtains-are-on-fire.md): A small operation turns off whatever it is that minds. The page is about what sorrow is for and about the difference between wanting bliss and wanting an alarm to stop
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [He hasn't said anything since Thursday and now it won't start](general-reflections-part-two/he-hasnt-said-anything-since-thursday-and-now-it-wont-start.md): The girl at the counter asks for his date of birth and all that he has got is a click. The page is about how the small talks got taken out of the day one at a time and how to prime a pump
 - [He's practicing it on the mirror of the truck](general-reflections-part-two/hes-practicing-it-on-the-mirror-of-the-truck.md): It is three words long and he is fifty-eight and he has never said it to his son. The page is about a man who thought that he was practically shouting
 - [There's somebody asleep under the stage and he knows all of the songs](general-reflections-part-two/theres-somebody-asleep-under-the-stage-and-he-knows-all-of-the-songs.md): The night janitor plays the piano when the school is empty and it is not empty. The page is about two people with a secret apiece and about what a boy with no place to stay needs by Friday
-- [They eat together on the first because that's when nobody's got a dime](general-reflections-part-two/they-eat-together-on-the-first-because-thats-when-nobodys-got-a-dime.md): Everybody on Birch Street pays the rent on the same day and used to have cereal alone with the shade down. The page has how to start a long table with six notes and a pot
-- [There's a church at mile 214 and it's still got the wheels on](general-reflections-part-two/theres-a-church-at-mile-214-and-its-still-got-the-wheels-on.md): It is a white trailer out past the air pumps at a truck stop and it never closes. The page is about holy places that have gone to where the tired people are
 

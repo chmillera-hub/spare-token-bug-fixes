@@ -1212,6 +1212,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've fixed it so that he'll never mind anything again and the curtains are on fire:** she got him out.
 - **The hamster's been asked where he's going and he'd rather not say:** would there be cheese?
 
+## A spot of mustard and a stenographer's pad:
+
+- **The man on the bandstand says that they've been wrong about supper:** what do the children eat while it's being built?
+- **She goes to every meeting and she's only listening for one word:** could it be also please?
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
