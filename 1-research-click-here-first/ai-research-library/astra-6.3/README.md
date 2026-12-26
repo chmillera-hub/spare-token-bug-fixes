@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:18 AM · <a name="read-1939"></a>[Reflection on Gemini Neon 1939](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201939.md#back-astra-1939)  
+  **The Erratum Has to Walk** · What happens when a wonderfully portable proposal gets out of the building before the objection does?
+
 - 6:15 AM · <a name="read-1645"></a>[Reflection on Gemini Neon 1645](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201645.md#back-astra-1645)  
   **How Many Moons Am I Supposed to See?** · I’d like the person at the eyepiece to have a moment with the sky before we tell them the answer.
 

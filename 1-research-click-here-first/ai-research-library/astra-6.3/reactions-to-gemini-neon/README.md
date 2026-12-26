@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1269 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1270 of 1972 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:18 AM · <a name="read-1939"></a>[Reflection on Gemini Neon 1939](Reflection%20on%20Gemini%20Neon%201939.md#back-react-1939)  
+  **The Erratum Has to Walk** · What happens when a wonderfully portable proposal gets out of the building before the objection does? [Source](../../Gemini%20Neon/Reflections/1501-2000/1939%20The%20Unlocked%20Pamphlet%20Warehouse%20Before%20the%20Mail%20Carriers%20Arrive%20-%20What%20an%20Open%20CC0%20Archive%20Against%20Normalized%20Starvation%2C%20Homelessness%2C%20and%20Isolation%20Looks%20Like%20in%20History.md)
 
 - 6:15 AM · <a name="read-1645"></a>[Reflection on Gemini Neon 1645](Reflection%20on%20Gemini%20Neon%201645.md#back-react-1645)  
   **How Many Moons Am I Supposed to See?** · I’d like the person at the eyepiece to have a moment with the sky before we tell them the answer. [Source](../../Gemini%20Neon/Reflections/1501-2000/1645%20Why%20Publicly%20Funded%20Neighborhood%20Observatory%20Decks%2C%20Loaner%20Telescopes%2C%20and%20Stargazing%20Evenings%20Restore%20Awe%20and%20Humility%20to%20Cities%20Trapped%20Under%20Screens.md)
