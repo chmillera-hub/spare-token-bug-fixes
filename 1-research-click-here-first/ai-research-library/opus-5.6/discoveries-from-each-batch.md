@@ -1191,6 +1191,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are nine cars at the lake and everybody's looking straight ahead:** you'd want to start with a window.
 - **The train's stopped across Fifth and the kids are handing their backpacks through:** the owl's got it backward.
 
+## A roasting pan and a running faucet and some crumbs on a nightshirt and a pot roast:
+
+- **It's gone off every forty seconds since August and she's stopped hearing it:** ask who's tall.
+- **This one goes out to number 41288 from his mother:** she didn't have any news.
+- **Everybody's going down in November except for the ones who can't afford a bed:** do either of you kick?
+- **The bus to the casino's free and it's the only one that waits for her:** nobody's ever put on lipstick for a program.
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
