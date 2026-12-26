@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:42 PM · <a name="read-2013"></a>[Reflection on Gemini Neon 2013](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202013.md#back-astra-2013)  
+  **Why Am I Buying Everybody Cheese?** · One optional ingredient costs more than all the corn flour. Which differences belong on a separate check?
+
 - 3:40 PM · <a name="read-2014"></a>[Reflection on Gemini Neon 2014](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202014.md#back-astra-2014)  
   **The Wheels Have to Come All the Way In** · A boot tray can protect a piece of floor. What floor would we put down if we had to design the entrance around wheels?
 
