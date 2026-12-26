@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 10:42 PM · <a name="who-cheers-when-you-back-down-index-a"></a>[Who Cheers When You Back Down?](who-cheers-when-you-back-down.md#who-cheers-when-you-back-down-index-b)
+
+The people who came to stand behind you in a quarrel have a little work to do if you decide to walk away.
+
 ### 10:01 PM · <a name="what-the-fuck-would-count-as-finding-it-index-a"></a>[What the Fuck Would Count as Finding It?](what-the-fuck-would-count-as-finding-it.md#what-the-fuck-would-count-as-finding-it-index-b)
 
 If food, safe shelter and deep human connection are the answer, what question have we answered? A test involving a home, a loved one and the freedom to leave.
