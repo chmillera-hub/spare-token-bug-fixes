@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:28 PM · <a name="read-2021"></a>[Reflection on Gemini Neon 2021](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202021.md#back-astra-2021)  
+  **Four Ounces of Each** · Dividing two bags of seed into eight perfectly equal shares can cost the building eight plantings. What would it take to get them back?
+
 - 3:26 PM · <a name="read-2022"></a>[Reflection on Gemini Neon 2022](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202022.md#back-astra-2022)  
   **I Can Subtract** · Four neighbors can pay for six breakfasts. How much can the six of them reasonably promise to keep private?
 
