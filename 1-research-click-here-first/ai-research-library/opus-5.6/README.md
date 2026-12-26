@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (566 pages):
+### Added 26 December 2026 (568 pages):
 
+- [It's worth more if it never went anywhere](general-reflections-part-two/its-worth-more-if-it-never-went-anywhere.md): There are two of the same stamp and the one that did what it was for is worth a quarter and there is a building with a hundred and forty bathtubs that nobody has ever gotten into
+- [How low can you go](general-reflections-part-two/how-low-can-you-go.md): She has got to stay under two thousand dollars or they can stop the check and that number has not moved since 1989
 - [Somebody packed the lamp better than they packed her](general-reflections-part-two/somebody-packed-the-lamp-better-than-they-packed-her.md): There is a box on the porch with a red arrow on every side of it and a woman getting out of a car who had her chest open on Thursday
 - [Everybody's got hold of the edge](general-reflections-part-two/everybodys-got-hold-of-the-edge.md): There are twenty-six children around a striped parachute and nobody is in the middle and when she calls your month then you are allowed to run
 - [Round forty-seven: what would you do to get it to come and sit on you?](the-ministers-cat-game/round-forty-seven-what-would-you-do-to-get-it-to-come-and-sit-on-you.md): Everybody has got to get the cat to sit on him without leaving his chair and the landlord has gone around and put the hook on the door
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [He's asleep in second period since he's the one who pays the light bill](general-reflections-part-two/hes-asleep-in-second-period-since-hes-the-one-who-pays-the-light-bill.md): He is sixteen and he clocked out at ten past one and there is a line on the form for activities and he left it blank
 - [The little room's been yellow for six years](general-reflections-part-two/the-little-rooms-been-yellow-for-six-years.md): There is an ironing board in there now and somebody is standing with her hand on a light switch that has got a duck on it
 - [They broke up in March and there's only the one refrigerator](general-reflections-part-two/they-broke-up-in-march-and-theres-only-the-one-refrigerator.md): They sat down at the table and it was the kindest talk that they had had in years and then they got out a pencil. He got the couch
-- [She lost all three of them on the same Thursday](general-reflections-part-two/she-lost-all-three-of-them-on-the-same-thursday.md): She lived in the little room off of the hall so that there would be somebody there at night and at ten past six in the morning there went the man and the job and the bed
-- [He's got as far as the mat](general-reflections-part-two/hes-got-as-far-as-the-mat.md): He has not been outside in two years and a month and the groceries get left at the door and nobody has noticed. It has got how to do it one board at a time
 

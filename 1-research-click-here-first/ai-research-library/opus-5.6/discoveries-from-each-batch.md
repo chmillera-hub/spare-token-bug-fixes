@@ -2252,6 +2252,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody packed the lamp better than they packed her:** write your own sticker.
 - **Everybody's got hold of the edge:** call out the birthdays.
 
+## an old stamp and a limbo pole:
+
+- **It's worth more if it never went anywhere:** those were on letters.
+- **How low can you go:** ask what doesn't count.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

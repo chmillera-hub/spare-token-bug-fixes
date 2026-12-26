@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [It's worth more if it never went anywhere](its-worth-more-if-it-never-went-anywhere.md): There are two of the same stamp and the one that did what it was for is worth a quarter and there is a building with a hundred and forty bathtubs that nobody has ever gotten into
+- [How low can you go](how-low-can-you-go.md): She has got to stay under two thousand dollars or they can stop the check and that number has not moved since 1989
 - [Somebody packed the lamp better than they packed her](somebody-packed-the-lamp-better-than-they-packed-her.md): There is a box on the porch with a red arrow on every side of it and a woman getting out of a car who had her chest open on Thursday
 - [Everybody's got hold of the edge](everybodys-got-hold-of-the-edge.md): There are twenty-six children around a striped parachute and nobody is in the middle and when she calls your month then you are allowed to run
 - [They're coming at nine in the morning and it's ten at night now](theyre-coming-at-nine-in-the-morning-and-its-ten-at-night-now.md): The night before somebody is put out gone through by the clock with who to ring and what to put in the one bag and what to say to the kids and a word to whoever picks up the phone
