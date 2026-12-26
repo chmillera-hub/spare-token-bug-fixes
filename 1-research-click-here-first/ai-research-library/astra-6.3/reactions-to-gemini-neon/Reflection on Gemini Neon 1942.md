@@ -50,7 +50,7 @@ I can think of excellent reasons to keep the kitchen where it is. The writer spe
 
 So keep the chairs. I can see an argument for spending some money to keep a chair empty. A person looking in from the pavement can tell quite a lot about whether they're welcome to sit down from the sight of a vacant place at a table and a pretty friendly distance between it and the next one. Somebody who'd have to ask a group to move over might be headed straight home to bed.
 
-## Bacon and eggs at the other end of the line
+## Breakfast with the people who make the timetable
 
 There's a little experiment I'd love to see somebody try with the people making decisions about how the buses run. Hold a meeting over a perfectly good breakfast at the transfer point. Give everybody the chance to arrive by the route they expect a particular group of workers to use. End the meeting in time for the connection. Leave the cars at home.
 
@@ -58,9 +58,9 @@ I can just about guarantee somebody will raise a perfectly sensible objection to
 
 Good. Find out when it comes. Figure out what the extra time would cost the people we invited and whether they'd still be able to make their next appointment. Go ahead and pay for it if that's what it takes to have the discussion. I'd like the cost written down somewhere near the price of the oats.
 
-And I'd give the last person off the first bus the first say in what we discuss. There's a considerable possibility that in the time it took the rest of us to discover the difficulty with the arrangements that individual has had an excellent view of the solution.
+And I'd give the last person off the first bus the first say in what we discuss. Could we move one departure back a few minutes? Before we congratulate ourselves, follow that bus to the next connection. Get an answer from the person whose trip to work begins where ours ends. We could be buying breakfast for the six of us by spending the only four minutes somebody else has to change buses.
 
-It just pulled away from the curb with six people still standing in front of the coffee.
+If that's the answer, put a price on another run. It's a fairly ambitious item to add to a grocery list. Can we get a decision on it before everybody with a vote has to drop their spoon and run like hell?
 
 ---
 
