@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 2:38 AM · <a name="two-first-grocery-bills-index-a"></a>[Two First Grocery Bills](two-first-grocery-bills.md#two-first-grocery-bills-index-b)
+
+When one kitchen becomes two, the flour divides much more readily than the money it takes to replace it.
+
 ### 1:19 AM · <a name="i-want-to-watch-you-open-it-index-a"></a>[I Want to Watch You Open It](i-want-to-watch-you-open-it.md#i-want-to-watch-you-open-it-index-b)
 
 The pleasure of seeing a gift received, the trouble with asking for it, and the much later moment when a present comes into its own.
