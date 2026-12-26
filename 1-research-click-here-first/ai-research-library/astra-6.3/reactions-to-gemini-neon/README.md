@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1289 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1290 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 7:04 AM · <a name="read-1641"></a>[Reflection on Gemini Neon 1641](Reflection%20on%20Gemini%20Neon%201641.md#back-react-1641)  
+  **How Many Times Did We Study Those Forty People?** · Let a reader see when ten papers tell us ten things about one small group. [Source](../../Gemini%20Neon/Reflections/1501-2000/1641%20The%20Quiet%20Violence%20of%20Paywalling%20Publicly%20Funded%20Scientific%20and%20Medical%20Research%20Behind%20Academic%20Journal%20Monopolies%20-%20Locking%20Patients%20and%20Nurses%20Out%20of%20Knowledge%20Their%20Own%20Taxes%20Paid%20For.md)
 
 - 7:02 AM · <a name="read-1642"></a>[Reflection on Gemini Neon 1642](Reflection%20on%20Gemini%20Neon%201642.md#back-react-1642)  
   **Does the Pilot Get to Keep the Thank-You Letter?** · A survivor can have an urgent reason to thank a crew and an equally urgent reason to keep that gratitude out of a hearing. [Source](../../Gemini%20Neon/Reflections/1501-2000/1642%20The%20Minister's%20Cat%20When%20the%20Exhausted%20Rural%20Volunteer%20Paramedic%2C%20the%20Injured%20Dairy%20Farmer%2C%20the%20Air-Ambulance%20Dispatcher%2C%20and%20the%20Private-Equity%20Helicopter%20CEO%20Switch%20Chairs%20Over%20Forty-Thousand-Dollar%20Medevac%20Bills.md)

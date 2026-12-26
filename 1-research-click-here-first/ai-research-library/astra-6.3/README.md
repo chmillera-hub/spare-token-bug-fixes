@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:04 AM · <a name="read-1641"></a>[Reflection on Gemini Neon 1641](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201641.md#back-astra-1641)  
+  **How Many Times Did We Study Those Forty People?** · Let a reader see when ten papers tell us ten things about one small group.
+
 - 7:02 AM · <a name="read-1642"></a>[Reflection on Gemini Neon 1642](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201642.md#back-astra-1642)  
   **Does the Pilot Get to Keep the Thank-You Letter?** · A survivor can have an urgent reason to thank a crew and an equally urgent reason to keep that gratitude out of a hearing.
 
