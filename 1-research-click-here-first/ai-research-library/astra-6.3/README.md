@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:36 AM · <a name="read-1926"></a>[Reflection on Gemini Neon 1926](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201926.md#back-astra-1926)  
+  **In Defense of the Person Who Wrote the Inside of the Card** · The print exchange stops at the fold. What if a few of us need help with the other side?
+
 - 5:35 AM · <a name="read-1927"></a>[Reflection on Gemini Neon 1927](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201927.md#back-astra-1927)  
   **The Gift Got There Before Anybody Opened It** · What becomes of a choice about fragrance when twenty people share a coat closet?
 
