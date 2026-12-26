@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (778 pages):
+### Added 25 December 2026 (782 pages):
 
+- [Sixty people and two hundred and ten dollars](general-reflections-part-two/sixty-people-and-two-hundred-and-ten-dollars.md): They have been together for six years and they are not married because they cannot afford a party. This page goes through how to do it a week from Saturday.
+- [Read it again](general-reflections-part-two/read-it-again.md): It is the one about the bear and the hat and you have read it three times since supper. This essay is about the only place in a small boy whole day where he knows what is going to happen next.
+- [He's been digging since June and it's not for anything](general-reflections-part-two/hes-been-digging-since-june-and-its-not-for-anything.md): There is a red shovel sticking up out of the lawn and then a head goes by. This essay stands on the edge of a hole that has got no point at all.
+- [There's one on nights who says good morning](general-reflections-part-two/theres-one-on-nights-who-says-good-morning.md): The slot in the door goes down with a bang and then there is a voice that says there is snow on the wire. This essay is about a kind man with a key.
 - [They still call him Stinky and he's a judge](general-reflections-part-two/they-still-call-him-stinky-and-hes-a-judge.md): He is in line for the potato salad at a family reunion and somebody hollers it all the way across the grass. This essay says that a nickname is a small piece of land that somebody else owns on you.
 - [There are nine wallpapers and she's down to the ducks](general-reflections-part-two/there-are-nine-wallpapers-and-shes-down-to-the-ducks.md): She only wanted to paint and nobody had taken any off in there since about 1920. This essay goes down through the layers of one kitchen wall.
 - [She's been growing it for two years and it's nearly to her belt](general-reflections-part-two/shes-been-growing-it-for-two-years-and-its-nearly-to-her-belt.md): There is a rubber band at the top and one at the bottom and she is eleven. This essay follows a braid to find out where it goes and what was really in it.
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [She cleaned the whole house because the cleaner's due at nine](general-reflections-part-two/she-cleaned-the-whole-house-because-the-cleaners-due-at-nine.md): She is on her knees behind the toilet at twenty past eight and the cleaner is due at nine. This page is about needing somebody and hiding the evidence.
 - [That hurt and I'm still sitting here](general-reflections-part-two/that-hurt-and-im-still-sitting-here.md): Everybody at the table is laughing and so are you and something hot is going up the back of your neck. This page goes through how to tell somebody that he hurt you in four short parts and what to do when he says something stupid.
 - [They're standing in the road in their socks](general-reflections-part-two/theyre-standing-in-the-road-in-their-socks.md): A house on the street is burning at a quarter to three in the morning. This page goes through the first two days and what neighbors can do that an office cannot.
-- [Dear Ray I've started this four times](general-reflections-part-two/dear-ray-ive-started-this-four-times.md): It has been six years and there is a pad of paper on the table. This page goes through a letter to a brother that only has to open a door by about an inch.
-- [He says he's done and it's all going down the sink](general-reflections-part-two/he-says-hes-done-and-its-all-going-down-the-sink.md): He is pouring it out at eleven at night and he means it and stopping all at once could kill him. This page goes through tonight and noon tomorrow.
-- [It's Friday night and there are nine units left in the vial](general-reflections-part-two/its-friday-night-and-there-are-nine-units-left.md): He is holding the vial up to the light over the stove and he says that he will stretch it. This page goes through what to do between now and midnight and who to say it to out loud.
-- [There's a boy on your step with a bag](general-reflections-part-two/theres-a-boy-on-your-step-with-a-bag.md): It is ten past eleven and it is raining and it is your son friend with a gym bag. This page goes through the first ten minutes and the phone call and the night and the next day.
 

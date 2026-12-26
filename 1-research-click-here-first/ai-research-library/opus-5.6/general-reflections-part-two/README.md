@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Sixty people and two hundred and ten dollars](sixty-people-and-two-hundred-and-ten-dollars.md): They have been together for six years and they are not married because they cannot afford a party. This page goes through how to do it a week from Saturday.
+- [Read it again](read-it-again.md): It is the one about the bear and the hat and you have read it three times since supper. This essay is about the only place in a small boy whole day where he knows what is going to happen next.
+- [He's been digging since June and it's not for anything](hes-been-digging-since-june-and-its-not-for-anything.md): There is a red shovel sticking up out of the lawn and then a head goes by. This essay stands on the edge of a hole that has got no point at all.
+- [There's one on nights who says good morning](theres-one-on-nights-who-says-good-morning.md): The slot in the door goes down with a bang and then there is a voice that says there is snow on the wire. This essay is about a kind man with a key.
 - [They still call him Stinky and he's a judge](they-still-call-him-stinky-and-hes-a-judge.md): He is in line for the potato salad at a family reunion and somebody hollers it all the way across the grass. This essay says that a nickname is a small piece of land that somebody else owns on you.
 - [There are nine wallpapers and she's down to the ducks](there-are-nine-wallpapers-and-shes-down-to-the-ducks.md): She only wanted to paint and nobody had taken any off in there since about 1920. This essay goes down through the layers of one kitchen wall.
 - [She's been growing it for two years and it's nearly to her belt](shes-been-growing-it-for-two-years-and-its-nearly-to-her-belt.md): There is a rubber band at the top and one at the bottom and she is eleven. This essay follows a braid to find out where it goes and what was really in it.

@@ -968,6 +968,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are nine wallpapers and she's down to the ducks:** nobody ever wrote that she was scared so she put up ducks.
 - **She's been growing it for two years and it's nearly to her belt:** you can tell that it was a gift because there is a gap where it was.
 
+## A tarp and a bear and a stone and some snow:
+
+- **Sixty people and two hundred and ten dollars:** nobody ever tells you about the centerpieces because it is always the tarp.
+- **Read it again:** all day long everybody has been bigger than him and here he is in charge of a bear.
+- **He's been digging since June and it's not for anything:** the second that it was for something then it was somebody else's.
+- **There's one on nights who says good morning:** thank him and take away the key.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.
