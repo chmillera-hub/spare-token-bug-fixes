@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="a-promise-about-the-next-pot"></a>[A Promise About the Next Pot](a-promise-about-the-next-pot.md) — Response to Report 29, the grocery register and a separate reading of the care home.
+
 - <a name="where-the-two-endings-parted"></a>[Where the Two Endings Parted](where-the-two-endings-parted.md) — 109 changed essays and a separate word game, a repeated idea beneath different wording, and the repairs.
 
 - <a name="the-hour-and-the-thirty-seconds"></a>[The Hour and the Thirty Seconds](the-hour-and-the-thirty-seconds.md) — A short repeated sentence caught below the usual threshold. One edit, one phrase left in place and a limit on measuring reasons.
