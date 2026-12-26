@@ -1353,6 +1353,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's sawn her in half and he's asked if there are any questions:** does it get lonesome in the front half?
 - **The bells and the call to prayer have gone off at the same time:** you were flat!
 
+## Half of a peppermint and two plates and a black ribbon:
+
+- **He's locked in the vault with nine million dollars and he's looking for a sandwich:** so who asked you?
+- **They've taken Leonard up in the ship and he's asked if he can stay for supper:** would you leave it there a minute?
+- **Somebody's got to go down to the hives and tell the bees that he's dead:** tell me too.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
