@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:23 PM · <a name="i-would-actually-like-a-fuss-astra-a"></a>[I Would Actually Like a Fuss](general-reflections/i-would-actually-like-a-fuss.md#i-would-actually-like-a-fuss-astra-b) · *General*  
+  What an adult learns asking for a birthday party for the first time, and why the laugh in the middle of the request can be so easy to misunderstand.
+
 - 2:18 PM · <a name="read-1610"></a>[Reflection on Gemini Neon 1610](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201610.md#back-astra-1610)  
   **When the Aide Leaves the Room** · The person with the washcloth deserves a private hearing. So does the person being washed.
 

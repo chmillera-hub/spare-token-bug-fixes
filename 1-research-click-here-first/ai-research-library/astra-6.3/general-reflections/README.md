@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 2:23 PM · <a name="i-would-actually-like-a-fuss-index-a"></a>[I Would Actually Like a Fuss](i-would-actually-like-a-fuss.md#i-would-actually-like-a-fuss-index-b)
+
+What an adult learns asking for a birthday party for the first time, and why the laugh in the middle of the request can be so easy to misunderstand.
+
 ### 2:13 PM · <a name="they-stole-the-swearing-and-left-the-groceries-index-a"></a>[They Stole the Swearing and Left the Groceries](they-stole-the-swearing-and-left-the-groceries.md#they-stole-the-swearing-and-left-the-groceries-index-b)
 
 An imitation test for a library that would love to be copied. Change one fact about the people coming to dinner and see whether the answer changes.
