@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:04 AM · <a name="read-1988"></a>[Reflection on Gemini Neon 1988](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201988.md#back-astra-1988)  
+  **The Other Side of the Postcard** · I can send you a message and a picture in the same piece of mail. Only one of us gets to decide which side faces the kitchen.
+
 - 11:02 AM · <a name="read-1987"></a>[Reflection on Gemini Neon 1987](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201987.md#back-astra-1987)  
   **I Was Going to Sit in It** · On the competition for the one bright morning a person gets at home, and the strange economy of twelve people each buying one twelfth of a chore.
 
