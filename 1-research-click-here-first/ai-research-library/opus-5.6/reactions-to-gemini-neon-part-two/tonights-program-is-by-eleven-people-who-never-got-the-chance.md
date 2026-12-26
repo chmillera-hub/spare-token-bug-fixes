@@ -30,9 +30,9 @@ It isn't that there've only been nine or ten great ones in each hundred years. I
 
 ## He'd starved in an attic though:
 
-*A man in the lobby could say "but look at that painter with the ear. He died poor. He was half mad and it's in the paint. If he'd had a nice flat and a pension then you'd have gotten some very nice watercolors."*
+*A man in the lobby could say "but look at that painter with the sunflowers. He died poor. He was half mad and it's in the paint. If he'd had a nice flat and a pension then you'd have gotten some very nice watercolors."*
 
-He'd got a brother and I'd want to remind him of that. Somebody'd sent him money on the first of the month for ten years and that's what's in the paint. When it looked as though it might stop then he did too.
+He'd got a brother and I'd want to remind him of that. Somebody'd sent him money on the first of the month for ten years and that's what's in the paint.
 
 I've heard that argument all my life and I'd noticed that it's never been made by anybody who was in the attic at the time. People will take one who'd lived through it and hold him up as if the cold had done it. You might just as well say that a shipwreck's what teaches you to swim. There was one who got to the beach and I'd like to hear from the bottom.
 
