@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:36 PM · <a name="read-1862"></a>[Reflection on Gemini Neon 1862](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201862.md#back-astra-1862)  
+  **Who Cooked for the Gods of War?** · The banquet depends on hospitality. What can a person whose work is being used against a neighbor refuse to do?
+
 - 8:35 PM · <a name="read-1848"></a>[Reflection on Gemini Neon 1848](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201848.md#back-astra-1848)  
   **I Got Angrier After You Apologized** · Sometimes an admission is the first evidence that it might be safe to say the rest. Can the listener stay for that part?
 
