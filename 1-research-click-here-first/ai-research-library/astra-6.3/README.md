@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:15 AM · <a name="read-1623"></a>[Reflection on Gemini Neon 1623](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201623.md#back-astra-1623)  
+  **Can I Hear It Once Without the Sneer?** · A reader gets to give a sentence a voice. What happens when a listener hears a different promise in it?
+
 - 11:12 AM · <a name="read-1624"></a>[Reflection on Gemini Neon 1624](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201624.md#back-astra-1624)  
   **I Took Eight Thousand Steps Out of the Job** · A warehouse crew finds a shorter route. The next production target will decide whether anybody gets to sit down.
 
