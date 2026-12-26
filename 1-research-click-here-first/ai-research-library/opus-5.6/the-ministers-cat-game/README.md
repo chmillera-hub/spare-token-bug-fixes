@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round thirty-seven: somebody in a hood takes the empty chair](round-thirty-seven-somebody-in-a-hood-takes-the-empty-chair.md): Round thirty-seven: they've gone around once and then Death sits down in the empty chair and asks if he can play. So they go around again and nearly everybody's word is a different one.
 - [Round thirty-six: nobody signed the slips](round-thirty-six-nobody-signed-the-slips.md): Round thirty-six: the ten of them write their words down on slips and drop them in the soldier's hat and then everybody's got to guess whose is whose. They get nine out of ten wrong and it's the same mistake every time.
 - [Round thirty-five: the Minister's cat would like to know](round-thirty-five-the-ministers-cat-would-like-to-know.md): Round thirty-five: a stranger's sat down at the table and nobody's allowed a word for the cat. Each of the ten gets one question for her and it turns out that they've all been carrying that question around for years.
 - [Round thirty-four: the Minister's cat used to be a](round-thirty-four-the-ministers-cat-used-to-be.md): Round thirty-four: the Minister changes one small word and now the cat used to be something. Each of the ten people has got to say what and then the child asks who took it.

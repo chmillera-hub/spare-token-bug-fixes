@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (921 pages):
+### Added 25 December 2026 (922 pages):
 
+- [Round thirty-seven: somebody in a hood takes the empty chair](the-ministers-cat-game/round-thirty-seven-somebody-in-a-hood-takes-the-empty-chair.md): Round thirty-seven: they've gone around once and then Death sits down in the empty chair and asks if he can play. So they go around again and nearly everybody's word is a different one.
 - [The plan says to go and stay with a friend](general-reflections-part-two/the-plan-says-to-go-and-stay-with-a-friend.md): Every county has got a sheet about what to do in a flood. The page reads it one line at a time and asks at each line what a person would have had to have already
 - [Suppose that a town went at the speed of its slowest person](general-reflections-part-two/suppose-that-a-town-went-at-the-speed-of-its-slowest-person.md): She is eighty-four and she goes two feet in a second. The page works out what would happen to everybody else if the whole place was built so that she could keep up
 - ["Not much" and other lies about the weekend](general-reflections-part-two/not-much-and-other-lies-about-the-weekend.md): She has asked what you did and the last time that you heard your name was on Friday. The page is about the invented weekend and about how many people in one office have just told the same lie
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [There's one house on the street that's dark](general-reflections-part-two/theres-one-house-on-the-street-thats-dark.md): It is Christmas night and there is a gap like a tooth that has been pulled. The page is about nine windows and what people say about number 31
 - [There's one good suit and it's been to forty-one interviews](general-reflections-part-two/theres-one-good-suit-and-its-been-to-forty-one-interviews.md): It hangs in the basement of a union hall and there is a pocket sewn over the heart. The page is a plan for sharing what a person only needs for three hours
 - [They've got the keys and there's nothing in there but an echo](general-reflections-part-two/theyve-got-the-keys-and-theres-nothing-in-there-but-an-echo.md): She said hello to an empty apartment and it said it back. The page is a plan for eleven people and a pickup and a yellow bowl
-- [They haven't said one word since the soup](general-reflections-part-two/they-havent-said-one-word-since-the-soup.md): A girl of twenty-six has leaned over and whispered promise me that we will never be like that. The page is about two kinds of quiet that look exactly alike
 

@@ -1122,6 +1122,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Not much and other lies about the weekend:** was it a good one or a long one?
 - **What's the use of one says somebody who's never been the one:** it's got the wrong thing on the bottom.
 
+## Round thirty-seven with Death at the table:
+
+- **Somebody in a hood takes the empty chair:** everybody goes around once before he's there and once after.
+- **He told it to me twice:** the widow asks him whether her husband was all right.
+- **What surprised me:** nobody's word got sadder. They'd all gotten closer.
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
