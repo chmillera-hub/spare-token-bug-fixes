@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (613 pages):
+### Added 26 December 2026 (616 pages):
 
+- [He can't move until somebody touches him](general-reflections-part-two/he-cant-move-until-somebody-touches-him.md): In freeze tag the one who is frozen cannot unfreeze himself and the girl who runs over to touch him could get caught
+- [You didn't say Simon says](general-reflections-part-two/you-didnt-say-simon-says.md): She had done just what he told her and she is out and the county plays it with a woman who took two buses
+- [Her first word was more](general-reflections-part-two/her-first-word-was-more.md): She did not say please and she did not say what she had done to deserve it and somebody has to teach you to be ashamed of that
 - [It's only a bit of broken glass and some mirrors](general-reflections-part-two/its-only-a-bit-of-broken-glass-and-some-mirrors.md): A boy took the end off of a kaleidoscope to see where they were keeping the star and people get told to fix themselves before they come
 - [Somebody walks through it every morning at ten to seven](general-reflections-part-two/somebody-walks-through-it-every-morning-at-ten-to-seven.md): Everybody has been told to look at the spider and nobody has asked about the man with the coffee or the truck with the claw
 - [They locked him up for a sandwich and then somebody brought him a sandwich](general-reflections-part-two/they-locked-him-up-for-a-sandwich-and-then-somebody-brought-him-a-sandwich.md): A man took a turkey sandwich from a gas station and at ten to six it came through the slot on a gray tray and nobody asked him for a dime
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [The littlest one's the only one that isn't hollow](general-reflections-part-two/the-littlest-ones-the-only-one-that-isnt-hollow.md): She is seventy-three and she is yelling at a boy behind a counter and there is somebody in there who is six and is sitting on a step
 - [There's a swan in the sink](general-reflections-part-two/theres-a-swan-in-the-sink.md): She cost six hundred dollars and she was only ever going to be a swan for five hours and there are fourteen people on the other side of a swinging door
 - [It only turns white if you keep on handing it back](general-reflections-part-two/it-only-turns-white-if-you-keep-on-handing-it-back.md): They had a fight at noon about whether her brother can have the back room and now they have both got their hands full
-- [They'd both wished for the same thing and only one of them could get it](general-reflections-part-two/theyd-both-wished-for-the-same-thing-and-only-one-of-them-could-get-it.md): Two sisters are pulling on a wishbone and there are fifty-two apartments and four thousand and eleven people have got a number
-- [They fire a sack of sand first](general-reflections-part-two/they-fire-a-sack-of-sand-first.md): The man in the silver tights will not get in until he has seen where a sack of his own weight comes down and there is a boy who is eighteen today
-- [You only need to take out one of them](general-reflections-part-two/you-only-need-to-take-out-one-of-them.md): There are four hundred and six dominoes in the hall and the dog has gotten up and you cannot catch the dog
 

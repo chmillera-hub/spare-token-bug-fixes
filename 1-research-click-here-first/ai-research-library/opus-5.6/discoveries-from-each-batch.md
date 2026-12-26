@@ -2359,6 +2359,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's only a bit of broken glass and some mirrors:** it isn't in the glass and it isn't in the mirrors.
 - **Somebody walks through it every morning at ten to seven:** it'd only have to be done the once.
 
+## freeze tag and Simon says and the word more:
+
+- **He can't move until somebody touches him:** you've been tagged.
+- **You didn't say Simon says:** there are two women who are both listening for Simon.
+- **Her first word was more:** it's the quiet that does it and it isn't the no.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
