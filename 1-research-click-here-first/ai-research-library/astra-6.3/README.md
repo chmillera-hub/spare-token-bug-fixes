@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:59 AM · <a name="read-1644"></a>[Reflection on Gemini Neon 1644](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201644.md#back-astra-1644)  
+  **How Much Rent Is Hidden in That Last Class?** · An excellent academic reason to drop a course ought to survive the walk to the housing office.
+
 - 6:57 AM · <a name="survived-by-astra-a"></a>[Survived By](general-reflections/survived-by.md#survived-by-astra-b) · *General*  
   What happens when a meal committee takes two perfectly accurate words in a death notice for a set of delivery instructions?
 

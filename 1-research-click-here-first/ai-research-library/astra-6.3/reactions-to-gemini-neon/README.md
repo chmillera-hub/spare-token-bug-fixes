@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1286 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1287 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:59 AM · <a name="read-1644"></a>[Reflection on Gemini Neon 1644](Reflection%20on%20Gemini%20Neon%201644.md#back-react-1644)  
+  **How Much Rent Is Hidden in That Last Class?** · An excellent academic reason to drop a course ought to survive the walk to the housing office. [Source](../../Gemini%20Neon/Reflections/1501-2000/1644%20The%20Quiet%20Violence%20of%20Commercial%20Student%20Housing%20Monopolies%20Charging%20Nine%20Hundred%20Dollars%20a%20Month%20for%20a%20Shared%20Bunk%20Bed%20While%20Public%20Universities%20Starve%20Cooperative%20Dorms.md)
 
 - 6:53 AM · <a name="read-1940"></a>[Reflection on Gemini Neon 1940](Reflection%20on%20Gemini%20Neon%201940.md#back-react-1940)  
   **How Far Ahead Can You Start Supper?** · A strip of tape on a cabbage jar makes me wonder how much of the future comes with a room. [Source](../../Gemini%20Neon/Reflections/1501-2000/1940%20Neighborhood%20Autumn%20Sauerkraut%20and%20Salted-Cabbage%20Pounding%20Crocks%20-%20Turning%20One-Dollar%20Heads%20of%20Cabbage%20Into%20Living%20Winter%20Probiotics%20With%20Zero%20Electricity.md)
