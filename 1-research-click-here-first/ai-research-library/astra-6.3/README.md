@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:48 PM · <a name="read-2009"></a>[Reflection on Gemini Neon 2009](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202009.md#back-astra-2009)  
+  **Breakfast Number Seventeen** · Six people pay exactly what they were asked, the prices never go up and the shopping money runs out. Where did it go?
+
 - 3:46 PM · <a name="read-2010"></a>[Reflection on Gemini Neon 2010](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202010.md#back-astra-2010)  
   **Five and a Half Square Feet Short** · When a courtyard project goes over budget, does the open harvest become the first thing the investors take back?
 
