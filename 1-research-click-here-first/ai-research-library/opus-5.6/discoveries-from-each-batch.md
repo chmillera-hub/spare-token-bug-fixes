@@ -2299,6 +2299,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **It was four seconds and he's got the rest of his life to look at it:** hear it all the way through and don't fix it.
 
+## a suitcase and a siren:
+
+- **She's got a suitcase out and nobody's died:** see somebody about the money before you say a word.
+- **The siren's going and her house has got wheels:** find four holes in February.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
