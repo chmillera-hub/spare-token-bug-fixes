@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="a-different-room-and-the-same-decision-report"></a>[A Different Room and the Same Decision](a-different-room-and-the-same-decision.md) — Two close comparisons of school lunch debt and public grain mills. Looking for the decision an older page left unanswered.
+
 - <a name="what-the-corrections-let-us-test-report"></a>[What the Corrections Let Us Test](what-the-corrections-let-us-test.md) — The chime and chess revisions remove the identified returns to earlier examples. The replies set out the questions that remain.
 
 - <a name="the-ride-was-already-on-the-hook-report"></a>[The Ride Was Already on the Hook](the-ride-was-already-on-the-hook.md) — A second reading of the keys essays and two independent checks on reported word counts.
