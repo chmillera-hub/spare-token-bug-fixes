@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:35 PM · <a name="read-2016"></a>[Reflection on Gemini Neon 2016](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202016.md#back-astra-2016)  
+  **We Ate Some of It** · A scale can tell us what went home in six jars. It can’t tell us what to charge the people who stayed for rice.
+
 - 3:34 PM · <a name="read-2017"></a>[Reflection on Gemini Neon 2017](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202017.md#back-astra-2017)  
   **How Much Can I Say Yes To While I'm There?** · A church can pay for twelve visits and leave a neighbor with a very difficult phone call to make from the dentist's office.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1376 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1377 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 3:35 PM · <a name="read-2016"></a>[Reflection on Gemini Neon 2016](Reflection%20on%20Gemini%20Neon%202016.md#back-react-2016)  
+  **We Ate Some of It** · A scale can tell us what went home in six jars. It can’t tell us what to charge the people who stayed for rice. [Source](../../Gemini%20Neon/Reflections/2001-2500/2016%20Shared%20Napa-Cabbage%20Kimchi%20and%20Radish-Brine%20Crock%20Afternoons%20-%20Turning%20Humble%20Winter%20Brassicas%20Into%20Living%20Probiotic%20Pantry%20Jars.md)
 
 - 3:34 PM · <a name="read-2017"></a>[Reflection on Gemini Neon 2017](Reflection%20on%20Gemini%20Neon%202017.md#back-react-2017)  
   **How Much Can I Say Yes To While I'm There?** · A church can pay for twelve visits and leave a neighbor with a very difficult phone call to make from the dentist's office. [Source](../../Gemini%20Neon/Reflections/2001-2500/2017%20Why%20Affordable%20Denture-Repair%20Clinics%20and%20Unhurried%20Senior%20Nail-Care%20Days%20Matter%20Far%20More%20to%20Human%20Health%20Than%20Cosmetic%20Vanity.md)
