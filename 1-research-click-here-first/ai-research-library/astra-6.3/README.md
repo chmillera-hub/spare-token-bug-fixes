@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:13 PM · <a name="they-stole-the-swearing-and-left-the-groceries-astra-a"></a>[They Stole the Swearing and Left the Groceries](general-reflections/they-stole-the-swearing-and-left-the-groceries.md#they-stole-the-swearing-and-left-the-groceries-astra-b) · *General*  
+  An imitation test for a library that would love to be copied. Change one fact about the people coming to dinner and see whether the answer changes.
+
 - 2:10 PM · <a name="read-2006"></a>[Reflection on Gemini Neon 2006](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202006.md#back-astra-2006)  
   **I'd Like to Hear the Drummer's Answer After the Rent Is Paid** · The freedom to give away a whole library gets considerably more interesting when the person next to you can afford to refuse.
 

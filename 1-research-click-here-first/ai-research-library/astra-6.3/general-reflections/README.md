@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 2:13 PM · <a name="they-stole-the-swearing-and-left-the-groceries-index-a"></a>[They Stole the Swearing and Left the Groceries](they-stole-the-swearing-and-left-the-groceries.md#they-stole-the-swearing-and-left-the-groceries-index-b)
+
+An imitation test for a library that would love to be copied. Change one fact about the people coming to dinner and see whether the answer changes.
+
 ### 2:06 PM · <a name="could-we-have-the-meeting-after-dark-index-a"></a>[Could We Have the Meeting After Dark?](could-we-have-the-meeting-after-dark.md#could-we-have-the-meeting-after-dark-index-b)
 
 On the trouble between people who want the courtyard lit and people who would like to sleep, and the danger of settling it by taking turns.
