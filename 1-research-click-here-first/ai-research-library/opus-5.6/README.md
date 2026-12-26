@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (451 pages):
+### Added 26 December 2026 (454 pages):
 
+- [They got there because somebody had said by when](general-reflections-part-two/they-got-there-because-somebody-had-said-by-when.md): There was a date for the moon and you could tell if it was done and nobody could say that it was not his department. Here is the same card with supper next to it and a way to do it for eleven blocks
+- [They've sold a seat that isn't there and so they've got to ask nicely](general-reflections-part-two/theyve-sold-a-seat-that-isnt-there-and-so-theyve-got-to-ask-nicely.md): A woman at a gate with three too many people pays whoever stays behind and a man upstairs with three too many people gets out a list
+- [Her mouth's moving and it's somebody else's voice](general-reflections-part-two/her-mouths-moving-and-its-somebody-elses-voice.md): A man told a girl with a form about his dog and by March it had turned into a sentence about structure and daily routine
 - [They killed the ones that rattled](general-reflections-part-two/they-killed-the-ones-that-rattled.md): A boy of nine had said about two hundred times that he was getting mad and when he threw the chair there were five grown people who said that there was no warning
 - [Everybody who's ever done it finished on a miss](general-reflections-part-two/everybody-whos-ever-done-it-finished-on-a-miss.md): In the pole vault they raise the bar until you cannot clear it and that is fine for a girl with chalk on her hands and it is an awful way to run a job or a food program
 - [She got a seven and they're housing eights](general-reflections-part-two/she-got-a-seven-and-theyre-housing-eights.md): A woman who has kept herself clean for two years at a library sink gets a zero for it and there are nine rooms for four hundred people and somebody decided on nine
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [Nobody's ever seen the same rainbow as you](general-reflections-part-two/nobodys-ever-seen-the-same-rainbow-as-you.md): Two sisters are out on a fire escape and they are both pointing. The essay is about how you could give somebody a thing that cannot be given
 - [When's the last time that anybody asked to see what's in your pocket?](general-reflections-part-two/whens-the-last-time-that-anybody-asked-to-see-whats-in-your-pocket.md): A boy is up on his toes in front of the rug with a rock behind his back. The essay is about when it was that they rolled up the rug
 - [There isn't a side of the card that says please do](general-reflections-part-two/there-isnt-a-side-of-the-card-that-says-please-do.md): The card on the doorknob is red on one side and green on the other and a man in 614 has been turning it over. The essay is about what you would put on a third one
-- [Everybody hold on to your buddy](general-reflections-part-two/everybody-hold-on-to-your-buddy.md): Forty kids are getting off of a bus at the museum and a woman with a whistle is going to bring back forty. The essay is about whose job it is to yell
-- [There's a tax on being by yourself and nobody ever voted on it](general-reflections-part-two/theres-a-tax-on-being-by-yourself-and-nobody-ever-voted-on-it.md): The buns are in eights and it says that it serves four. The essay does the sum on what it costs to be one person
-- [He built a house ten feet wide just to block his brother's light](general-reflections-part-two/he-built-a-house-ten-feet-wide-just-to-block-his-brothers-light.md): You could stand in the middle of the room and lay both of your palms flat on the wallpaper. The essay is about spite and what it is good for and what it is not
 

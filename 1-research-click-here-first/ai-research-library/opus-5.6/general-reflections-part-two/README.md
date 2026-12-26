@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They got there because somebody had said by when](they-got-there-because-somebody-had-said-by-when.md): There was a date for the moon and you could tell if it was done and nobody could say that it was not his department. Here is the same card with supper next to it and a way to do it for eleven blocks
+- [They've sold a seat that isn't there and so they've got to ask nicely](theyve-sold-a-seat-that-isnt-there-and-so-theyve-got-to-ask-nicely.md): A woman at a gate with three too many people pays whoever stays behind and a man upstairs with three too many people gets out a list
+- [Her mouth's moving and it's somebody else's voice](her-mouths-moving-and-its-somebody-elses-voice.md): A man told a girl with a form about his dog and by March it had turned into a sentence about structure and daily routine
 - [They killed the ones that rattled](they-killed-the-ones-that-rattled.md): A boy of nine had said about two hundred times that he was getting mad and when he threw the chair there were five grown people who said that there was no warning
 - [Everybody who's ever done it finished on a miss](everybody-whos-ever-done-it-finished-on-a-miss.md): In the pole vault they raise the bar until you cannot clear it and that is fine for a girl with chalk on her hands and it is an awful way to run a job or a food program
 - [She got a seven and they're housing eights](she-got-a-seven-and-theyre-housing-eights.md): A woman who has kept herself clean for two years at a library sink gets a zero for it and there are nine rooms for four hundred people and somebody decided on nine

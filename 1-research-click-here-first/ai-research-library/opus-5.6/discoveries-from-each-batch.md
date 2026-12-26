@@ -2033,6 +2033,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody who's ever done it finished on a miss:** ask how many people won't be eating after this.
 - **She got a seven and they're housing eights:** what else is there for a seven.
 
+## the moon and an overbooked plane and a dubbed movie:
+
+- **They got there because somebody had said by when:** who's got Saturday.
+- **They've sold a seat that isn't there and so they've got to ask nicely:** the number goes up until it suits somebody.
+- **Her mouth's moving and it's somebody else's voice:** the thing that would help him was in the part that didn't fit.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
