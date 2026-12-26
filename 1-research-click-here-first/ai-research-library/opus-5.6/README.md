@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (849 pages):
+### Added 25 December 2026 (853 pages):
 
+- [His stomach's just said it out loud](general-reflections-part-two/his-stomachs-just-said-it-out-loud.md): There are twenty-six children doing fractions and out of the fourth row there is a long low groan. The page is about a boy who has been hiding it and who heard
+- [There's a hole behind the medicine cabinet and she can see his toothbrush](general-reflections-part-two/theres-a-hole-behind-the-medicine-cabinet-and-she-can-see-his-toothbrush.md): She took it down to get at a leak and there is supposed to be a wall there. The page is about being four inches open
+- [If he writes it down then they'll be out by Friday](general-reflections-part-two/if-he-writes-it-down-then-theyll-be-out-by-friday.md): An inspector is on one knee looking at a scorched wire and a woman is making him tea. The page is about a form with one side missing
+- [They've both gotten very interested in their phones](general-reflections-part-two/theyve-both-gotten-very-interested-in-their-phones.md): She has looked up in the food line and there is Dennis from payroll. The page is about sixty people who are each protecting all of the others
 - [The bridge is out and he's in the road with his shirt off](general-reflections-part-two/the-bridge-is-out-and-hes-in-the-road-with-his-shirt-off.md): It is ten to two in the morning and there are no headlights yet. The page is about a man who found something out and where a thing like that ought to be kept
 - [There are ninety-four stairs and nobody's asked him to do it since 1988](general-reflections-part-two/there-are-ninety-four-stairs-and-nobodys-asked-him-to-do-it-since-1988.md): He winds the town clock and there was a line for it in the budget once. The page is about whoever is holding up the thing that always works
 - [She's fifty-two and she's going down the hill with her feet stuck out](general-reflections-part-two/shes-fifty-two-and-shes-going-down-the-hill-with-her-feet-stuck-out.md): She has always said that she does not care for bicycles and nobody ever showed her how. The page is about benches that you pick and benches that you were put on
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [She was the second tree from the left](general-reflections-part-two/she-was-the-second-tree-from-the-left.md): She is seven and she has not said a word in that classroom since school began. This essay is about a piece of brown cardboard with a face in it.
 - [Nobody yelled when he spilled it](general-reflections-part-two/nobody-yelled-when-he-spilled-it.md): The soup is going across a stranger table and he has already got his arms up over his head. This essay is about the first night that a boy finds out what a house can be.
 - [There's a woman in a nightgown at the bus stop and she's waiting for 1961](general-reflections-part-two/theres-a-woman-in-a-nightgown-at-the-bus-stop.md): It is ten past eleven and forty degrees and she is waiting for a bus that quit running before you were born. This page goes through what to do from the curb to the front door.
-- [There's a man at the funeral with his father's walk](general-reflections-part-two/theres-a-man-at-the-funeral-with-his-fathers-walk.md): He is shaking hands at the door of the church and there is a fellow by the coats with a hitch in his left hip. This essay is about two people who have each been handed half of a man.
-- [He's under her car again and it's how he says it](general-reflections-part-two/hes-under-her-car-again-and-its-how-he-says-it.md): There are two boots sticking out from under her Honda at half past six in the morning. This essay puts it into English and says who took his mouth.
-- [The salmon's very good here](general-reflections-part-two/the-salmons-very-good-here.md): There is a white tablecloth and two men who went to the same college and nobody has mentioned a thing. This essay is about a lunch where a good part of the rent gets decided.
-- [The dog had a cheeseburger and then they went for a ride](general-reflections-part-two/the-dog-had-a-cheeseburger-and-then-they-went-for-a-ride.md): The good blanket is on the floor of a small room and a woman in green has asked if he would like a minute. This page goes through how to know and the day of it and what a person will say to himself in the car.
 

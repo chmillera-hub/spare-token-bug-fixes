@@ -1044,6 +1044,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's fifty-two and she's going down the hill with her feet stuck out:** nobody ever showed me how.
 - **She's worked in a booth for twenty-six years and she knows people by the hand:** well she was there.
 
+## A bear in the fourth row and a toothbrush and a scorched wire and Dennis from payroll:
+
+- **His stomach's just said it out loud:** a body's got no manners and it can't be taught to keep a secret.
+- **There's a hole behind the medicine cabinet and she can see his toothbrush:** you can be about four inches open.
+- **If he writes it down then they'll be out by Friday:** add the van.
+- **They've both gotten very interested in their phones:** shame's not like rain.
+
 ## The third row and a dish towel and a hill and a shoe that talks:
 
 - **He's sat down in the third row and it's the wrong funeral:** it hardly matters whether you knew them.
