@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Don't shine a light at somebody who's in the fog](dont-shine-a-light-at-somebody-whos-in-the-fog.md): There is a white tower on a rock and it has got a lamp and a horn. The essay is about how come they have got both
+- [A street will stand up over nothing for a good long while](a-street-will-stand-up-over-nothing-for-a-good-long-while.md): It was a perfectly nice street until Thursday at ten past six. The essay is about somebody that you have been thinking of
+- [It got as far as her and there wasn't anything to burn](it-got-as-far-as-her-and-there-wasnt-anything-to-burn.md): On the one side it is cinders and on the other there is somebody hanging out the washing. The essay is about where a fight stops
+- [Nobody's ever seen the same rainbow as you](nobodys-ever-seen-the-same-rainbow-as-you.md): Two sisters are out on a fire escape and they are both pointing. The essay is about how you could give somebody a thing that cannot be given
 - [When's the last time that anybody asked to see what's in your pocket?](whens-the-last-time-that-anybody-asked-to-see-whats-in-your-pocket.md): A boy is up on his toes in front of the rug with a rock behind his back. The essay is about when it was that they rolled up the rug
 - [There isn't a side of the card that says please do](there-isnt-a-side-of-the-card-that-says-please-do.md): The card on the doorknob is red on one side and green on the other and a man in 614 has been turning it over. The essay is about what you would put on a third one
 - [Everybody hold on to your buddy](everybody-hold-on-to-your-buddy.md): Forty kids are getting off of a bus at the museum and a woman with a whistle is going to bring back forty. The essay is about whose job it is to yell

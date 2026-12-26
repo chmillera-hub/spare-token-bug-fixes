@@ -1958,6 +1958,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody hold on to your buddy:** somebody else calls for you.
 - **There's a tax on being by yourself and nobody ever voted on it:** split the eight.
 
+## a foghorn and a sinkhole and a strip of bare dirt and a rainbow:
+
+- **Don't shine a light at somebody who's in the fog:** pick a time and be there at it.
+- **A street will stand up over nothing for a good long while:** ask twice and time it.
+- **It got as far as her and there wasn't anything to burn:** look for a name.
+- **Nobody's ever seen the same rainbow as you:** get hold of a sleeve.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.
