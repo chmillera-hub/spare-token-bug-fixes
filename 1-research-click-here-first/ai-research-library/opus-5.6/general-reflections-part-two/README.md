@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The opposite of being poor is getting to be wrong](the-opposite-of-being-poor-is-getting-to-be-wrong.md): Two people signed the wrong line on the same afternoon and one of them had forgotten it by the time that he got to his car
 - [You can tell from the first line if whoever wrote it has ever been cold](you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md): A plan has got a sort of an accent and she could hear in eleven seconds where this one came from
 - [You've got a lot of nerve](youve-got-a-lot-of-nerve.md): The word used to mean the cord that ties the muscle on to the bone and people only ever tell you that you have got too much of it on the day that you have finally got enough
 - [He came and got her and he had his pajamas on under his coat](he-came-and-got-her-and-he-had-his-pajamas-on-under-his-coat.md): She is nine and it is ten past one in the morning and she did not have to give a reason

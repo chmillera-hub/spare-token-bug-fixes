@@ -2270,6 +2270,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **You can tell from the first line if whoever wrote it has ever been cold:** circle five words and put a name and an hour in the place of each.
 
+## getting to be wrong:
+
+- **The opposite of being poor is getting to be wrong:** print her another one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
