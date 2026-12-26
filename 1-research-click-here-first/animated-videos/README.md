@@ -1,6 +1,26 @@
 # Animated videos
 
-This folder holds ten animated videos with voices, music and subtitles. The prayer in the garden and the two versions of the one who lifted the cross and the four Jesus and Goku videos and the parable FLEECED are widescreen. Claude used code to draw and voice FLEECED and the two tall videos for phones. Those three videos have yet to be independently reviewed.
+This folder holds eleven animated videos with voices, music and subtitles. Now can we please sit down and the prayer in the garden and the two versions of the one who lifted the cross and the four Jesus and Goku videos and the parable FLEECED are widescreen. Claude used code to draw and voice FLEECED and the two tall videos for phones. Those three videos have yet to be independently reviewed.
+
+## Now can we please sit down?
+
+- [sit-down-3d-first.mp4](sit-down-3d-first.mp4) runs 1 minute 27 seconds and tells the same story twice. The first telling is in 3D (0:00 to 0:45) and the second telling is in anime style (0:45 to 1:27). A father and his son are swinging glowing blades at each other and Goku appears between them. He asks them to pause and he tells the son that he knows he's mad at his dad and he asks the father not to be violent towards his son. Both of them reach out to grip him with an invisible force. He grabs his own throat and puffs out his cheeks and then bursts out laughing because the force does nothing to him. He sits down on the floor and by the end all three of them are sitting together. The subtitles are part of the video. [Download the video](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/sit-down-3d-first.mp4)
+
+The scene is the author's. There are two written scripts of it: [Gemini Neon's script with the author's original words](../ai-research-library/Gemini%20Neon/Story-Ideas/ssj4-goku-deescalates-father-and-son-duel-script.md) and [Astra 6.3's script](../ai-research-library/astra-6.3/story-ideas/Now-Can-We-Please-Sit-Down.md).
+
+### The spoken words in the 3D telling:
+
+- **Goku:** Can we just pause here for a moment, please?
+- **The father and the son:** What is this?
+- **Goku:** Okay, everyone. Son, I know you're mad at your dad. And, Dad, please don't be violent towards your son. That is not very cool. I want to turn the temperature down here in the room. Can we talk this out? You two. I'm not going to— (The invisible force cuts him off.)
+- **Goku:** Yeah, that's not going to work, guys. Now can we please sit down?
+
+### The spoken words in the anime telling:
+
+- **Goku:** Can we just pause here for a moment, please?
+- **The father and the son:** What is this?
+- **Goku:** Okay, everyone. Jedi, I know you're mad at your dad. And, Sith Lord, please don't be violent towards your son. That is not very cool. I want to turn the temperature down here in the room. Can we talk this out? I'm not going to go anywhere until we figure something out. Okay, you two?
+- **Goku:** Yeah, that's not going to work, guys. Now can we please sit down?
 
 ## The prayer in the garden
 
