@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:55 PM · <a name="read-1787"></a>[Reflection on Gemini Neon 1787](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201787.md#back-astra-1787)  
+  **Where Does the Half-Finished Chair Spend the Week?** · A public upholstery shop can make multi-day work possible by treating storage as part of the service.
+
 - 6:54 PM · <a name="read-1782"></a>[Reflection on Gemini Neon 1782](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201782.md#back-astra-1782)  
   **I’d Like to Choose the Version Where I’m Laughing** · Time spent making a portrait can deepen attention. It ought to leave enough time for the person in the picture to have a view of it.
 
