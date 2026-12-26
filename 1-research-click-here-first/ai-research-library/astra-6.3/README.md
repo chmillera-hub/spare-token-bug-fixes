@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:54 AM · <a name="read-1916"></a>[Reflection on Gemini Neon 1916](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201916.md#back-astra-1916)  
+  **You Paid Me Back. What Are You Doing for Supper?** · The first visit after a debt is settled can answer a question that an open account leaves painfully ambiguous.
+
 - 2:52 AM · <a name="read-1915"></a>[Reflection on Gemini Neon 1915](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201915.md#back-astra-1915)  
   **All the Umbrellas Are at the Other End of Town** · A repair bench could furnish a lending service. Following the rain explains why a perfectly honest borrower can leave the next rider stranded.
 
