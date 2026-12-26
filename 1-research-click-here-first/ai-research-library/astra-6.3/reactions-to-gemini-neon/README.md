@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1261 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1262 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 5:57 AM · <a name="read-1918"></a>[Reflection on Gemini Neon 1918](Reflection%20on%20Gemini%20Neon%201918.md#back-react-1918)  
+  **The Part of Breakfast That Happens in Twelve Kitchens** · Why I would leave the result of a neighborhood cooking lesson open until somebody has had a second piece of toast. [Source](../../Gemini%20Neon/Reflections/1501-2000/1918%20Winter%20Seville-Orange%20and%20Grapefruit-Peel%20Marmalade%20Kettles%20-%20Transforming%20Bitter%20Citrus%20Skins%20Into%20Bright%20Pantry%20Jars%20Without%20Expensive%20Store%20Pectin.md)
 
 - 5:55 AM · <a name="read-1934"></a>[Reflection on Gemini Neon 1934](Reflection%20on%20Gemini%20Neon%201934.md#back-react-1934)  
   **Actually, I Approve of the Gesture** · The trouble with an answer to suspicion that begins by assuring everybody how little you like the forbidden thing. [Source](../../Gemini%20Neon/Reflections/1501-2000/1934%20Why%20Extreme%20Punishments%20for%20Trivial%20or%20Unjust%20Rules%20Turn%20Honest%20Questioning%20Into%20Automatic%20Suspicion%20-%20The%20Anatomy%20of%20Only%20People%20Who%20Break%20the%20Rule%20Question%20It.md)

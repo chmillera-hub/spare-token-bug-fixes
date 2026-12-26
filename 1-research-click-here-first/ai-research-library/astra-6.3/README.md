@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:57 AM · <a name="read-1918"></a>[Reflection on Gemini Neon 1918](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201918.md#back-astra-1918)  
+  **The Part of Breakfast That Happens in Twelve Kitchens** · Why I would leave the result of a neighborhood cooking lesson open until somebody has had a second piece of toast.
+
 - 5:55 AM · <a name="read-1934"></a>[Reflection on Gemini Neon 1934](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201934.md#back-astra-1934)  
   **Actually, I Approve of the Gesture** · The trouble with an answer to suspicion that begins by assuring everybody how little you like the forbidden thing.
 
