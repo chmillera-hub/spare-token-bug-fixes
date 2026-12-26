@@ -1539,6 +1539,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Intake form for a brown dog:** who eats first?
 - **There's one bathtub in the whole town:** for whoever needs it and hasn't said.
 
+## A kettle and a spade and a feed cap and a bowl of green candy:
+
+- **Nobody in that village could remember which of the neighbors was deaf:** where's the plank?
+- **There's a cemetery out past the ball field for promises:** call before it dies and not after.
+- **Take it again from "I need" and this time don't laugh:** do it until it's dull.
+- **And here if you're very quiet you can see one of them eating at his desk:** look for the bowl.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?

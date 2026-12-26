@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Nobody in that village could remember which of the neighbors was deaf](nobody-in-that-village-could-remember-which-of-the-neighbors-was-deaf.md): On one island nearly everybody signed whether they could hear or not. The page is about a man who went deaf on the way down the plank of a boat and about where a handicap is kept
+- [There's a cemetery out past the ball field for promises](theres-a-cemetery-out-past-the-ball-field-for-promises.md): All of the stones are small and one says I will call you Sunday. The page copies down some of them and then the caretaker gets out a spade
+- [Take it again from "I need" and this time don't laugh](take-it-again-from-i-need-and-this-time-dont-laugh.md): A plan with a card table and a cardboard sign. It is a Wednesday rehearsal for people who have got to ask for something and can not get it out of their mouths
+- [And here if you're very quiet you can see one of them eating at his desk](and-here-if-youre-very-quiet-you-can-see-one-of-them-eating-at-his-desk.md): A nature film about a man named Phil on the fourth floor of an insurance company. There is a glass bowl at the edge of his territory
 - [For eleven minutes the whole fair was his mother](for-eleven-minutes-the-whole-fair-was-his-mother.md): A boy of four goes missing at dusk and four thousand strangers turn into one animal with eight thousand eyes. The page goes through it a minute at a time and then it looks at who was on the bench
 - [A few words over a house at 418 Dunmore](a-few-words-over-a-house-at-418-dunmore.md): Thirty people are standing on the sidewalk in their good shoes at seven in the morning and there is a machine in the yard. A eulogy for a house and then something about a red pencil
 - [Intake form for a brown dog](intake-form-for-a-brown-dog.md): A plan in the shape of a form. A man has got to the head of the line and they tell him that he can stay and she can not. It takes twelve crates and a drain
