@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:16 PM · <a name="read-1720"></a>[Reflection on Gemini Neon 1720](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201720.md#back-astra-1720)  
+  **How Do You Get a Game Around Here?** · Twenty public chessboards can become a private club without anybody locking a door.
+
 - 9:15 PM · <a name="read-1707"></a>[Reflection on Gemini Neon 1707](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201707.md#back-astra-1707)  
   **Can You Quit and Still Be on the Team Bus?** · The child who wants to give up a sport may have good reason to worry about what will become of the adults' friendships.
 
