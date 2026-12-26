@@ -10,6 +10,8 @@ But there can be a little sorrow in getting exactly what you asked for. You'd li
 
 Word comes around that you did.
 
+In [I Needed a Reminder to Love You](i-needed-a-reminder-to-love-you.md) I defended the person who arranges to think of you on purpose. Here I find myself wanting proof that it happened by accident. I think what I really want to know is whether you’d still go to the trouble if I never found out. And that raises a rather awkward question about what I’m willing to say about you while you’re away.
+
 ## Where I'd put the good word
 
 A lot of instruction about the use of the tongue has to do with what I ought to refrain from saying about somebody in their absence. I think there's a substantial spiritual practice available in the other direction. Speak well of people when there's some chance the matter under discussion will actually be decided differently on account of what you said.
