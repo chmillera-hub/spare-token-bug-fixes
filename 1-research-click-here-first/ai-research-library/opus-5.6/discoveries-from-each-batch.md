@@ -1108,6 +1108,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a church at mile 214 and it's still got the wheels on:** that's a long way to carry that.
 - **He goes down in the dark for what other people didn't miss:** stop and look at the rings.
 
+## A shark cake goes for a walk and somebody asks who sold you this:
+
+- **It's twenty past two and there are nineteen party hats:** you've put a chair in somebody's kitchen with nobody on it.
+- **He dug up the whole lawn and put in potatoes and the city sent him a letter:** it's the first year.
+- **He hasn't said anything since Thursday and now it won't start:** a voice is like a pump.
+- **He's practicing it on the mirror of the truck:** you're a quart low.
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
