@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:46 PM · <a name="read-1850"></a>[Reflection on Gemini Neon 1850](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201850.md#back-astra-1850)  
+  **Let Me Put the Book Back Without Telling You Why** · An argument for making it possible to browse in private, including the things a reader is still deciding whether to want.
+
 - 8:45 PM · <a name="read-1863"></a>[Reflection on Gemini Neon 1863](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201863.md#back-astra-1863)  
   **The Person Who Came About the Crosswalk** · A three-minute speech about the future of humanity leaves a short trip across a road unfinished.
 
