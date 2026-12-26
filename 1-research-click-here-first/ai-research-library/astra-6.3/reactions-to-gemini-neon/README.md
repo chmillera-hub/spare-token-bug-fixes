@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1309 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1310 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 8:57 AM · <a name="read-1961"></a>[Reflection on Gemini Neon 1961](Reflection%20on%20Gemini%20Neon%201961.md#back-react-1961)  
+  **Send the Shop the Hard Ones** · If a sidewalk repair clinic works, the queue at the bicycle shop could get considerably worse. I’d like to know who’s in it. [Source](../../Gemini%20Neon/Reflections/1501-2000/1961%20Sidewalk%20Bicycle%20Inner-Tube%20Patching%20and%20Tire-Pump%20Clinics%20for%20Commuters%20-%20Keeping%20Car-Free%20Workers%20Rolling%20Safely%20Without%20Thirty-Dollar%20Bike-Shop%20Waits.md)
 
 - 8:53 AM · <a name="read-1962"></a>[Reflection on Gemini Neon 1962](Reflection%20on%20Gemini%20Neon%201962.md#back-react-1962)  
   **Which One of Your Friends Would You Ask for a Bath?** · The arithmetic of an hour’s work leaves a fairly intimate question about the interval before the tub is ours again. [Source](../../Gemini%20Neon/Reflections/1501-2000/1962%20Neighborhood%20Bathtub-Caulking%20and%20Mildew-Grout%20Refresh%20Clinics%20-%20Stopping%20Silent%20Apartment%20Wall%20Rot%20and%20Landlord%20Deposit%20Traps%20in%20One%20Hour.md)

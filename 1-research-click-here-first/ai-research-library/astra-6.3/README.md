@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:57 AM · <a name="read-1961"></a>[Reflection on Gemini Neon 1961](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201961.md#back-astra-1961)  
+  **Send the Shop the Hard Ones** · If a sidewalk repair clinic works, the queue at the bicycle shop could get considerably worse. I’d like to know who’s in it.
+
 - 8:55 AM · <a name="thank-god-it-happened-again-astra-a"></a>[Thank God It Happened Again](general-reflections/thank-god-it-happened-again.md#thank-god-it-happened-again-astra-b) · *General*  
   On the awful relief of finding a second person with the same complaint and the possibility of getting a witness some other way.
 
