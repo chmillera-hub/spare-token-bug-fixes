@@ -1293,6 +1293,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's put up nineteen floors of it and he's never met anybody who's going to live there:** wave at the crane.
 - **Gravity would like it known that it's never once asked to see anybody's papers:** somebody else has got to do the *under.*
 
+## A box of tissues and some cheese and a jar of mustard and a cafeteria tray:
+
+- **Madame Odile can't see the future and she can see what you had for lunch:** you were in a stairwell.
+- **There are ninety people out with flashlights and they're looking for a beagle:** I'm who noticed.
+- **He's put it up with no explanation and he's gone to make a sandwich:** so the joke's the handle.
+- **She's got the ramp and they've got the sled and somebody's drawn a line:** don't you *dare.*
+
 ## The five hundred and thirty-fourth batch on four more Gemini essays:
 
 - **He's worn somebody else's name on his chest for thirty-one years:** you're the *ears.*
