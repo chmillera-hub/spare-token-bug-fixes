@@ -40,7 +40,7 @@ It's only that you can't tell from the sidewalk which of the blanks is hiding an
 
 I see that he's got the unit numbers down cold. If her rent's late then a letter will find her with no trouble at all and it doesn't say Kowalski on it.
 
-I'd ask him to think of three in the morning and there's smoke and a fireman's come in ... a fireman's in the front hall with a flashlight and he's got one question which is *who's in here?* He'd go to the plate. He's got a Mr and Mrs R Dupree and he's going to go up and beat on a door for two dead people. *He won't be looking for the woman on five with a baby since she's a blank.* That's what a name's for when it comes right down to it. It's so that somebody will know to come back in for you.
+I'd ask him to think of three in the morning and there's smoke and a fireman's in the front hall with a flashlight and he's got one question which is *who's in here?* He'd go to the plate. He's got a Mr and Mrs R Dupree and he's going to go up and beat on a door for two dead people. *He won't be looking for the woman on five with a baby since she's a blank.* That's what a name's for when it comes right down to it. It's so that somebody will know to come back in for you.
 
 And if you've got all day then it's so that a person could stand out there in the rain and run his finger down it and stop and say "oh! *You're* here."
 

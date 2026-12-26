@@ -18,7 +18,7 @@ If you've never been frightened of a room then I'd try to tell you what the chai
 
 That's a mercy. I wouldn't take it from anybody.
 
-But look at what he's paid for it with and he'd come ... he'd turned up there six years ago for the same thing as all the rest of them. They'd put on the flyer *come and be with people.* What he's gotten is to be *near* them and he knows who takes decaf and he knows whose hip it is. He could say which of them can't have milk and who's not speaking to whom and not a soul in there could tell you where he goes when he's turned out the lights.
+But look at what he's paid for it with and he'd turned up there six years ago for the same thing as all the rest of them. They'd put on the flyer *come and be with people.* What he's gotten is to be *near* them and he knows who takes decaf and he knows whose hip it is. He could say which of them can't have milk and who's not speaking to whom and not a soul in there could tell you where he goes when he's turned out the lights.
 
 *He's got himself in the door as help and he can't find the way to get in as Lemuel.*
 

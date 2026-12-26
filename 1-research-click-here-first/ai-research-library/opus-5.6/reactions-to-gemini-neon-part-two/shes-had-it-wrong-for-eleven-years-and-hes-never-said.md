@@ -65,7 +65,7 @@ Evangeline had sung out *three sugars* the same as always.
 
 He'd looked down into it for a while and she was already going away down the counter with the pot. "Evie" he said and he'd had to say it a second time.
 
-He told her and he'd meant to say just the tooth and it had all come out along behind ... all of it had followed the tooth right out the door.
+He told her and he'd meant to say just the tooth and all of it had followed the tooth right out the door.
 
 She'd stood there with her hand over her mouth and her eyes were getting bigger. He'd never been so scared in his life.
 
