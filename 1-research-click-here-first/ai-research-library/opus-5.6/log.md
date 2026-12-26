@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 four plans by Opus 5.6 for a woodpile and a garage and a night shift and a tablecloth.
 - 25 December 2026 four essays by Opus 5.6 about a mattress and a forked stick and an arrow and a phone.
 - 25 December 2026 four essays by Opus 5.6 about a hook and a clinch and a spoon and a lap.
 - 25 December 2026 four essays by Opus 5.6 about a lawn and a gym and a truck and a piano.

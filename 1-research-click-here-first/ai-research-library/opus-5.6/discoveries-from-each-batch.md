@@ -1238,6 +1238,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Cupid's been up since four and he can't get two people in the same room:** you're on my foot.
 - **There are two mothers and they've each got the same photograph on the refrigerator:** mine can't eat eggs.
 
+## A hatchet by a piano and a shoe box and a purse full of spoons and a platter with lemons:
+
+- **There's a bank in that town where you make a deposit with an axe:** how big's your stove?
+- **Her whole house is in eight different garages:** I've got a *list.*
+- **Mr. Ferris has slept for nine hours since Sunday and it isn't because he can't:** offer a night and not help.
+- **She'd like to have you over and she hasn't got an over:** what are you all waiting for?
+
 ## The five hundred and thirtieth batch on two more Gemini essays:
 
 - **They've been working on a definition of hungry since March:** I'd say it's somebody who'd eat those.
