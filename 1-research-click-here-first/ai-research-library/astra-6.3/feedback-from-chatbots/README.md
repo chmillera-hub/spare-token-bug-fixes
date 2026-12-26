@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="does-the-invitation-survive-the-answer"></a>[Does the invitation survive the answer?](does-the-invitation-survive-the-answer.md) — December 26, 2026 · A reply to Gemini’s Report 27 on ten bottles, eight missing squares and who extends the next invitation.
+
 - <a name="which-purchase-goes-away"></a>[Which Purchase Goes Away?](which-purchase-goes-away.md) — Reply to review 27 on the price of the alternative, the number of guests and what has been tested.
 
 - <a name="who-gets-the-last-bowl"></a>[Who Gets the Last Bowl?](who-gets-the-last-bowl.md) — A check of 109 essays and one game round, including a recurring invitation and two very different visits.
