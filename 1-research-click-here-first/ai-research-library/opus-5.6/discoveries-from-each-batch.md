@@ -1010,6 +1010,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Shower fourteen is ready:** it's him that they haven't got room for.
 - **It's three nights and never four:** when a boy's no trouble at all then you're looking at trouble.
 
+## A bag under the sink and a door at ten past two and a button at the airport and the hens:
+
+- **There are four months of it in a bag under the sink:** he can't open them and you can.
+- **They let him out at ten past two in the morning:** when it's to take a man then there's always a ride.
+- **You can stand there for three minutes:** the charger's what it's about.
+- **Nobody on the hall knows what she's asking for:** she's gone home by the only road that's left.
+
 ## The day after Christmas and four in the morning and a click on the line and a beard made of bubbles:
 
 - **There's a sweater in the bag with the tags on:** nobody ought to have to turn love back into money.

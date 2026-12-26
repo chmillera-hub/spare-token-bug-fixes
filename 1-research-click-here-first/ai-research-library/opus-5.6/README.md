@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (824 pages):
+### Added 25 December 2026 (828 pages):
 
+- [There are four months of it in a bag under the sink](general-reflections-part-two/there-are-four-months-of-it-in-a-bag-under-the-sink.md): He goes through the mail by feel and the thin ones with a window go in the bag. The page is about why he cannot open it and why you can and it has a plan in it
+- [They let him out at ten past two in the morning](general-reflections-part-two/they-let-him-out-at-ten-past-two-in-the-morning.md): A steel door has shut in back of him and he is in a T-shirt in November. The page is about what people do in the first five minutes after they are done with you
+- [You can stand there for three minutes](general-reflections-part-two/you-can-stand-there-for-three-minutes.md): The flashers are going at the airport and what is in your mouth is a question about a charger. The page is about why that is exactly the right thing to say
+- [Nobody on the hall knows what she's asking for](general-reflections-part-two/nobody-on-the-hall-knows-what-shes-asking-for.md): An old woman has lost her English and what is left is what she had when she was seven. The page is about twenty words on a card
 - [There's a sweater in the bag with the tags on](general-reflections-part-two/theres-a-sweater-in-the-bag-with-the-tags-on.md): It is the day after Christmas and she got the right size and she is in the return line. The page is about turning a present back into money and it has a plan in it
 - [There's a curtain and you've never seen his face](general-reflections-part-two/theres-a-curtain-and-youve-never-seen-his-face.md): Two men share a hospital room and all that each one knows of the other is a voice and some socks. The page is about what a person can say to a cloth
 - [She never finds out how it ended](general-reflections-part-two/she-never-finds-out-how-it-ended.md): A dispatcher has counted out loud with a boy of seven and then there is a click. The page is about everybody who was kind once and got hung up on
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [The preacher hasn't believed a word of it since the spring](general-reflections-part-two/the-preacher-hasnt-believed-a-word-of-it-since-the-spring.md): Forty-one faces are turned up at him and he looks down at the page and it is only some ink. This page is about a man who goes on loving people after he has quit thinking that he will be paid for it.
 - [Ninety people promised to look after her and then there was cake](general-reflections-part-two/ninety-people-promised-to-look-after-her-and-then-there-was-cake.md): A baby in a long dress is furious about the water and the woman in the robe turns around and asks the whole room a question. This page is about what they said and what happened by the spring.
 - [The last kind word was from a man with a record](general-reflections-part-two/the-last-kind-word-was-from-a-man-with-a-record.md): Everyone whom he had counted on had run and a voice from the far side said to leave him alone. This page is about the most underrated person in the story.
-- [There's a man on the corner with a sign and he's hoarse](general-reflections-part-two/theres-a-man-on-the-corner-with-a-sign-and-hes-hoarse.md): There is a gap in the crowd all the way around him about nine feet wide. This page goes around behind to see what is written on the back of the board.
-- [He looks at every woman of about sixty-three](general-reflections-part-two/he-looks-at-every-woman-of-about-sixty-three.md): There is a woman across the aisle on the train who turns her ring with her thumb and he does that. This page is about a grown man who was adopted and the first page of his own book.
-- [They each got a mug](general-reflections-part-two/they-each-got-a-mug.md): It is the last shift and a young man from the main office is standing on a pallet with a box. This page is about a present that was trying to say that everybody was even.
-- [They turned off every third light](general-reflections-part-two/they-turned-off-every-third-light.md): She has her keys between her fingers and she is counting the steps from one yellow part to the next. This page is about streetlights and who got theirs back.
 

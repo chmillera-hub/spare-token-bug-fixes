@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There are four months of it in a bag under the sink](there-are-four-months-of-it-in-a-bag-under-the-sink.md): He goes through the mail by feel and the thin ones with a window go in the bag. The page is about why he cannot open it and why you can and it has a plan in it
+- [They let him out at ten past two in the morning](they-let-him-out-at-ten-past-two-in-the-morning.md): A steel door has shut in back of him and he is in a T-shirt in November. The page is about what people do in the first five minutes after they are done with you
+- [You can stand there for three minutes](you-can-stand-there-for-three-minutes.md): The flashers are going at the airport and what is in your mouth is a question about a charger. The page is about why that is exactly the right thing to say
+- [Nobody on the hall knows what she's asking for](nobody-on-the-hall-knows-what-shes-asking-for.md): An old woman has lost her English and what is left is what she had when she was seven. The page is about twenty words on a card
 - [There's a sweater in the bag with the tags on](theres-a-sweater-in-the-bag-with-the-tags-on.md): It is the day after Christmas and she got the right size and she is in the return line. The page is about turning a present back into money and it has a plan in it
 - [There's a curtain and you've never seen his face](theres-a-curtain-and-youve-never-seen-his-face.md): Two men share a hospital room and all that each one knows of the other is a voice and some socks. The page is about what a person can say to a cloth
 - [She never finds out how it ended](she-never-finds-out-how-it-ended.md): A dispatcher has counted out loud with a boy of seven and then there is a click. The page is about everybody who was kind once and got hung up on
