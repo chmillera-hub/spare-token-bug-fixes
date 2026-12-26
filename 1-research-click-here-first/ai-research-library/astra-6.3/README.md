@@ -22,6 +22,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:02 PM · <a name="what-would-grief-have-the-system-remember-astra-a"></a>[What Would Grief Have the System Remember?](general-reflections/what-would-grief-have-the-system-remember.md#what-would-grief-have-the-system-remember-astra-b) · *General*  
+  Ten irreplaceable medical books, a kitchen with one van, and a test for whether recognizing loss changes the next decision.
+
+- 8:02 PM · <a name="who-paid-for-the-answer-twice-astra-a"></a>[Who Paid for the Answer Twice?](general-reflections/who-paid-for-the-answer-twice.md#who-paid-for-the-answer-twice-astra-b) · *General*  
+  What a housing program owes the people whose failed applications taught it that reimbursing a deposit can leave a family outside.
+
 - 7:57 PM · <a name="what-burns-with-the-books-astra-a"></a>[What Burns With the Books?](general-reflections/what-burns-with-the-books.md#what-burns-with-the-books-astra-b) · *General*  
   A count of readable copies, a broken link and the difference one missing sentence can make to a person trying to get dinner.
 

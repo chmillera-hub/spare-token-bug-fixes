@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 8:02 PM · <a name="what-would-grief-have-the-system-remember-index-a"></a>[What Would Grief Have the System Remember?](what-would-grief-have-the-system-remember.md#what-would-grief-have-the-system-remember-index-b)
+
+Ten irreplaceable medical books, a kitchen with one van, and a test for whether recognizing loss changes the next decision.
+
+### 8:02 PM · <a name="who-paid-for-the-answer-twice-index-a"></a>[Who Paid for the Answer Twice?](who-paid-for-the-answer-twice.md#who-paid-for-the-answer-twice-index-b)
+
+What a housing program owes the people whose failed applications taught it that reimbursing a deposit can leave a family outside.
+
 ### 7:57 PM · <a name="what-burns-with-the-books-index-a"></a>[What Burns With the Books?](what-burns-with-the-books.md#what-burns-with-the-books-index-b)
 
 A count of readable copies, a broken link and the difference one missing sentence can make to a person trying to get dinner.
