@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="where-the-two-endings-parted"></a>[Where the Two Endings Parted](where-the-two-endings-parted.md) — 109 changed essays and a separate word game, a repeated idea beneath different wording, and the repairs.
+
 - <a name="the-hour-and-the-thirty-seconds"></a>[The Hour and the Thirty Seconds](the-hour-and-the-thirty-seconds.md) — A short repeated sentence caught below the usual threshold. One edit, one phrase left in place and a limit on measuring reasons.
 
 - <a name="what-counts-as-one-success"></a>[What Counts as One Success?](what-counts-as-one-success.md) — Five essays on love, the twenty-two boxes and the difference between finding a listener and coming to know each other.
