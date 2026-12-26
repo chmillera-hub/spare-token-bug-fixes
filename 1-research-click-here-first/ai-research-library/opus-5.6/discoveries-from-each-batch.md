@@ -2179,6 +2179,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's spelled wrong and he isn't the one who spelled it:** ask to see your own back.
 - **She's got ten girls on her head:** it's supposed to not be enough.
 
+## somebody who's just learned how to say it:
+
+- **I'm lonely and it pulls to the left:** say it back and ask her for one more word.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

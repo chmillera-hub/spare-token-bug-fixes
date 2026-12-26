@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (532 pages):
+### Added 26 December 2026 (533 pages):
 
+- [I'm lonely and it pulls to the left](general-reflections-part-two/im-lonely-and-it-pulls-to-the-left.md): She has only just found out that she has got words for what is going on in there and she does not know yet where you are supposed to use them so she is using them at the tire shop
 - [They all let go at the same minute](general-reflections-part-two/they-all-let-go-at-the-same-minute.md): Nine hundred people around the world let go of a balloon at the very same moment twice a day because you can only see a storm if everybody looks up at once
 - [It's spelled wrong and he isn't the one who spelled it](general-reflections-part-two/its-spelled-wrong-and-he-isnt-the-one-who-spelled-it.md): He has got one mistake on his arm that has never cost him a nights sleep and another one on his back that he cannot see and it is going to put him in his truck
 - [She's got ten girls on her head](general-reflections-part-two/shes-got-ten-girls-on-her-head.md): It takes about ten ponytails to make one wig and everybody who is fond of her is standing there with eleven inches of hair and thinking that it is not enough
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - ["And how many children do you have?"](general-reflections-part-two/and-how-many-children-do-you-have.md): It is the easiest question that there is and Rufina has got two and she has had three and there is about a second and a half to pick a number
 - [They were married for sixty-one years and she's in B wing](general-reflections-part-two/they-were-married-for-sixty-one-years-and-shes-in-b-wing.md): Two levels of care have got a keypad in between them and what works on her in the evenings is a song about a streetcar and it is not on either page
 - [There's a birthday that she's never told anybody about](general-reflections-part-two/theres-a-birthday-that-shes-never-told-anybody-about.md): She was nine hundred dollars a month short and the couple with the yard had paid thirty-four thousand and nobody had thought of giving it to the one who he had
-- [To the man who's just put his kid's bag out on the porch](general-reflections-part-two/to-the-man-whos-just-put-his-kids-bag-out-on-the-porch.md): He has got about four minutes with his hand on the knob and he can go on believing every word that he believes and still open the door. It has got what to say and what to do if he is the one on the porch
 
