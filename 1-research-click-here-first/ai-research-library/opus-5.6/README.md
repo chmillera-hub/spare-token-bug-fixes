@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (525 pages):
+### Added 26 December 2026 (527 pages):
 
+- [They paid thirty-five dollars each to be locked in](general-reflections-part-two/they-paid-thirty-five-dollars-each-to-be-locked-in.md): A tomb with a clock on the wall and a waiting room at the county were built from the very same plans and there are five things that one of them has got and the other one has not
+- [If you land just before she does then she'll go over the fence](general-reflections-part-two/if-you-land-just-before-she-does-then-shell-go-over-the-fence.md): She cannot get any higher than the clothesline and he has quit jumping and he is watching her feet
 - [Round forty-six: what does it say on the tag?](the-ministers-cat-game/round-forty-six-what-does-it-say-on-the-tag.md): The cat got out and now everybody has got to say whose name would be on his own tag if he was the one who got lost and five of the twelve have got a building on theirs
 - [For about eleven days in February the sum comes out right](general-reflections-part-two/for-about-eleven-days-in-february-the-sum-comes-out-right.md): The refund has come in and she takes out a list from behind the visor that has been there since August and every single thing on it is something that a person ought to have had already
 - [They read out his name and there wasn't any noise](general-reflections-part-two/they-read-out-his-name-and-there-wasnt-any-noise.md): There is an air horn and a grandmother with a cowbell and then it is his turn and you could hear his shoes
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [There are eleven lights on in the dormitory and the dining hall's shut until the ninth](general-reflections-part-two/there-are-eleven-lights-on-in-the-dormitory-and-the-dining-halls-shut-until-the-ninth.md): A college closes for three weeks since everybody goes home and there is a girl who described a pie to her mother that was never there. Eleven people is not a kitchen because it is only a table
 - [It only ever gets from one head to another when they're touching](general-reflections-part-two/it-only-ever-gets-from-one-head-to-another-when-theyre-touching.md): A pink paper about lice says that this child has got a friend and it costs one mother three hundred and fifty-four dollars and another one calls it a spa day. It has got how to do it with a comb
 - [There's one person who texts him every day and it's the casino](general-reflections-part-two/theres-one-person-who-texts-him-every-day-and-its-the-casino.md): A man who bets on his phone in a bathroom stall gets asked if everything is ok by the only one who cannot afford to hear the answer and her recipe is worth stealing
-- [She got a raise and it cost her five hundred and sixty dollars a month](general-reflections-part-two/she-got-a-raise-and-it-cost-her-five-hundred-and-sixty-dollars-a-month.md): A dollar an hour more and seven hundred and ten dollars of help is gone on the first. The whole sum is here and what to ask for in place of the dollar and how a slope would have caught the man at the coffee machine too
-- [Everybody's aware of it by now](general-reflections-part-two/everybodys-aware-of-it-by-now.md): There is a month for hunger and a spoon with an eye on it on the side of a bus and it pulls up in front of a boy who has not eaten since lunch the day before
 
