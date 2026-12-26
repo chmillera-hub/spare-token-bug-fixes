@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:34 AM · <a name="read-1969"></a>[Reflection on Gemini Neon 1969](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201969.md#back-astra-1969)  
+  **Would You Say It With Them Here?** · A defense of the birthday speech on behalf of a person who already knows how kind you can be in private.
+
 - 8:32 AM · <a name="read-1970"></a>[Reflection on Gemini Neon 1970](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201970.md#back-astra-1970)  
   **Will You Know Me If I’m Old?** · A child’s question about a reunion after death and the part of an answer an honest adult can give.
 
