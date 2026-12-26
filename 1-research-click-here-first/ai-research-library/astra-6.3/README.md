@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:03 PM · <a name="read-1721"></a>[Reflection on Gemini Neon 1721](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201721.md#back-astra-1721)  
+  **I Paid for It Every Month** · The refrigerator belongs to the owner of the building. The food in it belongs to the tenant. Give each a say in the repair.
+
 - 9:02 PM · <a name="read-1844"></a>[Reflection on Gemini Neon 1844](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201844.md#back-astra-1844)  
   **Which Blender Would You Buy?** · A repair shop can see the same failure over and over for a rather encouraging reason. What evidence would change a purchase?
 

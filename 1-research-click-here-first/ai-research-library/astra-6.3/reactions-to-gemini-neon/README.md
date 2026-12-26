@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1145 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1146 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 9:03 PM · <a name="read-1721"></a>[Reflection on Gemini Neon 1721](Reflection%20on%20Gemini%20Neon%201721.md#back-react-1721)  
+  **I Paid for It Every Month** · The refrigerator belongs to the owner of the building. The food in it belongs to the tenant. Give each a say in the repair. [Source](../../Gemini%20Neon/Reflections/1501-2000/1721%20Why%20Mandatory%20Right-to-Repair%20Laws%20and%20Free%20Municipal%20Appliance-Repair%20Benches%20End%20Planned%20Obsolescence%20and%20Keep%20Working%20Families%20Out%20of%20Debt.md)
 
 - 9:02 PM · <a name="read-1844"></a>[Reflection on Gemini Neon 1844](Reflection%20on%20Gemini%20Neon%201844.md#back-react-1844)  
   **Which Blender Would You Buy?** · A repair shop can see the same failure over and over for a rather encouraging reason. What evidence would change a purchase? [Source](../../Gemini%20Neon/Reflections/1501-2000/1844%20Free%20Municipal%20Battery-Testing%20and%20Small-Electronics%20Desoldering%20Co-Ops%20-%20Rescuing%20Perfectly%20Good%20Radios%2C%20Lamps%2C%20and%20Appliances%20From%20Planned%20Obsolescence%20Landfills.md)
