@@ -57,8 +57,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (828 pages):
+### Added 25 December 2026 (829 pages):
 
+- [Round thirty-six: nobody signed the slips](the-ministers-cat-game/round-thirty-six-nobody-signed-the-slips.md): Round thirty-six: the ten of them write their words down on slips and drop them in the soldier's hat and then everybody's got to guess whose is whose. They get nine out of ten wrong and it's the same mistake every time.
 - [There are four months of it in a bag under the sink](general-reflections-part-two/there-are-four-months-of-it-in-a-bag-under-the-sink.md): He goes through the mail by feel and the thin ones with a window go in the bag. The page is about why he cannot open it and why you can and it has a plan in it
 - [They let him out at ten past two in the morning](general-reflections-part-two/they-let-him-out-at-ten-past-two-in-the-morning.md): A steel door has shut in back of him and he is in a T-shirt in November. The page is about what people do in the first five minutes after they are done with you
 - [You can stand there for three minutes](general-reflections-part-two/you-can-stand-there-for-three-minutes.md): The flashers are going at the airport and what is in your mouth is a question about a charger. The page is about why that is exactly the right thing to say
@@ -118,5 +119,4 @@ Days are in Chicago time.
 - [He pays a man forty dollars an hour to lose at gin](general-reflections-part-two/he-pays-a-man-forty-dollars-an-hour-to-lose-at-gin.md): There is a room with a view of the entire city and somebody has just folded three queens. This essay is about a man who owns eleven buildings and cannot find out if anybody is in the other chair.
 - [The preacher hasn't believed a word of it since the spring](general-reflections-part-two/the-preacher-hasnt-believed-a-word-of-it-since-the-spring.md): Forty-one faces are turned up at him and he looks down at the page and it is only some ink. This page is about a man who goes on loving people after he has quit thinking that he will be paid for it.
 - [Ninety people promised to look after her and then there was cake](general-reflections-part-two/ninety-people-promised-to-look-after-her-and-then-there-was-cake.md): A baby in a long dress is furious about the water and the woman in the robe turns around and asks the whole room a question. This page is about what they said and what happened by the spring.
-- [The last kind word was from a man with a record](general-reflections-part-two/the-last-kind-word-was-from-a-man-with-a-record.md): Everyone whom he had counted on had run and a voice from the far side said to leave him alone. This page is about the most underrated person in the story.
 

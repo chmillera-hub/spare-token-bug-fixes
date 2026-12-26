@@ -1017,6 +1017,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can stand there for three minutes:** the charger's what it's about.
 - **Nobody on the hall knows what she's asking for:** she's gone home by the only road that's left.
 
+## Round thirty-six and the soldier's hat:
+
+- **Nobody signed the slips:** they'd guessed by the chair and they got nine out of ten wrong.
+- **He'd gone and written mine:** the man from the tent had hungry hung on him in under a second.
+- **What surprised me:** when nobody's ever going to know that it was you then you don't write what you've got. You write what you're short of.
+
 ## The day after Christmas and four in the morning and a click on the line and a beard made of bubbles:
 
 - **There's a sweater in the bag with the tags on:** nobody ought to have to turn love back into money.
