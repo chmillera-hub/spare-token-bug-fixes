@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He was the richest man on the coast because he hadn't got anything left](he-was-the-richest-man-on-the-coast-because-he-hadnt-got-anything-left.md): He has been giving things away for six days and somebody has told the police. The page is about what people get sung about
+- [Everybody at that table gets a little richer when you die](everybody-at-that-table-gets-a-little-richer-when-you-die.md): Nine old men have put their money in a pot and it pays whoever is left and Armand has got a cough. The page is a plan for turning the pot around
+- [Two knocks and then a scratch and it meant goodnight](two-knocks-and-then-a-scratch-and-it-meant-goodnight.md): He has never seen the man on the other side of the wall and he has got one knuckle against the cement. The page is about what they said and what it cost them
+- [You've got to holler to find out where the walls are](youve-got-to-holler-to-find-out-where-the-walls-are.md): A boy with no eyes is riding a bike and he is clicking his tongue. The page is about people who go quiet in the dark
 - [The town wasn't there until somebody drove out to see it](the-town-wasnt-there-until-somebody-drove-out-to-see-it.md): Two men put a dot on a map where there was nothing and somebody built a store there. The page is about signs that can be caught out and what else could be built like that
 - [For ten cents she'd dance with you until the bell rang](for-ten-cents-shed-dance-with-you-until-the-bell-rang.md): He has been cutting asparagus on his knees since four and he has got eleven tickets in his hand. The page is about who put the rope up
 - [When nobody could see his own feet it was the blind who took people home](when-nobody-could-see-his-own-feet-it-was-the-blind-who-took-people-home.md): A clerk is holding on to a railing in the yellow fog and he cannot let go. The page is about who knows the way in the dark and what happens to them on the Tuesday

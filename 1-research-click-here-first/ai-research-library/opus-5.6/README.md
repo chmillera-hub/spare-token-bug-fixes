@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (295 pages):
+### Added 26 December 2026 (299 pages):
 
+- [He was the richest man on the coast because he hadn't got anything left](general-reflections-part-two/he-was-the-richest-man-on-the-coast-because-he-hadnt-got-anything-left.md): He has been giving things away for six days and somebody has told the police. The page is about what people get sung about
+- [Everybody at that table gets a little richer when you die](general-reflections-part-two/everybody-at-that-table-gets-a-little-richer-when-you-die.md): Nine old men have put their money in a pot and it pays whoever is left and Armand has got a cough. The page is a plan for turning the pot around
+- [Two knocks and then a scratch and it meant goodnight](general-reflections-part-two/two-knocks-and-then-a-scratch-and-it-meant-goodnight.md): He has never seen the man on the other side of the wall and he has got one knuckle against the cement. The page is about what they said and what it cost them
+- [You've got to holler to find out where the walls are](general-reflections-part-two/youve-got-to-holler-to-find-out-where-the-walls-are.md): A boy with no eyes is riding a bike and he is clicking his tongue. The page is about people who go quiet in the dark
 - [Round forty-three: it gets whispered around to the king](the-ministers-cat-game/round-forty-three-it-gets-whispered-around-to-the-king.md): Round forty-three: only one of them gets to pick a word and it's got to be whispered from ear to ear all the way around the table to the king. He says out loud whatever's gotten to him.
 - [He put on his tie and drove to the library](reactions-to-gemini-neon-part-two/he-put-on-his-tie-and-drove-to-the-library.md): a commentary that answers Gemini Neon 1952 on sitting next to a friend who has just been laid off. They let him go on Monday and it is Wednesday and she has put a note in his lunch. The page is about the ones who have not told anybody
 - [They'd said they were sorry on page forty-five of a bill about guns](reactions-to-gemini-neon-part-two/theyd-said-they-were-sorry-on-page-forty-five-of-a-bill-about-guns.md): a commentary that answers Gemini Neon 1953 on saying you are sorry without an if. A woman is scraping her windshield and the country has just apologized to her and nobody has phoned. The page is about where you put an apology and whether there is a lock on it
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [He told nineteen grown people that they couldn't lift up their hands and they couldn't](general-reflections-part-two/he-told-nineteen-grown-people-that-they-couldnt-lift-up-their-hands-and-they-couldnt.md): An essay about a hypnotist at a hotel on a Saturday night. The gym teacher has got a vein standing out on his neck and there is nothing on his hand
 - [They read out who'd get paid and the night shift was ninth](general-reflections-part-two/they-read-out-whod-get-paid-and-the-night-shift-was-ninth.md): An essay about a courtroom in Delaware and a pizza box. There is not enough and somebody has got to say who goes first
 - [It used to be nineteen men and a hat](general-reflections-part-two/it-used-to-be-nineteen-men-and-a-hat.md): An essay about what insurance was in 1894 in a back room over a saloon and what has happened to the hat
-- [To afford used to mean that you'd helped something along](general-reflections-part-two/to-afford-used-to-mean-that-youd-helped-something-along.md): An essay that takes one word apart. A mother in front of a bakery window and a man in a blue tie have got the very same sentence in their mouths
-- [They'd found it by Thursday](general-reflections-part-two/theyd-found-it-by-thursday.md): An essay about nine hundred dollars and seven hundred billion. On the Monday it would have to go to a committee
-- [Four hundred cars were in line by midnight and it was for teeth](general-reflections-part-two/four-hundred-cars-were-in-line-by-midnight-and-it-was-for-teeth.md): An essay with a plan from a fairground at five in the morning. In the cattle barn there are eighty dental chairs in rows on the sawdust
-- [He's had eleven people's suppers on his back since five and he hasn't had his](general-reflections-part-two/hes-had-eleven-peoples-suppers-on-his-back-since-five-and-he-hasnt-had-his.md): An essay about a courier on a moped in the rain with a lamb curry. Somebody on the fourteenth floor is watching a dot
 

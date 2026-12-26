@@ -1803,6 +1803,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody'd lied:** each of them passed on what it sounded like to them.
 - **The gravedigger knew:** he didn't think that it was his place.
 
+## A pool table and some fish and a knuckle and a click:
+
+- **He was the richest man on the coast because he hadn't got anything left:** what do people get sung about?
+- **Everybody at that table gets a little richer when you die:** turn the pot around.
+- **Two knocks and then a scratch and it meant goodnight:** who's on the other side of your wall?
+- **You've got to holler to find out where the walls are:** let there be something for it to hit.
+
 ## The five hundred and fifty-fifth batch on four more Gemini essays:
 
 - **He put on his tie and drove to the library:** say your own first.
