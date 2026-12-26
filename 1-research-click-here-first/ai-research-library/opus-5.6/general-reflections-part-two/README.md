@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She came around to the other side of the table](she-came-around-to-the-other-side-of-the-table.md): Hortense has handed out bags at the food shelf every Thursday for six years and her husband has been between things since August and she cannot lift up her foot
+- [There's a tree in both of their yards and it doesn't know](theres-a-tree-in-both-of-their-yards-and-it-doesnt-know.md): He has the leaves and a limb over the room where his boy sleeps and she has the shade and a branch that looks like a man with a trombone
 - [He's turning seven on a cot and there's no open flame allowed](hes-turning-seven-on-a-cot-and-theres-no-open-flame-allowed.md): He said that he was good when she asked him what he wanted. There is a sheet of rules on the wall and nobody had noticed that it outlaws a seventh birthday
 - [They look at his shoes](they-look-at-his-shoes.md): He went back into a fire for a dog and people have not let their eyes land on him for as long as it takes to say good morning. It only takes one second
 - [There's nobody left who calls him Skip](theres-nobody-left-who-calls-him-skip.md): He is ninety-four and he got to be Skip in about 1938 because of how he used to walk and the last one who knew it was Bud

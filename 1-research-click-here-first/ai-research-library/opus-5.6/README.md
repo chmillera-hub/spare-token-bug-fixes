@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (515 pages):
+### Added 26 December 2026 (517 pages):
 
+- [She came around to the other side of the table](general-reflections-part-two/she-came-around-to-the-other-side-of-the-table.md): Hortense has handed out bags at the food shelf every Thursday for six years and her husband has been between things since August and she cannot lift up her foot
+- [There's a tree in both of their yards and it doesn't know](general-reflections-part-two/theres-a-tree-in-both-of-their-yards-and-it-doesnt-know.md): He has the leaves and a limb over the room where his boy sleeps and she has the shade and a branch that looks like a man with a trombone
 - [He's turning seven on a cot and there's no open flame allowed](general-reflections-part-two/hes-turning-seven-on-a-cot-and-theres-no-open-flame-allowed.md): He said that he was good when she asked him what he wanted. There is a sheet of rules on the wall and nobody had noticed that it outlaws a seventh birthday
 - [They look at his shoes](general-reflections-part-two/they-look-at-his-shoes.md): He went back into a fire for a dog and people have not let their eyes land on him for as long as it takes to say good morning. It only takes one second
 - [There's nobody left who calls him Skip](general-reflections-part-two/theres-nobody-left-who-calls-him-skip.md): He is ninety-four and he got to be Skip in about 1938 because of how he used to walk and the last one who knew it was Bud
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [A door that's shut and you can hear every word](general-reflections-part-two/a-door-thats-shut-and-you-can-hear-every-word.md): A woman talks with her brother through a screen door for four years and there is a sandwich on the rail whether he is sober or not and it takes a porch to be able to do that
 - [You can see him just fine and you've agreed not to](general-reflections-part-two/you-can-see-him-just-fine-and-youve-agreed-not-to.md): Eleven hundred people look straight at a man in black who is carrying a chair and none of them saw him and then they go home and keep on doing it
 - [Round forty-five: say the one that you nearly said](the-ministers-cat-game/round-forty-five-say-the-one-that-you-nearly-said.md): Everybody gives a word for the cat and then the one that he swallowed and each of them has got a name on the back of it and none of the names is the man from the tent
-- [It doesn't stand for anything and that's why they'd picked it](general-reflections-part-two/it-doesnt-stand-for-anything-and-thats-why-theyd-picked-it.md): SOS was picked because nobody could take it for anything else and a woman sent hers for six days in a code with nine other meanings. It has got how to choose a word on a dry day
-- [You can sit a three hundred pound man across from a six year old](general-reflections-part-two/you-can-sit-a-three-hundred-pound-man-across-from-a-six-year-old.md): Nobody has to lose weight for a seesaw to go level because the big one only has to scoot in and it works for a light bill too and the sums are here
 

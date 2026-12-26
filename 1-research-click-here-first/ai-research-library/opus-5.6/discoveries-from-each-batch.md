@@ -2135,6 +2135,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They look at his shoes:** give him the one second.
 - **There's nobody left who calls him Skip:** ask what they called him.
 
+## a folding table and a maple:
+
+- **She came around to the other side of the table:** everybody takes a bag.
+- **There's a tree in both of their yards and it doesn't know:** what'd you lose if it went.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
