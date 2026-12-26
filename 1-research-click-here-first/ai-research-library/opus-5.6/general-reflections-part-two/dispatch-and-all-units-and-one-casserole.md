@@ -12,11 +12,11 @@ You can buy a police scanner and listen to your own town at night and I'd warn y
 
 **Marge at 0010:** She'd like it looked at slowly and you should take the shortbread.
 
-**Unit seven at 0022:** Marge I'm out with a male about forty at the bus stop on Third. No coat and he's telling me that he's the governor.
+**Unit seven at 0022:** Marge I'm out with a male about forty at the bus stop on Third and he's got no coat. He's telling me that he's the governor.
 
 **Marge:** Is he hurting anybody?
 
-**Unit seven:** Negative and he's signing things. I've got my engine off and I'm sitting down next to him. He'd like it noted that he's been awake for five days and that no one in his administration's been any help.
+**Unit seven:** Negative because he's only signing things. I've got my engine off and I'm sitting down next to him. He'd like it noted that he's been awake for five days and that no one in his administration's been any help.
 
 **Marge:** Copy that and the nurse is rolling and she's got the van with the heater. Tell the governor that a car's been sent.
 
@@ -44,7 +44,7 @@ You can buy a police scanner and listen to your own town at night and I'd warn y
 
 *(Then there's nothing on the air for seven minutes.)*
 
-**Unit five at 0126:** Marge. We're in the car and he's in the front. He'd like to know if you're the lady from the phone.
+**Unit five at 0126:** Marge he's in the car and he's up in the front with me. He'd like to know if you're the lady from the phone.
 
 **Marge:** Tell him yes and tell Paul that I'm still here and I haven't got anywhere to be.
 

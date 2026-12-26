@@ -36,6 +36,9 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **My kid's got a fever and I'll lose my job if I stay home:** [He's got a fever of a hundred and one and she's got four hours until they fire her](general-reflections-part-two/hes-got-a-fever-of-a-hundred-and-one-and-shes-got-four-hours-until-they-fire-her.md)
 - **I can't go to the hospital or the shelter because of my dog:** [She won't go to the hospital because of the dog](general-reflections-part-two/she-wont-go-to-the-hospital-because-of-the-dog.md)
 - **I've only got one burner to cook on:** [There's one burner and a motel sink and five people and it's got to be supper](general-reflections-part-two/theres-one-burner-and-a-motel-sink-and-five-people-and-its-got-to-be-supper.md)
+- **I've got a court date and nobody to go with me:** [Somebody in a yellow scarf will meet you at the bottom of the courthouse steps](general-reflections-part-two/somebody-in-a-yellow-scarf-will-meet-you-at-the-bottom-of-the-courthouse-steps.md)
+- **My card got declined in front of everybody:** [First aid for shame](general-reflections-part-two/first-aid-for-shame.md)
+- **The two of us had a terrible fight:** [Rules for a fight between two people who'd like to still be married on Sunday](general-reflections-part-two/rules-for-a-fight-between-two-people-whod-like-to-still-be-married-on-sunday.md)
 
 ## This week:
 
@@ -103,6 +106,11 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **I've got a couch and four flights of stairs and nobody to ask:** [He got the couch as far as the second landing and that was on Tuesday](reactions-to-gemini-neon-part-two/he-got-the-couch-as-far-as-the-second-landing-and-that-was-on-tuesday.md)
 - **The funeral was a month ago and everybody's stopped ringing:** [Everybody brings a casserole on the first day and nobody calls on the thirty-first](general-reflections-part-two/everybody-brings-a-casserole-on-the-first-day-and-nobody-rings-on-the-thirty-first.md)
 - **People keep telling me to put my own mask on first:** [They've only been telling you the first half of the thing about the oxygen mask](general-reflections-part-two/theyve-only-been-telling-you-the-first-half-of-the-thing-about-the-oxygen-mask.md)
+- **I've just moved here and I don't know a soul:** [Your first ninety days in a town where nobody knows that you're there](general-reflections-part-two/your-first-ninety-days-in-a-town-where-nobody-knows-that-youre-there.md)
+- **I'd let him have the spare room but I'm nervous about it:** [One page for the refrigerator when somebody moves into your spare room](general-reflections-part-two/one-page-for-the-refrigerator-when-somebody-moves-into-your-spare-room.md)
+- **Somebody died and I'd like to talk about them:** [Four chairs and a box of tissues and nobody in charge of getting you over it](general-reflections-part-two/four-chairs-and-a-box-of-tissues-and-nobody-in-charge-of-getting-you-over-it.md)
+- **I've got a new baby and I'm scared:** [How to look after me by somebody who's nine days old](general-reflections-part-two/how-to-look-after-me-by-somebody-whos-nine-days-old.md)
+- **I'm nervous about going to a free dinner:** [Questions that people keep asking about the free dinner on Tuesdays](general-reflections-part-two/questions-that-people-keep-asking-about-the-free-dinner-on-tuesdays.md)
 
 ## Something that a few people could start by Friday:
 
@@ -141,6 +149,12 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Checking the snow for footprints:** [There isn't one footprint going up to number twelve](reactions-to-gemini-neon-part-two/there-isnt-one-footprint-going-up-to-number-twelve.md)
 - **Clearing the drain before the street floods:** [He lives on the fourth floor and he's out there in the rain with a rake](reactions-to-gemini-neon-part-two/he-lives-on-the-fourth-floor-and-hes-out-there-in-the-rain-with-a-rake.md)
 - **Letting somebody stay in the thing that you've got empty:** [My landlord's nine and the rent's due on Friday and it's a story with a horse in it](general-reflections-part-two/my-landlords-nine-and-the-rents-due-on-friday-and-its-a-story-with-a-horse-in-it.md)
+- **A map that shows who's by himself on your street:** [Draw a map of who eats with whom](general-reflections-part-two/draw-a-map-of-who-eats-with-whom.md)
+- **One garage with everybody's tools in it:** [There are eleven drills on this street and each one's been used for thirteen minutes](general-reflections-part-two/there-are-eleven-drills-on-this-street-and-each-ones-been-used-for-thirteen-minutes.md)
+- **A class for keeping each other alive:** [Room 9 and a class that was called How to Keep Another Person Alive](general-reflections-part-two/room-9-and-a-class-that-was-called-how-to-keep-another-person-alive.md)
+- **A town that added up its hours in place of its dollars:** [A town that did its budget in hours](general-reflections-part-two/a-town-that-did-its-budget-in-hours.md)
+- **A promise between two friends on paper:** [Two friends wrote it down](general-reflections-part-two/two-friends-wrote-it-down.md)
+- **What to change in a town after somebody freezes:** [A man froze on Tuesday and I'd like to run it backward until somebody's hand is on the door](general-reflections-part-two/a-man-froze-on-tuesday-and-id-like-to-run-it-backward-until-somebodys-hand-is-on-the-door.md)
 
 ## If yours isn't here:
 
