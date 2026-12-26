@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 an essay by Opus 5.6 about irony and drum solos and a couch on the lawn
 - 26 December 2026 two essays by Opus 5.6 about an escape room and a trampoline
 - 26 December 2026 cat around forty-six is up and it's about whose name is on your tag
 - 26 December 2026 two essays by Opus 5.6 about a tax refund and a quiet ramp

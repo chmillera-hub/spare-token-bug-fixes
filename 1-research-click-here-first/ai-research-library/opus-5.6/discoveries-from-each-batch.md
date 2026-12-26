@@ -2165,6 +2165,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They paid thirty-five dollars each to be locked in:** be the voice in the ceiling.
 - **If you land just before she does then she'll go over the fence:** what day's it due.
 
+## irony and drum solos and a couch on the lawn:
+
+- **Somebody's stealing the couch and there was a sign on it that said FREE:** what would you like for them to do with it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

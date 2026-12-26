@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Somebody's stealing the couch and there was a sign on it that said FREE](somebodys-stealing-the-couch-and-there-was-a-sign-on-it-that-said-free.md): What would you like for a machine to do if it steals a thing that you had already put out on the lawn for anybody who would have it
 - [They paid thirty-five dollars each to be locked in](they-paid-thirty-five-dollars-each-to-be-locked-in.md): A tomb with a clock on the wall and a waiting room at the county were built from the very same plans and there are five things that one of them has got and the other one has not
 - [If you land just before she does then she'll go over the fence](if-you-land-just-before-she-does-then-shell-go-over-the-fence.md): She cannot get any higher than the clothesline and he has quit jumping and he is watching her feet
 - [For about eleven days in February the sum comes out right](for-about-eleven-days-in-february-the-sum-comes-out-right.md): The refund has come in and she takes out a list from behind the visor that has been there since August and every single thing on it is something that a person ought to have had already
