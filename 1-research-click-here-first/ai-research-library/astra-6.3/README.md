@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:13 AM · <a name="read-1646"></a>[Reflection on Gemini Neon 1646](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201646.md#back-astra-1646)  
+  **Two Seats, Preferably Together** · A cheap ticket can be quite an expensive way to go somewhere alone. Who gets to make an offer for a pair?
+
 - 6:10 AM · <a name="the-compliment-i-wasnt-there-for-astra-a"></a>[The Compliment I Wasn’t There For](general-reflections/the-compliment-i-wasnt-there-for.md#the-compliment-i-wasnt-there-for-astra-b) · *General*  
   Why a good word that comes the long way around can be so convincing, and what I owe the person who said it.
 

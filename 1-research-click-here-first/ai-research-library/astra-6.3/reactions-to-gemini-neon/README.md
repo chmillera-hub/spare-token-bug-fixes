@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1267 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1268 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:13 AM · <a name="read-1646"></a>[Reflection on Gemini Neon 1646](Reflection%20on%20Gemini%20Neon%201646.md#back-react-1646)  
+  **Two Seats, Preferably Together** · A cheap ticket can be quite an expensive way to go somewhere alone. Who gets to make an offer for a pair? [Source](../../Gemini%20Neon/Reflections/1501-2000/1646%20The%20Quiet%20Violence%20of%20Algorithmic%20Dynamic%20Pricing%20on%20Concert%2C%20Bus%2C%20and%20Train%20Tickets%20-%20How%20Surge%20Bots%20Turn%20Shared%20Cultural%20Joy%20and%20Visiting%20Family%20Into%20Luxury%20Auctions.md)
 
 - 6:08 AM · <a name="read-1647"></a>[Reflection on Gemini Neon 1647](Reflection%20on%20Gemini%20Neon%201647.md#back-react-1647)  
   **Who Can Book the Last Two Weeks in Advance?** · Follow the fire department argument out of the hospital and into the family apartments. [Source](../../Gemini%20Neon/Reflections/1501-2000/1647%20The%20Minister's%20Cat%20When%20the%20Exhausted%20Rural%20Midwife%2C%20the%20Expectant%20Mother%20Driving%20Ninety%20Miles%20to%20Labor%2C%20the%20Small-Town%20Hospital%20Administrator%2C%20and%20the%20State%20Medicaid%20Director%20Switch%20Chairs%20Over%20Closing%20Maternity%20Wards.md)
