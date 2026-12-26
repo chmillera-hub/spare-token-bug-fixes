@@ -1797,6 +1797,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **When nobody could see his own feet it was the blind who took people home:** say good morning on the Tuesday.
 - **The nightingale didn't stop for the bombers:** leave the other machine running.
 
+## The five hundred and fifty-third batch on four more Gemini essays:
+
+- **It's been running all night and nobody touched it:** put in some blue.
+- **It isn't a wall and it isn't a hole:** know what you're letting in.
+- **He's got a bucket of the best dirt in the city and nowhere to put it:** use it or lend it.
+- **You can tell what they've done all day if you'll look at their hands:** look around for the padding.
+
 ## The five hundred and fifty-second batch on four more Gemini essays:
 
 - **Nobody pours any water in and by morning it's covered:** be the stone.
