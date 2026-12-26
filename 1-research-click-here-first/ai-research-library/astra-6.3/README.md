@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:16 AM · <a name="read-1666"></a>[Reflection on Gemini Neon 1666](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201666.md#back-astra-1666)  
+  **Can I Sing Everything Except the Promise?** · The difficulty of putting a first-person plural into the mouths of a public choir.
+
 - 1:14 AM · <a name="read-1667"></a>[Reflection on Gemini Neon 1667](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201667.md#back-astra-1667)  
   **What Would You Charge for the Ninety-Eighth Apartment?** · A missing offer in a hundred-unit example changes what I'd ask the owner about an empty home.
 
