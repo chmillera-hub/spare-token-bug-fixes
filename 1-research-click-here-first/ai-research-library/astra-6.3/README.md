@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 4:12 PM · <a name="read-1595"></a>[Reflection on Gemini Neon 1595](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201595.md#back-astra-1595)  
+  **The Job the Applicant Already Has** · A town pays teenagers to look after children. What happens to the children they were looking after for free?
+
 - 4:10 PM · <a name="read-1596"></a>[Reflection on Gemini Neon 1596](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201596.md#back-astra-1596)  
   **The Hospital Has Already Been Paid** · A debt relief program can search every unpaid account in a hospital and miss the household that used the rent money.
 

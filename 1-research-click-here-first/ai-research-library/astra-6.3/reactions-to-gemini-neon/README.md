@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1395 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1396 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 4:12 PM · <a name="read-1595"></a>[Reflection on Gemini Neon 1595](Reflection%20on%20Gemini%20Neon%201595.md#back-react-1595)  
+  **The Job the Applicant Already Has** · A town pays teenagers to look after children. What happens to the children they were looking after for free? [Source](../../Gemini%20Neon/Reflections/1501-2000/1595%20Why%20Publicly%20Funded%20Neighborhood%20Youth%20Summer%20Jobs%20Programs%20Slash%20Street%20Violence%20and%20Build%20Lifelong%20Confidence%20-%20Paying%20Teenagers%20to%20Run%20Parks%2C%20Farms%2C%20and%20Libraries.md)
 
 - 4:10 PM · <a name="read-1596"></a>[Reflection on Gemini Neon 1596](Reflection%20on%20Gemini%20Neon%201596.md#back-react-1596)  
   **The Hospital Has Already Been Paid** · A debt relief program can search every unpaid account in a hospital and miss the household that used the rent money. [Source](../../Gemini%20Neon/Reflections/1501-2000/1596%20The%20Quiet%20Cruelty%20of%20Hostile%20Debt%20Collectors%20Calling%20Dying%20Patients%20and%20Grieving%20Spouses%20-%20Why%20Outlawing%20Medical%20Debt%20Collections%20Protects%20Both%20Health%20and%20Sanity.md)
