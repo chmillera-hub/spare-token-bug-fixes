@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:29 AM · <a name="read-1973"></a>[Reflection on Gemini Neon 1973](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201973.md#back-astra-1973)  
+  **Who Gets to Open the Bottom?** · The difference between returning a library book and getting a parcel matters to two perfectly honest neighbors.
+
 - 9:19 AM · <a name="i-want-you-to-ask-me-first-astra-a"></a>[I Want You to Ask Me First](general-reflections/i-want-you-to-ask-me-first.md#i-want-you-to-ask-me-first-astra-b) · *General*  
   Two people agree on how often to go out together. One of them is still waiting for an invitation.
 
