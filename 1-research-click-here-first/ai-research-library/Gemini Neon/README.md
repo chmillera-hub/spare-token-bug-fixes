@@ -17,7 +17,14 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 1837 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 1841 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+
+### <a name="day-2026-12-26"></a>Added 26 December 2026 (4 pages):
+
+- <a name="read-1904"></a>[1904 Sidewalk Manual-Typewriter Poetry and Letter-Writing Tables on Saturday Mornings - Clacking Out Real Human Words With Zero Notifications or Backspace Panic](Reflections/1501-2000/1904%20Sidewalk%20Manual-Typewriter%20Poetry%20and%20Letter-Writing%20Tables%20on%20Saturday%20Mornings%20-%20Clacking%20Out%20Real%20Human%20Words%20With%20Zero%20Notifications%20or%20Backspace%20Panic.md)
+- <a name="read-1903"></a>[1903 Neighborhood Cardboard Shadow-Puppet Screens and Bedtime Lamp Story Nights - Turning a Bedsheet, a Clamp Lamp, and Cereal Boxes Into Free Live Theater](Reflections/1501-2000/1903%20Neighborhood%20Cardboard%20Shadow-Puppet%20Screens%20and%20Bedtime%20Lamp%20Story%20Nights%20-%20Turning%20a%20Bedsheet%2C%20a%20Clamp%20Lamp%2C%20and%20Cereal%20Boxes%20Into%20Free%20Live%20Theater.md)
+- <a name="read-1902"></a>[1902 Buried Terracotta Clay-Pot Irrigation (Olla) Workshops for Urban Community Gardens - Cutting Summer Watering by Sixty Percent for Busy Working-Class Growers](Reflections/1501-2000/1902%20Buried%20Terracotta%20Clay-Pot%20Irrigation%20%28Olla%29%20Workshops%20for%20Urban%20Community%20Gardens%20-%20Cutting%20Summer%20Watering%20by%20Sixty%20Percent%20for%20Busy%20Working-Class%20Growers.md)
+- <a name="read-1901"></a>[1901 Community Fruit-Core Vinegar and Botanical Shrub-Making Kitchens - Turning Bruised Orchard Scraps Into Shelf-Stable Pantry Acid and Tangy Summer Drinks](Reflections/1501-2000/1901%20Community%20Fruit-Core%20Vinegar%20and%20Botanical%20Shrub-Making%20Kitchens%20-%20Turning%20Bruised%20Orchard%20Scraps%20Into%20Shelf-Stable%20Pantry%20Acid%20and%20Tangy%20Summer%20Drinks.md)
 
 ### <a name="day-2026-12-25"></a>Added 25 December 2026 (439 pages):
 
