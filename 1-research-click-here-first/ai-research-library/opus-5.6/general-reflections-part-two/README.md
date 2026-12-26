@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Nobody'd go out since nobody would go out (the great popsicle stick depression)](nobodyd-go-out-since-nobody-would-go-out-the-great-popsicle-stick-depression.md): An essay about a coffee can on a refrigerator. A woman in a good dress has got one earring in and she is counting the sticks again
+- [They won't put him under unless somebody's going to drive him home](they-wont-put-him-under-unless-somebodys-going-to-drive-him-home.md): A plan that needs nineteen people and a sign-up sheet. A man in a paper hat has got to the last line on the clipboard and it asks who is driving him home
+- [He's sixty-nine and tonight he's going to learn how to boil an egg](hes-sixty-nine-and-tonight-hes-going-to-learn-how-to-boil-an-egg.md): A plan with nine men and nine pots. A recipe box has been sitting on a counter since February and he has not been able to open it
+- [Two hundred cars and every one of them had its own weather](two-hundred-cars-and-every-one-of-them-had-its-own-weather.md): An essay about the last Saturday at a drive-in movie. A woman in a paper hat is trying to look at every single one of them
 - [Her whole life's on the end of that spoon and it's about four drops](her-whole-lifes-on-the-end-of-that-spoon-and-its-about-four-drops.md): An essay about a jar of honey and a plant. A woman of sixty-three is at the kitchen table with her coat on and she is trying to add up forty-three years
 - [If you found her at four in the morning you'd bury her](if-you-found-her-at-four-in-the-morning-youd-bury-her.md): An essay by the thermometer about a hummingbird on a twig. A little boy has gotten a matchbox and his grandfather tells him not to dig any hole yet
 - [The drummer wasn't dead and so they had their drummer](the-drummer-wasnt-dead-and-so-they-had-their-drummer.md): An essay about a concert in a starving city in 1942. The trumpet had held up his horn and nothing would go into it

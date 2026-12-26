@@ -1678,6 +1678,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The drummer wasn't dead and so they had their drummer:** first it's soup and then you hold up the horn.
 - **There are sixty little brass doors in the back of that church:** where I get mail and where I sleep.
 
+## A coffee can and a paper hat and a soft egg and two hundred headlights:
+
+- **Nobody'd go out since nobody would go out (the great popsicle stick depression):** you're a sitter on Maple in March.
+- **They won't put him under unless somebody's going to drive him home:** ask it first and ask it by phone.
+- **He's sixty-nine and tonight he's going to learn how to boil an egg:** call it cooking and the feelings will let themselves in.
+- **Two hundred cars and every one of them had its own weather:** go this week and buy a pickle.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
