@@ -2348,6 +2348,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody got everyone to agree on how wide the top of a jar ought to be:** go and ask Nazaria for the folder.
 - **Nobody's ever been offended by *look out*:** say what's coming and leave him out of it.
 
+## a sandwich and a broken register and a butterfly:
+
+- **They locked him up for a sandwich and then somebody brought him a sandwich:** so it could always be done.
+- **The registers went down at ten to six and they let everybody go home with it:** he found out what everyone's like.
+- **She's never been there and neither had her mother and she's going the right way:** the whole trip's made of suppers.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

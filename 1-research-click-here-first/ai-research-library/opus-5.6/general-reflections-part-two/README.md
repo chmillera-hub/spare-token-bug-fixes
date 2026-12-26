@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They locked him up for a sandwich and then somebody brought him a sandwich](they-locked-him-up-for-a-sandwich-and-then-somebody-brought-him-a-sandwich.md): A man took a turkey sandwich from a gas station and at ten to six it came through the slot on a gray tray and nobody asked him for a dime
+- [The registers went down at ten to six and they let everybody go home with it](the-registers-went-down-at-ten-to-six-and-they-let-everybody-go-home-with-it.md): Four hundred people were let out of a grocery store with their Thanksgiving and nobody ran and on Friday there was a line at the service desk
+- [She's never been there and neither had her mother and she's going the right way](shes-never-been-there-and-neither-had-her-mother-and-shes-going-the-right-way.md): It takes three or four butterflies to get there and this one is about whoever is in the middle in Kansas and never finds out
 - [There's a bird that'll show you where it is and they've been burning his share](theres-a-bird-thatll-show-you-where-it-is-and-theyve-been-burning-his-share.md): He knows where the honey is and he cannot get in and there are people who throw his piece on the fire so that he will be back tomorrow
 - [They hold on to each other so that they won't float off](they-hold-on-to-each-other-so-that-they-wont-float-off.md): There is nothing underneath them and it is only that when you are asleep you drift
 - [They're each waiting for the other one to call](theyre-each-waiting-for-the-other-one-to-ring.md): One of them has got a baby and one of them has not and they have both got the same sentence in their heads
