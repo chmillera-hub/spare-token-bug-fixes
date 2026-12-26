@@ -1999,6 +1999,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's got STUDENT DRIVER on her car and she's been driving for thirty-one years:** say that you've never done this before.
 - **There was an arrow and then there wasn't another one:** call the next day.
 
+## an automatic reply and an arm and a phone:
+
+- **He's out of the office and he told everybody who to ask instead:** four words and a date and Beverly.
+- **He's got his arm out as far as it'll go:** get their feet in.
+- **She knew that it wasn't him and she stayed on the line:** call her on Wednesday at two.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.

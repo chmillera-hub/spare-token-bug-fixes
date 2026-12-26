@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's out of the office and he told everybody who to ask instead](hes-out-of-the-office-and-he-told-everybody-who-to-ask-instead.md): She has written to eleven people since Monday and ten have not answered and the eleventh told her no in under a second. The essay is about what is in that machine that is so kind
+- [He's got his arm out as far as it'll go](hes-got-his-arm-out-as-far-as-itll-go.md): There are thirty people at a railing with a phone on the end of an arm and nobody is asking anybody. The essay is about a sentence that strangers used to say
+- [She knew that it wasn't him and she stayed on the line](she-knew-that-it-wasnt-him-and-she-stayed-on-the-line.md): The phone has not rung since the ninth and it is a young man crying and it is his voice. The essay is about the one door in the house that she would never lock
 - [There's one lane left and it only works if you take turns](theres-one-lane-left-and-it-only-works-if-you-take-turns.md): She has done what the sign said and she would sooner lose a headlight than let that man in. The essay is about the teeth on a jacket
 - [She's got STUDENT DRIVER on her car and she's been driving for thirty-one years](shes-got-student-driver-on-her-car-and-shes-been-driving-for-thirty-one-years.md): It is a yellow magnet and it was seven dollars and nobody has honked at her since. The essay is about who gets to be new at something
 - [There was an arrow and then there wasn't another one](there-was-an-arrow-and-then-there-wasnt-another-one.md): He has done just what the sign told him to and he is out by a barn in the dark with a casserole on the seat. The essay is about being sent somewhere by somebody who had stopped thinking about you

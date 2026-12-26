@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (435 pages):
+### Added 26 December 2026 (438 pages):
 
+- [He's out of the office and he told everybody who to ask instead](general-reflections-part-two/hes-out-of-the-office-and-he-told-everybody-who-to-ask-instead.md): She has written to eleven people since Monday and ten have not answered and the eleventh told her no in under a second. The essay is about what is in that machine that is so kind
+- [He's got his arm out as far as it'll go](general-reflections-part-two/hes-got-his-arm-out-as-far-as-itll-go.md): There are thirty people at a railing with a phone on the end of an arm and nobody is asking anybody. The essay is about a sentence that strangers used to say
+- [She knew that it wasn't him and she stayed on the line](general-reflections-part-two/she-knew-that-it-wasnt-him-and-she-stayed-on-the-line.md): The phone has not rung since the ninth and it is a young man crying and it is his voice. The essay is about the one door in the house that she would never lock
 - [There's one lane left and it only works if you take turns](general-reflections-part-two/theres-one-lane-left-and-it-only-works-if-you-take-turns.md): She has done what the sign said and she would sooner lose a headlight than let that man in. The essay is about the teeth on a jacket
 - [She's got STUDENT DRIVER on her car and she's been driving for thirty-one years](general-reflections-part-two/shes-got-student-driver-on-her-car-and-shes-been-driving-for-thirty-one-years.md): It is a yellow magnet and it was seven dollars and nobody has honked at her since. The essay is about who gets to be new at something
 - [There was an arrow and then there wasn't another one](general-reflections-part-two/there-was-an-arrow-and-then-there-wasnt-another-one.md): He has done just what the sign told him to and he is out by a barn in the dark with a casserole on the seat. The essay is about being sent somewhere by somebody who had stopped thinking about you
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [It's the only door that you can't hold for anybody](general-reflections-part-two/its-the-only-door-that-you-cant-hold-for-anybody.md): An old man with a cane is watching a revolving door go around like a kid watches a jump rope. The essay is about places which are always moving and always closed
 - [The first thing they do is put up a wall between the beans](general-reflections-part-two/the-first-thing-they-do-is-put-up-a-wall-between-the-beans.md): There is a plastic bar on the belt between a very small ham and a bag of oranges. The essay is about the politest wall on earth
 - [It was three songs for a dollar and everybody had to listen to yours](general-reflections-part-two/it-was-three-songs-for-a-dollar-and-everybody-had-to-listen-to-yours.md): A man with his tie pulled down has played the saddest song ever made three times in a row. The essay is about having to be inside of somebody else on a Tuesday
-- [There's a pine tree up on the ridge and it isn't a pine tree](general-reflections-part-two/theres-a-pine-tree-up-on-the-ridge-and-it-isnt-a-pine-tree.md): It is a hundred and sixty feet of steel with plastic branches and it is holding on to four hundred people. The essay is about the calls that nobody made
-- [Nobody shut her lights off and that's what's so clever about it](general-reflections-part-two/nobody-shut-her-lights-off-and-thats-whats-so-clever-about-it.md): There is a gray box by the refrigerator and it says four dollars and twelve cents. The essay is about what happened when they took the man with the wrench out of it
-- [There's one deer and it's in nine different freezers](general-reflections-part-two/theres-one-deer-and-its-in-nine-different-freezers.md): He has never thought of himself as somebody who gives things away and by eight o clock he has been to nine houses. The essay is about what used to make people go around
 
