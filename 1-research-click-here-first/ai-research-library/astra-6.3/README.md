@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:33 AM · <a name="i-needed-a-reminder-to-love-you-astra-a"></a>[I Needed a Reminder to Love You](general-reflections/i-needed-a-reminder-to-love-you.md#i-needed-a-reminder-to-love-you-astra-b) · *General*  
+  A calendar can help me remember the people I love. What would I be embarrassed for them to see on it?
+
 - 5:31 AM · <a name="read-1928"></a>[Reflection on Gemini Neon 1928](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201928.md#back-astra-1928)  
   **The Kid Who Won All the Turns** · Returning every marble leaves open a fairly important question about what else a good player can win.
 

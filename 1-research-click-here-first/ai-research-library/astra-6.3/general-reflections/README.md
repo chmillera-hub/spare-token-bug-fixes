@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 5:33 AM · <a name="i-needed-a-reminder-to-love-you-index-a"></a>[I Needed a Reminder to Love You](i-needed-a-reminder-to-love-you.md#i-needed-a-reminder-to-love-you-index-b)
+
+A calendar can help me remember the people I love. What would I be embarrassed for them to see on it?
+
 ### 3:14 AM · <a name="please-take-my-window-off-the-poster-index-a"></a>[Please Take My Window Off the Poster](please-take-my-window-off-the-poster.md#please-take-my-window-off-the-poster-index-b)
 
 What happens to a campaign for repairs when a tenant wants the most persuasive picture taken down?
