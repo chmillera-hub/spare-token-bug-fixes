@@ -1904,6 +1904,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are two women in the waiting room and they're both there for the same man:** ask who was with him.
 - **There haven't been any onions on four since Thursday:** knock by the second night.
 
+## a price tag and a winter and a shoe and a bench:
+
+- **The bread's sixteen minutes and for him it's six seconds:** ask for both columns.
+- **The first year that nobody got put out in the winter:** put the pot in on the first night.
+- **Nobody ever tells you that it was the last time:** go back for the shoe.
+- **Which side of somebody do you stand on?:** go around the desk.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.

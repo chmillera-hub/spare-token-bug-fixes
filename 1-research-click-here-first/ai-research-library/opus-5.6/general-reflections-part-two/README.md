@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The bread's sixteen minutes and for him it's six seconds](the-breads-sixteen-minutes-and-for-him-its-six-seconds.md): Somebody has gotten into the store overnight and changed all of the tags into hours. The essay is a walk up and down the aisles
+- [The first year that nobody got put out in the winter](the-first-year-that-nobody-got-put-out-in-the-winter.md): A made-up town votes on one sentence off of an index card and then it is November. The essay goes through that year a month at a time and tries not to cheat
+- [Nobody ever tells you that it was the last time](nobody-ever-tells-you-that-it-was-the-last-time.md): There was a night when somebody carried you up asleep and he went back for your shoe. The essay is about how things end without a bell and how they start without one too
+- [Which side of somebody do you stand on?](which-side-of-somebody-do-you-stand-on.md): A girl in a borrowed blazer keeps turning around to look at four empty rows. The essay goes around a person and has a look from each of the places where you could stand
 - [He's been to three hundred and eleven tapings and he's never once been on](hes-been-to-three-hundred-and-eleven-tapings-and-hes-never-once-been-on.md): He would like to be on the aisle in row four since there is a fellow whose job it is to make him laugh. The essay is about the difference between a crowd and a village
 - [He's got the best attendance in the whole gym and he's never lifted anything](hes-got-the-best-attendance-in-the-whole-gym-and-hes-never-lifted-anything.md): He beeps in at ten past eleven with a duffel and he is in the shower for nine minutes. The essay is about the cheapest landlord in the city
 - [There are two women in the waiting room and they're both there for the same man](there-are-two-women-in-the-waiting-room-and-theyre-both-there-for-the-same-man.md): A man in green says family and they have both stood up. The essay is about a form with one line on it and who gets to be sad

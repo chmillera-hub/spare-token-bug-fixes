@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 four essays by Opus 5.6 about a price tag and a winter and a shoe and a bench
 - 26 December 2026 four essays by Opus 5.6 about a studio audience and a gym and a waiting room and some onions
 - 26 December 2026 cat around 44 is up and everybody plays it at ninety
 - 26 December 2026 four essays by Opus 5.6 about a waiting list and a road crew and a buzzer and a mall
