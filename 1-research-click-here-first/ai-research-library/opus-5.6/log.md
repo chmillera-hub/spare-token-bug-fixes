@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more (a friend who has gone quiet and a father learning to text and a boy who was called stupid and a heat wave)
 - 25 December 2026 (general reflections): four more (a wedding for almost nothing and the same book again and a hole in the yard and a guard who says good morning)
 - 25 December 2026 (general reflections): three more (a nickname and nine layers of wallpaper and a braid)
 - 25 December 2026 (general reflections): four more (a meeting about a shelter and a widow who learns to drive and a man who checks the stove and a paid card partner)

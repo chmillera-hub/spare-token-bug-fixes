@@ -975,6 +975,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's been digging since June and it's not for anything:** the second that it was for something then it was somebody else's.
 - **There's one on nights who says good morning:** thank him and take away the key.
 
+## A sandwich and a flashlight and a truck and a sweater:
+
+- **He hasn't answered since the fourteenth:** send one that does not need an answer.
+- **His father's texting with one finger and his glasses are on his head:** let it out through your mouth.
+- **Somebody told him that he's stupid and he wrote it down:** it works by getting the kid to do the rest of the job himself.
+- **It's ninety-one at midnight and her window's painted shut:** what saves somebody is whether anyone climbs the stairs.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.

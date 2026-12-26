@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (782 pages):
+### Added 25 December 2026 (786 pages):
 
+- [He hasn't answered since the fourteenth](general-reflections-part-two/he-hasnt-answered-since-the-fourteenth.md): There are six blue bubbles in a row and they are all yours. This page goes through what to do tonight about a friend who has gone quiet.
+- [His father's texting with one finger and his glasses are on his head](general-reflections-part-two/his-fathers-texting-with-one-finger.md): The dots have been going for eleven minutes and then it says OK and then it says Dad. This essay is about what happened on a couch between a man of seventy-seven and a man of forty-six.
+- [Somebody told him that he's stupid and he wrote it down](general-reflections-part-two/somebody-told-him-that-hes-stupid-and-he-wrote-it-down.md): He is eight and he is under the desk with a flashlight and he has written it forty times very neatly. This page goes through tonight and next week.
+- [It's ninety-one at midnight and her window's painted shut](general-reflections-part-two/its-ninety-one-at-midnight-and-her-windows-painted-shut.md): She is eighty and she is on the fourth floor and she has quit being hot. This page goes through three days of a heat wave for whoever has got a key.
 - [Sixty people and two hundred and ten dollars](general-reflections-part-two/sixty-people-and-two-hundred-and-ten-dollars.md): They have been together for six years and they are not married because they cannot afford a party. This page goes through how to do it a week from Saturday.
 - [Read it again](general-reflections-part-two/read-it-again.md): It is the one about the bear and the hat and you have read it three times since supper. This essay is about the only place in a small boy whole day where he knows what is going to happen next.
 - [He's been digging since June and it's not for anything](general-reflections-part-two/hes-been-digging-since-june-and-its-not-for-anything.md): There is a red shovel sticking up out of the lawn and then a head goes by. This essay stands on the edge of a hole that has got no point at all.
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [She bought two of the same birthday card](general-reflections-part-two/she-bought-two-of-the-same-birthday-card.md): One is for her nephew and the other one is going in a hatbox with four more. This page is about loving somebody at full strength with nowhere to send it.
 - [The cards didn't load and it's the second of the month](general-reflections-part-two/the-cards-didnt-load-and-its-the-second-of-the-month.md): The machine at the register has beeped twice and four people behind her have got the same card. This page goes through how about four people can feed a street for a week.
 - [You put your hand in front of her nose to see](general-reflections-part-two/you-put-your-hand-in-front-of-her-nose-to-see.md): It is ten past two and you are standing on one cold foot in the door of her room. This page is about what a parent is guarding against in the dark and it has what doctors say about keeping a baby safe while she sleeps.
-- [He's still got the bracelet from the hospital](general-reflections-part-two/hes-still-got-the-bracelet-from-the-hospital.md): It is in the drawer with the dead watches and somebody had to cut it off of him eleven years ago. This page is about the nine days when his being alive was somebody else business and about the curb outside.
-- [She cleaned the whole house because the cleaner's due at nine](general-reflections-part-two/she-cleaned-the-whole-house-because-the-cleaners-due-at-nine.md): She is on her knees behind the toilet at twenty past eight and the cleaner is due at nine. This page is about needing somebody and hiding the evidence.
-- [That hurt and I'm still sitting here](general-reflections-part-two/that-hurt-and-im-still-sitting-here.md): Everybody at the table is laughing and so are you and something hot is going up the back of your neck. This page goes through how to tell somebody that he hurt you in four short parts and what to do when he says something stupid.
-- [They're standing in the road in their socks](general-reflections-part-two/theyre-standing-in-the-road-in-their-socks.md): A house on the street is burning at a quarter to three in the morning. This page goes through the first two days and what neighbors can do that an office cannot.
 

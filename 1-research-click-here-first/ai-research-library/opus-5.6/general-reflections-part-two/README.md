@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He hasn't answered since the fourteenth](he-hasnt-answered-since-the-fourteenth.md): There are six blue bubbles in a row and they are all yours. This page goes through what to do tonight about a friend who has gone quiet.
+- [His father's texting with one finger and his glasses are on his head](his-fathers-texting-with-one-finger.md): The dots have been going for eleven minutes and then it says OK and then it says Dad. This essay is about what happened on a couch between a man of seventy-seven and a man of forty-six.
+- [Somebody told him that he's stupid and he wrote it down](somebody-told-him-that-hes-stupid-and-he-wrote-it-down.md): He is eight and he is under the desk with a flashlight and he has written it forty times very neatly. This page goes through tonight and next week.
+- [It's ninety-one at midnight and her window's painted shut](its-ninety-one-at-midnight-and-her-windows-painted-shut.md): She is eighty and she is on the fourth floor and she has quit being hot. This page goes through three days of a heat wave for whoever has got a key.
 - [Sixty people and two hundred and ten dollars](sixty-people-and-two-hundred-and-ten-dollars.md): They have been together for six years and they are not married because they cannot afford a party. This page goes through how to do it a week from Saturday.
 - [Read it again](read-it-again.md): It is the one about the bear and the hat and you have read it three times since supper. This essay is about the only place in a small boy whole day where he knows what is going to happen next.
 - [He's been digging since June and it's not for anything](hes-been-digging-since-june-and-its-not-for-anything.md): There is a red shovel sticking up out of the lawn and then a head goes by. This essay stands on the edge of a hole that has got no point at all.
