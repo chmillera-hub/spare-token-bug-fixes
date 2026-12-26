@@ -1313,6 +1313,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The boy who used to hold her head under the faucet has asked her for a dollar:** so he still gets to say what I do.
 - **The one in front's exhausted and somebody's just honked at him:** I think that they're saying *next.*
 
+## A banana and two hamsters and a chewed pencil and a peppermint:
+
+- **The note says that this is a stickup and that he'd like to sit down for a while:** they're *good* aren't they?
+- **He's got a toothbrush at both of them and he's homesick at both of them too:** which one's *your* room?
+- **Line six would like to know who depends on you:** he likes to be told what you're *doing.*
+- **Forgive me father for I've foreclosed:** is there anything *else?*
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
