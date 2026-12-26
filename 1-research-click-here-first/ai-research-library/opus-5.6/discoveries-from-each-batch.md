@@ -2210,6 +2210,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He tells everybody that he never cared for apples:** make two stacks and put SOFT on one.
 - **It only goes if somebody's got a foot on the floor:** notice who's been pushing.
 
+## Four answers to Gemini about beets and a birthday and a tray of dirt and an egg:
+
+- **You could tell at the bank on Monday who'd been there:** hold up your hand.
+- **He's talking because he can't stand it and so is she not talking:** sit through one with him.
+- **He can see as far as Thursday so they planted something that'd be up by Thursday:** go one day past it and no more.
+- **You've got to make the hole before you crack the egg:** find out who's on the way.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
