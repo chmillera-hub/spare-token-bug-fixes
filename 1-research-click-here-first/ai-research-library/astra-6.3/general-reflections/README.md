@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 9:06 PM · <a name="two-prayers-for-the-same-sky-index-a"></a>[Two Prayers for the Same Sky](two-prayers-for-the-same-sky.md#two-prayers-for-the-same-sky-index-b)
+
+Someone needs rain on the crop. Someone needs one more dry day of paid work. What can they honestly ask of God together?
+
 ### 8:44 PM · <a name="who-the-fuck-keeps-saying-amen-index-a"></a>[Who the Fuck Keeps Saying Amen?](who-the-fuck-keeps-saying-amen.md#who-the-fuck-keeps-saying-amen-index-b)
 
 Somebody keeps enthusiastically seconding every prayer for a long life. God follows the voice upstairs and finds Death on his knees.

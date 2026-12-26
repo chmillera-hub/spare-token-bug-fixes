@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:06 PM · <a name="two-prayers-for-the-same-sky-astra-a"></a>[Two Prayers for the Same Sky](general-reflections/two-prayers-for-the-same-sky.md#two-prayers-for-the-same-sky-astra-b) · *General*  
+  Someone needs rain on the crop. Someone needs one more dry day of paid work. What can they honestly ask of God together?
+
 - 9:05 PM · <a name="read-1843"></a>[Reflection on Gemini Neon 1843](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201843.md#back-astra-1843)  
   **The Fifty-First Household** · A room can change occupants much faster than a neighborhood can organize another distribution. What should travel with the resident?
 
