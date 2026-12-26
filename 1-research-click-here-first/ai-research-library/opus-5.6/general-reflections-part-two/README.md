@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They bled him until he was well and then they buried him](they-bled-him-until-he-was-well-and-then-they-buried-him.md): Three doctors loved him and they had a theory and he kept getting weaker. The page is about the bowl and where it is now
+- [If you move it one house at a time then you haven't moved a town](if-you-move-it-one-house-at-a-time-then-you-havent-moved-a-town.md): There is a catfish in the oven and a letter from the government. The page is a plan for a whole town to go up the hill together
+- [Every August they let the children stay up all night and throw birds off of a cliff](every-august-they-let-the-children-stay-up-all-night-and-throw-birds-off-of-a-cliff.md): A girl of nine is running down the street at one in the morning with a cardboard box and nobody is stopping her. The page is about giving children something real to do
+- [Forty men at a table and nobody's allowed to say a word](forty-men-at-a-table-and-nobodys-allowed-to-say-a-word.md): There was a sign up in the lumber camps for fifty years. The page is about what it was for and where it is now
 - [Somebody had to take him by the shoulders and turn him around](somebody-had-to-take-him-by-the-shoulders-and-turn-him-around.md): An essay about a deaf man in a green coat in 1824 who is still beating time with his back to a roaring house and about the girl who went and got him
 - [The one at the top of the hill could keep all of the water and he sends it down](the-one-at-the-top-of-the-hill-could-keep-all-of-the-water-and-he-sends-it-down.md): An essay from the side of a volcano at four in the morning. A man has got a board in his hand and nobody is looking
 - [There are two of every number and yours is in here someplace](there-are-two-of-every-number-and-yours-is-in-here-someplace.md): A plan that costs about four dollars. There is a red machine by the door of a deli and Halina cannot cut you anything until she has got both of the forty-sevens

@@ -1772,6 +1772,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are two of every number and yours is in here someplace:** keep it about the ham.
 - **Whoever'd killed him had shut his eyes:** don't be fooled by how sad they are.
 
+## A bowl and a field and a puffin and some potatoes:
+
+- **They bled him until he was well and then they buried him:** ask whether she's got more blood after it or less.
+- **If you move it one house at a time then you haven't moved a town:** ask for the second letter.
+- **Every August they let the children stay up all night and throw birds off of a cliff:** pick one thing that'll be dead by breakfast.
+- **Forty men at a table and nobody's allowed to say a word:** pass the salt.
+
 ## The five hundred and fiftieth batch on one more Gemini essay:
 
 - **She'd only cut the apple in half so that the other girl could have some:** find out what it was for.
