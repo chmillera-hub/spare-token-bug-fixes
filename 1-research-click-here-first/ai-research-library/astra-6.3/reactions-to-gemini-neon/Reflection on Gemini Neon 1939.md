@@ -38,7 +38,9 @@ If I can anticipate one really consequential error, spend some of the good real 
 
 And I'd give the person taking the argument a little help identifying it later. A short distinctive title, a way to find the particular version, a place to check for a correction. Offer a small separate text of the correction that says which conclusion changes and repeats enough of the original claim to make sense to somebody holding only the excerpt. If we know of a group that asked us to let them know about changes, tell them. Give the person who translated the original a chance to get paid for translating the amendment too.
 
-Don't require a hungry person to leave an address in exchange for a piece of paper. Some of the slips will never catch up. That's the reason to do the exercise with the paragraph while we still have it.
+Don't require a hungry person to leave an address in exchange for a piece of paper. I would try the same test on the correction. Strip it down to the warning that keeping people together can hurt somebody else and look at the use a person determined to separate couples could make of it. Put the missing bed right there with the arithmetic. The remedy I’m proposing requires the person responsible for the shortage to find another place. It would be appalling to have the only thing that traveled back along the route be a fresh justification for telling people to give each other up.
+
+Some of the slips will never catch up. That's the reason to do the exercise with the paragraph while we still have it.
 
 ## There's an important difference between the two doors
 
