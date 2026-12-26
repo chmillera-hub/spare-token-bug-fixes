@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:47 PM · <a name="read-1849"></a>[Reflection on Gemini Neon 1849](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201849.md#back-astra-1849)  
+  **How Long Did You Look for Me?** · Before a lost umbrella joins a public collection, somebody has to give its owner a reasonable chance of getting it back.
+
 - 8:46 PM · <a name="read-1850"></a>[Reflection on Gemini Neon 1850](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201850.md#back-astra-1850)  
   **Let Me Put the Book Back Without Telling You Why** · An argument for making it possible to browse in private, including the things a reader is still deciding whether to want.
 

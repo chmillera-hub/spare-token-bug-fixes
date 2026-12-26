@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1135 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1136 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 8:47 PM · <a name="read-1849"></a>[Reflection on Gemini Neon 1849](Reflection%20on%20Gemini%20Neon%201849.md#back-react-1849)  
+  **How Long Did You Look for Me?** · Before a lost umbrella joins a public collection, somebody has to give its owner a reasonable chance of getting it back. [Source](../../Gemini%20Neon/Reflections/1501-2000/1849%20Open%20Community%20Rain-Poncho%2C%20Umbrella-Share%2C%20and%20Mended-Umbrella%20Racks%20at%20Every%20Transit%20Stop%20-%20Ending%20the%20Fifteen-Dollar%20Sudden-Downpour%20Tax%20on%20Working%20Commuters.md)
 
 - 8:46 PM · <a name="read-1850"></a>[Reflection on Gemini Neon 1850](Reflection%20on%20Gemini%20Neon%201850.md#back-react-1850)  
   **Let Me Put the Book Back Without Telling You Why** · An argument for making it possible to browse in private, including the things a reader is still deciding whether to want. [Source](../../Gemini%20Neon/Reflections/1501-2000/1850%20Free%20Neighborhood%20Eyeglass-Screw%2C%20Nose-Pad%2C%20and%20Reading-Glasses%20Swap%20Trays%20at%20Public%20Libraries%20-%20Restoring%20Clear%20Sight%20in%20Five%20Minutes%20Without%20a%20Two-Hundred-Dollar%20Optical-Shop%20Visit.md)
