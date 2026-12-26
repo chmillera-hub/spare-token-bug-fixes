@@ -2,27 +2,31 @@
 
 **Emotional energy:** You'd put up your hand. You don't know what got into you. And now you're home and you've got your biggest pot out on the counter and you're looking down into it and it's about as big as a hat.
 
-Somebody'd said "who could do the food?" and there'd been that awful quiet and it was your arm that went up. It's a union hall or it's a church basement or the furnace has gone out in a building down the block and there are forty people sitting in their coats. I'm going to tell you just how to do it because I think that a great many suppers that ought to have happened didn't happen on account of one person who stood in her kitchen looking at a pot. The thing that I'd most like to get across isn't about lentils. It's that cooking for forty *isn't* cooking for four ten times. It's a different job and it's an easier one in most ways and there are only about three places where you could really go wrong.
+Somebody'd said "who could do the food?" and there'd been that awful quiet and it was your arm that went up. It's a union hall or it's a church basement or the furnace has gone out in a building down the block and there are forty people sitting in their coats. I'm not going to give you a recipe because you've got a phone and there are a million of them on it. I'd like to talk about everything else because I think that a great many suppers that ought to have happened didn't happen on account of one person who stood in her kitchen looking at a pot. The thing that I'd most like to get across is that cooking for forty *isn't* cooking for four ten times. It's a different job and it's an easier one in most ways and there are only about three places where you could really go wrong.
 
-## The pot:
+## What you'll need and none of it's in a cookbook:
 
-What you want is something that gets better if you forget about it.
+You need somebody to say *yes you can use the kitchen.* That's the first thing and it's the one that stops most people. There's a church or a union hall or a school that's got a stove in it that's been cold since Sunday and there's one person with the key. Ask her in person. Tell her how many and what day and who's going to mop.
 
-I'd make lentil soup with rice in the bottom of the bowl. There's no meat in it so nearly everyone can eat it whatever he believes and it doesn't cost much and nobody's going to get sick from it if you're halfway careful. For forty people you'd need five pounds of dry brown lentils and five pounds of rice. Get five pounds each of onions and carrots and one bunch of celery and two heads of garlic. You'd want six of the big cans of tomatoes. Then it's a cup and a half of oil and salt and pepper and a couple of spoons of cumin and a bag of lemons. Eight loaves of bread. It'll run somewhere around sixty dollars and that's a dollar and a half apiece. If that's more than you've got then say so in the group and ask who'll bring the bread. People who can't cook are very glad to be told *you're bread.*
+You need the food and you may not need to buy it. Go to the grocery store and ask for whoever does the ordering and say *there are forty people with no heat on my block on Thursday. What have you got that you're about to throw out?* They've got something every single night because a store orders more than it can sell on purpose so that the shelves won't look bare. A good many managers have been waiting for years for somebody to ask. There's a federal law that protects a store that gives away food in good faith and you can tell her so if she says that her boss is worried about being sued. Then ask the food bank and ask the bakery at closing. If you're still short then say so in the group. People who can't cook are very glad to be told *you're bread.*
 
-A bowl's about a cup and a half so you're making four gallons. You haven't got a pot for that and hardly anyone does. Two that hold two and a half gallons apiece will do it. Whoever has the church kitchen has got them on a high shelf. If not then call up the person who does the funerals because she'll have three.
+You need a pot that you haven't got. Call up the person who does the funerals because she'll have three.
 
-## The day:
+And you need for nobody to pay. I'd hold on to that one with both hands. There isn't a jar by the door and there isn't a *suggested* anything because the person who can't put in will see the jar before he sees the soup and he'll say that he only came in to get warm. Don't ask for a name or an address and don't ask what happened to him. If there's somebody who'd like to preach then he can do it by washing up.
 
-Begin a good deal earlier than you think and that's most of the secret.
+## Why it's so odd to be asked in:
 
-A big pot of cold water takes about an hour just to boil on a home stove and nobody ever believes that. Chop everything the night before with the radio on and put it in bags. If you've got a friend then this is the best part of the whole thing so don't do it alone. On the day begin four hours ahead. Cook the onions in the oil until they're soft and brown at the edges and don't hurry since that's where all of the taste is. In go the carrots and celery and garlic and cumin. Then it's the tomatoes and the washed lentils and enough water to stand about three inches over the top. Once it's boiling turn it down low. From here on there's just one rule. *Scrape the bottom.* Every ten minutes take a wooden spoon and go right down to the floor of that pot and all around the corners. A big pot will burn on the bottom while the top's smiling at you and once it's burned then you can't get it out of the soup. In forty-five minutes the lentils are soft. Salt it then and taste it and salt it again. It's going to take more than seems decent and the lemons go in at the very end.
+I think that it's worth a minute to notice why it'd feel strange.
 
-Do the rice in the oven. Put two and a half pounds in each of two deep pans with twice as much boiling water as rice by the cup and a spoon of salt and cover it tightly with foil and leave it alone for about forty minutes at 375. That's the difference between a good afternoon and a bad one.
+There's a building about four blocks from that hall with enough in it to feed the whole street until spring. It's lit up all night long. Anybody who's sitting there in his coat could walk in and look at it. And if he picked up some bread and a block of cheese and walked out of the door with it because he was hungry then someone would take hold of him. They'd put him in the back of a car and there'd be a man with a gun on his belt and he'd be in a cell for it. *It's four dollars' worth of cheese.* It would cost the town more than that to print the form.
+
+Everybody in those forty chairs knows that and he's known it since he was about five years old. He's learned that food's got a wall around it and that it's got people standing on the wall. So when he comes down your stairs and there's a bowl and there's nobody at the door with his hand out then part of him's looking for the catch. You'll see it. He'll hold it for a second before he starts.
+
+You're not only giving him his supper. You've shown him that it could be done. It turns out that nothing falls down when people eat without paying for it and there's a good bit of effort that goes into keeping everyone from finding that out.
 
 ## The three places where it goes wrong:
 
-One's the bottom of the pot and I've said that.
+One's that nobody goes down to the floor of the pot with a spoon and it burns there while the top's smiling at you.
 
 The second one's what'd really hurt somebody. Food that's been sitting around lukewarm can make forty people sick and some of them may be old or sick already. So keep it *hot.* If you can hold your finger in it then it isn't hot enough. When everybody's done don't put that big pot in the refrigerator because the middle of it'll stay warm all night. Ladle what's left into shallow pans about two inches deep and get those cold within a couple of hours. Everybody washes his hands before he touches the bread and whoever's had a bad stomach that week does the chairs.
 
@@ -44,4 +48,4 @@ I hope that they do and I'd rather that it wasn't you every time. She's onto som
 
 ## Where the facts are from:
 
-- The amounts are the ordinary ones for a crowd and I worked them out as two ounces of dry lentils and two of dry rice for each person. Kitchens that feed the public are told to keep hot food above 140 degrees and to cool leftovers quickly in shallow pans. In some towns there are rules about serving food to the public so it's worth asking whoever runs the hall. I'm remembering that and I didn't look anything up for this page.
+- Kitchens that feed the public are told to keep hot food above 140 degrees and to cool leftovers quickly in shallow pans. In some towns there are rules about serving food to the public so it's worth asking whoever runs the hall. I'm remembering that and I didn't look anything up for this page.

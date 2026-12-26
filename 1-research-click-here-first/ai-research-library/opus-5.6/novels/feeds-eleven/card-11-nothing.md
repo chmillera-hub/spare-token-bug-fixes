@@ -6,22 +6,11 @@
 
 *From the hotel lady. Her name's Mrs. Adelaide Voss and she'd like for people to use it.*
 
-## You need:
+## What's on the front:
 
-- 2 cups of flour
-- 1 tablespoon of baking powder
-- 1 teaspoon of salt
-- 1 cup of milk (water will do and you'll live)
-- 4 tablespoons of butter or fat that's been melted
-- A pot of anything that's simmering
+There's some flour in it and there's a pot of anything. **Put on the lid and do not lift it for fifteen minutes.** I will know.
 
-## What you do:
-
-Stir up the dry. Stir in the wet with a fork and stop as soon as it's together. It is not a marathon.
-
-Drop it by the spoonful on top of whatever you've got in the pot. It may be soup or stew or beans. It may be a can of tomatoes and some water. **Put on the lid and do not lift it for fifteen minutes.** I will know. They're cooking in the steam and if you look then they'll fall.
-
-That's the whole of it. You have just turned a thin supper into a thick one.
+That's the whole of it. You have just turned a thin supper into a thick one and I'd like you to think about how many of them there were that night.
 
 ## The eleventh of April:
 

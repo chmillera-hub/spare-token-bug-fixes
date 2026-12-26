@@ -6,22 +6,13 @@
 
 *From Nurse Pat*
 
-## You need:
-
-- 2 eggs
-- 1 spoon of butter
-- Bread
-- Salt
-
-## What you do:
+## What's on the front:
 
 This is for one.
 
-Put the butter in a little pan on low. Break the eggs in a cup and mess them up with a fork. When the butter's foamy and it's quit talking then put them in. Don't walk away. Push them around with a spoon as slowly as you can stand to. It'll seem like nothing's going on. Then it all happens at once. Take them off while they look a bit wet since they'll go on by themselves.
+It's two eggs and you know how to do eggs. The only part of it that's mine is what comes after.
 
-Put them on the toast. Salt.
-
-**Now sit down.** You can't eat it over the sink. That's part of the recipe.
+**Now sit down.** You can't eat it over the sink. That's the recipe.
 
 ## Why it's in here:
 

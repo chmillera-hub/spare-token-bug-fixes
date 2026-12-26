@@ -44,7 +44,7 @@ You've got to have something in there before somebody asks you to raise your han
 
 - **Have a job at the door that makes a mess:** it's beets or it's bread or a mural or a hundred pounds of apples. Hand over the knife before he can find a wall to lean on. Give the ones who can't hold a knife something to stir.
 - **Put them two to a bowl:** pick the ones who came in separately and say *peel* and then go away.
-- **Make the soup so that anybody can have it:** the beets and potatoes and cabbage and dill are fine for nearly everyone so keep the sour cream and the rye bread off to the side. Tell people that it could turn their water pink or they'll think that they're dying. Cool what's left in shallow dishes inside of two hours.
+- **Feed them whether they peel or not:** some people can't hold a knife and some will only stand by the door. The work's there so that a person's got a reason to be in the room and it's never the price of the bowl.
 - **Say on the sign that there's no charge:** *you'll be put to work and you'll be fed.* Somebody who's got nothing in his pocket would sooner be handed a peeler than a ticket.
 - **On Monday hold up your hand:** if you see it on somebody at the bank then hold up yours because you don't need to say a thing. It's a very good joke.
 - **Before the ninth:** go and find the ones who were there and tell them the date. *They want to close the basement. You peeled in it. Come and sit with me.* Bring the man himself if he'd like to come and sit next to him.

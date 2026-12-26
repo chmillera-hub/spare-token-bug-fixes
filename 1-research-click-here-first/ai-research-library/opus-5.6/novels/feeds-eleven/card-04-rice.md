@@ -6,21 +6,11 @@
 
 *From Lien Phan. Her daughter Kim wrote it out.*
 
-## You need:
-
-- 1 cup of rice (the regular white kind)
-- 10 cups of water or some of it can be chicken broth
-- A piece of ginger as big as your thumb sliced up
-- Salt
-- Anything that you have to put on the top. It can be a boiled egg or some green onion or fish sauce or that crunchy garlic. It can be leftover chicken.
-
-## What you do:
+## What's on the front:
 
 My mom says to wash the rice until the water isn't mad anymore. That's how she says it. It takes about three times.
 
-Put it all in a big pot and get it boiling and then turn it way down. Put the lid on crooked. It goes for about an hour and a half and you've got to stir it every so often on the bottom or it'll stick. It's done when you can't tell what's rice and what's water.
-
-You put it in a bowl and then you put things on top.
+It's one cup of rice. It's a lot of water. That's all she'd let me put and then she stood there to see if I'd get it.
 
 ## One cup:
 

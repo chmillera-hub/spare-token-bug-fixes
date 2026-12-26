@@ -41,7 +41,7 @@ That's the difference between being given something and taking it. The dough's t
 - **Ask what it's for:** when an old woman does something odd to the food then don't write down that it's a habit. Say "what does that do?" She may say "I don't know. My mother did it." Do it anyhow and then go and find out.
 - **Let whoever's kitchen it was be the teacher:** and pay her. Put her name on the sign.
 - **Learn a dish and a person at the same time:** if you've got the recipe and you haven't got the name then go back.
-- **Set up Gemini's Sunday:** it's about five dollars for the bag and that'd feed eight. Look on the bag for the word *nixtamalized* or for lime in the list since plain cornmeal isn't the same thing.
+- **Look for who's still doing it:** somebody picks that corn today and drives home past the store that sells it and he can't afford to go in. Ask your grocer who grew it and what they were paid for the day.
 - **When somebody's sick and poor then ask what they've been eating before you ask what's the matter with them:** it could be that they're full.
 - **Look at what you've got plenty of that isn't doing you any good:** what was it that went with that? Who used to be in the room?
 

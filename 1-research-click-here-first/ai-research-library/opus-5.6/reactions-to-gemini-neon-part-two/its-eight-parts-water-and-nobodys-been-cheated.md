@@ -44,8 +44,8 @@ And even so I'd like for the boy to have it. He'll be rich someday maybe and the
 
 ## Staying with it:
 
-- **Make the pot:** it's a cup of rice to eight or nine of water and some ginger and it goes for about fifty minutes on low and you've got to stir it or it'll stick and boil over so don't walk off. Put the soy sauce and the sesame oil on the side since some people can't have them. Put an egg in every bowl if you've got eggs.
-- **Get it cold fast:** cooked rice that sits out can make people very sick and heating it up again won't always fix it. Put what's left into shallow dishes and into the refrigerator inside of an hour or so and heat it only once until it bubbles.
+- **Find out who made the cup so small:** there's a warehouse full of rice and there's a mother with one cup of it. She isn't bad at sums. Somebody's put a price on the door and somebody with a badge will come if she walks out past it.
+- **If it's your store:** you're allowed to decide that nobody's ever going to be arrested in it for food. Tell the people at the registers and tell them why. It'd cost you less in a year than the camera did.
 - **Cook your nine minutes:** if that's what you've got tonight then put your phone in a drawer and get all of the way down on the floor. Ask her one thing and then stay in it. *What was the worst part of recess?*
 - **Send the eleven dollars:** and put in what you were doing when you thought of him.
 - **When somebody says that they're stretching it:** ask *are you eating out of this pot?* If you're on the board and it's one nurse to eleven then go and be a patient for a day.

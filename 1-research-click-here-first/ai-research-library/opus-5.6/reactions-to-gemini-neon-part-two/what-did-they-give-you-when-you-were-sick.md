@@ -44,7 +44,7 @@ I'd ask him what they gave him when he was little. He'll say that he can't remem
 
 - **Put up a sheet by the mailboxes:** *What did they give you when you were sick? Write it down and put your door number.* You're going to have the best piece of paper that was ever on that wall. There'll be eleven countries on it.
 - **Then learn to make one that isn't yours:** when the woman in 4A goes down with it then you've got it in writing. You'd be standing there with farina and there'd be a hole in the middle with some jam in it. I can't tell you what that'd do.
-- **Make the yellow one:** it's equal parts of rice and the little split yellow beans and about three and a half times as much water with some ginger and turmeric and salt and it's half an hour. Use oil and keep the butter on the side and it's all right for nearly anybody. Take out the whole peppercorns if there's a child.
+- **Get it to the ones who can't ask:** a person who's sick and can't work has got no pay coming on Friday and so he's going to be hungry on top of the fever. Leave some groceries and don't leave a pamphlet. If he's been to the store and walked out with the soup in his coat then what he needs is soup and he doesn't need a policeman.
 - **Fix it before anybody's sick:** *if I get it then would you like to be the one that I call? What do you want me to do? In or on the mat?*
 - **If you're sick right now and there's no one:** text one person *I've got the flu. Would you leave something soft outside of my door?* If you can't keep water down for a day or you can't get your breath or you're mixed up then it isn't soup that you need and it's a doctor.
 - **If you're the boss:** give them the sick days. You'd be the first link that ever got left out of that line.
@@ -62,4 +62,4 @@ The woman from across the hall had gotten up because she was looking in the brea
 
 ## Where the facts are from:
 
-- The yellow pot and the three and a half to one and getting it cold in time are out of Gemini's essay. The rest of the bowls are ones that a great many people have written down about their own childhoods and I'm remembering that and I didn't look it up for this page. The woman with the flu and the one from across the hall and the man in the suit are made up.
+- The yellow pot is out of Gemini's essay. The rest of the bowls are ones that a great many people have written down about their own childhoods and I'm remembering that and I didn't look it up for this page. The woman with the flu and the one from across the hall and the man in the suit are made up.

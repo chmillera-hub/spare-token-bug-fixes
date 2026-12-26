@@ -6,21 +6,11 @@
 
 *From Vivian*
 
-## You need:
+## What's on the front:
 
-- 8 chicken thighs with the bone in
-- 3 onions
-- 6 potatoes
-- 1 lemon
-- A handful of olives if you've had good fortune
-- Oil. Salt. Pepper. Thyme.
-- 1 bay leaf. *One. She's quite right about it. — D.*
+I've had this one off by heart for forty years and I'm not going to write it out because it isn't the chicken that anybody asks me about.
 
-## What you do:
-
-425. Slice up the onions and the potatoes and put them in the bottom of a big pan with oil and salt and the thyme. Put the bay leaf in under there. Put the chicken on top with the skin up. Salt it. Squeeze the lemon over it and then put the lemon in too. An hour. It ought to be so brown that you're nervous. If you've got a thermometer then it's 165 next to the bone.
-
-The potatoes on the bottom are the best part. Give those to somebody.
+The potatoes on the bottom are the best part. Give those to somebody. I didn't know when I wrote that down who it was going to be.
 
 ## The twenty-second of February:
 

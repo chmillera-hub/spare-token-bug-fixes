@@ -6,24 +6,11 @@
 
 *From Dot Kessler*
 
-## You need:
+## What's on the front:
 
-- 2 onions
-- Some oil or whatever kind of fat you've got
-- 4 carrots
-- 3 potatoes
-- 2 cans of beans (white is nice but I've used what they gave me)
-- 1 big can of tomatoes
-- Half of a cabbage
-- Water to about two inches under the top
-- Salt and pepper
-- The heel of the cheese if you have one
+It used to have the whole soup on here and I've inked it out because you don't need me for that. You've got a phone. What you won't find on a phone is that I had two onions in the house and a key to a church. That's what you need. The rest of it was whatever anybody came down the stairs with and I never once knew at three o'clock what it was going to be.
 
-## What you do:
-
-Cut up the onions. Put them in the pot with the oil and turn it down lower than you think. Leave them be for about ten minutes. That's the whole trick to soup and nobody'll wait for it. They ought to go soft and sort of gold.
-
-Then it's everything else. Cut it up so that it'd fit in a spoon. Put the beans in with their juice. Put in the water and the cheese heel and let it go for forty-five minutes with the lid half on. Salt it at the end. Taste it. Salt it some more.
+It's the onions that I'd tell you about. You leave them alone for ten minutes and nobody will. I've had grown men stand there with a spoon and I've said *let them be* and they couldn't do it. I think that it's the same with people.
 
 ## How it got the name:
 

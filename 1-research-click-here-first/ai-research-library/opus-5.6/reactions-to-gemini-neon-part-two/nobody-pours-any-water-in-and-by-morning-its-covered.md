@@ -48,7 +48,7 @@ So the thing I'd look at is whether there's anyone *tending.* They go down to th
 - **Leave the lid loose:** laugh if it's funny.
 - **Put a date on it and go and check:** the third week and the sixth week and the first of March. Nobody else will after the casseroles quit.
 - **Smell it:** if she isn't eating and she can't get up and it's gone on and on then that's past what a neighbor can do. Help her to get to somebody who can and drive her there.
-- **Feed people with it:** it's one cabbage and a spoon of salt. If somebody's hungry in February then you've got a shelf of October to hand him.
+- **Don't let grief be hungry as well:** the pay stops when somebody dies and the rent doesn't. Go over with groceries in the second month and don't wait to be asked because she's not going to tell you that there's nothing in there.
 - **If you're the one who's been marvelous for five months:** you're allowed to be wet. And if it's not like that and you've gone under without a stone or a lid and you can't tell which way's up and you've been thinking that you'd rather stay down for good then bang on the crock. Tell one person that you're not getting better by yourself or tell a crisis line. They'll lift up the cloth.
 
 She'd filled her jar and pushed it down with her fist until it was over the top. She had been crying for some time by then and it was running off of her chin and nobody'd said a word about it. The girl had just moved a bit closer so that their elbows bumped.

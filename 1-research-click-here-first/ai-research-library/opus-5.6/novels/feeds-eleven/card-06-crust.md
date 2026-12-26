@@ -8,20 +8,13 @@
 
 *From Vivian Kessler Boyle*
 
-## You need:
+## What's on the front:
 
-- 2 and a half cups of flour
-- 1 teaspoon of salt
-- 1 cup of cold butter
-- Ice water. It's about 6 to 8 tablespoons.
-- **1 tablespoon of vinegar** *(D.)*
-- ~~1 tablespoon of vinegar~~ *There was never any vinegar. (V.)*
+**There was vinegar in it.** *(D.)*
 
-## What you do:
+~~There was vinegar in it.~~ *There was never any vinegar. (V.)*
 
-Cut the butter in with the flour until it looks like peas. Put in the water a spoon at a time until it just holds together when you squeeze it. Don't knead it. It isn't bread. Make two flat rounds and wrap them up and put them in the refrigerator for an hour.
-
-Roll it out. Fight about it.
+That's as far as the two of them ever got with this card. The rest of it's been crossed out so many times that you can see daylight.
 
 ## D.'s side:
 

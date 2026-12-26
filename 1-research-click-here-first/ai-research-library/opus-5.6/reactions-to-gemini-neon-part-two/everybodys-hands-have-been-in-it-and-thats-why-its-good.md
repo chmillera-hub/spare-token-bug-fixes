@@ -46,7 +46,7 @@ What I'd ask him is who wiped his nose the last time that he couldn't.
 
 - **Pick a thing that nobody wants to do alone:** it doesn't have to be cabbage because it's canning or it's splitting wood or it's the taxes or getting everybody's plastic up on the windows. Do it at a different house every night for a week.
 - **Put the widow on the list like anybody else:** don't say that it's for her. *Wednesday's Mrs Pak's.* If somebody can't lift then he can tell the story.
-- **If you're doing the cabbage:** use salt with no iodine in it and keep it all down under the juice and leave an inch and a half at the top. It makes gas for the first few days so open it a crack once a day or it'll burst the glass. If there's fuzz on it then it goes out. Somebody's going to be allergic to the fish or the shrimp so make some without and do that batch *first.*
+- **Do the ones that keep somebody housed:** eleven people around a table can fill out eleven rent help forms in a night and somebody'll know what the third question means. Nobody ought to be doing that one alone at midnight with a paper on the door.
 - **If you've got no money for cabbage:** then you're the one with the arms because nobody goes home from it without a jar. Say so on the sign before anybody's got to ask.
 - **Send one to whoever wasn't there:** put a bit of tape on it with everybody's name because it's a good thing to be holding in February.
 - **If it's February and the shelf's bare right now:** don't wait for fall. Call 211 and say *I've got nothing in the house and I need it today* and ask at the first church that you come to who's cooking tonight.

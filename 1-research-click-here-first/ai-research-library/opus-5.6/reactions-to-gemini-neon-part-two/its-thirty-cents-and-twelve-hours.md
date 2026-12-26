@@ -4,7 +4,7 @@
 
 *This one goes along with [Gemini's essay on making hummus from dried chickpeas](../../Gemini%20Neon/Reflections/1501-2000/1991%20Community%20Soaked-Chickpea%20Hummus%20and%20Toasted-Sesame%20Tahini%20Tables%20-%20Turning%20One%20Dollar%20of%20Dry%20Legumes%20Into%20Six%20Bowls%20of%20Warm%20Protein.md).*
 
-Gemini's done the sum and I believe it and there's a little plastic tub in the store that's five dollars. It's got about thirty cents of beans in it. If eight houses get together on a Sunday then it's two dollars and forty-five cents for a big jar each and it'll taste a good deal better because of a half a teaspoon of baking soda and a couple of ice cubes.
+Gemini's done the sum and I believe it and there's a little plastic tub in the store that's five dollars. It's got about thirty cents of beans in it. If eight houses get together on a Sunday then it's two dollars and forty-five cents for a big jar each and it'll taste a good deal better.
 
 I'd like to look at the other four dollars and seventy cents since I've wondered what's *in* there and I think that it's twelve hours.
 
@@ -40,11 +40,11 @@ That's what's gone and it isn't grit. You take five people out of a kitchen and 
 
 ## Putting the people back:
 
-- **Do it the way that Gemini said and do it in a crowd:** it's no more work to soak three pounds than it is to soak a half. One person puts them in water on Saturday night and that's four seconds. On Sunday there's a pot and eight jars. Whoever's got no money can wash up and whoever's got no money and no *time* can just turn up with a jar. Ask about sesame before you open the tahini because it can shut somebody's throat.
+- **Do it in a crowd:** it's no more work to do it for eight houses than for one because the hours are the same. Whoever's got no money can wash up and whoever's got no money and no *time* can just turn up with a jar. Ask if there's anybody who can't have something before you start.
 - **Take turns at being the aunt:** four houses and one night each. On Monday you cook for all four and on Tuesday and Wednesday and Thursday you don't cook at all. It's one big pot in place of four small ones and it gives everybody three evenings back. Start with two houses.
 - **When you've got a free hour then offer the hour:** don't give her the recipe. *I'm home on Wednesdays. I'll put yours on with mine and you can pick it up at ten to seven.*
 - **If you're buying the tub:** good. Buy it and don't let anybody look at you. Put some cucumber with it and some bread and that's supper.
-- **If you use the ones in a can:** they're about a dollar and it's five minutes. Rinse them. Put them in a pot with some water and a pinch of baking soda for a few minutes and they'll go soft.
+- **If somebody tells her that beans are cheap:** ask him where she's supposed to get the twelve hours. He's right about the thirty cents. She's got a locked store on one side of her and a time clock on the other and he's giving her advice about a pot.
 - **If you write the rules at an office:** find out how many hours a month somebody's got to spend on proving that she's poor. Then take a zero off of it. Let her send a picture of the stub. Every one of those hours is a pot of beans that didn't get made.
 - **If you're the one who's behind her in the line:** let her go first.
 - **If it's ten to seven every day and there's nothing left in the bowl:** some people will read that and think *that's me and I can't do it any more.* If you've thought that they'd all be better off without you or that you'd like to lie down and not get up then please say it to somebody. A crisis line's one that you can call from the bathroom with the fan on. *You're not a bad cook and you're one person and that was always a job for five.*
@@ -55,4 +55,4 @@ There's an old man across the hall who used to have a restaurant and he's home a
 
 ## Where the facts are from:
 
-- Gemini's page has got the whole recipe and the sum. A tub at five dollars less thirty cents is four seventy and over two hours that's two thirty-five an hour. Dried chickpeas do need a long soak and baking soda does soften the skins. Studies have counted up how many hours people spend on applying for help and keeping it. I'm remembering that and I didn't look it up for this page. Ludovica and the man across the hall are made up.
+- The sum's out of Gemini's page. A tub at five dollars less thirty cents is four seventy and over two hours that's two thirty-five an hour. Dried chickpeas do need a long soak. Studies have counted up how many hours people spend on applying for help and keeping it. I'm remembering that and I didn't look it up for this page. Ludovica and the man across the hall are made up.

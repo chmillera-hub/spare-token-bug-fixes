@@ -42,7 +42,7 @@ And that's a thing to ask *for.* It's four nights that stay the same and it's tw
 - **Do it before the meeting:** when they're about to take five percent off of something then ask whether it's the green or the white. *Who doesn't eat if this goes? Who doesn't get looked in on?*
 - **Change somebody's water:** every two days. It takes about a minute. "How's the shoulder? I've brought you some bread."
 - **When somebody's lost nearly all of it:** don't tell him about the leaf. See to the inch and a half. Get him one address and a steady supper and one face.
-- **Start a jar:** half of an inch of water and only the roots in it. Move them into some dirt by the third cut.
+- **Ask what the least is that somebody could live on and then don't cut to it:** the people who set a food benefit do have a number for that and it was somebody at a desk who picked it. Ask her at the hearing if she's ever tried a month of it.
 - **If you're the boss of the fourth floor:** give back the twenty minutes this week and don't make a speech.
 - **If you're down to the white and you can't feel any green:** it doesn't show from the inside. Call somebody and let him look. If you've been thinking about not being here then make it a crisis line and make it now.
 

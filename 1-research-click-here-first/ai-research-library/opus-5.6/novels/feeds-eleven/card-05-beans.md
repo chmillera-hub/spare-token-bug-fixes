@@ -6,21 +6,9 @@
 
 *From Terrell*
 
-## You need:
+## What's on the front:
 
-- 1 pound of dry beans (pinto or red)
-- Water
-- 1 onion
-- 3 cloves of garlic
-- 1 bag of those hot corn chips
-- 1 summer sausage if you can get it
-- Salt at the end
-
-## What you do:
-
-On the outside you do it like this. Put the beans in a bowl with a lot of water and go to bed. In the morning pour that off. Put them in a pot with new water that's a couple of inches up over them. If they're red kidney beans then you've got to boil them good for ten minutes first because they'll make you sick if you don't. Then turn it down and let it go for an hour and a half or two hours. Put in the onion and the garlic. When they mash up on the roof of your mouth then they're done. Cut up the sausage in there. Salt it.
-
-Right before you eat it crush up the chips and stir them in. It gets thick. Don't laugh until you've had it.
+On the outside you can get beans in a can and you can get them hot and you can get them at a window without having to turn around. So I'm not going to tell a person how to cook a bean. I'd rather tell you how many people it took.
 
 ## How you do it on the inside:
 

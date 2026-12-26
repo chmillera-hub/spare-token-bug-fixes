@@ -6,23 +6,11 @@
 
 *From Walt. Dot wrote it down because he wouldn't.*
 
-## You need:
+## What's on the front:
 
-- 1 and a half cups of corn meal
-- Half of a cup of flour
-- 2 teaspoons of baking powder
-- Half of a teaspoon of baking soda
-- 1 teaspoon of salt
-- 2 eggs
-- 1 and a half cups of buttermilk (or it can be regular milk with a big spoon of vinegar in it and leave it sit for five minutes)
-- 4 tablespoons of butter or bacon fat
-- NO SUGAR. He says to put that in capitals.
+NO SUGAR. He says to put that in capitals.
 
-## What you do:
-
-Get the oven up to 425. Put your pan in there with the fat in it while it's heating. It's got to be an iron one or else something that can take it. Mix up the dry things in one bowl and the wet things in another one. When the pan's good and hot then put the wet in with the dry and give it about fifteen stirs. It ought to have lumps. Take the pan out and use a real potholder and pour it in. It'll *hiss.* If it doesn't hiss then your pan wasn't ready and neither were you.
-
-Twenty minutes. It should be brown around the edge.
+He won't let me write down the rest. He says that anybody can look up corn bread and what they can't look up is *hers.* The one thing that he'll give you is that the pan's got to be hot before you pour. It'll *hiss.* If it doesn't hiss then your pan wasn't ready and neither were you.
 
 ## About the pan:
 

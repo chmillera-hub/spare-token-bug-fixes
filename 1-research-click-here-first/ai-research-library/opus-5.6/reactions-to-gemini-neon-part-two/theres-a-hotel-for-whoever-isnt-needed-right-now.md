@@ -50,7 +50,7 @@ I'd point out as well that the ones in there are busy. She held up the light and
 - **Never say what's he good for:** say "what's he good for *later?*" And if you can't think of anything then feed him anyhow since you don't know which Thursday.
 - **Go and see whoever's on the shelf:** hold a light up. "What've you been growing down there?"
 - **Put your own extras in:** a coat or a bike or a crib. Mark the jar.
-- **If you do make the tea then go by Gemini's rules about it:** they're at the top of that page and they're there because glass can burst and there's a little alcohol in it and it's not for everyone.
+- **Ask who's paying for the empty rooms:** there are houses standing dark in nearly every town and somebody's waiting for the price to go up. Look up the owner at the county office and read the address out loud at the next meeting.
 - **If you've been told that you're not needed:** and it's been said in so many ways that you've quit hearing *right now.* It's gotten to be just *not needed* and you've been thinking that you'd take yourself out with the grounds and save them the trouble. Please don't and go and sit on somebody's shelf tonight. Call a friend or call a crisis line. "I'm not any use to anybody" is a thing that they'd let you say all the way through. *You don't have to be of use and you could just be kept.*
 
 The girl had turned up on a Thursday and they usually do. She'd had a coat on over her pajamas and a jar in a paper bag. "I killed it" she'd told Marisabel "since I went away and I forgot and I killed my mother's."

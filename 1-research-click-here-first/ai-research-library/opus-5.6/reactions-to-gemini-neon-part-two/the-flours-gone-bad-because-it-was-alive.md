@@ -38,7 +38,7 @@ It's her that the mill's for if anybody ever gets it set up. Somebody else can t
 
 ## By Thursday:
 
-- **Smell it:** crayons means that it's turned. Keep that kind in the freezer and write the month on it.
+- **Ask what happens to the kind that won't keep:** the bread that's a day old is still bread and somebody's got to be told to throw it out. Find out who tells them.
 - **Have one thing in the house that needs you:** a starter in a jar or a plant or a standing call at seven.
 - **Make too much on purpose:** half a loaf on somebody's rail with "it won't be any good by tomorrow" is about the easiest gift there is. He can't say that he'll save it.
 - **If you're the mother with the cart:** put up a note. "I can do Tuesdays if somebody can do Thursdays."

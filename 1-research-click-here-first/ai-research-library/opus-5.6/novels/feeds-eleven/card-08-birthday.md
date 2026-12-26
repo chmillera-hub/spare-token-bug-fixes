@@ -6,25 +6,13 @@
 
 *From Kim Phan*
 
-## You need:
+## What's on the front:
 
-- 3 cups of flour
-- 2 cups of sugar
-- 6 tablespoons of cocoa
-- 2 teaspoons of baking soda
-- 1 teaspoon of salt
-- 2 tablespoons of vinegar
-- 2 teaspoons of vanilla
-- 3 quarters of a cup of oil
-- 2 cups of cold water
+It hasn't got any eggs or milk or butter. My grandma-next-door said that it's from the war when you couldn't get them. So nearly anybody can have it. Check on the wheat.
 
-It hasn't got any eggs or milk or butter. My grandma-next-door said that it's from the war when you couldn't get them. So anybody can have it nearly. Check on the wheat.
+You could buy one. It'd work just as good. I asked Dot if that was cheating and she said that nobody in the history of the world ever cried because the cake was homemade.
 
-## What you do:
-
-Oven at 350. Grease a big pan. It's a 9 by 13. Mix up the dry stuff right in there. Put in the wet stuff. The vinegar'll fizz. Stir it till you can't see any white. Get it right in the oven while it's fizzing. It's about 35 minutes. Stick a toothpick in the middle and it should come out clean.
-
-Put powdered sugar on it when it's cool. Candles.
+Candles though. You've got to have candles.
 
 ## How it got started:
 

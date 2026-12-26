@@ -43,9 +43,9 @@ A person who's paid to look busy could be made to feel a lot less crazy by a car
 ## If you're in:
 
 - **Hang something on the knob:** a spoon on a string means that there's somebody home. Take it in when you've had enough.
-- **Keep a bag in the freezer:** bones and ends and skins. When it's full then that's your day.
-- **Low as it'll go:** it ought to *smile* and not boil. If you've got to run out then turn it off. It'll keep for a bit.
-- **Cool it quick:** put it up in small jars and get it cold inside of a couple of hours. That's the one place where you can make people sick.
+- **Ask what they do with it at the end of the day:** a butcher and a baker and a school cafeteria all have some food left over that's perfectly good and there's somebody on your stairs who hasn't had supper. All that's missing is one person who's home to carry it from the one to the other.
+- **Say that it's free and say it first:** a person who's got nothing in his pocket will stand on the landing and smell it and go back up because he's been taught what happens to people who take food that they can't pay for.
+- **Send it out of the door the same night:** keep it hot until it's handed over and get the rest of it cold right after because a pot that sits out can make people sick and that's the one place where you could do any harm.
 - **Say what's your day:** "I'm the third Tuesday." Write it up by the mailboxes.
 - **If you're stuck in with a yellow light:** open the door four inches.
 - **If you're at work and there's nobody in:** ask who else on your stairs has got a day off that's not Sunday. It might be that there's already a pot's worth.

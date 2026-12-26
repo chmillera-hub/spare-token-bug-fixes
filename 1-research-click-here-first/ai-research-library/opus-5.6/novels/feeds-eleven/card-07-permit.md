@@ -6,19 +6,9 @@
 
 *From everybody*
 
-## You need:
+## What's on the front:
 
-- 10 loaves of bread
-- 5 of the big jars of peanut butter
-- 5 jars of jelly
-- 100 of those little bags
-- About eleven people and two long tables
-
-## What you do:
-
-Make a line. The first one lays down the bread. The next one does peanut butter on **both** sides so that the jelly doesn't soak in. Then it's jelly. Then it's lid. Then it's bag. Then there's somebody who puts it in the box and counts out loud. Trade off or you'll go mad.
-
-Make one table with no nuts for whoever can't have it and don't let the knives go visiting. You could do it with sunflower butter or with cheese.
+It takes about eleven people and two long tables. Somebody lays down the bread and it goes along and there's somebody at the end who counts out loud. Trade off or you'll go mad. Keep one table with no nuts for whoever can't have it and don't let the knives go visiting.
 
 It takes thirty-five minutes. Terrell's got it down to twenty-eight but he yells.
 

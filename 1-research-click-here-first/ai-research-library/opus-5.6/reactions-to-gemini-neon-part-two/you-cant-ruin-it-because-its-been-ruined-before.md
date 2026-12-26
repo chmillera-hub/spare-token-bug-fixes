@@ -47,7 +47,7 @@ What he can't stand is the garage and I'd put my arm around him if he'd let me.
 - **Turn it over before you say:** see if it's cracked or only orange.
 - **Take it all the way down:** don't grease over the rust. It'll only lift.
 - **Put on less than you'd like to:** wipe it as though you'd made a mistake and were trying to get it all off.
-- **Cook something that wants fat:** bacon or onions or cornbread. Save the eggs for the spring.
+- **Give it an easy winter:** nobody who's just been scrubbed down to the metal ought to have the hardest job in the house on Monday.
 - **If somebody's been in the damp for nine years:** the same. Not too much at once and be back tomorrow.
 - **If someone's told you that you're tape:** ask him what he's selling.
 - **If you're giving one away:** cook in it first so that they'll be getting somebody's supper with it.

@@ -52,7 +52,7 @@ And it's true that it's a day and that's why I like Gemini's plan with the long 
 
 - **If it's a good day today:** do something for whoever's going to be there on a bad one. It could be soup in the freezer or a note in a winter coat. Sign it.
 - **If you've found one:** eat it. Don't save it.
-- **If you'd like to try and you've never done it:** start with cabbage and salt. It wants about a tablespoon and a half for each two pounds and it's got to be kept under its own juice. If you're canning beans or anything that isn't sour then use a pressure canner and a tested recipe since that's how people get *botulism.*
+- **If the store pours it out at closing:** go in and ask the manager by name where the unsold food goes on Friday night. If it's going in a locked bin then ask who told her to lock it and take that name to the next council meeting because somebody chose that and it wasn't the lock.
 - **If somebody you know has gone quiet since Christmas:** bring her a jar. Put something on the lid.
 - **If you can't picture February at all and it's been like that for weeks:** tell someone today. In the United States you can call or text 988 and their website says how they decide about sending somebody.
 - **If your town's got a hall with a stove in it:** September. Knives and a radio.

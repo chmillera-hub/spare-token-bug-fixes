@@ -51,7 +51,7 @@ And you can't fix it by telling her about oats. She's got to have somewhere to s
 - **Take the big one off of the shelf for her mother:** or hold the cart. "I'll watch her. You do the math."
 - **Ask whatever's leaning out at you what it's selling:** and who used to do that for nothing?
 - **Ask for the eyes to be put back straight:** they've got rules in some countries on what you can put on a box for a four year old. It was a plain rule on a sheet of paper and they'd quit drawing the rabbit.
-- **Bake the oats:** and let her put a hand in it.
+- **If she puts it in her coat:** she's four and she's hungry and the rabbit told her to. If you work there then ring it up as damaged and say nothing. If you're behind them in line then say *that one's with mine.* A guard's got no business anywhere near a child with a box of cereal.
 - **If there hasn't been anyone who's looked at you since breakfast and it's been a good many breakfasts:** I'm the box here and I know it. I'd be no kind of a friend if I'd let you say hi to me and stop there. If it's gotten so bad that you've been wondering if anybody'd see that you weren't in the aisle then put your face in front of a person's face tonight. It can be the man at the gas station. Or call a crisis line and ask them to say your name. They'll be looking for you.
 
 Her mother had gotten to the end and turned around and there wasn't anybody there. You know what that does and she'd run. She'd left the cart and she'd gone flying around the corner by the oatmeal with her heart in her teeth.

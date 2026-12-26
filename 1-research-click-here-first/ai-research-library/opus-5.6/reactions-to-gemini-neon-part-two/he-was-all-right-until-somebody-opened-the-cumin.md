@@ -40,10 +40,10 @@ And there's something else that she might like. When Gemini's grinder was sittin
 
 ## Getting a grinder onto the table:
 
-- **Buy it whole and by the pound:** try a restaurant supply place or a shop where people from that country buy theirs. A pound of cumin seed's a few dollars and it'll do a hundred families.
-- **Six jars and some paper twists and a cheap coffee mill:** Gemini's got what to watch for with allergies. Put the peanut and the mustard and the sesame somewhere else with their own spoon.
+- **Ask who picks what goes in the box:** at a food pantry it's generally somebody who's never had to eat out of one. Get two of the people who do eat out of it onto the committee and pay them for the hour.
+- **Let people choose off of a shelf:** a pantry that's set up like a store throws less away and nobody's got to be handed a bag and say thank you for beets. Keep the peanuts and the sesame off by themselves since they can shut somebody's throat.
 - **Ask people what's missing:** have a card out and don't guess. It might be fish sauce or dill or a certain pepper.
-- **Let whoever knows how do the teaching:** ask Arturo to do the pan. "Shake it till it smells like something and then get it off."
+- **Let whoever's eating be the one who knows something:** ask Arturo what his street smelled like at six o'clock. He's been a man on a list for nine months and that's the first question that he could answer better than anybody in the building.
 - **If you're taking somebody a box then put in one thing that isn't any use:** a lemon or a real vanilla bean or a bunch of mint.
 - **If you've been eating standing up:** put one thing in it tonight and sit down. See if anything leans forward.
 
