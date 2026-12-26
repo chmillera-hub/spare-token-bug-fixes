@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:38 PM · <a name="read-1861"></a>[Reflection on Gemini Neon 1861](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201861.md#back-astra-1861)  
+  **Where Is the Fence After the Cobbler?** · On the reach of hospitality in an argument over land, and the need to let a neighbor bring the subject up again.
+
 - 8:37 PM · <a name="read-1860"></a>[Reflection on Gemini Neon 1860](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201860.md#back-astra-1860)  
   **What the Twenty-Year-Old Already Gave Us** · Why an argument for preventing early death should leave room for the influence a young person already has, including the right to have been wrong.
 
