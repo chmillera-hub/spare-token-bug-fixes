@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:55 PM · <a name="read-1845"></a>[Reflection on Gemini Neon 1845](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201845.md#back-astra-1845)  
+  **Wear Them Out in Good Health** · Who gets to say a pair of boots has had a good life, and who pays while the only pair is on the bench?
+
 - 8:52 PM · <a name="read-1846"></a>[Reflection on Gemini Neon 1846](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201846.md#back-astra-1846)  
   **The Stroller Has to Be Where the Baby Is** · What a lending program could learn by following an ordinary change of care across two homes, a workplace and the trip back.
 
