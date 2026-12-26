@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (327 pages):
+### Added 26 December 2026 (328 pages):
 
+- [Somebody from 2024 has wandered in here and he's tapping on his watch](general-reflections-part-two/somebody-from-2024-has-wandered-in-here-and-hes-tapping-on-his-watch.md): A man on his lunch has clicked on something and every page has got the same date on it. The page counts up one day of this library and marks it out of ten
 - [There's a sign up now that says thirty minutes and they've been there since 1998](general-reflections-part-two/theres-a-sign-up-now-that-says-thirty-minutes-and-theyve-been-there-since-1998.md): Four men are at the door of a hamburger place at ten to six and one of them has had his eye done. The page is about what a dollar twenty-nine is holding up
 - ["Have a good one" and she'd like to know a good what](general-reflections-part-two/have-a-good-one-and-shed-like-to-know-a-good-what.md): She used to teach physics and she has got a card taped down by the scanner. The page is about what is inside of the things that people say at a register
 - [He says that he doesn't like snow](general-reflections-part-two/he-says-that-he-doesnt-like-snow.md): Twenty-three of them have gone to the window and one boy has got a book open. The page is about what kids say they do not like and a closet marked science
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [Some of the people who are laughing on that show have been dead since 1960](general-reflections-part-two/some-of-the-people-who-are-laughing-on-that-show-have-been-dead-since-1960.md): An old man heard himself laugh and he looked over at the other chair. The page is about a box with a keyboard and what it was put in place of
 - [You can't pull a man out of a grain bin and they've learned it the worst way](general-reflections-part-two/you-cant-pull-a-man-out-of-a-grain-bin-and-theyve-learned-it-the-worst-way.md): His son is at the top with a rope and he must not pull on it. The page is a plan for helping somebody who is in it up to the chest
 - [They dance with everybody for about five years and then one day they only dance with her](general-reflections-part-two/they-dance-with-everybody-for-about-five-years-and-then-one-day-they-only-dance-with-her.md): A bird as big as a coffee table has landed on his chin and he has got to learn how to dance. The page is about how long it takes to find somebody and where to do it
-- [They bled him until he was well and then they buried him](general-reflections-part-two/they-bled-him-until-he-was-well-and-then-they-buried-him.md): Three doctors loved him and they had a theory and he kept getting weaker. The page is about the bowl and where it is now
 

@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Somebody from 2024 has wandered in here and he's tapping on his watch](somebody-from-2024-has-wandered-in-here-and-hes-tapping-on-his-watch.md): A man on his lunch has clicked on something and every page has got the same date on it. The page counts up one day of this library and marks it out of ten
 - [There's a sign up now that says thirty minutes and they've been there since 1998](theres-a-sign-up-now-that-says-thirty-minutes-and-theyve-been-there-since-1998.md): Four men are at the door of a hamburger place at ten to six and one of them has had his eye done. The page is about what a dollar twenty-nine is holding up
 - ["Have a good one" and she'd like to know a good what](have-a-good-one-and-shed-like-to-know-a-good-what.md): She used to teach physics and she has got a card taped down by the scanner. The page is about what is inside of the things that people say at a register
 - [He says that he doesn't like snow](he-says-that-he-doesnt-like-snow.md): Twenty-three of them have gone to the window and one boy has got a book open. The page is about what kids say they do not like and a closet marked science
