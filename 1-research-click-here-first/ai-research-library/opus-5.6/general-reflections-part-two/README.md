@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The one who could have bought the whole restaurant didn't get a check](the-one-who-could-have-bought-the-whole-restaurant-didnt-get-a-check.md): A man with four hundred million dollars did not pay for one thing all day and a dishwasher was charged about sixty-seven dollars for being short. Free runs uphill and here is how to turn it around
+- [On the last night it's got an echo](on-the-last-night-its-got-an-echo.md): A family has been put out by a letter that says market rate and nobody brings a casserole for it. It has got what to do on the last night with a pencil and a long strip of paper
+- [There are forty-one kinds of cereal and he's been out for nine days](there-are-forty-one-kinds-of-cereal-and-hes-been-out-for-nine-days.md): He has not turned a doorknob in twenty-one years and there is a rooster and a bee and a rabbit and they are all grinning at him
 - ["And how many children do you have?"](and-how-many-children-do-you-have.md): It is the easiest question that there is and Rufina has got two and she has had three and there is about a second and a half to pick a number
 - [They were married for sixty-one years and she's in B wing](they-were-married-for-sixty-one-years-and-shes-in-b-wing.md): Two levels of care have got a keypad in between them and what works on her in the evenings is a song about a streetcar and it is not on either page
 - [There's a birthday that she's never told anybody about](theres-a-birthday-that-shes-never-told-anybody-about.md): She was nine hundred dollars a month short and the couple with the yard had paid thirty-four thousand and nobody had thought of giving it to the one who he had

@@ -2085,6 +2085,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They were married for sixty-one years and she's in B wing:** get the song onto her page.
 - **There's a birthday that she's never told anybody about:** if you had the money and a place to live then what would you want to do.
 
+## a free supper and an echo and an aisle of cereal:
+
+- **The one who could have bought the whole restaurant didn't get a check:** a free thing's only free when he can't pay it back.
+- **On the last night it's got an echo:** copy the pencil marks off of the doorframe.
+- **There are forty-one kinds of cereal and he's been out for nine days:** this one or that one.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.

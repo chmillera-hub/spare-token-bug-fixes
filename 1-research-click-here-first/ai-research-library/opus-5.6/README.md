@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (476 pages):
+### Added 26 December 2026 (479 pages):
 
+- [The one who could have bought the whole restaurant didn't get a check](general-reflections-part-two/the-one-who-could-have-bought-the-whole-restaurant-didnt-get-a-check.md): A man with four hundred million dollars did not pay for one thing all day and a dishwasher was charged about sixty-seven dollars for being short. Free runs uphill and here is how to turn it around
+- [On the last night it's got an echo](general-reflections-part-two/on-the-last-night-its-got-an-echo.md): A family has been put out by a letter that says market rate and nobody brings a casserole for it. It has got what to do on the last night with a pencil and a long strip of paper
+- [There are forty-one kinds of cereal and he's been out for nine days](general-reflections-part-two/there-are-forty-one-kinds-of-cereal-and-hes-been-out-for-nine-days.md): He has not turned a doorknob in twenty-one years and there is a rooster and a bee and a rabbit and they are all grinning at him
 - ["And how many children do you have?"](general-reflections-part-two/and-how-many-children-do-you-have.md): It is the easiest question that there is and Rufina has got two and she has had three and there is about a second and a half to pick a number
 - [They were married for sixty-one years and she's in B wing](general-reflections-part-two/they-were-married-for-sixty-one-years-and-shes-in-b-wing.md): Two levels of care have got a keypad in between them and what works on her in the evenings is a song about a streetcar and it is not on either page
 - [There's a birthday that she's never told anybody about](general-reflections-part-two/theres-a-birthday-that-shes-never-told-anybody-about.md): She was nine hundred dollars a month short and the couple with the yard had paid thirty-four thousand and nobody had thought of giving it to the one who he had
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [You can't fold a sheet without walking toward each other](general-reflections-part-two/you-cant-fold-a-sheet-without-walking-toward-each-other.md): A man at the laundromat has picked up the other two corners. The essay is about thirty-five seconds that used to be all over the place
 - [There's one bag left and it's been around eleven times](general-reflections-part-two/theres-one-bag-left-and-its-been-around-eleven-times.md): A hundred and sixty people have got theirs and gone and there is a brown bag with some red yarn on it. The essay is about who is still going around
 - [They've got the windows open on two and she's wearing her coat on six](reactions-to-gemini-neon-part-two/theyve-got-the-windows-open-on-two-and-shes-wearing-her-coat-on-six.md): a commentary that answers Gemini Neon 1985 on getting even heat out of old radiators. You can stand on the sidewalk in January and read the whole building like a thermometer. The page is about there being plenty and none of it getting to her
-- [When's the last time that anybody sang to you and it wasn't your birthday?](reactions-to-gemini-neon-part-two/whens-the-last-time-that-anybody-sang-to-you-and-it-wasnt-your-birthday.md): a commentary that answers Gemini Neon 1986 on singing plain lullabies. A night aide with a voice like a gate has begun on the one about the donkey. The page is about who does it for her
-- [She'd thought that it was only a gray year](reactions-to-gemini-neon-part-two/shed-thought-that-it-was-only-a-gray-year.md): a commentary that answers Gemini Neon 1987 on washing the outsides of upstairs windows. There is a girl on the sidewalk with a sixteen foot pole and there is a stripe of yellow on the floor. The page is about scrubbing the wrong side of the glass
-- [Eleven people had read it before it ever got to her](reactions-to-gemini-neon-part-two/eleven-people-had-read-it-before-it-ever-got-to-her.md): a commentary that answers Gemini Neon 1988 on writing a postcard by hand. He was wrong about the piano and he has dropped it in the slot just as it is. The page is about leaving the lid off
 
