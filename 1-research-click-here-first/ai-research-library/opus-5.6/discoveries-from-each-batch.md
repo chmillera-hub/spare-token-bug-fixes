@@ -2369,6 +2369,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round forty-eight: what would you have put in your coat?** The ones who've been there took the smallest thing.
 
+## four votes and a pat on the back:
+
+- **There are seven of them and you need four and you've got two:** it gets settled in a kitchen the week before.
+- **The pat on the back means let go now:** they were both about two seconds away.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

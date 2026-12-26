@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There are seven of them and you need four and you've got two](there-are-seven-of-them-and-you-need-four-and-youve-got-two.md): She would like for it to be the law in her town that nobody gets arrested for taking something to eat and it is on the back of a pizza menu
+- [The pat on the back means let go now](the-pat-on-the-back-means-let-go-now.md): He had felt something come loose and it was on its way up and his hand did it all by itself
 - [He can't move until somebody touches him](he-cant-move-until-somebody-touches-him.md): In freeze tag the one who is frozen cannot unfreeze himself and the girl who runs over to touch him could get caught
 - [You didn't say Simon says](you-didnt-say-simon-says.md): She had done just what he told her and she is out and the county plays it with a woman who took two buses
 - [Her first word was more](her-first-word-was-more.md): She did not say please and she did not say what she had done to deserve it and somebody has to teach you to be ashamed of that

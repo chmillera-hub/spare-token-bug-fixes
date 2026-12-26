@@ -63,8 +63,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (617 pages):
+### Added 26 December 2026 (619 pages):
 
+- [There are seven of them and you need four and you've got two](general-reflections-part-two/there-are-seven-of-them-and-you-need-four-and-youve-got-two.md): She would like for it to be the law in her town that nobody gets arrested for taking something to eat and it is on the back of a pizza menu
+- [The pat on the back means let go now](general-reflections-part-two/the-pat-on-the-back-means-let-go-now.md): He had felt something come loose and it was on its way up and his hand did it all by itself
 - [Round forty-eight: what would you have put in your coat?](the-ministers-cat-game/round-forty-eight-what-would-you-have-put-in-your-coat.md): Everybody puts on the old brown coat and has got no money and it has been two days and they walk up the row between the stove and the sink and take one thing
 - [He can't move until somebody touches him](general-reflections-part-two/he-cant-move-until-somebody-touches-him.md): In freeze tag the one who is frozen cannot unfreeze himself and the girl who runs over to touch him could get caught
 - [You didn't say Simon says](general-reflections-part-two/you-didnt-say-simon-says.md): She had done just what he told her and she is out and the county plays it with a woman who took two buses
@@ -123,6 +125,4 @@ Days are in Chicago time.
 - [He's standing still and he's passing her](general-reflections-part-two/hes-standing-still-and-hes-passing-her.md): She is walking as fast as she can with a kid on her front and he is reading his phone and going by her because he is on the thing that moves
 - [If you wait until you hear it then you're already late](general-reflections-part-two/if-you-wait-until-you-hear-it-then-youre-already-late.md): The girl at the back with the big drum is hitting it exactly when she hears it and that is what is wrong
 - [It only tells you the time when the sun's out](general-reflections-part-two/it-only-tells-you-the-time-when-the-suns-out.md): It says around the edge that it only counts the sunny hours and there is an old lady tapping on it in the rain
-- [The littlest one's the only one that isn't hollow](general-reflections-part-two/the-littlest-ones-the-only-one-that-isnt-hollow.md): She is seventy-three and she is yelling at a boy behind a counter and there is somebody in there who is six and is sitting on a step
-- [There's a swan in the sink](general-reflections-part-two/theres-a-swan-in-the-sink.md): She cost six hundred dollars and she was only ever going to be a swan for five hours and there are fourteen people on the other side of a swinging door
 
