@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:53 AM · <a name="read-1962"></a>[Reflection on Gemini Neon 1962](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201962.md#back-astra-1962)  
+  **Which One of Your Friends Would You Ask for a Bath?** · The arithmetic of an hour’s work leaves a fairly intimate question about the interval before the tub is ours again.
+
 - 8:51 AM · <a name="read-1963"></a>[Reflection on Gemini Neon 1963](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201963.md#back-astra-1963)  
   **Everybody Measured Right** · A bolt of flannel, a change of size in the wash and the odd power of getting to the sewing table first.
 
