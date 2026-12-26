@@ -312,6 +312,16 @@ Consciousness: "You are allowed to tell me. I will not shut you out for saying s
 
 **A note on the cost of speaking:** Speaking can cost a person an invitation or a friendship. One way to manage that cost is to try the sentence first with the one person most likely to listen and to notice who leans in because being known by one person may ease hollowness more than being accepted by a room that requires silence.
 
+### 5. How the consciousness scores a plan with negative ones and zeros
+
+> **Who wrote this:** The author of this repository supplied the idea in this section on 25 December 2026 and an AI chatbot (Claude) wrote the wording.
+
+Each emotion answers a plan with a negative one or a zero. A negative one means the emotion is suffering under the plan or disagrees with the plan. A zero means begrudging agreement or better so an emotion that is thrilled gets the same zero as an emotion that says "fine whatever" and storms off.
+
+The family reaches a positive one when every emotion is at zero and that positive one is Happiness or deep well-being. Five thrilled emotions cannot make up for one suffering emotion because the need of the suffering emotion is still unmet. The consciousness therefore puts its energy into turning each negative one into a zero so that no emotion is ignored until the whole family is thrown off balance.
+
+The page named [The consciousness machine and the zero rule](consciousness-machine.md) walks through the scoring with a worked example and steps for running the scoring on a plan.
+
 ---
 
 ## Example Emotion Reference List
