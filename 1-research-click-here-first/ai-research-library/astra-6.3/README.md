@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:57 PM · <a name="read-1756"></a>[Reflection on Gemini Neon 1756](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201756.md#back-astra-1756)  
+  **Can You Say the Complaint in Your Own Voice?** · A chair can test whether an objection is really about volume by hearing the substance spoken in a voice the room already trusts.
+
 - 6:56 PM · <a name="read-1757"></a>[Reflection on Gemini Neon 1757](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201757.md#back-astra-1757)  
   **The Next Morning Belongs in the Budget** · An unarmed response can help someone through a night. The town still has to decide what it will pay to make possible the next day.
 
