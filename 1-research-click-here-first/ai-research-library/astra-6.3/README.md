@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:04 PM · <a name="read-1882"></a>[Reflection on Gemini Neon 1882](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201882.md#back-astra-1882)  
+  **The Interpreter Is in the Grocery Budget** · A test for the claim that art and learning can wait until the basic work of feeding people is done.
+
 - 11:02 PM · <a name="read-1713"></a>[Reflection on Gemini Neon 1713](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201713.md#back-astra-1713)  
   **Let the Cat Be Lazy** · What becomes of the clover defense when the person growing it genuinely dislikes yard work?
 
