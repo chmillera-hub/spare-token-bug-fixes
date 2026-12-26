@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (132 pages):
+### Added 26 December 2026 (136 pages):
 
+- [A small part of you was glad when he fell](general-reflections-part-two/a-small-part-of-you-was-glad-when-he-fell.md): A man with a boat and very good teeth has been let go and there is something warm going down through your chest. The page is about what got lifted off of your neck and about who sells it by the glass
+- [You won't let her sit down and she's fourteen](general-reflections-part-two/you-wont-let-her-sit-down-and-shes-fourteen.md): You are forty-five and it is the middle of the night and you have remembered what you said about a coat. The page goes into that court and speaks for the girl who said it
+- [Don't say it out loud or it'll hear you](general-reflections-part-two/dont-say-it-out-loud-or-itll-hear-you.md): He is on the couch with the baby asleep on his chest and it has hit him that he is happy. Then something cold has walked across the room
+- [It's ten past seven on a Sunday night and your stomach knows](general-reflections-part-two/its-ten-past-seven-on-a-sunday-night-and-your-stomach-knows.md): There is a cold spoon right under your ribs and nothing has happened. The page asks what is on it and about who has got your Sunday nights
 - [You've got three minutes in the middle of the river](general-reflections-part-two/youve-got-three-minutes-in-the-middle-of-the-river.md): Three hundred people in white shirts are on one bank and three hundred in blue are on the other. A woman of seventy-one runs through the water to a son whom she has not seen since he was nineteen
 - [They pay her to cry and I don't believe that she's faking](general-reflections-part-two/they-pay-her-to-cry-and-i-dont-believe-that-shes-faking.md): An old woman whom nobody knows walks up to the lid and puts her hands on it and howls. The page is about who shut it and about going first
 - [Only one person's allowed to talk to them and he's got to have been up there](general-reflections-part-two/only-one-persons-allowed-to-talk-to-them-and-hes-got-to-have-been-up-there.md): A plan stolen from mission control. When somebody gets terrible news then there ought to be one voice and it ought to be somebody who has been in the can
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [He's selling hope door to door and he's got one sample left](general-reflections-part-two/hes-selling-hope-door-to-door-and-hes-got-one-sample-left.md): She has got a baby on her shoulder and an eviction notice in her hand. The page goes through everything that the others had sold her and then he opens the case
 - [Every year they vote on somebody and it isn't what you'd think](general-reflections-part-two/every-year-they-vote-on-somebody-and-it-isnt-what-youd-think.md): Everybody has got a broken piece of a flowerpot and a nail to scratch with. The page is about how a crowd puts somebody out and about a town that turned the thing around
 - [The bookmobile's making its last run and nobody's let it leave](general-reflections-part-two/the-bookmobiles-making-its-last-run-and-nobodys-let-it-leave.md): It should have been gone by four. The page is about what else was riding around in a green truck for twenty-two years and about a man who was taking out nine westerns at a time
-- [He went back in for the picture off of the refrigerator](general-reflections-part-two/he-went-back-in-for-the-picture-off-of-the-refrigerator.md): He left a television and a pair of silver candlesticks. The page is about a home that is inside of the house and weighs about nine ounces
-- [Round forty: they played it in their sleep](the-ministers-cat-game/round-forty-they-played-it-in-their-sleep.md): Round forty: everybody's nodded off at the table and they go right on playing. Nobody's got his daytime word on.
-- [An ordinance concerning chairs](general-reflections-part-two/an-ordinance-concerning-chairs.md): From the first of March there will be a nickel owed on every empty chair. The seven sections of a very small law and what happened when the clerk went around with a coffee can
-- [Tuesday nights in the home ec room for men who've been left](general-reflections-part-two/tuesday-nights-in-the-home-ec-room-for-men-whove-been-left.md): There are eleven of them at the little stoves and the board says that you have to eat. The page is about a man who had been getting his whole supply of other people through one pipe
 

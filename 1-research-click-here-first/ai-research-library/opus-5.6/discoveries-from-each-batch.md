@@ -1601,6 +1601,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Only one person's allowed to talk to them:** never miss the time.
 - **Everybody in that town's called John:** which one do you mean?
 
+## A plant in a box and a big coat and a small hinge and a cold spoon:
+
+- **A small part of you was glad when he fell:** look at the chair and not at the man.
+- **You won't let her sit down and she's fourteen:** ask her what was going on that morning.
+- **Don't say it out loud or it'll hear you:** tell the guard thank you.
+- **It's ten past seven on a Sunday night and your stomach knows:** get it to one thing.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?

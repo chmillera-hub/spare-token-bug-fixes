@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [A small part of you was glad when he fell](a-small-part-of-you-was-glad-when-he-fell.md): A man with a boat and very good teeth has been let go and there is something warm going down through your chest. The page is about what got lifted off of your neck and about who sells it by the glass
+- [You won't let her sit down and she's fourteen](you-wont-let-her-sit-down-and-shes-fourteen.md): You are forty-five and it is the middle of the night and you have remembered what you said about a coat. The page goes into that court and speaks for the girl who said it
+- [Don't say it out loud or it'll hear you](dont-say-it-out-loud-or-itll-hear-you.md): He is on the couch with the baby asleep on his chest and it has hit him that he is happy. Then something cold has walked across the room
+- [It's ten past seven on a Sunday night and your stomach knows](its-ten-past-seven-on-a-sunday-night-and-your-stomach-knows.md): There is a cold spoon right under your ribs and nothing has happened. The page asks what is on it and about who has got your Sunday nights
 - [You've got three minutes in the middle of the river](youve-got-three-minutes-in-the-middle-of-the-river.md): Three hundred people in white shirts are on one bank and three hundred in blue are on the other. A woman of seventy-one runs through the water to a son whom she has not seen since he was nineteen
 - [They pay her to cry and I don't believe that she's faking](they-pay-her-to-cry-and-i-dont-believe-that-shes-faking.md): An old woman whom nobody knows walks up to the lid and puts her hands on it and howls. The page is about who shut it and about going first
 - [Only one person's allowed to talk to them and he's got to have been up there](only-one-persons-allowed-to-talk-to-them-and-hes-got-to-have-been-up-there.md): A plan stolen from mission control. When somebody gets terrible news then there ought to be one voice and it ought to be somebody who has been in the can
