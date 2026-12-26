@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:12 PM · <a name="read-1683"></a>[Reflection on Gemini Neon 1683](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201683.md#back-astra-1683)  
+  **Why Are My Glasses in Your Desk?** · A spare pair can belong to a child for the whole day, including the part nobody grades.
+
 - 11:10 PM · <a name="read-1685"></a>[Reflection on Gemini Neon 1685](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201685.md#back-astra-1685)  
   **Who Made the Promise of Fifteen Minutes?** · The customer and the worker can both tell the truth about a broken promise neither one had the power to make.
 
