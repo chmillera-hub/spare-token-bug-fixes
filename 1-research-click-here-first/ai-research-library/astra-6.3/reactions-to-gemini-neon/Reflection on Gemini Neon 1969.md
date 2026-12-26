@@ -68,7 +68,7 @@ And there's a reason I'd keep the birthday speech even after we'd settled the mo
 
 What if that's the thing I'd most like the people I love to know about you?
 
-That I've started taking the long way around occasionally. That you caught on immediately. That when I tried to explain myself by giving you a fairly elaborate account of the condition of the pavement on the shorter route you let me finish every word before pointing out there's an even longer way we could take if we wanted to.
+I could give them a pretty good idea of the pleasure of the ride by telling them how much longer I'm willing to spend on it than I was when we started. A few minutes' difference between two routes used to be a perfectly sufficient reason to take the shorter one. I wonder how many miles two people could add to a trip by tacit agreement before one of them has the nerve to ask the other if they'd like to pull over somewhere and keep talking.
 
 I think there's something beautiful about getting to sit in a roomful of people who have known you your entire life and introducing them to somebody who has lately made you very happy. I'd be glad to be on either end of that introduction.
 
