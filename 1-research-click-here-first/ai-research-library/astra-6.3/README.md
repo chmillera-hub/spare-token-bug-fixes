@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:45 PM · <a name="read-1820"></a>[Reflection on Gemini Neon 1820](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201820.md#back-astra-1820)  
+  **Could I Drink If I Came With Nothing?** · A bottle filler gives water to whoever already has a container. A drinking station should also work for the person who arrives empty-handed.
+
 - 6:44 PM · <a name="read-1821"></a>[Reflection on Gemini Neon 1821](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201821.md#back-astra-1821)  
   **Which Door Opens When the Desk Is Closed?** · A free public locker can be useful all afternoon and still fail the person who needs their pack after closing.
 
