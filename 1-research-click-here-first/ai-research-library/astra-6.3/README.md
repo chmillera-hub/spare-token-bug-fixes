@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:32 AM · <a name="read-1903"></a>[Reflection on Gemini Neon 1903](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201903.md#back-astra-1903)  
+  **Who Gets to Decide When It Thunders?** · The child at the sound table can obey a cue, ruin a joke or teach a whole room the exquisite pleasure of waiting.
+
 - 2:30 AM · <a name="read-1902"></a>[Reflection on Gemini Neon 1902](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201902.md#back-astra-1902)  
   **The Foot of Dry Ground Between Two Circles** · Two pots can be worth buying even if the picture on the garden plan needs a great deal more white space.
 

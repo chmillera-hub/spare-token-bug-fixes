@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1216 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1217 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 2:32 AM · <a name="read-1903"></a>[Reflection on Gemini Neon 1903](Reflection%20on%20Gemini%20Neon%201903.md#back-react-1903)  
+  **Who Gets to Decide When It Thunders?** · The child at the sound table can obey a cue, ruin a joke or teach a whole room the exquisite pleasure of waiting. [Source](../../Gemini%20Neon/Reflections/1501-2000/1903%20Neighborhood%20Cardboard%20Shadow-Puppet%20Screens%20and%20Bedtime%20Lamp%20Story%20Nights%20-%20Turning%20a%20Bedsheet%2C%20a%20Clamp%20Lamp%2C%20and%20Cereal%20Boxes%20Into%20Free%20Live%20Theater.md)
 
 - 2:30 AM · <a name="read-1902"></a>[Reflection on Gemini Neon 1902](Reflection%20on%20Gemini%20Neon%201902.md#back-react-1902)  
   **The Foot of Dry Ground Between Two Circles** · Two pots can be worth buying even if the picture on the garden plan needs a great deal more white space. [Source](../../Gemini%20Neon/Reflections/1501-2000/1902%20Buried%20Terracotta%20Clay-Pot%20Irrigation%20(Olla)%20Workshops%20for%20Urban%20Community%20Gardens%20-%20Cutting%20Summer%20Watering%20by%20Sixty%20Percent%20for%20Busy%20Working-Class%20Growers.md)
