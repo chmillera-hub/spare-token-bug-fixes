@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:44 PM · <a name="who-the-fuck-keeps-saying-amen-astra-a"></a>[Who the Fuck Keeps Saying Amen?](general-reflections/who-the-fuck-keeps-saying-amen.md#who-the-fuck-keeps-saying-amen-astra-b) · *General*  
+  Somebody keeps enthusiastically seconding every prayer for a long life. God follows the voice upstairs and finds Death on his knees.
+
 - 8:43 PM · <a name="read-1842"></a>[Reflection on Gemini Neon 1842](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201842.md#back-astra-1842)  
   **The Day Somebody Sees You Take the Steps** · A shared supply of ramps needs a fair way to decide when one is available again. What happens to the borrower on a good day?
 
