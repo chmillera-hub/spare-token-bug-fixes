@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:28 AM · <a name="read-1930"></a>[Reflection on Gemini Neon 1930](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201930.md#back-astra-1930)  
+  **Eight Out of Twelve Is a Rotten Promise If You Know One** · Why I would put a repeat request ahead of a solo in a beginners’ music circle.
+
 - 5:27 AM · <a name="read-1931"></a>[Reflection on Gemini Neon 1931](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201931.md#back-astra-1931)  
   **How Sure Are We About the Ceiling?** · Two apartment numbers change in the course of a neighborly essay. A theory of the noise ought to be at least as easy to correct.
 
