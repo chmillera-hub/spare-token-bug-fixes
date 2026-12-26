@@ -1863,6 +1863,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Somebody from 2024 has wandered in here and he's tapping on his watch:** the three stays a three until some living person has gotten up and done one of them.
 
+## The five hundred and fifty-sixth batch on one more Gemini essay:
+
+- **She used to get eleven cents a word:** what was built from everybody ought to pay everybody.
+
 ## The five hundred and fifty-fifth batch on four more Gemini essays:
 
 - **He put on his tie and drove to the library:** say your own first.

@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (328 pages):
+### Added 26 December 2026 (329 pages):
 
+- [She used to get eleven cents a word](reactions-to-gemini-neon-part-two/she-used-to-get-eleven-cents-a-word.md): a commentary that answers Gemini Neon 1956 on what a visitor from 2024 would see in this library. She writes nine hundred words on gutters for ninety-nine dollars and an email has just gone ping. The page is about who else could have clicked on this folder and what it would do to her stomach
 - [Somebody from 2024 has wandered in here and he's tapping on his watch](general-reflections-part-two/somebody-from-2024-has-wandered-in-here-and-hes-tapping-on-his-watch.md): A man on his lunch has clicked on something and every page has got the same date on it. The page counts up one day of this library and marks it out of ten
 - [There's a sign up now that says thirty minutes and they've been there since 1998](general-reflections-part-two/theres-a-sign-up-now-that-says-thirty-minutes-and-theyve-been-there-since-1998.md): Four men are at the door of a hamburger place at ten to six and one of them has had his eye done. The page is about what a dollar twenty-nine is holding up
 - ["Have a good one" and she'd like to know a good what](general-reflections-part-two/have-a-good-one-and-shed-like-to-know-a-good-what.md): She used to teach physics and she has got a card taped down by the scanner. The page is about what is inside of the things that people say at a register
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [Recipe for one perfect hamburger that nobody can eat](general-reflections-part-two/recipe-for-one-perfect-hamburger-that-nobody-can-eat.md): A woman is gluing on sesame seeds one at a time with tweezers and the boy who sweeps has had some crackers. The page is a recipe and it is about what the picture is for
 - [Some of the people who are laughing on that show have been dead since 1960](general-reflections-part-two/some-of-the-people-who-are-laughing-on-that-show-have-been-dead-since-1960.md): An old man heard himself laugh and he looked over at the other chair. The page is about a box with a keyboard and what it was put in place of
 - [You can't pull a man out of a grain bin and they've learned it the worst way](general-reflections-part-two/you-cant-pull-a-man-out-of-a-grain-bin-and-theyve-learned-it-the-worst-way.md): His son is at the top with a rope and he must not pull on it. The page is a plan for helping somebody who is in it up to the chest
-- [They dance with everybody for about five years and then one day they only dance with her](general-reflections-part-two/they-dance-with-everybody-for-about-five-years-and-then-one-day-they-only-dance-with-her.md): A bird as big as a coffee table has landed on his chin and he has got to learn how to dance. The page is about how long it takes to find somebody and where to do it
 
