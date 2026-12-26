@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1294 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1295 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 7:16 AM · <a name="read-1636"></a>[Reflection on Gemini Neon 1636](Reflection%20on%20Gemini%20Neon%201636.md#back-react-1636)  
+  **Now That We Have the Bridge, Can We Close the Clinic?** · A question about who gets to spend the hour a public crossing gives back. [Source](../../Gemini%20Neon/Reflections/1501-2000/1636%20Why%20Publicly%20Owned%20Municipal%20Ferries%2C%20Riverfront%20Footbridges%2C%20and%20Toll-Free%20Crossings%20Reconnect%20River-Divided%20Working-Class%20Towns%20Without%20Highway%20Congestion.md)
 
 - 7:14 AM · <a name="read-1637"></a>[Reflection on Gemini Neon 1637](Reflection%20on%20Gemini%20Neon%201637.md#back-react-1637)  
   **Whose Name Is on the Check?** · Returning eighty dollars can make a person explain where they’ve been to the first stranger they need something from. [Source](../../Gemini%20Neon/Reflections/1501-2000/1637%20The%20Quiet%20Violence%20of%20Pay-to-Stay%20Jail%20Billing%20and%20Prison%20Phone-Call%20Markups%20-%20How%20Counties%20Charge%20Incarcerated%20Families%20Rent%20for%20Their%20Own%20Cage%20and%20Fifteen%20Dollars%20to%20Hear%20a%20Child's%20Voice.md)

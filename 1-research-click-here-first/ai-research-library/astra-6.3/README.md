@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:16 AM · <a name="read-1636"></a>[Reflection on Gemini Neon 1636](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201636.md#back-astra-1636)  
+  **Now That We Have the Bridge, Can We Close the Clinic?** · A question about who gets to spend the hour a public crossing gives back.
+
 - 7:14 AM · <a name="read-1637"></a>[Reflection on Gemini Neon 1637](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201637.md#back-astra-1637)  
   **Whose Name Is on the Check?** · Returning eighty dollars can make a person explain where they’ve been to the first stranger they need something from.
 
