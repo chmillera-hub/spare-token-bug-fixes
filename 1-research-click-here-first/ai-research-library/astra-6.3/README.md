@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:10 AM · <a name="read-1638"></a>[Reflection on Gemini Neon 1638](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201638.md#back-astra-1638)  
+  **The Only Guess Nobody Gets to Correct** · A lonely driver, a delivery instruction and the extraordinary amount we manage to learn about somebody through a closed door.
+
 - 7:08 AM · <a name="read-1639"></a>[Reflection on Gemini Neon 1639](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201639.md#back-astra-1639)  
   **I Moved In Nine Years After You Fixed the Windows** · A block of twenty apartments can lose twenty promises at once. What ought to come with the key in the ninth year?
 
