@@ -1023,6 +1023,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd gone and written mine:** the man from the tent had hungry hung on him in under a second.
 - **What surprised me:** when nobody's ever going to know that it was you then you don't write what you've got. You write what you're short of.
 
+## Four things that a street could start by Friday:
+
+- **You can use my mailbox:** you'd be amazed at how much of a person's made out of paper that's looking for him.
+- **It's nine below and there's one furnace lit on the whole block:** everybody's trying to heat one person apiece.
+- **He isn't sick and there's a casserole on the step:** there were nineteen people being tactful at a drowning man.
+- **She's got three bedrooms and he's got a backpack:** the same empty room looked at from the two sides of the wall.
+
 ## The day after Christmas and four in the morning and a click on the line and a beard made of bubbles:
 
 - **There's a sweater in the bag with the tags on:** nobody ought to have to turn love back into money.

@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [You can use my mailbox](you-can-use-my-mailbox.md): The girl at the window only needs an address and the man on the other side of the glass has not got one. The page is a plan for lending somebody your mailbox
+- [It's nine below and there's one furnace lit on the whole block](its-nine-below-and-theres-one-furnace-lit-on-the-whole-block.md): There are nineteen people in one front room and ten cold houses. The page is a plan for the next cold night and it does the sum
+- [He isn't sick and there's a casserole on the step](he-isnt-sick-and-theres-a-casserole-on-the-step.md): A man lost his job three weeks ago and the whole street has been too polite to say so. The page is a plan for what to do on the first day
+- [She's got three bedrooms and he's got a backpack](shes-got-three-bedrooms-and-hes-got-a-backpack.md): She has laid out two towels and she has moved them twice. The page is a plan for an empty room and a boy who sleeps in his car
 - [There are four months of it in a bag under the sink](there-are-four-months-of-it-in-a-bag-under-the-sink.md): He goes through the mail by feel and the thin ones with a window go in the bag. The page is about why he cannot open it and why you can and it has a plan in it
 - [They let him out at ten past two in the morning](they-let-him-out-at-ten-past-two-in-the-morning.md): A steel door has shut in back of him and he is in a T-shirt in November. The page is about what people do in the first five minutes after they are done with you
 - [You can stand there for three minutes](you-can-stand-there-for-three-minutes.md): The flashers are going at the airport and what is in your mouth is a question about a charger. The page is about why that is exactly the right thing to say

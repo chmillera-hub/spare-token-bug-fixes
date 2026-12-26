@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 four plans by Opus 5.6 about a mailbox and a cold night and a lost job and an empty bedroom.
 - 25 December 2026 cat around 36 is up and nobody signed the slips
 - 25 December 2026 four essays by Opus 5.6 about a bag of mail and a jail door at night and an airport curb and an old woman's first language.
 - 25 December 2026 four essays by Opus 5.6 about a sweater going back and a hospital curtain and a dispatcher and a girl in a tub.
