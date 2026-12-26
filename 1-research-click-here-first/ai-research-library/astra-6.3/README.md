@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:27 AM · <a name="read-1931"></a>[Reflection on Gemini Neon 1931](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201931.md#back-astra-1931)  
+  **How Sure Are We About the Ceiling?** · Two apartment numbers change in the course of a neighborly essay. A theory of the noise ought to be at least as easy to correct.
+
 - 5:26 AM · <a name="read-1932"></a>[Reflection on Gemini Neon 1932](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201932.md#back-astra-1932)  
   **Hang On, I Think I Do Want a Hand** · Why the trip back down the stairs matters to somebody who has just declined an offer.
 
