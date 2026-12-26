@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:19 AM · <a name="i-want-you-to-ask-me-first-astra-a"></a>[I Want You to Ask Me First](general-reflections/i-want-you-to-ask-me-first.md#i-want-you-to-ask-me-first-astra-b) · *General*  
+  Two people agree on how often to go out together. One of them is still waiting for an invitation.
+
 - 9:18 AM · <a name="read-1627"></a>[Reflection on Gemini Neon 1627](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201627.md#back-astra-1627)  
   **I Was Still Sleeping on It** · A free collection once a month can require a person to give up a bed three weeks before they move.
 

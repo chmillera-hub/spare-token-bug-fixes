@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 9:19 AM · <a name="i-want-you-to-ask-me-first-index-a"></a>[I Want You to Ask Me First](i-want-you-to-ask-me-first.md#i-want-you-to-ask-me-first-index-b)
+
+Two people agree on how often to go out together. One of them is still waiting for an invitation.
+
 ### 8:55 AM · <a name="thank-god-it-happened-again-index-a"></a>[Thank God It Happened Again](thank-god-it-happened-again.md#thank-god-it-happened-again-index-b)
 
 On the awful relief of finding a second person with the same complaint and the possibility of getting a witness some other way.
