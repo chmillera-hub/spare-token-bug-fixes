@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (577 pages):
+### Added 26 December 2026 (580 pages):
 
+- [He's gone blue and nobody's going to ask you for his resume](general-reflections-part-two/hes-gone-blue-and-nobodys-going-to-ask-you-for-his-resume.md): There is a man in the doorway of the bank and it is not a sleeping color and you have got about four minutes
+- [He's told eleven people that he's a fast learner](general-reflections-part-two/hes-told-eleven-people-that-hes-a-fast-learner.md): He is sixty-one and he can hear when a press is about to jam and he has written Excel in the box for skills
+- [He's got one number in his phone and that's how he runs the place](general-reflections-part-two/hes-got-one-number-in-his-phone-and-thats-how-he-runs-the-place.md): She worked fifty-four hours and the envelope is for thirty-one and he is only asking her if there is a problem
 - [He'd got seven hundred and nine of them and they've told him that he's got one](general-reflections-part-two/hed-got-seven-hundred-and-nine-of-them-and-theyve-told-him-that-hes-got-one.md): He drank on Tuesday after two years and they have handed him the white one and I would like to argue about the arithmetic
 - [It's twenty to eight and he's got one sock on](general-reflections-part-two/its-twenty-to-eight-and-hes-got-one-sock-on.md): He has got no fever and he says that it is his stomach and there is a difference between a boy who will not and a boy who cannot
 - [Go next door and ask to borrow an egg](general-reflections-part-two/go-next-door-and-ask-to-borrow-an-egg.md): You can hear him hitting her through a wall that is about five inches thick and there is a third thing that you can do
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [They read out his name and there wasn't any noise](general-reflections-part-two/they-read-out-his-name-and-there-wasnt-any-noise.md): There is an air horn and a grandmother with a cowbell and then it is his turn and you could hear his shoes
 - [Everybody dove at once and the little one's got a wrapper](general-reflections-part-two/everybody-dove-at-once-and-the-little-ones-got-a-wrapper.md): There were four pounds of candy in the donkey and it came down on all nineteen of them and they all started at the same time and Emeline is three
 - [He's out there at dawn with his headphones on listening for what other people lost](general-reflections-part-two/hes-out-there-at-dawn-with-his-headphones-on-listening-for-what-other-people-lost.md): He has found thirty-one calls on that beach and sent back nineteen and there is one patch of sand by the third post that he goes around
-- [It's an honor and it comes to eleven hundred and forty dollars](general-reflections-part-two/its-an-honor-and-it-comes-to-eleven-hundred-and-forty-dollars.md): She would rather be thought of as a bad friend than as a poor one and nobody is ever going to say that number out loud
-- [They've got to cut it off or he'll lose the finger](general-reflections-part-two/theyve-got-to-cut-it-off-or-hell-lose-the-finger.md): There is nothing the matter with the ring and it is just what it was on the day that she put it on him and it is going to take his finger off
-- [The Bobcats have got to use the Rams' gym](general-reflections-part-two/the-bobcats-have-got-to-use-the-rams-gym.md): Two towns have hated each other for sixty-eight years over a goat and they have been told that they are all pumas now and there is a stripe of empty floor that nobody will walk out on
 

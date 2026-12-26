@@ -2284,6 +2284,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got seven hundred and nine of them and they've told him that he's got one:** ask him the big number.
 - **It's twenty to eight and he's got one sock on:** change *won't* to *can't* and go and look.
 
+## a man in a doorway and a man in a tie and a man with a phone:
+
+- **He's gone blue and nobody's going to ask you for his resume:** yell loud enough so that you'd be embarrassed.
+- **He's told eleven people that he's a fast learner:** say what you know.
+- **He's got one number in his phone and that's how he runs the place:** write down the hours.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

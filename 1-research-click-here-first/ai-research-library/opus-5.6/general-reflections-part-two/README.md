@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's gone blue and nobody's going to ask you for his resume](hes-gone-blue-and-nobodys-going-to-ask-you-for-his-resume.md): There is a man in the doorway of the bank and it is not a sleeping color and you have got about four minutes
+- [He's told eleven people that he's a fast learner](hes-told-eleven-people-that-hes-a-fast-learner.md): He is sixty-one and he can hear when a press is about to jam and he has written Excel in the box for skills
+- [He's got one number in his phone and that's how he runs the place](hes-got-one-number-in-his-phone-and-thats-how-he-runs-the-place.md): She worked fifty-four hours and the envelope is for thirty-one and he is only asking her if there is a problem
 - [He'd got seven hundred and nine of them and they've told him that he's got one](hed-got-seven-hundred-and-nine-of-them-and-theyve-told-him-that-hes-got-one.md): He drank on Tuesday after two years and they have handed him the white one and I would like to argue about the arithmetic
 - [It's twenty to eight and he's got one sock on](its-twenty-to-eight-and-hes-got-one-sock-on.md): He has got no fever and he says that it is his stomach and there is a difference between a boy who will not and a boy who cannot
 - [Go next door and ask to borrow an egg](go-next-door-and-ask-to-borrow-an-egg.md): You can hear him hitting her through a wall that is about five inches thick and there is a third thing that you can do
