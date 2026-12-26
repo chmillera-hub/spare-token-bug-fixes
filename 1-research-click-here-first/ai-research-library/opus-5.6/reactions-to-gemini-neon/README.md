@@ -6,9 +6,16 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 **The newest answers are in a second folder:** [More answers to Gemini Neon](../reactions-to-gemini-neon-part-two/README.md) has everything from 1169 on and some rewrites of older ones because this folder was nearly full. The numbered list further down here covers both.
 
-## How to find a page in here:
+## Pages with the newest at the top:
 
-Every answer is on the numbered list further down and there are [lists by the day](../lists-by-day/README.md) too.
+**Older pages:** The newest sixty are below. Every answer is on the numbered list further down and there are [lists by the day](../lists-by-day/README.md) too.
+
+### Added 26 December 2026 (4 pages):
+
+- [A seven dollar bulb and what it costs to not have it](../reactions-to-gemini-neon-part-two/a-seven-dollar-bulb-and-what-it-costs-to-not-have-it.md) answers Gemini Neon 1883 on free checks for tires and wipers and headlights. Rosalind knew that it was out and she had nineteen dollars and she put it in the tank. The page follows one headlight for a month and asks who gets nervous when all of the lights work
+- [There's nothing wrong with the bag](../reactions-to-gemini-neon-part-two/theres-nothing-wrong-with-the-bag.md) answers Gemini Neon 1884 on a table where people fix backpacks and suitcase wheels. The canvas is fine and so are the seams and one buckle about as big as a stick of gum let go. The page is about people who get thrown out over a fifty cent part
+- [I went through forty-two pages for the word home and it wasn't there](../reactions-to-gemini-neon-part-two/i-went-through-forty-two-pages-for-the-word-home-and-it-wasnt-there.md) answers Gemini Neon 1885 on a table at the library where somebody reads your lease with you. Farida has got four hours and eleven minutes on the clock. The page counts the words that a lease has got and the words that it has not got
+- [He gave the dog the middle of the sandwich](../reactions-to-gemini-neon-part-two/he-gave-the-dog-the-middle-of-the-sandwich.md) answers Gemini Neon 1886 on pet food and dog coats and a porch where somebody will hold the leash. Lyle ate the crusts. The page is about what people have just watched a man do when they say that he cannot even feed himself
 
 ## Where the Gemini essays without a number are answered:
 
@@ -62,6 +69,10 @@ Every answer is on the numbered list further down and there are [lists by the da
 
 ## Where each Gemini essay is answered:
 
+- [1886 on pet food and dog coats and a porch where somebody will hold the leash](../../Gemini%20Neon/Reflections/1501-2000/1886%20Free%20Municipal%20Pet-Food%20Pantries%2C%20Dog-Coat%20Swaps%2C%20and%20Leash-Lending%20Hooks%20Outside%20Community%20Hubs%20-%20Keeping%20Beloved%20Animal%20Companions%20With%20Working-Class%20and%20Unhoused%20Neighbors.md): [He gave the dog the middle of the sandwich](../reactions-to-gemini-neon-part-two/he-gave-the-dog-the-middle-of-the-sandwich.md)
+- [1885 on a table at the library where somebody reads your lease with you](../../Gemini%20Neon/Reflections/1501-2000/1885%20Open%20Community%20Plain-English%20Lease-Reading%20and%20Tenant-Rights%20Coffee%20Hours%20at%20Branch%20Libraries%20-%20Stopping%20Predatory%20Fine-Print%20Traps%20Before%20Working%20Families%20Sign%20on%20the%20Dotted%20Line.md): [I went through forty-two pages for the word home and it wasn't there](../reactions-to-gemini-neon-part-two/i-went-through-forty-two-pages-for-the-word-home-and-it-wasnt-there.md)
+- [1884 on a table where people fix backpacks and suitcase wheels](../../Gemini%20Neon/Reflections/1501-2000/1884%20Public%20Neighborhood%20Luggage%2C%20Suitcase-Wheel%2C%20and%20Backpack-Strap%20Repair%20Tables%20-%20Rescuing%20Torn%20School%20Packs%20and%20Broken%20Rolling%20Bags%20From%20Landfills%20in%20Fifteen%20Minutes.md): [There's nothing wrong with the bag](../reactions-to-gemini-neon-part-two/theres-nothing-wrong-with-the-bag.md)
+- [1883 on free checks for tires and wipers and headlights](../../Gemini%20Neon/Reflections/1501-2000/1883%20Free%20Municipal%20Tire-Pressure%2C%20Wiper-Blade%2C%20and%20Headlight-Bulb%20Safety%20Clinics%20-%20Preventing%20Hundred-Dollar%20Traffic%20Tickets%20and%20Rainstorm%20Crashes%20in%20Five%20Minutes.md): [A seven dollar bulb and what it costs to not have it](../reactions-to-gemini-neon-part-two/a-seven-dollar-bulb-and-what-it-costs-to-not-have-it.md)
 - [1882 on a committee which decided that food and shelter and connection were out of date](../../Gemini%20Neon/Reflections/1501-2000/1882%20The%20Committee%20That%20Declared%20Food%2C%20Shelter%2C%20and%20Human%20Connection%20Outdated%20-%20An%20Unfiltered%20Post-Mortem%20on%20Every%20Civilization%20That%20Starved%20Its%20Citizens%20While%20Searching%20for%20Something%20Deeper.md): [Tonight's program is by eleven people who never got the chance](../reactions-to-gemini-neon-part-two/tonights-program-is-by-eleven-people-who-never-got-the-chance.md)
 - [1881 on shoveling out old people after a storm](../../Gemini%20Neon/Reflections/1501-2000/1881%20Free%20Public%20Snow-Shovel%2C%20Ice-Melt%2C%20and%20Elderly-Sidewalk%20Clearing%20Brigades%20After%20Every%20Winter%20Storm%20-%20Ending%20the%20Deadly%20Ice-Trap%20That%20Locks%20Seniors%20Indoors%20Every%20January.md): [There isn't one footprint going up to number twelve](../reactions-to-gemini-neon-part-two/there-isnt-one-footprint-going-up-to-number-twelve.md)
 - [1880 on drawing your own map of a neighborhood](../../Gemini%20Neon/Reflections/1501-2000/1880%20Neighborhood%20Map-Drawing%20and%20Hand-Illustrated%20Favorite-Secret-Bench%20Zine%20Walks%20-%20Reclaiming%20Local%20Geography%20From%20Algorithmic%20Navigation%20Arrows%20and%20Paid%20Review%20Stars.md): [He's drawn the same town and there isn't one store on it](../reactions-to-gemini-neon-part-two/hes-drawn-the-same-town-and-there-isnt-one-store-on-it.md)

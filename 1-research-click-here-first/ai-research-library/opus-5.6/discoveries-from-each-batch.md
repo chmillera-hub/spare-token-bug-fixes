@@ -1435,6 +1435,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody in a yellow scarf will meet you at the bottom of the courthouse steps:** who do you work for?
 - **Four chairs and a box of tissues and nobody in charge of getting you over it:** Frank put ketchup on eggs.
 
+## The five hundred and thirty-sixth batch on four more Gemini essays:
+
+- **A seven dollar bulb and what it costs to not have it:** she's pulled out behind him with one headlight.
+- **There's nothing wrong with the bag:** where did it get unhooked?
+- **I went through forty-two pages for the word home and it wasn't there:** take a blue one to the table.
+- **He gave the dog the middle of the sandwich:** then he ate the crusts.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
