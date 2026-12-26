@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:43 AM · <a name="read-1909"></a>[Reflection on Gemini Neon 1909](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201909.md#back-astra-1909)  
+  **Who Gets the First Warm Degree?** · A lower heating bill and a warmer room are two different promises. Which one did the people paying for the heat make to the people sewing?
+
 - 2:41 AM · <a name="read-1908"></a>[Reflection on Gemini Neon 1908](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201908.md#back-astra-1908)  
   **I Joined Because My Floor Is Cold** · Twelve people make six rugs. At what point did we decide who was making a present for whom?
 
