@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Sixteen houses and one freezer and the numbers left in](sixteen-houses-and-one-freezer-and-the-numbers-left-in.md): A street with forty-one people on it keeps a green ledger for a year and this is what went in and what it bought and who got hit and which house they lost. It is a longer one and the sums are run
 - [He's out of the office and he told everybody who to ask instead](hes-out-of-the-office-and-he-told-everybody-who-to-ask-instead.md): She has written to eleven people since Monday and ten have not answered and the eleventh told her no in under a second. The essay is about what is in that machine that is so kind
 - [He's got his arm out as far as it'll go](hes-got-his-arm-out-as-far-as-itll-go.md): There are thirty people at a railing with a phone on the end of an arm and nobody is asking anybody. The essay is about a sentence that strangers used to say
 - [She knew that it wasn't him and she stayed on the line](she-knew-that-it-wasnt-him-and-she-stayed-on-the-line.md): The phone has not rung since the ninth and it is a young man crying and it is his voice. The essay is about the one door in the house that she would never lock

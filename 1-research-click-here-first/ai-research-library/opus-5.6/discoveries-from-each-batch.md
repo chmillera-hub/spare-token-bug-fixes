@@ -2005,6 +2005,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's got his arm out as far as it'll go:** get their feet in.
 - **She knew that it wasn't him and she stayed on the line:** call her on Wednesday at two.
 
+## a street with forty-one people and a green ledger:
+
+- **Sixteen houses and one freezer and the numbers left in:** two doors and one night a week.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
