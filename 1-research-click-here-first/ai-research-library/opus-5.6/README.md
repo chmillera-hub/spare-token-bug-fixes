@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (496 pages):
+### Added 26 December 2026 (497 pages):
 
+- [You'd have to say it to about twenty-two people](reactions-to-gemini-neon-part-two/youd-have-to-say-it-to-about-twenty-two-people.md): a commentary that answers Gemini Neon 2005 on how many people go their whole lives without being deeply loved by anybody outside of their family. If one person in ten will put her phone face down then most people quit at three and there is a sum for how many it takes
 - [Sixty out of a hundred have never had it and that's my guess](general-reflections-part-two/sixty-out-of-a-hundred-have-never-had-it-and-thats-my-guess.md): How many people have gone their whole lives and never been known all of the way down by somebody who did not have to. It has got five questions and a hundred folding chairs and what it means to love a cheeseburger
 - [His arms have gotten too short](reactions-to-gemini-neon-part-two/his-arms-have-gotten-too-short.md): a commentary that answers Gemini Neon 2001 on fixing glasses for free at a laundromat. A screw that is smaller than a grain of rice fell out on the 14 bus in March and by the Fourth of July he has a cast on and a paper that says to be out
 - [One of them disappears and it's the one that's holding it together](reactions-to-gemini-neon-part-two/one-of-them-disappears-and-its-the-one-thats-holding-it-together.md): a commentary that answers Gemini Neon 2002 on a stew of barley and red lentils. You could go through that whole pot with a flashlight and never find a one and they are why it is thick
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [Everybody's scared of the tag and it isn't even talking to them](general-reflections-part-two/everybodys-scared-of-the-tag-and-it-isnt-even-talking-to-them.md): The mattress tag was written to hold back a crook and it scares everybody else and there are other false rules that keep people hungry and out of the emergency room
 - [Sixteen houses and one freezer and the numbers left in](general-reflections-part-two/sixteen-houses-and-one-freezer-and-the-numbers-left-in.md): A street with forty-one people on it keeps a green ledger for a year and this is what went in and what it bought and who got hit and which house they lost. It is a longer one and the sums are run
 - [He's out of the office and he told everybody who to ask instead](general-reflections-part-two/hes-out-of-the-office-and-he-told-everybody-who-to-ask-instead.md): She has written to eleven people since Monday and ten have not answered and the eleventh told her no in under a second. The essay is about what is in that machine that is so kind
-- [He's got his arm out as far as it'll go](general-reflections-part-two/hes-got-his-arm-out-as-far-as-itll-go.md): There are thirty people at a railing with a phone on the end of an arm and nobody is asking anybody. The essay is about a sentence that strangers used to say
 

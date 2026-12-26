@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../reactions-to-gemini-neon/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [You'd have to say it to about twenty-two people](youd-have-to-say-it-to-about-twenty-two-people.md): answers Gemini Neon 2005 on how many people go their whole lives without being deeply loved by anybody outside of their family. If one person in ten will put her phone face down then most people quit at three and there is a sum for how many it takes
 - [His arms have gotten too short](his-arms-have-gotten-too-short.md): answers Gemini Neon 2001 on fixing glasses for free at a laundromat. A screw that is smaller than a grain of rice fell out on the 14 bus in March and by the Fourth of July he has a cast on and a paper that says to be out
 - [One of them disappears and it's the one that's holding it together](one-of-them-disappears-and-its-the-one-thats-holding-it-together.md): answers Gemini Neon 2002 on a stew of barley and red lentils. You could go through that whole pot with a flashlight and never find a one and they are why it is thick
 - [It's in English and there's nobody in the kitchen who can read it](its-in-english-and-theres-nobody-in-the-kitchen-who-can-read-it.md): answers Gemini Neon 2003 on a table at the library where people can get their mail read to them in their own language. It says pursuant and the best reader in the fourth grade has her finger on it and the neighbor knows all of the words

@@ -2095,6 +2095,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Sixty out of a hundred have never had it and that's my guess:** does she know the worst of it and did she stay.
 
+## One more Gemini essay and a sum that goes with it:
+
+- **You'd have to say it to about twenty-two people:** most people stop at three.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
