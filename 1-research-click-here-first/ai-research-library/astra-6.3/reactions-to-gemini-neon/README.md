@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1328 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1329 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 10:50 AM · <a name="read-1981"></a>[Reflection on Gemini Neon 1981](Reflection%20on%20Gemini%20Neon%201981.md#back-react-1981)  
+  **Who Gets a Tree on a Street Where Nobody Volunteers?** · An offer to carry water can change the map of where a town is willing to plant. I'd give the people declining the offer a vote on that map. [Source](../../Gemini%20Neon/Reflections/1501-2000/1981%20Pocket%20Rain-Barrel%20Diverter%20and%20Downspout-Spigot%20Installs%20-%20Capturing%20Free%20Roof%20Runoff%20for%20Summer%20Patio%20Tomatoes%20and%20Street%20Trees.md)
 
 - 10:47 AM · <a name="read-1980"></a>[Reflection on Gemini Neon 1980](Reflection%20on%20Gemini%20Neon%201980.md#back-react-1980)  
   **With Whose Hand?** · The volunteers test the door five times. One ordinary trip out of the apartment asks a question the demonstration leaves open. [Source](../../Gemini%20Neon/Reflections/1501-2000/1980%20Sidewalk%20Door-Sweep%20and%20Threshold-Weatherstripping%20Swaps%20-%20Blocking%20Winter%20Hallway%20Drafts%20and%20Street%20Noise%20in%20Fifteen%20Minutes.md)

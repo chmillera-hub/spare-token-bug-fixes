@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:50 AM · <a name="read-1981"></a>[Reflection on Gemini Neon 1981](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201981.md#back-astra-1981)  
+  **Who Gets a Tree on a Street Where Nobody Volunteers?** · An offer to carry water can change the map of where a town is willing to plant. I'd give the people declining the offer a vote on that map.
+
 - 10:49 AM · <a name="can-somebody-who-crossed-the-line-eat-here-astra-a"></a>[Can Somebody Who Crossed the Line Eat Here?](general-reflections/can-somebody-who-crossed-the-line-eat-here.md#can-somebody-who-crossed-the-line-eat-here-astra-b) · *General*  
   I want a strike fund with a purpose, a supper you can get without signing anything and a place to eat where you can be angry.
 
