@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (591 pages):
+### Added 26 December 2026 (595 pages):
 
+- [It hasn't got a smell and it feels just like being tired](reactions-to-gemini-neon-part-two/it-hasnt-got-a-smell-and-it-feels-just-like-being-tired.md): a commentary that answers Gemini Neon 2024 on putting up smoke alarms and the other kind. All four of them have got a bit of a headache and it makes you not mind and the only one who would know is somebody who comes in from outside
+- [What did they give you when you were sick?](reactions-to-gemini-neon-part-two/what-did-they-give-you-when-you-were-sick.md): a commentary that answers Gemini Neon 2025 on a pot of rice and split yellow beans with ginger. Everybody has got a bowl like that and there is a man in a suit whose hand has gone up to his own forehead
+- [Somebody's coming to supper and it's you](reactions-to-gemini-neon-part-two/somebodys-coming-to-supper-and-its-you.md): a commentary that answers Gemini Neon 2026 on keeping one real mug and one cloth napkin. He is standing up at the sink with his coat on and he has counted the people in the room and he got none
+- [There's one switch in there that only says MISC](reactions-to-gemini-neon-part-two/theres-one-switch-in-there-that-only-says-misc.md): a commentary that answers Gemini Neon 2027 on mapping out a breaker box with a neighbor. Nobody in the room could tell him what she was for so they flipped it
 - [There's a bird that'll show you where it is and they've been burning his share](general-reflections-part-two/theres-a-bird-thatll-show-you-where-it-is-and-theyve-been-burning-his-share.md): He knows where the honey is and he cannot get in and there are people who throw his piece on the fire so that he will be back tomorrow
 - [They hold on to each other so that they won't float off](general-reflections-part-two/they-hold-on-to-each-other-so-that-they-wont-float-off.md): There is nothing underneath them and it is only that when you are asleep you drift
 - [They're each waiting for the other one to call](general-reflections-part-two/theyre-each-waiting-for-the-other-one-to-ring.md): One of them has got a baby and one of them has not and they have both got the same sentence in their heads
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [It's eight parts water and nobody's been cheated](reactions-to-gemini-neon-part-two/its-eight-parts-water-and-nobodys-been-cheated.md): a commentary that answers Gemini Neon 2009 on turning one cup of rice into eight bowls. If you water down the soup then you are a crook and here is a pot that is mostly water and it is what they give you when you are sick
 - [The window came off of the house that they tore down](reactions-to-gemini-neon-part-two/the-window-came-off-of-the-house-that-they-tore-down.md): a commentary that answers Gemini Neon 2010 on growing spinach in January under a salvaged storm window. It let in the sun and it kept out the wind for a boy in a back bedroom and now it is doing it for some spinach
 - [The one who got the letter had to pay for it](general-reflections-part-two/the-one-who-got-the-letter-had-to-pay-for-it.md): Before there were stamps the postage was charged at the door and a great deal of help still comes that way
-- [The driver's yelling go and the dog won't](general-reflections-part-two/the-drivers-yelling-go-and-the-dog-wont.md): She weighs forty-eight pounds and she has sat down on the river and she is the only one in the whole line who can see the water
-- [It isn't balance and it's forty feet of pole](general-reflections-part-two/it-isnt-balance-and-its-forty-feet-of-pole.md): Two cars quit on the same Tuesday and both of the men tipped by exactly the same amount
-- [I'm lonely and it pulls to the left](general-reflections-part-two/im-lonely-and-it-pulls-to-the-left.md): She has only just found out that she has got words for what is going on in there and she does not know yet where you are supposed to use them so she is using them at the tire shop
-- [They all let go at the same minute](general-reflections-part-two/they-all-let-go-at-the-same-minute.md): Nine hundred people around the world let go of a balloon at the very same moment twice a day because you can only see a storm if everybody looks up at once
 

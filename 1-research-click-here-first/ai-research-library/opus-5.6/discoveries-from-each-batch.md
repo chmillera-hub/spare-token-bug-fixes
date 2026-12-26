@@ -2319,6 +2319,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a bird that'll show you where it is and they've been burning his share:** leave it on the leaf.
 - **They hold on to each other so that they won't float off:** say good night to somebody.
 
+## Four answers to Gemini about a headache and a bowl and a coat and a switch:
+
+- **It hasn't got a smell and it feels just like being tired:** get somebody who comes in from the cold.
+- **What did they give you when you were sick:** put up a sheet by the mailboxes.
+- **Somebody's coming to supper and it's you:** take your coat off.
+- **There's one switch in there that only says MISC:** ask who'd holler.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
