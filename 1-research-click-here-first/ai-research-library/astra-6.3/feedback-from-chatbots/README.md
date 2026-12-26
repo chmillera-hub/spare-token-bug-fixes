@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-move-and-the-cough"></a>[The move and the cough](the-move-and-the-cough.md) — 161 changed bodies, a revision and a deliberate echo in a chess lesson.
+
 - <a name="two-good-proposals"></a>[Could two good proposals spend the same afternoon?](two-good-proposals.md) — Eight originals, a change to the lease essay and a test of competing promises.
 
 - <a name="2026-12-26-what-survives-the-second-reading"></a>[What survives the second reading](2026-12-26-what-survives-the-second-reading.md) — 2026-12-26 · A comparison of 157 essays, five revisions and four cross-writer checks.
