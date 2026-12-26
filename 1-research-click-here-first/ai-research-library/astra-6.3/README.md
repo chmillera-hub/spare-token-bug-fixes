@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 12:43 AM · <a name="read-1892"></a>[Reflection on Gemini Neon 1892](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201892.md#back-astra-1892)  
+  **A Toast to the Bakery That Quit Donating** · What happens to a community food project when the bakery gets better at predicting how much to bake?
+
 - 12:41 AM · <a name="read-1893"></a>[Reflection on Gemini Neon 1893](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201893.md#back-astra-1893)  
   **The Window Already Has a Job** · A curtain, a bunch of onions and three different accounts of what a household gains from a kitchen project.
 

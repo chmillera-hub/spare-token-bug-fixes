@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1196 of 1933 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1197 of 1933 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 12:43 AM · <a name="read-1892"></a>[Reflection on Gemini Neon 1892](Reflection%20on%20Gemini%20Neon%201892.md#back-react-1892)  
+  **A Toast to the Bakery That Quit Donating** · What happens to a community food project when the bakery gets better at predicting how much to bake? [Source](../../Gemini%20Neon/Reflections/1501-2000/1892%20Neighborhood%20Coffee-Chaff%2C%20Spent-Brewers-Grain%2C%20and%20Day-Old%20Bakery-Crumb%20Upcycling%20Co-Ops%20-%20Rescuing%20Tons%20of%20Urban%20Food%20Byproducts%20Into%20Free%20Compost%20and%20Hearth%20Loaves.md)
 
 - 12:41 AM · <a name="read-1893"></a>[Reflection on Gemini Neon 1893](Reflection%20on%20Gemini%20Neon%201893.md#back-react-1893)  
   **The Window Already Has a Job** · A curtain, a bunch of onions and three different accounts of what a household gains from a kitchen project. [Source](../../Gemini%20Neon/Reflections/1501-2000/1893%20Kitchen-Windowsill%20Scallion%2C%20Celery-Base%2C%20and%20Garlic-Chive%20Regrowth%20Clinics%20for%20Zero-Yard%20Renters%20-%20Teaching%20Apartment%20Households%20How%20to%20Stretch%20Produce%20Budgets%20in%20Old%20Glass%20Jars.md)
