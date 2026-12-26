@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's a woman in a nightgown at the bus stop and she's waiting for 1961](theres-a-woman-in-a-nightgown-at-the-bus-stop.md): It is ten past eleven and forty degrees and she is waiting for a bus that quit running before you were born. This page goes through what to do from the curb to the front door.
+- [There's a man at the funeral with his father's walk](theres-a-man-at-the-funeral-with-his-fathers-walk.md): He is shaking hands at the door of the church and there is a fellow by the coats with a hitch in his left hip. This essay is about two people who have each been handed half of a man.
+- [He's under her car again and it's how he says it](hes-under-her-car-again-and-its-how-he-says-it.md): There are two boots sticking out from under her Honda at half past six in the morning. This essay puts it into English and says who took his mouth.
+- [The salmon's very good here](the-salmons-very-good-here.md): There is a white tablecloth and two men who went to the same college and nobody has mentioned a thing. This essay is about a lunch where a good part of the rent gets decided.
 - [The dog had a cheeseburger and then they went for a ride](the-dog-had-a-cheeseburger-and-then-they-went-for-a-ride.md): The good blanket is on the floor of a small room and a woman in green has asked if he would like a minute. This page goes through how to know and the day of it and what a person will say to himself in the car.
 - [She can bring one dresser and a chair](she-can-bring-one-dresser-and-a-chair.md): There is a tape measure on the bed and an old woman with fifty-one years in seven rooms has until Thursday. This essay stands next to her while she chooses.
 - [He sweeps the dirt in front of his tent](he-sweeps-the-dirt-in-front-of-his-tent.md): There is a broom leaning on a tree and a welcome mat and six lanes of trucks overhead. This essay is about a line in some leaves and about the man in the next tent.

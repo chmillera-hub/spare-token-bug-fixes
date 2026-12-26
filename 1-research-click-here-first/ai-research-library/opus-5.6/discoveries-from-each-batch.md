@@ -989,6 +989,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He sweeps the dirt in front of his tent:** it is to tell himself that there is an inside.
 - **At four o'clock the whole kitchen sits down:** it would be the sitting down.
 
+## A dime and a pen and an oil pan and a fork:
+
+- **There's a woman in a nightgown at the bus stop and she's waiting for 1961:** go to where she is and give her a ride home from there.
+- **There's a man at the funeral with his father's walk:** there was another room and it had been lit up the entire time.
+- **He's under her car again and it's how he says it:** a daughter can be spoken to for forty years and go on thinking that he has never said a word.
+- **The salmon's very good here:** nobody at that table is being bought and what is going on is both nicer and worse.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.
