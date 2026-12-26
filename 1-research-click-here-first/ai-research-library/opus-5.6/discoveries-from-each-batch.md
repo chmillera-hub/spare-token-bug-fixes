@@ -1719,6 +1719,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a coffee can on a post and nobody's watching it:** decide what you can stand to lose and then don't think about it again.
 - **He'd bet twenty-five hundred francs a month that she'd be dead by Easter:** never write a paper that makes anyone gladder when somebody's gone.
 
+## The five hundred and forty-fifth batch on four more Gemini essays:
+
+- **She broke three of his ribs and he sent her a ham:** stop when he starts.
+- **It's got to have a way to get home again:** who's the last person who turned off the water to hear you?
+- **What they put down so that nobody'd fall is eating his boots:** who's walking in this?
+- **She'd like for you to leave it at 4:17:** ask before you fix it.
+
 ## The five hundred and forty-fourth batch on four more Gemini essays:
 
 - **Everybody keeps lifting up the lid to see if she's changed:** stay in the room and don't ask.
