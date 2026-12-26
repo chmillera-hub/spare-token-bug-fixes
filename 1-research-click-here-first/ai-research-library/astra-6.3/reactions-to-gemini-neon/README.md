@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1095 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1096 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:58 PM · <a name="read-1755"></a>[Reflection on Gemini Neon 1755](Reflection%20on%20Gemini%20Neon%201755.md#back-react-1755)  
+  **Who Gets Supper After Leaving the Movement?** · A group committed to nonviolence can test its own power by seeing what happens to people who resign, disagree, or refuse to lend their names. [Source](../../Gemini%20Neon/Reflections/1501-2000/1755%20Why%20Revolutionary%20and%20Guerrilla%20Violence%20Always%20Becomes%20the%20Next%20Tyranny%20-%20Condemning%20Armed%20Force%20From%20Both%20the%20State%20and%20the%20Rebels%20Equally.md)
 
 - 6:57 PM · <a name="read-1756"></a>[Reflection on Gemini Neon 1756](Reflection%20on%20Gemini%20Neon%201756.md#back-react-1756)  
   **Can You Say the Complaint in Your Own Voice?** · A chair can test whether an objection is really about volume by hearing the substance spoken in a voice the room already trusts. [Source](../../Gemini%20Neon/Reflections/1501-2000/1756%20Physical%20Safety%20First%2C%20Fierce%20Honesty%20Second%20-%20How%20to%20Speak%20With%20Unapologetic%20Intensity%20Without%20Ever%20Threatening%20or%20Harming%20Another%20Human%20Body.md)
