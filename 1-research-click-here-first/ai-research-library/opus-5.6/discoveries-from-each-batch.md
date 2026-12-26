@@ -1698,6 +1698,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's got twelve words and he'll never find out who got them:** take out whatever would fit on a mug.
 - **The whole line stopped and it was for something the size of a pea:** stop for a pea and do it at the well.
 
+## Blue ballpoint and a yellow dress and a laundry basket and an iron wheel:
+
+- **Third stall from the wall and somebody's written are you still here:** what somebody means is very small and it's down by the hinge.
+- **Eleven people are asleep in six cities and it's all because of a mailman:** give yours to a stranger and ask her to give hers.
+- **She's got a blue ribbon and a rope and there's a truck out back:** cry where she can see you.
+- **A girl of nine can lift ninety tons if you'll shut the door behind it:** shut the bottom gate first.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
