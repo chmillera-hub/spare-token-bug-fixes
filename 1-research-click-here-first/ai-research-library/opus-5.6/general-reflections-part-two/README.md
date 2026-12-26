@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's been to three hundred and eleven tapings and he's never once been on](hes-been-to-three-hundred-and-eleven-tapings-and-hes-never-once-been-on.md): He would like to be on the aisle in row four since there is a fellow whose job it is to make him laugh. The essay is about the difference between a crowd and a village
+- [He's got the best attendance in the whole gym and he's never lifted anything](hes-got-the-best-attendance-in-the-whole-gym-and-hes-never-lifted-anything.md): He beeps in at ten past eleven with a duffel and he is in the shower for nine minutes. The essay is about the cheapest landlord in the city
+- [There are two women in the waiting room and they're both there for the same man](there-are-two-women-in-the-waiting-room-and-theyre-both-there-for-the-same-man.md): A man in green says family and they have both stood up. The essay is about a form with one line on it and who gets to be sad
+- [There haven't been any onions on four since Thursday](there-havent-been-any-onions-on-four-since-thursday.md): He has stopped on the landing with his nose up and it smells like paint. The essay is about noticing that something has quit happening
 - [There's a two year wait to hold the babies](theres-a-two-year-wait-to-hold-the-babies.md): A retired pipe fitter is rocking a girl of three pounds and eleven ounces and he had to wait two years for it. The essay is about what is going on two floors up
 - [At sixty he's a truck and at a stop he's a man with a sandwich](at-sixty-hes-a-truck-and-at-a-stop-hes-a-man-with-a-sandwich.md): She is standing out in the road with a pole that says stop on one side and slow on the other. The essay is about what speed does to a face
 - [According to the buzzer she's a man named Kowalski](according-to-the-buzzer-shes-a-man-named-kowalski.md): There are twenty-four buttons by the front door and eleven of them have got nothing next to them. The essay is about who the front of the building has heard of

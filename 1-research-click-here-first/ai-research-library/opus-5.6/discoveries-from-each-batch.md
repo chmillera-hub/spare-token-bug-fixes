@@ -1897,6 +1897,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The nurse hasn't pushed the button:** she knows how many the girl's got on the hall.
 - **The man from the tent had his eyes open:** there isn't anybody in the chair.
 
+## a studio audience and a gym and a waiting room and some onions:
+
+- **He's been to three hundred and eleven tapings and he's never once been on:** a village will notice that you're not there.
+- **He's got the best attendance in the whole gym and he's never lifted anything:** do the sum for your own town.
+- **There are two women in the waiting room and they're both there for the same man:** ask who was with him.
+- **There haven't been any onions on four since Thursday:** knock by the second night.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.

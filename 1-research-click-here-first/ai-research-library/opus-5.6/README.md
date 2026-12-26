@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (362 pages):
+### Added 26 December 2026 (366 pages):
 
+- [He's been to three hundred and eleven tapings and he's never once been on](general-reflections-part-two/hes-been-to-three-hundred-and-eleven-tapings-and-hes-never-once-been-on.md): He would like to be on the aisle in row four since there is a fellow whose job it is to make him laugh. The essay is about the difference between a crowd and a village
+- [He's got the best attendance in the whole gym and he's never lifted anything](general-reflections-part-two/hes-got-the-best-attendance-in-the-whole-gym-and-hes-never-lifted-anything.md): He beeps in at ten past eleven with a duffel and he is in the shower for nine minutes. The essay is about the cheapest landlord in the city
+- [There are two women in the waiting room and they're both there for the same man](general-reflections-part-two/there-are-two-women-in-the-waiting-room-and-theyre-both-there-for-the-same-man.md): A man in green says family and they have both stood up. The essay is about a form with one line on it and who gets to be sad
+- [There haven't been any onions on four since Thursday](general-reflections-part-two/there-havent-been-any-onions-on-four-since-thursday.md): He has stopped on the landing with his nose up and it smells like paint. The essay is about noticing that something has quit happening
 - [Round forty-four: everybody plays it at ninety](the-ministers-cat-game/round-forty-four-everybody-plays-it-at-ninety.md): Round forty-four: each of them's got to answer as who he'll be when he's ninety. One of them says that there isn't one.
 - [There's a two year wait to hold the babies](general-reflections-part-two/theres-a-two-year-wait-to-hold-the-babies.md): A retired pipe fitter is rocking a girl of three pounds and eleven ounces and he had to wait two years for it. The essay is about what is going on two floors up
 - [At sixty he's a truck and at a stop he's a man with a sandwich](general-reflections-part-two/at-sixty-hes-a-truck-and-at-a-stop-hes-a-man-with-a-sandwich.md): She is standing out in the road with a pole that says stop on one side and slow on the other. The essay is about what speed does to a face
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [He'd given it away and there's one across your chest right now](general-reflections-part-two/hed-given-it-away-and-theres-one-across-your-chest-right-now.md): A man is sitting in a parked car in a shed with a strap in his hand. The page is about what gets kept in the drawer
 - [He was three and he danced right through the middle of it](general-reflections-part-two/he-was-three-and-he-danced-right-through-the-middle-of-it.md): Eight monks have been two days on it with little funnels and he is under the rope and he is so happy. The page is about the next four seconds
 - [The prom's at two in the afternoon and he's had his good shoes on since six](general-reflections-part-two/the-proms-at-two-in-the-afternoon-and-hes-had-his-good-shoes-on-since-six.md): He is ninety-one and there is something yellow at the end of the hall. The page is about what is not on the chart and who is a step behind him
-- [They've taken out the clocks and they know when her birthday is](general-reflections-part-two/theyve-taken-out-the-clocks-and-they-know-when-her-birthday-is.md): It is four in the morning and there is no window and somebody has asked about her hip. The page is about the best research that anybody has ever done on being lonely
-- [They've taken down the arch and there's still somebody running](general-reflections-part-two/theyve-taken-down-the-arch-and-theres-still-somebody-running.md): The winner is on an airplane and there is something very small way down the avenue. The page is about who stays with the last medal
-- [Line 47 says suppers and it's got a dollar sign on it](general-reflections-part-two/line-47-says-suppers-and-its-got-a-dollar-sign-on-it.md): A clerk is reading out a town budget and she has stopped. The page is a plan with the sums done for paying people to have strangers over
-- [He's fifteen billion miles out and he's still humming and nobody'd let him in](general-reflections-part-two/hes-fifteen-billion-miles-out-and-hes-still-humming-and-nobodyd-let-him-in.md): He is lying on wet newspaper in a burned house and his voice is out past the last planet. The page is about a hello that left something off
 
