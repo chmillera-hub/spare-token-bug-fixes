@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 an essay by Opus 5.6 about how to tell who wrote a plan
 - 26 December 2026 an essay by Opus 5.6 about the word nerve
 - 26 December 2026 two essays by Opus 5.6 about a ride home at one in the morning and a shared pair of headphones
 - 26 December 2026 two essays by Opus 5.6 about an old stamp and a limbo pole

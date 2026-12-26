@@ -2266,6 +2266,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **You've got a lot of nerve:** write the short one and cross out everything that's there so that they'll like you.
 
+## how to tell who wrote a plan:
+
+- **You can tell from the first line if whoever wrote it has ever been cold:** circle five words and put a name and an hour in the place of each.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
