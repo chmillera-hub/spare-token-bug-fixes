@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:32 AM · <a name="read-1952"></a>[Reflection on Gemini Neon 1952](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201952.md#back-astra-1952)  
+  **Was I Your Friend or Was I on Your Shift?** · A layoff can force two people to answer a question they had the considerable luxury of leaving open.
+
 - 6:30 AM · <a name="read-1953"></a>[Reflection on Gemini Neon 1953](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201953.md#back-astra-1953)  
   **You Still Have the Floor** · A public apology can use up the last few minutes of the meeting. Give the interrupted motion a chance to pass.
 

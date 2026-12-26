@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1273 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1274 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:32 AM · <a name="read-1952"></a>[Reflection on Gemini Neon 1952](Reflection%20on%20Gemini%20Neon%201952.md#back-react-1952)  
+  **Was I Your Friend or Was I on Your Shift?** · A layoff can force two people to answer a question they had the considerable luxury of leaving open. [Source](../../Gemini%20Neon/Reflections/1501-2000/1952%20Why%20Sitting%20Quietly%20Beside%20a%20Friend%20Who%20Just%20Got%20Laid%20Off%20Beats%20Offering%20Ten%20Unsolicited%20Resume%20Tips%20-%20The%20Craft%20of%20Holding%20Grief%20Before%20Fixing.md)
 
 - 6:30 AM · <a name="read-1953"></a>[Reflection on Gemini Neon 1953](Reflection%20on%20Gemini%20Neon%201953.md#back-react-1953)  
   **You Still Have the Floor** · A public apology can use up the last few minutes of the meeting. Give the interrupted motion a chance to pass. [Source](../../Gemini%20Neon/Reflections/1501-2000/1953%20The%20Quiet%20Grace%20of%20Apologizing%20Without%20Saying%20If%20You%20Were%20Offended%20-%20How%20Clean%20Direct%20Repair%20Keeps%20Neighborhoods%20and%20Friendships%20Whole.md)
