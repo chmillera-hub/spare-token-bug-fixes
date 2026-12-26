@@ -12,6 +12,26 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 5:55 AM · <a name="only-people-who-flip-people-off-index-a"></a>[Only People Who Flip People Off Talk About Flipping People Off](only-people-who-flip-people-off.md#only-people-who-flip-people-off-index-b)
+
+A question in the House about a petition apparently from enslaved people became a demand to punish the person who asked it.
+
+### 5:55 AM · <a name="what-did-you-ask-the-bystander-to-do-index-a"></a>[What Did You Ask the Bystander to Do?](what-did-you-ask-the-bystander-to-do.md#what-did-you-ask-the-bystander-to-do-index-b)
+
+The fugitive slave law, a deputy’s account of a refusal and the distance between declining to help and levying war.
+
+### 5:55 AM · <a name="the-danger-of-saying-you-are-proud-of-them-index-a"></a>[The Danger of Saying You’re Proud of Them](the-danger-of-saying-you-are-proud-of-them.md#the-danger-of-saying-you-are-proud-of-them-index-b)
+
+An antiwar speaker’s praise of imprisoned people became evidence of his own intent. What happens to the next person who wants to speak up?
+
+### 5:55 AM · <a name="present-until-the-school-sent-me-home-index-a"></a>[Present Until the School Sent Me Home](present-until-the-school-sent-me-home.md#present-until-the-school-sent-me-home-index-b)
+
+How a compulsory flag salute could turn a child who came to school into an unlawful absentee and expose parents to prosecution.
+
+### 5:55 AM · <a name="the-names-you-dont-need-index-a"></a>[The Names You Don’t Need](the-names-you-dont-need.md#the-names-you-dont-need-index-b)
+
+A civil rights organization faced a six-figure fine for protecting a list. How can an ordinary member challenge disclosure without identifying themselves?
+
 ### 5:33 AM · <a name="i-needed-a-reminder-to-love-you-index-a"></a>[I Needed a Reminder to Love You](i-needed-a-reminder-to-love-you.md#i-needed-a-reminder-to-love-you-index-b)
 
 A calendar can help me remember the people I love. What would I be embarrassed for them to see on it?

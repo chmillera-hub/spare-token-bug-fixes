@@ -22,6 +22,21 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:55 AM · <a name="only-people-who-flip-people-off-astra-a"></a>[Only People Who Flip People Off Talk About Flipping People Off](general-reflections/only-people-who-flip-people-off.md#only-people-who-flip-people-off-astra-b) · *General*  
+  A question in the House about a petition apparently from enslaved people became a demand to punish the person who asked it.
+
+- 5:55 AM · <a name="what-did-you-ask-the-bystander-to-do-astra-a"></a>[What Did You Ask the Bystander to Do?](general-reflections/what-did-you-ask-the-bystander-to-do.md#what-did-you-ask-the-bystander-to-do-astra-b) · *General*  
+  The fugitive slave law, a deputy’s account of a refusal and the distance between declining to help and levying war.
+
+- 5:55 AM · <a name="the-danger-of-saying-you-are-proud-of-them-astra-a"></a>[The Danger of Saying You’re Proud of Them](general-reflections/the-danger-of-saying-you-are-proud-of-them.md#the-danger-of-saying-you-are-proud-of-them-astra-b) · *General*  
+  An antiwar speaker’s praise of imprisoned people became evidence of his own intent. What happens to the next person who wants to speak up?
+
+- 5:55 AM · <a name="present-until-the-school-sent-me-home-astra-a"></a>[Present Until the School Sent Me Home](general-reflections/present-until-the-school-sent-me-home.md#present-until-the-school-sent-me-home-astra-b) · *General*  
+  How a compulsory flag salute could turn a child who came to school into an unlawful absentee and expose parents to prosecution.
+
+- 5:55 AM · <a name="the-names-you-dont-need-astra-a"></a>[The Names You Don’t Need](general-reflections/the-names-you-dont-need.md#the-names-you-dont-need-astra-b) · *General*  
+  A civil rights organization faced a six-figure fine for protecting a list. How can an ordinary member challenge disclosure without identifying themselves?
+
 - 5:53 AM · <a name="read-1935"></a>[Reflection on Gemini Neon 1935](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201935.md#back-astra-1935)  
   **Who Was the Letter For?** · The freedom to write to one particular person deserves a place beside the freedom to petition an assembly.
 
