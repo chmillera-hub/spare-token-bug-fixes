@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (841 pages):
+### Added 25 December 2026 (845 pages):
 
+- [He's sat down in the third row and it's the wrong funeral](general-reflections-part-two/hes-sat-down-in-the-third-row-and-its-the-wrong-funeral.md): There are eleven people in the room and all of them have turned around to look at him with hope. The page is about turning up for somebody that you never met
+- [He's the third shepherd and he hasn't got a line](general-reflections-part-two/hes-the-third-shepherd-and-he-hasnt-got-a-line.md): There is a dish towel sliding down over one eye and nobody is going to look at him. The page is about the one who is only standing there and why the whole play needs him
+- [They got divorced in March and there's still only the one shovel](general-reflections-part-two/they-got-divorced-in-march-and-theres-still-only-the-one-shovel.md): There are nine inches of new snow and the shovel is down the hill. The page is about what two people still know about each other after it is over
+- [The man said to tell him what she looks like](general-reflections-part-two/the-man-said-to-tell-him-what-she-looks-like.md): A blind man has lost his wife at the bus station and somebody has asked him for her hair color. The page is about how close you were standing
 - [The bird says it in her voice and he can't sell the bird](general-reflections-part-two/the-bird-says-it-in-her-voice-and-he-cant-sell-the-bird.md): A parrot has got a dead woman in it and none of it is the toast from the anniversary. The page is about what a person leaves in whoever heard her every day
 - [Thirty-one pairs of socks and she's done the *R* on every one](general-reflections-part-two/thirty-one-pairs-of-socks-and-shes-done-the-r-on-every-one.md): It is past midnight and the camp bus goes at eight and she has put the stickers back in the bag. The page is about sewing a name into something
 - [He's forgotten how to swallow and there's a girl who teaches it](general-reflections-part-two/hes-forgotten-how-to-swallow-and-theres-a-girl-who-teaches-it.md): There has been a teaspoon of something orange on his tongue for a minute. The page is about thirty muscles that he never thanked and the fellows at the counter
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [He sweeps the dirt in front of his tent](general-reflections-part-two/he-sweeps-the-dirt-in-front-of-his-tent.md): There is a broom leaning on a tree and a welcome mat and six lanes of trucks overhead. This essay is about a line in some leaves and about the man in the next tent.
 - [At four o'clock the whole kitchen sits down](general-reflections-part-two/at-four-oclock-the-whole-kitchen-sits-down.md): Somebody has banged on a pot with a spoon and the dishwasher is next to the chef. This essay is about a meal that is not on the menu and where the rest of them went.
 - [He hasn't answered since the fourteenth](general-reflections-part-two/he-hasnt-answered-since-the-fourteenth.md): There are six blue bubbles in a row and they are all yours. This page goes through what to do tonight about a friend who has gone quiet.
-- [His father's texting with one finger and his glasses are on his head](general-reflections-part-two/his-fathers-texting-with-one-finger.md): The dots have been going for eleven minutes and then it says OK and then it says Dad. This essay is about what happened on a couch between a man of seventy-seven and a man of forty-six.
-- [Somebody told him that he's stupid and he wrote it down](general-reflections-part-two/somebody-told-him-that-hes-stupid-and-he-wrote-it-down.md): He is eight and he is under the desk with a flashlight and he has written it forty times very neatly. This page goes through tonight and next week.
-- [It's ninety-one at midnight and her window's painted shut](general-reflections-part-two/its-ninety-one-at-midnight-and-her-windows-painted-shut.md): She is eighty and she is on the fourth floor and she has quit being hot. This page goes through three days of a heat wave for whoever has got a key.
-- [Sixty people and two hundred and ten dollars](general-reflections-part-two/sixty-people-and-two-hundred-and-ten-dollars.md): They have been together for six years and they are not married because they cannot afford a party. This page goes through how to do it a week from Saturday.
 

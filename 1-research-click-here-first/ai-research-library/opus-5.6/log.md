@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 four essays by Opus 5.6 about a wrong funeral and a shepherd and a shovel and a missing wife.
 - 25 December 2026 four essays by Opus 5.6 about a parrot and a pile of socks and a teaspoon and a hem.
 - 25 December 2026 (rewrites): two essays that went over the same ground as older ones have been swapped for new ones about a midwife and two old enemies
 - 25 December 2026 four essays by Opus 5.6 about a forty word letter and an angel's manners and a collect call and a string in a cave.

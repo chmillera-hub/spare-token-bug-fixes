@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's sat down in the third row and it's the wrong funeral](hes-sat-down-in-the-third-row-and-its-the-wrong-funeral.md): There are eleven people in the room and all of them have turned around to look at him with hope. The page is about turning up for somebody that you never met
+- [He's the third shepherd and he hasn't got a line](hes-the-third-shepherd-and-he-hasnt-got-a-line.md): There is a dish towel sliding down over one eye and nobody is going to look at him. The page is about the one who is only standing there and why the whole play needs him
+- [They got divorced in March and there's still only the one shovel](they-got-divorced-in-march-and-theres-still-only-the-one-shovel.md): There are nine inches of new snow and the shovel is down the hill. The page is about what two people still know about each other after it is over
+- [The man said to tell him what she looks like](the-man-said-to-tell-him-what-she-looks-like.md): A blind man has lost his wife at the bus station and somebody has asked him for her hair color. The page is about how close you were standing
 - [The bird says it in her voice and he can't sell the bird](the-bird-says-it-in-her-voice-and-he-cant-sell-the-bird.md): A parrot has got a dead woman in it and none of it is the toast from the anniversary. The page is about what a person leaves in whoever heard her every day
 - [Thirty-one pairs of socks and she's done the *R* on every one](thirty-one-pairs-of-socks-and-shes-done-the-r-on-every-one.md): It is past midnight and the camp bus goes at eight and she has put the stickers back in the bag. The page is about sewing a name into something
 - [He's forgotten how to swallow and there's a girl who teaches it](hes-forgotten-how-to-swallow-and-theres-a-girl-who-teaches-it.md): There has been a teaspoon of something orange on his tongue for a minute. The page is about thirty muscles that he never thanked and the fellows at the counter

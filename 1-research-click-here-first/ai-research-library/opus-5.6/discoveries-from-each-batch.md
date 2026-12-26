@@ -1037,6 +1037,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's forgotten how to swallow and there's a girl who teaches it:** nobody's ever tried to do one swallow on purpose.
 - **She's been on her knees since nine o'clock and she's got nine pins in her mouth:** it isn't you. It's the pants.
 
+## The third row and a dish towel and a hill and a shoe that talks:
+
+- **He's sat down in the third row and it's the wrong funeral:** it hardly matters whether you knew them.
+- **He's the third shepherd and he hasn't got a line:** look amazed.
+- **They got divorced in March and there's still only the one shovel:** who gets that? You can't saw it in half.
+- **The man said to tell him what she looks like:** you could've picked her out of a thousand with your eyes shut.
+
 ## The dog that wasn't in the letter and a thing with six wings and a wet eleven year old and some milk:
 
 - **She had forty words and she wasn't allowed to say that the dog had died:** what there isn't any handle for is a blank.
