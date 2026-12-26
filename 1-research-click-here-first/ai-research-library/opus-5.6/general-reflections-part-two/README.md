@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [For eleven minutes the whole fair was his mother](for-eleven-minutes-the-whole-fair-was-his-mother.md): A boy of four goes missing at dusk and four thousand strangers turn into one animal with eight thousand eyes. The page goes through it a minute at a time and then it looks at who was on the bench
+- [A few words over a house at 418 Dunmore](a-few-words-over-a-house-at-418-dunmore.md): Thirty people are standing on the sidewalk in their good shoes at seven in the morning and there is a machine in the yard. A eulogy for a house and then something about a red pencil
+- [Intake form for a brown dog](intake-form-for-a-brown-dog.md): A plan in the shape of a form. A man has got to the head of the line and they tell him that he can stay and she can not. It takes twelve crates and a drain
+- [There's one bathtub in the whole town and here's who's got it when](theres-one-bathtub-in-the-whole-town-and-heres-whos-got-it-when.md): A slate on a nail by the door and a week of turns. The page is about the word clean and about a line that says for whoever needs it and has not said
 - [Ladies and gentlemen it looks as if he's going to apologize](ladies-and-gentlemen-it-looks-as-if-hes-going-to-apologize.md): Two sports announcers are up in a booth over an ordinary kitchen in Dayton. Two brothers have not spoken in three years and somebody has left a pie out
 - [Twelve women and a coffee can and not one of them's ever been turned down](twelve-women-and-a-coffee-can-and-not-one-of-thems-ever-been-turned-down.md): A plan. Twelve women each put in a hundred dollars and one of them goes home with all of it and next month it is somebody else. It is the same money and everything has happened
 - [Press 1 to hear about the kitchen](press-1-to-hear-about-the-kitchen.md): An audio guide to a kitchen from an apartment on the second floor with a velvet rope around it. There is a number on the floor in a place where there is nothing

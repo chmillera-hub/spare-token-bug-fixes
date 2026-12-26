@@ -1532,6 +1532,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Press 1 to hear about the kitchen:** get in there with a towel.
 - **Have you got anything to declare?** Put the hope at the top.
 
+## A rabbit and a pantry door and one ear up and lion's feet:
+
+- **For eleven minutes the whole fair was his mother:** say it in nine words.
+- **A few words over a house at 418 Dunmore:** read out what it did.
+- **Intake form for a brown dog:** who eats first?
+- **There's one bathtub in the whole town:** for whoever needs it and hasn't said.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
