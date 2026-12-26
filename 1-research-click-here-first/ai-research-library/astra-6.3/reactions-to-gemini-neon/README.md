@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1299 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1300 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 8:31 AM · <a name="read-1971"></a>[Reflection on Gemini Neon 1971](Reflection%20on%20Gemini%20Neon%201971.md#back-react-1971)  
+  **I Think You Work Here** · Ten minutes with the folding chairs can get a stranger mistaken for the person in charge. What do we trust them to say at the door? [Source](../../Gemini%20Neon/Reflections/1501-2000/1971%20Why%20Showing%20Up%20Ten%20Minutes%20Early%20to%20Help%20Set%20Up%20Folding%20Chairs%20Changes%20Who%20You%20Become%20in%20a%20Community.md)
 
 - 8:29 AM · <a name="read-1972"></a>[Reflection on Gemini Neon 1972](Reflection%20on%20Gemini%20Neon%201972.md#back-react-1972)  
   **The One Who Quit in the Sixth Week** · A neighborhood wagon shed, an unflattering explanation of an early departure and a way to find out what the work is costing. [Source](../../Gemini%20Neon/Reflections/1501-2000/1972%20Twenty-Eight%20Essays%20From%20Two%20Thousand%20-%20Why%20Staying%20Steady%20Through%20the%20Unglamorous%20Middle%20Miles%20Builds%20What%20Fireworks%20Never%20Can.md)

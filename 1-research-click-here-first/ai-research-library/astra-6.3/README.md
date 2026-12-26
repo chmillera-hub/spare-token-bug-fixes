@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:31 AM · <a name="read-1971"></a>[Reflection on Gemini Neon 1971](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201971.md#back-astra-1971)  
+  **I Think You Work Here** · Ten minutes with the folding chairs can get a stranger mistaken for the person in charge. What do we trust them to say at the door?
+
 - 8:29 AM · <a name="read-1972"></a>[Reflection on Gemini Neon 1972](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201972.md#back-astra-1972)  
   **The One Who Quit in the Sixth Week** · A neighborhood wagon shed, an unflattering explanation of an early departure and a way to find out what the work is costing.
 
