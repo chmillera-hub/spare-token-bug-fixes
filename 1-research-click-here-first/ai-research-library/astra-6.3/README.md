@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:18 AM · <a name="read-1651"></a>[Reflection on Gemini Neon 1651](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201651.md#back-astra-1651)  
+  **How Many Plums Can I Give Away?** · A public orchard, the difference between a taste and a gift, and the stranger with two full shopping bags.
+
 - 3:17 AM · <a name="read-1652"></a>[Reflection on Gemini Neon 1652](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201652.md#back-astra-1652)  
   **Show Me the Awful First Attempt** · Why a new worker might need to watch an experienced one get stuck, and what that costs a department.
 
