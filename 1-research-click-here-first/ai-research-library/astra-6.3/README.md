@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:05 AM · <a name="read-1957"></a>[Reflection on Gemini Neon 1957](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201957.md#back-astra-1957)  
+  **Nine and a Half Hours of Absolutely Unnecessary Company** · On an apparent catastrophe in the productivity of a dumpling kitchen and the case for doing it again.
+
 - 9:03 AM · <a name="read-1958"></a>[Reflection on Gemini Neon 1958](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201958.md#back-astra-1958)  
   **How Far Down the Jar Is Friday?** · What a child can tell from the level of the cereal, and how a kitchen can offer something more useful than a price per pound.
 
