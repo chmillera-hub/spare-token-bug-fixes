@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He'd opened the paper at breakfast and found out what he was](hed-opened-the-paper-at-breakfast-and-found-out-what-he-was.md): An essay about the man who invented dynamite and an egg. The headline says that he is dead and he is reading with the spoon halfway to his mouth
+- [It'll be back in seventy-six years and somebody ought to tell it hello](itll-be-back-in-seventy-six-years-and-somebody-ought-to-tell-it-hello.md): An essay about a comet and an old woman in a kitchen chair in a field. It was as long as your arm and her daddy held her up
+- [There's a coffee can on a post and nobody's watching it](theres-a-coffee-can-on-a-post-and-nobodys-watching-it.md): A plan by the hour from under a maple tree. A man has picked up two ears of corn and patted his pockets and looked both ways
+- [He'd bet twenty-five hundred francs a month that she'd be dead by Easter](hed-bet-twenty-five-hundred-francs-a-month-that-shed-be-dead-by-easter.md): An essay with a plan on the back of an envelope. A lawyer has walked down her stairs with his hat on the side of his head and she is up at the window lighting a cigarette
 - [Somebody's got to be the one who throws in the towel](somebodys-got-to-be-the-one-who-throws-in-the-towel.md): An essay in the fifty seconds between the ninth and the tenth. An old fellow in a sweater has got both of his hands on a fighter's face
 - [They'd pulled out the ugly trees and then the sea walked in](theyd-pulled-out-the-ugly-trees-and-then-the-sea-walked-in.md): A plan with a green bean and a stick. Four miles down the shore there is another village that had the same wind and nobody there had died
 - [She could leave every single time and that's the whole idea](she-could-leave-every-single-time-and-thats-the-whole-idea.md): An essay about a man in a frosty field with his arm out. There is no string on her and there is a bell on her foot about the size of a pea

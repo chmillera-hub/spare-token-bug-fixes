@@ -1712,6 +1712,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She could leave every single time and that's the whole idea:** look for your string.
 - **Fourteen hundred girls put on their hats:** don't laugh at what a poor girl's got on her head.
 
+## A wrong headline and a kitchen chair and a cardboard sign and a paper crown:
+
+- **He'd opened the paper at breakfast and found out what he was:** ask what's still running.
+- **It'll be back in seventy-six years and somebody ought to tell it hello:** seventy-six years is one old woman wide.
+- **There's a coffee can on a post and nobody's watching it:** decide what you can stand to lose and then don't think about it again.
+- **He'd bet twenty-five hundred francs a month that she'd be dead by Easter:** never write a paper that makes anyone gladder when somebody's gone.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
