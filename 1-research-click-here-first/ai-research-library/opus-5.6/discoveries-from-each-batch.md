@@ -1359,6 +1359,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've taken Leonard up in the ship and he's asked if he can stay for supper:** would you leave it there a minute?
 - **Somebody's got to go down to the hives and tell the bees that he's dead:** tell me too.
 
+## Nine mattresses and a purple marker and a rubber string and a mitten:
+
+- **Nobody's slept in that bed since 1789 and Odell's got to make sure that it stays that way:** I'm not mad at the bed.
+- **My landlord's nine and the rent's due on Friday and it's a story with a horse in it:** you have to say if you're sad.
+- **They've only been telling you the first half of the thing about the oxygen mask:** who's my others?
+- **He's holding a place in line for a man who's still asleep:** I've been first since yesterday.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
