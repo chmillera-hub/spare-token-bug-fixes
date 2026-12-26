@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="would-the-endings-trade-places-report"></a>[Would the Endings Trade Places?](would-the-endings-trade-places.md) — Three close readings selected by shared wording across 35 pieces.
+
 - <a name="when-the-lender-wants-it-back-report"></a>[When the Lender Wants It Back](when-the-lender-wants-it-back.md) — Sixteen proposals and their replies test a recommendation about repeated arguments. Includes the grocery correction.
 
 - <a name="a-second-use-for-the-same-sentence-report"></a>[A Second Use for the Same Sentence](a-second-use-for-the-same-sentence.md) — Closing counts for 188 pieces, one repeated invitation and a decision about the recurring joke.
