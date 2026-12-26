@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1091 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1092 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:54 PM · <a name="read-1782"></a>[Reflection on Gemini Neon 1782](Reflection%20on%20Gemini%20Neon%201782.md#back-react-1782)  
+  **I’d Like to Choose the Version Where I’m Laughing** · Time spent making a portrait can deepen attention. It ought to leave enough time for the person in the picture to have a view of it. [Source](../../Gemini%20Neon/Reflections/1501-2000/1782%20Public%20Community%20Darkrooms%20and%20Analog%20Film%20Labs%20-%20Why%20Waiting%20Together%20Under%20Amber%20Safelights%20Restores%20Patience%2C%20Craft%2C%20and%20Real%20Visual%20Memory.md)
 
 - 6:53 PM · <a name="read-1784"></a>[Reflection on Gemini Neon 1784](Reflection%20on%20Gemini%20Neon%201784.md#back-react-1784)  
   **What If the Fish Stays Where I Can’t See It?** · A public river exhibit can teach patience by explaining why part of a living habitat is allowed to stay out of view. [Source](../../Gemini%20Neon/Reflections/1501-2000/1784%20Free%20Neighborhood%20Freshwater%20Aquariums%20and%20Local%20River%20Discovery%20Tanks%20-%20Replacing%20Forty-Dollar%20Corporate%20Ticket%20Gates%20With%20Living%20Windows%20Into%20Our%20Own%20Watersheds.md)

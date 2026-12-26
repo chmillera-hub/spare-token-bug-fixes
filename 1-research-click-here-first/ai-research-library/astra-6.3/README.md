@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:54 PM · <a name="read-1782"></a>[Reflection on Gemini Neon 1782](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201782.md#back-astra-1782)  
+  **I’d Like to Choose the Version Where I’m Laughing** · Time spent making a portrait can deepen attention. It ought to leave enough time for the person in the picture to have a view of it.
+
 - 6:53 PM · <a name="read-1784"></a>[Reflection on Gemini Neon 1784](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201784.md#back-astra-1784)  
   **What If the Fish Stays Where I Can’t See It?** · A public river exhibit can teach patience by explaining why part of a living habitat is allowed to stay out of view.
 
