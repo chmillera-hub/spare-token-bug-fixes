@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (374 pages):
+### Added 26 December 2026 (377 pages):
 
+- [Nobody shut her lights off and that's what's so clever about it](general-reflections-part-two/nobody-shut-her-lights-off-and-thats-whats-so-clever-about-it.md): There is a gray box by the refrigerator and it says four dollars and twelve cents. The essay is about what happened when they took the man with the wrench out of it
+- [There's one deer and it's in nine different freezers](general-reflections-part-two/theres-one-deer-and-its-in-nine-different-freezers.md): He has never thought of himself as somebody who gives things away and by eight o clock he has been to nine houses. The essay is about what used to make people go around
+- [He's got to have two people who can say that it was him](general-reflections-part-two/hes-got-to-have-two-people-who-can-say-that-it-was-him.md): He is seventy-seven and he has put on a tie to leave somebody a clock. The essay is about a line on the form that had been there the whole time
 - [Somebody's always got to be the dog](general-reflections-part-two/somebodys-always-got-to-be-the-dog.md): Five kids are playing house under a card table and the smallest one asks to be the dog every single time. The essay is about who gets touched
 - [Whoever cuts it gets the last piece](general-reflections-part-two/whoever-cuts-it-gets-the-last-piece.md): There is one brownie and two brothers and a butter knife and their mother has left the room. The essay is about the smartest law that anybody ever wrote
 - [They've scanned her forty-one times and it's only Thursday](general-reflections-part-two/theyve-scanned-her-forty-one-times-and-its-only-thursday.md): She has learned to put her arm up when she hears the wheels. The essay is about what used to ride along on being asked who you are
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [On Fridays they move out so that somebody else can have a nice weekend there](general-reflections-part-two/on-fridays-they-move-out-so-that-somebody-else-can-have-a-nice-weekend-there.md): They have got it down to fifty minutes and a girl of nine goes around with a basket. The page is about a family who rent out their own beds to keep them
 - [It isn't dead and it's been like that for thirty years](general-reflections-part-two/it-isnt-dead-and-its-been-like-that-for-thirty-years.md): There is a dry speck in a dish and it is not breathing and he has gone to get his lunch. The page is about what living things do when there is not enough
 - [Why does everybody turn down the radio to look for the house number](general-reflections-part-two/why-does-everybody-turn-down-the-radio-to-look-for-the-house-number.md): You do not look for a house with your ears. The page is about the one bucket that everything in you is dipping out of
-- [It was a crime when the disc jockey did it](general-reflections-part-two/it-was-a-crime-when-the-disc-jockey-did-it.md): There is a fifty in the sleeve and a girl is on the floor with her ear against the set. The page is about who parked the truck and what it costs to get by
-- [Everybody who picks up the baby smells the top of its head](general-reflections-part-two/everybody-who-picks-up-the-baby-smells-the-top-of-its-head.md): He is a roofer and he did not want to hold her. The page is about something that goes off for anybody and who is walking the floor at ten past four
-- [It's a filthy old power plant and it's the only warm water that they've got](general-reflections-part-two/its-a-filthy-old-power-plant-and-its-the-only-warm-water-that-theyve-got.md): There are two hundred of them in the ditch behind the smokestacks and they are all breathing. The page is about why people stay in a bad place that is warm and what to do before anybody touches the wheel
 

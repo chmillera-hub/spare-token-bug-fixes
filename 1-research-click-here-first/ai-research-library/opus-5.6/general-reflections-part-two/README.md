@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Nobody shut her lights off and that's what's so clever about it](nobody-shut-her-lights-off-and-thats-whats-so-clever-about-it.md): There is a gray box by the refrigerator and it says four dollars and twelve cents. The essay is about what happened when they took the man with the wrench out of it
+- [There's one deer and it's in nine different freezers](theres-one-deer-and-its-in-nine-different-freezers.md): He has never thought of himself as somebody who gives things away and by eight o clock he has been to nine houses. The essay is about what used to make people go around
+- [He's got to have two people who can say that it was him](hes-got-to-have-two-people-who-can-say-that-it-was-him.md): He is seventy-seven and he has put on a tie to leave somebody a clock. The essay is about a line on the form that had been there the whole time
 - [Somebody's always got to be the dog](somebodys-always-got-to-be-the-dog.md): Five kids are playing house under a card table and the smallest one asks to be the dog every single time. The essay is about who gets touched
 - [Whoever cuts it gets the last piece](whoever-cuts-it-gets-the-last-piece.md): There is one brownie and two brothers and a butter knife and their mother has left the room. The essay is about the smartest law that anybody ever wrote
 - [They've scanned her forty-one times and it's only Thursday](theyve-scanned-her-forty-one-times-and-its-only-thursday.md): She has learned to put her arm up when she hears the wheels. The essay is about what used to ride along on being asked who you are

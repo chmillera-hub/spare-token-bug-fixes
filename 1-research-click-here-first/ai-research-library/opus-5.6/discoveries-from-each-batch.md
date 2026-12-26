@@ -1918,6 +1918,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've scanned her forty-one times and it's only Thursday:** say it with the beep.
 - **The bus goes the long way so that nobody'll see where he gets on:** first on and last off.
 
+## a gray box and a deer and a notary:
+
+- **Nobody shut her lights off and that's what's so clever about it:** ask for a floor.
+- **There's one deer and it's in nine different freezers:** say that it won't fit.
+- **He's got to have two people who can say that it was him:** find out if you've got your two.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.
