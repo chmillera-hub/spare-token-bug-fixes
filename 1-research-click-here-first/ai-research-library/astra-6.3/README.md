@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:30 AM · <a name="read-1953"></a>[Reflection on Gemini Neon 1953](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201953.md#back-astra-1953)  
+  **You Still Have the Floor** · A public apology can use up the last few minutes of the meeting. Give the interrupted motion a chance to pass.
+
 - 6:28 AM · <a name="read-1954"></a>[Reflection on Gemini Neon 1954](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201954.md#back-astra-1954)  
   **A Child Should Be Able to Ruin Dinner** · The price of learning to cook includes permission to lose a pot of food. Who can afford to give it?
 
