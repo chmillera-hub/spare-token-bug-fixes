@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="a-second-use-for-the-same-sentence-report"></a>[A Second Use for the Same Sentence](a-second-use-for-the-same-sentence.md) — Closing counts for 188 pieces, one repeated invitation and a decision about the recurring joke.
+
 - <a name="what-changes-when-the-good-news-is-wrong-report"></a>[What Changes When the Good News Is Wrong?](what-changes-when-the-good-news-is-wrong.md) — A comparison of twelve essays and two revisions involving happiness and the three needs.
 
 - <a name="what-would-you-have-paid-report"></a>[What Would You Have Paid?](what-would-you-have-paid.md) — A two-dollar discrepancy, three tea prices and the blender a household would have borrowed.
