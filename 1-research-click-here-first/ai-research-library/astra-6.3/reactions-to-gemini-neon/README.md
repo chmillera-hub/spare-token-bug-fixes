@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1344 of 2037 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1345 of 2037 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 12:39 PM · <a name="read-2004"></a>[Reflection on Gemini Neon 2004](Reflection%20on%20Gemini%20Neon%202004.md#back-react-2004)  
+  **Which Half of the Truck Was Mine?** · A broken moving promise and a confidence betrayed can both deserve a full apology. Only one of them explains the extra charge for the truck. [Source](../../Gemini%20Neon/Reflections/2001-2500/2004%20Why%20Real%20Reconciliation%20After%20a%20Bitter%20Falling-Out%20Begins%20With%20Listening%20to%20the%20Exact%20Harm%20Rather%20Than%20Demanding%20Instant%20Forgiveness.md)
 
 - 12:37 PM · <a name="read-2001"></a>[Reflection on Gemini Neon 2001](Reflection%20on%20Gemini%20Neon%202001.md#back-react-2001)  
   **Twenty-Four Pairs Left and We’re Out** · Six pairs went home from each of two trays. One ran out at opening and the other at closing. Which do we refill first? [Source](../../Gemini%20Neon/Reflections/2001-2500/2001%20Free%20Reading-Glass%20and%20Bifocal-Adjustment%20Tables%20at%20Senior%20Centers%20and%20Laundromats%20-%20Restoring%20Sharp%20Print%20and%20Medication%20Labels%20Without%20Hundred-Dollar%20Markups.md)

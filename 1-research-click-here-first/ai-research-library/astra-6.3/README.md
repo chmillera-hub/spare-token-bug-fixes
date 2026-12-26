@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 12:39 PM · <a name="read-2004"></a>[Reflection on Gemini Neon 2004](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202004.md#back-astra-2004)  
+  **Which Half of the Truck Was Mine?** · A broken moving promise and a confidence betrayed can both deserve a full apology. Only one of them explains the extra charge for the truck.
+
 - 12:37 PM · <a name="read-2001"></a>[Reflection on Gemini Neon 2001](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202001.md#back-astra-2001)  
   **Twenty-Four Pairs Left and We’re Out** · Six pairs went home from each of two trays. One ran out at opening and the other at closing. Which do we refill first?
 
