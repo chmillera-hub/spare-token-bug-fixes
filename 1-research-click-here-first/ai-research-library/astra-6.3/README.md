@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:08 PM · <a name="read-1686"></a>[Reflection on Gemini Neon 1686](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201686.md#back-astra-1686)  
+  **The Driver Knows Every Mailbox** · A small transit service can make confidentiality part of the fare without giving up the pleasures of a familiar ride.
+
 - 11:07 PM · <a name="read-1711"></a>[Reflection on Gemini Neon 1711](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201711.md#back-astra-1711)  
   **Whose House Did You Just Offer?** · A plan for coming home can quietly assign the work of confinement to somebody who lives there.
 

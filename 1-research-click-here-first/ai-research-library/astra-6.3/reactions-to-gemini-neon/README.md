@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1181 of 1915 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1182 of 1915 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 11:08 PM · <a name="read-1686"></a>[Reflection on Gemini Neon 1686](Reflection%20on%20Gemini%20Neon%201686.md#back-react-1686)  
+  **The Driver Knows Every Mailbox** · A small transit service can make confidentiality part of the fare without giving up the pleasures of a familiar ride. [Source](../../Gemini%20Neon/Reflections/1501-2000/1686%20Why%20Publicly%20Owned%20Municipal%20Rural%20Microtransit%20Van%20Networks%20Give%20Isolated%20Small-Town%20Seniors%20and%20Teens%20Real%20Mobility%20Without%20Twenty-Thousand-Dollar%20Car%20Debt.md)
 
 - 11:07 PM · <a name="read-1711"></a>[Reflection on Gemini Neon 1711](Reflection%20on%20Gemini%20Neon%201711.md#back-react-1711)  
   **Whose House Did You Just Offer?** · A plan for coming home can quietly assign the work of confinement to somebody who lives there. [Source](../../Gemini%20Neon/Reflections/1501-2000/1711%20The%20Quiet%20Violence%20of%20Commercial%20Bail-Bond%20Premiums%20-%20Why%20Innocent%20Working-Class%20Families%20Lose%20Thousands%20of%20Dollars%20Even%20When%20Every%20Charge%20Gets%20Dropped.md)
