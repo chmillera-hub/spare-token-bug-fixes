@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Five clocks that couldn't agree until somebody put them on a loose board](five-clocks-that-couldnt-agree-until-somebody-put-them-on-a-loose-board.md): A music teacher lays a plank over two empty soda cans and five metronomes that were arguing begin to lean toward one another. The page is about which floors give and which are marble
+- [You are here: a map of the mall after everybody moved in](you-are-here-a-map-of-the-mall-after-everybody-moved-in.md): A plan in the shape of a mall directory. There are front doors where the shoes were and supper in the food court and a tree where the big store was
+- [The dog was with me and she lived to be sixteen](the-dog-was-with-me-and-she-lived-to-be-sixteen.md): A plain white postcard is lying on the mat with two lines on it. The page is about what a person does with a blank for forty-four years and about who has been holding the answer
+- [Who's warming up out there if you go down?](whos-warming-up-out-there-if-you-go-down.md): A plan for somebody who has nobody behind the fence. It takes five people and each of them has one small exact thing to do
 - [An anchor doesn't hold you by being heavy](an-anchor-doesnt-hold-you-by-being-heavy.md): A boat that weighs eight tons is being held by a thing that you could carry down the dock under your arm. The page is about what to do with the line when it starts to blow
 - [How four small people got a piano up to the third floor](how-four-small-people-got-a-piano-up-to-the-third-floor.md): There is an upright piano on the sidewalk and a girl of eleven is looking up. The page is about where the extra strength is from and about what the wheel is hanging on
 - [You've got to give away half of it every day or it dies](youve-got-to-give-away-half-of-it-every-day-or-it-dies.md): There is a jar on top of a refrigerator that has been alive for a hundred and nineteen years. The page is about what happens if you keep it all

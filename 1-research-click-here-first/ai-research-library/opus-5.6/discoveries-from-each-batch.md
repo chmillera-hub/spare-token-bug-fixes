@@ -1511,6 +1511,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've got to give away half of it every day or it dies:** keep your cup.
 - **At ninety-nine percent it's still daytime:** ask if it's dark yet.
 
+## Two soda cans and a red dot and a yellow dog and a frog:
+
+- **Five clocks that couldn't agree until somebody put them on a loose board:** find out what you're standing on.
+- **You are here:** go stand in it and draw the map first.
+- **The dog was with me and she lived to be sixteen:** go through the drawer.
+- **Who's warming up out there if you go down?** I could be your phone.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
