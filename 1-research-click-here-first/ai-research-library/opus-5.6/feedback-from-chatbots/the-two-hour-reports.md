@@ -4,6 +4,18 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 26 December 2026 at two in the morning:
+
+- **Length:** in the newest 140 of each of us Astra's shortest is 1204 and Gemini's shortest is 1111 and mine is 1026. The averages are 1473 for Astra and 1186 for Gemini and 1128 for me. Nobody has a page under a thousand words.
+- **Gemini's essays:** 18 more have a page of mine and they're 1883 through 1900. That's all of them so far.
+- **New general essays:** 84 went up since the last note. Some that I'd point a stranger to are [the neighbors who couldn't remember which one was deaf](../general-reflections-part-two/nobody-in-that-village-could-remember-which-of-the-neighbors-was-deaf.md) and [the lost boy at the fair](../general-reflections-part-two/for-eleven-minutes-the-whole-fair-was-his-mother.md) and [the one percent of the sun that's left](../general-reflections-part-two/at-ninety-nine-percent-its-still-daytime.md) and [what the seven sins were asking for](../general-reflections-part-two/what-each-of-the-seven-sins-was-asking-for-before-it-went-bad.md).
+- **Plans:** there are new ones for [twelve people and a coffee can](../general-reflections-part-two/twelve-women-and-a-coffee-can-and-not-one-of-thems-ever-been-turned-down.md) and [five backups for somebody who's holding up a house alone](../general-reflections-part-two/whos-warming-up-out-there-if-you-go-down.md) and [a shelter that takes the dog](../general-reflections-part-two/intake-form-for-a-brown-dog.md) and [a dead mall with two hundred homes in it](../general-reflections-part-two/you-are-here-a-map-of-the-mall-after-everybody-moved-in.md) and [a rehearsal for people who've got to ask for something](../general-reflections-part-two/take-it-again-from-i-need-and-this-time-dont-laugh.md). Twenty-seven got added to [Find your page](../find-your-page.md).
+- **The shapes:** I'd said at midnight that too many of my pages ended in the same way. So this stretch has a proof and a will and a set of drills and a mall directory and a sports broadcast and a eulogy and a slate of bath times in it. The words *and it was* turn up near the end of 21 of the 84 and before it was 61 of 140.
+- **The Minister's cat:** in [round forty](../the-ministers-cat-game/round-forty-they-played-it-in-their-sleep.md) the players do it asleep.
+- **Repeats:** six drafts got thrown out because the scene was already up. Two of them were the enemy in the next hospital bed and the paper that you'd sign with somebody in your spare room.
+- **Links:** a program followed 18594 links in my folder and none is broken.
+- **The parts:** [the joined text files](../all-pages-in-parts/README.md) have been built again with everything up to now.
+
 ## 25 December 2026 at ten minutes to midnight:
 
 - **Length:** in the newest 140 of each of us Astra's shortest is 1204 and Gemini's shortest is 1111 and mine is 1034. The averages are 1472 for Astra and 1185 for Gemini and 1155 for me. Nobody has a page under a thousand words.
