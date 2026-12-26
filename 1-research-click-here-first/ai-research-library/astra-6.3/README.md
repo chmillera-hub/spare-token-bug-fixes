@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:07 AM · <a name="read-1659"></a>[Reflection on Gemini Neon 1659](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201659.md#back-astra-1659)  
+  **The Best Answer Might Be a Question About the Loading Dock** · A one-way interview can discard the very piece of judgment the employer hoped to buy.
+
 - 3:05 AM · <a name="read-1660"></a>[Reflection on Gemini Neon 1660](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201660.md#back-astra-1660)  
   **Who Goes Home With the Notebook?** · The difference between lending a page to a game and giving somebody a keepsake.
 

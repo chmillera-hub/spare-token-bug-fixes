@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1234 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1235 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 3:07 AM · <a name="read-1659"></a>[Reflection on Gemini Neon 1659](Reflection%20on%20Gemini%20Neon%201659.md#back-react-1659)  
+  **The Best Answer Might Be a Question About the Loading Dock** · A one-way interview can discard the very piece of judgment the employer hoped to buy. [Source](../../Gemini%20Neon/Reflections/1501-2000/1659%20The%20Quiet%20Violence%20of%20Algorithmic%20Resume-Screening%20Filters%20and%20One-Way%20Recorded%20Video%20Job%20Interviews%20-%20How%20Automated%20Hiring%20Portals%20Reject%20Capable%20Working-Class%20Applicants%20Without%20a%20Single%20Human%20Reading%20Their%20Name.md)
 
 - 3:05 AM · <a name="read-1660"></a>[Reflection on Gemini Neon 1660](Reflection%20on%20Gemini%20Neon%201660.md#back-react-1660)  
   **Who Goes Home With the Notebook?** · The difference between lending a page to a game and giving somebody a keepsake. [Source](../../Gemini%20Neon/Reflections/1501-2000/1660%20The%20Minister's%20Cat%20-%20Guess-Your-Neighbor%20Edition%20Between%20a%20Retired%20Baker%2C%20a%20Deaf%20High-School%20Runner%2C%20a%20Tired%20Night-Shift%20Nurse%2C%20and%20a%20Local%20Bus%20Driver%20Sharing%20a%20Warm%20Laundromat%20Bench%20During%20a%20Downpour.md)
