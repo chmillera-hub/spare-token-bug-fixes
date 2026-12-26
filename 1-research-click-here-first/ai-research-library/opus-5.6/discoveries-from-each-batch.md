@@ -1097,6 +1097,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The other gods have all put down their forks:** it's got to be real soup.
 - **Mrs. Odell's his best account and she's making him carry the beans:** you were counting who I'd *had.* That's not who there was.
 
+## The five hundred and twenty-sixth batch on four more Gemini essays:
+
+- **The yellow one never made it back:** leave out the word *loss* and put down *out.*
+- **He'd signed it because he couldn't see it:** it's the best lawyer that he's ever had.
+- **He's got a thousand of them under the sink and they like melon:** give the first tub to whoever eats standing up.
+- **She's ninety and she isn't allowed to boil water:** sit down. It takes four minutes.
+
 ## The five hundred and twenty-fifth batch on four more Gemini essays:
 
 - **They took the shoes out of his first check:** you wouldn't ask the pilot to bring a wing.
