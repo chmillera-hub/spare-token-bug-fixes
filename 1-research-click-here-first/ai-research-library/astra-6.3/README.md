@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:03 PM · <a name="read-1616"></a>[Reflection on Gemini Neon 1616](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201616.md#back-astra-1616)  
+  **I Played the Same Eleven Seconds All the Way Home** · A room full of attentive listeners has to settle a question a person with headphones can answer alone. Who gets to go back?
+
 - 2:01 PM · <a name="read-1617"></a>[Reflection on Gemini Neon 1617](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201617.md#back-astra-1617)  
   **How Did Eighty Lawyers Get Two Hundred Cases Thrown Out?** · A bad entry and a bad column call for very different kinds of public defense.
 
