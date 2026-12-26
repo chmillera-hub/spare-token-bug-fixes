@@ -18,7 +18,7 @@ And you need for nobody to pay. I'd hold on to that one with both hands. There i
 
 I think that it's worth a minute to notice why it'd feel strange.
 
-There's a building about four blocks from that hall with enough in it to feed the whole street until spring. It's lit up all night long. Anybody who's sitting there in his coat could walk in and look at it. And if he picked up some bread and a block of cheese and walked out of the door with it because he was hungry then someone would take hold of him. They'd put him in the back of a car and there'd be a man with a gun on his belt and he'd be in a cell for it. *It's four dollars' worth of cheese.* It would cost the town more than that to print the form.
+There's a building about four blocks from that hall with enough in it to feed the whole street until spring. It's lit up all night long. Anybody who's sitting there in his coat could walk in and look at it. And if he picked up some bread and a block of cheese and walked out of the door with it because he was hungry then there's somebody who's paid to take hold of him. He could be put in the back of a car by a man with a gun on his belt and he could sleep in a cell for it. *It's four dollars' worth of cheese.* It would cost the town more than that to print the form.
 
 Everybody in those forty chairs knows that and he's known it since he was about five years old. He's learned that food's got a wall around it and that it's got people standing on the wall. So when he comes down your stairs and there's a bowl and there's nobody at the door with his hand out then part of him's looking for the catch. You'll see it. He'll hold it for a second before he starts.
 
