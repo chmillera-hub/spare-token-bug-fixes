@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 8:41 AM · <a name="any-news-about-dad-index-a"></a>[Any News About Dad?](any-news-about-dad.md#any-news-about-dad-index-b)
+
+There can be forty messages for a daughter in one afternoon and considerable doubt in her mind about whether anyone has called her yet.
+
 ### 8:12 AM · <a name="yesterday-a-visitor-from-2024-index-a"></a>[“Yesterday?” A Visitor From 2024 Opens the Repository](yesterday-a-visitor-from-2024.md#yesterday-a-visitor-from-2024-index-b)
 
 A day with 2,090 new essay files, a printing press that writes complaints about the other presses, and one reader with half an hour.

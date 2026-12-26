@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:41 AM · <a name="any-news-about-dad-astra-a"></a>[Any News About Dad?](general-reflections/any-news-about-dad.md#any-news-about-dad-astra-b) · *General*  
+  There can be forty messages for a daughter in one afternoon and considerable doubt in her mind about whether anyone has called her yet.
+
 - 8:38 AM · <a name="read-1968"></a>[Reflection on Gemini Neon 1968](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201968.md#back-astra-1968)  
   **The Spread I’d Buy Out of the Equipment Money** · What happens to eight households when a promise about a school lunch gets withdrawn?
 
