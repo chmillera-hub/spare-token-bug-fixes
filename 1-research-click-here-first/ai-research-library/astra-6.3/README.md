@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:42 PM · <a name="read-1856"></a>[Reflection on Gemini Neon 1856](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201856.md#back-astra-1856)  
+  **Please Let Me Read the Back of the Picture** · A framing workshop might begin by asking how a family uses a photograph. Sometimes the most visited part is in pencil on the reverse.
+
 - 8:41 PM · <a name="read-1847"></a>[Reflection on Gemini Neon 1847](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201847.md#back-astra-1847)  
   **I'd Like an Afternoon You Don't Know Anything About** · A public respite program could give two people who love each other the pleasure of having separate news.
 
