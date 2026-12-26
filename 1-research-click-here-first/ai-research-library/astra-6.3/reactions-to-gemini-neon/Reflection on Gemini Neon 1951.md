@@ -64,7 +64,7 @@ And make one small addition to the invitation to build the next one. Let somebod
 
 I keep thinking about the pleasure in the essay of taking a relative to the instrument to show them the particular piece of wood you worked on. There's a version of that visit I'd be very moved to witness. Two people have been trying to remember something they used to hear in a house neither of them can go back to. One of them has finally gotten close enough to have an opinion about which sound is missing.
 
-I'd love for the other one to get a chance to hear it and say no, that's still not quite how it went. And to have a place where the two of them can keep working on it for exactly as long as they please.
+How far did the tune drop on that last syllable? I hope the other person can hear the interval well enough to disagree. I'd give them both a mallet. It could take a while to find out whether they learned two different versions of the song in the very same house.
 
 ---
 
