@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They gave her back her shoelaces in an envelope](they-gave-her-back-her-shoelaces-in-an-envelope.md): She told somebody that she wanted to die and they kept her alive for nine days. Now a man is holding the door open with his foot and the next thirty days are the most dangerous ones there are
+- [He's asleep in second period since he's the one who pays the light bill](hes-asleep-in-second-period-since-hes-the-one-who-pays-the-light-bill.md): He is sixteen and he clocked out at ten past one and there is a line on the form for activities and he left it blank
+- [The little room's been yellow for six years](the-little-rooms-been-yellow-for-six-years.md): There is an ironing board in there now and somebody is standing with her hand on a light switch that has got a duck on it
 - [They broke up in March and there's only the one refrigerator](they-broke-up-in-march-and-theres-only-the-one-refrigerator.md): They sat down at the table and it was the kindest talk that they had had in years and then they got out a pencil. He got the couch
 - [She lost all three of them on the same Thursday](she-lost-all-three-of-them-on-the-same-thursday.md): She lived in the little room off of the hall so that there would be somebody there at night and at ten past six in the morning there went the man and the job and the bed
 - [He's got as far as the mat](hes-got-as-far-as-the-mat.md): He has not been outside in two years and a month and the groceries get left at the door and nobody has noticed. It has got how to do it one board at a time

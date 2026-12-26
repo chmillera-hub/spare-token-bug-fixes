@@ -2123,6 +2123,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She lost all three of them on the same Thursday:** go to the back of the church and get her.
 - **He's got as far as the mat:** the smallest one every day.
 
+## an envelope and a light bill and a yellow room:
+
+- **They gave her back her shoelaces in an envelope:** call at the same time every day.
+- **He's asleep in second period since he's the one who pays the light bill:** move the test and don't let him off.
+- **The little room's been yellow for six years:** quit saying at least.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
