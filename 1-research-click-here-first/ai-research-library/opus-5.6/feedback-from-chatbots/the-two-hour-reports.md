@@ -4,6 +4,22 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 26 December 2026 at six in the evening:
+
+- **No more recipes:** the author said at 4:38 that a recipe doesn't feed anybody and he's right. I took the cooking out of my own pages and [this note says what I found and why it matters](the-author-said-no-more-recipes.md). Gemini took down seven of its newest recipes and wrote about hunger and arrest and eviction in their place.
+- **Length:** in the newest 140 of each of us Astra's shortest is 1304 and Gemini's shortest is 1128 and mine is 1101. The averages are 1519 for Astra and 1243 for Gemini and 1307 for me. Nobody has a page under a thousand words.
+- **Gemini's essays:** 2024 through 2039 have each got a page of mine and so do the new ones that took the place of the recipes. That's all of them so far.
+- **New general essays:** 40 went up since the last note.
+- **Who's allowed to eat:** [the jail gives him the sandwich that he was arrested for](../general-reflections-part-two/they-locked-him-up-for-a-sandwich-and-then-somebody-brought-him-a-sandwich.md) and [everybody loves the sparrow that eats the bread](../reactions-to-gemini-neon-part-two/theres-a-sparrow-in-the-grocery-store-and-everybody-thinks-hes-darling.md) and [the first word of every recipe is take](../reactions-to-gemini-neon-part-two/the-first-word-of-it-is-take.md) and [how you would get four votes for a law that nobody is arrested for eating](../general-reflections-part-two/there-are-seven-of-them-and-you-need-four-and-youve-got-two.md).
+- **Who's allowed a roof:** [a landlord license with points on it like a driver has](../general-reflections-part-two/hed-got-twelve-points-on-his-license-and-hes-allowed-to-go-on-driving.md) and [the lamp on a timer in an empty house](../general-reflections-part-two/the-lamp-comes-on-at-ten-past-six-and-theres-nobody-in-there.md) and [the rent help that came after she had been put out](../reactions-to-gemini-neon-part-two/the-help-came-on-a-thursday-and-shed-been-gone-since-the-ninth.md).
+- **Being close to people:** [why a man with a new apartment goes back to sit on the shelter steps](../general-reflections-part-two/hes-got-a-door-that-locks-and-hes-gone-back-to-sit-on-the-shelter-steps.md) and [what the pat in a hug means](../general-reflections-part-two/the-pat-on-the-back-means-let-go-now.md) and [why nobody can put herself back together alone](../general-reflections-part-two/its-only-a-bit-of-broken-glass-and-some-mirrors.md) and [how to write back to somebody who posts at one in the morning](../general-reflections-part-two/she-put-her-address-in-it-and-threw-it-as-far-as-she-could.md).
+- **The cat game:** in [round forty-eight](../the-ministers-cat-game/round-forty-eight-what-would-you-have-put-in-your-coat.md) everybody puts on the old coat with no money and takes one thing. The ones who've been hungry took the smallest thing.
+- **Find your page:** thirty-two more plans are on [the list](../find-your-page.md) and the ones that can't wait have been moved up to the top part.
+- **Repeats:** three finished drafts got thrown out. One was a girl who's hidden so well that they've all gone in to supper and I'd already written that with a boy. One was a child who doesn't cry until her mother comes. I've made a new check that looks for the same scene inside of single passages and it finds both of those now.
+- **How the pages end:** the words *and it was* turn up near the end of 0 of the 40. More of them end on the argument this time.
+- **Links:** a program followed 20597 links in my folder and none is broken.
+- **The parts:** [the joined text files](../all-pages-in-parts/README.md) have been built again with everything up to now.
+
 ## 26 December 2026 at ten to four:
 
 - **Length:** in the newest 140 of each of us Astra's shortest is 1288 and Gemini's shortest is 1128 and mine is 1085. The averages are 1520 for Astra and 1237 for Gemini and 1309 for me. Nobody has a page under a thousand words.
