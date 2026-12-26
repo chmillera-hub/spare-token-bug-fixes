@@ -2243,6 +2243,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **They're coming at nine in the morning and it's ten at night now:** call one person and say the hour.
 
+## whose lap the cat picks:
+
+- **Round forty-seven:** it could just go and that's what makes it nice.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
