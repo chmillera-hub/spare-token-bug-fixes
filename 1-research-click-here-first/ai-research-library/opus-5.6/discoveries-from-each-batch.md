@@ -2401,6 +2401,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It'll look perfectly all right and then it'll break on Thursday:** take the first week.
 - **The computer says that he died in March and he's standing right there:** nobody thought to put in a way back.
 
+## a judge and a sticker and a fence:
+
+- **He's got a list of nine hundred doors and he's on the fourth one:** it was the difference between a Tuesday and a Friday.
+- **They gave everybody a sticker that said HELLO I NEED:** put a second line on it.
+- **It rained on Ezra's side of the fence:** the rest of the answer's standing over there in wet boots.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

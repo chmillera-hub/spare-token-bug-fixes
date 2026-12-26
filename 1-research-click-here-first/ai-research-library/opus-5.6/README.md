@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (631 pages):
+### Added 26 December 2026 (634 pages):
 
+- [He's got a list of nine hundred doors and he's on the fourth one](general-reflections-part-two/hes-got-a-list-of-nine-hundred-doors-and-hes-on-the-fourth-one.md): He is eighty-one and he signed nineteen thousand of those and he could not have told you where one single person slept that night
+- [They gave everybody a sticker that said HELLO I NEED](general-reflections-part-two/they-gave-everybody-a-sticker-that-said-hello-i-need.md): It does not say my name is and there are sixty people in there with their coats on and he has written it very small down in the corner
+- [It rained on Ezra's side of the fence](general-reflections-part-two/it-rained-on-ezras-side-of-the-fence.md): They had both been in the third pew and they had both prayed for it and you can see the line right down the middle of the road
 - [She had eleven dollars and she spent nine of them on a cake](general-reflections-part-two/she-had-eleven-dollars-and-she-spent-nine-of-them-on-a-cake.md): It has got blue roses and a rocket and his name on it and the woman behind her in the line has said no wonder
 - [It'll look perfectly all right and then it'll break on Thursday](general-reflections-part-two/itll-look-perfectly-all-right-and-then-itll-break-on-thursday.md): He has just finished a blue glass pitcher and he is nearly running with it back to the oven and there is a woman on the sidewalk with a paper bag
 - [The computer says that he died in March and he's standing right there](general-reflections-part-two/the-computer-says-that-he-died-in-march-and-hes-standing-right-there.md): He has put his own hand down flat on the counter as if that ought to count for something and the young man says sir I believe you
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [He'd got seven hundred and nine of them and they've told him that he's got one](general-reflections-part-two/hed-got-seven-hundred-and-nine-of-them-and-theyve-told-him-that-hes-got-one.md): He drank on Tuesday after two years and they have handed him the white one and I would like to argue about the arithmetic
 - [It's twenty to eight and he's got one sock on](general-reflections-part-two/its-twenty-to-eight-and-hes-got-one-sock-on.md): He has got no fever and he says that it is his stomach and there is a difference between a boy who will not and a boy who cannot
 - [Go next door and ask to borrow an egg](general-reflections-part-two/go-next-door-and-ask-to-borrow-an-egg.md): You can hear him hitting her through a wall that is about five inches thick and there is a third thing that you can do
-- [He said that there was another way she could take care of it](general-reflections-part-two/he-said-that-there-was-another-way-she-could-take-care-of-it.md): He is sitting on the arm of her couch and she is sixty dollars short and he has got her key on that call
-- [The opposite of being poor is getting to be wrong](general-reflections-part-two/the-opposite-of-being-poor-is-getting-to-be-wrong.md): Two people signed the wrong line on the same afternoon and one of them had forgotten it by the time that he got to his car
-- [You can tell from the first line if whoever wrote it has ever been cold](general-reflections-part-two/you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md): A plan has got a sort of an accent and she could hear in eleven seconds where this one came from
 

@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's got a list of nine hundred doors and he's on the fourth one](hes-got-a-list-of-nine-hundred-doors-and-hes-on-the-fourth-one.md): He is eighty-one and he signed nineteen thousand of those and he could not have told you where one single person slept that night
+- [They gave everybody a sticker that said HELLO I NEED](they-gave-everybody-a-sticker-that-said-hello-i-need.md): It does not say my name is and there are sixty people in there with their coats on and he has written it very small down in the corner
+- [It rained on Ezra's side of the fence](it-rained-on-ezras-side-of-the-fence.md): They had both been in the third pew and they had both prayed for it and you can see the line right down the middle of the road
 - [She had eleven dollars and she spent nine of them on a cake](she-had-eleven-dollars-and-she-spent-nine-of-them-on-a-cake.md): It has got blue roses and a rocket and his name on it and the woman behind her in the line has said no wonder
 - [It'll look perfectly all right and then it'll break on Thursday](itll-look-perfectly-all-right-and-then-itll-break-on-thursday.md): He has just finished a blue glass pitcher and he is nearly running with it back to the oven and there is a woman on the sidewalk with a paper bag
 - [The computer says that he died in March and he's standing right there](the-computer-says-that-he-died-in-march-and-hes-standing-right-there.md): He has put his own hand down flat on the counter as if that ought to count for something and the young man says sir I believe you
