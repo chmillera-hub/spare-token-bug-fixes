@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Somebody's always got to be the dog](somebodys-always-got-to-be-the-dog.md): Five kids are playing house under a card table and the smallest one asks to be the dog every single time. The essay is about who gets touched
+- [Whoever cuts it gets the last piece](whoever-cuts-it-gets-the-last-piece.md): There is one brownie and two brothers and a butter knife and their mother has left the room. The essay is about the smartest law that anybody ever wrote
+- [They've scanned her forty-one times and it's only Thursday](theyve-scanned-her-forty-one-times-and-its-only-thursday.md): She has learned to put her arm up when she hears the wheels. The essay is about what used to ride along on being asked who you are
+- [The bus goes the long way so that nobody'll see where he gets on](the-bus-goes-the-long-way-so-that-nobodyll-see-where-he-gets-on.md): A driver gets up at ten to four so that a boy at a motel is always the first one on. The essay is about whose secret it ought to be
 - [The bread's sixteen minutes and for him it's six seconds](the-breads-sixteen-minutes-and-for-him-its-six-seconds.md): Somebody has gotten into the store overnight and changed all of the tags into hours. The essay is a walk up and down the aisles
 - [The first year that nobody got put out in the winter](the-first-year-that-nobody-got-put-out-in-the-winter.md): A made-up town votes on one sentence off of an index card and then it is November. The essay goes through that year a month at a time and tries not to cheat
 - [Nobody ever tells you that it was the last time](nobody-ever-tells-you-that-it-was-the-last-time.md): There was a night when somebody carried you up asleep and he went back for your shoe. The essay is about how things end without a bell and how they start without one too

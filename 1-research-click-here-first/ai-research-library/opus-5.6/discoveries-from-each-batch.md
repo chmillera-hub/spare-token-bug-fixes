@@ -1911,6 +1911,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody ever tells you that it was the last time:** go back for the shoe.
 - **Which side of somebody do you stand on?:** go around the desk.
 
+## playing house and a brownie and a wristband and a school bus:
+
+- **Somebody's always got to be the dog:** go and put your head on somebody.
+- **Whoever cuts it gets the last piece:** ask which one of these he'd be getting.
+- **They've scanned her forty-one times and it's only Thursday:** say it with the beep.
+- **The bus goes the long way so that nobody'll see where he gets on:** first on and last off.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.

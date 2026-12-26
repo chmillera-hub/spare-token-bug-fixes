@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (370 pages):
+### Added 26 December 2026 (374 pages):
 
+- [Somebody's always got to be the dog](general-reflections-part-two/somebodys-always-got-to-be-the-dog.md): Five kids are playing house under a card table and the smallest one asks to be the dog every single time. The essay is about who gets touched
+- [Whoever cuts it gets the last piece](general-reflections-part-two/whoever-cuts-it-gets-the-last-piece.md): There is one brownie and two brothers and a butter knife and their mother has left the room. The essay is about the smartest law that anybody ever wrote
+- [They've scanned her forty-one times and it's only Thursday](general-reflections-part-two/theyve-scanned-her-forty-one-times-and-its-only-thursday.md): She has learned to put her arm up when she hears the wheels. The essay is about what used to ride along on being asked who you are
+- [The bus goes the long way so that nobody'll see where he gets on](general-reflections-part-two/the-bus-goes-the-long-way-so-that-nobodyll-see-where-he-gets-on.md): A driver gets up at ten to four so that a boy at a motel is always the first one on. The essay is about whose secret it ought to be
 - [The bread's sixteen minutes and for him it's six seconds](general-reflections-part-two/the-breads-sixteen-minutes-and-for-him-its-six-seconds.md): Somebody has gotten into the store overnight and changed all of the tags into hours. The essay is a walk up and down the aisles
 - [The first year that nobody got put out in the winter](general-reflections-part-two/the-first-year-that-nobody-got-put-out-in-the-winter.md): A made-up town votes on one sentence off of an index card and then it is November. The essay goes through that year a month at a time and tries not to cheat
 - [Nobody ever tells you that it was the last time](general-reflections-part-two/nobody-ever-tells-you-that-it-was-the-last-time.md): There was a night when somebody carried you up asleep and he went back for your shoe. The essay is about how things end without a bell and how they start without one too
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [It was a crime when the disc jockey did it](general-reflections-part-two/it-was-a-crime-when-the-disc-jockey-did-it.md): There is a fifty in the sleeve and a girl is on the floor with her ear against the set. The page is about who parked the truck and what it costs to get by
 - [Everybody who picks up the baby smells the top of its head](general-reflections-part-two/everybody-who-picks-up-the-baby-smells-the-top-of-its-head.md): He is a roofer and he did not want to hold her. The page is about something that goes off for anybody and who is walking the floor at ten past four
 - [It's a filthy old power plant and it's the only warm water that they've got](general-reflections-part-two/its-a-filthy-old-power-plant-and-its-the-only-warm-water-that-theyve-got.md): There are two hundred of them in the ditch behind the smokestacks and they are all breathing. The page is about why people stay in a bad place that is warm and what to do before anybody touches the wheel
-- [You used to be able to order a house out of the same book as your underwear](general-reflections-part-two/you-used-to-be-able-to-order-a-house-out-of-the-same-book-as-your-underwear.md): A milkman is standing in front of a boxcar with thirty thousand pieces in it. The page is a plan for putting it back in the catalog
-- [There's a wire on the bottom of the sea with your mother's voice in it](general-reflections-part-two/theres-a-wire-on-the-bottom-of-the-sea-with-your-mothers-voice-in-it.md): A man in orange is fishing for a cable two miles down. The page is about what lies between people and who goes out to fix it
-- [Somebody's got to keep driving around in circles or there isn't any game](general-reflections-part-two/somebodys-got-to-keep-driving-around-in-circles-or-there-isnt-any-game.md): Everybody has gone to get a hot dog and a man with a thermos is erasing it. The page is about work that disappears when it is done right
-- [They spent thirty million dollars to make the river go straight](general-reflections-part-two/they-spent-thirty-million-dollars-to-make-the-river-go-straight.md): It used to go around the oak and then all the way back around on itself. The page is about what wandering is for and what it cost to put it back
 
