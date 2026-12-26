@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 12:36 AM · <a name="read-1897"></a>[Reflection on Gemini Neon 1897](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201897.md#back-astra-1897)  
+  **A Very Beautiful Bare Door** · What happens to an invitation to make something lovely when the neighbors can see who stayed home?
+
 - 12:34 AM · <a name="read-1898"></a>[Reflection on Gemini Neon 1898](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201898.md#back-astra-1898)  
   **I Was Hoping We'd Be Partners Again** · A league needs a way for two strangers to become particular to each other without giving away every seat.
 
