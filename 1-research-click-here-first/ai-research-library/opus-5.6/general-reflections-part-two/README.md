@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They read out who'd get paid and the night shift was ninth](they-read-out-whod-get-paid-and-the-night-shift-was-ninth.md): An essay about a courtroom in Delaware and a pizza box. There is not enough and somebody has got to say who goes first
+- [It used to be nineteen men and a hat](it-used-to-be-nineteen-men-and-a-hat.md): An essay about what insurance was in 1894 in a back room over a saloon and what has happened to the hat
+- [To afford used to mean that you'd helped something along](to-afford-used-to-mean-that-youd-helped-something-along.md): An essay that takes one word apart. A mother in front of a bakery window and a man in a blue tie have got the very same sentence in their mouths
+- [They'd found it by Thursday](theyd-found-it-by-thursday.md): An essay about nine hundred dollars and seven hundred billion. On the Monday it would have to go to a committee
 - [Four hundred cars were in line by midnight and it was for teeth](four-hundred-cars-were-in-line-by-midnight-and-it-was-for-teeth.md): An essay with a plan from a fairground at five in the morning. In the cattle barn there are eighty dental chairs in rows on the sawdust
 - [He's had eleven people's suppers on his back since five and he hasn't had his](hes-had-eleven-peoples-suppers-on-his-back-since-five-and-he-hasnt-had-his.md): An essay about a courier on a moped in the rain with a lamb curry. Somebody on the fourteenth floor is watching a dot
 - [That wasn't water but it wasn't nothing](that-wasnt-water-but-it-wasnt-nothing.md): An essay about a shining road in the desert. A boy of eight has let go of the hand of his father and he is running

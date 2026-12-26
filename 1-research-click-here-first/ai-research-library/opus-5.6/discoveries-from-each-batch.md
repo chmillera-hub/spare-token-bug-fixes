@@ -1733,6 +1733,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **That wasn't water but it wasn't nothing:** look for what stays put.
 - **There was somebody living in the well and she'd been in there since 1859:** before all of this where were you going?
 
+## A pen and a dime and a bakery window and a paint can:
+
+- **They read out who'd get paid and the night shift was ninth:** pay whoever'd believed you first.
+- **It used to be nineteen men and a hat:** ask who does better if you're told no.
+- **To afford used to mean that you'd helped something along:** ask in place of what.
+- **They'd found it by Thursday:** when it gets called an issue then say a name.
+
 ## The five hundred and forty-seventh batch on four more Gemini essays:
 
 - **In November it gets out of the way:** ask what season it is in there.

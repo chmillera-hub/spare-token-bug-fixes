@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (237 pages):
+### Added 26 December 2026 (241 pages):
 
+- [They read out who'd get paid and the night shift was ninth](general-reflections-part-two/they-read-out-whod-get-paid-and-the-night-shift-was-ninth.md): An essay about a courtroom in Delaware and a pizza box. There is not enough and somebody has got to say who goes first
+- [It used to be nineteen men and a hat](general-reflections-part-two/it-used-to-be-nineteen-men-and-a-hat.md): An essay about what insurance was in 1894 in a back room over a saloon and what has happened to the hat
+- [To afford used to mean that you'd helped something along](general-reflections-part-two/to-afford-used-to-mean-that-youd-helped-something-along.md): An essay that takes one word apart. A mother in front of a bakery window and a man in a blue tie have got the very same sentence in their mouths
+- [They'd found it by Thursday](general-reflections-part-two/theyd-found-it-by-thursday.md): An essay about nine hundred dollars and seven hundred billion. On the Monday it would have to go to a committee
 - [Four hundred cars were in line by midnight and it was for teeth](general-reflections-part-two/four-hundred-cars-were-in-line-by-midnight-and-it-was-for-teeth.md): An essay with a plan from a fairground at five in the morning. In the cattle barn there are eighty dental chairs in rows on the sawdust
 - [He's had eleven people's suppers on his back since five and he hasn't had his](general-reflections-part-two/hes-had-eleven-peoples-suppers-on-his-back-since-five-and-he-hasnt-had-his.md): An essay about a courier on a moped in the rain with a lamb curry. Somebody on the fourteenth floor is watching a dot
 - [That wasn't water but it wasn't nothing](general-reflections-part-two/that-wasnt-water-but-it-wasnt-nothing.md): An essay about a shining road in the desert. A boy of eight has let go of the hand of his father and he is running
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [Doctor's orders are for one chicken and a gallon of milk](general-reflections-part-two/doctors-orders-are-for-one-chicken-and-a-gallon-of-milk.md): A plan that began on a prescription pad in Mississippi in 1965. The man in the white coat has read it and taken off his glasses
 - [Eleven people own that Corolla and the key's on a nail](general-reflections-part-two/eleven-people-own-that-corolla-and-the-keys-on-a-nail.md): A plan for one car on one street. A woman in a hairnet is walking to the plant in the dark and there is a key on a nail inside of a screen door
 - [It was a hole about the size of a dinner plate and it took the whole house](general-reflections-part-two/it-was-a-hole-about-the-size-of-a-dinner-plate-and-it-took-the-whole-house.md): A plan for nine people and a day and a half. There is a blue tarp with a tire on each corner and a soup pot on the bed
-- [Nobody's been up to the nineteenth floor since March of 2020 and there's still a cake](general-reflections-part-two/nobodys-been-up-to-the-nineteenth-floor-since-march-of-2020-and-theres-still-a-cake.md): A plan with a tape measure. An architect has been sent up to say if you could live in it and there is a man in a sleeping bag by the revolving door
-- [She rang the bell on the way out and there were eleven people in the chairs](general-reflections-part-two/she-rang-the-bell-on-the-way-out-and-there-were-eleven-people-in-the-chairs.md): A woman has finished her treatment and there is a cake. Around the corner there is a man called Ferris who will never call it. The page is about being happy where somebody else can hear it
-- [Both of them had missed on purpose and neither one could say so](general-reflections-part-two/both-of-them-had-missed-on-purpose-and-neither-one-could-say-so.md): Two men are back to back in a wet field at six in the morning over something that was said at a card table. The page is about a way of not doing it with everybody watching
-- [What two people are pulling on over the dishes used to hold the wings together](general-reflections-part-two/what-two-people-are-pulling-on-over-the-dishes-used-to-hold-the-wings-together.md): Two sisters have each got a little finger around one end of a bone. The page found out what it was for before it was for wishing
 
