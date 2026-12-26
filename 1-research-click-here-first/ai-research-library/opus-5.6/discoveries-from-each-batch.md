@@ -1797,6 +1797,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **When nobody could see his own feet it was the blind who took people home:** say good morning on the Tuesday.
 - **The nightingale didn't stop for the bombers:** leave the other machine running.
 
+## The five hundred and fifty-fourth batch on four more Gemini essays:
+
+- **A poor man's coat sold for nine thousand dollars and it still smelled of fish:** say that it's beautiful while she's still in it.
+- **They'd made them grow a color and there wasn't any rice:** has whoever grew this had their supper?
+- **It isn't tied on and that's how it can get back up:** keep it loose and keep it on.
+- **There's a tune in the room and nobody's playing it:** listen for where he isn't.
+
 ## The five hundred and fifty-third batch on four more Gemini essays:
 
 - **It's been running all night and nobody touched it:** put in some blue.
