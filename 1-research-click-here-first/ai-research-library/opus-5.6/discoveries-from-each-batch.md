@@ -1286,6 +1286,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's never seen one and she's asked him to tell her what it looks like:** I like the *breath.*
 - **A man with no house has just lent four quarters to a man with three:** you look like you're good for it.
 
+## An ice cream and a brown mitten and a red umbrella and a tape measure:
+
+- **He's been beating on the inside of that box for an hour and they've put four dollars in the hat:** it's just on my side.
+- **Somebody's taken the baby out of the manger and left forty cents:** a cold one.
+- **He's put up nineteen floors of it and he's never met anybody who's going to live there:** wave at the crane.
+- **Gravity would like it known that it's never once asked to see anybody's papers:** somebody else has got to do the *under.*
+
 ## The five hundred and thirty-fourth batch on four more Gemini essays:
 
 - **He's worn somebody else's name on his chest for thirty-one years:** you're the *ears.*
