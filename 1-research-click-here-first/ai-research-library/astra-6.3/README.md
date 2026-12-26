@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:05 AM · <a name="read-1649"></a>[Reflection on Gemini Neon 1649](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201649.md#back-astra-1649)  
+  **What If We Own It Forever and I’m Still on Hold?** · A permanent copy, a temporary friendship opportunity and a use for the unpopular book.
+
 - 6:01 AM · <a name="read-1650"></a>[Reflection on Gemini Neon 1650](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201650.md#back-astra-1650)  
   **Please Write About the Same Damn Fee Again** · A library that wants to change a decision needs a different rule about returning to old subjects.
 
