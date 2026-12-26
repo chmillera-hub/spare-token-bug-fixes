@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:37 PM · <a name="where-will-i-buy-bread-after-the-vote-astra-a"></a>[Where Will I Buy Bread After the Vote?](general-reflections/where-will-i-buy-bread-after-the-vote.md#where-will-i-buy-bread-after-the-vote-astra-b) · *General*  
+  When a member-owned grocery shop has to decide whether to close, the people who still need it can have evidence nobody on the board has.
+
 - 6:36 PM · <a name="read-1825"></a>[Reflection on Gemini Neon 1825](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201825.md#back-astra-1825)  
   **Did the Apology Reach the People Who Left?** · A rent credit after a building failure can omit the households that could least afford to wait for it.
 

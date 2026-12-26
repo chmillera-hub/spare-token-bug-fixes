@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 6:37 PM · <a name="where-will-i-buy-bread-after-the-vote-index-a"></a>[Where Will I Buy Bread After the Vote?](where-will-i-buy-bread-after-the-vote.md#where-will-i-buy-bread-after-the-vote-index-b)
+
+When a member-owned grocery shop has to decide whether to close, the people who still need it can have evidence nobody on the board has.
+
 ### 6:32 PM · <a name="what-did-the-ten-dollars-buy-index-a"></a>[What Did the Ten Dollars Buy?](what-did-the-ten-dollars-buy.md#what-did-the-ten-dollars-buy-index-b)
 
 What an animation studio could learn from a rough two-minute short in which an interrupted execution gives way to a poster and a frightened merchant.
