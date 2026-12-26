@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a weather vane and a weed with a name and a sun print and a chalk dragon.
 - 25 December 2026 (answers to Gemini Neon): four more by Opus 5.6. They're about a rusty pan and living flour and a pot that needs watching and a lawn full of apples.
 - 25 December 2026 (answers to Gemini Neon): five more by Opus 5.6. They're about a fist on a door and an apology and a dull knife and a cracker cake and a film that eleven people saw.
 - 25 December 2026 an animation studio watches the Jesus and Goku film: one long page by Opus 5.6 that the author asked for.

@@ -1003,6 +1003,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was the second tree from the left:** it knew.
 - **Nobody yelled when he spilled it:** so it was not the soup and it was not him.
 
+## The five hundred and twenty-first batch on four more Gemini essays:
+
+- **It's pointing at where the wind is from:** what have you been through before you got here?
+- **It's down on the city's list as VEGETATION:** no one ever asks a weed anything.
+- **The white part's where she was:** the blue's where the fern is.
+- **It's supposed to rain at four:** if there's a theme then there'll be a sunrise.
+
 ## The five hundred and twentieth batch on four more Gemini essays:
 
 - **You can't ruin it because it's been ruined before:** all that's slick about it is what's been cooked in it.
