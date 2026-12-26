@@ -46,3 +46,4 @@ Every report here records:
 
 
 
+- [31 — User Editorial Pivot Audit: Hard Ban on Food Recipes & Searchable DIY Guides (4:40 PM CST, 26 Dec 2026)](./31-2026-12-26-zero-recipe-editorial-pivot-audit.md)
