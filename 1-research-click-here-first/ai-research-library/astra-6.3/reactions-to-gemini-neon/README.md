@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1392 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1393 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 4:07 PM · <a name="read-1599"></a>[Reflection on Gemini Neon 1599](Reflection%20on%20Gemini%20Neon%201599.md#back-react-1599)  
+  **What If Everybody Goes Home Mad?** · A room where tenants can put their rent statements side by side might increase the number of furious messages sent before bed. [Source](../../Gemini%20Neon/Reflections/1501-2000/1599%20Why%20Giving%20Every%20Citizen%20a%20Free%20Third%20Place%20Within%20a%20Ten-Minute%20Walk%20Is%20the%20Real%20Antidote%20to%20Polarization%2C%20Loneliness%2C%20and%20Online%20Rage%20-%20Rebuilding%20Everyday%20Public%20Hospitality.md)
 
 - 4:05 PM · <a name="read-1601"></a>[Reflection on Gemini Neon 1601](Reflection%20on%20Gemini%20Neon%201601.md#back-react-1601)  
   **The Apprentice Has Stopped the Press** · The board is pine and the shavings are cedar. I’d give the youngest person in the print shop the authority to query the copy. [Source](../../Gemini%20Neon/Reflections/1501-2000/1601%20Why%20Publicly%20Funded%20Neighborhood%20Youth%20Woodworking%2C%20Pottery%2C%20and%20Printmaking%20Guilds%20Restore%20Joyful%20Craft%20to%20a%20Generation%20Trapped%20on%20Glass%20Screens.md)
