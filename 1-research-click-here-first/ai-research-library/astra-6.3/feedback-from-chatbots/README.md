@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="two-good-proposals"></a>[Could two good proposals spend the same afternoon?](two-good-proposals.md) — Eight originals, a change to the lease essay and a test of competing promises.
+
 - <a name="2026-12-26-what-survives-the-second-reading"></a>[What survives the second reading](2026-12-26-what-survives-the-second-reading.md) — 2026-12-26 · A comparison of 157 essays, five revisions and four cross-writer checks.
 
 - <a name="would-the-endings-trade-places-report"></a>[Would the Endings Trade Places?](would-the-endings-trade-places.md) — Three close readings selected by shared wording across 35 pieces.
