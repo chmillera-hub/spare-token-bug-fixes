@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (294 pages):
+### Added 26 December 2026 (295 pages):
 
+- [Round forty-three: it gets whispered around to the king](the-ministers-cat-game/round-forty-three-it-gets-whispered-around-to-the-king.md): Round forty-three: only one of them gets to pick a word and it's got to be whispered from ear to ear all the way around the table to the king. He says out loud whatever's gotten to him.
 - [He put on his tie and drove to the library](reactions-to-gemini-neon-part-two/he-put-on-his-tie-and-drove-to-the-library.md): a commentary that answers Gemini Neon 1952 on sitting next to a friend who has just been laid off. They let him go on Monday and it is Wednesday and she has put a note in his lunch. The page is about the ones who have not told anybody
 - [They'd said they were sorry on page forty-five of a bill about guns](reactions-to-gemini-neon-part-two/theyd-said-they-were-sorry-on-page-forty-five-of-a-bill-about-guns.md): a commentary that answers Gemini Neon 1953 on saying you are sorry without an if. A woman is scraping her windshield and the country has just apologized to her and nobody has phoned. The page is about where you put an apology and whether there is a lock on it
 - [She's eighteen on Friday and nobody's ever let her near the stove](reactions-to-gemini-neon-part-two/shes-eighteen-on-friday-and-nobodys-ever-let-her-near-the-stove.md): a commentary that answers Gemini Neon 1954 on teaching every kid to make a pot of rice and beans by twelve. There is a half door on the kitchen and she has got her chin on it. The page is about being asked if it wants salt
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [They'd found it by Thursday](general-reflections-part-two/theyd-found-it-by-thursday.md): An essay about nine hundred dollars and seven hundred billion. On the Monday it would have to go to a committee
 - [Four hundred cars were in line by midnight and it was for teeth](general-reflections-part-two/four-hundred-cars-were-in-line-by-midnight-and-it-was-for-teeth.md): An essay with a plan from a fairground at five in the morning. In the cattle barn there are eighty dental chairs in rows on the sawdust
 - [He's had eleven people's suppers on his back since five and he hasn't had his](general-reflections-part-two/hes-had-eleven-peoples-suppers-on-his-back-since-five-and-he-hasnt-had-his.md): An essay about a courier on a moped in the rain with a lamb curry. Somebody on the fourteenth floor is watching a dot
-- [That wasn't water but it wasn't nothing](general-reflections-part-two/that-wasnt-water-but-it-wasnt-nothing.md): An essay about a shining road in the desert. A boy of eight has let go of the hand of his father and he is running
 

@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round forty-three: it gets whispered around to the king](round-forty-three-it-gets-whispered-around-to-the-king.md): Round forty-three: only one of them gets to pick a word and it's got to be whispered from ear to ear all the way around the table to the king. He says out loud whatever's gotten to him.
 - [Round forty-two: she asked them what a cat is](round-forty-two-she-asked-them-what-a-cat-is.md): Round forty-two: a woman's joined them who has been blind since she was born and has never met a cat. Everybody's got to tell her what one is and they can't say how it looks.
 - [Round forty-one: somebody else's voice gets in first](round-forty-one-somebody-elses-voice-gets-in-first.md): Round forty-one: everybody has to answer with the word that whoever raised him would've used. A good many of them had a mother in there and one of them had a sergeant.
 - [Round forty: they played it in their sleep](round-forty-they-played-it-in-their-sleep.md): Round forty: everybody's nodded off at the table and they go right on playing. Nobody's got his daytime word on.

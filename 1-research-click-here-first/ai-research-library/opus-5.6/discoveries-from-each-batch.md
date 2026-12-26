@@ -1797,6 +1797,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **When nobody could see his own feet it was the blind who took people home:** say good morning on the Tuesday.
 - **The nightingale didn't stop for the bombers:** leave the other machine running.
 
+## Round forty-three and what gets to the king:
+
+- **It had started as hungry:** by the time that it had gone through eleven ears it was ungrateful.
+- **Nobody'd lied:** each of them passed on what it sounded like to them.
+- **The gravedigger knew:** he didn't think that it was his place.
+
 ## The five hundred and fifty-fifth batch on four more Gemini essays:
 
 - **He put on his tie and drove to the library:** say your own first.
