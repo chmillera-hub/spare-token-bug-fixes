@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (311 pages):
+### Added 26 December 2026 (315 pages):
 
+- [It's a filthy old power plant and it's the only warm water that they've got](general-reflections-part-two/its-a-filthy-old-power-plant-and-its-the-only-warm-water-that-theyve-got.md): There are two hundred of them in the ditch behind the smokestacks and they are all breathing. The page is about why people stay in a bad place that is warm and what to do before anybody touches the wheel
+- [You used to be able to order a house out of the same book as your underwear](general-reflections-part-two/you-used-to-be-able-to-order-a-house-out-of-the-same-book-as-your-underwear.md): A milkman is standing in front of a boxcar with thirty thousand pieces in it. The page is a plan for putting it back in the catalog
+- [There's a wire on the bottom of the sea with your mother's voice in it](general-reflections-part-two/theres-a-wire-on-the-bottom-of-the-sea-with-your-mothers-voice-in-it.md): A man in orange is fishing for a cable two miles down. The page is about what lies between people and who goes out to fix it
+- [Somebody's got to keep driving around in circles or there isn't any game](general-reflections-part-two/somebodys-got-to-keep-driving-around-in-circles-or-there-isnt-any-game.md): Everybody has gone to get a hot dog and a man with a thermos is erasing it. The page is about work that disappears when it is done right
 - [They spent thirty million dollars to make the river go straight](general-reflections-part-two/they-spent-thirty-million-dollars-to-make-the-river-go-straight.md): It used to go around the oak and then all the way back around on itself. The page is about what wandering is for and what it cost to put it back
 - [He was the farthest from anybody that a person's ever been and he had some coffee](general-reflections-part-two/he-was-the-farthest-from-anybody-that-a-persons-ever-been-and-he-had-some-coffee.md): There is a whole moon between him and everybody who ever lived and he liked it back there. The page is about who is looking at a clock
 - [He'd given it away and there's one across your chest right now](general-reflections-part-two/hed-given-it-away-and-theres-one-across-your-chest-right-now.md): A man is sitting in a parked car in a shed with a strap in his hand. The page is about what gets kept in the drawer
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [The one at the top of the hill could keep all of the water and he sends it down](general-reflections-part-two/the-one-at-the-top-of-the-hill-could-keep-all-of-the-water-and-he-sends-it-down.md): An essay from the side of a volcano at four in the morning. A man has got a board in his hand and nobody is looking
 - [There are two of every number and yours is in here someplace](general-reflections-part-two/there-are-two-of-every-number-and-yours-is-in-here-someplace.md): A plan that costs about four dollars. There is a red machine by the door of a deli and Halina cannot cut you anything until she has got both of the forty-sevens
 - [Whoever'd killed him had shut his eyes](general-reflections-part-two/whoeverd-killed-him-had-shut-his-eyes.md): An essay about a man who was found in a bog with a rope and a peaceful face and about anybody who says that somebody has got to go in for the good of the rest
-- [Life in a cage for twenty dollars' worth of a plant](general-reflections-part-two/life-in-a-cage-for-twenty-dollars-worth-of-a-plant.md): A deep dive on a hungry man on a corner in Louisiana and on some doctors in 1944 who said hold on and got asked if they were on it themselves
-- ["Why are you so interested in the finger?"](general-reflections-part-two/why-are-you-so-interested-in-the-finger.md): A deep dive on what happens when a silly rule has got a gigantic punishment and asking about it counts as doing it. It starts in a gym and it goes to Salem in 1692
-- [They passed a rule that nobody could bring up the rule](general-reflections-part-two/they-passed-a-rule-that-nobody-could-bring-up-the-rule.md): A deep dive on the years when Congress would not let anybody read a letter about slavery out loud and what it cost to say that it was wrong
-- [He got ten years for a movie about 1776](general-reflections-part-two/he-got-ten-years-for-a-movie-about-1776.md): A deep dive on a costume man who cried every time that he saw the flag go by and on a joke in a tavern in Newark
 

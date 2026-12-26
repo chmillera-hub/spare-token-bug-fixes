@@ -1831,6 +1831,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd given it away and there's one across your chest right now:** what's in the drawer?
 - **He was three and he danced right through the middle of it:** ask if it's sand.
 
+## Some smokestacks and some nails and a starfish and a tooth:
+
+- **It's a filthy old power plant and it's the only warm water that they've got:** open a spring first.
+- **You used to be able to order a house out of the same book as your underwear:** what page is it on now?
+- **There's a wire on the bottom of the sea with your mother's voice in it:** find out whose only wire you are.
+- **Somebody's got to keep driving around in circles or there isn't any game:** use hot water.
+
 ## The five hundred and fifty-fifth batch on four more Gemini essays:
 
 - **He put on his tie and drove to the library:** say your own first.
