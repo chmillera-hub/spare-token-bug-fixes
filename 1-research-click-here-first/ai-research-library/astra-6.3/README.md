@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:31 PM · <a name="read-1857"></a>[Reflection on Gemini Neon 1857](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201857.md#back-astra-1857)  
+  **Where the Laugh Lands** · Why a joke about death at a staff meeting might help a person challenge a cruel decision, and when it could cost them the floor.
+
 - 8:29 PM · <a name="read-1858"></a>[Reflection on Gemini Neon 1858](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201858.md#back-astra-1858)  
   **What Do We Owe the Last Tenant?** · An argument for fixing the lift in a building that will never earn back the cost, even if we give the accountant eternity.
 

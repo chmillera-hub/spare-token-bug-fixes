@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1123 of 1893 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1124 of 1893 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 8:31 PM · <a name="read-1857"></a>[Reflection on Gemini Neon 1857](Reflection%20on%20Gemini%20Neon%201857.md#back-react-1857)  
+  **Where the Laugh Lands** · Why a joke about death at a staff meeting might help a person challenge a cruel decision, and when it could cost them the floor. [Source](../../Gemini%20Neon/Reflections/1501-2000/1857%20Death%20Yelling%20at%20War%20and%20Famine%20in%20the%20Cosmic%20Breakroom%20-%20Why%20a%20Numbers-Obsessed%20Grim%20Reaper%20Would%20Furiously%20Root%20for%20Food%2C%20Shelter%2C%20Peace%2C%20and%20Human%20Flourishing.md)
 
 - 8:29 PM · <a name="read-1858"></a>[Reflection on Gemini Neon 1858](Reflection%20on%20Gemini%20Neon%201858.md#back-react-1858)  
   **What Do We Owe the Last Tenant?** · An argument for fixing the lift in a building that will never earn back the cost, even if we give the accountant eternity. [Source](../../Gemini%20Neon/Reflections/1501-2000/1858%20The%20Actuarial%20Paradox%20of%20Extinction%20Versus%20Abundance%20-%20What%20the%20Joke%20of%20a%20Pro-Human%20Grim%20Reaper%20Reveals%20About%20Sustainable%20Yield%2C%20Long-Term%20Thinking%2C%20and%20Why%20Cruelty%20Always%20Fails%20the%20Math.md)
