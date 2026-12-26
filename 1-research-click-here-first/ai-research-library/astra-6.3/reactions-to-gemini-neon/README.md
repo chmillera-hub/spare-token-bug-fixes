@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1129 of 1895 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1130 of 1895 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 8:39 PM · <a name="read-1859"></a>[Reflection on Gemini Neon 1859](Reflection%20on%20Gemini%20Neon%201859.md#back-react-1859)  
+  **Can We Know the Cost Before We Decide?** · A question about child care a couple ought to be able to ask without announcing a pregnancy or promising a child. [Source](../../Gemini%20Neon/Reflections/1501-2000/1859%20Death%20Staring%20at%20a%20Falling%20Birthrate%20Chart%20and%20Screaming%20at%20Private-Equity%20Landlords%20-%20Why%20a%20Metrics-Obsessed%20Grim%20Reaper%20Would%20Personally%20Audit%20Housing%20Costs%2C%20Daycare%20Bills%2C%20and%20Screen%20Isolation.md)
 
 - 8:38 PM · <a name="read-1861"></a>[Reflection on Gemini Neon 1861](Reflection%20on%20Gemini%20Neon%201861.md#back-react-1861)  
   **Where Is the Fence After the Cobbler?** · On the reach of hospitality in an argument over land, and the need to let a neighbor bring the subject up again. [Source](../../Gemini%20Neon/Reflections/1501-2000/1861%20Death%20Cackling%20on%20a%20Lightning-Lit%20Hilltop%20Watching%20Ten-Person%20Families%20Feast%20in%20Peace%20-%20The%20Comedy%20of%20Supervillain%20Aesthetics%20Accidentally%20Engineering%20Human%20Utopia.md)
