@@ -1636,6 +1636,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **For about a week before she gets a new one she can't see a thing:** I think that this is the middle.
 - **When everybody's gone home they leave one bulb on in the middle of the stage:** say the hour.
 
+## A calendar and a paper cup and five letters and a pointer:
+
+- **They took out a wall to open up the room:** go down in the cellar first.
+- **Everybody on the F train's looking at his shoes:** you could open one eye.
+- **He's built a boat in the basement and it won't go through the door:** can I see it?
+- **There's a school out by the feed store:** I'm safe Dad and how about you?
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
