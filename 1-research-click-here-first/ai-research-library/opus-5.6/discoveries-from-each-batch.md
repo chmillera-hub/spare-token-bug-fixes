@@ -1217,6 +1217,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The man on the bandstand says that they've been wrong about supper:** what do the children eat while it's being built?
 - **She goes to every meeting and she's only listening for one word:** could it be also please?
 
+## A dandelion and a scar from a chemistry class and some frogs and a dish towel:
+
+- **He's lying on the front lawn with his hands crossed and he says that he's only practicing:** you might've *asked* me.
+- **There are six hundred and forty people in that gym and not one of them's there for him:** someone to go nuts.
+- **He picks up hitchhikers because it's four hundred miles and the radio doesn't say anything back:** what was he into?
+- **There's a piano in the emergency room and somebody's asked if she takes requests:** get chairs without the arm.
+
 ## The five hundred and thirtieth batch on two more Gemini essays:
 
 - **They've been working on a definition of hungry since March:** I'd say it's somebody who'd eat those.
