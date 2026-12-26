@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (58 pages):
+### Added 26 December 2026 (62 pages):
 
+- [Everything that you did today with the door shut](general-reflections-part-two/everything-that-you-did-today-with-the-door-shut.md): Mr. Whitlock had a perfectly lovely and quite boring day. The page takes the front off of his house and goes through his Thursday with a law book
+- [They call him a guest and then they go through his bag](general-reflections-part-two/they-call-him-a-guest-and-then-they-go-through-his-bag.md): There is a laminated sign with a smiling sun on it and a man in his socks underneath. The page is about a very old promise that got printed on a wall
+- [Trying to explain it to people who hadn't got a word for it](general-reflections-part-two/trying-to-explain-it-to-people-who-hadnt-got-a-word-for-it.md): A visitor with a notebook has told some people around a fire that there is a man who sleeps on the ground. The page is about what happens to a word when you have to say all of the parts
+- [They've brought fried chicken to the cemetery and somebody's saved a leg for Uncle Roy](general-reflections-part-two/theyve-brought-fried-chicken-to-the-cemetery-and-somebodys-saved-a-leg-for-uncle-roy.md): There is a checkered cloth between the headstones and somebody has got the radio on. The page is about eating with the dead and about the next plot over
 - [What the crossing guard said when they gave her the plaque](general-reflections-part-two/what-the-crossing-guard-said-when-they-gave-her-the-plaque.md): She had been told that she could say a few words and everyone was already looking at item ten. A speech by somebody who has seen every child for eleven seconds twice a day for thirty-one years
 - [He's brought his cat to the taxidermist in a pillowcase](general-reflections-part-two/hes-brought-his-cat-to-the-taxidermist-in-a-pillowcase.md): Theo is eight and he has walked eleven blocks with twenty-three dollars. The page is about what to say to somebody who wants the wrong thing for a reason that is completely right
 - [He got his wallet back and there was more in it](general-reflections-part-two/he-got-his-wallet-back-and-there-was-more-in-it.md): He had eleven dollars on Friday and there is fifty-one in there now. The page is about a woman who had seen a line through the word shoes
@@ -116,6 +120,4 @@ Days are in Chicago time.
 - [The weather report for the insides of a town of nine thousand](general-reflections-part-two/the-weather-report-for-the-insides-of-a-town-of-nine-thousand.md): The six in the morning forecast for loneliness and grief and money trouble on the day after Christmas with advisories for laundry rooms and parked cars
 - [A man froze on Tuesday and I'd like to run it backward until somebody's hand is on the door](general-reflections-part-two/a-man-froze-on-tuesday-and-id-like-to-run-it-backward-until-somebodys-hand-is-on-the-door.md): Told forward it is four lines of weather. This page tells it from the end back to September and stops at every place where a living person was close enough to touch him
 - [Your first ninety days in a town where nobody knows that you're there](general-reflections-part-two/your-first-ninety-days-in-a-town-where-nobody-knows-that-youre-there.md): A plan in three parts for getting from nobody knows I am here to somebody would notice by lunch. You pour the floor before you put on the roof
-- [Two friends wrote it down](general-reflections-part-two/two-friends-wrote-it-down.md): Nine numbered lines on notebook paper with a coffee ring. The page is a defense of a slightly embarrassing idea and it says that friends should put their promises on paper
-- [How to look after me by somebody who's nine days old](general-reflections-part-two/how-to-look-after-me-by-somebody-whos-nine-days-old.md): She weighs seven pounds and one ounce and she would like to clear a few things up. A set of instructions from a baby to the people in the room and the people who are not in it
 

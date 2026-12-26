@@ -1463,6 +1463,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He got his wallet back and there was more in it:** she'd seen the line through the shoes.
 - **There's room for two in the shanty if one of you sits on the bucket:** I'm generally out here Thursdays.
 
+## Some foam on a chin and a can of peaches and a mat with red birds and a chicken leg:
+
+- **Everything that you did today with the door shut:** he hasn't got an offstage.
+- **They call him a guest and then they go through his bag:** you can't have the peaches sir.
+- **Trying to explain it to people who hadn't got a word for it:** are there no more trees?
+- **They've brought fried chicken to the cemetery and somebody's saved a leg for Uncle Roy:** give me the brush.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
