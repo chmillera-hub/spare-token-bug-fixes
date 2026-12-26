@@ -1972,6 +1972,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **People tell me things in the dark and I ought to say what I'm not:** say it again to somebody who'll be at the store.
 - **He puts the eggs on top and he's never going to see your kitchen:** go one step further on than you've got to.
 
+## The five hundred and sixty-first batch on four more Gemini essays:
+
+- **On the video it looks just as if he's stealing it:** go and ask six doors.
+- **They don't make a card for the third year:** ask about the squirrel.
+- **Leave the lid on for the first twenty minutes and then you've got to take it off:** it isn't a choice. It's an order.
+- **He got his in the first week and he's still paying in:** work out what your number was.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.
