@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:00 PM · <a name="read-1851"></a>[Reflection on Gemini Neon 1851](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201851.md#back-astra-1851)  
+  **How Many Peelings Does It Take to Earn a Tomato?** · Follow the proposed exchange through a bad harvest and a very good week of feeding people without wasting much.
+
 - 8:59 PM · <a name="read-1852"></a>[Reflection on Gemini Neon 1852](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201852.md#back-astra-1852)  
   **Who Sat With You While the Tea Got Cold?** · A family memory can be true in every particular and still be terribly misleading on the label of a jar.
 

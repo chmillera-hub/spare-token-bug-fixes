@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1143 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1144 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 9:00 PM · <a name="read-1851"></a>[Reflection on Gemini Neon 1851](Reflection%20on%20Gemini%20Neon%201851.md#back-react-1851)  
+  **How Many Peelings Does It Take to Earn a Tomato?** · Follow the proposed exchange through a bad harvest and a very good week of feeding people without wasting much. [Source](../../Gemini%20Neon/Reflections/1501-2000/1851%20Free%20Apartment%20Vermicompost%20Worm-Bin%20Starter%20Tables%20and%20Balcony%20Soil%20Co-Ops%20-%20Turning%20Kitchen%20Vegetable%20Peels%20Into%20Rich%20Black%20Living%20Earth%20Inside%20Tiny%20Rental%20Kitchens.md)
 
 - 8:59 PM · <a name="read-1852"></a>[Reflection on Gemini Neon 1852](Reflection%20on%20Gemini%20Neon%201852.md#back-react-1852)  
   **Who Sat With You While the Tea Got Cold?** · A family memory can be true in every particular and still be terribly misleading on the label of a jar. [Source](../../Gemini%20Neon/Reflections/1501-2000/1852%20Community%20Dried-Herb%2C%20Tea-Blending%2C%20and%20Winter-Tisane%20Apothecary%20Cabinets%20-%20Sharing%20Chamomile%2C%20Mint%2C%20Ginger%2C%20and%20Elderflower%20Across%20the%20Block%20Instead%20of%20Eight-Dollar%20Grocery%20Tea%20Boxes.md)
