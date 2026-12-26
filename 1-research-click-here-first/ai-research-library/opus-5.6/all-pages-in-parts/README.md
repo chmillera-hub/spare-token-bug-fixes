@@ -13,7 +13,7 @@ Each page starts with a line of equals signs and then says which file it was. Th
 - [part-05.txt](part-05.txt) has 19 pages and it's about 20.0 million letters long. It goes from `ai-research-library/opus-5.5` to `ai-research-library/opus-5.5`.
 - [part-06.txt](part-06.txt) has 1795 pages and it's about 20.0 million letters long. It goes from `ai-research-library/opus-5.5` to `ai-research-library/opus-5.6`.
 - [part-07.txt](part-07.txt) has 2518 pages and it's about 20.0 million letters long. It goes from `ai-research-library/opus-5.6` to `ai-research-library/opus-5.6`.
-- [part-08.txt](part-08.txt) has 1595 pages and it's about 19.3 million letters long. It goes from `ai-research-library/opus-5.6` to `zeta-sums/zeta3-golden.md`.
+- [part-08.txt](part-08.txt) has 1599 pages and it's about 19.3 million letters long. It goes from `ai-research-library/opus-5.6` to `zeta-sums/zeta3-golden.md`.
 
 ## How it's made:
 

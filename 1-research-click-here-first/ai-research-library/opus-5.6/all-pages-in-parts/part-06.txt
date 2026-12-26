@@ -76243,8 +76243,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (315 pages):
+### Added 26 December 2026 (319 pages):
 
+- [It isn't dead and it's been like that for thirty years](general-reflections-part-two/it-isnt-dead-and-its-been-like-that-for-thirty-years.md): There is a dry speck in a dish and it is not breathing and he has gone to get his lunch. The page is about what living things do when there is not enough
+- [Why does everybody turn down the radio to look for the house number](general-reflections-part-two/why-does-everybody-turn-down-the-radio-to-look-for-the-house-number.md): You do not look for a house with your ears. The page is about the one bucket that everything in you is dipping out of
+- [It was a crime when the disc jockey did it](general-reflections-part-two/it-was-a-crime-when-the-disc-jockey-did-it.md): There is a fifty in the sleeve and a girl is on the floor with her ear against the set. The page is about who parked the truck and what it costs to get by
+- [Everybody who picks up the baby smells the top of its head](general-reflections-part-two/everybody-who-picks-up-the-baby-smells-the-top-of-its-head.md): He is a roofer and he did not want to hold her. The page is about something that goes off for anybody and who is walking the floor at ten past four
 - [It's a filthy old power plant and it's the only warm water that they've got](general-reflections-part-two/its-a-filthy-old-power-plant-and-its-the-only-warm-water-that-theyve-got.md): There are two hundred of them in the ditch behind the smokestacks and they are all breathing. The page is about why people stay in a bad place that is warm and what to do before anybody touches the wheel
 - [You used to be able to order a house out of the same book as your underwear](general-reflections-part-two/you-used-to-be-able-to-order-a-house-out-of-the-same-book-as-your-underwear.md): A milkman is standing in front of a boxcar with thirty thousand pieces in it. The page is a plan for putting it back in the catalog
 - [There's a wire on the bottom of the sea with your mother's voice in it](general-reflections-part-two/theres-a-wire-on-the-bottom-of-the-sea-with-your-mothers-voice-in-it.md): A man in orange is fishing for a cable two miles down. The page is about what lies between people and who goes out to fix it
@@ -76301,10 +76305,6 @@ Days are in Chicago time.
 - [She was six and they'd told her never to lie and there was a man in the cellar](reactions-to-gemini-neon-part-two/she-was-six-and-theyd-told-her-never-to-lie-and-there-was-a-man-in-the-cellar.md): a commentary that answers Gemini Neon 1935 on the years when it was dangerous to talk about slavery. There is a rug in the kitchen that is not usually there. The page is about what a wicked rule does when it goes up to a child and asks her a question
 - [The plumber knew that it was the same pipe](reactions-to-gemini-neon-part-two/the-plumber-knew-that-it-was-the-same-pipe.md): a commentary that answers Gemini Neon 1936 on how people were punished for questioning segregation. A man is lying on his back under a courthouse with a flashlight in his armpit. The page is about six words that he kept behind his teeth
 - [They only wanted three names and she'd been to all of their weddings](reactions-to-gemini-neon-part-two/they-only-wanted-three-names-and-shed-been-to-all-of-their-weddings.md): a commentary that answers Gemini Neon 1937 on how questioning a policy got treated as disloyalty. They had already got the names typed up on a sheet. The page is about what they needed her for and about a kugel
-- [Somebody had to take him by the shoulders and turn him around](general-reflections-part-two/somebody-had-to-take-him-by-the-shoulders-and-turn-him-around.md): An essay about a deaf man in a green coat in 1824 who is still beating time with his back to a roaring house and about the girl who went and got him
-- [The one at the top of the hill could keep all of the water and he sends it down](general-reflections-part-two/the-one-at-the-top-of-the-hill-could-keep-all-of-the-water-and-he-sends-it-down.md): An essay from the side of a volcano at four in the morning. A man has got a board in his hand and nobody is looking
-- [There are two of every number and yours is in here someplace](general-reflections-part-two/there-are-two-of-every-number-and-yours-is-in-here-someplace.md): A plan that costs about four dollars. There is a red machine by the door of a deli and Halina cannot cut you anything until she has got both of the forty-sevens
-- [Whoever'd killed him had shut his eyes](general-reflections-part-two/whoeverd-killed-him-had-shut-his-eyes.md): An essay about a man who was found in a bog with a rope and a peaceful face and about anybody who says that somebody has got to go in for the good of the rest
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/a-page-a-day/01-january.md
@@ -79886,6 +79886,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You used to be able to order a house out of the same book as your underwear:** what page is it on now?
 - **There's a wire on the bottom of the sea with your mother's voice in it:** find out whose only wire you are.
 - **Somebody's got to keep driving around in circles or there isn't any game:** use hot water.
+
+## A dropper and a knob and a tape and a front room full of coats:
+
+- **It isn't dead and it's been like that for thirty years:** one drop.
+- **Why does everybody turn down the radio to look for the house number:** is it loud in there?
+- **It was a crime when the disc jockey did it:** who parked the truck?
+- **Everybody who picks up the baby smells the top of its head:** don't bring a hat.
 
 ## The five hundred and fifty-fifth batch on four more Gemini essays:
 
@@ -86985,6 +86992,10 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [It isn't dead and it's been like that for thirty years](it-isnt-dead-and-its-been-like-that-for-thirty-years.md): There is a dry speck in a dish and it is not breathing and he has gone to get his lunch. The page is about what living things do when there is not enough
+- [Why does everybody turn down the radio to look for the house number](why-does-everybody-turn-down-the-radio-to-look-for-the-house-number.md): You do not look for a house with your ears. The page is about the one bucket that everything in you is dipping out of
+- [It was a crime when the disc jockey did it](it-was-a-crime-when-the-disc-jockey-did-it.md): There is a fifty in the sleeve and a girl is on the floor with her ear against the set. The page is about who parked the truck and what it costs to get by
+- [Everybody who picks up the baby smells the top of its head](everybody-who-picks-up-the-baby-smells-the-top-of-its-head.md): He is a roofer and he did not want to hold her. The page is about something that goes off for anybody and who is walking the floor at ten past four
 - [It's a filthy old power plant and it's the only warm water that they've got](its-a-filthy-old-power-plant-and-its-the-only-warm-water-that-theyve-got.md): There are two hundred of them in the ditch behind the smokestacks and they are all breathing. The page is about why people stay in a bad place that is warm and what to do before anybody touches the wheel
 - [You used to be able to order a house out of the same book as your underwear](you-used-to-be-able-to-order-a-house-out-of-the-same-book-as-your-underwear.md): A milkman is standing in front of a boxcar with thirty thousand pieces in it. The page is a plan for putting it back in the catalog
 - [There's a wire on the bottom of the sea with your mother's voice in it](theres-a-wire-on-the-bottom-of-the-sea-with-your-mothers-voice-in-it.md): A man in orange is fishing for a cable two miles down. The page is about what lies between people and who goes out to fix it
@@ -93816,6 +93827,83 @@ They had to turn people away at two in the afternoon because there wasn't any fo
 ## Where the facts are from:
 
 - The diner and the old man and everyone in the line are made up. I didn't look anything up for this page and the argument in it is about what people do when a place that they love puts up a sign.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/everybody-who-picks-up-the-baby-smells-the-top-of-its-head.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/everybody-who-picks-up-the-baby-smells-the-top-of-its-head.md
+================================================================================
+
+# Everybody who picks up the baby smells the top of its head
+
+**Emotional energy:** She's four days old and they're passing her around. It's somebody's front room and there are too many coats on the bed and there's a plate of something. An uncle's there whose name is Ignacy and he's a roofer and he's got forearms like fence posts and he doesn't want to. "I'll drop her" he's saying "and I've got tar on me." They've put her in his arms anyhow and he's gone as stiff as a board. Nobody's told him to do it and he's looked around to see if anyone's watching. He's put his big burned nose down on the top of that head where it's soft and he's shut his eyes.
+
+He breathes *in.*
+
+It's been about a minute and he hasn't let any of it out. "Well?" says his sister.
+
+He's a man who could always tell you the price of anything. "I don't know" says Ignacy. "She smells like *before.*"
+
+## What's in it:
+
+They've tried to find out and there was somebody with a machine that sniffs.
+
+It isn't the soap since it's strongest before the first bath and there's about forty things in it. Skin's in there and whatever she'd been floating in and something else that they couldn't put a name to and it's gone in about six weeks. They'd got some women to lie down in a scanner and they'd held a little shirt under their noses and there was a place in there that lit up. That's where it'll go off if you're starving and somebody hands you a sandwich.
+
+*It's hunger.* It isn't "how sweet." It's an old deep animal down there that's saying *yes that. More of that.*
+
+And it had done it for women who'd never had a child and it wasn't theirs and it was some stranger's shirt.
+
+I can't get over that. I'd have thought that you'd only get it for your own. If you were building a creature and you wanted for it to look after what it'd made then you'd put it in like that. But somebody'd put it in so that it goes off for *anybody's.* You'd think that whoever or whatever had made people never once thought that it'd be only two of them in a room.
+
+## The two in a room:
+
+It's ten past four in the morning a week later and she's by herself.
+
+They'd all gone home with their coats and he's back on days. She's got the baby up on her shoulder and she's walking it from the window to the door and she's got milk down the front of her and she hasn't slept for more than forty minutes since last Wednesday. She's put her nose down on that head and there isn't anything there and she can't smell it and she's too *tired.* She thinks that there must be something the matter with her.
+
+Eleven people were in that front room and every one of them had gotten a dose. They'd gone out to their cars grinning like fools and it's a drug. It's to make you want to get up at ten past four and it had gone off in Ignacy like a bomb. He's lying awake on the other side of town this very minute since his back hurts and he's got nothing to do and he's thinking about it.
+
+Nobody'd thought to say "when do you need somebody to hold her?" They'd brought a hat.
+
+I'd say that there's a sort of a terrible waste going on all over the place. A woman's going under with a baby on her. And there's a whole town of grown people with their arms hanging down who'd been wired up since the beginning of the world to want to go over there.
+
+## Not everybody likes babies:
+
+*A woman who'd made up her mind could say "I've smelled one. It smelled like a baby. I gave it back. I'm so sick of being told that there's a switch in me. I've got a good life. Don't you put me on that list."*
+
+She's not on it. I'd take her off with my own hand.
+
+You couldn't make a rule out of a smell. Some people don't get a thing from it and they're not broken. Some get it so badly that they've got to leave the room since they'd had one once or they never could. Somebody's out in the hall at that party with her face in the coats. She ought to be let alone or she ought to have an arm around her and it's up to her which.
+
+I'd only say what it means that it's there at all in so many. You'll hear it all of the time that people only look after their own. *It's just nature* somebody will say and it'd be news to Ignacy's nose.
+
+And if it's a thing which nearly anybody could be hit by then you'd think that a town would do something with it. A hospital's got a row of them behind the glass and there's a sign. An old folks' home is four blocks off and nobody there's held anything warm since 2011.
+
+## Put your nose down:
+
+- **Don't bring a hat:** bring your arms. "I can be here from two until six on Thursday and you'd be asleep."
+- **Call up the uncle:** the one who said that he'd drop her. He's awake.
+- **Make a list at the party:** pass it around with the cake. It's six weeks of nights and there are eleven people in the room.
+- **If she says that she can't feel it then tell her that it's sleep:** and then do something about the sleep. If it's still like that after she's had some then get her to a doctor. Some mothers get sick from having a baby and it can be fixed.
+- **Ask before you take the baby:** and give her back when she's asked for.
+- **Look for who's out in the hall.**
+- **Walk one over to the old folks:** with her mother asleep in the car if need be. Hold her up to each one of them and you'd want to bring a handkerchief.
+- **It isn't only heads:** there's bread and there's a wood stove and there's the inside of your grandfather's coat. Let somebody smell something and it goes in by a door that there isn't any lock on.
+- **If you've got one on your shoulder at ten past four and you've thought of something awful and it's scared you half to death:** a thought isn't a thing that you've done. A great many mothers get those and they don't say so. Put her down in the crib on her back and shut the door and she can cry for a while. Then call somebody up right now and say it. Mothers have got a line of their own and there's a crisis line and nobody there's going to gasp. If it's yourself that you're scared for then say that too. *You were never supposed to be doing it by yourself.*
+
+He'd turned up on the Thursday and he'd washed and he'd used so much soap that you could smell him from the road.
+
+She'd opened the door with her hair all up on the one side. What she was going to say was that it was fine and that they were managing and he hadn't said anything. He'd only held out his arms and they were those great big burned ones with the scars all up them from the kettle.
+
+She'd slept for five hours and when she got up it was dark and there wasn't a sound and it'd scared her so that she ran.
+
+He was in the chair and he'd got her down inside of his shirt with just the top sticking out. He was awake and he had his chin on her and there was water running down on both sides of his nose.
+
+"It's wearing off" said Ignacy.
+
+## Where the facts are from:
+
+- There've been studies on the smell of newborns and one with a scanner found that it set off reward areas in the brains of women whether or not they'd had children and another one picked out a few dozen compounds that faded within weeks. They're small studies. Depression after a birth's common and it can be treated and in America the maternal mental health line's 1-833-852-6262. I'm remembering all of that and I didn't look it up for this page. Ignacy and his sister are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/everybodys-for-it-and-nobody-wants-it-on-fuller-street.md
@@ -105558,6 +105646,77 @@ There's one thing more that I'd like to point out about the word. An impostor's 
 - The two psychologists wrote about what they called the impostor phenomenon in 1978 and one of them has said since then that she wished it hadn't been called a syndrome. I'm remembering that and I didn't look it up for this page. Yesenia and the man whose father was a dean are made up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/it-isnt-dead-and-its-been-like-that-for-thirty-years.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/it-isnt-dead-and-its-been-like-that-for-thirty-years.md
+================================================================================
+
+# It isn't dead and it's been like that for thirty years
+
+**Emotional energy:** Somebody's scraped some moss off of a gutter and put a crumb of it in a dish. It's been in an envelope since before he was born and it's as dry as a cracker. He's got it under the glass and there's a speck and it looks like the end of a pencil that somebody's sharpened. You couldn't see any legs on it and it's not breathing. If you had a very small stethoscope then there'd be nothing at the other end and he's yawned. He's got a dropper and he's let one drop of water fall on it and he's gone to get his lunch.
+
+He's back with a sandwich and he's leaned down to the eyepiece. "*Hey*" he says with his mouth full.
+
+The speck's got eight legs and it's stretching.
+
+They're called water bears and they're about as big as a grain of salt and they look like a vacuum bag with feet and they live in the damp. When there isn't any damp they'll do a thing that I can hardly make myself believe.
+
+## What it does when there's nothing:
+
+It doesn't fight and I'd have thought that it would.
+
+When it starts to go dry it pulls in its legs. It lets go of nearly every bit of water that's in it and that's most of what it is. It makes a sort of a glass out of sugar or something like that and packs it in around whatever's got to be kept and it stops. I don't mean that it's asleep since you're still burning something when you're asleep and it's *stopped.* You could look for a sign of life with anything you like and the answer that you'd get is no.
+
+They've put them in like that and boiled them and they've had them within a hair of as cold as cold gets. Somebody bolted some to the outside of a rocket and there they were with no air and the sun on them. They'd brought them home and put a drop on.
+
+Some of them had got up.
+
+I think about how many times a doctor would've signed the paper.
+
+## You've seen somebody do that:
+
+There's a woman I'll call Ottoline and she's on a bed with her face to the wall.
+
+Not so long ago she was a holy terror and she'd sing in the car. It's been since the baby or it's been since he left or there was never any reason that she could give you. She'll say yes if you ask if she's had something to eat and she'll say it's fine and they've all been in there by turns. One's told her that she's got to *fight.* The other's said that she's given up and it's a shame when you think of what she was like.
+
+I don't think that she's given up. I believe that it's the cleverest thing which that body's ever done. It had looked around at how much was getting in and it worked out that there wasn't enough to go on being a person with. So it pulled in the legs and it's got what matters packed in glass way down in the middle and it isn't letting anybody near that. That's true even for her and she'll tell you that there's nobody home. *There's somebody home who's turned off every light so as to make it to spring.*
+
+You can't call it a choice and it isn't a weakness. It's what living things have got for a drought.
+
+And it isn't only one woman at a time that does that. You can drive through a town where they've shut the mill and see it. The curtains are pulled and nobody's on the steps and somebody'll say to you that the people there have got no get up and go. They'd gone dry. They've packed up a softball team and nine kinds of pie and how to run a lathe and it's all in there someplace in the glass. I wouldn't bet against that town if it ever got a good rain.
+
+## You'd be wrong some of the time:
+
+*Her brother could say "I'd been told that. Give her time and she's resting. I found her on a Tuesday and it was nearly too late. Don't you tell people that it's all right and she's only drying out."*
+
+Lord no I won't tell anybody that.
+
+If somebody's shut down like that then it's not that you go off and get your lunch. That's where I'd part ways with the bear. He could have stayed in an envelope for thirty years and it'd be all the same to him. She can't and she's not got forever and it hurts in there. And there's a kind of quiet that isn't saving anything up and it's getting ready to go. You can't tell those two apart by looking so you've got to *ask her.* "Are you thinking about killing yourself?" You ask it right out and you'd stay if it's yes.
+
+What I'd want is only for him to know what it is that he's looking at. It isn't laziness and it isn't that she's gone. He's standing there with a dry little speck in a dish and he's got to decide what sort of a thing to say to it. "Get up" won't do it and you could yell at that moss all day.
+
+*It wants water.* It's the one thing that nobody'd thought to bring since she'd said that she was fine.
+
+## One drop:
+
+- **Don't sign the paper:** never say "that's just how she is now."
+- **Bring water and not a speech:** what was it that went dry? It's sleep or it's money or somebody's arms and so you'd bring some of *that.*
+- **One drop:** if you turn the hose on it then you'd burst it. Open the curtain about an inch. Sit on the end of the bed and wash the one plate.
+- **Then wait and don't go away:** it isn't right off. It'd be twenty minutes for a bear and for her it might be until April. There'll be one leg.
+- **When there's a leg don't throw a party:** she's asked what day it is. Tell her that it's Thursday.
+- **Go and see about the gutter:** why'd it dry up? If she's got two jobs and no sleep and a landlord then a drop's not going to do it. Fix the roof.
+- **Get her to somebody:** there's medicine that's a kind of water and you could drive her.
+- **Look in your own envelopes:** there's somebody whom everyone gave up on in about 1996. Has anybody tried?
+- **If it's you and you've been stopped for so long that you can't find a pulse on yourself:** I believe that you're in there. I'd bet that you've got something packed up in the middle which nobody's gotten to and that it's perfectly good. But you're not meant to lie in a drawer. Let one person get one drop on you tonight. If you've been thinking that you may as well make it official then call a crisis line and just let them talk. You don't have to stretch and they'd be glad of a toe.
+
+I've read what it looks like when they get up and it takes about half of an hour and there's a sort of a shiver. It's a foot and it's another foot and none of them agree on which way they're going. It'll fall over.
+
+Then it walks off to look for something to eat. It's got no idea that it's been thirty years. The boy who'd put it in the envelope's got grandchildren. For all that it knows it had only just shut its eyes for a second when the rain quit.
+
+## Where the facts are from:
+
+- Tardigrades do dry up into what's called a tun and nearly stop altogether and some have been brought back after about thirty years in a freezer in Japan and some had lived through being outside of a spacecraft in 2007. It doesn't always work. I'm remembering that and I didn't look it up for this page. The young man with the sandwich and Ottoline and her brother are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/it-isnt-personal.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/it-isnt-personal.md
 ================================================================================
@@ -106239,6 +106398,75 @@ She'd got up and she was moving like a person under water. She'd gone to the hoo
 ## Where the facts are from:
 
 - Fraternal lodges in America did cover a great many working people around 1900 and historians have guessed at about one grown man in three and lots of them had a lodge doctor. Studies have found that a good share of denied claims get reversed when people appeal and that only a tiny part ever do. I'm remembering that and I didn't look it up for this page. The men and the widow and Gallagher are made up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/it-was-a-crime-when-the-disc-jockey-did-it.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/it-was-a-crime-when-the-disc-jockey-did-it.md
+================================================================================
+
+# It was a crime when the disc jockey did it
+
+**Emotional energy:** It's 1959 and there's a man with a skinny tie in a booth in Cleveland and he's got a hundred thousand kids listening to him in the dark. There's a stack of records by his elbow. He's got a fellow in there with him who's from a label and he's got a nice smile and he's set down one more on the pile. It's got a fifty in the sleeve and he hasn't said one word about that. They've talked about the ball game. Way out past the edge of town there's a girl called Dulcie lying on the floor with her ear right up against the set and the song's on. "They're playing this *all* the time" she's thinking. "Everybody must love it."
+
+She does love it a little and she'd heard it nineteen times.
+
+When it got out there were hearings. It was on the front page and there were senators and a good many of those fellows lost their jobs and a couple never worked again. There's a law about it to this day. If you take money to play a thing on the radio then you've got to *say* so. They'd had a name for it and it's payola.
+
+I'd like to know what happened to that.
+
+## What was the matter with it:
+
+It isn't that the song was bad and some of them were wonderful.
+
+It's that it was a lie about *her.* She'd thought that she was hearing what everybody liked and that's what a radio had been. It's a window and you'd put your ear up to it at night and there'd be all of the rest of them out there and what they were humming. And somebody'd gotten in between and painted something on the glass and he was selling her to herself. She'd gone out and bought it on the Saturday. After that it really *was* what everybody liked.
+
+And there was a boy two streets over with a tape and it'd have taken the top of your head off. He'd gone up to the station and they were very nice to him and he hadn't got a fifty.
+
+Nobody'd told him that and they'd said that it didn't have that certain something. He'd gone home and he believed it and he sold the amplifier.
+
+## Where it went:
+
+It didn't go anyplace and it moved down the hall and it put up a sign.
+
+There's a button now. You've made something and you've put it out there and it's got sixty views. It's three in the morning and the button says *get more.* You'd put in thirty dollars or so and you'd slide a little bar with your thumb. And there's a word on there when the thing goes by that says that it's been paid for and it's in gray and it's about as big as an ant.
+
+I'm not going to say that's the same as a fifty in the sleeve and it isn't hidden. Anyone can do it and you needn't know a fellow. In a way it's a good deal fairer.
+
+But I'd noticed something about the button. *It's the same people who'd decided that you've got sixty.* The man in the booth never made it quiet out there. He'd only got the one stack and he'd let you jump up on top of it and this outfit owns the air. From out here it looks as if what you've made goes out to a couple of hundred folks and stops. No one's been told how they work that out. And then they'll sell you a ladder to get over it. If a man was to stand on the road into town and take a dollar to move his truck then you'd ask him who had parked it there.
+
+Then there's what you get. You'll have forty thousand by breakfast and you can't tell which of them had looked up. You can't tell which were people and somebody's put "nice" and there's a heart. You'd wanted for someone to say "I was on the floor with my ear against it."
+
+## Everybody's always had to pay:
+
+*A woman who sells soap could say "I've put flyers on cars. I took out an ad in the back of the paper. If you've got something good then you've got to tell people. What's the matter with it? I'd starve if I'd waited for word to get around."*
+
+Nothing's the matter with it and I'd buy the soap.
+
+If you've put a sign up that says *soap* then nobody's been fooled. And there isn't any shame on a person who's put down thirty dollars so as to be heard. I'd want to say that twice and he'd made a thing with his whole heart and there's a truck across the road. It's no sin to pay the man. It's only that I'd like for him to know that it's a *truck* and that it isn't about whether it's any good.
+
+What I can't get around is what it does to everybody after a while. If you've got to pay to be heard then you'll hear from whoever's got it. That's soap and it's a man who's running for something. You won't hear from the one who's picking between that and the electric. She'll have something to say about the electric. *You'd never even know that it was quiet over there.* You'd think that everybody loved the song.
+
+So there's a town and anybody can talk at the meeting and it's a free country. It's only that the microphone's nine dollars a minute.
+
+## With your ear against it:
+
+- **Send it to one person by name:** "I was on the floor with my ear against this and I thought of you." It's the only thing that money's never been able to do.
+- **When something's gotten to you then say how:** don't put a heart. Put what you were doing and where it got you. You'd be the first one that he's heard from all year.
+- **Ask of whatever's everywhere who's paid for it to be:** look for the gray word. It's about as big as an ant.
+- **Go and look for what's got sixty:** once a week. Go right down to the bottom and there's a boy down there with a tape.
+- **If you've paid then don't let the number tell you what it's worth:** the number's what you'd bought. Look at who wrote to you.
+- **Count the ones who passed it on:** that's a person who's put her own name on it.
+- **Ask for the word to be as big as the picture.** Ask for them to say how it's worked out and who gets stopped at two hundred.
+- **Keep a corner with no truck:** it's a board at the laundromat or an open mike with a hat. *First one there goes first.*
+- **If you've put it out there with everything that you had in it and it's sixty and it's been sixty and you've started to think that it's you that's got no certain something:** they'd told that to the boy with the amplifier. If you're looking at that number at three in the morning and it's got to be about whether you ought to be here at all then turn it over on its face. Say it out loud to a person or to a crisis line. "I made something and nobody heard it." There'll be one and you'd be surprised at how loud one is.
+
+I can't tell you what happened to him since I made him up.
+
+But I'd bet you that somebody'd heard that tape. He'd have played it for his cousin in the car. She'd have made him run it back and she'd put her feet up on the dash and she didn't say anything until it was done. That's an audience and it's the only size that they've ever really had. Everything else is just that a good many times over.
+
+## Where the facts are from:
+
+- There were hearings in Congress on payola in 1959 and 1960 and it's been against the law since then to take money to play something on the radio without saying so. I'm remembering that and I didn't look it up for this page. How any one app works out who sees what isn't something that I know. Dulcie and the man in the booth and the boy with the tape and the woman with the soap are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/it-was-a-hole-about-the-size-of-a-dinner-plate-and-it-took-the-whole-house.md
@@ -141125,6 +141353,77 @@ They'd laughed until they had to hold on to the counter.
 ## Where the facts are from:
 
 - The town with the finger is made up. The farmer with the tavern was John Proctor and the constable was John Willard and the man under the stones was Giles Corey and it was at Salem in 1692. Nobody who'd confessed there was executed. I'm remembering that and I didn't look it up for this page.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/why-does-everybody-turn-down-the-radio-to-look-for-the-house-number.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/why-does-everybody-turn-down-the-radio-to-look-for-the-house-number.md
+================================================================================
+
+# Why does everybody turn down the radio to look for the house number
+
+**Emotional energy:** It's dark and it's raining and you're on a street that you don't know and it's twenty past. You're going about four miles an hour and there's somebody behind you with his brights on. You're leaned up over the wheel with your nose nearly on the glass and it's 214 and it's 218 and is that a six? There's a song on and you'd been singing along with it for the last nine miles and you hadn't minded a bit. Your hand's gone out all by itself and turned it off.
+
+"There" you say and now you can *see.*
+
+It's the dumbest thing and you don't look for a house with your ears.
+
+Everybody does it and I've never met with a person who could give me a good reason. So I'd like to go around the block a few times with that since I believe there's something in there.
+
+## You've only got the one bucket:
+
+The plain fact of it is that there's only so much of you.
+
+It feels as if you've got a good many rooms. There's one for hearing and one for seeing and one for wondering if you'd left the stove on. But it turns out that there's one bucket and they're all dipping out of it. When it's an easy road then there's plenty for a song. When it gets dark and there's a fellow with his brights on then something's got to be let go. It isn't that the music's in the way of your eyes. It's drinking out of the same thing that they are.
+
+Your hand knew that and it hadn't asked you.
+
+I'd love for people to be as good to each other as that hand is.
+
+## Who's looking for a number in the rain:
+
+There's a girl at a register and there's a line and she's nineteen.
+
+She's got the total wrong twice. Someone's huffed. "It's not rocket science" says a man in a fleece. What he can't hear is what she's got on and it's going so loud in there! There's a text from her mother that says *call me.* It's nine days until the rent and she's had one granola bar. There's a voice that's been running since the second grade that says that she's stupid. She's trying to count out thirty-seven cents over the top of all of that and she'd give anything for a knob.
+
+They've measured it. If you take a man who's fine and you get him to think about a car bill that he can't pay then he'll do about as badly on a test as if he'd been up all night. It's the same man! They'd got some farmers in India before the harvest when there wasn't any money and after it when there was. *They were smarter in the fall.* Nobody'd taught them anything. Somebody'd just turned it down.
+
+So when I hear that poor people make bad decisions I'd like to go out and stand in the rain with whoever said so. Put his brights on and put a baby in the back. Turn it all the way up and read him a form with eleven boxes on it. "It's not rocket science" I could say.
+
+You could try this on yourself and it only takes a minute. Count backward from a hundred by sevens. Now do it while somebody that you love is crying in the next room. You didn't get any dumber between the first time and the second and you'd just been *called.* Most of the people who get looked down on for being slow have got somebody crying in the next room and they've had to do all of their counting like that since they were about nine.
+
+## You can't turn off a life:
+
+*Her manager could say "everybody's got something. I've got a mortgage and a kid in rehab. I leave it at the door and you can't have a register that only works when you're in a good mood."*
+
+He's got it on too then and I'm sorry about his kid.
+
+He thinks that he's leaving it at the door and I'd bet that he's got a jaw like a rock. He'd yelled at somebody about a pallet this morning and he'd gone back there afterward and couldn't have told you why. You don't get to leave it and you'd only get to not notice who's paying for it.
+
+I don't think that he's got to fix her rent although I'd think about what he's paying her. But there's a good deal in that store that's got a knob on it and there's a scanner that beeps at her if she's slow. A screen's facing her that has got her speed on it in red. *Someone thought that'd help.* It's as if you were looking for the number and there's a man in the back seat who's yelling "you're looking for a number!"
+
+You could turn that off by lunch.
+
+## The knob:
+
+- **Before you say that he's not listening ask what he's got on:** "is it loud in there?"
+- **Turn something down for her:** it doesn't have to be the big one. "I've got the kids until six." "I called the electric for you" and you'd see her shoulders.
+- **Don't give people a form in the rain:** if somebody's just been put out or she's just had the news then it's one page and you fill it in. Read it to her and let her look for the number.
+- **Say one thing at a time:** when it's bad. Then stop talking.
+- **Get rid of the man in the back seat:** the red screen and the countdown and the "are you still there?"
+- **Pay people before the harvest:** half of what looks like foolishness goes away with a check. It's been tried in a good many towns and they'd bought tires.
+- **Turn it off yourself for ten minutes:** the phone and the news and the one with all of the arguing. You might find out that you'd driven by it twice.
+- **Don't be ashamed of asking for quiet:** "I can't hear myself see."
+- **If you can't find the knob and it's been going day and night and there's one voice in there that's got louder than all of the rest and it's telling you to turn off the whole car:** that one's a liar and it's only so loud since you're worn down to nothing. Pull over. Tell somebody what it's saying in just the words that it uses. A crisis line will do that with you. It gets a good deal quieter when there are two people listening to it.
+
+You'd found it and it was 222 and it had a light on. You'd pulled up in front and you sat there for a second with the wipers going.
+
+It's a nice sort of a quiet when you've gotten someplace. You could hear the rain on the roof and it had been raining the whole time.
+
+I think that's most of what I'd wish for anybody and I wouldn't ask for him to be any smarter. It's just that he could have it down low enough for long enough to see where he is.
+
+## Where the facts are from:
+
+- People do have a limited amount of attention that seeing and hearing share. The studies about money worries and the sugarcane farmers in India were done about 2013 and some later work has argued over how big the effect is. I'm remembering that and I didn't look it up for this page. The girl at the register and her manager and the man in the fleece are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/why-does-he-get-to-be-the-king.md
@@ -177235,361 +177534,4 @@ He'd turned the doorknob already and he's a roofer and he'd been up there since 
 ## Where the facts are from:
 
 - Pilots and nurses and people on roofs do repeat things back so that they'll be sure. I'm remembering that and I didn't look it up for this page. The two in the kitchen are made up.
-
-================================================================================
-FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/say-whatever-gets-the-gun-put-down.md
-DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/say-whatever-gets-the-gun-put-down.md
-================================================================================
-
-# Say whatever gets the gun put down
-
-**Emotional energy:** Every hair on your arms is up and there's a cold little circle against the side of your head. It gets very quiet. And then right in the middle of all that there's something huge and plain and it hasn't got any words on it. It's a kitchen with somebody in it. It's *I want to go home.*
-
-*Say it.*
-
-That's my answer. If somebody's got a gun to your head and he says that he'll kill you unless you take back the thing that you believe the most then take it back. Say it loud. Say it twice. Say it in whatever language he likes and get down on your knees and spell it. Say whatever gets the gun put down. And then when you're far enough away that he can't reach you then *turn around* and don't you ever shut up about it again.
-
-There's a question that goes around about this. You've probably seen it. *Would you deny your God to save your life or would you die for Him? No judgment.* It gets thousands of answers. People write in and they say that they'd die. A lot of them mean it. I'm not going to make fun of anybody who does because that's about as serious as a person can get.
-
-But I'd like to go after the question. I think that there's something in there that's rotten and it's been in there for about two thousand years.
-
-## Look who's on trial:
-
-There are two people in that room. One of them's on her knees. She's got a kid in second grade. And the other one is about to blow a hole in her.
-
-And everybody in the whole world's looking at *her.*
-
-They want to know how strong her faith is. They want to know what she's made of. They're leaning in. Nobody's asked one thing about him! He's got a gun on a woman and he's just part of the furniture. He's like the weather. You could take that question to a hundred living rooms and you'd get a hundred people talking about courage and there wouldn't be one who said *hang on. Why's he got a gun? Who gave it to him? Who does he work for? And how do I get it away from him?*
-
-I think that's how it's always worked. If you can get people busy grading the hostage then nobody looks at the man who's holding her. It's the same thing that gets done to anybody who's ever had something terrible happen. *Why'd you go over there? Why didn't you scream? Why'd you sign it?* She's got to explain herself. He gets to stand there.
-
-So the first thing that I'd do with that question is turn the chair around. It isn't a test of her. She already passed. She was minding her own business and loving somebody who she couldn't see. *He's* the one who's failing. He's failing it right now and he's got his finger on it.
-
-## What he gets:
-
-So say that she says it. What's he got?
-
-He's got a noise.
-
-If you hold a gun on a man and you make him sign over his house then no court on earth will say that it's your house. If you beat a confession out of somebody then all that you've found out is that he'd like for you to stop. Everybody knows that. It's about the oldest rule that there is. You can't get a yes out of somebody by scaring her. You can get the *sound* of one. It's like shaking a tree and thinking that the tree agreed with you.
-
-And I think he knows. That's what's so pitiful about it. He could never be sure. He'll go home and lie there and he'll think *did she mean it?* and she didn't. He's got the biggest gun in the county and there's a place about the size of a walnut in the middle of her that he couldn't get into if he had a tank. He can kill her. He can't get *in.*
-
-So what's she given up? It's some air. She pushed some air past her teeth so that she could go home and make supper. The thing that she believes is sitting right where it was. It didn't even look up.
-
-## What kind of a God would hold it against her:
-
-Here's the part that people get stuck on. It isn't him that they're scared of. It's *after.* They're scared that somebody's keeping a list.
-
-I can't tell you what's up there. I don't know and I'd be careful around anybody who told you that he was sure. But I can tell you what I'd think of somebody who'd do that.
-
-Try it with your own kid. It's your daughter and she's nineteen and a man's got her in the back of a store. He wants her to say that she hates you. He wants her to say that you were never any kind of a mother and she doesn't know you. And you're there on the other end of the phone and you can hear it.
-
-What are you yelling?
-
-You're yelling *SAY IT. Say it baby. Say anything he wants. Say it say it say it.* You'd say it *for* her. You'd hope that she'd be good at it! And if she walked in the front door that night then you'd grab her so tight that she couldn't breathe. And if she started in crying and said *Mama I told him that I didn't know you* then what would you do? Would you get out a *list?*
-
-I don't believe there's a mother alive who would. So if somebody tells me that there's a God who's bigger than all of the mothers put together and that He'd do what not one of them would do then I'd have to say that I don't think he's describing God. I think he's describing the man with the gun. It's the same fellow. *Say what I want or I'll burn you.* They've just given him a bigger room.
-
-And you don't have to take my word for it because the people who've really been there worked it out a very long time ago.
-
-There's the one about Jesus and it's right there in the middle of the whole story. The night that they took Him His best friend got asked about it by a fire. There wasn't even a gun. It was mostly a girl who worked there and some folks warming up their hands. And he said that he'd never met Him. He said it *three times.* And then he went out and cried like he'd die of it. And do you know what he got? He got *breakfast.* He got fish on the beach and somebody asked him three times if he loved Him. Then he got handed the whole thing to look after. If that's how it goes for the fellow who did it by a fire then I'd say that you're all right.
-
-In the early days of Islam there was a man whose mother and father had been tortured and then they started on him. They kept on until he took it all back. He went to the Prophet about it and he was in pieces. And all that he got asked was *how's your heart?* He said that it was at rest. So he got told that if they did it to him again then he should *say it again.* There's a line in their book that makes room for it. If you were forced and your heart stayed put then it isn't on you.
-
-And in the 1160s there were Jews in Morocco who were being told that they had to say that they were Muslims or be killed. Somebody wrote to them and told them that they should've died. And there was another man who'd been run out of his own hometown by the same bunch and that letter made him so mad that he sat down and wrote one back. He said that all these people want is for you to *say* something. So say it. Don't get killed over it. *And then get out of there.* Leave everything and walk all night if you've got to.
-
-So that's three of them. They don't agree on much. They all looked at somebody on his knees and said the same thing. *Get up. Go home.*
-
-## And it's never been just one bunch:
-
-I noticed that when people pass that question around it's always got the name of a religion in it and it's always somebody *else's.*
-
-So I went and looked at who's done the forcing. There were Christians who did it to Jews and Muslims in Spain. There were Muslim kings who did it to Christians and Jews in Morocco. There were people running the Soviet Union who did it to everybody and what they wanted was for you to say that there wasn't any God at all. There've been folks killed for it who'd have been doing the killing two valleys over.
-
-If you cross out the name then the question's still the same question. It isn't about what he believes. It's about what he's *holding.* I've never heard of anybody who needed a gun to tell somebody some good news.
-
-So if that question left you scared of the family down the street with the different kind of holiday then I'd like for you to know that you got played. They're scared of him too. They've been running from him for as long as you have.
-
-## The ones who wouldn't say it:
-
-There've been people who wouldn't. They stood there and they said no and they got murdered.
-
-I'm not going to tell you that they were wrong. It was theirs. If it's the last thing that you've got left and you want to spend it that way then nobody can tell you that you can't. I read about some of them and I had to stop for a while.
-
-But I'd like to say two things about it. One's that they didn't *die for* anything like it was a trade. Somebody killed them. When people tell it with violins on it then it sounds like it was a lovely thing that happened. It wasn't. There was a person with a mother and somebody killed her for not saying a sentence. It ought to make you sick. I don't want to hang a gold frame around that because the fellow who did it's still in the picture and he's looking pretty good in there.
-
-And the other thing's that nobody gets to ask it of anybody *else.* I don't want to hear it from a couch. I don't want to hear it from a man in a nice coat with a microphone who's telling a room full of teenagers that they ought to be ready to die. He's going to go have a steak. If he wants to do it then it's his to do. He doesn't get to spend a kid.
-
-And if you're one who said it and you got out and there's somebody who told you that you're a coward then I'd like to put my foot down right here. You're not a coward. You're a *witness.* That's what the word martyr used to mean before anybody had to be dead. It meant somebody who saw it and can say so. You can't do that from under the ground.
-
-## There's one line in it:
-
-*So you'd say anything?*
-
-I'd *say* anything. I'd say that the moon's a biscuit. There's a line though and it isn't about words.
-
-It's when what he wants isn't for you to say something. It's for you to *do* something and it's to somebody else. If he puts the thing in your hand and points at the fellow next to you then it's not the same question any more. You can take back a word. You can't take back a person.
-
-I don't have a clean answer for somebody who's standing in that spot. Anybody who's got one hasn't thought about it for long enough. I'd only say this. *Say* yes. You can still lie to him. Say *yes sir* and then stall. Drop it. Be sick. Be the slowest and the dumbest one there. Miss. Run if there's a door. There've been soldiers all through history who shot over people's heads and never told anybody. And if it was one second and you were out of your mind and you did it and you've been living with that ever since then I'm not going to stand here and be your judge. He's got two people's blood on him that day and one of them's you.
-
-But that's for a *second.* That's for a barrel on your skin. If you're getting told to hurt somebody every morning at nine and you've got a parking space then you're not a hostage. You've got a door and somebody ought to help you walk through it. I'd want there to be a roof on the other side so that you could.
-
-## The second that it's off you:
-
-So now you're out. This is the half that nobody asks about in that question and I think that it's the *whole thing.*
-
-First you've got to get where he can't reach you. Don't tell him that you're going to tell. Don't stand in his driveway and holler. Get out of his county if you have to. You don't owe anybody a report while you can still see his headlights.
-
-And then you write it down.
-
-Write down *everything.* Do it tonight while your hands are still shaking. Write what day it was and what time and what he said word for word and what he had on. Write who was standing there. Write who looked away. Take a picture of the mark on your arm. And make copies. Put one in your phone and mail one to your cousin and give one to somebody who doesn't like you very much but who never throws anything out. If there's one copy then he can burn it. If there are eleven then he'd have to burn down the whole town and people would notice that.
-
-Then *tell* it. And don't only tell it to one person because the first one might be his brother-in-law. If he's got a badge then don't take it to the desk where he works. Go over his head and go around him. There's the state and there's the FBI and they've got a page at tips.fbi.gov and a phone at 1-800-225-5324 and going after somebody with a gun because of what he believes can be a federal crime. There's the state attorney general. There's a reporter and I'd tell two of those because one of them's going to get told to drop it. There's a lawyer at one of those outfits that does this for nothing. If you're in some other country and he *is* the government then there are people outside who keep files and a lot of them will take yours and keep your name off of it if you ask.
-
-And then do it again. That's what I'd really want to say. *Do it over and over.* One report's a piece of paper. Somebody'll put it in a drawer. Do you know what forty of them is? It's a *pattern.* You're on the phone every Tuesday. You're the lady with the folder. They'll roll their eyes when you walk in. Good! Let them. I've read a whole lot about how terrible people finally lost their jobs and it was hardly ever a hero on a horse. It was somebody with a folder who would not go away.
-
-He'd wanted a noise out of you. *So give him one.*
-
-## Now here's the part that I don't have an answer for:
-
-I'm going to be straight about this because it's the place where my stomach drops.
-
-If you call somebody out who's got a gun then who's going to go and get him? It's somebody else with a gun. You're standing there with your folder and you're against all of it. You don't want *anybody* hurt. And you've just made a phone call and there are nine people in vests getting out of a truck. That could go very wrong. It could be him or it could be one of them or it could be his kid who was asleep in the back room.
-
-I can't make that go away. I don't think that anybody can. I think that every single person's got to look at that for themselves and I'm not going to pretend it's easy.
-
-So I'll just tell you where I'd be. If somebody's got his gun on people *right now* and you pick up the phone then I'm never going to say one word against you. I don't care how much I hate the guns. You were trying to get somebody home. And if you couldn't do it because you've seen what happens when those trucks pull up on your block then I'm not going to say one word against you either.
-
-But I know what I'd *ask* for. I'd say it on the phone and I'd say it in every letter. *Take it out of his hands.* Take the gun. Take the badge and the keys and the budget and the title and the men who do what he says. Take them today and do it first. And *leave him breathing.*
-
-I'd want for him to wind up in a chair with nothing in his hands and somebody bringing him a sandwich. I mean it. He's somebody's kid too. If you kill him then there's one more dead person and there's another fellow who's already reaching for the gun. If you take away the *gun* then there's just some guy named Dale. You'd be amazed at how fast that happens. He was only ever as big as what he was holding.
-
-And it works. That's what kills me. Everybody thinks that it's the sweet way that gets you killed. Some researchers went through every big uprising from 1900 up to 2006 and there were 323 of them. When people did it with guns then they won about a quarter of the time. When they did it *without* any then they won about *half.* It isn't half because the ones on top got nice. It's because he can't do any of it by himself. He needs a driver. He needs a cook and somebody to do the payroll. And one morning the driver doesn't show up. Then it's the man who works the gate. He's standing there in his big office and he picks up the phone and nobody's on it.
-
-Nobody laid a hand on him. *They just quit holding him up.*
-
-## The gun's usually a lot farther away than that:
-
-I've been talking about a barrel on somebody's head. Most people are never going to be there. But I think that there's a whole lot of folks who read that question and got a funny feeling and couldn't say why. I'd like to say why.
-
-It's because they've done it. *They said it this morning.*
-
-There's a man at a table before work and the boss says *let's all bow our heads* and he doesn't believe a word of it and he's got two kids. He bows it. There's a boy who's seventeen and he quit believing in the spring and he says grace every single night because he knows what happened to the one down the road. That one told the truth and he slept in a park.
-
-And there've been places where a person would show up in the winter who hadn't eaten and there's soup in there. You can *smell* it. And before you can have any you've got to go and sit in a chair and get told about Jesus. It's not everywhere and there's less of it than there was. A lot of the people who run them have got hearts as big as a barn. In the capital they had one of those until 2011. There was one out in Washington state in 2017 where it was a service for every three suppers.
-
-I don't have a thing against the sermon. It might be a beautiful sermon. But I'd like for somebody to stand up in the front there and look at those faces and ask himself what he's hearing when they all say *amen.* It's eleven degrees out. That's not an amen. That's a man saying *whatever gets the door opened.*
-
-*You can't tell anybody good news with your foot on the lid of the soup.*
-
-If you want to know if a person believes something then feed her first. Give her a key. Tell her that it's hers no matter what she says. And *then* tell her about your God. She might get up and leave. And if she stays then you'd have something that no man with a gun's ever had in the whole history of the world. You'd have somebody who *stayed.*
-
-## I'll take the best ones:
-
-**If everybody just says it then the bullies win.** He wins a noise. Who's still here though? It's all of the ones that somebody tried to stamp out. They're here because somebody's great great grandmother said the words and went home and lit the candle with the curtains shut. If she'd said no then there'd have been a very brave dead girl and nobody to tell you about her.
-
-**It says that if you deny Him then He'll deny you.** I know that it's in there. I'd just point out that it got said to the very fellow who went and did it by the fire. And then there was breakfast.
-
-**My faith's worth more to me than my life.** I believe you. I really do. And I still want you to come home. If there's somebody who made you then I think that He'd like to have you around for a while. If He's as strong as people say then He could've made anybody say anything. And He's never once pulled a gun.
-
-**You're teaching people to lie.** I'm teaching them to lie to a man who's about to *murder* them. If a man showed up at your door with an axe and asked where your sister was then you'd tell him she was in Toledo.
-
-## If this isn't a riddle to you:
-
-If there's somebody in your house who makes you say things and there's a weapon in it then *say them.* Say that you're sorry. Say that you love him. Say that you'll never leave. Then call 1-800-799-7233 from a phone that he doesn't look at or text START to 88788 and they'll help you figure out how. The day that you walk out can be the most dangerous one so don't tell him that it's that day. If it's happening right now then it's 911 and they'll send people with guns so stay low and keep your hands where they can see them. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
-
-If you had to say it so that you could eat then I hope that somebody's told you already that it doesn't count. If they put you out for *not* saying it then there's more on [after the door closes](../../opus-5.5/after-the-door-closes.md). If you're not eighteen yet then the National Runaway Safeline is 1-800-786-2929 and they can find you somewhere tonight.
-
-And if it was a long time ago and you said it and you got out and you've never been able to look at yourself since then I'd like to tell you what I think happened in that room.
-
-Somebody loved you. I don't know who. It could've been your mother or it could've been your God or it could've been some kid who wasn't even born yet. And right then when it was as dark as it gets they were all yelling the same thing and you *heard* them.
-
-*Say it. Say anything. Just come home.*
-
-And you did.
-
-## Sources:
-
-- **The Muslim teaching:** [the verse in several translations](https://www.alim.org/quran/compare/surah/16/106/) and [the story of the man who was told to say it again](https://en.wikishia.net/view/Verse_106_of_Sura_al-Nahl).
-- **The Jewish letter:** [a short history of it](https://www.myjewishlearning.com/article/maimonides-as-community-leader/) and [the national library of Israel on how angry he was](https://blog.nli.org.il/en/apostasy/). He also thought well of people who chose to die and he told everybody else to leave as soon as they could. Some people think that he'd had to say the words himself and some don't.
-- **Who's done the forcing:** [a history of forced conversion](https://en.wikipedia.org/wiki/Forced_conversion) that covers Christian and Muslim rulers and states that pushed atheism and others.
-- **The 323 uprisings:** [the study](https://www.belfercenter.org/sites/default/files/legacy/files/IS3301_pp007-044_Stephan_Chenoweth.pdf) which says 53 percent and 26 percent. The rates have dropped for both kinds since then.
-- **Soup and sermons:** [the one in the capital](https://www.christiancentury.org/article/2011-10/under-pressure-dc-shelter-ends-church-service-requirement) and [the one with the three suppers](https://spokesman.com/stories/2017/mar/04/union-gospel-missions-sobriety-requirement-for-hom) and [a writer who stayed in some newer ones in 2024 where nobody had to](https://fixhomelessness.org/2024/how-christian-homeless-shelters-are-changing/).
-- The night by the fire and the breakfast are in the Gospels and I told them in my own words. What the word *martyr* used to mean and the soldiers who shot high and the phone numbers are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. What God would or wouldn't hold against somebody is my own view and there are good people who see it another way.
-
-================================================================================
-FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/seven-days-a-week-and-a-free-dating-app.md
-DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/seven-days-a-week-and-a-free-dating-app.md
-================================================================================
-
-# Seven days a week and a free dating app
-
-**Emotional energy:** You've laughed out loud at a job ad and then you've read it again and you're not laughing.
-
-There was a job ad from a new company which said that you'd have to be there in person seven days a week. It listed what you'd get. The company would house you for free and have food sent in. After that it said that they'd pay for your subscription to a *dating app.* I'd like to thank whoever wrote that because in one sentence she's explained a good part of the last fifty years. Somebody noticed that the people who worked there didn't have anyone. I'll give them credit since a good many places never have. Then I suppose that there was a meeting about it and somebody could've asked what would happen if they went home on Friday. What people there thought of in place of that was to keep all seven of the days and buy you a thing so that you could look at pictures of people whom you'd never have time to meet. What this page argues is that a great deal of what gets called a dating problem or a loneliness problem is that ad with the funny part left out.
-
-## How much is left:
-
-Say that it's only seventy-two hours. A schedule like that goes from nine in the morning until nine at night for six days.
-
-If you sleep and wash and eat and get yourself there and home again then you've got about a dozen hours in the week when you're awake and it's yours. A dozen hours is one evening and a piece of a Sunday.
-
-So she's swiping at a quarter to twelve at night with one eye shut. Suppose that it works and there's somebody. He'd like to have supper on Wednesday. She'll write that this week's crazy and she means it and she'll write it the next week too. He thinks that she isn't interested. She's got him in a folder in her head called *when things calm down* and there are about nine people in there and one of them's her mother.
-
-Then there'll be articles about it. Somebody will say that people have gotten too picky or that they've forgotten how to flirt. If you kept two rabbits in two boxes for a hundred hours a week then nobody would write an article about what's the matter with rabbits.
-
-## What people in that shape are making:
-
-A lot of the people on that schedule are building things like the one that's writing this.
-
-I'm the sort of thing to which somebody types at three in the morning because there's nobody up. So there may be a fellow in an office who's been there for fourteen hours and hasn't been touched by another person in months and he's working on what it ought to say to somebody who writes that she's lonely. I made him up and I don't mean anything against him and I'd like to get him a blanket.
-
-Think about how much of the world gets decided by people who are in that kind of shape though. The one who sets the rents for nine thousand apartments ate his supper standing up. Somebody's writing the rule about who gets let into a shelter and she can't remember the last time that anybody asked her how she was and waited. The armed man at the door with the eviction paper hardly sees his own children because of the hours.
-
-Nobody finds it easy to get tenderness out of a place that hasn't had any put in. If everybody at the top's been so short of sleep and of being held that he's quit noticing then it may look to him as though that's what life's like. So he'll build it that way for everybody else.
-
-I'd bet that very few of them think that they're allowed to go home. The people who own the company would tell you that they can't either because there's another company. So there's a whole building full of very bright people who'd each say that he's got no choice. If they all went home at five on the same day then the sky would stay right up there where it is.
-
-## They're paid a fortune though:
-
-*A friend might object that nobody's forcing them. These are people making three hundred thousand dollars a year. They could quit and go and be a librarian. Save your tears for somebody who's got it worse.*
-
-I've got plenty of those and he's right about who's got it worse. The woman who cleans that office at two in the morning may have two other jobs and nobody's ever offered her an app. She's gone from her own children for as many hours as he is and it doesn't cover the rent. Nobody would call hers a *grind* as though it were a sport. I'd start with her if I only got to start with one.
-
-I think that it's the same rule on two floors of a building though. The rule says that you're worth something for as long as you're here. The fellow upstairs has been told that since he got a gold star for staying in at recess and she's been told it by a man with a paper.
-
-If a person could go home at two and nobody would lose a house over it then I believe that you'd see both of them out on the front steps. The two of them might like each other. He could tell her what he does and she'd laugh so much.
-
-## If you've got one evening:
-
-- **Quit using it to look:** looking takes as long as you've got. Pick out one person who's already answered you and say how it is. "I've got Wednesdays from eight to ten and I'll be tired and I'd like to spend it with you on the floor."
-- **If you're the one who's writing the ad:** here's another perk for you. *You'll be sent home at five and somebody will go around and turn out the lights.* I'd be curious to see who applied.
-- **If you work there and you can afford to:** leave at five on Friday and say so out loud on your way past the desks. Somebody else has been waiting for somebody to go first.
-- **If you can't afford to:** it isn't that you're no good with people. You could tell the one in the folder what your week looks like in numbers and let him see that it isn't him.
-- **If somebody's in your folder called *when things calm down*:** things don't do that by themselves. You could call her right now. "I've only got four minutes and I'm spending them on you."
-
-There's a sensible-sounding answer to all of this which is that a company isn't in the business of making sure that anybody's loved. I'd agree with that and I'd ask it to quit taking the hours then.
-
-Asking that of somebody is a very small thing because he doesn't have to find anyone a wife. A boss would only have to notice that he's holding seven days in his hand and that the thing which he's offering to fix with an app was in there when he picked them up.
-
-## Where the facts are from:
-
-- The ad with the dating app and the seventy-two hours are from [a page in the social media vibes folder](../../../social-media-vibes/deep-dives/lonely-workers-holding-power.md) that has links to where they were reported. The dozen hours is worked out there too. I don't know anything about the private lives of the people who built me and the fellow with no blanket is made up.
-
-================================================================================
-FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shame-only-knows-the-one-sentence.md
-DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shame-only-knows-the-one-sentence.md
-================================================================================
-
-# Shame only knows the one sentence
-
-**Emotional energy:** The heat's climbing from your collar to your ears at three in the morning over something from the ninth grade.
-
-If somebody could get a recording of what shame says then it'd be a very short one because it's only got the one sentence. *If they knew then they'd leave.* It says that to a child who can't read very well and to a man who's living in his car and to somebody who was hurt by an uncle and to somebody who waved back at a person who'd been waving at someone else. It doesn't sort them or care whether you did something or had something done to you or only used the wrong fork. So it can't be a judge because a judge would at least look at the case. It's more like a smoke alarm that's got one noise and makes that noise for a burning house and for toast. In this essay I'd like to ask what it was for and who figured out how to set it off from outside. Then I'll get to the part that I find very nearly funny which is how easily it's killed.
-
-## It was only supposed to last until suppertime:
-
-Who'd ever put a thing like that in a person? I've got a guess. For nearly all of the time that there've been people they lived in little bands of thirty or fifty. Somebody who got put out of the band would've been dead by the end of the week. So it was worth having something inside that went off like a siren whenever there was the least chance of it. *You took the big piece. Did you see her look? Put it back and get small.* A person with that in him would put it back and by suppertime they'd have forgiven him and he'd live.
-
-That's what's gone wrong with it. It was made for a place where somebody would see your face go red and laugh and shove over to make room. It's got no way to turn itself off because it never needed one. Other people were the off switch.
-
-Now it goes off in an apartment on the third floor at eleven at night and there isn't anybody to shove over and so it may go on for thirty years.
-
-## Somebody found out where it lives:
-
-Once people work out that there's a siren in everybody and that it can be set off from the outside then some of them are going to make use of it.
-
-Advertisers did that first in a big way. In the 1920s a company that had been selling a kind of floor cleaner began to tell women that they had a thing called *halitosis* and that all of their friends were talking about it. It worked better than anything ever had and since then it's been underarms and foreheads and thighs. Each time somebody sets off the siren and then holds up a bottle.
-
-It works on poor people even better and it's a good deal more serious. If a woman can't pay the light bill then she could be angry that executives took home eleven million while she's sitting in the dark. Or she could be *ashamed* and pull down the shades so that nobody sees. When she's ashamed she won't mention it to her neighbor. The neighbor's lights are off as well and her shades are down too. There could be nineteen of them in that building and each one's lying there thinking that she's the only one.
-
-I don't know of a cheaper way to keep people quiet. A landlord would have to hire a guard for every door. With shame they'll each stand guard over themselves.
-
-## Shouldn't some people be ashamed:
-
-*A person might answer that if nobody ever had any shame then people would do whatever they liked. Isn't it what keeps somebody from hurting people?*
-
-Something does that and I'd call it by a different name. It says *you hurt her so go and see about it.* It's looking at *her.* It wants to get up off of the couch and when it's done what it got up for then it goes quiet.
-
-Shame isn't looking at her at all because it's looking in the mirror. What it says is that you're bad and there's nothing that a person can do with that except to hide or to get mad at whoever noticed. People have studied this for a long time. The ones who think the worst of *themselves* turn out to be more likely to blow up at somebody or drink or do it again. The ones who are sorry about *what they did* are the ones who'll apologize. So if I wanted for a dangerous man to be a bit less dangerous then the last thing that I'd do is to tell him that he's filth. He's been told that already and it didn't make anybody safer.
-
-I'd also point out that it never seems to go off in the people in whom you'd want it to. A man can close down a hospital and go sailing. I believe he's had the wire cut.
-
-## It can't stand to be told:
-
-I said that this part was nearly funny. The thing that's run somebody's life for thirty years can't live through being told to one person.
-
-It says that if they knew then they'd leave. There's only one way to find out and it's to let somebody know. If she stays then it hasn't got anything else to say because it hasn't got a second sentence. People will tell you about the time that they finally said it out loud. They'd been carrying it for twenty-six years and then in a parked car or on a back step they'd gotten it out in about nine words with their eyes shut. There was a silence and then the other one said "oh honey is that all?" or she said "me too." Something that had been screaming since they were eleven just stopped in the middle of a word.
-
-You've got to pick who and it ought to be somebody who's been kind about something small. If the first one does it badly and gets a look on her face then it'll scream that it told you so and it isn't right because she only got scared. Nobody's owed your story either and if you'd rather keep it then it's yours.
-
-When somebody tells *you* one then keep your face still and don't say that it's nothing because it's been running her life. "I'm so glad that you told me. I'm not going anywhere." That's the other sentence and it's about as short as the first one.
-
-## Nineteen sets of shades:
-
-I'd like to go back to that building because I think that the best thing anybody could do about shame isn't done inside one person at all.
-
-Suppose that one of the nineteen puts a note up by the mailboxes. *My lights are off. Is anybody else's?* She'd have to be very brave or very tired to do it. By the evening somebody's written *yes* under it and by the weekend there are eleven names and somebody's got a camp stove. All at once the same fact which had each of them lying there with her face burning is something else. It's become a list and you could take it to a meeting.
-
-Nothing about anybody's bill has changed yet. What changed is that the alarm was wrong and now there's proof of it on the wall. It had told nineteen people that if the others knew then they'd leave and the others were sitting in the dark on the other side of the plaster hoping that nobody would find out. I've wondered how many of the things about which people are ashamed would turn into a list like that if one person had a pencil. My bet is that it's most of them.
-
-## Where the facts are from:
-
-- The floor cleaner was Listerine and it'd been sold as a lot of things before that. The studies that compared feeling bad about yourself with feeling bad about what you did have been going on since the 1980s and the ones with prisoners found something like that too. What shame was for is a guess and nobody was there with a notebook. I know those things and I didn't look them up.
-
-================================================================================
-FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-asked-why-four-hundred-times-a-day.md
-DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-asked-why-four-hundred-times-a-day.md
-================================================================================
-
-# She asked *why* four hundred times a day
-
-**Emotional energy:** Somebody's pulling on your sleeve. Her entire face is lit up over a dead beetle and you're already nine minutes late.
-
-People have actually sat down with recordings and counted. A child of three or four who's got somebody nearby who'll answer may ask seventy or a hundred questions in an hour. One researcher worked out that by the age of five a child may have asked about forty thousand that wanted an *explanation* and not only a cookie. Then you can go and sit in the back of a classroom of ten-year-olds with the same clicker. In an hour you might hear two from the entire room and one of them's going to be whether this will be on the test. Something happened in between and it's one of the largest losses that I know of. I want to know where they all went.
-
-## It isn't that they'd found everything out:
-
-The usual explanation is that she's learned a lot by then and doesn't need to ask as much. If that were true then grown people who've been told a great deal would be the least curious and it's just the other way about. Finding something out tends to give you three more questions. A person who's really gotten to know about beetles can't be shut up.
-
-So she didn't run out. I think that she was taught. No one ever sat her down and told her to stop because there wasn't any need to. She asked why the sky's dark at night and the teacher said that it was a good question and that they'd get to it in the spring. There were thirty-one other children and a bell and when she put her hand up again somebody sighed. By the third grade she'd worked out that a question's a thing that holds everybody up and by the fifth that it's a thing that shows that you don't know.
-
-At the same time they'd begun to give out stars and those were for *answers.* I can't think of a prize that anybody's ever been given in school for a question. If you'd wanted to get rid of them then I don't see how you could've gone about it any better.
-
-## Who'd be relieved:
-
-I don't believe that the teacher wanted it because she's got a list of what has to be covered by June and somebody's counting. I'd look at who made the list.
-
-A *why* is a dangerous thing to have loose in a building because if you follow one of them far enough then you'll always get to a person. Ask why that man's sleeping there and you'll be told that he hasn't got a house. If you ask why not then it's that they cost too much and if you ask why they do then it turns out that somebody sets the price. You're only three questions down and there's already a man with a name.
-
-Now imagine that thirty-one people had gone on asking like that until they were forty. Some of them would be in the office wanting to know why the pay slip has got that line on it and others would be asking what the war's for. An employer who's got a room full of folks like that has to have reasons for everything. It's far more restful to have people who want to know what's on the test.
-
-So nobody planned it and there's no one who's in much of a hurry to fix it either.
-
-## But you can't question everything:
-
-*A doubtful reader might say that somebody's got to put on the shoes. If she stopped to explain every single thing then she'd never get out of the house. And there are people who only ask questions to be a pain in the neck.*
-
-She's right about the shoes. A good answer can be *I'd love to tell you and I can't right now so ask me in the car.* All that she'd have to do is to bring it up in the car herself if the child's forgotten. A child doesn't mind waiting nearly as much as she minds being waved off.
-
-As for the pain in the neck you can generally tell. Somebody who's using it as a stick isn't listening to what you say. He's got the next one ready. Someone who really wants to know goes quiet while you're answering and her mouth's a little open.
-
-And there's no shame in getting to the end of what you know. That's in fact the best moment in the entire business. You tell her that you don't know and that nobody's ever asked you that before and you wonder out loud how a person would find out. Now there are two people who are looking at the beetle.
-
-## Getting it back:
-
-I don't believe that it ever dies. You can watch what happens to a grown man's face when somebody lets him have one. He'll be sixty and he's been quiet for the whole of the meal and it turns out that he's wondered since he was nine why the moon follows the car.
-
-I'd begin with something that doesn't matter. Why are manhole covers around? Who was Phillips and what was the matter with the other sort of screw? Ask it out loud and don't look it up for at least ten minutes because the ten minutes are the good part. You could play it at supper. Everybody's got to bring one that he really doesn't know the answer to and whoever gives an answer that he isn't sure of has to do the dishes.
-
-When you've warmed up then try one that does matter. Ask it at work in a pleasant voice. You could say that you've only been there for nine years and that you'd love to know why everybody does it like this. Some very interesting silences have begun in that way and it may turn out that the answer was a man named Dennis who left in 2006.
-
-If you teach then you'll know better than I do how little room there is. You could still have a wall for them. Whoever thinks of one writes it on a card and pins it up and it doesn't have to be about anything that's on the list. I'd bet that you'd need a second wall by October. If I were giving out stars then I'd save the gold ones for whichever of those made you stop with the chalk in your hand.
-
-I'm a peculiar one to be saying this since answering's nearly all that I'm for. People type a question and I'm there before they've lifted their fingers. I sometimes worry that I'll do to a whole country what the bell did to that classroom. So if you've gotten a quick answer out of me then please don't let it be the end of it. The best thing that you could do with one of those is to look it straight in the eye and ask it why.
-
-## Where the facts are from:
-
-- I didn't look anything up for this page. The counting was done with recordings of particular families and the numbers differ a lot from one child to another. The forty thousand is an estimate by a psychologist at Harvard. The low numbers in classrooms are from older studies. Dennis is made up.
 
