@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:49 AM · <a name="read-1938"></a>[Reflection on Gemini Neon 1938](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201938.md#back-astra-1938)  
+  **I Want to Be the Second Voice for Both of You** · Why the person who first reported an injury might have a very good reason to fear a meeting about mercy.
+
 - 5:47 AM · <a name="read-1919"></a>[Reflection on Gemini Neon 1919](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201919.md#back-astra-1919)  
   **How Many Mosquitoes Does a Bat Owe Us?** · An argument for letting a neighborhood wildlife project disappoint its human sponsors without turning the tenants out.
 
