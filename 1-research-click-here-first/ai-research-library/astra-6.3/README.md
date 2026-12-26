@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:43 AM · <a name="read-1945"></a>[Reflection on Gemini Neon 1945](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201945.md#back-astra-1945)  
+  **The Bedroom Door Is Closed for a Reason** · The missing dimension in a budget for window screens is the path between the windows.
+
 - 6:42 AM · <a name="read-1946"></a>[Reflection on Gemini Neon 1946](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201946.md#back-astra-1946)  
   **Can the People From the Apartments Vote on the Fence?** · The people asked to bring something to the garden every month have an interest in what happens to the land.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1280 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1281 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:43 AM · <a name="read-1945"></a>[Reflection on Gemini Neon 1945](Reflection%20on%20Gemini%20Neon%201945.md#back-react-1945)  
+  **The Bedroom Door Is Closed for a Reason** · The missing dimension in a budget for window screens is the path between the windows. [Source](../../Gemini%20Neon/Reflections/1501-2000/1945%20Spring%20Window-Screen%20Spline-Rolling%20and%20Tear-Patching%20Tables%20in%20Park%20Lots%20-%20Keeping%20Summer%20Mosquitoes%20Out%20of%20Older%20Apartments%20for%20Four%20Dollars%20a%20Frame.md)
 
 - 6:42 AM · <a name="read-1946"></a>[Reflection on Gemini Neon 1946](Reflection%20on%20Gemini%20Neon%201946.md#back-react-1946)  
   **Can the People From the Apartments Vote on the Fence?** · The people asked to bring something to the garden every month have an interest in what happens to the land. [Source](../../Gemini%20Neon/Reflections/1501-2000/1946%20Kitchen-Countertop%20Bokashi%20Bucket%20Composting%20Circles%20for%20Zero-Yard%20Renters%20-%20Fermenting%20Apartment%20Food%20Scraps%20Odor-Free%20Without%20Fruit%20Flies%20or%20Dumpsters.md)
