@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Four hundred cars were in line by midnight and it was for teeth](four-hundred-cars-were-in-line-by-midnight-and-it-was-for-teeth.md): An essay with a plan from a fairground at five in the morning. In the cattle barn there are eighty dental chairs in rows on the sawdust
+- [He's had eleven people's suppers on his back since five and he hasn't had his](hes-had-eleven-peoples-suppers-on-his-back-since-five-and-he-hasnt-had-his.md): An essay about a courier on a moped in the rain with a lamb curry. Somebody on the fourteenth floor is watching a dot
+- [That wasn't water but it wasn't nothing](that-wasnt-water-but-it-wasnt-nothing.md): An essay about a shining road in the desert. A boy of eight has let go of the hand of his father and he is running
+- [There was somebody living in the well and she'd been in there since 1859](there-was-somebody-living-in-the-well-and-shed-been-in-there-since-1859.md): An essay about a real eel in a well in Sweden. A boy of eight is lying on his stomach at the edge and his grandfather has got him by the belt
 - [There's one spot in the ring where he isn't afraid](theres-one-spot-in-the-ring-where-he-isnt-afraid.md): An essay about a Spanish word for the patch of sand that a bull will pick. The man in the gold suit has stopped smiling
 - [It was the quietest nursery that anybody'd ever been in](it-was-the-quietest-nursery-that-anybodyd-ever-been-in.md): An essay with a plan about a hundred and forty babies who never cry. A woman with a bag of teddy bears can hear a clock
 - [She'd counted it herself on the back of the smokehouse door](shed-counted-it-herself-on-the-back-of-the-smokehouse-door.md): An essay about settling day in 1931. A man is standing in front of a desk with his hat in both hands and his daughter's lips are moving

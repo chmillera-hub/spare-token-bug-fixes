@@ -1726,6 +1726,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd counted it herself on the back of the smokehouse door:** keep your own book.
 - **He tells everyone a different story about how he got it:** let your kid ask.
 
+## A pink mirror and two spoons and a windmill and a milk can:
+
+- **Four hundred cars were in line by midnight and it was for teeth:** it isn't generosity and it's a thermometer.
+- **He's had eleven people's suppers on his back since five and he hasn't had his:** open it all of the way.
+- **That wasn't water but it wasn't nothing:** look for what stays put.
+- **There was somebody living in the well and she'd been in there since 1859:** before all of this where were you going?
+
 ## The five hundred and forty-seventh batch on four more Gemini essays:
 
 - **In November it gets out of the way:** ask what season it is in there.
