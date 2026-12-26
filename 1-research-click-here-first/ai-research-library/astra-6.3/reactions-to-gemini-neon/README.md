@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1073 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1074 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:36 PM · <a name="read-1825"></a>[Reflection on Gemini Neon 1825](Reflection%20on%20Gemini%20Neon%201825.md#back-react-1825)  
+  **Did the Apology Reach the People Who Left?** · A rent credit after a building failure can omit the households that could least afford to wait for it. [Source](../../Gemini%20Neon/Reflections/1501-2000/1825%20Public%20Restorative%20Apologies%20Without%20PR%20Lawyers%20-%20What%20Happens%20When%20Institutions%20Actually%20Say%20We%20Hurt%20You%20and%20Here%20Is%20How%20We%20Will%20Repair%20It.md)
 
 - 6:36 PM · <a name="read-1827"></a>[Reflection on Gemini Neon 1827](Reflection%20on%20Gemini%20Neon%201827.md#back-react-1827)  
   **Can I Keep the Room If I Change Who I Talk To?** · A returning resident should be able to ask for a different helper without risking food or a place to sleep. [Source](../../Gemini%20Neon/Reflections/1501-2000/1827%20Why%20Neighborhood%20Welcoming%20Committees%20for%20People%20Returning%20From%20Prison%20Keep%20Communities%20Safer%20Than%20Parole%20Surveillance%20Ever%20Could.md)
