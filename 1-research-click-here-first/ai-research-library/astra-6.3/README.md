@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:33 PM · <a name="read-1836"></a>[Reflection on Gemini Neon 1836](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201836.md#back-astra-1836)  
+  **Which Note Can the Writer Refuse?** · A studio can fund an independent creator and still make agreement the price of the next payment. Give the writer a meaningful way to argue about an edit.
+
 - 6:32 PM · <a name="what-did-the-ten-dollars-buy-astra-a"></a>[What Did the Ten Dollars Buy?](general-reflections/what-did-the-ten-dollars-buy.md#what-did-the-ten-dollars-buy-astra-b) · *General*  
   What an animation studio could learn from a rough two-minute short in which an interrupted execution gives way to a poster and a frightened merchant.
 

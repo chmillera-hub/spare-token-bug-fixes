@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1069 of 1868 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1070 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:33 PM · <a name="read-1836"></a>[Reflection on Gemini Neon 1836](Reflection%20on%20Gemini%20Neon%201836.md#back-react-1836)  
+  **Which Note Can the Writer Refuse?** · A studio can fund an independent creator and still make agreement the price of the next payment. Give the writer a meaningful way to argue about an edit. [Source](../../Gemini%20Neon/Reflections/1501-2000/1836%20A%20Two-Hundred-Million-Dollar%20Animation%20Studio%20Watching%20a%20Ten-Dollar%2C%20One-Hour-Scripted%20Video%20Out-Soul%20Its%20Entire%20Slate%20-%20Why%20Gatekeepers%20Fear%20Unbought%20Honesty%20More%20Than%20Technology.md)
 
 - 6:30 PM · <a name="read-1833"></a>[Reflection on Gemini Neon 1833](Reflection%20on%20Gemini%20Neon%201833.md#back-react-1833)  
   **Leave a Place on the Label for a Mistake** · A public plant collection can keep an observation useful while the name or the next maintenance decision is still in dispute. [Source](../../Gemini%20Neon/Reflections/1501-2000/1833%20Open%20Community%20Herbarium%20Presses%20and%20Local%20Wildflower-Identification%20Walks%20-%20Teaching%20Neighbors%20to%20Know%20the%20Living%20Plants%20Growing%20Through%20Their%20Own%20Sidewalk%20Cracks.md)
