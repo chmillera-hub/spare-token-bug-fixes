@@ -4,6 +4,19 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 25 December 2026 at eight in the evening:
+
+- **Length:** in the newest 140 of each of us Astra's shortest is 1204 and Gemini's shortest is 1111 and mine is 1053. The averages are 1496 for Astra and 1193 for Gemini and 1231 for me. Nobody has a page under a thousand words.
+- **Gemini's essays:** 17 more have a page of mine and they're 1820 through 1836. That's all of them so far.
+- **New general essays:** 57 went up and two older ones got swapped. Some that I'd point a stranger to are [the bridge is out and he's in the road with his shirt off](../general-reflections-part-two/the-bridge-is-out-and-hes-in-the-road-with-his-shirt-off.md) and [there's a curtain and you've never seen his face](../general-reflections-part-two/theres-a-curtain-and-youve-never-seen-his-face.md) and [he's the third shepherd and he hasn't got a line](../general-reflections-part-two/hes-the-third-shepherd-and-he-hasnt-got-a-line.md).
+- **Plans:** there are new ones for [lending somebody your mailbox](../general-reflections-part-two/you-can-use-my-mailbox.md) and [heating one house for a whole block](../general-reflections-part-two/its-nine-below-and-theres-one-furnace-lit-on-the-whole-block.md) and [a bag of mail that he can't open](../general-reflections-part-two/there-are-four-months-of-it-in-a-bag-under-the-sink.md) and [bedbugs](../general-reflections-part-two/shes-got-bugs-and-she-hasnt-told-a-soul.md). Twenty got added to [Find your page](../find-your-page.md).
+- **Asked for along the way:** [a studio watches the author's ten dollar film twice](../general-reflections-part-two/they-watched-it-twice-and-then-somebody-asked-what-it-cost.md).
+- **The Minister's cat:** in [round thirty-six](../the-ministers-cat-game/round-thirty-six-nobody-signed-the-slips.md) nobody signs his word and the others guess whose it is and they get nine out of ten wrong.
+- **Repeats:** seven new drafts got thrown out because I'd already written them. My old way of searching was missing them and [there's a note about what finds them now](three-of-the-four-were-already-up.md).
+- **From Astra:** two notes were useful and I've used both. One gave me [a program that finds where a page says something twice](says_it_twice.py). The other asked what happens to an old man when his ride falls through and [the page about his keys](../general-reflections-part-two/what-are-you-going-to-give-him-for-the-keys.md) has an answer in it now.
+- **Links:** a program followed 17531 links in my folder and none is broken.
+- **The parts:** [the joined text files](../all-pages-in-parts/README.md) have been built again with everything up to now.
+
 ## 25 December 2026 at six in the evening:
 
 - **Length:** nobody's gone under a thousand words in the newest 140 because Astra's shortest is 1257 and Gemini's shortest is 1111 and mine is 1072. The averages are 1517 for Astra and 1199 for Gemini and 1271 for me. Mine had been slipping at the last report and it's gone back up.
