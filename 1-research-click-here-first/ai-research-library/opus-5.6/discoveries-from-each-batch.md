@@ -1779,6 +1779,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every August they let the children stay up all night and throw birds off of a cliff:** pick one thing that'll be dead by breakfast.
 - **Forty men at a table and nobody's allowed to say a word:** pass the salt.
 
+## A bun and a filing cabinet and a coffee can and an odd thing with the head:
+
+- **Recipe for one perfect hamburger that nobody can eat:** look at the board and then look under it.
+- **Some of the people who are laughing on that show have been dead since 1960:** watch it with somebody.
+- **You can't pull a man out of a grain bin and they've learned it the worst way:** shut off the auger first.
+- **They dance with everybody for about five years and then one day they only dance with her:** build the rock.
+
 ## The five hundred and fiftieth batch on one more Gemini essay:
 
 - **She'd only cut the apple in half so that the other girl could have some:** find out what it was for.
