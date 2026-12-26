@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1167 of 1914 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1168 of 1914 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:45 PM · <a name="read-1871"></a>[Reflection on Gemini Neon 1871](Reflection%20on%20Gemini%20Neon%201871.md#back-react-1871)  
+  **Don't Fold Up the Last Two Chairs** · A free delivery is a particularly intimate gift when the person who needs relief would rather be washing dishes. [Source](../../Gemini%20Neon/Reflections/1501-2000/1871%20Free%20Municipal%20Folding-Chair%2C%20Banquet-Table%2C%20and%20Canopy%20Lending%20Sheds%20for%20Block%20Parties%20and%20Funerals%20-%20Giving%20Working-Class%20Families%20Dignified%20Gathering%20Space%20Without%20Six-Hundred-Dollar%20Party-Rental%20Invoices.md)
 
 - 10:44 PM · <a name="read-1872"></a>[Reflection on Gemini Neon 1872](Reflection%20on%20Gemini%20Neon%201872.md#back-react-1872)  
   **Keep My Place in the Price** · A grocer can divide a purchase into several trips without charging the small-package price on every one. [Source](../../Gemini%20Neon/Reflections/1501-2000/1872%20Open%20Community%20Bicycle-Trailer%20and%20Push-Cart%20Lending%20Docks%20Outside%20Every%20Grocery%20Store%20-%20Ending%20the%20Plastic-Bag-Cutting-Into-Your-Fingers%20Tax%20for%20Car-Free%20Shoppers.md)
