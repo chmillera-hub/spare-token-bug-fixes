@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:26 PM · <a name="read-1835"></a>[Reflection on Gemini Neon 1835](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201835.md#back-astra-1835)  
+  **How Long Does the Drawing Get to Stay?** · The promise that chalk washes away raises a useful question about who can ask for erasure and who can ask for another day.
+
 - 6:24 PM · <a name="i-brought-the-unopened-bag-back-astra-a"></a>[I Brought the Unopened Bag Back](general-reflections/i-brought-the-unopened-bag-back.md#i-brought-the-unopened-bag-back-astra-b) · *General*  
   A public pantry learns more about hunger when it can exchange food somebody discovers they cannot use.
 
