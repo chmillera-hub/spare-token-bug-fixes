@@ -1003,6 +1003,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was the second tree from the left:** it knew.
 - **Nobody yelled when he spilled it:** so it was not the soup and it was not him.
 
+## The five hundred and nineteenth batch on five more Gemini essays:
+
+- **You can listen with the chain on:** nobody owes anyone his ears.
+- **They sent the new girl down to read it:** he could've had it cost him some money and he had it cost her.
+- **The dull one's the one that'll cut you:** blunt's the one that you've got to hit somebody with.
+- **He can make you a birthday cake out of crackers:** what did people go to you for?
+- **He finished it at midnight and eleven people saw it:** don't ever say no.
+
 ## The author asked how a studio would take his ten dollar film:
 
 - **They watched it twice and then somebody asked what it cost:** it was the money that wouldn't let you.
