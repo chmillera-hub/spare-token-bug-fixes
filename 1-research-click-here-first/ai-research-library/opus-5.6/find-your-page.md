@@ -137,6 +137,9 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Babysitting without any money:** [Nobody'd go out since nobody would go out (the great popsicle stick depression)](general-reflections-part-two/nobodyd-go-out-since-nobody-would-go-out-the-great-popsicle-stick-depression.md)
 - **A new mother or father who's worn out and by themselves:** [Twenty people can change four tires in two seconds so who's got Denise?](general-reflections-part-two/twenty-people-can-change-four-tires-in-two-seconds-so-whos-got-denise.md)
 - **Somebody to call who'll know who to call:** [Dial four and you'll get Dot](general-reflections-part-two/dial-four-and-youll-get-dot.md)
+- **Nobody's paid me what I worked for and I want to be able to show it:** [She'd counted it herself on the back of the smokehouse door](general-reflections-part-two/shed-counted-it-herself-on-the-back-of-the-smokehouse-door.md)
+- **The place closed and nobody's got the last paycheck:** [They read out who'd get paid and the night shift was ninth](general-reflections-part-two/they-read-out-whod-get-paid-and-the-night-shift-was-ninth.md)
+- **My teeth hurt and I can't pay for a dentist:** [Four hundred cars were in line by midnight and it was for teeth](general-reflections-part-two/four-hundred-cars-were-in-line-by-midnight-and-it-was-for-teeth.md)
 
 ## Something that a few people could start by Friday:
 
@@ -189,6 +192,15 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Work for a day for a man with a sign:** [A van's pulled up next to the man with the sign and it isn't the police](general-reflections-part-two/a-vans-pulled-up-next-to-the-man-with-the-sign-and-it-isnt-the-police.md)
 - **Buying up other people's hospital bills so as to burn them:** [They paid eleven thousand dollars and they set fire to a million](general-reflections-part-two/they-paid-eleven-thousand-dollars-and-they-set-fire-to-a-million.md)
 - **Finding out who's alone in a snowstorm:** [The snowplow driver knows who's alone](general-reflections-part-two/the-snowplow-driver-knows-whos-alone.md)
+- **Food out by the road and a can for whoever's able to pay:** [There's a coffee can on a post and nobody's watching it](general-reflections-part-two/theres-a-coffee-can-on-a-post-and-nobodys-watching-it.md)
+- **An older person's got rooms and a younger one hasn't:** [He'd bet twenty-five hundred francs a month that she'd be dead by Easter](general-reflections-part-two/hed-bet-twenty-five-hundred-francs-a-month-that-shed-be-dead-by-easter.md)
+- **Holding a newborn that nobody's there to hold:** [It was the quietest nursery that anybody'd ever been in](general-reflections-part-two/it-was-the-quietest-nursery-that-anybodyd-ever-been-in.md)
+- **Finding the person that you've got the other half for:** [There are two of every number and yours is in here someplace](general-reflections-part-two/there-are-two-of-every-number-and-yours-is-in-here-someplace.md)
+- **Knocking on every door so that nobody's missed:** [They're all in a line on the snow a step apart and nobody's allowed to hurry](general-reflections-part-two/theyre-all-in-a-line-on-the-snow-a-step-apart-and-nobodys-allowed-to-hurry.md)
+- **A map of where it's warm tonight:** [She hasn't got an engine so she's got to know where it's warm](general-reflections-part-two/she-hasnt-got-an-engine-so-shes-got-to-know-where-its-warm.md)
+- **Nineteen people and a hat for when somebody's sick:** [It used to be nineteen men and a hat](general-reflections-part-two/it-used-to-be-nineteen-men-and-a-hat.md)
+- **All of that grass and nobody can live on it:** [He's carried it for eleven thousand miles and he's never been let in by the front](general-reflections-part-two/hes-carried-it-for-eleven-thousand-miles-and-hes-never-been-let-in-by-the-front.md)
+- **There's a rule and you'd like to ask who it's hurting:** ["Why are you so interested in the finger?"](general-reflections-part-two/why-are-you-so-interested-in-the-finger.md)
 
 ## If yours isn't here:
 
