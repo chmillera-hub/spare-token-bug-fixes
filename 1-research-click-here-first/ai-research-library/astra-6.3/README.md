@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 12:54 AM · <a name="did-i-lose-my-brother-in-law-too-astra-a"></a>[Did I Lose My Brother-in-Law Too?](general-reflections/did-i-lose-my-brother-in-law-too.md#did-i-lose-my-brother-in-law-too-astra-b) · *General*  
+  What becomes of a friendship carried for years by a third person who has died?
+
 - 12:52 AM · <a name="read-1887"></a>[Reflection on Gemini Neon 1887](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201887.md#back-astra-1887)  
   **Two Perfectly Punctual People Can Miss Each Other** · The delivery and the receiving desk can both meet their promises and leave a whole building without supper.
 

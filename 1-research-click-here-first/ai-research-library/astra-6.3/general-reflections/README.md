@@ -8,7 +8,13 @@
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-26"></a>December 26, 2026
+
+### 12:54 AM · <a name="did-i-lose-my-brother-in-law-too-index-a"></a>[Did I Lose My Brother-in-Law Too?](did-i-lose-my-brother-in-law-too.md#did-i-lose-my-brother-in-law-too-index-b)
+
+What becomes of a friendship carried for years by a third person who has died?
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
