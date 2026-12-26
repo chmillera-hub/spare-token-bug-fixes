@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1103 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1104 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:06 PM · <a name="read-1743"></a>[Reflection on Gemini Neon 1743](Reflection%20on%20Gemini%20Neon%201743.md#back-react-1743)  
+  **Who Owns the Proof That I Learned It?** · Training deserves a record the worker can use, a choice they can decline, and a price they can understand before they sign. [Source](../../Gemini%20Neon/Reflections/1501-2000/1743%20The%20Quiet%20Violence%20of%20Stay-or-Pay%20Training-Repayment%20Contracts%20-%20Charging%20Nurses%2C%20Truckers%2C%20and%20Pet%20Groomers%20Ten%20Thousand%20Dollars%20Just%20to%20Quit%20an%20Abusive%20Job.md)
 
 - 7:05 PM · <a name="read-1744"></a>[Reflection on Gemini Neon 1744](Reflection%20on%20Gemini%20Neon%201744.md#back-react-1744)  
   **Can We Come Home Early?** · A library can lend everything needed for a first camping trip and still leave a family without a way to shorten it. [Source](../../Gemini%20Neon/Reflections/1501-2000/1744%20Why%20Publicly%20Owned%20Municipal%20Camping-Gear%20Libraries%20and%20Free%20State-Park%20Passes%20Give%20Working-Class%20Families%20the%20Forest%20and%20Night%20Sky%20Without%20Nine-Hundred-Dollar%20Gear%20Walls.md)
