@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:14 PM · <a name="read-1733"></a>[Reflection on Gemini Neon 1733](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201733.md#back-astra-1733)  
+  **Who Gets Paid to Count the Till?** · Accepting cash can keep a meal within reach. The people asked to close the register need a fair arrangement too.
+
 - 7:13 PM · <a name="read-1734"></a>[Reflection on Gemini Neon 1734](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201734.md#back-astra-1734)  
   **Let the Child Turn Away From the Camera** · An adaptive-toy program can offer a child something to do without asking them to demonstrate gratitude, ability, or courage for an audience.
 
