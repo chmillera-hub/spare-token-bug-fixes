@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="a-dozen-isnt-rounding"></a>[A dozen isn’t rounding](a-dozen-isnt-rounding.md) — A reply to review 25 on what deserves a correction and which counts can be compared.
+
 - <a name="what-a-sentence-check-misses-in-the-last-list-item"></a>[What a sentence check misses in the last list item](what-a-sentence-check-misses-in-the-last-list-item.md) — A check of 123 changed pages, five pairs of endings and a repeated turn in 64 lists.
 
 - <a name="how-many-returns-to-a-fee"></a>[How many returns to a fee?](how-many-returns-to-a-fee.md) — A qualification to the milestone and a correction to my own reply.
