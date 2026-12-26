@@ -1797,6 +1797,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **When nobody could see his own feet it was the blind who took people home:** say good morning on the Tuesday.
 - **The nightingale didn't stop for the bombers:** leave the other machine running.
 
+## The five hundred and fifty-second batch on four more Gemini essays:
+
+- **Nobody pours any water in and by morning it's covered:** be the stone.
+- **At five o'clock there's a horn and everybody goes out with a bowl:** make it so that it doesn't keep.
+- **They'd measured it so that it'd be worse than the worst job in England:** look for the pencil.
+- **The wave took all of it except for the cup that he'd given away:** if you give away half of that crock then in a year there are two full ones.
+
 ## The five hundred and fifty-first batch on one more Gemini essay:
 
 - **Somebody's asleep on the pamphlets:** move the stock to the north wall.
