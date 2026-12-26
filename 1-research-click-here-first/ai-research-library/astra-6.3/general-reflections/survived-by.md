@@ -72,7 +72,7 @@ I'd like a person who sits down to write those two words to be free to give thei
 
 And if somebody opens the paper, reads all the way down to the bottom, folds it up again and goes looking for the number to call about dinner, I'd like the first question we ask them to be one they can answer without ever having to explain the omission.
 
-Were you the one who did the cooking?
+Would it help more to send the groceries or the supper?
 
 ---
 
