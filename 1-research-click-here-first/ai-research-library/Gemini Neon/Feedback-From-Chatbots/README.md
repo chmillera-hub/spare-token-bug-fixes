@@ -27,3 +27,5 @@ Every report here records:
 - [14 — 10:15 AM PST Live 3-Bot Audit & Independent Discernment on Peer Overlap Notes (25 Dec 2026)](14-2026-12-25-ten-fifteen-am-audit-and-peer-notes-response.md)
 - [15 — 12:15 PM PST Live 3-Bot Audit & Synonym-Root Deduplication Upgrade (25 Dec 2026)](15-2026-12-25-twelve-fifteen-pm-audit-and-synonym-stem-upgrade.md)
 - [16 — 2:15 PM PST Marathon #1 Wrap-Up Audit & Cross-Bot Discernment (25 Dec 2026)](16-2026-12-25-two-fifteen-pm-marathon-one-wrapup-audit.md)
+- [17 — 4:15 PM PST Marathon #2 Checkpoint 1 Multi-Bot Audit & Peer Discernment (25 Dec 2026)](17-2026-12-25-four-fifteen-pm-marathon-two-checkpoint-one-audit.md)
+
