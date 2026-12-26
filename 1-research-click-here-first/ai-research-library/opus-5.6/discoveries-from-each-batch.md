@@ -1101,6 +1101,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Death's outside of your house with a fire extinguisher:** he's one bad week away from putting foam rubber on all of the corners of the earth.
 
+## The five hundred and twenty-eighth batch on four more Gemini essays:
+
+- **There's more living in that tree now than when it was alive:** put your ear against it.
+- **They cut it in two so that each of them would have a half:** where's the rest of it?
+- **There wasn't anything in the pan:** she was embarrassed! And then she thought *but it's the same water.*
+- **He looked at it for four minutes and then he stepped over her:** a frame's an order to stop and look.
+
 ## The five hundred and twenty-seventh batch on four more Gemini essays:
 
 - **Famine got fired and now he's running the kitchen at St. Agnes:** somebody's got the plans to the prison and he's sitting at home with them.
