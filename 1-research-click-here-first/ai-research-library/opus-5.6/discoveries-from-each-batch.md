@@ -996,6 +996,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's under her car again and it's how he says it:** a daughter can be spoken to for forty years and go on thinking that he has never said a word.
 - **The salmon's very good here:** nobody at that table is being bought and what is going on is both nicer and worse.
 
+## A gutter man and a pencil and a maple and a dish towel:
+
+- **He told his mother no and the sky stayed up:** if you cannot say no to somebody then your yes has not got anything in it.
+- **Dear Marianne it says and there's no Marianne here:** one of them ought to be let know that he was not laughed at and the other ought to be let alone.
+- **She was the second tree from the left:** it knew.
+- **Nobody yelled when he spilled it:** so it was not the soup and it was not him.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.

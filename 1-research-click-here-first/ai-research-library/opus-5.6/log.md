@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 (general reflections): four more (saying no to a mother and a letter for the last tenant and a tree in a school play and a sleepover)
 - 25 December 2026 (general reflections): four more (somebody lost at a bus stop and a brother at a funeral and a father under a car and a lunch)
 - 25 December 2026 (general reflections): four more (a dog on her last day and a room of nine by twelve and a man who sweeps in front of his tent and a kitchen that eats together)
 - 25 December 2026 (general reflections): four more (a friend who has gone quiet and a father learning to text and a boy who was called stupid and a heat wave)

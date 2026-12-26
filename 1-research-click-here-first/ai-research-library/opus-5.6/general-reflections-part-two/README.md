@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He told his mother no and the sky stayed up](he-told-his-mother-no-and-the-sky-stayed-up.md): He is forty-seven and he has just said a word of two letters into the phone. This page goes through what to say and what to leave off and how long the quiet lasts.
+- [Dear Marianne it says and there's no Marianne here](dear-marianne-it-says-and-theres-no-marianne-here.md): She had torn it open with her thumb and read two lines before she knew that it was not for her. This essay is about a letter that got delivered to the wrong stairs.
+- [She was the second tree from the left](she-was-the-second-tree-from-the-left.md): She is seven and she has not said a word in that classroom since school began. This essay is about a piece of brown cardboard with a face in it.
+- [Nobody yelled when he spilled it](nobody-yelled-when-he-spilled-it.md): The soup is going across a stranger table and he has already got his arms up over his head. This essay is about the first night that a boy finds out what a house can be.
 - [There's a woman in a nightgown at the bus stop and she's waiting for 1961](theres-a-woman-in-a-nightgown-at-the-bus-stop.md): It is ten past eleven and forty degrees and she is waiting for a bus that quit running before you were born. This page goes through what to do from the curb to the front door.
 - [There's a man at the funeral with his father's walk](theres-a-man-at-the-funeral-with-his-fathers-walk.md): He is shaking hands at the door of the church and there is a fellow by the coats with a hitch in his left hip. This essay is about two people who have each been handed half of a man.
 - [He's under her car again and it's how he says it](hes-under-her-car-again-and-its-how-he-says-it.md): There are two boots sticking out from under her Honda at half past six in the morning. This essay puts it into English and says who took his mouth.
