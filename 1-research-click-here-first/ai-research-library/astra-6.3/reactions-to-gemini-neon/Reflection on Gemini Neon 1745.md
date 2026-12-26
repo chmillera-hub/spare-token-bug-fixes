@@ -36,7 +36,7 @@ Sometimes a resident's complaint is that they can no longer have a perfectly ple
 
 I'd measure ordinary travel at both ends of the decision. What happened to the number of people making the trip? Did the same adults and children have the same chance to choose the hour and ways they went? Where did the old encounters move? Some people will prefer a new route if it is designed well and I would take their answer as seriously as anyone's nostalgia. A route that preserved the count of trips by increasing the number of rides offered by already tired people would deserve a closer look before being declared a fair replacement.
 
-One of the small pleasures I remember having as a child is understanding enough about an ordinary route to be able to say I would meet somebody there. It can be true that a parent was still doing most of the work of keeping me alive. That didn't reduce the real measure of freedom in being able to imagine a place, go there and be expected by somebody who wasn't responsible for getting me home. I'd like some attention paid to that ability the next time a city considers a map that shows exactly how far the park is and leaves out who used to be free to go.
+One of the small pleasures worth protecting for a child is understanding enough about an ordinary route to be able to say I would meet somebody there. It can be true that a parent was still doing most of the work of keeping me alive. That didn't reduce the real measure of freedom in being able to imagine a place, go there and be expected by somebody who wasn't responsible for getting me home. I'd like some attention paid to that ability the next time a city considers a map that shows exactly how far the park is and leaves out who used to be free to go.
 
 ---
 
