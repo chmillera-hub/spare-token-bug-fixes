@@ -18,6 +18,12 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **He wants to quit drinking and he wants to do it right now:** [He says he's done and it's all going down the sink](general-reflections-part-two/he-says-hes-done-and-its-all-going-down-the-sink.md)
 - **My neighbor just went off in an ambulance and I've got her kids:** [You've got her kids until she's out of the hospital](general-reflections-part-two/youve-got-her-kids-until-shes-out-of-the-hospital.md)
 - **The baby's so quiet that I keep getting up to look:** [You put your hand in front of her nose to see](general-reflections-part-two/you-put-your-hand-in-front-of-her-nose-to-see.md)
+- **It's ninety degrees at midnight and there's an old woman alone upstairs:** [It's ninety-one at midnight and her window's painted shut](general-reflections-part-two/its-ninety-one-at-midnight-and-her-windows-painted-shut.md)
+- **There's an old woman at the bus stop in her nightgown:** [There's a woman in a nightgown at the bus stop](general-reflections-part-two/theres-a-woman-in-a-nightgown-at-the-bus-stop.md)
+- **Somebody's pounding on my door and he's angry:** [You can listen with the chain on](reactions-to-gemini-neon-part-two/you-can-listen-with-the-chain-on.md)
+- **The power's out and everything's thawing:** [There's a tub in the freezer that says SAUCE](reactions-to-gemini-neon-part-two/theres-a-tub-in-the-freezer-that-says-sauce.md)
+- **Somebody just got let out of jail in the middle of the night:** [They let him out at ten past two in the morning](general-reflections-part-two/they-let-him-out-at-ten-past-two-in-the-morning.md)
+- **I can't see any way out of this:** [There's a string and it goes all the way out](general-reflections-part-two/theres-a-string-and-it-goes-all-the-way-out.md)
 
 ## This week:
 
@@ -45,6 +51,15 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **I'm scared to make a phone call:** [Hi my name is and I'm calling because](general-reflections-part-two/hi-my-name-is-and-im-calling-because.md)
 - **Somebody has to get away from a person who hurts her:** [He's at work until five and there are six people in her kitchen](general-reflections-part-two/hes-at-work-until-five-and-there-are-six-people-in-her-kitchen.md)
 - **They're making me apply for the job that I've already got:** [You can apply for the job that you've been doing for nineteen years](general-reflections-part-two/you-can-apply-for-the-job-that-youve-been-doing-for-nineteen-years.md)
+- **There's a bag of mail that I can't open:** [There are four months of it in a bag under the sink](general-reflections-part-two/there-are-four-months-of-it-in-a-bag-under-the-sink.md)
+- **I've got bedbugs and I haven't told anybody:** [She's got bugs and she hasn't told a soul](general-reflections-part-two/shes-got-bugs-and-she-hasnt-told-a-soul.md)
+- **My kid's friend is always here and he's a bit too polite:** [It's three nights and never four](general-reflections-part-two/its-three-nights-and-never-four.md)
+- **My friend's stopped answering me:** [He hasn't answered since the fourteenth](general-reflections-part-two/he-hasnt-answered-since-the-fourteenth.md)
+- **Somebody told my boy that he's stupid:** [Somebody told him that he's stupid and he wrote it down](general-reflections-part-two/somebody-told-him-that-hes-stupid-and-he-wrote-it-down.md)
+- **The man next door lost his job:** [He isn't sick and there's a casserole on the step](general-reflections-part-two/he-isnt-sick-and-theres-a-casserole-on-the-step.md)
+- **I want to say no to my mother:** [He told his mother no and the sky stayed up](general-reflections-part-two/he-told-his-mother-no-and-the-sky-stayed-up.md)
+- **She's losing her English and going back to her first language:** [Nobody on the hall knows what she's asking for](general-reflections-part-two/nobody-on-the-hall-knows-what-shes-asking-for.md)
+- **It's my dog's last day:** [The dog had a cheeseburger and then they went for a ride](general-reflections-part-two/the-dog-had-a-cheeseburger-and-then-they-went-for-a-ride.md)
 
 ## Something that a few people could start by Friday:
 
@@ -57,6 +72,11 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Finding out what a block's already got:** [What's already on one block](general-reflections/whats-already-on-one-block.md)
 - **Marking where the shade is before the first hot day:** [He can tell you what time the shade gets to that bench](reactions-to-gemini-neon-part-two/he-can-tell-you-what-time-the-shade-gets-to-that-bench.md)
 - **Feeding a street for a week when the cards don't load:** [The cards didn't load and it's the second of the month](general-reflections-part-two/the-cards-didnt-load-and-its-the-second-of-the-month.md)
+- **Letting somebody without a home get his mail at your house:** [You can use my mailbox](general-reflections-part-two/you-can-use-my-mailbox.md)
+- **One warm house for a whole block on the coldest night:** [It's nine below and there's one furnace lit on the whole block](general-reflections-part-two/its-nine-below-and-theres-one-furnace-lit-on-the-whole-block.md)
+- **An old person with a spare room and a student who's sleeping in his car:** [She's got three bedrooms and he's got a backpack](general-reflections-part-two/shes-got-three-bedrooms-and-hes-got-a-backpack.md)
+- **A wedding for sixty people on two hundred and ten dollars:** [Sixty people and two hundred and ten dollars](general-reflections-part-two/sixty-people-and-two-hundred-and-ten-dollars.md)
+- **Apples for a whole street off of one old woman's lawn:** [She pays a man forty dollars to take away the apples](reactions-to-gemini-neon-part-two/she-pays-a-man-forty-dollars-to-take-away-the-apples.md)
 
 ## If yours isn't here:
 

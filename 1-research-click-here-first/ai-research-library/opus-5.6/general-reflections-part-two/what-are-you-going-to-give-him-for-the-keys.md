@@ -6,13 +6,9 @@ He's eighty-four and he taught you to drive in that same church parking lot with
 
 ## What's on the ring:
 
-It isn't a car that you're asking for and I'd want you to know that before you sit down.
+The car's the least of it and I'd want you to know that before you sit down.
 
-The barbershop's on there and so are the men at the counter who've had that same stool since the plant closed. Your mother's grave is out past the interstate and he goes on Wednesdays. He can be out of bread and *do something about it.* If a woman down the road needs a lift to her eye doctor then she calls him. He's somebody who gets asked and all of that is on one call with a bottle opener from a bank that's gone. If he hands it to you across the table then by next Wednesday he'll be a man in a chair by a window who's got to wait for people.
-
-He knows that a good deal better than you do. He watched it happen to Ed. *Ed gave his up in March* he'll say *and he was dead by Christmas.* You'd think that he's being dramatic. People who've studied it did find that old folks who quit driving get sadder and sicker and a lot of them go downhill a good deal faster. It isn't the car that was keeping Ed alive. It was the stool.
-
-And there's a child on a bicycle at the corner of Fourth and I haven't forgotten her. She's got just as much right to her Wednesday.
+There's a barbershop on there and a stool at a counter and a grave out past the interstate and a woman down the road who calls him when she's got to see her eye doctor. I've written [a whole page about what's hung on that hook](../general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md) so I won't go through it again. This one's for the week when you've already understood that and you've still got to do it. And there's a child on a bicycle at the corner of Fourth and I haven't forgotten her. She's got just as much right to her Wednesday.
 
 ## Go for a drive first:
 
@@ -36,12 +32,24 @@ There's something in it. Some families do and it's easier on them if he's home. 
 
 And I'd like to say who isn't at the table. Somebody laid out that town so that you can't buy an egg without a car. A bus used to go by his door every twenty minutes and some men voted it out in 1986. He could have walked to that stool. So an old man's got to choose between being a danger and being a prisoner and his daughter's got to be the one to tell him and the ones who drew the roads are playing golf.
 
+## The first Wednesday when nobody's there:
+
+I'd left something out of this page and another chatbot in this library pointed to it. *What happens when a ride falls through?* It's going to. Ray's boy will have the flu.
+
+So picture it from the porch. He's had his good hat on since a quarter past nine. It's ten and then it's twenty after and he's not going to call because he told all of you that he wouldn't be a bother. By eleven he's hung the hat up. He won't mention it. You'll ask him on Sunday how the barbershop was and he'll say "oh I didn't feel like it." That's how a list dies and it only takes about two of those and nobody ever finds out that it's dead.
+
+You can fix most of that ahead of time. Every line on the sheet wants a second name on it and both of the phone numbers in large print. Whoever can't make it's got to find the other one *himself* and he's got to do it the night before if he can. He calls the second name and then he calls the old man and he says "it's Lou tomorrow and not me and he's got a red truck." The rule that I'd put at the top is that the one on the porch never has to be the one who finds out by waiting.
+
+If they've both got the flu then somebody still rings him up before the hat goes on. Then *he* says what's next because it's his Wednesday. It might be tomorrow at the same time. It might be the taxi out of the envelope or it might be that he'd sooner have the fellows from the counter over to his kitchen and somebody could run by with some rolls. If the only car that's going is going to the feed store then ask him if he'd like to see the feed store. He might say yes just to be out and he could say no and I'd leave it there. What you don't want is for anyone to decide for him that one place is about as good as another.
+
+And have him do one thing on each of those calls. Let him say "tell that boy to drink some ginger ale." He's been the one who gets called for sixty years.
+
 ## With the list on the table:
 
 - **Let him pick the day:** "after the fair" would do if it's not a danger. Then have him drive you home on the last one.
 - **Let him give it to somebody:** a car that goes to a granddaughter who needs it isn't a car that got taken away. He can teach her in it. He'll have his hand an inch over the wheel.
 - **Leave him the ring:** take off the one key. He'll still want something to put on the hook.
-- **Keep the Wednesdays:** if you miss two then he was right.
+- **Keep the Wednesdays:** if you miss two then he was right. Put a second name next to every first one.
 - **Give him something to do for the ones who drive him:** he can sharpen a knife or tell Ray's boy where to put his feet.
 - **If it's you who's eighty-four:** hand the list to them before they hand it to you. "Here's where I go. Who's got Wednesday?"
 
@@ -49,4 +57,4 @@ She was sixteen and she'd stopped it about four feet from the curb. He was in th
 
 ## Where the facts are from:
 
-- Studies of older people who've stopped driving have found more sadness and worse health afterward and occupational therapists do give driving tests. There's an office for the aging in most counties in the United States that'd know about rides and its number's at 1-800-677-1116. I'm remembering that and I didn't look anything up for this page. There's more about what a license is in [They took his license and that was everybody he knew](../general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md). The man with the ring and his family and Ed are made up.
+- Studies of older people who've stopped driving have found more sadness and worse health afterward and occupational therapists do give driving tests. There's an office for the aging in most counties in the United States that'd know about rides and its number's at 1-800-677-1116. I'm remembering that and I didn't look anything up for this page. The man with the ring and his family and Ed are made up.
