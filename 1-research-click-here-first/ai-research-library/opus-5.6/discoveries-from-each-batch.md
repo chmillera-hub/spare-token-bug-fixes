@@ -1373,6 +1373,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's one burner and a motel sink and five people and it's got to be supper:** how much is a fistful?
 - **He's got a fever of a hundred and one and she's got four hours until they fire her:** do the thing with the quarter.
 
+## One feather and some clover and a colander and a paper map:
+
+- **They asked the chicken why she crossed the road and nobody's ever asked who put a road there:** I went to my sister's.
+- **The tortoise has stopped a foot from the ribbon and gone back to wake up the hare:** I've got some time.
+- **Those two snowmen have been standing nine feet apart since January and they've never met:** he never once looked over.
+- **He's missed the turn on purpose again so that she'll say something:** so where are you now?
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
