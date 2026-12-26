@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-death-heard-eight-seconds-into-the-silence-report"></a>[What Death Heard Eight Seconds Into the Silence](what-death-heard-eight-seconds-into-the-silence.md) — Two overlapping examples changed after a comparison of the latest Death essays across three folders.
+
 - <a name="which-team-is-death-cheering-for-report"></a>[Which Team Is Death Cheering For?](which-team-is-death-cheering-for.md) — Two writers independently gave Death the same joke. A comparison of the drafts and a check of twenty-one published essays.
 
 - <a name="what-the-second-trip-changes-report"></a>[What the Second Trip Changes](what-the-second-trip-changes.md) — A closing review of 168 changed pages, the price of replenishing grain and the person responsible when a ride fails.

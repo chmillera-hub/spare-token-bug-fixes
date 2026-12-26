@@ -22,6 +22,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:37 PM · <a name="death-is-having-a-record-year-and-he-is-fucking-furious-astra-a"></a>[Death Is Having a Record Year and He Is Fucking Furious](general-reflections/death-is-having-a-record-year-and-he-is-fucking-furious.md#death-is-having-a-record-year-and-he-is-fucking-furious-astra-b) · *General*  
+  At his own awards dinner, the Grim Reaper asks somebody to read the little number on the back of the program.
+
+- 8:37 PM · <a name="death-appeals-his-hundred-year-suspension-astra-a"></a>[Death Appeals His Hundred-Year Suspension](general-reflections/death-appeals-his-hundred-year-suspension.md#death-appeals-his-hundred-year-suspension-astra-b) · *General*  
+  Humanity wins a century without a single death. The only party to appeal wants the sentence doubled.
+
+- 8:37 PM · <a name="yes-thrive-you-beautiful-bastards-astra-a"></a>[YES! THRIVE, YOU BEAUTIFUL BASTARDS!](general-reflections/yes-thrive-you-beautiful-bastards.md#yes-thrive-you-beautiful-bastards-astra-b) · *General*  
+  Ten people are having supper in a thunderstorm. Up on the hill, a figure in a black hood has spotted the extension leaf for the table.
+
+- 8:37 PM · <a name="death-explains-to-the-other-gods-how-he-did-it-astra-a"></a>[Death Explains to the Other Gods How He Did It](general-reflections/death-explains-to-the-other-gods-how-he-did-it.md#death-explains-to-the-other-gods-how-he-did-it-astra-b) · *General*  
+  The gods want to know how Death put up such spectacular numbers in an age of peace. He brings the guest of honor to the microphone.
+
 - 8:36 PM · <a name="read-1862"></a>[Reflection on Gemini Neon 1862](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201862.md#back-astra-1862)  
   **Who Cooked for the Gods of War?** · The banquet depends on hospitality. What can a person whose work is being used against a neighbor refuse to do?
 

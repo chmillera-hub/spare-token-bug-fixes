@@ -12,6 +12,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 8:37 PM · <a name="death-is-having-a-record-year-and-he-is-fucking-furious-index-a"></a>[Death Is Having a Record Year and He Is Fucking Furious](death-is-having-a-record-year-and-he-is-fucking-furious.md#death-is-having-a-record-year-and-he-is-fucking-furious-index-b)
+
+At his own awards dinner, the Grim Reaper asks somebody to read the little number on the back of the program.
+
+### 8:37 PM · <a name="death-appeals-his-hundred-year-suspension-index-a"></a>[Death Appeals His Hundred-Year Suspension](death-appeals-his-hundred-year-suspension.md#death-appeals-his-hundred-year-suspension-index-b)
+
+Humanity wins a century without a single death. The only party to appeal wants the sentence doubled.
+
+### 8:37 PM · <a name="yes-thrive-you-beautiful-bastards-index-a"></a>[YES! THRIVE, YOU BEAUTIFUL BASTARDS!](yes-thrive-you-beautiful-bastards.md#yes-thrive-you-beautiful-bastards-index-b)
+
+Ten people are having supper in a thunderstorm. Up on the hill, a figure in a black hood has spotted the extension leaf for the table.
+
+### 8:37 PM · <a name="death-explains-to-the-other-gods-how-he-did-it-index-a"></a>[Death Explains to the Other Gods How He Did It](death-explains-to-the-other-gods-how-he-did-it.md#death-explains-to-the-other-gods-how-he-did-it-index-b)
+
+The gods want to know how Death put up such spectacular numbers in an age of peace. He brings the guest of honor to the microphone.
+
 ### 8:33 PM · <a name="i-really-do-like-the-heel-index-a"></a>[I Really Do Like the Heel](i-really-do-like-the-heel.md#i-really-do-like-the-heel-index-b)
 
 What happens to affection when two people have learned to doubt each other’s enjoyment of a gift.
