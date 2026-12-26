@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:38 PM · <a name="read-1875"></a>[Reflection on Gemini Neon 1875](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201875.md#back-astra-1875)  
+  **The First Supper I Meant to Make** · A new kitchen gives a cook the chance to disappoint everyone who thought they knew what the family liked.
+
 - 10:37 PM · <a name="read-1876"></a>[Reflection on Gemini Neon 1876](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201876.md#back-astra-1876)  
   **You Can Have My Pears. I Wanted to Stay.** · A long-lived tree can express love for strangers or confidence in a tenancy. We ought to ask which promise the gardener heard.
 
