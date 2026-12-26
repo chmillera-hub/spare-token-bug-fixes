@@ -2314,6 +2314,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They're each waiting for the other one to call:** whoever's reading this is the one who calls.
 - **She's seven months along and she's on her fourth couch:** sit back because it's yours.
 
+## a honeyguide and some sea otters:
+
+- **There's a bird that'll show you where it is and they've been burning his share:** leave it on the leaf.
+- **They hold on to each other so that they won't float off:** say good night to somebody.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

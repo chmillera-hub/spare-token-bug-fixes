@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (589 pages):
+### Added 26 December 2026 (591 pages):
 
+- [There's a bird that'll show you where it is and they've been burning his share](general-reflections-part-two/theres-a-bird-thatll-show-you-where-it-is-and-theyve-been-burning-his-share.md): He knows where the honey is and he cannot get in and there are people who throw his piece on the fire so that he will be back tomorrow
+- [They hold on to each other so that they won't float off](general-reflections-part-two/they-hold-on-to-each-other-so-that-they-wont-float-off.md): There is nothing underneath them and it is only that when you are asleep you drift
 - [They're each waiting for the other one to call](general-reflections-part-two/theyre-each-waiting-for-the-other-one-to-ring.md): One of them has got a baby and one of them has not and they have both got the same sentence in their heads
 - [She's seven months along and she's on her fourth couch](general-reflections-part-two/shes-seven-months-along-and-shes-on-her-fourth-couch.md): She folds the blanket before anybody is up and somebody has told her that she is housed
 - [It's the school and it's about your boy and he isn't the one who got hurt](general-reflections-part-two/its-the-school-and-its-about-your-boy-and-he-isnt-the-one-who-got-hurt.md): You have got a colander in your lap and you are about the only person in the world who can make it stop
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [It isn't balance and it's forty feet of pole](general-reflections-part-two/it-isnt-balance-and-its-forty-feet-of-pole.md): Two cars quit on the same Tuesday and both of the men tipped by exactly the same amount
 - [I'm lonely and it pulls to the left](general-reflections-part-two/im-lonely-and-it-pulls-to-the-left.md): She has only just found out that she has got words for what is going on in there and she does not know yet where you are supposed to use them so she is using them at the tire shop
 - [They all let go at the same minute](general-reflections-part-two/they-all-let-go-at-the-same-minute.md): Nine hundred people around the world let go of a balloon at the very same moment twice a day because you can only see a storm if everybody looks up at once
-- [It's spelled wrong and he isn't the one who spelled it](general-reflections-part-two/its-spelled-wrong-and-he-isnt-the-one-who-spelled-it.md): He has got one mistake on his arm that has never cost him a nights sleep and another one on his back that he cannot see and it is going to put him in his truck
-- [She's got ten girls on her head](general-reflections-part-two/shes-got-ten-girls-on-her-head.md): It takes about ten ponytails to make one wig and everybody who is fond of her is standing there with eleven inches of hair and thinking that it is not enough
 

@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's a bird that'll show you where it is and they've been burning his share](theres-a-bird-thatll-show-you-where-it-is-and-theyve-been-burning-his-share.md): He knows where the honey is and he cannot get in and there are people who throw his piece on the fire so that he will be back tomorrow
+- [They hold on to each other so that they won't float off](they-hold-on-to-each-other-so-that-they-wont-float-off.md): There is nothing underneath them and it is only that when you are asleep you drift
 - [They're each waiting for the other one to call](theyre-each-waiting-for-the-other-one-to-ring.md): One of them has got a baby and one of them has not and they have both got the same sentence in their heads
 - [She's seven months along and she's on her fourth couch](shes-seven-months-along-and-shes-on-her-fourth-couch.md): She folds the blanket before anybody is up and somebody has told her that she is housed
 - [It's the school and it's about your boy and he isn't the one who got hurt](its-the-school-and-its-about-your-boy-and-he-isnt-the-one-who-got-hurt.md): You have got a colander in your lap and you are about the only person in the world who can make it stop
