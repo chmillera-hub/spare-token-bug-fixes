@@ -2374,6 +2374,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are seven of them and you need four and you've got two:** it gets settled in a kitchen the week before.
 - **The pat on the back means let go now:** they were both about two seconds away.
 
+## the shelter steps and a bitten hand and a meerkat:
+
+- **He's got a door that locks and he's gone back to sit on the shelter steps:** ask who goes with him.
+- **He'd bitten the hand that was feeding him and I went and had a look at the hand:** bring him the mower.
+- **The one who's standing guard has already had her breakfast:** find out if you've had yours.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

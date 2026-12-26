@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (619 pages):
+### Added 26 December 2026 (622 pages):
 
+- [He's got a door that locks and he's gone back to sit on the shelter steps](general-reflections-part-two/hes-got-a-door-that-locks-and-hes-gone-back-to-sit-on-the-shelter-steps.md): They have got him down as housed and he has come eleven stops in the rain and nobody on the form had asked who he ate with
+- [He'd bitten the hand that was feeding him and I went and had a look at the hand](general-reflections-part-two/hed-bitten-the-hand-that-was-feeding-him-and-i-went-and-had-a-look-at-the-hand.md): She had brought him groceries for thirty weeks and he shouted at her through the screen door and he used to be a foreman
+- [The one who's standing guard has already had her breakfast](general-reflections-part-two/the-one-whos-standing-guard-has-already-had-her-breakfast.md): It is the meerkats who have had enough to eat who go up on the branch and look out for the rest and there is a lady at the pantry who has not eaten since six
 - [There are seven of them and you need four and you've got two](general-reflections-part-two/there-are-seven-of-them-and-you-need-four-and-youve-got-two.md): She would like for it to be the law in her town that nobody gets arrested for taking something to eat and it is on the back of a pizza menu
 - [The pat on the back means let go now](general-reflections-part-two/the-pat-on-the-back-means-let-go-now.md): He had felt something come loose and it was on its way up and his hand did it all by itself
 - [Round forty-eight: what would you have put in your coat?](the-ministers-cat-game/round-forty-eight-what-would-you-have-put-in-your-coat.md): Everybody puts on the old brown coat and has got no money and it has been two days and they walk up the row between the stove and the sink and take one thing
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [Everybody's got hold of the edge](general-reflections-part-two/everybodys-got-hold-of-the-edge.md): There are twenty-six children around a striped parachute and nobody is in the middle and when she calls your month then you are allowed to run
 - [Round forty-seven: what would you do to get it to come and sit on you?](the-ministers-cat-game/round-forty-seven-what-would-you-do-to-get-it-to-come-and-sit-on-you.md): Everybody has got to get the cat to sit on him without leaving his chair and the landlord has gone around and put the hook on the door
 - [They're coming at nine in the morning and it's ten at night now](general-reflections-part-two/theyre-coming-at-nine-in-the-morning-and-its-ten-at-night-now.md): The night before somebody is put out gone through by the clock with who to ring and what to put in the one bag and what to say to the kids and a word to whoever picks up the phone
-- [He's standing still and he's passing her](general-reflections-part-two/hes-standing-still-and-hes-passing-her.md): She is walking as fast as she can with a kid on her front and he is reading his phone and going by her because he is on the thing that moves
-- [If you wait until you hear it then you're already late](general-reflections-part-two/if-you-wait-until-you-hear-it-then-youre-already-late.md): The girl at the back with the big drum is hitting it exactly when she hears it and that is what is wrong
-- [It only tells you the time when the sun's out](general-reflections-part-two/it-only-tells-you-the-time-when-the-suns-out.md): It says around the edge that it only counts the sunny hours and there is an old lady tapping on it in the rain
 
