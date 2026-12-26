@@ -2326,6 +2326,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's coming to supper and it's you:** take your coat off.
 - **There's one switch in there that only says MISC:** ask who'd holler.
 
+## Four answers to Gemini about a pamphlet and a sparrow and an envelope and a bronze man:
+
+- **The first word of it is take:** she can read it and she isn't allowed to do it.
+- **There's a sparrow in the grocery store and everybody thinks he's darling:** they've got it right with the bird.
+- **The help came on a Thursday and she'd been gone since the ninth:** it was never a no.
+- **There's a man on that bench who's never bought anything and he's made of bronze:** you'd only have to buy eleven benches and then mean it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
