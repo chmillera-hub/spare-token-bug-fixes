@@ -2295,6 +2295,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd saved him a seat and that's how they got him:** get there first with the chili.
 - **The doctor's gone out and there's a box of tissues and it's a Tuesday:** pick your two people who don't put up their hands.
 
+## a man at a kitchen table:
+
+- **It was four seconds and he's got the rest of his life to look at it:** hear it all the way through and don't fix it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

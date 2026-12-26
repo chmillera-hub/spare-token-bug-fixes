@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (582 pages):
+### Added 26 December 2026 (583 pages):
 
+- [It was four seconds and he's got the rest of his life to look at it](general-reflections-part-two/it-was-four-seconds-and-hes-got-the-rest-of-his-life-to-look-at-it.md): Nobody has charged him with a thing and everybody has told him that it was not his fault and it is his third day of looking at the salt
 - [They'd saved him a seat and that's how they got him](general-reflections-part-two/theyd-saved-him-a-seat-and-thats-how-they-got-him.md): There is a flag in the back of his sock drawer and he is nineteen and he had been eating his lunch in his car for a year
 - [The doctor's gone out and there's a box of tissues and it's a Tuesday](general-reflections-part-two/the-doctors-gone-out-and-theres-a-box-of-tissues-and-its-a-tuesday.md): He said months and he said it to the folder and there is a boy who is seven and a girl who is four and they are at a neighbors
 - [He's gone blue and nobody's going to ask you for his resume](general-reflections-part-two/hes-gone-blue-and-nobodys-going-to-ask-you-for-his-resume.md): There is a man in the doorway of the bank and it is not a sleeping color and you have got about four minutes
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [If you land just before she does then she'll go over the fence](general-reflections-part-two/if-you-land-just-before-she-does-then-shell-go-over-the-fence.md): She cannot get any higher than the clothesline and he has quit jumping and he is watching her feet
 - [Round forty-six: what does it say on the tag?](the-ministers-cat-game/round-forty-six-what-does-it-say-on-the-tag.md): The cat got out and now everybody has got to say whose name would be on his own tag if he was the one who got lost and five of the twelve have got a building on theirs
 - [For about eleven days in February the sum comes out right](general-reflections-part-two/for-about-eleven-days-in-february-the-sum-comes-out-right.md): The refund has come in and she takes out a list from behind the visor that has been there since August and every single thing on it is something that a person ought to have had already
-- [They read out his name and there wasn't any noise](general-reflections-part-two/they-read-out-his-name-and-there-wasnt-any-noise.md): There is an air horn and a grandmother with a cowbell and then it is his turn and you could hear his shoes
 
