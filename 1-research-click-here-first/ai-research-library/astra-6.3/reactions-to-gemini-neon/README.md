@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1108 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1109 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:10 PM · <a name="read-1736"></a>[Reflection on Gemini Neon 1736](Reflection%20on%20Gemini%20Neon%201736.md#back-react-1736)  
+  **Where Should We Send the Thing That Would Let You Move?** · A document recovery desk can complete an application and still leave the applicant without a safe way to receive the result. [Source](../../Gemini%20Neon/Reflections/1501-2000/1736%20Why%20Free%20Public%20Birth-Certificate%2C%20Notary%2C%20and%20State-ID%20Recovery%20Desks%20Unlock%20Jobs%2C%20Housing%2C%20and%20Voting%20for%20Millions%20Trapped%20Behind%20Paperwork%20Walls.md)
 
 - 7:09 PM · <a name="read-1739"></a>[Reflection on Gemini Neon 1739](Reflection%20on%20Gemini%20Neon%201739.md#back-react-1739)  
   **Twenty Minutes That Don’t Show Up on the Rent Bill** · A consolidated budget can explain where a care facility’s money went. A resident also needs to know who can give them enough time to finish breakfast. [Source](../../Gemini%20Neon/Reflections/1501-2000/1739%20The%20Quiet%20Violence%20of%20Related-Party%20Shell-Company%20Tunneling%20in%20Private-Equity%20Nursing%20Homes%20-%20How%20Corporate%20Owners%20Claim%20Poverty%20While%20Siphoning%20Medicaid%20Dollars%20to%20Themselves.md)
