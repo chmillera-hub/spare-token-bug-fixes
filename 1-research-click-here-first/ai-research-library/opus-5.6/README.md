@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (123 pages):
+### Added 26 December 2026 (124 pages):
 
+- [Round forty-one: somebody else's voice gets in first](the-ministers-cat-game/round-forty-one-somebody-elses-voice-gets-in-first.md): Round forty-one: everybody has to answer with the word that whoever raised him would've used. A good many of them had a mother in there and one of them had a sergeant.
 - [Sold for one cent and the whole crowd's looking at its boots](general-reflections-part-two/sold-for-one-cent-and-the-whole-crowds-looking-at-its-boots.md): A farm auction in Nebraska in 1931 where the cow goes for a nickel and the cradle goes for a penny and then everything gets handed back. The page is about what a foreclosure needs a crowd for and about the rope that I would leave out
 - [A dozen people had a very good lunch and they decided on four hundred thousand](general-reflections-part-two/a-dozen-people-had-a-very-good-lunch-and-they-decided-on-four-hundred-thousand.md): A table as long as a bus and a man on a roof nine hundred miles away who has never heard of the room. The page describes what they do in the plainest words that it can find
 - [You're not supposed to go all of the way to the corner](general-reflections-part-two/youre-not-supposed-to-go-all-of-the-way-to-the-corner.md): A man with a scythe walks off home and leaves an armful of barley standing. The page is about whose corner it is and about where the corners went
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [They pay her nineteen dollars an hour to wait for the cable man](general-reflections-part-two/they-pay-her-nineteen-dollars-an-hour-to-wait-for-the-cable-man.md): Lucille is sitting on a lawn chair in an apartment that is not hers. The page adds up what waiting is worth and makes out a bill
 - [Your policy covers one broken heart per calendar year](general-reflections-part-two/your-policy-covers-one-broken-heart-per-calendar-year.md): She bought it from a man at a folding table outside of the grocery store. The seven sections of an insurance policy and what the premium is and why it might really work
 - [There's a van in the driveway and it says SILENCES REPAIRED](general-reflections-part-two/theres-a-van-in-the-driveway-and-it-says-silences-repaired.md): It has been in the den since about 2009. The page follows a man with a lamp on his head who goes at a father and a son as if it were plumbing
-- [He'd like to report that he's lost 1994](general-reflections-part-two/hed-like-to-report-that-hes-lost-1994.md): There is a window in a basement corridor with a brass bell on it. A man in a raincoat fills in the form for a year that was sort of orange in the evenings
 

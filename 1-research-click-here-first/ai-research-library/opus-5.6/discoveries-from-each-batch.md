@@ -1581,6 +1581,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You're not supposed to go all of the way to the corner:** decide on it before you've started to cut.
 - **He isn't allowed to ask and so he only stands there with a bowl:** a hole the size of a spoon.
 
+## Round forty-one and whose word it was:
+
+- **Whoever raised you:** everybody had to use the word that she'd have used about the cat.
+- **The landlord's was whose-is-that:** I'd thought for forty-one rounds that he was only greedy.
+- **The soldier hadn't got one:** it took a man with stripes on his arm to say *that one's mine.*
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?

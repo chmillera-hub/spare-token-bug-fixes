@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round forty-one: somebody else's voice gets in first](round-forty-one-somebody-elses-voice-gets-in-first.md): Round forty-one: everybody has to answer with the word that whoever raised him would've used. A good many of them had a mother in there and one of them had a sergeant.
 - [Round forty: they played it in their sleep](round-forty-they-played-it-in-their-sleep.md): Round forty: everybody's nodded off at the table and they go right on playing. Nobody's got his daytime word on.
 - [Round thirty-nine: somebody's taking the minutes](round-thirty-nine-somebodys-taking-the-minutes.md): Round thirty-nine: there's a clerk at the end of the table and he's writing down what everybody says about the Minister's cat. Then he reads it back and it isn't what they'd said.
 - [Round thirty-eight: what does the Minister's cat need?](round-thirty-eight-what-does-the-ministers-cat-need.md): Round thirty-eight: nobody's allowed to say what the Minister's cat is and everybody's got to say what she needs. Then they set all of it down on the floor and see what she goes to.
