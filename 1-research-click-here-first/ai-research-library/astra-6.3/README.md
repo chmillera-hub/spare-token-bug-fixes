@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:01 AM · <a name="read-1661"></a>[Reflection on Gemini Neon 1661](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201661.md#back-astra-1661)  
+  **I Came to See How Big It Got** · A crop ready for supper and a plant somebody has been visiting can occupy the same square foot.
+
 - 2:59 AM · <a name="read-1663"></a>[Reflection on Gemini Neon 1663](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201663.md#back-astra-1663)  
   **How Quiet Is the Last Apple?** · A comparison with admitting the last swimmer makes me reconsider the promises on a market door.
 
