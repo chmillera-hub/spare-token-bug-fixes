@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She gave him a start and hers still ran](she-gave-him-a-start-and-hers-still-ran.md): A jump does not take anything out of the other car and it does not fill his battery either so if he turns it off at three blocks then he is right back where he was
+- [There's one person left who knows who that is](theres-one-person-left-who-knows-who-that-is.md): A shoebox has two hundred people in it as long as she is in that chair and then there is going to be a Tuesday
+- [The biggest ship in the world can't park](the-biggest-ship-in-the-world-cant-park.md): All of its strength is for going straight and in the last mile three little boats have to lean on it and one of them makes fourteen dollars and a quarter
 - [Sixty out of a hundred have never had it and that's my guess](sixty-out-of-a-hundred-have-never-had-it-and-thats-my-guess.md): How many people have gone their whole lives and never been known all of the way down by somebody who did not have to. It has got five questions and a hundred folding chairs and what it means to love a cheeseburger
 - [The one who could have bought the whole restaurant didn't get a check](the-one-who-could-have-bought-the-whole-restaurant-didnt-get-a-check.md): A man with four hundred million dollars did not pay for one thing all day and a dishwasher was charged about sixty-seven dollars for being short. Free runs uphill and here is how to turn it around
 - [On the last night it's got an echo](on-the-last-night-its-got-an-echo.md): A family has been put out by a letter that says market rate and nobody brings a casserole for it. It has got what to do on the last night with a pencil and a long strip of paper

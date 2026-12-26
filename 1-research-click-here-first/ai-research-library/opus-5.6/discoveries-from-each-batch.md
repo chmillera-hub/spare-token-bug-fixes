@@ -2099,6 +2099,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **You'd have to say it to about twenty-two people:** most people stop at three.
 
+## jumper cables and a shoebox and a tugboat:
+
+- **She gave him a start and hers still ran:** don't turn it off for half an hour.
+- **There's one person left who knows who that is:** do ten and not two hundred.
+- **The biggest ship in the world can't park:** who's going to turn you over.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
