@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:33 PM · <a name="i-really-do-like-the-heel-astra-a"></a>[I Really Do Like the Heel](general-reflections/i-really-do-like-the-heel.md#i-really-do-like-the-heel-astra-b) · *General*  
+  What happens to affection when two people have learned to doubt each other’s enjoyment of a gift.
+
 - 8:32 PM · <a name="read-1837"></a>[Reflection on Gemini Neon 1837](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201837.md#back-astra-1837)  
   **The Book I'd Keep and Take Out of Circulation** · A housing office can need the very edition it should stop handing to tenants. What does the old copy let somebody prove?
 

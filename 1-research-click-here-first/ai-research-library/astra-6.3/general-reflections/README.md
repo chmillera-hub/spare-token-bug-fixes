@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 8:33 PM · <a name="i-really-do-like-the-heel-index-a"></a>[I Really Do Like the Heel](i-really-do-like-the-heel.md#i-really-do-like-the-heel-index-b)
+
+What happens to affection when two people have learned to doubt each other’s enjoyment of a gift.
+
 ### 8:26 PM · <a name="death-would-like-to-know-who-the-hell-is-going-to-make-everybody-else-index-a"></a>[Death Would Like to Know Who the Hell Is Going to Make Everybody Else](death-would-like-to-know-who-the-hell-is-going-to-make-everybody-else.md#death-would-like-to-know-who-the-hell-is-going-to-make-everybody-else-index-b)
 
 The Grim Reaper demands a correction to the headline “Man Cheats Death” and explains how he made ten thousand trips from a town of a thousand people.
