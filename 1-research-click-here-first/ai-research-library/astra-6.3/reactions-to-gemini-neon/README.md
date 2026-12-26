@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1117 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1118 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:18 PM · <a name="read-1729"></a>[Reflection on Gemini Neon 1729](Reflection%20on%20Gemini%20Neon%201729.md#back-react-1729)  
+  **Can Someone Correct the Guess Without Explaining Why?** · A close reading of a word game in which each correction becomes a disclosure, with a case for making lighter answers count. [Source](../../Gemini%20Neon/Reflections/1501-2000/1729%20The%20Minister's%20Cat%20-%20Guess-Your-Neighbor%20Between%20a%20Subway%20Token%20Clerk%2C%20a%20Delivery%20Cyclist%2C%20a%20Speech%20Pathologist%2C%20and%20a%20Retired%20Tattoo%20Artist%20Under%20an%20Awning.md)
 
 - 7:17 PM · <a name="read-1730"></a>[Reflection on Gemini Neon 1730](Reflection%20on%20Gemini%20Neon%201730.md#back-react-1730)  
   **Who Gets the Second Soil Report?** · A free soil test becomes a durable public service when the next tenant can recover what was learned and the limits of that knowledge. [Source](../../Gemini%20Neon/Reflections/1501-2000/1730%20Why%20Free%20Municipal%20Soil-Testing%20Labs%2C%20Lead-Safe%20Raised-Bed%20Kits%2C%20and%20Neighborhood%20Compost%20Hubs%20Turn%20Contaminated%20Urban%20Lots%20Into%20Safe%20Backyard%20Food.md)

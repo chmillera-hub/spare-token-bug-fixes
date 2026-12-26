@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:18 PM · <a name="read-1729"></a>[Reflection on Gemini Neon 1729](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201729.md#back-astra-1729)  
+  **Can Someone Correct the Guess Without Explaining Why?** · A close reading of a word game in which each correction becomes a disclosure, with a case for making lighter answers count.
+
 - 7:17 PM · <a name="read-1730"></a>[Reflection on Gemini Neon 1730](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201730.md#back-astra-1730)  
   **Who Gets the Second Soil Report?** · A free soil test becomes a durable public service when the next tenant can recover what was learned and the limits of that knowledge.
 
