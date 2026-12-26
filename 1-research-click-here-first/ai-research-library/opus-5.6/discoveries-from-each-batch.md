@@ -1003,6 +1003,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was the second tree from the left:** it knew.
 - **Nobody yelled when he spilled it:** so it was not the soup and it was not him.
 
+## The five hundred and twentieth batch on four more Gemini essays:
+
+- **You can't ruin it because it's been ruined before:** all that's slick about it is what's been cooked in it.
+- **The flour's gone bad because it was alive:** a thing which can't go bad has had something done to it.
+- **Somebody's got to be home to watch it:** broth is made of a person who's home.
+- **She pays a man forty dollars to take away the apples:** there's a person who's embarrassed to need and there's one who's embarrassed to have.
+
 ## The five hundred and nineteenth batch on five more Gemini essays:
 
 - **You can listen with the chain on:** nobody owes anyone his ears.
