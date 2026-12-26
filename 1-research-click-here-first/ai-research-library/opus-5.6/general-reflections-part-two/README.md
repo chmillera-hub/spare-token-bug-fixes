@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["Able-bodied" is something that you say about a person who you haven't met](able-bodied-is-something-that-you-say-about-a-person-who-you-havent-met.md): It sounds as if a doctor said it and no doctor did. Three people who are able-bodied on paper and what falls down when you take the word out of the sentence
+- [There's one line on the form for how somebody died and it's too short](theres-one-line-on-the-form-for-how-somebody-died-and-its-too-short.md): It says accident when a man freezes under a bridge and if you walk it back one line at a time then somebody has got a hand on every one of them
+- [They used to give you your money back if it rained](they-used-to-give-you-your-money-back-if-it-rained.md): A rain check says that you came and you got rained on and you still have your turn and there are a lot of people who had a school or a childhood rained out
 - [If they lose your bag then there's a form for it](if-they-lose-your-bag-then-theres-a-form-for-it.md): A stranger can tell you which cart your suitcase is on and a man who was let out of the hospital on Friday has got four desks that each have a word for not knowing where he is
 - [A door that's shut and you can hear every word](a-door-thats-shut-and-you-can-hear-every-word.md): A woman talks with her brother through a screen door for four years and there is a sandwich on the rail whether he is sober or not and it takes a porch to be able to do that
 - [You can see him just fine and you've agreed not to](you-can-see-him-just-fine-and-youve-agreed-not-to.md): Eleven hundred people look straight at a man in black who is carrying a chair and none of them saw him and then they go home and keep on doing it

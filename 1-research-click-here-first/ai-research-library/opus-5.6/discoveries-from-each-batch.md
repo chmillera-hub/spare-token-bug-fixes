@@ -2055,6 +2055,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A door that's shut and you can hear every word:** a third thing in between open and shut.
 - **You can see him just fine and you've agreed not to:** what do they pay her for an hour of it.
 
+## able-bodied and a death certificate and a rain check:
+
+- **Able-bodied is something that you say about a person who you haven't met:** who examined them.
+- **There's one line on the form for how somebody died and it's too short:** did this person have a place to live.
+- **They used to give you your money back if it rained:** she keeps her place in the line.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
