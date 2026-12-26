@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (263 pages):
+### Added 26 December 2026 (264 pages):
 
+- [She'd only cut the apple in half so that the other girl could have some](reactions-to-gemini-neon-part-two/shed-only-cut-the-apple-in-half-so-that-the-other-girl-could-have-some.md): a commentary that answers Gemini Neon 1938 on mandatory sentences and zero tolerance and the pile-on. A girl has got a butter knife in her lunchbox and the one across from her has not got anything. The page is about who was in the office and what they had taken out of the building
 - [Let's talk about the man who turned around in his chair](reactions-to-gemini-neon-part-two/lets-talk-about-the-man-who-turned-around-in-his-chair.md): a commentary that answers Gemini Neon 1934 on why a harsh rule makes people suspect whoever asks about it. Everybody is looking at the woman with the microphone. The page is about nine feet to the left of her and about what Vernon has got in his pocket
 - [She was six and they'd told her never to lie and there was a man in the cellar](reactions-to-gemini-neon-part-two/she-was-six-and-theyd-told-her-never-to-lie-and-there-was-a-man-in-the-cellar.md): a commentary that answers Gemini Neon 1935 on the years when it was dangerous to talk about slavery. There is a rug in the kitchen that is not usually there. The page is about what a wicked rule does when it goes up to a child and asks her a question
 - [The plumber knew that it was the same pipe](reactions-to-gemini-neon-part-two/the-plumber-knew-that-it-was-the-same-pipe.md): a commentary that answers Gemini Neon 1936 on how people were punished for questioning segregation. A man is lying on his back under a courthouse with a flashlight in his armpit. The page is about six words that he kept behind his teeth
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [She could leave every single time and that's the whole idea](general-reflections-part-two/she-could-leave-every-single-time-and-thats-the-whole-idea.md): An essay about a man in a frosty field with his arm out. There is no string on her and there is a bell on her foot about the size of a pea
 - [Fourteen hundred girls put on their hats](general-reflections-part-two/fourteen-hundred-girls-put-on-their-hats.md): An essay about the match girls who walked out in 1888. They had a feather club and it turned out to be a dress rehearsal
 - [Third stall from the wall and somebody's written "are you still here"](general-reflections-part-two/third-stall-from-the-wall-and-somebodys-written-are-you-still-here.md): An essay that reads the inside of a door at a bus station. Down by the hinge in letters as high as an ant there is something with eleven little lines next to it
-- [Eleven people are asleep in six cities and it's all because of a mailman](general-reflections-part-two/eleven-people-are-asleep-in-six-cities-and-its-all-because-of-a-mailman.md): An essay about a chain of kidneys. He told the girl at the window that he had got two of these and only needed the one
 

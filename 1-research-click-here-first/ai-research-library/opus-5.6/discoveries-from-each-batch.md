@@ -1772,6 +1772,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are two of every number and yours is in here someplace:** keep it about the ham.
 - **Whoever'd killed him had shut his eyes:** don't be fooled by how sad they are.
 
+## The five hundred and fiftieth batch on one more Gemini essay:
+
+- **She'd only cut the apple in half so that the other girl could have some:** find out what it was for.
+
 ## The five hundred and forty-ninth batch on four more Gemini essays:
 
 - **Let's talk about the man who turned around in his chair:** don't spend her.
