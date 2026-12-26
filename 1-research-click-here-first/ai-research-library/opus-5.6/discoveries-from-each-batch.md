@@ -2412,6 +2412,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She wrote PAID on it and there wasn't any check:** what would you tear one off for?
 - **It's the only bench in town where nobody asks what you're doing there:** you're let to be still as long as somebody's died.
 
+## a first date and a night bus:
+
+- **It's sixty-one dollars and so far they both like to travel:** bring one real thing.
+- **It goes around all night long and he's got a seat by the heater:** you're allowed to be asleep in public as long as the thing that you're sitting on is moving.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

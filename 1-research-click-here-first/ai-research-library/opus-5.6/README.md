@@ -63,8 +63,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (636 pages):
+### Added 26 December 2026 (638 pages):
 
+- [It's sixty-one dollars and so far they both like to travel](general-reflections-part-two/its-sixty-one-dollars-and-so-far-they-both-like-to-travel.md): She has got the good earrings in and he has gone back to the menu for the third time and neither of them has said that it is quiet at home
+- [It goes around all night long and he's got a seat by the heater](general-reflections-part-two/it-goes-around-all-night-long-and-hes-got-a-seat-by-the-heater.md): There are nineteen people on the bus at ten to three in the morning and every one of them has got his eyes shut and the driver takes the corners slowly
 - [She wrote PAID on it and there wasn't any check](general-reflections-part-two/she-wrote-paid-on-it-and-there-wasnt-any-check.md): He has come down the back stairs on the first of the month with some milk on his shoulder and she has already torn it off along the dots
 - [It's the only bench in town where nobody asks what you're doing there](general-reflections-part-two/its-the-only-bench-in-town-where-nobody-asks-what-youre-doing-there.md): She has got half of a sandwich in some wax paper and she is sitting next to a man who has been dead since 1911
 - [He's got a list of nine hundred doors and he's on the fourth one](general-reflections-part-two/hes-got-a-list-of-nine-hundred-doors-and-hes-on-the-fourth-one.md): He is eighty-one and he signed nineteen thousand of those and he could not have told you where one single person slept that night
@@ -123,6 +125,4 @@ Days are in Chicago time.
 - [The doctor's gone out and there's a box of tissues and it's a Tuesday](general-reflections-part-two/the-doctors-gone-out-and-theres-a-box-of-tissues-and-its-a-tuesday.md): He said months and he said it to the folder and there is a boy who is seven and a girl who is four and they are at a neighbors
 - [He's gone blue and nobody's going to ask you for his resume](general-reflections-part-two/hes-gone-blue-and-nobodys-going-to-ask-you-for-his-resume.md): There is a man in the doorway of the bank and it is not a sleeping color and you have got about four minutes
 - [He's told eleven people that he's a fast learner](general-reflections-part-two/hes-told-eleven-people-that-hes-a-fast-learner.md): He is sixty-one and he can hear when a press is about to jam and he has written Excel in the box for skills
-- [He's got one number in his phone and that's how he runs the place](general-reflections-part-two/hes-got-one-number-in-his-phone-and-thats-how-he-runs-the-place.md): She worked fifty-four hours and the envelope is for thirty-one and he is only asking her if there is a problem
-- [He'd got seven hundred and nine of them and they've told him that he's got one](general-reflections-part-two/hed-got-seven-hundred-and-nine-of-them-and-theyve-told-him-that-hes-got-one.md): He drank on Tuesday after two years and they have handed him the white one and I would like to argue about the arithmetic
 
