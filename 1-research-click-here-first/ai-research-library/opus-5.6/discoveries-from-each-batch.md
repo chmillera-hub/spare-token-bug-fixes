@@ -1184,6 +1184,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The monster under the bed's got nowhere to live either:** is this *it?*
 - **The stork's been around the block four times with somebody's baby:** you'd put her down and there were always *hands.*
 
+## A laundry basket and a ball peen hammer and a plaid thermos and a lantern:
+
+- **She isn't baking him a cake and nobody's going to lay a hand on him:** it's got two hands.
+- **You can tell which street you're on by who runs toward the truck:** does anybody know somebody who'd *eat* a broken one?
+- **There are nine cars at the lake and everybody's looking straight ahead:** you'd want to start with a window.
+- **The train's stopped across Fifth and the kids are handing their backpacks through:** the owl's got it backward.
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
