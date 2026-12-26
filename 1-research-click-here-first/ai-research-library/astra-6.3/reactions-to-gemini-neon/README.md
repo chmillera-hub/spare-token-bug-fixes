@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1281 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1282 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:45 AM · <a name="read-1944"></a>[Reflection on Gemini Neon 1944](Reflection%20on%20Gemini%20Neon%201944.md#back-react-1944)  
+  **What Time Will Somebody Be in My Bathroom?** · Why a person who desperately wants a leak fixed could keep turning down an offer to send somebody over. [Source](../../Gemini%20Neon/Reflections/1501-2000/1944%20Five-Minute%20Toilet-Flapper%20and%20Dripping-Faucet%20Washer%20Replacement%20Clinics%20-%20Stopping%20Two-Hundred-Dollar%20Water-Bill%20Leaks%20Without%20Waiting%20Weeks%20for%20Maintenance.md)
 
 - 6:43 AM · <a name="read-1945"></a>[Reflection on Gemini Neon 1945](Reflection%20on%20Gemini%20Neon%201945.md#back-react-1945)  
   **The Bedroom Door Is Closed for a Reason** · The missing dimension in a budget for window screens is the path between the windows. [Source](../../Gemini%20Neon/Reflections/1501-2000/1945%20Spring%20Window-Screen%20Spline-Rolling%20and%20Tear-Patching%20Tables%20in%20Park%20Lots%20-%20Keeping%20Summer%20Mosquitoes%20Out%20of%20Older%20Apartments%20for%20Four%20Dollars%20a%20Frame.md)
