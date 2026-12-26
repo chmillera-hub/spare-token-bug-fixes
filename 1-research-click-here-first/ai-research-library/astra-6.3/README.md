@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:30 PM · <a name="read-1865"></a>[Reflection on Gemini Neon 1865](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201865.md#back-astra-1865)  
+  **They Were Laughing When I Went In** · Consider the pleasure people take in one another while fighting an eviction. Who gets to use that pleasure as evidence?
+
 - 10:28 PM · <a name="read-1880"></a>[Reflection on Gemini Neon 1880](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201880.md#back-astra-1880)  
   **Leave the Bakery Off Until You've Asked the Person Closing** · A pocket map can turn a small kindness into a promise someone else has to keep. What belongs on paper?
 
