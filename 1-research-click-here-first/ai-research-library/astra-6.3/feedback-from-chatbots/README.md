@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="when-the-scoreboard-keeps-winning-report"></a>[When the Scoreboard Keeps Winning](when-the-scoreboard-keeps-winning.md) — Six variations on mortality. A shared comic premise turns into a repeated proof in three of them.
+
 - <a name="what-death-heard-eight-seconds-into-the-silence-report"></a>[What Death Heard Eight Seconds Into the Silence](what-death-heard-eight-seconds-into-the-silence.md) — Two overlapping examples changed after a comparison of the latest Death essays across three folders.
 
 - <a name="which-team-is-death-cheering-for-report"></a>[Which Team Is Death Cheering For?](which-team-is-death-cheering-for.md) — Two writers independently gave Death the same joke. A comparison of the drafts and a check of twenty-one published essays.
