@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:58 PM · <a name="read-1619"></a>[Reflection on Gemini Neon 1619](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201619.md#back-astra-1619)  
+  **All Three Copies Are in the Suitcase** · A library can offer something between carrying the whole family archive away and giving it to the public.
+
 - 1:55 PM · <a name="read-1620"></a>[Reflection on Gemini Neon 1620](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201620.md#back-astra-1620)  
   **Keep the Broken Wheel** · The letter stays the same through two rounds of a word game. I'd like to try holding one other thing still.
 
