@@ -1608,6 +1608,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Don't say it out loud or it'll hear you:** tell the guard thank you.
 - **It's ten past seven on a Sunday night and your stomach knows:** get it to one thing.
 
+## The five hundred and forty-second batch on four more Gemini essays:
+
+- **If you add up a quarter of an inch then you've got a hole that a cat could look through:** put your hand where hers is.
+- **The stain wasn't what ruined it and it was the heat that made it stay:** cold first.
+- **The thick one makes the loop and the thin one does the going around:** if you've got more weight then bend first.
+- **Step away from the bench and look at it again:** walk nine steps.
+
 ## The five hundred and forty-first batch on four more Gemini essays:
 
 - **He's only got the one note and they've built the song on it:** I can always find my way back by you.
