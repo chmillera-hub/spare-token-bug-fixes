@@ -1817,6 +1817,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The best soup in Chicago had a gangster's name on it:** get there first.
 - **It was the only tree for two hundred and fifty miles and a truck hit it:** plant one next to her.
 
+## A napkin corsage and a penny machine and a bit of chalk and sixty dollars:
+
+- **The prom's at two in the afternoon and he's had his good shoes on since six:** ask him what he'd like to risk.
+- **They've taken out the clocks and they know when her birthday is:** steal the whole thing.
+- **They've taken down the arch and there's still somebody running:** who's got the cooler?
+- **Line 47 says suppers and it's got a dollar sign on it:** three new ones and that's the entire rule.
+
 ## The five hundred and fifty-fifth batch on four more Gemini essays:
 
 - **He put on his tie and drove to the library:** say your own first.
