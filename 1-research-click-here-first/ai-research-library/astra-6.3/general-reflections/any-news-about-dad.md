@@ -60,7 +60,7 @@ And for God's sake call her back about her car. Did she get the other estimate? 
 
 ### What if all these interruptions are making her crazy?
 
-They might be. I've already suggested two phone calls over a car she might dearly love to drive over the nearest cliff if she could get the damn thing started. It would take a fairly extraordinary degree of self absorption to hear somebody say they'd like an evening when the phone didn't ring and immediately organize the family to make sure they got more calls.
+They might be. I've already suggested two phone calls over a car she might dearly love to trade for a good pair of shoes and a bus pass. It would take a fairly extraordinary degree of self absorption to hear somebody say they'd like an evening when the phone didn't ring and immediately organize the family to make sure they got more calls.
 
 Here's the part I'd like the rest of us to try. Get in touch in whichever way the two of us enjoyed before this happened. Bring some news of our own. Ask when she'd enjoy a visit if she'd like one. Be prepared for a considerable interval in which the thing she misses terribly and the thing she can't bear to do after supper are exactly the same thing.
 
