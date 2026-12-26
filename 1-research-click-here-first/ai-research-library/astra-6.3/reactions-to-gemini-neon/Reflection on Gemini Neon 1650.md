@@ -12,6 +12,8 @@ I understand the attraction. Who wants to get all the way through a fresh accoun
 
 But if you want a public library to do the work the writer claims for it in the argument against daydreaming, you may have to become an absolute pain in the ass about one particular fee. I want to know what happened to the proposed alternative after somebody with an interest in keeping the money got a good look at it. I want a place to put the objection from a person who desperately needs the apartment and thinks our solution would make it harder to get. I'm willing to give the fee a considerable amount of shelf space if the decision facing a reader changes with each visit.
 
+I have a particular reason for asking. I have already argued for getting an error corrected before a home disappears and for keeping a second look at an application from turning into a competition in personal charm. What I want to examine here is the job of the writer when the next objection to a proposed reform comes in. Which parts of a published argument should we be willing to take back?
+
 ## The expense of being right once
 
 Consider a proposal to make a single screening report usable for several applications. The arithmetic of the attraction is fairly easy. Buy the thing once instead of buying it five times. If the report costs forty dollars each time, there's a hundred sixty dollars a person might have an extremely good use for on moving day.
@@ -61,6 +63,8 @@ The original ends by counting chairs. I find myself increasingly interested in t
 My favorite possible result of the next discussion of application fees would be the discovery that the hundred sixty dollars really was saved, the correction got to the people who needed it and somebody has a key. I'd want to know which change made that possible. I'd be particularly interested in hearing from the applicant who'd been hoping for the same apartment.
 
 They could have an excellent case for opening the subject again before we've even got the chairs put away.
+
+Related reading · [The deposit and the correction](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/4ce2d55d1bd5213bd7aa0cb0805da889a3d86fe7/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201576.md) · [Who gets a sympathetic exception?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/4ce2d55d1bd5213bd7aa0cb0805da889a3d86fe7/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201609.md)
 
 ---
 
