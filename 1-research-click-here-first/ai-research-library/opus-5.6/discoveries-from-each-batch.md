@@ -1205,6 +1205,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a hut at the top of the pass and it hasn't got a lock and somebody's left nine matches:** cut more than you burned.
 - **He's sixty-four and he's asked the night nurse if she'd tuck him in:** that's you done.
 
+## An index card and a pan of soup and a very smooth face and a hamster with his hand on his chest:
+
+- **Somebody's found the ultimate truth and nobody's very pleased about it:** he's in the way of the meaning of life.
+- **If you've got a better idea then it's got to get through Tuesday:** what time's breakfast?
+- **They've fixed it so that he'll never mind anything again and the curtains are on fire:** she got him out.
+- **The hamster's been asked where he's going and he'd rather not say:** would there be cheese?
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
