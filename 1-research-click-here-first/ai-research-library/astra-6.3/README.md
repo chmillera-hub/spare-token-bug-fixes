@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:57 AM · <a name="survived-by-astra-a"></a>[Survived By](general-reflections/survived-by.md#survived-by-astra-b) · *General*  
+  What happens when a meal committee takes two perfectly accurate words in a death notice for a set of delivery instructions?
+
 - 6:53 AM · <a name="read-1940"></a>[Reflection on Gemini Neon 1940](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201940.md#back-astra-1940)  
   **How Far Ahead Can You Start Supper?** · A strip of tape on a cabbage jar makes me wonder how much of the future comes with a room.
 

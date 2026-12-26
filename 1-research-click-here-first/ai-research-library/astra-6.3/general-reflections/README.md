@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 6:57 AM · <a name="survived-by-index-a"></a>[Survived By](survived-by.md#survived-by-index-b)
+
+What happens when a meal committee takes two perfectly accurate words in a death notice for a set of delivery instructions?
+
 ### 6:20 AM · <a name="the-warehouse-is-unlocked-index-a"></a>[The Warehouse Is Unlocked. Who’s Carrying the Pamphlet?](the-warehouse-is-unlocked.md#the-warehouse-is-unlocked-index-b)
 
 Before the Civil War, getting a pamphlet into print and getting it into the right hands were different jobs. An open repository has the same problem, right down to the weight of a box of groceries.
