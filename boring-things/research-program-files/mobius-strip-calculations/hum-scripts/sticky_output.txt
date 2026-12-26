@@ -1,0 +1,21 @@
+5. STICKY FLUID (thickness set so that edge speed times size over stickiness is 68 )
+   ring   pressure wave that turns with the strip x100 by pulses per turn 1 to 6: 0.00 0.00 0.00 0.01 0.00 0.00 | swirl beside the strip at 2.0 out 41.2% of edge speed | turning sideways push 0.0000 (slippery prediction 0.0102 for one half twist) | twist drag +1.3291 | push along spin line -0.0000
+   spin   pressure wave that turns with the strip x100 by pulses per turn 1 to 6: 0.57 0.08 0.01 0.01 0.00 0.00 | swirl beside the strip at 2.0 out 29.8% of edge speed | turning sideways push 0.1775 (slippery prediction 0.0102 for one half twist) | twist drag +1.0862 | push along spin line -0.0302
+      slippery program predicts 0.05 0.01 0.00 0.00 0.00 0.00 (same units)
+   thin   pressure wave that turns with the strip x100 by pulses per turn 1 to 6: 0.82 0.11 0.02 0.01 0.00 0.00 | swirl beside the strip at 2.0 out 19.2% of edge speed | turning sideways push 0.1121 (slippery prediction 0.0102 for one half twist) | twist drag +0.5282 | push along spin line -0.0517
+   roll   pressure wave that turns with the strip x100 by pulses per turn 1 to 6: 0.18 0.05 0.01 0.00 0.00 0.00 | swirl beside the strip at 2.0 out 0.3% of edge speed | turning sideways push 0.0427 (slippery prediction 0.0102 for one half twist) | twist drag +0.0110 | push along spin line -0.0628
+      ripple match between spin and roll: correlation 0.227
+   slide  pressure wave that turns with the strip x100 by pulses per turn 1 to 6: 0.02 0.01 0.01 0.00 0.00 0.00 | swirl beside the strip at 2.0 out 22.0% of edge speed | turning sideways push 0.0028 (slippery prediction 0.0102 for one half twist) | twist drag +1.0450 | push along spin line +0.0413
+   two    pressure wave that turns with the strip x100 by pulses per turn 1 to 6: 0.00 0.56 0.00 0.09 0.00 0.02 | swirl beside the strip at 2.0 out 30.4% of edge speed | turning sideways push 0.0000 (slippery prediction 0.0102 for one half twist) | twist drag +1.2071 | push along spin line -0.0458
+   three  pressure wave that turns with the strip x100 by pulses per turn 1 to 6: 0.00 0.00 0.62 0.00 0.00 0.11 | swirl beside the strip at 2.0 out 31.4% of edge speed | turning sideways push 0.0002 (slippery prediction 0.0102 for one half twist) | twist drag +1.3690 | push along spin line -0.0585
+   half   pressure wave that turns with the strip x100 by pulses per turn 1 to 6: 0.53 0.07 0.01 0.00 0.00 0.00 | swirl beside the strip at 2.0 out 30.0% of edge speed | turning sideways push 0.2301 (slippery prediction 0.0102 for one half twist) | twist drag +1.6534 | push along spin line -0.0268
+6. SPINNING IN A WIND (wind speed 0.4 of the edge speed)
+   wind0    push with the wind +2.064  push sideways -0.000  push along spin line +0.000
+   windp    push with the wind +2.168  push sideways -0.837  push along spin line +0.313
+   windn    push with the wind +2.168  push sideways +0.837  push along spin line -0.313
+   windring push with the wind +1.694  push sideways -0.659  push along spin line -0.000
+7. GRID IN STICKY FLUID against the magnetic field of the same grid
+   grid1     match between the spin of the water and the magnetic field: 0.958 overall and 0.979 in a layer above the strips | water speed around the outside +32.8% of edge speed
+   grid4     match between the spin of the water and the magnetic field: 0.946 overall and 0.915 in a layer above the strips | water speed around the outside +35.5% of edge speed
+   grid4alt  match between the spin of the water and the magnetic field: 0.961 overall and 0.972 in a layer above the strips | water speed around the outside -0.0% of edge speed
+   grid4rand match between the spin of the water and the magnetic field: 0.943 overall and 0.915 in a layer above the strips | water speed around the outside +35.5% of edge speed

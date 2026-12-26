@@ -20,3 +20,5 @@ The folder named shadow-test holds the programs behind the page named shadow-fin
 The program twist_notes_checks.py checks the page named stirring-finding.md such as the edges of twisted bands read as braids and the stirring of curves on a donut shape and one lap of sliding on a Mobius strip and a plain ring and twist_notes_checks_output.txt holds the printed results.
 
 The folder named catalyst-scripts holds the programs behind the page named catalyst-finding.md which fired bendy flat strips at a Mobius strip and at a plain ring and counted the new loops.
+
+The folder named hum-scripts holds the programs behind the page named hum-finding.md which spun strips in smooth water and in sticky fluid and compared a grid of spinning strips with a magnetic field.

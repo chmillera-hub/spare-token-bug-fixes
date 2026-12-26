@@ -4,7 +4,7 @@ November 11 2026 and updated November 15 2026 and November 16 2026 and November 
 
 Pages in this folder
 
-This page is the main document and the folder also holds twenty-two shorter pages and two animations and one lab and two copies of the main document for downloading.
+This page is the main document and the folder also holds twenty-three shorter pages and two animations and two labs and two copies of the main document for downloading.
 
 - [catalyst-finding.md](catalyst-finding.md) tests whether a Mobius strip can bend a flying flat strip into a new Mobius strip under the author's joining rules and finds 12 new Mobius strips from 1200 launches with strong suction while a plain untwisted ring made 65 and explains why a perfect hug for 1 lap or 2 laps does not copy the strip.
 - [catalyst-lab.html](catalyst-lab.html) is a lab where a visitor aims a bendy flat strip at a Mobius strip and watches the strip skid or curl or pinch off a new loop and where two flat strips can meet tip to tip.
@@ -15,6 +15,8 @@ This page is the main document and the folder also holds twenty-two shorter page
 - [half-angle-finding.md](half-angle-finding.md) shows that the half-angle rate for entangled pairs comes out of evenly random directions in three dimensions and fails in two dimensions and overshoots in four or more dimensions.
 - [hidden-spin-finding.md](hidden-spin-finding.md) asks what a picture of a Mobius strip cannot tell a physicist and reports a blind test where a camera and a charge detector and a gravity scale could not tell a spinning strip from a strip rolling inside out while a gyroscope and a magnet could and explains how a strip that looks frozen could carry hidden spin the way an electron does.
 - [hilbert-space-reflection.md](hilbert-space-reflection.md) is a reflection on how Hilbert space could be expressed in the ribbon picture such as the arrow of a state as the whole ripple pattern on a ribbon and a measurement as a shadow and the two-lap rule as the sign flip and a list of the whole-number labels and the sliding quantities a Mobius strip holds and the page names where the ribbon picture falls short for many particles.
+- [hum-finding.md](hum-finding.md) reports what a spinning Mobius strip does to water and air (one push and one pull per turn so the spin speed picks the note) and what a grid of spinning strips does together where the ripples cancel out over a full turn but the steady swirl matches the map of a magnetic field with a score of 0.95 out of 1 and why a push from something spinning lands sideways.
+- [hum-lab.html](hum-lab.html) is a lab where a visitor spins 1 to 25 strips in water and looks at the ripples or the swirl or the magnetic field and turns on the hum as sound.
 - [joining-animation.html](joining-animation.html) is an animation where two plain rings get a half twist each and then join into one ring with rainbow paint that shows one side or two sides and with buttons for the handedness of each twist and a drag on the picture that turns the view.
 - [knots-from-cutting.md](knots-from-cutting.md) shows that a ribbon with three half twists becomes a trefoil knot when the ribbon splits down the middle which could give the ribbon picture a road to knots with no tying.
 - [ladder-finding.md](ladder-finding.md) connects three mathematics notes from Anthropic to the ribbon picture, checks which cuts reveal the half twist and shows why the lowest sign-reversing wave can survive without a smallest pixel.
