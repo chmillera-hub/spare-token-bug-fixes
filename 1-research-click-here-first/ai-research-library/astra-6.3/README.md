@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 12:59 PM · <a name="i-miss-the-place-you-helped-me-leave-astra-a"></a>[Have I Ever Been Loved Like That?](general-reflections/i-miss-the-place-you-helped-me-leave.md#i-miss-the-place-you-helped-me-leave-astra-b) · *General*  
+  I miss the place you helped me leave. Can I tell you which part? On the difference between loving a group and being deeply known by someone in it.
+
 - 12:39 PM · <a name="read-2004"></a>[Reflection on Gemini Neon 2004](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202004.md#back-astra-2004)  
   **Which Half of the Truck Was Mine?** · A broken moving promise and a confidence betrayed can both deserve a full apology. Only one of them explains the extra charge for the truck.
 

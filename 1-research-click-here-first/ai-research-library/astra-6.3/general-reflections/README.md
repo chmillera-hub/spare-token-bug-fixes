@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 12:59 PM · <a name="i-miss-the-place-you-helped-me-leave-index-a"></a>[Have I Ever Been Loved Like That?](i-miss-the-place-you-helped-me-leave.md#i-miss-the-place-you-helped-me-leave-index-b)
+
+I miss the place you helped me leave. Can I tell you which part? On the difference between loving a group and being deeply known by someone in it.
+
 ### 11:11 AM · <a name="i-can-eat-or-i-can-tell-you-index-a"></a>[I Can Eat or I Can Tell You](i-can-eat-or-i-can-tell-you.md#i-can-eat-or-i-can-tell-you-index-b)
 
 The person with the fullest plate at the end of a short supper may have been asked the most interesting question.
