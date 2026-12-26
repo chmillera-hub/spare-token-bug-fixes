@@ -1085,6 +1085,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The general brought Death a present and Death threw it at the wall:** you haven't brought me anybody extra.
 - **He gets the same credit for both of them and it's starting to bother him:** the onions don't show up anywhere on it.
 
+## The five hundred and twenty-fourth batch on four more Gemini essays:
+
+- **In the picture the wall's purple and the children are orange:** a hand can't be attached to an email.
+- **She's got a ramp now and it goes to the sidewalk and that's as far as it goes:** she'd never get to say *I'd better be getting home.*
+- **The man who brought the filters was out in it all day:** she'd been picturing somebody with an indoors.
+- **She'd drawn it with four screws:** people were told that they're stupid by a piece of plastic.
+
 ## The five hundred and twenty-third batch on two more Gemini essays:
 
 - **There's one book that the same sum would tell you to burn:** it isn't *keep things.* It says *keep people alive.*
