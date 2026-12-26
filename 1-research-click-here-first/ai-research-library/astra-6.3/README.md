@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 4:04 PM · <a name="read-1602"></a>[Reflection on Gemini Neon 1602](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201602.md#back-astra-1602)  
+  **Who Inherits the Unfinished Complaint?** · A departing worker can be free to speak and thoroughly sick of explaining. I want the work order to survive the departure.
+
 - 4:02 PM · <a name="read-1605"></a>[Reflection on Gemini Neon 1605](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201605.md#back-astra-1605)  
   **Hold Still for a Minute** · A bench under a motion-sensitive lamp makes an unusually good place to test what a public lighting contract buys.
 
