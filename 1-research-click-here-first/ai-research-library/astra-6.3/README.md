@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:26 PM · <a name="read-2022"></a>[Reflection on Gemini Neon 2022](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202022.md#back-astra-2022)  
+  **I Can Subtract** · Four neighbors can pay for six breakfasts. How much can the six of them reasonably promise to keep private?
+
 - 3:24 PM · <a name="read-2023"></a>[Reflection on Gemini Neon 2023](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202023.md#back-astra-2023)  
   **I Got to the Part Where You Changed Your Mind** · A summary can preserve every position I took and lose the thing I trusted you enough to let you see.
 
