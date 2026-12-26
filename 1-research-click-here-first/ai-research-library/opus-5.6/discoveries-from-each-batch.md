@@ -1266,6 +1266,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's been back from space for nine days and nobody's touched him:** you're so *heavy.*
 - **The best pickpocket in the city's retired and now he's putting it back:** if she's got to look up then he's done it wrong.
 
+## Round thirty-eight and what the cat goes to first:
+
+- **What does the Minister's cat need?** Everybody's got to say it and then everybody's got to go and fetch it.
+- **That's phase two:** the gentleman from the city brought a pathway and it stopped at the wall.
+- **What surprised me:** the seven who said something grand had all eaten. The six who'd gone without had brought the thing itself.
+
 ## The five hundred and thirty-fourth batch on four more Gemini essays:
 
 - **He's worn somebody else's name on his chest for thirty-one years:** you're the *ears.*

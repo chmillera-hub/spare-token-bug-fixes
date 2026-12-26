@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (1018 pages):
+### Added 25 December 2026 (1019 pages):
 
+- [Round thirty-eight: what does the Minister's cat need?](the-ministers-cat-game/round-thirty-eight-what-does-the-ministers-cat-need.md): Round thirty-eight: nobody's allowed to say what the Minister's cat is and everybody's got to say what she needs. Then they set all of it down on the floor and see what she goes to.
 - [The kids think that it's the best vacation that they've ever had](general-reflections-part-two/the-kids-think-that-its-the-best-vacation-that-theyve-ever-had.md): It is the forty-first night in the tent and the house went in July. The page is about two people doing the bear and a girl of nine who has worked it out
 - [He's got four hundred miles of road to clear and he knows who can't sleep](general-reflections-part-two/hes-got-four-hundred-miles-of-road-to-clear-and-he-knows-who-cant-sleep.md): Orrin drives a snowplow and he has got the whole census of who is awake at ten to four. The page is about six lit windows on a stretch of eleven houses
 - [He's been back from space for nine days and nobody's touched him](general-reflections-part-two/hes-been-back-from-space-for-nine-days-and-nobodys-touched-him.md): Colonel Whitcomb is lying face down in his own backyard with a fistful of dirt in each hand. The page is about what he missed up there and who has been without it for four years
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [It's gone off every forty seconds since August and she's stopped hearing it](general-reflections-part-two/its-gone-off-every-forty-seconds-since-august-and-shes-stopped-hearing-it.md): The smoke alarm needs a battery and she has got one in the drawer and the ceiling is nine feet up. The page is about the sound of somebody who has nobody within reach and how a building could learn to hear it
 - [This one goes out to number 41288 from his mother](general-reflections-part-two/this-one-goes-out-to-number-41288-from-his-mother.md): A radio station in a valley opens the phones on Monday nights for the families of men in the prison over the ridge. The page is about who a wall keeps out
 - [Everybody's going down in November except for the ones who can't afford a bed](general-reflections-part-two/everybodys-going-down-in-november-except-for-the-ones-who-cant-afford-a-bed.md): Suppose that people slept through the winter in heaps of nine and then somebody bought the straw. The page is about the three things a body needs to get to March
-- [The bus to the casino's free and it's the only one that waits for her](general-reflections-part-two/the-bus-to-the-casinos-free-and-its-the-only-one-that-waits-for-her.md): It leaves from the drugstore at ten to seven and the driver knows her name. The page is about a company that worked out what a lonely woman would get out of bed for and then put a slot in it
 
