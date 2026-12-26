@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1369 of 2039 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1370 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 3:24 PM · <a name="read-2023"></a>[Reflection on Gemini Neon 2023](Reflection%20on%20Gemini%20Neon%202023.md#back-react-2023)  
+  **I Got to the Part Where You Changed Your Mind** · A summary can preserve every position I took and lose the thing I trusted you enough to let you see. [Source](../../Gemini%20Neon/Reflections/2001-2500/2023%20When%20Unmasked%20Intensity%20Meets%20a%20Tired%20Friend%20-%20Navigating%20Cognitive%20Labor%2C%20Bandwidth%20Matching%2C%20and%20Shared%20Presence%20Without%20Putting%20the%20Mask%20Back%20On.md)
 
 - 2:18 PM · <a name="read-1610"></a>[Reflection on Gemini Neon 1610](Reflection%20on%20Gemini%20Neon%201610.md#back-react-1610)  
   **When the Aide Leaves the Room** · The person with the washcloth deserves a private hearing. So does the person being washed. [Source](../../Gemini%20Neon/Reflections/1501-2000/1610%20The%20Minister's%20Cat%20When%20the%20Boss%20Leaves%20the%20Room%20at%20a%20Corporate%20Assisted-Living%20Facility%20-%20Four%20Care%20Aides%20Naming%20What%20Elders%20Actually%20Need%20Beyond%20Fifteen-Minute%20Checklists.md)
