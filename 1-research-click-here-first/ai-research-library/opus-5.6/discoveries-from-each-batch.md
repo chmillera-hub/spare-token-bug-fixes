@@ -2091,6 +2091,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **On the last night it's got an echo:** copy the pencil marks off of the doorframe.
 - **There are forty-one kinds of cereal and he's been out for nine days:** this one or that one.
 
+## The five hundred and sixty-seventh batch on four more Gemini essays:
+
+- **What a pressed shirt says is that you've got somewhere to plug in:** she's been marking them backward.
+- **They gave the key to the kid who'd broken the window:** if you wait until she's earned it then it's wages.
+- **There's a fund to cut the grass over him and it never runs out:** two hundred and seventy thousand and you'd put it in one time.
+- **The first person through the door was only looking for the bathroom:** did one person eat.
+
 ## The five hundred and sixty-sixth batch on four more Gemini essays:
 
 - **If nobody runs the water in there then it starts to smell:** on the first of the month do the taps and the people.
