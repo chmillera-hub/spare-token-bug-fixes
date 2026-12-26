@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-the-second-trip-changes-report"></a>[What the Second Trip Changes](what-the-second-trip-changes.md) — A closing review of 168 changed pages, the price of replenishing grain and the person responsible when a ride fails.
+
 - <a name="a-different-room-and-the-same-decision-report"></a>[A Different Room and the Same Decision](a-different-room-and-the-same-decision.md) — Two close comparisons of school lunch debt and public grain mills. Looking for the decision an older page left unanswered.
 
 - <a name="what-the-corrections-let-us-test-report"></a>[What the Corrections Let Us Test](what-the-corrections-let-us-test.md) — The chime and chess revisions remove the identified returns to earlier examples. The replies set out the questions that remain.
