@@ -1622,6 +1622,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The strongest man in the world would like some help with the jar:** say who's under the horse.
 - **(He puts his keys down loudly.)** Bad day and it isn't you.
 
+## A washcloth and a yellow sweater and a volcano and a tray that somebody dropped:
+
+- **What goes on under a scab:** ask what day it is.
+- **Eleven kids signed his arm and nobody signed her:** I'm having lunch by the window.
+- **Twenty people can change four tires in two seconds so who's got Denise?** She sits.
+- **There's a room in Minnesota that's so quiet that you can hear your own eyes move:** will you knock?
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
