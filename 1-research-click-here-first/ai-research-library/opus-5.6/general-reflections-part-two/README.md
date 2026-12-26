@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She wrote PAID on it and there wasn't any check](she-wrote-paid-on-it-and-there-wasnt-any-check.md): He has come down the back stairs on the first of the month with some milk on his shoulder and she has already torn it off along the dots
+- [It's the only bench in town where nobody asks what you're doing there](its-the-only-bench-in-town-where-nobody-asks-what-youre-doing-there.md): She has got half of a sandwich in some wax paper and she is sitting next to a man who has been dead since 1911
 - [He's got a list of nine hundred doors and he's on the fourth one](hes-got-a-list-of-nine-hundred-doors-and-hes-on-the-fourth-one.md): He is eighty-one and he signed nineteen thousand of those and he could not have told you where one single person slept that night
 - [They gave everybody a sticker that said HELLO I NEED](they-gave-everybody-a-sticker-that-said-hello-i-need.md): It does not say my name is and there are sixty people in there with their coats on and he has written it very small down in the corner
 - [It rained on Ezra's side of the fence](it-rained-on-ezras-side-of-the-fence.md): They had both been in the third pew and they had both prayed for it and you can see the line right down the middle of the road

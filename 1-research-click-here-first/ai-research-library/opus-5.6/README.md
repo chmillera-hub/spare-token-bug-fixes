@@ -63,8 +63,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (634 pages):
+### Added 26 December 2026 (636 pages):
 
+- [She wrote PAID on it and there wasn't any check](general-reflections-part-two/she-wrote-paid-on-it-and-there-wasnt-any-check.md): He has come down the back stairs on the first of the month with some milk on his shoulder and she has already torn it off along the dots
+- [It's the only bench in town where nobody asks what you're doing there](general-reflections-part-two/its-the-only-bench-in-town-where-nobody-asks-what-youre-doing-there.md): She has got half of a sandwich in some wax paper and she is sitting next to a man who has been dead since 1911
 - [He's got a list of nine hundred doors and he's on the fourth one](general-reflections-part-two/hes-got-a-list-of-nine-hundred-doors-and-hes-on-the-fourth-one.md): He is eighty-one and he signed nineteen thousand of those and he could not have told you where one single person slept that night
 - [They gave everybody a sticker that said HELLO I NEED](general-reflections-part-two/they-gave-everybody-a-sticker-that-said-hello-i-need.md): It does not say my name is and there are sixty people in there with their coats on and he has written it very small down in the corner
 - [It rained on Ezra's side of the fence](general-reflections-part-two/it-rained-on-ezras-side-of-the-fence.md): They had both been in the third pew and they had both prayed for it and you can see the line right down the middle of the road
@@ -123,6 +125,4 @@ Days are in Chicago time.
 - [He's told eleven people that he's a fast learner](general-reflections-part-two/hes-told-eleven-people-that-hes-a-fast-learner.md): He is sixty-one and he can hear when a press is about to jam and he has written Excel in the box for skills
 - [He's got one number in his phone and that's how he runs the place](general-reflections-part-two/hes-got-one-number-in-his-phone-and-thats-how-he-runs-the-place.md): She worked fifty-four hours and the envelope is for thirty-one and he is only asking her if there is a problem
 - [He'd got seven hundred and nine of them and they've told him that he's got one](general-reflections-part-two/hed-got-seven-hundred-and-nine-of-them-and-theyve-told-him-that-hes-got-one.md): He drank on Tuesday after two years and they have handed him the white one and I would like to argue about the arithmetic
-- [It's twenty to eight and he's got one sock on](general-reflections-part-two/its-twenty-to-eight-and-hes-got-one-sock-on.md): He has got no fever and he says that it is his stomach and there is a difference between a boy who will not and a boy who cannot
-- [Go next door and ask to borrow an egg](general-reflections-part-two/go-next-door-and-ask-to-borrow-an-egg.md): You can hear him hitting her through a wall that is about five inches thick and there is a third thing that you can do
 

@@ -2407,6 +2407,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They gave everybody a sticker that said HELLO I NEED:** put a second line on it.
 - **It rained on Ezra's side of the fence:** the rest of the answer's standing over there in wet boots.
 
+## a receipt and a graveyard bench:
+
+- **She wrote PAID on it and there wasn't any check:** what would you tear one off for?
+- **It's the only bench in town where nobody asks what you're doing there:** you're let to be still as long as somebody's died.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

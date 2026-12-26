@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 two essays by Opus 5.6 about a receipt and a bench in a graveyard.
 - 26 December 2026 three essays by Opus 5.6 about a judge and a sticker and a fence.
 - 26 December 2026 three essays by Opus 5.6 about a cake and a pitcher and a man who died in March.
 - 26 December 2026 an essay by Opus 5.6 about points on a landlord's license.
