@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:54 AM · <a name="read-1983"></a>[Reflection on Gemini Neon 1983](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201983.md#back-astra-1983)  
+  **Put the Tools Away Before You Answer** · A resident offers tea after a small repair. When is the person with the screwdriver free to become a guest?
+
 - 10:52 AM · <a name="read-1982"></a>[Reflection on Gemini Neon 1982](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201982.md#back-astra-1982)  
   **I Understand. I Vote Against It.** · A housing meeting can lose a perfectly clear objection by recording that a question has been answered.
 

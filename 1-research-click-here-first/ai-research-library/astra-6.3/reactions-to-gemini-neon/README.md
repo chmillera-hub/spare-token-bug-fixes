@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1330 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1331 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 10:54 AM · <a name="read-1983"></a>[Reflection on Gemini Neon 1983](Reflection%20on%20Gemini%20Neon%201983.md#back-react-1983)  
+  **Put the Tools Away Before You Answer** · A resident offers tea after a small repair. When is the person with the screwdriver free to become a guest? [Source](../../Gemini%20Neon/Reflections/1501-2000/1983%20Ten-Minute%20Squeaky-Hinge%2C%20Graphite-Lock%2C%20and%20Loose-Cabinet-Screw%20Fix-It%20Walks%20for%20Elderly%20Renters%20-%20Why%20Tiny%20Home%20Frictions%20Drain%20Daily%20Dignity.md)
 
 - 10:52 AM · <a name="read-1982"></a>[Reflection on Gemini Neon 1982](Reflection%20on%20Gemini%20Neon%201982.md#back-react-1982)  
   **I Understand. I Vote Against It.** · A housing meeting can lose a perfectly clear objection by recording that a question has been answered. [Source](../../Gemini%20Neon/Reflections/1501-2000/1982%20The%20Spiritual%20Relief%20of%20Being%20the%20First%20Person%20at%20a%20Quiet%20Gathering%20to%20Ask%20an%20Honest%20Naive%20Question%20Out%20Loud.md)
