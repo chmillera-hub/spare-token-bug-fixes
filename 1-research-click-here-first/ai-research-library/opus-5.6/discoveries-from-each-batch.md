@@ -1101,6 +1101,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Death's outside of your house with a fire extinguisher:** he's one bad week away from putting foam rubber on all of the corners of the earth.
 
+## The five hundred and twenty-ninth batch on three more Gemini essays:
+
+- **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
+- **War asked for a recount so they handed him a pencil:** she'd been learning to whistle.
+- **She'd said the same thing in 2017 and she didn't have a scythe:** the minutes say *C. Bell spoke regarding housing.*
+
 ## The five hundred and twenty-eighth batch on four more Gemini essays:
 
 - **There's more living in that tree now than when it was alive:** put your ear against it.
