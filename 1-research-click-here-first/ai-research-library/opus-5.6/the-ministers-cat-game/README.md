@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round forty-six: what does it say on the tag?](round-forty-six-what-does-it-say-on-the-tag.md): The cat got out and now everybody has got to say whose name would be on his own tag if he was the one who got lost and five of the twelve have got a building on theirs
 - [Round forty-five: say the one that you nearly said](round-forty-five-say-the-one-that-you-nearly-said.md): Everybody gives a word for the cat and then the one that he swallowed and each of them has got a name on the back of it and none of the names is the man from the tent
 - [Round forty-four: everybody plays it at ninety](round-forty-four-everybody-plays-it-at-ninety.md): Round forty-four: each of them's got to answer as who he'll be when he's ninety. One of them says that there isn't one.
 - [Round forty-three: it gets whispered around to the king](round-forty-three-it-gets-whispered-around-to-the-king.md): Round forty-three: only one of them gets to pick a word and it's got to be whispered from ear to ear all the way around the table to the king. He says out loud whatever's gotten to him.

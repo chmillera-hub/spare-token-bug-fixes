@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (524 pages):
+### Added 26 December 2026 (525 pages):
 
+- [Round forty-six: what does it say on the tag?](the-ministers-cat-game/round-forty-six-what-does-it-say-on-the-tag.md): The cat got out and now everybody has got to say whose name would be on his own tag if he was the one who got lost and five of the twelve have got a building on theirs
 - [For about eleven days in February the sum comes out right](general-reflections-part-two/for-about-eleven-days-in-february-the-sum-comes-out-right.md): The refund has come in and she takes out a list from behind the visor that has been there since August and every single thing on it is something that a person ought to have had already
 - [They read out his name and there wasn't any noise](general-reflections-part-two/they-read-out-his-name-and-there-wasnt-any-noise.md): There is an air horn and a grandmother with a cowbell and then it is his turn and you could hear his shoes
 - [Everybody dove at once and the little one's got a wrapper](general-reflections-part-two/everybody-dove-at-once-and-the-little-ones-got-a-wrapper.md): There were four pounds of candy in the donkey and it came down on all nineteen of them and they all started at the same time and Emeline is three
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [There's one person who texts him every day and it's the casino](general-reflections-part-two/theres-one-person-who-texts-him-every-day-and-its-the-casino.md): A man who bets on his phone in a bathroom stall gets asked if everything is ok by the only one who cannot afford to hear the answer and her recipe is worth stealing
 - [She got a raise and it cost her five hundred and sixty dollars a month](general-reflections-part-two/she-got-a-raise-and-it-cost-her-five-hundred-and-sixty-dollars-a-month.md): A dollar an hour more and seven hundred and ten dollars of help is gone on the first. The whole sum is here and what to ask for in place of the dollar and how a slope would have caught the man at the coffee machine too
 - [Everybody's aware of it by now](general-reflections-part-two/everybodys-aware-of-it-by-now.md): There is a month for hunger and a spoon with an eye on it on the side of a bus and it pulls up in front of a boy who has not eaten since lunch the day before
-- [One of them by itself stays dark](general-reflections-part-two/one-of-them-by-itself-stays-dark.md): There are germs in a squid that will not glow until there are enough of them and there are thirty-nine cold apartments where each one thinks that it is only hers
 
