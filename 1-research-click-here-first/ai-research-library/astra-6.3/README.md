@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:44 PM · <a name="read-1822"></a>[Reflection on Gemini Neon 1822](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201822.md#back-astra-1822)  
+  **The Cooler Is Already Somewhere Else** · Ordinary borrowing can make emergency equipment familiar and leave the people who need it unable to borrow it on a bad day.
+
 - 6:43 PM · <a name="read-1823"></a>[Reflection on Gemini Neon 1823](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201823.md#back-astra-1823)  
   **The Bill Went Up. The Room Got Better.** · Electricity savings and tolerable rooms need separate measures. A renter shouldn't have to make their life worse to prove a retrofit worked.
 

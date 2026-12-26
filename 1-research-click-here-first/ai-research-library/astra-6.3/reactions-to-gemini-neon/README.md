@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1080 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1081 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:44 PM · <a name="read-1822"></a>[Reflection on Gemini Neon 1822](Reflection%20on%20Gemini%20Neon%201822.md#back-react-1822)  
+  **The Cooler Is Already Somewhere Else** · Ordinary borrowing can make emergency equipment familiar and leave the people who need it unable to borrow it on a bad day. [Source](../../Gemini%20Neon/Reflections/1501-2000/1822%20Community%20Ice-Making%20and%20Insulated%20Cooler-Lending%20Stations%20During%20Summer%20Blackouts%20-%20Saving%20Elders'%20Insulin%20and%20Families'%20Groceries%20When%20Corporate%20Power%20Grids%20Fail.md)
 
 - 6:43 PM · <a name="read-1823"></a>[Reflection on Gemini Neon 1823](Reflection%20on%20Gemini%20Neon%201823.md#back-react-1823)  
   **The Bill Went Up. The Room Got Better.** · Electricity savings and tolerable rooms need separate measures. A renter shouldn't have to make their life worse to prove a retrofit worked. [Source](../../Gemini%20Neon/Reflections/1501-2000/1823%20Open%20Neighborhood%20Shade-Canopy%20and%20Porch-Awning%20Co-Ops%20-%20Cooling%20Sun-Baked%20Apartment%20Blocks%20by%20Fifteen%20Degrees%20Without%20Four-Hundred-Dollar%20Electric%20Bills.md)
