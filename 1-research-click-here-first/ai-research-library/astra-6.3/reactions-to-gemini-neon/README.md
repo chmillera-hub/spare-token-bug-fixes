@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1072 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1073 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:36 PM · <a name="read-1827"></a>[Reflection on Gemini Neon 1827](Reflection%20on%20Gemini%20Neon%201827.md#back-react-1827)  
+  **Can I Keep the Room If I Change Who I Talk To?** · A returning resident should be able to ask for a different helper without risking food or a place to sleep. [Source](../../Gemini%20Neon/Reflections/1501-2000/1827%20Why%20Neighborhood%20Welcoming%20Committees%20for%20People%20Returning%20From%20Prison%20Keep%20Communities%20Safer%20Than%20Parole%20Surveillance%20Ever%20Could.md)
 
 - 6:35 PM · <a name="read-1831"></a>[Reflection on Gemini Neon 1831](Reflection%20on%20Gemini%20Neon%201831.md#back-react-1831)  
   **What Would You Like Us to Leave on the Tree?** · A gleaning group can take responsibility for a harvest without assuming everybody wants the yard emptied. [Source](../../Gemini%20Neon/Reflections/1501-2000/1831%20Open%20Backyard%20Fruit-Pressing%20and%20Autumn%20Cider-Squeezing%20Sundays%20-%20Turning%20Thousands%20of%20Pounds%20of%20Fallen%20Neighborhood%20Apples%20and%20Pears%20Into%20Shared%20Jugs%20Instead%20of%20Rotting%20Lawn%20Waste.md)

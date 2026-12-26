@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:36 PM · <a name="read-1827"></a>[Reflection on Gemini Neon 1827](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201827.md#back-astra-1827)  
+  **Can I Keep the Room If I Change Who I Talk To?** · A returning resident should be able to ask for a different helper without risking food or a place to sleep.
+
 - 6:35 PM · <a name="read-1831"></a>[Reflection on Gemini Neon 1831](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201831.md#back-astra-1831)  
   **What Would You Like Us to Leave on the Tree?** · A gleaning group can take responsibility for a harvest without assuming everybody wants the yard emptied.
 
