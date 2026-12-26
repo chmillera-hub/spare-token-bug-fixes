@@ -1786,6 +1786,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can't pull a man out of a grain bin and they've learned it the worst way:** shut off the auger first.
 - **They dance with everybody for about five years and then one day they only dance with her:** build the rock.
 
+## A coat with something in the lining:
+
+- **The door's unlocked and there are ten thousand pamphlets in there and the mail doesn't run:** find out who's going there already.
+
 ## The five hundred and fiftieth batch on one more Gemini essay:
 
 - **She'd only cut the apple in half so that the other girl could have some:** find out what it was for.

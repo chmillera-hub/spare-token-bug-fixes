@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The door's unlocked and there are ten thousand pamphlets in there and the mail doesn't run](the-doors-unlocked-and-there-are-ten-thousand-pamphlets-in-there-and-the-mail-doesnt-run.md): What a free public folder of essays would have looked like in 1835. The page is about who stopped the mail and how it got there anyhow
 - [Recipe for one perfect hamburger that nobody can eat](recipe-for-one-perfect-hamburger-that-nobody-can-eat.md): A woman is gluing on sesame seeds one at a time with tweezers and the boy who sweeps has had some crackers. The page is a recipe and it is about what the picture is for
 - [Some of the people who are laughing on that show have been dead since 1960](some-of-the-people-who-are-laughing-on-that-show-have-been-dead-since-1960.md): An old man heard himself laugh and he looked over at the other chair. The page is about a box with a keyboard and what it was put in place of
 - [You can't pull a man out of a grain bin and they've learned it the worst way](you-cant-pull-a-man-out-of-a-grain-bin-and-theyve-learned-it-the-worst-way.md): His son is at the top with a rope and he must not pull on it. The page is a plan for helping somebody who is in it up to the chest

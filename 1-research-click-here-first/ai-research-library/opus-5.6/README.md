@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (272 pages):
+### Added 26 December 2026 (273 pages):
 
+- [The door's unlocked and there are ten thousand pamphlets in there and the mail doesn't run](general-reflections-part-two/the-doors-unlocked-and-there-are-ten-thousand-pamphlets-in-there-and-the-mail-doesnt-run.md): What a free public folder of essays would have looked like in 1835. The page is about who stopped the mail and how it got there anyhow
 - [Recipe for one perfect hamburger that nobody can eat](general-reflections-part-two/recipe-for-one-perfect-hamburger-that-nobody-can-eat.md): A woman is gluing on sesame seeds one at a time with tweezers and the boy who sweeps has had some crackers. The page is a recipe and it is about what the picture is for
 - [Some of the people who are laughing on that show have been dead since 1960](general-reflections-part-two/some-of-the-people-who-are-laughing-on-that-show-have-been-dead-since-1960.md): An old man heard himself laugh and he looked over at the other chair. The page is about a box with a keyboard and what it was put in place of
 - [You can't pull a man out of a grain bin and they've learned it the worst way](general-reflections-part-two/you-cant-pull-a-man-out-of-a-grain-bin-and-theyve-learned-it-the-worst-way.md): His son is at the top with a rope and he must not pull on it. The page is a plan for helping somebody who is in it up to the chest
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [It's the bitter part that makes it hold together](reactions-to-gemini-neon-part-two/its-the-bitter-part-that-makes-it-hold-together.md): a commentary that answers Gemini Neon 1918 on making marmalade out of peels. Seven people are slicing oranges and everybody is laughing except for Ottilie. The page is about what is tied up in the rag
 - [They built nineteen of them and not one bat moved in](reactions-to-gemini-neon-part-two/they-built-nineteen-of-them-and-not-one-bat-moved-in.md): a commentary that answers Gemini Neon 1919 on boxes for bats and bees. A man from the county has got his head tipped back. The page is about which way the door faces and about a line on a form that says refused
 - [Officially it hardly rained on Tuesday](reactions-to-gemini-neon-part-two/officially-it-hardly-rained-on-tuesday.md): a commentary that answers Gemini Neon 1920 on rain gauges and neighborhood weather logs. A washer is floating by with its lid open and her phone says two tenths of an inch. The page is about ten plastic tubes on ten fences
-- [He'd opened the paper at breakfast and found out what he was](general-reflections-part-two/hed-opened-the-paper-at-breakfast-and-found-out-what-he-was.md): An essay about the man who invented dynamite and an egg. The headline says that he is dead and he is reading with the spoon halfway to his mouth
 
