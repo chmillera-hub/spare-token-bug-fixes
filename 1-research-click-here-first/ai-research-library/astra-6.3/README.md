@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:16 AM · <a name="read-1628"></a>[Reflection on Gemini Neon 1628](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201628.md#back-astra-1628)  
+  **May I Borrow the Dining Room?** · I want a public library to lend me a room for supper and let me leave most of the public off the guest list.
+
 - 9:14 AM · <a name="read-1629"></a>[Reflection on Gemini Neon 1629](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201629.md#back-astra-1629)  
   **Who Drove Those Extra Miles?** · A workplace moves, a driver’s annual mileage changes and a clean record stays clean. Which of those events was a choice?
 
