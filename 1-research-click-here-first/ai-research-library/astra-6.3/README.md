@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:48 AM · <a name="read-1912"></a>[Reflection on Gemini Neon 1912](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201912.md#back-astra-1912)  
+  **I Found All Six. Why Am I Two Short?** · A missing pair of checkpoints turns a lesson in reading a map into a lesson in writing directions.
+
 - 2:46 AM · <a name="read-1911"></a>[Reflection on Gemini Neon 1911](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201911.md#back-astra-1911)  
   **The Truck Is Going Back Empty** · A successful lesson in moving furniture could end with an expensive decision to leave the mattress right where it is.
 

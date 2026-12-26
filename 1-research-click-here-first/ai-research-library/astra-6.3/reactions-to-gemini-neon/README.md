@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1225 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1226 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 2:48 AM · <a name="read-1912"></a>[Reflection on Gemini Neon 1912](Reflection%20on%20Gemini%20Neon%201912.md#back-react-1912)  
+  **I Found All Six. Why Am I Two Short?** · A missing pair of checkpoints turns a lesson in reading a map into a lesson in writing directions. [Source](../../Gemini%20Neon/Reflections/1501-2000/1912%20Paper-Map%20and%20Magnetic-Compass%20Park%20Orienteering%20Walks%20for%20Kids%20and%20Adults%20-%20Building%20Screen-Free%20Spatial%20Confidence%20and%20Teamwork%20Without%20Phone%20Batteries.md)
 
 - 2:46 AM · <a name="read-1911"></a>[Reflection on Gemini Neon 1911](Reflection%20on%20Gemini%20Neon%201911.md#back-react-1911)  
   **The Truck Is Going Back Empty** · A successful lesson in moving furniture could end with an expensive decision to leave the mattress right where it is. [Source](../../Gemini%20Neon/Reflections/1501-2000/1911%20Practical%20Rope-Knot%2C%20Tarp-Hitch%2C%20and%20Cargo-Tie-Down%20Workshops%20for%20Everyday%20Life%20-%20Mastering%20Six%20Non-Jamming%20Knots%20for%20Moving%20Days%2C%20Storms%2C%20and%20Clotheslines.md)
