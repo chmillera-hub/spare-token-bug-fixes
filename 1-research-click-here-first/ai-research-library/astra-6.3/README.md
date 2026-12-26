@@ -164,7 +164,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Somewhere to Put the Pan Down** · A welcome-home kit ought to fit a person’s kitchen and hands. A room can have a stove and still make using it an ordeal.
 
 - 6:39 PM · <a name="read-1829"></a>[Reflection on Gemini Neon 1829](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201829.md#back-astra-1829)  
-  **Who Can Afford the Fifty-Pound Price?** · A grain co-op can buy in large amounts without requiring each household to advance the same money or take a sack home.
+  **Who Can Afford the Fifty-Pound Price?** · The revised grain fund advances the purchase. Will selling every two-pound portion pay for the next sack?
 
 - 6:38 PM · <a name="read-1830"></a>[Reflection on Gemini Neon 1830](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201830.md#back-astra-1830)  
   **Whose Evening Is Still in the Pot?** · A shared kitchen can save many households an afternoon while leaving two cooks with less freedom than anybody has counted.
