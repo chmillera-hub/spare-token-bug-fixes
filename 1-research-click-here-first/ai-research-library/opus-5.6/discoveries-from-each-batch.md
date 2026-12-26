@@ -1079,6 +1079,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Okay everybody sit down for a second:** it wasn't the towel bar.
 - **She does her shopping at six so that nobody'll have to see her:** people think of kindness as if it was a pie.
 
+## A chart that goes up and a folder with a ribbon and two slips of paper that ought not to be the same:
+
+- **Death's looking at his numbers and he's never been so happy:** every person who's born dies exactly once so his total and the total of babies are the same number.
+- **The general brought Death a present and Death threw it at the wall:** you haven't brought me anybody extra.
+- **He gets the same credit for both of them and it's starting to bother him:** the onions don't show up anywhere on it.
+
 ## The five hundred and twenty-third batch on two more Gemini essays:
 
 - **There's one book that the same sum would tell you to burn:** it isn't *keep things.* It says *keep people alive.*

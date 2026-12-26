@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Death's looking at his numbers and he's never been so happy](deaths-looking-at-his-numbers-and-hes-never-been-so-happy.md): What if Death only wants to walk as many people to the other side as he can? Then he needs there to be lots and lots of people and he turns into the biggest fan of soup and rent money and good neighbors that there ever was. The sums are in it
+- [The general brought Death a present and Death threw it at the wall](the-general-brought-death-a-present-and-death-threw-it-at-the-wall.md): A man with medals thinks that Death will be thrilled about his war. Death shows him that not one person in the folder is extra. The page is about why war fails even by the lowest standard there is
+- [He gets the same credit for both of them and it's starting to bother him](he-gets-the-same-credit-for-both-of-them-and-its-starting-to-bother-him.md): Death has got two slips of paper and each one says 1. The page is about how far a number can get somebody to root for you and the spot where it drops you
 - [There were two shovels and it took until dark](there-were-two-shovels-and-it-took-until-dark.md): A machine would have done it in eleven minutes and two old men said that they would do it. The page is about grief that gets into the arms
 - [Two angels are out in back on their break](two-angels-are-out-in-back-on-their-break.md): One has got a clipboard and one has got her shoe off. The page is about how often the thing that somebody prayed for is standing right next to him
 - ["Okay everybody sit down for a second"](okay-everybody-sit-down-for-a-second.md): There are pancakes on a Wednesday and that is how the oldest knew. The page is about how to tell children that the family has got to move and it has the words in it

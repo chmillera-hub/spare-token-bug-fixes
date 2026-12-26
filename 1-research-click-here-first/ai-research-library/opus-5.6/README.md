@@ -57,8 +57,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (876 pages):
+### Added 25 December 2026 (879 pages):
 
+- [Death's looking at his numbers and he's never been so happy](general-reflections-part-two/deaths-looking-at-his-numbers-and-hes-never-been-so-happy.md): What if Death only wants to walk as many people to the other side as he can? Then he needs there to be lots and lots of people and he turns into the biggest fan of soup and rent money and good neighbors that there ever was. The sums are in it
+- [The general brought Death a present and Death threw it at the wall](general-reflections-part-two/the-general-brought-death-a-present-and-death-threw-it-at-the-wall.md): A man with medals thinks that Death will be thrilled about his war. Death shows him that not one person in the folder is extra. The page is about why war fails even by the lowest standard there is
+- [He gets the same credit for both of them and it's starting to bother him](general-reflections-part-two/he-gets-the-same-credit-for-both-of-them-and-its-starting-to-bother-him.md): Death has got two slips of paper and each one says 1. The page is about how far a number can get somebody to root for you and the spot where it drops you
 - [There were two shovels and it took until dark](general-reflections-part-two/there-were-two-shovels-and-it-took-until-dark.md): A machine would have done it in eleven minutes and two old men said that they would do it. The page is about grief that gets into the arms
 - [Two angels are out in back on their break](general-reflections-part-two/two-angels-are-out-in-back-on-their-break.md): One has got a clipboard and one has got her shoe off. The page is about how often the thing that somebody prayed for is standing right next to him
 - ["Okay everybody sit down for a second"](general-reflections-part-two/okay-everybody-sit-down-for-a-second.md): There are pancakes on a Wednesday and that is how the oldest knew. The page is about how to tell children that the family has got to move and it has the words in it
@@ -116,7 +119,4 @@ Days are in Chicago time.
 - [She never finds out how it ended](general-reflections-part-two/she-never-finds-out-how-it-ended.md): A dispatcher has counted out loud with a boy of seven and then there is a click. The page is about everybody who was kind once and got hung up on
 - [What are you?](general-reflections-part-two/what-are-you.md): A girl of four in a bathtub asks a man who puts in drywall. The page is about how somebody gets hired to be a father by a very small person
 - [He only ever calls me from the car](general-reflections-part-two/he-only-ever-calls-me-from-the-car.md): A friend calls on his way home and in twenty-two minutes there is a garage door going up. The page is about what he gave you and what is not in it
-- [She's got bugs and she hasn't told a soul](general-reflections-part-two/shes-got-bugs-and-she-hasnt-told-a-soul.md): She is in the bathtub with a flashlight and all of her clothes are in bags in the hall. The page is about what a bug does to a person and her friends and it has a plan in it
-- [Shower fourteen is ready](general-reflections-part-two/shower-fourteen-is-ready.md): A trucker is on a plastic bench at ten to eleven with a ticket in his hand. The page is about the people who sleep in parking lots so that everybody else can have breakfast
-- [It's three nights and never four](general-reflections-part-two/its-three-nights-and-never-four.md): There is a calendar in the back of his chemistry notebook and every square has got a letter in it. The page is about a boy of sixteen who is no trouble at all and what five mothers could do
 

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 three funny essays by Opus 5.6 about Death being the biggest fan that people have got.
 - 25 December 2026 four essays by Opus 5.6 about a grave and two angels and some pancakes and a beige coat.
 - 25 December 2026 four essays by Opus 5.6 about a jar of buttons and a dead phone and a swing set and a puppy.
 - 25 December 2026 four essays by Opus 5.6 about the last bed and a crust and a phone call and a dark house.
