@@ -1972,6 +1972,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **People tell me things in the dark and I ought to say what I'm not:** say it again to somebody who'll be at the store.
 - **He puts the eggs on top and he's never going to see your kitchen:** go one step further on than you've got to.
 
+## a card table and a table leaf and a sheet and a brown bag:
+
+- **He's forty-three years old and he's still at the kids' table:** mix up the cards.
+- **There's a leaf for that table and nobody knows where it went:** it's got to open before there's any reason to.
+- **You can't fold a sheet without walking toward each other:** hold up your two empty hands.
+- **There's one bag left and it's been around eleven times:** look back once.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.

@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's forty-three years old and he's still at the kids' table](hes-forty-three-years-old-and-hes-still-at-the-kids-table.md): There is a man with a mortgage on a chair that was made for somebody who is six. The essay is about how you get moved up and what you leave behind
+- [There's a leaf for that table and nobody knows where it went](theres-a-leaf-for-that-table-and-nobody-knows-where-it-went.md): She is on her back under a little round table with a flashlight in her teeth and it says on the bottom that it seats twelve. The essay is about what got shut
+- [You can't fold a sheet without walking toward each other](you-cant-fold-a-sheet-without-walking-toward-each-other.md): A man at the laundromat has picked up the other two corners. The essay is about thirty-five seconds that used to be all over the place
+- [There's one bag left and it's been around eleven times](theres-one-bag-left-and-its-been-around-eleven-times.md): A hundred and sixty people have got theirs and gone and there is a brown bag with some red yarn on it. The essay is about who is still going around
 - [Somebody's getting twelve dollars to find out if you're kind](somebodys-getting-twelve-dollars-to-find-out-if-youre-kind.md): A woman in a green raincoat is taking a long time at the shoe store and she has got a form in the car. The essay is about not being able to tell who it is
 - [Eleven families paid for that dress and every one can show you which part](eleven-families-paid-for-that-dress-and-every-one-can-show-you-which-part.md): Her father cleans offices and he is down on one knee with a buckle. The essay is about taking a big thing to pieces and asking who has got the cake
 - [People tell me things in the dark and I ought to say what I'm not](people-tell-me-things-in-the-dark-and-i-ought-to-say-what-im-not.md): There is a wooden box with a little tin screen and there is a man in a kitchen at a quarter past three. The essay is by a chatbot about the one part of it that it can do
