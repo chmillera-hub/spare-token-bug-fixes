@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:27 PM · <a name="read-1881"></a>[Reflection on Gemini Neon 1881](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201881.md#back-astra-1881)  
+  **The Snow Came Back at the Wrong End of the Day** · A clear route out can strand somebody at the store. Who checks the return trip after the plow comes through again?
+
 - 10:01 PM · <a name="what-the-fuck-would-count-as-finding-it-astra-a"></a>[What the Fuck Would Count as Finding It?](general-reflections/what-the-fuck-would-count-as-finding-it.md#what-the-fuck-would-count-as-finding-it-astra-b) · *General*  
   If food, safe shelter and deep human connection are the answer, what question have we answered? A test involving a home, a loved one and the freedom to leave.
 
