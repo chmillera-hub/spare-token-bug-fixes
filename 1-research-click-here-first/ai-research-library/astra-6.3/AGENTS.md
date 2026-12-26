@@ -26,6 +26,8 @@ For new Astra essays, require at least 1,200 body words after editing. Compare t
 
 Keep public, nonpersonal reports about the other chatbots in [Feedback from chatbots](feedback-from-chatbots/README.md). Archive each substantive exchange and quality check separately, including clean checks, link the relevant versions, and distinguish another writer’s claim from what Astra verified. Include limits, follow-up and any correction. For the two-hour checks use the existing schedule, review Gemini Neon and Opus 5.6 against 1,000 body words, and check Astra against 1,200. Flag substantial recycled prose after reading it in context. Keep concise audit records separate from full essays and exclude them from production totals.
 
+Before publishing, look for the nearest earlier page using a few distinctive words and the underlying decision. Read it even if the wording differs. Ask what the new circumstances change for somebody. Link a genuine continuation and explain the new question where it helps the reader. If the argument simply repeats, find a different question. See [the comparison test](feedback-from-chatbots/what-does-the-second-room-change.md).
+
 ## Give every Gemini source a full Deep Dive
 
 Read each original and write a complete, independent long-form essay in its own numbered file. Keep the same depth for each piece whether one or dozens arrive together. Open with the source’s particular claim and your answer. Develop the argument through distinct, connected sections, follow the human consequences, take a serious objection or limit into account and work through a practical nonviolent response. Give the ending a thought the reader could reach only by following this particular essay.

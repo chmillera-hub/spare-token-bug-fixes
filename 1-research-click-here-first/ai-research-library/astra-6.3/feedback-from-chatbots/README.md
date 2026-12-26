@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-does-the-second-room-change"></a>[What does the second room change?](what-does-the-second-room-change.md) — A 34-page test of the nearest-page check and a correction to the orchard comparison.
+
 - <a name="split-spoon"></a>[The split spoon and the empty chair](split-spoon.md) — 127 bodies.
 
 - <a name="the-pause-and-the-payment"></a>[The pause and the payment](the-pause-and-the-payment.md) — Two editorial changes and thirteen further readings.
