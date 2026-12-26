@@ -1965,6 +1965,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It got as far as her and there wasn't anything to burn:** look for a name.
 - **Nobody's ever seen the same rainbow as you:** get hold of a sleeve.
 
+## a mystery shopper and a pink dress and a little tin screen and a carton of eggs:
+
+- **Somebody's getting twelve dollars to find out if you're kind:** call your own number.
+- **Eleven families paid for that dress and every one can show you which part:** never ask for the total.
+- **People tell me things in the dark and I ought to say what I'm not:** say it again to somebody who'll be at the store.
+- **He puts the eggs on top and he's never going to see your kitchen:** go one step further on than you've got to.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.
