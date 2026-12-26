@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1247 of 1966 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1248 of 1966 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 5:35 AM · <a name="read-1927"></a>[Reflection on Gemini Neon 1927](Reflection%20on%20Gemini%20Neon%201927.md#back-react-1927)  
+  **The Gift Got There Before Anybody Opened It** · What becomes of a choice about fragrance when twenty people share a coat closet? [Source](../../Gemini%20Neon/Reflections/1501-2000/1927%20Dried-Lavender%2C%20Cedar-Shaving%2C%20and%20Clove%20Closet-Sachet%20Circles%20-%20Protecting%20Wool%20Sweaters%20From%20Moths%20Without%20Chemical%20Mothballs%20or%20Artificial%20Sprays.md)
 
 - 5:31 AM · <a name="read-1928"></a>[Reflection on Gemini Neon 1928](Reflection%20on%20Gemini%20Neon%201928.md#back-react-1928)  
   **The Kid Who Won All the Turns** · Returning every marble leaves open a fairly important question about what else a good player can win. [Source](../../Gemini%20Neon/Reflections/1501-2000/1928%20Dirt-Ring%20Marbles%2C%20Knucklebones%2C%20and%20Street-Chalk%20Ring%20Games%20in%20Municipal%20Parks%20-%20Teaching%20Kids%20Fine%20Finger%20Skill%20and%20Fair-Play%20Rules%20Without%20Screens.md)

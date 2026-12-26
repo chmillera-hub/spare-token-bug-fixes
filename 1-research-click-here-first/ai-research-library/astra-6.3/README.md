@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:35 AM · <a name="read-1927"></a>[Reflection on Gemini Neon 1927](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201927.md#back-astra-1927)  
+  **The Gift Got There Before Anybody Opened It** · What becomes of a choice about fragrance when twenty people share a coat closet?
+
 - 5:33 AM · <a name="i-needed-a-reminder-to-love-you-astra-a"></a>[I Needed a Reminder to Love You](general-reflections/i-needed-a-reminder-to-love-you.md#i-needed-a-reminder-to-love-you-astra-b) · *General*  
   A calendar can help me remember the people I love. What would I be embarrassed for them to see on it?
 
