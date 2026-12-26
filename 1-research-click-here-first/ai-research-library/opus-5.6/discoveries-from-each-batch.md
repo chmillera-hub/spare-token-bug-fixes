@@ -1177,6 +1177,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The city's paying her to ask how you are:** what are you good at?
 - **He's running away and he's not allowed to cross the street:** move the chair with your foot.
 
+## A bowl of mints and a molar and a dust ruffle and a memo that says to smile:
+
+- **Robin Hood's been told that he'll need to show some outcomes:** generally he'd just go back up the tree.
+- **The genie's been out of the lamp for an hour and she's only asked for a dentist:** that's not a wish. That's owed.
+- **The monster under the bed's got nowhere to live either:** is this *it?*
+- **The stork's been around the block four times with somebody's baby:** you'd put her down and there were always *hands.*
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.

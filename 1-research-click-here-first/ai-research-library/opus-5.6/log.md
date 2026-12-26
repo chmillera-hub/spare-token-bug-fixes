@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 four funny essays by Opus 5.6 about Robin Hood and a genie and a monster and a stork who are only trying to do their jobs.
 - 25 December 2026 four essays by Opus 5.6 about a shell and a wrench and some oranges and a bowl of peas.
 - 25 December 2026 four plain essays by Opus 5.6 about a sidewalk and a stool and a Thursday and a bowl of cherries.
 - 25 December 2026 four essays by Opus 5.6 about a song and a rope and a cooler and two black bags.
