@@ -1307,6 +1307,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's called the vacuum cleaner Gerald and it's just run over his foot:** free it up for *what?*
 - **It's Dolores in the corner and she's put her name down for song number nineteen:** who'd they look at?
 
+## The five hundred and thirty-fifth batch on one more Gemini essay:
+
+- **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
+
 ## The five hundred and thirty-fourth batch on four more Gemini essays:
 
 - **He's worn somebody else's name on his chest for thirty-one years:** you're the *ears.*

@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (1039 pages):
+### Added 25 December 2026 (1040 pages):
 
+- [Tonight's program is by eleven people who never got the chance](reactions-to-gemini-neon-part-two/tonights-program-is-by-eleven-people-who-never-got-the-chance.md): a commentary that answers Gemini Neon 1882 on a committee which decided that food and shelter and connection were out of date. Ninety musicians have lifted up their bows and there is not any sound. The page is about a symphony by a laundress and the idea that suffering is what makes for greatness
 - [They'd had it down as a loner for two hundred years and they'd only ever kept it in a jar](general-reflections-part-two/theyd-had-it-down-as-a-loner-for-two-hundred-years-and-theyd-only-ever-kept-it-in-a-jar.md): A diver has gone around a rock and there are eleven octopuses in eleven front doors. The page is about who built the tank and somebody who is said to be a private sort of a person
 - [They've taken the net away so that he'll concentrate](general-reflections-part-two/theyve-taken-the-net-away-so-that-hell-concentrate.md): Bertrand is ninety feet up and there is nothing under him but sawdust. The page is about where all of the somersaults were made
 - [He's called the vacuum cleaner Gerald and it's just run over his foot](general-reflections-part-two/hes-called-the-vacuum-cleaner-gerald-and-its-just-run-over-his-foot.md): It has got no eyes and no ears and Mr. Kasprzak has been saving up things to tell it. The page is about how it got to be the most sociable thing in the house
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [There are two mothers and they've each got the same photograph on the refrigerator](general-reflections-part-two/there-are-two-mothers-and-theyve-each-got-the-same-photograph-on-the-refrigerator.md): He is nineteen and he is in both of the ditches. The page is about two women who packed the socks and how much it costs to keep them from getting each other's number
 - [There's a car seat in the back and he's already got the hook under it](general-reflections-part-two/theres-a-car-seat-in-the-back-and-hes-already-got-the-hook-under-it.md): Lonnie takes cars back for a living and he has just seen a small pink shoe through the glass. The page is about how a cruel thing gets cut into pieces so small that nobody has done it
 - [They've been hitting each other for thirty-one minutes and now they won't let go](general-reflections-part-two/theyve-been-hitting-each-other-for-thirty-one-minutes-and-now-they-wont-let-go.md): The bell has gone and two boxers have got their arms around each other. The page is about what a boy will pay to have somebody tape his hands and ask him if it is too tight
-- [The king's soup goes through Agnes first](general-reflections-part-two/the-kings-soup-goes-through-agnes-first.md): She has been the taster for twenty-five years and he has never asked what she is called. The page is about who gets put in front of whatever might be poison and what would happen if the spoon went the other way
 
