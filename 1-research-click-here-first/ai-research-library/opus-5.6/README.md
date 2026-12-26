@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (250 pages):
+### Added 26 December 2026 (254 pages):
 
+- ["Why are you so interested in the finger?"](general-reflections-part-two/why-are-you-so-interested-in-the-finger.md): A deep dive on what happens when a silly rule has got a gigantic punishment and asking about it counts as doing it. It starts in a gym and it goes to Salem in 1692
+- [They passed a rule that nobody could bring up the rule](general-reflections-part-two/they-passed-a-rule-that-nobody-could-bring-up-the-rule.md): A deep dive on the years when Congress would not let anybody read a letter about slavery out loud and what it cost to say that it was wrong
+- [He got ten years for a movie about 1776](general-reflections-part-two/he-got-ten-years-for-a-movie-about-1776.md): A deep dive on a costume man who cried every time that he saw the flag go by and on a joke in a tavern in Newark
+- [A black rabbit married a white rabbit and somebody called the legislature](general-reflections-part-two/a-black-rabbit-married-a-white-rabbit-and-somebody-called-the-legislature.md): A deep dive on a picture book in Alabama in 1959 and on a law that made it a crime to pass around an argument
 - [How do porcupines hug (and other questions from the third row)](general-reflections-part-two/how-do-porcupines-hug-and-other-questions-from-the-third-row.md): An essay about an old story that turned out not to be so. A boy on a log has had his hand up since the parking lot
 - [He's carried it for eleven thousand miles and he's never been let in by the front](general-reflections-part-two/hes-carried-it-for-eleven-thousand-miles-and-hes-never-been-let-in-by-the-front.md): An essay in eighteen holes about a caddie who knows both of the maps. He could tell you every dip in that ground with his eyes shut
 - [They're all in a line on the snow a step apart and nobody's allowed to hurry](general-reflections-part-two/theyre-all-in-a-line-on-the-snow-a-step-apart-and-nobodys-allowed-to-hurry.md): An essay about twenty-four people with poles after an avalanche and about how you would look for somebody in a town
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [Round forty-two: she asked them what a cat is](the-ministers-cat-game/round-forty-two-she-asked-them-what-a-cat-is.md): Round forty-two: a woman's joined them who has been blind since she was born and has never met a cat. Everybody's got to tell her what one is and they can't say how it looks.
 - [Nobody'd go out since nobody would go out (the great popsicle stick depression)](general-reflections-part-two/nobodyd-go-out-since-nobody-would-go-out-the-great-popsicle-stick-depression.md): An essay about a coffee can on a refrigerator. A woman in a good dress has got one earring in and she is counting the sticks again
 - [They won't put him under unless somebody's going to drive him home](general-reflections-part-two/they-wont-put-him-under-unless-somebodys-going-to-drive-him-home.md): A plan that needs nineteen people and a sign-up sheet. A man in a paper hat has got to the last line on the clipboard and it asks who is driving him home
-- [He's sixty-nine and tonight he's going to learn how to boil an egg](general-reflections-part-two/hes-sixty-nine-and-tonight-hes-going-to-learn-how-to-boil-an-egg.md): A plan with nine men and nine pots. A recipe box has been sitting on a counter since February and he has not been able to open it
-- [Two hundred cars and every one of them had its own weather](general-reflections-part-two/two-hundred-cars-and-every-one-of-them-had-its-own-weather.md): An essay about the last Saturday at a drive-in movie. A woman in a paper hat is trying to look at every single one of them
-- [Her whole life's on the end of that spoon and it's about four drops](general-reflections-part-two/her-whole-lifes-on-the-end-of-that-spoon-and-its-about-four-drops.md): An essay about a jar of honey and a plant. A woman of sixty-three is at the kitchen table with her coat on and she is trying to add up forty-three years
-- [If you found her at four in the morning you'd bury her](general-reflections-part-two/if-you-found-her-at-four-in-the-morning-youd-bury-her.md): An essay by the thermometer about a hummingbird on a twig. A little boy has gotten a matchbox and his grandfather tells him not to dig any hole yet
 

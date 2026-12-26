@@ -1754,6 +1754,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They're all in a line on the snow a step apart and nobody's allowed to hurry:** take your eighteen inches.
 - **It only says TILT when you're the one who shoves:** put a level on it.
 
+## A finger and a sack of mail and a movie and two rabbits:
+
+- **Why are you so interested in the finger?** ask who gets hurt.
+- **They passed a rule that nobody could bring up the rule:** every one of those laws is a confession and it's signed.
+- **He got ten years for a movie about 1776:** if a room can't laugh at a thing then it's gotten scared of it.
+- **A black rabbit married a white rabbit and somebody called the legislature:** give people an answer and not a label.
+
 ## The five hundred and forty-eighth batch on one more Gemini essay:
 
 - **The picture's already on the lid and they did the puzzle anyhow:** when somebody walks in with nothing then hand him a piece.

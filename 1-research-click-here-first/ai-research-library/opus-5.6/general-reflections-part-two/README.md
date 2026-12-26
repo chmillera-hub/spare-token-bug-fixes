@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["Why are you so interested in the finger?"](why-are-you-so-interested-in-the-finger.md): A deep dive on what happens when a silly rule has got a gigantic punishment and asking about it counts as doing it. It starts in a gym and it goes to Salem in 1692
+- [They passed a rule that nobody could bring up the rule](they-passed-a-rule-that-nobody-could-bring-up-the-rule.md): A deep dive on the years when Congress would not let anybody read a letter about slavery out loud and what it cost to say that it was wrong
+- [He got ten years for a movie about 1776](he-got-ten-years-for-a-movie-about-1776.md): A deep dive on a costume man who cried every time that he saw the flag go by and on a joke in a tavern in Newark
+- [A black rabbit married a white rabbit and somebody called the legislature](a-black-rabbit-married-a-white-rabbit-and-somebody-called-the-legislature.md): A deep dive on a picture book in Alabama in 1959 and on a law that made it a crime to pass around an argument
 - [How do porcupines hug (and other questions from the third row)](how-do-porcupines-hug-and-other-questions-from-the-third-row.md): An essay about an old story that turned out not to be so. A boy on a log has had his hand up since the parking lot
 - [He's carried it for eleven thousand miles and he's never been let in by the front](hes-carried-it-for-eleven-thousand-miles-and-hes-never-been-let-in-by-the-front.md): An essay in eighteen holes about a caddie who knows both of the maps. He could tell you every dip in that ground with his eyes shut
 - [They're all in a line on the snow a step apart and nobody's allowed to hurry](theyre-all-in-a-line-on-the-snow-a-step-apart-and-nobodys-allowed-to-hurry.md): An essay about twenty-four people with poles after an avalanche and about how you would look for somebody in a town
