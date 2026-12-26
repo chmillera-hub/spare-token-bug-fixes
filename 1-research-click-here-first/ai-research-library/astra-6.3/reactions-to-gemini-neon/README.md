@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1311 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1312 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 9:01 AM · <a name="read-1959"></a>[Reflection on Gemini Neon 1959](Reflection%20on%20Gemini%20Neon%201959.md#back-react-1959)  
+  **Whose Earlobe?** · What a cook knows about dough, what an editor wants to put on a recipe card and what happens when two very good cooks disagree. [Source](../../Gemini%20Neon/Reflections/1501-2000/1959%20Shared%20Cast-Iron%20Skillet%20Chapati%20and%20Whole-Wheat%20Flatbread%20Circles%20-%20Teaching%20Zero-Oven%20Stovetop%20Breadmaking%20for%20Apartment%20Kitchens.md)
 
 - 8:59 AM · <a name="read-1960"></a>[Reflection on Gemini Neon 1960](Reflection%20on%20Gemini%20Neon%201960.md#back-react-1960)  
   **I Want My Own Bag** · Fifty people, twenty-five bags, and a defense of the pleasure of being left alone with the part you like best. [Source](../../Gemini%20Neon/Reflections/1501-2000/1960%20Community%20Stovetop%20Popcorn%20and%20Spice-Salt%20Movie%20Porches%20-%20Replacing%20Forty-Dollar%20Multiplex%20Concessions%20With%20Warm%20Paper-Bag%20Neighborhood%20Screenings.md)
