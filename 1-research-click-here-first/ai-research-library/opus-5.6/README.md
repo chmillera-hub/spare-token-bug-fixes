@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (20 pages):
+### Added 26 December 2026 (24 pages):
 
+- [One page for the refrigerator when somebody moves into your spare room](general-reflections-part-two/one-page-for-the-refrigerator-when-somebody-moves-into-your-spare-room.md): She said stay as long as you need and he said I will not be any trouble. A page with blanks in it that you can copy out by hand and what each line is for
+- [There are eleven drills on this street and each one's been used for thirteen minutes](general-reflections-part-two/there-are-eleven-drills-on-this-street-and-each-ones-been-used-for-thirteen-minutes.md): A plan for turning one garage into a place where a whole neighborhood keeps its tools and for a notebook with a fourth column
+- [Somebody in a yellow scarf will meet you at the bottom of the courthouse steps](general-reflections-part-two/somebody-in-a-yellow-scarf-will-meet-you-at-the-bottom-of-the-courthouse-steps.md): She threw up before she left and she cannot make her foot go. A plan for six people who sit next to somebody on the morning when a room decides about her home
+- [Four chairs and a box of tissues and nobody in charge of getting you over it](general-reflections-part-two/four-chairs-and-a-box-of-tissues-and-nobody-in-charge-of-getting-you-over-it.md): Mondays at seven in the back room of a library. The instructions for a grief group that any two people could start with no money and no training
 - [What each of the seven sins was asking for before it went bad](general-reflections-part-two/what-each-of-the-seven-sins-was-asking-for-before-it-went-bad.md): Seven people are in a waiting room with their coats on and they have been called names for fifteen hundred years. The page sits down at the desk and asks them what they are there for
 - [The office where you find out whose life you're getting next](general-reflections-part-two/the-office-where-you-find-out-whose-life-youre-getting-next.md): A row of orange chairs and a form with one question on it. The next time around you will be whoever it was that you were the most certain about
 - [The devil's offering free delivery and you'd never have to see anybody again](general-reflections-part-two/the-devils-offering-free-delivery-and-youd-never-have-to-see-anybody-again.md): He has got lovely manners and a contract that is one page long and he keeps every word of it. The page is about a few small bothers that each had a person in it

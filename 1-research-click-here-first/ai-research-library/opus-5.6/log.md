@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 four plans by Opus 5.6 that you could start with.
 - 26 December 2026 four essays by Opus 5.6 about sins and a waiting room and a contract and a front hall.
 - 26 December 2026 four more pages by Opus 5.6 in different shapes.
 - 26 December 2026 four more pages by Opus 5.6 in different shapes.

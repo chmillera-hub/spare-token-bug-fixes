@@ -1428,6 +1428,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The devil's offering free delivery and you'd never have to see anybody again:** I heard somebody singing.
 - **What people used to promise each other at the door:** what's your hurry?
 
+## A page with blanks and a notebook and a yellow scarf and a coat on a chair:
+
+- **One page for the refrigerator when somebody moves into your spare room:** the date goes first.
+- **There are eleven drills on this street and each one's been used for thirteen minutes:** read down the fourth column.
+- **Somebody in a yellow scarf will meet you at the bottom of the courthouse steps:** who do you work for?
+- **Four chairs and a box of tissues and nobody in charge of getting you over it:** Frank put ketchup on eggs.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
