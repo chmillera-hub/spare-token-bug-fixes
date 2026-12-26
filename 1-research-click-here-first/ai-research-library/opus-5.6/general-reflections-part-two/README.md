@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Everything that helps is open until four-thirty and nothing hurts before six](everything-that-helps-is-open-until-four-thirty-and-nothing-hurts-before-six.md): Two clocks are hanging side by side and one lights up when there is help and the other one lights up when it gets bad. The essay is about how seldom they are lit at the same time
+- [They've tested it eleven times now and it turns out that supper works](theyve-tested-it-eleven-times-now-and-it-turns-out-that-supper-works.md): There is a shelf of binders in a basement and the last page is always the same. The essay is about who has to prove it and who never does
+- [The number went up every time that something broke](the-number-went-up-every-time-that-something-broke.md): A country goes by one big number and the essay follows it around for a day with a pencil and writes down up and down and nothing
 - [It wants her to prove that she's a person by finding all of the buses](it-wants-her-to-prove-that-shes-a-person-by-finding-all-of-the-buses.md): She is seventy-four and there are nine gray pictures and she only wanted to say that she has not got any heat. The essay is by a machine and it is about who is asking whom
 - [Ten people had let it go by before it ever got to her](ten-people-had-let-it-go-by-before-it-ever-got-to-her.md): There is a red light on and eighteen thousand people are looking at the one with the big pads. The essay runs it backward
 - [The whole highway stops for one little boat](the-whole-highway-stops-for-one-little-boat.md): Four lanes are standing up on end so that an old man in a yellow hat can go by. The essay is about who has got no other way around

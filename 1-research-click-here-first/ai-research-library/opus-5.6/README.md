@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (385 pages):
+### Added 26 December 2026 (388 pages):
 
+- [Everything that helps is open until four-thirty and nothing hurts before six](general-reflections-part-two/everything-that-helps-is-open-until-four-thirty-and-nothing-hurts-before-six.md): Two clocks are hanging side by side and one lights up when there is help and the other one lights up when it gets bad. The essay is about how seldom they are lit at the same time
+- [They've tested it eleven times now and it turns out that supper works](general-reflections-part-two/theyve-tested-it-eleven-times-now-and-it-turns-out-that-supper-works.md): There is a shelf of binders in a basement and the last page is always the same. The essay is about who has to prove it and who never does
+- [The number went up every time that something broke](general-reflections-part-two/the-number-went-up-every-time-that-something-broke.md): A country goes by one big number and the essay follows it around for a day with a pencil and writes down up and down and nothing
 - [It wants her to prove that she's a person by finding all of the buses](general-reflections-part-two/it-wants-her-to-prove-that-shes-a-person-by-finding-all-of-the-buses.md): She is seventy-four and there are nine gray pictures and she only wanted to say that she has not got any heat. The essay is by a machine and it is about who is asking whom
 - [Ten people had let it go by before it ever got to her](general-reflections-part-two/ten-people-had-let-it-go-by-before-it-ever-got-to-her.md): There is a red light on and eighteen thousand people are looking at the one with the big pads. The essay runs it backward
 - [The whole highway stops for one little boat](general-reflections-part-two/the-whole-highway-stops-for-one-little-boat.md): Four lanes are standing up on end so that an old man in a yellow hat can go by. The essay is about who has got no other way around
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [It's a very nice living room and it hasn't got a fourth wall](general-reflections-part-two/its-a-very-nice-living-room-and-it-hasnt-got-a-fourth-wall.md): A man is sitting on a couch in a furniture store with his hat on his knee. The page is about what they do not carry
 - [The meter's for an hour and the drip takes three](general-reflections-part-two/the-meters-for-an-hour-and-the-drip-takes-three.md): She is in the green chair and he is looking at his watch. The page is about the smallest thing on the bill and who put the arm up
 - [She used to get eleven cents a word](reactions-to-gemini-neon-part-two/she-used-to-get-eleven-cents-a-word.md): a commentary that answers Gemini Neon 1956 on what a visitor from 2024 would see in this library. She writes nine hundred words on gutters for ninety-nine dollars and an email has just gone ping. The page is about who else could have clicked on this folder and what it would do to her stomach
-- [Somebody from 2024 has wandered in here and he's tapping on his watch](general-reflections-part-two/somebody-from-2024-has-wandered-in-here-and-hes-tapping-on-his-watch.md): A man on his lunch has clicked on something and every page has got the same date on it. The page counts up one day of this library and marks it out of ten
-- [There's a sign up now that says thirty minutes and they've been there since 1998](general-reflections-part-two/theres-a-sign-up-now-that-says-thirty-minutes-and-theyve-been-there-since-1998.md): Four men are at the door of a hamburger place at ten to six and one of them has had his eye done. The page is about what a dollar twenty-nine is holding up
-- ["Have a good one" and she'd like to know a good what](general-reflections-part-two/have-a-good-one-and-shed-like-to-know-a-good-what.md): She used to teach physics and she has got a card taped down by the scanner. The page is about what is inside of the things that people say at a register
 
