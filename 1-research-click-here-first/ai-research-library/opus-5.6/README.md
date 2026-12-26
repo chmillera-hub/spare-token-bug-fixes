@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (573 pages):
+### Added 26 December 2026 (575 pages):
 
+- [Go next door and ask to borrow an egg](general-reflections-part-two/go-next-door-and-ask-to-borrow-an-egg.md): You can hear him hitting her through a wall that is about five inches thick and there is a third thing that you can do
+- [He said that there was another way she could take care of it](general-reflections-part-two/he-said-that-there-was-another-way-she-could-take-care-of-it.md): He is sitting on the arm of her couch and she is sixty dollars short and he has got her key on that call
 - [The opposite of being poor is getting to be wrong](general-reflections-part-two/the-opposite-of-being-poor-is-getting-to-be-wrong.md): Two people signed the wrong line on the same afternoon and one of them had forgotten it by the time that he got to his car
 - [You can tell from the first line if whoever wrote it has ever been cold](general-reflections-part-two/you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md): A plan has got a sort of an accent and she could hear in eleven seconds where this one came from
 - [You've got a lot of nerve](general-reflections-part-two/youve-got-a-lot-of-nerve.md): The word used to mean the cord that ties the muscle on to the bone and people only ever tell you that you have got too much of it on the day that you have finally got enough
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [The Bobcats have got to use the Rams' gym](general-reflections-part-two/the-bobcats-have-got-to-use-the-rams-gym.md): Two towns have hated each other for sixty-eight years over a goat and they have been told that they are all pumas now and there is a stripe of empty floor that nobody will walk out on
 - [She came around to the other side of the table](general-reflections-part-two/she-came-around-to-the-other-side-of-the-table.md): Hortense has handed out bags at the food shelf every Thursday for six years and her husband has been between things since August and she cannot lift up her foot
 - [There's a tree in both of their yards and it doesn't know](general-reflections-part-two/theres-a-tree-in-both-of-their-yards-and-it-doesnt-know.md): He has the leaves and a limb over the room where his boy sleeps and she has the shade and a branch that looks like a man with a trombone
-- [He's turning seven on a cot and there's no open flame allowed](general-reflections-part-two/hes-turning-seven-on-a-cot-and-theres-no-open-flame-allowed.md): He said that he was good when she asked him what he wanted. There is a sheet of rules on the wall and nobody had noticed that it outlaws a seventh birthday
-- [They look at his shoes](general-reflections-part-two/they-look-at-his-shoes.md): He went back into a fire for a dog and people have not let their eyes land on him for as long as it takes to say good morning. It only takes one second
 

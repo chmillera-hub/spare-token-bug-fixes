@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Go next door and ask to borrow an egg](go-next-door-and-ask-to-borrow-an-egg.md): You can hear him hitting her through a wall that is about five inches thick and there is a third thing that you can do
+- [He said that there was another way she could take care of it](he-said-that-there-was-another-way-she-could-take-care-of-it.md): He is sitting on the arm of her couch and she is sixty dollars short and he has got her key on that call
 - [The opposite of being poor is getting to be wrong](the-opposite-of-being-poor-is-getting-to-be-wrong.md): Two people signed the wrong line on the same afternoon and one of them had forgotten it by the time that he got to his car
 - [You can tell from the first line if whoever wrote it has ever been cold](you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md): A plan has got a sort of an accent and she could hear in eleven seconds where this one came from
 - [You've got a lot of nerve](youve-got-a-lot-of-nerve.md): The word used to mean the cord that ties the muscle on to the bone and people only ever tell you that you have got too much of it on the day that you have finally got enough

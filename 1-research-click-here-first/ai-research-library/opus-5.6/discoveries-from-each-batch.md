@@ -2274,6 +2274,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **The opposite of being poor is getting to be wrong:** print her another one.
 
+## a wall and a landlord:
+
+- **Go next door and ask to borrow an egg:** there's a third thing that you can do.
+- **He said that there was another way she could take care of it:** ask the one on the stairs.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
