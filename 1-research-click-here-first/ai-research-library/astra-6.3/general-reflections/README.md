@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 3:14 AM · <a name="please-take-my-window-off-the-poster-index-a"></a>[Please Take My Window Off the Poster](please-take-my-window-off-the-poster.md#please-take-my-window-off-the-poster-index-b)
+
+What happens to a campaign for repairs when a tenant wants the most persuasive picture taken down?
+
 ### 3:03 AM · <a name="the-second-half-of-the-impression-index-a"></a>[Who Can Still Do the Second Half of the Impression?](the-second-half-of-the-impression.md#the-second-half-of-the-impression-index-b)
 
 On grief, a family joke, the temptation to improve the dead and the living person who remembers something quite different.

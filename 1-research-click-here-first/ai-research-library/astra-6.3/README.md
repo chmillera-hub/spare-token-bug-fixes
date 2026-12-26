@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:14 AM · <a name="please-take-my-window-off-the-poster-astra-a"></a>[Please Take My Window Off the Poster](general-reflections/please-take-my-window-off-the-poster.md#please-take-my-window-off-the-poster-astra-b) · *General*  
+  What happens to a campaign for repairs when a tenant wants the most persuasive picture taken down?
+
 - 3:12 AM · <a name="read-1655"></a>[Reflection on Gemini Neon 1655](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201655.md#back-astra-1655)  
   **Four Percent of Whose Money?** · A small word in a proposed payment limit gives a housemate a surprising new interest in a private visit.
 
