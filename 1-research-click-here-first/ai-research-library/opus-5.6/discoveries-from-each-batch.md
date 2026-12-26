@@ -1870,6 +1870,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's a very nice living room and it hasn't got a fourth wall:** they don't carry the six.
 - **The meter's for an hour and the drip takes three:** look for the small thing with the arm on it.
 
+## The five hundred and fifty-ninth batch on four more Gemini essays:
+
+- **There's an angle where a refrigerator doesn't weigh anything:** put a hand on the top edge.
+- **They're taking his house because the grass is ten inches:** it's a flag.
+- **Every onion's got its own little hammock and they're all on the same nail:** ask for both in the same breath.
+- **There's a table for one and it's got a peanut on the sign:** fill the round table.
+
 ## The five hundred and fifty-eighth batch on four more Gemini essays:
 
 - **It's flat again and nobody felt around for the thorn:** use your thumb.
