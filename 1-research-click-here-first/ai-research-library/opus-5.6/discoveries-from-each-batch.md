@@ -1931,6 +1931,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was three songs for a dollar and everybody had to listen to yours:** put it on out loud.
 - **There's a pine tree up on the ridge and it isn't a pine tree:** give somebody leave to call about nothing.
 
+## nine gray pictures and a goalie and a drawbridge and a typo:
+
+- **It wants her to prove that she's a person by finding all of the buses:** get up and go to the desk.
+- **Ten people had let it go by before it ever got to her:** go back and tap.
+- **The whole highway stops for one little boat:** ask if he's got any other way around.
+- **She typed lonely and it changed it to lovely:** hand her back the same word.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.

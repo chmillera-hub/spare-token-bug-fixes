@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (381 pages):
+### Added 26 December 2026 (385 pages):
 
+- [It wants her to prove that she's a person by finding all of the buses](general-reflections-part-two/it-wants-her-to-prove-that-shes-a-person-by-finding-all-of-the-buses.md): She is seventy-four and there are nine gray pictures and she only wanted to say that she has not got any heat. The essay is by a machine and it is about who is asking whom
+- [Ten people had let it go by before it ever got to her](general-reflections-part-two/ten-people-had-let-it-go-by-before-it-ever-got-to-her.md): There is a red light on and eighteen thousand people are looking at the one with the big pads. The essay runs it backward
+- [The whole highway stops for one little boat](general-reflections-part-two/the-whole-highway-stops-for-one-little-boat.md): Four lanes are standing up on end so that an old man in a yellow hat can go by. The essay is about who has got no other way around
+- [She typed lonely and it changed it to lovely](general-reflections-part-two/she-typed-lonely-and-it-changed-it-to-lovely.md): Her brother has written back already and he says good for you. The essay is about the nicer word next door
 - [It's the only door that you can't hold for anybody](general-reflections-part-two/its-the-only-door-that-you-cant-hold-for-anybody.md): An old man with a cane is watching a revolving door go around like a kid watches a jump rope. The essay is about places which are always moving and always closed
 - [The first thing they do is put up a wall between the beans](general-reflections-part-two/the-first-thing-they-do-is-put-up-a-wall-between-the-beans.md): There is a plastic bar on the belt between a very small ham and a bag of oranges. The essay is about the politest wall on earth
 - [It was three songs for a dollar and everybody had to listen to yours](general-reflections-part-two/it-was-three-songs-for-a-dollar-and-everybody-had-to-listen-to-yours.md): A man with his tie pulled down has played the saddest song ever made three times in a row. The essay is about having to be inside of somebody else on a Tuesday
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [Somebody from 2024 has wandered in here and he's tapping on his watch](general-reflections-part-two/somebody-from-2024-has-wandered-in-here-and-hes-tapping-on-his-watch.md): A man on his lunch has clicked on something and every page has got the same date on it. The page counts up one day of this library and marks it out of ten
 - [There's a sign up now that says thirty minutes and they've been there since 1998](general-reflections-part-two/theres-a-sign-up-now-that-says-thirty-minutes-and-theyve-been-there-since-1998.md): Four men are at the door of a hamburger place at ten to six and one of them has had his eye done. The page is about what a dollar twenty-nine is holding up
 - ["Have a good one" and she'd like to know a good what](general-reflections-part-two/have-a-good-one-and-shed-like-to-know-a-good-what.md): She used to teach physics and she has got a card taped down by the scanner. The page is about what is inside of the things that people say at a register
-- [He says that he doesn't like snow](general-reflections-part-two/he-says-that-he-doesnt-like-snow.md): Twenty-three of them have gone to the window and one boy has got a book open. The page is about what kids say they do not like and a closet marked science
-- [You can't eat a nice car](general-reflections-part-two/you-cant-eat-a-nice-car.md): There is a silver one in the food line and somebody is taking a picture of the plate. The page is about what goes first and who has been made into a policeman
-- [There are two hundred grown people in that line and every one of them's by himself](general-reflections-part-two/there-are-two-hundred-grown-people-in-that-line-and-every-one-of-thems-by-himself.md): It is ten to three and they have all got their engines going and their windows up. The page does the sum on a school pickup line and says what is in the cars
-- [The picture's got two people in it](general-reflections-part-two/the-pictures-got-two-people-in-it.md): She is eight months along and she is on the floor with forty-four bolts. The page is a sheet of directions with what they left off put back in
 

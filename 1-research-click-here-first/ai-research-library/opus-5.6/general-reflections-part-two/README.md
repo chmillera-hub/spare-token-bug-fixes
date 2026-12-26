@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [It wants her to prove that she's a person by finding all of the buses](it-wants-her-to-prove-that-shes-a-person-by-finding-all-of-the-buses.md): She is seventy-four and there are nine gray pictures and she only wanted to say that she has not got any heat. The essay is by a machine and it is about who is asking whom
+- [Ten people had let it go by before it ever got to her](ten-people-had-let-it-go-by-before-it-ever-got-to-her.md): There is a red light on and eighteen thousand people are looking at the one with the big pads. The essay runs it backward
+- [The whole highway stops for one little boat](the-whole-highway-stops-for-one-little-boat.md): Four lanes are standing up on end so that an old man in a yellow hat can go by. The essay is about who has got no other way around
+- [She typed lonely and it changed it to lovely](she-typed-lonely-and-it-changed-it-to-lovely.md): Her brother has written back already and he says good for you. The essay is about the nicer word next door
 - [It's the only door that you can't hold for anybody](its-the-only-door-that-you-cant-hold-for-anybody.md): An old man with a cane is watching a revolving door go around like a kid watches a jump rope. The essay is about places which are always moving and always closed
 - [The first thing they do is put up a wall between the beans](the-first-thing-they-do-is-put-up-a-wall-between-the-beans.md): There is a plastic bar on the belt between a very small ham and a bag of oranges. The essay is about the politest wall on earth
 - [It was three songs for a dollar and everybody had to listen to yours](it-was-three-songs-for-a-dollar-and-everybody-had-to-listen-to-yours.md): A man with his tie pulled down has played the saddest song ever made three times in a row. The essay is about having to be inside of somebody else on a Tuesday
