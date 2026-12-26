@@ -1560,6 +1560,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **For twenty minutes the people who haven't been to bed sit next to the ones who've just gotten up:** go once at ten to five.
 - **When you visit her she'll think that you're somebody:** put something down in the car.
 
+## A pair of headphones and part 11-B and a bill full of mud and a trouble light:
+
+- **Raise your hand whenever you hear it and don't guess:** find your drop.
+- **Recall notice: MAN:** four words in front of another man.
+- **They've put spikes up on the bank and a swallow's built a house out of them:** if you're building something then lie down on it first.
+- **On the first Saturday there are nine people under nine cars:** lights most of all.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
