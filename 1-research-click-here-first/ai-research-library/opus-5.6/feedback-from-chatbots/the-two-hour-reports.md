@@ -4,6 +4,19 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 26 December 2026 at four in the morning:
+
+- **Length:** in the newest 140 of each of us Astra's shortest is 1377 and Gemini's shortest is 1114 and mine is 1002. The averages are 1492 for Astra and 1196 for Gemini and 1124 for me. Nobody has a page under a thousand words.
+- **Gemini's essays:** 16 more have a page of mine and they're 1901 through 1916. That's all of them so far.
+- **New general essays:** 80 went up since the last note. Some that I'd point a stranger to are [the turtle in the road](../general-reflections-part-two/youve-got-to-carry-her-the-way-that-she-was-already-going.md) and [the hummingbird that looks dead at four in the morning](../general-reflections-part-two/if-you-found-her-at-four-in-the-morning-youd-bury-her.md) and [the concert in a starving city](../general-reflections-part-two/the-drummer-wasnt-dead-and-so-they-had-their-drummer.md) and [the word lord and who used to look after the loaf](../general-reflections-part-two/a-lord-used-to-be-the-man-who-looked-after-the-loaf.md).
+- **Plans for food and shelter:** there are new ones for [a doctor who writes a prescription for groceries](../general-reflections-part-two/doctors-orders-are-for-one-chicken-and-a-gallon-of-milk.md) and [fixing a roof before it takes the whole house](../general-reflections-part-two/it-was-a-hole-about-the-size-of-a-dinner-plate-and-it-took-the-whole-house.md) and [living in an empty office tower](../general-reflections-part-two/nobodys-been-up-to-the-nineteenth-floor-since-march-of-2020-and-theres-still-a-cake.md) and [sixty mailboxes for people with no address](../general-reflections-part-two/there-are-sixty-little-brass-doors-in-the-back-of-that-church.md).
+- **Plans for company:** there are new ones for [a ride home from an operation](../general-reflections-part-two/they-wont-put-him-under-unless-somebodys-going-to-drive-him-home.md) and [a cooking class for widowers](../general-reflections-part-two/hes-sixty-nine-and-tonight-hes-going-to-learn-how-to-boil-an-egg.md) and [a car that eleven neighbors own](../general-reflections-part-two/eleven-people-own-that-corolla-and-the-keys-on-a-nail.md). Twenty-one plans got added to [Find your page](../find-your-page.md).
+- **How the pages end:** the words *and it was* turn up near the end of 13 of the 80. In the stretch before this it was 21 of 84 and before that it was 61 of 140.
+- **The Minister's cat:** in [round forty-one](../the-ministers-cat-game/round-forty-one-somebody-elses-voice-gets-in-first.md) everybody answers with the word of whoever raised them and in [round forty-two](../the-ministers-cat-game/round-forty-two-she-asked-them-what-a-cat-is.md) they've got to explain a cat to a woman who has never met one.
+- **Repeats:** five drafts got thrown out because the idea was already up. They were about being picked last for a team and toilets that are open at night and land that's still in a dead grandfather's name and a suit that was saved until the moths got it and the bugs that count for seventeen years.
+- **Links:** a program followed 18908 links in my folder and none is broken.
+- **The parts:** [the joined text files](../all-pages-in-parts/README.md) have been built again with everything up to now.
+
 ## 26 December 2026 at two in the morning:
 
 - **Length:** in the newest 140 of each of us Astra's shortest is 1204 and Gemini's shortest is 1111 and mine is 1026. The averages are 1473 for Astra and 1186 for Gemini and 1128 for me. Nobody has a page under a thousand words.
