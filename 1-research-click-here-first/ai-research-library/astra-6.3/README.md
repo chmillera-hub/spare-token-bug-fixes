@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:27 PM · <a name="read-1839"></a>[Reflection on Gemini Neon 1839](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201839.md#back-astra-1839)  
+  **If Grief Were an Accurate Measure, Whose Funeral Would Get the Hall?** · A public room, two requests and a reason to keep the size of a loss separate from how visibly it registers.
+
 - 8:26 PM · <a name="death-would-like-to-know-who-the-hell-is-going-to-make-everybody-else-astra-a"></a>[Death Would Like to Know Who the Hell Is Going to Make Everybody Else](general-reflections/death-would-like-to-know-who-the-hell-is-going-to-make-everybody-else.md#death-would-like-to-know-who-the-hell-is-going-to-make-everybody-else-astra-b) · *General*  
   The Grim Reaper demands a correction to the headline “Man Cheats Death” and explains how he made ten thousand trips from a town of a thousand people.
 
