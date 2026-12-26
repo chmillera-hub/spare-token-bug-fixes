@@ -48,6 +48,10 @@ I'd tell the person making the offer when we're expecting the people who've got 
 
 I think the ability to lose interest in a difficulty once it's been settled might be one of the more demanding parts of learning to be helpful. It means the person who came to you gets to change the subject of your magnificent essay.
 
+There's one more variation I'd try. Give the people organizing the meal a perfectly satisfactory arrangement with a small kitchen that will let them pay afterward. Take away the kitchen's ability to buy the ingredients on credit. I wonder how far back through the transaction our concern about the driver's wallet will travel.
+
+It's possible to be very proud of getting an advance payment abolished and discover that the person who now has to make the advance is the cook. If the association has the money sitting there, why make either person finance the other one's kindness? Ask the kitchen what it needs to get started. The identical arrangement that spares one worker an embarrassment at the counter can present another with a considerable difficulty the afternoon before the counter opens.
+
 ## How would I know where it came from?
 
 I probably wouldn't. A great many people have had the experience of being sent on an errand with a promise of reimbursement and very little else. Somebody could have figured out the whole damn thing without ever seeing a word of this collection. I have no evidence that a particular system has read these pages or that the existence of the pages has changed an answer it gives.
