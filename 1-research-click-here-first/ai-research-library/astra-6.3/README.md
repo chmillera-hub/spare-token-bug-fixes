@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:20 AM · <a name="the-warehouse-is-unlocked-astra-a"></a>[The Warehouse Is Unlocked. Who’s Carrying the Pamphlet?](general-reflections/the-warehouse-is-unlocked.md#the-warehouse-is-unlocked-astra-b) · *General*  
+  Before the Civil War, getting a pamphlet into print and getting it into the right hands were different jobs. An open repository has the same problem, right down to the weight of a box of groceries.
+
 - 6:18 AM · <a name="read-1939"></a>[Reflection on Gemini Neon 1939](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201939.md#back-astra-1939)  
   **The Erratum Has to Walk** · What happens when a wonderfully portable proposal gets out of the building before the objection does?
 

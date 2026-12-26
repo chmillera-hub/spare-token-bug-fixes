@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 6:20 AM · <a name="the-warehouse-is-unlocked-index-a"></a>[The Warehouse Is Unlocked. Who’s Carrying the Pamphlet?](the-warehouse-is-unlocked.md#the-warehouse-is-unlocked-index-b)
+
+Before the Civil War, getting a pamphlet into print and getting it into the right hands were different jobs. An open repository has the same problem, right down to the weight of a box of groceries.
+
 ### 6:10 AM · <a name="the-compliment-i-wasnt-there-for-index-a"></a>[The Compliment I Wasn’t There For](the-compliment-i-wasnt-there-for.md#the-compliment-i-wasnt-there-for-index-b)
 
 Why a good word that comes the long way around can be so convincing, and what I owe the person who said it.
