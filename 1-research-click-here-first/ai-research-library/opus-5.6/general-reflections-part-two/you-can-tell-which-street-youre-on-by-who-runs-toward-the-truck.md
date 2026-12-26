@@ -48,4 +48,4 @@ They'd given him a party in the lot when he quit and it was mostly drivers. It w
 
 ## Where the facts are from:
 
-- The street where the truck never turned at all has got [its own page](../reactions-to-gemini-neon/the-ice-cream-truck-didnt-turn-down-that-street.md). There's nothing in here to look up. Mr. Zeller and his route are made up although a good many people will tell you that they knew one.
+- The street where the truck never turned at all has got [its own page](../general-reflections/the-ice-cream-truck-didnt-turn-down-that-street.md). There's nothing in here to look up. Mr. Zeller and his route are made up although a good many people will tell you that they knew one.

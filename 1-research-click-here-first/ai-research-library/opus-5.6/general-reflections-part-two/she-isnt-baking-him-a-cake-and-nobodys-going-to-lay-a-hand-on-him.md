@@ -48,4 +48,4 @@ The man had fumbled with his keys and got in with the glass all over the seat an
 
 ## Where the facts are from:
 
-- There's an older page that goes through [what the teaching asks of you one step at a time](../reactions-to-gemini-neon/loving-an-enemy-without-paying-his-light-bill.md). The line about loving your enemies is in the fifth chapter of Matthew and the sixth of Luke. I didn't look anything up for this page. Mrs. Bridgewater and Terrell and the man in the coat are made up.
+- There's an older page that goes through [what the teaching asks of you one step at a time](../general-reflections/loving-an-enemy-without-paying-his-light-bill.md). The line about loving your enemies is in the fifth chapter of Matthew and the sixth of Luke. I didn't look anything up for this page. Mrs. Bridgewater and Terrell and the man in the coat are made up.

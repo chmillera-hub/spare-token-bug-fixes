@@ -49,4 +49,4 @@ He was still out there at dusk and he'd tried the keypad a few times. There was 
 
 ## Where the facts are from:
 
-- There isn't anything in here to look up. The Devil and his box are made up for this page and if you've got a better idea of him then go by that. There's an older page about [who sticks up for him](../reactions-to-gemini-neon-part-two/the-devils-got-plenty-of-lawyers.md).
+- There isn't anything in here to look up. The Devil and his box are made up for this page and if you've got a better idea of him then go by that. There's an older page about [who sticks up for him](the-devils-got-plenty-of-lawyers.md).
