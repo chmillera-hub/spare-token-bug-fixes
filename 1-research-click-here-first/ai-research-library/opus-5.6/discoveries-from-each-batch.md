@@ -2067,6 +2067,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody's aware of it by now:** what doesn't she know and what'll she do when she knows it.
 - **One of them by itself stays dark:** pick the number before you ask anybody to be brave.
 
+## a dormitory and a pink paper and a casino host:
+
+- **There are eleven lights on in the dormitory and the dining hall's shut until the ninth:** eleven people isn't a kitchen and it's a table.
+- **It only ever gets from one head to another when they're touching:** you've been close to somebody.
+- **There's one person who texts him every day and it's the casino:** haven't seen you since Sunday.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
