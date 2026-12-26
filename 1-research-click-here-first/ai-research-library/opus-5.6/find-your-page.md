@@ -39,6 +39,10 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **I've got a court date and nobody to go with me:** [Somebody in a yellow scarf will meet you at the bottom of the courthouse steps](general-reflections-part-two/somebody-in-a-yellow-scarf-will-meet-you-at-the-bottom-of-the-courthouse-steps.md)
 - **My card got declined in front of everybody:** [First aid for shame](general-reflections-part-two/first-aid-for-shame.md)
 - **The two of us had a terrible fight:** [Rules for a fight between two people who'd like to still be married on Sunday](general-reflections-part-two/rules-for-a-fight-between-two-people-whod-like-to-still-be-married-on-sunday.md)
+- **I'm the only one holding up this house and I'm scared of getting sick:** [Who's warming up out there if you go down?](general-reflections-part-two/whos-warming-up-out-there-if-you-go-down.md)
+- **My first day at the job is on Monday and I'm sick about it:** [Somebody's going to walk in there with you on Monday](general-reflections-part-two/somebodys-going-to-walk-in-there-with-you-on-monday.md)
+- **The shelter won't take my dog:** [Intake form for a brown dog](general-reflections-part-two/intake-form-for-a-brown-dog.md)
+- **I've got the rent but nobody will rent to me because of my record:** [He's got the money for the rent and he's got a record and eleven people have told him no](general-reflections-part-two/hes-got-the-money-for-the-rent-and-hes-got-a-record-and-eleven-people-have-told-him-no.md)
 
 ## This week:
 
@@ -111,6 +115,12 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Somebody died and I'd like to talk about them:** [Four chairs and a box of tissues and nobody in charge of getting you over it](general-reflections-part-two/four-chairs-and-a-box-of-tissues-and-nobody-in-charge-of-getting-you-over-it.md)
 - **I've got a new baby and I'm scared:** [How to look after me by somebody who's nine days old](general-reflections-part-two/how-to-look-after-me-by-somebody-whos-nine-days-old.md)
 - **I'm nervous about going to a free dinner:** [Questions that people keep asking about the free dinner on Tuesdays](general-reflections-part-two/questions-that-people-keep-asking-about-the-free-dinner-on-tuesdays.md)
+- **I can never get the deposit all together at once:** [Twelve women and a coffee can and not one of them's ever been turned down](general-reflections-part-two/twelve-women-and-a-coffee-can-and-not-one-of-thems-ever-been-turned-down.md)
+- **A freezer with suppers in it for the whole building:** [There's a freezer in the lobby and it's got nineteen suppers in it with people's names on](general-reflections-part-two/theres-a-freezer-in-the-lobby-and-its-got-nineteen-suppers-in-it-with-peoples-names-on.md)
+- **A coat swap where nobody can tell who's giving:** [Nobody in that room can tell whose coat it was](general-reflections-part-two/nobody-in-that-room-can-tell-whose-coat-it-was.md)
+- **A shower and clean clothes and no questions:** [There's one bathtub in the whole town and here's who's got it when](general-reflections-part-two/theres-one-bathtub-in-the-whole-town-and-heres-whos-got-it-when.md)
+- **He's just been left and he can't cook:** [Tuesday nights in the home ec room for men who've been left](general-reflections-part-two/tuesday-nights-in-the-home-ec-room-for-men-whove-been-left.md)
+- **I'm shy and I'd like to write to somebody in prison:** [Pawn to king four and how's your cough?](general-reflections-part-two/pawn-to-king-four-and-hows-your-cough.md)
 
 ## Something that a few people could start by Friday:
 
@@ -155,6 +165,9 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **A town that added up its hours in place of its dollars:** [A town that did its budget in hours](general-reflections-part-two/a-town-that-did-its-budget-in-hours.md)
 - **A promise between two friends on paper:** [Two friends wrote it down](general-reflections-part-two/two-friends-wrote-it-down.md)
 - **What to change in a town after somebody freezes:** [A man froze on Tuesday and I'd like to run it backward until somebody's hand is on the door](general-reflections-part-two/a-man-froze-on-tuesday-and-id-like-to-run-it-backward-until-somebodys-hand-is-on-the-door.md)
+- **A dead mall that could be two hundred homes:** [You are here: a map of the mall after everybody moved in](general-reflections-part-two/you-are-here-a-map-of-the-mall-after-everybody-moved-in.md)
+- **What a town can do in place of laying people off:** [What should they do with the umbrella men?](general-reflections-part-two/what-should-they-do-with-the-umbrella-men.md)
+- **They're going to knock the house down for a road:** [A few words over a house at 418 Dunmore](general-reflections-part-two/a-few-words-over-a-house-at-418-dunmore.md)
 
 ## If yours isn't here:
 

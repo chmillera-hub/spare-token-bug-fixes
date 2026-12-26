@@ -36,7 +36,7 @@ That's so and he'd said it to himself all the way home on the plane. Thirty peop
 
 But notice that they'd never asked him how many. It didn't seem to them to be about arithmetic. They'd wanted to know if there'd been a fire or a curse or if they were out of trees and when it was none of those then they'd run out of *reasons.* A big place makes it more trouble to do. It'd take a list and a truck and somebody who's paid. It doesn't turn it into a thing that makes sense.
 
-And I'd like for you to see what'd happened to him. He'd gone out there to write down their words and he'd known the word *homeless* since he was four and it had gone by him every day like a bus. Then he'd had to take it apart in front of some people and hand them the pieces. *There's rain and he's in it. We're looking and there's a dry room. Nobody's in there. We've got a man at the door.* He'd never in his life seen it with the wrapping off.
+And I'd like for you to see what'd happened to him. He'd gone out there to write down their words and he'd known the word *homeless* since he was four and it had gone by him every day like a bus. Then he'd had to take it apart in front of some people and hand them the pieces. *There's rain and he's in it and everybody's looking. There's a dry room with nobody in there and somebody's been paid to stand at the door.* He'd never in his life seen it with the wrapping off.
 
 ## Saying it without the word:
 
