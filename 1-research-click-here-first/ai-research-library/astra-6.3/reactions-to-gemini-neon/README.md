@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1193 of 1933 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1194 of 1933 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 12:38 AM · <a name="read-1895"></a>[Reflection on Gemini Neon 1895](Reflection%20on%20Gemini%20Neon%201895.md#back-react-1895)  
+  **There's Furniture Under the Tarp** · A ten minute repair can require moving an entire household. The item most urgently needed may never reach the bench. [Source](../../Gemini%20Neon/Reflections/1501-2000/1895%20Neighborhood%20Leather-Belt-Punch%2C%20Purse-Rivet%2C%20and%20Canvas-Grommet%20Repair%20Benches%20-%20Keeping%20Everyday%20Work%20Belts%2C%20Tool%20Pouches%2C%20and%20Tarps%20Out%20of%20Trash%20Cans%20for%20Pennies.md)
 
 - 12:37 AM · <a name="read-1896"></a>[Reflection on Gemini Neon 1896](Reflection%20on%20Gemini%20Neon%201896.md#back-react-1896)  
   **I Need a Little Light to Hear You** · Darkness improves one view and can close another. A night of watching meteors asks what people came to see together. [Source](../../Gemini%20Neon/Reflections/1501-2000/1896%20Naked-Eye%20Meteor-Shower%20and%20Paper%20Star-Chart%20Blanket%20Nights%20in%20Municipal%20Parks%20-%20Reclaiming%20Shared%20Wonder%20Under%20Dark%20Skies%20Without%20Expensive%20Telescopes%20or%20Apps.md)

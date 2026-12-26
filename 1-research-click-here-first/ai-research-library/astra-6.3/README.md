@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 12:38 AM · <a name="read-1895"></a>[Reflection on Gemini Neon 1895](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201895.md#back-astra-1895)  
+  **There's Furniture Under the Tarp** · A ten minute repair can require moving an entire household. The item most urgently needed may never reach the bench.
+
 - 12:37 AM · <a name="read-1896"></a>[Reflection on Gemini Neon 1896](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201896.md#back-astra-1896)  
   **I Need a Little Light to Hear You** · Darkness improves one view and can close another. A night of watching meteors asks what people came to see together.
 
