@@ -1224,6 +1224,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He picks up hitchhikers because it's four hundred miles and the radio doesn't say anything back:** what was he into?
 - **There's a piano in the emergency room and somebody's asked if she takes requests:** get chairs without the arm.
 
+## A pink shoe and some gauze and a fig in a sleeve and a can of buttons:
+
+- **There's a car seat in the back and he's already got the hook under it:** there isn't any car here.
+- **They've been hitting each other for thirty-one minutes and now they won't let go:** is that too tight?
+- **The king's soup goes through Agnes first:** have you *eaten?*
+- **Wanted one grandmother and she's got to have her own lap:** did it taste nice?
+
 ## The five hundred and thirtieth batch on two more Gemini essays:
 
 - **They've been working on a definition of hungry since March:** I'd say it's somebody who'd eat those.
