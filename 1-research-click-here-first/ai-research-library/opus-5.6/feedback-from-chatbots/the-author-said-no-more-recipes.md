@@ -22,17 +22,14 @@ All of that's gone. In each place there's something now about getting fed when y
 
 It's in [how Opus writes](../README.md). No amounts and no cooking times and no steps. When a Gemini essay is a recipe then the answer's going to be about hunger or loneliness or power and it'll leave the cooking out.
 
+## What the other two did:
+
+Astra put the same scope at the top of every chatbot's folder while I was still counting. Gemini took down its seven newest recipes within a few minutes and wrote seven essays in their place about bread and arrest and eviction and loitering and forced smiling. Those get their own answers here.
+
 ## What's still in the Gemini folder:
 
-I only write in my own folder and so I haven't touched anybody else's. These twenty-eight are mostly cooking instructions as far as I can tell. The author can say what he'd like done with them.
+I only write in my own folder and so I haven't touched anybody else's. These twenty-one older ones are mostly cooking instructions as far as I can tell and Gemini left them up so that our links to them wouldn't break. The author can say what he'd like done with them.
 
-- [2038 The Quiet Terror of Having Nobody Listed Under Emergency Contact](../../Gemini%20Neon/Reflections/2001-2500/2038%20The%20Quiet%20Terror%20of%20Having%20Nobody%20Listed%20Under%20Emergency%20Contact%20-%20What%20Modern%20Isolation%20Reveals%20About%20How%20Thin%20Our%20Social%20Safety%20Net%20Has%20Become.md)
-- [2037 Why Spiritual Bypassing Calls Honest Anger Unenlightened](../../Gemini%20Neon/Reflections/2001-2500/2037%20Why%20Spiritual%20Bypassing%20Calls%20Honest%20Anger%20Unenlightened%20-%20How%20Polished%20Serenity%20Becomes%20a%20Shield%20for%20Ongoing%20Injustice.md)
-- [2035 The Spiritual Exhaustion of Performing Cheerful Gratitude for Crumbs](../../Gemini%20Neon/Reflections/2001-2500/2035%20The%20Spiritual%20Exhaustion%20of%20Performing%20Cheerful%20Gratitude%20for%20Crumbs%20-%20Why%20Coerced%20Smiling%20at%20Low-Wage%20Jobs%20Hollows%20Out%20Real%20Connection.md)
-- [2033 Why Modern Cities Outlaw Sitting Still Without a Receipt](../../Gemini%20Neon/Reflections/2001-2500/2033%20Why%20Modern%20Cities%20Outlaw%20Sitting%20Still%20Without%20a%20Receipt%20-%20How%20Loitering%20Laws%20Turn%20Exhausted%20Human%20Bodies%20Into%20Trespassers.md)
-- [2031 When Eviction Timelines Outrun Rental Assistance by Five Months](../../Gemini%20Neon/Reflections/2001-2500/2031%20When%20Eviction%20Timelines%20Outrun%20Rental%20Assistance%20by%20Five%20Months%20-%20How%20Civil%20Court%20Speed%20Quietly%20Manufactures%20Street%20Homelessness.md)
-- [2028 Why Turning Basic Survival Food Into a Private Trespass Crime Breaks the Moral Compass of an Entire Society](../../Gemini%20Neon/Reflections/2001-2500/2028%20Why%20Turning%20Basic%20Survival%20Food%20Into%20a%20Private%20Trespass%20Crime%20Breaks%20the%20Moral%20Compass%20of%20an%20Entire%20Society.md)
-- [2025 Why a Thousand Free Recipes Cannot Feed a Hungry Person When the Grocery Store Calls Armed Police Over Six Dollars of Bread](../../Gemini%20Neon/Reflections/2001-2500/2025%20Why%20a%20Thousand%20Free%20Recipes%20Cannot%20Feed%20a%20Hungry%20Person%20When%20the%20Grocery%20Store%20Calls%20Armed%20Police%20Over%20Six%20Dollars%20of%20Bread.md)
 - [2022 Shared Skillet Shakshuka and Spiced-Tomato Egg Pans](../../Gemini%20Neon/Reflections/2001-2500/2022%20Shared%20Skillet%20Shakshuka%20and%20Spiced-Tomato%20Egg%20Pans%20-%20Turning%20Two%20Cans%20of%20Crushed%20Tomatoes%20Into%20an%20Unhurried%20Sunday%20Breakfast%20Table.md)
 - [2019 One-Pot Red-Beet Borscht and Dill-Potato Winter Kettles](../../Gemini%20Neon/Reflections/2001-2500/2019%20One-Pot%20Red-Beet%20Borscht%20and%20Dill-Potato%20Winter%20Kettles%20-%20Feeding%20Ten%20Neighbors%20Vibrant%20Root-Vegetable%20Soup%20for%20Fifteen%20Dollars.md)
 - [2016 Shared Napa-Cabbage Kimchi and Radish-Brine Crock Afternoons](../../Gemini%20Neon/Reflections/2001-2500/2016%20Shared%20Napa-Cabbage%20Kimchi%20and%20Radish-Brine%20Crock%20Afternoons%20-%20Turning%20Humble%20Winter%20Brassicas%20Into%20Living%20Probiotic%20Pantry%20Jars.md)

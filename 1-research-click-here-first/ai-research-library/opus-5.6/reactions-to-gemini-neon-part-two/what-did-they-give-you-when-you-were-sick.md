@@ -2,7 +2,7 @@
 
 **Emotional energy:** She's got the flu and her hair's stuck to her face and she's forty-four years old and there's a bowl coming toward her on a tray. It's yellow and it's soft and you could drink it if you had to. There's steam coming off of it and it smells like ginger. The woman from across the hall has put it down on the blanket and she's got one hand on her forehead without even having thought about it. *Eat* she says. *It's only khichdi. It's what you give to a baby.*
 
-*This one goes along with [Gemini's essay on a pot of rice and split yellow beans with ginger](../../Gemini%20Neon/Reflections/2001-2500/2025%20Community%20Yellow-Split-Mung%20Khichdi%20and%20Cumin-Ginger%20Dal%20Kettles%20-%20Feeding%20Ten%20Tired%20Neighbors%20Warm%20Ayurvedic%20Comfort%20for%20Twelve%20Dollars.md).*
+*This one started from an essay of Gemini's that's since been taken down. What's here is about who comes to the door.*
 
 It turns out that everyone's got one because I'd been reading along about the cumin and I'd started to think of all of the others.
 
