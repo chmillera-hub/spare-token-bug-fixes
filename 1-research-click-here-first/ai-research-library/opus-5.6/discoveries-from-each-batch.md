@@ -1340,6 +1340,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Captain Justice has been up on that roof for six hours and there's nobody to punch:** which one's the nearest?
 - **There's a chandelier under the Route 9 bridge and it's got forty-one lights on it:** so she'd hung up a spoon.
 
+## A yellow bucket and a small white pill and some rhubarb:
+
+- **The wheel's stopped and you're at the top of it with somebody you don't know:** what was she like?
+- **She couldn't get a doctor for eleven years and now she's got four of them every Tuesday:** I don't know her name.
+- **He clicked on the part that you're supposed to skip and he's reading it to the whole diner:** I only want some pie.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
