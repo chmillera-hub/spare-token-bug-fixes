@@ -26,7 +26,7 @@ The gravedigger said that she's a *dancing* cat and his foot was going under the
 
 Then it was the tenant and she said *mine.* She'd said that twice.
 
-And the man from the tent said *lemon.* He'd laughed out loud. His whole face had gone and undone and you could see what he looked like when he was nine.
+And the man from the tent said *lemon.* He'd laughed out loud. His whole face had unbuttoned and you could see what he looked like when he was nine.
 
 The child had said *striped.*
 
