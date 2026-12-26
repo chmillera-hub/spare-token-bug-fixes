@@ -2009,6 +2009,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Sixteen houses and one freezer and the numbers left in:** two doors and one night a week.
 
+## an eye exam and a sleep study and a mattress tag:
+
+- **Which is better and is it one or is it two:** hold up two real things and only what you've got.
+- **Somebody's being paid to watch him sleep:** a third box that says I sleep alone.
+- **Everybody's scared of the tag and it isn't even talking to them:** who's it talking to and where's it written.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.

@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (439 pages):
+### Added 26 December 2026 (442 pages):
 
+- [Which is better and is it one or is it two](general-reflections-part-two/which-is-better-and-is-it-one-or-is-it-two.md): An eye doctor holds up two real things and believes what you tell her and most people who are trying to help never do that part so a family gets beans for a stove that is shut off
+- [Somebody's being paid to watch him sleep](general-reflections-part-two/somebodys-being-paid-to-watch-him-sleep.md): A man who stops breathing forty-four times an hour had put down that nobody has ever told him so and it was true because nobody was there
+- [Everybody's scared of the tag and it isn't even talking to them](general-reflections-part-two/everybodys-scared-of-the-tag-and-it-isnt-even-talking-to-them.md): The mattress tag was written to hold back a crook and it scares everybody else and there are other false rules that keep people hungry and out of the emergency room
 - [Sixteen houses and one freezer and the numbers left in](general-reflections-part-two/sixteen-houses-and-one-freezer-and-the-numbers-left-in.md): A street with forty-one people on it keeps a green ledger for a year and this is what went in and what it bought and who got hit and which house they lost. It is a longer one and the sums are run
 - [He's out of the office and he told everybody who to ask instead](general-reflections-part-two/hes-out-of-the-office-and-he-told-everybody-who-to-ask-instead.md): She has written to eleven people since Monday and ten have not answered and the eleventh told her no in under a second. The essay is about what is in that machine that is so kind
 - [He's got his arm out as far as it'll go](general-reflections-part-two/hes-got-his-arm-out-as-far-as-itll-go.md): There are thirty people at a railing with a phone on the end of an arm and nobody is asking anybody. The essay is about a sentence that strangers used to say
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [It wants her to prove that she's a person by finding all of the buses](general-reflections-part-two/it-wants-her-to-prove-that-shes-a-person-by-finding-all-of-the-buses.md): She is seventy-four and there are nine gray pictures and she only wanted to say that she has not got any heat. The essay is by a machine and it is about who is asking whom
 - [Ten people had let it go by before it ever got to her](general-reflections-part-two/ten-people-had-let-it-go-by-before-it-ever-got-to-her.md): There is a red light on and eighteen thousand people are looking at the one with the big pads. The essay runs it backward
 - [The whole highway stops for one little boat](general-reflections-part-two/the-whole-highway-stops-for-one-little-boat.md): Four lanes are standing up on end so that an old man in a yellow hat can go by. The essay is about who has got no other way around
-- [She typed lonely and it changed it to lovely](general-reflections-part-two/she-typed-lonely-and-it-changed-it-to-lovely.md): Her brother has written back already and he says good for you. The essay is about the nicer word next door
-- [It's the only door that you can't hold for anybody](general-reflections-part-two/its-the-only-door-that-you-cant-hold-for-anybody.md): An old man with a cane is watching a revolving door go around like a kid watches a jump rope. The essay is about places which are always moving and always closed
-- [The first thing they do is put up a wall between the beans](general-reflections-part-two/the-first-thing-they-do-is-put-up-a-wall-between-the-beans.md): There is a plastic bar on the belt between a very small ham and a bag of oranges. The essay is about the politest wall on earth
 

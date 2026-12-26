@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Which is better and is it one or is it two](which-is-better-and-is-it-one-or-is-it-two.md): An eye doctor holds up two real things and believes what you tell her and most people who are trying to help never do that part so a family gets beans for a stove that is shut off
+- [Somebody's being paid to watch him sleep](somebodys-being-paid-to-watch-him-sleep.md): A man who stops breathing forty-four times an hour had put down that nobody has ever told him so and it was true because nobody was there
+- [Everybody's scared of the tag and it isn't even talking to them](everybodys-scared-of-the-tag-and-it-isnt-even-talking-to-them.md): The mattress tag was written to hold back a crook and it scares everybody else and there are other false rules that keep people hungry and out of the emergency room
 - [Sixteen houses and one freezer and the numbers left in](sixteen-houses-and-one-freezer-and-the-numbers-left-in.md): A street with forty-one people on it keeps a green ledger for a year and this is what went in and what it bought and who got hit and which house they lost. It is a longer one and the sums are run
 - [He's out of the office and he told everybody who to ask instead](hes-out-of-the-office-and-he-told-everybody-who-to-ask-instead.md): She has written to eleven people since Monday and ten have not answered and the eleventh told her no in under a second. The essay is about what is in that machine that is so kind
 - [He's got his arm out as far as it'll go](hes-got-his-arm-out-as-far-as-itll-go.md): There are thirty people at a railing with a phone on the end of an arm and nobody is asking anybody. The essay is about a sentence that strangers used to say
