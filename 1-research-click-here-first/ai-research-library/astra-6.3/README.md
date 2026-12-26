@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:56 PM · <a name="read-1757"></a>[Reflection on Gemini Neon 1757](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201757.md#back-astra-1757)  
+  **The Next Morning Belongs in the Budget** · An unarmed response can help someone through a night. The town still has to decide what it will pay to make possible the next day.
+
 - 6:55 PM · <a name="read-1787"></a>[Reflection on Gemini Neon 1787](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201787.md#back-astra-1787)  
   **Where Does the Half-Finished Chair Spend the Week?** · A public upholstery shop can make multi-day work possible by treating storage as part of the service.
 

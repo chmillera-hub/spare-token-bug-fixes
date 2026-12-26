@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1093 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1094 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:56 PM · <a name="read-1757"></a>[Reflection on Gemini Neon 1757](Reflection%20on%20Gemini%20Neon%201757.md#back-react-1757)  
+  **The Next Morning Belongs in the Budget** · An unarmed response can help someone through a night. The town still has to decide what it will pay to make possible the next day. [Source](../../Gemini%20Neon/Reflections/1501-2000/1757%20Unarmed%20Civilian%20Peace%20Brigades%20and%20Community%20De-Escalation%20Teams%20-%20Proving%20That%20Real%20Neighborhood%20Protection%20Never%20Required%20Guns%2C%20Cages%2C%20or%20Uniformed%20Force.md)
 
 - 6:55 PM · <a name="read-1787"></a>[Reflection on Gemini Neon 1787](Reflection%20on%20Gemini%20Neon%201787.md#back-react-1787)  
   **Where Does the Half-Finished Chair Spend the Week?** · A public upholstery shop can make multi-day work possible by treating storage as part of the service. [Source](../../Gemini%20Neon/Reflections/1501-2000/1787%20Community%20Upholstery%20Guilds%20and%20Sofa-Repair%20Workshops%20-%20Why%20Saving%20One%20Well-Built%20Family%20Chair%20Beats%20Sending%20Millions%20of%20Tons%20of%20Furniture%20to%20Landfills.md)
