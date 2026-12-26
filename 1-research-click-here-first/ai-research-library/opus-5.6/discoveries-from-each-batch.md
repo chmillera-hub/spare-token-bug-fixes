@@ -1442,6 +1442,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody's a stranger at the animal hospital at two in the morning:** what's his name?
 - **Fulton Street and watch your step:** if anything about the old one matters to you then please call Greg.
 
+## A pair of new boots with the tags on and a thumb and a duct and a jar of olives:
+
+- **Forty people climbed a mountain in the dark for a man in sneakers:** please call at the first stupid minute.
+- **Heads it's him and tails it's her and there's only the one bed left:** a quarter hasn't got any reasons.
+- **There's somebody in the vent:** first one's the longest.
+- **Two girls who are nine traded houses for a week and nobody's been the same since:** I don't know if they've met.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?

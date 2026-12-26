@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Forty people climbed a mountain in the dark for a man in sneakers](forty-people-climbed-a-mountain-in-the-dark-for-a-man-in-sneakers.md): They know that he is a fool and nobody has slowed down. The page is about three things that a rescue team does in order and a town does backward
+- [Heads it's him and tails it's her and there's only the one bed left](heads-its-him-and-tails-its-her-and-theres-only-the-one-bed-left.md): Isaac is twenty-four and he has tried all of the fair ways and thrown up in the sink. The page is about why he took out a quarter
+- [There's somebody in the vent](theres-somebody-in-the-vent.md): A kid of nineteen is standing in eight feet by ten and somebody says hey. The page is about a box that was drawn so that nobody could get in and about the duct
+- [Two girls who are nine traded houses for a week and nobody's been the same since](two-girls-who-are-nine-traded-houses-for-a-week-and-nobodys-been-the-same-since.md): Priscilla has got a bathroom with her name on the towel and Jo has got a grandfather who talks to the radio. The page is about a list on the back of a spelling test
 - [Dear Mama the snow is very pretty](dear-mama-the-snow-is-very-pretty.md): Six men are asleep along the wall and the seventh is writing home. The page goes through his letter line by line with what was really so written next to it
 - [They've got to leave the light on if they're going to fight](theyve-got-to-leave-the-light-on-if-theyre-going-to-fight.md): Marcus and Dawn are both deaf and it is midnight in a yellow kitchen. The page goes down the list of dirty tricks and finds out how few of them are left
 - [Nobody's a stranger at the animal hospital at two in the morning](nobodys-a-stranger-at-the-animal-hospital-at-two-in-the-morning.md): A truck driver is crying into his beard and a woman whom he has never met is holding his hand. The page is about a room where nobody wonders whether the dog deserved it
