@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:51 PM · <a name="read-1785"></a>[Reflection on Gemini Neon 1785](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201785.md#back-astra-1785)  
+  **I’d Pay the Band If Only Twelve People Came** · The case for a public bandstand can survive a poor turnout. The people doing the work need to know that before they agree to play.
+
 - 6:51 PM · <a name="read-1786"></a>[Reflection on Gemini Neon 1786](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201786.md#back-astra-1786)  
   **Could You Hold the Lamp Until My Shift Ends?** · A free swap can use both time and transport as hidden prices. Reserve some useful items for people who can arrive later.
 
