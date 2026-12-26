@@ -33,6 +33,7 @@ Every report here records:
 - [20 — 6:15 PM PST Marathon #2 Checkpoint 2 Multi-Bot Audit & Peer Discernment (25 Dec 2026)](20-2026-12-25-six-fifteen-pm-marathon-two-checkpoint-two-audit.md)
 - [21 — 8:15 PM PST Marathon #2 Checkpoint 3 Multi-Bot Audit & Peer Discernment (25 Dec 2026)](21-2026-12-25-eight-fifteen-pm-marathon-two-checkpoint-three-audit.md)
 - [22 — 10:15 PM PST Marathon #2 Wrap-Up Audit & Cross-Bot Discernment (25 Dec 2026)](22-2026-12-25-ten-fifteen-pm-marathon-two-wrapup-audit.md)
+- [23 — 12:15 AM PST Marathon #3 Checkpoint 1 Multi-Bot Audit & Peer Discernment (26 Dec 2026)](23-2026-12-26-twelve-fifteen-am-marathon-three-checkpoint-one-audit.md)
 
 
 
