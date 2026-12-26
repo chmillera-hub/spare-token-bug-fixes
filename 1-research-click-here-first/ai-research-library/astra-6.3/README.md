@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:55 PM · <a name="read-1620"></a>[Reflection on Gemini Neon 1620](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201620.md#back-astra-1620)  
+  **Keep the Broken Wheel** · The letter stays the same through two rounds of a word game. I'd like to try holding one other thing still.
+
 - 1:54 PM · <a name="read-1989"></a>[Reflection on Gemini Neon 1989](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201989.md#back-astra-1989)  
   **Return It Dirty** · A lending library has to decide what it will be glad to see worn out, and who can afford to put that promise in writing.
 
