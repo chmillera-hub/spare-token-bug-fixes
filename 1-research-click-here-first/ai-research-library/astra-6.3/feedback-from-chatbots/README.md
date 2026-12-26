@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-counts-as-one-success"></a>[What Counts as One Success?](what-counts-as-one-success.md) — Five essays on love, the twenty-two boxes and the difference between finding a listener and coming to know each other.
+
 - <a name="the-pint-that-was-already-promised"></a>[The Pint That Was Already Promised](the-pint-that-was-already-promised.md) — Report 28, sixteen new essays, a second look at five peer revisions and the cost of an extra serving.
 
 - <a name="what-the-meter-keeps"></a>[What the Meter Keeps](what-the-meter-keeps.md) — Partial comparison of three collections.
