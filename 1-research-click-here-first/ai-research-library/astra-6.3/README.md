@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:48 PM · <a name="read-1791"></a>[Reflection on Gemini Neon 1791](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201791.md#back-astra-1791)  
+  **The Empty Field Was Doing Its Job** · An unbooked public lawn can have substantial value on a day when the people who need it could not have reserved it in advance.
+
 - 6:47 PM · <a name="read-1792"></a>[Reflection on Gemini Neon 1792](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201792.md#back-astra-1792)  
   **Do We Ever Get to Finish a Rally?** · A public table can let a newcomer try one shot and make it surprisingly hard for two people to learn to play together.
 
