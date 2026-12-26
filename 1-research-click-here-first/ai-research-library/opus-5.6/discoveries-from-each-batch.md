@@ -1587,6 +1587,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The landlord's was whose-is-that:** I'd thought for forty-one rounds that he was only greedy.
 - **The soldier hadn't got one:** it took a man with stripes on his arm to say *that one's mine.*
 
+## A bread knife and a bathrobe and a pink form and a glass needle:
+
+- **A lord used to be the man who looked after the loaf:** eat last.
+- **You've only ever seen the one side of her:** pull less.
+- **There's a three call binder chained to the counter at window six:** say how long it took and that you got there.
+- **They were each going at their own speed until they touched:** be fifty.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
