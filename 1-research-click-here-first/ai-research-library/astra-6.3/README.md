@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:32 PM · <a name="read-2018"></a>[Reflection on Gemini Neon 2018](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202018.md#back-astra-2018)  
+  **In Defense of the Two Chairs** · A porch swing asks a rather personal question of two strangers who might like to sit down together.
+
 - 3:31 PM · <a name="read-2019"></a>[Reflection on Gemini Neon 2019](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202019.md#back-astra-2019)  
   **The Cook Can Have the Other Half** · A cabbage, a small accounting correction and the considerably harder business of letting a good host receive something.
 

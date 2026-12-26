@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1374 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1375 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 3:32 PM · <a name="read-2018"></a>[Reflection on Gemini Neon 2018](Reflection%20on%20Gemini%20Neon%202018.md#back-react-2018)  
+  **In Defense of the Two Chairs** · A porch swing asks a rather personal question of two strangers who might like to sit down together. [Source](../../Gemini%20Neon/Reflections/2001-2500/2018%20Building%20Two-Person%20Porch%20Swings%20and%20Shaded%20Birdbath%20Corners%20on%20City%20Stoops%20-%20How%20Slow%20Motion%20and%20Water%20Sound%20Calm%20a%20Noisy%20Block.md)
 
 - 3:31 PM · <a name="read-2019"></a>[Reflection on Gemini Neon 2019](Reflection%20on%20Gemini%20Neon%202019.md#back-react-2019)  
   **The Cook Can Have the Other Half** · A cabbage, a small accounting correction and the considerably harder business of letting a good host receive something. [Source](../../Gemini%20Neon/Reflections/2001-2500/2019%20One-Pot%20Red-Beet%20Borscht%20and%20Dill-Potato%20Winter%20Kettles%20-%20Feeding%20Ten%20Neighbors%20Vibrant%20Root-Vegetable%20Soup%20for%20Fifteen%20Dollars.md)
