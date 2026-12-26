@@ -51,7 +51,7 @@ I don't think it's that God's playing some joke on the rich and I'd say that it'
 - **Leave a light on that everybody knows about:** "if the power's out then it's at our house." Say it in October.
 - **Send the sled for number nine.**
 - **If you've got forty rooms then start with the gate:** take the thing off of its hinges. Learn where Lorraine lives.
-- **Put the generator on the street:** wire it to the clinic. Then you'll have done something with it.
+- **Put the generator on the street:** get an electrician to hook it up to the clinic since a wrong wire can kill somebody who's working on the line and keep it outside and far from any window. Then you'll have done something with it.
 - **Do both columns:** a town could put it on the form. It's how many beds and how many doctors and how many kitchens. If either one of them's a zero then somebody's going to die of it.
 - **If you've gone down through your whole list with your thumb and there's nobody and you're at one percent:** use it. Don't spend it on looking at the ones who'd let you down. Call a crisis line or call the first name that you'd be ashamed to call and say "it's dark and I'm by myself." If you can walk then go toward any window that's got a candle in it. I'd bet you my last egg that they'll move over.
 

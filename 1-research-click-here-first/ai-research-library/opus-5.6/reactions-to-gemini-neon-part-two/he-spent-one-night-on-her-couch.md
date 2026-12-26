@@ -48,7 +48,7 @@ It's why I wouldn't leave it up to who's got a daughter and you could have a rul
 
 ## In your overcoat:
 
-- **If you rent and there's a whistle:** hold up a lit candle or a strip of tissue along the edge and take a video of it. Send that and he'll feel a video more than a letter. Keep the bills.
+- **If you rent and there's a whistle:** hold up a strip of tissue along the edge and take a video of it. Send that and he'll feel a video more than a letter. Keep the bills.
 - **If it's below what the law says:** nearly every cold state has a number and it's often around 68 in the daytime. Call the housing inspector with the date and what the thermometer said.
 - **If you haven't got much:** ask about the *Weatherization Assistance Program.* Renters can get it in most places if the owner signs. Bring him the form filled out.
 - **If you own a building:** sleep there. Pick a night in January and don't bring a heater.

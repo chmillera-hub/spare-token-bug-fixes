@@ -46,7 +46,7 @@ And the shelter on Ninth's got eighty beds and a line and he'd gone there first.
 
 - **Before you stop up a leak go around to the other side of it:** who's there? Do that with a wall and a budget and a program that's "losing money."
 - **Then hang the curtain:** stay warm. You're no use to him frozen and nobody's asking for it.
-- **And do the other thing the same night:** knock on the glass. Pass out the two sweaters since you won't be needing the both of them. A jar with hot water in it and a sock over that will go for hours.
+- **And do the other thing the same night:** knock on the glass. Pass out the two sweaters since you won't be needing the both of them. Fill a hot water bottle or a sturdy jar from the hot tap and don't use boiling water since that can crack the glass or burn him. Screw the lid on tight and put a thick sock over it. That'll go for hours.
 - **Ask him what he'd want:** "I'm fixing the window. It's going to get cold out there. Where can you go that's better?" He may know of somewhere and be short a bus fare. He could need somebody to call up with him.
 - **Get up a dollar fifty-seven:** go door to door. "Did you know that you've been heating a man?" You'd find it a good deal easier to ask people to go on with a thing than to start.
 - **Find the warm rooms:** a laundry and a lobby and a church hall and the hallway at the clinic. All of that's lit and heated from ten until six for nobody.

@@ -56,7 +56,7 @@ There's always somebody and that's all I'd want for anyone to take home from her
 - **Put ten on hers:** you can do that in most places if you've got the number off of the card. The fellow at the gas station would know who's always counting it out in dimes.
 - **Have a light in the hall that's on somebody else's meter:** a plug and a chair and a place to do homework. One in every building.
 - **Get the letter from the doctor:** if somebody breathes with a machine then there's usually a paper that'll stop them. Send it in before you need it.
-- **Tell the boy that it isn't his job:** he won't believe you. Tell him anyway and turn on the oven.
+- **Tell the boy that it isn't his job:** he won't believe you. Tell him anyway and make the toast. Don't ever heat a room with a gas oven though since the fumes can kill you.
 - **If you've been watching your own number go down:** it might be dollars or how long you can go on like this. You know just what each day costs and nobody's shutting you off and you'd only be letting it run out. If that's where you've got to then please don't sit in there with it in the dark and call it your own doing. Get to a phone while it's still lit. Tell a friend or a crisis line "I'm down to about nothing." *They can put some on and it's allowed.*
 
 It had gone off on the Wednesday at twenty past seven. *Click.* It's a very small noise and the refrigerator had shuddered and lain down.
