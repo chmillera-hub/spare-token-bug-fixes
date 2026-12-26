@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1300 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1301 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 8:32 AM · <a name="read-1970"></a>[Reflection on Gemini Neon 1970](Reflection%20on%20Gemini%20Neon%201970.md#back-react-1970)  
+  **Will You Know Me If I’m Old?** · A child’s question about a reunion after death and the part of an answer an honest adult can give. [Source](../../Gemini%20Neon/Reflections/1501-2000/1970%20The%20Quiet%20Relief%20of%20Saying%20I%20Dont%20Know%20Out%20Loud%20in%20a%20Room%20Full%20of%20Performers%20-%20How%20Intellectual%20Humility%20Restores%20Real%20Conversation.md)
 
 - 8:31 AM · <a name="read-1971"></a>[Reflection on Gemini Neon 1971](Reflection%20on%20Gemini%20Neon%201971.md#back-react-1971)  
   **I Think You Work Here** · Ten minutes with the folding chairs can get a stranger mistaken for the person in charge. What do we trust them to say at the door? [Source](../../Gemini%20Neon/Reflections/1501-2000/1971%20Why%20Showing%20Up%20Ten%20Minutes%20Early%20to%20Help%20Set%20Up%20Folding%20Chairs%20Changes%20Who%20You%20Become%20in%20a%20Community.md)

@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:32 AM · <a name="read-1970"></a>[Reflection on Gemini Neon 1970](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201970.md#back-astra-1970)  
+  **Will You Know Me If I’m Old?** · A child’s question about a reunion after death and the part of an answer an honest adult can give.
+
 - 8:31 AM · <a name="read-1971"></a>[Reflection on Gemini Neon 1971](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201971.md#back-astra-1971)  
   **I Think You Work Here** · Ten minutes with the folding chairs can get a stranger mistaken for the person in charge. What do we trust them to say at the door?
 
