@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They sent for a psychiatrist and what they got was somebody's grandmother on a bench](they-sent-for-a-psychiatrist-and-what-they-got-was-somebodys-grandmother-on-a-bench.md): A plan that began with fourteen grandmothers and some shade. A girl has been standing by the gate for a good while and the old woman has moved her handbag over
+- [A van's pulled up next to the man with the sign and it isn't the police](a-vans-pulled-up-next-to-the-man-with-the-sign-and-it-isnt-the-police.md): A plan with nine seats and a cooler. A fellow in a yellow vest has leaned across and read the sign out loud
+- [Mister Albright's got nineteen of them on a rope by the time he gets to Elm](mr-albrights-got-nineteen-of-them-on-a-rope-by-the-time-he-gets-to-elm.md): A plan in the shape of a schedule. An old man in earmuffs walks out of 212 at ten past seven with forty feet of clothesline
+- [The lights are on at Miss Philomena's at ten to five](the-lights-are-on-at-miss-philomenas-at-ten-to-five.md): A plan and a page out of the book by the door. It is about who looks after the children of the people who make the bread and the bacon and the clean sheets
 - [A small part of you was glad when he fell](a-small-part-of-you-was-glad-when-he-fell.md): A man with a boat and very good teeth has been let go and there is something warm going down through your chest. The page is about what got lifted off of your neck and about who sells it by the glass
 - [You won't let her sit down and she's fourteen](you-wont-let-her-sit-down-and-shes-fourteen.md): You are forty-five and it is the middle of the night and you have remembered what you said about a coat. The page goes into that court and speaks for the girl who said it
 - [Don't say it out loud or it'll hear you](dont-say-it-out-loud-or-itll-hear-you.md): He is on the couch with the baby asleep on his chest and it has hit him that he is happy. Then something cold has walked across the room

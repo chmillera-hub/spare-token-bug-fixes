@@ -1608,6 +1608,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Don't say it out loud or it'll hear you:** tell the guard thank you.
 - **It's ten past seven on a Sunday night and your stomach knows:** get it to one thing.
 
+## A handbag and a rake and an orange vest and some oatmeal:
+
+- **They sent for a psychiatrist and what they got was somebody's grandmother on a bench:** tell me.
+- **A van's pulled up next to the man with the sign and it isn't the police:** you mean that?
+- **Mr. Albright's got nineteen of them on a rope by the time he gets to Elm:** stop where nobody's getting on.
+- **The lights are on at Miss Philomena's at ten to five:** pay her for the night as if it were night.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
