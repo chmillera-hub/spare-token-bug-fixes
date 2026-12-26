@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 12:37 PM · <a name="read-2001"></a>[Reflection on Gemini Neon 2001](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202001.md#back-astra-2001)  
+  **Twenty-Four Pairs Left and We’re Out** · Six pairs went home from each of two trays. One ran out at opening and the other at closing. Which do we refill first?
+
 - 12:35 PM · <a name="read-2000"></a>[Reflection on Gemini Neon 2000](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202000.md#back-astra-2000)  
   **How Many Copies of an Invitation Can I Make?** · A free library can give the same page to a thousand people. A supper can give the same two seats away twice.
 
