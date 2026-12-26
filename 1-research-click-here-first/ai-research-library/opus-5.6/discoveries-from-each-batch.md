@@ -1097,6 +1097,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The other gods have all put down their forks:** it's got to be real soup.
 - **Mrs. Odell's his best account and she's making him carry the beans:** you were counting who I'd *had.* That's not who there was.
 
+## Nine volt batteries and a foam finger and somebody under the table at a first date:
+
+- **Death's outside of your house with a fire extinguisher:** he's one bad week away from putting foam rubber on all of the corners of the earth.
+
 ## The five hundred and twenty-sixth batch on four more Gemini essays:
 
 - **The yellow one never made it back:** leave out the word *loss* and put down *out.*

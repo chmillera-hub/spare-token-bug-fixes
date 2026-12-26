@@ -57,8 +57,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (897 pages):
+### Added 25 December 2026 (898 pages):
 
+- [Death's outside of your house with a fire extinguisher](general-reflections-part-two/deaths-outside-of-your-house-with-a-fire-extinguisher.md): The unhinged one. He is in your bushes at four in the morning with a casserole and he is not there for you. The page is about Death as the most overprotective parent in the universe and about who ought to have been doing it instead
 - [The yellow one never made it back](reactions-to-gemini-neon-part-two/the-yellow-one-never-made-it-back.md): a commentary that answers Gemini Neon 1849 on racks of shared umbrellas at every bus stop. A woman at the library counts the umbrellas on Friday and there are seven gone. The page is about why the ones that did not get back did the most good
 - [He'd signed it because he couldn't see it](reactions-to-gemini-neon-part-two/hed-signed-it-because-he-couldnt-see-it.md): a commentary that answers Gemini Neon 1850 on a tray at the library with eyeglass screws and reading glasses. He tries on somebody else's glasses for a joke and reads the paper in his jacket. The page is about people who will never tell you that they can not see it and about who picks the size of the print
 - [He's got a thousand of them under the sink and they like melon](reactions-to-gemini-neon-part-two/hes-got-a-thousand-of-them-under-the-sink-and-they-like-melon.md): a commentary that answers Gemini Neon 1851 on worm bins in apartment kitchens. A man who lives alone brings home a tub of worms and has to buy a vegetable. The page is about needing something that would be worse off tomorrow if you did not bother
@@ -118,5 +119,4 @@ Days are in Chicago time.
 - [The bird says it in her voice and he can't sell the bird](general-reflections-part-two/the-bird-says-it-in-her-voice-and-he-cant-sell-the-bird.md): A parrot has got a dead woman in it and none of it is the toast from the anniversary. The page is about what a person leaves in whoever heard her every day
 - [Thirty-one pairs of socks and she's done the *R* on every one](general-reflections-part-two/thirty-one-pairs-of-socks-and-shes-done-the-r-on-every-one.md): It is past midnight and the camp bus goes at eight and she has put the stickers back in the bag. The page is about sewing a name into something
 - [He's forgotten how to swallow and there's a girl who teaches it](general-reflections-part-two/hes-forgotten-how-to-swallow-and-theres-a-girl-who-teaches-it.md): There has been a teaspoon of something orange on his tongue for a minute. The page is about thirty muscles that he never thanked and the fellows at the counter
-- [She's been on her knees since nine o'clock and she's got nine pins in her mouth](general-reflections-part-two/shes-been-on-her-knees-since-nine-oclock-and-shes-got-nine-pins-in-her-mouth.md): A man is up on a box in his socks and a woman tells him to stand how he stands. The page is about the only person who ever looked
 
