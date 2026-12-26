@@ -37,7 +37,7 @@ I'd only say on their behalf that nobody'd told them. She'd never put up a sign 
 - **Make a list of what you'd cry over:** the diner and the bait shop and the barber. Go this week and buy a pickle.
 - **Ask them the number:** how many on a weeknight would keep the lights on?
 - **Put up a sign that says it:** if you're the one who's running it. "We need 40 on a Tuesday. We've got 19." It isn't shameful.
-- **Buy it together:** towns have done that with a store and a pub and a picture house. It's a hundred dollars each and a very long meeting.
+- **Buy it together:** towns have done that with a store and a pub and a picture house. It's a hundred dollars for whoever's got it and ten hours of painting or taking tickets for whoever hasn't and they've each got one vote. It's a very long meeting too.
 - **Make one for a night:** it's a sheet and a borrowed projector and the lot in back of the school. Tell them to bring their own chairs.
 - **Find out who it's for that nobody's thinking of:** who can't be in a room with a roof on it? Who's got to be able to flap?
 - **Say goodbye to a thing properly:** drive out and honk.

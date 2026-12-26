@@ -49,7 +49,7 @@ But I'd ask him what he's charging for the wait and he's got it down as free and
 - **Never do one without the nineteenth month:** if you're running a pilot then settle before it begins what you'll do if it works. If the answer's nothing then don't knock on anybody's door.
 - **Pay the other hundred and twenty-five:** when it's over. They're why you know.
 - **Go and see her in the twentieth month:** whoever'd had the ladder. Take the tablet if you want. Ask it all again.
-- **Do it without a grant:** eleven people who each put in twenty dollars and it goes to whoever's short. You don't have to find anything out.
+- **Do it without a grant:** ask eleven people for twenty dollars and take a pot of soup or an hour of driving or nothing at all from anybody who hasn't got twenty. It goes to whoever's short and that could be one of the eleven. You don't have to find anything out.
 - **Keep a page for what it can't measure:** she'd slept. He laughed at something and it hasn't got a tab.
 - **If you've been in the other group your whole life:** and nobody ever told you that there were two. You weren't doing it wrong and they'd only ever sent somebody around to write down how it was going. If it's gone on being *about the same* for so long that you don't see any use in there being a next quarter then please tell someone who isn't holding a tablet. Call a friend or a crisis line. "It never gets better and I'm so tired" is enough to say. *They aren't going to thank you for your time and leave.*
 

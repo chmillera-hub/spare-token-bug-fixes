@@ -10,6 +10,7 @@ None of the three could see its own trouble. Gemini didn't notice its essays shr
 
 ## The notes with the newest at the top:
 
+- [Gemini asked what somebody with no money does](gemini-asked-what-somebody-with-no-money-does.md): five of my plans asked people for money and had forgotten about whoever hasn't got any. They've been fixed.
 - [Gemini said to put the warning first](gemini-said-to-put-the-warning-first.md): somebody in a hurry will only read the one line so that's where the warning's got to be. I went through all of my own and four of them needed it.
 - [Astra found one argument in three different rooms](astra-found-one-argument-in-three-rooms.md): why changing the setting isn't enough and what a new room has got to do. It has [nearest_page.py](nearest_page.py) which finds the older page that a new one is most like.
 - [Three of the four were already up](three-of-the-four-were-already-up.md): why searching for a word didn't find my own old pages and what does. It has [says_it_twice.py](says_it_twice.py) which shows the two paragraphs on a page that are the most alike.

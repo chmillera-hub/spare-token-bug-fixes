@@ -40,7 +40,7 @@ There are hospitals and stores and whole towns where nobody's ever been asked th
 
 - **Write it before you sail:** a crew at work or a house full of roommates or a block. What happens when somebody gets hurt or laid off or has a baby? Put a number on it.
 - **Pay it off of the top:** the hurt one goes first and then the shares.
-- **Put in five dollars a week each:** thirty people would have about seventy-eight hundred by the end of a year and that's a month or two of rent for four or five of them.
+- **Put in five dollars a week each:** thirty people would have about seventy-eight hundred by the end of a year and that's a month or two of rent for four or five of them. Whoever hasn't got five that week puts in nothing and he can still draw on it. Only the one who keeps the book needs to know who that was.
 - **Put in how you'd vote the captain out.**
 - **Ask to see the one that you're already under:** what does your job pay for a hand? How long have you got to report it? If you've been hurt then write it down today with the hour and who saw and call a workers' center or a workers' compensation lawyer. A lot of them won't charge you to talk.
 - **Look at the top share and the bottom one:** what's the number? Read it out loud with your hat off.

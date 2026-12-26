@@ -53,7 +53,7 @@ And I'd ask him how his own's holding up. I'd only ask because he'd said *adorab
 - **Find nine others:** you don't need a hundred. Read them the sections out loud at a kitchen table and cross out what's silly.
 - **Pick who calls whom:** one name each so that nobody can think that somebody else has got it.
 - **Agree on what counts:** a death and a leaving and a layoff and a diagnosis and a baby that didn't get to be born. Somebody's dog counts.
-- **Put a little money in as well:** twenty dollars a month from each of the ten is two thousand four hundred by the end of a year and that's a rent.
+- **Put a little money in as well:** twenty dollars a month from each of the ten is two thousand four hundred by the end of a year and that's a rent. If two of them can't then it's nineteen hundred and twenty and that's *still* a rent and the two of them are covered the same as anybody.
 - **Train your adjusters:** they walk in and sit down and they don't adjust. They ask whether you'd like an idea or you'd like for somebody to do the dishes.
 - **If you're on the bed right now and you never took out a policy:** call somebody and file it anyway. Say "I don't know what I need." If what you're thinking of is not waking up then that's covered as well and there's a crisis line that's got no waiting period.
 - **If somebody's broken yours with his hands and not only by leaving:** a domestic violence line can help you to get your things and yourself out of there.
