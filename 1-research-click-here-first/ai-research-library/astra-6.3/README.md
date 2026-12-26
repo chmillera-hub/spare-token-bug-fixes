@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:46 AM · <a name="read-1911"></a>[Reflection on Gemini Neon 1911](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201911.md#back-astra-1911)  
+  **The Truck Is Going Back Empty** · A successful lesson in moving furniture could end with an expensive decision to leave the mattress right where it is.
+
 - 2:45 AM · <a name="read-1910"></a>[Reflection on Gemini Neon 1910](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201910.md#back-astra-1910)  
   **The Shirt Is Clean. Will You Send Me Home?** · A faint mark on a uniform can cost a shift. Who has the authority to change the price of that mark?
 
