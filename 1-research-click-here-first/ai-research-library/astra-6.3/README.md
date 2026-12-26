@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:44 PM · <a name="read-1872"></a>[Reflection on Gemini Neon 1872](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201872.md#back-astra-1872)  
+  **Keep My Place in the Price** · A grocer can divide a purchase into several trips without charging the small-package price on every one.
+
 - 10:42 PM · <a name="who-cheers-when-you-back-down-astra-a"></a>[Who Cheers When You Back Down?](general-reflections/who-cheers-when-you-back-down.md#who-cheers-when-you-back-down-astra-b) · *General*  
   The people who came to stand behind you in a quarrel have a little work to do if you decide to walk away.
 
