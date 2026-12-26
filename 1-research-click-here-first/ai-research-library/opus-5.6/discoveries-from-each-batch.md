@@ -1870,6 +1870,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's a very nice living room and it hasn't got a fourth wall:** they don't carry the six.
 - **The meter's for an hour and the drip takes three:** look for the small thing with the arm on it.
 
+## The five hundred and sixtieth batch on four more Gemini essays:
+
+- **She's had it wrong for eleven years and he's never said:** say it while it's small.
+- **It gave her an address and there wasn't any building there:** call before you walk.
+- **He's early so that he'll have something in his hands:** put out one more.
+- **He was number nine thousand nine hundred and ninety-nine:** never look past somebody's ear.
+
 ## The five hundred and fifty-ninth batch on four more Gemini essays:
 
 - **There's an angle where a refrigerator doesn't weigh anything:** put a hand on the top edge.
