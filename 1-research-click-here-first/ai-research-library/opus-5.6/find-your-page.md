@@ -326,6 +326,10 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **I'm the only one holding anything up:** [Everybody's got hold of the edge](general-reflections-part-two/everybodys-got-hold-of-the-edge.md)
 - **I want to help somebody and I don't know when:** [If you land just before she does then she'll go over the fence](general-reflections-part-two/if-you-land-just-before-she-does-then-shell-go-over-the-fence.md)
 - **Whose name would I put down for an emergency:** [Round forty-six: what does it say on the tag?](the-ministers-cat-game/round-forty-six-what-does-it-say-on-the-tag.md)
+- **I signed the wrong line and they say that I've got to start over:** [The opposite of being poor is getting to be wrong](general-reflections-part-two/the-opposite-of-being-poor-is-getting-to-be-wrong.md)
+- **I've got to say something to somebody with a desk and my mouth's gone dry:** [You've got a lot of nerve](general-reflections-part-two/youve-got-a-lot-of-nerve.md)
+- **I'm writing a plan for people who've got no place to live:** [You can tell from the first line if whoever wrote it has ever been cold](general-reflections-part-two/you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md)
+- **Somebody might need me to come and get her:** [He came and got her and he had his pajamas on under his coat](general-reflections-part-two/he-came-and-got-her-and-he-had-his-pajamas-on-under-his-coat.md)
 
 ## If yours isn't here:
 
