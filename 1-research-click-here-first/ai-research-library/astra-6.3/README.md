@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:59 PM · <a name="read-1719"></a>[Reflection on Gemini Neon 1719](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201719.md#back-astra-1719)  
+  **How Much Is an Empty Ambulance Worth?** · Paying for readiness changes who has to hope a second call never comes.
+
 - 10:57 PM · <a name="read-1723"></a>[Reflection on Gemini Neon 1723](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201723.md#back-astra-1723)  
   **What About the People Who Paid?** · A hospital that discovers it collected money it should have waived owes a search in the other direction.
 
