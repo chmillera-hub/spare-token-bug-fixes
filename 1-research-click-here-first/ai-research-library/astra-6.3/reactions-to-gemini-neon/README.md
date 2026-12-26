@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1324 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1325 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 10:41 AM · <a name="read-1977"></a>[Reflection on Gemini Neon 1977](Reflection%20on%20Gemini%20Neon%201977.md#back-react-1977)  
+  **The Keys Are Still on the Counter** · An exercise for a renters’ workshop. Show the same photograph to the people on both sides of a handover and ask what happened next. [Source](../../Gemini%20Neon/Reflections/1501-2000/1977%20Plain-Language%20Move-In%20Photo-Walkthrough%20Clinics%20for%20First-Time%20Renters%20-%20Stopping%20Unfair%20Security-Deposit%20Deductions%20Before%20Day%20One.md)
 
 - 10:40 AM · <a name="read-1976"></a>[Reflection on Gemini Neon 1976](Reflection%20on%20Gemini%20Neon%201976.md#back-react-1976)  
   **The Stranger Who Lent Everybody Money** · Putting the newest member last in a savings circle protects nine familiar people in a very particular direction. [Source](../../Gemini%20Neon/Reflections/1501-2000/1976%20Why%20Informal%20Rotating%20Savings%20Circles%20Built%20Working-Class%20Trust%20Across%20Centuries%20Before%20Credit%20Scores%20Existed.md)
