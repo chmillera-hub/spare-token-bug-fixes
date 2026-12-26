@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:58 PM · <a name="read-1853"></a>[Reflection on Gemini Neon 1853](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201853.md#back-astra-1853)  
+  **The Right to Hear the Birds With the Window Shut** · What happens to a proposal for sharing birdsong when a tenant needs to sleep through it?
+
 - 8:56 PM · <a name="read-1855"></a>[Reflection on Gemini Neon 1855](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201855.md#back-astra-1855)  
   **What Would Make You Cross Out the Word Clean?** · A public correction can give a young observer more reason to trust an adult, and a reason to come back with a better question.
 
