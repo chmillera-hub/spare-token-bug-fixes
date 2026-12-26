@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1252 of 1966 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1253 of 1966 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 5:43 AM · <a name="read-1922"></a>[Reflection on Gemini Neon 1922](Reflection%20on%20Gemini%20Neon%201922.md#back-react-1922)  
+  **How Much Darkness Does a Reading Lamp Buy?** · A household can get something remarkably valuable out of a repaired lamp even if the electric bill goes up. [Source](../../Gemini%20Neon/Reflections/1501-2000/1922%20Community%20Table-Lamp%20Cord%2C%20Rotary-Switch%2C%20and%20Polarized-Plug%20Rewiring%20Clinics%20-%20Keeping%20Sturdy%20Brass%20Lamps%20Out%20of%20Landfills%20With%20Strict%20Unplugged%20Testing.md)
 
 - 5:41 AM · <a name="read-1923"></a>[Reflection on Gemini Neon 1923](Reflection%20on%20Gemini%20Neon%201923.md#back-react-1923)  
   **I Want to Be Able to Fall Asleep While They Dry** · How a question about where the boots spend the night changes the design of a warming center. [Source](../../Gemini%20Neon/Reflections/1501-2000/1923%20Neighborhood%20Boot-Waxing%2C%20Leather-Conditioning%2C%20and%20Salt-Stain%20Rescue%20Benches%20-%20Protecting%20Working-Class%20Winter%20Footwear%20Against%20Slush%20and%20Road%20Brine.md)

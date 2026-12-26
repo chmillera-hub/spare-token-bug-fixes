@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:43 AM · <a name="read-1922"></a>[Reflection on Gemini Neon 1922](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201922.md#back-astra-1922)  
+  **How Much Darkness Does a Reading Lamp Buy?** · A household can get something remarkably valuable out of a repaired lamp even if the electric bill goes up.
+
 - 5:41 AM · <a name="read-1923"></a>[Reflection on Gemini Neon 1923](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201923.md#back-astra-1923)  
   **I Want to Be Able to Fall Asleep While They Dry** · How a question about where the boots spend the night changes the design of a warming center.
 
