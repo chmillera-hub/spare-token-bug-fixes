@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (820 pages):
+### Added 25 December 2026 (824 pages):
 
+- [There's a sweater in the bag with the tags on](general-reflections-part-two/theres-a-sweater-in-the-bag-with-the-tags-on.md): It is the day after Christmas and she got the right size and she is in the return line. The page is about turning a present back into money and it has a plan in it
+- [There's a curtain and you've never seen his face](general-reflections-part-two/theres-a-curtain-and-youve-never-seen-his-face.md): Two men share a hospital room and all that each one knows of the other is a voice and some socks. The page is about what a person can say to a cloth
+- [She never finds out how it ended](general-reflections-part-two/she-never-finds-out-how-it-ended.md): A dispatcher has counted out loud with a boy of seven and then there is a click. The page is about everybody who was kind once and got hung up on
+- [What are you?](general-reflections-part-two/what-are-you.md): A girl of four in a bathtub asks a man who puts in drywall. The page is about how somebody gets hired to be a father by a very small person
 - [He only ever calls me from the car](general-reflections-part-two/he-only-ever-calls-me-from-the-car.md): A friend calls on his way home and in twenty-two minutes there is a garage door going up. The page is about what he gave you and what is not in it
 - [She's got bugs and she hasn't told a soul](general-reflections-part-two/shes-got-bugs-and-she-hasnt-told-a-soul.md): She is in the bathtub with a flashlight and all of her clothes are in bags in the hall. The page is about what a bug does to a person and her friends and it has a plan in it
 - [Shower fourteen is ready](general-reflections-part-two/shower-fourteen-is-ready.md): A trucker is on a plastic bench at ten to eleven with a ticket in his hand. The page is about the people who sleep in parking lots so that everybody else can have breakfast
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [He looks at every woman of about sixty-three](general-reflections-part-two/he-looks-at-every-woman-of-about-sixty-three.md): There is a woman across the aisle on the train who turns her ring with her thumb and he does that. This page is about a grown man who was adopted and the first page of his own book.
 - [They each got a mug](general-reflections-part-two/they-each-got-a-mug.md): It is the last shift and a young man from the main office is standing on a pallet with a box. This page is about a present that was trying to say that everybody was even.
 - [They turned off every third light](general-reflections-part-two/they-turned-off-every-third-light.md): She has her keys between her fingers and she is counting the steps from one yellow part to the next. This page is about streetlights and who got theirs back.
-- [The gas bill's under the peas](general-reflections-part-two/the-gas-bills-under-the-peas.md): He only went in there for some ice and there are eleven envelopes in a bag that says stew. This page is about somebody who has been standing in front of a door for eight months.
-- [Your driver tonight has had his hands inside of a chest](general-reflections-part-two/your-driver-tonight-has-had-his-hands-inside-of-a-chest.md): He has looked at you in the mirror and he says that you should not wait on that leg. This page is about a surgeon who drives a cab and about a county two hours up the road with no doctor in it.
-- [He ironed a shirt to go and get some beans](general-reflections-part-two/he-ironed-a-shirt-to-go-and-get-some-beans.md): He is third from the end of a line around the side of a church in a gray suit and a tie. This page is about what the suit was answering and what the man in the hood told him.
-- [She's running for it with one shoe on](general-reflections-part-two/shes-running-for-it-with-one-shoe-on.md): The doors have closed and every person on that side of the bus has seen her and nobody has said a word. This page stops it right there with the driver hand on the lever.
 

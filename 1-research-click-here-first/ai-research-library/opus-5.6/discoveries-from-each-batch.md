@@ -1010,6 +1010,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Shower fourteen is ready:** it's him that they haven't got room for.
 - **It's three nights and never four:** when a boy's no trouble at all then you're looking at trouble.
 
+## The day after Christmas and four in the morning and a click on the line and a beard made of bubbles:
+
+- **There's a sweater in the bag with the tags on:** nobody ought to have to turn love back into money.
+- **There's a curtain and you've never seen his face:** you can't be impressive and it's a wonderful start.
+- **She never finds out how it ended:** you've had it in your pocket the entire time.
+- **What are you?:** you're being interviewed.
+
 ## The five hundred and twenty-first batch on four more Gemini essays:
 
 - **It's pointing at where the wind is from:** what have you been through before you got here?
