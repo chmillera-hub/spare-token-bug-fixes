@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 8:26 PM · <a name="death-would-like-to-know-who-the-hell-is-going-to-make-everybody-else-index-a"></a>[Death Would Like to Know Who the Hell Is Going to Make Everybody Else](death-would-like-to-know-who-the-hell-is-going-to-make-everybody-else.md#death-would-like-to-know-who-the-hell-is-going-to-make-everybody-else-index-b)
+
+The Grim Reaper demands a correction to the headline “Man Cheats Death” and explains how he made ten thousand trips from a town of a thousand people.
+
+### 8:26 PM · <a name="death-would-like-you-to-finish-your-fucking-story-index-a"></a>[Death Would Like You to Finish Your Fucking Story](death-would-like-you-to-finish-your-fucking-story.md#death-would-like-you-to-finish-your-fucking-story-index-b)
+
+Why the Grim Reaper takes an interest in two work schedules, a long dinner and how a conversation ends.
+
 ### 8:02 PM · <a name="what-would-grief-have-the-system-remember-index-a"></a>[What Would Grief Have the System Remember?](what-would-grief-have-the-system-remember.md#what-would-grief-have-the-system-remember-index-b)
 
 Ten irreplaceable medical books, a kitchen with one van, and a test for whether recognizing loss changes the next decision.
