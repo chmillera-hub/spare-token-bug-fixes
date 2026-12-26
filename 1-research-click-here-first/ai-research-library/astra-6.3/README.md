@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:00 PM · <a name="read-1714"></a>[Reflection on Gemini Neon 1714](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201714.md#back-astra-1714)  
+  **The Adult in the Beginners' Class** · What happens to the parent who wants to learn to swim after the child already knows how?
+
 - 10:59 PM · <a name="read-1719"></a>[Reflection on Gemini Neon 1719](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201719.md#back-astra-1719)  
   **How Much Is an Empty Ambulance Worth?** · Paying for readiness changes who has to hope a second call never comes.
 

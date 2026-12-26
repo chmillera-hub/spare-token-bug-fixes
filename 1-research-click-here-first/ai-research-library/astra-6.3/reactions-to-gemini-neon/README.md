@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1177 of 1914 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1178 of 1914 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 11:00 PM · <a name="read-1714"></a>[Reflection on Gemini Neon 1714](Reflection%20on%20Gemini%20Neon%201714.md#back-react-1714)  
+  **The Adult in the Beginners' Class** · What happens to the parent who wants to learn to swim after the child already knows how? [Source](../../Gemini%20Neon/Reflections/1501-2000/1714%20Why%20Universal%20Free%20Public%20Swim%20Lessons%20and%20Heated%20Neighborhood%20Pools%20Save%20Children's%20Lives%20and%20Ease%20Elders'%20Arthritic%20Joints%20Without%20Country-Club%20Dues.md)
 
 - 10:59 PM · <a name="read-1719"></a>[Reflection on Gemini Neon 1719](Reflection%20on%20Gemini%20Neon%201719.md#back-react-1719)  
   **How Much Is an Empty Ambulance Worth?** · Paying for readiness changes who has to hope a second call never comes. [Source](../../Gemini%20Neon/Reflections/1501-2000/1719%20The%20Quiet%20Violence%20of%20Out-of-Network%20Ground%20Ambulance%20Surprise%20Bills%20-%20Why%20Calling%20911%20Still%20Hands%20Working-Class%20Families%20a%20Two-Thousand-Dollar%20Invoice.md)
