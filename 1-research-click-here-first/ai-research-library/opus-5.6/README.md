@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (833 pages):
+### Added 25 December 2026 (837 pages):
 
+- [She had forty words and she wasn't allowed to say that the dog had died](general-reflections-part-two/she-had-forty-words-and-she-wasnt-allowed-to-say-that-the-dog-had-died.md): Her husband is four hundred feet down under an ocean and she has got a form with a box for each word. The page is about what families leave out to be kind
+- [It's got six wings and it says don't be scared](general-reflections-part-two/its-got-six-wings-and-it-says-dont-be-scared.md): The sky has torn open over some men in a field and there is good news in it. The page is about what anybody who is bigger than you ought to say first
+- ["Will you accept a call from *Practice Is Over Bring The Car?*"](general-reflections-part-two/will-you-accept-a-call-from-practice-is-over-bring-the-car.md): You are eleven and you have got no quarters and two and a half seconds. The page is about how people sneak love under any gate that charges for it
+- [There's a string and it goes all the way out](general-reflections-part-two/theres-a-string-and-it-goes-all-the-way-out.md): A diver cannot see his own hand and he has got two fingers around a cord. The page is about laying a line while you can still see
 - [You can use my mailbox](general-reflections-part-two/you-can-use-my-mailbox.md): The girl at the window only needs an address and the man on the other side of the glass has not got one. The page is a plan for lending somebody your mailbox
 - [It's nine below and there's one furnace lit on the whole block](general-reflections-part-two/its-nine-below-and-theres-one-furnace-lit-on-the-whole-block.md): There are nineteen people in one front room and ten cold houses. The page is a plan for the next cold night and it does the sum
 - [He isn't sick and there's a casserole on the step](general-reflections-part-two/he-isnt-sick-and-theres-a-casserole-on-the-step.md): A man lost his job three weeks ago and the whole street has been too polite to say so. The page is a plan for what to do on the first day
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [He's been digging since June and it's not for anything](general-reflections-part-two/hes-been-digging-since-june-and-its-not-for-anything.md): There is a red shovel sticking up out of the lawn and then a head goes by. This essay stands on the edge of a hole that has got no point at all.
 - [There's one on nights who says good morning](general-reflections-part-two/theres-one-on-nights-who-says-good-morning.md): The slot in the door goes down with a bang and then there is a voice that says there is snow on the wire. This essay is about a kind man with a key.
 - [They still call him Stinky and he's a judge](general-reflections-part-two/they-still-call-him-stinky-and-hes-a-judge.md): He is in line for the potato salad at a family reunion and somebody hollers it all the way across the grass. This essay says that a nickname is a small piece of land that somebody else owns on you.
-- [There are nine wallpapers and she's down to the ducks](general-reflections-part-two/there-are-nine-wallpapers-and-shes-down-to-the-ducks.md): She only wanted to paint and nobody had taken any off in there since about 1920. This essay goes down through the layers of one kitchen wall.
-- [She's been growing it for two years and it's nearly to her belt](general-reflections-part-two/shes-been-growing-it-for-two-years-and-its-nearly-to-her-belt.md): There is a rubber band at the top and one at the bottom and she is eleven. This essay follows a braid to find out where it goes and what was really in it.
-- [Everybody's for it and nobody wants it on Fuller Street](general-reflections-part-two/everybodys-for-it-and-nobody-wants-it-on-fuller-street.md): The gym is so full that people are standing along the climbing ropes and there is an old motel with thirty-two rooms. This essay sits through the meeting and looks at who has got a chair.
-- [She's seventy-one and she's got both feet on the brake](general-reflections-part-two/shes-seventy-one-and-shes-got-both-feet-on-the-brake.md): The car is in the middle of an empty lot and it has not moved in four minutes. This essay is about a widow and a boy with a ring in his lip and a joke from 1974.
 

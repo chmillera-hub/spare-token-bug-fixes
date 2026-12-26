@@ -1030,6 +1030,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He isn't sick and there's a casserole on the step:** there were nineteen people being tactful at a drowning man.
 - **She's got three bedrooms and he's got a backpack:** the same empty room looked at from the two sides of the wall.
 
+## The dog that wasn't in the letter and a thing with six wings and a wet eleven year old and some milk:
+
+- **She had forty words and she wasn't allowed to say that the dog had died:** what there isn't any handle for is a blank.
+- **It's got six wings and it says don't be scared:** you don't feel yours and that's the trouble with them.
+- **Will you accept a call from Practice Is Over Bring The Car?:** wherever there's a toll there's a grandmother with a signal.
+- **There's a string and it goes all the way out:** it isn't supposed to hold you. It's supposed to be there.
+
 ## The day after Christmas and four in the morning and a click on the line and a beard made of bubbles:
 
 - **There's a sweater in the bag with the tags on:** nobody ought to have to turn love back into money.

@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She had forty words and she wasn't allowed to say that the dog had died](she-had-forty-words-and-she-wasnt-allowed-to-say-that-the-dog-had-died.md): Her husband is four hundred feet down under an ocean and she has got a form with a box for each word. The page is about what families leave out to be kind
+- [It's got six wings and it says don't be scared](its-got-six-wings-and-it-says-dont-be-scared.md): The sky has torn open over some men in a field and there is good news in it. The page is about what anybody who is bigger than you ought to say first
+- ["Will you accept a call from *Practice Is Over Bring The Car?*"](will-you-accept-a-call-from-practice-is-over-bring-the-car.md): You are eleven and you have got no quarters and two and a half seconds. The page is about how people sneak love under any gate that charges for it
+- [There's a string and it goes all the way out](theres-a-string-and-it-goes-all-the-way-out.md): A diver cannot see his own hand and he has got two fingers around a cord. The page is about laying a line while you can still see
 - [You can use my mailbox](you-can-use-my-mailbox.md): The girl at the window only needs an address and the man on the other side of the glass has not got one. The page is a plan for lending somebody your mailbox
 - [It's nine below and there's one furnace lit on the whole block](its-nine-below-and-theres-one-furnace-lit-on-the-whole-block.md): There are nineteen people in one front room and ten cold houses. The page is a plan for the next cold night and it does the sum
 - [He isn't sick and there's a casserole on the step](he-isnt-sick-and-theres-a-casserole-on-the-step.md): A man lost his job three weeks ago and the whole street has been too polite to say so. The page is a plan for what to do on the first day
