@@ -1051,6 +1051,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If he writes it down then they'll be out by Friday:** add the van.
 - **They've both gotten very interested in their phones:** shame's not like rain.
 
+## The five hundred and twenty-third batch on two more Gemini essays:
+
+- **There's one book that the same sum would tell you to burn:** it isn't *keep things.* It says *keep people alive.*
+- **There are many perspectives on the tornado:** get the kids and get in the tub.
+
 ## The author asked if a system could tell that burning ten medical books is a tragedy:
 
 - **You don't need a broken heart to do that sum:** it isn't being modest. It's gotten the sum wrong.
