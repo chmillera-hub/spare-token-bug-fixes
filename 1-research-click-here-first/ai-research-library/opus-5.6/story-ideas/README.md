@@ -8,6 +8,8 @@ This folder keeps story ideas by the author of this repository in one place so t
 
 ## Ideas waiting to be written:
 
+- [Goku says sit down](goku-says-sit-down.md) is a one paragraph video prompt where Goku steps in between Luke Skywalker and Darth Vader and asks the two of them to sit down and talk.
+- [The stranger says sit down](stranger-says-sit-down.md) is the same scene with original characters where a man in a moon bathrobe steps in between a father and a son who are swinging oars.
 - [The one who lifted the cross: the full three-part script](the-one-who-lifted-the-cross-three-part-script.md) has the prompts for all three parts of the scary creature story in one place in the order that they go in.
 - [The hand that held the dagger: a 45 second video script](the-hand-that-held-the-dagger.md) is part three of the scary creature story. A soldier stabs Jesus from behind and the creature gets down in the mud to help him and Christ stands up and holds out his hand to the man who did it. It has a prompt to paste and a reflection and the author's own words.
 - [The fist that couldn't land: a 45 second video script](the-fist-that-couldnt-land.md) is the next part of the scene where the scary creature lifts the cross. Jesus asks the villagers what they came for and the soldiers laugh at him and the creature throws a fist that stops one inch short. It has a prompt to paste and a deep dive on who the wall was for and the author's own words.
