@@ -43,6 +43,12 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **My first day at the job is on Monday and I'm sick about it:** [Somebody's going to walk in there with you on Monday](general-reflections-part-two/somebodys-going-to-walk-in-there-with-you-on-monday.md)
 - **The shelter won't take my dog:** [Intake form for a brown dog](general-reflections-part-two/intake-form-for-a-brown-dog.md)
 - **I've got the rent but nobody will rent to me because of my record:** [He's got the money for the rent and he's got a record and eleven people have told him no](general-reflections-part-two/hes-got-the-money-for-the-rent-and-hes-got-a-record-and-eleven-people-have-told-him-no.md)
+- **There's nobody to drive me home from my operation:** [They won't put him under unless somebody's going to drive him home](general-reflections-part-two/they-wont-put-him-under-unless-somebodys-going-to-drive-him-home.md)
+- **I can't get a job because I haven't got an address:** [There are sixty little brass doors in the back of that church](general-reflections-part-two/there-are-sixty-little-brass-doors-in-the-back-of-that-church.md)
+- **I've got to work nights and there's nobody for the baby:** [The lights are on at Miss Philomena's at ten to five](general-reflections-part-two/the-lights-are-on-at-miss-philomenas-at-ten-to-five.md)
+- **My mother's forgetting who I am and I'm scared to visit:** [When you visit her she'll think that you're somebody and here's how to be him](general-reflections-part-two/when-you-visit-her-shell-think-that-youre-somebody-and-heres-how-to-be-him.md)
+- **The window at the office keeps sending me to another window:** [There's a three call binder chained to the counter at window six](general-reflections-part-two/theres-a-three-ring-binder-chained-to-the-counter-at-window-six.md)
+- **The doctor's said it's bad and everybody's telling us something different:** [Only one person's allowed to talk to them and he's got to have been up there](general-reflections-part-two/only-one-persons-allowed-to-talk-to-them-and-hes-got-to-have-been-up-there.md)
 
 ## This week:
 
@@ -121,6 +127,16 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **A shower and clean clothes and no questions:** [There's one bathtub in the whole town and here's who's got it when](general-reflections-part-two/theres-one-bathtub-in-the-whole-town-and-heres-whos-got-it-when.md)
 - **He's just been left and he can't cook:** [Tuesday nights in the home ec room for men who've been left](general-reflections-part-two/tuesday-nights-in-the-home-ec-room-for-men-whove-been-left.md)
 - **I'm shy and I'd like to write to somebody in prison:** [Pawn to king four and how's your cough?](general-reflections-part-two/pawn-to-king-four-and-hows-your-cough.md)
+- **The roof leaks and she can't pay for it:** [It was a hole about the size of a dinner plate and it took the whole house](general-reflections-part-two/it-was-a-hole-about-the-size-of-a-dinner-plate-and-it-took-the-whole-house.md)
+- **Nobody on this street can afford a car alone:** [Eleven people own that Corolla and the key's on a nail](general-reflections-part-two/eleven-people-own-that-corolla-and-the-keys-on-a-nail.md)
+- **Free car repairs one Saturday a month:** [On the first Saturday there are nine people under nine cars](general-reflections-part-two/on-the-first-saturday-there-are-nine-people-under-nine-cars.md)
+- **The kids have no safe way to walk to school:** [Mister Albright's got nineteen of them on a rope by the time he gets to Elm](general-reflections-part-two/mr-albrights-got-nineteen-of-them-on-a-rope-by-the-time-he-gets-to-elm.md)
+- **A bench where you can talk to somebody's grandmother:** [They sent for a psychiatrist and what they got was somebody's grandmother on a bench](general-reflections-part-two/they-sent-for-a-psychiatrist-and-what-they-got-was-somebodys-grandmother-on-a-bench.md)
+- **A new family's never seen a winter:** [Somebody's got to show them what a scraper's for](general-reflections-part-two/somebodys-got-to-show-them-what-a-scrapers-for.md)
+- **He's a widower and he's living on cereal:** [He's sixty-nine and tonight he's going to learn how to boil an egg](general-reflections-part-two/hes-sixty-nine-and-tonight-hes-going-to-learn-how-to-boil-an-egg.md)
+- **Babysitting without any money:** [Nobody'd go out since nobody would go out (the great popsicle stick depression)](general-reflections-part-two/nobodyd-go-out-since-nobody-would-go-out-the-great-popsicle-stick-depression.md)
+- **A new mother or father who's worn out and by themselves:** [Twenty people can change four tires in two seconds so who's got Denise?](general-reflections-part-two/twenty-people-can-change-four-tires-in-two-seconds-so-whos-got-denise.md)
+- **Somebody to call who'll know who to call:** [Dial four and you'll get Dot](general-reflections-part-two/dial-four-and-youll-get-dot.md)
 
 ## Something that a few people could start by Friday:
 
@@ -168,6 +184,11 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **A dead mall that could be two hundred homes:** [You are here: a map of the mall after everybody moved in](general-reflections-part-two/you-are-here-a-map-of-the-mall-after-everybody-moved-in.md)
 - **What a town can do in place of laying people off:** [What should they do with the umbrella men?](general-reflections-part-two/what-should-they-do-with-the-umbrella-men.md)
 - **They're going to knock the house down for a road:** [A few words over a house at 418 Dunmore](general-reflections-part-two/a-few-words-over-a-house-at-418-dunmore.md)
+- **Empty offices that could be rooms:** [Nobody's been up to the nineteenth floor since March of 2020 and there's still a cake](general-reflections-part-two/nobodys-been-up-to-the-nineteenth-floor-since-march-of-2020-and-theres-still-a-cake.md)
+- **A doctor who'd write a prescription for groceries:** [Doctor's orders are for one chicken and a gallon of milk](general-reflections-part-two/doctors-orders-are-for-one-chicken-and-a-gallon-of-milk.md)
+- **Work for a day for a man with a sign:** [A van's pulled up next to the man with the sign and it isn't the police](general-reflections-part-two/a-vans-pulled-up-next-to-the-man-with-the-sign-and-it-isnt-the-police.md)
+- **Buying up other people's hospital bills so as to burn them:** [They paid eleven thousand dollars and they set fire to a million](general-reflections-part-two/they-paid-eleven-thousand-dollars-and-they-set-fire-to-a-million.md)
+- **Finding out who's alone in a snowstorm:** [The snowplow driver knows who's alone](general-reflections-part-two/the-snowplow-driver-knows-whos-alone.md)
 
 ## If yours isn't here:
 
