@@ -30,6 +30,9 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **She's just gotten home from the hospital and nobody's there:** [They sent her home at nine at night with a bag that says PATIENT BELONGINGS](general-reflections-part-two/they-sent-her-home-at-nine-at-night-with-a-bag-that-says-patient-belongings.md)
 - **A child's gone around the block five times with a bag:** [He's running away and he's not allowed to cross the street](general-reflections-part-two/hes-running-away-and-hes-not-allowed-to-cross-the-street.md)
 - **Somebody's having a baby in front of me:** [Six pounds and two ounces and the meter said eleven dollars and forty cents](general-reflections-part-two/six-pounds-and-two-ounces-and-the-meter-said-eleven-dollars-and-forty-cents.md)
+- **There's a notice on the door that says to get out:** [The goat's eaten the eviction notice and the sheriff's got to start over](general-reflections-part-two/the-goats-eaten-the-eviction-notice-and-the-sheriffs-got-to-start-over.md)
+- **It's four in the morning and nobody's answering:** [You've reached God and he can't get to the phone right now](general-reflections-part-two/youve-reached-god-and-he-cant-get-to-the-phone-right-now.md)
+- **I'd only like for somebody to sit with me:** [The note says that this is a stickup and that he'd like to sit down for a while](general-reflections-part-two/the-note-says-that-this-is-a-stickup-and-that-hed-like-to-sit-down-for-a-while.md)
 
 ## This week:
 
@@ -86,6 +89,15 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Somebody I love's in the county jail:** [At nine o'clock they blink the lights on the sixth floor](general-reflections-part-two/at-nine-oclock-they-blink-the-lights-on-the-sixth-floor.md)
 - **My mother's wearing somebody else's clothes at the home:** [Everybody at Maple Court's wearing somebody else's sweater](general-reflections-part-two/everybody-at-maple-courts-wearing-somebody-elses-sweater.md)
 - **Each of the two people thinks that he's right and nobody's talking:** [You'd be right and there'd be nobody there](general-reflections-part-two/youd-be-right-and-thered-be-nobody-there.md)
+- **He's up all night and I haven't slept since Sunday:** [Mr. Ferris has slept for nine hours since Sunday and it isn't because he can't](general-reflections-part-two/mr-ferris-has-slept-for-nine-hours-since-sunday-and-it-isnt-because-he-cant.md)
+- **She lost her place and her furniture's going to the dump:** [Her whole house is in eight different garages](general-reflections-part-two/her-whole-house-is-in-eight-different-garages.md)
+- **I'd like to have somebody over and I haven't got anywhere to have them:** [She'd like to have you over and she hasn't got an over](general-reflections-part-two/shed-like-to-have-you-over-and-she-hasnt-got-an-over.md)
+- **The doctor won't see me because I can't pay:** [She couldn't get a doctor for eleven years and now she's got four of them every Tuesday](general-reflections-part-two/she-couldnt-get-a-doctor-for-eleven-years-and-now-shes-got-four-of-them-every-tuesday.md)
+- **I've got something to sign and it's forty pages long:** [He clicked on the part that you're supposed to skip and he's reading it to the whole diner](general-reflections-part-two/he-clicked-on-the-part-that-youre-supposed-to-skip-and-hes-reading-it-to-the-whole-diner.md)
+- **I've quit drinking and nobody knows what to say to me:** [Everybody in town knows what to do with Teddy when he's drunk](general-reflections-part-two/everybody-in-town-knows-what-to-do-with-teddy-when-hes-drunk.md)
+- **Nobody's touched me in a week:** [He's been back from space for nine days and nobody's touched him](general-reflections-part-two/hes-been-back-from-space-for-nine-days-and-nobodys-touched-him.md)
+- **My child's got two houses:** [He's got a toothbrush at both of them and he's homesick at both of them too](general-reflections-part-two/hes-got-a-toothbrush-at-both-of-them-and-hes-homesick-at-both-of-them-too.md)
+- **I've got a couch and four flights of stairs and nobody to ask:** [He got the couch as far as the second landing and that was on Tuesday](reactions-to-gemini-neon-part-two/he-got-the-couch-as-far-as-the-second-landing-and-that-was-on-tuesday.md)
 
 ## Something that a few people could start by Friday:
 
@@ -117,6 +129,12 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Taking a whole class to see the ocean for the first time:** [It's forty miles off and she's never seen it](general-reflections-part-two/its-forty-miles-off-and-shes-never-seen-it.md)
 - **A village that's only three people:** [It takes three because somebody's got to go to sleep](general-reflections-part-two/it-takes-three-because-somebodys-got-to-go-to-sleep.md)
 - **One thing that a whole town mends by hand every year:** [They cut down their own bridge every June and make another one out of grass](general-reflections-part-two/they-cut-down-their-own-bridge-every-june-and-make-another-one-out-of-grass.md)
+- **Firewood for whoever hasn't got any:** [There's a bank in that town where you make a deposit with an axe](general-reflections-part-two/theres-a-bank-in-that-town-where-you-make-a-deposit-with-an-axe.md)
+- **A gym that's open until two in the morning:** [They leave the gym lights on until two and there've been no funerals since April](general-reflections-part-two/they-leave-the-gym-lights-on-until-two-and-thereve-been-no-funerals-since-april.md)
+- **A bell for when nobody can see the way home:** [When the fog's down somebody goes and rings the bell and she doesn't stop for supper](general-reflections-part-two/when-the-fogs-down-somebody-goes-and-rings-the-bell-and-she-doesnt-stop-for-supper.md)
+- **Something beautiful in a place that hasn't got a roof:** [There's a chandelier under the Route 9 bridge and it's got forty-one lights on it](general-reflections-part-two/theres-a-chandelier-under-the-route-9-bridge-and-its-got-forty-one-lights-on-it.md)
+- **Checking the snow for footprints:** [There isn't one footprint going up to number twelve](reactions-to-gemini-neon-part-two/there-isnt-one-footprint-going-up-to-number-twelve.md)
+- **Clearing the drain before the street floods:** [He lives on the fourth floor and he's out there in the rain with a rake](reactions-to-gemini-neon-part-two/he-lives-on-the-fourth-floor-and-hes-out-there-in-the-rain-with-a-rake.md)
 
 ## If yours isn't here:
 
