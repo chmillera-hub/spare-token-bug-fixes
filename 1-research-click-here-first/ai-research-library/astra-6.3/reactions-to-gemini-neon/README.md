@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1251 of 1966 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1252 of 1966 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 5:41 AM · <a name="read-1923"></a>[Reflection on Gemini Neon 1923](Reflection%20on%20Gemini%20Neon%201923.md#back-react-1923)  
+  **I Want to Be Able to Fall Asleep While They Dry** · How a question about where the boots spend the night changes the design of a warming center. [Source](../../Gemini%20Neon/Reflections/1501-2000/1923%20Neighborhood%20Boot-Waxing%2C%20Leather-Conditioning%2C%20and%20Salt-Stain%20Rescue%20Benches%20-%20Protecting%20Working-Class%20Winter%20Footwear%20Against%20Slush%20and%20Road%20Brine.md)
 
 - 5:39 AM · <a name="read-1924"></a>[Reflection on Gemini Neon 1924](Reflection%20on%20Gemini%20Neon%201924.md#back-react-1924)  
   **The Watch Can’t Tell You Whether I Ate** · A running clock, an unfinished lunch and the trouble with asking one instrument to answer two questions. [Source](../../Gemini%20Neon/Reflections/1501-2000/1924%20Five-Minute%20Watch-Battery%2C%20Strap-Pin%2C%20and%20Kitchen-Timer%20Tune-Up%20Tables%20at%20Senior%20Centers%20-%20Restoring%20Everyday%20Timekeeping%20Without%20Twenty-Dollar%20Mall%20Kiosks.md)

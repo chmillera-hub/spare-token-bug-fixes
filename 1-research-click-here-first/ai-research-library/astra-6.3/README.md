@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:41 AM · <a name="read-1923"></a>[Reflection on Gemini Neon 1923](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201923.md#back-astra-1923)  
+  **I Want to Be Able to Fall Asleep While They Dry** · How a question about where the boots spend the night changes the design of a warming center.
+
 - 5:39 AM · <a name="read-1924"></a>[Reflection on Gemini Neon 1924](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201924.md#back-astra-1924)  
   **The Watch Can’t Tell You Whether I Ate** · A running clock, an unfinished lunch and the trouble with asking one instrument to answer two questions.
 
