@@ -1156,6 +1156,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They did it in a horse trough in back of the feed store:** do you want to?
 - **Six pounds and two ounces and the meter said eleven dollars and forty cents:** he'd been carrying it for forty years and he hadn't known.
 
+## A wrong name on the high note and a mean dog and a peppermint:
+
+- **He can't ask for the salt but he can sing it:** go in by the alley.
+- **They cut down their own bridge every June and make another one out of grass:** thank him and ask him for forty yards.
+- **There's a cooler on her porch and it's got eleven ounces of herself in it:** he's hungry and there's some milk.
+- **The midwife's at number four and the undertaker's at number nine:** in or out?
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
