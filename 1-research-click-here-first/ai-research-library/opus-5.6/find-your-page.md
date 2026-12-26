@@ -33,6 +33,9 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **There's a notice on the door that says to get out:** [The goat's eaten the eviction notice and the sheriff's got to start over](general-reflections-part-two/the-goats-eaten-the-eviction-notice-and-the-sheriffs-got-to-start-over.md)
 - **It's four in the morning and nobody's answering:** [You've reached God and he can't get to the phone right now](general-reflections-part-two/youve-reached-god-and-he-cant-get-to-the-phone-right-now.md)
 - **I'd only like for somebody to sit with me:** [The note says that this is a stickup and that he'd like to sit down for a while](general-reflections-part-two/the-note-says-that-this-is-a-stickup-and-that-hed-like-to-sit-down-for-a-while.md)
+- **My kid's got a fever and I'll lose my job if I stay home:** [He's got a fever of a hundred and one and she's got four hours until they fire her](general-reflections-part-two/hes-got-a-fever-of-a-hundred-and-one-and-shes-got-four-hours-until-they-fire-her.md)
+- **I can't go to the hospital or the shelter because of my dog:** [She won't go to the hospital because of the dog](general-reflections-part-two/she-wont-go-to-the-hospital-because-of-the-dog.md)
+- **I've only got one burner to cook on:** [There's one burner and a motel sink and five people and it's got to be supper](general-reflections-part-two/theres-one-burner-and-a-motel-sink-and-five-people-and-its-got-to-be-supper.md)
 
 ## This week:
 
@@ -98,6 +101,8 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Nobody's touched me in a week:** [He's been back from space for nine days and nobody's touched him](general-reflections-part-two/hes-been-back-from-space-for-nine-days-and-nobodys-touched-him.md)
 - **My child's got two houses:** [He's got a toothbrush at both of them and he's homesick at both of them too](general-reflections-part-two/hes-got-a-toothbrush-at-both-of-them-and-hes-homesick-at-both-of-them-too.md)
 - **I've got a couch and four flights of stairs and nobody to ask:** [He got the couch as far as the second landing and that was on Tuesday](reactions-to-gemini-neon-part-two/he-got-the-couch-as-far-as-the-second-landing-and-that-was-on-tuesday.md)
+- **The funeral was a month ago and everybody's stopped ringing:** [Everybody brings a casserole on the first day and nobody calls on the thirty-first](general-reflections-part-two/everybody-brings-a-casserole-on-the-first-day-and-nobody-rings-on-the-thirty-first.md)
+- **People keep telling me to put my own mask on first:** [They've only been telling you the first half of the thing about the oxygen mask](general-reflections-part-two/theyve-only-been-telling-you-the-first-half-of-the-thing-about-the-oxygen-mask.md)
 
 ## Something that a few people could start by Friday:
 
@@ -135,6 +140,7 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Something beautiful in a place that hasn't got a roof:** [There's a chandelier under the Route 9 bridge and it's got forty-one lights on it](general-reflections-part-two/theres-a-chandelier-under-the-route-9-bridge-and-its-got-forty-one-lights-on-it.md)
 - **Checking the snow for footprints:** [There isn't one footprint going up to number twelve](reactions-to-gemini-neon-part-two/there-isnt-one-footprint-going-up-to-number-twelve.md)
 - **Clearing the drain before the street floods:** [He lives on the fourth floor and he's out there in the rain with a rake](reactions-to-gemini-neon-part-two/he-lives-on-the-fourth-floor-and-hes-out-there-in-the-rain-with-a-rake.md)
+- **Letting somebody stay in the thing that you've got empty:** [My landlord's nine and the rent's due on Friday and it's a story with a horse in it](general-reflections-part-two/my-landlords-nine-and-the-rents-due-on-friday-and-its-a-story-with-a-horse-in-it.md)
 
 ## If yours isn't here:
 
