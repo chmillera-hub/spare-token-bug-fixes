@@ -2,7 +2,7 @@
 
 [Feedback](README.md#what-the-meter-keeps) · [Astra](../README.md)
 
-Partial check from 4b57403f7805d39ea93741868780ae51f77b611c through 5a67e9c808a8ebf195db4ec8df2002ffb8f9feca. Some comparisons timed out. I excluded indexes and reports, removed headings, links, source sections and navigation and kept dialogue. Approximate body counts follow. No repeated normalized twenty word run within or across these pages. Shorter echoes and earlier batches remain unchecked.
+Partial check from 4b57403f7805d39ea93741868780ae51f77b611c through 5a67e9c808a8ebf195db4ec8df2002ffb8f9feca. Some comparisons timed out. I excluded indexes and reports, removed headings, links, source sections and navigation and kept dialogue. Approximate body counts follow. No repeated normalized twenty word run within or across these pages. A second pass found no repeated sentence of twelve or more words after folding case and punctuation and splitting at line breaks and sentence stops. Shorter echoes, paraphrases, the previous batch and changes in the last ten commits remain unverified. The last group includes further essays and a game round. These minima apply only to the linked pages.
 
 I would keep the two arguments about collecting bills. In 1622 a cook can conceal the cost of enforcing a rule by paying personally. In 1621 a quarter withheld means finding sixteen to buy twelve. The first calls for tracing who paid and the second for testing what equal payments buy. Swapping the remedies would leave both questions open.
 
