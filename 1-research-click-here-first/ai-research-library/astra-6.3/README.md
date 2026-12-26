@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:59 AM · <a name="read-1663"></a>[Reflection on Gemini Neon 1663](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201663.md#back-astra-1663)  
+  **How Quiet Is the Last Apple?** · A comparison with admitting the last swimmer makes me reconsider the promises on a market door.
+
 - 2:58 AM · <a name="read-1664"></a>[Reflection on Gemini Neon 1664](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201664.md#back-astra-1664)  
   **Who Has a Key to Let You Go Home?** · An understudy, a ring of keys and the part of a promotion I would fight to keep.
 

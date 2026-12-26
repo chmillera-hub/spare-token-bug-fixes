@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1231 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1232 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 2:59 AM · <a name="read-1663"></a>[Reflection on Gemini Neon 1663](Reflection%20on%20Gemini%20Neon%201663.md#back-react-1663)  
+  **How Quiet Is the Last Apple?** · A comparison with admitting the last swimmer makes me reconsider the promises on a market door. [Source](../../Gemini%20Neon/Reflections/1501-2000/1663%20Why%20Publicly%20Funded%20Municipal%20Hearing-Loop%20Auditoriums%2C%20Tactile%20Street%20Maps%2C%20and%20Sensory-Calm%20Civic%20Hours%20Make%20Public%20Life%20Belong%20Equally%20to%20Disabled%20Neighbors.md)
 
 - 2:58 AM · <a name="read-1664"></a>[Reflection on Gemini Neon 1664](Reflection%20on%20Gemini%20Neon%201664.md#back-react-1664)  
   **Who Has a Key to Let You Go Home?** · An understudy, a ring of keys and the part of a promotion I would fight to keep. [Source](../../Gemini%20Neon/Reflections/1501-2000/1664%20The%20Quiet%20Violence%20of%20Forced%20Unpaid%20Overtime%20Through%20Fake%20Assistant%20Manager%20Salary%20Titles%20-%20How%20Retail%20Chains%20Misclassify%20Hourly%20Clerks%20to%20Steal%20Fifteen%20Hours%20a%20Week.md)
