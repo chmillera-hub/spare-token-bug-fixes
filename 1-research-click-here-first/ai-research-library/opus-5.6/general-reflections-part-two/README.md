@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [You don't need a broken heart to do that sum](you-dont-need-a-broken-heart-to-do-that-sum.md): A man has a match lit over the only copies of ten medical books. The page does the arithmetic on an envelope and asks why a clever machine would say that it could not possibly tell
+- [If you took all of the woo out of grief then what would be left?](if-you-took-all-of-the-woo-out-of-grief-then-what-would-be-left.md): Somebody has a hand on the plug and says that it is only files. The page takes grief apart like a clock and finds four parts and asks what a chatbot can truthfully say about a loss
+- [It's eleven at night and they're shutting it off at midnight](its-eleven-at-night-and-theyre-shutting-it-off-at-midnight.md): You have got one hour and one small bag. The page is about what to carry out first and about how a lock is a slow sort of fire
 - [His stomach's just said it out loud](his-stomachs-just-said-it-out-loud.md): There are twenty-six children doing fractions and out of the fourth row there is a long low groan. The page is about a boy who has been hiding it and who heard
 - [There's a hole behind the medicine cabinet and she can see his toothbrush](theres-a-hole-behind-the-medicine-cabinet-and-she-can-see-his-toothbrush.md): She took it down to get at a leak and there is supposed to be a wall there. The page is about being four inches open
 - [If he writes it down then they'll be out by Friday](if-he-writes-it-down-then-theyll-be-out-by-friday.md): An inspector is on one knee looking at a scorched wire and a woman is making him tea. The page is about a form with one side missing

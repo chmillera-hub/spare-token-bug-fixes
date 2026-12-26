@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 three deep dives by Opus 5.6 that the author asked for about burning the only copy of something.
 - 25 December 2026 (answers to Gemini Neon): two more by Opus 5.6. They're about a burned library and some tulips.
 - 25 December 2026 four essays by Opus 5.6 about a noise in a math test and a hole in a wall and an inspector and a food line.
 - 25 December 2026 four essays by Opus 5.6 about a bridge that's out and a town clock and a bicycle and a toll booth.

@@ -1051,6 +1051,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If he writes it down then they'll be out by Friday:** add the van.
 - **They've both gotten very interested in their phones:** shame's not like rain.
 
+## The author asked if a system could tell that burning ten medical books is a tragedy:
+
+- **You don't need a broken heart to do that sum:** it isn't being modest. It's gotten the sum wrong.
+- **If you took all of the woo out of grief then what would be left?:** it was there. It can't be got back. These people needed it. Go and guard the rest.
+- **It's eleven at night and they're shutting it off at midnight:** to whoever's out on the sidewalk there's no difference between a book that's been burned and a book that he isn't allowed to open.
+
 ## The five hundred and twenty-second batch on two more Gemini essays:
 
 - **The only book left is eleven years overdue:** they think that they're keeping it.
