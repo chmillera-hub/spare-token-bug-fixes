@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:18 PM · <a name="read-1610"></a>[Reflection on Gemini Neon 1610](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201610.md#back-astra-1610)  
+  **When the Aide Leaves the Room** · The person with the washcloth deserves a private hearing. So does the person being washed.
+
 - 2:16 PM · <a name="read-1612"></a>[Reflection on Gemini Neon 1612](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201612.md#back-astra-1612)  
   **Which Lot Are We Willing to Lose?** · A right to buy the ground under a childhood needs a public argument before two pieces of ground come up for sale at once.
 
