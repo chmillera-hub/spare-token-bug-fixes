@@ -2111,6 +2111,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's been paid for and it's hanging there by one corner:** how many of these are a door.
 - **Somebody who isn't on either side is holding the envelope:** I'll hold it.
 
+## a jar and a snooze button and a blue bird:
+
+- **You've got to weigh the jar first:** what've you done already today.
+- **They've hit the snooze on it eleven times:** and what happens until then.
+- **They tried it out on her since she wasn't going to make a fuss:** whoever makes it goes through it first.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

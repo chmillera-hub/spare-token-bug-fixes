@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (503 pages):
+### Added 26 December 2026 (506 pages):
 
+- [You've got to weigh the jar first](general-reflections-part-two/youve-got-to-weigh-the-jar-first.md): A woman gets charged for the glass since nobody had weighed it empty and a man with a clipboard writes slow next to somebody who walked in holding a piano
+- [They've hit the snooze on it eleven times](general-reflections-part-two/theyve-hit-the-snooze-on-it-eleven-times.md): Nobody voted against opening the gym on a cold night and it got put off for ten months in pieces that were each about nine minutes long
+- [They tried it out on her since she wasn't going to make a fuss](general-reflections-part-two/they-tried-it-out-on-her-since-she-wasnt-going-to-make-a-fuss.md): A new phone gets a line around the block and a new machine that cuts home care gets tried on a woman with one arm who can make toast
 - [There's a nickel on the bottle and there isn't anything on him](general-reflections-part-two/theres-a-nickel-on-the-bottle-and-there-isnt-anything-on-him.md): Eight out of ten bottles come back where there is a deposit on them and he has been let go of by about thirteen sets of people and not one of them would have lost a nickel
 - [It's been paid for and it's hanging there by one corner](general-reflections-part-two/its-been-paid-for-and-its-hanging-there-by-one-corner.md): She has a voucher that took four years and it is day fifty-one of sixty and she can see it through the glass
 - [Somebody who isn't on either side is holding the envelope](general-reflections-part-two/somebody-who-isnt-on-either-side-is-holding-the-envelope.md): Two brothers have each got a hand flat on the table and a woman who is peeling an orange says that she will hold it
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [She got a seven and they're housing eights](general-reflections-part-two/she-got-a-seven-and-theyre-housing-eights.md): A woman who has kept herself clean for two years at a library sink gets a zero for it and there are nine rooms for four hundred people and somebody decided on nine
 - [There's a watch and there's a warning and for the rent there isn't either one](general-reflections-part-two/theres-a-watch-and-theres-a-warning-and-for-the-rent-there-isnt-either-one.md): Four people each saw a piece of it for eleven weeks and the first noise that anybody made was a paper on the door. It was ninety dollars in the third week and five thousand by the end
 - [It's nice and dry down here since we put it in his](general-reflections-part-two/its-nice-and-dry-down-here-since-we-put-it-in-his.md): A pump does not get rid of a gallon of water and a mayor does not get rid of eleven people and somebody chose where to put the end of the pipe
-- [If you catch it then somebody gets to come back in](general-reflections-part-two/if-you-catch-it-then-somebody-gets-to-come-back-in.md): The last kid left in dodgeball is the one who is best at not being hit and he is forty-four now and there is another rule that everybody forgets
-- [The bridge was paid off before he was born and there's still somebody in the booth](general-reflections-part-two/the-bridge-was-paid-off-before-he-was-born-and-theres-still-somebody-in-the-booth.md): Five families have paid for the yellow house nearly twice over and the woman who lives there now lies awake feeling like a thief. It has got the sums and what to do if you own one or rent one
-- [He can't sing and they've put the words up for him](general-reflections-part-two/he-cant-sing-and-theyve-put-the-words-up-for-him.md): Sixty strangers will carry a man through a chorus and then walk past him in the parking lot and there are four things in that room that are not out there
 
