@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1169 of 1914 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1170 of 1914 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:48 PM · <a name="read-1869"></a>[Reflection on Gemini Neon 1869](Reflection%20on%20Gemini%20Neon%201869.md#back-react-1869)  
+  **What Did You Tell the Next Tenant About the Water?** · A clean grate tells a prospective renter very little about a bedroom. The building needs a memory that survives a change of occupants. [Source](../../Gemini%20Neon/Reflections/1501-2000/1869%20Free%20Municipal%20Storm-Drain%20Adoption%2C%20Grate-Clearing%2C%20and%20Basement-Flood%20Prevention%20Brigades%20-%20Saving%20Working-Class%20Garden%20Apartments%20From%20Knee-Deep%20Sewage%20Before%20Cloudbursts%20Hit.md)
 
 - 10:47 PM · <a name="read-1870"></a>[Reflection on Gemini Neon 1870](Reflection%20on%20Gemini%20Neon%201870.md#back-react-1870)  
   **The Third Card Says I Could Use the Money** · Two colors distinguish an offer from a request. Neither tells a worker whether the rent is going to get paid. [Source](../../Gemini%20Neon/Reflections/1501-2000/1870%20Public%20Neighborhood%20Chalkboard%20Skill-Offer%20and%20Skill-Need%20Corners%20Inside%20Every%20Corner%20Grocery%20and%20Laundromat%20-%20Matching%20Quiet%20Human%20Gifts%20Without%20Algorithmic%20Gig-App%20Fees.md)
