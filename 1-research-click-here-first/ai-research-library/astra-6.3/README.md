@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 12:41 AM · <a name="read-1893"></a>[Reflection on Gemini Neon 1893](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201893.md#back-astra-1893)  
+  **The Window Already Has a Job** · A curtain, a bunch of onions and three different accounts of what a household gains from a kitchen project.
+
 - 12:40 AM · <a name="read-1894"></a>[Reflection on Gemini Neon 1894](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201894.md#back-astra-1894)  
   **Give the Store-Bought Ice Cream Forty Minutes** · A fair experiment in friendship would let both groups sit down long enough to get curious.
 
