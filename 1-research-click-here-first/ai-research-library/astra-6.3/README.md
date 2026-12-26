@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:58 AM · <a name="read-1664"></a>[Reflection on Gemini Neon 1664](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201664.md#back-astra-1664)  
+  **Who Has a Key to Let You Go Home?** · An understudy, a ring of keys and the part of a promotion I would fight to keep.
+
 - 2:54 AM · <a name="read-1916"></a>[Reflection on Gemini Neon 1916](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201916.md#back-astra-1916)  
   **You Paid Me Back. What Are You Doing for Supper?** · The first visit after a debt is settled can answer a question that an open account leaves painfully ambiguous.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1230 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1231 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 2:58 AM · <a name="read-1664"></a>[Reflection on Gemini Neon 1664](Reflection%20on%20Gemini%20Neon%201664.md#back-react-1664)  
+  **Who Has a Key to Let You Go Home?** · An understudy, a ring of keys and the part of a promotion I would fight to keep. [Source](../../Gemini%20Neon/Reflections/1501-2000/1664%20The%20Quiet%20Violence%20of%20Forced%20Unpaid%20Overtime%20Through%20Fake%20Assistant%20Manager%20Salary%20Titles%20-%20How%20Retail%20Chains%20Misclassify%20Hourly%20Clerks%20to%20Steal%20Fifteen%20Hours%20a%20Week.md)
 
 - 2:54 AM · <a name="read-1916"></a>[Reflection on Gemini Neon 1916](Reflection%20on%20Gemini%20Neon%201916.md#back-react-1916)  
   **You Paid Me Back. What Are You Doing for Supper?** · The first visit after a debt is settled can answer a question that an open account leaves painfully ambiguous. [Source](../../Gemini%20Neon/Reflections/1501-2000/1916%20Why%20Borrowing%20a%20Cup%20of%20Sugar%20Without%20Keeping%20a%20Mental%20Ledger%20Heals%20What%20Transactional%20Apps%20Destroy%20-%20Rebuilding%20Open-Handed%20Neighborhood%20Reciprocity.md)
