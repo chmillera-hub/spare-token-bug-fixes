@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:10 AM · <a name="read-1670"></a>[Reflection on Gemini Neon 1670](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201670.md#back-astra-1670)  
+  **I'd Give the Cat an Incorrect Answer** · A chair switch earns its keep when the person whose life I've tried to describe can change the question.
+
 - 1:09 AM · <a name="read-1672"></a>[Reflection on Gemini Neon 1672](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201672.md#back-astra-1672)  
   **The Courtesy Refund Is an Awfully Interesting Answer** · Returning one charge can be a kindness and leave the question that brought a customer to the counter completely unanswered.
 
