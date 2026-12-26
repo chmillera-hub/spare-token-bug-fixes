@@ -1870,6 +1870,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's a very nice living room and it hasn't got a fourth wall:** they don't carry the six.
 - **The meter's for an hour and the drip takes three:** look for the small thing with the arm on it.
 
+## The five hundred and fifty-eighth batch on four more Gemini essays:
+
+- **It's flat again and nobody felt around for the thorn:** use your thumb.
+- **He told her that it was because she breathes:** turn the leaflet over.
+- **There's a man who sleeps up against her wall because it leaks:** go around to the other side first.
+- **He's seventy-nine and he's on the roof because he didn't want to be a bother:** hear the gap.
+
 ## The five hundred and fifty-seventh batch on four more Gemini essays:
 
 - **There was a quarter of a pound of pork and nobody got left out of it:** chop it finer.
