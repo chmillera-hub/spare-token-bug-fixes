@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's a two year wait to hold the babies](theres-a-two-year-wait-to-hold-the-babies.md): A retired pipe fitter is rocking a girl of three pounds and eleven ounces and he had to wait two years for it. The essay is about what is going on two floors up
+- [At sixty he's a truck and at a stop he's a man with a sandwich](at-sixty-hes-a-truck-and-at-a-stop-hes-a-man-with-a-sandwich.md): She is standing out in the road with a pole that says stop on one side and slow on the other. The essay is about what speed does to a face
+- [According to the buzzer she's a man named Kowalski](according-to-the-buzzer-shes-a-man-named-kowalski.md): There are twenty-four buttons by the front door and eleven of them have got nothing next to them. The essay is about who the front of the building has heard of
+- [The mall's nicest before anything's for sale](the-malls-nicest-before-anythings-for-sale.md): It is ten past seven and all of the gates are down and nineteen people in sneakers are coming around by the pretzel place. The essay is about three hours a day when it is a village
 - [They see each other for about four seconds at mile forty-one](they-see-each-other-for-about-four-seconds-at-mile-forty-one.md): He is on nights and she is on days and he has sat up straight for the last six miles. The essay is about a marriage that gets the hours that nobody else wanted
 - [Everybody claps when he drops the tray](everybody-claps-when-he-drops-the-tray.md): It is his third night and eighty people have got their forks up. The essay is about the two seconds after something falls and who pays for the plates
 - [There's a word across her daughter's face](theres-a-word-across-her-daughters-face.md): There is a school picture on the refrigerator with a gray word printed over it. The essay is about being sold what you already love

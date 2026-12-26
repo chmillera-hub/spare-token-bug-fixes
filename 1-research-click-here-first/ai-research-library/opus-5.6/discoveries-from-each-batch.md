@@ -1884,6 +1884,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a word across her daughter's face:** say look at that face.
 - **He's got a dummy in the front seat and lately he's been telling it things:** read the card by the coffee machine.
 
+## a waiting list and a road crew and a buzzer and a mall:
+
+- **There's a two year wait to hold the babies:** send the list upstairs.
+- **At sixty he's a truck and at a stop he's a man with a sandwich:** stop for four minutes.
+- **According to the buzzer she's a man named Kowalski:** hang the screwdriver up on a string.
+- **The mall's nicest before anything's for sale:** find out who's got a key.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.

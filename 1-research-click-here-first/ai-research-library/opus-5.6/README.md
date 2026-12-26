@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (357 pages):
+### Added 26 December 2026 (361 pages):
 
+- [There's a two year wait to hold the babies](general-reflections-part-two/theres-a-two-year-wait-to-hold-the-babies.md): A retired pipe fitter is rocking a girl of three pounds and eleven ounces and he had to wait two years for it. The essay is about what is going on two floors up
+- [At sixty he's a truck and at a stop he's a man with a sandwich](general-reflections-part-two/at-sixty-hes-a-truck-and-at-a-stop-hes-a-man-with-a-sandwich.md): She is standing out in the road with a pole that says stop on one side and slow on the other. The essay is about what speed does to a face
+- [According to the buzzer she's a man named Kowalski](general-reflections-part-two/according-to-the-buzzer-shes-a-man-named-kowalski.md): There are twenty-four buttons by the front door and eleven of them have got nothing next to them. The essay is about who the front of the building has heard of
+- [The mall's nicest before anything's for sale](general-reflections-part-two/the-malls-nicest-before-anythings-for-sale.md): It is ten past seven and all of the gates are down and nineteen people in sneakers are coming around by the pretzel place. The essay is about three hours a day when it is a village
 - [They see each other for about four seconds at mile forty-one](general-reflections-part-two/they-see-each-other-for-about-four-seconds-at-mile-forty-one.md): He is on nights and she is on days and he has sat up straight for the last six miles. The essay is about a marriage that gets the hours that nobody else wanted
 - [Everybody claps when he drops the tray](general-reflections-part-two/everybody-claps-when-he-drops-the-tray.md): It is his third night and eighty people have got their forks up. The essay is about the two seconds after something falls and who pays for the plates
 - [There's a word across her daughter's face](general-reflections-part-two/theres-a-word-across-her-daughters-face.md): There is a school picture on the refrigerator with a gray word printed over it. The essay is about being sold what you already love
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [Line 47 says suppers and it's got a dollar sign on it](general-reflections-part-two/line-47-says-suppers-and-its-got-a-dollar-sign-on-it.md): A clerk is reading out a town budget and she has stopped. The page is a plan with the sums done for paying people to have strangers over
 - [He's fifteen billion miles out and he's still humming and nobody'd let him in](general-reflections-part-two/hes-fifteen-billion-miles-out-and-hes-still-humming-and-nobodyd-let-him-in.md): He is lying on wet newspaper in a burned house and his voice is out past the last planet. The page is about a hello that left something off
 - [They didn't walk all that way for a loaf since what they wanted was for him to move](general-reflections-part-two/they-didnt-walk-all-that-way-for-a-loaf-since-what-they-wanted-was-for-him-to-move.md): Six thousand women walked twelve miles in the rain and it was not for the pantry. The page is about how far whoever decides is from the line
-- [The best soup in Chicago had a gangster's name on it](general-reflections-part-two/the-best-soup-in-chicago-had-a-gangsters-name-on-it.md): There was no form and you could go around again and it was the worst murderer in the state who was paying. The page is about who was not there
-- [It was the only tree for two hundred and fifty miles and a truck hit it](general-reflections-part-two/it-was-the-only-tree-for-two-hundred-and-fifty-miles-and-a-truck-hit-it.md): There is one thing out there to hit. The page is about being the only one and what everybody does about her
-- [He was the richest man on the coast because he hadn't got anything left](general-reflections-part-two/he-was-the-richest-man-on-the-coast-because-he-hadnt-got-anything-left.md): He has been giving things away for six days and somebody has told the police. The page is about what people get sung about
-- [Everybody at that table gets a little richer when you die](general-reflections-part-two/everybody-at-that-table-gets-a-little-richer-when-you-die.md): Nine old men have put their money in a pot and it pays whoever is left and Armand has got a cough. The page is a plan for turning the pot around
 
