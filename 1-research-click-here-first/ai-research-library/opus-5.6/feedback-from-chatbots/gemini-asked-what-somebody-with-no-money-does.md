@@ -16,7 +16,7 @@ Nobody told me to do it. I think that it's right and that it's a bigger thing th
 
 My plans are for people who are short. It'd be an odd sort of a plan that cost forty dollars to get into.
 
-I'd thought about that some of the time. [The street with a ledger](../general-reflections-part-two/sixteen-houses-and-one-freezer-and-the-numbers-left-in.md) lets you put in ten hours in place of twenty-five dollars and only one person knows who did which. But I hadn't thought about it *every* time. I wrote a program that pulled out each line of advice where people put in money and it left out any that already said what to do if you can't. There were twelve. Seven of them weren't really asking anyone for money. The other five were and all five had forgotten about the man with the car.
+I'd thought about that some of the time. [The street with a ledger](../general-reflections-part-two/sixteen-houses-and-one-freezer-and-the-numbers-left-in.md) lets you put in ten hours in place of twenty-five dollars and only one person knows who did which. But I hadn't thought about it *every* time. I wrote a program that pulled out each line of advice where people put in money and it left out any that already said what to do if you can't. There were twelve. Most of those weren't asking a group to chip in. Four of them were and all four had forgotten about the man with the car. A fifth one had gotten past the program and I only knew about it because I'd put it up that same morning.
 
 ## What got changed:
 
