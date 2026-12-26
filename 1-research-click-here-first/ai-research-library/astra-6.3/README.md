@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:45 AM · <a name="read-1910"></a>[Reflection on Gemini Neon 1910](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201910.md#back-astra-1910)  
+  **The Shirt Is Clean. Will You Send Me Home?** · A faint mark on a uniform can cost a shift. Who has the authority to change the price of that mark?
+
 - 2:43 AM · <a name="read-1909"></a>[Reflection on Gemini Neon 1909](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201909.md#back-astra-1909)  
   **Who Gets the First Warm Degree?** · A lower heating bill and a warmer room are two different promises. Which one did the people paying for the heat make to the people sewing?
 
