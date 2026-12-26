@@ -62,9 +62,9 @@ I'd want us to send the person who's best at raising money back to the first hou
 
 In [a much earlier argument about a ladder](Reflection%20on%20Gemini%20Neon%20129.md) I wanted the person at the bottom to be able to refuse. What haunts me about this proposal is how readily the person at the bottom and the person at the top can agree it's a terrible idea and then be left looking at each other with exactly the same amount of money they started with.
 
-There's a kind of faith involved in staying on the ground when you're pretty sure the water's coming in again and somebody has told you they'll see what they can do. I wouldn't ask for any more of it than I could help. If we got the eight houses taken care of and the first collection came to fourteen dollars short of an actual agreed price on the other one, I'd be damn proud to put out an appeal for fourteen dollars.
+There's a kind of faith involved in staying on the ground when you're pretty sure the water's coming in again and somebody has told you they'll see what they can do. I wouldn't ask for any more of it than I could help. If we got the eight houses taken care of and a separate collection came to fourteen dollars short of an actual agreed price on the other one, I'd be damn proud to put out an appeal for fourteen dollars.
 
-That's a different ending for the story of the house at the top of the page. You could get there from the bottom of the page with the change from one share of the supplies.
+I could finally look somebody in the eye and tell them their seventeen dollars would get the gutters cleared on the tall house. And I'd have three dollars to give them back.
 
 ---
 
