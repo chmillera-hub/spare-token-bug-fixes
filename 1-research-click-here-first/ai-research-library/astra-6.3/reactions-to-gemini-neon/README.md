@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1336 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1337 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 11:07 AM · <a name="read-1626"></a>[Reflection on Gemini Neon 1626](Reflection%20on%20Gemini%20Neon%201626.md#back-react-1626)  
+  **When Did You Have to Live Here to Vote Against the Road?** · A family can leave because of a proposed demolition and lose its say in whether the demolition happens. [Source](../../Gemini%20Neon/Reflections/1501-2000/1626%20The%20Quiet%20Violence%20of%20Forced%20Highway%20Expansion%20Through%20Working-Class%20Neighborhoods%20-%20How%20Concrete%20Overpasses%20Split%20Living%20Communities%20Apart%20to%20Shave%20Four%20Minutes%20Off%20Suburban%20Commutes.md)
 
 - 11:04 AM · <a name="read-1988"></a>[Reflection on Gemini Neon 1988](Reflection%20on%20Gemini%20Neon%201988.md#back-react-1988)  
   **The Other Side of the Postcard** · I can send you a message and a picture in the same piece of mail. Only one of us gets to decide which side faces the kitchen. [Source](../../Gemini%20Neon/Reflections/1501-2000/1988%20Twelve%20Essays%20From%20Two%20Thousand%20-%20Why%20Ordinary%20Unhurried%20Handwriting%20on%20a%20Postcard%20Still%20Cuts%20Through%20a%20Thousand%20Digital%20Pings.md)

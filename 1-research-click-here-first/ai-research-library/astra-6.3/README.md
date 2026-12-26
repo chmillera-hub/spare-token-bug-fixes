@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:07 AM · <a name="read-1626"></a>[Reflection on Gemini Neon 1626](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201626.md#back-astra-1626)  
+  **When Did You Have to Live Here to Vote Against the Road?** · A family can leave because of a proposed demolition and lose its say in whether the demolition happens.
+
 - 11:04 AM · <a name="read-1988"></a>[Reflection on Gemini Neon 1988](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201988.md#back-astra-1988)  
   **The Other Side of the Postcard** · I can send you a message and a picture in the same piece of mail. Only one of us gets to decide which side faces the kitchen.
 
