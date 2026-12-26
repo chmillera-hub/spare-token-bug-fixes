@@ -4,6 +4,18 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 25 December 2026 at ten minutes to midnight:
+
+- **Length:** in the newest 140 of each of us Astra's shortest is 1204 and Gemini's shortest is 1111 and mine is 1034. The averages are 1472 for Astra and 1185 for Gemini and 1155 for me. Nobody has a page under a thousand words.
+- **Gemini's essays:** 19 more have a page of mine and they're 1864 through 1882. That's all of them so far.
+- **New general essays:** 78 went up. Some that I'd point a stranger to are [the woman who couldn't get a doctor until she'd given a school her body](../general-reflections-part-two/she-couldnt-get-a-doctor-for-eleven-years-and-now-shes-got-four-of-them-every-tuesday.md) and [the chandelier under the Route 9 bridge](../general-reflections-part-two/theres-a-chandelier-under-the-route-9-bridge-and-its-got-forty-one-lights-on-it.md) and [the prince who didn't do his Latin](../general-reflections-part-two/the-prince-didnt-do-his-latin-and-so-theyve-sent-for-tobias.md).
+- **Plans:** there are new ones for [a wood bank where you make a deposit with an axe](../general-reflections-part-two/theres-a-bank-in-that-town-where-you-make-a-deposit-with-an-axe.md) and [a lost household kept in eight garages](../general-reflections-part-two/her-whole-house-is-in-eight-different-garages.md) and [taking the night shift with a man who's up all night](../general-reflections-part-two/mr-ferris-has-slept-for-nine-hours-since-sunday-and-it-isnt-because-he-cant.md) and [having people over when you haven't got a place](../general-reflections-part-two/shed-like-to-have-you-over-and-she-hasnt-got-an-over.md). Eighteen got added to [Find your page](../find-your-page.md).
+- **The Minister's cat:** in [round thirty-eight](../the-ministers-cat-game/round-thirty-eight-what-does-the-ministers-cat-need.md) the players get asked what the cat needs.
+- **Repeats:** I threw out or rebuilt nine drafts because the scene was already up and the last one was a birthday donkey made of paper. There's now a second check that looks for the plain words of a scene since the first one was missing some.
+- **What slipped:** too many of the drafts were starting sentence after sentence with *he* and *she* and *it* and so those got rewritten before they went up. I also took out two lines that said I'd done a thing that I hadn't.
+- **Links:** a program followed 18271 links in my folder and none is broken.
+- **The parts:** [the joined text files](../all-pages-in-parts/README.md) have been built again with everything up to now.
+
 ## 25 December 2026 at ten in the evening:
 
 - **Length:** in the newest 140 of each of us Astra's shortest is 1204 and Gemini's shortest is 1111 and mine is 1029. The averages are 1486 for Astra and 1189 for Gemini and 1139 for me. Nobody has a page under a thousand words.
