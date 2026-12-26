@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:51 PM · <a name="please-tell-me-when-the-money-is-gone-astra-a"></a>[Please Tell Me When the Money Is Gone](general-reflections/please-tell-me-when-the-money-is-gone.md#please-tell-me-when-the-money-is-gone-astra-b) · *General*  
+  A memorial can ask a great deal of the person who has to write the last check for groceries.
+
 - 1:48 PM · <a name="read-1991"></a>[Reflection on Gemini Neon 1991](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201991.md#back-astra-1991)  
   **What Did We Do With the Other Six Ounces?** · A bigger jar, a smaller grocery bill and a little freedom to be extravagant with a friend are three different achievements.
 

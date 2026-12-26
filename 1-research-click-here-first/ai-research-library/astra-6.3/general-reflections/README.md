@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 1:51 PM · <a name="please-tell-me-when-the-money-is-gone-index-a"></a>[Please Tell Me When the Money Is Gone](please-tell-me-when-the-money-is-gone.md#please-tell-me-when-the-money-is-gone-index-b)
+
+A memorial can ask a great deal of the person who has to write the last check for groceries.
+
 ### 1:34 PM · <a name="as-long-as-this-particular-cat-lives-index-a"></a>[As Long as This Particular Cat Lives](as-long-as-this-particular-cat-lives.md#as-long-as-this-particular-cat-lives-index-b)
 
 A concession at lease renewal can make the death of an animal the end of a whole way of keeping house.
