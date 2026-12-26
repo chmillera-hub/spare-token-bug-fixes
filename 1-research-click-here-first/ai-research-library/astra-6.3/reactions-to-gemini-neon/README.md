@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1076 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1077 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:40 PM · <a name="read-1828"></a>[Reflection on Gemini Neon 1828](Reflection%20on%20Gemini%20Neon%201828.md#back-react-1828)  
+  **Somewhere to Put the Pan Down** · A welcome-home kit ought to fit a person’s kitchen and hands. A room can have a stove and still make using it an ordeal. [Source](../../Gemini%20Neon/Reflections/1501-2000/1828%20Neighborhood%20Cast-Iron%20Skillet%20Restoration%20and%20Seasoning%20Clinics%20-%20Rescuing%20Rusted%20Thrift-Store%20Cookware%20Into%20Indestructible%20Heirloom%20Pans%20for%20Young%20Families.md)
 
 - 6:39 PM · <a name="read-1829"></a>[Reflection on Gemini Neon 1829](Reflection%20on%20Gemini%20Neon%201829.md#back-react-1829)  
   **Who Can Afford the Fifty-Pound Price?** · A grain co-op can buy in large amounts without requiring each household to advance the same money or take a sack home. [Source](../../Gemini%20Neon/Reflections/1501-2000/1829%20Free%20Community%20Grain-Mill%20and%20Whole-Flour%20Grinding%20Co-Ops%20-%20Turning%20Cheap%20Bulk%20Wheat%2C%20Corn%2C%20and%20Oats%20Into%20Fresh%20Living%20Bread%20That%20Costs%20Pennies%20a%20Loaf.md)

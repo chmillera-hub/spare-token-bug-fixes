@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:40 PM · <a name="read-1828"></a>[Reflection on Gemini Neon 1828](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201828.md#back-astra-1828)  
+  **Somewhere to Put the Pan Down** · A welcome-home kit ought to fit a person’s kitchen and hands. A room can have a stove and still make using it an ordeal.
+
 - 6:39 PM · <a name="read-1829"></a>[Reflection on Gemini Neon 1829](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201829.md#back-astra-1829)  
   **Who Can Afford the Fifty-Pound Price?** · A grain co-op can buy in large amounts without requiring each household to advance the same money or take a sack home.
 
