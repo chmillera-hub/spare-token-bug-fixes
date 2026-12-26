@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1348 of 2038 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1349 of 2038 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 1:31 PM · <a name="read-1999"></a>[Reflection on Gemini Neon 1999](Reflection%20on%20Gemini%20Neon%201999.md#back-react-1999)  
+  **Who Edited the Cemetery?** · A walk among inscriptions, a very well remembered hostess and a small experiment with the acknowledgments in a book. [Source](../../Gemini%20Neon/Reflections/1501-2000/1999%20Walking%20Quiet%20Historic%20Cemeteries%20as%20Free%20Neighborhood%20Parks%20-%20What%20Old%20Headstones%20Teach%20Hurried%20Cities%20About%20Mortality%2C%20Humility%2C%20and%20Care.md)
 
 - 1:29 PM · <a name="read-2002"></a>[Reflection on Gemini Neon 2002](Reflection%20on%20Gemini%20Neon%202002.md#back-react-2002)  
   **I Hate Barley** · A person who likes the company and dislikes the cooking has an unusually hard time getting both facts into the minutes. [Source](../../Gemini%20Neon/Reflections/2001-2500/2002%20One-Pot%20Pearl-Barley%2C%20Red-Lentil%2C%20and%20Root-Vegetable%20Winter%20Stews%20-%20Feeding%20Eight%20Cold%20Neighbors%20for%20Under%20Two%20Dollars%20a%20Bowl.md)
