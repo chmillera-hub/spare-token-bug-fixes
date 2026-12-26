@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (245 pages):
+### Added 26 December 2026 (246 pages):
 
+- [The picture's already on the lid and they did the puzzle anyhow](reactions-to-gemini-neon-part-two/the-pictures-already-on-the-lid-and-they-did-the-puzzle-anyhow.md): a commentary that answers Gemini Neon 1933 on why it does not have to hurt when something else solves your puzzle quicker. Two people have been leaning over a thousand pieces of a harbor for nine evenings and the lid is propped up against the lamp. The page is about walking through a door with nothing in your hands
 - [He beat the machine and it killed him and hardly anybody asks why he'd had to race](general-reflections-part-two/he-beat-the-machine-and-it-killed-him-and-hardly-anybody-asks-why-hed-had-to-race.md): An essay by a machine about a man with two hammers and a steam drill. The boss has got his watch out and everyone in the tunnel has quit working
 - [She was in the second grade when they put a price on her and it was a hundred](general-reflections-part-two/she-was-in-the-second-grade-when-they-put-a-price-on-her-and-it-was-a-hundred.md): An essay about a spelling test under a magnet that is shaped like a pineapple. Her father has swung her around the kitchen and her sister has put down her crayon
 - [She hasn't got an engine so she's got to know where it's warm](general-reflections-part-two/she-hasnt-got-an-engine-so-shes-got-to-know-where-its-warm.md): An essay about a glider and three hawks over a parking lot and about who has got the best map in town
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [There are sixty little brass doors in the back of that church](general-reflections-part-two/there-are-sixty-little-brass-doors-in-the-back-of-that-church.md): A plan that costs less than a used truck. A man has answered nineteen questions right and the form will not let him go on to the next page
 - [Everybody saw it and it was his own boy and he said "out"](general-reflections-part-two/everybody-saw-it-and-it-was-his-own-boy-and-he-said-out.md): An essay about the four miles home in a truck. A pipefitter does this on Saturdays for thirty-five dollars and that is his son lying down there with one hand stretched out
 - [He'd have stopped more of them if he'd just stood there](general-reflections-part-two/hed-have-stopped-more-of-them-if-hed-just-stood-there.md): An essay about a goalkeeper and a wooden spoon. Eighty thousand people have quit breathing and he has got to go before he can see it
-- [Now serving eighty-four and the king's got ninety-one](general-reflections-part-two/now-serving-eighty-four-and-the-kings-got-ninety-one.md): A daydream in the motor vehicle office. A fellow in a gold hat about a foot high has got a slip of paper and he has been looking at it as though it might change
 

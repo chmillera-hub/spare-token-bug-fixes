@@ -1747,6 +1747,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She hasn't got an engine so she's got to know where it's warm:** be a warm lot with the sun on it.
 - **He told nineteen grown people that they couldn't lift up their hands and they couldn't:** say no to something small.
 
+## The five hundred and forty-eighth batch on one more Gemini essay:
+
+- **The picture's already on the lid and they did the puzzle anyhow:** when somebody walks in with nothing then hand him a piece.
+
 ## The five hundred and forty-seventh batch on four more Gemini essays:
 
 - **In November it gets out of the way:** ask what season it is in there.
