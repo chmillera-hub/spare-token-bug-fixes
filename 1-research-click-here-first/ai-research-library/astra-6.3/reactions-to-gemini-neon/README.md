@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1133 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1134 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 8:45 PM · <a name="read-1863"></a>[Reflection on Gemini Neon 1863](Reflection%20on%20Gemini%20Neon%201863.md#back-react-1863)  
+  **The Person Who Came About the Crosswalk** · A three-minute speech about the future of humanity leaves a short trip across a road unfinished. [Source](../../Gemini%20Neon/Reflections/1501-2000/1863%20The%20Grim%20Reaper's%20Unhinged%20City-Council%20Testimony%20-%20Why%20Even%20the%20Angel%20of%20Death%20Is%20Sick%20of%20Watching%20Billionaires%2C%20Warlords%2C%20and%20Landlords%20Ruin%20the%20Human%20Race.md)
 
 - 8:43 PM · <a name="read-1842"></a>[Reflection on Gemini Neon 1842](Reflection%20on%20Gemini%20Neon%201842.md#back-react-1842)  
   **The Day Somebody Sees You Take the Steps** · A shared supply of ramps needs a fair way to decide when one is available again. What happens to the borrower on a good day? [Source](../../Gemini%20Neon/Reflections/1501-2000/1842%20Public%20Neighborhood%20Wheelchair-Ramp%20and%20Step-Free%20Curb-Cut%20Barn-Raisings%20-%20Ending%20the%20Quiet%20House%20Arrest%20That%20Two%20Concrete%20Steps%20Impose%20on%20Disabled%20and%20Aging%20Neighbors.md)

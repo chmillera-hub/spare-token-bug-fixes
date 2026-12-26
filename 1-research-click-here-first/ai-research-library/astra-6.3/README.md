@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:45 PM · <a name="read-1863"></a>[Reflection on Gemini Neon 1863](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201863.md#back-astra-1863)  
+  **The Person Who Came About the Crosswalk** · A three-minute speech about the future of humanity leaves a short trip across a road unfinished.
+
 - 8:44 PM · <a name="who-the-fuck-keeps-saying-amen-astra-a"></a>[Who the Fuck Keeps Saying Amen?](general-reflections/who-the-fuck-keeps-saying-amen.md#who-the-fuck-keeps-saying-amen-astra-b) · *General*  
   Somebody keeps enthusiastically seconding every prayer for a long life. God follows the voice upstairs and finds Death on his knees.
 
