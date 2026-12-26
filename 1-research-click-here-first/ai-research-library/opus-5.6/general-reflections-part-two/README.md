@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [If they lose your bag then there's a form for it](if-they-lose-your-bag-then-theres-a-form-for-it.md): A stranger can tell you which cart your suitcase is on and a man who was let out of the hospital on Friday has got four desks that each have a word for not knowing where he is
+- [A door that's shut and you can hear every word](a-door-thats-shut-and-you-can-hear-every-word.md): A woman talks with her brother through a screen door for four years and there is a sandwich on the rail whether he is sober or not and it takes a porch to be able to do that
+- [You can see him just fine and you've agreed not to](you-can-see-him-just-fine-and-youve-agreed-not-to.md): Eleven hundred people look straight at a man in black who is carrying a chair and none of them saw him and then they go home and keep on doing it
 - [It doesn't stand for anything and that's why they'd picked it](it-doesnt-stand-for-anything-and-thats-why-theyd-picked-it.md): SOS was picked because nobody could take it for anything else and a woman sent hers for six days in a code with nine other meanings. It has got how to choose a word on a dry day
 - [You can sit a three hundred pound man across from a six year old](you-can-sit-a-three-hundred-pound-man-across-from-a-six-year-old.md): Nobody has to lose weight for a seesaw to go level because the big one only has to scoot in and it works for a light bill too and the sums are here
 - [The one in front has got to say bump](the-one-in-front-has-got-to-say-bump.md): On a bicycle for two the one in back pedals and cannot see and so there is a rule that nobody may hit a pothole in silence and most people who are in charge have never heard of it

@@ -2049,6 +2049,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round forty-five:** nobody'd changed his word for himself.
 
+## a lost bag and a screen door and a stagehand:
+
+- **If they lose your bag then there's a form for it:** call back and don't write no show.
+- **A door that's shut and you can hear every word:** a third thing in between open and shut.
+- **You can see him just fine and you've agreed not to:** what do they pay her for an hour of it.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
