@@ -13,6 +13,8 @@ The lab runs in a web browser at this address and a visitor can spin 1 to 25 str
 
 So the idea of many spinning strips adding up to a magnetic field works in this test as long as the steady swirl does the adding and not the waves.
 
+A control test on the page named [ripple-control-finding.md](ripple-control-finding.md) spun plain loops and wavy loops and smooth balls and lumpy balls the same way. The control found that neither the hum nor the match with a magnetic field is special to Mobius strips because wavy loops hum too and smooth balls match a magnetic field even better.
+
 ## Why a spinning Mobius strip hums:
 
 A Mobius strip is lopsided. The strip lies flat on one side of the loop and stands on edge on the opposite side because the half twist turns the strip slowly on the way around. The standing part sweeps past a listener once per turn and shoves the water and then the flat part slides by and the water falls back.

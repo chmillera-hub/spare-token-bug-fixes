@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ripple match lab</title>
+<meta name="claude:search" content="A 3D water lab that puts a spinning Mobius strip above another shape and compares the ripples side by side. A person picks a plain loop or a wavy loop or a lumpy ball or an egg or a cube or a vibrating ball and watches and hears which ones match. Pale aqua pools with a coral red strip on top and a golden shape below. Also known as a ripple control experiment.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Atkinson+Hyperlegible+Next:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--ink:#06303b;--pool:#c5e9e6;--card:#fffdf7;--line:#8fc3c3;--coral:#d8382a;--soft:#2f5f69}
+*{box-sizing:border-box;min-width:0}html{background:var(--pool)}[hidden]{display:none!important}
+body{margin:0;background:var(--pool);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible Next",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,button,output,b.num{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+h1{font-size:clamp(24px,6.4vw,34px);line-height:1.05;font-weight:800;margin:0;padding:12px 16px 10px}
+h2{font-size:clamp(25px,6vw,36px);line-height:1.12;margin:0 0 14px;font-weight:800;text-wrap:balance}
+p{margin:0 0 14px;max-width:66ch}
+#stage{position:relative;height:clamp(420px,66svh,820px);background:linear-gradient(#e9f7f3,#8fd0d0);touch-action:none;overflow:hidden;cursor:grab}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tag{position:absolute;left:12px;right:12px;font-size:18px;pointer-events:none;font-weight:600;line-height:1.3;font-size:16px;text-shadow:0 0 6px #e9f7f3,0 0 6px #e9f7f3}
+#panel{padding:14px 16px 28px;display:grid;gap:16px;max-width:820px;margin:auto}
+button{font-size:17px;font-weight:600;line-height:1.15;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;min-height:52px;padding:8px;cursor:pointer;touch-action:manipulation}
+button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#play{background:var(--coral);border-color:var(--coral);color:#fff}
+.lab{font-weight:600;margin:0 0 6px;color:var(--ink);line-height:1.25}
+.step{display:grid;grid-template-columns:64px minmax(0,1fr) 64px;align-items:center;text-align:center}.step button{font-size:28px;line-height:1}.step output{font-size:21px;font-weight:600;line-height:1.15}
+#say{background:var(--card);border-radius:14px;padding:14px 16px;margin:0;max-width:none}
+section{padding:clamp(30px,5vw,60px) max(16px,5vw)}section>div{max-width:820px;margin:auto}
+#found{background:#d8382a;color:#fff}#same{background:var(--card)}#how{background:#06303b;color:#eaf7f4}
+.fig{margin:0 0 16px}.fig img{width:100%;height:auto;display:block;border-radius:10px}.fig figcaption{font-size:16px;margin-top:8px;line-height:1.45}
+.rule{position:absolute;left:0;right:0;top:50%;height:3px;background:#06303b;pointer-events:none}#found ul{margin:0;padding-left:20px;max-width:66ch}#found li{margin:0 0 10px}@media(min-width:760px){#list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<main>
+<h1>Ripple match lab</h1>
+<div id="stage"><canvas id="gl" aria-label="Two pools of water with a spinning Mobius strip above and another shape below"></canvas><div class="tag" style="top:10px">Mobius strip</div><div class="rule"></div><div class="tag" id="name" style="top:calc(50% + 12px)"></div></div>
+<div id="panel">
+<p id="say" aria-live="polite"></p>
+<div class="g2"><button id="play">Pause</button><button id="reset">Reset</button><button id="ha">Hear the Mobius</button><button id="hb">Hear this shape</button></div>
+<div><p class="lab">What to put in the bottom pool:</p><div class="g3" id="groups"></div></div>
+<div class="g2" id="list"></div>
+</div>
+<section id="found"><div>
+<h2>The ripple is not special to the Mobius strip.</h2>
+<ul>
+<li>Any shape that is uneven around the spin line makes ripples. Any shape that is perfectly even around the spin line slides through smooth water without a sound.</li>
+<li>The number of uneven spots sets the note. One wave or one lump or one half twist gives one pulse per turn. Three waves or three lumps or three half twists give three pulses per turn.</li>
+<li>A Mobius strip with a cut through the band made nearly the same ripple as a whole one with a match of 0.99 out of 1.</li>
+</ul>
+</div></section>
+<section id="same"><div>
+<h2>What the half twist adds:</h2>
+<p>The Mobius strip pushes along the spin line like a propeller and a mirror image strip pushes the opposite way. The evenly wavy loops and the evenly lumpy balls did not push along the spin line at all. A ball with lumps at uneven spots pushed about twice as strongly as the Mobius strip so even the propeller push is shared with other shapes that differ from their own mirror image.</p>
+</div></section>
+<section id="how"><div>
+<h2>Where the pictures come from:</h2>
+<p>A program found how smooth slippery water moves around each shape. Every ripple is drawn at the same height so the shapes can be compared. Real strengths differ a lot. A lumpy ball stirs the water about 25 times as strongly as the Mobius strip near the shape. The ripples are also drawn much shorter than life and the hum is played at 150 turns per second.</p>
+<p>One AI model (Claude) built the lab on 26 December 2026 from a question by the author of this repository. No real shape was spun in real water for this page.</p>
+</div></section>
+</main>
+<noscript>This lab needs JavaScript because the picture is drawn in the browser.</noscript>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),TAU=2*Math.PI,T3=window.THREE,DATA={"Mobius strip": [[0.0, 0.0], [1.0, 2.22], [0.07, 1.03], [0.005, -0.08], [0.0, -1.2], [0.0, -2.32], [0.0, 2.84], [0.0, 1.72], [0.0, 0.6]], "Mobius strip cut open with a 10 degree gap": [[0.0, 0.0], [1.0, 2.26], [0.103, -0.64], [0.11, -1.22], [0.072, -1.28], [0.044, -1.28], [0.025, -1.29], [0.014, -1.29], [0.007, -1.29]], "untwisted loop that tips up and tips back": [[0.0, 0.0], [0.296, 3.14], [1.0, -0.0], [0.145, 0.0], [0.22, -0.0], [0.037, -0.0], [0.049, 0.0], [0.01, 0.0], [0.011, -0.0]], "plain flat ring": [], "plain upright hoop": [], "plain flat ring off center": [], "plain upright hoop off center": [[0.0, 0.0], [1.0, 3.14], [0.424, -3.14], [0.101, -3.14], [0.016, -3.14], [0.001, -3.14], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0]], "plain flat ring leaning 20 degrees": [[0.0, 3.14], [1.0, 1.57], [0.776, -3.14], [0.245, 1.57], [0.004, -3.14], [0.015, 1.57], [0.003, -0.0], [0.0, 1.57], [0.0, -0.0]], "untwisted loop shaped like a potato chip": [[0.0, 3.14], [0.0, -2.27], [1.0, 3.14], [0.0, 2.19], [0.217, -0.0], [0.0, 3.12], [0.035, -0.0], [0.0, -2.66], [0.004, -0.0]], "gently wavy loop with 1 wave": [[0.0, 3.14], [1.0, 3.14], [0.084, -0.0], [0.005, -0.0], [0.0, 0.0], [0.0, 0.0], [0.0, -3.14], [0.0, -3.14], [0.0, 3.14]], "gently wavy loop with 2 waves": [[0.0, 3.14], [0.0, -1.47], [1.0, 3.14], [0.0, 1.94], [0.065, -0.0], [0.0, 3.03], [0.003, -0.0], [0.0, -2.87], [0.0, -0.0]], "gently wavy loop with 3 waves": [[0.0, 0.0], [0.0, -1.83], [0.0, 1.09], [1.0, 3.14], [0.0, -0.13], [0.0, -0.99], [0.04, 0.0], [0.0, 1.78], [0.0, 1.6]], "gently wavy loop with 5 waves": [[0.0, 0.0], [0.0, 0.65], [0.0, 3.11], [0.0, -1.15], [0.0, 0.4], [1.0, 3.14], [0.0, -0.59], [0.0, 1.86], [0.0, 1.54]], "wavy loop with uneven waves": [[0.0, 3.14], [1.0, -2.73], [0.636, -2.05], [0.769, -0.66], [0.193, -3.13], [0.513, -2.5], [0.019, -0.54], [0.019, 1.73], [0.016, 3.06]], "hoop with 3 waves in and out": [[0.0, 0.0], [0.0, -2.76], [0.0, -0.09], [1.0, -3.14], [0.0, 2.3], [0.0, -0.38], [0.051, 3.14], [0.0, -2.33], [0.0, -3.08]], "wavy Mobius strip with 5 waves": [[0.0, 0.0], [1.0, 2.74], [0.041, 1.21], [0.13, 3.0], [0.73, 2.04], [0.41, -2.55], [0.302, -2.24], [0.044, -3.04], [0.01, 1.8]], "smooth ball": [], "smooth ball off center": [[0.0, 3.14], [1.0, 3.14], [0.467, 3.14], [0.136, -3.14], [0.033, 3.14], [0.007, 3.14], [0.001, -3.14], [0.0, 3.14], [0.0, -3.14]], "ball with 1 lump": [[0.0, 3.14], [0.837, 3.14], [1.0, 3.14], [0.672, -3.14], [0.356, -3.14], [0.168, -3.14], [0.075, 3.14], [0.033, 3.14], [0.014, -3.14]], "ball with 2 lumps": [[0.0, 0.0], [0.0, -1.48], [1.0, 3.14], [0.0, -2.02], [0.357, 3.14], [0.0, 1.94], [0.075, 3.14], [0.0, -2.92], [0.014, -3.14]], "ball with 3 lumps": [[0.0, 3.14], [0.0, -0.49], [0.0, -2.65], [1.0, 3.14], [0.0, -0.49], [0.0, -2.65], [0.112, 3.14], [0.0, -0.49], [0.0, -2.66]], "ball with 9 random lumps": [[0.0, 3.14], [0.735, -1.96], [1.0, -1.39], [0.526, -0.19], [0.283, 0.39], [0.144, 1.53], [0.061, 2.32], [0.031, -2.98], [0.013, -2.08]], "ball with 1 lump on the top pole": [], "egg spinning on its side": [[0.0, 3.14], [0.0, 0.66], [1.0, 3.14], [0.0, -2.84], [0.185, -3.14], [0.0, 2.18], [0.028, -3.14], [0.0, -2.89], [0.004, -3.14]], "egg spinning on its tip": [], "cube with soft edges": [[0.0, 3.14], [0.0, 2.44], [0.0, 3.08], [0.0, 2.63], [1.0, -0.0], [0.0, -0.39], [0.0, 1.6], [0.0, -0.36], [0.096, 3.14]], "lumps": [[-0.363, -0.097, 0.927], [0.373, -0.928, -0.003], [-0.36, 0.086, -0.929], [0.15, 0.146, 0.978], [0.197, 0.317, -0.928], [0.714, -0.607, 0.349], [-0.288, -0.768, -0.572], [-0.862, 0.487, -0.141], [0.63, -0.777, -0.001]]},Q=TAU/13;
+const flat=u=>0,half=u=>u/2,up=u=>(Math.PI-Math.abs(u-Math.PI))/2,hoop=u=>Math.PI/2,uneven=u=>.07*Math.cos(u)+.06*Math.cos(2*u+1)+.06*Math.cos(3*u+2.5)+.05*Math.cos(5*u+.7),wv=(k,a)=>u=>a*Math.cos(k*u);
+const lump=(D)=>n=>D.reduce((s,d)=>s+.3*Math.exp(-((n[0]-d[0])**2+(n[1]-d[1])**2+(n[2]-d[2])**2)/.2025),1),around=k=>Array.from({length:k},(_,i)=>[Math.cos(i*TAU/k),Math.sin(i*TAU/k),0]);
+/* name on the button, name in the results, how to draw, what the test found */
+const L={loops:[
+['Plain flat loop','plain flat ring',{h:flat},'Silent in smooth water. The loop keeps sliding into its own shape so no water gets shoved.'],
+['Wavy loop with 1 wave','gently wavy loop with 1 wave',{h:flat,w:wv(1,.1)},'1 pulse per turn like the Mobius strip. The pushes above and below nearly cancel so the ripple fades sooner far away.'],
+['Wavy loop with 2 waves','gently wavy loop with 2 waves',{h:flat,w:wv(2,.1)},'2 pulses per turn so the note is one octave above the Mobius strip.'],
+['Wavy loop with 3 waves','gently wavy loop with 3 waves',{h:flat,w:wv(3,.1)},'3 pulses per turn. The number of waves sets the note the same way the number of half twists does.'],
+['Wavy loop with 5 waves','gently wavy loop with 5 waves',{h:flat,w:wv(5,.1)},'5 pulses per turn. The many small pushes cancel each other a short distance away.'],
+['Unevenly wavy loop','wavy loop with uneven waves',{h:flat,w:uneven},'A mix of 1 and 2 and 3 pulses per turn. The hum sounds rougher than the Mobius hum.'],
+['Loop that tips up and back','untwisted loop that tips up and tips back',{h:up},'Just as loud far away as the Mobius strip with no half twist at all. Nearby the loop adds a second pulse per turn that is almost as strong as the first.'],
+['Mobius strip with a cut','Mobius strip cut open with a 10 degree gap',{h:half,arc:35/36},'Nearly the same ripple as the whole Mobius strip. The water cannot tell that the loop was opened.'],
+['Wavy Mobius strip','wavy Mobius strip with 5 waves',{h:half,w:wv(5,.1)},'The Mobius pulse is there and the waves add faster pulses on top.']],
+balls:[
+['Smooth ball','smooth ball',{r:n=>1},'Silent in smooth water because every part of the skin slides along the water without shoving.'],
+['Smooth ball off center','smooth ball off center',{r:n=>1,off:.4},'1 pulse per turn and far stronger than the Mobius strip because the whole ball swings around.'],
+['Ball with 1 lump','ball with 1 lump',{r:lump(around(1))},'One short sharp shove per turn. The short shove contains many faster notes so the hum sounds buzzier.'],
+['Ball with 2 lumps','ball with 2 lumps',{r:lump(around(2))},'2 pulses per turn. The number of evenly spaced lumps sets the note.'],
+['Ball with 3 lumps','ball with 3 lumps',{r:lump(around(3))},'3 pulses per turn just like a band with 3 half twists.'],
+['Lumpy ball','ball with 9 random lumps',{r:lump(DATA.lumps)},'A mix of many pulses because the lumps sit at uneven spots. The mix repeats once per turn.'],
+['Egg on its side','egg spinning on its side',{r:n=>1,s:[1,.7,.7]},'2 pulses per turn because the egg has two ends.'],
+['Soft cube','cube with soft edges',{r:n=>Math.pow(n.reduce((s,x)=>s+x**8,0),-1/8)},'4 pulses per turn because four corners sweep past.']],
+shake:[
+['Breathing ball',0,{v:'breathe',r:n=>1},'Perfect circles spread out in every direction and nothing spirals.'],
+['Ball shaking side to side',0,{v:'shake',r:n=>1},'Two loud sides with a silent line between them. The silent line stays put and the ripple never spirals.'],
+['Ball squashing',0,{v:'squash',r:n=>1},'Four loud zones with four silent lines between them.'],
+['Ball swung in a circle',0,{v:'swing',r:n=>1},'1 pulse per turn in one smooth spiral. Far away this ripple matches the Mobius strip even though the ball never spins.']]};
+const GROUP={loops:'Loops',balls:'Spinning balls',shake:'Vibrating balls'};
+let grp='loops',idx=1,play=!matchMedia('(prefers-reduced-motion:reduce)').matches,time=0,last=0,view={az:-1.15,el:.8,zoom:1},R,A,B,cam,mat,audio=null;const lin=h=>new T3.Color(h).convertSRGBToLinear();
+function geom(o,main){const pos=[],col=[],ix=[],a=lin(main),e=lin('#fff3e2'),m=lin('#06303b');let g=new T3.BufferGeometry(),far=0;
+ if(o.h){const NU=220,PR=[];for(let j=0;j<=10;j++)PR.push([1-2*j/10,1]);for(let j=0;j<=10;j++)PR.push([-1+2*j/10,-1]);const n=PR.length,arc=o.arc||1;for(let i=0;i<=NU;i++){const u=(TAU*(1-arc))/2+i/NU*TAU*arc,h=o.h(u),z=o.w?o.w(u):0,c=Math.cos(u),s=Math.sin(u);for(const[w,t]of PR){const v=.46*w,th=.03*t,r=1.05+v*Math.cos(h)-th*Math.sin(h);far=Math.max(far,r);pos.push(r*c,r*s,v*Math.sin(h)+th*Math.cos(h)+z);const q=Math.abs(w)>.79?e:(i<9||i>NU-9)?m:a;col.push(q.r,q.g,q.b)}}
+  for(let i=0;i<NU;i++)for(let j=0;j<n;j++){const p=i*n+j,q=i*n+(j+1)%n;ix.push(p,p+n,q,q,p+n,q+n)}if(o.arc)for(const b of[0,NU*n])for(let j=1;j<n-1;j++)ix.push(b,b+j,b+j+1)}
+ else{const NT=56,NP=96;for(let i=0;i<=NT;i++)for(let j=0;j<=NP;j++){const t=i/NT*Math.PI,f=j/NP*TAU,n=[Math.sin(t)*Math.cos(f),Math.sin(t)*Math.sin(f),Math.cos(t)],r=o.r(n),s=o.s||[1,1,1],p=n.map((x,k)=>x*r*s[k]);p[0]+=o.off||0;far=Math.max(far,Math.hypot(p[0],p[1]));pos.push(...p);const q=(j<3||j>NP-3)?m:(j%16===0)?e:a;col.push(q.r,q.g,q.b)}for(let i=0;i<NT;i++)for(let j=0;j<NP;j++){const p=i*(NP+1)+j;ix.push(p,p+NP+1,p+1,p+1,p+NP+1,p+NP+2)}}
+ const k=1.51/far*(o.v?.75:1);g.setAttribute('position',new T3.Float32BufferAttribute(pos.map(x=>x*k),3));g.setAttribute('color',new T3.Float32BufferAttribute(col,3));g.setIndex(ix);g.computeVertexNormals();return g}
+const VS=`uniform vec2 a[9];uniform float ph,mode;varying float h;varying vec3 N;varying vec2 e;
+float w(vec2 p){float r=length(p)+.001,t=atan(p.y,p.x),f=smoothstep(.2,1.9,r)*2.2/(1.2+r),q=r*${Q.toFixed(5)},s=0.;if(mode<.5){for(int m=1;m<9;m++)s+=a[m].x*cos(float(m)*(t-ph+q)+a[m].y);}else if(mode<1.5)s=cos(ph-q);else if(mode<2.5)s=cos(t)*cos(ph-q);else if(mode<3.5)s=cos(2.*t)*cos(ph-q);else s=cos(t-ph+q);return s*f*.42;}
+void main(){vec2 p=position.xy*7.;h=w(p);float q=.05;N=normalize(vec3(h-w(p+vec2(q,0.)),h-w(p+vec2(0.,q)),q));e=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,h,1.);}`;
+const FS=`varying float h;varying vec3 N;varying vec2 e;void main(){vec3 L=normalize(vec3(-.5,-.55,.75));float d=max(dot(normalize(N),L),0.),t=smoothstep(-.75,.75,h);vec3 c=mix(vec3(.0,.24,.36),vec3(.74,.95,.91),t);c*=.6+.56*d;c+=pow(d,40.)*.18;gl_FragColor=vec4(c,.84*(1.-smoothstep(.82,1.,length(e))));}`;
+function pool(){const s=new T3.Scene(),sun=new T3.DirectionalLight(0xfff4e2,1.15),U={a:{value:Array.from({length:9},()=>new T3.Vector2())},ph:{value:0},mode:{value:0}};sun.position.set(-4,-5,9);s.add(sun,new T3.HemisphereLight(0xffffff,0x9fd6d6,.75));const body=new T3.Mesh(new T3.BufferGeometry(),mat);s.add(body);const sea=new T3.Mesh(new T3.PlaneGeometry(2,2,170,170),new T3.ShaderMaterial({uniforms:U,transparent:true,side:T3.DoubleSide,vertexShader:VS,fragmentShader:FS}));sea.frustumCulled=false;sea.renderOrder=1;s.add(sea);return{s,U,body,o:null}}
+function put(P,o,name,main){P.o=o;P.body.geometry.dispose();P.body.geometry=geom(o,main);P.body.scale.set(1,1,1);P.body.position.set(0,0,0);P.body.rotation.z=0;const d=name?DATA[name]:[];P.U.mode.value={breathe:1,shake:2,squash:3,swing:4}[o.v]||0;for(let i=0;i<9;i++)d.length?P.U.a.value[i].set(d[i][0],d[i][1]):P.U.a.value[i].set(0,0)}
+function pose(P){const p=time*TAU*.17,o=P.o;P.U.ph.value=p;if(!o.v){P.body.rotation.z=p;return}const s=Math.sin(p);if(o.v==='breathe')P.body.scale.setScalar(1+.14*s);if(o.v==='shake')P.body.position.x=.35*s;if(o.v==='squash')P.body.scale.set(1+.16*s,1-.16*s,1);if(o.v==='swing')P.body.position.set(.35*Math.cos(p),.35*Math.sin(p),0)}
+function build(){R=new T3.WebGLRenderer({canvas:$('gl'),antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio||1,2));R.outputEncoding=T3.sRGBEncoding;R.autoClear=false;mat=new T3.MeshStandardMaterial({vertexColors:true,side:T3.DoubleSide,roughness:.45});cam=new T3.PerspectiveCamera(34,1,.1,100);cam.up.set(0,0,1);A=pool();B=pool();put(A,{h:half},'Mobius strip','#e8452f')}
+function draw(){const w=$('stage').clientWidth,h=$('stage').clientHeight,H=h/2;if(!w)return;R.setSize(w,h,false);R.setScissorTest(true);R.clear();cam.aspect=w/H;const t=Math.tan(17*Math.PI/180),d=Math.max(4.6/(t*cam.aspect),3.1/t)/view.zoom,c=Math.cos(view.el);cam.position.set(d*c*Math.cos(view.az),d*c*Math.sin(view.az),d*Math.sin(view.el));cam.lookAt(0,0,0);cam.updateProjectionMatrix();[A,B].forEach((P,i)=>{pose(P);R.setViewport(0,i?0:H,w,H);R.setScissor(0,i?0:H,w,H);R.clear();R.render(P.s,cam)})}
+function show(){const it=L[grp][idx];put(B,it[2],it[1],'#f0a51e');$('name').textContent=it[0];$('say').textContent=it[3];for(const k in GROUP)$('g_'+k).setAttribute('aria-pressed',k===grp);$('list').replaceChildren(...L[grp].map((x,i)=>{const b=document.createElement('button');b.textContent=x[0];b.setAttribute('aria-pressed',i===idx);b.onclick=()=>{idx=i;show()};return b}));words();if(audio&&audio.who==='b')sing('b');draw()}
+function words(){$('play').textContent=play?'Pause':'Play';$('ha').textContent=audio&&audio.who==='a'?'Stop sound':'Hear the Mobius';$('hb').textContent=audio&&audio.who==='b'?'Stop sound':'Hear this shape'}
+function sing(who){if(!audio){const C=new(window.AudioContext||window.webkitAudioContext)(),g=C.createGain();g.gain.value=.3;g.connect(C.destination);audio={C,g,osc:null,who:null}}audio.C.resume();if(audio.osc){audio.osc.stop();audio.osc.disconnect();audio.osc=null}audio.who=who;if(who){const P=who==='a'?A:B,d=P.U.mode.value?[[0,0],[1,0]]:P.U.a.value.map(v=>[v.x,v.y]);const n=d.length,re=new Float32Array(Math.max(n,2)),im=new Float32Array(Math.max(n,2));for(let i=1;i<n;i++){re[i]=d[i][0]*Math.cos(d[i][1]);im[i]=-d[i][0]*Math.sin(d[i][1])}if(d.some((x,i)=>i&&x[0]>0)){const o=audio.C.createOscillator();o.setPeriodicWave(audio.C.createPeriodicWave(re,im));o.frequency.value=150;o.connect(audio.g);o.start();audio.osc=o}}words()}
+for(const k in GROUP){const b=document.createElement('button');b.id='g_'+k;b.textContent=GROUP[k];b.onclick=()=>{grp=k;idx=k==='loops'?1:k==='balls'?5:3;show()};$('groups').append(b)}
+$('play').onclick=()=>{play=!play;words()};$('reset').onclick=()=>{time=0;play=true;view={az:-1.15,el:.8,zoom:1};grp='loops';idx=1;if(audio)sing(null);show()};$('ha').onclick=()=>sing(audio&&audio.who==='a'?null:'a');$('hb').onclick=()=>sing(audio&&audio.who==='b'?null:'b');
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&audio)sing(null)});
+const P=new Map();let gap=0;const st=$('stage');st.addEventListener('pointerdown',e=>{P.set(e.pointerId,[e.clientX,e.clientY]);st.setPointerCapture(e.pointerId);gap=0});st.addEventListener('pointermove',e=>{const o=P.get(e.pointerId);if(!o)return;if(P.size===1){view.az-=(e.clientX-o[0])*.008;view.el=Math.max(.05,Math.min(1.5,view.el+(e.clientY-o[1])*.006))}P.set(e.pointerId,[e.clientX,e.clientY]);if(P.size===2){const[a,b]=[...P.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(gap)view.zoom=Math.max(.6,Math.min(4,view.zoom*d/gap));gap=d}if(!play)draw()});for(const n of['pointerup','pointercancel'])st.addEventListener(n,e=>{P.delete(e.pointerId);gap=0});
+function tick(t){requestAnimationFrame(tick);const dt=Math.min(.05,(t-last)/1000||0);last=t;if(window.HOLD||!play)return;time+=dt;draw()}
+try{build();show();addEventListener('resize',draw);requestAnimationFrame(tick)}catch(e){$('say').textContent='This browser could not start the 3D picture.';console.error(e)}
+window.RC={pick:(g,i)=>{grp=g;idx=i;show()},at:t=>{time=t;draw()},L};
+}
+</script>
+</body>
+</html>

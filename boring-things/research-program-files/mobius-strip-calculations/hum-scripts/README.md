@@ -9,3 +9,5 @@ These programs produced the numbers on the page named hum-finding.md in the fold
 - grid_picture.py draws the picture hum-grid.png.
 
 The Python programs need the numpy package and grid_picture.py also needs the pillow and opencv-python packages. The file sticky.c needs a C compiler such as gcc.
+
+The folder named control-shapes holds the programs behind the page named ripple-control-finding.md which ran the same tests on plain loops and wavy loops and balls.
