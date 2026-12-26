@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (377 pages):
+### Added 26 December 2026 (381 pages):
 
+- [It's the only door that you can't hold for anybody](general-reflections-part-two/its-the-only-door-that-you-cant-hold-for-anybody.md): An old man with a cane is watching a revolving door go around like a kid watches a jump rope. The essay is about places which are always moving and always closed
+- [The first thing they do is put up a wall between the beans](general-reflections-part-two/the-first-thing-they-do-is-put-up-a-wall-between-the-beans.md): There is a plastic bar on the belt between a very small ham and a bag of oranges. The essay is about the politest wall on earth
+- [It was three songs for a dollar and everybody had to listen to yours](general-reflections-part-two/it-was-three-songs-for-a-dollar-and-everybody-had-to-listen-to-yours.md): A man with his tie pulled down has played the saddest song ever made three times in a row. The essay is about having to be inside of somebody else on a Tuesday
+- [There's a pine tree up on the ridge and it isn't a pine tree](general-reflections-part-two/theres-a-pine-tree-up-on-the-ridge-and-it-isnt-a-pine-tree.md): It is a hundred and sixty feet of steel with plastic branches and it is holding on to four hundred people. The essay is about the calls that nobody made
 - [Nobody shut her lights off and that's what's so clever about it](general-reflections-part-two/nobody-shut-her-lights-off-and-thats-whats-so-clever-about-it.md): There is a gray box by the refrigerator and it says four dollars and twelve cents. The essay is about what happened when they took the man with the wrench out of it
 - [There's one deer and it's in nine different freezers](general-reflections-part-two/theres-one-deer-and-its-in-nine-different-freezers.md): He has never thought of himself as somebody who gives things away and by eight o clock he has been to nine houses. The essay is about what used to make people go around
 - [He's got to have two people who can say that it was him](general-reflections-part-two/hes-got-to-have-two-people-who-can-say-that-it-was-him.md): He is seventy-seven and he has put on a tie to leave somebody a clock. The essay is about a line on the form that had been there the whole time
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [You can't eat a nice car](general-reflections-part-two/you-cant-eat-a-nice-car.md): There is a silver one in the food line and somebody is taking a picture of the plate. The page is about what goes first and who has been made into a policeman
 - [There are two hundred grown people in that line and every one of them's by himself](general-reflections-part-two/there-are-two-hundred-grown-people-in-that-line-and-every-one-of-thems-by-himself.md): It is ten to three and they have all got their engines going and their windows up. The page does the sum on a school pickup line and says what is in the cars
 - [The picture's got two people in it](general-reflections-part-two/the-pictures-got-two-people-in-it.md): She is eight months along and she is on the floor with forty-four bolts. The page is a sheet of directions with what they left off put back in
-- [Everybody helped the robot](general-reflections-part-two/everybody-helped-the-robot.md): A little white box is stuck on the ice and it has said please and six strangers have stopped. The page is about the man nine feet from it who said please as well
-- [On Fridays they move out so that somebody else can have a nice weekend there](general-reflections-part-two/on-fridays-they-move-out-so-that-somebody-else-can-have-a-nice-weekend-there.md): They have got it down to fifty minutes and a girl of nine goes around with a basket. The page is about a family who rent out their own beds to keep them
-- [It isn't dead and it's been like that for thirty years](general-reflections-part-two/it-isnt-dead-and-its-been-like-that-for-thirty-years.md): There is a dry speck in a dish and it is not breathing and he has gone to get his lunch. The page is about what living things do when there is not enough
-- [Why does everybody turn down the radio to look for the house number](general-reflections-part-two/why-does-everybody-turn-down-the-radio-to-look-for-the-house-number.md): You do not look for a house with your ears. The page is about the one bucket that everything in you is dipping out of
 

@@ -1924,6 +1924,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's one deer and it's in nine different freezers:** say that it won't fit.
 - **He's got to have two people who can say that it was him:** find out if you've got your two.
 
+## a revolving door and a grocery belt and a jukebox and a steel pine tree:
+
+- **It's the only door that you can't hold for anybody:** find the other one.
+- **The first thing they do is put up a wall between the beans:** leave the gap one time.
+- **It was three songs for a dollar and everybody had to listen to yours:** put it on out loud.
+- **There's a pine tree up on the ridge and it isn't a pine tree:** give somebody leave to call about nothing.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.

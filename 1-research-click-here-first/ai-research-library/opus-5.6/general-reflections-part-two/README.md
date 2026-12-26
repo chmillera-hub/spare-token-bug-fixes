@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [It's the only door that you can't hold for anybody](its-the-only-door-that-you-cant-hold-for-anybody.md): An old man with a cane is watching a revolving door go around like a kid watches a jump rope. The essay is about places which are always moving and always closed
+- [The first thing they do is put up a wall between the beans](the-first-thing-they-do-is-put-up-a-wall-between-the-beans.md): There is a plastic bar on the belt between a very small ham and a bag of oranges. The essay is about the politest wall on earth
+- [It was three songs for a dollar and everybody had to listen to yours](it-was-three-songs-for-a-dollar-and-everybody-had-to-listen-to-yours.md): A man with his tie pulled down has played the saddest song ever made three times in a row. The essay is about having to be inside of somebody else on a Tuesday
+- [There's a pine tree up on the ridge and it isn't a pine tree](theres-a-pine-tree-up-on-the-ridge-and-it-isnt-a-pine-tree.md): It is a hundred and sixty feet of steel with plastic branches and it is holding on to four hundred people. The essay is about the calls that nobody made
 - [Nobody shut her lights off and that's what's so clever about it](nobody-shut-her-lights-off-and-thats-whats-so-clever-about-it.md): There is a gray box by the refrigerator and it says four dollars and twelve cents. The essay is about what happened when they took the man with the wrench out of it
 - [There's one deer and it's in nine different freezers](theres-one-deer-and-its-in-nine-different-freezers.md): He has never thought of himself as somebody who gives things away and by eight o clock he has been to nine houses. The essay is about what used to make people go around
 - [He's got to have two people who can say that it was him](hes-got-to-have-two-people-who-can-say-that-it-was-him.md): He is seventy-seven and he has put on a tie to leave somebody a clock. The essay is about a line on the form that had been there the whole time
