@@ -1252,6 +1252,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mermaid never wanted the ship and she only wanted to ask him how it was going:** I can stay an hour.
 - **The zombies have sent back the brains:** it's *all* rent.
 
+## The five hundred and thirty-third batch on four more Gemini essays:
+
+- **You've got about twenty minutes before it sets:** it'd look better with two.
+- **He was all right until somebody opened the cumin:** don't stand so close.
+- **It's a twig in a wet paper towel and it's three hundred years old:** green to green.
+- **You can't dry them in a pile:** give me one.
+
 ## The five hundred and thirty-second batch on four more Gemini essays:
 
 - **There's a card on the board that says he can't do anything:** can you wait?
