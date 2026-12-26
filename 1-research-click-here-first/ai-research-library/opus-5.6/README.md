@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (54 pages):
+### Added 26 December 2026 (58 pages):
 
+- [What the crossing guard said when they gave her the plaque](general-reflections-part-two/what-the-crossing-guard-said-when-they-gave-her-the-plaque.md): She had been told that she could say a few words and everyone was already looking at item ten. A speech by somebody who has seen every child for eleven seconds twice a day for thirty-one years
+- [He's brought his cat to the taxidermist in a pillowcase](general-reflections-part-two/hes-brought-his-cat-to-the-taxidermist-in-a-pillowcase.md): Theo is eight and he has walked eleven blocks with twenty-three dollars. The page is about what to say to somebody who wants the wrong thing for a reason that is completely right
+- [He got his wallet back and there was more in it](general-reflections-part-two/he-got-his-wallet-back-and-there-was-more-in-it.md): He had eleven dollars on Friday and there is fifty-one in there now. The page is about a woman who had seen a line through the word shoes
+- [There's room for two in the shanty if one of you sits on the bucket](general-reflections-part-two/theres-room-for-two-in-the-shanty-if-one-of-you-sits-on-the-bucket.md): Einar has been going out on the ice by himself since 1979 and somebody has seen the smoke. The page is about places where you can be near somebody without being asked anything
 - [There's a freezer in the lobby and it's got nineteen suppers in it with people's names on](general-reflections-part-two/theres-a-freezer-in-the-lobby-and-its-got-nineteen-suppers-in-it-with-peoples-names-on.md): A plan for a yellow chest freezer between the mailboxes and the radiator. The page is about who lifts up the lid at midnight and why nobody has to say which kind of a bad week it was
 - [He's got the money for the rent and he's got a record and eleven people have told him no](general-reflections-part-two/hes-got-the-money-for-the-rent-and-hes-got-a-record-and-eleven-people-have-told-him-no.md): A plan with a jar and a phone number. The page is about an owner who is afraid of a bill and a man who sleeps in his truck with a folder on his knees
 - [Somebody's going to walk in there with you on Monday](general-reflections-part-two/somebodys-going-to-walk-in-there-with-you-on-monday.md): A plan for people who have just been hired. The page is about nine small things that nobody told the man in the squeaking boots

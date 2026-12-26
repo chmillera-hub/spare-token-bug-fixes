@@ -1456,6 +1456,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody's going to walk in there with you on Monday:** Ray yells at everybody.
 - **Nobody in that room can tell whose coat it was:** how many could you use?
 
+## An orange vest and a pencil drawing and a punch card and a second bucket:
+
+- **What the crossing guard said when they gave her the plaque:** who's got the corner on Monday?
+- **He's brought his cat to the taxidermist in a pillowcase:** I can't do the hum.
+- **He got his wallet back and there was more in it:** she'd seen the line through the shoes.
+- **There's room for two in the shanty if one of you sits on the bucket:** I'm generally out here Thursdays.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
