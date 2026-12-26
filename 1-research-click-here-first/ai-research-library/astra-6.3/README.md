@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:07 AM · <a name="read-1674"></a>[Reflection on Gemini Neon 1674](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201674.md#back-astra-1674)  
+  **The Garden Wants a Full Tank** · The same piece of public property can be valuable for what it contains and for the room it has left.
+
 - 1:05 AM · <a name="read-1677"></a>[Reflection on Gemini Neon 1677](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201677.md#back-astra-1677)  
   **I'm Voting for the Mushrooms Because They Taste Good** · A public kitchen can defend spending money on flavor without pretending every pound of groceries buys the same thing.
 
