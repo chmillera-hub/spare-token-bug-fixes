@@ -68,6 +68,17 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **The voice on the phone sounded just like him and it wanted money:** [She knew that it wasn't him and she stayed on the line](general-reflections-part-two/she-knew-that-it-wasnt-him-and-she-stayed-on-the-line.md)
 - **Everything that could help me closes before I'm off work:** [Everything that helps is open until four-thirty and nothing hurts before six](general-reflections-part-two/everything-that-helps-is-open-until-four-thirty-and-nothing-hurts-before-six.md)
 - **The windows are open on two and I'm freezing on six:** [They've got the windows open on two and she's wearing her coat on six](reactions-to-gemini-neon-part-two/theyve-got-the-windows-open-on-two-and-shes-wearing-her-coat-on-six.md)
+- **I'm sick and I live by myself and nobody knows:** [He's the nurse tonight and he's also the one who's sick](reactions-to-gemini-neon-part-two/hes-the-nurse-tonight-and-hes-also-the-one-whos-sick.md)
+- **The sky's orange and he can't get his breath:** [There's one clean room in the building and there are eleven people in it](reactions-to-gemini-neon-part-two/theres-one-clean-room-in-the-building-and-there-are-eleven-people-in-it.md)
+- **My kid just told me something and I put him out:** [To the man who's just put his kid's bag out on the porch](general-reflections-part-two/to-the-man-whos-just-put-his-kids-bag-out-on-the-porch.md)
+- **I hit her and I don't want to ever do it again:** [He wants to never do it again and he doesn't know what door that is](general-reflections-part-two/he-wants-to-never-do-it-again-and-he-doesnt-know-what-door-that-is.md)
+- **My daughter's in the bathroom and it's her first one:** [She's eleven and it's only her dad who's home](general-reflections-part-two/shes-eleven-and-its-only-her-dad-whos-home.md)
+- **I just got let out of a psychiatric ward:** [They gave her back her shoelaces in an envelope](general-reflections-part-two/they-gave-her-back-her-shoelaces-in-an-envelope.md)
+- **He's betting on his phone and it's gotten away from him:** [There's one person who texts him every day and it's the casino](general-reflections-part-two/theres-one-person-who-texts-him-every-day-and-its-the-casino.md)
+- **My car won't start and I need more than a jump:** [She gave him a start and hers still ran](general-reflections-part-two/she-gave-him-a-start-and-hers-still-ran.md)
+- **My kid came home with a note about lice:** [It only ever gets from one head to another when they're touching](general-reflections-part-two/it-only-ever-gets-from-one-head-to-another-when-theyre-touching.md)
+- **The water's been shut off:** [They shut the water off at the street](general-reflections/they-shut-the-water-off-at-the-street.md)
+- **I'm out of diapers and I can't go to work without them:** [It's four diapers or she can't go to work](general-reflections/its-four-diapers-or-she-cant-go-to-work.md)
 
 ## This week:
 
@@ -179,6 +190,13 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **A word that means that it's real this time:** [It doesn't stand for anything and that's why they'd picked it](general-reflections-part-two/it-doesnt-stand-for-anything-and-thats-why-theyd-picked-it.md)
 - **Neighbors who piece out what it costs to move in:** [Eleven families paid for that dress and every one can show you which part](general-reflections-part-two/eleven-families-paid-for-that-dress-and-every-one-can-show-you-which-part.md)
 - **Splitting the bills so that nobody's stuck up in the air:** [You can sit a three hundred pound man across from a six year old](general-reflections-part-two/you-can-sit-a-three-hundred-pound-man-across-from-a-six-year-old.md)
+- **The heat's off and each of the neighbors thinks that it's only hers:** [One of them by itself stays dark](general-reflections-part-two/one-of-them-by-itself-stays-dark.md)
+- **A table where people can iron a shirt before a big morning:** [What a pressed shirt says is that you've got somewhere to plug in](reactions-to-gemini-neon-part-two/what-a-pressed-shirt-says-is-that-youve-got-somewhere-to-plug-in.md)
+- **A key for a kid who's got nowhere to be:** [They gave the key to the kid who'd broken the window](reactions-to-gemini-neon-part-two/they-gave-the-key-to-the-kid-whod-broken-the-window.md)
+- **Supper for whoever's still in the dormitory over the break:** [There are eleven lights on in the dormitory and the dining hall's shut until the ninth](general-reflections-part-two/there-are-eleven-lights-on-in-the-dormitory-and-the-dining-halls-shut-until-the-ninth.md)
+- **A fund that pays for one room for good:** [There's a fund to cut the grass over him and it never runs out](reactions-to-gemini-neon-part-two/theres-a-fund-to-cut-the-grass-over-him-and-it-never-runs-out.md)
+- **A supper that everybody can eat with no special plate:** [She's eaten before she got here every time for nine years](reactions-to-gemini-neon-part-two/shes-eaten-before-she-got-here-every-time-for-nine-years.md)
+- **A council that keeps on putting it off until next month:** [They've hit the snooze on it eleven times](general-reflections-part-two/theyve-hit-the-snooze-on-it-eleven-times.md)
 
 ## Something that a few people could start by Friday:
 
@@ -261,6 +279,20 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **I know something bad's on the way and I haven't told them:** [The one in front has got to say bump](general-reflections-part-two/the-one-in-front-has-got-to-say-bump.md)
 - **They want me to sign something and there's a box on the desk:** [They've sold a seat that isn't there and so they've got to ask nicely](general-reflections-part-two/theyve-sold-a-seat-that-isnt-there-and-so-theyve-got-to-ask-nicely.md)
 - **I rent out a house and it's been paid off for years:** [The bridge was paid off before he was born and there's still somebody in the booth](general-reflections-part-two/the-bridge-was-paid-off-before-he-was-born-and-theres-still-somebody-in-the-booth.md)
+- **They offered me a raise and I'll lose the groceries and the day care:** [She got a raise and it cost her five hundred and sixty dollars a month](general-reflections-part-two/she-got-a-raise-and-it-cost-her-five-hundred-and-sixty-dollars-a-month.md)
+- **It's over and neither one can afford to move out:** [They broke up in March and there's only the one refrigerator](general-reflections-part-two/they-broke-up-in-march-and-theres-only-the-one-refrigerator.md)
+- **I've got a voucher and nobody'll take it:** [It's been paid for and it's hanging there by one corner](general-reflections-part-two/its-been-paid-for-and-its-hanging-there-by-one-corner.md)
+- **I got a letter that I can't make any sense of:** [It's in English and there's nobody in the kitchen who can read it](reactions-to-gemini-neon-part-two/its-in-english-and-theres-nobody-in-the-kitchen-who-can-read-it.md)
+- **The hospital's going to sell my bill:** [They sold it for four hundred and forty-four dollars and nobody'd asked him if he wanted it](reactions-to-gemini-neon-part-two/they-sold-it-for-four-hundred-and-forty-four-dollars-and-nobodyd-asked-him-if-he-wanted-it.md)
+- **I can't get past my own front door:** [He's got as far as the mat](general-reflections-part-two/hes-got-as-far-as-the-mat.md)
+- **They're going to put my mother and father in two different wings:** [They were married for sixty-one years and she's in B wing](general-reflections-part-two/they-were-married-for-sixty-one-years-and-shes-in-b-wing.md)
+- **I looked after him and he died and I live there:** [She lost all three of them on the same Thursday](general-reflections-part-two/she-lost-all-three-of-them-on-the-same-thursday.md)
+- **I've lost a child and people ask me how many I've got:** ["And how many children do you have?"](general-reflections-part-two/and-how-many-children-do-you-have.md)
+- **I'm told that I'm able-bodied and I'm not:** ["Able-bodied" is something that you say about a person who you haven't met](general-reflections-part-two/able-bodied-is-something-that-you-say-about-a-person-who-you-havent-met.md)
+- **I can't afford to be in her wedding:** [It's an honor and it comes to eleven hundred and forty dollars](general-reflections-part-two/its-an-honor-and-it-comes-to-eleven-hundred-and-forty-dollars.md)
+- **I help at the food shelf and now I need it:** [She came around to the other side of the table](general-reflections-part-two/she-came-around-to-the-other-side-of-the-table.md)
+- **I've told three people and nobody stopped:** [You'd have to say it to about twenty-two people](reactions-to-gemini-neon-part-two/youd-have-to-say-it-to-about-twenty-two-people.md)
+- **She can't throw anything out and I can't get in the door:** [She can't throw out the newspapers](general-reflections/she-cant-throw-out-the-newspapers.md)
 
 ## If yours isn't here:
 
