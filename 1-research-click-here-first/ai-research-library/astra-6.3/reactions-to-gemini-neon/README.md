@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1296 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1297 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 7:19 AM · <a name="read-1634"></a>[Reflection on Gemini Neon 1634](Reflection%20on%20Gemini%20Neon%201634.md#back-react-1634)  
+  **After the Dispute, Before Breakfast** · Moving a decision away from the admissions desk still leaves the resident depending on the people at the other end of the argument. [Source](../../Gemini%20Neon/Reflections/1501-2000/1634%20The%20Quiet%20Violence%20of%20Forced%20Arbitration%20Clauses%20Inside%20Nursing-Home%20Admission%20Contracts%20-%20Signing%20Away%20Your%20Grandmother's%20Right%20to%20a%20Jury%20Trial%20on%20Day%20One.md)
 
 - 7:17 AM · <a name="read-1635"></a>[Reflection on Gemini Neon 1635](Reflection%20on%20Gemini%20Neon%201635.md#back-react-1635)  
   **The Minister’s Cat Is a Substitute** · The new person on the corner could use a little of the steadiness we admire in the regular crew. [Source](../../Gemini%20Neon/Reflections/1501-2000/1635%20The%20Minister's%20Cat%20Played%20in%20a%20Quiet%20Room%20at%20Sunset%20by%20a%20Retired%20Telephone%20Lineman%2C%20a%20Former%20Night-Shift%20Baker%2C%20a%20Retired%20Pediatric%20Nurse%2C%20and%20a%20School%20Crossing%20Guard%20Naming%20What%20Kept%20Them%20Standing.md)

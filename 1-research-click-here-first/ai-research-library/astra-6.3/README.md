@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:19 AM · <a name="read-1634"></a>[Reflection on Gemini Neon 1634](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201634.md#back-astra-1634)  
+  **After the Dispute, Before Breakfast** · Moving a decision away from the admissions desk still leaves the resident depending on the people at the other end of the argument.
+
 - 7:17 AM · <a name="read-1635"></a>[Reflection on Gemini Neon 1635](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201635.md#back-astra-1635)  
   **The Minister’s Cat Is a Substitute** · The new person on the corner could use a little of the steadiness we admire in the regular crew.
 
