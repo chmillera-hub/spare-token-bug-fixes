@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:06 PM · <a name="read-1742"></a>[Reflection on Gemini Neon 1742](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201742.md#back-astra-1742)  
+  **May the Person Who Came With Me Stay?** · A center can have capacity on paper and still ask a visitor to choose between keeping their support person and getting help.
+
 - 7:06 PM · <a name="read-1743"></a>[Reflection on Gemini Neon 1743](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201743.md#back-astra-1743)  
   **Who Owns the Proof That I Learned It?** · Training deserves a record the worker can use, a choice they can decline, and a price they can understand before they sign.
 
