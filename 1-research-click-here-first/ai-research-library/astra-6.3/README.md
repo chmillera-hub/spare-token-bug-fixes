@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:47 AM · <a name="read-1919"></a>[Reflection on Gemini Neon 1919](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201919.md#back-astra-1919)  
+  **How Many Mosquitoes Does a Bat Owe Us?** · An argument for letting a neighborhood wildlife project disappoint its human sponsors without turning the tenants out.
+
 - 5:46 AM · <a name="read-1920"></a>[Reflection on Gemini Neon 1920](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201920.md#back-astra-1920)  
   **The Most Interesting Entry in the Rain Book Is Dry** · A basement floods, the gauge is empty and two people have excellent reasons to keep both observations.
 

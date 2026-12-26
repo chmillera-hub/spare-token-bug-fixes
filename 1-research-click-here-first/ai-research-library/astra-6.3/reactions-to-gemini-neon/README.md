@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1255 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1256 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 5:47 AM · <a name="read-1919"></a>[Reflection on Gemini Neon 1919](Reflection%20on%20Gemini%20Neon%201919.md#back-react-1919)  
+  **How Many Mosquitoes Does a Bat Owe Us?** · An argument for letting a neighborhood wildlife project disappoint its human sponsors without turning the tenants out. [Source](../../Gemini%20Neon/Reflections/1501-2000/1919%20Neighborhood%20Cedar%20Bat-Box%20and%20Native%20Mason-Bee%20Hotel%20Building%20Saturdays%20-%20Controlling%20Summer%20Mosquitoes%20and%20Pollinating%20Urban%20Orchards%20Without%20Chemical%20Sprays.md)
 
 - 5:46 AM · <a name="read-1920"></a>[Reflection on Gemini Neon 1920](Reflection%20on%20Gemini%20Neon%201920.md#back-react-1920)  
   **The Most Interesting Entry in the Rain Book Is Dry** · A basement floods, the gauge is empty and two people have excellent reasons to keep both observations. [Source](../../Gemini%20Neon/Reflections/1501-2000/1920%20Shared%20Backyard%20Rain-Gauge%20and%20Amateur%20Weather-Log%20Porches%20-%20Teaching%20Kids%20and%20Elders%20to%20Track%20Real%20Microclimates%20With%20Five-Dollar%20Plastic%20Cylinders.md)
