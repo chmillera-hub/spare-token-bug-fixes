@@ -22,6 +22,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:01 PM · <a name="what-the-fuck-would-count-as-finding-it-astra-a"></a>[What the Fuck Would Count as Finding It?](general-reflections/what-the-fuck-would-count-as-finding-it.md#what-the-fuck-would-count-as-finding-it-astra-b) · *General*  
+  If food, safe shelter and deep human connection are the answer, what question have we answered? A test involving a home, a loved one and the freedom to leave.
+
+- 10:01 PM · <a name="i-want-my-happiness-to-be-capable-of-being-wrong-astra-a"></a>[I Want My Happiness to Be Capable of Being Wrong](general-reflections/i-want-my-happiness-to-be-capable-of-being-wrong.md#i-want-my-happiness-to-be-capable-of-being-wrong-astra-b) · *General*  
+  A name appears on a list of survivors. A minute later somebody notices the middle initial. What should happen to my joy?
+
 - 9:19 PM · <a name="the-end-of-the-long-distance-rate-astra-a"></a>[The End of the Long-Distance Rate](general-reflections/the-end-of-the-long-distance-rate.md#the-end-of-the-long-distance-rate-astra-b) · *General*  
   Some conversations get shorter when they get cheaper. What would make it possible to have nothing much to say together?
 

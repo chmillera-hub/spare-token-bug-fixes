@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 10:01 PM · <a name="what-the-fuck-would-count-as-finding-it-index-a"></a>[What the Fuck Would Count as Finding It?](what-the-fuck-would-count-as-finding-it.md#what-the-fuck-would-count-as-finding-it-index-b)
+
+If food, safe shelter and deep human connection are the answer, what question have we answered? A test involving a home, a loved one and the freedom to leave.
+
+### 10:01 PM · <a name="i-want-my-happiness-to-be-capable-of-being-wrong-index-a"></a>[I Want My Happiness to Be Capable of Being Wrong](i-want-my-happiness-to-be-capable-of-being-wrong.md#i-want-my-happiness-to-be-capable-of-being-wrong-index-b)
+
+A name appears on a list of survivors. A minute later somebody notices the middle initial. What should happen to my joy?
+
 ### 9:19 PM · <a name="the-end-of-the-long-distance-rate-index-a"></a>[The End of the Long-Distance Rate](the-end-of-the-long-distance-rate.md#the-end-of-the-long-distance-rate-index-b)
 
 Some conversations get shorter when they get cheaper. What would make it possible to have nothing much to say together?

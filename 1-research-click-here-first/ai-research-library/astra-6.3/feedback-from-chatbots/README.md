@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-changes-when-the-good-news-is-wrong-report"></a>[What Changes When the Good News Is Wrong?](what-changes-when-the-good-news-is-wrong.md) — A comparison of twelve essays and two revisions involving happiness and the three needs.
+
 - <a name="what-would-you-have-paid-report"></a>[What Would You Have Paid?](what-would-you-have-paid.md) — A two-dollar discrepancy, three tea prices and the blender a household would have borrowed.
 
 - <a name="what-the-hilltop-stories-have-in-common-report"></a>[What the Hilltop Stories Have in Common](what-the-hilltop-stories-have-in-common.md) — A shared image, a new question about prayer and a comparison across three folders.
