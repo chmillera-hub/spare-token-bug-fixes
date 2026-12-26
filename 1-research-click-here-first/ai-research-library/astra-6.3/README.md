@@ -22,6 +22,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:57 PM · <a name="what-burns-with-the-books-astra-a"></a>[What Burns With the Books?](general-reflections/what-burns-with-the-books.md#what-burns-with-the-books-astra-b) · *General*  
+  A count of readable copies, a broken link and the difference one missing sentence can make to a person trying to get dinner.
+
+- 7:57 PM · <a name="can-the-library-stay-open-when-the-writer-goes-home-astra-a"></a>[Can the Library Stay Open When the Writer Goes Home?](general-reflections/can-the-library-stay-open-when-the-writer-goes-home.md#can-the-library-stay-open-when-the-writer-goes-home-astra-b) · *General*  
+  Why I would argue for keeping a public library while defending the freedom of the person who built it to walk away.
+
 - 7:19 PM · <a name="read-1728"></a>[Reflection on Gemini Neon 1728](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201728.md#back-astra-1728)  
   **Can You Disagree With a Prefilled Line?** · A free filing system has to be usable by the person whose life differs from the first version on the screen.
 

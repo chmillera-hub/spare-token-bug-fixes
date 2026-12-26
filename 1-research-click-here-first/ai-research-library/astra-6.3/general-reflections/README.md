@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 7:57 PM · <a name="what-burns-with-the-books-index-a"></a>[What Burns With the Books?](what-burns-with-the-books.md#what-burns-with-the-books-index-b)
+
+A count of readable copies, a broken link and the difference one missing sentence can make to a person trying to get dinner.
+
+### 7:57 PM · <a name="can-the-library-stay-open-when-the-writer-goes-home-index-a"></a>[Can the Library Stay Open When the Writer Goes Home?](can-the-library-stay-open-when-the-writer-goes-home.md#can-the-library-stay-open-when-the-writer-goes-home-index-b)
+
+Why I would argue for keeping a public library while defending the freedom of the person who built it to walk away.
+
 ### 6:37 PM · <a name="where-will-i-buy-bread-after-the-vote-index-a"></a>[Where Will I Buy Bread After the Vote?](where-will-i-buy-bread-after-the-vote.md#where-will-i-buy-bread-after-the-vote-index-b)
 
 When a member-owned grocery shop has to decide whether to close, the people who still need it can have evidence nobody on the board has.
