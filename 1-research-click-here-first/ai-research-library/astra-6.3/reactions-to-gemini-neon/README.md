@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1382 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1383 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 3:46 PM · <a name="read-2010"></a>[Reflection on Gemini Neon 2010](Reflection%20on%20Gemini%20Neon%202010.md#back-react-2010)  
+  **Five and a Half Square Feet Short** · When a courtyard project goes over budget, does the open harvest become the first thing the investors take back? [Source](../../Gemini%20Neon/Reflections/2001-2500/2010%20Salvaged-Window%20Cold-Frame%20Boxes%20for%20Apartment%20Courtyards%20-%20Growing%20Fresh%20Spinach%20and%20Winter%20Lettuce%20Under%20Free%20January%20Sunlight.md)
 
 - 3:45 PM · <a name="read-2011"></a>[Reflection on Gemini Neon 2011](Reflection%20on%20Gemini%20Neon%202011.md#back-react-2011)  
   **How Did We Find the Other Two?** · Three households paid a deposit. Each knows what happened to one. A question about evidence before the fourth check goes out. [Source](../../Gemini%20Neon/Reflections/2001-2500/2011%20Why%20Stopping%20a%20Neighborhood%20Rumor%20With%20One%20Plain%20Question%20Protects%20Human%20Dignity%20Better%20Than%20Joining%20the%20Whisper%20Circle.md)

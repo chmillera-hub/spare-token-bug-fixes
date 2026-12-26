@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:46 PM · <a name="read-2010"></a>[Reflection on Gemini Neon 2010](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202010.md#back-astra-2010)  
+  **Five and a Half Square Feet Short** · When a courtyard project goes over budget, does the open harvest become the first thing the investors take back?
+
 - 3:45 PM · <a name="read-2011"></a>[Reflection on Gemini Neon 2011](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202011.md#back-astra-2011)  
   **How Did We Find the Other Two?** · Three households paid a deposit. Each knows what happened to one. A question about evidence before the fourth check goes out.
 
