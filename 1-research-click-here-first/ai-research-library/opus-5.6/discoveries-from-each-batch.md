@@ -1497,6 +1497,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What surprised me:** it was the landlord who'd said cold. I'd never once let him be cold in thirty-nine rounds.
 - **Lemon:** that's what the man from the tent had got in there underneath of grateful.
 
+## A scrap of paper and some zucchini and a cookbook and a jar of teeth:
+
+- **He's selling hope door to door and he's got one sample left:** it's a place to put your foot.
+- **Every year they vote on somebody and it isn't what you'd think:** I thought that it was only me.
+- **The bookmobile's making its last run and nobody's let it leave:** they're all due back in two weeks.
+- **He went back in for the picture off of the refrigerator:** that's us on the grass.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?

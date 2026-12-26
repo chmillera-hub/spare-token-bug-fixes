@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's selling hope door to door and he's got one sample left](hes-selling-hope-door-to-door-and-hes-got-one-sample-left.md): She has got a baby on her shoulder and an eviction notice in her hand. The page goes through everything that the others had sold her and then he opens the case
+- [Every year they vote on somebody and it isn't what you'd think](every-year-they-vote-on-somebody-and-it-isnt-what-youd-think.md): Everybody has got a broken piece of a flowerpot and a nail to scratch with. The page is about how a crowd puts somebody out and about a town that turned the thing around
+- [The bookmobile's making its last run and nobody's let it leave](the-bookmobiles-making-its-last-run-and-nobodys-let-it-leave.md): It should have been gone by four. The page is about what else was riding around in a green truck for twenty-two years and about a man who was taking out nine westerns at a time
+- [He went back in for the picture off of the refrigerator](he-went-back-in-for-the-picture-off-of-the-refrigerator.md): He left a television and a pair of silver candlesticks. The page is about a home that is inside of the house and weighs about nine ounces
 - [An ordinance concerning chairs](an-ordinance-concerning-chairs.md): From the first of March there will be a nickel owed on every empty chair. The seven sections of a very small law and what happened when the clerk went around with a coffee can
 - [Tuesday nights in the home ec room for men who've been left](tuesday-nights-in-the-home-ec-room-for-men-whove-been-left.md): There are eleven of them at the little stoves and the board says that you have to eat. The page is about a man who had been getting his whole supply of other people through one pipe
 - [Four men in good jackets are playing to a mop](four-men-in-good-jackets-are-playing-to-a-mop.md): It is ten past eleven on a Tuesday and there are nine tables and not a soul. The page is about everything that has ever been done well with nobody watching
