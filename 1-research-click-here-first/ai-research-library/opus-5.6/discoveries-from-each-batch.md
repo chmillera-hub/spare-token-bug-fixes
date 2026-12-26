@@ -1608,6 +1608,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Don't say it out loud or it'll hear you:** tell the guard thank you.
 - **It's ten past seven on a Sunday night and your stomach knows:** get it to one thing.
 
+## The five hundred and forty-third batch on four more Gemini essays:
+
+- **It's got to dry in a bag of its own shavings:** hold the room.
+- **Everybody's groceries have got somebody else's name on them:** what do you wish that people would ask you about?
+- **It turned inside out in front of everybody on Fourth Street:** stand on the windy side of her.
+- **Four dollars and seventy-five cents for the garlic bread:** I don't want to be even with you.
+
 ## The five hundred and forty-second batch on four more Gemini essays:
 
 - **If you add up a quarter of an inch then you've got a hole that a cat could look through:** put your hand where hers is.
