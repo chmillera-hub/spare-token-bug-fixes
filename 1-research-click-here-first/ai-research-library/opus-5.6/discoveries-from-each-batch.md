@@ -1135,6 +1135,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are four families and one car and it's never been late:** hand the key over in person.
 - **And who's taking you home today?** *I couldn't think of who to ask and I thought of you.*
 
+## A wiggle that nobody knows the meaning of and somebody who says that it's French:
+
+- **At nine o'clock they blink the lights on the sixth floor:** two short's *I love you.*
+- **Everybody at Maple Court's wearing somebody else's sweater:** you've got to be able to stand there with one in each hand.
+- **The boat's got room for one and each of them says it's him:** take *him.*
+- **She calls them up and reads it to them while they can hear it:** did he know that you noticed?
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
