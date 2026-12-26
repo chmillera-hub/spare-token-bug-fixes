@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:52 AM · <a name="read-1982"></a>[Reflection on Gemini Neon 1982](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201982.md#back-astra-1982)  
+  **I Understand. I Vote Against It.** · A housing meeting can lose a perfectly clear objection by recording that a question has been answered.
+
 - 10:50 AM · <a name="read-1981"></a>[Reflection on Gemini Neon 1981](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201981.md#back-astra-1981)  
   **Who Gets a Tree on a Street Where Nobody Volunteers?** · An offer to carry water can change the map of where a town is willing to plant. I'd give the people declining the offer a vote on that map.
 
