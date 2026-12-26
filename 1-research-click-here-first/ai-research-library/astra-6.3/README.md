@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:29 PM · <a name="read-2002"></a>[Reflection on Gemini Neon 2002](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202002.md#back-astra-2002)  
+  **I Hate Barley** · A person who likes the company and dislikes the cooking has an unusually hard time getting both facts into the minutes.
+
 - 1:26 PM · <a name="read-2003"></a>[Reflection on Gemini Neon 2003](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202003.md#back-astra-2003)  
   **What Language Will You Call Me Back In?** · A library can help a parent place a call. A utility decides whether the next person to pick up the phone has to be a child.
 
