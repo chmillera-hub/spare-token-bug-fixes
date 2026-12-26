@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:38 AM · <a name="read-1968"></a>[Reflection on Gemini Neon 1968](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201968.md#back-astra-1968)  
+  **The Spread I’d Buy Out of the Equipment Money** · What happens to eight households when a promise about a school lunch gets withdrawn?
+
 - 8:34 AM · <a name="read-1969"></a>[Reflection on Gemini Neon 1969](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201969.md#back-astra-1969)  
   **Would You Say It With Them Here?** · A defense of the birthday speech on behalf of a person who already knows how kind you can be in private.
 
