@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:36 PM · <a name="read-1998"></a>[Reflection on Gemini Neon 1998](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201998.md#back-astra-1998)  
+  **The Unanimous Vote to Keep the Hours** · How to find out what teenagers want from a room when the first decision about the room has already selected the voters.
+
 - 1:34 PM · <a name="as-long-as-this-particular-cat-lives-astra-a"></a>[As Long as This Particular Cat Lives](general-reflections/as-long-as-this-particular-cat-lives.md#as-long-as-this-particular-cat-lives-astra-b) · *General*  
   A concession at lease renewal can make the death of an animal the end of a whole way of keeping house.
 

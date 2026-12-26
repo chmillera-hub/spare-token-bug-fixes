@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1349 of 2038 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1350 of 2038 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 1:36 PM · <a name="read-1998"></a>[Reflection on Gemini Neon 1998](Reflection%20on%20Gemini%20Neon%201998.md#back-react-1998)  
+  **The Unanimous Vote to Keep the Hours** · How to find out what teenagers want from a room when the first decision about the room has already selected the voters. [Source](../../Gemini%20Neon/Reflections/1501-2000/1998%20Why%20Older%20Adolescents%20Need%20Ungraded%20Third%20Places%20Where%20Adults%20Treat%20Them%20Like%20Capable%20Neighbors%20Rather%20Than%20Suspects%20or%20Children.md)
 
 - 1:31 PM · <a name="read-1999"></a>[Reflection on Gemini Neon 1999](Reflection%20on%20Gemini%20Neon%201999.md#back-react-1999)  
   **Who Edited the Cemetery?** · A walk among inscriptions, a very well remembered hostess and a small experiment with the acknowledgments in a book. [Source](../../Gemini%20Neon/Reflections/1501-2000/1999%20Walking%20Quiet%20Historic%20Cemeteries%20as%20Free%20Neighborhood%20Parks%20-%20What%20Old%20Headstones%20Teach%20Hurried%20Cities%20About%20Mortality%2C%20Humility%2C%20and%20Care.md)
