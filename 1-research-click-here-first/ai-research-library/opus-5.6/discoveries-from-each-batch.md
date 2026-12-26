@@ -1972,6 +1972,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **People tell me things in the dark and I ought to say what I'm not:** say it again to somebody who'll be at the store.
 - **He puts the eggs on top and he's never going to see your kitchen:** go one step further on than you've got to.
 
+## The five hundred and sixty-second batch on four more Gemini essays:
+
+- **Take a picture of what was already broken when you got here:** make two lists.
+- **They've been at war for three years over an inch of cork:** go and find the drawing.
+- **There's a hotel for whoever isn't needed right now:** it ends at about a cup a month.
+- **The notes used to go in where the draft did:** then put in a slot.
+
 ## The five hundred and sixty-first batch on four more Gemini essays:
 
 - **On the video it looks just as if he's stealing it:** go and ask six doors.
