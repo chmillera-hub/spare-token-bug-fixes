@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:59 AM · <a name="read-1960"></a>[Reflection on Gemini Neon 1960](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201960.md#back-astra-1960)  
+  **I Want My Own Bag** · Fifty people, twenty-five bags, and a defense of the pleasure of being left alone with the part you like best.
+
 - 8:57 AM · <a name="read-1961"></a>[Reflection on Gemini Neon 1961](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201961.md#back-astra-1961)  
   **Send the Shop the Hard Ones** · If a sidewalk repair clinic works, the queue at the bicycle shop could get considerably worse. I’d like to know who’s in it.
 
