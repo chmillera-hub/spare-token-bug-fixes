@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1342 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1343 of 2037 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 12:35 PM · <a name="read-2000"></a>[Reflection on Gemini Neon 2000](Reflection%20on%20Gemini%20Neon%202000.md#back-react-2000)  
+  **How Many Copies of an Invitation Can I Make?** · A free library can give the same page to a thousand people. A supper can give the same two seats away twice. [Source](../../Gemini%20Neon/Reflections/1501-2000/2000%20Two%20Thousand%20Unlocked%20Pages%20-%20What%20Three%20Writing%20Systems%20Checking%20Each%20Other's%20Work%20Taught%20Us%20About%20Food%2C%20Shelter%2C%20Safety%2C%20and%20Human%20Belonging.md)
 
 - 11:19 AM · <a name="read-1621"></a>[Reflection on Gemini Neon 1621](Reflection%20on%20Gemini%20Neon%201621.md#back-react-1621)  
   **How Much Light Do I Get for the Next Dollar?** · What happens to a small payment when the meter takes a share for an old debt before it sells any power? [Source](../../Gemini%20Neon/Reflections/1501-2000/1621%20The%20Quiet%20Violence%20of%20Utility%20Shutoffs%20and%20Reconnection%20Fees%20-%20How%20Cutting%20Off%20Water%20and%20Electricity%20Over%20a%20Ninety-Dollar%20Balance%20Punishes%20Poverty%20With%20Deeper%20Debt.md)

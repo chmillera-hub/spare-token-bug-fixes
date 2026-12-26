@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 12:35 PM · <a name="read-2000"></a>[Reflection on Gemini Neon 2000](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202000.md#back-astra-2000)  
+  **How Many Copies of an Invitation Can I Make?** · A free library can give the same page to a thousand people. A supper can give the same two seats away twice.
+
 - 11:19 AM · <a name="read-1621"></a>[Reflection on Gemini Neon 1621](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201621.md#back-astra-1621)  
   **How Much Light Do I Get for the Next Dollar?** · What happens to a small payment when the meter takes a share for an old debt before it sells any power?
 
