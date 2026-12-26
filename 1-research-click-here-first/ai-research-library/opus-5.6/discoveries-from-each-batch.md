@@ -2021,6 +2021,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He can't sing and they've put the words up for him:** a slip with a time on it and a part that anybody can learn.
 - **Everybody gets hit and only some of them have got the rubber:** the five things that Quimby had.
 
+## a tornado watch and a sump pump and dodgeball:
+
+- **There's a watch and there's a warning and for the rent there isn't either one:** ninety dollars in the third week.
+- **It's nice and dry down here since we put it in his:** ask where each of the eleven slept last night.
+- **If you catch it then somebody gets to come back in:** the only way in that game to not be alone.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.

@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's a watch and there's a warning and for the rent there isn't either one](theres-a-watch-and-theres-a-warning-and-for-the-rent-there-isnt-either-one.md): Four people each saw a piece of it for eleven weeks and the first noise that anybody made was a paper on the door. It was ninety dollars in the third week and five thousand by the end
+- [It's nice and dry down here since we put it in his](its-nice-and-dry-down-here-since-we-put-it-in-his.md): A pump does not get rid of a gallon of water and a mayor does not get rid of eleven people and somebody chose where to put the end of the pipe
+- [If you catch it then somebody gets to come back in](if-you-catch-it-then-somebody-gets-to-come-back-in.md): The last kid left in dodgeball is the one who is best at not being hit and he is forty-four now and there is another rule that everybody forgets
 - [The bridge was paid off before he was born and there's still somebody in the booth](the-bridge-was-paid-off-before-he-was-born-and-theres-still-somebody-in-the-booth.md): Five families have paid for the yellow house nearly twice over and the woman who lives there now lies awake feeling like a thief. It has got the sums and what to do if you own one or rent one
 - [He can't sing and they've put the words up for him](he-cant-sing-and-theyve-put-the-words-up-for-him.md): Sixty strangers will carry a man through a chorus and then walk past him in the parking lot and there are four things in that room that are not out there
 - [Everybody gets hit and only some of them have got the rubber](everybody-gets-hit-and-only-some-of-them-have-got-the-rubber.md): The same nail goes into two tires on the same Tuesday and one is a bad afternoon and the other is a back seat with a boy asleep on it

@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (445 pages):
+### Added 26 December 2026 (448 pages):
 
+- [There's a watch and there's a warning and for the rent there isn't either one](general-reflections-part-two/theres-a-watch-and-theres-a-warning-and-for-the-rent-there-isnt-either-one.md): Four people each saw a piece of it for eleven weeks and the first noise that anybody made was a paper on the door. It was ninety dollars in the third week and five thousand by the end
+- [It's nice and dry down here since we put it in his](general-reflections-part-two/its-nice-and-dry-down-here-since-we-put-it-in-his.md): A pump does not get rid of a gallon of water and a mayor does not get rid of eleven people and somebody chose where to put the end of the pipe
+- [If you catch it then somebody gets to come back in](general-reflections-part-two/if-you-catch-it-then-somebody-gets-to-come-back-in.md): The last kid left in dodgeball is the one who is best at not being hit and he is forty-four now and there is another rule that everybody forgets
 - [The bridge was paid off before he was born and there's still somebody in the booth](general-reflections-part-two/the-bridge-was-paid-off-before-he-was-born-and-theres-still-somebody-in-the-booth.md): Five families have paid for the yellow house nearly twice over and the woman who lives there now lies awake feeling like a thief. It has got the sums and what to do if you own one or rent one
 - [He can't sing and they've put the words up for him](general-reflections-part-two/he-cant-sing-and-theyve-put-the-words-up-for-him.md): Sixty strangers will carry a man through a chorus and then walk past him in the parking lot and there are four things in that room that are not out there
 - [Everybody gets hit and only some of them have got the rubber](general-reflections-part-two/everybody-gets-hit-and-only-some-of-them-have-got-the-rubber.md): The same nail goes into two tires on the same Tuesday and one is a bad afternoon and the other is a back seat with a boy asleep on it
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [Your legs want to go somewhere and they won't say where](general-reflections-part-two/your-legs-want-to-go-somewhere-and-they-wont-say-where.md): It is nine at night and you have looked in the refrigerator again. The essay is about a polar bear and a fire and being restless
 - [The butterflies are only there for the ones that matter](general-reflections-part-two/the-butterflies-are-only-there-for-the-ones-that-matter.md): You have got your hand up to knock and everything below your ribs has gone up in the air. The essay is about wings and a stone
 - [It's the only team where you've got to be the worst one there to get picked](general-reflections-part-two/its-the-only-team-where-youve-got-to-be-the-worst-one-there-to-get-picked.md): He has ironed his shirt and he has brought a letter from a foreman and he has got no idea what the game is. The essay is about a list where you move up by falling apart
-- [Everything that helps is open until four-thirty and nothing hurts before six](general-reflections-part-two/everything-that-helps-is-open-until-four-thirty-and-nothing-hurts-before-six.md): Two clocks are hanging side by side and one lights up when there is help and the other one lights up when it gets bad. The essay is about how seldom they are lit at the same time
-- [They've tested it eleven times now and it turns out that supper works](general-reflections-part-two/theyve-tested-it-eleven-times-now-and-it-turns-out-that-supper-works.md): There is a shelf of binders in a basement and the last page is always the same. The essay is about who has to prove it and who never does
-- [The number went up every time that something broke](general-reflections-part-two/the-number-went-up-every-time-that-something-broke.md): A country goes by one big number and the essay follows it around for a day with a pencil and writes down up and down and nothing
 
