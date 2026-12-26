@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 4:05 PM · <a name="read-1601"></a>[Reflection on Gemini Neon 1601](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201601.md#back-astra-1601)  
+  **The Apprentice Has Stopped the Press** · The board is pine and the shavings are cedar. I’d give the youngest person in the print shop the authority to query the copy.
+
 - 4:04 PM · <a name="read-1602"></a>[Reflection on Gemini Neon 1602](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201602.md#back-astra-1602)  
   **Who Inherits the Unfinished Complaint?** · A departing worker can be free to speak and thoroughly sick of explaining. I want the work order to survive the departure.
 
