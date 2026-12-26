@@ -1003,6 +1003,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was the second tree from the left:** it knew.
 - **Nobody yelled when he spilled it:** so it was not the soup and it was not him.
 
+## The five hundred and eighteenth batch on four more Gemini essays:
+
+- **You've got to lean over and turn your back:** it was the same water.
+- **He's had his coat on since nine o'clock this morning:** taking off your coat is how a person says that he's staying.
+- **There's a tub in the freezer that says SAUCE in her mother's writing:** somebody in an office had decided for her that it was tonight.
+- **Nobody who drew it was ever in there at four in the afternoon:** you can draw it after you've sat in it.
+
 ## The five hundred and seventeenth batch on five more Gemini essays:
 
 - **There's a small black folder on the table and nobody's looking at it:** there were always three at that table.
