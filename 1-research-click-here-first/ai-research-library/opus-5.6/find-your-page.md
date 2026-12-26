@@ -49,6 +49,8 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **My mother's forgetting who I am and I'm scared to visit:** [When you visit her she'll think that you're somebody and here's how to be him](general-reflections-part-two/when-you-visit-her-shell-think-that-youre-somebody-and-heres-how-to-be-him.md)
 - **The window at the office keeps sending me to another window:** [There's a three call binder chained to the counter at window six](general-reflections-part-two/theres-a-three-ring-binder-chained-to-the-counter-at-window-six.md)
 - **The doctor's said it's bad and everybody's telling us something different:** [Only one person's allowed to talk to them and he's got to have been up there](general-reflections-part-two/only-one-persons-allowed-to-talk-to-them-and-hes-got-to-have-been-up-there.md)
+- **Somebody I love's in it up to the chest and pulling isn't working:** [You can't pull a man out of a grain bin and they've learned it the worst way](general-reflections-part-two/you-cant-pull-a-man-out-of-a-grain-bin-and-theyve-learned-it-the-worst-way.md)
+- **I got let go and I haven't told anybody at home:** [He put on his tie and drove to the library](reactions-to-gemini-neon-part-two/he-put-on-his-tie-and-drove-to-the-library.md)
 
 ## This week:
 
@@ -140,6 +142,12 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Nobody's paid me what I worked for and I want to be able to show it:** [She'd counted it herself on the back of the smokehouse door](general-reflections-part-two/shed-counted-it-herself-on-the-back-of-the-smokehouse-door.md)
 - **The place closed and nobody's got the last paycheck:** [They read out who'd get paid and the night shift was ninth](general-reflections-part-two/they-read-out-whod-get-paid-and-the-night-shift-was-ninth.md)
 - **My teeth hurt and I can't pay for a dentist:** [Four hundred cars were in line by midnight and it was for teeth](general-reflections-part-two/four-hundred-cars-were-in-line-by-midnight-and-it-was-for-teeth.md)
+- **Twelve people and a supper if everybody's still here:** [Everybody at that table gets a little richer when you die](general-reflections-part-two/everybody-at-that-table-gets-a-little-richer-when-you-die.md)
+- **A place where single people could meet the same people for years:** [They dance with everybody for about five years and then one day they only dance with her](general-reflections-part-two/they-dance-with-everybody-for-about-five-years-and-then-one-day-they-only-dance-with-her.md)
+- **The good food that gets thrown out:** [Recipe for one perfect hamburger that nobody can eat](general-reflections-part-two/recipe-for-one-perfect-hamburger-that-nobody-can-eat.md)
+- **A dance for people who hardly ever get touched:** [The prom's at two in the afternoon and he's had his good shoes on since six](general-reflections-part-two/the-proms-at-two-in-the-afternoon-and-hes-had-his-good-shoes-on-since-six.md)
+- **A kid who's never been let to cook:** [She's eighteen on Friday and nobody's ever let her near the stove](reactions-to-gemini-neon-part-two/shes-eighteen-on-friday-and-nobodys-ever-let-her-near-the-stove.md)
+- **I've got compost and no ground to put it in:** [He's got a bucket of the best dirt in the city and nowhere to put it](reactions-to-gemini-neon-part-two/hes-got-a-bucket-of-the-best-dirt-in-the-city-and-nowhere-to-put-it.md)
 
 ## Something that a few people could start by Friday:
 
@@ -201,6 +209,12 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Nineteen people and a hat for when somebody's sick:** [It used to be nineteen men and a hat](general-reflections-part-two/it-used-to-be-nineteen-men-and-a-hat.md)
 - **All of that grass and nobody can live on it:** [He's carried it for eleven thousand miles and he's never been let in by the front](general-reflections-part-two/hes-carried-it-for-eleven-thousand-miles-and-hes-never-been-let-in-by-the-front.md)
 - **There's a rule and you'd like to ask who it's hurting:** ["Why are you so interested in the finger?"](general-reflections-part-two/why-are-you-so-interested-in-the-finger.md)
+- **A town that keeps flooding:** [If you move it one house at a time then you haven't moved a town](general-reflections-part-two/if-you-move-it-one-house-at-a-time-then-you-havent-moved-a-town.md)
+- **A house that arrives in a kit:** [You used to be able to order a house out of the same book as your underwear](general-reflections-part-two/you-used-to-be-able-to-order-a-house-out-of-the-same-book-as-your-underwear.md)
+- **A line in the town budget for suppers with strangers:** [Line 47 says suppers and it's got a dollar sign on it](general-reflections-part-two/line-47-says-suppers-and-its-got-a-dollar-sign-on-it.md)
+- **Shutting a bad thing down that people depend on:** [It's a filthy old power plant and it's the only warm water that they've got](general-reflections-part-two/its-a-filthy-old-power-plant-and-its-the-only-warm-water-that-theyve-got.md)
+- **Giving kids something real to do:** [Every August they let the children stay up all night and throw birds off of a cliff](general-reflections-part-two/every-august-they-let-the-children-stay-up-all-night-and-throw-birds-off-of-a-cliff.md)
+- **Company at four in the morning that isn't a casino:** [They've taken out the clocks and they know when her birthday is](general-reflections-part-two/theyve-taken-out-the-clocks-and-they-know-when-her-birthday-is.md)
 
 ## If yours isn't here:
 
