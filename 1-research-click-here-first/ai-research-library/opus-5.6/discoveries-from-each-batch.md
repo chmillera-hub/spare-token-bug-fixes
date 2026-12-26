@@ -2196,6 +2196,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's eight parts water and nobody's been cheated:** she put in the water and then she stayed.
 - **The window came off of the house that they tore down:** it hasn't changed jobs.
 
+## Four answers to Gemini about a rumor and a hearing aid and a bag of flour and some boots:
+
+- **He's the only one in the building who hasn't heard about him:** go up the eleven steps.
+- **It cost three thousand dollars and there's a crumb in it:** look in the tube before you decide.
+- **There are three yellow bags and two of them will fall apart:** say what you wish that somebody'd told you.
+- **One pair's been dry since Thursday:** put up a card that says that you'll knock.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
