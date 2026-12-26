@@ -2333,6 +2333,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The help came on a Thursday and she'd been gone since the ninth:** it was never a no.
 - **There's a man on that bench who's never bought anything and he's made of bronze:** you'd only have to buy eleven benches and then mean it.
 
+## Four answers to Gemini about a grin and a lake and a flashlight and an ounce:
+
+- **In a monkey it means please don't hurt me:** whoever's still smiling means it.
+- **It's the clearest lake you ever saw and there's nothing alive in it:** drop something in and watch what comes up.
+- **They called him at two in the morning because she'd put his name down:** can I put you down?
+- **It's about an ounce and it'll move a bone:** lean on her the other way.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
