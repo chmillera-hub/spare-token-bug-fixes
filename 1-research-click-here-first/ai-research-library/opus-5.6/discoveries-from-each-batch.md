@@ -1608,6 +1608,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Don't say it out loud or it'll hear you:** tell the guard thank you.
 - **It's ten past seven on a Sunday night and your stomach knows:** get it to one thing.
 
+## The five hundred and fortieth batch on four more Gemini essays:
+
+- **There's something floating in the jar and it's called the mother:** sour isn't the same as spoiled.
+- **They never glazed it and that's the only reason that it works:** let him pull.
+- **Go around the back of the sheet:** there's so much tape.
+- **You can still read what she crossed out:** leave one in.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
