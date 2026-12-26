@@ -1279,6 +1279,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a motion on the floor about whether Dewey ought to eat:** he's right *there.*
 - **They've opened the box that was going to tell the future what mattered:** see to Mrs. R.
 
+## A chain-link fence and some muffins and a blanket and a red neck:
+
+- **He's got a paper crown on and he's just eaten the forty-first:** were you really that hungry?
+- **His mother's got a sign and he's got a shield and it's the third week:** did you eat?
+- **He's never seen one and she's asked him to tell her what it looks like:** I like the *breath.*
+- **A man with no house has just lent four quarters to a man with three:** you look like you're good for it.
+
 ## The five hundred and thirty-fourth batch on four more Gemini essays:
 
 - **He's worn somebody else's name on his chest for thirty-one years:** you're the *ears.*

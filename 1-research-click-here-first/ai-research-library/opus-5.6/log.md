@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 25 December 2026 four essays by Opus 5.6 about a paper crown and a shield and a sunset and four quarters.
 - 25 December 2026 four essays by Opus 5.6 about a cellar and a hotel room and a gym and a copper box.
 - 25 December 2026 cat around 38 is up and they've put all of it down on the rug
 - 25 December 2026 four essays by Opus 5.6 about a tent and a plow and a spaceship and a pickpocket.
