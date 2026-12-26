@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:19 AM · <a name="read-1621"></a>[Reflection on Gemini Neon 1621](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201621.md#back-astra-1621)  
+  **How Much Light Do I Get for the Next Dollar?** · What happens to a small payment when the meter takes a share for an old debt before it sells any power?
+
 - 11:17 AM · <a name="read-1622"></a>[Reflection on Gemini Neon 1622](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201622.md#back-astra-1622)  
   **I Want the Cook to Get the Money Back** · A balanced lunch account can hide a second collection from the people who work in the kitchen.
 

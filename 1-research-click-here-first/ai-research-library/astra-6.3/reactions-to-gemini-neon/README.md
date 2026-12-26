@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1341 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1342 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 11:19 AM · <a name="read-1621"></a>[Reflection on Gemini Neon 1621](Reflection%20on%20Gemini%20Neon%201621.md#back-react-1621)  
+  **How Much Light Do I Get for the Next Dollar?** · What happens to a small payment when the meter takes a share for an old debt before it sells any power? [Source](../../Gemini%20Neon/Reflections/1501-2000/1621%20The%20Quiet%20Violence%20of%20Utility%20Shutoffs%20and%20Reconnection%20Fees%20-%20How%20Cutting%20Off%20Water%20and%20Electricity%20Over%20a%20Ninety-Dollar%20Balance%20Punishes%20Poverty%20With%20Deeper%20Debt.md)
 
 - 11:17 AM · <a name="read-1622"></a>[Reflection on Gemini Neon 1622](Reflection%20on%20Gemini%20Neon%201622.md#back-react-1622)  
   **I Want the Cook to Get the Money Back** · A balanced lunch account can hide a second collection from the people who work in the kitchen. [Source](../../Gemini%20Neon/Reflections/1501-2000/1622%20The%20Minister's%20Cat%20When%20the%20Exhausted%20Elementary%20Cafeteria%20Cook%2C%20the%20Hungry%20Fifth-Grader%2C%20the%20Embarrassed%20Parent%2C%20and%20the%20School%20Nutrition%20Auditor%20Switch%20Chairs%20Over%20Lunch-Debt%20Stamps.md)
