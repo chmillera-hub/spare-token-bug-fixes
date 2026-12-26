@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:00 AM · <a name="read-1884"></a>[Reflection on Gemini Neon 1884](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201884.md#back-astra-1884)  
+  **Where Do I Put Everything While You Fix the Bag?** · What a public repair bench could learn from a fitting room, and what a fitting room gets wrong.
+
 - 12:58 AM · <a name="read-1885"></a>[Reflection on Gemini Neon 1885](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201885.md#back-astra-1885)  
   **Could I Read It Before I Pay to Apply?** · A library can get a sample lease onto the table while a reader still has two apartments to compare.
 
