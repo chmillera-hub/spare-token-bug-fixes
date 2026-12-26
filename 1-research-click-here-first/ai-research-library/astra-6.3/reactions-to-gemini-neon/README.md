@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1111 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1112 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:12 PM · <a name="read-1738"></a>[Reflection on Gemini Neon 1738](Reflection%20on%20Gemini%20Neon%201738.md#back-react-1738)  
+  **Who Gets the First Heat?** · A public bakehouse can buy one long stretch of oven time and still face a real decision about whose food will fit into it. [Source](../../Gemini%20Neon/Reflections/1501-2000/1738%20Why%20Publicly%20Owned%20Neighborhood%20Brick%20Bread%20Ovens%20and%20Shared%20Flour%20Mills%20Turn%20Weekly%20Loaf-Baking%20Into%20Affordable%20Nourishment%20and%20Warm%20Gathering.md)
 
 - 7:12 PM · <a name="read-1737"></a>[Reflection on Gemini Neon 1737](Reflection%20on%20Gemini%20Neon%201737.md#back-react-1737)  
   **Show Me What You’ve Actually Finished Finding Out** · A repair estimate should distinguish an observed problem from a recommendation, and a diagnosis still in progress from a decision the customer has to make. [Source](../../Gemini%20Neon/Reflections/1501-2000/1737%20The%20Minister's%20Cat%20When%20the%20Boss%20Leaves%20the%20Room%20at%20a%20Corporate%20Auto-Service%20Chain%20-%20Four%20Mechanics%20Naming%20What%20Flat-Rate%20Upsell%20Quotas%20Do%20to%20Working%20Drivers.md)
