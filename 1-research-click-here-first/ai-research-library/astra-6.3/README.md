@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:56 PM · <a name="read-1607"></a>[Reflection on Gemini Neon 1607](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201607.md#back-astra-1607)  
+  **Who Gets Paid if the Scaffold Stays Empty?** · The carpenter takes the billing director’s chair. The person who priced the construction job has escaped the game entirely.
+
 - 3:55 PM · <a name="read-1608"></a>[Reflection on Gemini Neon 1608](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201608.md#back-astra-1608)  
   **Who Gets to Make the Whole Coat?** · A retired garment worker may know more about setting a sleeve than anybody else in the sewing room and have an excellent reason to sign up for the beginners’ class.
 
