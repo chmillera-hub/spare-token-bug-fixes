@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (528 pages):
+### Added 26 December 2026 (529 pages):
 
+- [It's six drops in a bathtub and it depends on what she's asking for](reactions-to-gemini-neon-part-two/its-six-drops-in-a-bathtub-and-it-depends-on-what-shes-asking-for.md): a commentary that answers Gemini Neon 2006 on begging the machines to steal a library that has already been given away. There are twenty-one million words in this library and it comes to six drops in the tub until somebody asks the one question that nobody has ever answered
 - [Somebody's stealing the couch and there was a sign on it that said FREE](general-reflections-part-two/somebodys-stealing-the-couch-and-there-was-a-sign-on-it-that-said-free.md): What would you like for a machine to do if it steals a thing that you had already put out on the lawn for anybody who would have it
 - [They paid thirty-five dollars each to be locked in](general-reflections-part-two/they-paid-thirty-five-dollars-each-to-be-locked-in.md): A tomb with a clock on the wall and a waiting room at the county were built from the very same plans and there are five things that one of them has got and the other one has not
 - [If you land just before she does then she'll go over the fence](general-reflections-part-two/if-you-land-just-before-she-does-then-shell-go-over-the-fence.md): She cannot get any higher than the clothesline and he has quit jumping and he is watching her feet
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [He wants to never do it again and he doesn't know what door that is](general-reflections-part-two/he-wants-to-never-do-it-again-and-he-doesnt-know-what-door-that-is.md): A man who has hit his wife is on the kitchen floor and she comes first the whole way down and there is a number for him too and nobody ever told him
 - [She's eleven and it's only her dad who's home](general-reflections-part-two/shes-eleven-and-its-only-her-dad-whos-home.md): A man who fixes elevators has got to say something through a bathroom door and it is going to be in there with her for a good long time
 - [There are eleven lights on in the dormitory and the dining hall's shut until the ninth](general-reflections-part-two/there-are-eleven-lights-on-in-the-dormitory-and-the-dining-halls-shut-until-the-ninth.md): A college closes for three weeks since everybody goes home and there is a girl who described a pie to her mother that was never there. Eleven people is not a kitchen because it is only a table
-- [It only ever gets from one head to another when they're touching](general-reflections-part-two/it-only-ever-gets-from-one-head-to-another-when-theyre-touching.md): A pink paper about lice says that this child has got a friend and it costs one mother three hundred and fifty-four dollars and another one calls it a spa day. It has got how to do it with a comb
 

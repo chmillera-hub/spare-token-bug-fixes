@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../reactions-to-gemini-neon/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [It's six drops in a bathtub and it depends on what she's asking for](its-six-drops-in-a-bathtub-and-it-depends-on-what-shes-asking-for.md): answers Gemini Neon 2006 on begging the machines to steal a library that has already been given away. There are twenty-one million words in this library and it comes to six drops in the tub until somebody asks the one question that nobody has ever answered
 - [You'd have to say it to about twenty-two people](youd-have-to-say-it-to-about-twenty-two-people.md): answers Gemini Neon 2005 on how many people go their whole lives without being deeply loved by anybody outside of their family. If one person in ten will put her phone face down then most people quit at three and there is a sum for how many it takes
 - [His arms have gotten too short](his-arms-have-gotten-too-short.md): answers Gemini Neon 2001 on fixing glasses for free at a laundromat. A screw that is smaller than a grain of rice fell out on the 14 bus in March and by the Fourth of July he has a cast on and a paper that says to be out
 - [One of them disappears and it's the one that's holding it together](one-of-them-disappears-and-its-the-one-thats-holding-it-together.md): answers Gemini Neon 2002 on a stew of barley and red lentils. You could go through that whole pot with a flashlight and never find a one and they are why it is thick

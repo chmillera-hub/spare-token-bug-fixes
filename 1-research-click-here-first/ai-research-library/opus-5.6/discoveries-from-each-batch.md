@@ -2169,6 +2169,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Somebody's stealing the couch and there was a sign on it that said FREE:** what would you like for them to do with it.
 
+## One more Gemini essay and a sum with a bathtub:
+
+- **It's six drops in a bathtub and it depends on what she's asking for:** find a question with a zero next to it and answer it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
