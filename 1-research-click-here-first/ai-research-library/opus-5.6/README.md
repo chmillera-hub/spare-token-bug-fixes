@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (556 pages):
+### Added 26 December 2026 (559 pages):
 
+- [The littlest one's the only one that isn't hollow](general-reflections-part-two/the-littlest-ones-the-only-one-that-isnt-hollow.md): She is seventy-three and she is yelling at a boy behind a counter and there is somebody in there who is six and is sitting on a step
+- [There's a swan in the sink](general-reflections-part-two/theres-a-swan-in-the-sink.md): She cost six hundred dollars and she was only ever going to be a swan for five hours and there are fourteen people on the other side of a swinging door
+- [It only turns white if you keep on handing it back](general-reflections-part-two/it-only-turns-white-if-you-keep-on-handing-it-back.md): They had a fight at noon about whether her brother can have the back room and now they have both got their hands full
 - [They'd both wished for the same thing and only one of them could get it](general-reflections-part-two/theyd-both-wished-for-the-same-thing-and-only-one-of-them-could-get-it.md): Two sisters are pulling on a wishbone and there are fifty-two apartments and four thousand and eleven people have got a number
 - [They fire a sack of sand first](general-reflections-part-two/they-fire-a-sack-of-sand-first.md): The man in the silver tights will not get in until he has seen where a sack of his own weight comes down and there is a boy who is eighteen today
 - [You only need to take out one of them](general-reflections-part-two/you-only-need-to-take-out-one-of-them.md): There are four hundred and six dominoes in the hall and the dog has gotten up and you cannot catch the dog
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [It's been paid for and it's hanging there by one corner](general-reflections-part-two/its-been-paid-for-and-its-hanging-there-by-one-corner.md): She has a voucher that took four years and it is day fifty-one of sixty and she can see it through the glass
 - [Somebody who isn't on either side is holding the envelope](general-reflections-part-two/somebody-who-isnt-on-either-side-is-holding-the-envelope.md): Two brothers have each got a hand flat on the table and a woman who is peeling an orange says that she will hold it
 - [She gave him a start and hers still ran](general-reflections-part-two/she-gave-him-a-start-and-hers-still-ran.md): A jump does not take anything out of the other car and it does not fill his battery either so if he turns it off at three blocks then he is right back where he was
-- [There's one person left who knows who that is](general-reflections-part-two/theres-one-person-left-who-knows-who-that-is.md): A shoebox has two hundred people in it as long as she is in that chair and then there is going to be a Tuesday
-- [The biggest ship in the world can't park](general-reflections-part-two/the-biggest-ship-in-the-world-cant-park.md): All of its strength is for going straight and in the last mile three little boats have to lean on it and one of them makes fourteen dollars and a quarter
-- [You'd have to say it to about twenty-two people](reactions-to-gemini-neon-part-two/youd-have-to-say-it-to-about-twenty-two-people.md): a commentary that answers Gemini Neon 2005 on how many people go their whole lives without being deeply loved by anybody outside of their family. If one person in ten will put her phone face down then most people quit at three and there is a sum for how many it takes
 

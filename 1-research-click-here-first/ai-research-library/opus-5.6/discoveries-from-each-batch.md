@@ -2227,6 +2227,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They fire a sack of sand first:** ask where the last one landed.
 - **You only need to take out one of them:** ask what's going to happen next.
 
+## a wooden doll and an ice swan and a rope of taffy:
+
+- **The littlest one's the only one that isn't hollow:** ask how old that voice is.
+- **There's a swan in the sink:** ask what happens to what's left.
+- **It only turns white if you keep on handing it back:** pull like you mean it and then bring it back.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
