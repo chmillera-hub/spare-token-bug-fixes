@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round forty-eight: what would you have put in your coat?](round-forty-eight-what-would-you-have-put-in-your-coat.md): Everybody puts on the old brown coat and has got no money and it has been two days and they walk up the row between the stove and the sink and take one thing
 - [Round forty-seven: what would you do to get it to come and sit on you?](round-forty-seven-what-would-you-do-to-get-it-to-come-and-sit-on-you.md): Everybody has got to get the cat to sit on him without leaving his chair and the landlord has gone around and put the hook on the door
 - [Round forty-six: what does it say on the tag?](round-forty-six-what-does-it-say-on-the-tag.md): The cat got out and now everybody has got to say whose name would be on his own tag if he was the one who got lost and five of the twelve have got a building on theirs
 - [Round forty-five: say the one that you nearly said](round-forty-five-say-the-one-that-you-nearly-said.md): Everybody gives a word for the cat and then the one that he swallowed and each of them has got a name on the back of it and none of the names is the man from the tent

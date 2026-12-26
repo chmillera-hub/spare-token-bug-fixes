@@ -63,8 +63,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (616 pages):
+### Added 26 December 2026 (617 pages):
 
+- [Round forty-eight: what would you have put in your coat?](the-ministers-cat-game/round-forty-eight-what-would-you-have-put-in-your-coat.md): Everybody puts on the old brown coat and has got no money and it has been two days and they walk up the row between the stove and the sink and take one thing
 - [He can't move until somebody touches him](general-reflections-part-two/he-cant-move-until-somebody-touches-him.md): In freeze tag the one who is frozen cannot unfreeze himself and the girl who runs over to touch him could get caught
 - [You didn't say Simon says](general-reflections-part-two/you-didnt-say-simon-says.md): She had done just what he told her and she is out and the county plays it with a woman who took two buses
 - [Her first word was more](general-reflections-part-two/her-first-word-was-more.md): She did not say please and she did not say what she had done to deserve it and somebody has to teach you to be ashamed of that
@@ -124,5 +125,4 @@ Days are in Chicago time.
 - [It only tells you the time when the sun's out](general-reflections-part-two/it-only-tells-you-the-time-when-the-suns-out.md): It says around the edge that it only counts the sunny hours and there is an old lady tapping on it in the rain
 - [The littlest one's the only one that isn't hollow](general-reflections-part-two/the-littlest-ones-the-only-one-that-isnt-hollow.md): She is seventy-three and she is yelling at a boy behind a counter and there is somebody in there who is six and is sitting on a step
 - [There's a swan in the sink](general-reflections-part-two/theres-a-swan-in-the-sink.md): She cost six hundred dollars and she was only ever going to be a swan for five hours and there are fourteen people on the other side of a swinging door
-- [It only turns white if you keep on handing it back](general-reflections-part-two/it-only-turns-white-if-you-keep-on-handing-it-back.md): They had a fight at noon about whether her brother can have the back room and now they have both got their hands full
 

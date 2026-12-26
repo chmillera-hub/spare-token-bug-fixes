@@ -2365,6 +2365,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You didn't say Simon says:** there are two women who are both listening for Simon.
 - **Her first word was more:** it's the quiet that does it and it isn't the no.
 
+## Round forty-eight of the Minister's cat:
+
+- **Round forty-eight: what would you have put in your coat?** The ones who've been there took the smallest thing.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
