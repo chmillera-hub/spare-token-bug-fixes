@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (580 pages):
+### Added 26 December 2026 (582 pages):
 
+- [They'd saved him a seat and that's how they got him](general-reflections-part-two/theyd-saved-him-a-seat-and-thats-how-they-got-him.md): There is a flag in the back of his sock drawer and he is nineteen and he had been eating his lunch in his car for a year
+- [The doctor's gone out and there's a box of tissues and it's a Tuesday](general-reflections-part-two/the-doctors-gone-out-and-theres-a-box-of-tissues-and-its-a-tuesday.md): He said months and he said it to the folder and there is a boy who is seven and a girl who is four and they are at a neighbors
 - [He's gone blue and nobody's going to ask you for his resume](general-reflections-part-two/hes-gone-blue-and-nobodys-going-to-ask-you-for-his-resume.md): There is a man in the doorway of the bank and it is not a sleeping color and you have got about four minutes
 - [He's told eleven people that he's a fast learner](general-reflections-part-two/hes-told-eleven-people-that-hes-a-fast-learner.md): He is sixty-one and he can hear when a press is about to jam and he has written Excel in the box for skills
 - [He's got one number in his phone and that's how he runs the place](general-reflections-part-two/hes-got-one-number-in-his-phone-and-thats-how-he-runs-the-place.md): She worked fifty-four hours and the envelope is for thirty-one and he is only asking her if there is a problem
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [Round forty-six: what does it say on the tag?](the-ministers-cat-game/round-forty-six-what-does-it-say-on-the-tag.md): The cat got out and now everybody has got to say whose name would be on his own tag if he was the one who got lost and five of the twelve have got a building on theirs
 - [For about eleven days in February the sum comes out right](general-reflections-part-two/for-about-eleven-days-in-february-the-sum-comes-out-right.md): The refund has come in and she takes out a list from behind the visor that has been there since August and every single thing on it is something that a person ought to have had already
 - [They read out his name and there wasn't any noise](general-reflections-part-two/they-read-out-his-name-and-there-wasnt-any-noise.md): There is an air horn and a grandmother with a cowbell and then it is his turn and you could hear his shoes
-- [Everybody dove at once and the little one's got a wrapper](general-reflections-part-two/everybody-dove-at-once-and-the-little-ones-got-a-wrapper.md): There were four pounds of candy in the donkey and it came down on all nineteen of them and they all started at the same time and Emeline is three
-- [He's out there at dawn with his headphones on listening for what other people lost](general-reflections-part-two/hes-out-there-at-dawn-with-his-headphones-on-listening-for-what-other-people-lost.md): He has found thirty-one calls on that beach and sent back nineteen and there is one patch of sand by the third post that he goes around
 

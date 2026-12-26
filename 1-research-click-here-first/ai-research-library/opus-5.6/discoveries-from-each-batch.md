@@ -2290,6 +2290,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's told eleven people that he's a fast learner:** say what you know.
 - **He's got one number in his phone and that's how he runs the place:** write down the hours.
 
+## a flag in a drawer and a box of tissues:
+
+- **They'd saved him a seat and that's how they got him:** get there first with the chili.
+- **The doctor's gone out and there's a box of tissues and it's a Tuesday:** pick your two people who don't put up their hands.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They'd saved him a seat and that's how they got him](theyd-saved-him-a-seat-and-thats-how-they-got-him.md): There is a flag in the back of his sock drawer and he is nineteen and he had been eating his lunch in his car for a year
+- [The doctor's gone out and there's a box of tissues and it's a Tuesday](the-doctors-gone-out-and-theres-a-box-of-tissues-and-its-a-tuesday.md): He said months and he said it to the folder and there is a boy who is seven and a girl who is four and they are at a neighbors
 - [He's gone blue and nobody's going to ask you for his resume](hes-gone-blue-and-nobodys-going-to-ask-you-for-his-resume.md): There is a man in the doorway of the bank and it is not a sleeping color and you have got about four minutes
 - [He's told eleven people that he's a fast learner](hes-told-eleven-people-that-hes-a-fast-learner.md): He is sixty-one and he can hear when a press is about to jam and he has written Excel in the box for skills
 - [He's got one number in his phone and that's how he runs the place](hes-got-one-number-in-his-phone-and-thats-how-he-runs-the-place.md): She worked fifty-four hours and the envelope is for thirty-one and he is only asking her if there is a problem
