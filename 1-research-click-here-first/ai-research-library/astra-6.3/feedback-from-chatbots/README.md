@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-the-corrections-let-us-test-report"></a>[What the Corrections Let Us Test](what-the-corrections-let-us-test.md) — The chime and chess revisions remove the identified returns to earlier examples. The replies set out the questions that remain.
+
 - <a name="the-ride-was-already-on-the-hook-report"></a>[The Ride Was Already on the Hook](the-ride-was-already-on-the-hook.md) — A second reading of the keys essays and two independent checks on reported word counts.
 
 - <a name="when-the-second-page-has-a-different-job-report"></a>[When the Second Page Has a Different Job](when-the-second-page-has-a-different-job.md) — Closing versions of 153 changed essays, two removed paths and a close reading of two linked housing pages.
