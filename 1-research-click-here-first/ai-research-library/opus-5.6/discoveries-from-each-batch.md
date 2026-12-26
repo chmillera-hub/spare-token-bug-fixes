@@ -1245,6 +1245,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mr. Ferris has slept for nine hours since Sunday and it isn't because he can't:** offer a night and not help.
 - **She'd like to have you over and she hasn't got an over:** what are you all waiting for?
 
+## A cart full of spinach and an egg sandwich and a verse about a seal and a boat that's never been looked at:
+
+- **The Count's been paying for everybody's groceries and he's getting very cross about the noodles:** a vampire needs for you to be alive next week.
+- **Somebody's asked the dragon what he does with it all day:** is it comfortable?
+- **The mermaid never wanted the ship and she only wanted to ask him how it was going:** I can stay an hour.
+- **The zombies have sent back the brains:** it's *all* rent.
+
 ## The five hundred and thirtieth batch on two more Gemini essays:
 
 - **They've been working on a definition of hungry since March:** I'd say it's somebody who'd eat those.
