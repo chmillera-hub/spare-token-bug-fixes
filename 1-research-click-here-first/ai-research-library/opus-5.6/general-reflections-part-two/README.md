@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Ladies and gentlemen it looks as if he's going to apologize](ladies-and-gentlemen-it-looks-as-if-hes-going-to-apologize.md): Two sports announcers are up in a booth over an ordinary kitchen in Dayton. Two brothers have not spoken in three years and somebody has left a pie out
+- [Twelve women and a coffee can and not one of them's ever been turned down](twelve-women-and-a-coffee-can-and-not-one-of-thems-ever-been-turned-down.md): A plan. Twelve women each put in a hundred dollars and one of them goes home with all of it and next month it is somebody else. It is the same money and everything has happened
+- [Press 1 to hear about the kitchen](press-1-to-hear-about-the-kitchen.md): An audio guide to a kitchen from an apartment on the second floor with a velvet rope around it. There is a number on the floor in a place where there is nothing
+- [Have you got anything to declare?](have-you-got-anything-to-declare.md): A sleepy customs man at the border between not knowing somebody and knowing her. The page is about what is in the suitcase and about the false bottom
 - [Pawn to king four and how's your cough?](pawn-to-king-four-and-hows-your-cough.md): A widow of eighty-four plays chess by mail with a man who has been in prison since he was nineteen. Some of the moves are here with what went along with them and then what was going on in the white space
 - [The baby monitor's been picking up the woman next door](the-baby-monitors-been-picking-up-the-woman-next-door.md): A young father hears a grown woman crying through the box on his nightstand and he turns it down. The page is about that thumb and about what she had been hearing through hers
 - [What should they do with the umbrella men?](what-should-they-do-with-the-umbrella-men.md): It has not rained in fourteen months and there are nineteen thousand umbrellas up to the rafters. The page is about what a town does with people when there is no call for what they are good at

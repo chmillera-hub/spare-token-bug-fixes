@@ -1525,6 +1525,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What should they do with the umbrella men?** It's going to rain.
 - **There's one man in that airport who isn't going anywhere:** sit with one seat in between.
 
+## A pie with two forks and a rubber band and a strawberry magnet and a sweater:
+
+- **Ladies and gentlemen it looks as if he's going to apologize:** say your worst one first and don't put a but on it.
+- **Twelve women and a coffee can:** it's all in the *at once.*
+- **Press 1 to hear about the kitchen:** get in there with a towel.
+- **Have you got anything to declare?** Put the hope at the top.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
