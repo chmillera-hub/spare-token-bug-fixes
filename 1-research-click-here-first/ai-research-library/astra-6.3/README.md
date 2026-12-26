@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:34 PM · <a name="read-2017"></a>[Reflection on Gemini Neon 2017](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202017.md#back-astra-2017)  
+  **How Much Can I Say Yes To While I'm There?** · A church can pay for twelve visits and leave a neighbor with a very difficult phone call to make from the dentist's office.
+
 - 3:32 PM · <a name="read-2018"></a>[Reflection on Gemini Neon 2018](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202018.md#back-astra-2018)  
   **In Defense of the Two Chairs** · A porch swing asks a rather personal question of two strangers who might like to sit down together.
 
