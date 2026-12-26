@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:09 PM · <a name="read-1739"></a>[Reflection on Gemini Neon 1739](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201739.md#back-astra-1739)  
+  **Twenty Minutes That Don’t Show Up on the Rent Bill** · A consolidated budget can explain where a care facility’s money went. A resident also needs to know who can give them enough time to finish breakfast.
+
 - 7:08 PM · <a name="read-1740"></a>[Reflection on Gemini Neon 1740](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201740.md#back-astra-1740)  
   **Who Writes After the Welcome Box?** · A town that offers infant gear can keep the offer of support open when a family’s circumstances change in ways the box could never anticipate.
 
