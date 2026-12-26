@@ -1300,6 +1300,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's put it up with no explanation and he's gone to make a sandwich:** so the joke's the handle.
 - **She's got the ramp and they've got the sled and somebody's drawn a line:** don't you *dare.*
 
+## A heap of scallop shells and a horse blanket and a pair of tweezers and a tan raincoat:
+
+- **They'd had it down as a loner for two hundred years and they'd only ever kept it in a jar:** hasn't been asked since 2017.
+- **They've taken the net away so that he'll concentrate:** where's your *umbrella?*
+- **He's called the vacuum cleaner Gerald and it's just run over his foot:** free it up for *what?*
+- **It's Dolores in the corner and she's put her name down for song number nineteen:** you just *move your lips* dear.
+
 ## The five hundred and thirty-fourth batch on four more Gemini essays:
 
 - **He's worn somebody else's name on his chest for thirty-one years:** you're the *ears.*
