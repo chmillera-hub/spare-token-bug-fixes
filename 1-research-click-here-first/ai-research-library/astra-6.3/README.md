@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:42 AM · <a name="read-1946"></a>[Reflection on Gemini Neon 1946](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201946.md#back-astra-1946)  
+  **Can the People From the Apartments Vote on the Fence?** · The people asked to bring something to the garden every month have an interest in what happens to the land.
+
 - 6:40 AM · <a name="read-1947"></a>[Reflection on Gemini Neon 1947](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201947.md#back-astra-1947)  
   **The Fifty-Cent Tin Costs Fifty-Five Cents Empty** · A question about the price of a lid leads to a more expensive question about the hands expected to turn it.
 
