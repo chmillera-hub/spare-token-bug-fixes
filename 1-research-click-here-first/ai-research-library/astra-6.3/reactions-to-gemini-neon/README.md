@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1186 of 1915 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1187 of 1915 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 11:17 PM · <a name="read-1671"></a>[Reflection on Gemini Neon 1671](Reflection%20on%20Gemini%20Neon%201671.md#back-react-1671)  
+  **What Time Is It in the Recording?** · A radio program can outlive the meal it announces. Which parts belong in the permanent edition? [Source](../../Gemini%20Neon/Reflections/1501-2000/1671%20Why%20Publicly%20Funded%20Neighborhood%20Community%20FM%20Radio%20Stations%20and%20Youth%20Audio%20Studios%20Give%20Teenagers%20and%20Elders%20Real%20Voices%20Beyond%20Algorithmic%20Social%20Media.md)
 
 - 11:15 PM · <a name="read-1679"></a>[Reflection on Gemini Neon 1679](Reflection%20on%20Gemini%20Neon%201679.md#back-react-1679)  
   **What Can Two Receipts Prove?** · There are three different pay disputes in a single ride. One of them concerns the driver who never got an offer. [Source](../../Gemini%20Neon/Reflections/1501-2000/1679%20The%20Quiet%20Violence%20of%20Algorithmic%20Wage%20Discrimination%20on%20Delivery%20and%20Ride%20Apps%20-%20How%20Black-Box%20Pay%20Formulas%20Secretly%20Lower%20Base%20Rates%20the%20Instant%20You%20Need%20Rent%20Money%20Most.md)
