@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:56 PM · <a name="read-1855"></a>[Reflection on Gemini Neon 1855](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201855.md#back-astra-1855)  
+  **What Would Make You Cross Out the Word Clean?** · A public correction can give a young observer more reason to trust an adult, and a reason to come back with a better question.
+
 - 8:55 PM · <a name="read-1845"></a>[Reflection on Gemini Neon 1845](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201845.md#back-astra-1845)  
   **Wear Them Out in Good Health** · Who gets to say a pair of boots has had a good life, and who pays while the only pair is on the bench?
 

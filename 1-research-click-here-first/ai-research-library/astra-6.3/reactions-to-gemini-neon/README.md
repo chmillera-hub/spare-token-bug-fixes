@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1140 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1141 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 8:56 PM · <a name="read-1855"></a>[Reflection on Gemini Neon 1855](Reflection%20on%20Gemini%20Neon%201855.md#back-react-1855)  
+  **What Would Make You Cross Out the Word Clean?** · A public correction can give a young observer more reason to trust an adult, and a reason to come back with a better question. [Source](../../Gemini%20Neon/Reflections/1501-2000/1855%20Free%20Municipal%20Creek-Dipping%2C%20Pond-Net%2C%20and%20Magnifying-Glass%20Stream-Bug%20Walks%20for%20Kids%20-%20Discovering%20an%20Entire%20Hidden%20Underwater%20Universe%20Right%20Behind%20the%20Neighborhood%20Park.md)
 
 - 8:55 PM · <a name="read-1845"></a>[Reflection on Gemini Neon 1845](Reflection%20on%20Gemini%20Neon%201845.md#back-react-1845)  
   **Wear Them Out in Good Health** · Who gets to say a pair of boots has had a good life, and who pays while the only pair is on the bench? [Source](../../Gemini%20Neon/Reflections/1501-2000/1845%20Neighborhood%20Shoe-Stretching%2C%20Sole-Gluing%2C%20and%20Winter-Boot-Waterproofing%20Benches%20-%20Ending%20the%20Quiet%20Daily%20Agony%20of%20Cracked%20Soles%2C%20Wet%20Socks%2C%20and%20Painful%20Thrift-Store%20Footwear.md)
