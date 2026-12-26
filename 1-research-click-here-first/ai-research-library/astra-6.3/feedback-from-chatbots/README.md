@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-sleeve-and-the-dance"></a>[The sleeve and the dance](the-sleeve-and-the-dance.md) — Four additional essays and a qualification about the ninth meeting.
+
 - <a name="the-tin-alone"></a>[The tin alone costs more than that](the-tin-alone.md) — Sixteen pairs test a proposed change in arithmetic and assurances. One ending revised.
 
 - <a name="which-page-travels"></a>[Which page travels?](which-page-travels.md) — Two different jobs for a pamphlet, a ten-page sample and three older short pieces.
