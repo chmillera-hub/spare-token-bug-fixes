@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Somebody's got to be the one who throws in the towel](somebodys-got-to-be-the-one-who-throws-in-the-towel.md): An essay in the fifty seconds between the ninth and the tenth. An old fellow in a sweater has got both of his hands on a fighter's face
+- [They'd pulled out the ugly trees and then the sea walked in](theyd-pulled-out-the-ugly-trees-and-then-the-sea-walked-in.md): A plan with a green bean and a stick. Four miles down the shore there is another village that had the same wind and nobody there had died
+- [She could leave every single time and that's the whole idea](she-could-leave-every-single-time-and-thats-the-whole-idea.md): An essay about a man in a frosty field with his arm out. There is no string on her and there is a bell on her foot about the size of a pea
+- [Fourteen hundred girls put on their hats](fourteen-hundred-girls-put-on-their-hats.md): An essay about the match girls who walked out in 1888. They had a feather club and it turned out to be a dress rehearsal
 - [Third stall from the wall and somebody's written "are you still here"](third-stall-from-the-wall-and-somebodys-written-are-you-still-here.md): An essay that reads the inside of a door at a bus station. Down by the hinge in letters as high as an ant there is something with eleven little lines next to it
 - [Eleven people are asleep in six cities and it's all because of a mailman](eleven-people-are-asleep-in-six-cities-and-its-all-because-of-a-mailman.md): An essay about a chain of kidneys. He told the girl at the window that he had got two of these and only needed the one
 - [She's got a blue ribbon and a rope and there's a truck out back](shes-got-a-blue-ribbon-and-a-rope-and-theres-a-truck-out-back.md): An essay by the gate at a county fair. A girl of eleven has got her forehead against the neck of a lamb called Biscuit

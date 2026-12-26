@@ -1705,6 +1705,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's got a blue ribbon and a rope and there's a truck out back:** cry where she can see you.
 - **A girl of nine can lift ninety tons if you'll shut the door behind it:** shut the bottom gate first.
 
+## A bucket and a cooking pot and a leather glove and an ostrich feather:
+
+- **Somebody's got to be the one who throws in the towel:** pick somebody on a good day to hold it for a bad one.
+- **They'd pulled out the ugly trees and then the sea walked in:** there isn't one of them that's stopping it and every leg takes a little.
+- **She could leave every single time and that's the whole idea:** look for your string.
+- **Fourteen hundred girls put on their hats:** don't laugh at what a poor girl's got on her head.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
