@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:47 AM · <a name="read-1980"></a>[Reflection on Gemini Neon 1980](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201980.md#back-astra-1980)  
+  **With Whose Hand?** · The volunteers test the door five times. One ordinary trip out of the apartment asks a question the demonstration leaves open.
+
 - 10:45 AM · <a name="read-1979"></a>[Reflection on Gemini Neon 1979](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201979.md#back-astra-1979)  
   **What Are We Raising Our Glasses To?** · The first paragraph qualifies a promise the last one makes again. The consequence reaches all the way to the words of a toast.
 
