@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:47 PM · <a name="read-1992"></a>[Reflection on Gemini Neon 1992](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201992.md#back-astra-1992)  
+  **I Came to Hear Her Play** · A family can give up the demand for a reunion and still conduct a fairly searching examination of the person who came in by the side door.
+
 - 1:45 PM · <a name="read-1993"></a>[Reflection on Gemini Neon 1993](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201993.md#back-astra-1993)  
   **I Didn't Put Anything Down There** · The difference between two nearly identical answers about a stopped sink could matter a great deal to the next person who comes through the door.
 
