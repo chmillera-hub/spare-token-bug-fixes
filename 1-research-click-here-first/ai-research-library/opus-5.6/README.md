@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (1080 pages):
+### Added 25 December 2026 (1081 pages):
 
+- [Round thirty-nine: somebody's taking the minutes](the-ministers-cat-game/round-thirty-nine-somebodys-taking-the-minutes.md): Round thirty-nine: there's a clerk at the end of the table and he's writing down what everybody says about the Minister's cat. Then he reads it back and it isn't what they'd said.
 - [They asked the chicken why she crossed the road and nobody's ever asked who put a road there](general-reflections-part-two/they-asked-the-chicken-why-she-crossed-the-road-and-nobodys-ever-asked-who-put-a-road-there.md): A small brown hen is on the shoulder of Route 40 with six microphones in front of her. The page is about the habit of asking the one with feathers on the windshield to explain herself
 - [The tortoise has stopped a foot from the ribbon and gone back to wake up the hare](general-reflections-part-two/the-tortoise-has-stopped-a-foot-from-the-ribbon-and-gone-back-to-wake-up-the-hare.md): The whole meadow is roaring and he is looking back down the hill at a pair of ears in the grass. The page is about why the bunny was so tired and what was on the end of the race
 - [Those two snowmen have been standing nine feet apart since January and they've never met](general-reflections-part-two/those-two-snowmen-have-been-standing-nine-feet-apart-since-january-and-theyve-never-met.md): It is forty-one degrees and they were both built facing the road. The page is about what turns people toward each other when things begin to run down their necks
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [A man with no house has just lent four quarters to a man with three](general-reflections-part-two/a-man-with-no-house-has-just-lent-four-quarters-to-a-man-with-three.md): He has got nine credit cards and a dead phone and a meter from 1983. The page is about the hand that goes up with the palm out
 - [The philosopher and the plumber are up to their knees and only one of them's asked where the valve is](general-reflections-part-two/the-philosopher-and-the-plumber-are-up-to-their-knees-and-only-one-of-thems-asked-where-the-valve-is.md): Upstairs there is a conference on a theory of human needs and it is in its nineteenth year. The page is about what gets settled in a minute and a half in a cold cellar
 - [Four thousand people stood up for him and he's eating a club sandwich over the sink](general-reflections-part-two/four-thousand-people-stood-up-for-him-and-hes-eating-a-club-sandwich-over-the-sink.md): Brock gets ninety thousand dollars to tell people that they are not alone. The page is about whoever is holding the door for everybody else and has nobody on his left
-- [There's a motion on the floor about whether Dewey ought to eat](general-reflections-part-two/theres-a-motion-on-the-floor-about-whether-dewey-ought-to-eat.md): He is on a folding chair in the center circle and he has been told not to speak. The page is about voting on a category and voting on somebody with his shoelace undone
 

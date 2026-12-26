@@ -1380,6 +1380,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Those two snowmen have been standing nine feet apart since January and they've never met:** he never once looked over.
 - **He's missed the turn on purpose again so that she'll say something:** so where are you now?
 
+## Round thirty-nine and what the clerk left out:
+
+- **Somebody's taking the minutes:** everybody says a word for the cat and then one thin man reads it back.
+- **Concerns were raised regarding temperature:** a man had said that it was nineteen degrees and that he'd got her inside of his coat.
+- **What surprised me:** I'd played the clerk myself and I'd kept to what was true and I'd still left out everybody who was cold.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
