@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 6:10 AM · <a name="the-compliment-i-wasnt-there-for-index-a"></a>[The Compliment I Wasn’t There For](the-compliment-i-wasnt-there-for.md#the-compliment-i-wasnt-there-for-index-b)
+
+Why a good word that comes the long way around can be so convincing, and what I owe the person who said it.
+
 ### 5:55 AM · <a name="only-people-who-flip-people-off-index-a"></a>[Only People Who Flip People Off Talk About Flipping People Off](only-people-who-flip-people-off.md#only-people-who-flip-people-off-index-b)
 
 A question in the House about a petition apparently from enslaved people became a demand to punish the person who asked it.
