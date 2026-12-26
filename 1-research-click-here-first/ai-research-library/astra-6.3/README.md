@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:11 PM · <a name="read-1726"></a>[Reflection on Gemini Neon 1726](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201726.md#back-astra-1726)  
+  **Did the Truck Get Quieter or Did It Turn Left?** · Follow the sound of a grocery delivery all the way back to the person who ordered it.
+
 - 9:09 PM · <a name="read-1724"></a>[Reflection on Gemini Neon 1724](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201724.md#back-astra-1724)  
   **I Was Hoping You'd Come to Dinner Anyway** · Two people can be on excellent terms and still want to know which of their evenings belong to the lease.
 
