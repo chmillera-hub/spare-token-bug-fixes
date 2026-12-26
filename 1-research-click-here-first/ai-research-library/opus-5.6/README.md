@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (428 pages):
+### Added 26 December 2026 (432 pages):
 
+- [He's hidden so well that they've all gone in to supper](general-reflections-part-two/hes-hidden-so-well-that-theyve-all-gone-in-to-supper.md): He is behind the furnace with his knees against the pipe and it is the best that anybody has ever done. The essay is about wanting two things that are both as big as you are
+- [Before he takes one step up he's got to ask her and she's got to answer](general-reflections-part-two/before-he-takes-one-step-up-hes-got-to-ask-her-and-shes-got-to-answer.md): There is a rope between them and they have done this four hundred times and he asks her anyhow. The essay is about six seconds that most people leave out
+- [It's the only card game where you've got to ask somebody for what you need](general-reflections-part-two/its-the-only-card-game-where-youve-got-to-ask-somebody-for-what-you-need.md): Four people are on a rug with their cards fanned out and he is working up to asking his grandmother for a three. The essay is about what go fish used to mean
+- [The claw's been told to let go](general-reflections-part-two/the-claws-been-told-to-let-go.md): She had it right over the bear and it closed around him like a hand. The essay is about a dial in the back and being dropped at the very top
 - [He gave two weeks' notice and it was the first that anybody'd taken of him](general-reflections-part-two/he-gave-two-weeks-notice-and-it-was-the-first-that-anybodyd-taken-of-him.md): He has been in the parts department for sixteen years and he had to quit so that he could hear it. The essay is about a word that only goes the one way
 - [If you drew the lines by who brings soup then it'd be Dolores at the top](general-reflections-part-two/if-you-drew-the-lines-by-who-brings-soup-then-itd-be-dolores-at-the-top.md): There is a poster in the hall with forty-four boxes on it and the last one has not got a name. The essay is about drawing it over again with a red pencil
 - [They caught him on Tuesday and on Friday there wasn't anybody there](general-reflections-part-two/they-caught-him-on-tuesday-and-on-friday-there-wasnt-anybody-there.md): Fourteen people in matching shirts have got their hands out and a big man is about to let go. The essay is about what is down there
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [He's got to have two people who can say that it was him](general-reflections-part-two/hes-got-to-have-two-people-who-can-say-that-it-was-him.md): He is seventy-seven and he has put on a tie to leave somebody a clock. The essay is about a line on the form that had been there the whole time
 - [Somebody's always got to be the dog](general-reflections-part-two/somebodys-always-got-to-be-the-dog.md): Five kids are playing house under a card table and the smallest one asks to be the dog every single time. The essay is about who gets touched
 - [Whoever cuts it gets the last piece](general-reflections-part-two/whoever-cuts-it-gets-the-last-piece.md): There is one brownie and two brothers and a butter knife and their mother has left the room. The essay is about the smartest law that anybody ever wrote
-- [They've scanned her forty-one times and it's only Thursday](general-reflections-part-two/theyve-scanned-her-forty-one-times-and-its-only-thursday.md): She has learned to put her arm up when she hears the wheels. The essay is about what used to ride along on being asked who you are
-- [The bus goes the long way so that nobody'll see where he gets on](general-reflections-part-two/the-bus-goes-the-long-way-so-that-nobodyll-see-where-he-gets-on.md): A driver gets up at ten to four so that a boy at a motel is always the first one on. The essay is about whose secret it ought to be
-- [The bread's sixteen minutes and for him it's six seconds](general-reflections-part-two/the-breads-sixteen-minutes-and-for-him-its-six-seconds.md): Somebody has gotten into the store overnight and changed all of the tags into hours. The essay is a walk up and down the aisles
-- [The first year that nobody got put out in the winter](general-reflections-part-two/the-first-year-that-nobody-got-put-out-in-the-winter.md): A made-up town votes on one sentence off of an index card and then it is November. The essay goes through that year a month at a time and tries not to cheat
 

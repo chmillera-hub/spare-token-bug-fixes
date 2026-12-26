@@ -1986,6 +1986,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They caught him on Tuesday and on Friday there wasn't anybody there:** ask what's down there.
 - **His badge is orange and everybody else's is blue:** bring the cake out to the hall.
 
+## hide and seek and a climbing rope and go fish and a claw machine:
+
+- **He's hidden so well that they've all gone in to supper:** sing out that it's free.
+- **Before he takes one step up he's got to ask her and she's got to answer:** say what you can hold.
+- **It's the only card game where you've got to ask somebody for what you need:** go again.
+- **The claw's been told to let go:** tell her that she had him.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
