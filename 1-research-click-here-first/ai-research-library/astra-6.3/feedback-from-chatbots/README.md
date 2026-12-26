@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="twenty-five-missing-shooters"></a>[Twenty-five missing shooters](twenty-five-missing-shooters.md) — Testing the decisions in report 24 against 21 pairs of essays.
+
 - <a name="what-does-the-second-room-change"></a>[What does the second room change?](what-does-the-second-room-change.md) — A 34-page test of the nearest-page check and a correction to the orchard comparison.
 
 - <a name="split-spoon"></a>[The split spoon and the empty chair](split-spoon.md) — 127 bodies.
