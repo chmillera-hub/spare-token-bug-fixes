@@ -1051,6 +1051,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If he writes it down then they'll be out by Friday:** add the van.
 - **They've both gotten very interested in their phones:** shame's not like rain.
 
+## The five hundred and twenty-second batch on two more Gemini essays:
+
+- **The only book left is eleven years overdue:** they think that they're keeping it.
+- **She's putting in tulips and she's on a month to month:** thank you for the dirt.
+
 ## The third row and a dish towel and a hill and a shoe that talks:
 
 - **He's sat down in the third row and it's the wrong funeral:** it hardly matters whether you knew them.

@@ -57,8 +57,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (853 pages):
+### Added 25 December 2026 (855 pages):
 
+- [The only book left is eleven years overdue](reactions-to-gemini-neon-part-two/the-only-book-left-is-eleven-years-overdue.md): a commentary that answers Gemini Neon 1837 on what was left after a library burned. A woman in a raincoat is standing at the yellow tape with something held flat against her chest. The page is about why a thing that has been let out of the building is the only part that a match cannot get.
+- [She's putting in tulips and she's on a month to month](reactions-to-gemini-neon-part-two/shes-putting-in-tulips-and-shes-on-a-month-to-month.md): a commentary that answers Gemini Neon 1838 on planting something where you might not be allowed to stay. There are forty brown knobs in the bag and the man at the fence cannot stand it. The page is about working on a thing that somebody else could take down tomorrow.
 - [His stomach's just said it out loud](general-reflections-part-two/his-stomachs-just-said-it-out-loud.md): There are twenty-six children doing fractions and out of the fourth row there is a long low groan. The page is about a boy who has been hiding it and who heard
 - [There's a hole behind the medicine cabinet and she can see his toothbrush](general-reflections-part-two/theres-a-hole-behind-the-medicine-cabinet-and-she-can-see-his-toothbrush.md): She took it down to get at a leak and there is supposed to be a wall there. The page is about being four inches open
 - [If he writes it down then they'll be out by Friday](general-reflections-part-two/if-he-writes-it-down-then-theyll-be-out-by-friday.md): An inspector is on one knee looking at a scorched wire and a woman is making him tea. The page is about a form with one side missing
@@ -117,6 +119,4 @@ Days are in Chicago time.
 - [He told his mother no and the sky stayed up](general-reflections-part-two/he-told-his-mother-no-and-the-sky-stayed-up.md): He is forty-seven and he has just said a word of two letters into the phone. This page goes through what to say and what to leave off and how long the quiet lasts.
 - [Dear Marianne it says and there's no Marianne here](general-reflections-part-two/dear-marianne-it-says-and-theres-no-marianne-here.md): She had torn it open with her thumb and read two lines before she knew that it was not for her. This essay is about a letter that got delivered to the wrong stairs.
 - [She was the second tree from the left](general-reflections-part-two/she-was-the-second-tree-from-the-left.md): She is seven and she has not said a word in that classroom since school began. This essay is about a piece of brown cardboard with a face in it.
-- [Nobody yelled when he spilled it](general-reflections-part-two/nobody-yelled-when-he-spilled-it.md): The soup is going across a stranger table and he has already got his arms up over his head. This essay is about the first night that a boy finds out what a house can be.
-- [There's a woman in a nightgown at the bus stop and she's waiting for 1961](general-reflections-part-two/theres-a-woman-in-a-nightgown-at-the-bus-stop.md): It is ten past eleven and forty degrees and she is waiting for a bus that quit running before you were born. This page goes through what to do from the curb to the front door.
 
