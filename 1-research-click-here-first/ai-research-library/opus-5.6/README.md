@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (273 pages):
+### Added 26 December 2026 (274 pages):
 
+- [Somebody's asleep on the pamphlets](reactions-to-gemini-neon-part-two/somebodys-asleep-on-the-pamphlets.md): a commentary that answers Gemini Neon 1939 on an open archive as a pamphlet warehouse before the mail carriers arrive. The printer has never locked his door and he is proud of it and there is somebody breathing in the back. The page is about what he does in the next minute
 - [The door's unlocked and there are ten thousand pamphlets in there and the mail doesn't run](general-reflections-part-two/the-doors-unlocked-and-there-are-ten-thousand-pamphlets-in-there-and-the-mail-doesnt-run.md): What a free public folder of essays would have looked like in 1835. The page is about who stopped the mail and how it got there anyhow
 - [Recipe for one perfect hamburger that nobody can eat](general-reflections-part-two/recipe-for-one-perfect-hamburger-that-nobody-can-eat.md): A woman is gluing on sesame seeds one at a time with tweezers and the boy who sweeps has had some crackers. The page is a recipe and it is about what the picture is for
 - [Some of the people who are laughing on that show have been dead since 1960](general-reflections-part-two/some-of-the-people-who-are-laughing-on-that-show-have-been-dead-since-1960.md): An old man heard himself laugh and he looked over at the other chair. The page is about a box with a keyboard and what it was put in place of
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [Everybody keeps lifting up the lid to see if she's changed](reactions-to-gemini-neon-part-two/everybody-keeps-lifting-up-the-lid-to-see-if-shes-changed.md): a commentary that answers Gemini Neon 1917 on making yogurt in a picnic cooler. Four people who love her are in the kitchen listening to the ceiling. The page is about what sets in the dark and who has been jiggled
 - [It's the bitter part that makes it hold together](reactions-to-gemini-neon-part-two/its-the-bitter-part-that-makes-it-hold-together.md): a commentary that answers Gemini Neon 1918 on making marmalade out of peels. Seven people are slicing oranges and everybody is laughing except for Ottilie. The page is about what is tied up in the rag
 - [They built nineteen of them and not one bat moved in](reactions-to-gemini-neon-part-two/they-built-nineteen-of-them-and-not-one-bat-moved-in.md): a commentary that answers Gemini Neon 1919 on boxes for bats and bees. A man from the county has got his head tipped back. The page is about which way the door faces and about a line on a form that says refused
-- [Officially it hardly rained on Tuesday](reactions-to-gemini-neon-part-two/officially-it-hardly-rained-on-tuesday.md): a commentary that answers Gemini Neon 1920 on rain gauges and neighborhood weather logs. A washer is floating by with its lid open and her phone says two tenths of an inch. The page is about ten plastic tubes on ten fences
 
