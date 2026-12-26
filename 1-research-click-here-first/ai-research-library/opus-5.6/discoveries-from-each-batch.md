@@ -1643,6 +1643,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's built a boat in the basement and it won't go through the door:** can I see it?
 - **There's a school out by the feed store:** I'm safe Dad and how about you?
 
+## A sandwich and an empty hook and a goat and a crib:
+
+- **The school's on the phone and this time it's her boy who did it:** I'm going to look at it with you.
+- **They've hung up nineteen lamps and there's one hook with nothing on it:** say thank you first and be exact about it.
+- **You can hear a man whistle from the other side of the canyon:** your music's nice.
+- **Dial four and you'll get Dot:** I don't know how to start.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
