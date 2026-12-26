@@ -2091,6 +2091,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **On the last night it's got an echo:** copy the pencil marks off of the doorframe.
 - **There are forty-one kinds of cereal and he's been out for nine days:** this one or that one.
 
+## The five hundred and sixty-fifth batch on four more Gemini essays:
+
+- **There's one clean room in the building and there are eleven people in it:** bring a pillow.
+- **He's got to say three true things about a man who he never met:** whose hip.
+- **It's thirty cents and twelve hours:** it was always a job for five.
+- **They each asked her how the other one was:** would you like to know or would you rather not.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
