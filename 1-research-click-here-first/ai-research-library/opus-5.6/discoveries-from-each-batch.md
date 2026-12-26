@@ -2061,6 +2061,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's one line on the form for how somebody died and it's too short:** did this person have a place to live.
 - **They used to give you your money back if it rained:** she keeps her place in the line.
 
+## a raise and a ribbon and a glowing squid:
+
+- **She got a raise and it cost her five hundred and sixty dollars a month:** the sum and what to ask for in place of it.
+- **Everybody's aware of it by now:** what doesn't she know and what'll she do when she knows it.
+- **One of them by itself stays dark:** pick the number before you ask anybody to be brave.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.

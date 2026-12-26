@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She got a raise and it cost her five hundred and sixty dollars a month](she-got-a-raise-and-it-cost-her-five-hundred-and-sixty-dollars-a-month.md): A dollar an hour more and seven hundred and ten dollars of help is gone on the first. The whole sum is here and what to ask for in place of the dollar and how a slope would have caught the man at the coffee machine too
+- [Everybody's aware of it by now](everybodys-aware-of-it-by-now.md): There is a month for hunger and a spoon with an eye on it on the side of a bus and it pulls up in front of a boy who has not eaten since lunch the day before
+- [One of them by itself stays dark](one-of-them-by-itself-stays-dark.md): There are germs in a squid that will not glow until there are enough of them and there are thirty-nine cold apartments where each one thinks that it is only hers
 - ["Able-bodied" is something that you say about a person who you haven't met](able-bodied-is-something-that-you-say-about-a-person-who-you-havent-met.md): It sounds as if a doctor said it and no doctor did. Three people who are able-bodied on paper and what falls down when you take the word out of the sentence
 - [There's one line on the form for how somebody died and it's too short](theres-one-line-on-the-form-for-how-somebody-died-and-its-too-short.md): It says accident when a man freezes under a bridge and if you walk it back one line at a time then somebody has got a hand on every one of them
 - [They used to give you your money back if it rained](they-used-to-give-you-your-money-back-if-it-rained.md): A rain check says that you came and you got rained on and you still have your turn and there are a lot of people who had a school or a childhood rained out
