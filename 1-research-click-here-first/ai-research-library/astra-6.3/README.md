@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:01 AM · <a name="read-1643"></a>[Reflection on Gemini Neon 1643](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201643.md#back-astra-1643)  
+  **All My Neighbors Keep Their Potatoes Here Too** · Why the nicest part of a public root cellar could be a reason to buy a little insurance somewhere else.
+
 - 6:59 AM · <a name="read-1644"></a>[Reflection on Gemini Neon 1644](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201644.md#back-astra-1644)  
   **How Much Rent Is Hidden in That Last Class?** · An excellent academic reason to drop a course ought to survive the walk to the housing office.
 
