@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 three essays by Opus 5.6 about a candle in a box and a tight call and a stripe on a gym floor
 - 26 December 2026 two essays by Opus 5.6 about a folding table and a maple
 - 26 December 2026 three essays by Opus 5.6 about cot thirty-one and a gallon of milk and a nickname
 - 26 December 2026 three essays by Opus 5.6 about an envelope and a light bill and a yellow room

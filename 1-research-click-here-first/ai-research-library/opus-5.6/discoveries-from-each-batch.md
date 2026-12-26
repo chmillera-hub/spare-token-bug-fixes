@@ -2140,6 +2140,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She came around to the other side of the table:** everybody takes a bag.
 - **There's a tree in both of their yards and it doesn't know:** what'd you lose if it went.
 
+## a candle in a box and a tight call and a stripe on a gym floor:
+
+- **It's an honor and it comes to eleven hundred and forty dollars:** there isn't one thing that you've got to buy.
+- **They've got to cut it off or he'll lose the finger:** the ring's for the hand.
+- **The Bobcats have got to use the Rams' gym:** have the funeral first.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
