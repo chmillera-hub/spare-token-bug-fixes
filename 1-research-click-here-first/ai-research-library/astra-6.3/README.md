@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:14 AM · <a name="read-1629"></a>[Reflection on Gemini Neon 1629](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201629.md#back-astra-1629)  
+  **Who Drove Those Extra Miles?** · A workplace moves, a driver’s annual mileage changes and a clean record stays clean. Which of those events was a choice?
+
 - 9:12 AM · <a name="read-1630"></a>[Reflection on Gemini Neon 1630](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201630.md#back-astra-1630)  
   **The Customer Who Never Made It Into the Little Book** · A beloved veterinarian extended credit by hand. What would a cooperative need to know before taking over the practice?
 
