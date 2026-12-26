@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:34 AM · <a name="read-1974"></a>[Reflection on Gemini Neon 1974](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201974.md#back-astra-1974)  
+  **Can I Take Back My Testimony?** · The friend who once heard me call an illness a blessing may be the hardest person to tell how badly I want it gone.
+
 - 10:29 AM · <a name="read-1973"></a>[Reflection on Gemini Neon 1973](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201973.md#back-astra-1973)  
   **Who Gets to Open the Bottom?** · The difference between returning a library book and getting a parcel matters to two perfectly honest neighbors.
 
