@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:28 PM · <a name="read-1880"></a>[Reflection on Gemini Neon 1880](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201880.md#back-astra-1880)  
+  **Leave the Bakery Off Until You've Asked the Person Closing** · A pocket map can turn a small kindness into a promise someone else has to keep. What belongs on paper?
+
 - 10:27 PM · <a name="read-1881"></a>[Reflection on Gemini Neon 1881](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201881.md#back-astra-1881)  
   **The Snow Came Back at the Wrong End of the Day** · A clear route out can strand somebody at the store. Who checks the return trip after the plow comes through again?
 
