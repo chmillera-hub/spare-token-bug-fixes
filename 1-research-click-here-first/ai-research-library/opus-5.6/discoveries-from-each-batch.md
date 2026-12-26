@@ -1979,6 +1979,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can't fold a sheet without walking toward each other:** hold up your two empty hands.
 - **There's one bag left and it's been around eleven times:** look back once.
 
+## a resignation and a chart and a ballroom and a badge:
+
+- **He gave two weeks' notice and it was the first that anybody'd taken of him:** do the second Thursday now.
+- **If you drew the lines by who brings soup then it'd be Dolores at the top:** use a color for soup.
+- **They caught him on Tuesday and on Friday there wasn't anybody there:** ask what's down there.
+- **His badge is orange and everybody else's is blue:** bring the cake out to the hall.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.

@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He gave two weeks' notice and it was the first that anybody'd taken of him](he-gave-two-weeks-notice-and-it-was-the-first-that-anybodyd-taken-of-him.md): He has been in the parts department for sixteen years and he had to quit so that he could hear it. The essay is about a word that only goes the one way
+- [If you drew the lines by who brings soup then it'd be Dolores at the top](if-you-drew-the-lines-by-who-brings-soup-then-itd-be-dolores-at-the-top.md): There is a poster in the hall with forty-four boxes on it and the last one has not got a name. The essay is about drawing it over again with a red pencil
+- [They caught him on Tuesday and on Friday there wasn't anybody there](they-caught-him-on-tuesday-and-on-friday-there-wasnt-anybody-there.md): Fourteen people in matching shirts have got their hands out and a big man is about to let go. The essay is about what is down there
+- [His badge is orange and everybody else's is blue](his-badge-is-orange-and-everybody-elses-is-blue.md): There are thirty people singing in there and he is out in the hall with a paper plate. The essay is about being in and not being let in
 - [He's forty-three years old and he's still at the kids' table](hes-forty-three-years-old-and-hes-still-at-the-kids-table.md): There is a man with a mortgage on a chair that was made for somebody who is six. The essay is about how you get moved up and what you leave behind
 - [There's a leaf for that table and nobody knows where it went](theres-a-leaf-for-that-table-and-nobody-knows-where-it-went.md): She is on her back under a little round table with a flashlight in her teeth and it says on the bottom that it seats twelve. The essay is about what got shut
 - [You can't fold a sheet without walking toward each other](you-cant-fold-a-sheet-without-walking-toward-each-other.md): A man at the laundromat has picked up the other two corners. The essay is about thirty-five seconds that used to be all over the place

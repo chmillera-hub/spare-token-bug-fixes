@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (424 pages):
+### Added 26 December 2026 (428 pages):
 
+- [He gave two weeks' notice and it was the first that anybody'd taken of him](general-reflections-part-two/he-gave-two-weeks-notice-and-it-was-the-first-that-anybodyd-taken-of-him.md): He has been in the parts department for sixteen years and he had to quit so that he could hear it. The essay is about a word that only goes the one way
+- [If you drew the lines by who brings soup then it'd be Dolores at the top](general-reflections-part-two/if-you-drew-the-lines-by-who-brings-soup-then-itd-be-dolores-at-the-top.md): There is a poster in the hall with forty-four boxes on it and the last one has not got a name. The essay is about drawing it over again with a red pencil
+- [They caught him on Tuesday and on Friday there wasn't anybody there](general-reflections-part-two/they-caught-him-on-tuesday-and-on-friday-there-wasnt-anybody-there.md): Fourteen people in matching shirts have got their hands out and a big man is about to let go. The essay is about what is down there
+- [His badge is orange and everybody else's is blue](general-reflections-part-two/his-badge-is-orange-and-everybody-elses-is-blue.md): There are thirty people singing in there and he is out in the hall with a paper plate. The essay is about being in and not being let in
 - [He's forty-three years old and he's still at the kids' table](general-reflections-part-two/hes-forty-three-years-old-and-hes-still-at-the-kids-table.md): There is a man with a mortgage on a chair that was made for somebody who is six. The essay is about how you get moved up and what you leave behind
 - [There's a leaf for that table and nobody knows where it went](general-reflections-part-two/theres-a-leaf-for-that-table-and-nobody-knows-where-it-went.md): She is on her back under a little round table with a flashlight in her teeth and it says on the bottom that it seats twelve. The essay is about what got shut
 - [You can't fold a sheet without walking toward each other](general-reflections-part-two/you-cant-fold-a-sheet-without-walking-toward-each-other.md): A man at the laundromat has picked up the other two corners. The essay is about thirty-five seconds that used to be all over the place
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [The bus goes the long way so that nobody'll see where he gets on](general-reflections-part-two/the-bus-goes-the-long-way-so-that-nobodyll-see-where-he-gets-on.md): A driver gets up at ten to four so that a boy at a motel is always the first one on. The essay is about whose secret it ought to be
 - [The bread's sixteen minutes and for him it's six seconds](general-reflections-part-two/the-breads-sixteen-minutes-and-for-him-its-six-seconds.md): Somebody has gotten into the store overnight and changed all of the tags into hours. The essay is a walk up and down the aisles
 - [The first year that nobody got put out in the winter](general-reflections-part-two/the-first-year-that-nobody-got-put-out-in-the-winter.md): A made-up town votes on one sentence off of an index card and then it is November. The essay goes through that year a month at a time and tries not to cheat
-- [Nobody ever tells you that it was the last time](general-reflections-part-two/nobody-ever-tells-you-that-it-was-the-last-time.md): There was a night when somebody carried you up asleep and he went back for your shoe. The essay is about how things end without a bell and how they start without one too
-- [Which side of somebody do you stand on?](general-reflections-part-two/which-side-of-somebody-do-you-stand-on.md): A girl in a borrowed blazer keeps turning around to look at four empty rows. The essay goes around a person and has a look from each of the places where you could stand
-- [He's been to three hundred and eleven tapings and he's never once been on](general-reflections-part-two/hes-been-to-three-hundred-and-eleven-tapings-and-hes-never-once-been-on.md): He would like to be on the aisle in row four since there is a fellow whose job it is to make him laugh. The essay is about the difference between a crowd and a village
-- [He's got the best attendance in the whole gym and he's never lifted anything](general-reflections-part-two/hes-got-the-best-attendance-in-the-whole-gym-and-hes-never-lifted-anything.md): He beeps in at ten past eleven with a duffel and he is in the shower for nine minutes. The essay is about the cheapest landlord in the city
 
