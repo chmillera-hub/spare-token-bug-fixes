@@ -2221,6 +2221,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **The ice is going out and the whole town's come down to watch:** there ought to be more than one tired man on the bank.
 
+## a wishbone and a cannon and some dominoes:
+
+- **They'd both wished for the same thing and only one of them could get it:** say the big number first.
+- **They fire a sack of sand first:** ask where the last one landed.
+- **You only need to take out one of them:** ask what's going to happen next.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

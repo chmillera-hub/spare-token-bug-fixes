@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They'd both wished for the same thing and only one of them could get it](theyd-both-wished-for-the-same-thing-and-only-one-of-them-could-get-it.md): Two sisters are pulling on a wishbone and there are fifty-two apartments and four thousand and eleven people have got a number
+- [They fire a sack of sand first](they-fire-a-sack-of-sand-first.md): The man in the silver tights will not get in until he has seen where a sack of his own weight comes down and there is a boy who is eighteen today
+- [You only need to take out one of them](you-only-need-to-take-out-one-of-them.md): There are four hundred and six dominoes in the hall and the dog has gotten up and you cannot catch the dog
 - [The one who got the letter had to pay for it](the-one-who-got-the-letter-had-to-pay-for-it.md): Before there were stamps the postage was charged at the door and a great deal of help still comes that way
 - [The driver's yelling go and the dog won't](the-drivers-yelling-go-and-the-dog-wont.md): She weighs forty-eight pounds and she has sat down on the river and she is the only one in the whole line who can see the water
 - [It isn't balance and it's forty feet of pole](it-isnt-balance-and-its-forty-feet-of-pole.md): Two cars quit on the same Tuesday and both of the men tipped by exactly the same amount

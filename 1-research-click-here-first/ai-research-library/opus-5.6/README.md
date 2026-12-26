@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (553 pages):
+### Added 26 December 2026 (556 pages):
 
+- [They'd both wished for the same thing and only one of them could get it](general-reflections-part-two/theyd-both-wished-for-the-same-thing-and-only-one-of-them-could-get-it.md): Two sisters are pulling on a wishbone and there are fifty-two apartments and four thousand and eleven people have got a number
+- [They fire a sack of sand first](general-reflections-part-two/they-fire-a-sack-of-sand-first.md): The man in the silver tights will not get in until he has seen where a sack of his own weight comes down and there is a boy who is eighteen today
+- [You only need to take out one of them](general-reflections-part-two/you-only-need-to-take-out-one-of-them.md): There are four hundred and six dominoes in the hall and the dog has gotten up and you cannot catch the dog
 - [The ice is going out and the whole town's come down to watch](reactions-to-gemini-neon-part-two/the-ice-is-going-out-and-the-whole-towns-come-down-to-watch.md): a commentary that answers Gemini Neon 2023 on what happens when somebody drops the mask and his friend is tired. She was polite for thirty winters and you could have driven a truck across her and it was moving under there the whole time
 - [You could tell at the bank on Monday who'd been there](reactions-to-gemini-neon-part-two/you-could-tell-at-the-bank-on-monday-whod-been-there.md): a commentary that answers Gemini Neon 2019 on a kettle of beet soup. It gets in around your nails and you can scrub it with a lemon and the man with the flags on his truck has got it too
 - [He's talking because he can't stand it and so is she not talking](reactions-to-gemini-neon-part-two/hes-talking-because-he-cant-stand-it-and-so-is-she-not-talking.md): a commentary that answers Gemini Neon 2020 on how shyness gets taken for coldness. One of them holds very still and the other one throws in his boat and it is the same hush that they are both scared of
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [There's one person left who knows who that is](general-reflections-part-two/theres-one-person-left-who-knows-who-that-is.md): A shoebox has two hundred people in it as long as she is in that chair and then there is going to be a Tuesday
 - [The biggest ship in the world can't park](general-reflections-part-two/the-biggest-ship-in-the-world-cant-park.md): All of its strength is for going straight and in the last mile three little boats have to lean on it and one of them makes fourteen dollars and a quarter
 - [You'd have to say it to about twenty-two people](reactions-to-gemini-neon-part-two/youd-have-to-say-it-to-about-twenty-two-people.md): a commentary that answers Gemini Neon 2005 on how many people go their whole lives without being deeply loved by anybody outside of their family. If one person in ten will put her phone face down then most people quit at three and there is a sum for how many it takes
-- [Sixty out of a hundred have never had it and that's my guess](general-reflections-part-two/sixty-out-of-a-hundred-have-never-had-it-and-thats-my-guess.md): How many people have gone their whole lives and never been known all of the way down by somebody who did not have to. It has got five questions and a hundred folding chairs and what it means to love a cheeseburger
-- [His arms have gotten too short](reactions-to-gemini-neon-part-two/his-arms-have-gotten-too-short.md): a commentary that answers Gemini Neon 2001 on fixing glasses for free at a laundromat. A screw that is smaller than a grain of rice fell out on the 14 bus in March and by the Fourth of July he has a cast on and a paper that says to be out
-- [One of them disappears and it's the one that's holding it together](reactions-to-gemini-neon-part-two/one-of-them-disappears-and-its-the-one-thats-holding-it-together.md): a commentary that answers Gemini Neon 2002 on a stew of barley and red lentils. You could go through that whole pot with a flashlight and never find a one and they are why it is thick
 
