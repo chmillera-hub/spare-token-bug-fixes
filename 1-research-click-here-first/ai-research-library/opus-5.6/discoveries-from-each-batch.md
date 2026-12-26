@@ -2183,6 +2183,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **I'm lonely and it pulls to the left:** say it back and ask her for one more word.
 
+## postage and a sled dog and a tightrope:
+
+- **The one who got the letter had to pay for it:** put the stamp on at your end.
+- **The driver's yelling go and the dog won't:** say what you see and ask for it in writing.
+- **It isn't balance and it's forty feet of pole:** give him the second and not the talk.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

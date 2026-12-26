@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (533 pages):
+### Added 26 December 2026 (536 pages):
 
+- [The one who got the letter had to pay for it](general-reflections-part-two/the-one-who-got-the-letter-had-to-pay-for-it.md): Before there were stamps the postage was charged at the door and a great deal of help still comes that way
+- [The driver's yelling go and the dog won't](general-reflections-part-two/the-drivers-yelling-go-and-the-dog-wont.md): She weighs forty-eight pounds and she has sat down on the river and she is the only one in the whole line who can see the water
+- [It isn't balance and it's forty feet of pole](general-reflections-part-two/it-isnt-balance-and-its-forty-feet-of-pole.md): Two cars quit on the same Tuesday and both of the men tipped by exactly the same amount
 - [I'm lonely and it pulls to the left](general-reflections-part-two/im-lonely-and-it-pulls-to-the-left.md): She has only just found out that she has got words for what is going on in there and she does not know yet where you are supposed to use them so she is using them at the tire shop
 - [They all let go at the same minute](general-reflections-part-two/they-all-let-go-at-the-same-minute.md): Nine hundred people around the world let go of a balloon at the very same moment twice a day because you can only see a storm if everybody looks up at once
 - [It's spelled wrong and he isn't the one who spelled it](general-reflections-part-two/its-spelled-wrong-and-he-isnt-the-one-who-spelled-it.md): He has got one mistake on his arm that has never cost him a nights sleep and another one on his back that he cannot see and it is going to put him in his truck
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [The one who could have bought the whole restaurant didn't get a check](general-reflections-part-two/the-one-who-could-have-bought-the-whole-restaurant-didnt-get-a-check.md): A man with four hundred million dollars did not pay for one thing all day and a dishwasher was charged about sixty-seven dollars for being short. Free runs uphill and here is how to turn it around
 - [On the last night it's got an echo](general-reflections-part-two/on-the-last-night-its-got-an-echo.md): A family has been put out by a letter that says market rate and nobody brings a casserole for it. It has got what to do on the last night with a pencil and a long strip of paper
 - [There are forty-one kinds of cereal and he's been out for nine days](general-reflections-part-two/there-are-forty-one-kinds-of-cereal-and-hes-been-out-for-nine-days.md): He has not turned a doorknob in twenty-one years and there is a rooster and a bee and a rabbit and they are all grinning at him
-- ["And how many children do you have?"](general-reflections-part-two/and-how-many-children-do-you-have.md): It is the easiest question that there is and Rufina has got two and she has had three and there is about a second and a half to pick a number
-- [They were married for sixty-one years and she's in B wing](general-reflections-part-two/they-were-married-for-sixty-one-years-and-shes-in-b-wing.md): Two levels of care have got a keypad in between them and what works on her in the evenings is a song about a streetcar and it is not on either page
-- [There's a birthday that she's never told anybody about](general-reflections-part-two/theres-a-birthday-that-shes-never-told-anybody-about.md): She was nine hundred dollars a month short and the couple with the yard had paid thirty-four thousand and nobody had thought of giving it to the one who he had
 

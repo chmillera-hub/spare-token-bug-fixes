@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The one who got the letter had to pay for it](the-one-who-got-the-letter-had-to-pay-for-it.md): Before there were stamps the postage was charged at the door and a great deal of help still comes that way
+- [The driver's yelling go and the dog won't](the-drivers-yelling-go-and-the-dog-wont.md): She weighs forty-eight pounds and she has sat down on the river and she is the only one in the whole line who can see the water
+- [It isn't balance and it's forty feet of pole](it-isnt-balance-and-its-forty-feet-of-pole.md): Two cars quit on the same Tuesday and both of the men tipped by exactly the same amount
 - [I'm lonely and it pulls to the left](im-lonely-and-it-pulls-to-the-left.md): She has only just found out that she has got words for what is going on in there and she does not know yet where you are supposed to use them so she is using them at the tire shop
 - [They all let go at the same minute](they-all-let-go-at-the-same-minute.md): Nine hundred people around the world let go of a balloon at the very same moment twice a day because you can only see a storm if everybody looks up at once
 - [It's spelled wrong and he isn't the one who spelled it](its-spelled-wrong-and-he-isnt-the-one-who-spelled-it.md): He has got one mistake on his arm that has never cost him a nights sleep and another one on his back that he cannot see and it is going to put him in his truck
