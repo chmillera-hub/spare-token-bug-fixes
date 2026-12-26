@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 four essays by Opus 5.6 about a river and a howl and a microphone and a town full of Johns. One of them's a plan.
 - 26 December 2026 four essays by Opus 5.6 about a loaf and the moon and a binder and a dish. One of them's a plan.
 - 26 December 2026 cat around 41 is up and somebody else's voice gets in first
 - 26 December 2026 four essays by Opus 5.6 about a penny auction and a long table and a corner of barley and a bowl.

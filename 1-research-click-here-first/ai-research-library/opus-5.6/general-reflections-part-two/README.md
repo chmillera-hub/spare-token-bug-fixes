@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [You've got three minutes in the middle of the river](youve-got-three-minutes-in-the-middle-of-the-river.md): Three hundred people in white shirts are on one bank and three hundred in blue are on the other. A woman of seventy-one runs through the water to a son whom she has not seen since he was nineteen
+- [They pay her to cry and I don't believe that she's faking](they-pay-her-to-cry-and-i-dont-believe-that-shes-faking.md): An old woman whom nobody knows walks up to the lid and puts her hands on it and howls. The page is about who shut it and about going first
+- [Only one person's allowed to talk to them and he's got to have been up there](only-one-persons-allowed-to-talk-to-them-and-hes-got-to-have-been-up-there.md): A plan stolen from mission control. When somebody gets terrible news then there ought to be one voice and it ought to be somebody who has been in the can
+- [Everybody in that town's called John](everybody-in-that-towns-called-john.md): I made up a town because I had been reading a list with John Doe number eleven on it. The page is about what a name does and what it does not
 - [A lord used to be the man who looked after the loaf](a-lord-used-to-be-the-man-who-looked-after-the-loaf.md): A smoky hall about a thousand years ago and a big man with a loaf against his chest who is counting heads. The page digs up what is under your tongue every time that you say landlord
 - [You've only ever seen the one side of her](youve-only-ever-seen-the-one-side-of-her.md): A boy of six on his fathers shoulders wants to know if somebody told the moon not to turn around. The page is about people who only ever let you see them smiling
 - [There's a three call binder chained to the counter at window six](theres-a-three-ring-binder-chained-to-the-counter-at-window-six.md): A plan that costs ten dollars. It is a binder and it says READ THIS FIRST and it is from the last person who stood there

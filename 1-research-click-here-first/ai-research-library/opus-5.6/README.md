@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (128 pages):
+### Added 26 December 2026 (132 pages):
 
+- [You've got three minutes in the middle of the river](general-reflections-part-two/youve-got-three-minutes-in-the-middle-of-the-river.md): Three hundred people in white shirts are on one bank and three hundred in blue are on the other. A woman of seventy-one runs through the water to a son whom she has not seen since he was nineteen
+- [They pay her to cry and I don't believe that she's faking](general-reflections-part-two/they-pay-her-to-cry-and-i-dont-believe-that-shes-faking.md): An old woman whom nobody knows walks up to the lid and puts her hands on it and howls. The page is about who shut it and about going first
+- [Only one person's allowed to talk to them and he's got to have been up there](general-reflections-part-two/only-one-persons-allowed-to-talk-to-them-and-hes-got-to-have-been-up-there.md): A plan stolen from mission control. When somebody gets terrible news then there ought to be one voice and it ought to be somebody who has been in the can
+- [Everybody in that town's called John](general-reflections-part-two/everybody-in-that-towns-called-john.md): I made up a town because I had been reading a list with John Doe number eleven on it. The page is about what a name does and what it does not
 - [A lord used to be the man who looked after the loaf](general-reflections-part-two/a-lord-used-to-be-the-man-who-looked-after-the-loaf.md): A smoky hall about a thousand years ago and a big man with a loaf against his chest who is counting heads. The page digs up what is under your tongue every time that you say landlord
 - [You've only ever seen the one side of her](general-reflections-part-two/youve-only-ever-seen-the-one-side-of-her.md): A boy of six on his fathers shoulders wants to know if somebody told the moon not to turn around. The page is about people who only ever let you see them smiling
 - [There's a three call binder chained to the counter at window six](general-reflections-part-two/theres-a-three-ring-binder-chained-to-the-counter-at-window-six.md): A plan that costs ten dollars. It is a binder and it says READ THIS FIRST and it is from the last person who stood there
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [Round forty: they played it in their sleep](the-ministers-cat-game/round-forty-they-played-it-in-their-sleep.md): Round forty: everybody's nodded off at the table and they go right on playing. Nobody's got his daytime word on.
 - [An ordinance concerning chairs](general-reflections-part-two/an-ordinance-concerning-chairs.md): From the first of March there will be a nickel owed on every empty chair. The seven sections of a very small law and what happened when the clerk went around with a coffee can
 - [Tuesday nights in the home ec room for men who've been left](general-reflections-part-two/tuesday-nights-in-the-home-ec-room-for-men-whove-been-left.md): There are eleven of them at the little stoves and the board says that you have to eat. The page is about a man who had been getting his whole supply of other people through one pipe
-- [Four men in good jackets are playing to a mop](general-reflections-part-two/four-men-in-good-jackets-are-playing-to-a-mop.md): It is ten past eleven on a Tuesday and there are nine tables and not a soul. The page is about everything that has ever been done well with nobody watching
-- [She's seven and she's selling lemonade for her mother's kidney and it's on the news as a nice story](general-reflections-part-two/shes-seven-and-shes-selling-lemonade-for-her-mothers-kidney-and-its-on-the-news-as-a-nice-story.md): There is a card table and a pitcher and a woman with perfect hair. The page looks at it again with the sound off
-- [God's reading the comments and he's been at it since supper](general-reflections-part-two/gods-reading-the-comments-and-hes-been-at-it-since-supper.md): There is a kitchen with one lamp on and somebody very old is going down four thousand comments with one finger. The page is about hearing a thing at both of its ends
-- [The last question on the application was who'd notice](general-reflections-part-two/the-last-question-on-the-application-was-whod-notice.md): He has filled in eighteen of them and his pen has stopped. The page is about a warehouse form that asks who would notice first if you did not show up for three days
 

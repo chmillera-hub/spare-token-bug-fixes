@@ -1594,6 +1594,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a three call binder chained to the counter at window six:** say how long it took and that you got there.
 - **They were each going at their own speed until they touched:** be fifty.
 
+## One good shoe and a scarf and a slip of paper and a broom:
+
+- **You've got three minutes in the middle of the river:** go and get yours by the face.
+- **They pay her to cry and I don't believe that she's faking:** it only takes one person who goes first.
+- **Only one person's allowed to talk to them:** never miss the time.
+- **Everybody in that town's called John:** which one do you mean?
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
