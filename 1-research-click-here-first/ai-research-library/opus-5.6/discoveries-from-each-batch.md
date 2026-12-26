@@ -1838,6 +1838,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a wire on the bottom of the sea with your mother's voice in it:** find out whose only wire you are.
 - **Somebody's got to keep driving around in circles or there isn't any game:** use hot water.
 
+## A dropper and a knob and a tape and a front room full of coats:
+
+- **It isn't dead and it's been like that for thirty years:** one drop.
+- **Why does everybody turn down the radio to look for the house number:** is it loud in there?
+- **It was a crime when the disc jockey did it:** who parked the truck?
+- **Everybody who picks up the baby smells the top of its head:** don't bring a hat.
+
 ## The five hundred and fifty-fifth batch on four more Gemini essays:
 
 - **He put on his tie and drove to the library:** say your own first.

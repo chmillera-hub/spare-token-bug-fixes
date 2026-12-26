@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [It isn't dead and it's been like that for thirty years](it-isnt-dead-and-its-been-like-that-for-thirty-years.md): There is a dry speck in a dish and it is not breathing and he has gone to get his lunch. The page is about what living things do when there is not enough
+- [Why does everybody turn down the radio to look for the house number](why-does-everybody-turn-down-the-radio-to-look-for-the-house-number.md): You do not look for a house with your ears. The page is about the one bucket that everything in you is dipping out of
+- [It was a crime when the disc jockey did it](it-was-a-crime-when-the-disc-jockey-did-it.md): There is a fifty in the sleeve and a girl is on the floor with her ear against the set. The page is about who parked the truck and what it costs to get by
+- [Everybody who picks up the baby smells the top of its head](everybody-who-picks-up-the-baby-smells-the-top-of-its-head.md): He is a roofer and he did not want to hold her. The page is about something that goes off for anybody and who is walking the floor at ten past four
 - [It's a filthy old power plant and it's the only warm water that they've got](its-a-filthy-old-power-plant-and-its-the-only-warm-water-that-theyve-got.md): There are two hundred of them in the ditch behind the smokestacks and they are all breathing. The page is about why people stay in a bad place that is warm and what to do before anybody touches the wheel
 - [You used to be able to order a house out of the same book as your underwear](you-used-to-be-able-to-order-a-house-out-of-the-same-book-as-your-underwear.md): A milkman is standing in front of a boxcar with thirty thousand pieces in it. The page is a plan for putting it back in the catalog
 - [There's a wire on the bottom of the sea with your mother's voice in it](theres-a-wire-on-the-bottom-of-the-sea-with-your-mothers-voice-in-it.md): A man in orange is fishing for a cable two miles down. The page is about what lies between people and who goes out to fix it
