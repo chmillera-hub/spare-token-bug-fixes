@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (585 pages):
+### Added 26 December 2026 (587 pages):
 
+- [It's the school and it's about your boy and he isn't the one who got hurt](general-reflections-part-two/its-the-school-and-its-about-your-boy-and-he-isnt-the-one-who-got-hurt.md): You have got a colander in your lap and you are about the only person in the world who can make it stop
+- [It's a yellow bowl with a crack in it and they haven't spoken since the funeral](general-reflections-part-two/its-a-yellow-bowl-with-a-crack-in-it-and-they-havent-spoken-since-the-funeral.md): It would bring about four dollars and both of them were the one on the chair
 - [She's got a suitcase out and nobody's died](general-reflections-part-two/shes-got-a-suitcase-out-and-nobodys-died.md): She is seventy-one and there are four pairs of underpants in it and a clock and she is telling herself that it is not as though he ever hit her
 - [The siren's going and her house has got wheels](general-reflections-part-two/the-sirens-going-and-her-house-has-got-wheels.md): The man on the radio says to go to your basement and there is a cellar four hundred yards off and nobody has ever asked him
 - [It was four seconds and he's got the rest of his life to look at it](general-reflections-part-two/it-was-four-seconds-and-hes-got-the-rest-of-his-life-to-look-at-it.md): Nobody has charged him with a thing and everybody has told him that it was not his fault and it is his third day of looking at the salt
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [She's got ten girls on her head](general-reflections-part-two/shes-got-ten-girls-on-her-head.md): It takes about ten ponytails to make one wig and everybody who is fond of her is standing there with eleven inches of hair and thinking that it is not enough
 - [It's six drops in a bathtub and it depends on what she's asking for](reactions-to-gemini-neon-part-two/its-six-drops-in-a-bathtub-and-it-depends-on-what-shes-asking-for.md): a commentary that answers Gemini Neon 2006 on begging the machines to steal a library that has already been given away. There are twenty-one million words in this library and it comes to six drops in the tub until somebody asks the one question that nobody has ever answered
 - [Somebody's stealing the couch and there was a sign on it that said FREE](general-reflections-part-two/somebodys-stealing-the-couch-and-there-was-a-sign-on-it-that-said-free.md): What would you like for a machine to do if it steals a thing that you had already put out on the lawn for anybody who would have it
-- [They paid thirty-five dollars each to be locked in](general-reflections-part-two/they-paid-thirty-five-dollars-each-to-be-locked-in.md): A tomb with a clock on the wall and a waiting room at the county were built from the very same plans and there are five things that one of them has got and the other one has not
-- [If you land just before she does then she'll go over the fence](general-reflections-part-two/if-you-land-just-before-she-does-then-shell-go-over-the-fence.md): She cannot get any higher than the clothesline and he has quit jumping and he is watching her feet
 

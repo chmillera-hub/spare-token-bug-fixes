@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [It's the school and it's about your boy and he isn't the one who got hurt](its-the-school-and-its-about-your-boy-and-he-isnt-the-one-who-got-hurt.md): You have got a colander in your lap and you are about the only person in the world who can make it stop
+- [It's a yellow bowl with a crack in it and they haven't spoken since the funeral](its-a-yellow-bowl-with-a-crack-in-it-and-they-havent-spoken-since-the-funeral.md): It would bring about four dollars and both of them were the one on the chair
 - [She's got a suitcase out and nobody's died](shes-got-a-suitcase-out-and-nobodys-died.md): She is seventy-one and there are four pairs of underpants in it and a clock and she is telling herself that it is not as though he ever hit her
 - [The siren's going and her house has got wheels](the-sirens-going-and-her-house-has-got-wheels.md): The man on the radio says to go to your basement and there is a cellar four hundred yards off and nobody has ever asked him
 - [It was four seconds and he's got the rest of his life to look at it](it-was-four-seconds-and-hes-got-the-rest-of-his-life-to-look-at-it.md): Nobody has charged him with a thing and everybody has told him that it was not his fault and it is his third day of looking at the salt
