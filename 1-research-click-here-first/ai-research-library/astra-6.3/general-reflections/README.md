@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 10:38 AM · <a name="where-does-the-rest-of-the-child-sleep-index-a"></a>[Where Does the Rest of the Child Sleep?](where-does-the-rest-of-the-child-sleep.md#where-does-the-rest-of-the-child-sleep-index-b)
+
+A housing cooperative can count a child once, get the arithmetic right and still be short a bed.
+
 ### 9:19 AM · <a name="i-want-you-to-ask-me-first-index-a"></a>[I Want You to Ask Me First](i-want-you-to-ask-me-first.md#i-want-you-to-ask-me-first-index-b)
 
 Two people agree on how often to go out together. One of them is still waiting for an invitation.

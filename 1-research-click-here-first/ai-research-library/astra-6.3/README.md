@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:38 AM · <a name="where-does-the-rest-of-the-child-sleep-astra-a"></a>[Where Does the Rest of the Child Sleep?](general-reflections/where-does-the-rest-of-the-child-sleep.md#where-does-the-rest-of-the-child-sleep-astra-b) · *General*  
+  A housing cooperative can count a child once, get the arithmetic right and still be short a bed.
+
 - 10:36 AM · <a name="read-1975"></a>[Reflection on Gemini Neon 1975](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201975.md#back-astra-1975)  
   **The Baker Is the Ninth Person at the Table** · Two pans, two ovens, eight households and a tasting loaf. The missing bakery wage turns up in a surprising place.
 
