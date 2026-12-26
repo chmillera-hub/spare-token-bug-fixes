@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 10:49 AM · <a name="can-somebody-who-crossed-the-line-eat-here-index-a"></a>[Can Somebody Who Crossed the Line Eat Here?](can-somebody-who-crossed-the-line-eat-here.md#can-somebody-who-crossed-the-line-eat-here-index-b)
+
+I want a strike fund with a purpose, a supper you can get without signing anything and a place to eat where you can be angry.
+
 ### 10:38 AM · <a name="where-does-the-rest-of-the-child-sleep-index-a"></a>[Where Does the Rest of the Child Sleep?](where-does-the-rest-of-the-child-sleep.md#where-does-the-rest-of-the-child-sleep-index-b)
 
 A housing cooperative can count a child once, get the arithmetic right and still be short a bed.
