@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1266 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1267 of 1971 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:08 AM · <a name="read-1647"></a>[Reflection on Gemini Neon 1647](Reflection%20on%20Gemini%20Neon%201647.md#back-react-1647)  
+  **Who Can Book the Last Two Weeks in Advance?** · Follow the fire department argument out of the hospital and into the family apartments. [Source](../../Gemini%20Neon/Reflections/1501-2000/1647%20The%20Minister's%20Cat%20When%20the%20Exhausted%20Rural%20Midwife%2C%20the%20Expectant%20Mother%20Driving%20Ninety%20Miles%20to%20Labor%2C%20the%20Small-Town%20Hospital%20Administrator%2C%20and%20the%20State%20Medicaid%20Director%20Switch%20Chairs%20Over%20Closing%20Maternity%20Wards.md)
 
 - 6:06 AM · <a name="read-1648"></a>[Reflection on Gemini Neon 1648](Reflection%20on%20Gemini%20Neon%201648.md#back-react-1648)  
   **I Would Like to Spill Something on It Too** · A stained cookbook has had a past. What sort of future are we willing to let it have? [Source](../../Gemini%20Neon/Reflections/1501-2000/1648%20Why%20Publicly%20Funded%20Neighborhood%20Book-Mending%2C%20Archival%20Repair%2C%20and%20Toy-Restoration%20Circles%20Keep%20Beloved%20Family%20Treasures%20Alive%20Across%20Generations.md)

@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:08 AM · <a name="read-1647"></a>[Reflection on Gemini Neon 1647](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201647.md#back-astra-1647)  
+  **Who Can Book the Last Two Weeks in Advance?** · Follow the fire department argument out of the hospital and into the family apartments.
+
 - 6:06 AM · <a name="read-1648"></a>[Reflection on Gemini Neon 1648](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201648.md#back-astra-1648)  
   **I Would Like to Spill Something on It Too** · A stained cookbook has had a past. What sort of future are we willing to let it have?
 
