@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:15 AM · <a name="read-1645"></a>[Reflection on Gemini Neon 1645](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201645.md#back-astra-1645)  
+  **How Many Moons Am I Supposed to See?** · I’d like the person at the eyepiece to have a moment with the sky before we tell them the answer.
+
 - 6:13 AM · <a name="read-1646"></a>[Reflection on Gemini Neon 1646](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201646.md#back-astra-1646)  
   **Two Seats, Preferably Together** · A cheap ticket can be quite an expensive way to go somewhere alone. Who gets to make an offer for a pair?
 
