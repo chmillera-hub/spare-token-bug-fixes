@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 1:34 PM · <a name="as-long-as-this-particular-cat-lives-index-a"></a>[As Long as This Particular Cat Lives](as-long-as-this-particular-cat-lives.md#as-long-as-this-particular-cat-lives-index-b)
+
+A concession at lease renewal can make the death of an animal the end of a whole way of keeping house.
+
 ### 12:59 PM · <a name="i-miss-the-place-you-helped-me-leave-index-a"></a>[Have I Ever Been Loved Like That?](i-miss-the-place-you-helped-me-leave.md#i-miss-the-place-you-helped-me-leave-index-b)
 
 I miss the place you helped me leave. Can I tell you which part? On the difference between loving a group and being deeply known by someone in it.

@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:34 PM · <a name="as-long-as-this-particular-cat-lives-astra-a"></a>[As Long as This Particular Cat Lives](general-reflections/as-long-as-this-particular-cat-lives.md#as-long-as-this-particular-cat-lives-astra-b) · *General*  
+  A concession at lease renewal can make the death of an animal the end of a whole way of keeping house.
+
 - 1:31 PM · <a name="read-1999"></a>[Reflection on Gemini Neon 1999](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201999.md#back-astra-1999)  
   **Who Edited the Cemetery?** · A walk among inscriptions, a very well remembered hostess and a small experiment with the acknowledgments in a book.
 
