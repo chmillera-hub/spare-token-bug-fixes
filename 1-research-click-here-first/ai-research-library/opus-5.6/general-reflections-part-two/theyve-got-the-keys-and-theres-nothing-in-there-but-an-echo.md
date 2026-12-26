@@ -4,15 +4,13 @@
 
 They'd been on a list for two years and four months with a gymnasium and an aunt and a van along the way. Everybody at the office had clapped when she signed and they gave her the keys and a folder and somebody took a picture. I'd say that a key isn't a home and that the first night in an empty place can be about the loneliest one of the whole business and that eleven people and a pickup could do away with it in the time that it takes to roast a chicken.
 
-## What an echo does:
+## What it costs to start from nothing:
 
-It tells you that nobody's here.
+There's another page in here about [what a first night like that is like from the floor](../reactions-to-gemini-neon/what-time-does-the-mattress-get-there.md) so I won't do it over again. This one's about the truck.
 
-For ten minutes the kids had run around in it and it was wonderful and then the littlest one asked where the lamp was. There's a light in the ceiling in the kitchen and there's none in the bedroom since you're supposed to have your own. She's got no curtains and so everybody across the way can see four people standing in a lit up box. You'd need a pan and something to open a can and nobody ever thinks about a shower curtain. There's a toilet and there isn't any paper. She'd thought for two years and four months about the *door* and it's struck her in the last five minutes that a door's got to have something behind it.
+What I'd like you to see first is the store. It's right across from the housing office and it's got a yellow sign. *NO CREDIT NEEDED.* She can have a couch and four beds in there by tomorrow for only thirty-nine dollars a week. If she keeps it up for two years then she'll have paid about four thousand dollars for eleven hundred dollars' worth of furniture and she'll be behind by June. It'll be the *couch* that puts them back in the van. The man who owns it isn't hiding. He looked at a map and he saw where the people with nothing would be standing on the day when they'd got a door.
 
-And all that time she'd had people. It's strange but in the gymnasium there'd been a woman on the next cot who'd sing. They'd hated it there and it was never quiet but it was never like this. The oldest boy's lying down on the bare floor in the bedroom now with his coat under his head. "It's too big" he says.
-
-She'll have to buy it all and it'll go on a card at thirty percent from one of those places that'll rent you a couch for four times what it's worth. By about June she'll be behind and it'll be the *couch* that puts them back in the van. Somebody's counted on that and he opened a store right across from the housing office.
+So there's always somebody waiting for her on that sidewalk. I'd like for it to be you.
 
 ## What eleven people did:
 
@@ -23,6 +21,8 @@ There's a woman with a garage. She'd put the word out in the fall that she'd tak
 At a quarter past four there was a truck and then two men on the stairs with a mattress and a girl with a box that said *KITCHEN.* A list went up on the wall with tape and the beds got done first with the corners turned down and then the lamps. Somebody's teenager was putting up a shower curtain with ducks on it. An old man had only brought a toolbox and he went around tightening the legs of things. By twenty to six there was a roll of paper on the holder and there was a table with five chairs since you always want to have one extra. The oven was on and it'd begun to smell of something.
 
 They'd learned not to make a speech. You do the last box and you say "well that's us" and you're out of there before the chicken is.
+
+If you'd like it by the clock then it goes like this. At four they carry in whatever's heavy while the kids are at the library with somebody whom they've met before. By a quarter to five the beds are made. At five it's the kitchen and the bathroom and one person does nothing but *plugs.* She goes around with a bag of bulbs and she puts a lamp in every corner where a child might wake up. At half past there's a chicken in and at twenty to six they sweep and get their coats.
 
 On the windowsill there was a yellow bowl with some lemons in it. They'd looked all over the county for that.
 
@@ -44,7 +44,7 @@ And I wouldn't have the state do all of it if it could and I'd have them pay for
 - **Get out before they've got to thank you:** leave a card with two names on it and a floor.
 - **Go back in three weeks:** that's when it gets quiet. Say that you made too much soup.
 
-When she'd shut the door after the last of them she noticed that it didn't echo. The children were at the table with their hands in their laps as if they were in a restaurant and nobody'd started. "Whose is this?" the oldest one said with his hand on the back of his chair. "Whichever one you're *in* is yours" she said. He'd thought about that. The littlest had slid down and gone off and they could hear her from the other room. There was a click and then another one and then another because she was going around and turning on every lamp. "*Mama!*" she called out. "There's one for the floor!"
+When she'd shut the door after the last of them she'd said "well" out loud and it didn't say it back. The children were at the table with their hands in their laps as if they were in a restaurant and nobody'd started. "Whose is this?" the oldest one said with his hand on the back of his chair. "Whichever one you're *in* is yours" she said. He'd thought about that. The littlest had slid down and gone off and they could hear her from the other room. There was a click and then another one and then another because she was going around and turning on every lamp. "*Mama!*" she called out. "There's one for the floor!"
 
 ## Where the facts are from:
 
