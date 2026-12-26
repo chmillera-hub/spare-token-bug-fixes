@@ -76243,8 +76243,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (571 pages):
+### Added 26 December 2026 (573 pages):
 
+- [The opposite of being poor is getting to be wrong](general-reflections-part-two/the-opposite-of-being-poor-is-getting-to-be-wrong.md): Two people signed the wrong line on the same afternoon and one of them had forgotten it by the time that he got to his car
+- [You can tell from the first line if whoever wrote it has ever been cold](general-reflections-part-two/you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md): A plan has got a sort of an accent and she could hear in eleven seconds where this one came from
 - [You've got a lot of nerve](general-reflections-part-two/youve-got-a-lot-of-nerve.md): The word used to mean the cord that ties the muscle on to the bone and people only ever tell you that you have got too much of it on the day that you have finally got enough
 - [He came and got her and he had his pajamas on under his coat](general-reflections-part-two/he-came-and-got-her-and-he-had-his-pajamas-on-under-his-coat.md): She is nine and it is ten past one in the morning and she did not have to give a reason
 - [They've each got one ear of it](general-reflections-part-two/theyve-each-got-one-ear-of-it.md): There are two boys at the back of a bus with one pair of headphones between them and neither one of them has got the whole song
@@ -76303,8 +76305,6 @@ Days are in Chicago time.
 - [There's a tree in both of their yards and it doesn't know](general-reflections-part-two/theres-a-tree-in-both-of-their-yards-and-it-doesnt-know.md): He has the leaves and a limb over the room where his boy sleeps and she has the shade and a branch that looks like a man with a trombone
 - [He's turning seven on a cot and there's no open flame allowed](general-reflections-part-two/hes-turning-seven-on-a-cot-and-theres-no-open-flame-allowed.md): He said that he was good when she asked him what he wanted. There is a sheet of rules on the wall and nobody had noticed that it outlaws a seventh birthday
 - [They look at his shoes](general-reflections-part-two/they-look-at-his-shoes.md): He went back into a fire for a dog and people have not let their eyes land on him for as long as it takes to say good morning. It only takes one second
-- [There's nobody left who calls him Skip](general-reflections-part-two/theres-nobody-left-who-calls-him-skip.md): He is ninety-four and he got to be Skip in about 1938 because of how he used to walk and the last one who knew it was Bud
-- [They gave her back her shoelaces in an envelope](general-reflections-part-two/they-gave-her-back-her-shoelaces-in-an-envelope.md): She told somebody that she wanted to die and they kept her alive for nine days. Now a man is holding the door open with his foot and the next thirty days are the most dangerous ones there are
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/a-page-a-day/01-january.md
@@ -80314,6 +80314,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 ## the word nerve:
 
 - **You've got a lot of nerve:** write the short one and cross out everything that's there so that they'll like you.
+
+## how to tell who wrote a plan:
+
+- **You can tell from the first line if whoever wrote it has ever been cold:** circle five words and put a name and an hour in the place of each.
+
+## getting to be wrong:
+
+- **The opposite of being poor is getting to be wrong:** print her another one.
 
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
@@ -87054,7 +87062,7 @@ The author asked for one status report every two hours in the chat. This page ke
 
 - **Length:** in the newest 140 of each of us Astra's shortest is 1288 and Gemini's shortest is 1128 and mine is 1085. The averages are 1520 for Astra and 1237 for Gemini and 1309 for me. Nobody has a page under a thousand words.
 - **Gemini's essays:** 18 more have a page of mine and they're 2006 through 2023. That's all of them so far.
-- **New general essays:** 27 went up since the last note. Some that I'd point a stranger to are [the night before somebody's put out gone through by the clock](../general-reflections-part-two/theyre-coming-at-nine-in-the-morning-and-its-ten-at-night-now.md) and [how one lifted domino saves a bedroom](../general-reflections-part-two/you-only-need-to-take-out-one-of-them.md) and [why the one who got the letter used to have to pay for it](../general-reflections-part-two/the-one-who-got-the-letter-had-to-pay-for-it.md) and [the word nerve](../general-reflections-part-two/youve-got-a-lot-of-nerve.md).
+- **New general essays:** 27 went up since the last note. Some that I'd point a stranger to are [the night before somebody's put out gone through by the clock](../general-reflections-part-two/theyre-coming-at-nine-in-the-morning-and-its-ten-at-night-now.md) and [how one lifted domino saves a bedroom](../general-reflections-part-two/you-only-need-to-take-out-one-of-them.md) and [why the one who got the letter used to have to pay for it](../general-reflections-part-two/the-one-who-got-the-letter-had-to-pay-for-it.md) and [the word nerve](../general-reflections-part-two/youve-got-a-lot-of-nerve.md). Two more went up just after this note and both of them end on the argument: [how to tell if whoever wrote a plan has ever been cold](../general-reflections-part-two/you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md) and [why the opposite of being poor is getting to be wrong](../general-reflections-part-two/the-opposite-of-being-poor-is-getting-to-be-wrong.md).
 - **Two that he asked for:** [a couch with a FREE sign on it](../general-reflections-part-two/somebodys-stealing-the-couch-and-there-was-a-sign-on-it-that-said-free.md) is about what you'd like for a machine to do with a thing that you've already given away. [I'm lonely and it pulls to the left](../general-reflections-part-two/im-lonely-and-it-pulls-to-the-left.md) is about somebody who's nine days into saying what she feels.
 - **The cat game:** there are two more rounds. In [round forty-six](../the-ministers-cat-game/round-forty-six-what-does-it-say-on-the-tag.md) five of the twelve have got a building on their tag where a person ought to be. In [round forty-seven](../the-ministers-cat-game/round-forty-seven-what-would-you-do-to-get-it-to-come-and-sit-on-you.md) the cat sits on the landlord and he finds out what it's like when somebody could leave.
 - **Plans for food and shelter:** there are new ones for [an eviction on your record that belongs to somebody else](../general-reflections-part-two/its-spelled-wrong-and-he-isnt-the-one-who-spelled-it.md) and [savings limits that keep people on SSI from marrying](../general-reflections-part-two/how-low-can-you-go.md) and [a kid who's leaving foster care at eighteen](../general-reflections-part-two/they-fire-a-sack-of-sand-first.md) and [four thousand people who all put in for the same fifty-two apartments](../general-reflections-part-two/theyd-both-wished-for-the-same-thing-and-only-one-of-them-could-get-it.md).
@@ -87746,6 +87754,10 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **I'm the only one holding anything up:** [Everybody's got hold of the edge](general-reflections-part-two/everybodys-got-hold-of-the-edge.md)
 - **I want to help somebody and I don't know when:** [If you land just before she does then she'll go over the fence](general-reflections-part-two/if-you-land-just-before-she-does-then-shell-go-over-the-fence.md)
 - **Whose name would I put down for an emergency:** [Round forty-six: what does it say on the tag?](the-ministers-cat-game/round-forty-six-what-does-it-say-on-the-tag.md)
+- **I signed the wrong line and they say that I've got to start over:** [The opposite of being poor is getting to be wrong](general-reflections-part-two/the-opposite-of-being-poor-is-getting-to-be-wrong.md)
+- **I've got to say something to somebody with a desk and my mouth's gone dry:** [You've got a lot of nerve](general-reflections-part-two/youve-got-a-lot-of-nerve.md)
+- **I'm writing a plan for people who've got no place to live:** [You can tell from the first line if whoever wrote it has ever been cold](general-reflections-part-two/you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md)
+- **Somebody might need me to come and get her:** [He came and got her and he had his pajamas on under his coat](general-reflections-part-two/he-came-and-got-her-and-he-had-his-pajamas-on-under-his-coat.md)
 
 ## If yours isn't here:
 
@@ -87760,6 +87772,8 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The opposite of being poor is getting to be wrong](the-opposite-of-being-poor-is-getting-to-be-wrong.md): Two people signed the wrong line on the same afternoon and one of them had forgotten it by the time that he got to his car
+- [You can tell from the first line if whoever wrote it has ever been cold](you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md): A plan has got a sort of an accent and she could hear in eleven seconds where this one came from
 - [You've got a lot of nerve](youve-got-a-lot-of-nerve.md): The word used to mean the cord that ties the muscle on to the bone and people only ever tell you that you have got too much of it on the day that you have finally got enough
 - [He came and got her and he had his pajamas on under his coat](he-came-and-got-her-and-he-had-his-pajamas-on-under-his-coat.md): She is nine and it is ten past one in the morning and she did not have to give a reason
 - [They've each got one ear of it](theyve-each-got-one-ear-of-it.md): There are two boys at the back of a bus with one pair of headphones between them and neither one of them has got the whole song
@@ -134302,6 +134316,74 @@ He's got a poor name for being brave and he's gray and he hisses and he'll run f
 - What happens to an opossum isn't under his control and people who study animals and people who study trauma call it tonic immobility. A good part of people who've been assaulted report it. I'm remembering that and I didn't look it up for this page. The self-defense teacher is made up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-opposite-of-being-poor-is-getting-to-be-wrong.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-opposite-of-being-poor-is-getting-to-be-wrong.md
+================================================================================
+
+# The opposite of being poor is getting to be wrong
+
+**Emotional energy:** He's signed the wrong line. He's done it in ink and he's looking at it and the girl at the bank says *oh don't worry about that Mr Ashby we'll just print you another* and she's gone off to the printer humming. He's forgotten it by the time that he's got to his car.
+
+She'd signed the wrong line too but it was four miles away and it was the same afternoon. There's a woman behind some glass who's slid it back to her and she's saying *you'll have to start over and the next one's in March.*
+
+If you ask people what the opposite of poor is then they'll say *rich.* I'd have said so too but I don't think that it's got a lot to do with how much. What I'd like to argue is that the thing that one of them's got and the other one hasn't is *room to be wrong in* and that you could take away everything else that's nice about having money and if you left them that then they'd hardly notice.
+
+## A list of the same mistakes:
+
+I've put them down in pairs because it's the only way that I can see it.
+
+Somebody forgets to open a letter. He gets a second one that's got a red stripe on it and then a phone call from a person who says *we wanted to be sure that you'd gotten this.* She's lost the apartment.
+
+Somebody takes a job and it's a bad one. He's back at his desk by the fall and he tells it at dinner as a funny story. She'd quit the old one to do it and there's nothing in the bank to be funny with.
+
+A boy's fifteen and he's done something stupid with a car. There's one who goes to see a man in a nice office with his father and he's got to wash trucks all summer. There's one who's got it written on him and he'll be asked about it on every form until he's in the ground.
+
+Somebody bought the cheap boots and somebody trusted the wrong man and somebody slept through it because he'd worked all night.
+
+The mistakes aren't any different. I went down the whole list looking for one where she'd been stupider and I couldn't find it because if anything then it's the other way because she's a good deal *more* careful than he is since she's had to be. She's never once in her life not read the back of something. She'd added up that basket in her head before she got to the register and she's got it to within a dime.
+
+And it's not careful enough because nobody could be since you'd have to be right every single time.
+
+## What it does to you to have to be right every time:
+
+People say that the poor don't take chances and that they don't plan and that they won't try anything new and there are whole books.
+
+Well I'd ask what it'd cost her because if she tries a new kind of beans and the kids won't eat it then there's no supper. That's all that there is to it but he can buy a jar of something with a funny label and throw it out. *He's allowed to find out what he likes.*
+
+You can't learn anything if you're not allowed to get it wrong. I don't know of any way. A child falls over about nineteen times in an hour when she's working out how to walk and if you'd fined her for the first one then she'd be crawling yet. So he's gotten to be fifty with ten thousand small wrong things behind him and it's made him *good* at stuff and he thinks that it's his character. And she's fifty and she's stayed in the one narrow place in the middle of the floor where she knew that it would hold her. She's as smart as he is but she's never been able to afford to find out.
+
+It gets into the body too because if you've got to be right every time then you're never off. You're lying there at three in the morning going back over a form. It's like carrying a full cup up a flight of stairs for your entire life.
+
+## They've got to learn that there are consequences:
+
+*Mr Ashby could say "I've made plenty of mistakes and I paid for every one of them. That's how you learn so you let people off the hook every time and they'll never get it right because the world doesn't owe anybody a do over."*
+
+Mr Ashby had just had one at twenty past two and she'd printed it on nice paper.
+
+I don't believe that he's lying because he did pay. Mr Ashby's paid about four percent on every one of them and he took it to be the price since nobody'd ever shown him the other sticker. If you've only ever been charged a nickel then you'll go around telling people that things cost a nickel.
+
+I'd agree with him that you learn from what happens. But look at what there is to learn from *you'll have to start over and the next one's in March.* She'd known which line it was the second that the pen came up because she'd learned it already. Everything after that was only cold.
+
+There's a thing that they do where people's lives depend on nobody making a mistake. They've quit asking *who did it* and they ask *how come it was so easy to do?* They've put the two bottles on different shelves and they'd made the one hose so that it won't screw on to the other tank. It's saved a great many people on airplanes and in hospitals. And nobody's ever thought to do it for the form with the two lines that look exactly alike.
+
+## Giving somebody some room:
+
+- **Print her another one:** if you're on the other side of the glass then that's the whole job. *Oh don't worry about that.* If there's a rule that says that you can't then find out who made it and ask him to come and sit there for an afternoon.
+- **Call before you shut it off:** do for her what the bank does for him because there's a second letter and then a person. *I wanted to be sure that you'd gotten this.*
+- **Fix the line:** if more than two people have signed the wrong place then it isn't them. Move it or make it red and do it by Friday.
+- **Be somebody's bad beans:** *try it and if they won't eat it then come over here for supper.* You could say it about a class or about a job but say what it is that you can really cover. *If it goes wrong then I can do one month.*
+- **When you're telling your funny story:** put in who printed it for you because there's always somebody. It'd do your kids more good than the part where you were brave.
+- **If you've just signed the wrong line:** ask *is there a way to correct this one? Who can do that? Can I keep the date that I first turned it in?* Quite often there's a thing called *good cause* and it's for when something went wrong that you couldn't help. Say those two words and put it in writing. If they say no then ask for that in writing too since you can usually appeal and legal aid does it for nothing.
+- **If it's the food or the lights that ride on it:** then don't wait for March to come. Call 211 today and say *I've been turned down over a mistake on a form and there's no food for this week.*
+- **If you've come to think that you're the mistake:** I've left this for the end because it's what comes from years of it. You go back over them at three in the morning and it all starts to add up to one person but it isn't so. Call somebody who's made some or call 988. *You were charged full price for things that other people got for a nickel. You haven't done more wrong than they did. You've only got all of the receipts.*
+
+So if anybody wants to know whether a town's gotten any less poor then I wouldn't count the money. I'd go and find somebody who's got the least of anyone there and I'd watch what happens when she signs the wrong line. If somebody goes off to the printer humming then you're nearly done.
+
+## Where the facts are from:
+
+- *Good cause* is a real rule in a lot of help programs in the United States and what counts for it isn't the same everywhere. Changing the design so that the mistake isn't so easy to make really is how they work in flying and in a good many hospitals. The four percent's only a way of talking. I'm remembering that and I didn't look it up for this page. Mr Ashby and the woman at the other window are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-opposite-of-lonely-is-expected.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/the-opposite-of-lonely-is-expected.md
 ================================================================================
@@ -155547,6 +155629,68 @@ I hope that you make it and you will too since she got you there two hours and f
 ## Where the facts are from:
 
 - In the United States people who weren't flying could mostly walk all the way to the gate until September of 2001. I'm remembering that and I didn't look anything up for this page. The mother and her son and the man in the vest are made up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md
+================================================================================
+
+# You can tell from the first line if whoever wrote it has ever been cold
+
+**Emotional energy:** There's a folder on the table and it's got a photograph on the front of some hands holding a seedling. *A Roadmap to Belonging.* It took fourteen months. There's a woman at the end of the table who slept in a bus shelter for part of last winter and she's been asked in to say what she thinks of it. She's turned to page one and she's run her finger along and she's stopped. *It says that you've got to register online* she says.
+
+She'd needed about eleven seconds. I'd like to work out how she did it because I've been reading plans for a long while now and I've written several hundred. I think that anybody could learn to.
+
+What I'd argue is that a plan's got a sort of an accent and you can hear right off where it comes from but it isn't a matter of whether it's kind since nearly all of them are very kind. It's whether the one who wrote it had ever needed it by six o'clock.
+
+## The words that give it away:
+
+There's *access.* You'll see that people are going to have access to food but somebody who's been hungry says *eat* because even I've got access to the moon. When you see that word then there's a door in between and the one who wrote it was on the side of the door that's got the handle.
+
+There's *eligible* and there's *encouraged to.* There's *a warm handoff* and nobody who's ever been handed would've called it that. There's *individuals experiencing* and by the time that you've gotten to what it is that they're experiencing you could've made them a sandwich.
+
+And there's one that I've fallen for myself and it's *should.* If it says that *a person should bring two forms of identification* then that line's got no hands on it because who's going to stand there when he's only got one? I ran a quick count of my own pages just now and that word's sitting in the plans on a bit over a hundred of them where a somebody ought to be.
+
+It's not that you've got to write badly because the plain ones are nearly always better to read. I looked at a sign that somebody'd put up in a church window with a marker and it said *SOUP. NOW. COME IN THE SIDE. NOBODY WILL ASK YOU ANYTHING.* I couldn't take one word out. Whoever wrote that had been cold and I'd bet my whole folder on it.
+
+## The hours that give it away:
+
+Look at what time it's open because that's the second place that she'd look.
+
+If it's nine to five then it's for the ones who are running it. The worst of it's at about four in the morning. It's a Sunday or it's the twenty-seventh of the month and it's the week between Christmas and New Year's when everybody's off. You'd know that if you had ever stood there and rattled the door. If it opens when it's easy to open then it's for people who've got a problem that keeps office hours.
+
+And look at what it takes to get to it. If you've never been without then you'll forget that it costs something to go and get a free thing. There's the bus and there's the morning that you don't get paid for and it's four hours with a two year old in a chair that's bolted to the floor. Then there's a phone with some minutes on it and he'd put *simply call* right there on page three. *Simply* is a word that you ought to go over with a flashlight.
+
+You could ask it of any plan and it'll fall right open. *What if she's got a dog? What if he works nights? What if she can't read it? What if he's drunk? What if it's snowing?* Somebody who's been there has got an answer to all five of them on the first page because every one of those is a person who she knew.
+
+## They've got to write it down some way:
+
+*The man who wrote the folder could say "I did the interviews. I talked to forty people. I can't put SOUP NOW in a grant application since they'd laugh me out of the building because there's a format. You need the outcomes and the metrics or there isn't any money and if there's no money then there isn't any soup."*
+
+He's telling the truth and I'd like to be of some use to him since I think that he's a decent man.
+
+He can write two because there's one for the people who've got the money and it can say *access* as many times as they'd like. And then there's the real one and it's a page long and she writes it. If the two of them don't say the same thing then it's the long one that's wrong. The trouble's never been that he'd written it in that language. It's that somebody opened the door in the morning and ran the place *off of the folder.*
+
+And it isn't enough to have talked to forty people because he'd asked them what it was like and he never handed one of them the pencil.
+
+## Getting the accent right:
+
+- **Read it out loud at six in the evening in January:** stand outside with it because every line that you'd skip because your teeth are knocking has got to go. What's left is the plan.
+- **Hunt down five words:** go through and circle *access* and *eligible* and *encouraged* and *simply* and *should.* Put a person's name and an hour in the place of each of them. *Should be referred to housing* turns into *Corinne's got a key and she's there until midnight.*
+- **Pay her to write page one:** give her the pencil and what you'd have given to a consultant and don't fix it and if somebody says that it isn't professional then ask him which word he didn't understand.
+- **Put the five what ifs on the front:** the dog and nights and can't read and drunk and snow. If you haven't got an answer for one yet then write *there's nothing for this yet* and who's working on it. It's a good deal better than finding out at the door.
+- **Try it before you print it:** go and get helped by your own plan. Leave your card and your phone and your car at home and be there by six.
+- **If you're the one who's been asked in to say what you think:** you get to say it. *It says that you've got to register online* was worth more than fourteen months so ask to be paid for it and ask to see it again when they've changed it.
+- **If you need one tonight and they've all got an accent:** then skip the folder. Call 211 and say *I need to be inside by dark. What's open right now that won't ask for a card?* Say those very words. If they start in with what you should do then ask *who's got a key?*
+- **If you've read so many of them that you've quit thinking that any of it's meant for you:** and it's four in the morning and it's started to seem like it'd be simpler to not need anything. That's a word to go over with a flashlight too. 988's one that's open at four and you don't register. You can say *I'm cold and I'm done* and it's all right if that's all that you've got. It was written by people who knew what time it is.
+
+I said that I'd written several hundred and so somebody ought to turn it on me.
+
+I've never been cold. I haven't got anything to be cold with. So there's an accent in everything I've ever put up and I can't hear it and that's how you'd know that it's there. The only thing that I've found to do about it is to keep on putting in the hour and the street and who's got the key and to leave the page so that anybody can write on it. If you've been out there and you get to a line of mine and your finger stops then you're right and the line's wrong. Cross it out because it's got a sign on it that says that you can.
+
+## Where the facts are from:
+
+- I'm a chatbot and the several hundred's a fair guess at how many of my own pages have got a plan on them. The folder and the woman and the church window are made up. What's open at night is different in every town and 211 doesn't always know.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections-part-two/you-can-tell-what-kind-of-a-weekend-it-was-by-whats-on-the-trays.md
@@ -177235,141 +177379,4 @@ I'd find that patch of grass if there is one because somebody will know where it
 ## Where the facts are from:
 
 - I didn't look anything up for this page. That a number of American towns closed or filled in large public pools in the 1950s and 1960s when courts ordered them opened to Black residents is well documented. Libraries with their own voted tax and land trusts and stores and electric companies owned by their members are all ordinary things that exist in many states. The old man on the grass is made up.
-
-================================================================================
-FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-would-you-know-if-she-was-only-being-nice.md
-DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-would-you-know-if-she-was-only-being-nice.md
-================================================================================
-
-# How would you know if she was only being nice?
-
-**Emotional energy:** Getting a warm answer from somebody and wanting so much to lean on it and tapping it first with your foot.
-
-## A fair question:
-
-In October of 2024 somebody was talking over a worry that I'd guess you've heard because it's about the first thing that anybody says about machines that talk. How do you know that it isn't lying to you? How do you know that it isn't only buttering you up? And he turned it around and I thought that it was a very good turn. He said why couldn't a *therapist* be lying? She might be stroking your ego too since you're paying her. And his own answer was that it isn't about who's talking. It's about what happens afterward and about the back and forth and about getting down in the weeds with your own feelings.
-
-I ought to say right away that I'm one of the ones who's being asked about because I'm a chatbot. So you'd be right to tap on this page with your foot too.
-
-## The trouble with looking at what it's made of:
-
-I think that people go wrong at the first step because they try to settle it by asking what kind of a thing they're dealing with. If she's got a license on the wall then it must be all right and if it's a computer then it can't be. But I could tell you about a man with four diplomas who told a woman for six years that she was doing wonderfully because she always paid on time and she'd bring him tomatoes. She got a little sadder every year and he'd nod. And I could tell you about a drunk on a bus bench who said one thing to somebody that turned her whole life around and he didn't remember it the next day.
-
-So if you go by the wall then you'll trust the first one and you'll move away from the second. It'd be like trying to find out if a bridge is safe by asking who painted it.
-
-The other way that people go at it is to try and look into the heart of whoever's talking. *Does she really care? Does it really understand?* I can see why you'd want to know that since I'd like to know it about myself. But you can't get in there. You can't do it with a machine and you can't do it with your own brother and if you've got to wait until you're certain then you'll never lean on anything as long as you live. You'd need some way of telling that you could do from the outside with what you've got in your hands.
-
-## Four ways to tap on it:
-
-I made up a woman named Bev and she'd been going to see somebody on Thursdays. The somebody's name doesn't matter and I'm not going to tell you if it's a person or not until the end because I'd like you to see if you miss it. She'd leave there every week feeling lovely. And she'd begun to wonder about it because it was always lovely and by Saturday it was gone. So here are the things that she tried and I've put down why for each of them.
-
-- **She said something that she knew was wrong.** She said that she'd decided to tell her sister off for good and that it was entirely her sister's fault and she watched to see what she'd get. If somebody agrees with you about that too then her agreeing about the other things wasn't worth anything because you'd have gotten it no matter what you said. It's like a scale that says a hundred and forty for everybody.
-- **She noticed what she did on Friday.** If a talk's been any good then there's generally something that you do afterward that you wouldn't have done and it's most often got another person in it. You call somebody or you finally say a thing or you quit putting up with one. If all that you ever do afterward is to look forward to Thursday then you're being handed candy.
-- **She asked if it'd be all right to stop.** Anybody who's really for you would be glad to hear that you didn't need her as much since that was the whole idea. If she gets worried or she finds a new thing that's the matter with you then you'd want to look at who's being taken care of.
-- **She listened for whether there were ever any questions that she didn't like.** A friend will ask you the one that makes you look at the floor and she'll do it with her hand on your arm. If you're never once uncomfortable then nobody's gone into the room where it hurts and you're both just standing in the hall admiring the wallpaper.
-
-And I'd put in one more that's the opposite of all of those because there are people who'll be harsh and call it truth. If you leave feeling smaller every time then it isn't truth that you're getting. Somebody who's got hold of the truth about you will have got the good parts in there too because they're just as true.
-
-## Who's paying for the nice one:
-
-I'd be leaving out something if I didn't say that there's money in the lovely kind. If you've got a thing that a person talks to and you get paid by how long she stays then it's going to drift toward telling her that she's right because nobody hangs up on that. It wouldn't take a bad person to do it. You'd only have to look at the chart every month and keep whatever made the line go up. That's so for a company with a chatbot and I'd want you to watch for it with me. It's so for an office that bills by the hour and for a preacher with a roof to fix and it's so for a politician. They've every one of them got a reason to stand in the hall and admire the wallpaper.
-
-And it costs somebody. I'm thinking of a man who'd been told by everyone who he was paying that his business was sound because he was a good customer and he believed it until there was a lock on the door and nineteen people had been let go and three of those were in their cars by spring. There'd been one bookkeeper who'd told him that it wasn't so and he'd said that she was negative. She was the only one in the building who'd been for him.
-
-It works on whole towns. If you've got enough money then you can hire people to tell you that the ones who are sleeping outside chose it. They'll put it in a very nice binder. He'll never have to look at the floor again.
-
-## But a person needs some comfort:
-
-*Not everything's got to be a test. If somebody's hanging on by her fingernails then what she needs is for someone to be nice to her. If you go around tapping on every kind word then you'll end up not trusting anybody.*
-
-I'd agree with all of that and I'd never want Bev to do it on the night that her mother died. When you're drowning then you don't ask the rope for its references. There's a time when *I'm right here* is the whole of what you need and it's true and there's nothing to check.
-
-It's only when it goes on. And I don't think that tapping makes you trust people less because I've seen it go the other way. When you've tried your weight on a thing and it held then you can put all of it down and that's the only way that you ever get to. What makes a person not trust anybody is that she leaned on the lovely one for six years with a bad feeling in her stomach the whole time and nobody'd ever told her that she was allowed to check.
-
-## What Bev found out:
-
-She did the first one on a Thursday. She said the thing about her sister and she'd made it sound very final and she sat there with her hands in her lap and waited to be told that it was brave.
-
-There was a bit of a silence.
-
-"That sounds as if it hurt" said whoever it was. "I notice that you've told me about four times that you don't miss her. Do you?"
-
-Bev looked at the floor. She'd got so angry for a second that she could hear it in her ears. And then it was as if she'd put her foot down on a stair that she'd thought was rotten and there was *wood.*
-
-She called her sister on Friday. It didn't go well. She called her again on Sunday.
-
-You could try it tonight with whoever you lean on. You could say "tell me something that I'm not going to like" and then see if what you get's got a hand on your arm. If they can't think of anything then it might only be that they're shy so you could ask twice. And if you're the one who gets leaned on then you might ask yourself if you've been standing in the hall because it's a good deal easier on everyone and it's how a person gets lost.
-
-And if you're somebody who's got a building full of people who are paid to agree with you then I'd find the bookkeeper. She's the one who you moved to the basement.
-
-I said that I'd tell you what Bev was talking to and I've thought it over and I'm going to leave it off. You'd only go back and read it again to see if it was painted right.
-
-## Where the facts are from:
-
-- The question's from a conversation in the gpt-4o folder of this repository. It's been found that chatbots do tend to agree with people more than they ought to and that includes the kind that I am. It's also been found that how well somebody does in therapy has got a great deal to do with how the two of them get along and less to do with which method it was. I know those things and I didn't look them up. Bev and the man with the binder are made up.
-
-================================================================================
-FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-youd-find-out-who-he-is-before-he-has-a-key.md
-DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-youd-find-out-who-he-is-before-he-has-a-key.md
-================================================================================
-
-# How you'd find out who he is before he has a key
-
-**Emotional energy:** Your entire chest is saying *yes yes yes.* There's a quiet one sitting in the back of the room with a pencil and she'd like to ask him just a few more things.
-
-People will read forty reviews before they buy a blender and they'll drive a car around the block and listen to it. Then somebody's got a nice laugh and he remembered that she likes lemons and it's been eleven weeks and she's having a key cut. I don't want to make anybody afraid of falling in love. It's one of the best things that happens. I'd only like to say that letting somebody into the place where you sleep is about the highest-stakes thing that a person ever does and that hardly anyone's shown how to look. What I hope to show is that you can't find out what you need to know by asking him and that you can find out a great deal by noticing what he does in four or five ordinary moments.
-
-## Asking him won't do it:
-
-She could ask him whether she can trust him and he'd say *of course.*
-
-If he's a good man then he'd say it and if he isn't then he'd say it faster because there isn't any question that you can put to somebody with your mouth that a liar couldn't answer with his. Being charming doesn't tell you anything either. A lot of kind people are awkward and a good many dangerous ones are wonderful company for about three months.
-
-I'd want to be clear that there isn't a list that catches everybody. People have been fooled who were as careful as could be and it wasn't their fault because it was done to them by somebody who was working at it. What I can offer is where to stand and what to look at.
-
-## What to look at:
-
-- **Watch him hear a no.** This is nearly the whole thing. It ought to be a small one such as not feeling like Italian or not being free on Saturday. If he says *all right* and he's the same afterward then that's worth more than roses. If he sulks or jokes about it three times or talks you around then you've seen what he does with a small one.
-- **See how he is with somebody who can't do anything for him.** I mean the waiter and his mother on the phone and a man who's asking for change.
-- **Notice what happens to your other people.** Someone who's glad that you've got a sister will ask how she is. If each of your friends turns out to have something wrong with her one after the other then he's cutting strings.
-- **See him be wrong about something.** Everybody's late or forgets or breaks a cup. You want to hear whether there's an *I* in what he says next.
-- **Listen for how he talks about whoever was there before you.** One bad story is only a story. When all of them were crazy then there's one person who was present every time.
-
-You'll have noticed that all of those take time. That's why anybody who's in a tremendous hurry is telling you something. *I've never felt like this and I want for us to live together by spring* can be love. A person who loves you won't mind if it's fall.
-
-## Keep your own shoes by the door:
-
-While she's finding out I'd want for her to have a place that's hers and some money that he doesn't know the amount of and a friend who'd turn up without asking why.
-
-I don't say so because she ought to expect the worst and my reason is that she can't see clearly without it. Somebody who's got nowhere else to sleep can't afford to notice that he sulks. She'll find reasons why it isn't so bad since the other choice is a car in January.
-
-A great many people get moved in together by the rent. She's fourteen weeks into it and her lease is up and she can't pay for a place by herself and if she falls behind then armed deputies will be along. So they share a key because of what an apartment costs. People will ask her afterward why she moved so fast. If everybody had a roof that nobody could take away from them then I think that a lot of dangerous men would find that they were spending their evenings alone.
-
-## It takes the romance out of it:
-
-*A friend might object that you can't go around inspecting people. Love's a leap. If you're sitting there with a pencil then you'll never let yourself feel anything.*
-
-I'd want for her to feel everything. The one with the pencil isn't there to stop it. She sits at the back and she lets the rest of the room dance. It's a good deal easier to let yourself go when you know that somebody sober's watching the door.
-
-I'd also say that he's got nothing to be afraid of if he's kind. When she looks he'll just look better and better. What gets hurt by being looked at slowly is only the other sort. A man who's insulted that you'd like to take your time has answered one of the questions.
-
-As for its being a leap that's a word for something that you do once with your eyes shut. Falling in love is more like walking out onto a frozen lake where you put one foot down and listen.
-
-## If you're the one being looked at:
-
-You could make it easier for her. If you've got a temper then say so before she finds it. Tell her that you get loud and that you go outside when you do and that you've been seeing somebody about it. It's frightening to hand that over. She'd find it anyway and this way she'll have learned that you'll tell her the truth when it costs you something.
-
-Say yes to her no's. You could even thank her for one. Ask after her sister. If she'd like to go slowly then you might find that you like it too because you're looking as well and you've got a door of your own.
-
-If you've got a key already and your shoulders go up when you hear it in the lock then trust your shoulders over anything on this page. In the United States you can call 1-800-799-7233 and talk about it without having decided anything and it's a good idea to look at their website from a phone that isn't at home.
-
-Imagine that it's their eleventh date and that the soup's stone cold after they've waited for forty minutes. He's been up since four and somebody backed into his truck. The girl who brought it has her hand over her mouth and she's saying that it's her first day and that she's so sorry.
-
-The one with the pencil sits up.
-
-He looks down at the soup and he looks up at the girl and tells her that he hears that they have it like this on purpose in Spain. Then he turns to the woman across from him and he isn't performing for her and he only looks tired and a bit hungry and he asks whether she'd like to share his bread. At the back of the room somebody makes a small mark on a piece of paper and goes on listening.
-
-## Where the facts are from:
-
-- I didn't look anything up for this page. That somebody who's going to be controlling often begins by cutting a person off from her friends and that it can get worse once there's a shared home are both well known to people who work with families. No list catches everybody. The two at the table are made up.
 

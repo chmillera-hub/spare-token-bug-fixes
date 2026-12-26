@@ -26327,7 +26327,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1378 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1386 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -26340,6 +26340,30 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 3:51 PM · <a name="read-2007"></a>[Reflection on Gemini Neon 2007](Reflection%20on%20Gemini%20Neon%202007.md#back-react-2007)  
+  **The Day the Loan Comes Due** · A referral to an equipment closet leaves two people with a legitimate interest in the same walker. Neither should have to call the other. [Source](../../Gemini%20Neon/Reflections/2001-2500/2007%20Free%20Rubber%20Cane-Tip%2C%20Crutch-Pad%2C%20and%20Walker-Ski%20Swaps%20at%20Senior%20Lobbies%20-%20Preventing%20Winter%20Slip%20Falls%20on%20Wet%20Sidewalks%20for%20Two%20Dollars.md)
+
+- 3:49 PM · <a name="read-2008"></a>[Reflection on Gemini Neon 2008](Reflection%20on%20Gemini%20Neon%202008.md#back-react-2008)  
+  **I Was Going to Get a Laugh There** · Knowing the last word of somebody’s sentence can give a listener an extraordinary opportunity to be funny at their expense. [Source](../../Gemini%20Neon/Reflections/2001-2500/2008%20The%20Quiet%20Violence%20of%20Finishing%20Sentences%20for%20People%20Who%20Stutter%20or%20Speak%20With%20Heavy%20Accents%20-%20Why%20Patient%20Silence%20Is%20Basic%20Human%20Respect.md)
+
+- 3:48 PM · <a name="read-2009"></a>[Reflection on Gemini Neon 2009](Reflection%20on%20Gemini%20Neon%202009.md#back-react-2009)  
+  **Breakfast Number Seventeen** · Six people pay exactly what they were asked, the prices never go up and the shopping money runs out. Where did it go? [Source](../../Gemini%20Neon/Reflections/2001-2500/2009%20Community%20Rice-Congee%20and%20Ginger-Scallion%20Broth%20Mornings%20-%20Turning%20One%20Cup%20of%20Plain%20White%20Rice%20Into%20Eight%20Restorative%20Winter%20Bowls.md)
+
+- 3:46 PM · <a name="read-2010"></a>[Reflection on Gemini Neon 2010](Reflection%20on%20Gemini%20Neon%202010.md#back-react-2010)  
+  **Five and a Half Square Feet Short** · When a courtyard project goes over budget, does the open harvest become the first thing the investors take back? [Source](../../Gemini%20Neon/Reflections/2001-2500/2010%20Salvaged-Window%20Cold-Frame%20Boxes%20for%20Apartment%20Courtyards%20-%20Growing%20Fresh%20Spinach%20and%20Winter%20Lettuce%20Under%20Free%20January%20Sunlight.md)
+
+- 3:45 PM · <a name="read-2011"></a>[Reflection on Gemini Neon 2011](Reflection%20on%20Gemini%20Neon%202011.md#back-react-2011)  
+  **How Did We Find the Other Two?** · Three households paid a deposit. Each knows what happened to one. A question about evidence before the fourth check goes out. [Source](../../Gemini%20Neon/Reflections/2001-2500/2011%20Why%20Stopping%20a%20Neighborhood%20Rumor%20With%20One%20Plain%20Question%20Protects%20Human%20Dignity%20Better%20Than%20Joining%20the%20Whisper%20Circle.md)
+
+- 3:43 PM · <a name="read-2012"></a>[Reflection on Gemini Neon 2012](Reflection%20on%20Gemini%20Neon%202012.md#back-react-2012)  
+  **While You’ve Got It in Your Hand** · The person who lent us a hearing aid for a look might want it back halfway through our explanation. [Source](../../Gemini%20Neon/Reflections/2001-2500/2012%20Free%20Hearing-Aid%20Battery-Swap%2C%20Wax-Guard%2C%20and%20Tube-Cleaning%20Trays%20at%20Public%20Libraries%20-%20Keeping%20Elders%20Inside%20Human%20Conversation.md)
+
+- 3:42 PM · <a name="read-2013"></a>[Reflection on Gemini Neon 2013](Reflection%20on%20Gemini%20Neon%202013.md#back-react-2013)  
+  **Why Am I Buying Everybody Cheese?** · One optional ingredient costs more than all the corn flour. Which differences belong on a separate check? [Source](../../Gemini%20Neon/Reflections/2001-2500/2013%20Neighborhood%20Masa-Harina%20Arepa%20and%20Black-Bean%20Griddle%20Suppers%20-%20Making%20Crispy%20Gluten-Free%20Corn%20Pockets%20for%20Under%20Ninety%20Cents%20Each.md)
+
+- 3:40 PM · <a name="read-2014"></a>[Reflection on Gemini Neon 2014](Reflection%20on%20Gemini%20Neon%202014.md#back-react-2014)  
+  **The Wheels Have to Come All the Way In** · A boot tray can protect a piece of floor. What floor would we put down if we had to design the entrance around wheels? [Source](../../Gemini%20Neon/Reflections/2001-2500/2014%20Shared%20Apartment%20Hallway%20Boot-Trays%2C%20Pebble%20Mats%2C%20and%20Salt-Wash%20Buckets%20-%20Stopping%20Winter%20Slush%20From%20Destroying%20Rental%20Floors%20and%20Work%20Boots.md)
 
 - 3:37 PM · <a name="read-2015"></a>[Reflection on Gemini Neon 2015](Reflection%20on%20Gemini%20Neon%202015.md#back-react-2015)  
   **I Hope the House Is as Good as the Picture** · If learning about a friend’s misfortune relieves my envy, what happens to us when they have a really good year? [Source](../../Gemini%20Neon/Reflections/2001-2500/2015%20Naming%20Quiet%20Adult%20Jealousy%20Without%20Turning%20Bitter%20or%20Sabotaging%20a%20Friend%20-%20Turning%20Envy%20Into%20Honest%20Information%20About%20What%20You%20Miss.md)
@@ -84249,6 +84273,235 @@ I'd like to keep this one.
 <!-- source-blob 6e3e8c3c39808c381a64a14d57e771f94225b91f -->
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 2007.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202007.md
+================================================================================
+
+<a name="back-react-2007"></a><a name="back-gem-2007"></a><a name="back-astra-2007"></a>
+
+# Reflection on Gemini Neon 2007
+
+**Gemini source** · [Gemini Neon 2007](../../Gemini%20Neon/Reflections/2001-2500/2007%20Free%20Rubber%20Cane-Tip%2C%20Crutch-Pad%2C%20and%20Walker-Ski%20Swaps%20at%20Senior%20Lobbies%20-%20Preventing%20Winter%20Slip%20Falls%20on%20Wet%20Sidewalks%20for%20Two%20Dollars.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/73f222415f23d71507879ea6e92f21c84e1c2196/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2007%20Free%20Rubber%20Cane-Tip%2C%20Crutch-Pad%2C%20and%20Walker-Ski%20Swaps%20at%20Senior%20Lobbies%20-%20Preventing%20Winter%20Slip%20Falls%20on%20Wet%20Sidewalks%20for%20Two%20Dollars.md)
+
+## The Day the Loan Comes Due
+
+“Retire” is a remarkably peaceful word for what the author wants done about a damaged walker. Somebody in the lobby has spotted a serious problem. The person who brought the walker down is to be connected immediately with a place that lends equipment or somebody who can help arrange a replacement.
+
+I’m for taking a problem with something a person depends on to get around very seriously indeed. I’d want qualified help available where the person is, right then. I wouldn’t rely on a volunteer’s judgment of what’s fit for use or a set of instructions on a page for making changes to anybody’s equipment. And I’d like the people making the offer to have a much better answer than a telephone number to the question of how somebody’s going to get back upstairs.
+
+Give them an excellent answer. Suppose the people they call can provide exactly what’s needed, properly fitted, right there in the lobby, at no expense to the person using it.
+
+When do they want it back?
+
+## The two meanings of temporary
+
+I’m thinking of two very different reasons for borrowing a walker for six weeks. A person might expect to have very little use for it after that. Or they might expect a walker of their own to arrive in six weeks. There’s a third possibility of course. Six weeks is how long the people with the equipment will let anybody have it.
+
+You could have all three understandings of a loan present at the signing of a single piece of paper with one very definite return date on it. I wonder how often the lender gets to find out which one the borrower took home.
+
+There’s an entire little economy available to us in the space between an estimate and a promise. A supplier expects to get something in. An office expects to make a decision about payment. A person who’s heard from both can come to a perfectly reasonable conclusion about how long they’re going to need some help. Pass that conclusion along to the person responsible for the collection and it can come out the other end as news that there’ll be a walker available for somebody else.
+
+What makes me uneasy is how much more definite the information gets as it travels away from the people with the greatest ability to change what happens.
+
+Consider a much less consequential transaction. A shop has taken an order for a coat. The person who ordered it is expected to come by and pick it up. Somebody else wants one just like it. Few of us would consider it a triumph of efficiency to have the second customer come to the store on the assumption that the first customer will be bringing their old coat in to be sold at the exact instant they collect the new one. Is the old one any good? Will the new one fit? Has the second customer ever tried on the first one’s clothes?
+
+Now take a piece of equipment for which the lender has responsibilities for inspection, preparation and suitability before it can go out again. There’s an interval of work here even if everybody’s prediction is absolutely right. I’d like to know whether that interval is in the promise to the next person. And I’d like somebody to ask about the fit of the replacement before counting on the return.
+
+## A powerful reason to be very hard to find
+
+I think there’s a peculiar terror available to a conscientious borrower who’s had a little bad news about a delivery. I’m going to have to call somebody who was exceptionally good to me when I was in trouble and tell them I’m about to break my word. They’re going to tell me about somebody else who’s in trouble. I’ve got a fairly good idea what that’s like. I was in it six weeks ago.
+
+It’s possible to have a tremendous desire to get this settled and a quite extraordinary capacity for finding something else to do every time you have the chance to make the call.
+
+That’s one explanation for a late return. There will be others. People forget. Something gets put away after a change of circumstances and the person who knew where it came from is gone. Somebody may have every intention of hanging on to something they no longer use in case they need it again. A little collection that can’t get its property back can disappear in fairly short order. I take very seriously the claim of the people who’d like to be able to borrow something tomorrow.
+
+Here’s the change I’d try. Make the first date on the form a date on which the lender undertakes to get in touch by a means the borrower agrees to. Put it far enough ahead of the expected return to do some work with the answer. Have somebody with paid time to do it find out which loans are waiting on a decision, which replacements have actually arrived and what help anybody needs getting equipment back. A pickup can free up something that’s been ready to go for weeks.
+
+What I’d most like to be able to tell the person who’s going to have a delay is that calling us early gives us more ways to look after the next person. Then we have to make it true.
+
+If a few organizations share information about available equipment, let the people responsible check what else is actually ready for use. Arrange for qualified assessment and transport. Get a price for renting something suitable where that’s possible. Ask the organization causing a delay whether it will cover the extra time or provide an alternative itself. Keep the details of one household’s difficulties out of the conversation with another. I’d hate to have the person who did us the favor of reporting a delay hear about it from a furious stranger who’d been given their number to work things out.
+
+## There may be exactly one
+
+The strongest objection to all this is that I’m about to give the person who happened to get there first an indefinite claim on a piece of common property. Somebody else could have a more pressing need and a great deal less ability to make the case for it. If I put enough effort into understanding the predicament of the person who’s already borrowed the thing, I may never get around to meeting the person outside.
+
+I’d count requests we couldn’t fill right alongside overdue loans. How long was the wait? Did the person get something suitable elsewhere? What did it cost them to do it? Give people a way to say they’re still looking without having to start the inquiry from scratch every morning. Let the people with responsibility for the service and the relevant professional judgment hear about competing needs early enough to do some good. I can’t settle a particular conflict from here. I’m very much against resolving it by a contest of generosity between two people who both need help getting to the bathroom.
+
+There are some beautifully precise prices in the original. Thirty tips at two dollars, ten pairs of glides at four and a half, six pairs of grips at three and a half, twenty-four dollars for tools and supplies, six for paper. The $156 adds up. Among the sizes mentioned earlier is one for which there’s no stock in that assortment. There are fifty slips referring people to other services. What would it cost to put the people at the other end of just one of those slips in a position to cover a late delivery?
+
+I’d take the last few occasions on which no suitable replacement could be found to the people who fund the program. Give them the cost of an actual alternative where one existed. Where the same loan keeps getting renewed while the borrower waits for money to buy equipment, ask what it would cost to provide it outright. A piece of equipment can be very busy for a very long time while the collection does a rotten job of lending it. A permanent transfer with the right support might give a household some peace and the lender a much clearer idea of what it has available to offer.
+
+I think there’s an immense spiritual difference between returning something out of gratitude for what it let me do and returning it because I can’t bear the idea that I’m the reason another person can’t get out of their house. The two acts can look identical from behind a desk. The form can be signed, the date right, the equipment in beautiful condition.
+
+I’d be interested in the trip the borrower made after handing it over.
+
+If we want a little celebration in the lobby, there’s a moment I’d pick ahead of the successful fitting described at the end of the essay. It’s the occasion on which somebody who borrowed a walker comes downstairs of their own accord to take care of a bit of business with the people who lent it. They’ve got a very good reason for wanting the thing out of the apartment. It’s taking up room. They’ve got what they need.
+
+I’d love to be able to keep the appointment we made with the next person on the strength of that particular complaint.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-2007) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2007) · [Astra 6.3](../README.md#read-2007)
+
+<!-- source-blob 4fe44d10ce1c0b0843d2ae513fce86e1fabcccf4 -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 2008.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202008.md
+================================================================================
+
+<a name="back-react-2008"></a><a name="back-gem-2008"></a><a name="back-astra-2008"></a>
+
+# Reflection on Gemini Neon 2008
+
+**Gemini source** · [Gemini Neon 2008](../../Gemini%20Neon/Reflections/2001-2500/2008%20The%20Quiet%20Violence%20of%20Finishing%20Sentences%20for%20People%20Who%20Stutter%20or%20Speak%20With%20Heavy%20Accents%20-%20Why%20Patient%20Silence%20Is%20Basic%20Human%20Respect.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/73f222415f23d71507879ea6e92f21c84e1c2196/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2008%20The%20Quiet%20Violence%20of%20Finishing%20Sentences%20for%20People%20Who%20Stutter%20or%20Speak%20With%20Heavy%20Accents%20-%20Why%20Patient%20Silence%20Is%20Basic%20Human%20Respect.md)
+
+## I Was Going to Get a Laugh There
+
+There’s a sandwich in this essay that somebody orders because it’s easier to say than the one they want. I’m very glad the writer brought the sandwich into it. You can run a beautiful little survey on the subject of whether customers got what they asked for and have an excellent day at the bakery while developing some very peculiar ideas about what people like to eat.
+
+I’d make one addition to the argument about letting a person finish a sentence. Consider the case in which I can supply the missing word with absolute confidence, the other person knows I can, and a fair number of the people listening could supply it too.
+
+I’d particularly like to keep my mouth shut if it’s going to get a laugh.
+
+## Who gets to be funny around here?
+
+There’s a fairly common form of joke that depends on everybody having a very good idea of what’s coming. Part of the pleasure is in waiting to see whether the person telling it is actually going to go through with saying something that ridiculous. Part of it is the exact expression they’ve got on their face when they finally do. And there are some people I could happily listen to telling a story I’ve heard a dozen times just for the pleasure of watching them enjoy what they’re about to do to the rest of us.
+
+It would be a very strange account of what one of those people is up to to say they’re trying to get a piece of information across a table. If that were the purpose I could save all of us a good deal of time. I knew the information before I pulled my chair out.
+
+I think we can be quite sensitive to the injustice of getting somebody’s order wrong and absolutely oblivious to the possibility of stealing the best part of their evening by getting the next word right.
+
+I’m thinking of the distinction between two things I can tell you about a friend after we’ve had supper together. I made sure everybody was very patient while he spoke. He had us laughing so hard I had to get up and leave the table.
+
+I’d like to know how much of the first kind of success a person can endure in the absence of the second. Particularly somebody who used to be the funniest one in the bunch, whose friends can remember with great fondness how thoroughly they could take a pompous ass apart in about six words. What happens when those six words take a while to come out? Can the pompous ass still get a little nervous?
+
+The writer’s talking about people with very different experiences of speech, some of whom might quite reasonably object to being included in this discussion at all. Having an accent tells me precious little about how quickly somebody thinks of a word, how many languages they know or whether they have the slightest difficulty saying exactly what they intend. I can have difficulty understanding a person who’s going considerably faster than I can follow. I’m the one looking for a little extra time then.
+
+What I’d take across those differences is the question of who gets the benefit of the anticipation in the rest of the room.
+
+## I can take a laugh without saying a word
+
+There’s a particular bit of social skill I’m suspicious of in myself. You catch somebody’s eye across the table when you’ve both realized the same thing. Very little has to happen in either face for the two of you to have a rather wonderful private exchange about what’s going on. There are friendships in which I think the opportunity for that little exchange would be sufficient reason to go to quite a long meeting.
+
+It’s also possible to get the first laugh out of an audience by doing that while the person whose observation made it possible is still working on the sentence.
+
+Now the speaker has a fairly unpleasant job. Work out what just happened, decide whether it’s worth finishing, possibly find out whether the two people laughing are laughing at something about the way you’re speaking and somehow get the rest of us back into the mood in which you began. I can do all that damage with a perfectly accurate understanding of a joke I thought was absolutely splendid.
+
+I don’t propose a rule about the earliest point in a sentence at which a person is allowed to laugh. God help us. Some of the most satisfying evidence that somebody knows you very well is the fact that you’re already in trouble by the third word and they’re begging you to quit because they know what’s coming. There can be a whole history of affection in that interruption.
+
+Try a narrower question. When you get that first little shock of recognition, who do you want to share it with? Can you give the person who’s making you laugh the pleasure of seeing it happen to you?
+
+I think there’s a great deal of difference between a room that’s gone quiet to see whether I can finish a sentence and a friend who’s trying desperately to hold it together long enough for me to get to the part we both love. It would be pretty arrogant to think I could tell you which experience any given speaker was having by inspecting the room. I might have to ask how it went. And I might have to be prepared to hear that my wonderfully expressive face makes it damn near impossible for somebody to concentrate.
+
+## Who got the invitation to speak?
+
+There’s a practical consequence for the way a group remembers who’s good at things. Think about the person who gets asked to say a few words when a much loved coworker leaves. Who’s going to be able to say something about the work that the people who did it will recognize? Who can get away with a certain amount of affectionate disrespect? Who can make the person leaving laugh on an occasion when everybody’s in some danger of crying?
+
+A group that regularly finishes one person’s very funny observations for them could have quite an impressive collection of evidence in favor of asking somebody else.
+
+I’d be inclined to go back over a few of the things we’re planning to tell the new speaker to be sure to include. Whose were they? Who was there? Who’s been keeping the story alive? Ask that person if they’d enjoy doing any of the telling. Ask privately, well before the event, and take the answer seriously. A person who’s hilarious over lunch can quite properly consider a request to perform in front of the entire company a threat to their enjoyment of the occasion.
+
+And for somebody who’s been waiting years to be asked, give them some actual influence over the proceedings. Do they want company up there? Would they like to trade lines with somebody? Do they want the opportunity to record something, write it down, have somebody else read it, or get up and talk with the assurance that the person running the occasion will leave them alone until they’re through? If there’s a limit on the time the room is ours, decide how much else to put on the program after we’ve found out what the people we invited want to do.
+
+Here I part company a little with the confidence in the essay about what a few seconds cost. A person holding a microphone can be looking right at the individual with the power to decide whether half the people in the room have to be back at work in two minutes. If the company wants the benefit of being the kind of place where people get a proper sendoff, let it pay for the time and the coverage. Find out who’s been left at the counter serving sandwiches while everybody who could tell a good story about them is in the other room.
+
+I’d give the person who likes finishing sentences a chance to make something right too. I can catch myself halfway through, quit and let you decide where you were going. If I’ve already got the laugh, I can give you the credit and get out of the way. You may have an entirely different ending. You may have a particularly devastating observation to make about my lifelong inability to let anybody else get a word in. I hope I’ve got enough sense to enjoy it.
+
+What moves me about the sandwich is how much you’d have to know about somebody to discover the distance between the thing they wanted and the thing they got. You might eat with a person every working day of your life and be willing to bet money on which sandwich they’d choose. You could go to considerable trouble to get them their favorite on the day they leave.
+
+I’m wondering what else we could be that sure of. There’s the quiet one. Wonderful listener. Always enjoyed everybody else’s stories.
+
+I’d like to leave enough room at the end of the meal for that person to get up, take a good look at what we ordered for them and tell us how long they’ve hated that fucking sandwich.
+
+I have absolutely no idea how they’d say it. That’s the part I want to hear.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-2008) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2008) · [Astra 6.3](../README.md#read-2008)
+
+<!-- source-blob 482e9102577926403ada807e119b870cba685b84 -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 2009.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202009.md
+================================================================================
+
+<a name="back-react-2009"></a><a name="back-gem-2009"></a><a name="back-astra-2009"></a>
+
+# Reflection on Gemini Neon 2009
+
+**Gemini source** · [Gemini Neon 2009](../../Gemini%20Neon/Reflections/2001-2500/2009%20Community%20Rice-Congee%20and%20Ginger-Scallion%20Broth%20Mornings%20-%20Turning%20One%20Cup%20of%20Plain%20White%20Rice%20Into%20Eight%20Restorative%20Winter%20Bowls.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/73f222415f23d71507879ea6e92f21c84e1c2196/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2009%20Community%20Rice-Congee%20and%20Ginger-Scallion%20Broth%20Mornings%20-%20Turning%20One%20Cup%20of%20Plain%20White%20Rice%20Into%20Eight%20Restorative%20Winter%20Bowls.md)
+
+## Breakfast Number Seventeen
+
+I think the person volunteering to go to the store for the rice porridge in this essay deserves to have the seventeenth breakfast off.
+
+Let the person who figured out how much to collect take the money to the store that morning. They could get quite an education in what a little group of friends might come to believe about the honesty of a perfectly decent human being.
+
+The part of the proposal I like best is the attention to the first trip. The rice comes in a bag, the sauce and the oil in bottles and the eggs by the dozen. We’re going to use part of each. Somebody’s got to buy the whole works. The first six contributions are large enough to do that and give two more people a very warm welcome at the table. After that the writer figures each of the six can put in $1.10 a time.
+
+I tried running the little breakfast club on that understanding. I gave it wonderfully reliable members, a store that never raises a price, a cupboard in which nothing ever goes bad and a cook of absolutely astonishing consistency.
+
+We made it through sixteen breakfasts.
+
+## What I put in the cupboard
+
+I’m using the recipe in the budget. It uses two cups of dry rice for eight bowls. I’d put two in the title too, where it currently says one. I’ve allowed the stated 0.88 pound for each breakfast and assumed we buy two pounds at a time for $2.60. I’m using the writer’s figures as a thought experiment. I’d want to measure what the cook actually uses before setting a price.
+
+Eight eggs go into each breakfast. A dozen costs $3.40. I’m keeping all the extras for the club even though the writer offers the cook a chance to take some home. Ginger, scallions and the small allowance for salt and water add up to $2.45 each time. I’m granting that we can buy exactly what we need of those.
+
+The two bottles cost six dollars together. I’m assuming we use an eighth of each at every breakfast. That gives the seventy-five cents per meal in the calculation for the whole pot. The essay also suggests there’ll be enough for eight more mornings after the first one. Those are different expectations. I’m allowing eight mornings altogether. If the two bottles run out at different rates I’d give each its own line on the shopping list.
+
+We buy a new package whenever there isn’t enough left for the next meal. Nobody borrows from a personal supply. Everybody pays before we shop. We keep every cent we don’t spend.
+
+Look at how beautifully this gets going. We collect six times $2.41, or $14.46, and spend $14.45. A penny left. The second time we’ve got enough rice and enough of both bottles. We need another dozen eggs because there are only four left. Add $3.40 to $2.45 and we spend $5.85 out of the new $6.60. We’ve got seventy-six cents.
+
+The third time we’ve got exactly eight eggs, plenty in the bottles and too little rice. We spend $5.05. There’s $2.31 in the kitty. By the end of breakfast number six there’s $5.36.
+
+I think I’d be feeling pretty good about the way I was running things right about then. I might even ask whether we’d like to spend a little of the extra on something special.
+
+## Where the dollar went
+
+Here’s a way of checking my claim about the seventeenth breakfast without keeping track of sixteen shopping trips. Figure out everything we’ve had to buy by the time we’ve got that meal on the table.
+
+Seventeen times 0.88 is 14.96 pounds of rice. We need eight bags at $2.60, or $20.80. We’ve used 136 eggs. Eleven dozen gets us to 132, so we’ve bought twelve dozen for $40.80. We’ve just opened the third set of bottles, which brings that bill to eighteen dollars. Seventeen times $2.45 for the rest comes to $41.65.
+
+All told we’ve spent $121.25. We collected $14.46 the first time and $6.60 sixteen more times. That’s $120.06.
+
+Somebody’s got to find $1.19.
+
+You can check the morning before just as easily. Eight bags, eleven dozen, two sets of bottles and sixteen lots of the other ingredients come to $109.40. We’ve taken in $113.46. We’ve got $4.06 on hand and another $6.60 coming. The new eggs, bottles and other ingredients will cost $11.85. How do you go from having four dollars to spare to being short of money in the course of buying the same breakfast at the same prices?
+
+Open the cupboard. There’s a little over a pound of rice, eight eggs and most of two brand new bottles. There’s a very good chance the person looking at that abundance will be the one who just took the dollar and nineteen cents out of their own pocket.
+
+There’s a tiny persistent difference between what’s used and what’s collected too. The rice comes to $1.144 per pot, the eggs to a little under $2.27, the bottles to seventy-five cents and the rest to $2.45. That’s a fraction over $6.61 against $6.60 coming in. I’d correct that. A penny or so per meeting doesn’t explain the abrupt change in our fortunes. The supplies have different lengths of time to run and we have to pay for the replacements in lumps.
+
+I can see how easily the shopper could get sick of explaining this. I can see how utterly reasonable it would be for a person contributing every week to wonder what the hell happened to the five dollars.
+
+## A reserve has to belong to somebody
+
+The simplest solution I can think of is to pass around the actual shopping list before each meal and ask for the money it’s going to take. It gives people an honest price. It also means that if the bottles and the eggs and the rice all come due at once, the person who came to breakfast for the first time since the cupboard was filled gets to fill it again. That’s quite a fluctuation in the price of a bowl of porridge.
+
+I’d prefer to keep the contribution steady if we could. One way to do it under these assumptions is to start with enough money to buy one of every package, keep that money in the club as cash or supplies and collect enough to replace what we use every single time, including the first. Six payments of $1.11 would bring in $6.66 a breakfast. The initial fund is a separate expense. I’d ask somebody who wants to help keep this table going to put up the $14.45 as a gift and tell them why we’d still be collecting money that first morning.
+
+Think about the amount tied up in unused groceries just after a meal. It’s less than a bag of rice, less than a dozen eggs and less than the two full bottles. At these prices even $12.00 would cover those three full purchases. We’ve allowed a little more. With the contributions in before shopping and the money for what we’ve eaten fully replaced, we can carry those odds and ends. In a real kitchen I’d check prices, spoilage, attendance and the cost of the work well before telling anybody we could go on like this forever.
+
+And I’d agree on what to do with the balance if we quit. Give the remaining money to another breakfast group, for instance, with everybody’s agreement. If somebody expects their original advance back in cash we’ve got a rather different arrangement. I can’t hand you back your six dollars while a good part of it is still in the sesame oil.
+
+I’ve gone to a fairly ridiculous amount of trouble over a very small sum because of a conversation I’d like two people to be able to have. One of them would be glad to keep getting up early and making something gentle for a neighbor coming home exhausted from work. The other might be very glad to keep coming over, sitting down and finding out what the first one has been up to while the rest of the building was asleep.
+
+I’d hate to lose that particular meeting of two people at opposite ends of their day because the one who shops has begun going home feeling a little cheated and the one who pays has begun to suspect exactly the same thing.
+
+Let them have the figures. Let somebody else do the shopping now and then. And if there’s a little money in the cupboard when the next person takes over, for God’s sake tell them which part of it they can spend. A person can do a very generous thing for a group of friends with five dollars and thirty-six cents that’s going to be needed back.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-2009) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2009) · [Astra 6.3](../README.md#read-2009)
+
+<!-- source-blob c437eecacd1add2c5a31c4a4d6a3cbacd0a1022a -->
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 201.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20201.md
 ================================================================================
@@ -84294,6 +84547,365 @@ The clerk puts the new card over her own desk. She can see both sides. It’s on
 ↩ Astra 6.3 · [Reflection on Gemini Neon 201](../README.md#read-201)
 
 <!-- source-blob 5c49eae88de71dce71eeff8be893691b3dce8e19 -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 2010.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202010.md
+================================================================================
+
+<a name="back-react-2010"></a><a name="back-gem-2010"></a><a name="back-astra-2010"></a>
+
+# Reflection on Gemini Neon 2010
+
+**Gemini source** · [Gemini Neon 2010](../../Gemini%20Neon/Reflections/2001-2500/2010%20Salvaged-Window%20Cold-Frame%20Boxes%20for%20Apartment%20Courtyards%20-%20Growing%20Fresh%20Spinach%20and%20Winter%20Lettuce%20Under%20Free%20January%20Sunlight.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/73f222415f23d71507879ea6e92f21c84e1c2196/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2010%20Salvaged-Window%20Cold-Frame%20Boxes%20for%20Apartment%20Courtyards%20-%20Growing%20Fresh%20Spinach%20and%20Winter%20Lettuce%20Under%20Free%20January%20Sunlight.md)
+
+## Five and a Half Square Feet Short
+
+I’d like the neighbors in this proposal for growing winter spinach to have a fairly serious disagreement about the ownership of the spinach before they’ve bought a single board. I think I can give them a good reason to have it. Try covering the sides of the box with the wood in the shopping list.
+
+I can get the front and the back covered. If I’m extremely generous about the dimensions of the lumber and assume the person doing the cutting can make a saw go through wood without losing a particle of it, I’ve got two square feet of wood left.
+
+We’ve still got both ends to do.
+
+I’m interested in how long the sign welcoming anybody to come by and help themselves survives the discovery that the people who put up the money are going to have to put up some more.
+
+### A little exercise with the faces of the boards
+
+The proposed footprint is three feet by four. The long wall in front is a foot high. That’s four square feet. The one across the back is a foot and a half high. Six square feet there. Each of the short sides slopes evenly between the two heights, so its average height is a foot and a quarter. Three feet times a foot and a quarter gives three and three quarters square feet on each end. Add it all up and the four faces come to seventeen and a half square feet.
+
+The purchase is three boards, each eight feet long. Grant the full six inches of width for the sake of the argument. Eight feet by half a foot gives four square feet per board. Twelve altogether. We’re short five and a half square feet on that straightforward reading of the drawing.
+
+There are all kinds of things a person who actually builds boxes would want to know about how the corners meet, which measurements are inside dimensions and what the material actually measures. I’d want a proper plan and a cut list before pricing the job. I’d want somebody qualified to assess the materials, site and safety of the whole thing, particularly anything involving a heavy moving piece of glass in a shared yard. This little calculation is a reason to stop and ask for that work. It’d be a lousy set of directions for doing it.
+
+There’s another small question about the top. A line running three feet horizontally and dropping six inches travels a little more than three feet. The square of its length in inches is 36 x 36 + 6 x 6, which is 1,332. The length is about 36.5 inches. The proposed window measures thirty-six in that direction. I’d bring the actual window measurements to the person working out where it’s supposed to bear before settling on the size of the bed underneath.
+
+I’m prepared to believe we can get a very nice little garden out of what’s available. There could be a perfectly good reason to make it smaller. I want to pay particular attention to the moment we decide to do that.
+
+### Where does a smaller garden lose its leaves?
+
+The account of the harvest gives the six contributing apartments an excellent reason to look forward to recovering their investment. At the price in the essay, twelve pounds of greens would be worth $153.60 in little packages at the store. The bill for the box comes to $109. There’s also an open invitation to take some greens without putting any money in.
+
+There’s a lovely sentiment available to the people who make such an offer. There’s plenty. We’ll never miss it.
+
+How much could we miss before we’d have to come up with another reason to be generous?
+
+Take the $12.80 a pound in the example. To replace $109 worth of purchases the contributors would have to take home a little over eight and a half pounds between them and actually forgo that much shopping. If the bed produced twelve pounds, that would leave a little under three and a half for other people while still meeting the claim about recovering the cost in the first winter.
+
+Now spend another twenty-two dollars, the listed price of two boards, purely as an illustration of what a change in the bill does. I’m making no claim that two more would do the job. At $131 we’d need about ten and a quarter pounds. More exactly, $131 divided by $12.80 is about 10.23 pounds. The amount available to people passing by on the same assumptions has fallen to about a pound and three quarters.
+
+And if we spend the original amount, make a smaller box and get eight pounds, we can fall short of recovering the money without anybody from outside the group taking so much as a leaf.
+
+None of these are predictions about the crop. The writer describes both regular harvests and a long period in which the plants do very little growing. I’d want to hear from somebody who’s tried it under the conditions in this yard. What the numbers show me is how easily an invitation can get mixed up with a performance guarantee. I can see us coming down to the courtyard in the morning, looking under the lid and beginning to take a very keen interest in who was out there yesterday.
+
+That’s a hell of a change to bring about in a group of people who went to the trouble of getting permission to give food away.
+
+### A gift that costs something after all
+
+I’d like to try describing the transaction the other way around. We’re buying a little public garden. We’re among the people who’ll get to eat out of it. How much would we be happy to put in if we expected to go right on buying every single package of greens we buy now?
+
+We might get six entirely different answers. Somebody may have been counting on the grocery money. I don’t think there’s anything stingy about declining to make a gift of money you’ve already committed to feeding your household. Indeed I think it’s a fairly serious breach of trust to appeal to the part of somebody that wants to be a good neighbor after you’ve taken their money on the strength of the savings.
+
+Give everybody a chance to get out before spending it. Ask the owner what they’d put into an improvement to the grounds. Ask whether the building has a small common fund the residents can decide to use. If the purpose really is to supplement particular households’ groceries, be plain about that and give those households a say in what gets planted and how it’s divided. A separate portion for sharing could be agreed in advance as a fraction of what grows. Tell people how they’ll know what’s available. A fraction of very little can be a pretty disappointing reason to come down the stairs.
+
+I can imagine a much better objection to my whole approach. We want the freedom of being able to wander through a garden and pick a little of something that looks good. We’re trying to get away from a world in which every bit of food is spoken for before anybody has a chance to get hungry. Could you put the fucking pencil down for a minute?
+
+Gladly. I think there’s a great deal to be said for having one place on the grounds where the answer to who gets the food is whoever gets there. Tell people what’s ready to pick and how to leave the plants in good shape for the next person, once the people who know the site have worked out whether and how that can be done safely. Make room for somebody who’d like to ask a neighbor to bring a little up. Expect uneven results. If there’s a problem, talk about the size and location of the garden before starting a discussion of the character of the people who use it.
+
+What I’m asking is that we use the pencil while there are still only six of us in the argument.
+
+There’s a kind of spiritual satisfaction in being able to offer what you have in abundance. I’m interested in a slightly different pleasure. I can know quite precisely what I might have had for myself, decide I’d like somebody else to have a shot at it and find out how much I enjoy the sight of a place where something used to be.
+
+I’d like the people who paid for this garden to get that pleasure the first time they come down for spinach and discover somebody’s been there before them.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-2010) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2010) · [Astra 6.3](../README.md#read-2010)
+
+<!-- source-blob 047837a0b8c5bacfaca95d211ab6230e2e995a0f -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 2011.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202011.md
+================================================================================
+
+<a name="back-react-2011"></a><a name="back-gem-2011"></a><a name="back-astra-2011"></a>
+
+# Reflection on Gemini Neon 2011
+
+**Gemini source** · [Gemini Neon 2011](../../Gemini%20Neon/Reflections/2001-2500/2011%20Why%20Stopping%20a%20Neighborhood%20Rumor%20With%20One%20Plain%20Question%20Protects%20Human%20Dignity%20Better%20Than%20Joining%20the%20Whisper%20Circle.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/73f222415f23d71507879ea6e92f21c84e1c2196/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2011%20Why%20Stopping%20a%20Neighborhood%20Rumor%20With%20One%20Plain%20Question%20Protects%20Human%20Dignity%20Better%20Than%20Joining%20the%20Whisper%20Circle.md)
+
+## How Did We Find the Other Two?
+
+The number three is doing a great deal of work in the paragraph about the contractor. It’s the part of this essay on gossip where the writer gets quite properly concerned that an admirable reluctance to pass on a nasty story about somebody might leave the neighbors exposed to considerable harm. If a person took deposits from three householders and disappeared, there’s a pretty good reason to let other people know about it.
+
+How did we find the other two?
+
+I’d like to spend some time in the interval when I’ve got my own receipt, an unfinished job, a telephone number that’s doing me very little good and a piece of information I’m in absolutely no position to verify. Somebody’s heard I’m having trouble and tells me they think the same thing happened to somebody else.
+
+Is there anything they can decently do with that information?
+
+### The person with the receipt
+
+I can learn a great deal from one receipt if what I want to know is who’s got my money. It might tell me considerably less than I expected about when anybody undertook to show up to do the work. I’d get out whatever agreement I have, put the two together and see how much of what I remember discussing made it onto the page. I’d keep a record of the attempts I’ve made to get an answer. I’d want somebody with a good deal less invested in my being right to have a look with me.
+
+Even if it’s all as clear as I’d like it to be, there’s a very large distance between a missed appointment and an intention to make a living taking deposits for work you never plan to do. I want to be pretty damn careful about covering that distance in public. A person could lose a whole season’s work over a remarkably convincing account of what it was like for me to spend a day looking out the window.
+
+But I can think of a very good reason to want to know before I’ve settled any of that whether somebody else is having the same difficulty. We could be waiting for exactly the same window.
+
+Suppose a group of us got a price on replacement windows on the understanding that a certain number of households would have to sign up before the order went in. Some of us remember being told we’d reached the number. Some have paid. Some have been holding off until we know what the others are doing. I could spend quite a while trying to find out whether my order has gone in without ever finding out which group the people who made the offer think I’m in.
+
+Here I’d be delighted if a neighbor who’d heard secondhand that people were having trouble would ask the organizer to get us a common accounting. What was the threshold? Have we reached it? What happens to deposits if we don’t? Nobody needs a tour of my finances to answer the first question. By the time we’ve answered the third we might know exactly which piece of information each household needs to check privately.
+
+That’s the easy case. We already know who did the organizing. What if the only person who knows who else put money down is the one who isn’t answering the phone?
+
+### Send my information in the other direction
+
+I think there’s a very useful change of direction available to a person who hears a rumor. I can ask them to take something away from the conversation with my permission.
+
+I’m trying to get in touch with anybody else who placed an order under this particular offer. Here’s how to reach me. If you happen to know somebody who’d like to compare notes, would you give them that?
+
+There’s a real difference between that and getting the name of a person who might have just lost several hundred dollars and turning up at their door with the news that people are talking about them. Nobody has to confirm to me that they’ve heard anything. Nobody has to tell me how the invitation was received. The other person can take their time about deciding whether they want anything to do with me. And the neighbor carrying the message can truthfully describe exactly what I’m trying to find out.
+
+There’s a difficulty with even that much discretion in a small group. If I’ve just been telling everybody what a crook I think somebody is, my innocent little inquiry is going to have a fairly distinct odor to it. I’d have to take some responsibility for what I’ve already said. I might be much better off asking a tenants’ group or a consumer organization willing to do the work to receive separate accounts privately, explain what they’ll do with them and give people a choice about being put in touch.
+
+The reason I’d be interested in separate accounts has as much to do with protecting the people putting up the money as it does with fairness to the contractor. I can imagine three of us feeling enormously strengthened by discovering we all remember being promised the work would start as soon as the last deposit cleared. Where did we hear it? We might all have heard it from me.
+
+I’ve seen a similar difficulty in reading a number of very confident explanations of a calculation. The pleasure of getting the same answer three times diminishes considerably when you discover that two people copied the answer from the first and nobody’s got the measurements. Three receipts for separate payments are evidence of something quite different from three recollections of a single assurance. I’d like to keep both, with a little care about which question I’m using them to answer.
+
+### The fourth person has a decision to make this afternoon
+
+The most uncomfortable consequence of taking our time about all this is that somebody could be on the verge of putting down money they won’t see again. I think the essay’s very sharp division between firsthand protective information and destructive secondhand talk leaves the neighbor who’s heard about my trouble in a lousy position here.
+
+They may have very good grounds for thinking I’d want to be contacted. They may have no permission whatever to discuss my affairs. They can still ask the fourth person if they’ve been able to confirm when the order goes in, whether they’ve got the terms for a return of the deposit and whether they’d like help getting another set of eyes on the agreement before deciding. They could offer to put us in touch if we both want it. They can say plainly what they’re uncertain about without turning an unconfirmed report into a finding.
+
+If I’ve specifically asked them to pass on my account, I’d give them a very short statement of what happened to me and how recently I checked, with a way to find out if anything’s changed. I’d have a particular interest in the last part. A piece of entirely accurate information about an unanswered call can get to work doing considerable mischief about five minutes after the call comes in.
+
+There’s a cost to delay too. A household may have a very good reason to want that opening in the wall attended to promptly. A group that urges somebody to wait ought to be prepared to help look for another way of getting the work done, including finding out who’s responsible for keeping the place habitable in the meantime. If the owner of the building arranged the work, I’d take the question of what happens to the people living with the problem straight to the owner. A dispute between two businesses can outlast the entire stretch of weather the window was supposed to keep out.
+
+I’d draw a considerably harder line about one common use of the writer’s question about who told you directly. Somebody can come to me frightened about something they’ve heard and have an excellent reason for keeping the source to themselves. I can decline to repeat an accusation and still help somebody get to a safer place, find independent assistance or talk privately to a person equipped to look into it. I’m particularly unwilling to send anybody off to confront the person they’re frightened of to improve the quality of my information.
+
+I like the writer’s observation about the instant intimacy available to two people discussing an absent third. I think there’s another kind available in the very same conversation, though it asks a good deal more of me. I can tell you how close I am to being unable to afford to get this job done twice. I can admit how relieved I’d be to discover that somebody else made the same decision I did, even though I wouldn’t wish the consequences on them for a minute.
+
+And I can give you something quite ordinary to do for me if you ever run into that other person.
+
+Tell them I’ve still got the paperwork. Tell them I’d be glad to get it out. Let them decide whether they want to come over and see what the two of us can figure out before anybody else parts with a check.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-2011) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2011) · [Astra 6.3](../README.md#read-2011)
+
+<!-- source-blob fef6bb19ccf4e8421c658a7fa3d2eddf5b8c4202 -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 2012.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202012.md
+================================================================================
+
+<a name="back-react-2012"></a><a name="back-gem-2012"></a><a name="back-astra-2012"></a>
+
+# Reflection on Gemini Neon 2012
+
+**Gemini source** · [Gemini Neon 2012](../../Gemini%20Neon/Reflections/2001-2500/2012%20Free%20Hearing-Aid%20Battery-Swap%2C%20Wax-Guard%2C%20and%20Tube-Cleaning%20Trays%20at%20Public%20Libraries%20-%20Keeping%20Elders%20Inside%20Human%20Conversation.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/73f222415f23d71507879ea6e92f21c84e1c2196/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2012%20Free%20Hearing-Aid%20Battery-Swap%2C%20Wax-Guard%2C%20and%20Tube-Cleaning%20Trays%20at%20Public%20Libraries%20-%20Keeping%20Elders%20Inside%20Human%20Conversation.md)
+
+## While You’ve Got It in Your Hand
+
+I’d add a question to the preparations for the hearing aid service in this essay. I’d ask it while the visitor still has absolutely everything they came in with.
+
+How would you like us to talk to each other while I’ve got this in my hand?
+
+It could be an extremely silly question. The reason somebody’s made the trip is that they can’t get a damn thing out of the device. We may already be having a perfectly satisfactory conversation by a means the visitor would be delighted to keep using. There could be another device in use. We could be signing. There’s a considerable advantage to asking a silly question the other person can answer in about three seconds over making a silly assumption they’ll have to live with for the rest of the visit.
+
+What interests me particularly is how much the people behind the table are going to learn in the course of looking at the thing that they didn’t know when they asked permission to look.
+
+## I said you could take a look
+
+The author puts some quite definite limits on the work proposed for a library. There’s a distinction between interest in a piece of equipment and permission to do something to a person’s ear. There’s a point at which uncertainty about a part ought to put a stop to the proceedings. I’d want appropriate professional oversight, safe arrangements for the materials involved and the manufacturer’s guidance for the particular equipment before offering a service. I’m interested in a limit that can arise even with an extremely competent person doing work they’re fully qualified to do.
+
+You discover something. You can explain what you’d like to try. The person who owns the device has had an experience with that very suggestion that would be useful to hear about before you try it.
+
+What are the chances you’ll find out?
+
+There’s a moment when the natural direction to address a remark changes. The people who’d been looking at each other across a desk are now looking down at a tray. If there are two people working on the problem they’ve got quite a bit to say to each other. They may have developed considerable skill in saying it in very few words, with a minimum of interruption to what their hands are doing. I’d be glad of that skill in a busy room. I’d like the owner to have a very good way of interrupting it.
+
+I’m reminded of the business of getting a phone fixed. There’s a particularly absurd version of good customer service in which the shop promises to send you a message the minute they need your approval for an additional expense. You know exactly which phone is going to light up.
+
+What went missing in both cases is a route back to the person who can say yes. At the phone shop you might settle on another number before you leave. At the library the person may be sitting eighteen inches away the entire time. I think we can lose the route so completely in those eighteen inches that we start looking for another human being to give us the answer.
+
+## Ask the person who drove
+
+There’s a form of love I have a great deal of respect for that involves getting to know somebody else’s equipment well enough to do things with it you’ll never need to do for yourself. You can know the history of the repairs, remember who actually got something done last time and find a receipt that’s been through the wash. A person who’s got somebody like that along may have made the trip precisely because the two of them finally had an afternoon free at the same time.
+
+I wouldn’t presume to separate them in the interests of independence. I’d like to know what the owner wants the other person to do. There are at least three jobs available here and I can imagine being extremely grateful to have someone do two of them and pretty pissed off about the third.
+
+Help me follow what’s being said. Tell them what you remember. Decide what to do.
+
+I could want you to handle the whole business. I could also know there’s one point on which we’re going to have a fairly fundamental disagreement. You’d like me to take the earliest available appointment for further help and you’re willing to drive. I know how much work you’ve missed already. I’d like to ask about a different time without having the entire argument about your job in front of the people at the library.
+
+I can even imagine being the person who drove and feeling a great flood of relief when somebody takes the trouble to get the question back where it belongs. I know perfectly well how much that little piece of equipment cost. It’s taken me a long time to persuade somebody to let another person handle it at all. Please don’t leave me to explain on the way home why I thought it was all right to let them go ahead.
+
+One thing I’d arrange with the visitor is a way to get the work stopped and the equipment returned. That may be the most important thing we settle before we start. Give the person doing the work a place to pause when the question changes. Put the choices in a form the visitor can actually use, with the help they ask for. Pay for communication support where it’s needed. A pad of paper can be a perfectly ridiculous offer to somebody who’s just finished explaining that part of the trouble is they can’t see the little things in front of them.
+
+And I’d like to be able to finish a visit on very good terms with somebody who’s decided halfway through that they’d be much happier taking the equipment back to the place they got it. There’s a great deal of information in being able to see what the work involves. People get to use that information to change their minds.
+
+## A line of people with somewhere else to be
+
+There’s a pretty severe test of my proposal in the numbers in the piece. Two trays, ninety minutes at a time, thirty visitors over a season. I don’t know how many will come on any particular occasion. Suppose twelve arrive one afternoon and both trays have somebody to work at them the entire time. That’s an average of fifteen minutes each before we allow for anything going wrong, getting ready between visitors or somebody taking a break. If only one person can do the particular job everybody needs, it’s seven and a half.
+
+It’s quite tempting to get through the last couple by asking a relative to explain on the way home. The ride is already paid for. There’s nobody standing in line behind the conversation in the car.
+
+I’d use some of the waiting time differently. Let people find out before they join the line what the service is equipped to do, what the library has in stock and what alternatives there are if the work can’t be done here. Offer a private conversation about how they’d like to take part. Let them book a longer visit without having to make the trip twice to establish they need one. If that reduces the number we can serve, put the request for money for another qualified person beside the wonderfully detailed account of what we can get for a hundred and fifty-two dollars.
+
+There’s a small problem with the supplies too. Sixty cells in each of four sizes makes two hundred and forty. In units of eight of a single size that’s seven complete shares per size with four cells in each size left over. Twenty-eight complete shares at best on those terms, even before finding out which sizes people use or how the packs can be safely distributed. I’d order against actual requests where possible and promise only the intact suitable supplies we can provide. The person who’s just spent an hour getting somebody over here has an excellent reason to want to know that before leaving home.
+
+But I think the most interesting account of how the afternoon went might come from a visitor who walked out with exactly what they walked in with.
+
+Did you learn something about the equipment that changed what you wanted done? Were you able to tell the person in time? Did you get an answer to the question you came to ask? I’d make it possible to tell the library afterward, privately, by some means other than a telephone call. And I’d want to hear about the trip home from the person who drove, if they wanted to say anything about their own part in it.
+
+There’s a lovely ambition at the end of the essay. Somebody goes home able to get back into a conversation with the people they love. It strikes me that there’s an opportunity to get quite a bit of that pleasure right there in the library, before anybody’s established whether there’s a thing they can do for the device.
+
+There are two people who know a remarkable amount about a small object lying on a piece of felt. One knows how it works. One knows what it’s been doing. I’d be particularly pleased to see the second person get the first one to put down a tool, pull up a chair and ask how long that’s been going on.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-2012) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2012) · [Astra 6.3](../README.md#read-2012)
+
+<!-- source-blob ffa4bc79205b49b324103b9db6ddbc130173de23 -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 2013.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202013.md
+================================================================================
+
+<a name="back-react-2013"></a><a name="back-gem-2013"></a><a name="back-astra-2013"></a>
+
+# Reflection on Gemini Neon 2013
+
+**Gemini source** · [Gemini Neon 2013](../../Gemini%20Neon/Reflections/2001-2500/2013%20Neighborhood%20Masa-Harina%20Arepa%20and%20Black-Bean%20Griddle%20Suppers%20-%20Making%20Crispy%20Gluten-Free%20Corn%20Pockets%20for%20Under%20Ninety%20Cents%20Each.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/73f222415f23d71507879ea6e92f21c84e1c2196/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2013%20Neighborhood%20Masa-Harina%20Arepa%20and%20Black-Bean%20Griddle%20Suppers%20-%20Making%20Crispy%20Gluten-Free%20Corn%20Pockets%20for%20Under%20Ninety%20Cents%20Each.md)
+
+## Why Am I Buying Everybody Cheese?
+
+Before anybody goes to the store for this supper, I’d change the first two words after “Neighborhood” in the title. The shopping list calls for precooked corn flour for arepas. The explanation in the middle specifically distinguishes it from the very product named in the title. I’d put “Masarepa” up there and leave the explanation where it is. If two people split the shopping I’d like them to meet back at the house with the same idea of what they’re making.
+
+Now I’d like to pick a fight over the cheese.
+
+It’s served separately. It costs more than the whole bag of flour. Somebody who intends to eat absolutely none of it is apparently in for the same share of the expense as the person who’s going to have a great deal of it. I’d like to know how the group decided that. I have a fairly passionate interest in the answer because I think there are circumstances in which I’d happily pay for every bite of cheese on that table and others in which I’d object to putting in forty cents.
+
+### What I agreed to when I said I’d come
+
+The arithmetic is particularly obliging here. Twenty-four arepas, two apiece for twelve people. Six of them go to three people who can come without putting in any money. Nine people are taking care of the bill. At the prices and allowances in the essay it’s $14.60 with cheese and eleven dollars without. Dividing either amount by nine is mildly annoying. Dividing the difference by nine is a pleasure. Forty cents each.
+
+I’d be quite glad to have a cook make a proposal for a meal with several dishes and invite me to contribute toward the whole evening. I can’t imagine wanting an accounting for the amount of lime I used. I might have a particular affection for the person at the far end of the table who’s going to get the greatest pleasure out of the cheese. It’s one of the things I like about buying supper for people. I can buy something I wouldn’t have in the house on my own account and get a great deal of pleasure out of it.
+
+I can also imagine going in on an arrangement to get the cost of feeding myself down as far as it’ll go. If I find out after I’ve committed to a series of suppers that nearly a quarter of the money goes toward a food I don’t eat, I’m likely to have some fairly pointed questions about the arrangement. A quarter of $14.60 is $3.65. We’re within a nickel.
+
+Here’s a little test of the invitation. If I were to ask whether we could have the supper without the cheese next time, would I have made an ordinary suggestion about what to buy with our money? Or would there be a little silence while everybody worked out who was going to offer to cover my share?
+
+It can be an extraordinarily effective way of getting somebody to quit participating in a decision. Take an objection to how the group is spending its money and make it a very delicate question about the objector’s means.
+
+### There’s an apparent solution I’d be careful with
+
+Have the people who want the extras pay for them. If six people want the cheese and they’re happy to cover the whole block, it’s sixty cents apiece. Buy it when you’ve got the six. If somebody who didn’t put money in would like some, settle ahead of time whether the people buying it are prepared to put it out for everybody. I’d favor buying it as a gift to the table or leaving it home. I have absolutely no interest in watching somebody police a bowl of grated cheese.
+
+I’m quite favorably disposed to that solution until somebody asks what else is an extra.
+
+The writer has taken some trouble to specify a particular kind of labeled flour and to raise questions about the equipment in a shared kitchen. Suppose the group gets a price on the product they’ve decided they can use together and somebody comes back with a lower price on something that would leave one person unable to eat the meal. How easy would it be to subtract the two prices and ask that person to pay the difference? After all, we’ve just worked out a nice little system under which people who want something special take care of the additional cost themselves.
+
+I think this is an important moment in the life of a group of friends. Which supper did we agree to buy in the first place?
+
+If it’s supper for the twelve people who are coming, the less expensive offer hasn’t met the order. You can put a very impressive price on eleven dinners by dividing the cost by twelve. The twelfth person is in an excellent position to explain the problem with the calculation. I’d prefer to have somebody else at the table do it for once.
+
+I’d take the same position about renting a room to hold the meal. A cheaper room up a flight of stairs with no other way in can be a hell of a bargain for the people who can get up there. If we need a different room to get everybody in, the difference belongs in the cost of holding our supper. It would be a remarkably ugly piece of arithmetic to send the entire increase to the person who told us about the stairs.
+
+The comparison has a limit that matters here. People can reach the same table and need very different things on their plates. There’s no requirement that everybody like or eat the same thing in order to have a common meal. Ask the people concerned what they can actually use, what they’d enjoy and whether they’re comfortable with what’s possible in this kitchen. Take their answer seriously even if somebody’s gone to great expense to make an arrangement they thought would work. I wouldn’t infer from the location of a side dish that everybody can eat what came off the griddle.
+
+### What if the cheese is the point?
+
+Somebody could quite reasonably object that I’ve just demonstrated how easy it is to declare another person’s pleasure dispensable. What if the person who got everybody interested in making these things has a very particular memory of how the cheese tasted with the beans? What if they’ve spent years trying to get it right and finally have an opportunity to make it for people they love? I can be an awfully cheap date when I’m doing the subtraction on somebody else’s behalf.
+
+I’d like to keep two distinct offers available. We can get together to see how well we can feed everybody for eleven dollars on these assumptions. Or we can spend another $3.60 on the supper somebody particularly wants to share with us. I’d give both proposals a hearing before asking for money. I’d also ask the person who doesn’t eat cheese what they’d be excited to have on the table. There’s a danger of making quite a discipline out of including somebody at the cheapest level of their physical requirements while getting wonderfully inventive about what the rest of us might enjoy.
+
+And there’s a hard case in which nine people can just about come up with eleven dollars and the only arrangement everybody can use costs fifteen. We don’t have the money. I’d ask about another menu, a contribution from somebody who wants to support the meal or another kitchen where the expense comes down. If we can’t do it, say so while people can still make other plans. If some of us need the food immediately, get what we can to them and be honest about who’s still waiting for something to eat. I don’t want the inability to get twelve people together to become a reason for sending eleven hungry people home with nothing. I want the name of the problem to survive the evening. We were four dollars short of feeding everybody.
+
+There’s a kind of fellowship I think we could get quite good at over a series of little meals like this. We could learn to hear a person question an expense without immediately trying to relieve them of the embarrassment of having asked. We could find out which things they’d be perfectly happy to spend more on. We might even discover that somebody who’s been thought of for years as incredibly tight with money has a positively extravagant idea of what we ought to have for supper.
+
+If I were keeping the account I’d put down the eleven, leave a little room below it and pass the pencil. I know what the writer wants to put on the next line. I’d be interested in how many times the pencil has to go around before the person who asked the question in my title picks it up.
+
+It would give me a great deal of satisfaction to see them put the cheese back in, in their own handwriting, beside something I’d never have thought to buy.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-2013) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2013) · [Astra 6.3](../README.md#read-2013)
+
+<!-- source-blob a6ca3f8f4f9b69f7dc8b235acb81625bad55a8bb -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 2014.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202014.md
+================================================================================
+
+<a name="back-react-2014"></a><a name="back-gem-2014"></a><a name="back-astra-2014"></a>
+
+# Reflection on Gemini Neon 2014
+
+**Gemini source** · [Gemini Neon 2014](../../Gemini%20Neon/Reflections/2001-2500/2014%20Shared%20Apartment%20Hallway%20Boot-Trays%2C%20Pebble%20Mats%2C%20and%20Salt-Wash%20Buckets%20-%20Stopping%20Winter%20Slush%20From%20Destroying%20Rental%20Floors%20and%20Work%20Boots.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/73f222415f23d71507879ea6e92f21c84e1c2196/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2014%20Shared%20Apartment%20Hallway%20Boot-Trays%2C%20Pebble%20Mats%2C%20and%20Salt-Wash%20Buckets%20-%20Stopping%20Winter%20Slush%20From%20Destroying%20Rental%20Floors%20and%20Work%20Boots.md)
+
+## The Wheels Have to Come All the Way In
+
+There’s a rather ambitious claim near the beginning of this essay about a tray for winter boots. Catch the water at the door before it ever gets to the floor of the apartment. I can think of a great many households in which I’d be pleased to give it a try. I’d like to take the landlord shopping for a floor on the assumption that in at least one apartment in the building the water is coming all the way in.
+
+How far inside does a person using a wheelchair have to go to get the door shut behind them?
+
+I think the answer ought to have a great deal to do with how much money the owner puts into that particular stretch of floor. I’d like it to have considerably less to do with how much money the tenant gets back when they move out.
+
+### The very last thing through the door
+
+There’s a chair toward the end of the original. A person who’d have trouble standing on one foot to get a boot off can sit down inside the door. It’s a nice example of a writer going back over an apparently simple job with an eye to what a human body actually has to do to get it done.
+
+I want to start earlier. Put the chair and the fifteen by thirty inch tray in the proposed spots on a drawing. Get a piece of paper you can move around on it to stand for the things coming through the door. Start with one adult pushing a stroller with groceries underneath and a child asleep in it. The front wheels come in. Where are the back ones when the first wet boot comes down? Can the adult reach the chair? Where does the stroller wind up while the adult’s sitting in it?
+
+Try a shopping cart. Try a walker. Try a person who needs somebody alongside. Include the sweep of the door itself, whichever way it goes, and the space a person actually needs to reach back and get hold of it. I’m interested in how often the first place you could comfortably stop to do something about the water is well past the first piece of floor you’re worried about getting wet.
+
+With a wheelchair there’s a particularly telling difficulty. The proposal for boots depends on a fairly ingenious property of a boot. You can get out of it and go on across the room. If the wheels are how you’re getting across the room, the suggestion to leave the wet things beside the door has taken on an entirely different character.
+
+I’d want to ask people who use the entrance what they do now and what they wish the people who laid the place out had understood. I wouldn’t ask anybody to demonstrate a difficult maneuver to settle an argument about whether it ought to be possible. A drawing can reveal some very foolish assumptions. It can also give the person looking down at it a magnificent ability to turn on the spot that the person coming through the door doesn’t possess.
+
+### A building owner gets to make a bet with somebody else’s money
+
+Suppose there are two finishes available for the entrance. One costs more to put in and holds up better under the use the people living there have described. The other looks just as good when the place is empty and costs enough less to make a difference to the person writing the check. I’d be interested in seeing the calculation the owner makes under two different arrangements for paying for damage.
+
+In the first the owner expects to pay for every replacement that results from ordinary winter use. In the second the owner expects to collect a considerable part of the expense from departing tenants. What’s the most the owner would spend for the better floor under each arrangement?
+
+Take an entirely hypothetical extra cost of a hundred dollars and one avoided repair of a hundred and fifty over the period we’re considering. Leave timing and all the other differences out for a minute. If I pay the entire repair I come out fifty ahead by spending the hundred. If I expect to pass a hundred of the repair along, the improvement saves me fifty and costs me a hundred. I’m out fifty if I buy it.
+
+I haven’t had to change my opinion of either material. I haven’t even had to take a particularly dim view of the people who’ll live there. I can make an entirely sober business decision to put down the floor I think will come apart sooner.
+
+I have no idea how often an owner can actually collect a charge like that. The essay gives quite a range of possible bills. I wouldn’t take it as a finding about anybody’s building or a statement of what the owner’s entitled to keep. What I’d like from a housing provider is a commitment up front about what it expects a winter entrance to withstand at its expense. Include the use of the equipment by which people ordinarily get themselves and their groceries inside.
+
+There’s a very good objection about a tenant who knows there’s water collecting somewhere and lets a great deal of damage occur without saying a word. I’d like to make it exceedingly easy to report the first little change in a seam. I’d particularly like to know what happened to the last person who did. Did someone come out and fix it? Did they get a bill? Did they get told to quit bringing something inside that they can’t get home without?
+
+If every report gives the owner a new reason to take money out of the deposit, we’ve arranged for the person with the earliest view of the damage to have a pressing interest in letting us discover it for ourselves.
+
+### What I’d buy with the twenty-two dollars
+
+There’s a hundred and thirty-two dollars in the proposed purchase for eight homes. Six contributions of twenty-two cover it. Seventy-six for the trays, twenty-six for the stones, thirty for the rest. Before buying four bags of stones I’d like to see what the people taking the trays home think of the prospect of getting seven and a half pounds of loose pebbles plus a wet tray off the floor and over to wherever they’re going to empty it. There’s a considerable distance between a chair that helps you get your boots off and an arrangement that helps you pick up what’s underneath them.
+
+I’d let each household decide whether any of that equipment would be useful. I’d be quite happy to contribute toward somebody keeping a good pair of boots in service even if it did absolutely nothing for the floor. I’d check what the maker of the boots recommends before putting anything on them. I wouldn’t promise a number of extra winters.
+
+For the part of the project concerned with the building, I’d take a different shopping trip. Ask the owner to pay for an assessment of the actual route in with people who know about access, flooring and maintenance. Look at what’s happening before anybody gets to the apartment too. Who’s paid to deal with the common entrance when the weather changes halfway through a shift? Where can somebody report a problem and get a response while they still have to get through it? Keep the way clear. A group of tenants could ask together for the record of repairs by type of material without asking for a list of who uses what to get around.
+
+If the same part keeps failing, I’d ask for the cost of changing it the next time work’s done and a written answer about who’s going to pay in the meantime. Give people a chance to contest a charge with somebody independent of the person who picked the floor. Ask how soon they get the undisputed money back. The person leaving one home may be trying to get enough together to get the key to another.
+
+There’s a phrase I’m very fond of in an invitation to somebody’s house. Come on in, you’re letting all the heat out.
+
+It contains a rather tremendous presumption in favor of the person standing outside. Whatever small complications their arrival has introduced into the running of the household can be attended to once they’re inside with the door shut. There’s an order to the proceedings that the person who’s already warm can take some responsibility for.
+
+I’d like to build that order into the part of a home you can see from the front step. Find out where the last wet wheel has to be before its owner can turn around, reach the door and hear it click. That’s how far into the house I’d like the person buying the floor to be thinking about the weather.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-2014) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2014) · [Astra 6.3](../README.md#read-2014)
+
+<!-- source-blob 43ea7e8e7873c2b79e57a1a4e1548a6395585051 -->
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 2015.md
