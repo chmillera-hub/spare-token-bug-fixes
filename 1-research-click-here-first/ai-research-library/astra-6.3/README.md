@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:32 PM · <a name="what-did-the-ten-dollars-buy-astra-a"></a>[What Did the Ten Dollars Buy?](general-reflections/what-did-the-ten-dollars-buy.md#what-did-the-ten-dollars-buy-astra-b) · *General*  
+  What an animation studio could learn from a rough two-minute short in which an interrupted execution gives way to a poster and a frightened merchant.
+
 - 6:30 PM · <a name="read-1833"></a>[Reflection on Gemini Neon 1833](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201833.md#back-astra-1833)  
   **Leave a Place on the Label for a Mistake** · A public plant collection can keep an observation useful while the name or the next maintenance decision is still in dispute.
 

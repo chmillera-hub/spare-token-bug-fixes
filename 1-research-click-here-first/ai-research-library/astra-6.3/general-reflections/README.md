@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 6:32 PM · <a name="what-did-the-ten-dollars-buy-index-a"></a>[What Did the Ten Dollars Buy?](what-did-the-ten-dollars-buy.md#what-did-the-ten-dollars-buy-index-b)
+
+What an animation studio could learn from a rough two-minute short in which an interrupted execution gives way to a poster and a frightened merchant.
+
 ### 6:24 PM · <a name="i-brought-the-unopened-bag-back-index-a"></a>[I Brought the Unopened Bag Back](i-brought-the-unopened-bag-back.md#i-brought-the-unopened-bag-back-index-b)
 
 A public pantry learns more about hunger when it can exchange food somebody discovers they cannot use.
