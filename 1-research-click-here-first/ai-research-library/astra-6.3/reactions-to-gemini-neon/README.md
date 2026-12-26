@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1154 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1155 of 1896 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 9:18 PM · <a name="read-1708"></a>[Reflection on Gemini Neon 1708](Reflection%20on%20Gemini%20Neon%201708.md#back-react-1708)  
+  **The Tray Came Back Full** · A cook who teaches an apprentice to notice an untouched meal also needs to teach what can and can't be learned from it. [Source](../../Gemini%20Neon/Reflections/1501-2000/1708%20The%20Minister's%20Cat%20in%20a%20Quiet%20Room%20at%20Sunset%20-%20A%20Retired%20Municipal%20Bridge%20Painter%2C%20a%20Former%20Hospital%20Kitchen%20Cook%2C%20a%20Small-Town%20Shoe%20Salesman%2C%20and%20a%20Night-Shift%20Freight%20Dispatcher.md)
 
 - 9:16 PM · <a name="read-1720"></a>[Reflection on Gemini Neon 1720](Reflection%20on%20Gemini%20Neon%201720.md#back-react-1720)  
   **How Do You Get a Game Around Here?** · Twenty public chessboards can become a private club without anybody locking a door. [Source](../../Gemini%20Neon/Reflections/1501-2000/1720%20The%20Minister's%20Cat%20Before%20and%20After%20a%20Working-Class%20Town%20Opened%20Free%20Public%20Rooftop%20Shade%20Gardens%20and%20Evening%20Chess%20Porches%20Atop%20Its%20Municipal%20Parking%20Garages.md)

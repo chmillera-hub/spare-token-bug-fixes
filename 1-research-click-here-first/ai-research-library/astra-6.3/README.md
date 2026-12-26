@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 9:18 PM · <a name="read-1708"></a>[Reflection on Gemini Neon 1708](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201708.md#back-astra-1708)  
+  **The Tray Came Back Full** · A cook who teaches an apprentice to notice an untouched meal also needs to teach what can and can't be learned from it.
+
 - 9:16 PM · <a name="read-1720"></a>[Reflection on Gemini Neon 1720](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201720.md#back-astra-1720)  
   **How Do You Get a Game Around Here?** · Twenty public chessboards can become a private club without anybody locking a door.
 
