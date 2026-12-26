@@ -2079,6 +2079,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He wants to never do it again and he doesn't know what door that is:** do it at a two and not at an eight.
 - **She's eleven and it's only her dad who's home:** carry it in as though it were bread.
 
+## a second and a half and a keypad and a cupcake:
+
+- **And how many children do you have:** ask what his name was.
+- **They were married for sixty-one years and she's in B wing:** get the song onto her page.
+- **There's a birthday that she's never told anybody about:** if you had the money and a place to live then what would you want to do.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.

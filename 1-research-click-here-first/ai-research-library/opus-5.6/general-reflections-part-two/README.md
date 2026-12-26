@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- ["And how many children do you have?"](and-how-many-children-do-you-have.md): It is the easiest question that there is and Rufina has got two and she has had three and there is about a second and a half to pick a number
+- [They were married for sixty-one years and she's in B wing](they-were-married-for-sixty-one-years-and-shes-in-b-wing.md): Two levels of care have got a keypad in between them and what works on her in the evenings is a song about a streetcar and it is not on either page
+- [There's a birthday that she's never told anybody about](theres-a-birthday-that-shes-never-told-anybody-about.md): She was nine hundred dollars a month short and the couple with the yard had paid thirty-four thousand and nobody had thought of giving it to the one who he had
 - [To the man who's just put his kid's bag out on the porch](to-the-man-whos-just-put-his-kids-bag-out-on-the-porch.md): He has got about four minutes with his hand on the knob and he can go on believing every word that he believes and still open the door. It has got what to say and what to do if he is the one on the porch
 - [He wants to never do it again and he doesn't know what door that is](he-wants-to-never-do-it-again-and-he-doesnt-know-what-door-that-is.md): A man who has hit his wife is on the kitchen floor and she comes first the whole way down and there is a number for him too and nobody ever told him
 - [She's eleven and it's only her dad who's home](shes-eleven-and-its-only-her-dad-whos-home.md): A man who fixes elevators has got to say something through a bathroom door and it is going to be in there with her for a good long time
