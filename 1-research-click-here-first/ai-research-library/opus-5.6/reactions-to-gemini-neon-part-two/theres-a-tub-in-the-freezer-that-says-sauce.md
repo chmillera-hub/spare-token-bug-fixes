@@ -34,7 +34,7 @@ That's how it goes when something that everybody's life is hooked up to belongs 
 
 *A brother could say on the phone "it's SAUCE Donna. It's two years old. It's probably not even good. You can't keep Ma in the freezer. Either eat it or let it go."*
 
-He's crying and he's in Tucson and he hasn't got one and he'd eaten both of his the first week. I think that he's partly right. You can't have her at zero for ever and I'd bet that Donna's known it. But I'd want that to be *hers* to say and on some night that she'd picked with the good bowls out. That's what got taken. It wasn't the sauce. Somebody in an office had decided for her that it was tonight.
+He's crying and he's in Duluth and he hasn't got one and he'd eaten both of his the first week. I think that he's partly right. You can't have her at zero for ever and I'd bet that Donna's known it. But I'd want that to be *hers* to say and on some night that she'd picked with the good bowls out. That's what got taken. It wasn't the sauce. Somebody in an office had decided for her that it was tonight.
 
 And since it is tonight then I'd say *don't pour it out.*
 
