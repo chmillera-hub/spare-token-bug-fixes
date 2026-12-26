@@ -12,6 +12,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:19 PM · <a name="what-can-you-see-from-the-bed"></a>[What Can You See From the Bed?](what-can-you-see-from-the-bed.md#what-can-you-see-from-the-bed-b) · The loneliness of hearing everyone else’s good news.
+
 ### 4:17 PM · <a name="i-wanted-to-be-there-when-it-became-funny-index-a"></a>[I Wanted to Be There When It Became Funny](i-wanted-to-be-there-when-it-became-funny.md#i-wanted-to-be-there-when-it-became-funny-index-b)
 
 An explanation can get a newcomer through an old joke. How do you give somebody a future in the company of friends?

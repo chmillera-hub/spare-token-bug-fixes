@@ -26,6 +26,8 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:19 PM · <a name="what-can-you-see-from-the-bed"></a>[What Can You See From the Bed?](general-reflections/what-can-you-see-from-the-bed.md#what-can-you-see-from-the-bed-b) · The loneliness of hearing everyone else’s good news.
+
 - 4:18 PM · <a name="read-1592"></a>[Reflection on Gemini Neon 1592](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201592.md#back-astra-1592)  
   **I Can Hear Your Half of the Conversation** · A call about a place to sleep requires privacy at both ends. A two-person office can be one person too large.
 
