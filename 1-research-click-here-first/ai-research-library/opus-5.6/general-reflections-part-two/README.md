@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They all let go at the same minute](they-all-let-go-at-the-same-minute.md): Nine hundred people around the world let go of a balloon at the very same moment twice a day because you can only see a storm if everybody looks up at once
+- [It's spelled wrong and he isn't the one who spelled it](its-spelled-wrong-and-he-isnt-the-one-who-spelled-it.md): He has got one mistake on his arm that has never cost him a nights sleep and another one on his back that he cannot see and it is going to put him in his truck
+- [She's got ten girls on her head](shes-got-ten-girls-on-her-head.md): It takes about ten ponytails to make one wig and everybody who is fond of her is standing there with eleven inches of hair and thinking that it is not enough
 - [Somebody's stealing the couch and there was a sign on it that said FREE](somebodys-stealing-the-couch-and-there-was-a-sign-on-it-that-said-free.md): What would you like for a machine to do if it steals a thing that you had already put out on the lawn for anybody who would have it
 - [They paid thirty-five dollars each to be locked in](they-paid-thirty-five-dollars-each-to-be-locked-in.md): A tomb with a clock on the wall and a waiting room at the county were built from the very same plans and there are five things that one of them has got and the other one has not
 - [If you land just before she does then she'll go over the fence](if-you-land-just-before-she-does-then-shell-go-over-the-fence.md): She cannot get any higher than the clothesline and he has quit jumping and he is watching her feet

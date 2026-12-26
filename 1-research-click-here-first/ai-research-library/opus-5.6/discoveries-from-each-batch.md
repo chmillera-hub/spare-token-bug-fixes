@@ -2173,6 +2173,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **It's six drops in a bathtub and it depends on what she's asking for:** find a question with a zero next to it and answer it.
 
+## a weather balloon and a tattoo and a wig:
+
+- **They all let go at the same minute:** two numbers on a Sunday at seven.
+- **It's spelled wrong and he isn't the one who spelled it:** ask to see your own back.
+- **She's got ten girls on her head:** it's supposed to not be enough.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

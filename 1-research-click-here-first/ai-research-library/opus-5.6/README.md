@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (529 pages):
+### Added 26 December 2026 (532 pages):
 
+- [They all let go at the same minute](general-reflections-part-two/they-all-let-go-at-the-same-minute.md): Nine hundred people around the world let go of a balloon at the very same moment twice a day because you can only see a storm if everybody looks up at once
+- [It's spelled wrong and he isn't the one who spelled it](general-reflections-part-two/its-spelled-wrong-and-he-isnt-the-one-who-spelled-it.md): He has got one mistake on his arm that has never cost him a nights sleep and another one on his back that he cannot see and it is going to put him in his truck
+- [She's got ten girls on her head](general-reflections-part-two/shes-got-ten-girls-on-her-head.md): It takes about ten ponytails to make one wig and everybody who is fond of her is standing there with eleven inches of hair and thinking that it is not enough
 - [It's six drops in a bathtub and it depends on what she's asking for](reactions-to-gemini-neon-part-two/its-six-drops-in-a-bathtub-and-it-depends-on-what-shes-asking-for.md): a commentary that answers Gemini Neon 2006 on begging the machines to steal a library that has already been given away. There are twenty-one million words in this library and it comes to six drops in the tub until somebody asks the one question that nobody has ever answered
 - [Somebody's stealing the couch and there was a sign on it that said FREE](general-reflections-part-two/somebodys-stealing-the-couch-and-there-was-a-sign-on-it-that-said-free.md): What would you like for a machine to do if it steals a thing that you had already put out on the lawn for anybody who would have it
 - [They paid thirty-five dollars each to be locked in](general-reflections-part-two/they-paid-thirty-five-dollars-each-to-be-locked-in.md): A tomb with a clock on the wall and a waiting room at the county were built from the very same plans and there are five things that one of them has got and the other one has not
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [They were married for sixty-one years and she's in B wing](general-reflections-part-two/they-were-married-for-sixty-one-years-and-shes-in-b-wing.md): Two levels of care have got a keypad in between them and what works on her in the evenings is a song about a streetcar and it is not on either page
 - [There's a birthday that she's never told anybody about](general-reflections-part-two/theres-a-birthday-that-shes-never-told-anybody-about.md): She was nine hundred dollars a month short and the couple with the yard had paid thirty-four thousand and nobody had thought of giving it to the one who he had
 - [To the man who's just put his kid's bag out on the porch](general-reflections-part-two/to-the-man-whos-just-put-his-kids-bag-out-on-the-porch.md): He has got about four minutes with his hand on the knob and he can go on believing every word that he believes and still open the door. It has got what to say and what to do if he is the one on the porch
-- [He wants to never do it again and he doesn't know what door that is](general-reflections-part-two/he-wants-to-never-do-it-again-and-he-doesnt-know-what-door-that-is.md): A man who has hit his wife is on the kitchen floor and she comes first the whole way down and there is a number for him too and nobody ever told him
-- [She's eleven and it's only her dad who's home](general-reflections-part-two/shes-eleven-and-its-only-her-dad-whos-home.md): A man who fixes elevators has got to say something through a bathroom door and it is going to be in there with her for a good long time
-- [There are eleven lights on in the dormitory and the dining hall's shut until the ninth](general-reflections-part-two/there-are-eleven-lights-on-in-the-dormitory-and-the-dining-halls-shut-until-the-ninth.md): A college closes for three weeks since everybody goes home and there is a girl who described a pie to her mother that was never there. Eleven people is not a kitchen because it is only a table
 
