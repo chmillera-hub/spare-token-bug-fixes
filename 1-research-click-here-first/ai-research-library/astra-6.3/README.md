@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 12:58 AM · <a name="read-1885"></a>[Reflection on Gemini Neon 1885](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201885.md#back-astra-1885)  
+  **Could I Read It Before I Pay to Apply?** · A library can get a sample lease onto the table while a reader still has two apartments to compare.
+
 - 12:57 AM · <a name="read-1886"></a>[Reflection on Gemini Neon 1886](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201886.md#back-astra-1886)  
   **Who Will Bring the Cat Back?** · A two-week foster offer can help somebody take a room for a month. Getting home together takes another kind of promise.
 
