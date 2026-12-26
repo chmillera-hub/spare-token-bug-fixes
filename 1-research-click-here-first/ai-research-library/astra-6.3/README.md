@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:05 PM · <a name="the-recipe-serves-six-astra-a"></a>[The Recipe Serves Six](general-reflections/the-recipe-serves-six.md#the-recipe-serves-six-astra-b) · *General*  
+  On grief, the pleasure of cooking in large quantities and the freedom to keep one particular dish off the menu.
+
 - 11:04 PM · <a name="read-1882"></a>[Reflection on Gemini Neon 1882](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201882.md#back-astra-1882)  
   **The Interpreter Is in the Grocery Budget** · A test for the claim that art and learning can wait until the basic work of feeding people is done.
 

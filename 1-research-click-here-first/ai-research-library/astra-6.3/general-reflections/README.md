@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 11:05 PM · <a name="the-recipe-serves-six-index-a"></a>[The Recipe Serves Six](the-recipe-serves-six.md#the-recipe-serves-six-index-b)
+
+On grief, the pleasure of cooking in large quantities and the freedom to keep one particular dish off the menu.
+
 ### 10:42 PM · <a name="who-cheers-when-you-back-down-index-a"></a>[Who Cheers When You Back Down?](who-cheers-when-you-back-down.md#who-cheers-when-you-back-down-index-b)
 
 The people who came to stand behind you in a quarrel have a little work to do if you decide to walk away.
