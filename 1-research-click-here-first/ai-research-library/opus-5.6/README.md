@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (448 pages):
+### Added 26 December 2026 (451 pages):
 
+- [They killed the ones that rattled](general-reflections-part-two/they-killed-the-ones-that-rattled.md): A boy of nine had said about two hundred times that he was getting mad and when he threw the chair there were five grown people who said that there was no warning
+- [Everybody who's ever done it finished on a miss](general-reflections-part-two/everybody-whos-ever-done-it-finished-on-a-miss.md): In the pole vault they raise the bar until you cannot clear it and that is fine for a girl with chalk on her hands and it is an awful way to run a job or a food program
+- [She got a seven and they're housing eights](general-reflections-part-two/she-got-a-seven-and-theyre-housing-eights.md): A woman who has kept herself clean for two years at a library sink gets a zero for it and there are nine rooms for four hundred people and somebody decided on nine
 - [There's a watch and there's a warning and for the rent there isn't either one](general-reflections-part-two/theres-a-watch-and-theres-a-warning-and-for-the-rent-there-isnt-either-one.md): Four people each saw a piece of it for eleven weeks and the first noise that anybody made was a paper on the door. It was ninety dollars in the third week and five thousand by the end
 - [It's nice and dry down here since we put it in his](general-reflections-part-two/its-nice-and-dry-down-here-since-we-put-it-in-his.md): A pump does not get rid of a gallon of water and a mayor does not get rid of eleven people and somebody chose where to put the end of the pipe
 - [If you catch it then somebody gets to come back in](general-reflections-part-two/if-you-catch-it-then-somebody-gets-to-come-back-in.md): The last kid left in dodgeball is the one who is best at not being hit and he is forty-four now and there is another rule that everybody forgets
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [Everybody hold on to your buddy](general-reflections-part-two/everybody-hold-on-to-your-buddy.md): Forty kids are getting off of a bus at the museum and a woman with a whistle is going to bring back forty. The essay is about whose job it is to yell
 - [There's a tax on being by yourself and nobody ever voted on it](general-reflections-part-two/theres-a-tax-on-being-by-yourself-and-nobody-ever-voted-on-it.md): The buns are in eights and it says that it serves four. The essay does the sum on what it costs to be one person
 - [He built a house ten feet wide just to block his brother's light](general-reflections-part-two/he-built-a-house-ten-feet-wide-just-to-block-his-brothers-light.md): You could stand in the middle of the room and lay both of your palms flat on the wallpaper. The essay is about spite and what it is good for and what it is not
-- [Your legs want to go somewhere and they won't say where](general-reflections-part-two/your-legs-want-to-go-somewhere-and-they-wont-say-where.md): It is nine at night and you have looked in the refrigerator again. The essay is about a polar bear and a fire and being restless
-- [The butterflies are only there for the ones that matter](general-reflections-part-two/the-butterflies-are-only-there-for-the-ones-that-matter.md): You have got your hand up to knock and everything below your ribs has gone up in the air. The essay is about wings and a stone
-- [It's the only team where you've got to be the worst one there to get picked](general-reflections-part-two/its-the-only-team-where-youve-got-to-be-the-worst-one-there-to-get-picked.md): He has ironed his shirt and he has brought a letter from a foreman and he has got no idea what the game is. The essay is about a list where you move up by falling apart
 

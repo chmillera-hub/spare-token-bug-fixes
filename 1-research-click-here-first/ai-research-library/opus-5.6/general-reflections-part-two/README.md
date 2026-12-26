@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They killed the ones that rattled](they-killed-the-ones-that-rattled.md): A boy of nine had said about two hundred times that he was getting mad and when he threw the chair there were five grown people who said that there was no warning
+- [Everybody who's ever done it finished on a miss](everybody-whos-ever-done-it-finished-on-a-miss.md): In the pole vault they raise the bar until you cannot clear it and that is fine for a girl with chalk on her hands and it is an awful way to run a job or a food program
+- [She got a seven and they're housing eights](she-got-a-seven-and-theyre-housing-eights.md): A woman who has kept herself clean for two years at a library sink gets a zero for it and there are nine rooms for four hundred people and somebody decided on nine
 - [There's a watch and there's a warning and for the rent there isn't either one](theres-a-watch-and-theres-a-warning-and-for-the-rent-there-isnt-either-one.md): Four people each saw a piece of it for eleven weeks and the first noise that anybody made was a paper on the door. It was ninety dollars in the third week and five thousand by the end
 - [It's nice and dry down here since we put it in his](its-nice-and-dry-down-here-since-we-put-it-in-his.md): A pump does not get rid of a gallon of water and a mayor does not get rid of eleven people and somebody chose where to put the end of the pipe
 - [If you catch it then somebody gets to come back in](if-you-catch-it-then-somebody-gets-to-come-back-in.md): The last kid left in dodgeball is the one who is best at not being hit and he is forty-four now and there is another rule that everybody forgets

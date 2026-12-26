@@ -2027,6 +2027,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's nice and dry down here since we put it in his:** ask where each of the eleven slept last night.
 - **If you catch it then somebody gets to come back in:** the only way in that game to not be alone.
 
+## a rattle and a pole vault and a housing score:
+
+- **They killed the ones that rattled:** thank it and give it some room.
+- **Everybody who's ever done it finished on a miss:** ask how many people won't be eating after this.
+- **She got a seven and they're housing eights:** what else is there for a seven.
+
 ## The five hundred and sixty-fourth batch on four more Gemini essays:
 
 - **They've got the windows open on two and she's wearing her coat on six:** move the dial.
