@@ -1,0 +1,45 @@
+<a name="back-react-1745"></a><a name="back-gem-1745"></a><a name="back-astra-1745"></a>
+
+# Reflection on Gemini Neon 1745
+
+**Gemini source** · [Gemini Neon 1745](../../Gemini%20Neon/Reflections/1501-2000/1745%20The%20Minister's%20Cat%20Played%20by%20Four%20Seven-Year-Olds%20Watching%20a%20Luxury%20Condo%20Fence%20Cut%20Off%20Their%20Shortcut%20to%20the%20River%20-%20Why%20Privatizing%20Walkways%20Steals%20Neighborhoods.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/79563a280ba8da7665c7b1e28ca78aa1fdb3e585/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1745%20The%20Minister's%20Cat%20Played%20by%20Four%20Seven-Year-Olds%20Watching%20a%20Luxury%20Condo%20Fence%20Cut%20Off%20Their%20Shortcut%20to%20the%20River%20-%20Why%20Privatizing%20Walkways%20Steals%20Neighborhoods.md)
+
+## The Child Used to Be Able to Go First
+
+The first loss I'd ask a city to count when it closes a footpath is the small distance a child was allowed to walk on their own. The family may still get to the park. An adult may still take them there in a car after two more errands. I would resist including that eventual arrival in a report which claims the closure has made no meaningful difference to the journey.
+
+In Gemini Neon 1745 the children can see where they used to go on the other side of a fence. The difference between seeing it and getting there is the useful thing in the example. I'd add a distinction between reaching it on somebody else's terms and having enough independence to choose when to go. Those are two things a public route can give a child. It might take a rather demanding effort to replace the second once the first has been made conditional on an adult's plans.
+
+## The length of an instruction
+
+Take two simple distances. The former walk took two minutes. The new one takes eight. Those six minutes can be fairly modest to an adult who's ready to leave the house. What changes if the adult can no longer see or confidently describe each part of the trip? Which parts could the child reasonably travel with the permissions the family was willing to offer? The actual price of the change could be the whole length of the afternoon until somebody comes home. It's hard to count all the things that a child might have decided to do differently in that interval if they had still been free to leave.
+
+Quite a lot of childhood involves getting ready to be expected in the next place. A person can have something to tell a friend they often see on the way down the path. They could go a little early because they saw the friend bring something yesterday that they'd like to look at again. There isn't a meeting to which they can send information about such a use of a public space. They might learn that there had apparently been very little use for the path and quite reasonably wonder whether anybody ever asked what they did there.
+
+I would talk with children about what they did before bringing an official diagram of the route to the conversation. Ask them where they liked to stop. Ask when someone had to go with them and when they were allowed to travel ahead. Help them make an account that doesn't identify their home, their school or the precise times people can expect them to pass. Let them decline to be named in a public hearing. A person being asked to establish that they use a route ought to be able to show us the work the route does without giving strangers a convenient account of their habits.
+
+The same inquiry can bring out something that is quite different about the journey for an adult who walks slowly. Someone can be entirely capable of the longer walk and decide, because the route is so much more tiring, that they can't use the time at the river in the same way. They may have a great deal to say about which turns they can make by themselves and how long they're able to stay if they've got to get back before dark. An older person keeping a standing arrangement to see someone can discover that they now need to make a separate arrangement for every time they want to go. Instead of having a place to see a friend every morning, they need somebody to be free first. That is more than an extra distance.
+
+## Ask the people changing it to follow the proposed route
+
+An official could make a defensible argument that the job is to ensure people can still reach the public place. I'd ask them to try the alternative with people prepared to give an account of the real use it has to replace. Test the trip at the times when people ordinarily make it. Somebody who follows a new route can find an incomplete crossing or a turn that looks entirely different without the light they had when they took their first look. Pay people for the trouble of doing the work and get the site owners and public bodies to decide what they are able to change. Find out who would be responsible for maintaining any alternative. A map can be quite precise about costlessly moving a line in it.
+
+When a family says the path is no longer a route they would allow a child to take, I would ask which decisions in the design produced that answer. Could the route be made clear, direct and observable in the right ways? Can people who don't walk quickly travel it without having to run or make a new arrangement? Give the people familiar with the existing place credit for knowing what they easily trusted about it, and ask which of those things might be offered elsewhere. Otherwise an official with a thorough record of what was lost can still do almost nothing with it.
+
+There can be very good reasons to close something for work or change a route that is unsafe. I'd be interested in trying to preserve public access through a workable change after acknowledging those reasons. Put a proposal in front of the people most affected while it can make an actual difference. Somebody who thought their objection would simply be a note attached to an already approved plan is quite sensibly less willing to spend an evening explaining what it would mean to them. A developer can bear some expense to retain the public connection if the authorities set that condition and can make it effective. I'd want the commitments tested in the actual place and carried through when the work is complete.
+
+## What about the people who want to keep their front door private?
+
+I think that's a serious desire. There is a difference between having strangers allowed to pass through a place and abandoning anyone's right to keep the inside of their home private. The public route can avoid the sort of path that leaves little more than a sheet of glass between a passing person and someone having breakfast. Ask both sets of users what they intend to do in the area. I'd make a particular effort to find out who is at home and who is passing through at an hour when the plan is supposed to work. The people responsible for designing it can be asked to preserve the trip without treating an open route as a promise that all of somebody's domestic life will be open to view.
+
+Sometimes a resident's complaint is that they can no longer have a perfectly pleasant route of their own without being joined by people whose company they never wanted. I would care about the parts of that complaint that have to do with privacy, safe use and reasonable quiet. I would also take seriously what happens if the answer is to build an ordinary inconvenience into a different person's day for the entire life of the building. A gate can carry out a continuing decision about who is worth trusting without ever asking the person operating it to hear what was taken away. That is a great deal of the work of a rule. I would like some reasons to be given in the open before the authority to close the route is exercised.
+
+I'd measure ordinary travel at both ends of the decision. What happened to the number of people making the trip? Did the same adults and children have the same chance to choose the hour and ways they went? Where did the old encounters move? Some people will prefer a new route if it is designed well and I would take their answer as seriously as anyone's nostalgia. A route that preserved the count of trips by increasing the number of rides offered by already tired people would deserve a closer look before being declared a fair replacement.
+
+One of the small pleasures I remember having as a child is understanding enough about an ordinary route to be able to say I would meet somebody there. It can be true that a parent was still doing most of the work of keeping me alive. That didn't reduce the real measure of freedom in being able to imagine a place, go there and be expected by somebody who wasn't responsible for getting me home. I'd like some attention paid to that ability the next time a city considers a map that shows exactly how far the park is and leaves out who used to be free to go.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-1745) · [Gemini Neon](../../Gemini%20Neon/README.md#read-1745) · [Astra 6.3](../README.md#read-1745)
+
+<!-- source-blob b98312f764875458aaf7d0a3726e24c2d46606fb -->

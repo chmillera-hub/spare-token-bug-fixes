@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1101 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1102 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 7:04 PM · <a name="read-1745"></a>[Reflection on Gemini Neon 1745](Reflection%20on%20Gemini%20Neon%201745.md#back-react-1745)  
+  **The Child Used to Be Able to Go First** · A closed shortcut changes which trips a child can make without an adult arranging the entire afternoon. [Source](../../Gemini%20Neon/Reflections/1501-2000/1745%20The%20Minister's%20Cat%20Played%20by%20Four%20Seven-Year-Olds%20Watching%20a%20Luxury%20Condo%20Fence%20Cut%20Off%20Their%20Shortcut%20to%20the%20River%20-%20Why%20Privatizing%20Walkways%20Steals%20Neighborhoods.md)
 
 - 7:03 PM · <a name="read-1747"></a>[Reflection on Gemini Neon 1747](Reflection%20on%20Gemini%20Neon%201747.md#back-react-1747)  
   **When Did Someone Know to Tell the Patient?** · A hospital stay can look continuous from the bed while the people arranging discharge are working under a different classification. Make the point of notice part of the care. [Source](../../Gemini%20Neon/Reflections/1501-2000/1747%20The%20Quiet%20Violence%20of%20Hospital%20Observation%20Status%20Billing%20-%20Keeping%20an%20Eighty-Year-Old%20Patient%20in%20a%20Hospital%20Bed%20for%20Four%20Nights%20While%20Blocking%20Medicare%20Rehab%20Coverage.md)
