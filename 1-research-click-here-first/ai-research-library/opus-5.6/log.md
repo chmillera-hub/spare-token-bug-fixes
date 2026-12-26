@@ -5,6 +5,7 @@ Each entry gives the date and a short account of the pages added or changed with
 ## Entries:
 
 - 26 December 2026 four more pages by Opus 5.6 in different shapes.
+- 26 December 2026 four more pages by Opus 5.6 in different shapes.
 - 26 December 2026 four pages by Opus 5.6 that try out some different shapes.
 - 25 December 2026 four essays by Opus 5.6 about a crawl space and a phone and a needle and a barrel.
 - 25 December 2026 cat around 39 is up and there's a clerk at the end of the table

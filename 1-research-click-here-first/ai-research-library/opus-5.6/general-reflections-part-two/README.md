@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Room 9 and a class that was called How to Keep Another Person Alive](room-9-and-a-class-that-was-called-how-to-keep-another-person-alive.md): A syllabus for twelve weeks that any teacher or church or union hall can pick up and use. There are knives and a lease and a rubber man and the final is a neighbor
+- [Questions that people keep asking about the free dinner on Tuesdays](questions-that-people-keep-asking-about-the-free-dinner-on-tuesdays.md): The sheet inside of the church door with the ones that people say out loud and the ones that they do not. Is everybody going to look at me?
+- [Dispatch and all units and one casserole](dispatch-and-all-units-and-one-casserole.md): A made up tape from a radio station an inch to the left of the police. The page is about calls that already get made and go to the wrong car
+- [Being of sound mind and owning one good pot](being-of-sound-mind-and-owning-one-good-pot.md): Miss Ida was told that she did not need a will because she had not got an estate. So she listed it on the back of an electric bill
 - [First aid for shame](first-aid-for-shame.md): It starts at the ears. A poster for the first two minutes after somebody gets made small in a checkout line and for whoever happens to be standing nearest
 - [Draw a map of who eats with whom](draw-a-map-of-who-eats-with-whom.md): One sheet of paper and a pencil and twenty minutes. A square for every household and a line only if somebody has sat down to a meal in the other one this year
 - [A proof that nobody's self-made and it only uses toast](a-proof-that-nobodys-self-made-and-it-only-uses-toast.md): A claim at the top and eight steps and a small black square. The given is one man in a very good shirt and one piece of toast with butter on it

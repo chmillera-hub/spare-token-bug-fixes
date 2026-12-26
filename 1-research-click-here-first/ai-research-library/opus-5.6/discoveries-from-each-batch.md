@@ -1407,6 +1407,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A proof that nobody's self-made and it only uses toast:** he had two thousand helpings of it.
 - **The weather report for the insides of a town of nine thousand:** it isn't just your house.
 
+## A syllabus and a sheet on a door and a radio tape and a will:
+
+- **Room 9 and a class that was called How to Keep Another Person Alive:** nobody in here can fail alone.
+- **Questions that people keep asking about the free dinner on Tuesdays:** it's generally the pie.
+- **Dispatch and all units and one casserole:** who's got arms?
+- **Being of sound mind and owning one good pot:** it's a spoon of vinegar at the very end.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
