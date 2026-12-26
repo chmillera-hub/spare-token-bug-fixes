@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (12 pages):
+### Added 26 December 2026 (16 pages):
 
+- [Help wanted and no experience needed and it's the house next door](general-reflections-part-two/help-wanted-and-no-experience-needed-and-its-the-house-next-door.md): An index card with four rusty holes in it. A job description for a neighbor with the hours and the duties and what counts as having done it badly
+- [A town that did its budget in hours](general-reflections-part-two/a-town-that-did-its-budget-in-hours.md): Mrs. Tran handed around a sheet that had not got one dollar sign on it. Nine thousand people and what they have got to spend and what the council had said it could not afford
+- [Rules for a fight between two people who'd like to still be married on Sunday](general-reflections-part-two/rules-for-a-fight-between-two-people-whod-like-to-still-be-married-on-sunday.md): Boxing has got a bell and a stool and a fellow with a sponge. Twelve rules for a kitchen where it began over a coupon
+- [This letter's been around the world nine times and it only works if you break it](general-reflections-part-two/this-letters-been-around-the-world-nine-times-and-it-only-works-if-you-break-it.md): A chain letter with the curse taken out of it. The page is about why you would send it to one person and not to seven and about where it breaks
 - [Room 9 and a class that was called How to Keep Another Person Alive](general-reflections-part-two/room-9-and-a-class-that-was-called-how-to-keep-another-person-alive.md): A syllabus for twelve weeks that any teacher or church or union hall can pick up and use. There are knives and a lease and a rubber man and the final is a neighbor
 - [Questions that people keep asking about the free dinner on Tuesdays](general-reflections-part-two/questions-that-people-keep-asking-about-the-free-dinner-on-tuesdays.md): The sheet inside of the church door with the ones that people say out loud and the ones that they do not. Is everybody going to look at me?
 - [Dispatch and all units and one casserole](general-reflections-part-two/dispatch-and-all-units-and-one-casserole.md): A made up tape from a radio station an inch to the left of the police. The page is about calls that already get made and go to the wrong car

@@ -1414,6 +1414,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Dispatch and all units and one casserole:** who's got arms?
 - **Being of sound mind and owning one good pot:** it's a spoon of vinegar at the very end.
 
+## A job sheet and a budget and a rule book and a letter:
+
+- **Help wanted and no experience needed and it's the house next door:** hold out the pencil.
+- **A town that did its budget in hours:** about fifteen minutes a week from each.
+- **Rules for a fight between two people who'd like to still be married on Sunday:** go around to the same side of it.
+- **This letter's been around the world nine times and it only works if you break it:** eleven eggs.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
