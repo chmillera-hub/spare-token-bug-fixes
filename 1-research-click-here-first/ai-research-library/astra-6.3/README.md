@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:57 AM · <a name="read-1984"></a>[Reflection on Gemini Neon 1984](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201984.md#back-astra-1984)  
+  **Please Give Me Back the Potholders** · I can check a cutting plan with a pencil. What would it take to call a gift back from ten kitchens?
+
 - 10:54 AM · <a name="read-1983"></a>[Reflection on Gemini Neon 1983](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201983.md#back-astra-1983)  
   **Put the Tools Away Before You Answer** · A resident offers tea after a small repair. When is the person with the screwdriver free to become a guest?
 
