@@ -63,8 +63,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (611 pages):
+### Added 26 December 2026 (613 pages):
 
+- [It's only a bit of broken glass and some mirrors](general-reflections-part-two/its-only-a-bit-of-broken-glass-and-some-mirrors.md): A boy took the end off of a kaleidoscope to see where they were keeping the star and people get told to fix themselves before they come
+- [Somebody walks through it every morning at ten to seven](general-reflections-part-two/somebody-walks-through-it-every-morning-at-ten-to-seven.md): Everybody has been told to look at the spider and nobody has asked about the man with the coffee or the truck with the claw
 - [They locked him up for a sandwich and then somebody brought him a sandwich](general-reflections-part-two/they-locked-him-up-for-a-sandwich-and-then-somebody-brought-him-a-sandwich.md): A man took a turkey sandwich from a gas station and at ten to six it came through the slot on a gray tray and nobody asked him for a dime
 - [The registers went down at ten to six and they let everybody go home with it](general-reflections-part-two/the-registers-went-down-at-ten-to-six-and-they-let-everybody-go-home-with-it.md): Four hundred people were let out of a grocery store with their Thanksgiving and nobody ran and on Friday there was a line at the service desk
 - [She's never been there and neither had her mother and she's going the right way](general-reflections-part-two/shes-never-been-there-and-neither-had-her-mother-and-shes-going-the-right-way.md): It takes three or four butterflies to get there and this one is about whoever is in the middle in Kansas and never finds out
@@ -123,6 +125,4 @@ Days are in Chicago time.
 - [They'd both wished for the same thing and only one of them could get it](general-reflections-part-two/theyd-both-wished-for-the-same-thing-and-only-one-of-them-could-get-it.md): Two sisters are pulling on a wishbone and there are fifty-two apartments and four thousand and eleven people have got a number
 - [They fire a sack of sand first](general-reflections-part-two/they-fire-a-sack-of-sand-first.md): The man in the silver tights will not get in until he has seen where a sack of his own weight comes down and there is a boy who is eighteen today
 - [You only need to take out one of them](general-reflections-part-two/you-only-need-to-take-out-one-of-them.md): There are four hundred and six dominoes in the hall and the dog has gotten up and you cannot catch the dog
-- [The ice is going out and the whole town's come down to watch](reactions-to-gemini-neon-part-two/the-ice-is-going-out-and-the-whole-towns-come-down-to-watch.md): a commentary that answers Gemini Neon 2023 on what happens when somebody drops the mask and his friend is tired. She was polite for thirty winters and you could have driven a truck across her and it was moving under there the whole time
-- [You could tell at the bank on Monday who'd been there](reactions-to-gemini-neon-part-two/you-could-tell-at-the-bank-on-monday-whod-been-there.md): a commentary that answers Gemini Neon 2019 on a kettle of beet soup. It gets in around your nails and you can scrub it with a lemon and the man with the flags on his truck has got it too
 

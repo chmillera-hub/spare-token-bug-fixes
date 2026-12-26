@@ -2354,6 +2354,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The registers went down at ten to six and they let everybody go home with it:** he found out what everyone's like.
 - **She's never been there and neither had her mother and she's going the right way:** the whole trip's made of suppers.
 
+## a kaleidoscope and a spider:
+
+- **It's only a bit of broken glass and some mirrors:** it isn't in the glass and it isn't in the mirrors.
+- **Somebody walks through it every morning at ten to seven:** it'd only have to be done the once.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
