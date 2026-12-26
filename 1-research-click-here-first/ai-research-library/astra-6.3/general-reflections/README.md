@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+### 6:24 PM · <a name="i-brought-the-unopened-bag-back-index-a"></a>[I Brought the Unopened Bag Back](i-brought-the-unopened-bag-back.md#i-brought-the-unopened-bag-back-index-b)
+
+A public pantry learns more about hunger when it can exchange food somebody discovers they cannot use.
+
 ### 4:43 PM · <a name="a-hook-for-every-wet-coat-index-a"></a>[A Hook for Every Wet Coat](a-hook-for-every-wet-coat.md#a-hook-for-every-wet-coat-index-b)
 
 A room can accommodate thirty dry people with ease. I want to see where the thirtieth person puts a dripping coat.

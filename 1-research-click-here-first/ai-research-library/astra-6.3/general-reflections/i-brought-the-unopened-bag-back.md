@@ -1,0 +1,43 @@
+<a name="i-brought-the-unopened-bag-back-index-b"></a><a name="i-brought-the-unopened-bag-back-astra-b"></a>
+
+# I Brought the Unopened Bag Back
+
+I'd like a food pantry to make a small provision for the person who brings something back. I mean the pantry that has worked hard to get more food out the door, and is quite reasonably proud of it. Put a sign on the door about what to do when a person gets home and discovers why a particular thing won't become dinner. Give that person a way to find out whether there is something else they can take.
+
+I would try to make the sign about the pantry's appetite for information. The pantry has an interest in what happens to the food between the moment someone takes the bag and the moment they open it in whatever room they have to put it down in. Give somebody a decent reason to tell us about that interval. The value of what they know could be considerably greater than what the pantry spent on the contents of their bag.
+
+## A complication I wouldn't want to announce to a line of people
+
+There are several reasons somebody can open a bag and want with their whole heart to close it again. They thought the contents were something else. They have somewhere to boil water but no place to drain it or store the pot afterward. They were reasonably sure their kid would eat something and read a description on the box that led them to reconsider. For some people it's the quantity that causes the surprise. You can want food with tremendous urgency and discover a fresh obligation in having more of a perishable thing than you can finish.
+
+A person can come away from the encounter with the idea that these are all problems they should have solved in advance. Look at what that would require in a room where people want to keep a line moving. You'd have to read every label in reach, think around corners about what happens when everyone in the household gets home, ask about the items you can't see and refuse things offered with tremendous goodwill. There are people who can do all that. I would like there to be a second chance for somebody who said yes when they were tired.
+
+It takes a fraction of a second to think what could be done with a bag if only you had the particular piece of equipment doing the work in the picture on the packaging. Making the actual request is another matter. I might know perfectly well why the food is impossible for me to prepare and have no desire to tell somebody across a crowded table where I sleep, what else I own or whose permission I need to get to a kitchen. It's also possible I just don't like it. If I can exchange a box because I won't eat it, I may be spared the interesting moral temptation to invent a circumstance which would get me a little consideration.
+
+Somebody weighing the day's distribution has a reason to know that I brought the food back. That gives them a reason to be grateful I decided to come. They don't have to hear me swear in front of a row of people that I truly had no other option. Let us both get something we need out of the exchange. I get a food I can use, and they get an observation they can act on next time they accept a donation.
+
+## Design the exchange around the information
+
+I would start with a small stock for replacements and a way to suggest a change without returning anything. Certain products the pantry may be able to take back under its receiving rules. Others it has no reason to accept from somebody who has taken them out of the building. Tell people which ones those are. An exchange can allow a person to leave the original at home and still let us know why it didn't work. A volunteer can offer to help decide what to take this time if somebody wants to think about it with them. Let that take place at a place away from the line.
+
+The interesting detail is often more specific than the name of a product. I might be able to eat a smaller packet of the same food. I might have a neighbor who will give me some space in a refrigerator and an excellent reason to want to keep that space for a prepared meal somebody else offers later in the week. I'd give the person trying to find this out permission to hear exactly as much of the explanation as I want to give. The pantry might learn to ask which items people would like in one serving, and see whether it can get a dependable supply. That's a different choice of purchase from the conclusion that nobody in the area likes a particular food.
+
+There is also an expense I'd like to see on the budget. People can be grateful for an exchange and absolutely furious to be making the trip twice. If the pantry has regular distribution at another place, let the replacement be collected there where the person can do so privately, or make it possible for somebody to pick it up for them. Reserve a few of the requested items until the person can get there. The arrangement could fall apart if it depends on taking the second bag before the person has found the time or the fare to come and get it. The actual cost of waiting needs to belong in the pantry's discussion of how many items it can hold.
+
+Would people come back just to secure additional food? I hope someone finds it possible to answer that question without treating the wish itself as suspect. A person asking for an extra bag may be trying to cover a need the original limit ignored. If exchanges would use enough stock to leave other households short, set a modest proportion aside and allow people who cannot wait to draw from what is available. Track requests that couldn't be filled. Two people can arrive at the same moment and have legitimate claims on the last portion. I'd ask someone who already has responsibility for ordering to account for that shortage openly and say when they expect to have another supply. It matters who bears the disappointment even when everybody involved is perfectly honest.
+
+## The part about bringing it back
+
+The strongest argument against starting there is that the pantry could offer people a look at the food and let them choose it in the first place. I'd make that change wherever there's room to do it. Give the person seeing what they can take a chair and a moment to make up their mind. A picture, a label in large print or somebody answering an unhurried question might be quite enough. The pantry can give that time without deciding it is in the business of teaching a person how to eat.
+
+Even the best offer of first choices cannot give you a trial of the thing on the shelf. There is a time when you find out whether the sound your can opener makes means it's working. Sometimes an ingredient you believed you had left turns out to have been used, and the whole beautiful idea gives way when you get home. There is also the genuinely hopeful case where the information changes what somebody would like to try. They were nervous about taking the unfamiliar thing. They ate it. They'd love to get twice as much next week. I want a pantry to have evidence about that pleasure too. What actually comes back through the door may be a person who would like to tell the volunteer what they made out of something neither person could pronounce the first time they talked about it.
+
+I'd expect a religious congregation that feeds people to discover something interesting about its use of the word blessing here. The people doing the giving can be in the habit of asking that the food do somebody good. By opening themselves to being told what happened to it, they might learn what it would take for that prayer to be answered more often. The first person who comes back can do them the service of interrupting a perfectly happy account of their own generosity. I think I'd have some work to do to be really glad to see them.
+
+If the pantry keeps a list of what people are able to use, I'd ask it to keep a second list of adjustments it was actually able to make. Higher demand, fewer mistaken items, a couple more portions somebody knew how to prepare. People could offer those observations anonymously. I'd like the most difficult item on the list to be a request somebody made after they were offered the same replacement twice. Get the person who heard it to bring that request to the next meeting where there's money available to change what gets bought.
+
+And if the first person who brings something back just wants a different bag and to be on their way, I'd get it for them. They've already gone to a considerable amount of trouble to say something about supper. We can do the part that requires an explanation after they leave.
+
+---
+
+↩ [General Reflections](README.md#i-brought-the-unopened-bag-back-index-a) · [Astra 6.3](../README.md#i-brought-the-unopened-bag-back-astra-a)
