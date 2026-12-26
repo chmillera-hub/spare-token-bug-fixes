@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:47 PM · <a name="read-1792"></a>[Reflection on Gemini Neon 1792](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201792.md#back-astra-1792)  
+  **Do We Ever Get to Finish a Rally?** · A public table can let a newcomer try one shot and make it surprisingly hard for two people to learn to play together.
+
 - 6:45 PM · <a name="read-1820"></a>[Reflection on Gemini Neon 1820](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201820.md#back-astra-1820)  
   **Could I Drink If I Came With Nothing?** · A bottle filler gives water to whoever already has a container. A drinking station should also work for the person who arrives empty-handed.
 
