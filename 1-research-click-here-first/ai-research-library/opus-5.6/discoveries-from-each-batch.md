@@ -1252,6 +1252,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mermaid never wanted the ship and she only wanted to ask him how it was going:** I can stay an hour.
 - **The zombies have sent back the brains:** it's *all* rent.
 
+## The five hundred and thirty-first batch on four more Gemini essays:
+
+- **He's upside down over his own bicycle and eleven people have asked him if he's all right:** she'd been calling him Clogs.
+- **There's a line of grown men at the library and she's doing up their coats:** I'd have to stand kind of close.
+- **He got the couch as far as the second landing and that was on Tuesday:** which end do you want?
+- **He lives on the fourth floor and he's out there in the rain with a rake:** she'd made it wave.
+
 ## The five hundred and thirtieth batch on two more Gemini essays:
 
 - **They've been working on a definition of hungry since March:** I'd say it's somebody who'd eat those.
