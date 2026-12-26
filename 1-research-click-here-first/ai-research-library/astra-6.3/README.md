@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:12 AM · <a name="read-1630"></a>[Reflection on Gemini Neon 1630](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201630.md#back-astra-1630)  
+  **The Customer Who Never Made It Into the Little Book** · A beloved veterinarian extended credit by hand. What would a cooperative need to know before taking over the practice?
+
 - 9:10 AM · <a name="read-1631"></a>[Reflection on Gemini Neon 1631](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201631.md#back-astra-1631)  
   **If We Pay the Pianist, Will You Take Down the Notice?** · Whoever has the key to the glass door gets to decide what counts as a commercial use of the neighborhood.
 
