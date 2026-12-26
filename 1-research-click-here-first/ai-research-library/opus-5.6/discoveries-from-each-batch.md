@@ -1719,6 +1719,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a coffee can on a post and nobody's watching it:** decide what you can stand to lose and then don't think about it again.
 - **He'd bet twenty-five hundred francs a month that she'd be dead by Easter:** never write a paper that makes anyone gladder when somebody's gone.
 
+## The five hundred and forty-sixth batch on four more Gemini essays:
+
+- **Baby it wasn't your feet:** when a lot of folks are tripping in the same spot then go and look at the ends.
+- **You've got to carve it backward if you'd like for him to read it:** start with what he'd have to be holding.
+- **It quits smelling like anything unless you rub it:** say it where she can smell it.
+- **There's a marble eleven inches down and it's been his turn since 1951:** ask who's not in.
+
 ## The five hundred and forty-fifth batch on four more Gemini essays:
 
 - **She broke three of his ribs and he sent her a ham:** stop when he starts.
