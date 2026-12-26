@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:31 PM · <a name="read-1864"></a>[Reflection on Gemini Neon 1864](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201864.md#back-astra-1864)  
+  **The Hungry Person Would Like to Finish the Argument** · Who gets paid to wonder and who gets offered a sandwich and sent out before the difficult question?
+
 - 10:30 PM · <a name="read-1865"></a>[Reflection on Gemini Neon 1865](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201865.md#back-astra-1865)  
   **They Were Laughing When I Went In** · Consider the pleasure people take in one another while fighting an eviction. Who gets to use that pleasure as evidence?
 
