@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (628 pages):
+### Added 26 December 2026 (631 pages):
 
+- [She had eleven dollars and she spent nine of them on a cake](general-reflections-part-two/she-had-eleven-dollars-and-she-spent-nine-of-them-on-a-cake.md): It has got blue roses and a rocket and his name on it and the woman behind her in the line has said no wonder
+- [It'll look perfectly all right and then it'll break on Thursday](general-reflections-part-two/itll-look-perfectly-all-right-and-then-itll-break-on-thursday.md): He has just finished a blue glass pitcher and he is nearly running with it back to the oven and there is a woman on the sidewalk with a paper bag
+- [The computer says that he died in March and he's standing right there](general-reflections-part-two/the-computer-says-that-he-died-in-march-and-hes-standing-right-there.md): He has put his own hand down flat on the counter as if that ought to count for something and the young man says sir I believe you
 - [He'd got twelve points on his license and he's allowed to go on driving](general-reflections-part-two/hed-got-twelve-points-on-his-license-and-hes-allowed-to-go-on-driving.md): The ceiling came down by the baby and the inspector looked up through the hole and said not him again
 - [That phone's got no wire on it and there's somebody waiting for his turn](general-reflections-part-two/that-telephones-got-no-wire-on-it-and-theres-somebody-waiting-for-his-turn.md): A man put an old phone booth in his garden and never hooked it up to anything and there is an electrician in there telling his brother about the boat
 - [She put her address in it and threw it as far as she could](general-reflections-part-two/she-put-her-address-in-it-and-threw-it-as-far-as-she-could.md): She is nine and it is a ginger beer bottle and it is just what people are doing when they put something up online at one in the morning
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [He said that there was another way she could take care of it](general-reflections-part-two/he-said-that-there-was-another-way-she-could-take-care-of-it.md): He is sitting on the arm of her couch and she is sixty dollars short and he has got her key on that call
 - [The opposite of being poor is getting to be wrong](general-reflections-part-two/the-opposite-of-being-poor-is-getting-to-be-wrong.md): Two people signed the wrong line on the same afternoon and one of them had forgotten it by the time that he got to his car
 - [You can tell from the first line if whoever wrote it has ever been cold](general-reflections-part-two/you-can-tell-from-the-first-line-if-whoever-wrote-it-has-ever-been-cold.md): A plan has got a sort of an accent and she could hear in eleven seconds where this one came from
-- [You've got a lot of nerve](general-reflections-part-two/youve-got-a-lot-of-nerve.md): The word used to mean the cord that ties the muscle on to the bone and people only ever tell you that you have got too much of it on the day that you have finally got enough
-- [He came and got her and he had his pajamas on under his coat](general-reflections-part-two/he-came-and-got-her-and-he-had-his-pajamas-on-under-his-coat.md): She is nine and it is ten past one in the morning and she did not have to give a reason
-- [They've each got one ear of it](general-reflections-part-two/theyve-each-got-one-ear-of-it.md): There are two boys at the back of a bus with one pair of headphones between them and neither one of them has got the whole song
 

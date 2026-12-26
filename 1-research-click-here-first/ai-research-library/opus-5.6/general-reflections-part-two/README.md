@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She had eleven dollars and she spent nine of them on a cake](she-had-eleven-dollars-and-she-spent-nine-of-them-on-a-cake.md): It has got blue roses and a rocket and his name on it and the woman behind her in the line has said no wonder
+- [It'll look perfectly all right and then it'll break on Thursday](itll-look-perfectly-all-right-and-then-itll-break-on-thursday.md): He has just finished a blue glass pitcher and he is nearly running with it back to the oven and there is a woman on the sidewalk with a paper bag
+- [The computer says that he died in March and he's standing right there](the-computer-says-that-he-died-in-march-and-hes-standing-right-there.md): He has put his own hand down flat on the counter as if that ought to count for something and the young man says sir I believe you
 - [He'd got twelve points on his license and he's allowed to go on driving](hed-got-twelve-points-on-his-license-and-hes-allowed-to-go-on-driving.md): The ceiling came down by the baby and the inspector looked up through the hole and said not him again
 - [That phone's got no wire on it and there's somebody waiting for his turn](that-telephones-got-no-wire-on-it-and-theres-somebody-waiting-for-his-turn.md): A man put an old phone booth in his garden and never hooked it up to anything and there is an electrician in there telling his brother about the boat
 - [She put her address in it and threw it as far as she could](she-put-her-address-in-it-and-threw-it-as-far-as-she-could.md): She is nine and it is a ginger beer bottle and it is just what people are doing when they put something up online at one in the morning
