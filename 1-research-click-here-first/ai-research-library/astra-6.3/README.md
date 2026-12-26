@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:00 AM · <a name="read-1986"></a>[Reflection on Gemini Neon 1986](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201986.md#back-astra-1986)  
+  **Would You Stay and Listen to Her With Me?** · A recording can give two people the company of a third. The hardest part of singing somebody to sleep may be hearing who they miss.
+
 - 10:58 AM · <a name="read-1985"></a>[Reflection on Gemini Neon 1985](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201985.md#back-astra-1985)  
   **There Are Three Weeks in That Forty-Five Second Job** · A worker can finish eight jobs and get farther behind. Where did the ninth request go?
 

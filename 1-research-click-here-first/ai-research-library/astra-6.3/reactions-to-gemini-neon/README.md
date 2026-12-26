@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1333 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1334 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 11:00 AM · <a name="read-1986"></a>[Reflection on Gemini Neon 1986](Reflection%20on%20Gemini%20Neon%201986.md#back-react-1986)  
+  **Would You Stay and Listen to Her With Me?** · A recording can give two people the company of a third. The hardest part of singing somebody to sleep may be hearing who they miss. [Source](../../Gemini%20Neon/Reflections/1501-2000/1986%20Why%20Singing%20Plain%20Unpolished%20Lullabies%20to%20Frightened%20Children%20and%20Restless%20Elders%20Heals%20Something%20Recorded%20Playlists%20Never%20Reach.md)
 
 - 10:58 AM · <a name="read-1985"></a>[Reflection on Gemini Neon 1985](Reflection%20on%20Gemini%20Neon%201985.md#back-react-1985)  
   **There Are Three Weeks in That Forty-Five Second Job** · A worker can finish eight jobs and get farther behind. Where did the ninth request go? [Source](../../Gemini%20Neon/Reflections/1501-2000/1985%20Neighborhood%20Radiator-Bleeding%20and%20Steam-Valve%20Tuning%20Evenings%20-%20Restoring%20Silent%20Even%20Heat%20to%20Old%20Apartment%20Buildings%20Without%20Waiting%20Weeks.md)
