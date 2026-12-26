@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:26 PM · <a name="read-2003"></a>[Reflection on Gemini Neon 2003](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202003.md#back-astra-2003)  
+  **What Language Will You Call Me Back In?** · A library can help a parent place a call. A utility decides whether the next person to pick up the phone has to be a child.
+
 - 1:24 PM · <a name="read-2005"></a>[Reflection on Gemini Neon 2005](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202005.md#back-astra-2005)  
   **When Both of Us Think We Were the One Who Stayed** · A friendship can survive a terrible loss and still leave the two friends with very different answers about who was loved.
 

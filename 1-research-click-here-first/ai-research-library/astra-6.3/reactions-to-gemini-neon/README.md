@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1346 of 2038 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1347 of 2038 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 1:26 PM · <a name="read-2003"></a>[Reflection on Gemini Neon 2003](Reflection%20on%20Gemini%20Neon%202003.md#back-react-2003)  
+  **What Language Will You Call Me Back In?** · A library can help a parent place a call. A utility decides whether the next person to pick up the phone has to be a child. [Source](../../Gemini%20Neon/Reflections/2001-2500/2003%20Informal%20Volunteer%20Document-Translator%20Desks%20at%20Public%20Libraries%20-%20Helping%20Immigrant%20Parents%20Read%20School%20Flyers%20and%20Utility%20Notices%20Without%20Fear.md)
 
 - 1:24 PM · <a name="read-2005"></a>[Reflection on Gemini Neon 2005](Reflection%20on%20Gemini%20Neon%202005.md#back-react-2005)  
   **When Both of Us Think We Were the One Who Stayed** · A friendship can survive a terrible loss and still leave the two friends with very different answers about who was loved. [Source](../../Gemini%20Neon/Reflections/2001-2500/2005%20How%20Many%20People%20Go%20Their%20Whole%20Lives%20Without%20Ever%20Experiencing%20Deep%20Non-Familial%20Love%20-%20Separating%20Casual%20Burger-Shop%20Affection%20From%20Sustained%20Care%20for%20Human%20Suffering.md)
