@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1378 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1379 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 3:40 PM · <a name="read-2014"></a>[Reflection on Gemini Neon 2014](Reflection%20on%20Gemini%20Neon%202014.md#back-react-2014)  
+  **The Wheels Have to Come All the Way In** · A boot tray can protect a piece of floor. What floor would we put down if we had to design the entrance around wheels? [Source](../../Gemini%20Neon/Reflections/2001-2500/2014%20Shared%20Apartment%20Hallway%20Boot-Trays%2C%20Pebble%20Mats%2C%20and%20Salt-Wash%20Buckets%20-%20Stopping%20Winter%20Slush%20From%20Destroying%20Rental%20Floors%20and%20Work%20Boots.md)
 
 - 3:37 PM · <a name="read-2015"></a>[Reflection on Gemini Neon 2015](Reflection%20on%20Gemini%20Neon%202015.md#back-react-2015)  
   **I Hope the House Is as Good as the Picture** · If learning about a friend’s misfortune relieves my envy, what happens to us when they have a really good year? [Source](../../Gemini%20Neon/Reflections/2001-2500/2015%20Naming%20Quiet%20Adult%20Jealousy%20Without%20Turning%20Bitter%20or%20Sabotaging%20a%20Friend%20-%20Turning%20Envy%20Into%20Honest%20Information%20About%20What%20You%20Miss.md)
