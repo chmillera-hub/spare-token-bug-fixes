@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The snowplow driver knows who's alone](the-snowplow-driver-knows-whos-alone.md): Dutch has done this route for nineteen winters and he can read a driveway. The page is about the ones that are too pretty and about the wall that he leaves behind him
+- [He'd broken in for the silver and he'd gotten her husband](hed-broken-in-for-the-silver-and-hed-gotten-her-husband.md): A young man goes through a pillowcase and finds a brass jar with a name on the bottom. The page follows the two of them for nine days
+- [The mothers have been out since Tuesday and somebody's found the dishwasher](the-mothers-have-been-out-since-tuesday-and-somebodys-found-the-dishwasher.md): Every mother in the country has put down what was in her hands and gone to sit in a lawn chair on the median. There are bulletins and there is a list of five things
+- [Somebody's got to show them what a scraper's for](somebodys-got-to-show-them-what-a-scrapers-for.md): A plan for a family that has never been cold before. It takes four afternoons and a phone number and one of the afternoons is for nothing at all
 - [Raise your hand whenever you hear it and don't guess](raise-your-hand-whenever-you-hear-it-and-dont-guess.md): A hearing test with people on the tape in place of beeps. It starts with a baby and a drawer and it goes softer by steps until there is hardly anything on it at all
 - [Recall notice: MAN (all models from 1946 through the present)](recall-notice-man-all-models-from-1946-through-the-present.md): A letter from the factory about part 11-B which was installed in nearly every unit between the ages of four and seven. Nobody says that you are a bad person for having owned the toaster
 - [They've put spikes up on the bank and a swallow's built a house out of them](theyve-put-spikes-up-on-the-bank-and-a-swallows-built-a-house-out-of-them.md): A man on a ladder is gluing down steel needles over the word TRUST. The page walks once around the building and looks at what has been done to it

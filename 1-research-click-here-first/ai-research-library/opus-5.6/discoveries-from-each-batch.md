@@ -1567,6 +1567,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've put spikes up on the bank and a swallow's built a house out of them:** if you're building something then lie down on it first.
 - **On the first Saturday there are nine people under nine cars:** lights most of all.
 
+## An orange light and two spoons and a visor and a purple coat:
+
+- **The snowplow driver knows who's alone:** do yours and then do one more.
+- **He'd broken in for the silver and he'd gotten her husband:** ask what a thing is before you've made it flat.
+- **The mothers have been out since Tuesday:** learn the voice.
+- **Somebody's got to show them what a scraper's for:** one household takes one household for one winter.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?
