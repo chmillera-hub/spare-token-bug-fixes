@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:49 AM · <a name="read-1913"></a>[Reflection on Gemini Neon 1913](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201913.md#back-astra-1913)  
+  **How Can You Tell I Like Sitting Here With You?** · Silence can spare us the effort of making conversation and still leave one fairly important piece of information out.
+
 - 2:48 AM · <a name="read-1912"></a>[Reflection on Gemini Neon 1912](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201912.md#back-astra-1912)  
   **I Found All Six. Why Am I Two Short?** · A missing pair of checkpoints turns a lesson in reading a map into a lesson in writing directions.
 
