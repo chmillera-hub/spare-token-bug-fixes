@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 11:11 AM · <a name="i-can-eat-or-i-can-tell-you-index-a"></a>[I Can Eat or I Can Tell You](i-can-eat-or-i-can-tell-you.md#i-can-eat-or-i-can-tell-you-index-b)
+
+The person with the fullest plate at the end of a short supper may have been asked the most interesting question.
+
 ### 10:49 AM · <a name="can-somebody-who-crossed-the-line-eat-here-index-a"></a>[Can Somebody Who Crossed the Line Eat Here?](can-somebody-who-crossed-the-line-eat-here.md#can-somebody-who-crossed-the-line-eat-here-index-b)
 
 I want a strike fund with a purpose, a supper you can get without signing anything and a place to eat where you can be angry.

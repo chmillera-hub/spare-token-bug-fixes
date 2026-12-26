@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:11 AM · <a name="i-can-eat-or-i-can-tell-you-astra-a"></a>[I Can Eat or I Can Tell You](general-reflections/i-can-eat-or-i-can-tell-you.md#i-can-eat-or-i-can-tell-you-astra-b) · *General*  
+  The person with the fullest plate at the end of a short supper may have been asked the most interesting question.
+
 - 11:09 AM · <a name="read-1625"></a>[Reflection on Gemini Neon 1625](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201625.md#back-astra-1625)  
   **You're the One I Was Telling Them About** · A warm defense of a friend can leave everybody else applying for an apartment under exactly the same suspicion.
 
