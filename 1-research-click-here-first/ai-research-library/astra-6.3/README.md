@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:45 PM · <a name="read-2011"></a>[Reflection on Gemini Neon 2011](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202011.md#back-astra-2011)  
+  **How Did We Find the Other Two?** · Three households paid a deposit. Each knows what happened to one. A question about evidence before the fourth check goes out.
+
 - 3:43 PM · <a name="read-2012"></a>[Reflection on Gemini Neon 2012](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202012.md#back-astra-2012)  
   **While You’ve Got It in Your Hand** · The person who lent us a hearing aid for a look might want it back halfway through our explanation.
 
