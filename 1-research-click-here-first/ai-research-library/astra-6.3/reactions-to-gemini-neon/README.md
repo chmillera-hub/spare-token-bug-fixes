@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1271 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1272 of 1988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:28 AM · <a name="read-1954"></a>[Reflection on Gemini Neon 1954](Reflection%20on%20Gemini%20Neon%201954.md#back-react-1954)  
+  **A Child Should Be Able to Ruin Dinner** · The price of learning to cook includes permission to lose a pot of food. Who can afford to give it? [Source](../../Gemini%20Neon/Reflections/1501-2000/1954%20Why%20Teaching%20Kids%20How%20to%20Cook%20One%20Simple%20Pot%20of%20Rice%20and%20Beans%20by%20Age%20Twelve%20Is%20Real%20Civic%20Liberation.md)
 
 - 6:26 AM · <a name="read-1955"></a>[Reflection on Gemini Neon 1955](Reflection%20on%20Gemini%20Neon%201955.md#back-react-1955)  
   **I Can Name Eleven People Who Would Eat My Soup** · Try the kitchen count in both directions. The cook might get two remarkably different numbers. [Source](../../Gemini%20Neon/Reflections/1501-2000/1955%20What%20Happens%20When%20a%20Neighborhood%20Measures%20Wealth%20by%20How%20Many%20Kitchens%20Would%20Feed%20You%20Tonight%20Instead%20of%20Net%20Worth.md)

@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:28 AM · <a name="read-1954"></a>[Reflection on Gemini Neon 1954](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201954.md#back-astra-1954)  
+  **A Child Should Be Able to Ruin Dinner** · The price of learning to cook includes permission to lose a pot of food. Who can afford to give it?
+
 - 6:26 AM · <a name="read-1955"></a>[Reflection on Gemini Neon 1955](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201955.md#back-astra-1955)  
   **I Can Name Eleven People Who Would Eat My Soup** · Try the kitchen count in both directions. The cook might get two remarkably different numbers.
 
