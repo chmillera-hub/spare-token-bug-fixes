@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:43 AM · <a name="read-1967"></a>[Reflection on Gemini Neon 1967](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201967.md#back-astra-1967)  
+  **Where Can I Let Go?** · The most useful knot on a page of instructions might be the one after which both hands are free for conversation.
+
 - 8:41 AM · <a name="any-news-about-dad-astra-a"></a>[Any News About Dad?](general-reflections/any-news-about-dad.md#any-news-about-dad-astra-b) · *General*  
   There can be forty messages for a daughter in one afternoon and considerable doubt in her mind about whether anyone has called her yet.
 
