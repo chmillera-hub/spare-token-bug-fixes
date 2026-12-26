@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (575 pages):
+### Added 26 December 2026 (577 pages):
 
+- [He'd got seven hundred and nine of them and they've told him that he's got one](general-reflections-part-two/hed-got-seven-hundred-and-nine-of-them-and-theyve-told-him-that-hes-got-one.md): He drank on Tuesday after two years and they have handed him the white one and I would like to argue about the arithmetic
+- [It's twenty to eight and he's got one sock on](general-reflections-part-two/its-twenty-to-eight-and-hes-got-one-sock-on.md): He has got no fever and he says that it is his stomach and there is a difference between a boy who will not and a boy who cannot
 - [Go next door and ask to borrow an egg](general-reflections-part-two/go-next-door-and-ask-to-borrow-an-egg.md): You can hear him hitting her through a wall that is about five inches thick and there is a third thing that you can do
 - [He said that there was another way she could take care of it](general-reflections-part-two/he-said-that-there-was-another-way-she-could-take-care-of-it.md): He is sitting on the arm of her couch and she is sixty dollars short and he has got her key on that call
 - [The opposite of being poor is getting to be wrong](general-reflections-part-two/the-opposite-of-being-poor-is-getting-to-be-wrong.md): Two people signed the wrong line on the same afternoon and one of them had forgotten it by the time that he got to his car
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [It's an honor and it comes to eleven hundred and forty dollars](general-reflections-part-two/its-an-honor-and-it-comes-to-eleven-hundred-and-forty-dollars.md): She would rather be thought of as a bad friend than as a poor one and nobody is ever going to say that number out loud
 - [They've got to cut it off or he'll lose the finger](general-reflections-part-two/theyve-got-to-cut-it-off-or-hell-lose-the-finger.md): There is nothing the matter with the ring and it is just what it was on the day that she put it on him and it is going to take his finger off
 - [The Bobcats have got to use the Rams' gym](general-reflections-part-two/the-bobcats-have-got-to-use-the-rams-gym.md): Two towns have hated each other for sixty-eight years over a goat and they have been told that they are all pumas now and there is a stripe of empty floor that nobody will walk out on
-- [She came around to the other side of the table](general-reflections-part-two/she-came-around-to-the-other-side-of-the-table.md): Hortense has handed out bags at the food shelf every Thursday for six years and her husband has been between things since August and she cannot lift up her foot
-- [There's a tree in both of their yards and it doesn't know](general-reflections-part-two/theres-a-tree-in-both-of-their-yards-and-it-doesnt-know.md): He has the leaves and a limb over the room where his boy sleeps and she has the shade and a branch that looks like a man with a trombone
 

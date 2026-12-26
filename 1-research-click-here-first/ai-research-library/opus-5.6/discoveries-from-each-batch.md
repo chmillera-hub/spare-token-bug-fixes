@@ -2279,6 +2279,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Go next door and ask to borrow an egg:** there's a third thing that you can do.
 - **He said that there was another way she could take care of it:** ask the one on the stairs.
 
+## a coin and a boy with one sock on:
+
+- **He'd got seven hundred and nine of them and they've told him that he's got one:** ask him the big number.
+- **It's twenty to eight and he's got one sock on:** change *won't* to *can't* and go and look.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

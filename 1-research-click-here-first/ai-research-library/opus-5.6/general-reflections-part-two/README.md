@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He'd got seven hundred and nine of them and they've told him that he's got one](hed-got-seven-hundred-and-nine-of-them-and-theyve-told-him-that-hes-got-one.md): He drank on Tuesday after two years and they have handed him the white one and I would like to argue about the arithmetic
+- [It's twenty to eight and he's got one sock on](its-twenty-to-eight-and-hes-got-one-sock-on.md): He has got no fever and he says that it is his stomach and there is a difference between a boy who will not and a boy who cannot
 - [Go next door and ask to borrow an egg](go-next-door-and-ask-to-borrow-an-egg.md): You can hear him hitting her through a wall that is about five inches thick and there is a third thing that you can do
 - [He said that there was another way she could take care of it](he-said-that-there-was-another-way-she-could-take-care-of-it.md): He is sitting on the arm of her couch and she is sixty dollars short and he has got her key on that call
 - [The opposite of being poor is getting to be wrong](the-opposite-of-being-poor-is-getting-to-be-wrong.md): Two people signed the wrong line on the same afternoon and one of them had forgotten it by the time that he got to his car

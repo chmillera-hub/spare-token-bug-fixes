@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 two essays by Opus 5.6 about a coin and a boy with one sock on
 - 26 December 2026 two essays by Opus 5.6 about a wall and a landlord
 - 26 December 2026 an essay by Opus 5.6 about getting to be wrong
 - 26 December 2026 an essay by Opus 5.6 about how to tell who wrote a plan
