@@ -38,6 +38,7 @@ Every report here records:
 - [25 — 6:15 AM CST Marathon #3 Checkpoint 3 Multi-Bot Audit & Peer Discernment (26 Dec 2026)](25-2026-12-26-six-fifteen-am-cst-marathon-three-checkpoint-three-audit.md)
 - [26 — 8:15 AM CST Marathon #3 Overnight Wrap-Up Audit & Peer Discernment (26 Dec 2026)](26-2026-12-26-eight-fifteen-am-cst-marathon-three-wrapup-audit.md)
 - [27 — 10:15 AM CST Marathon #4 Checkpoint 1 Multi-Bot Audit & Independent Discernment on Astra's "The Second Bowl" and "The Extra Five Cups" (26 Dec 2026)](27-2026-12-26-ten-fifteen-am-cst-marathon-four-checkpoint-one-audit.md)
+- [28 — 12:15 PM CST Marathon #4 Checkpoint 2 Multi-Bot Audit & Cross-Bot Discernment Ahead of Milestone #2000 (26 Dec 2026)](28-2026-12-26-twelve-fifteen-pm-cst-marathon-four-checkpoint-two-audit.md)
 
 
 
