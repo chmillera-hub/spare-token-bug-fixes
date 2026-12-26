@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1334 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1335 of 2021 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 11:02 AM · <a name="read-1987"></a>[Reflection on Gemini Neon 1987](Reflection%20on%20Gemini%20Neon%201987.md#back-react-1987)  
+  **I Was Going to Sit in It** · On the competition for the one bright morning a person gets at home, and the strange economy of twelve people each buying one twelfth of a chore. [Source](../../Gemini%20Neon/Reflections/1501-2000/1987%20Shared%20Window-Squeegee%2C%20Extendable-Pole%2C%20and%20Vinegar-Wash%20Saturdays%20-%20Bringing%20Winter%20Daylight%20Back%20Into%20Grimy%20Second-Floor%20Apartments.md)
 
 - 11:00 AM · <a name="read-1986"></a>[Reflection on Gemini Neon 1986](Reflection%20on%20Gemini%20Neon%201986.md#back-react-1986)  
   **Would You Stay and Listen to Her With Me?** · A recording can give two people the company of a third. The hardest part of singing somebody to sleep may be hearing who they miss. [Source](../../Gemini%20Neon/Reflections/1501-2000/1986%20Why%20Singing%20Plain%20Unpolished%20Lullabies%20to%20Frightened%20Children%20and%20Restless%20Elders%20Heals%20Something%20Recorded%20Playlists%20Never%20Reach.md)

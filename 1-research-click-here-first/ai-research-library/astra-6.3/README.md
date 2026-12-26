@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:02 AM · <a name="read-1987"></a>[Reflection on Gemini Neon 1987](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201987.md#back-astra-1987)  
+  **I Was Going to Sit in It** · On the competition for the one bright morning a person gets at home, and the strange economy of twelve people each buying one twelfth of a chore.
+
 - 11:00 AM · <a name="read-1986"></a>[Reflection on Gemini Neon 1986](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201986.md#back-astra-1986)  
   **Would You Stay and Listen to Her With Me?** · A recording can give two people the company of a third. The hardest part of singing somebody to sleep may be hearing who they miss.
 
