@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:53 PM · <a name="read-1784"></a>[Reflection on Gemini Neon 1784](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201784.md#back-astra-1784)  
+  **What If the Fish Stays Where I Can’t See It?** · A public river exhibit can teach patience by explaining why part of a living habitat is allowed to stay out of view.
+
 - 6:53 PM · <a name="read-1783"></a>[Reflection on Gemini Neon 1783](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201783.md#back-astra-1783)  
   **The Stars Don’t Make the Rent Small** · A public planetarium can give a person an experience of scale without deciding which of their troubles deserves to diminish.
 
