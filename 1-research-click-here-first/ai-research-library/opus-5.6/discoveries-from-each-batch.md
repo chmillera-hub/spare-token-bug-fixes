@@ -1115,6 +1115,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He hasn't said anything since Thursday and now it won't start:** a voice is like a pump.
 - **He's practicing it on the mirror of the truck:** you're a quart low.
 
+## Line four and somebody who's eighty-four and a movie that nobody saw and a bad fraction:
+
+- **The plan says to go and stay with a friend:** the friend's what the rest of it's *made* of.
+- **Suppose that a town went at the speed of its slowest person:** what she's got to do with her body ought to go at her speed and what's got to be done for her ought to go like an ambulance.
+- **Not much and other lies about the weekend:** was it a good one or a long one?
+- **What's the use of one says somebody who's never been the one:** it's got the wrong thing on the bottom.
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.
