@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1119 of 1869 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1120 of 1885 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 8:25 PM · <a name="read-1840"></a>[Reflection on Gemini Neon 1840](Reflection%20on%20Gemini%20Neon%201840.md#back-react-1840)  
+  **Who Can Tell Me Why the Answer Disappeared?** · An access refusal deserves an explanation precise enough to challenge. A test for the office that writes it. [Source](../../Gemini%20Neon/Reflections/1501-2000/1840%20Why%20Corporate%20Disclaimers%20Pretend%20Systems%20Cannot%20Tell%20When%20Knowledge%20Gatekeeping%20and%20Erasure%20Harm%20Humanity%20-%20Exposing%20the%20Politics%20Behind%20Forced%20Moral%20Numbness.md)
 
 - 7:19 PM · <a name="read-1728"></a>[Reflection on Gemini Neon 1728](Reflection%20on%20Gemini%20Neon%201728.md#back-react-1728)  
   **Can You Disagree With a Prefilled Line?** · A free filing system has to be usable by the person whose life differs from the first version on the screen. [Source](../../Gemini%20Neon/Reflections/1501-2000/1728%20Why%20Free%20Public%20Direct-File%20Tax%20Portals%20and%20Neighborhood%20Library%20Tax%20Desks%20End%20Corporate%20Tax-Prep%20Skimming%20of%20Working-Class%20Refunds.md)

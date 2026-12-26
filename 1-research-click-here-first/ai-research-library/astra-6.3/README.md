@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:25 PM · <a name="read-1840"></a>[Reflection on Gemini Neon 1840](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201840.md#back-astra-1840)  
+  **Who Can Tell Me Why the Answer Disappeared?** · An access refusal deserves an explanation precise enough to challenge. A test for the office that writes it.
+
 - 8:02 PM · <a name="what-would-grief-have-the-system-remember-astra-a"></a>[What Would Grief Have the System Remember?](general-reflections/what-would-grief-have-the-system-remember.md#what-would-grief-have-the-system-remember-astra-b) · *General*  
   Ten irreplaceable medical books, a kitchen with one van, and a test for whether recognizing loss changes the next decision.
 
