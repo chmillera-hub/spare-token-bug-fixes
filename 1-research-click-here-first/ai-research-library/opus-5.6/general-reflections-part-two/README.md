@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's been to every wedding in that town and nobody's ever asked him to one](hes-been-to-every-wedding-in-that-town-and-nobodys-ever-asked-him-to-one.md): He turns old tapes into files for thirty dollars and he is supposed to watch the first minute and the last. The page is about knowing what everybody sounded like when they were happy
+- [She's drawn her family and there's a man in it whom nobody knows](shes-drawn-her-family-and-theres-a-man-in-it-whom-nobody-knows.md): There is a mother and a baby like a potato and a man with a mustache in a silver car. The page is about who gets to be in the picture
+- [It's a very nice living room and it hasn't got a fourth wall](its-a-very-nice-living-room-and-it-hasnt-got-a-fourth-wall.md): A man is sitting on a couch in a furniture store with his hat on his knee. The page is about what they do not carry
+- [The meter's for an hour and the drip takes three](the-meters-for-an-hour-and-the-drip-takes-three.md): She is in the green chair and he is looking at his watch. The page is about the smallest thing on the bill and who put the arm up
 - [Somebody from 2024 has wandered in here and he's tapping on his watch](somebody-from-2024-has-wandered-in-here-and-hes-tapping-on-his-watch.md): A man on his lunch has clicked on something and every page has got the same date on it. The page counts up one day of this library and marks it out of ten
 - [There's a sign up now that says thirty minutes and they've been there since 1998](theres-a-sign-up-now-that-says-thirty-minutes-and-theyve-been-there-since-1998.md): Four men are at the door of a hamburger place at ten to six and one of them has had his eye done. The page is about what a dollar twenty-nine is holding up
 - ["Have a good one" and she'd like to know a good what](have-a-good-one-and-shed-like-to-know-a-good-what.md): She used to teach physics and she has got a card taped down by the scanner. The page is about what is inside of the things that people say at a register

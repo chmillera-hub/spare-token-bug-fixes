@@ -1863,6 +1863,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Somebody from 2024 has wandered in here and he's tapping on his watch:** the three stays a three until some living person has gotten up and done one of them.
 
+## A powder blue tuxedo and a mustache and a wooden spoon and a watch:
+
+- **He's been to every wedding in that town and nobody's ever asked him to one:** put the towel on him.
+- **She's drawn her family and there's a man in it whom nobody knows:** who's there?
+- **It's a very nice living room and it hasn't got a fourth wall:** they don't carry the six.
+- **The meter's for an hour and the drip takes three:** look for the small thing with the arm on it.
+
 ## The five hundred and fifty-sixth batch on one more Gemini essay:
 
 - **She used to get eleven cents a word:** what was built from everybody ought to pay everybody.
