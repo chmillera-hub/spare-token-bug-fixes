@@ -79,6 +79,12 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **My kid came home with a note about lice:** [It only ever gets from one head to another when they're touching](general-reflections-part-two/it-only-ever-gets-from-one-head-to-another-when-theyre-touching.md)
 - **The water's been shut off:** [They shut the water off at the street](general-reflections/they-shut-the-water-off-at-the-street.md)
 - **I'm out of diapers and I can't go to work without them:** [It's four diapers or she can't go to work](general-reflections/its-four-diapers-or-she-cant-go-to-work.md)
+- **They're coming to put us out tomorrow morning:** [They're coming at nine in the morning and it's ten at night now](general-reflections-part-two/theyre-coming-at-nine-in-the-morning-and-its-ten-at-night-now.md)
+- **He's fallen or he hasn't been out in days and I'm not sure:** [One pair's been dry since Thursday](reactions-to-gemini-neon-part-two/one-pairs-been-dry-since-thursday.md)
+- **They're sending her home from the hospital and nobody's there:** [Somebody packed the lamp better than they packed her](general-reflections-part-two/somebody-packed-the-lamp-better-than-they-packed-her.md)
+- **Somebody's just let out thirty years of it all at once:** [The ice is going out and the whole town's come down to watch](reactions-to-gemini-neon-part-two/the-ice-is-going-out-and-the-whole-towns-come-down-to-watch.md)
+- **I got out of line and yelled at somebody and it wasn't about him:** [The littlest one's the only one that isn't hollow](general-reflections-part-two/the-littlest-ones-the-only-one-that-isnt-hollow.md)
+- **I can't see any farther ahead than Thursday:** [He can see as far as Thursday so they planted something that'd be up by Thursday](reactions-to-gemini-neon-part-two/he-can-see-as-far-as-thursday-so-they-planted-something-thatd-be-up-by-thursday.md)
 
 ## This week:
 
@@ -197,6 +203,15 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **A fund that pays for one room for good:** [There's a fund to cut the grass over him and it never runs out](reactions-to-gemini-neon-part-two/theres-a-fund-to-cut-the-grass-over-him-and-it-never-runs-out.md)
 - **A supper that everybody can eat with no special plate:** [She's eaten before she got here every time for nine years](reactions-to-gemini-neon-part-two/shes-eaten-before-she-got-here-every-time-for-nine-years.md)
 - **A council that keeps on putting it off until next month:** [They've hit the snooze on it eleven times](general-reflections-part-two/theyve-hit-the-snooze-on-it-eleven-times.md)
+- **Two numbers from everybody on the street every Sunday:** [They all let go at the same minute](general-reflections-part-two/they-all-let-go-at-the-same-minute.md)
+- **A notebook on a string for what people couldn't find out:** [It's six drops in a bathtub and it depends on what she's asking for](reactions-to-gemini-neon-part-two/its-six-drops-in-a-bathtub-and-it-depends-on-what-shes-asking-for.md)
+- **A morning for turning canes over:** [She's standing on about as much rubber as a jar lid](reactions-to-gemini-neon-part-two/shes-standing-on-about-as-much-rubber-as-a-jar-lid.md)
+- **Everybody does it at your house and then at hers and then at the widow's:** [Everybody's hands have been in it and that's why it's good](reactions-to-gemini-neon-part-two/everybodys-hands-have-been-in-it-and-thats-why-its-good.md)
+- **A soft stack at the pantry for people who can't chew:** [He tells everybody that he never cared for apples](reactions-to-gemini-neon-part-two/he-tells-everybody-that-he-never-cared-for-apples.md)
+- **A soup that takes sixty people and gets on all of them:** [You could tell at the bank on Monday who'd been there](reactions-to-gemini-neon-part-two/you-could-tell-at-the-bank-on-monday-whod-been-there.md)
+- **An old window and some spinach in January:** [The window came off of the house that they tore down](reactions-to-gemini-neon-part-two/the-window-came-off-of-the-house-that-they-tore-down.md)
+- **What's left over after a wedding:** [There's a swan in the sink](general-reflections-part-two/theres-a-swan-in-the-sink.md)
+- **A sheet with the rides and the rent on it for somebody who's sick:** [She's got ten girls on her head](general-reflections-part-two/shes-got-ten-girls-on-her-head.md)
 
 ## Something that a few people could start by Friday:
 
@@ -293,6 +308,24 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **I help at the food shelf and now I need it:** [She came around to the other side of the table](general-reflections-part-two/she-came-around-to-the-other-side-of-the-table.md)
 - **I've told three people and nobody stopped:** [You'd have to say it to about twenty-two people](reactions-to-gemini-neon-part-two/youd-have-to-say-it-to-about-twenty-two-people.md)
 - **She can't throw anything out and I can't get in the door:** [She can't throw out the newspapers](general-reflections/she-cant-throw-out-the-newspapers.md)
+- **I got turned down for an apartment over an eviction that isn't mine:** [It's spelled wrong and he isn't the one who spelled it](general-reflections-part-two/its-spelled-wrong-and-he-isnt-the-one-who-spelled-it.md)
+- **I've got until Friday and every paper needs another paper:** [They paid thirty-five dollars each to be locked in](general-reflections-part-two/they-paid-thirty-five-dollars-each-to-be-locked-in.md)
+- **I'm on SSI and I'm not allowed to save or to get married:** [How low can you go](general-reflections-part-two/how-low-can-you-go.md)
+- **I put in for the housing drawing and I didn't get it:** [They'd both wished for the same thing and only one of them could get it](general-reflections-part-two/theyd-both-wished-for-the-same-thing-and-only-one-of-them-could-get-it.md)
+- **I'm turning eighteen and I've been in foster care:** [They fire a sack of sand first](general-reflections-part-two/they-fire-a-sack-of-sand-first.md)
+- **One thing's gone wrong and I can see the next one from here:** [You only need to take out one of them](general-reflections-part-two/you-only-need-to-take-out-one-of-them.md)
+- **My boss is telling me to do something to somebody and I've seen the water:** [The driver's yelling go and the dog won't](general-reflections-part-two/the-drivers-yelling-go-and-the-dog-wont.md)
+- **I hear about every program after it's run out:** [If you wait until you hear it then you're already late](general-reflections-part-two/if-you-wait-until-you-hear-it-then-youre-already-late.md)
+- **The help's free and I can't afford to go and get it:** [The one who got the letter had to pay for it](general-reflections-part-two/the-one-who-got-the-letter-had-to-pay-for-it.md)
+- **Everybody's gone cold on me and I don't know why:** [He's the only one in the building who hasn't heard about him](reactions-to-gemini-neon-part-two/hes-the-only-one-in-the-building-who-hasnt-heard-about-him.md)
+- **My hearing aid quit and I've put it in the drawer:** [It cost three thousand dollars and there's a crumb in it](reactions-to-gemini-neon-part-two/it-cost-three-thousand-dollars-and-theres-a-crumb-in-it.md)
+- **He's had a stroke and I know the word that he's looking for:** [She knows the word and she's sitting on her hands](reactions-to-gemini-neon-part-two/she-knows-the-word-and-shes-sitting-on-her-hands.md)
+- **Something good happened to me and I'm scared to tell her:** [She's had the keys for three weeks and she hasn't told her](reactions-to-gemini-neon-part-two/shes-had-the-keys-for-three-weeks-and-she-hasnt-told-her.md)
+- **The two of us can't agree about whether he can move in:** [It only turns white if you keep on handing it back](general-reflections-part-two/it-only-turns-white-if-you-keep-on-handing-it-back.md)
+- **I've only just learned how to say what I feel:** [I'm lonely and it pulls to the left](general-reflections-part-two/im-lonely-and-it-pulls-to-the-left.md)
+- **I'm the only one holding anything up:** [Everybody's got hold of the edge](general-reflections-part-two/everybodys-got-hold-of-the-edge.md)
+- **I want to help somebody and I don't know when:** [If you land just before she does then she'll go over the fence](general-reflections-part-two/if-you-land-just-before-she-does-then-shell-go-over-the-fence.md)
+- **Whose name would I put down for an emergency:** [Round forty-six: what does it say on the tag?](the-ministers-cat-game/round-forty-six-what-does-it-say-on-the-tag.md)
 
 ## If yours isn't here:
 
