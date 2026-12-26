@@ -1259,6 +1259,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's won a year's supply of macaroni and it's all been delivered:** it says *serves one.*
 - **There's a cake in a trash bag with a man's name on it and it's made out of cookies:** wish for the corner piece.
 
+## A stick and an amber light and a fistful of dirt and half of a cracker:
+
+- **The kids think that it's the best vacation that they've ever had:** you don't have to do the drumroll tomorrow.
+- **He's got four hundred miles of road to clear and he knows who can't sleep:** and there *was.*
+- **He's been back from space for nine days and nobody's touched him:** you're so *heavy.*
+- **The best pickpocket in the city's retired and now he's putting it back:** if she's got to look up then he's done it wrong.
+
 ## The five hundred and thirty-fourth batch on four more Gemini essays:
 
 - **He's worn somebody else's name on his chest for thirty-one years:** you're the *ears.*
