@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Dear Mama the snow is very pretty](dear-mama-the-snow-is-very-pretty.md): Six men are asleep along the wall and the seventh is writing home. The page goes through his letter line by line with what was really so written next to it
+- [They've got to leave the light on if they're going to fight](theyve-got-to-leave-the-light-on-if-theyre-going-to-fight.md): Marcus and Dawn are both deaf and it is midnight in a yellow kitchen. The page goes down the list of dirty tricks and finds out how few of them are left
+- [Nobody's a stranger at the animal hospital at two in the morning](nobodys-a-stranger-at-the-animal-hospital-at-two-in-the-morning.md): A truck driver is crying into his beard and a woman whom he has never met is holding his hand. The page is about a room where nobody wonders whether the dog deserved it
+- [Fulton Street and watch your step](fulton-street-and-watch-your-step.md): She gets on the number nine to hear a man read out the stops. The page is about what is left of a person and about a letter that says to better serve you
 - [One page for the refrigerator when somebody moves into your spare room](one-page-for-the-refrigerator-when-somebody-moves-into-your-spare-room.md): She said stay as long as you need and he said I will not be any trouble. A page with blanks in it that you can copy out by hand and what each line is for
 - [There are eleven drills on this street and each one's been used for thirteen minutes](there-are-eleven-drills-on-this-street-and-each-ones-been-used-for-thirteen-minutes.md): A plan for turning one garage into a place where a whole neighborhood keeps its tools and for a notebook with a fourth column
 - [Somebody in a yellow scarf will meet you at the bottom of the courthouse steps](somebody-in-a-yellow-scarf-will-meet-you-at-the-bottom-of-the-courthouse-steps.md): She threw up before she left and she cannot make her foot go. A plan for six people who sit next to somebody on the morning when a room decides about her home

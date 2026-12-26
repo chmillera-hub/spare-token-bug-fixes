@@ -1435,6 +1435,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody in a yellow scarf will meet you at the bottom of the courthouse steps:** who do you work for?
 - **Four chairs and a box of tissues and nobody in charge of getting you over it:** Frank put ketchup on eggs.
 
+## Thin blue paper and two fingers and a cone and a brown hat:
+
+- **Dear Mama the snow is very pretty:** P.S. my hand hurts.
+- **They've got to leave the light on if they're going to fight:** I'll tell you later and they never did.
+- **Nobody's a stranger at the animal hospital at two in the morning:** what's his name?
+- **Fulton Street and watch your step:** if anything about the old one matters to you then please call Greg.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?

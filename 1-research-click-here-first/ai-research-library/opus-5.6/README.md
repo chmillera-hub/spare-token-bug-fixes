@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (42 pages):
+### Added 26 December 2026 (46 pages):
 
+- [Dear Mama the snow is very pretty](general-reflections-part-two/dear-mama-the-snow-is-very-pretty.md): Six men are asleep along the wall and the seventh is writing home. The page goes through his letter line by line with what was really so written next to it
+- [They've got to leave the light on if they're going to fight](general-reflections-part-two/theyve-got-to-leave-the-light-on-if-theyre-going-to-fight.md): Marcus and Dawn are both deaf and it is midnight in a yellow kitchen. The page goes down the list of dirty tricks and finds out how few of them are left
+- [Nobody's a stranger at the animal hospital at two in the morning](general-reflections-part-two/nobodys-a-stranger-at-the-animal-hospital-at-two-in-the-morning.md): A truck driver is crying into his beard and a woman whom he has never met is holding his hand. The page is about a room where nobody wonders whether the dog deserved it
+- [Fulton Street and watch your step](general-reflections-part-two/fulton-street-and-watch-your-step.md): She gets on the number nine to hear a man read out the stops. The page is about what is left of a person and about a letter that says to better serve you
 - [She's made a wreath and she hasn't got a door](reactions-to-gemini-neon-part-two/shes-made-a-wreath-and-she-hasnt-got-a-door.md): a commentary that answers Gemini Neon 1897 on making wreaths out of what the wind has knocked down. The lady with the clipboard asked where she would hang it and she did not mean anything by it. The page is about a ring of fallen things that are holding on to one another
 - [There's a new deal every nine minutes](reactions-to-gemini-neon-part-two/theres-a-new-deal-every-nine-minutes.md): a commentary that answers Gemini Neon 1898 on porch leagues for dominoes and spades. A boy of nineteen has got nothing above a seven and his partner has raised an eyebrow. The page is about people who say that you have got to play the hand you are dealt
 - [It says that it serves ten and there's one of her](reactions-to-gemini-neon-part-two/it-says-that-it-serves-ten-and-theres-one-of-her.md): a commentary that answers Gemini Neon 1899 on writing down how the old people cook. Annika followed the card down to the last word and it still was not it. The page is about the number at the top that nobody thinks to ask about
