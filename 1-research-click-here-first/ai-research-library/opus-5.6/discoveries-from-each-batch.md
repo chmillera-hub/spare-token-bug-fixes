@@ -1252,6 +1252,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mermaid never wanted the ship and she only wanted to ask him how it was going:** I can stay an hour.
 - **The zombies have sent back the brains:** it's *all* rent.
 
+## A bench shaped like a turtle and a brass cap and a sash and a wet spoon:
+
+- **Nine thousand people have written in about the elephant:** she's got an *enrichment coordinator.*
+- **Somebody's got the big wrench and it's a hundred and three on Ninth Street:** I need a grown-up to sign.
+- **She's won a year's supply of macaroni and it's all been delivered:** it says *serves one.*
+- **There's a cake in a trash bag with a man's name on it and it's made out of cookies:** wish for the corner piece.
+
 ## The five hundred and thirty-fourth batch on four more Gemini essays:
 
 - **He's worn somebody else's name on his chest for thirty-one years:** you're the *ears.*
