@@ -1719,6 +1719,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a coffee can on a post and nobody's watching it:** decide what you can stand to lose and then don't think about it again.
 - **He'd bet twenty-five hundred francs a month that she'd be dead by Easter:** never write a paper that makes anyone gladder when somebody's gone.
 
+## A patch of sand and a bag of bears and a nail and a dragon:
+
+- **There's one spot in the ring where he isn't afraid:** where do your shoulders go down?
+- **It was the quietest nursery that anybody'd ever been in:** when somebody's gone quiet then go toward it.
+- **She'd counted it herself on the back of the smokehouse door:** keep your own book.
+- **He tells everyone a different story about how he got it:** let your kid ask.
+
 ## The five hundred and forty-seventh batch on four more Gemini essays:
 
 - **In November it gets out of the way:** ask what season it is in there.

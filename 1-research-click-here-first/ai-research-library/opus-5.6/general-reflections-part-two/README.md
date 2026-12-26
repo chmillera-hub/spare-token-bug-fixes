@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's one spot in the ring where he isn't afraid](theres-one-spot-in-the-ring-where-he-isnt-afraid.md): An essay about a Spanish word for the patch of sand that a bull will pick. The man in the gold suit has stopped smiling
+- [It was the quietest nursery that anybody'd ever been in](it-was-the-quietest-nursery-that-anybodyd-ever-been-in.md): An essay with a plan about a hundred and forty babies who never cry. A woman with a bag of teddy bears can hear a clock
+- [She'd counted it herself on the back of the smokehouse door](shed-counted-it-herself-on-the-back-of-the-smokehouse-door.md): An essay about settling day in 1931. A man is standing in front of a desk with his hat in both hands and his daughter's lips are moving
+- [He tells everyone a different story about how he got it](he-tells-everyone-a-different-story-about-how-he-got-it.md): An essay about a boy of seven with a red mark on his face. By the end of the week it had been a shark and a volcano and his mother had dropped a pie
 - [He'd opened the paper at breakfast and found out what he was](hed-opened-the-paper-at-breakfast-and-found-out-what-he-was.md): An essay about the man who invented dynamite and an egg. The headline says that he is dead and he is reading with the spoon halfway to his mouth
 - [It'll be back in seventy-six years and somebody ought to tell it hello](itll-be-back-in-seventy-six-years-and-somebody-ought-to-tell-it-hello.md): An essay about a comet and an old woman in a kitchen chair in a field. It was as long as your arm and her daddy held her up
 - [There's a coffee can on a post and nobody's watching it](theres-a-coffee-can-on-a-post-and-nobodys-watching-it.md): A plan by the hour from under a maple tree. A man has picked up two ears of corn and patted his pockets and looked both ways
