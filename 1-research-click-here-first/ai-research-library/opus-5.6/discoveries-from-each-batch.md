@@ -1051,6 +1051,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If he writes it down then they'll be out by Friday:** add the van.
 - **They've both gotten very interested in their phones:** shame's not like rain.
 
+## Forty-one people up against his ribs and a yellow bowl and an eyebrow and a radio:
+
+- **There's one good suit and it's been to forty-one interviews:** money gets spent and a thing like this gets thicker.
+- **They've got the keys and there's nothing in there but an echo:** what's something that you used to have?
+- **They haven't said one word since the soup:** good quiet or bad quiet?
+- **The phone's rung at ten past four and it's a kidney:** say what you had for breakfast.
+
 ## The five hundred and twenty-third batch on two more Gemini essays:
 
 - **There's one book that the same sum would tell you to burn:** it isn't *keep things.* It says *keep people alive.*

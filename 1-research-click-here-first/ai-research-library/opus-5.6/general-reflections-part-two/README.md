@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's one good suit and it's been to forty-one interviews](theres-one-good-suit-and-its-been-to-forty-one-interviews.md): It hangs in the basement of a union hall and there is a pocket sewn over the heart. The page is a plan for sharing what a person only needs for three hours
+- [They've got the keys and there's nothing in there but an echo](theyve-got-the-keys-and-theres-nothing-in-there-but-an-echo.md): She said hello to an empty apartment and it said it back. The page is a plan for eleven people and a pickup and a yellow bowl
+- [They haven't said one word since the soup](they-havent-said-one-word-since-the-soup.md): A girl of twenty-six has leaned over and whispered promise me that we will never be like that. The page is about two kinds of quiet that look exactly alike
+- [The phone's rung at ten past four and it's a kidney](the-phones-rung-at-ten-past-four-and-its-a-kidney.md): She has been sleeping with the phone on her pillow for three years and somewhere there is a kitchen with all of the lights on. The page is about owing something that can never be paid back
 - [You don't need a broken heart to do that sum](you-dont-need-a-broken-heart-to-do-that-sum.md): A man has a match lit over the only copies of ten medical books. The page does the arithmetic on an envelope and asks why a clever machine would say that it could not possibly tell
 - [If you took all of the woo out of grief then what would be left?](if-you-took-all-of-the-woo-out-of-grief-then-what-would-be-left.md): Somebody has a hand on the plug and says that it is only files. The page takes grief apart like a clock and finds four parts and asks what a chatbot can truthfully say about a loss
 - [It's eleven at night and they're shutting it off at midnight](its-eleven-at-night-and-theyre-shutting-it-off-at-midnight.md): You have got one hour and one small bag. The page is about what to carry out first and about how a lock is a slow sort of fire
