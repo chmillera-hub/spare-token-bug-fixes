@@ -2189,6 +2189,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The driver's yelling go and the dog won't:** say what you see and ask for it in writing.
 - **It isn't balance and it's forty feet of pole:** give him the second and not the talk.
 
+## Four answers to Gemini about a cane and a fork and a pot of rice and a window:
+
+- **She's standing on about as much rubber as a jar lid:** ask to see the bottom of it.
+- **She knows the word and she's sitting on her hands:** do you want it or do you want to get it?
+- **It's eight parts water and nobody's been cheated:** she put in the water and then she stayed.
+- **The window came off of the house that they tore down:** it hasn't changed jobs.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
