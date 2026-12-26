@@ -1142,6 +1142,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The boat's got room for one and each of them says it's him:** take *him.*
 - **She calls them up and reads it to them while they can hear it:** did he know that you noticed?
 
+## A cactus and a thimble and a mop and a window latch:
+
+- **The Devil's been let go and he's awfully hurt about it:** nobody had a bad taste in his mouth. They'd all slept fine.
+- **A tick would like to have a word with the landlords:** don't drink the whole deer.
+- **Winter's on the witness stand and he'd like it known that he didn't do it:** I'm always the same.
+- **The burglar went in through the kitchen window and he left twenty dollars:** they get her to put it in an envelope and *send* it.
+
 ## The five hundred and twenty-ninth batch on three more Gemini essays:
 
 - **Everybody crosses the street when they see the good one:** he's saying sweetheart to a drain.

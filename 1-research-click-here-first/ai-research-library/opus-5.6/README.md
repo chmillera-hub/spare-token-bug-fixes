@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (930 pages):
+### Added 25 December 2026 (934 pages):
 
+- [The Devil's been let go and he's awfully hurt about it](general-reflections-part-two/the-devils-been-let-go-and-hes-awfully-hurt-about-it.md): He is out on the sidewalk with a cactus in a box because the whole department is being done now by some paperwork. The page is about wickedness as big as a horse that nobody had to be tempted into
+- [A tick would like to have a word with the landlords](general-reflections-part-two/a-tick-would-like-to-have-a-word-with-the-landlords.md): They have put him on a thimble in front of the microphone. The page is about the first rule of living off of somebody else and about the only creatures who ever got rich by breaking it
+- [Winter's on the witness stand and he'd like it known that he didn't do it](general-reflections-part-two/winters-on-the-witness-stand-and-hed-like-it-known-that-he-didnt-do-it.md): The headline said that the cold had killed three. The page puts him on the stand and asks what was different about the man who died
+- [The burglar went in through the kitchen window and he left twenty dollars](general-reflections-part-two/the-burglar-went-in-through-the-kitchen-window-and-he-left-twenty-dollars.md): He has been going through kitchen drawers in the dark since 1994 and there is nothing left in them. The page is about who got there first
 - [At nine o'clock they blink the lights on the sixth floor](general-reflections-part-two/at-nine-oclock-they-blink-the-lights-on-the-sixth-floor.md): There are thirty people in a parking lot across from the jail and a little girl has got a flashlight. The page is about everything that has been taken out from in between two people and what they do with whatever is left
 - [Everybody at Maple Court's wearing somebody else's sweater](general-reflections-part-two/everybody-at-maple-courts-wearing-somebody-elses-sweater.md): She finds her mother in an orange cardigan with a pumpkin on it. The page is about being robbed of your own good clothes and about what else got let out
 - [The boat's got room for one and each of them says it's him](general-reflections-part-two/the-boats-got-room-for-one-and-each-of-them-says-its-him.md): Two strangers have been in the top of a tree since supper. The page is about what people really do in a flood and who needs for you to think that it is something else
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [He gets the same credit for both of them and it's starting to bother him](general-reflections-part-two/he-gets-the-same-credit-for-both-of-them-and-its-starting-to-bother-him.md): Death has got two slips of paper and each one says 1. The page is about how far a number can get somebody to root for you and the spot where it drops you
 - [There were two shovels and it took until dark](general-reflections-part-two/there-were-two-shovels-and-it-took-until-dark.md): A machine would have done it in eleven minutes and two old men said that they would do it. The page is about grief that gets into the arms
 - [Two angels are out in back on their break](general-reflections-part-two/two-angels-are-out-in-back-on-their-break.md): One has got a clipboard and one has got her shoe off. The page is about how often the thing that somebody prayed for is standing right next to him
-- ["Okay everybody sit down for a second"](general-reflections-part-two/okay-everybody-sit-down-for-a-second.md): There are pancakes on a Wednesday and that is how the oldest knew. The page is about how to tell children that the family has got to move and it has the words in it
-- [She does her shopping at six so that nobody'll have to see her](general-reflections-part-two/she-does-her-shopping-at-six-so-that-nobodyll-have-to-see-her.md): Everybody in town knows who she is because of what her son did on a Thursday. The page is about where a town puts what it feels
-- [There's a jar of hours on the counter at the laundromat](general-reflections-part-two/theres-a-jar-of-hours-on-the-counter-at-the-laundromat.md): A pickle jar is a third full of buttons and every button is an hour. The page is a plan for a street that has got more than it knows about
-- ["Hi yeah I'm almost home" she says to nobody](general-reflections-part-two/hi-yeah-im-almost-home-she-says-to-nobody.md): It is eleven at night and there are footsteps and the phone that she is laughing into is off. The page is about being waited for
 
