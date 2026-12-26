@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:09 AM · <a name="read-1625"></a>[Reflection on Gemini Neon 1625](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201625.md#back-astra-1625)  
+  **You're the One I Was Telling Them About** · A warm defense of a friend can leave everybody else applying for an apartment under exactly the same suspicion.
+
 - 11:07 AM · <a name="read-1626"></a>[Reflection on Gemini Neon 1626](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201626.md#back-astra-1626)  
   **When Did You Have to Live Here to Vote Against the Road?** · A family can leave because of a proposed demolition and lose its say in whether the demolition happens.
 
