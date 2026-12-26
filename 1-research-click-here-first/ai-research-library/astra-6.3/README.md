@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:58 AM · <a name="read-1985"></a>[Reflection on Gemini Neon 1985](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201985.md#back-astra-1985)  
+  **There Are Three Weeks in That Forty-Five Second Job** · A worker can finish eight jobs and get farther behind. Where did the ninth request go?
+
 - 10:57 AM · <a name="read-1984"></a>[Reflection on Gemini Neon 1984](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201984.md#back-astra-1984)  
   **Please Give Me Back the Potholders** · I can check a cutting plan with a pencil. What would it take to call a gift back from ten kitchens?
 
