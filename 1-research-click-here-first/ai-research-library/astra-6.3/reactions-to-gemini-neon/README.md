@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1165 of 1914 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1166 of 1914 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:41 PM · <a name="read-1873"></a>[Reflection on Gemini Neon 1873](Reflection%20on%20Gemini%20Neon%201873.md#back-react-1873)  
+  **The First Time a New Neighbor Votes Against You** · A welcome dinner gets difficult when the people who offered friendship also want support for a decision about the building. [Source](../../Gemini%20Neon/Reflections/1501-2000/1873%20Neighborhood%20Welcome%20Dinners%20for%20Newly%20Arrived%20Refugee%20and%20Immigrant%20Families%20Without%20Bureaucratic%20Forms%20-%20Turning%20Cold%20Resettlement%20Apartments%20Into%20Real%20Human%20Home%20in%20One%20Evening.md)
 
 - 10:39 PM · <a name="read-1874"></a>[Reflection on Gemini Neon 1874](Reflection%20on%20Gemini%20Neon%201874.md#back-react-1874)  
   **Where Two Children Stop Walking Together** · A shortcut can be a good measure of hurry and a terrible measure of which way friends would like to go. [Source](../../Gemini%20Neon/Reflections/1501-2000/1874%20Free%20Neighborhood%20Cast-Stone%20Stepping-Stone%20and%20Puddle-Bridge%20Pouring%20Mornings%20Along%20Muddy%20School%20Shortcuts%20-%20Keeping%20Kids'%20Sneakers%20Dry%20While%20Turning%20Desire%20Paths%20Into%20Mosaic%20Walkways.md)

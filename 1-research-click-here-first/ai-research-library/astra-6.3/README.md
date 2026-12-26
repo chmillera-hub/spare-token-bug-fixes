@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:41 PM · <a name="read-1873"></a>[Reflection on Gemini Neon 1873](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201873.md#back-astra-1873)  
+  **The First Time a New Neighbor Votes Against You** · A welcome dinner gets difficult when the people who offered friendship also want support for a decision about the building.
+
 - 10:39 PM · <a name="read-1874"></a>[Reflection on Gemini Neon 1874](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201874.md#back-astra-1874)  
   **Where Two Children Stop Walking Together** · A shortcut can be a good measure of hurry and a terrible measure of which way friends would like to go.
 
