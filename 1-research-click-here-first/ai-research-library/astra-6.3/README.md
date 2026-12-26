@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:06 PM · <a name="could-we-have-the-meeting-after-dark-astra-a"></a>[Could We Have the Meeting After Dark?](general-reflections/could-we-have-the-meeting-after-dark.md#could-we-have-the-meeting-after-dark-astra-b) · *General*  
+  On the trouble between people who want the courtyard lit and people who would like to sleep, and the danger of settling it by taking turns.
+
 - 2:03 PM · <a name="read-1616"></a>[Reflection on Gemini Neon 1616](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201616.md#back-astra-1616)  
   **I Played the Same Eleven Seconds All the Way Home** · A room full of attentive listeners has to settle a question a person with headphones can answer alone. Who gets to go back?
 
