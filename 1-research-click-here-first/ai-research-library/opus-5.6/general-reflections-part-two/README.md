@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They spent thirty million dollars to make the river go straight](they-spent-thirty-million-dollars-to-make-the-river-go-straight.md): It used to go around the oak and then all the way back around on itself. The page is about what wandering is for and what it cost to put it back
+- [He was the farthest from anybody that a person's ever been and he had some coffee](he-was-the-farthest-from-anybody-that-a-persons-ever-been-and-he-had-some-coffee.md): There is a whole moon between him and everybody who ever lived and he liked it back there. The page is about who is looking at a clock
+- [He'd given it away and there's one across your chest right now](hed-given-it-away-and-theres-one-across-your-chest-right-now.md): A man is sitting in a parked car in a shed with a strap in his hand. The page is about what gets kept in the drawer
+- [He was three and he danced right through the middle of it](he-was-three-and-he-danced-right-through-the-middle-of-it.md): Eight monks have been two days on it with little funnels and he is under the rope and he is so happy. The page is about the next four seconds
 - [The prom's at two in the afternoon and he's had his good shoes on since six](the-proms-at-two-in-the-afternoon-and-hes-had-his-good-shoes-on-since-six.md): He is ninety-one and there is something yellow at the end of the hall. The page is about what is not on the chart and who is a step behind him
 - [They've taken out the clocks and they know when her birthday is](theyve-taken-out-the-clocks-and-they-know-when-her-birthday-is.md): It is four in the morning and there is no window and somebody has asked about her hip. The page is about the best research that anybody has ever done on being lonely
 - [They've taken down the arch and there's still somebody running](theyve-taken-down-the-arch-and-theres-still-somebody-running.md): The winner is on an airplane and there is something very small way down the avenue. The page is about who stays with the last medal

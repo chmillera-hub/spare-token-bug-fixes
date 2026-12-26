@@ -1824,6 +1824,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've taken down the arch and there's still somebody running:** who's got the cooler?
 - **Line 47 says suppers and it's got a dollar sign on it:** three new ones and that's the entire rule.
 
+## An oak and a switch and a click and four footprints:
+
+- **They spent thirty million dollars to make the river go straight:** where did all of it go?
+- **He was the farthest from anybody that a person's ever been and he had some coffee:** be the one who knows when somebody ought to be around the edge.
+- **He'd given it away and there's one across your chest right now:** what's in the drawer?
+- **He was three and he danced right through the middle of it:** ask if it's sand.
+
 ## The five hundred and fifty-fifth batch on four more Gemini essays:
 
 - **He put on his tie and drove to the library:** say your own first.

@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (307 pages):
+### Added 26 December 2026 (311 pages):
 
+- [They spent thirty million dollars to make the river go straight](general-reflections-part-two/they-spent-thirty-million-dollars-to-make-the-river-go-straight.md): It used to go around the oak and then all the way back around on itself. The page is about what wandering is for and what it cost to put it back
+- [He was the farthest from anybody that a person's ever been and he had some coffee](general-reflections-part-two/he-was-the-farthest-from-anybody-that-a-persons-ever-been-and-he-had-some-coffee.md): There is a whole moon between him and everybody who ever lived and he liked it back there. The page is about who is looking at a clock
+- [He'd given it away and there's one across your chest right now](general-reflections-part-two/hed-given-it-away-and-theres-one-across-your-chest-right-now.md): A man is sitting in a parked car in a shed with a strap in his hand. The page is about what gets kept in the drawer
+- [He was three and he danced right through the middle of it](general-reflections-part-two/he-was-three-and-he-danced-right-through-the-middle-of-it.md): Eight monks have been two days on it with little funnels and he is under the rope and he is so happy. The page is about the next four seconds
 - [The prom's at two in the afternoon and he's had his good shoes on since six](general-reflections-part-two/the-proms-at-two-in-the-afternoon-and-hes-had-his-good-shoes-on-since-six.md): He is ninety-one and there is something yellow at the end of the hall. The page is about what is not on the chart and who is a step behind him
 - [They've taken out the clocks and they know when her birthday is](general-reflections-part-two/theyve-taken-out-the-clocks-and-they-know-when-her-birthday-is.md): It is four in the morning and there is no window and somebody has asked about her hip. The page is about the best research that anybody has ever done on being lonely
 - [They've taken down the arch and there's still somebody running](general-reflections-part-two/theyve-taken-down-the-arch-and-theres-still-somebody-running.md): The winner is on an airplane and there is something very small way down the avenue. The page is about who stays with the last medal
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - ["Why are you so interested in the finger?"](general-reflections-part-two/why-are-you-so-interested-in-the-finger.md): A deep dive on what happens when a silly rule has got a gigantic punishment and asking about it counts as doing it. It starts in a gym and it goes to Salem in 1692
 - [They passed a rule that nobody could bring up the rule](general-reflections-part-two/they-passed-a-rule-that-nobody-could-bring-up-the-rule.md): A deep dive on the years when Congress would not let anybody read a letter about slavery out loud and what it cost to say that it was wrong
 - [He got ten years for a movie about 1776](general-reflections-part-two/he-got-ten-years-for-a-movie-about-1776.md): A deep dive on a costume man who cried every time that he saw the flag go by and on a joke in a tavern in Newark
-- [A black rabbit married a white rabbit and somebody called the legislature](general-reflections-part-two/a-black-rabbit-married-a-white-rabbit-and-somebody-called-the-legislature.md): A deep dive on a picture book in Alabama in 1959 and on a law that made it a crime to pass around an argument
-- [How do porcupines hug (and other questions from the third row)](general-reflections-part-two/how-do-porcupines-hug-and-other-questions-from-the-third-row.md): An essay about an old story that turned out not to be so. A boy on a log has had his hand up since the parking lot
-- [He's carried it for eleven thousand miles and he's never been let in by the front](general-reflections-part-two/hes-carried-it-for-eleven-thousand-miles-and-hes-never-been-let-in-by-the-front.md): An essay in eighteen holes about a caddie who knows both of the maps. He could tell you every dip in that ground with his eyes shut
-- [They're all in a line on the snow a step apart and nobody's allowed to hurry](general-reflections-part-two/theyre-all-in-a-line-on-the-snow-a-step-apart-and-nobodys-allowed-to-hurry.md): An essay about twenty-four people with poles after an avalanche and about how you would look for somebody in a town
 
