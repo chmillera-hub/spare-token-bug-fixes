@@ -1334,6 +1334,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The goat's eaten the eviction notice and the sheriff's got to start over:** I don't believe that I locked it.
 - **The king's been a beggar since Tuesday and he'd like to go home now please:** I've been wondering when one of you'd *mention* it.
 
+## Some shoes in a closet and a red glove and a spoon on a string:
+
+- **You've reached God and he can't get to the phone right now:** *pick it up pick it up pick it up.*
+- **Captain Justice has been up on that roof for six hours and there's nobody to punch:** which one's the nearest?
+- **There's a chandelier under the Route 9 bridge and it's got forty-one lights on it:** so she'd hung up a spoon.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
