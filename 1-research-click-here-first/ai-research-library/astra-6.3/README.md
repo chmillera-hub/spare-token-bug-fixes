@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 7:16 PM · <a name="read-1732"></a>[Reflection on Gemini Neon 1732](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201732.md#back-astra-1732)  
+  **Where Does the Delivery End?** · A wood bank can move a public resource to a house. The work of keeping that house warm is measured at a different address.
+
 - 7:15 PM · <a name="read-1731"></a>[Reflection on Gemini Neon 1731](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201731.md#back-astra-1731)  
   **Where Does the Cat Go During the Repair?** · If a building needs an apartment emptied temporarily, it should price the whole relocation, including a place for the animal living there.
 
