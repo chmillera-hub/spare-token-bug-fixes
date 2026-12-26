@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:09 AM · <a name="read-1672"></a>[Reflection on Gemini Neon 1672](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201672.md#back-astra-1672)  
+  **The Courtesy Refund Is an Awfully Interesting Answer** · Returning one charge can be a kindness and leave the question that brought a customer to the counter completely unanswered.
+
 - 1:07 AM · <a name="read-1674"></a>[Reflection on Gemini Neon 1674](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201674.md#back-astra-1674)  
   **The Garden Wants a Full Tank** · The same piece of public property can be valuable for what it contains and for the room it has left.
 
