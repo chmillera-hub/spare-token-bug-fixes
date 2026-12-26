@@ -59,6 +59,15 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **My lights run on a card and it's nearly run out:** [Nobody shut her lights off and that's what's so clever about it](general-reflections-part-two/nobody-shut-her-lights-off-and-thats-whats-so-clever-about-it.md)
 - **A chatbot gave me an address and I'm not sure of it:** [It gave her an address and there wasn't any building there](reactions-to-gemini-neon-part-two/it-gave-her-an-address-and-there-wasnt-any-building-there.md)
 - **I'm the one holding somebody else up and my heels are dug in:** [There's an angle where a refrigerator doesn't weigh anything](reactions-to-gemini-neon-part-two/theres-an-angle-where-a-refrigerator-doesnt-weigh-anything.md)
+- **I've got a paper on my door and I don't know if I'm behind yet or in trouble:** [There's a watch and there's a warning and for the rent there isn't either one](general-reflections-part-two/theres-a-watch-and-theres-a-warning-and-for-the-rent-there-isnt-either-one.md)
+- **They told me that I scored too low for housing:** [She got a seven and they're housing eights](general-reflections-part-two/she-got-a-seven-and-theyre-housing-eights.md)
+- **I'm being let out of the hospital and I've got no place to go:** [If they lose your bag then there's a form for it](general-reflections-part-two/if-they-lose-your-bag-then-theres-a-form-for-it.md)
+- **I live by myself and I'm worn out all of the time:** [Somebody's being paid to watch him sleep](general-reflections-part-two/somebodys-being-paid-to-watch-him-sleep.md)
+- **Somebody told me that I'm not allowed and I'd like to know if that's so:** [Everybody's scared of the tag and it isn't even talking to them](general-reflections-part-two/everybodys-scared-of-the-tag-and-it-isnt-even-talking-to-them.md)
+- **I'm moving in and I want the deposit back someday:** [Take a picture of what was already broken when you got here](reactions-to-gemini-neon-part-two/take-a-picture-of-what-was-already-broken-when-you-got-here.md)
+- **The voice on the phone sounded just like him and it wanted money:** [She knew that it wasn't him and she stayed on the line](general-reflections-part-two/she-knew-that-it-wasnt-him-and-she-stayed-on-the-line.md)
+- **Everything that could help me closes before I'm off work:** [Everything that helps is open until four-thirty and nothing hurts before six](general-reflections-part-two/everything-that-helps-is-open-until-four-thirty-and-nothing-hurts-before-six.md)
+- **The windows are open on two and I'm freezing on six:** [They've got the windows open on two and she's wearing her coat on six](reactions-to-gemini-neon-part-two/theyve-got-the-windows-open-on-two-and-shes-wearing-her-coat-on-six.md)
 
 ## This week:
 
@@ -163,6 +172,13 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **Getting two people in the same car:** [He's got a dummy in the front seat and lately he's been telling it things](general-reflections-part-two/hes-got-a-dummy-in-the-front-seat-and-lately-hes-been-telling-it-things.md)
 - **Going to court with somebody:** [Which side of somebody do you stand on?](general-reflections-part-two/which-side-of-somebody-do-you-stand-on.md)
 - **A kid at a motel who doesn't want to be seen getting on the bus:** [The bus goes the long way so that nobody'll see where he gets on](general-reflections-part-two/the-bus-goes-the-long-way-so-that-nobodyll-see-where-he-gets-on.md)
+- **A whole street with one freezer and a pot for the rent:** [Sixteen houses and one freezer and the numbers left in](general-reflections-part-two/sixteen-houses-and-one-freezer-and-the-numbers-left-in.md)
+- **No kid at one school goes from Friday until Monday without food:** [They got there because somebody had said by when](general-reflections-part-two/they-got-there-because-somebody-had-said-by-when.md)
+- **A savings circle where everybody gets a turn at the whole pot:** [He got his in the first week and he's still paying in](reactions-to-gemini-neon-part-two/he-got-his-in-the-first-week-and-hes-still-paying-in.md)
+- **Everybody's got one person who'll notice:** [Everybody hold on to your buddy](general-reflections-part-two/everybody-hold-on-to-your-buddy.md)
+- **A word that means that it's real this time:** [It doesn't stand for anything and that's why they'd picked it](general-reflections-part-two/it-doesnt-stand-for-anything-and-thats-why-theyd-picked-it.md)
+- **Neighbors who piece out what it costs to move in:** [Eleven families paid for that dress and every one can show you which part](general-reflections-part-two/eleven-families-paid-for-that-dress-and-every-one-can-show-you-which-part.md)
+- **Splitting the bills so that nobody's stuck up in the air:** [You can sit a three hundred pound man across from a six year old](general-reflections-part-two/you-can-sit-a-three-hundred-pound-man-across-from-a-six-year-old.md)
 
 ## Something that a few people could start by Friday:
 
@@ -237,6 +253,14 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **More meat or more tomatoes than you can keep:** [There's one deer and it's in nine different freezers](general-reflections-part-two/theres-one-deer-and-its-in-nine-different-freezers.md)
 - **Making whoever writes the budget live on it:** [Whoever cuts it gets the last piece](general-reflections-part-two/whoever-cuts-it-gets-the-last-piece.md)
 - **A child who has to eat at a table by himself:** [There's a table for one and it's got a peanut on the sign](reactions-to-gemini-neon-part-two/theres-a-table-for-one-and-its-got-a-peanut-on-the-sign.md)
+- **I love him and he can't come in:** [A door that's shut and you can hear every word](general-reflections-part-two/a-door-thats-shut-and-you-can-hear-every-word.md)
+- **I've been sick for three years and the cards have quit:** [They don't make a card for the third year](reactions-to-gemini-neon-part-two/they-dont-make-a-card-for-the-third-year.md)
+- **My kid says that he's getting mad and I don't know what to do with it:** [They killed the ones that rattled](general-reflections-part-two/they-killed-the-ones-that-rattled.md)
+- **The people upstairs are so loud:** [They've been at war for three years over an inch of cork](reactions-to-gemini-neon-part-two/theyve-been-at-war-for-three-years-over-an-inch-of-cork.md)
+- **I aged out and nobody picked up my bag:** [There's one bag left and it's been around eleven times](general-reflections-part-two/theres-one-bag-left-and-its-been-around-eleven-times.md)
+- **I know something bad's on the way and I haven't told them:** [The one in front has got to say bump](general-reflections-part-two/the-one-in-front-has-got-to-say-bump.md)
+- **They want me to sign something and there's a box on the desk:** [They've sold a seat that isn't there and so they've got to ask nicely](general-reflections-part-two/theyve-sold-a-seat-that-isnt-there-and-so-theyve-got-to-ask-nicely.md)
+- **I rent out a house and it's been paid off for years:** [The bridge was paid off before he was born and there's still somebody in the booth](general-reflections-part-two/the-bridge-was-paid-off-before-he-was-born-and-theres-still-somebody-in-the-booth.md)
 
 ## If yours isn't here:
 
