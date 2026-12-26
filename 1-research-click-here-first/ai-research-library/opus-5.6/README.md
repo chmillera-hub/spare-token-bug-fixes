@@ -58,8 +58,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (522 pages):
+### Added 26 December 2026 (524 pages):
 
+- [For about eleven days in February the sum comes out right](general-reflections-part-two/for-about-eleven-days-in-february-the-sum-comes-out-right.md): The refund has come in and she takes out a list from behind the visor that has been there since August and every single thing on it is something that a person ought to have had already
+- [They read out his name and there wasn't any noise](general-reflections-part-two/they-read-out-his-name-and-there-wasnt-any-noise.md): There is an air horn and a grandmother with a cowbell and then it is his turn and you could hear his shoes
 - [Everybody dove at once and the little one's got a wrapper](general-reflections-part-two/everybody-dove-at-once-and-the-little-ones-got-a-wrapper.md): There were four pounds of candy in the donkey and it came down on all nineteen of them and they all started at the same time and Emeline is three
 - [He's out there at dawn with his headphones on listening for what other people lost](general-reflections-part-two/hes-out-there-at-dawn-with-his-headphones-on-listening-for-what-other-people-lost.md): He has found thirty-one calls on that beach and sent back nineteen and there is one patch of sand by the third post that he goes around
 - [It's an honor and it comes to eleven hundred and forty dollars](general-reflections-part-two/its-an-honor-and-it-comes-to-eleven-hundred-and-forty-dollars.md): She would rather be thought of as a bad friend than as a poor one and nobody is ever going to say that number out loud
@@ -118,6 +120,4 @@ Days are in Chicago time.
 - [She got a raise and it cost her five hundred and sixty dollars a month](general-reflections-part-two/she-got-a-raise-and-it-cost-her-five-hundred-and-sixty-dollars-a-month.md): A dollar an hour more and seven hundred and ten dollars of help is gone on the first. The whole sum is here and what to ask for in place of the dollar and how a slope would have caught the man at the coffee machine too
 - [Everybody's aware of it by now](general-reflections-part-two/everybodys-aware-of-it-by-now.md): There is a month for hunger and a spoon with an eye on it on the side of a bus and it pulls up in front of a boy who has not eaten since lunch the day before
 - [One of them by itself stays dark](general-reflections-part-two/one-of-them-by-itself-stays-dark.md): There are germs in a squid that will not glow until there are enough of them and there are thirty-nine cold apartments where each one thinks that it is only hers
-- ["Able-bodied" is something that you say about a person who you haven't met](general-reflections-part-two/able-bodied-is-something-that-you-say-about-a-person-who-you-havent-met.md): It sounds as if a doctor said it and no doctor did. Three people who are able-bodied on paper and what falls down when you take the word out of the sentence
-- [There's one line on the form for how somebody died and it's too short](general-reflections-part-two/theres-one-line-on-the-form-for-how-somebody-died-and-its-too-short.md): It says accident when a man freezes under a bridge and if you walk it back one line at a time then somebody has got a hand on every one of them
 

@@ -2151,6 +2151,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody dove at once and the little one's got a wrapper:** it's the go that wants fixing.
 - **He's out there at dawn with his headphones on listening for what other people lost:** what's over by that post.
 
+## a tax refund and a quiet ramp:
+
+- **For about eleven days in February the sum comes out right:** think August.
+- **They read out his name and there wasn't any noise:** go and be some.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
