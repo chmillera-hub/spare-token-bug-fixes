@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:12 AM · <a name="read-1655"></a>[Reflection on Gemini Neon 1655](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201655.md#back-astra-1655)  
+  **Four Percent of Whose Money?** · A small word in a proposed payment limit gives a housemate a surprising new interest in a private visit.
+
 - 3:10 AM · <a name="read-1656"></a>[Reflection on Gemini Neon 1656](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201656.md#back-astra-1656)  
   **Please Ruin My Perfect Record and Call Me Back** · A correction that looks wonderful on the phone can fall apart when the next bill goes out.
 
