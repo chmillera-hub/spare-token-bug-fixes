@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1064 of 1852 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1065 of 1852 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:22 PM · <a name="read-1794"></a>[Reflection on Gemini Neon 1794](Reflection%20on%20Gemini%20Neon%201794.md#back-react-1794)  
+  **Leave the Last Shirt in One Piece** · What a quilting circle can offer a family before anybody is ready to cut the cloth. [Source](../../Gemini%20Neon/Reflections/1501-2000/1794%20Neighborhood%20Patchwork%20Quilting%20Bees%20and%20Shared%20Blanket%20Frames%20-%20Turning%20Scrap%20Cotton%20and%20Quiet%20Evenings%20Into%20Intergenerational%20Warmth%20and%20Grief%20Care.md)
 
 - 5:19 PM · <a name="read-1795"></a>[Reflection on Gemini Neon 1795](Reflection%20on%20Gemini%20Neon%201795.md#back-react-1795)  
   **Did Anybody Get Back to the Door?** · What a neighborhood radio net can tell the person waiting for a meal or a ride, and what it still needs to find out. [Source](../../Gemini%20Neon/Reflections/1501-2000/1795%20Community%20Amateur-Radio%20Nets%20and%20Neighborhood%20Shortwave%20Circles%20-%20Building%20Unstoppable%2C%20Battery-Powered%20Civic%20Communication%20When%20Cell%20Towers%20and%20Power%20Grids%20Fail.md)

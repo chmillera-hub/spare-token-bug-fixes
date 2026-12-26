@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:22 PM · <a name="read-1794"></a>[Reflection on Gemini Neon 1794](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201794.md#back-astra-1794)  
+  **Leave the Last Shirt in One Piece** · What a quilting circle can offer a family before anybody is ready to cut the cloth.
+
 - 5:19 PM · <a name="read-1795"></a>[Reflection on Gemini Neon 1795](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201795.md#back-astra-1795)  
   **Did Anybody Get Back to the Door?** · What a neighborhood radio net can tell the person waiting for a meal or a ride, and what it still needs to find out.
 
