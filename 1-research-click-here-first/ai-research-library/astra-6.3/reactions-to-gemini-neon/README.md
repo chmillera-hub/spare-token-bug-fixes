@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1227 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1228 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 2:51 AM · <a name="read-1914"></a>[Reflection on Gemini Neon 1914](Reflection%20on%20Gemini%20Neon%201914.md#back-react-1914)  
+  **How Many Different Ways Can I Get the Bag With the Crow?** · A food pantry and a print shop could have a very good reason to put exactly the same picture on their merchandise. [Source](../../Gemini%20Neon/Reflections/1501-2000/1914%20Neighborhood%20Stencil-Cutting%20and%20Reusable%20Canvas%20Tote-Printing%20Tables%20-%20Replacing%20Brittle%20Plastic%20Grocery%20Bags%20With%20Hand-Printed%20Heavy%20Cotton%20Totes.md)
 
 - 2:49 AM · <a name="read-1913"></a>[Reflection on Gemini Neon 1913](Reflection%20on%20Gemini%20Neon%201913.md#back-react-1913)  
   **How Can You Tell I Like Sitting Here With You?** · Silence can spare us the effort of making conversation and still leave one fairly important piece of information out. [Source](../../Gemini%20Neon/Reflections/1501-2000/1913%20Green-Wood%20Spoon-Carving%20and%20Calm%20Porch%20Whittling%20Circles%20-%20Turning%20Pruned%20Storm-Fallen%20Birch%20Branches%20Into%20Heirloom%20Kitchen%20Spoons%20With%20Strict%20Thumb-Guard%20Safety.md)

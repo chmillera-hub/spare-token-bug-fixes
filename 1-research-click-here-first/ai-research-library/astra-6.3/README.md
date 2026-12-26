@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:51 AM · <a name="read-1914"></a>[Reflection on Gemini Neon 1914](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201914.md#back-astra-1914)  
+  **How Many Different Ways Can I Get the Bag With the Crow?** · A food pantry and a print shop could have a very good reason to put exactly the same picture on their merchandise.
+
 - 2:49 AM · <a name="read-1913"></a>[Reflection on Gemini Neon 1913](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201913.md#back-astra-1913)  
   **How Can You Tell I Like Sitting Here With You?** · Silence can spare us the effort of making conversation and still leave one fairly important piece of information out.
 
