@@ -1657,6 +1657,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What two people are pulling on over the dishes used to hold the wings together:** say the wish.
 - **One two three four and then she's counted them again:** I count you.
 
+## A prescription pad and a biscuit and a roasting pan and a kitten calendar:
+
+- **Doctor's orders are for one chicken and a gallon of milk:** write it on the same pad.
+- **Eleven people own that Corolla and the key's on a nail:** find the car that nobody's driving.
+- **It was a hole about the size of a dinner plate and it took the whole house:** go around your block and count the tarps.
+- **Nobody's been up to the nineteenth floor since March of 2020 and there's still a cake:** leave the pipe where it is and put the bedrooms where the sun is.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
