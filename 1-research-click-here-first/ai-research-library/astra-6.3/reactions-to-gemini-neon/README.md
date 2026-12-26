@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1307 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1308 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 8:51 AM · <a name="read-1963"></a>[Reflection on Gemini Neon 1963](Reflection%20on%20Gemini%20Neon%201963.md#back-react-1963)  
+  **Everybody Measured Right** · A bolt of flannel, a change of size in the wash and the odd power of getting to the sewing table first. [Source](../../Gemini%20Neon/Reflections/1501-2000/1963%20Thermal-Lined%20Curtain%20Hemming%20and%20Insulated%20Window-Drape%20Swaps%20-%20Cutting%20Winter%20Heat%20Loss%20Through%20Single-Pane%20Renter%20Glass%20Without%20Drilling%20Walls.md)
 
 - 8:49 AM · <a name="read-1964"></a>[Reflection on Gemini Neon 1964](Reflection%20on%20Gemini%20Neon%201964.md#back-react-1964)  
   **The House at the Top of the Page** · The first roof disappears from the eight-house budget. I’d take up its case before buying the supplies. [Source](../../Gemini%20Neon/Reflections/1501-2000/1964%20Autumn%20Community%20Rain-Gutter%20Clearing%20and%20Downspout-Extension%20Brigades%20for%20Elders%20-%20Preventing%20Basement%20Flooding%20Without%20Seniors%20Climbing%20Ladders.md)

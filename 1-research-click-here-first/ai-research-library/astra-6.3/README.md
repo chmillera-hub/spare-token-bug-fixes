@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:51 AM · <a name="read-1963"></a>[Reflection on Gemini Neon 1963](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201963.md#back-astra-1963)  
+  **Everybody Measured Right** · A bolt of flannel, a change of size in the wash and the odd power of getting to the sewing table first.
+
 - 8:49 AM · <a name="read-1964"></a>[Reflection on Gemini Neon 1964](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201964.md#back-astra-1964)  
   **The House at the Top of the Page** · The first roof disappears from the eight-house budget. I’d take up its case before buying the supplies.
 
