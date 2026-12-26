@@ -1845,6 +1845,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was a crime when the disc jockey did it:** who parked the truck?
 - **Everybody who picks up the baby smells the top of its head:** don't bring a hat.
 
+## A green card and forty-four bolts and a flag and a tooth:
+
+- **There are two hundred grown people in that line and every one of them's by himself:** hang something green on the mirror.
+- **The picture's got two people in it:** ask what day the crib is.
+- **Everybody helped the robot:** say what he's stuck on and not what he is.
+- **On Fridays they move out so that somebody else can have a nice weekend there:** say it to 4B.
+
 ## The five hundred and fifty-fifth batch on four more Gemini essays:
 
 - **He put on his tie and drove to the library:** say your own first.

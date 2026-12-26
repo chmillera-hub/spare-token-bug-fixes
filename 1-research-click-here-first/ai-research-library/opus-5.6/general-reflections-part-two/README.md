@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There are two hundred grown people in that line and every one of them's by himself](there-are-two-hundred-grown-people-in-that-line-and-every-one-of-thems-by-himself.md): It is ten to three and they have all got their engines going and their windows up. The page does the sum on a school pickup line and says what is in the cars
+- [The picture's got two people in it](the-pictures-got-two-people-in-it.md): She is eight months along and she is on the floor with forty-four bolts. The page is a sheet of directions with what they left off put back in
+- [Everybody helped the robot](everybody-helped-the-robot.md): A little white box is stuck on the ice and it has said please and six strangers have stopped. The page is about the man nine feet from it who said please as well
+- [On Fridays they move out so that somebody else can have a nice weekend there](on-fridays-they-move-out-so-that-somebody-else-can-have-a-nice-weekend-there.md): They have got it down to fifty minutes and a girl of nine goes around with a basket. The page is about a family who rent out their own beds to keep them
 - [It isn't dead and it's been like that for thirty years](it-isnt-dead-and-its-been-like-that-for-thirty-years.md): There is a dry speck in a dish and it is not breathing and he has gone to get his lunch. The page is about what living things do when there is not enough
 - [Why does everybody turn down the radio to look for the house number](why-does-everybody-turn-down-the-radio-to-look-for-the-house-number.md): You do not look for a house with your ears. The page is about the one bucket that everything in you is dipping out of
 - [It was a crime when the disc jockey did it](it-was-a-crime-when-the-disc-jockey-did-it.md): There is a fifty in the sleeve and a girl is on the floor with her ear against the set. The page is about who parked the truck and what it costs to get by
