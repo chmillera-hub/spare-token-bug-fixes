@@ -2233,6 +2233,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a swan in the sink:** ask what happens to what's left.
 - **It only turns white if you keep on handing it back:** pull like you mean it and then bring it back.
 
+## a moving walkway and a marching band and a sundial:
+
+- **He's standing still and he's passing her:** look down and then take a bag.
+- **If you wait until you hear it then you're already late:** ask what the first morning is.
+- **It only tells you the time when the sun's out:** ask what time it's the worst.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

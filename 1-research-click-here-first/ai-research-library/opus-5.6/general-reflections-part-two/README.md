@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's standing still and he's passing her](hes-standing-still-and-hes-passing-her.md): She is walking as fast as she can with a kid on her front and he is reading his phone and going by her because he is on the thing that moves
+- [If you wait until you hear it then you're already late](if-you-wait-until-you-hear-it-then-youre-already-late.md): The girl at the back with the big drum is hitting it exactly when she hears it and that is what is wrong
+- [It only tells you the time when the sun's out](it-only-tells-you-the-time-when-the-suns-out.md): It says around the edge that it only counts the sunny hours and there is an old lady tapping on it in the rain
 - [The littlest one's the only one that isn't hollow](the-littlest-ones-the-only-one-that-isnt-hollow.md): She is seventy-three and she is yelling at a boy behind a counter and there is somebody in there who is six and is sitting on a step
 - [There's a swan in the sink](theres-a-swan-in-the-sink.md): She cost six hundred dollars and she was only ever going to be a swan for five hours and there are fourteen people on the other side of a swinging door
 - [It only turns white if you keep on handing it back](it-only-turns-white-if-you-keep-on-handing-it-back.md): They had a fight at noon about whether her brother can have the back room and now they have both got their hands full

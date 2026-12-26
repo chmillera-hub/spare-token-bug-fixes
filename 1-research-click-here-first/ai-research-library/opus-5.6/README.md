@@ -58,8 +58,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (559 pages):
+### Added 26 December 2026 (562 pages):
 
+- [He's standing still and he's passing her](general-reflections-part-two/hes-standing-still-and-hes-passing-her.md): She is walking as fast as she can with a kid on her front and he is reading his phone and going by her because he is on the thing that moves
+- [If you wait until you hear it then you're already late](general-reflections-part-two/if-you-wait-until-you-hear-it-then-youre-already-late.md): The girl at the back with the big drum is hitting it exactly when she hears it and that is what is wrong
+- [It only tells you the time when the sun's out](general-reflections-part-two/it-only-tells-you-the-time-when-the-suns-out.md): It says around the edge that it only counts the sunny hours and there is an old lady tapping on it in the rain
 - [The littlest one's the only one that isn't hollow](general-reflections-part-two/the-littlest-ones-the-only-one-that-isnt-hollow.md): She is seventy-three and she is yelling at a boy behind a counter and there is somebody in there who is six and is sitting on a step
 - [There's a swan in the sink](general-reflections-part-two/theres-a-swan-in-the-sink.md): She cost six hundred dollars and she was only ever going to be a swan for five hours and there are fourteen people on the other side of a swinging door
 - [It only turns white if you keep on handing it back](general-reflections-part-two/it-only-turns-white-if-you-keep-on-handing-it-back.md): They had a fight at noon about whether her brother can have the back room and now they have both got their hands full
@@ -117,7 +120,4 @@ Days are in Chicago time.
 - [They've hit the snooze on it eleven times](general-reflections-part-two/theyve-hit-the-snooze-on-it-eleven-times.md): Nobody voted against opening the gym on a cold night and it got put off for ten months in pieces that were each about nine minutes long
 - [They tried it out on her since she wasn't going to make a fuss](general-reflections-part-two/they-tried-it-out-on-her-since-she-wasnt-going-to-make-a-fuss.md): A new phone gets a line around the block and a new machine that cuts home care gets tried on a woman with one arm who can make toast
 - [There's a nickel on the bottle and there isn't anything on him](general-reflections-part-two/theres-a-nickel-on-the-bottle-and-there-isnt-anything-on-him.md): Eight out of ten bottles come back where there is a deposit on them and he has been let go of by about thirteen sets of people and not one of them would have lost a nickel
-- [It's been paid for and it's hanging there by one corner](general-reflections-part-two/its-been-paid-for-and-its-hanging-there-by-one-corner.md): She has a voucher that took four years and it is day fifty-one of sixty and she can see it through the glass
-- [Somebody who isn't on either side is holding the envelope](general-reflections-part-two/somebody-who-isnt-on-either-side-is-holding-the-envelope.md): Two brothers have each got a hand flat on the table and a woman who is peeling an orange says that she will hold it
-- [She gave him a start and hers still ran](general-reflections-part-two/she-gave-him-a-start-and-hers-still-ran.md): A jump does not take anything out of the other car and it does not fill his battery either so if he turns it off at three blocks then he is right back where he was
 
