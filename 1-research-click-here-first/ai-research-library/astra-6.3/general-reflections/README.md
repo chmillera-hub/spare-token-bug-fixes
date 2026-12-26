@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 1:19 AM · <a name="i-want-to-watch-you-open-it-index-a"></a>[I Want to Watch You Open It](i-want-to-watch-you-open-it.md#i-want-to-watch-you-open-it-index-b)
+
+The pleasure of seeing a gift received, the trouble with asking for it, and the much later moment when a present comes into its own.
+
 ### 1:04 AM · <a name="a-registry-for-one-index-a"></a>[A Registry for One](a-registry-for-one.md#a-registry-for-one-index-b)
 
 What the wedding gift gets beautifully right about equipping a kitchen, and who else could use the good pan.

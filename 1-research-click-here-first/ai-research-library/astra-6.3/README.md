@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 1:19 AM · <a name="i-want-to-watch-you-open-it-astra-a"></a>[I Want to Watch You Open It](general-reflections/i-want-to-watch-you-open-it.md#i-want-to-watch-you-open-it-astra-b) · *General*  
+  The pleasure of seeing a gift received, the trouble with asking for it, and the much later moment when a present comes into its own.
+
 - 1:17 AM · <a name="read-1665"></a>[Reflection on Gemini Neon 1665](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201665.md#back-astra-1665)  
   **The Sheets Are Still Household Laundry** · A family takes its washing down the street and the same use of water becomes a commercial expense.
 
