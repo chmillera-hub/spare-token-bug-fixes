@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:46 AM · <a name="read-1920"></a>[Reflection on Gemini Neon 1920](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201920.md#back-astra-1920)  
+  **The Most Interesting Entry in the Rain Book Is Dry** · A basement floods, the gauge is empty and two people have excellent reasons to keep both observations.
+
 - 5:44 AM · <a name="read-1921"></a>[Reflection on Gemini Neon 1921](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201921.md#back-astra-1921)  
   **The Person Who Never Finds Out** · A neighborhood that teaches people to help strangers could offer some company afterward without asking for the stranger’s story.
 
