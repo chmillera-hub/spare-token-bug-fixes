@@ -1877,6 +1877,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's one coat so nobody's ever seen the both of them:** look for the checkerboard.
 - **They're both holding their breath on the same stairs:** say your number out loud.
 
+## headlights and a dropped tray and a school picture and a carpool lane:
+
+- **They see each other for about four seconds at mile forty-one:** ask who's at your house and when they're up.
+- **Everybody claps when he drops the tray:** you've got two seconds.
+- **There's a word across her daughter's face:** say look at that face.
+- **He's got a dummy in the front seat and lately he's been telling it things:** read the card by the coffee machine.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.

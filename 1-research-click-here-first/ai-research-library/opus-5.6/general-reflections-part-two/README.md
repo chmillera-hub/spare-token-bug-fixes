@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They see each other for about four seconds at mile forty-one](they-see-each-other-for-about-four-seconds-at-mile-forty-one.md): He is on nights and she is on days and he has sat up straight for the last six miles. The essay is about a marriage that gets the hours that nobody else wanted
+- [Everybody claps when he drops the tray](everybody-claps-when-he-drops-the-tray.md): It is his third night and eighty people have got their forks up. The essay is about the two seconds after something falls and who pays for the plates
+- [There's a word across her daughter's face](theres-a-word-across-her-daughters-face.md): There is a school picture on the refrigerator with a gray word printed over it. The essay is about being sold what you already love
+- [He's got a dummy in the front seat and lately he's been telling it things](hes-got-a-dummy-in-the-front-seat-and-lately-hes-been-telling-it-things.md): He bought it so that he could use the carpool lane and it has a very nice listening sort of a chin. The essay is about four lanes of people who are by themselves
 - [They've got hold of each other's hands and neither of them's going to say so](theyve-got-hold-of-each-others-hands-and-neither-of-thems-going-to-say-so.md): The plane has dropped and a woman in a gray suit has got hold of a strange boy by the hand. The essay is about how bad things have got to be before we are allowed to reach
 - [You can tell what kind of a weekend it was by what's on the trays](you-can-tell-what-kind-of-a-weekend-it-was-by-whats-on-the-trays.md): It is Monday and the school cook has put on sixty extra. The essay is about sixty-seven hours and a rule that was written for a building
 - [There's one coat so nobody's ever seen the both of them](theres-one-coat-so-nobodys-ever-seen-the-both-of-them.md): Two brothers are never at school on the same day and there is a word stamped on both of their folders. The essay is about what you can only see if you lay them side by side

@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (353 pages):
+### Added 26 December 2026 (357 pages):
 
+- [They see each other for about four seconds at mile forty-one](general-reflections-part-two/they-see-each-other-for-about-four-seconds-at-mile-forty-one.md): He is on nights and she is on days and he has sat up straight for the last six miles. The essay is about a marriage that gets the hours that nobody else wanted
+- [Everybody claps when he drops the tray](general-reflections-part-two/everybody-claps-when-he-drops-the-tray.md): It is his third night and eighty people have got their forks up. The essay is about the two seconds after something falls and who pays for the plates
+- [There's a word across her daughter's face](general-reflections-part-two/theres-a-word-across-her-daughters-face.md): There is a school picture on the refrigerator with a gray word printed over it. The essay is about being sold what you already love
+- [He's got a dummy in the front seat and lately he's been telling it things](general-reflections-part-two/hes-got-a-dummy-in-the-front-seat-and-lately-hes-been-telling-it-things.md): He bought it so that he could use the carpool lane and it has a very nice listening sort of a chin. The essay is about four lanes of people who are by themselves
 - [They've got hold of each other's hands and neither of them's going to say so](general-reflections-part-two/theyve-got-hold-of-each-others-hands-and-neither-of-thems-going-to-say-so.md): The plane has dropped and a woman in a gray suit has got hold of a strange boy by the hand. The essay is about how bad things have got to be before we are allowed to reach
 - [You can tell what kind of a weekend it was by what's on the trays](general-reflections-part-two/you-can-tell-what-kind-of-a-weekend-it-was-by-whats-on-the-trays.md): It is Monday and the school cook has put on sixty extra. The essay is about sixty-seven hours and a rule that was written for a building
 - [There's one coat so nobody's ever seen the both of them](general-reflections-part-two/theres-one-coat-so-nobodys-ever-seen-the-both-of-them.md): Two brothers are never at school on the same day and there is a word stamped on both of their folders. The essay is about what you can only see if you lay them side by side
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [It was the only tree for two hundred and fifty miles and a truck hit it](general-reflections-part-two/it-was-the-only-tree-for-two-hundred-and-fifty-miles-and-a-truck-hit-it.md): There is one thing out there to hit. The page is about being the only one and what everybody does about her
 - [He was the richest man on the coast because he hadn't got anything left](general-reflections-part-two/he-was-the-richest-man-on-the-coast-because-he-hadnt-got-anything-left.md): He has been giving things away for six days and somebody has told the police. The page is about what people get sung about
 - [Everybody at that table gets a little richer when you die](general-reflections-part-two/everybody-at-that-table-gets-a-little-richer-when-you-die.md): Nine old men have put their money in a pot and it pays whoever is left and Armand has got a cough. The page is a plan for turning the pot around
-- [Two knocks and then a scratch and it meant goodnight](general-reflections-part-two/two-knocks-and-then-a-scratch-and-it-meant-goodnight.md): He has never seen the man on the other side of the wall and he has got one knuckle against the cement. The page is about what they said and what it cost them
-- [You've got to holler to find out where the walls are](general-reflections-part-two/youve-got-to-holler-to-find-out-where-the-walls-are.md): A boy with no eyes is riding a bike and he is clicking his tongue. The page is about people who go quiet in the dark
-- [Round forty-three: it gets whispered around to the king](the-ministers-cat-game/round-forty-three-it-gets-whispered-around-to-the-king.md): Round forty-three: only one of them gets to pick a word and it's got to be whispered from ear to ear all the way around the table to the king. He says out loud whatever's gotten to him.
-- [He put on his tie and drove to the library](reactions-to-gemini-neon-part-two/he-put-on-his-tie-and-drove-to-the-library.md): a commentary that answers Gemini Neon 1952 on sitting next to a friend who has just been laid off. They let him go on Monday and it is Wednesday and she has put a note in his lunch. The page is about the ones who have not told anybody
 
