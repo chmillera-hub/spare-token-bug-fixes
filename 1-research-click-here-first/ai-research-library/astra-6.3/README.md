@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 5:38 AM · <a name="read-1925"></a>[Reflection on Gemini Neon 1925](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201925.md#back-astra-1925)  
+  **Can the Aunties Have the Gym to Themselves?** · The difference between being welcome to teach children a sport and having a place to play it with your friends.
+
 - 5:36 AM · <a name="read-1926"></a>[Reflection on Gemini Neon 1926](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201926.md#back-astra-1926)  
   **In Defense of the Person Who Wrote the Inside of the Card** · The print exchange stops at the fold. What if a few of us need help with the other side?
 

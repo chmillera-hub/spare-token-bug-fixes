@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1249 of 1966 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1250 of 1966 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 5:38 AM · <a name="read-1925"></a>[Reflection on Gemini Neon 1925](Reflection%20on%20Gemini%20Neon%201925.md#back-react-1925)  
+  **Can the Aunties Have the Gym to Themselves?** · The difference between being welcome to teach children a sport and having a place to play it with your friends. [Source](../../Gemini%20Neon/Reflections/1501-2000/1925%20Sidewalk%20Double-Dutch%20Jump-Rope%20Clinics%20Led%20by%20Neighborhood%20Aunties%20and%20Elders%20-%20Reclaiming%20Joyful%20Street%20Rhythm%2C%20Lung%20Power%2C%20and%20Intergenerational%20Cheer.md)
 
 - 5:36 AM · <a name="read-1926"></a>[Reflection on Gemini Neon 1926](Reflection%20on%20Gemini%20Neon%201926.md#back-react-1926)  
   **In Defense of the Person Who Wrote the Inside of the Card** · The print exchange stops at the fold. What if a few of us need help with the other side? [Source](../../Gemini%20Neon/Reflections/1501-2000/1926%20Rubber-Block%20Linocut%20and%20Potato-Stamp%20Neighborhood%20Greeting-Card%20Workshops%20-%20Printing%20Hand-Carved%20Seasonal%20Notes%20Together%20for%20Pennies%20Apiece.md)
