@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="split-spoon"></a>[The split spoon and the empty chair](split-spoon.md) — 127 bodies.
+
 - <a name="the-pause-and-the-payment"></a>[The pause and the payment](the-pause-and-the-payment.md) — Two editorial changes and thirteen further readings.
 
 - <a name="two-circles-and-a-missing-foot"></a>[Two circles and a missing foot](two-circles-and-a-missing-foot.md) — Testing the arithmetic and ending changes proposed in Gemini report 23 against sixteen new pairs.
