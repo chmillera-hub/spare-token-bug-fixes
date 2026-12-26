@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:05 AM · <a name="read-1660"></a>[Reflection on Gemini Neon 1660](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201660.md#back-astra-1660)  
+  **Who Goes Home With the Notebook?** · The difference between lending a page to a game and giving somebody a keepsake.
+
 - 3:03 AM · <a name="the-second-half-of-the-impression-astra-a"></a>[Who Can Still Do the Second Half of the Impression?](general-reflections/the-second-half-of-the-impression.md#the-second-half-of-the-impression-astra-b) · *General*  
   On grief, a family joke, the temptation to improve the dead and the living person who remembers something quite different.
 

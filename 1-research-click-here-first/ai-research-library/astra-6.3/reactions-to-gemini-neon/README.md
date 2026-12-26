@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1233 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1234 of 1949 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 3:05 AM · <a name="read-1660"></a>[Reflection on Gemini Neon 1660](Reflection%20on%20Gemini%20Neon%201660.md#back-react-1660)  
+  **Who Goes Home With the Notebook?** · The difference between lending a page to a game and giving somebody a keepsake. [Source](../../Gemini%20Neon/Reflections/1501-2000/1660%20The%20Minister's%20Cat%20-%20Guess-Your-Neighbor%20Edition%20Between%20a%20Retired%20Baker%2C%20a%20Deaf%20High-School%20Runner%2C%20a%20Tired%20Night-Shift%20Nurse%2C%20and%20a%20Local%20Bus%20Driver%20Sharing%20a%20Warm%20Laundromat%20Bench%20During%20a%20Downpour.md)
 
 - 3:01 AM · <a name="read-1661"></a>[Reflection on Gemini Neon 1661](Reflection%20on%20Gemini%20Neon%201661.md#back-react-1661)  
   **I Came to See How Big It Got** · A crop ready for supper and a plant somebody has been visiting can occupy the same square foot. [Source](../../Gemini%20Neon/Reflections/1501-2000/1661%20Why%20Publicly%20Owned%20Municipal%20Compost-Heated%20Greenhouses%20and%20Winter%20Salad%20Houses%20Put%20Crisp%20Fresh%20Greens%20on%20Working-Class%20Tables%20in%20January%20Without%20Four-Thousand-Mile%20Truck%20Freight.md)
