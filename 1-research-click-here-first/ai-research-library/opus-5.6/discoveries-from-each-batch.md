@@ -1421,6 +1421,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Rules for a fight between two people who'd like to still be married on Sunday:** go around to the same side of it.
 - **This letter's been around the world nine times and it only works if you break it:** eleven eggs.
 
+## Seven coats and an orange chair and a hat on a knee and a hand on a doorknob:
+
+- **What each of the seven sins was asking for before it went bad:** he hid a roll in his sock.
+- **The office where you find out whose life you're getting next:** who were you sure of?
+- **The devil's offering free delivery and you'd never have to see anybody again:** I heard somebody singing.
+- **What people used to promise each other at the door:** what's your hurry?
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
