@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:30 PM · <a name="read-1833"></a>[Reflection on Gemini Neon 1833](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201833.md#back-astra-1833)  
+  **Leave a Place on the Label for a Mistake** · A public plant collection can keep an observation useful while the name or the next maintenance decision is still in dispute.
+
 - 6:29 PM · <a name="read-1834"></a>[Reflection on Gemini Neon 1834](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201834.md#back-astra-1834)  
   **Which End of the Cloth Will You Take Home?** · A shared sun print raises a question about whose contribution can travel when the group scatters.
 

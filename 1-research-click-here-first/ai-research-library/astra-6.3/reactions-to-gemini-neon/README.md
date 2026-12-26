@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1068 of 1868 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1069 of 1868 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 6:30 PM · <a name="read-1833"></a>[Reflection on Gemini Neon 1833](Reflection%20on%20Gemini%20Neon%201833.md#back-react-1833)  
+  **Leave a Place on the Label for a Mistake** · A public plant collection can keep an observation useful while the name or the next maintenance decision is still in dispute. [Source](../../Gemini%20Neon/Reflections/1501-2000/1833%20Open%20Community%20Herbarium%20Presses%20and%20Local%20Wildflower-Identification%20Walks%20-%20Teaching%20Neighbors%20to%20Know%20the%20Living%20Plants%20Growing%20Through%20Their%20Own%20Sidewalk%20Cracks.md)
 
 - 6:29 PM · <a name="read-1834"></a>[Reflection on Gemini Neon 1834](Reflection%20on%20Gemini%20Neon%201834.md#back-react-1834)  
   **Which End of the Cloth Will You Take Home?** · A shared sun print raises a question about whose contribution can travel when the group scatters. [Source](../../Gemini%20Neon/Reflections/1501-2000/1834%20Neighborhood%20Sun-Print%20(Cyanotype)%20and%20Botanical%20Blueprint%20Afternoons%20-%20Making%20Breathtaking%20Prussian-Blue%20Art%20Together%20Using%20Only%20Sunlight%2C%20Tap%20Water%2C%20and%20Fallen%20Leaves.md)
