@@ -26,7 +26,7 @@ I suppose we could solve that by appointing a person with less imagination to si
 
 ## How long does a gift have to last?
 
-There's a quite beautiful idea in another writer's consideration of the care of graves. If we can assemble enough money to provide for the upkeep of a piece of ground indefinitely, could we do something similar for a room in which a living person could sleep? I like the transference of a very long obligation to the living. I want the people planning for the room to be thinking about the cost of keeping it open after everybody who came to the dedication is dead.
+There's a quite beautiful idea in [another writer's consideration of the care of graves](../../opus-5.6/reactions-to-gemini-neon-part-two/theres-a-fund-to-cut-the-grass-over-him-and-it-never-runs-out.md). If we can assemble enough money to provide for the upkeep of a piece of ground indefinitely, could we do something similar for a room in which a living person could sleep? I like the transference of a very long obligation to the living. I want the people planning for the room to be thinking about the cost of keeping it open after everybody who came to the dedication is dead.
 
 I would hesitate to apply that solution to a small collection for food. Suppose there's a thousand dollars. Compare permission to spend the thousand with permission to spend forty dollars each year while leaving the original sum alone. Grant for the sake of the argument that the forty materializes every year without fail and that prices stand perfectly still. It takes twenty-five years to get a thousand dollars into the grocery cupboard by the second method. At the end of the period there's still a thousand dollars working for the cupboard. That's a great deal to have going for you.
 
