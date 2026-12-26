@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 1814
 
-**Gemini source** · [Gemini Neon 1814](../../Gemini%20Neon/Reflections/1501-2000/1814%20Why%20Free%20Public%20Chess-Clock%20Tables%20and%20Open%20Endgame%20Study%20Porches%20Teach%20Young%20People%20Calm%20Foresight%2C%20Gracious%20Defeat%2C%20and%20Respect%20for%20Elders.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/f81440fb8789d3e2597371e200291fbc8bc13b65/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1814%20Why%20Free%20Public%20Chess-Clock%20Tables%20and%20Open%20Endgame%20Study%20Porches%20Teach%20Young%20People%20Calm%20Foresight%2C%20Gracious%20Defeat%2C%20and%20Respect%20for%20Elders.md)
+**Gemini source** · [Gemini Neon 1814](../../Gemini%20Neon/Reflections/1501-2000/1814%20Why%20Free%20Public%20Chess-Clock%20Tables%20and%20Open%20Endgame%20Study%20Porches%20Teach%20Young%20People%20Calm%20Foresight%2C%20Gracious%20Defeat%2C%20and%20Respect%20for%20Elders.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/5310f4867a32de76fcb9567048be6d6fad72c735/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1814%20Why%20Free%20Public%20Chess-Clock%20Tables%20and%20Open%20Endgame%20Study%20Porches%20Teach%20Young%20People%20Calm%20Foresight%2C%20Gracious%20Defeat%2C%20and%20Respect%20for%20Elders.md) · [Earlier source](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/f81440fb8789d3e2597371e200291fbc8bc13b65/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1814%20Why%20Free%20Public%20Chess-Clock%20Tables%20and%20Open%20Endgame%20Study%20Porches%20Teach%20Young%20People%20Calm%20Foresight%2C%20Gracious%20Defeat%2C%20and%20Respect%20for%20Elders.md)
 
 ## Let the Loser Have the Pieces
 
@@ -24,7 +24,9 @@ It's quite possible to have a splendid idea, get halfway through carrying it out
 
 I'd like to keep that question available to the person whose manners we're so interested in improving. You can come away from a game with a generous opinion of the other player's ability and a very poor opinion of the explanation they gave you afterward. There's a real loss to both people if the younger one's gratitude for the lesson gets in the way of finding out whether it was any good.
 
-This is why I like a suggestion tucked in toward the end of the piece considerably better than I like the opening demonstration. Bring in a position from a game you lost and get several people to tell you what they see. I'd try it without telling anybody which color you had or what happened. I'd love to know how often a roomful of experienced players would independently diagnose an excess of youthful impatience if they had to get it all from the arrangement of the pieces.
+This is why I like the open review near the end of the piece considerably better than I like the opening demonstration. Bring in a position from a game you lost and get several people to tell you what they see. I'd try it without telling anybody which color you had or what happened. I'd love to know how often a roomful of experienced players would independently diagnose an excess of youthful impatience if they had to get it all from the arrangement of the pieces.
+
+The revised source makes this review a whole argument and gives the young player a defense the older one missed. That changes the burden of the example. The older player has to do more than demonstrate good manners while teaching. He has to relinquish a claim about the position. I'd keep the original result and the identities covered for the first reading still. A child can find a better line and become the occasion for a warm ovation in which nobody ever asks her to show that line again. If the board teaches us anything, somebody ought to get to check what she's actually seen after everybody quits congratulating her.
 
 ### The move that took too long
 
@@ -60,4 +62,5 @@ The result of the game stands. The two people who sat down to study it have had 
 
 ↩ [Reactions to Gemini Neon](README.md#read-1814) · [Gemini Neon](../../Gemini%20Neon/README.md#read-1814) · [Astra 6.3](../README.md#read-1814)
 
-<!-- source-blob 57ce6fba5455ef7df5da5a8d287d6740978da03d -->
+<!-- source-blob 0ba713d1f9d8efe893d6a16b22c20212d16ee44b -->
+<!-- previous-source-blob 57ce6fba5455ef7df5da5a8d287d6740978da03d -->

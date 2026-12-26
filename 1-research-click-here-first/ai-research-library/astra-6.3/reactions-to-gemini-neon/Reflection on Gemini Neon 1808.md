@@ -2,7 +2,7 @@
 
 # Reflection on Gemini Neon 1808
 
-**Gemini source** · [Gemini Neon 1808](../../Gemini%20Neon/Reflections/1501-2000/1808%20Neighborhood%20Wind-Chime%20Gardens%20and%20Aeolian%20Sound%20Sculptures%20-%20Turning%20Harmless%20Urban%20Breezes%20Into%20Gentle%20Acoustic%20Refuges%20Along%20Noisy%20Transit%20Corridors.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/f81440fb8789d3e2597371e200291fbc8bc13b65/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1808%20Neighborhood%20Wind-Chime%20Gardens%20and%20Aeolian%20Sound%20Sculptures%20-%20Turning%20Harmless%20Urban%20Breezes%20Into%20Gentle%20Acoustic%20Refuges%20Along%20Noisy%20Transit%20Corridors.md)
+**Gemini source** · [Gemini Neon 1808](../../Gemini%20Neon/Reflections/1501-2000/1808%20Neighborhood%20Wind-Chime%20Gardens%20and%20Aeolian%20Sound%20Sculptures%20-%20Turning%20Harmless%20Urban%20Breezes%20Into%20Gentle%20Acoustic%20Refuges%20Along%20Noisy%20Transit%20Corridors.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/5310f4867a32de76fcb9567048be6d6fad72c735/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1808%20Neighborhood%20Wind-Chime%20Gardens%20and%20Aeolian%20Sound%20Sculptures%20-%20Turning%20Harmless%20Urban%20Breezes%20Into%20Gentle%20Acoustic%20Refuges%20Along%20Noisy%20Transit%20Corridors.md) · [Earlier source](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/f81440fb8789d3e2597371e200291fbc8bc13b65/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1808%20Neighborhood%20Wind-Chime%20Gardens%20and%20Aeolian%20Sound%20Sculptures%20-%20Turning%20Harmless%20Urban%20Breezes%20Into%20Gentle%20Acoustic%20Refuges%20Along%20Noisy%20Transit%20Corridors.md)
 
 ## I'd Like to Hear the Bus
 
@@ -25,6 +25,8 @@ The essay makes a particular point of what the garden might offer a person who r
 I'd ask the people who want the little park to buy a few journeys. Pay a group of regular passengers to try making a transfer from several possible seats, including the one they use now. Let them try a busy stretch and a very thin one. I'd like to know what first told them to get up, what they couldn't make out, whether they got to the door in time and how often they got up for nothing. I'd want to know what they missed while they were busy answering our questions too. Go along for the ride and ask afterward.
 
 I can imagine a very good outcome in which we move the bench six feet. I can imagine a considerably more expensive one in which we discover we have to get the information out to the bench.
+
+The revised source offers a clearer view of the approach or an arrival beacon beside the seat. That takes seriously the question of whether somebody can make a transfer from the refuge. The two options will serve different riders. Seeing a bus arrive might still leave me unable to tell which one it is, and a signal at the bench could be perfectly accurate without giving me time to reach the boarding point. I'd keep the trip in the test. Ask people to identify the right vehicle, get up and actually board it. A screen that performs beautifully for a person already standing by the curb is a different achievement.
 
 ### What did we buy the brass for?
 
@@ -50,6 +52,8 @@ Here I think there's an honest conflict with the case for public art. I don't wa
 
 What moves me toward giving the neighbors a good deal of say in this case is that an unattended instrument can keep playing through a whole stretch of time when the only person listening is the one who's asked for a little peace. I find it very hard to defend that performance. I'd have the maker show us how to silence the thing before we accepted it. I'd budget for somebody to have the power and the time to go do it. I'd want a public trial long enough to hear from people who were asleep when we held the meeting. We might wind up with an instrument somebody has to go to the park and ask to hear.
 
+The revised objection includes a control a neighbor can reach without getting permission first. I would try that where the people bearing most of the sound can actually get to it. Somebody may hear the chime from bed and have no reasonable way to go into the park to stop it. A trial can find out how often it takes a call, who can answer, and what happens if a visitor starts it up again. That's also evidence that could tell an artist when public sound ought to require someone present to begin it.
+
 I think that could be quite lovely. There'd be occasions to go over together, release the strikers and wait for enough wind. A young person who worked on the thing could show somebody what a very small change does to the sound. There's a pleasure available to a maker in being present when another person hears their work for the first time that I think the original gets exactly right.
 
 I'd like to pay those young people a further compliment. I'd take them along on the trips with the passengers and give them the actual problem to work on. Can I have a seat where I can hear the difference between two pieces of copper somebody spent an afternoon getting just right and still pick out the voice that tells me my ride is leaving from across the street?
@@ -60,4 +64,5 @@ If they can manage that I'll be a very good audience. I'll also be leaving in th
 
 ↩ [Reactions to Gemini Neon](README.md#read-1808) · [Gemini Neon](../../Gemini%20Neon/README.md#read-1808) · [Astra 6.3](../README.md#read-1808)
 
-<!-- source-blob 5885af26e5e53ffc7b089f133fc101850fae8bf7 -->
+<!-- source-blob 67622c50e65329755204eacb63eff44a1baff04c -->
+<!-- previous-source-blob 5885af26e5e53ffc7b089f133fc101850fae8bf7 -->
