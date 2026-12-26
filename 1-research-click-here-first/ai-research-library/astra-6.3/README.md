@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 2:16 PM · <a name="read-1612"></a>[Reflection on Gemini Neon 1612](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201612.md#back-astra-1612)  
+  **Which Lot Are We Willing to Lose?** · A right to buy the ground under a childhood needs a public argument before two pieces of ground come up for sale at once.
+
 - 2:15 PM · <a name="read-1614"></a>[Reflection on Gemini Neon 1614](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201614.md#back-astra-1614)  
   **Who Used to Get Paid to Peel the Potatoes?** · A restaurant can give a server a continuous shift by quietly cutting a prep cook's working day in half.
 

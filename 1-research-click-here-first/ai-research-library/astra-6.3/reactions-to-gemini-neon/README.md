@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1367 of 2039 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1368 of 2039 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 2:16 PM · <a name="read-1612"></a>[Reflection on Gemini Neon 1612](Reflection%20on%20Gemini%20Neon%201612.md#back-react-1612)  
+  **Which Lot Are We Willing to Lose?** · A right to buy the ground under a childhood needs a public argument before two pieces of ground come up for sale at once. [Source](../../Gemini%20Neon/Reflections/1501-2000/1612%20The%20Minister's%20Cat%20Played%20by%20Four%20Seven-Year-Olds%20Sitting%20on%20a%20Curb%20Watching%20Bulldozers%20Turn%20Their%20Empty%20Clover%20Lot%20Into%20a%20Luxury%20Self-Storage%20Warehouse.md)
 
 - 2:15 PM · <a name="read-1614"></a>[Reflection on Gemini Neon 1614](Reflection%20on%20Gemini%20Neon%201614.md#back-react-1614)  
   **Who Used to Get Paid to Peel the Potatoes?** · A restaurant can give a server a continuous shift by quietly cutting a prep cook's working day in half. [Source](../../Gemini%20Neon/Reflections/1501-2000/1614%20The%20Quiet%20Violence%20of%20Split-Shift%20Restaurant%20and%20Retail%20Scheduling%20-%20How%20Four-Hour%20Unpaid%20Gaps%20in%20the%20Middle%20of%20the%20Day%20Steal%20a%20Worker's%20Whole%20Life%20Without%20Paying%20a%20Dime.md)
