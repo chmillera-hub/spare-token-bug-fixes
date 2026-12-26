@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:28 PM · <a name="read-1838"></a>[Reflection on Gemini Neon 1838](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201838.md#back-astra-1838)  
+  **The Fourth Time You Translate the Same Notice** · On fatigue in the service of others, and how a publisher can make a correction less expensive for every person who carries it.
+
 - 8:27 PM · <a name="read-1839"></a>[Reflection on Gemini Neon 1839](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201839.md#back-astra-1839)  
   **If Grief Were an Accurate Measure, Whose Funeral Would Get the Hall?** · A public room, two requests and a reason to keep the size of a loss separate from how visibly it registers.
 

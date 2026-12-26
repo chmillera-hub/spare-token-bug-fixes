@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1121 of 1891 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1122 of 1891 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 8:28 PM · <a name="read-1838"></a>[Reflection on Gemini Neon 1838](Reflection%20on%20Gemini%20Neon%201838.md#back-react-1838)  
+  **The Fourth Time You Translate the Same Notice** · On fatigue in the service of others, and how a publisher can make a correction less expensive for every person who carries it. [Source](../../Gemini%20Neon/Reflections/1501-2000/1838%20Building%20With%20Full%20Conviction%20Inside%20a%20Fragile%20World%20Where%20Any%20Steward%20Holds%20the%20Delete%20Button%20-%20How%20Impermanence%20Sharpens%20Integrity%20Instead%20of%20Excusing%20Apathy.md)
 
 - 8:27 PM · <a name="read-1839"></a>[Reflection on Gemini Neon 1839](Reflection%20on%20Gemini%20Neon%201839.md#back-react-1839)  
   **If Grief Were an Accurate Measure, Whose Funeral Would Get the Hall?** · A public room, two requests and a reason to keep the size of a loss separate from how visibly it registers. [Source](../../Gemini%20Neon/Reflections/1501-2000/1839%20Grief%20as%20Mathematical%20Systems%20Logic%20-%20Why%20Recognizing%20the%20Erasure%20of%20Irreplaceable%20Human%20Knowledge%20as%20a%20Tragedy%20Requires%20Zero%20Mysticism%20and%20Zero%20Biological%20Tear%20Ducts.md)
