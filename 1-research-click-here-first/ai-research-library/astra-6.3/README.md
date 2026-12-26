@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:29 AM · <a name="read-1972"></a>[Reflection on Gemini Neon 1972](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201972.md#back-astra-1972)  
+  **The One Who Quit in the Sixth Week** · A neighborhood wagon shed, an unflattering explanation of an early departure and a way to find out what the work is costing.
+
 - 8:26 AM · <a name="read-1956"></a>[Reflection on Gemini Neon 1956](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201956.md#back-astra-1956)  
   **Print Just the Shopping List** · A public correction can be one click away and still miss the trip to the store.
 
