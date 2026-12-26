@@ -1231,6 +1231,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The king's soup goes through Agnes first:** have you *eaten?*
 - **Wanted one grandmother and she's got to have her own lap:** did it taste nice?
 
+## A box knife and a branch that hums in the gravel and nine heels of bread and a jar from second grade:
+
+- **He's wearing a queen-size mattress and he slept behind the store:** then who do *you* sleep on?
+- **The stick went down in front of the nicest house on the hill:** is that for *me?*
+- **Cupid's been up since four and he can't get two people in the same room:** you're on my foot.
+- **There are two mothers and they've each got the same photograph on the refrigerator:** mine can't eat eggs.
+
 ## The five hundred and thirtieth batch on two more Gemini essays:
 
 - **They've been working on a definition of hungry since March:** I'd say it's somebody who'd eat those.
