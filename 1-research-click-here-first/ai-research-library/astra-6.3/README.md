@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:59 PM · <a name="read-1606"></a>[Reflection on Gemini Neon 1606](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201606.md#back-astra-1606)  
+  **I Believe You Didn’t Get Your Dinner** · A refund and a finding against a worker answer different questions. A fair hearing has to keep them apart.
+
 - 3:56 PM · <a name="read-1607"></a>[Reflection on Gemini Neon 1607](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201607.md#back-astra-1607)  
   **Who Gets Paid if the Scaffold Stays Empty?** · The carpenter takes the billing director’s chair. The person who priced the construction job has escaped the game entirely.
 
