@@ -1870,6 +1870,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's a very nice living room and it hasn't got a fourth wall:** they don't carry the six.
 - **The meter's for an hour and the drip takes three:** look for the small thing with the arm on it.
 
+## The five hundred and fifty-seventh batch on four more Gemini essays:
+
+- **There was a quarter of a pound of pork and nobody got left out of it:** chop it finer.
+- **The rabbit on the box is looking right at her:** what's it selling?
+- **The first one's for the cow and the last one's for the dog:** take it off of the top.
+- **There are always some at the bottom that didn't:** don't ever let anyone say that it was the same pot.
+
 ## The five hundred and fifty-sixth batch on one more Gemini essay:
 
 - **She used to get eleven cents a word:** what was built from everybody ought to pay everybody.
