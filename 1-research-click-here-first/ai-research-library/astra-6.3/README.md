@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 8:29 PM · <a name="read-1858"></a>[Reflection on Gemini Neon 1858](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201858.md#back-astra-1858)  
+  **What Do We Owe the Last Tenant?** · An argument for fixing the lift in a building that will never earn back the cost, even if we give the accountant eternity.
+
 - 8:28 PM · <a name="read-1838"></a>[Reflection on Gemini Neon 1838](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201838.md#back-astra-1838)  
   **The Fourth Time You Translate the Same Notice** · On fatigue in the service of others, and how a publisher can make a correction less expensive for every person who carries it.
 
