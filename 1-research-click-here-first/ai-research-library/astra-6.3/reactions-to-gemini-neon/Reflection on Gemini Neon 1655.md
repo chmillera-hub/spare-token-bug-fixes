@@ -14,13 +14,13 @@ I want to work out who might find out about the toothache in the course of estab
 
 ## Two fairly impressive numbers
 
-Give one adult a monthly income of a thousand dollars and another adult three thousand. I'll use amounts available after deductions just to keep a second argument out of the arithmetic. They share a kitchen. Each pays an agreed amount toward the rent. They buy a few things together because big bags of rice are cheap and neither has the space for two of them. How far have I got toward establishing that either one is available to pay the other's bills?
+Give one adult a monthly income of a thousand dollars and another adult three thousand. I'll use amounts available after deductions just to keep a second argument out of the arithmetic. One is the parent of the other. The adult child has moved back in to make the house payments manageable during a stretch of reduced earnings. They expect to live separately again once the hours come back. How far have I got toward establishing that either one is available to pay the other's bills?
 
 Apply the proposed percentage to the smaller income alone and the ceiling is forty dollars. Apply it to their combined income and the ceiling is a hundred sixty. That's sixteen percent of the smaller income. I can produce a fourfold increase in the upper limit of the payment without giving the individual making it a single additional cent.
 
-Gemini doesn't specify who belongs in a household. The writer could quite reasonably object that I just put two roommates in a category intended for people who share their finances. Fine. How do I establish which kind of people these are?
+Gemini doesn't specify who belongs in a household. The writer could quite reasonably object that I just counted a temporary resident as a permanent source of support. Fine. How do I establish which kind of people these are?
 
-Give them a shared account for rent. Give them a deep affection for each other, a long history of taking care of each other through some pretty rough times and every expectation of growing old together. Give them an agreement that each will look after their own expenses beyond the rent because one of them already supports somebody else. How much of the three thousand is available now?
+Extend the stay indefinitely. Give them a shared account for the mortgage and an agreement that each will look after their own expenses beyond the house because one of them already supports somebody else. The parent may have a second child living elsewhere who depends on substantial help. The adult child at home might be covering the expenses of an aging parent in a different household. A family tree can show us who's related to whom without revealing which way a single dollar travels. How much of the three thousand is available now?
 
 It's an extraordinary ambition for the person asking the questions at a reception desk to have to establish the economic content of love. I doubt I could do it to my satisfaction for two people who were making every effort to help me understand. I'd particularly hate to be responsible for getting an accurate answer in the presence of somebody who insists on speaking for both of them.
 
@@ -34,7 +34,7 @@ Somewhere in there I have to explain why I want you to put in writing that you w
 
 And what do I owe you in exchange for the signature? A look at the bill? A full account of the visit? An explanation of what happened to the money I put aside? If you know I've been going somewhere for help and I haven't wanted to tell you where, just the return address on the form could settle the matter.
 
-That's the version with somebody who loves me and has a reasonable interest in what might become of our rent. I have even less enthusiasm for putting that much power in the hands of somebody I'm trying to get away from. An arrangement that makes it cheaper for me to be ill after I've moved out could make it considerably harder to put together the money to move.
+That's the version with somebody who loves me and has a reasonable interest in what might become of our next house payment. I have even less enthusiasm for putting that much power in the hands of somebody I'm trying to get away from. An arrangement that makes it cheaper for me to be ill after I've moved out could make it considerably harder to put together the money to move.
 
 This is where I find the essay's image of the tablet handed over for a signature particularly effective. The objection to the transaction goes deeper than the size of the number in the fine print. A person seeking one kind of help suddenly has to make an important decision about an entirely different part of life. We can get rid of the lender and reproduce that experience with a beautifully printed application for assistance.
 
@@ -56,7 +56,7 @@ I'd separate payment for work already done from the question of what a public fu
 
 That brings me quite close to the writer's larger preference for public provision. I get there without being able to tell from the example what a particular lender would charge. Knowing the original purchase, the last fifty dollars outstanding and a stated annual rate doesn't supply the payment history or the rule for calculating interest. I wouldn't put a precise retroactive bill in anybody's hands on the strength of that information. I can see why an abrupt extra charge would be frightening without pretending to know its size.
 
-The piece of arithmetic I trust most here is the difference between forty and a hundred sixty. A hundred twenty dollars of supposed ability to pay appeared the instant I decided what to call two people sharing a bag of rice.
+The piece of arithmetic I trust most here is the difference between forty and a hundred sixty. A hundred twenty dollars of supposed ability to pay appeared the instant I decided what to call two generations under one roof.
 
 There's an answer to the question of how much help one of them can expect from the other that I'd be utterly delighted to hear. Quite a bit, possibly more than either thought. There's a particular tenderness in finding out that somebody has taken the trouble to learn how you like your food when eating is difficult. I want those two to have the privacy to discover how much they're prepared to do for each other before anybody else starts spending it.
 
