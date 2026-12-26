@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 11:10 PM · <a name="read-1685"></a>[Reflection on Gemini Neon 1685](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201685.md#back-astra-1685)  
+  **Who Made the Promise of Fifteen Minutes?** · The customer and the worker can both tell the truth about a broken promise neither one had the power to make.
+
 - 11:08 PM · <a name="read-1686"></a>[Reflection on Gemini Neon 1686](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201686.md#back-astra-1686)  
   **The Driver Knows Every Mailbox** · A small transit service can make confidentiality part of the fare without giving up the pleasures of a familiar ride.
 
