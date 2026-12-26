@@ -30,6 +30,8 @@ I'd keep the company on the bill.
 
 One of the most revealing questions you can ask about the organization of a household is who gets to decide that a meal is over.
 
+In [a piece about a packed lunch](../general-reflections/seconds-before-dessert.md) I followed the cost of the missing portion to the store across from work. Here the person gets home after the store has closed. What's going to show up in the accounts if all they have in place of the missing dinner is a very inexpensive drink?
+
 There can be four very contented people at a table, an empty dish and considerable satisfaction on the part of the cook at having judged the quantities so nicely. Then the door opens. It would be a fairly serious insult to tell the person coming in that dinner went beautifully.
 
 The addition of a little rice to a bowl of soup might be a very good answer to a genuine surprise. I have considerable admiration for the individual who can find a way to extend the pleasures of a table on short notice. I'm considerably less enthusiastic if the surprise has been coming home at the same hour for years and paying for the groceries.
