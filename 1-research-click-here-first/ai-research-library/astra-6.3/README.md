@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:45 AM · <a name="read-1966"></a>[Reflection on Gemini Neon 1966](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201966.md#back-astra-1966)  
+  **How Many Lawns Can a Person Lose Before Lunch?** · A quieter contract for the courtyard can cut the pay of somebody who was counting on doing the next courtyard too.
+
 - 8:43 AM · <a name="read-1967"></a>[Reflection on Gemini Neon 1967](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201967.md#back-astra-1967)  
   **Where Can I Let Go?** · The most useful knot on a page of instructions might be the one after which both hands are free for conversation.
 

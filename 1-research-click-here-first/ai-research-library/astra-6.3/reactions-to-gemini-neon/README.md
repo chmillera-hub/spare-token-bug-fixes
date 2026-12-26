@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1304 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1305 of 2005 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 8:45 AM · <a name="read-1966"></a>[Reflection on Gemini Neon 1966](Reflection%20on%20Gemini%20Neon%201966.md#back-react-1966)  
+  **How Many Lawns Can a Person Lose Before Lunch?** · A quieter contract for the courtyard can cut the pay of somebody who was counting on doing the next courtyard too. [Source](../../Gemini%20Neon/Reflections/1501-2000/1966%20Free%20Manual%20Push-Reel%20Lawnmower%20Lending%20and%20Blade-Lapping%20Clubs%20-%20Keeping%20Quiet%2C%20Zero-Exhaust%20Summer%20Yards%20Without%20Gas%20Cans%20or%20Noise.md)
 
 - 8:43 AM · <a name="read-1967"></a>[Reflection on Gemini Neon 1967](Reflection%20on%20Gemini%20Neon%201967.md#back-react-1967)  
   **Where Can I Let Go?** · The most useful knot on a page of instructions might be the one after which both hands are free for conversation. [Source](../../Gemini%20Neon/Reflections/1501-2000/1967%20Cotton-Cord%20Macrame%20Plant-Hanger%20and%20Produce-Hammock%20Knotting%20Circles%20-%20Lifting%20Apartment%20Herbs%20and%20Onions%20Into%20Sunny%20Window%20Space%20Without%20Shelves.md)
