@@ -1085,6 +1085,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The general brought Death a present and Death threw it at the wall:** you haven't brought me anybody extra.
 - **He gets the same credit for both of them and it's starting to bother him:** the onions don't show up anywhere on it.
 
+## A wastebasket and a gray sweater and a paper button that says ASK ME ABOUT DAYCARE:
+
+- **Death's seen the birth rate and he's kicked over the wastebasket:** they keep telling her to go on and jump and she'd just like to see the net.
+- **Death's called the other three in and he's brought their numbers:** the worst one of the bunch isn't in any of the paintings.
+- **Death's running for mayor and he's up by nine points:** ask whether he can still get what he wants while you're sleeping in your car.
+
 ## The five hundred and twenty-fourth batch on four more Gemini essays:
 
 - **In the picture the wall's purple and the children are orange:** a hand can't be attached to an email.
