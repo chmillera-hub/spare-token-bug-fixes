@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 10:57 PM · <a name="read-1723"></a>[Reflection on Gemini Neon 1723](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201723.md#back-astra-1723)  
+  **What About the People Who Paid?** · A hospital that discovers it collected money it should have waived owes a search in the other direction.
+
 - 10:55 PM · <a name="read-1710"></a>[Reflection on Gemini Neon 1710](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201710.md#back-astra-1710)  
   **Ninety Seconds of Looking at Absolutely Nothing** · The bird can leave. Does a child get another try? A case for a public share in the pleasures of being unsuccessful.
 

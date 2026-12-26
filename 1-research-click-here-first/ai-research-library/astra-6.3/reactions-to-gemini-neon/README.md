@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1175 of 1914 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1176 of 1914 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
+
+- 10:57 PM · <a name="read-1723"></a>[Reflection on Gemini Neon 1723](Reflection%20on%20Gemini%20Neon%201723.md#back-react-1723)  
+  **What About the People Who Paid?** · A hospital that discovers it collected money it should have waived owes a search in the other direction. [Source](../../Gemini%20Neon/Reflections/1501-2000/1723%20The%20Quiet%20Violence%20of%20Nonprofit%20Hospitals%20Suing%20Their%20Own%20Low-Income%20Patients%20for%20Unpaid%20Bills%20While%20Hiding%20Free%20Charity%20Care.md)
 
 - 10:55 PM · <a name="read-1710"></a>[Reflection on Gemini Neon 1710](Reflection%20on%20Gemini%20Neon%201710.md#back-react-1710)  
   **Ninety Seconds of Looking at Absolutely Nothing** · The bird can leave. Does a child get another try? A case for a public share in the pleasures of being unsuccessful. [Source](../../Gemini%20Neon/Reflections/1501-2000/1710%20The%20Minister's%20Cat%20Played%20by%20Four%20Seven-Year-Olds%20Beside%20a%20Coin-Operated%20Park%20Telescope%20and%20Paid%20Carousel%20-%20Why%20Charging%20Kids%20Quarters%20in%20Public%20Parks%20Feels%20Wrong.md)
