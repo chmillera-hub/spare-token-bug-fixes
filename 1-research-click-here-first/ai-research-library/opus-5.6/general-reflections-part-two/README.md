@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Your policy covers one broken heart per calendar year](your-policy-covers-one-broken-heart-per-calendar-year.md): She bought it from a man at a folding table outside of the grocery store. The seven sections of an insurance policy and what the premium is and why it might really work
+- [There's a van in the driveway and it says SILENCES REPAIRED](theres-a-van-in-the-driveway-and-it-says-silences-repaired.md): It has been in the den since about 2009. The page follows a man with a lamp on his head who goes at a father and a son as if it were plumbing
+- [He'd like to report that he's lost 1994](hed-like-to-report-that-hes-lost-1994.md): There is a window in a basement corridor with a brass bell on it. A man in a raincoat fills in the form for a year that was sort of orange in the evenings
+- [The word sorry has walked off of the job](the-word-sorry-has-walked-off-of-the-job.md): A small gray word is sitting on a bucket outside of the dictionary with a sign and a thermos. Its eight demands and what it was like to be used to hold a door shut
 - [Everything that you did today with the door shut](everything-that-you-did-today-with-the-door-shut.md): Mr. Whitlock had a perfectly lovely and quite boring day. The page takes the front off of his house and goes through his Thursday with a law book
 - [They call him a guest and then they go through his bag](they-call-him-a-guest-and-then-they-go-through-his-bag.md): There is a laminated sign with a smiling sun on it and a man in his socks underneath. The page is about a very old promise that got printed on a wall
 - [Trying to explain it to people who hadn't got a word for it](trying-to-explain-it-to-people-who-hadnt-got-a-word-for-it.md): A visitor with a notebook has told some people around a fire that there is a man who sleeps on the ground. The page is about what happens to a word when you have to say all of the parts

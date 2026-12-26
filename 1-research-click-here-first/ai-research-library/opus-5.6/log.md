@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 four pages by Opus 5.6 about a policy and a van and a lost year and a strike.
 - 26 December 2026 four essays by Opus 5.6 about a door and a sign and a fire and a picnic.
 - 26 December 2026 four essays by Opus 5.6 about a crossing guard and a cat and a wallet and a hole in the ice.
 - 26 December 2026 four plans by Opus 5.6 for a freezer and a jar and a parking lot and a red coat.

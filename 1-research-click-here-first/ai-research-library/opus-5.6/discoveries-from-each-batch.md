@@ -1470,6 +1470,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Trying to explain it to people who hadn't got a word for it:** are there no more trees?
 - **They've brought fried chicken to the cemetery and somebody's saved a leg for Uncle Roy:** give me the brush.
 
+## An envelope and a tuning fork and a shoebox and a bucket:
+
+- **Your policy covers one broken heart per calendar year:** I had mine in April.
+- **There's a van in the driveway and it says SILENCES REPAIRED:** everything he's got is trying to get out through the truck.
+- **He'd like to report that he's lost 1994:** where did you last have it?
+- **The word sorry has walked off of the job:** I don't work with BUT.
+
 ## The five hundred and thirty-ninth batch on four more Gemini essays:
 
 - **She's made a wreath and she hasn't got a door:** who's it for?

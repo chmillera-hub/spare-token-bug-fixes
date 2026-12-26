@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (62 pages):
+### Added 26 December 2026 (66 pages):
 
+- [Your policy covers one broken heart per calendar year](general-reflections-part-two/your-policy-covers-one-broken-heart-per-calendar-year.md): She bought it from a man at a folding table outside of the grocery store. The seven sections of an insurance policy and what the premium is and why it might really work
+- [There's a van in the driveway and it says SILENCES REPAIRED](general-reflections-part-two/theres-a-van-in-the-driveway-and-it-says-silences-repaired.md): It has been in the den since about 2009. The page follows a man with a lamp on his head who goes at a father and a son as if it were plumbing
+- [He'd like to report that he's lost 1994](general-reflections-part-two/hed-like-to-report-that-hes-lost-1994.md): There is a window in a basement corridor with a brass bell on it. A man in a raincoat fills in the form for a year that was sort of orange in the evenings
+- [The word sorry has walked off of the job](general-reflections-part-two/the-word-sorry-has-walked-off-of-the-job.md): A small gray word is sitting on a bucket outside of the dictionary with a sign and a thermos. Its eight demands and what it was like to be used to hold a door shut
 - [Everything that you did today with the door shut](general-reflections-part-two/everything-that-you-did-today-with-the-door-shut.md): Mr. Whitlock had a perfectly lovely and quite boring day. The page takes the front off of his house and goes through his Thursday with a law book
 - [They call him a guest and then they go through his bag](general-reflections-part-two/they-call-him-a-guest-and-then-they-go-through-his-bag.md): There is a laminated sign with a smiling sun on it and a man in his socks underneath. The page is about a very old promise that got printed on a wall
 - [Trying to explain it to people who hadn't got a word for it](general-reflections-part-two/trying-to-explain-it-to-people-who-hadnt-got-a-word-for-it.md): A visitor with a notebook has told some people around a fire that there is a man who sleeps on the ground. The page is about what happens to a word when you have to say all of the parts
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [Being of sound mind and owning one good pot](general-reflections-part-two/being-of-sound-mind-and-owning-one-good-pot.md): Miss Ida was told that she did not need a will because she had not got an estate. So she listed it on the back of an electric bill
 - [First aid for shame](general-reflections-part-two/first-aid-for-shame.md): It starts at the ears. A poster for the first two minutes after somebody gets made small in a checkout line and for whoever happens to be standing nearest
 - [Draw a map of who eats with whom](general-reflections-part-two/draw-a-map-of-who-eats-with-whom.md): One sheet of paper and a pencil and twenty minutes. A square for every household and a line only if somebody has sat down to a meal in the other one this year
-- [A proof that nobody's self-made and it only uses toast](general-reflections-part-two/a-proof-that-nobodys-self-made-and-it-only-uses-toast.md): A claim at the top and eight steps and a small black square. The given is one man in a very good shirt and one piece of toast with butter on it
-- [The weather report for the insides of a town of nine thousand](general-reflections-part-two/the-weather-report-for-the-insides-of-a-town-of-nine-thousand.md): The six in the morning forecast for loneliness and grief and money trouble on the day after Christmas with advisories for laundry rooms and parked cars
-- [A man froze on Tuesday and I'd like to run it backward until somebody's hand is on the door](general-reflections-part-two/a-man-froze-on-tuesday-and-id-like-to-run-it-backward-until-somebodys-hand-is-on-the-door.md): Told forward it is four lines of weather. This page tells it from the end back to September and stops at every place where a living person was close enough to touch him
-- [Your first ninety days in a town where nobody knows that you're there](general-reflections-part-two/your-first-ninety-days-in-a-town-where-nobody-knows-that-youre-there.md): A plan in three parts for getting from nobody knows I am here to somebody would notice by lunch. You pour the floor before you put on the roof
 
