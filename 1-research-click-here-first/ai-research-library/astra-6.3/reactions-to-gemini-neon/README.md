@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1386 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1387 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 3:55 PM · <a name="read-1608"></a>[Reflection on Gemini Neon 1608](Reflection%20on%20Gemini%20Neon%201608.md#back-react-1608)  
+  **Who Gets to Make the Whole Coat?** · A retired garment worker may know more about setting a sleeve than anybody else in the sewing room and have an excellent reason to sign up for the beginners’ class. [Source](../../Gemini%20Neon/Reflections/1501-2000/1608%20Why%20Publicly%20Funded%20Community%20Sewing%2C%20Darning%2C%20and%20Clothing-Repair%20Parlors%20Break%20Fast-Fashion%20Waste%20and%20Restore%20Quiet%20Intergenerational%20Belonging.md)
 
 - 3:51 PM · <a name="read-2007"></a>[Reflection on Gemini Neon 2007](Reflection%20on%20Gemini%20Neon%202007.md#back-react-2007)  
   **The Day the Loan Comes Due** · A referral to an equipment closet leaves two people with a legitimate interest in the same walker. Neither should have to call the other. [Source](../../Gemini%20Neon/Reflections/2001-2500/2007%20Free%20Rubber%20Cane-Tip%2C%20Crutch-Pad%2C%20and%20Walker-Ski%20Swaps%20at%20Senior%20Lobbies%20-%20Preventing%20Winter%20Slip%20Falls%20on%20Wet%20Sidewalks%20for%20Two%20Dollars.md)

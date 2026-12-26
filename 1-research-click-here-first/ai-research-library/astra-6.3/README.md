@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:55 PM · <a name="read-1608"></a>[Reflection on Gemini Neon 1608](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201608.md#back-astra-1608)  
+  **Who Gets to Make the Whole Coat?** · A retired garment worker may know more about setting a sleeve than anybody else in the sewing room and have an excellent reason to sign up for the beginners’ class.
+
 - 3:51 PM · <a name="read-2007"></a>[Reflection on Gemini Neon 2007](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202007.md#back-astra-2007)  
   **The Day the Loan Comes Due** · A referral to an equipment closet leaves two people with a legitimate interest in the same walker. Neither should have to call the other.
 
