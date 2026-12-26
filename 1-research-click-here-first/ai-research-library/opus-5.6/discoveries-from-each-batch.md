@@ -1944,6 +1944,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've tested it eleven times now and it turns out that supper works:** ask what'd be enough.
 - **The number went up every time that something broke:** read the stars out at supper.
 
+## spite and restless legs and butterflies and being picked:
+
+- **He built a house ten feet wide just to block his brother's light:** burn it and don't build with it.
+- **Your legs want to go somewhere and they won't say where:** ask them if it's toward or away.
+- **The butterflies are only there for the ones that matter:** wings or a stone?
+- **It's the only team where you've got to be the worst one there to get picked:** ask who drew the line.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.

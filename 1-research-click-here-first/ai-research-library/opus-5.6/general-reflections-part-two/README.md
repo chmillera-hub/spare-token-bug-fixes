@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He built a house ten feet wide just to block his brother's light](he-built-a-house-ten-feet-wide-just-to-block-his-brothers-light.md): You could stand in the middle of the room and lay both of your palms flat on the wallpaper. The essay is about spite and what it is good for and what it is not
+- [Your legs want to go somewhere and they won't say where](your-legs-want-to-go-somewhere-and-they-wont-say-where.md): It is nine at night and you have looked in the refrigerator again. The essay is about a polar bear and a fire and being restless
+- [The butterflies are only there for the ones that matter](the-butterflies-are-only-there-for-the-ones-that-matter.md): You have got your hand up to knock and everything below your ribs has gone up in the air. The essay is about wings and a stone
+- [It's the only team where you've got to be the worst one there to get picked](its-the-only-team-where-youve-got-to-be-the-worst-one-there-to-get-picked.md): He has ironed his shirt and he has brought a letter from a foreman and he has got no idea what the game is. The essay is about a list where you move up by falling apart
 - [Everything that helps is open until four-thirty and nothing hurts before six](everything-that-helps-is-open-until-four-thirty-and-nothing-hurts-before-six.md): Two clocks are hanging side by side and one lights up when there is help and the other one lights up when it gets bad. The essay is about how seldom they are lit at the same time
 - [They've tested it eleven times now and it turns out that supper works](theyve-tested-it-eleven-times-now-and-it-turns-out-that-supper-works.md): There is a shelf of binders in a basement and the last page is always the same. The essay is about who has to prove it and who never does
 - [The number went up every time that something broke](the-number-went-up-every-time-that-something-broke.md): A country goes by one big number and the essay follows it around for a day with a pencil and writes down up and down and nothing
