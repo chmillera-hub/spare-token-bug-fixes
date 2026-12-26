@@ -58,8 +58,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (241 pages):
+### Added 26 December 2026 (245 pages):
 
+- [He beat the machine and it killed him and hardly anybody asks why he'd had to race](general-reflections-part-two/he-beat-the-machine-and-it-killed-him-and-hardly-anybody-asks-why-hed-had-to-race.md): An essay by a machine about a man with two hammers and a steam drill. The boss has got his watch out and everyone in the tunnel has quit working
+- [She was in the second grade when they put a price on her and it was a hundred](general-reflections-part-two/she-was-in-the-second-grade-when-they-put-a-price-on-her-and-it-was-a-hundred.md): An essay about a spelling test under a magnet that is shaped like a pineapple. Her father has swung her around the kitchen and her sister has put down her crayon
+- [She hasn't got an engine so she's got to know where it's warm](general-reflections-part-two/she-hasnt-got-an-engine-so-shes-got-to-know-where-its-warm.md): An essay about a glider and three hawks over a parking lot and about who has got the best map in town
+- [He told nineteen grown people that they couldn't lift up their hands and they couldn't](general-reflections-part-two/he-told-nineteen-grown-people-that-they-couldnt-lift-up-their-hands-and-they-couldnt.md): An essay about a hypnotist at a hotel on a Saturday night. The gym teacher has got a vein standing out on his neck and there is nothing on his hand
 - [They read out who'd get paid and the night shift was ninth](general-reflections-part-two/they-read-out-whod-get-paid-and-the-night-shift-was-ninth.md): An essay about a courtroom in Delaware and a pizza box. There is not enough and somebody has got to say who goes first
 - [It used to be nineteen men and a hat](general-reflections-part-two/it-used-to-be-nineteen-men-and-a-hat.md): An essay about what insurance was in 1894 in a back room over a saloon and what has happened to the hat
 - [To afford used to mean that you'd helped something along](general-reflections-part-two/to-afford-used-to-mean-that-youd-helped-something-along.md): An essay that takes one word apart. A mother in front of a bakery window and a man in a blue tie have got the very same sentence in their mouths
@@ -116,8 +120,4 @@ Days are in Chicago time.
 - [Everybody saw it and it was his own boy and he said "out"](general-reflections-part-two/everybody-saw-it-and-it-was-his-own-boy-and-he-said-out.md): An essay about the four miles home in a truck. A pipefitter does this on Saturdays for thirty-five dollars and that is his son lying down there with one hand stretched out
 - [He'd have stopped more of them if he'd just stood there](general-reflections-part-two/hed-have-stopped-more-of-them-if-hed-just-stood-there.md): An essay about a goalkeeper and a wooden spoon. Eighty thousand people have quit breathing and he has got to go before he can see it
 - [Now serving eighty-four and the king's got ninety-one](general-reflections-part-two/now-serving-eighty-four-and-the-kings-got-ninety-one.md): A daydream in the motor vehicle office. A fellow in a gold hat about a foot high has got a slip of paper and he has been looking at it as though it might change
-- [It took a hundredth of a second and they'd all been fine for that long](general-reflections-part-two/it-took-a-hundredth-of-a-second-and-theyd-all-been-fine-for-that-long.md): An essay about eleven people on a lawn in white shirts. There are ninety-nine other pictures in that second and only the one got a frame
-- [Doctor's orders are for one chicken and a gallon of milk](general-reflections-part-two/doctors-orders-are-for-one-chicken-and-a-gallon-of-milk.md): A plan that began on a prescription pad in Mississippi in 1965. The man in the white coat has read it and taken off his glasses
-- [Eleven people own that Corolla and the key's on a nail](general-reflections-part-two/eleven-people-own-that-corolla-and-the-keys-on-a-nail.md): A plan for one car on one street. A woman in a hairnet is walking to the plant in the dark and there is a key on a nail inside of a screen door
-- [It was a hole about the size of a dinner plate and it took the whole house](general-reflections-part-two/it-was-a-hole-about-the-size-of-a-dinner-plate-and-it-took-the-whole-house.md): A plan for nine people and a day and a half. There is a blue tarp with a tire on each corner and a soup pot on the bed
 

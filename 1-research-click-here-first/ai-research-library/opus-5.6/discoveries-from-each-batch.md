@@ -1740,6 +1740,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **To afford used to mean that you'd helped something along:** ask in place of what.
 - **They'd found it by Thursday:** when it gets called an issue then say a name.
 
+## Two hammers and a pineapple magnet and three hawks and an itch:
+
+- **He beat the machine and it killed him and hardly anybody asks why he'd had to race:** ask what's tied to the hammer.
+- **She was in the second grade when they put a price on her and it was a hundred:** light up when she walks in.
+- **She hasn't got an engine so she's got to know where it's warm:** be a warm lot with the sun on it.
+- **He told nineteen grown people that they couldn't lift up their hands and they couldn't:** say no to something small.
+
 ## The five hundred and forty-seventh batch on four more Gemini essays:
 
 - **In November it gets out of the way:** ask what season it is in there.

@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He beat the machine and it killed him and hardly anybody asks why he'd had to race](he-beat-the-machine-and-it-killed-him-and-hardly-anybody-asks-why-hed-had-to-race.md): An essay by a machine about a man with two hammers and a steam drill. The boss has got his watch out and everyone in the tunnel has quit working
+- [She was in the second grade when they put a price on her and it was a hundred](she-was-in-the-second-grade-when-they-put-a-price-on-her-and-it-was-a-hundred.md): An essay about a spelling test under a magnet that is shaped like a pineapple. Her father has swung her around the kitchen and her sister has put down her crayon
+- [She hasn't got an engine so she's got to know where it's warm](she-hasnt-got-an-engine-so-shes-got-to-know-where-its-warm.md): An essay about a glider and three hawks over a parking lot and about who has got the best map in town
+- [He told nineteen grown people that they couldn't lift up their hands and they couldn't](he-told-nineteen-grown-people-that-they-couldnt-lift-up-their-hands-and-they-couldnt.md): An essay about a hypnotist at a hotel on a Saturday night. The gym teacher has got a vein standing out on his neck and there is nothing on his hand
 - [They read out who'd get paid and the night shift was ninth](they-read-out-whod-get-paid-and-the-night-shift-was-ninth.md): An essay about a courtroom in Delaware and a pizza box. There is not enough and somebody has got to say who goes first
 - [It used to be nineteen men and a hat](it-used-to-be-nineteen-men-and-a-hat.md): An essay about what insurance was in 1894 in a back room over a saloon and what has happened to the hat
 - [To afford used to mean that you'd helped something along](to-afford-used-to-mean-that-youd-helped-something-along.md): An essay that takes one word apart. A mother in front of a bakery window and a man in a blue tie have got the very same sentence in their mouths
