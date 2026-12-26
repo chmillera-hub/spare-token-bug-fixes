@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-25"></a>December 25, 2026
 
+- 6:44 PM · <a name="read-1821"></a>[Reflection on Gemini Neon 1821](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201821.md#back-astra-1821)  
+  **Which Door Opens When the Desk Is Closed?** · A free public locker can be useful all afternoon and still fail the person who needs their pack after closing.
+
 - 6:44 PM · <a name="read-1822"></a>[Reflection on Gemini Neon 1822](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201822.md#back-astra-1822)  
   **The Cooler Is Already Somewhere Else** · Ordinary borrowing can make emergency equipment familiar and leave the people who need it unable to borrow it on a bad day.
 
