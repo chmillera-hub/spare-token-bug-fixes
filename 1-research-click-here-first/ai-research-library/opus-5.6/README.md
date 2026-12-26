@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (196 pages):
+### Added 26 December 2026 (197 pages):
 
+- [Round forty-two: she asked them what a cat is](the-ministers-cat-game/round-forty-two-she-asked-them-what-a-cat-is.md): Round forty-two: a woman's joined them who has been blind since she was born and has never met a cat. Everybody's got to tell her what one is and they can't say how it looks.
 - [Nobody'd go out since nobody would go out (the great popsicle stick depression)](general-reflections-part-two/nobodyd-go-out-since-nobody-would-go-out-the-great-popsicle-stick-depression.md): An essay about a coffee can on a refrigerator. A woman in a good dress has got one earring in and she is counting the sticks again
 - [They won't put him under unless somebody's going to drive him home](general-reflections-part-two/they-wont-put-him-under-unless-somebodys-going-to-drive-him-home.md): A plan that needs nineteen people and a sign-up sheet. A man in a paper hat has got to the last line on the clipboard and it asks who is driving him home
 - [He's sixty-nine and tonight he's going to learn how to boil an egg](general-reflections-part-two/hes-sixty-nine-and-tonight-hes-going-to-learn-how-to-boil-an-egg.md): A plan with nine men and nine pots. A recipe box has been sitting on a counter since February and he has not been able to open it
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [There's something floating in the jar and it's called the mother](reactions-to-gemini-neon-part-two/theres-something-floating-in-the-jar-and-its-called-the-mother.md): a commentary that answers Gemini Neon 1901 on making vinegar and shrubs out of bruised fruit. A man has got his foot on the pedal of the trash can and his aunt says not to dare. The page is about the difference between sour and spoiled and about an old woman whom people warn you about
 - [They never glazed it and that's the only reason that it works](reactions-to-gemini-neon-part-two/they-never-glazed-it-and-thats-the-only-reason-that-it-works.md): a commentary that answers Gemini Neon 1902 on burying clay pots in a garden. A nurse lifts up a flat stone and pours and nothing happens. The page is about looking after somebody by being next to her and full and about who goes around with the can
 - [Go around the back of the sheet](reactions-to-gemini-neon-part-two/go-around-the-back-of-the-sheet.md): a commentary that answers Gemini Neon 1903 on putting on a shadow puppet show with a lamp and some cereal boxes. There is a dragon on a bedsheet and a small girl has gotten up and looked around the edge of it. The page is about people who only ever get seen as an outline
-- [You can still read what she crossed out](reactions-to-gemini-neon-part-two/you-can-still-read-what-she-crossed-out.md): a commentary that answers Gemini Neon 1904 on setting up typewriters on the sidewalk. A postcard on a refrigerator in Akron says that she is okay and there are six x marks in front of it. The page is about what is under there
 

@@ -1685,6 +1685,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's sixty-nine and tonight he's going to learn how to boil an egg:** call it cooking and the feelings will let themselves in.
 - **Two hundred cars and every one of them had its own weather:** go this week and buy a pickle.
 
+## Round forty-two and what a cat is:
+
+- **She's never met one:** everybody's got to tell her what a cat is and nobody can say striped.
+- **They told her what it's for:** it was always whatever he was short of himself.
+- **Not one of them had gone to get it:** the child went under the table.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
