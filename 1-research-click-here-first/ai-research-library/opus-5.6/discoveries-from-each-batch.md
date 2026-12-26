@@ -1320,6 +1320,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Line six would like to know who depends on you:** he likes to be told what you're *doing.*
 - **Forgive me father for I've foreclosed:** is there anything *else?*
 
+## A cable that crosses the wrong way and sixty-one steps and a spelling poster and four twenties:
+
+- **She's knitting it so that they'll know whose he is if he washes up:** I ought to have *known* that.
+- **When the fog's down somebody goes and rings the bell and she doesn't stop for supper:** was it *you?*
+- **They leave the gym lights on until two and there've been no funerals since April:** that's a *foul.*
+- **It's eighty dollars an hour and she's cried on the bus home every night this week:** what you'd do for a cat.
+
 ## The five hundred and thirty-fifth batch on one more Gemini essay:
 
 - **Tonight's program is by eleven people who never got the chance:** please do not applaud between the movements.
