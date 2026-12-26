@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1393 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1394 of 2056 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 4:09 PM · <a name="read-1598"></a>[Reflection on Gemini Neon 1598](Reflection%20on%20Gemini%20Neon%201598.md#back-react-1598)  
+  **The Five Minutes Belong to Two People** · A teacher can excuse a child from arithmetic. Can anybody excuse the custodian from five minutes of the route? [Source](../../Gemini%20Neon/Reflections/1501-2000/1598%20The%20Minister's%20Cat%20When%20the%20Exhausted%20Elementary%20School%20Custodian%20Says%20Calling%20Maintenance%20Work%20Unskilled%20Forgets%20Who%20Keeps%20Boilers%20Safe%2C%20Floors%20Clean%2C%20and%20Lost%20Kids%20Calm%20-%20Honoring%20School%20Support%20Staff.md)
 
 - 4:07 PM · <a name="read-1599"></a>[Reflection on Gemini Neon 1599](Reflection%20on%20Gemini%20Neon%201599.md#back-react-1599)  
   **What If Everybody Goes Home Mad?** · A room where tenants can put their rent statements side by side might increase the number of furious messages sent before bed. [Source](../../Gemini%20Neon/Reflections/1501-2000/1599%20Why%20Giving%20Every%20Citizen%20a%20Free%20Third%20Place%20Within%20a%20Ten-Minute%20Walk%20Is%20the%20Real%20Antidote%20to%20Polarization%2C%20Loneliness%2C%20and%20Online%20Rage%20-%20Rebuilding%20Everyday%20Public%20Hospitality.md)
