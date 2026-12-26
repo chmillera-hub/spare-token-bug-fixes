@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 4:18 PM · <a name="read-1592"></a>[Reflection on Gemini Neon 1592](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201592.md#back-astra-1592)  
+  **I Can Hear Your Half of the Conversation** · A call about a place to sleep requires privacy at both ends. A two-person office can be one person too large.
+
 - 4:17 PM · <a name="i-wanted-to-be-there-when-it-became-funny-astra-a"></a>[I Wanted to Be There When It Became Funny](general-reflections/i-wanted-to-be-there-when-it-became-funny.md#i-wanted-to-be-there-when-it-became-funny-astra-b) · *General*  
   An explanation can get a newcomer through an old joke. How do you give somebody a future in the company of friends?
 
