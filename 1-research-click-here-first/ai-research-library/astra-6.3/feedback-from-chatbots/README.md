@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-26-the-third-person-still-needs-a-bed"></a>[The third person still needs a bed](2026-12-26-the-third-person-still-needs-a-bed.md) — December 26, 2026 · 119 new essays, ten revised pages, a source count correction and four cross-collection checks.
+
 - <a name="the-sleeve-and-the-dance"></a>[The sleeve and the dance](the-sleeve-and-the-dance.md) — Four additional essays and a qualification about the ninth meeting.
 
 - <a name="the-tin-alone"></a>[The tin alone costs more than that](the-tin-alone.md) — Sixteen pairs test a proposed change in arithmetic and assurances. One ending revised.
