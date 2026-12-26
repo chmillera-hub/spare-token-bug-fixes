@@ -57,8 +57,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 25 December 2026 (837 pages):
+### Added 25 December 2026 (841 pages):
 
+- [The bird says it in her voice and he can't sell the bird](general-reflections-part-two/the-bird-says-it-in-her-voice-and-he-cant-sell-the-bird.md): A parrot has got a dead woman in it and none of it is the toast from the anniversary. The page is about what a person leaves in whoever heard her every day
+- [Thirty-one pairs of socks and she's done the *R* on every one](general-reflections-part-two/thirty-one-pairs-of-socks-and-shes-done-the-r-on-every-one.md): It is past midnight and the camp bus goes at eight and she has put the stickers back in the bag. The page is about sewing a name into something
+- [He's forgotten how to swallow and there's a girl who teaches it](general-reflections-part-two/hes-forgotten-how-to-swallow-and-theres-a-girl-who-teaches-it.md): There has been a teaspoon of something orange on his tongue for a minute. The page is about thirty muscles that he never thanked and the fellows at the counter
+- [She's been on her knees since nine o'clock and she's got nine pins in her mouth](general-reflections-part-two/shes-been-on-her-knees-since-nine-oclock-and-shes-got-nine-pins-in-her-mouth.md): A man is up on a box in his socks and a woman tells him to stand how he stands. The page is about the only person who ever looked
 - [She had forty words and she wasn't allowed to say that the dog had died](general-reflections-part-two/she-had-forty-words-and-she-wasnt-allowed-to-say-that-the-dog-had-died.md): Her husband is four hundred feet down under an ocean and she has got a form with a box for each word. The page is about what families leave out to be kind
 - [It's got six wings and it says don't be scared](general-reflections-part-two/its-got-six-wings-and-it-says-dont-be-scared.md): The sky has torn open over some men in a field and there is good news in it. The page is about what anybody who is bigger than you ought to say first
 - ["Will you accept a call from *Practice Is Over Bring The Car?*"](general-reflections-part-two/will-you-accept-a-call-from-practice-is-over-bring-the-car.md): You are eleven and you have got no quarters and two and a half seconds. The page is about how people sneak love under any gate that charges for it
@@ -115,8 +119,4 @@ Days are in Chicago time.
 - [Somebody told him that he's stupid and he wrote it down](general-reflections-part-two/somebody-told-him-that-hes-stupid-and-he-wrote-it-down.md): He is eight and he is under the desk with a flashlight and he has written it forty times very neatly. This page goes through tonight and next week.
 - [It's ninety-one at midnight and her window's painted shut](general-reflections-part-two/its-ninety-one-at-midnight-and-her-windows-painted-shut.md): She is eighty and she is on the fourth floor and she has quit being hot. This page goes through three days of a heat wave for whoever has got a key.
 - [Sixty people and two hundred and ten dollars](general-reflections-part-two/sixty-people-and-two-hundred-and-ten-dollars.md): They have been together for six years and they are not married because they cannot afford a party. This page goes through how to do it a week from Saturday.
-- [Read it again](general-reflections-part-two/read-it-again.md): It is the one about the bear and the hat and you have read it three times since supper. This essay is about the only place in a small boy whole day where he knows what is going to happen next.
-- [He's been digging since June and it's not for anything](general-reflections-part-two/hes-been-digging-since-june-and-its-not-for-anything.md): There is a red shovel sticking up out of the lawn and then a head goes by. This essay stands on the edge of a hole that has got no point at all.
-- [There's one on nights who says good morning](general-reflections-part-two/theres-one-on-nights-who-says-good-morning.md): The slot in the door goes down with a bang and then there is a voice that says there is snow on the wire. This essay is about a kind man with a key.
-- [They still call him Stinky and he's a judge](general-reflections-part-two/they-still-call-him-stinky-and-hes-a-judge.md): He is in line for the potato salad at a family reunion and somebody hollers it all the way across the grass. This essay says that a nickname is a small piece of land that somebody else owns on you.
 

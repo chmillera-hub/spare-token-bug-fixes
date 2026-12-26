@@ -1030,6 +1030,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He isn't sick and there's a casserole on the step:** there were nineteen people being tactful at a drowning man.
 - **She's got three bedrooms and he's got a backpack:** the same empty room looked at from the two sides of the wall.
 
+## A dead woman's sneeze and a red R and something orange and nine pins:
+
+- **The bird says it in her voice and he can't sell the bird:** she's in what she said when she wasn't saying anything.
+- **Thirty-one pairs of socks and she's done the R on every one:** a name in a coat's a letter to a stranger.
+- **He's forgotten how to swallow and there's a girl who teaches it:** nobody's ever tried to do one swallow on purpose.
+- **She's been on her knees since nine o'clock and she's got nine pins in her mouth:** it isn't you. It's the pants.
+
 ## The dog that wasn't in the letter and a thing with six wings and a wet eleven year old and some milk:
 
 - **She had forty words and she wasn't allowed to say that the dog had died:** what there isn't any handle for is a blank.

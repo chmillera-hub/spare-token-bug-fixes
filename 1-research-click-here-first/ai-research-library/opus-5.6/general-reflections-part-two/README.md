@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The bird says it in her voice and he can't sell the bird](the-bird-says-it-in-her-voice-and-he-cant-sell-the-bird.md): A parrot has got a dead woman in it and none of it is the toast from the anniversary. The page is about what a person leaves in whoever heard her every day
+- [Thirty-one pairs of socks and she's done the *R* on every one](thirty-one-pairs-of-socks-and-shes-done-the-r-on-every-one.md): It is past midnight and the camp bus goes at eight and she has put the stickers back in the bag. The page is about sewing a name into something
+- [He's forgotten how to swallow and there's a girl who teaches it](hes-forgotten-how-to-swallow-and-theres-a-girl-who-teaches-it.md): There has been a teaspoon of something orange on his tongue for a minute. The page is about thirty muscles that he never thanked and the fellows at the counter
+- [She's been on her knees since nine o'clock and she's got nine pins in her mouth](shes-been-on-her-knees-since-nine-oclock-and-shes-got-nine-pins-in-her-mouth.md): A man is up on a box in his socks and a woman tells him to stand how he stands. The page is about the only person who ever looked
 - [She had forty words and she wasn't allowed to say that the dog had died](she-had-forty-words-and-she-wasnt-allowed-to-say-that-the-dog-had-died.md): Her husband is four hundred feet down under an ocean and she has got a form with a box for each word. The page is about what families leave out to be kind
 - [It's got six wings and it says don't be scared](its-got-six-wings-and-it-says-dont-be-scared.md): The sky has torn open over some men in a field and there is good news in it. The page is about what anybody who is bigger than you ought to say first
 - ["Will you accept a call from *Practice Is Over Bring The Car?*"](will-you-accept-a-call-from-practice-is-over-bring-the-car.md): You are eleven and you have got no quarters and two and a half seconds. The page is about how people sneak love under any gate that charges for it
