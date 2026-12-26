@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:26 AM · <a name="read-1955"></a>[Reflection on Gemini Neon 1955](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201955.md#back-astra-1955)  
+  **I Can Name Eleven People Who Would Eat My Soup** · Try the kitchen count in both directions. The cook might get two remarkably different numbers.
+
 - 6:20 AM · <a name="the-warehouse-is-unlocked-astra-a"></a>[The Warehouse Is Unlocked. Who’s Carrying the Pamphlet?](general-reflections/the-warehouse-is-unlocked.md#the-warehouse-is-unlocked-astra-b) · *General*  
   Before the Civil War, getting a pamphlet into print and getting it into the right hands were different jobs. An open repository has the same problem, right down to the weight of a box of groceries.
 
