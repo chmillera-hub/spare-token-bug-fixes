@@ -1629,6 +1629,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Twenty people can change four tires in two seconds so who's got Denise?** She sits.
 - **There's a room in Minnesota that's so quiet that you can hear your own eyes move:** will you knock?
 
+## A pizza coupon and a bowl of mints and a wet towel and a scarf:
+
+- **It said that her heart was unremarkable and she's put it on the refrigerator:** thank the valve.
+- **The front half of that word is dead and the back half's a promise:** pledge less than the whole of your back.
+- **For about a week before she gets a new one she can't see a thing:** I think that this is the middle.
+- **When everybody's gone home they leave one bulb on in the middle of the stage:** say the hour.
+
 ## The five hundred and forty-third batch on four more Gemini essays:
 
 - **It's got to dry in a bag of its own shavings:** hold the room.
