@@ -58,8 +58,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (361 pages):
+### Added 26 December 2026 (362 pages):
 
+- [Round forty-four: everybody plays it at ninety](the-ministers-cat-game/round-forty-four-everybody-plays-it-at-ninety.md): Round forty-four: each of them's got to answer as who he'll be when he's ninety. One of them says that there isn't one.
 - [There's a two year wait to hold the babies](general-reflections-part-two/theres-a-two-year-wait-to-hold-the-babies.md): A retired pipe fitter is rocking a girl of three pounds and eleven ounces and he had to wait two years for it. The essay is about what is going on two floors up
 - [At sixty he's a truck and at a stop he's a man with a sandwich](general-reflections-part-two/at-sixty-hes-a-truck-and-at-a-stop-hes-a-man-with-a-sandwich.md): She is standing out in the road with a pole that says stop on one side and slow on the other. The essay is about what speed does to a face
 - [According to the buzzer she's a man named Kowalski](general-reflections-part-two/according-to-the-buzzer-shes-a-man-named-kowalski.md): There are twenty-four buttons by the front door and eleven of them have got nothing next to them. The essay is about who the front of the building has heard of
@@ -119,5 +120,4 @@ Days are in Chicago time.
 - [They've taken down the arch and there's still somebody running](general-reflections-part-two/theyve-taken-down-the-arch-and-theres-still-somebody-running.md): The winner is on an airplane and there is something very small way down the avenue. The page is about who stays with the last medal
 - [Line 47 says suppers and it's got a dollar sign on it](general-reflections-part-two/line-47-says-suppers-and-its-got-a-dollar-sign-on-it.md): A clerk is reading out a town budget and she has stopped. The page is a plan with the sums done for paying people to have strangers over
 - [He's fifteen billion miles out and he's still humming and nobody'd let him in](general-reflections-part-two/hes-fifteen-billion-miles-out-and-hes-still-humming-and-nobodyd-let-him-in.md): He is lying on wet newspaper in a burned house and his voice is out past the last planet. The page is about a hello that left something off
-- [They didn't walk all that way for a loaf since what they wanted was for him to move](general-reflections-part-two/they-didnt-walk-all-that-way-for-a-loaf-since-what-they-wanted-was-for-him-to-move.md): Six thousand women walked twelve miles in the rain and it was not for the pantry. The page is about how far whoever decides is from the line
 

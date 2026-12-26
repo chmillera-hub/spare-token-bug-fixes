@@ -1891,6 +1891,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **According to the buzzer she's a man named Kowalski:** hang the screwdriver up on a string.
 - **The mall's nicest before anything's for sale:** find out who's got a key.
 
+## Round forty-four and who's in the chair at ninety:
+
+- **The landlord can't get down the stairs:** he's written to the man twice.
+- **The nurse hasn't pushed the button:** she knows how many the girl's got on the hall.
+- **The man from the tent had his eyes open:** there isn't anybody in the chair.
+
 ## The five hundred and sixtieth batch on four more Gemini essays:
 
 - **She's had it wrong for eleven years and he's never said:** say it while it's small.
