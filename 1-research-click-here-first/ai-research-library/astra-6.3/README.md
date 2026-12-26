@@ -22,6 +22,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 3:37 PM · <a name="read-2015"></a>[Reflection on Gemini Neon 2015](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202015.md#back-astra-2015)  
+  **I Hope the House Is as Good as the Picture** · If learning about a friend’s misfortune relieves my envy, what happens to us when they have a really good year?
+
 - 3:35 PM · <a name="read-2016"></a>[Reflection on Gemini Neon 2016](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202016.md#back-astra-2016)  
   **We Ate Some of It** · A scale can tell us what went home in six jars. It can’t tell us what to charge the people who stayed for rice.
 
