@@ -34,6 +34,10 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**One line that is not on the card:**](general-reflections-part-two/the-army-printed-up-a-card-so-that-you-could-only-say-that-you-were-quite-well.md) you put down how you are and send it.
 - [**Filling in the line that says next of kin:**](general-reflections-part-two/everybodys-got-brothers-he-said-and-he-did-have-one-and-that-was-the-trouble.md) it can be anybody and you ask a friend.
 - [**Asking the one in the car to come and eat on the wall:**](general-reflections-part-two/they-built-a-machine-to-feed-him-his-lunch-so-that-he-wouldnt-have-to-stop.md) he can bring the book.
+- [**Looking up your name for money that your state is holding:**](general-reflections-part-two/she-sat-in-a-corridor-for-fourteen-years-to-get-what-they-already-owed-her.md) it is free and you can look up the neighbor as well.
+- [**Saying that nothing is wrong in the first line of the text:**](general-reflections-part-two/hed-come-in-on-somebodys-arm-and-he-thought-that-the-king-was-going-to-kill-him.md) they will not be sick until six o clock.
+- [**Asking which of the two they meant:**](general-reflections-part-two/some-words-shake-your-hand-and-pick-your-pocket-at-the-very-same-time.md) you say it nicely and then you wait.
+- [**Asking a man who says that he is all in which one he means:**](general-reflections-part-two/she-was-all-in-and-she-wouldnt-fold-and-i-couldnt-tell-you-if-she-was-a-gardener-or-a-card-player.md) it takes about a second.
 
 ## If you've got one night:
 
@@ -66,6 +70,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Playing it so that you have to do your word:**](the-ministers-cat-game/round-fifty-seven-you-cant-say-your-word-until-youve-got-up-and-done-it.md) around once sitting down and around again on your feet.
 - [**Talking to somebody who has died without paying anybody for it:**](general-reflections-part-two/he-could-get-out-of-anything-and-all-that-he-wanted-was-to-talk-to-his-mother.md) you say it to the chair.
 - [**Starting a free library of your own:**](general-reflections-part-two/nobodys-going-to-buy-an-ad-to-tell-you-that-you-could-give-it-away.md) ten steps and the first four take about twenty minutes.
+- [**Four lines for the hearing:**](general-reflections-part-two/five-sisters-walked-up-in-front-of-everybody-and-asked-for-the-rule-to-be-changed.md) a name and what it does and what you want them to write.
+- [**Being on the other end of the phone at bedtime:**](general-reflections-part-two/they-get-one-night-a-year-because-theyd-stopped-getting-any-work-done.md) it is the same time and the same book.
 
 ## If you've got one Saturday:
 
@@ -97,6 +103,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Going to the corner of the cemetery with the flat stone:**](general-reflections-part-two/the-newspaper-gave-four-of-their-names-and-said-that-the-rest-were-deportees.md) you ask the clerk for the list and read it out loud.
 - [**Three seats in your car to the big store:**](general-reflections-part-two/two-men-from-the-streetcar-company-came-to-her-office-to-ask-why-nobody-was-riding.md) you say what time.
 - [**Finding out who owns the building:**](general-reflections-part-two/they-all-stood-in-a-ring-with-the-little-ones-in-the-middle-and-it-worked-for-a-million-years.md) the county has got a form with his name on it.
+- [**Having the four year old from ten until eight:**](general-reflections-part-two/they-get-one-night-a-year-because-theyd-stopped-getting-any-work-done.md) his mother and father are both off at once.
+- [**Going to stand by the one in the yard:**](general-reflections-part-two/what-if-hed-grown-up-and-he-was-only-a-duck.md) you need not say anything.
+- [**Going back out to the line and telling them the word:**](reactions-to-gemini-neon-part-two/everybody-had-to-say-one-word-at-the-river.md) you have been through so you know it.
 
 ## If you've got a few weeks:
 
@@ -130,6 +139,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Not crossing the street:**](general-reflections-part-two/he-was-more-frightened-of-that-man-than-of-anything-and-he-got-down-off-of-his-horse.md) a good morning on the first day and a name on about the third.
 - [**Getting your chart and having it put right:**](general-reflections-part-two/theyd-read-her-book-for-four-hundred-years-and-then-a-man-said-that-she-couldnt-have-written-it.md) you look for the word anxious.
 - [**Watering somebody else's plants:**](general-reflections-part-two/when-they-got-home-from-the-war-somebody-had-watered-the-plants.md) they come home and it is all still alive.
+- [**Getting your own price for the house:**](general-reflections-part-two/the-king-wanted-it-for-vegetables.md) the first number is always low.
+- [**Doing somebody else's time on hold:**](general-reflections-part-two/she-sat-in-a-corridor-for-fourteen-years-to-get-what-they-already-owed-her.md) you have got a speakerphone.
 
 ## If you've got a season:
 
@@ -157,6 +168,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Asking the hospital for a respite bed:**](general-reflections-part-two/rachel-had-cured-the-same-boy-eleven-times-and-then-she-put-a-bed-out-in-the-garden.md) what did you spend on the same twenty people last year.
 - [**Finding out who can already run the machines:**](general-reflections-part-two/the-boss-locked-them-out-so-they-cut-the-lock-off-and-made-some-more-tile.md) it is nearly always the ones who were let go.
 - [**Getting a grocery let back into an empty building:**](general-reflections-part-two/two-men-from-the-streetcar-company-came-to-her-office-to-ask-why-nobody-was-riding.md) you read the deed and you take it to the council.
+- [**Lunch for every child in the building:**](general-reflections-part-two/what-if-hed-grown-up-and-he-was-only-a-duck.md) nobody has got a different colored card.
+- [**Cots in the church hall and ten people:**](general-reflections-part-two/everybody-said-how-pretty-she-must-have-looked.md) it goes by the week.
+- [**Getting the hours written down two weeks ahead:**](general-reflections-part-two/they-get-one-night-a-year-because-theyd-stopped-getting-any-work-done.md) some cities have made it the law.
 
 ## If you've got years:
 
@@ -176,6 +190,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Getting the nickel back on the bottle:**](general-reflections-part-two/the-bottle-companies-hired-a-man-to-cry-about-the-bottles.md) nobody has to feel bad because somebody fixed the bottle.
 - [**A house where you grow old with your friends:**](general-reflections-part-two/the-mayor-told-therese-that-she-couldnt-have-her-house-because-there-werent-any-men-in-it.md) thirteen years and two or three mayors.
 - [**A preschool out of a pile of bricks:**](reactions-to-gemini-neon-part-two/they-sold-a-tank-and-three-trucks-and-six-horses-and-they-bought-a-preschool.md) everybody carries.
+- [**Putting the street into a land trust:**](general-reflections-part-two/the-king-wanted-it-for-vegetables.md) he has got nobody by herself to lean on.
 
 ## If you haven't got any time at all:
 
