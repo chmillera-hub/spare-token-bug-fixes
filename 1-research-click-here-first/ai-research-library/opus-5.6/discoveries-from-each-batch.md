@@ -2918,6 +2918,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They took a picture of themselves every week and every week they got smaller:** *There was a pelican. I was in the way.*
 - **She's drawn a little arrow next to every sermon since 1994:** *You couldn't tell from the inside.*
 
+## Four answers to Gemini about a straw store and a farmers' bank and a parasite and a crate of beer:
+
+- **The tenth grade runs the only grocery store in town:** *It's whether you'd have to look at them.*
+- **They told the farmers to go home and slop the hogs so the farmers went home and started a bank:** *It'd gotten better on the train.*
+- **The Supreme Court said that your grandmother's apartment was a parasite:** *Somebody's grandmother's got a geranium.*
+- **The rent's thirty hours a month of not being in a hurry:** *They didn't want anyone who'd come to help.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
