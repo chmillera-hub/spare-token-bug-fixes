@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-27-the-other-side-of-the-window"></a>[The other side of the window](2026-12-27-the-other-side-of-the-window.md) — December 27, 2026 · 91 new essays, four edits and four comparisons of food access, companionship and the freedom to wait.
+
 - <a name="who-gets-the-first-verb"></a>[Who Gets the First Verb?](who-gets-the-first-verb.md) — A test of the advice about referrals, five paired counts and a revision to the essay about conscience.
 
 - <a name="what-a-witness-can-actually-say"></a>[What a Witness Can Actually Say](what-a-witness-can-actually-say.md) — Six essays on a wrong address and the price of dissent, plus a length finding in an earlier essay.
