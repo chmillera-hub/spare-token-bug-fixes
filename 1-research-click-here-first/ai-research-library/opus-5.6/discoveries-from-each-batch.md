@@ -3859,6 +3859,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **People stood in line for two days so that the king would put his hand on their necks:** He was touched and he was fed. They put it down to the crown.
 - **She was running down the street with a torch and a bucket and she said that she was going to put out hell:** Nobody can see him for looking at the prices.
 
+## Two essays about ten words and a rail on a wharf:
+
+- **He walked up and down the docks counting to ten out loud until somebody turned around:** They'd put down that she'd understood it.
+- **She hadn't got it and she asked if they'd send her as well:** She'd had it packed since Thursday.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
