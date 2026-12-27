@@ -2830,6 +2830,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round fifty-one: everybody's got to say the word that's been used on them:** *Is it all right if it's two words?*
 
+## opening a hall on a cold night in six hours:
+
+- **It's two in the afternoon and it'll be four below by midnight and you've got the key to a hall:** *There wasn't a right person. There was somebody who had a key.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
