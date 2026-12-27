@@ -2776,6 +2776,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody's told each other what they make and now somebody's got to sit next to him on Monday:** it was never in his pocket and it's in the building.
 - **He came over on a Friday and he wasn't any use to anybody:** *Is it me or is it the ladder?*
 
+## a landlord who is sorry and a kid who asks why:
+
+- **What a landlord could do if he woke up one morning and was sorry:** *There are forty-four people who need for you to get up and put your socks on.*
+- **What to say to a kid who asks why that man's sleeping on the ground:** *You can't keep it from her and all that you can keep from her's that you know it too.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

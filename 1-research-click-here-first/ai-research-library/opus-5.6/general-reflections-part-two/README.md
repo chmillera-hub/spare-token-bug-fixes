@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [What a landlord could do if he woke up one morning and was sorry](what-a-landlord-could-do-if-he-woke-up-one-morning-and-was-sorry.md): What generally becomes of somebody who wakes up like that is that he lies there until it goes off because nobody has ever given him anything to do
+- [What to say to a kid who asks why that man's sleeping on the ground](what-to-say-to-a-kid-who-asks-why-that-mans-sleeping-on-the-ground.md): She is not only asking about him and she is asking whether she saw it
 - [Somebody held him when he was four days old and he had that same head](somebody-held-him-when-he-was-four-days-old-and-he-had-that-same-head.md): If he had been born a monster then you would be safe and you could just learn to spot them
 - [Rich people fly to a mountain and pay nine thousand dollars to find out what's going on in her kitchen](rich-people-fly-to-a-mountain-and-pay-nine-thousand-dollars-to-find-out-whats-going-on-in-her-kitchen.md): You wash your own bowl and everybody cooks together and there is one big pot and there is not any gong
 - [Application for a second yacht](application-for-a-second-yacht.md): He is in a very good coat with his folder on his knees and he is trying to remember if he brought the original

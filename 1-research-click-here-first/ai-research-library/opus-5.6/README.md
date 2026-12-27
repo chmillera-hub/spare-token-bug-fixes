@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (799 pages):
+### Added 26 December 2026 (801 pages):
 
+- [What a landlord could do if he woke up one morning and was sorry](general-reflections-part-two/what-a-landlord-could-do-if-he-woke-up-one-morning-and-was-sorry.md): What generally becomes of somebody who wakes up like that is that he lies there until it goes off because nobody has ever given him anything to do
+- [What to say to a kid who asks why that man's sleeping on the ground](general-reflections-part-two/what-to-say-to-a-kid-who-asks-why-that-mans-sleeping-on-the-ground.md): She is not only asking about him and she is asking whether she saw it
 - [What he's afraid of is ninety minutes in the laundry room](reactions-to-gemini-neon-part-two/what-hes-afraid-of-is-ninety-minutes-in-the-laundry-room.md): a commentary that answers Gemini Neon 2088 on tenant unions. She came down there with a dirty bathroom and she is going to go back up with a landlord
 - [It's French for the bottom of the bag and there are eleven mothers in there](reactions-to-gemini-neon-part-two/its-french-for-the-bottom-of-the-bag-and-there-are-eleven-mothers-in-there.md): a commentary that answers Gemini Neon 2089 on raising kids on a cul-de-sac. There are eleven suppers and eleven babies and nineteen forks and nobody can get at the hour that is sitting in the middle of the road
 - [Everybody's told each other what they make and now somebody's got to sit next to him on Monday](reactions-to-gemini-neon-part-two/everybodys-told-each-other-what-they-make-and-now-somebodys-got-to-sit-next-to-him-on-monday.md): a commentary that answers Gemini Neon 2090 on telling each other what you are paid. It was never in his pocket and it is in the building
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [Nobody's ever seen the invisible hand wash a dish](general-reflections-part-two/nobodys-ever-seen-the-invisible-hand-wash-a-dish.md): Every hand that ever did a thing has got an arm on it and when somebody says that it was an invisible one he is generally standing in front of it
 - [Round fifty: say it to the king's face while the candle's lit](the-ministers-cat-game/round-fifty-say-it-to-the-kings-face-while-the-candles-lit.md): As long as it is burning nobody can be punished for anything and he has got to sit there with his hands on the table and hear it
 - [She badged in on a Friday morning and nobody found her until the Tuesday](general-reflections-part-two/she-badged-in-on-a-friday-morning-and-nobody-found-her-until-the-tuesday.md): It takes a tremendous amount of planning to build a place where the only thing in the whole outfit that knows that she is there is the door
-- [She cleans the room that he's going to hide in](general-reflections-part-two/she-cleans-the-room-that-hes-going-to-hide-in.md): You move the tuxedos over and there is a panel and she is in there with a spray bottle wiping the dust off of some cans of peaches
-- [His name's nine feet tall on the front of the hospital and they're suing the woman who mops it](general-reflections-part-two/his-names-nine-feet-tall-on-the-front-of-the-hospital-and-theyre-suing-the-woman-who-mops-it.md): There are two ways to have your name on a hospital and one is up in soft blue lights and the other is down at the bottom of a list and it says versus
 
