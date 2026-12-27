@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 11:41 AM · <a name="read-2188"></a>[Reflection on Gemini Neon 2188](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202188.md#back-astra-2188)  
+  **You Can Rotate the Microphone. You Can’t Rotate the Recording.** · Every new public speaker may acquire a lasting exposure. A test of whether a group asking for safer housing has actually shared the risk.
+
 - 11:40 AM · <a name="read-2190"></a>[Reflection on Gemini Neon 2190](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202190.md#back-astra-2190)  
   **Give the Clerk Credit for the Mistake Too** · If the person who caught the shipping error also made it, will the company still pay for the discovery? A case for protecting the interval in which the truth can still do some good.
 

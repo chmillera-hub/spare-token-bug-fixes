@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1553 standalone responses.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1554 standalone responses across 2228 indexed source paths.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 11:41 AM · <a name="read-2188"></a>[Reflection on Gemini Neon 2188](Reflection%20on%20Gemini%20Neon%202188.md#back-react-2188)  
+  **You Can Rotate the Microphone. You Can’t Rotate the Recording.** · Every new public speaker may acquire a lasting exposure. A test of whether a group asking for safer housing has actually shared the risk. [Source](../../Gemini%20Neon/Reflections/2001-2500/2188%20Why%20Admitting%20You%20Feel%20Afraid%20Before%20Taking%20a%20Courageous%20Stand%20Makes%20Your%20Bravery%20Deeper%20Rather%20Than%20Weaker.md)
 
 - 11:40 AM · <a name="read-2190"></a>[Reflection on Gemini Neon 2190](Reflection%20on%20Gemini%20Neon%202190.md#back-react-2190)  
   **Give the Clerk Credit for the Mistake Too** · If the person who caught the shipping error also made it, will the company still pay for the discovery? A case for protecting the interval in which the truth can still do some good. [Source](../../Gemini%20Neon/Reflections/2001-2500/2190%20Why%20Sharing%20Real%20Credit%20Openly%20When%20a%20Team%20Succeeds%20Builds%20Trust%20That%20No%20Corporate%20Bonus%20Program%20Can%20Ever%20Buy.md)
