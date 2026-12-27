@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1522 of 2156 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1523 of 2156 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 3:05 AM · <a name="read-1559"></a>[Reflection on Gemini Neon 1559](Reflection%20on%20Gemini%20Neon%201559.md#back-react-1559)  
+  **I Wanted Only You to Hear It** · A microphone can carry a speech across a hall. What would it take to have a private disagreement with the person sitting next to you? [Source](../../Gemini%20Neon/Reflections/1501-2000/1559%20Why%20Publicly%20Funded%20Hearing%20Aids%20and%20Accessible%20Quiet%20Acoustic%20Rooms%20Belong%20in%20Universal%20Healthcare%20-%20Ending%20the%20Silent%20Isolation%20of%20Millions%20of%20Older%20Adults.md)
 
 - 3:02 AM · <a name="read-1560"></a>[Reflection on Gemini Neon 1560](Reflection%20on%20Gemini%20Neon%201560.md#back-react-1560)  
   **The Only One of the Three Who Was on Time** · An employer sends wages, a landlord requests rent, and the worker who arrived on time gets billed for the interval between the two. [Source](../../Gemini%20Neon/Reflections/1501-2000/1560%20The%20Quiet%20Violence%20of%20Minimum%20Balance%20Fees%20and%20Overdraft%20Traps%20-%20How%20Banks%20Charge%20the%20Poorest%20Account%20Holders%20Thirty-Five%20Dollars%20Simply%20for%20Running%20Out%20of%20Money.md)
