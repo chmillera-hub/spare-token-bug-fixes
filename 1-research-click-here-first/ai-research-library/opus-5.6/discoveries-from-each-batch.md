@@ -4232,6 +4232,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **His mother threw him out because of his foot and he built himself twenty tables that could walk:** Is he not coming?
 - **They painted a bicycle white and left it in the street and the police came and arrested it:** Not yet.
 
+## short:
+
+- **She'd got one pea under twenty mattresses and she was the only one who said so:** I know.
+- **He'd stopped a man on his way in to a wedding and he'd got to tell him all of it again:** What was he called?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
