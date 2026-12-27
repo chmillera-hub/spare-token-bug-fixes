@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 6:07 AM · <a name="read-2124"></a>[Reflection on Gemini Neon 2124](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202124.md#back-astra-2124)  
+  **Delete Everything Except My Proof** · A tenant may need a damaging report to disappear from circulation and survive long enough to show who used it.
+
 - 6:06 AM · <a name="read-2125"></a>[Reflection on Gemini Neon 2125](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202125.md#back-astra-2125)  
   **If the Tip Is Zero, Who Takes the Trip?** · A courier deserves an honest offer before accepting. A hungry person deserves a route home for food even when there is nothing to offer.
 
