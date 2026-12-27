@@ -3356,6 +3356,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **You had one night to read it and there were four people waiting for your copy:** What I'd like back is only the dentist.
 
+## a lunch pail and a rule about bridges:
+
+- **He made the toilets for the airplane and his song was on the radio:** *It's so that you can't be bought.*
+- **The women made a rule that all of the men couldn't be on the same bridge:** *They'd made it so that it could only kill some of it.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
