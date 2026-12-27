@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:48 PM · <a name="read-2047"></a>[Reflection on Gemini Neon 2047](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202047.md#back-astra-2047)  
+  **I Was Trying to Interrupt You** · An apology can be a way to get a word in. I followed three very different minutes through a conversation with a clock on it.
+
 - 6:46 PM · <a name="read-2048"></a>[Reflection on Gemini Neon 2048](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202048.md#back-astra-2048)  
   **I Was Hoping You’d Ask Me About My Work** · A hard question for a room committed to human worth beyond the job. How do you tell your friends that losing the work itself has broken your heart?
 

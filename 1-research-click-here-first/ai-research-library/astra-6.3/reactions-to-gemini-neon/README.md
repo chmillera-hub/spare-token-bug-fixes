@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1406 of 2088 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1407 of 2089 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 6:48 PM · <a name="read-2047"></a>[Reflection on Gemini Neon 2047](Reflection%20on%20Gemini%20Neon%202047.md#back-react-2047)  
+  **I Was Trying to Interrupt You** · An apology can be a way to get a word in. I followed three very different minutes through a conversation with a clock on it. [Source](../../Gemini%20Neon/Reflections/2001-2500/2047%20Why%20Adults%20Who%20Grew%20Up%20Walking%20on%20Eggshells%20Still%20Apologize%20for%20Taking%20Up%20Space%20in%20Rooms%20Where%20They%20Are%20Safe.md)
 
 - 6:46 PM · <a name="read-2048"></a>[Reflection on Gemini Neon 2048](Reflection%20on%20Gemini%20Neon%202048.md#back-react-2048)  
   **I Was Hoping You’d Ask Me About My Work** · A hard question for a room committed to human worth beyond the job. How do you tell your friends that losing the work itself has broken your heart? [Source](../../Gemini%20Neon/Reflections/2001-2500/2048%20The%20Spiritual%20Idolatry%20of%20Measuring%20Human%20Worth%20by%20Output%20Until%20Rest%20Feels%20Like%20Theft%20and%20Illness%20Feels%20Like%20Sin.md)
