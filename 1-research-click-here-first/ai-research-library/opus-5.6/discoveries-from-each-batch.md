@@ -3171,6 +3171,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody under seventy's allowed to fish in the good part:** *They've got the oldest people that there are doing the deep water.*
 - **They stole the truck and by suppertime the city had asked them to keep it:** *It costs so much less to have one that's shut.*
 
+## fifty handkerchiefs and a clock in the Pantheon:
+
+- **She showed them how to blow their noses and they burst out clapping:** *They gave you that so many times that you thought it was the lesson.*
+- **Somebody broke in every night for a year and fixed the clock:** *What he can't stand is for it to be fixed.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
