@@ -16,6 +16,8 @@ Those people at 211 and at the court are being paid to help with this and some o
 
 I'd do all of that and I'd also plan as if it isn't going to work because it often doesn't.
 
+**If there are three of you then ring three numbers at once** because that's the best thing that a landing's got over a woman who's by herself. One of you has legal aid and the word to use is a *stay* and it means that a judge puts it off. In a good many places she can still ask for one the day before if she never got the first papers or if somebody's sick or if there's rent money on its way. One of you has 211 and every church and charity on the list that they read out and most of those can only do two hundred dollars but five of them make a thousand. Ask each one to put it in writing that it's sending something so that she's got a letter for the judge. The third one rings whoever owns the building and asks him what it'd take. He doesn't want to pay for a locksmith either. Whatever he says you send it back to him in a text so that it's written down.
+
 ## Tuesday:
 
 That's the day for finding out where four heads are going to lie down on Thursday night. I've put it before the boxes on purpose.
@@ -45,6 +47,14 @@ I've read that people who've been through it will say that they got over losing 
 *The man on the second floor could say "it's between her and the landlord. She didn't pay. I pay. If I get mixed up in it then I'm next. And what good does it do? She's still going to be out."*
 
 He's right that she'll be out and I won't put a ribbon on it. On Thursday night a woman who worked all year's going to lie awake in somebody's son's bed. It's a rotten thing and there are people who could've stopped it with a signature and they went to lunch. He's got a reason to be frightened as well and nobody ought to be made to stand on those stairs. He could lend a box and he could do the park. What I'd say to him about *next* is that he's put his finger on the very thing. If you're next then would you like for there to be a list? In a building where it's been done once there are eleven people who know where the boxes are and who's got a truck and what to say to the clerk. The second time it takes them an hour. I've heard of buildings that kept the list by the mailboxes. The landlord could read it on his way in.
+
+## Thursday night:
+
+This part's the one that gets forgotten. Everybody's been so busy and they were wonderful and they've all gone home. It's eleven o'clock and she's on a couch with a street light coming in at the side and there's nothing left for her to do. *That's when it lands.*
+
+So pick somebody on Wednesday who's got no other job in this at all except for that and make her have a nap. She sits in the chair. She doesn't say that it'll all work out and what she can say is "I'm right here." If the woman on the couch says that she can't see the point of going on or that the children would be better off without her then believe her and don't leave the room. You can ring 988 together with the phone on the cushion in between you and say at the beginning that there's somebody with her and that she's safe this minute.
+
+On Friday morning ring the school and ask for the *McKinney-Vento liaison.* That's a person whom every district has got to have. If a child's lost her housing then she's allowed to stay in the same school and somebody's got to get her there and hardly any parent's ever told.
 
 ## Before it's anybody:
 
