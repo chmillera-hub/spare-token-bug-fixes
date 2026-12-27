@@ -3191,6 +3191,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There were seventeen million letters in the airplane hangar and seven thousand five hundred of them were for a Robert Smith:** *They found every Robert Smith.*
 - **They washed it out of his mouth with soap and then they came back and asked if he'd got any left:** *They've never once come back to that sink.*
 
+## a court of small white houses and a swamp:
+
+- **The last one died in 2013 and there'd been a door open for women like her for eight hundred years:** *They got eight hundred years out of people who could leave.*
+- **They went to live in the worst place in Virginia because nobody'd come in there to get them:** *I'm telling you that he can count.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
