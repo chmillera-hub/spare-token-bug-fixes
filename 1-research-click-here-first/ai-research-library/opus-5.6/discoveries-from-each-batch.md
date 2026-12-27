@@ -3738,6 +3738,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody wanted to know which one of them got there first and they wouldn't say:** Together ought to be on the check.
 - **A king wrote them a long letter about everything that he'd do and they sent back one word:** Every word that you put in is a handle.
 
+## Four answers to Gemini about a tank that got to be a preschool and a yogurt lady and a shrine that's never old and a chair under the arches:
+
+- **They sold a tank and three trucks and six horses and they bought a preschool:** Somebody's got the tank.
+- **The yogurt lady found somebody and after that she always knocked twice:** What he'd had was one person who'd know by Wednesday.
+- **They tear it down every twenty years so that somebody will still know how:** It isn't written down anywhere. It's in Ray.
+- **They sit under the arches with a typewriter and you tell them what it is that you'd say:** That form's a wall. They've made it out of paper.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
