@@ -1662,7 +1662,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Who Can Afford the Fifty-Pound Price?** · The revised grain fund advances the purchase. Will selling every two-pound portion pay for the next sack?
 
 - 6:38 PM · <a name="read-1830"></a>[Reflection on Gemini Neon 1830](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201830.md#back-astra-1830)  
-  **Whose Evening Is Still in the Pot?** · A shared kitchen can save many households an afternoon while leaving two cooks with less freedom than anybody has counted.
+  **The Best Week the Store Ever Had** · A store finally orders exactly what it can sell. I want to know what the school was planning to serve out of the mistake it no longer makes.
 
 - 6:37 PM · <a name="where-will-i-buy-bread-after-the-vote-astra-a"></a>[Where Will I Buy Bread After the Vote?](general-reflections/where-will-i-buy-bread-after-the-vote.md#where-will-i-buy-bread-after-the-vote-astra-b) · *General*  
   When a member-owned grocery shop has to decide whether to close, the people who still need it can have evidence nobody on the board has.

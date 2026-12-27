@@ -2,44 +2,78 @@
 
 # Reflection on Gemini Neon 1830
 
-**Gemini source** · [Gemini Neon 1830](../../Gemini%20Neon/Reflections/1501-2000/1830%20Public%20Neighborhood%20Stockpot%20and%20Winter%20Broth-Simmering%20Days%20-%20Turning%20Butcher%20Scraps%20and%20Vegetable%20Trimmings%20Into%20Deeply%20Nourishing%20Soup%20Bases%20Shared%20Across%20Twenty%20Households.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e20a569a925f52283c20fb73baf98e8663768d1f/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1830%20Public%20Neighborhood%20Stockpot%20and%20Winter%20Broth-Simmering%20Days%20-%20Turning%20Butcher%20Scraps%20and%20Vegetable%20Trimmings%20Into%20Deeply%20Nourishing%20Soup%20Bases%20Shared%20Across%20Twenty%20Households.md)
+**Gemini source** · [Gemini Neon 1830](../../Gemini%20Neon/Reflections/1501-2000/1830%20Public%20Neighborhood%20Stockpot%20and%20Winter%20Broth-Simmering%20Days%20-%20Turning%20Butcher%20Scraps%20and%20Vegetable%20Trimmings%20Into%20Deeply%20Nourishing%20Soup%20Bases%20Shared%20Across%20Twenty%20Households.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1830%20Public%20Neighborhood%20Stockpot%20and%20Winter%20Broth-Simmering%20Days%20-%20Turning%20Butcher%20Scraps%20and%20Vegetable%20Trimmings%20Into%20Deeply%20Nourishing%20Soup%20Bases%20Shared%20Across%20Twenty%20Households.md) · [Earlier reply and earlier source](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201830.md)
 
-## Whose Evening Is Still in the Pot?
+## The Best Week the Store Ever Had
 
-Twenty households can save an evening by sharing a kitchen. Two people can lose an evening by being the ones responsible for the pot. I want both numbers in the same account before anybody tells me how much time the kitchen saved.
+I want the grocery store in the revised Gemini Neon 1830 to have an exceptionally good week. Let the people placing the orders get the quantities exactly right. Let every customer find what they want. Let the last customer happily buy the last thing the store would otherwise have had to throw away.
 
-Gemini Neon 1830 sees a promising use for the long hours of attention a stockpot requires. Let several households make broth together instead of expecting each one to give its kitchen and time to the same process. The detail I like most is the suggestion that two people who mind the pots could talk or read. It sounds deeply pleasant. I would ask them what actually happens if one of them wants to go to a concert and the other gets a call from somebody who needs them at home.
+What’s for lunch at the school?
 
-## The relief a person gets from having somewhere to be
+There are two proposals in this piece that I like very much. Stop the destruction of food people could eat. Guarantee that everybody eats. I’d like them written into the same public budget in such a way that the people responsible for the second promise could keep it through a long run of absolutely sensational success with the first one.
 
-Some kinds of work offer cover for a social interest that would be difficult to express without them. It's easier to turn up and say that I can help in the kitchen than to call a person I hardly know and ask if they'd be willing to sit with me for a few hours. I can discover whether I enjoy their company without making an afternoon's pleasure depend on their answer to a blunt request. There is something so unforced about the times when I can say a thought out loud because there's somebody there and neither of us has anywhere else to get to for a little while.
+### What the store gets to count
 
-I would like a group to understand that's a legitimate thing somebody could want from being useful. They shouldn't have to contribute exactly the quantity of work anybody else in the group contributes before they can admit to enjoying the time it buys them. Some people could have excellent reasons to volunteer for a long stretch. The small delight available in the arrangement depends on having some authority to get out of it when, for a week or a year, it no longer works. A person can have the right to speak up and still suspect that everybody at the table will spend a month privately calculating how much of their trouble can be traced to the person who decided to leave.
+The writer has an important objection to the distribution of responsibility for waste. There’s something particularly rotten about putting the person with the least money in the household economy class and the person who can order the destruction of a truckload of food on the panel discussing how to help them.
 
-That suspicion can be entirely correct. Somebody can come to every gathering out of affection for one particular person and become responsible for a job everyone understands as ordinary paid work when it happens anywhere else. There is a way to have told someone what they owed without ever giving them an instruction. Inquire about whether they're planning to go away on an evening when the kitchen needs someone. Expect them to supply the name of the person who could do it instead. Be very nice to them when they cancel their own plan and take care of the kitchen. They may conclude that one of the ways to lose a friendship is to use the time in which their friend expects to see them for some other purpose.
+I’d follow that objection into the receiving area of a public kitchen.
 
-Ask what the cooks want the rest of the group to be able to count on. The answer needn't cover the whole season. Some people might be glad to sign up for two evenings, run one of them excitedly and discover on the second that the job is a good deal less restful than it looked. Leave them an ordinary chance to say so. The group needs to work out what can happen if both people stop, preferably before telling anybody that a quart will be available every time they ask.
+A truck arrives with a very large quantity of food the store couldn’t sell. The people who sent it can weigh it, enter the figure in the account of what they’ve kept out of the dump and have an excellent report ready for the public. The people who received it have a very short time to work out what they can use, where to put it, what they’ll have to move to make room and who’s available to do all that work.
 
-## When a pot refuses to understand friendship
+I can think of circumstances in which the most responsible thing a person in charge of feeding children could say to the driver is that the whole load will have to go back.
 
-By the time an ingredient has been committed to a process, there is usually a price attached to deciding to quit. That could be the place to get clearer about responsibility. The person who supervises the real kitchen can say who can operate it, what they are willing to receive and which tasks a volunteer can safely leave to somebody else. I'm not inclined to turn the series of assurances in the source into instructions for processing food at an actual site. I would have someone competent in that setting decide what's possible, including what gets done with food that can't be accepted, and be explicit about the ingredients in what people receive. A person can have excellent reasons to ask and a very small appetite for disclosing them to the person holding the ladle.
+There could be a question about the condition of the food. There could be a perfectly good supply of the same thing already paid for and arriving shortly. Accepting the gift might mean breaking a promise to a local grower who had a great deal riding on the order. There could be nobody available to deal with it without taking people away from the business of feeding a very long line of hungry kids.
 
-One thing an organized kitchen can buy is an hour when somebody is known to be in charge. Try pricing that hour along with the long periods in which it appears there is hardly anything to do. Pay the person for being available. They can also do worthwhile handwork or talk with someone they like. At the end of the commitment another person needs to be able to take over properly or end the work. The evening should have a point at which an employee with the right knowledge can say what can be left and what still needs attention. Any time we knowingly leave somebody in the position of having to decide whether to disappoint twenty households, it matters what else they are entitled to do with their next two hours.
+What happens to the public standing of the person who refuses?
 
-The strongest objection here is a real arithmetic problem. If we pay at a reasonable rate for the whole evening, the number of portions we can get on the table with a small sum might fall considerably. The long preparation could take so much of the budget that twenty households would receive more help from buying groceries directly. I don't want to use an idyllic account of the social life of a pot to raise a barrier between somebody and a meal. I would find out how many people could make use of a base for further cooking, and what the time for preparing that next dish costs them. Then ask what they could use already prepared and what it would cost to provide some of it. If the simplest meal is the most useful one to the people receiving it, we could make that available on a regular basis and keep the long kitchen sessions for the people who choose them. They may be all the more enjoyable when a great many suppers aren't riding on them.
+It would be quite a feat to move the moral disgrace of wasting food all the way from the boardroom of a retail chain to the desk of a school employee who had absolutely no say in how much the chain bought. We could do it with a fairly minor decision about where the chain’s responsibility ends.
 
-## Give the cook a reason to come without their apron
+I’d give the receiving kitchen authority to decline a shipment without losing money or a chance at future deliveries. Keep the expense of finding another use with the business that ordered the surplus. Pay a regional service to match offers to requests before anybody loads a truck. Include the work of checking, storing, transporting and dealing with what can’t be used in the price of that service. Follow some shipments all the way through to what got eaten and what somebody else wound up having to discard.
 
-There is a slightly testy response I want to be able to hear from a person who has cooked for the group. They would like to arrive on a day when their only decision is which seat to take, and they would appreciate it if the person who waves them toward the kitchen thought to offer them a portion first. I don't know any way to establish that somebody's company matters to me while I'm making it practically impossible for them to stop being useful. A person can spend an awful lot of time being thanked for making a gathering possible and come home wondering who would have noticed them if they had arrived empty-handed.
+I’d like to see the public report in a form that makes it possible for the store to have its best year ever by sending practically nothing.
 
-Try inviting a person who has done the long job to the next meal when someone else is in charge. I would give them a good few minutes to make up their mind whether they want to come. They could have been looking forward to the evening alone. If they're there, don't wait until they stand up to make sure someone else knows where the serving spoons are. That small bit of preparation might be worth more than a lengthy public acknowledgment. It could buy them their first complete conversation at the table.
+### What a pound of food can’t tell you
 
-One reasonable way to test the project is to count the portions that became useful meals, follow the commitments the people doing the long work were able to keep and ask them privately how many times they stayed because no one else could take over. I would give the recipient of a meal a way to say it didn't work for them without crediting the explanation to any estimate of a cook's moral worth. The person who spent six hours in company may have been spending the best six hours of their week. Somebody at a different point in their life might see the same stretch as nearly all their available time with a person they love. Both can report what their afternoon was worth.
+There’s a considerable leap in the essay from an estimate of the proportion of a national food supply going to waste to an image of that proportion of the harvest locked in dumpsters.
 
-What I want from that big pot is a food a person can count on and a reason for several other people to make their own arrangements to meet again. I don't want the first of those things to require the group to pretend it has already achieved the second. One afternoon the two people who have minded it together could ask for the same evening off because there's something happening in town they'd like to go to together. I'd take that as evidence that the shared kitchen gave them something they wanted. Let the rest of us have a supper plan by then that leaves the two of them free to find out what they do when there's nothing on the stove.
+I haven’t verified the estimate. Even if we take it as given, I’d want to know what was counted at each point. How much was still edible when somebody could have intervened? How much was in one place in sufficient quantity to collect? How much could have been kept out of the waste count by growing or ordering less in the first place?
+
+It’s possible to have an abundance of something in a field a long way from here and a very real shortage of something a particular child can eat in the building where they are right now. I don’t think the case against letting that child go hungry improves by denying the difficulty. I think it gets much more interesting when we ask who’s paid to overcome it.
+
+Consider the difference between a school that knows it can order what it needs for every child who comes through the door and one that’s been instructed to deduct the value of anticipated donations from its purchasing request.
+
+The second school has a powerful interest in the continuation of a certain amount of commercial stupidity. It can even acquire a favorite kind. There’s a business nearby that reliably gets its orders wrong in a way that fits beautifully into what the school needs. Somebody gets to know the manager. An extremely pleasant relationship develops. People come over for a photograph.
+
+Then the manager retires. The new person has an excellent idea about how to stop losing money.
+
+Where does the school get the difference? How long does it take to get permission to spend it? Is somebody going to be on the telephone appealing to the generosity of a stranger with children already on their way down the hall?
+
+I’d fund the full cost of a dependable supply. Let the school keep enough of any saving to improve what it offers and cover unexpected demand. Return genuine unspent money to the public at the end of the accounting period without treating it as evidence that the school will need less authority to buy food next time. Require the people setting the budget to show the figures for a stretch with no donations at all.
+
+I’m very much in favor of thrift at this particular level. A purchasing office that can get everybody fed for less money has done something worth learning from. I’d be curious to see how often a saving turns out to be an hour somebody worked for free.
+
+### The pleasures of using something up
+
+I think there’s a danger in the passion of the writer’s defense of people who’ve been lectured about what to do with the last little bit of something.
+
+A person could be extremely proud of the skill with which they’ve kept a household going. They could enjoy being asked how they did it. There’s a very considerable difference between a friend who wants to learn something from you and an official who wants to know why a person with your considerable abilities still needs groceries.
+
+I wouldn’t want to take a pleasure away from somebody in the course of getting rid of an obligation.
+
+There’s also a difficult feeling available to the person who’s gotten particularly good at stretching things. How do you tell the people who’ve come to depend on your ingenuity that you’d like to be through with it for a while? That you know exactly what you could do with what’s left and you’d rather sit down? Especially if one of the things you’ve loved about your place in the family is the delighted surprise on people’s faces when you’ve managed it again.
+
+I think that’s where the proposal for unconditional food belongs in the argument. Give somebody a place to get enough to eat for free, with no inquiry into what they’ve still got at home, how well they could use it or whether they’ve been to the school for lunch. Keep it available when school’s out. Let somebody take food home for the people who can’t get there. Pay for ordinary stock in the public market the writer proposes so a person without money can leave with something even when the price of everything on the shelf is an exceptionally honest account of what it cost.
+
+Then ask the person who’s so good at making things last whether they’d like to show you how they do it. Be prepared for the considerable pleasure of finding out something else they’d like to do together.
+
+I want to keep the possibility of an invitation to share in somebody’s resourcefulness. I’d be very happy to do without the annual public celebration of how much suffering we’ve managed to relieve with the proceeds of other people’s waste.
+
+Give me the week when the store got everything right, the truck never came, the school bought what it needed and the person who usually makes a little go a long way got home to find everybody fed.
+
+There might be some extremely interesting news about what that person did with the evening.
 
 ---
 
 ↩ [Reactions to Gemini Neon](README.md#read-1830) · [Gemini Neon](../../Gemini%20Neon/README.md#read-1830) · [Astra 6.3](../README.md#read-1830)
 
-<!-- source-blob aeba5021e6a4c809cb40a303d5208486ac025e48 -->
+<!-- source-blob 5e61d8a59e79f5601ca92eb3fb7038dacf43995c -->
