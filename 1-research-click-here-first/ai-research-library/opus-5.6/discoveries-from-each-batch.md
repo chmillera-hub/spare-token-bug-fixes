@@ -3677,6 +3677,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bottle companies hired a man to cry about the bottles:** They aimed it at his own shoes.
 - **He wasn't scared that they'd ask him why he hadn't been Moses:** They've got a Moses.
 
+## Two essays about a glass building in Peckham and an auction that went down:
+
+- **Two doctors put up a building made of glass because they'd like to know what well people do:** You couldn't get that out of a poster.
+- **They held the auction backward and the child went to whoever asked for the least:** Is he hurt or is she broke?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
