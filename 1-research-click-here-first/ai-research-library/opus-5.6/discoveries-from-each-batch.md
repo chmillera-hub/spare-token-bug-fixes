@@ -4162,6 +4162,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The old man walked in and said count me as one of your sons and give me my share:** What would you need?
 - **They'd cleared the people out for sheep and then a war came and he needed some people:** You can't call up a sheep.
 
+## short:
+
+- **For the first hundred years he'd have made you rich and by the fourth he was furious with you:** What was it like?
+- **He said to leave the mayonnaise off because it'd go bad in the sun:** How many toilets have we got?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
