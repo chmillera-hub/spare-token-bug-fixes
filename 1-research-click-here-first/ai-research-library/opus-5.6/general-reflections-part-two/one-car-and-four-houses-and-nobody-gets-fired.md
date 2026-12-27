@@ -18,7 +18,7 @@ I'd put the bus back. I'd put that first and I'd want it to come every ten minut
 
 ## What the four houses do:
 
-This is a plan and it's got four houses in it because three isn't quite enough and at six people start to lose track. It takes one evening to set up and you ought to do it *before* anybody's alternator goes.
+This is a plan for people who've each got a car of their own that might quit. There's an older page about [four families who went in on just one](../general-reflections-part-two/there-are-four-families-and-one-car-and-its-never-been-late.md) and that saves a good deal more money if you're ready for it. This one's got four houses in it because three isn't quite enough and at six people start to lose track. It takes one evening to set up and you ought to do it *before* anybody's alternator goes.
 
 **Get the whole week on one piece of paper.** You'll need a big one. Across the top there's every hour from four in the morning till midnight and down the side there's each house. Everybody puts in where they've got to be and when and what'd happen if they weren't. Do that last part. There's a great difference between "I'd be late for the gym" and "I'd lose the job" and you've got to be able to see it from across the room.
 
