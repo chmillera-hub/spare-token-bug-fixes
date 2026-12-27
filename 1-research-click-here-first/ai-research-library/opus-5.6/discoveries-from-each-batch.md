@@ -2658,6 +2658,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Twelve people can say no to the whole thing and the judge has been told not to mention it:** *What have you turned loose on the town? A fed baby.*
 - **Eleven people at that party wanted to talk about something that mattered and every one of them thought that it was only him:** everybody's being polite to a wish that nobody's got.
 
+## a congressman on a couch and a chemical in everybody:
+
+- **He sleeps at the office because the rent's too high and they wrote it up as a nice story about thrift:** *There's a warm building and it's empty and somebody needs to lie down.*
+- **There's something in your blood and some men in a meeting have known about it since 1975:** *If you hurt everybody then there's no one left over to compare it to.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
