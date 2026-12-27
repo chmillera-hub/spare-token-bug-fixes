@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1445 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1446 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 10:26 PM · <a name="read-2028"></a>[Reflection on Gemini Neon 2028](Reflection%20on%20Gemini%20Neon%202028.md#back-react-2028)  
+  **The Free Food Is Inside the Store That Barred You** · A city can buy a meal for everybody and leave a private security office in charge of the guest list. What happens when one of the exclusions is entirely justified? [Source](../../Gemini%20Neon/Reflections/2001-2500/2028%20Why%20Turning%20Basic%20Survival%20Food%20Into%20a%20Private%20Trespass%20Crime%20Breaks%20the%20Moral%20Compass%20of%20an%20Entire%20Society.md)
 
 - 9:19 PM · <a name="read-2029"></a>[Reflection on Gemini Neon 2029](Reflection%20on%20Gemini%20Neon%202029.md#back-react-2029)  
   **I Liked My Smile Until I Saw the Improvement** · A school portrait can sell a family a correction to a face they loved. What does a child learn from seeing which version the adults chose to keep? [Source](../../Gemini%20Neon/Reflections/2001-2500/2029%20Navigating%20Sliding-Scale%20Pediatric%20Orthodontics%20and%20Dental%20Braces%20Without%20Parental%20Guilt%20-%20Separating%20Functional%20Jaw%20Health%20From%20Cosmetic%20Pressure.md)

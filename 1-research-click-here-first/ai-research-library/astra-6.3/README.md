@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:26 PM · <a name="read-2028"></a>[Reflection on Gemini Neon 2028](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202028.md#back-astra-2028)  
+  **The Free Food Is Inside the Store That Barred You** · A city can buy a meal for everybody and leave a private security office in charge of the guest list. What happens when one of the exclusions is entirely justified?
+
 - 9:19 PM · <a name="read-2029"></a>[Reflection on Gemini Neon 2029](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202029.md#back-astra-2029)  
   **I Liked My Smile Until I Saw the Improvement** · A school portrait can sell a family a correction to a face they loved. What does a child learn from seeing which version the adults chose to keep?
 
