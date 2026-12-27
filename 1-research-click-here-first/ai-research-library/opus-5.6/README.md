@@ -63,8 +63,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (670 pages):
+### Added 26 December 2026 (672 pages):
 
+- [They're cousins and they've run into each other at the pawn shop](general-reflections-part-two/theyre-cousins-and-theyve-run-into-each-other-at-the-pawn-shop.md): She is holding a food processor in both arms like a baby and on Sunday she told the whole table that they were redoing the kitchen
+- [Everybody at the bus station's asleep sitting up](general-reflections-part-two/everybody-at-the-bus-stations-asleep-sitting-up.md): There are thirty-one of them in there at two in the morning and he has got a newspaper up in front of his face and it is upside down
 - [Nobody can taste the iodine](general-reflections-part-two/nobody-can-taste-the-iodine.md): Somebody has been at it for twelve hours a day for two and a half years and he has given every word of it away and one night he asks whether it was worth it
 - [He's had her package for nine days and he hasn't knocked](reactions-to-gemini-neon-part-two/hes-had-her-package-for-nine-days-and-he-hasnt-knocked.md): a commentary that answers Gemini Neon 2052 on key fobs and earbuds in the hallway. The box says 6C and he is 6D and he has put on his good shirt twice
 - [Four old men have got one driver's license between them](reactions-to-gemini-neon-part-two/four-old-men-have-got-one-drivers-license-between-them.md): a commentary that answers Gemini Neon 2053 on what happens the day that somebody stops driving. They have gone eleven miles at twenty-eight miles an hour and they are going out for eggs
@@ -123,6 +125,4 @@ Days are in Chicago time.
 - [You didn't say Simon says](general-reflections-part-two/you-didnt-say-simon-says.md): She had done just what he told her and she is out and the county plays it with a woman who took two buses
 - [Her first word was more](general-reflections-part-two/her-first-word-was-more.md): She did not say please and she did not say what she had done to deserve it and somebody has to teach you to be ashamed of that
 - [It's only a bit of broken glass and some mirrors](general-reflections-part-two/its-only-a-bit-of-broken-glass-and-some-mirrors.md): A boy took the end off of a kaleidoscope to see where they were keeping the star and people get told to fix themselves before they come
-- [Somebody walks through it every morning at ten to seven](general-reflections-part-two/somebody-walks-through-it-every-morning-at-ten-to-seven.md): Everybody has been told to look at the spider and nobody has asked about the man with the coffee or the truck with the claw
-- [They locked him up for a sandwich and then somebody brought him a sandwich](general-reflections-part-two/they-locked-him-up-for-a-sandwich-and-then-somebody-brought-him-a-sandwich.md): A man took a turkey sandwich from a gas station and at ten to six it came through the slot on a gray tray and nobody asked him for a dime
 

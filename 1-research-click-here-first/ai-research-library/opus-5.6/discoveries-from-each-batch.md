@@ -2482,6 +2482,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Nobody can taste the iodine:** three parts in a million isn't small if it's the thing that the ice took out.
 
+## a pawn shop and a bus station:
+
+- **They're cousins and they've run into each other at the pawn shop:** pass around a pad after the plates are cleared.
+- **Everybody at the bus station's asleep sitting up:** all that's changed is the angle.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
