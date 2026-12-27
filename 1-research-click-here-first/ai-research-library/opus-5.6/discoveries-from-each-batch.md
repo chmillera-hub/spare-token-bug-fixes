@@ -2980,6 +2980,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He had himself nailed into a crate and mailed because the post office took better care of a box than of a man:** *A crate had rights.*
 - **When the mill shut everybody had all the time in the world and they quit reading:** *In the meantime it gets to be noon.*
 
+## a sledgehammer and a bench by the water:
+
+- **The president took a sledgehammer to the army and gave the keys to a museum:** *They could make a thing that goes ON.*
+- **Three grandmothers on a bench and the baby wasn't any of theirs:** *There was a baby and he was hungry and there was a lap.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
