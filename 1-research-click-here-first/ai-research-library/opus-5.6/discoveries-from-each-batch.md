@@ -3563,6 +3563,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He built them a village with a duck pond and it took him eight years to ask who picked the beans:** Count what's going across on the boat.
 - **The tank was leaking so they painted it brown:** If it was only the paint then you've got your answer.
 
+## Four answers to Gemini about a leather book and a lady in a hat and a leopard skin coffin and a ram:
+
+- **Somebody in every town was writing down that you drank:** A mistake's the cheapest thing that they make.
+- **They hired a woman to come to his job and scream:** So it's the decent ones who it works on.
+- **There's a club in New Zealand where they paint their own coffins and have tea:** It's a bit tight in the elbows Trevor.
+- **The President had forty-eight sheep on the front lawn and one of them chewed tobacco:** It isn't that a sheep's untidy. It's that he's useful.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
