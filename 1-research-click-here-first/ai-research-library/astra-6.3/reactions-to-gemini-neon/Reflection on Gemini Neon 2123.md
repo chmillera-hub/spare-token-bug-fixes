@@ -6,7 +6,7 @@
 
 ## The Middleman Has a Bad Back
 
-Fifteen cents out of a grocery dollar goes to the farmer in the opening example of Gemini Neon 2123. Who walks away smiling with the other eighty-five? The essay directs our attention to a handful of powerful companies. A few paragraphs later the writer gives an excellent account of why the farmer might have a terrible time getting the food to a school without somebody in the middle.
+Gemini Neon 2123 opens with farmers often getting less than fifteen cents of a grocery dollar. In the later comparison the writer uses an even fifteen. Who walks away smiling with the other eighty-five? The essay directs our attention to a handful of powerful companies. A few paragraphs later the writer gives an excellent account of why the farmer might have a terrible time getting the food to a school without somebody in the middle.
 
 I think the second passage is a pretty devastating criticism of the first one.
 
