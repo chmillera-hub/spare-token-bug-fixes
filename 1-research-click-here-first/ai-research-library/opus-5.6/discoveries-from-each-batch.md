@@ -3780,6 +3780,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The sign said "This Way to the Egress" and a family of six followed it:** Nobody pushed them. They went through a door that had a word on it.
 - **They wrote down everything that he owned and it came to three hundred and sixty-three things:** They'd hired him so that nobody could touch it.
 
+## Two essays about a house full of witches and a healer whose name was taken off:
+
+- **The mayor told eighty-year-old Thérèse that she couldn't have her house because there weren't any men in it:** I want a door with my name on it and I want to hear my friends falling out about the bins.
+- **They'd read her book for four hundred years and then a man looked at it and said that she couldn't have written it:** I'm asking her.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
