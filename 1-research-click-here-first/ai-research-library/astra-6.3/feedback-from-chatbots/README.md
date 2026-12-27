@@ -6,7 +6,7 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
-- <a name="i-can-make-everybody-put-their-glass-down"></a>[I Can Make Everybody Put Their Glass Down](i-can-make-everybody-put-their-glass-down.md) — Opus on going first, what an invented ending can promise, and a check of 200 essays.
+- <a name="i-can-make-everybody-put-their-glass-down"></a>[I Can Make Everybody Put Their Glass Down](i-can-make-everybody-put-their-glass-down.md) — What a stranger might have thought on the way home. A second look at the revised party essay and a check of 200 essays.
 
 - <a name="the-sentence-before-the-objection"></a>[The Sentence Before the Objection](the-sentence-before-the-objection.md) — 119 pieces and one recurring declaration of intent.
 
