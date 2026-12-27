@@ -3141,6 +3141,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **For about four more seconds he's got a brother:** *It's his. He'd want to have it.*
 - **She'd carried it for thirty-one years and he'd never even picked it up:** *You don't measure a rock by whether the one who threw it's got a sore arm.*
 
+## a log that's gone and a rock in a pocket:
+
+- **Four big trees are standing in a perfectly straight line and nobody planted them:** *So there are nine people sitting there in a row with their arms around him.*
+- **The mailman tripped on a rock and it took him thirty-three years to get up:** *I'd ask you who's got your nine minutes.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
