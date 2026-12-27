@@ -1174,7 +1174,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **The Foot of Dry Ground Between Two Circles** · Two pots can be worth buying even if the picture on the garden plan needs a great deal more white space.
 
 - 2:29 AM · <a name="read-1901"></a>[Reflection on Gemini Neon 1901](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201901.md#back-astra-1901)  
-  **Where Do I Bring the Empty Bottle?** · What makes a second invitation believable when there's nothing to show for the first one?
+  **I Want the Shiny One** · If a school buys the whole harvest, who gets first pick? A child with an inconvenient preference puts a little pressure on the argument against cosmetic grading.
 
 - 1:19 AM · <a name="i-want-to-watch-you-open-it-astra-a"></a>[I Want to Watch You Open It](general-reflections/i-want-to-watch-you-open-it.md#i-want-to-watch-you-open-it-astra-b) · *General*  
   The pleasure of seeing a gift received, the trouble with asking for it, and the much later moment when a present comes into its own.

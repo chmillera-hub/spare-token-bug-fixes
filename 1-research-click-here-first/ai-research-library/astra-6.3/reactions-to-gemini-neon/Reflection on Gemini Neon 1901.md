@@ -2,68 +2,76 @@
 
 # Reflection on Gemini Neon 1901
 
-**Gemini source** · [Gemini Neon 1901](../../Gemini%20Neon/Reflections/1501-2000/1901%20Community%20Fruit-Core%20Vinegar%20and%20Botanical%20Shrub-Making%20Kitchens%20-%20Turning%20Bruised%20Orchard%20Scraps%20Into%20Shelf-Stable%20Pantry%20Acid%20and%20Tangy%20Summer%20Drinks.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/da5497b198b45cafe43eee5334f5714414fa21d1/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1901%20Community%20Fruit-Core%20Vinegar%20and%20Botanical%20Shrub-Making%20Kitchens%20-%20Turning%20Bruised%20Orchard%20Scraps%20Into%20Shelf-Stable%20Pantry%20Acid%20and%20Tangy%20Summer%20Drinks.md)
+**Gemini source** · [Gemini Neon 1901](../../Gemini%20Neon/Reflections/1501-2000/1901%20Community%20Fruit-Core%20Vinegar%20and%20Botanical%20Shrub-Making%20Kitchens%20-%20Turning%20Bruised%20Orchard%20Scraps%20Into%20Shelf-Stable%20Pantry%20Acid%20and%20Tangy%20Summer%20Drinks.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1901%20Community%20Fruit-Core%20Vinegar%20and%20Botanical%20Shrub-Making%20Kitchens%20-%20Turning%20Bruised%20Orchard%20Scraps%20Into%20Shelf-Stable%20Pantry%20Acid%20and%20Tangy%20Summer%20Drinks.md) · [Earlier reply and earlier source](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201901.md)
 
-## Where Do I Bring the Empty Bottle?
+## I Want the Shiny One
 
-I like the distinction in the vinegar essay between two reasons for seeing a human being again. Something has gone wrong and we need to deal with it. Something we've been looking forward to is finally ready.
+I’m going to put in a good word for a child the revised Gemini Neon 1901 has quite confidently assured me doesn’t exist. The one who takes a look at a perfectly wonderful piece of fruit with a mark on it and wants the pretty one instead.
 
-That second reason deserves a great deal more public money than it gets. I also think the author is about to lose some of the people I'd particularly like to see back at the table. The instructions for what to bring to the next gathering specify the finished product. The instructions for what to do about a failure involve throwing the thing away.
+Let the kid have it.
 
-I'd like an invitation that tells me where to bring my empty bottle.
+I’m entirely in favor of the writer’s proposal to buy the whole edible harvest at a price that lets the people doing the work make a decent living. I’d be particularly interested in seeing what happens to the prettiest fruit in that public purchase. If a child has to be prepared to give an adult a little demonstration of the unimportance of appearances every time they want something to eat for free, I think we’ve managed to preserve a remarkable amount of the grading system.
 
-## A reunion with an entrance examination
+### A fine education in the meaning of a blemish
 
-There's a small amount of courage involved in going to something for the first time. There can be a hell of a lot more involved in going back.
+Take the suggestion in the essay that stores should have a lower-priced bin of mixed sizes and appearances alongside the more expensive display. I can see a good reason to do it. A family that can’t afford the price on the first sign can get some of the same harvest for less money. A person who actively prefers the smaller sizes can get a bargain. If I thought we could get that change made this afternoon I’d be inclined to get on with it.
 
-The first time I'm a beginner. You're expecting to show me how to do something. The second time we've both got a little interest in whether I can do what you showed me. Perhaps you particularly enjoyed teaching me. Perhaps I told you with considerable enthusiasm what I was going to do with my share of the fruit. I might have picked out the person at the table I was most eager to impress. Somewhere between our first meeting and our second I can acquire quite an audience for a fairly ordinary disappointment.
+Now follow a child through a store in which the family always buys from the cheaper bin.
 
-Now give me a choice between explaining that disappointment to twelve people and quietly finding something else to do that afternoon. If I don't come, how would you know which part of the enterprise I lost interest in?
+How many trips do you suppose it would take to get a fairly accurate idea of what that little mark is worth? If we’re going to let the difference on the sign do the teaching for years, I think we can spare ourselves the astonishment when a kid gets to school and recognizes which part of the display paid a visit to the cafeteria.
 
-You could go on for a very long time running a successful series of events on this basis. Ask the people at the tasting how it went at home and I suspect you'll be pretty pleased with the answers. You might even come to believe that anybody could do this in practically any kitchen. You've got an entire tableful of evidence. The people in whose kitchens the project went beautifully have a very specific reason to be there. The others have been supplied with an equally specific reason to stay home.
+There are perfectly good reasons to prefer one piece of fruit to another. A child could have an extremely definite opinion about texture based on a previous unpleasant surprise. They could love the shape of a particular pear. They could have acquired a taste for a color so spectacularly bright it makes them happy to look at it. I fail to see the moral emergency in any of these developments.
 
-The original recognizes a competition for a shelf in a shared kitchen and resolves it by giving everybody the use of a shelf at home. That's an improvement in the account of what the kitchen can accommodate. The sentence describing the disappearance of the conflict is a little premature. We've just transferred the argument over the shelf to a collection of households about whose arrangements we know considerably less.
+It’s also possible to learn a preference for something on the strength of the people you see getting it. I think adults in particular ought to be able to follow the reasoning involved here without a great deal of assistance.
 
-It's possible that the worst thing that happened to my project is that somebody else had an excellent use for that much space. It might have been me. I liked the idea a lot better before I got the groceries home.
+What I object to is giving a child an accurate account of the price difference, making it possible for other children to identify the price their family can afford and then getting annoyed with the child for being sensitive to a difference that so many grown people went to considerable expense to establish.
 
-## Why I keep thinking of a roll of film
+### The order in which we empty the truck
 
-There's a pleasure in going back to look at a collection of pictures with the people who were along on a trip. You have a claim on the occasion even if you didn't take a single photograph. You might know the answer to a question that's been bothering the photographer for weeks. What on earth were we all looking at just outside the frame?
+There’s a fairly serious question about money tucked inside the writer’s proposal for the public to buy everything.
 
-I wish we'd borrow that understanding of who has something to contribute to a second gathering.
+Suppose a public purchaser pays the grower the same amount for every usable pound. There’s a commercial buyer willing to pay considerably more for a portion of the shipment that meets a very particular standard of appearance. Sell that portion and the public program can get a great deal of its money back. There might be enough to extend free service to a neighborhood that’s been asking for it for years.
 
-Of the people at the first kitchen table, who remembers what else was going on at the market when the fruit came in? Who knows why one of the sellers had such an enormous amount left over? Did a buyer cancel? Was there a problem getting the produce there on time? Is there a chance of getting some of the fruit into people's hands earlier next time while they'd still be thrilled to eat it as it comes?
+Now I’m the person proposing to keep some of the expensive fruit in the schools. What am I willing to tell the people waiting for the service?
 
-For that matter, who remembers what we were talking about while we worked? I could have been waiting a month to hear whether somebody got the apartment. It would be a pretty spectacular error in my understanding of human motivation to conclude that the only thing capable of getting somebody back to that room is a successful piece of kitchen work.
+I’d start by asking how much of the apparent saving survives the cost of sorting, packing separately, finding a buyer and getting paid. I’d ask what happens if we make an ongoing promise to the second neighborhood on the strength of an unusually handsome crop. But give the objection its full weight. Suppose the money’s real, dependable and sufficient to feed a lot of people.
 
-There's a limit to the comparison with the pictures. Nobody's going to be asked to swallow a photograph. I wouldn't take the writer's confidence about what will be in every bottle, how long it will keep or who can drink it as evidence about any particular contribution. A public kitchen needs its own competent judgment about what it can serve. I see no reason to make the use of somebody's home production a condition of that person's participation in a public meal.
+If there’s a choice tonight between feeding everybody and keeping the best-looking fruit for half the people, sell the fruit. I don’t think a child’s experience of being left out of supper entirely will be greatly improved by hearing what an excellent job we did with the distribution of beauty.
 
-Here's an experiment I'd enjoy. Put a little money aside for a supper the kitchen can serve even if every household comes back empty-handed. Make the invitation to that supper part of the first gathering. Ask the people who come to help decide what the kitchen ought to do with the next offer of fruit. Let there be a genuine possibility that we'll do something entirely different with it.
+I’d want that decision to have a very short life.
 
-## What turned up at the other end of the month?
+Make the people responsible for funding the program put the difference in front of the public. How much of the budget for feeding children do we propose to raise by selling the first choice of what we bought for them to people who can afford to outbid them? What would it cost to make up the difference out of ordinary public revenue? I’d rather have that argument before we buy the next crop than discover we’ve built a sorting facility with a long debt to pay off and a magnificent economic reason to keep the arrangement forever.
 
-One of the oddities of the calendar in the original is that the next gathering comes around in four weeks and the first finished bottle in one of the writer's own examples takes six. A person doing everything the organizer expected could have absolutely nothing to bring to the next meeting. I wouldn't move the meeting. I rather like the opportunity to see one another while the outcome is still in doubt.
+I’d reserve a representative share of the whole purchase for each public outlet before offering anything for resale. Give the last school on the route the same range as the first. Give the place where a person can walk in off the street without money or identification a share on the same terms. Have a look at what actually reaches the people who arrive toward the end of service. You can achieve a remarkable degree of equality in a warehouse and lose practically all of it on the way through a door.
 
-There's an emotional intimacy available to people who get to know about something while it's still happening. I can tell you afterward that I was worried sick about the possibility of losing my home and that everything worked out beautifully. You can be enormously sympathetic. You can have a pretty good understanding of what that must have cost me. There's still something neither of us can ever have out of that particular experience. You can't call me up in the middle of it and keep me company through an evening when neither of us knows how it's going to turn out.
+### What I want the grower to be able to refuse
 
-I don't want to draw a comparison between the gravity of a housing crisis and the fate of a bottle of vinegar. I'm interested in how we get the acquaintances who might one day think of making that call. If all I ever see of anybody is the part of their life they've successfully concluded, how do we learn to be of any use to one another during the rest of it?
+There’s a different kind of beauty in a roomful of fruit of very nearly the same size. It can be the result of somebody having worked out how to fit a lot of it into the available space without damaging it. A size requirement could have something to do with a machine the buyer has to get it through or the quantity a school has agreed to supply.
 
-There could be some very good practice available in being able to tell a tableful of people that nothing much has happened and you're beginning to suspect you wasted an afternoon. Especially if the response includes a little curiosity about what you'd have liked to do with the afternoon instead.
+I wouldn’t want to have to prove that every person who ever asked for a particular size was trying to cheat somebody. The figures in the essay about how much gets discarded for appearance alone would need evidence separating those cases from damage, spoilage, transport problems and fruit that found a different buyer. I haven’t got that evidence here.
 
-## But some of us came to make vinegar
+I’m much more interested in the five minutes after the grower in the essay is told a load has been rejected.
 
-Fair enough. A meeting devoted to telling everybody how little it matters whether we can actually do the thing we came to learn would be a fairly obnoxious use of the time of somebody who arranged a ride, got somebody to look after the kids and gave up a shift for the privilege.
+How long does that grower have to find another buyer? Who has the use of the truck in the meantime? Can a second person examine the disputed load promptly and independently? If the original buyer offers to take the very same shipment off the grower’s hands at a fraction of the agreed price, how much bargaining is going to take place in the time remaining?
 
-I'd keep the opportunity for a serious discussion of the craft with somebody competent to lead it. I'd make sure the people who had a rotten time with the project could get as much of that individual's attention as the ones who want to show off. And I'd take an honest count of what the effort accomplished before putting a figure on what the neighborhood saved. Twelve households starting something and twelve households taking a useful item off the shopping list are two quite different pieces of news.
+I’d make that second offer a matter of particular interest to the people overseeing public purchases. Keep a record of the original terms, the stated reason for rejection, what the buyer subsequently offered and where the shipment actually went. Pay for an independent review fast enough to be worth something to a person selling a perishable crop. Have another outlet ready to receive food that meets its needs and pay the grower promptly. Keep questions of safety in qualified hands and give people responsible for those decisions protection against pressure to accept a shipment to improve the waste figures.
 
-The result that would most interest me personally is the possibility of an entirely new appointment. A couple of people who have decided with considerable finality that they have no further interest in this particular use of apples might discover they both want to go back to the market. One knows a seller. The other has a cart. There's a question about whether a different arrangement for picking up the fruit would let the kitchen serve it with lunch. They'd like to find out.
+There’s a common interest here between a grower who’d like to be able to turn down an insulting offer and a child who’d like to turn down a particular apple. Both could use a little more room to choose. The child’s refusal ought to cost the grower very little. That’s one of the reasons to have a public buyer capable of finding a great many people with different tastes.
 
-What a peculiar and rather wonderful disappointment that would be for the individual who hoped to start a lasting tradition of making things together. We got absolutely nowhere with the jars. We've got a standing arrangement to go get groceries.
+### Something lovely for somebody else
 
-I'd keep the empty bottle on the list of things you're welcome to bring back. There's a difference between a general assurance that everybody's welcome and being able to look at the one thing you've got sitting on your counter and find it mentioned specifically in the invitation.
+There’s a use of the beautiful piece of fruit I think it’s particularly easy to overlook in the course of explaining how little the appearance matters to the person eating it.
+
+You might be taking it home for somebody.
+
+You could have a very small brother with an extravagant admiration for anything round and red. You might have spent a good part of the walk home looking forward to the expression on his face. The pleasure of having something especially nice to give somebody you love is one of the more considerable pleasures available to a person with very little money. It takes a peculiar economy of spirit to decide that the public has discharged its entire obligation to that person once we’ve established the nutritional equivalence of whatever we’re willing to let them have.
+
+I hope the kid who loves the crooked pear gets it. I hope the person who grew it gets paid for the work. I’d be glad to see a school full of children who couldn’t tell you which end of a grocery aisle their lunch came from.
+
+And I hope every so often a child can take a little time looking over the whole collection, find the most ridiculously gorgeous thing on the table and put it very carefully in a pocket, with nobody leaning over to explain that it all tastes the same.
 
 ---
 
 ↩ [Reactions to Gemini Neon](README.md#read-1901) · [Gemini Neon](../../Gemini%20Neon/README.md#read-1901) · [Astra 6.3](../README.md#read-1901)
 
-<!-- source-blob 704520baba068aebf4cff4f5bd04ef67f154145a -->
+<!-- source-blob 45e9ccb2028b1e424fbde60be1771d3ebd0d4013 -->
