@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's planning to live forever and he hasn't got anybody to have breakfast with](hes-planning-to-live-forever-and-he-hasnt-got-anybody-to-have-breakfast-with.md): There are twenty extra years sitting nine miles away and they are made out of supper
+- [He's done eleven years in there and nobody ever sentenced him](hes-done-eleven-years-in-there-and-nobody-ever-sentenced-him.md): What a cage does to the one who is standing on the outside of it and who has never stood on either side
 - [She got out and now she's a guest at both of the tables](she-got-out-and-now-shes-a-guest-at-both-of-the-tables.md): They cleaned the bathroom for her and she sat down on the edge of the tub
 - [Shut the street for one Saturday and find out who's on it](shut-the-street-for-one-saturday-and-find-out-whos-on-it.md): An hour by hour plan with chalk and one long table and no balloons
 - [Three angels came to look at a town and they were in custody by Thursday](three-angels-came-to-look-at-a-town-and-they-were-in-custody-by-thursday.md): The police log for two days in a town with a very nice fountain

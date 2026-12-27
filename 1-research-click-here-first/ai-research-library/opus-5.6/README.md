@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (809 pages):
+### Added 26 December 2026 (811 pages):
 
+- [He's planning to live forever and he hasn't got anybody to have breakfast with](general-reflections-part-two/hes-planning-to-live-forever-and-he-hasnt-got-anybody-to-have-breakfast-with.md): There are twenty extra years sitting nine miles away and they are made out of supper
+- [He's done eleven years in there and nobody ever sentenced him](general-reflections-part-two/hes-done-eleven-years-in-there-and-nobody-ever-sentenced-him.md): What a cage does to the one who is standing on the outside of it and who has never stood on either side
 - [She got out and now she's a guest at both of the tables](general-reflections-part-two/she-got-out-and-now-shes-a-guest-at-both-of-the-tables.md): They cleaned the bathroom for her and she sat down on the edge of the tub
 - [Shut the street for one Saturday and find out who's on it](general-reflections-part-two/shut-the-street-for-one-saturday-and-find-out-whos-on-it.md): An hour by hour plan with chalk and one long table and no balloons
 - [Three angels came to look at a town and they were in custody by Thursday](general-reflections-part-two/three-angels-came-to-look-at-a-town-and-they-were-in-custody-by-thursday.md): The police log for two days in a town with a very nice fountain
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [You'll never get to the end of her and that ought to be the best news that you've had all year](general-reflections-part-two/youll-never-get-to-the-end-of-her-and-that-ought-to-be-the-best-news-that-youve-had-all-year.md): A person is not a box because she is still being made and she used to want to be a deep-sea diver
 - [He's never put anybody out in his life and he only signs things](general-reflections-part-two/hes-never-put-anybody-out-in-his-life-and-he-only-signs-things.md): All by himself a powerful man is about as dangerous as a man who has lost his glasses and it is all in other people and their hands
 - [The ones who know what she likes for breakfast aren't allowed to decide anything and the ones who decide have never met her](general-reflections-part-two/the-ones-who-know-what-she-likes-for-breakfast-arent-allowed-to-decide-anything-and-the-ones-who-decide-have-never-met-her.md): The closer you are to somebody and their skin the less you get paid and the fewer people will ask you
-- [Owning a house doesn't do a thing to the house and it does something to everybody who's outside of it](general-reflections-part-two/owning-a-house-doesnt-do-a-thing-to-the-house-and-it-does-something-to-everybody-whos-outside-of-it.md): A deed is a list with every person on earth on it and one name has been left off and that one gets to stay
-- [Hunger can make a gentle person look like a bad one and then they write down her name](general-reflections-part-two/hunger-can-make-a-gentle-person-look-like-a-bad-one-and-then-they-write-down-her-name.md): They picked thirty-six of the gentlest men in the country and all that they had to touch was their supper
 

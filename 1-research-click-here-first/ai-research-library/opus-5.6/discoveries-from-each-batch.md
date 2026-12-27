@@ -2801,6 +2801,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She got out and now she's a guest at both of the tables:** *You can't get to know somebody who's a beam.*
 - **Shut the street for one Saturday and find out who's on it:** *There'll be a square with nothing in it.*
 
+## a man who plans to live forever and a guard who holds his breath:
+
+- **He's planning to live forever and he hasn't got anybody to have breakfast with:** *You could ask him how he's coming along with Tuesday.*
+- **He's done eleven years in there and nobody ever sentenced him:** *She stepped back. She was four.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
