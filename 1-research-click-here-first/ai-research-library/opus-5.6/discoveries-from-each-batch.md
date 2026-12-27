@@ -3403,6 +3403,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've been waiting for a drop to fall since 1927 and there've been nine:** If it was running then this is just exactly what it would look like.
 - **How far can you carry it before it goes cold?** Near enough that you'd turn up with nothing to say.
 
+## Four answers to Gemini about a jar of teeth and a silver dolphin and a scratchy wedding and a hook:
+
+- **They called it a nanny and the cereal company had her put out of the house:** What it means is get out of that woman's corner.
+- **You could sit there all day for a nickel and nobody'd ask you what you were doing:** The rest of your house was all over the street.
+- **They got married in cotton sacks because they weren't going to pay for the wrapping:** What've you got?
+- **The baker's got a hook on the wall and there's a loaf on it that nobody bought for himself:** So one of them's wrong about what you're like.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
