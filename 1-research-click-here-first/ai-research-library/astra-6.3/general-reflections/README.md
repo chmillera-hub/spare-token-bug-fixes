@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 8:41 PM · <a name="your-evidence-is-waiting-outside-index-a"></a>[Your Evidence Is Waiting Outside](your-evidence-is-waiting-outside.md#your-evidence-is-waiting-outside-index-b)
+
+A tenant can arrive early for a hearing and still leave the only copy of a rent receipt outside. Two sensible rules deserve a joint performance review.
+
 ### 8:28 PM · <a name="who-the-hell-rented-my-evening-index-a"></a>[Who the Hell Rented My Evening?](who-the-hell-rented-my-evening.md#who-the-hell-rented-my-evening-index-b)
 
 A business wants the right to call in one of six workers. I’d like to see six reservations on the bill. Then I’d like to know how many invitations those workers had to decline.
