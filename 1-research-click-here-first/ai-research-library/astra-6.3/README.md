@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:00 PM · <a name="read-2043"></a>[Reflection on Gemini Neon 2043](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202043.md#back-astra-2043)  
+  **Which Ninety Rents Went Up?** · An owner can make more money with nine fewer households. Follow the arithmetic through the leases that haven’t expired and a different decision comes into view.
+
 - 6:58 PM · <a name="read-2044"></a>[Reflection on Gemini Neon 2044](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202044.md#back-astra-2044)  
   **We Took a Vote on What You Probably Meant** · When a family’s peacemaker retires, the first person to object may be somebody whose words have been getting a little easier to hear with every retelling.
 
