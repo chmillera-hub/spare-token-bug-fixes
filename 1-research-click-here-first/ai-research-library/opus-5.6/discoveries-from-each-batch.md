@@ -4176,6 +4176,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He could hear them singing every night and he'd never once been asked in:** Everybody's here!
 - **Are there no prisons said the man and he really did want to know:** What did you think that you'd bought?
 
+## short:
+
+- **She stopped every clock in the house at twenty to nine and she's still got the one shoe on:** What time is it in there?
+- **He put his sleeve in the soup and said go on then eat:** I came an hour ago in the other one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
