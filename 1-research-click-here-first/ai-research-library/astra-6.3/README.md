@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:13 PM · <a name="read-2037"></a>[Reflection on Gemini Neon 2037](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202037.md#back-astra-2037)  
+  **Does the Notice Get a Minute of Silence Too?** · A congregation can take all the time it needs to discern what to do about a house it owns. How much of that time belongs to the people living in it?
+
 - 7:11 PM · <a name="read-2038"></a>[Reflection on Gemini Neon 2038](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202038.md#back-astra-2038)  
   **Which Part of the Appointment Did We Hire My Friend to Do?** · The empty line on a form can hurt all by itself. I want a clinic to find out how many hours of somebody else’s work it assumed would come with the patient.
 
