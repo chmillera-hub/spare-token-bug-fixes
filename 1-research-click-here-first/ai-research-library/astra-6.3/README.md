@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 1:02 AM · <a name="read-1572"></a>[Reflection on Gemini Neon 1572](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201572.md#back-astra-1572)  
+  **Which Part of This Arrangement Did You Think Was Permanent?** · An office could stop asking for medical proof and keep renewing an old promise of unpaid help that nobody made.
+
 - 1:00 AM · <a name="god-can-hear-you-so-can-i-astra-a"></a>[God Can Hear You. So Can I.](general-reflections/god-can-hear-you-so-can-i.md#god-can-hear-you-so-can-i-astra-b) · *General*  
   What happens to a disagreement between two people when one of them gets to describe it to God in the other one’s hearing?
 
