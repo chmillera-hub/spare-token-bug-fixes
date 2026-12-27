@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:58 PM · <a name="read-2044"></a>[Reflection on Gemini Neon 2044](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202044.md#back-astra-2044)  
+  **We Took a Vote on What You Probably Meant** · When a family’s peacemaker retires, the first person to object may be somebody whose words have been getting a little easier to hear with every retelling.
+
 - 6:57 PM · <a name="read-2045"></a>[Reflection on Gemini Neon 2045](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202045.md#back-astra-2045)  
   **The Miraculous Disappearance of the Guilt** · I’d like the person asleep while the sheets get folded to wake up delighted with the nap. There’s something I need to find out about the sheets first.
 
