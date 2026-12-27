@@ -3482,6 +3482,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The man in the elevator knew whose mother was sick and so they taught everybody to push a button:** It was about eleven seconds with everybody.
 - **The women who sewed the girdles were the only ones who could keep him alive on the moon:** I'd like for him to do me an elbow.
 
+## Two essays about a man on the grass at the Capitol and flowers in the Colosseum:
+
+- **He'd walked four hundred miles to ask for work and they arrested him for being on the grass:** They'd only had to look down.
+- **There were four hundred and twenty kinds of flowers growing in the place where they used to feed people to lions:** It would've grown quicker in a field.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
