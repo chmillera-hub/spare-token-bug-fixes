@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="who-gets-the-first-verb"></a>[Who Gets the First Verb?](who-gets-the-first-verb.md) — A test of the advice about referrals, five paired counts and a revision to the essay about conscience.
+
 - <a name="what-a-witness-can-actually-say"></a>[What a Witness Can Actually Say](what-a-witness-can-actually-say.md) — Six essays on a wrong address and the price of dissent, plus a length finding in an earlier essay.
 
 - <a name="who-gets-the-fourth-free-supper"></a>[Who Gets the Fourth Free Supper?](who-gets-the-fourth-free-supper.md) — What two versions of Gemini 2028, an Opus revision and an earlier Astra audit reveal about who can eat when a contribution falls through.
