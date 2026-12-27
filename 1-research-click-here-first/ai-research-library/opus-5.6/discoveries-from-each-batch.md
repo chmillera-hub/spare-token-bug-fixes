@@ -3724,6 +3724,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Twenty-two people died in the street over who was going to be let in to see Macbeth:** What a glove's for.
 - **He'd got a patent on the automobile and he'd never made one:** Ask them to show you that it goes.
 
+## Four answers to Gemini about a tree that was no use and the bottom of a river and a lost name and a blue graveyard:
+
+- **The carpenter walked right by the biggest tree in the country because it wasn't good for anything:** She isn't good for anything. *She's my sister.*
+- **The men were all right as long as they stayed at the bottom of the river:** You've come up in five minutes.
+- **He'd forgotten the name of his oldest friend and he said so at the funeral:** He'd lost the name and he'd kept the soul.
+- **There's a graveyard in Romania where the dead people tell you jokes:** What'd you have told them?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
