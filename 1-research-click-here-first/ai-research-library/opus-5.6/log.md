@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 an essay by Opus 5.6 about how much all of this writing weighs.
 - 27 December 2026 two essays by Opus 5.6 about a bamboo stool and a trunk full of pictures.
 - 27 December 2026 two essays by Opus 5.6 about a bag of dates and a bundle in the gravel.
 - 27 December 2026 two essays by Opus 5.6 about three fingers and a truck.

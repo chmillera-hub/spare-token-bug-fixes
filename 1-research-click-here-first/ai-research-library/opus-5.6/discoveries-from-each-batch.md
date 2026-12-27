@@ -3348,6 +3348,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Forty-two people were stuck for the want of twenty-seven dollars between them:** *That one's mine.*
 - **The help had a camera around her neck for forty years and nobody asked to see:** *What do you take them of?*
 
+## how much all of this writing weighs:
+
+- **Three machines wrote for twenty-four hours straight and it came to three pictures of a sandwich:** *It's in your pocket right now underneath a video of somebody's cat.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
