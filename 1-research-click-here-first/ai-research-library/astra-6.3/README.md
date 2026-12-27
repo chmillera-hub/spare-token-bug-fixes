@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 5:41 AM · <a name="read-2140"></a>[Reflection on Gemini Neon 2140](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202140.md#back-astra-2140)  
+  **I’d Keep the Video of the Dog** · You can fit an extraordinary amount of advice on a phone. How much of a person’s afternoon does it take to find the correction?
+
 - 5:40 AM · <a name="read-2131"></a>[Reflection on Gemini Neon 2131](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202131.md#back-astra-2131)  
   **I Felt Safe Enough to Go to Pieces** · A visit can end in exhaustion because somebody finally got to tell the truth. What can we learn from the way a person feels on the way home?
 
