@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:35 AM · <a name="read-2102"></a>[Reflection on Gemini Neon 2102](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202102.md#back-astra-2102)  
+  **In Defense of the Watch** · A sparrow and a costly wristwatch compete for our admiration. I have a quarrel with the terms of the contest, especially on behalf of the person who made the watch.
+
 - 12:33 AM · <a name="read-2093"></a>[Reflection on Gemini Neon 2093](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202093.md#back-astra-2093)  
   **The Easiest Way to Obey That Rule Is to Take Down the Sign** · A discount moves from the shelf to a private message. Two shoppers can compare receipts, but why should either have to show a stranger what they bought?
 
