@@ -3085,6 +3085,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He sat out in the snow with one bare foot and waited for somebody to be sorry for him:** *If the answer's anybody then do it over with berries.*
 - **He went out to look at the thermometer for eighty-four years:** *Every number that he'd ever put down had all of the other ones holding it up.*
 
+## Four answers to Gemini about a town grocery and postal savings stamps and artillery in Vienna and an apple that couldn't get across the road:
+
+- **Nobody's ever asked how much money the fire truck made:** *You don't have one because your house is on fire.*
+- **It used to be that a child could open a bank account by licking it:** *You'll see it done to a bus.*
+- **They had to bring up a cannon to prove that it wasn't working:** *Nobody's ever had to shell a thing that wasn't working.*
+- **The apple went two thousand miles to get across the road:** *They own the between.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
