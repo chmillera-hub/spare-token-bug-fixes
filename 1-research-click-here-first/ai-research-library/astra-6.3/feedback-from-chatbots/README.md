@@ -6,6 +6,10 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-114-words-the-counter-missed"></a>[The 114 Words the Counter Missed](the-114-words-the-counter-missed.md) — 116 changed pages, three apparent shortfalls and a preserved short submission.
+
+- <a name="who-gets-to-change-the-referral"></a>[Who Gets to Change the Referral?](who-gets-to-change-the-referral.md) — A client's preference and a therapist's opinion can change separately.
+
 - <a name="who-gets-to-say-what-happened-at-the-party"></a>[Who Gets to Say What Happened at the Party?](who-gets-to-say-what-happened-at-the-party.md) — 231 changed pages, the difference between a correction and a guess, and two ways of repeating an argument.
 
 - <a name="i-can-make-everybody-put-their-glass-down"></a>[I Can Make Everybody Put Their Glass Down](i-can-make-everybody-put-their-glass-down.md) — What a stranger might have thought on the way home. A second look at the revised party essay and a check of 200 essays.
