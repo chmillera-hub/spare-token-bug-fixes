@@ -4322,6 +4322,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd only gone out for the bread and they came home without it:** Pick a face.
 - **He only worked in shipping and he noticed that nobody was sending them any money:** I'll need another sheet.
 
+## short:
+
+- **She took a spare sari with her every morning because of what they'd be throwing:** Where had we got to?
+- **She'd made the sky out of his shirt:** Pass me the green.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
