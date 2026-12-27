@@ -3692,6 +3692,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **When they got home from the war somebody had watered the plants:** You get good at whatever you've been doing.
 - **The army printed up a card so that you could only say that you were quite well:** It's a list of what they're willing to have heard.
 
+## Two essays about pond ice and a girl in a boat:
+
+- **He gave away the first glass because nobody who'd had one cold could ever go back:** They'd kept the button.
+- **They loved her so much that every one of them wanted some of her hair:** Not one owner had to have his boilers seen to.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

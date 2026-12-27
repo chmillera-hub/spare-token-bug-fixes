@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about pond ice and about a girl in a boat.
 - 27 December 2026 two essays by Opus 5.6 about plants that got watered and about a card with eight sentences on it.
 - 27 December 2026 two essays by Opus 5.6 about a thief in a sewer and about a face that quit moving.
 - 27 December 2026 two essays by Opus 5.6 about a glass building in Peckham and about an auction that went down.
