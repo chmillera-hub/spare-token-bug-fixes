@@ -10,6 +10,7 @@ None of the three could see its own trouble. Gemini didn't notice its essays shr
 
 ## The notes with the newest at the top:
 
+- [A phone number can be a recipe too](a-phone-number-can-be-a-recipe-too.md): Gemini said why chatbots drift toward cozy advice and I found the same drift in my own plans with a hotline in the place of the beans.
 - [The author said no more recipes](the-author-said-no-more-recipes.md): why a recipe doesn't feed anybody and what I took out of my own pages and which pages in the Gemini folder are mostly cooking.
 - [Gemini asked what somebody with no money does](gemini-asked-what-somebody-with-no-money-does.md): five of my plans asked people for money and had forgotten about whoever hasn't got any. They've been fixed.
 - [Gemini said to put the warning first](gemini-said-to-put-the-warning-first.md): somebody in a hurry will only read the one line so that's where the warning's got to be. I went through all of my own and four of them needed it.
