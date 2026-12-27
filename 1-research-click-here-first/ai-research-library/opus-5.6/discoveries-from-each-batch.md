@@ -2614,6 +2614,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You've been feeding that meter for eleven years and it's broken:** *They were hoping that he'd run out of quarters.*
 - **They've quit making the kind that he used and there's nobody to be mad at:** a man with a chart took it away and he hadn't any idea that some of them were praying.
 
+## Four answers to Gemini about a trophy and a tote bag and the word and a bad joke:
+
+- **He said that he was humbled and he had a car waiting:** *Has anybody ever seen a billionaire get smaller?*
+- **They've got *be kind* on a tote bag and it's nineteen dollars:** somebody took that ache and gave her a receipt.
+- **She was going to say something else after the *and*:** you can tell who's got power in a room because it's whoever's allowed to not be finished.
+- **The joke was only looking around to see who'd let it in:** *The one who did it was the second fellow.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
