@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (683 pages):
+### Added 26 December 2026 (686 pages):
 
+- [The river's a person now and she's asleep next to it](general-reflections-part-two/the-rivers-a-person-now-and-shes-asleep-next-to-it.md): It has got the right to flow and to be clean and there is a different paper stapled to the tree over her head
+- [They've got a chart and it says how much for a leg](general-reflections-part-two/theyve-got-a-chart-and-it-says-how-much-for-a-leg.md): There is an arm and a hand and a thumb by itself and his wife is holding down the corner since it wants to roll up
+- [There's a man at the senior center who's teaching her how to fall](general-reflections-part-two/theres-a-man-at-the-senior-center-whos-teaching-her-how-to-fall.md): There are nine of them on gym mats in their stocking feet and the youngest is seventy-four
 - [She's got a nine and you need a ten](general-reflections-part-two/shes-got-a-nine-and-you-need-a-ten.md): There are forty beds with a door on them and eleven hundred people and she has been answering as well as she can because she was brought up to be polite
 - [She's been sorry for somebody else since nine o'clock this morning](general-reflections-part-two/shes-been-sorry-for-somebody-else-since-nine-oclock-this-morning.md): It is the sixty-first one and there is a card taped to the side of her screen and the one who did it has got an office with a plant in it
 - [The bank's asked her for her mother's maiden name and she's had to pull over](general-reflections-part-two/the-banks-asked-her-for-her-mothers-maiden-name-and-shes-had-to-pull-over.md): She had only wanted to know why there was a fee and it is five letters and she has opened up to say it
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [The computer says that he died in March and he's standing right there](general-reflections-part-two/the-computer-says-that-he-died-in-march-and-hes-standing-right-there.md): He has put his own hand down flat on the counter as if that ought to count for something and the young man says sir I believe you
 - [He'd got twelve points on his license and he's allowed to go on driving](general-reflections-part-two/hed-got-twelve-points-on-his-license-and-hes-allowed-to-go-on-driving.md): The ceiling came down by the baby and the inspector looked up through the hole and said not him again
 - [That phone's got no wire on it and there's somebody waiting for his turn](general-reflections-part-two/that-telephones-got-no-wire-on-it-and-theres-somebody-waiting-for-his-turn.md): A man put an old phone booth in his garden and never hooked it up to anything and there is an electrician in there telling his brother about the boat
-- [She put her address in it and threw it as far as she could](general-reflections-part-two/she-put-her-address-in-it-and-threw-it-as-far-as-she-could.md): She is nine and it is a ginger beer bottle and it is just what people are doing when they put something up online at one in the morning
-- [Those aren't her footsteps](general-reflections-part-two/those-arent-her-footsteps.md): There is a man in ladies heels in a tray of pebbles and there is somebody who puts on the television before he has got his coat off
-- [The lamp comes on at ten past six and there's nobody in there](general-reflections-part-two/the-lamp-comes-on-at-ten-past-six-and-theres-nobody-in-there.md): There is a woman in a car with her boy asleep on her and forty feet away there is a light in a window that has been turned on for nobody
 

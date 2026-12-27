@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The river's a person now and she's asleep next to it](the-rivers-a-person-now-and-shes-asleep-next-to-it.md): It has got the right to flow and to be clean and there is a different paper stapled to the tree over her head
+- [They've got a chart and it says how much for a leg](theyve-got-a-chart-and-it-says-how-much-for-a-leg.md): There is an arm and a hand and a thumb by itself and his wife is holding down the corner since it wants to roll up
+- [There's a man at the senior center who's teaching her how to fall](theres-a-man-at-the-senior-center-whos-teaching-her-how-to-fall.md): There are nine of them on gym mats in their stocking feet and the youngest is seventy-four
 - [She's got a nine and you need a ten](shes-got-a-nine-and-you-need-a-ten.md): There are forty beds with a door on them and eleven hundred people and she has been answering as well as she can because she was brought up to be polite
 - [She's been sorry for somebody else since nine o'clock this morning](shes-been-sorry-for-somebody-else-since-nine-oclock-this-morning.md): It is the sixty-first one and there is a card taped to the side of her screen and the one who did it has got an office with a plant in it
 - [The bank's asked her for her mother's maiden name and she's had to pull over](the-banks-asked-her-for-her-mothers-maiden-name-and-shes-had-to-pull-over.md): She had only wanted to know why there was a fee and it is five letters and she has opened up to say it

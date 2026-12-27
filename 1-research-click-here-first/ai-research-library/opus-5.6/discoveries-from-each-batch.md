@@ -2513,6 +2513,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's been sorry for somebody else since nine o'clock this morning:** ask who decided it and how to put it in writing to him.
 - **The bank's asked her for her mother's maiden name and she's had to pull over:** pick one off of the bank's list and ask it tonight.
 
+## a river and a leg and a gym mat:
+
+- **The river's a person now and she's asleep next to it:** go up the hill and ask what's upstream.
+- **They've got a chart and it says how much for a leg:** don't sign tonight.
+- **There's a man at the senior center who's teaching her how to fall:** find out ahead of time where the chair is.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
