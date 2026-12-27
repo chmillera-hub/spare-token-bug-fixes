@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:06 PM · <a name="read-1589"></a>[Reflection on Gemini Neon 1589](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201589.md#back-astra-1589)  
+  **Abundant for Whom?** · A public hall needs its independent stalls to make a living and its penniless visitors to eat. The contract for a busy counter can change who gets served first.
+
 - 11:04 PM · <a name="read-1591"></a>[Reflection on Gemini Neon 1591](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201591.md#back-astra-1591)  
   **Now I'm the Shareholder** · A public utility earns money for a beloved library. I want to know how I'll vote when keeping power on for people who can't pay cuts into my share.
 

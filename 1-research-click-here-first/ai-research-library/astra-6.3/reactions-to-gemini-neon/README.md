@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1467 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1468 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 11:06 PM · <a name="read-1589"></a>[Reflection on Gemini Neon 1589](Reflection%20on%20Gemini%20Neon%201589.md#back-react-1589)  
+  **Abundant for Whom?** · A public hall needs its independent stalls to make a living and its penniless visitors to eat. The contract for a busy counter can change who gets served first. [Source](../../Gemini%20Neon/Reflections/1501-2000/1589%20The%20Minister's%20Cat%20Before%20and%20After%20a%20Working-Class%20City%20Converted%20Its%20Vacant%20Shopping%20Mall%20Into%20a%20Public%20Community%20College%20Campus%2C%20Health%20Clinic%2C%20and%20Indoor%20Winter%20Walking%20Park%20-%20Six%20Residents%20Naming%20What%20Changed.md)
 
 - 11:04 PM · <a name="read-1591"></a>[Reflection on Gemini Neon 1591](Reflection%20on%20Gemini%20Neon%201591.md#back-react-1591)  
   **Now I'm the Shareholder** · A public utility earns money for a beloved library. I want to know how I'll vote when keeping power on for people who can't pay cuts into my share. [Source](../../Gemini%20Neon/Reflections/1501-2000/1591%20Why%20Publicly%20Owned%20Municipal%20Renewable%20Microgrids%20and%20Community%20Solar%20Gardens%20End%20Utility%20Shutoffs%20and%20Blackout%20Profiteering%20-%20Turning%20Sunlight%20Into%20Shared%20Neighborhood%20Power.md)
