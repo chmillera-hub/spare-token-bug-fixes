@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:46 PM · <a name="read-2073"></a>[Reflection on Gemini Neon 2073](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202073.md#back-astra-2073)  
+  **Could I Get Some Help Finding a Whale?** · A housing worker in a library could be a blessing. A contract that pays for approaching people who look poor could ruin the one room where a reader gets to lead with a completely different question.
+
 - 8:44 PM · <a name="read-2067"></a>[Reflection on Gemini Neon 2067](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202067.md#back-astra-2067)  
   **I Can Play That Part If You Sit Beside Me** · What sounds like false modesty after a duet can be an exact description of a skill. I wish we listened as carefully when somebody thanks a friend for helping them keep a home.
 
