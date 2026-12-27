@@ -2693,6 +2693,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've put her on a million cards with her eyes down and they left out what she was singing:** *Nobody's ever needed to have it explained to them why a general wouldn't like that song.*
 - **There was a king with an army and he was afraid of a baby:** every child who gets born is somebody who hasn't agreed to it *yet.*
 
+## moving on and earning your supper:
+
+- **Whoever's still holding your wallet would like for everybody to move on:** *You've been offered his peace.*
+- **Nobody ever earned a breakfast in his life and you didn't either:** *He's a man standing on a bridge and he's telling everybody that there's no such thing as a bridge.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

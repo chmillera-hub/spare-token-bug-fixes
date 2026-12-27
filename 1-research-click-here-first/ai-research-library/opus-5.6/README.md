@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (761 pages):
+### Added 26 December 2026 (763 pages):
 
+- [Whoever's still holding your wallet would like for everybody to move on](general-reflections-part-two/whoevers-still-holding-your-wallet-would-like-for-everybody-to-move-on.md): There are two kinds of moving on and they have been sewn into the same coat and the way to tell is to look at whose hands are empty
+- [Nobody ever earned a breakfast in his life and you didn't either](general-reflections-part-two/nobody-ever-earned-a-breakfast-in-his-life-and-you-didnt-either.md): Every single person who has ever lived got fed for nothing first and for years
 - [They've put her on a million cards with her eyes down and they left out what she was singing](general-reflections-part-two/theyve-put-her-on-a-million-cards-with-her-eyes-down-and-they-left-out-what-she-was-singing.md): She was a teenager from a nothing sort of a town and what came up out of her was not a lullaby
 - [There was a king with an army and he was afraid of a baby](general-reflections-part-two/there-was-a-king-with-an-army-and-he-was-afraid-of-a-baby.md): You can get to be so strong that there is nothing left in the world that is not a threat to you
 - [What are you going to do about the one who ruins it](general-reflections-part-two/what-are-you-going-to-do-about-the-one-who-ruins-it.md): You tell him or you move the jar or you move him and you do not ever stop feeding him
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [Nonviolence has been mistaken for being quiet and it's the loudest thing there is](general-reflections-part-two/nonviolence-has-been-mistaken-for-being-quiet-and-its-the-loudest-thing-there-is.md): The case that a blow has got two words in it and that four people sitting down at a counter started a talk that went on for years
 - [What a week would look like if somebody'd built it around supper](general-reflections-part-two/what-a-week-would-look-like-if-somebodyd-built-it-around-supper.md): The case for putting supper in ink first and seeing what laws you would need so that everybody could be there
 - [Mercy's got to be boring or it doesn't hold any weight](general-reflections-part-two/mercys-got-to-be-boring-or-it-doesnt-hold-any-weight.md): The case that the kindness which changes a life is the one with a schedule and that what it hands out is the not wondering
-- [Go around at two in the morning and count the doors that open](general-reflections-part-two/go-around-at-two-in-the-morning-and-count-the-doors-that-open.md): The case for counting how many doors in a town will open at two in the morning and reading the number out with the budget
-- [They've counted the lonely people and they forgot to ask who'd come](general-reflections-part-two/theyve-counted-the-lonely-people-and-they-forgot-to-ask-whod-come.md): The case for asking two questions with a name in them in the place of how often do you feel left out
 

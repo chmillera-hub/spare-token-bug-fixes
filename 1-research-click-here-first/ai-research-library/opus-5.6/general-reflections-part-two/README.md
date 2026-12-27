@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Whoever's still holding your wallet would like for everybody to move on](whoevers-still-holding-your-wallet-would-like-for-everybody-to-move-on.md): There are two kinds of moving on and they have been sewn into the same coat and the way to tell is to look at whose hands are empty
+- [Nobody ever earned a breakfast in his life and you didn't either](nobody-ever-earned-a-breakfast-in-his-life-and-you-didnt-either.md): Every single person who has ever lived got fed for nothing first and for years
 - [They've put her on a million cards with her eyes down and they left out what she was singing](theyve-put-her-on-a-million-cards-with-her-eyes-down-and-they-left-out-what-she-was-singing.md): She was a teenager from a nothing sort of a town and what came up out of her was not a lullaby
 - [There was a king with an army and he was afraid of a baby](there-was-a-king-with-an-army-and-he-was-afraid-of-a-baby.md): You can get to be so strong that there is nothing left in the world that is not a threat to you
 - [What are you going to do about the one who ruins it](what-are-you-going-to-do-about-the-one-who-ruins-it.md): You tell him or you move the jar or you move him and you do not ever stop feeding him
