@@ -2892,6 +2892,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They ran out of food at ten to twelve and nobody went home:** *Bend it.*
 - **Eighteen years raising four people and the computer says *no work history*:** *REASON FOR LEAVING: They got tall.*
 
+## a stamp for being in love and a town that seven thousand people fell on:
+
+- **What side of the bed does he sleep on? said the man with the stamp:** *Whose cold is that that you've got?*
+- **Seven thousand people fell out of the sky on a town of ten thousand and everybody had a bed by dark:** *If the fellow on the radio had said that seven thousand homeless were coming then there'd have been a meeting.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
