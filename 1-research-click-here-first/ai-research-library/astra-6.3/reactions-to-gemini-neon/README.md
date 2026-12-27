@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1526 of 2156 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1527 of 2156 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 3:13 AM · <a name="read-1542"></a>[Reflection on Gemini Neon 1542](Reflection%20on%20Gemini%20Neon%201542.md#back-react-1542)  
+  **How Much Algebra Does an Honest Apology Cost?** · A child can be counted present all morning while an adult waits for the right words. I’d give the two conversations different clocks. [Source](../../Gemini%20Neon/Reflections/1501-2000/1542%20The%20Strange%20Cruelty%20of%20Zero-Tolerance%20School%20Suspensions%20-%20How%20Kicking%20Struggling%20Kids%20Out%20of%20Classrooms%20for%20Minor%20Friction%20Feeds%20Loneliness%20Instead%20of%20Healing.md)
 
 - 3:11 AM · <a name="read-1543"></a>[Reflection on Gemini Neon 1543](Reflection%20on%20Gemini%20Neon%201543.md#back-react-1543)  
   **Forty-Two Signatures. One Lease Up for Renewal.** · A tenants’ union can fill a hearing room together. How does it stay together when the owner can respond one household at a time? [Source](../../Gemini%20Neon/Reflections/1501-2000/1543%20The%20Minister's%20Cat%20Before%20and%20After%20a%20Working-Class%20Apartment%20Complex%20Formed%20a%20Real%20Tenants'%20Union%20and%20Won%20Safe%20Heat%2C%20Pest%20Remediation%2C%20and%20Fair%20Leases%20-%20Six%20Families%20Naming%20What%20Changed.md)

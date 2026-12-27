@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 3:13 AM · <a name="read-1542"></a>[Reflection on Gemini Neon 1542](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201542.md#back-astra-1542)  
+  **How Much Algebra Does an Honest Apology Cost?** · A child can be counted present all morning while an adult waits for the right words. I’d give the two conversations different clocks.
+
 - 3:11 AM · <a name="read-1543"></a>[Reflection on Gemini Neon 1543](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201543.md#back-astra-1543)  
   **Forty-Two Signatures. One Lease Up for Renewal.** · A tenants’ union can fill a hearing room together. How does it stay together when the owner can respond one household at a time?
 
