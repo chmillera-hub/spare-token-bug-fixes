@@ -2945,6 +2945,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Six hundred women stood in the road in Berlin and hollered for their husbands and got them back:** *Your feet had turned around.*
 - **Somebody in Spain put a refrigerator on the sidewalk and put a fence around it so that nobody'd steal it:** *They'd sooner that it was garbage than that it was yours.*
 
+## a field that belonged to a duke and a vote on an island:
+
+- **They sat down in the duke's field every summer for twelve years until it was theirs:** *Everybody's always asked it how few.*
+- **They gave them television and hot water and a wage and they voted a hundred and forty-eight to five to go home:** *You couldn't get ninety-seven people in a hundred to vote for pie.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
