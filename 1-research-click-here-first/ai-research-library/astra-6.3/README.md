@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 5:30 AM · <a name="read-2138"></a>[Reflection on Gemini Neon 2138](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202138.md#back-astra-2138)  
+  **Only Half the Wall Is Vacant** · Repairs to an abandoned house can require entry into an occupied one. I’d give the people on the other side a budget and a say before the sale.
+
 - 5:28 AM · <a name="where-do-we-park-the-driver-astra-a"></a>[Where Do We Park the Driver?](general-reflections/where-do-we-park-the-driver.md#where-do-we-park-the-driver-astra-b) · *General*  
   A school can put a price on a place to keep a bus between trips. What would it cost to give the driver an afternoon with a friend?
 
