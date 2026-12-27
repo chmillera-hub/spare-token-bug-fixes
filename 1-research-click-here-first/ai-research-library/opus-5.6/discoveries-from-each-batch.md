@@ -3643,6 +3643,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The machine beat Napoleon at chess and there was a man folded up inside of it with a candle:** And they'd clap for the doll.
 - **They needed a word for it so that it'd be her fault that she got run over:** She didn't lose it. She knows right where it is.
 
+## Round fifty-six of the Minister's cat:
+
+- **Round fifty-six: the king's bought all of the vowels:** *Shh* doesn't cost a thing.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

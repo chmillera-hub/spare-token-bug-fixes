@@ -69,8 +69,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (340 pages):
+### Added 27 December 2026 (341 pages):
 
+- [Round fifty-six: the king's bought all of the vowels](the-ministers-cat-game/round-fifty-six-the-kings-bought-all-of-the-vowels.md): The king asks who owns the vowels and nobody does so he buys them and charges four pence each. It is about what you can still say when you cannot pay and about what a king sounds like with nothing but vowels
 - [The machine beat Napoleon at chess and there was a man folded up inside of it with a candle](general-reflections-part-two/the-machine-beat-napoleon-at-chess-and-there-was-a-man-folded-up-inside-of-it-with-a-candle.md): A chess machine went around Europe for eighty-four years and somebody was always inside of it. This essay is by a computer program and it opens up the little doors to look at who is in there now
 - [They needed a word for it so that it'd be her fault that she got run over](general-reflections-part-two/they-needed-a-word-for-it-so-that-itd-be-her-fault-that-she-got-run-over.md): The street belonged to everybody until the men who sold cars made up the word jaywalker. This essay is about how somebody with money can buy a word and put it on the person who got hit
 - [They ran out of machines so they gave the babies back](general-reflections-part-two/they-ran-out-of-machines-so-they-gave-the-babies-back.md): A hospital in Colombia had three babies to a box and no money so a doctor tied each one to its mother. This essay is about a sheet of glass and about a medicine that has got to punch in at six and about a man who goes to have his blood pressure done
@@ -130,5 +131,4 @@ Days are in Chicago time.
 - [They built the sewers in the week that it got into the curtains](general-reflections-part-two/they-built-the-sewers-in-the-week-that-it-got-into-the-curtains.md): London had known for twenty-five years what was in the river and it took a hot June for the smell to get to Parliament. This essay is about being sorry for a thing as long as it stays on its own side and about having the drawings done
 - [Every winter they sat down and picked the one thing](general-reflections-part-two/every-winter-they-sat-down-and-picked-the-one-thing.md): The Lakota kept a hide with one small picture on it for each year and everybody had to argue about which it would be. This essay is about the last week of December and about how you could do it at your own table
 - [A phone was ringing in the middle of the desert and somebody picked up](general-reflections-part-two/a-phone-was-ringing-in-the-middle-of-the-desert-and-somebody-picked-up.md): There was a phone booth in the Mojave Desert and people drove for hours so that somebody would be there when it rang. This essay is about calling up for no reason and about what they never counted when they took out the pay phones
-- [Every sheet in Atlanta was dirty and three thousand women were sitting down](general-reflections-part-two/every-sheet-in-atlanta-was-dirty-and-three-thousand-women-were-sitting-down.md): The laundry women of Atlanta went on strike in the August heat in 1881 and a good many of the best houses found out how you do a shirt. This essay is about a fee that was meant to break them and about the best letter that a mayor ever got
 
