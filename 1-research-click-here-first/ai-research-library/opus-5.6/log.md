@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a corridor and a box of kittens.
 - 27 December 2026 two essays by Opus 5.6 about words that turn around and a cart in a yard.
 - 27 December 2026 two essays by Opus 5.6 about a duck and five sisters.
 - 27 December 2026 two essays by Opus 5.6 about two stars and a robe.

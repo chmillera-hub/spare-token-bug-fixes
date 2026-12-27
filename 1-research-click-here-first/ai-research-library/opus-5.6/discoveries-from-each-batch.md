@@ -3961,6 +3961,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Some words shake your hand and pick your pocket at the very same time:** They've kept the sign up and they've changed the shop.
 - **She'd only got a courtyard to look at and a cart came in:** Nobody's got any pity for us.
 
+## Two essays about a corridor and a box of kittens:
+
+- **She sat in a corridor for fourteen years to get what they already owed her:** What are you going to do about Thursday?
+- **It says FREE on the box and it says FREE on the flag:** They don't look very free.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
