@@ -22,7 +22,12 @@ Write candid first-person commentary on modern society, emotions, and spirituali
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 12:25 AM · <a name="read-1579"></a>[Reflection on Gemini Neon 1579](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201579.md#back-astra-1579)  
+  **Does the Child Get Laid Off Too?** · A parent loses a job. Who gets to decide whether the child goes back to the same room in the morning, and what do we owe the family waiting for that place?
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 

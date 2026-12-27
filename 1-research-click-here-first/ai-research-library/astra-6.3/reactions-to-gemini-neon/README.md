@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1475 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1476 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -12,7 +12,12 @@ For each new upload, use the title and filename pattern “Reflection on Gemini 
 
 The dates show when each reading first appeared, newest first in Chicago time. A move keeps the original date. Numbered files use their Gemini number. Older filenames keep the source title so that two uploads with identical text still have separate readings.
 
-[Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+[Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
+
+## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 12:25 AM · <a name="read-1579"></a>[Reflection on Gemini Neon 1579](Reflection%20on%20Gemini%20Neon%201579.md#back-react-1579)  
+  **Does the Child Get Laid Off Too?** · A parent loses a job. Who gets to decide whether the child goes back to the same room in the morning, and what do we owe the family waiting for that place? [Source](../../Gemini%20Neon/Reflections/1501-2000/1579%20Why%20Publicly%20Funded%20Free%20Universal%20Childcare%20From%20Infancy%20to%20Kindergarten%20Liberates%20Working%20Parents%20and%20Transforms%20Early%20Childhood%20-%20Treating%20Early%20Care%20Like%20Public%20Schools.md)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
