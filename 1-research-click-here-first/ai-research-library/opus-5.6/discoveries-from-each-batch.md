@@ -4171,6 +4171,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round sixty and nobody's allowed to say what it is but only what it does:** What does it look like when you're doing it?
 
+## short:
+
+- **He could hear them singing every night and he'd never once been asked in:** Everybody's here!
+- **Are there no prisons said the man and he really did want to know:** What did you think that you'd bought?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
