@@ -2769,6 +2769,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How to be very hard to move without hurting a soul:** six people on the ground with their elbows hooked are a piece of furniture.
 - **They've put a television on the gas pump and it was the last quiet place that he had:** *Your eyes've got lids on them. Your ears haven't.*
 
+## Four answers to Gemini about a laundry room and a cul-de-sac and a napkin and a man who was no use:
+
+- **What he's afraid of is ninety minutes in the laundry room:** it's harder to quit on something if you're the one who's got the stapler.
+- **It's French for the bottom of the bag and there are eleven mothers in there:** *missing thirteen.*
+- **Everybody's told each other what they make and now somebody's got to sit next to him on Monday:** it was never in his pocket and it's in the building.
+- **He came over on a Friday and he wasn't any use to anybody:** *Is it me or is it the ladder?*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
