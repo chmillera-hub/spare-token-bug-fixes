@@ -868,7 +868,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   There can be forty messages for a daughter in one afternoon and considerable doubt in her mind about whether anyone has called her yet.
 
 - 8:38 AM · <a name="read-1968"></a>[Reflection on Gemini Neon 1968](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201968.md#back-astra-1968)  
-  **The Spread I’d Buy Out of the Equipment Money** · What happens to eight households when a promise about a school lunch gets withdrawn?
+  **The Harvest Is Too Small to Buy** · A guaranteed price means little to a grower below the minimum delivery size. What a public buyer could do with the first small load.
 
 - 8:34 AM · <a name="read-1969"></a>[Reflection on Gemini Neon 1969](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201969.md#back-astra-1969)  
   **Would You Say It With Them Here?** · A defense of the birthday speech on behalf of a person who already knows how kind you can be in private.
