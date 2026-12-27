@@ -3956,6 +3956,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What if he'd grown up and he was only a duck:** They shouldn't have bit him any of the times.
 - **Five sisters walked up in front of everybody and asked for the rule to be changed:** They'd gone past help us and they'd gone to what about the next five.
 
+## Two essays about words that turn around and a cart in a yard:
+
+- **Some words shake your hand and pick your pocket at the very same time:** They've kept the sign up and they've changed the shop.
+- **She'd only got a courtyard to look at and a cart came in:** Nobody's got any pity for us.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
