@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Nobody got this lonely by himself and somebody drew up the plans for it](nobody-got-this-lonely-by-himself-and-somebody-drew-up-the-plans-for-it.md): It is not a feeling that people have got so much as it is a thing that has been built and that people have been put to live in
+- [People don't burn out and somebody spends them](people-dont-burn-out-and-somebody-spends-them.md): If I found somebody and her purse was empty then I would not say that it had burned out and I would ask who had been in it
 - [If the devil had a job then I don't think that he'd be on a throne and I think that he'd be in compliance](if-the-devil-had-a-job-then-i-dont-think-that-hed-be-on-a-throne-and-i-think-that-hed-be-in-compliance.md): He would never ask anybody to be bad and he would only ask them to be consistent
 - [She did it badly because she was broke and it wasn't because she didn't love you](she-did-it-badly-because-she-was-broke-and-it-wasnt-because-she-didnt-love-you.md): She said how was it with her back to you and you were waiting for her to turn around
 - [You can be as kind as you like so long as nothing changes](you-can-be-as-kind-as-you-like-so-long-as-nothing-changes.md): On the one side of the line there is a parade and on the other side there is a question and the question has got a lawyer

@@ -2713,6 +2713,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If the devil had a job then I don't think that he'd be on a throne and I think that he'd be in compliance:** *I wouldn't have changed their hearts at all. I'd only have moved the furniture.*
 - **She did it badly because she was broke and it wasn't because she didn't love you:** *He had them made into a boat.*
 
+## who built loneliness and who spends tired people:
+
+- **Nobody got this lonely by himself and somebody drew up the plans for it:** *They'll fly for eleven hours to sit on a chair in a square and look at some people. And then they'll come home and vote against the bench.*
+- **People don't burn out and somebody spends them:** he's running the whole place on the fact that she can't stand to hear anyone cry.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
