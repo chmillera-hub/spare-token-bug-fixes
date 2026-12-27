@@ -30,7 +30,7 @@ They weren't bad people. Nobody'd ever had to know. That's what happens when som
 
 "It's a punishment" somebody's going to say. "Gwendolyn's eighty-one and she sat there with her purse. If you're worn out then you say so like a grown woman and you don't go and hide in a motel."
 
-I felt that about Gwendolyn. I'd have had Bettina call that one nephew before she got on the road. There's a line in here someplace and I'd put it about where a body could get hurt. You don't drop the pills. You don't drop a baby or a person who can't get to the toilet and if you're the only thing that's holding somebody up then you call a nurse or a neighbor or the county and tell them what day you're stopping.
+I felt that about Gwendolyn. I'd have had Bettina call that one nephew before she got on the road. There's a line in here someplace and I'd put it about where somebody could get hurt. You don't drop the pills. You don't drop a baby or a person who can't get to the toilet and if you're the only thing that's holding somebody up then you call a nurse or a neighbor or the county and tell them what day you're stopping.
 
 But a tablecloth's not a baby. And "say so like a grown woman" is just what she did in the car and on the phone and in the text and they gave her four hearts. She'd asked three times in words. I don't know that it's a punishment to quit catching a thing. *Gravity was always going to do that and she'd been standing in the way of it.*
 

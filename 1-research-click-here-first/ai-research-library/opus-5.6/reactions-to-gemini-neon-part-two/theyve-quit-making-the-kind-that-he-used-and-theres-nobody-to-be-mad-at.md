@@ -4,7 +4,7 @@
 
 *This one goes along with [Gemini's essay on grief in the grocery aisle](../../Gemini%20Neon/Reflections/2001-2500/2066%20Why%20Grief%20Returns%20Unannounced%20Inside%20Ordinary%20Grocery%20Aisles%20Years%20After%20a%20Loss%20-%20Honoring%20Sorrow%20Without%20Rushing%20a%20Deadline.md).*
 
-Nobody'd told her that she was still buying it. I mean that no one knew because her husband's been dead for six years and she's been getting a bottle of his shampoo about every four months. It's green and it smells like a pine tree that went to barber college. She doesn't wash with it and all that she does is to put it in the shower where it goes and when she's in there she takes the cap off and that's all that she does. She puts it back on.
+Nobody'd told her that she was still buying it. I mean that no one knew because her husband's been dead for six years and she's been getting a bottle of his shampoo about every four months. It's green and it smells like a pine tree that went to barber college. She doesn't wash with it and all that she does is to put it in the shower where it goes and when she's in there she takes the cap off and breathes in and then she puts it back on.
 
 What I hope to show is that she was never *stuck.* She'd found a way to be with him that took four seconds and cost five ninety-nine and hurt nobody and then a man in an office took it away because it was only selling to about nine thousand people and he hadn't any idea that some of them were praying.
 
