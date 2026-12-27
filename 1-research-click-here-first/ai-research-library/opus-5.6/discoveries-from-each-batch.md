@@ -3039,6 +3039,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Each piece of it's three feet by six because that's the size of a grave:** *Every one of them had been put to bed under a quilt.*
 - **There's a playground in Central Park and somebody's front door is under it:** *You may not take a street apart.*
 
+## a bald place and a letter of resignation:
+
+- **Her daughter did her hair every morning and nobody ever told her what the bald place was:** *There's a place where the hair's been combed over and you've had your hand right on it.*
+- **The strong one's put in her notice:** *You wouldn't ask a wall if it was tired.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
