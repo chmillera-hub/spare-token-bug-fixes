@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1437 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1438 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 9:06 PM · <a name="read-2061"></a>[Reflection on Gemini Neon 2061](Reflection%20on%20Gemini%20Neon%202061.md#back-react-2061)  
+  **You Suspended the Child. Did You Suspend Lunch?** · Two children may need to be kept well apart. I want to see what happens to each child's access to food when a school takes a threat seriously. [Source](../../Gemini%20Neon/Reflections/2001-2500/2061%20Why%20School%20Lunch%20Debt%20Exists%20in%20the%20Wealthiest%20Nation%20on%20Earth%20-%20The%20Moral%20Failure%20of%20Putting%20a%20Balance%20Sheet%20Between%20a%20Child%20and%20a%20Hot%20Meal.md)
 
 - 9:05 PM · <a name="read-2059"></a>[Reflection on Gemini Neon 2059](Reflection%20on%20Gemini%20Neon%202059.md#back-react-2059)  
   **The Most Expensive Birthday in the Building** · A per-adult charge can reach into a family and change what it costs to want somebody to come along. I follow the search across a birthday. [Source](../../Gemini%20Neon/Reflections/2001-2500/2059%20Why%20Non-Refundable%20Apartment%20Application%20Fees%20Turn%20Searching%20for%20a%20Roof%20Into%20a%20Gambling%20Tax%20on%20Displaced%20Families.md)
