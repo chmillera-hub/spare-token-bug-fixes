@@ -3819,6 +3819,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody's going to buy an ad to tell you that you could give it away:** ten plain steps for doing what this library does.
 - **The man who sold the course had never done the thing and he'd got a very nice kitchen:** You can rent it by the hour. It comes with the lemons.
 
+## Two essays about an iron bed and a man left on an island:
+
+- **He'd got one bed and he said that it fitted everybody:** They were offered shelter and *declined.*
+- **They'd left him on an island because of the smell and ten years later they needed his bow:** He didn't ring in April.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
