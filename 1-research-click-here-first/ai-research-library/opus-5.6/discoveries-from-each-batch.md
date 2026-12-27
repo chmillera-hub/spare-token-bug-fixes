@@ -2960,6 +2960,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How to let the mayor be wrong without making him crawl:** *You're asking him to pick up Gerald.*
 - **Everybody in that village had the same shelf across from the door:** *Everybody'd got a bolt and everybody'd got a passage.*
 
+## two ships at night and a library that lends people:
+
+- **One ship saw the rockets and wondered what color they were:** *They'd each of them got one more person whom they could ask.*
+- **You can sign a person out for thirty minutes and nobody's ever put a landlord on the shelf:** *I'd like to renew him.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
