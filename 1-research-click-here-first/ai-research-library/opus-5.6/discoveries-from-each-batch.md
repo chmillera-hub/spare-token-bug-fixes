@@ -3849,6 +3849,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody up there cared that she was crying until the bread stopped:** The gods had heard her crying for a year. That was only weather.
 - **They sent him to find out what the medicine was and he came back and said that it was wages:** There isn't a box for eleven dollars.
 
+## Two essays about some candles and a very long walk:
+
+- **They blew out their candles one by one and went home and the prince got the message:** Whose baby's walking tonight?
+- **He'd asked for four weeks off to go and hear an old man play and he came back after four months:** Not one of them said "what did you hear?"
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
