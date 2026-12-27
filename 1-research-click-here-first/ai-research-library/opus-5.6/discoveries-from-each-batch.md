@@ -4074,6 +4074,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been the most hated man in America and he gave all of his wages to the kids outside:** There's plenty and it hasn't been shared out.
 - **He'd got a splinter in his eye and after that everything was ugly:** She didn't tell him that he was wrong about the roses.
 
+## Two essays about a cave and a hill:
+
+- **They woke up in the cave and his money was two hundred years old:** Take the coin.
+- **He was up there all day by himself with some sheep and nobody'd come unless it was a wolf:** He'd only got the wrong animal.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
