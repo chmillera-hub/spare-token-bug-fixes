@@ -3487,6 +3487,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd walked four hundred miles to ask for work and they arrested him for being on the grass:** They'd only had to look down.
 - **There were four hundred and twenty kinds of flowers growing in the place where they used to feed people to lions:** It would've grown quicker in a field.
 
+## Round fifty-five of the Minister's cat:
+
+- **Round fifty-five: who'd you get that word from?** *It's a word for a bed.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

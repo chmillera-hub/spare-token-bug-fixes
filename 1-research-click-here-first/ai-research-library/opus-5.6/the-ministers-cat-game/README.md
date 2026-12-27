@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round fifty-five: who'd you get that word from?](round-fifty-five-whod-you-get-that-word-from.md): The child would not let anybody have a word unless he could say who gave it to him. It is about an aunt and a sergeant and a photographer and about a word that came off of a clipboard so there is nobody to give it back to
 - [Round fifty-four: how much would you take for the Minister's cat?](round-fifty-four-how-much-would-you-take-for-the-ministers-cat.md): A man in a good raincoat is on the step with a checkbook and he only wants a number. It is about who had one ready to the dollar and why that was not greed
 - [Round fifty-three: the Minister's cat is *not*](round-fifty-three-the-ministers-cat-is-not.md): Everybody has got to say what the cat is not and ten grown people had each got the word ready in a pocket. It is about who threw it and about the little box that says I am not a robot
 - [Round fifty-two: the Minister's cat owes](round-fifty-two-the-ministers-cat-owes.md): Everybody has got to say what the cat owes and who to and the child puts the cards in two piles and there is only one of those that anybody will ever come and get you for
