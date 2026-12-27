@@ -3895,6 +3895,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He called the man up to say that he was coming to get him and the man asked if he needed a ride to the store:** That's okay. I've got that covered.
 - **A girl went around to see if the old man at number 112 would do her arithmetic and she took some fudge:** He'd said yeah because of the eyebrow.
 
+## Four answers to Gemini about a town with its chimneys out and a train for one girl and a load of junk and seventy-eight steps:
+
+- **They shut the whole town at once and on the third day you could see the hills:** You've got Tuesday.
+- **The train stopped at a station with nobody in it and one girl got on:** She'd got no cousin.
+- **He built them a beautiful playground and they went next door and played in the junk:** Press go.
+- **She was eight and she got out of her chair at the bottom of the Capitol steps and said that she'd take all night if she had to:** It's compliant.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

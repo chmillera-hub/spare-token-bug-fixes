@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about a town with its chimneys out and a train for one girl and a load of junk and seventy-eight steps.
 - 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about some knitting and a glass of juice and a phone on a Thursday and a plate of fudge.
 - 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about a town put back out of paintings and a banjo on the ice and a letter about gravel and a man with a cork.
 - 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about a runaway tailor and a museum for sale and a cable from London and a rubber cup.
