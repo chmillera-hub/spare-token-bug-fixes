@@ -2965,6 +2965,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **One ship saw the rockets and wondered what color they were:** *They'd each of them got one more person whom they could ask.*
 - **You can sign a person out for thirty minutes and nobody's ever put a landlord on the shelf:** *I'd like to renew him.*
 
+## an empty apartment and a notebook in a garage:
+
+- **She hated that apartment for six years and she's on the floor of it crying:** *Everything that was beautiful in there she carried up the stairs herself.*
+- **All of that shouting was a man who couldn't make the numbers come out:** *You had feet and they got bigger.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

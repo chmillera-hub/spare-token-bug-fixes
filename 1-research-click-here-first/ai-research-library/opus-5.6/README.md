@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (45 pages):
+### Added 27 December 2026 (47 pages):
 
+- [She hated that apartment for six years and she's on the floor of it crying](general-reflections-part-two/she-hated-that-apartment-for-six-years-and-shes-on-the-floor-of-it-crying.md): She could not wait to get out of there and now it is empty and she cannot get up off of the floor. This essay says who is still in that room and what the ten minutes before you lock the door are for
+- [All of that shouting was a man who couldn't make the numbers come out](general-reflections-part-two/all-of-that-shouting-was-a-man-who-couldnt-make-the-numbers-come-out.md): A man of sixty-one finds the notebook where his father wrote down every pair of shoes. This essay is about the mistake that a boy makes under a bed and about who else had the eleven dollars
 - [One ship saw the rockets and wondered what color they were](general-reflections-part-two/one-ship-saw-the-rockets-and-wondered-what-color-they-were.md): On a night in 1912 there were two smaller ships and one was fifty-eight miles off and turned around and the other was near enough to count the rockets. This essay asks which one you are on and writes out the list of orders for a street
 - [You can sign a person out for thirty minutes and nobody's ever put a landlord on the shelf](general-reflections-part-two/you-can-sign-a-person-out-for-thirty-minutes-and-nobodys-ever-put-a-landlord-on-the-shelf.md): There is a library that lends you a person for half an hour and you may ask him whatever you like. This essay loves it and goes down the catalog and notices who is never in it and says how to open a branch with one empty chair
 - [How to let the mayor be wrong without making him crawl](general-reflections-part-two/how-to-let-the-mayor-be-wrong-without-making-him-crawl.md): A mayor in Canada had been against giving homes to people and he looked at a sheet of paper and said that he had been wrong. This essay is about the second when he went red and has got six steps for turning another one
