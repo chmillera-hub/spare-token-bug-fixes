@@ -3765,6 +3765,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He put down the stars and he went home because they'd said that his mother was a witch:** He'd say *who else was in the room?*
 - **The emperor couldn't get out of bed and now they sell it to the night shift:** You'd not say it to the one who's holding the basin.
 
+## Two essays about what Noah didn't say and Houdini and his mother:
+
+- **Noah never said one word about the neighbors:** You can get about forty million boats out of a flood.
+- **He could get out of anything and all that he wanted was to talk to his mother:** He'd sit there in the dark and hold on to her hand and hope. And he'd feel the thread.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
