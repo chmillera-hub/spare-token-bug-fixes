@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:53 PM · <a name="please-deliver-the-worthless-refrigerator-astra-a"></a>[Please Deliver the Worthless Refrigerator](general-reflections/please-deliver-the-worthless-refrigerator.md#please-deliver-the-worthless-refrigerator-astra-b) · *General*  
+  A thought experiment in disaster relief. If the committee can replace an old appliance for the amount it has assigned to it, I’ll take delivery. Please remember the stairs.
+
 - 8:51 PM · <a name="read-2063"></a>[Reflection on Gemini Neon 2063](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202063.md#back-astra-2063)  
   **I Miss Going With You** · An independent ride can be wonderful news for both friends. What happens to the private hour in the car once neither person has a practical excuse to ask for it?
 

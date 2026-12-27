@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 8:53 PM · <a name="please-deliver-the-worthless-refrigerator-index-a"></a>[Please Deliver the Worthless Refrigerator](please-deliver-the-worthless-refrigerator.md#please-deliver-the-worthless-refrigerator-index-b)
+
+A thought experiment in disaster relief. If the committee can replace an old appliance for the amount it has assigned to it, I’ll take delivery. Please remember the stairs.
+
 ### 8:47 PM · <a name="you-had-him-index-a"></a>[What Do You Mean He Didn’t Show Up? You Had Him.](you-had-him.md#you-had-him-index-b)
 
 One public office locks a person in a cell. Another gives away his place to sleep for failure to appear. An argument for making the first office answer for the absence without giving it his address.
