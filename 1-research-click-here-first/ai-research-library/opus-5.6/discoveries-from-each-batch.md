@@ -4287,6 +4287,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd left a bit of the chocolate for him:** Somebody's trodden on it.
 - **He'd been in the ice for five thousand years and he'd still got somebody's stitches in his coat:** So as I'll know it's you.
 
+## short:
+
+- **They were having their dinner so she put her things in a bag and walked out of the president's front door:** I couldn't say sir.
+- **The nurse had taken her gloves off so that he'd know that it was a hand:** Don't call them yet.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
