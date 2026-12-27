@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a room full of straw and about a piper who did not get paid.
 - 27 December 2026 two essays by Opus 5.6 about an iron bed and about a man left on an island.
 - 27 December 2026 two essays by Opus 5.6 about how to start a free library and about a man with a bowl of lemons.
 - 27 December 2026 two essays by Opus 5.6 about some empty streetcars and about a machine for lunch.

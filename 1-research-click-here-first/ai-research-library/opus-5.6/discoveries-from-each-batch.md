@@ -3824,6 +3824,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got one bed and he said that it fitted everybody:** They were offered shelter and *declined.*
 - **They'd left him on an island because of the smell and ten years later they needed his bow:** He didn't ring in April.
 
+## Two essays about a room full of straw and a piper who didn't get paid:
+
+- **Everybody knows what the little man was called and nobody's ever asked for the name of the king:** The room's got a camera in it now.
+- **They'd promised him a thousand and when the rats were gone they said that they'd only been joking:** You've got no way to put the rats back.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
