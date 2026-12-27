@@ -3603,6 +3603,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He put thousand dollar bills in envelopes with his initials on them and then he said that he'd never bought a man who wasn't for sale:** The envelope's got nicer.
 - **They used to have a saint for not going in on Monday:** It's not that they had the day off. They had the same day off.
 
+## Two essays about a day when the whole city moved and some boys who beat two millionaires:
+
+- **Everybody in New York had to be out by nine o'clock on the same morning:** He's not only got your nine dollars. He's got Peter.
+- **The two richest newspapermen in the world lost to some boys who slept on a grate:** Who gets stuck with it when it rains?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
