@@ -14,6 +14,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [Practicing a sentence that starts with *I need*](general-reflections-part-two/take-it-again-from-i-need-and-this-time-dont-laugh.md): two people and a card table.
 - [What to holler out of your window](general-reflections-part-two/thirty-eight-people-never-watched-her-die-and-youve-been-scared-of-your-neighbors-ever-since.md): four numbers traded in a lobby.
 - [What two worn out parents can do before ten at night](general-reflections-part-two/everybodys-been-touching-her-since-six-this-morning-and-nobodys-touched-him-since-march.md): no money and one kind of a hand.
+- [What to do from the next car over](reactions-to-gemini-neon-part-two/what-to-do-if-youre-the-one-in-the-next-car-over.md): eight things in between a knock and driving off.
+- [How to tell somebody the worst thing](general-reflections-part-two/for-about-four-more-seconds-hes-got-a-brother.md): get him down off of the ladder first.
 
 ## If you've got one night:
 
@@ -30,6 +32,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [An evening where you can borrow a person and ask him things](general-reflections-part-two/you-can-sign-a-person-out-for-thirty-minutes-and-nobodys-ever-put-a-landlord-on-the-shelf.md): two chairs and a kitchen timer and one empty seat for a landlord.
 - [What to do between the phone call and her front door](general-reflections-part-two/one-ship-saw-the-rockets-and-wondered-what-color-they-were.md): a car and some soup in a dish that you don't want back.
 - [Finding out what's in the tank at the end of the road](general-reflections-part-two/they-turned-off-the-refrigerator-to-save-seventy-dollars-a-day-and-they-turned-off-the-siren-so-as-not-to-bother-anyone.md): one committee meeting and four questions.
+- [Asking your mother every question that they asked at the island](general-reflections-part-two/how-many-steps-is-it-from-your-front-door-to-your-grandmothers.md): one list and a pot of tea.
+- [A long ring that means everybody](general-reflections-part-two/they-hooked-up-the-telephone-to-the-barbed-wire-and-everybody-listened-in.md): one signal and one number that anybody can call into at eight.
 
 ## If you've got one Saturday:
 
@@ -42,6 +46,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [What four houses can do about one dead car](general-reflections-part-two/one-car-and-four-houses-and-nobody-gets-fired.md): one evening and a coffee can.
 - [The three days before they come to put somebody out](general-reflections-part-two/theyve-got-to-be-out-by-thursday-at-nine.md): three telephones and nine people.
 - [A gym full of lawyers who clear people's records](general-reflections-part-two/if-you-could-get-over-the-wall-by-dark-then-nobody-was-allowed-to-kill-you.md): forty lawyers and a judge.
+- [A moving crew of twenty](general-reflections-part-two/they-picked-up-the-whole-house-with-the-stove-in-it-and-walked-off-down-the-road.md): two hours and one person with a flag.
+- [A walking tour of what isn't there anymore](reactions-to-gemini-neon-part-two/on-your-left-youll-see-where-the-bakery-isnt.md): one old person and some chalk.
 
 ## If you've got a few weeks:
 
@@ -58,6 +64,10 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [A refrigerator on the sidewalk](general-reflections-part-two/somebody-in-spain-put-a-refrigerator-on-the-sidewalk-and-put-a-fence-around-it-so-that-nobodyd-steal-it.md): an outlet and seven people.
 - [Letting a mayor change his mind](general-reflections-part-two/how-to-let-the-mayor-be-wrong-without-making-him-crawl.md): one visit in March about a vote in June.
 - [Finding out who owns the empty thing near you](general-reflections-part-two/they-sat-down-in-the-dukes-field-every-summer-for-twelve-years-until-it-was-theirs.md): the county's web page and one phone call.
+- [Forty doors in an old motel](general-reflections-part-two/the-motels-for-sale-and-its-already-got-forty-doors-and-forty-toilets.md): a hundred days and one person with a clipboard.
+- [Hot showers in a church parking lot](general-reflections-part-two/theres-a-bus-coming-and-its-got-two-hot-showers-in-it.md): a rented trailer and three things from the city.
+- [Apples from across the road](reactions-to-gemini-neon-part-two/the-apple-went-two-thousand-miles-to-get-across-the-road.md): one lunch lady and one farmer and October.
+- [Leaving two people home on the day of the pizza](general-reflections-part-two/they-sent-the-men-to-town-to-get-paid-so-that-thered-be-nobody-home.md): a calendar and a girl with a goat.
 
 ## If you've got a season:
 
@@ -71,6 +81,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [Trading hours in place of dollars](general-reflections-part-two/theres-a-jar-of-hours-on-the-counter-at-the-laundromat.md): a pickle jar and some buttons.
 - [Sharing one freezer among sixteen houses](general-reflections-part-two/sixteen-houses-and-one-freezer-and-the-numbers-left-in.md): twenty-five dollars a month from each door.
 - [A closed-up store where nobody's got to be alone](general-reflections-part-two/they-gave-the-rats-a-park-and-most-of-them-quit.md): one winter and a key.
+- [A school in the back of a laundromat](general-reflections-part-two/they-put-a-grocery-store-in-the-front-so-that-nobodyd-know-that-there-was-a-school-in-the-back.md): two nights a week for three months and the real forms.
+- [Getting yourself onto the dullest board in town](general-reflections-part-two/shed-been-to-europe-and-she-could-read-greek-and-what-she-asked-the-mayor-for-was-the-garbage.md): one sheet of paper and a month of following the cart.
 
 ## If you've got years:
 
@@ -81,6 +93,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [Twelve houses that get a visit once a month](general-reflections-part-two/she-comes-by-once-a-month-and-it-isnt-about-anything.md): one person and flat shoes and about a year before anybody says anything.
 - [Five people who don't get to quit each other](general-reflections-part-two/theyre-five-years-old-and-somebodys-just-told-them-who-theyll-be-having-tea-with-when-theyre-ninety.md): ten dollars a month and a Thursday.
 - [Setting another plate for somebody who hears things](general-reflections-part-two/for-seven-hundred-years-theres-been-a-town-where-they-just-set-another-plate.md): a spare room and somebody to ring at two in the morning.
+- [How to go to a meeting for fifty years](general-reflections-part-two/she-was-under-five-feet-tall-and-she-went-to-that-meeting-for-fifty-years.md): cookies and one line at the top that nobody can get around.
+- [Seven trees and paying for what's alive](general-reflections-part-two/the-judge-said-that-she-couldnt-keep-his-name-so-she-put-another-a-in-it.md): old cans and a second look after three months.
 
 ## If you haven't got any time at all:
 
