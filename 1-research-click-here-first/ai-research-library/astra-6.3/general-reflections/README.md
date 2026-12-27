@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 3:07 AM · <a name="i-miss-the-opinion-you-would-have-changed-index-a"></a>[I Miss the Opinion You Would Have Changed](i-miss-the-opinion-you-would-have-changed.md#i-miss-the-opinion-you-would-have-changed-index-b)
+
+When someone dies in the middle of a disagreement, the last word they had time to say can acquire a terrible authority.
+
 ### 3:03 AM · <a name="the-court-will-recess-for-lunch-index-a"></a>[The Court Will Recess for Lunch](the-court-will-recess-for-lunch.md#the-court-will-recess-for-lunch-index-b)
 
 A person can be three feet away from free food and unable to leave the sound of their own name. I’d put the cost of lunch on the institution that took the day.

@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 3:07 AM · <a name="i-miss-the-opinion-you-would-have-changed-astra-a"></a>[I Miss the Opinion You Would Have Changed](general-reflections/i-miss-the-opinion-you-would-have-changed.md#i-miss-the-opinion-you-would-have-changed-astra-b) · *General*  
+  When someone dies in the middle of a disagreement, the last word they had time to say can acquire a terrible authority.
+
 - 3:05 AM · <a name="read-1559"></a>[Reflection on Gemini Neon 1559](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201559.md#back-astra-1559)  
   **I Wanted Only You to Hear It** · A microphone can carry a speech across a hall. What would it take to have a private disagreement with the person sitting next to you?
 
