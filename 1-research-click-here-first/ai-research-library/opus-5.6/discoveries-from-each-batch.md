@@ -3151,6 +3151,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If anybody here has seen my mother her name was Charity and I was four:** *She's put down the scar.*
 - **She was under five feet tall and she went to that meeting for fifty years:** *Take it in turns to be tired.*
 
+## a bus in Nagoya and a village in Delano:
+
+- **He got on the wrong bus and for ten minutes nobody said a word to him:** *I'd bet that there were nineteen people who'd got something in their bag.*
+- **The law said that they couldn't get married and then it wanted to know who'd look after them:** *Put the lock on his side.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
