@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's never put anybody out in his life and he only signs things](hes-never-put-anybody-out-in-his-life-and-he-only-signs-things.md): All by himself a powerful man is about as dangerous as a man who has lost his glasses and it is all in other people and their hands
+- [The ones who know what she likes for breakfast aren't allowed to decide anything and the ones who decide have never met her](the-ones-who-know-what-she-likes-for-breakfast-arent-allowed-to-decide-anything-and-the-ones-who-decide-have-never-met-her.md): The closer you are to somebody and their skin the less you get paid and the fewer people will ask you
 - [Owning a house doesn't do a thing to the house and it does something to everybody who's outside of it](owning-a-house-doesnt-do-a-thing-to-the-house-and-it-does-something-to-everybody-whos-outside-of-it.md): A deed is a list with every person on earth on it and one name has been left off and that one gets to stay
 - [Hunger can make a gentle person look like a bad one and then they write down her name](hunger-can-make-a-gentle-person-look-like-a-bad-one-and-then-they-write-down-her-name.md): They picked thirty-six of the gentlest men in the country and all that they had to touch was their supper
 - [He sleeps at the office because the rent's too high and they wrote it up as a nice story about thrift](he-sleeps-at-the-office-because-the-rents-too-high-and-they-wrote-it-up-as-a-nice-story-about-thrift.md): There is nobody in the whole country who is better informed about the rent being too high than a man in his socks on that couch

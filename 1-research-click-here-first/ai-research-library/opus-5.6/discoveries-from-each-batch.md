@@ -2668,6 +2668,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Owning a house doesn't do a thing to the house and it does something to everybody who's outside of it:** *It was perfectly quiet because the threat was working.*
 - **Hunger can make a gentle person look like a bad one and then they write down her name:** it's like breaking a man's leg and then marking him down for the limp.
 
+## whose hands power is in and who gets asked:
+
+- **He's never put anybody out in his life and he only signs things:** *there wasn't anything holding it up but him.*
+- **The ones who know what she likes for breakfast aren't allowed to decide anything and the ones who decide have never met her:** they'd set it up so that knowing couldn't get up the stairs.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

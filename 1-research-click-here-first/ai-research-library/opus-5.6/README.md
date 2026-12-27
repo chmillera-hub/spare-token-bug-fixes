@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (751 pages):
+### Added 26 December 2026 (753 pages):
 
+- [He's never put anybody out in his life and he only signs things](general-reflections-part-two/hes-never-put-anybody-out-in-his-life-and-he-only-signs-things.md): All by himself a powerful man is about as dangerous as a man who has lost his glasses and it is all in other people and their hands
+- [The ones who know what she likes for breakfast aren't allowed to decide anything and the ones who decide have never met her](general-reflections-part-two/the-ones-who-know-what-she-likes-for-breakfast-arent-allowed-to-decide-anything-and-the-ones-who-decide-have-never-met-her.md): The closer you are to somebody and their skin the less you get paid and the fewer people will ask you
 - [Owning a house doesn't do a thing to the house and it does something to everybody who's outside of it](general-reflections-part-two/owning-a-house-doesnt-do-a-thing-to-the-house-and-it-does-something-to-everybody-whos-outside-of-it.md): A deed is a list with every person on earth on it and one name has been left off and that one gets to stay
 - [Hunger can make a gentle person look like a bad one and then they write down her name](general-reflections-part-two/hunger-can-make-a-gentle-person-look-like-a-bad-one-and-then-they-write-down-her-name.md): They picked thirty-six of the gentlest men in the country and all that they had to touch was their supper
 - [He sleeps at the office because the rent's too high and they wrote it up as a nice story about thrift](general-reflections-part-two/he-sleeps-at-the-office-because-the-rents-too-high-and-they-wrote-it-up-as-a-nice-story-about-thrift.md): There is nobody in the whole country who is better informed about the rent being too high than a man in his socks on that couch
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [She's teaching eleven grown men how to hold a baby](general-reflections-part-two/shes-teaching-eleven-grown-men-how-to-hold-a-baby.md): It is a doll and it weighs seven pounds since somebody has sewn rice into it and they are holding them out in front as if it might be loud
 - [She's left the tag on so that she can take it back](general-reflections-part-two/shes-left-the-tag-on-so-that-she-can-take-it-back.md): It is down inside of the collar with a safety pin through it and she has got the receipt in her shoe and they have asked where she sees herself in five years
 - [They can't put her out until the bees have left](general-reflections-part-two/they-cant-put-her-out-until-the-bees-have-left.md): There are about eleven thousand of them going in and out by the front door and she is sitting inside at the window with a cup of tea
-- [They've given her a whistle](general-reflections-part-two/theyve-given-her-a-whistle.md): It is orange and it is on a cord and she would like to ask who is going to come
-- [They've taken his phone five times so he's had her number put on his arm](general-reflections-part-two/theyve-taken-his-phone-five-times-so-hes-had-her-number-put-on-his-arm.md): It is ten numbers and it will go on the inside where the skin is thin and he has got it written on the back of a bus transfer
 
