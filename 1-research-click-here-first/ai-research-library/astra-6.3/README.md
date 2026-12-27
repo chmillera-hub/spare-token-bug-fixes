@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 1:18 AM · <a name="read-1563"></a>[Reflection on Gemini Neon 1563](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201563.md#back-astra-1563)  
+  **The Beginner Who Signed the Permission Slip** · A free school trip can put a parent in the strange position of authorizing an education they were denied. Who will take their questions seriously?
+
 - 1:16 AM · <a name="read-1564"></a>[Reflection on Gemini Neon 1564](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201564.md#back-astra-1564)  
   **The Apartment That Disappeared at Fifteen Hundred Dollars** · An honest price can make a listing vanish from a search. That missing result belongs in the public account of a housing shortage.
 
