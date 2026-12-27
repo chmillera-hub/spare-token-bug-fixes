@@ -3951,6 +3951,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They get one night a year because they'd stopped getting any work done:** He'd like you to have it on the Sunday between two and five.
 - **A thief had got in and there wasn't anything to take so he gave him his clothes:** You've come such a long way.
 
+## Two essays about a duck and five sisters:
+
+- **What if he'd grown up and he was only a duck:** They shouldn't have bit him any of the times.
+- **Five sisters walked up in front of everybody and asked for the rule to be changed:** They'd gone past help us and they'd gone to what about the next five.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
