@@ -4021,6 +4021,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The dog didn't even like hay:** A selfish dog would have eaten it.
 - **Two green children came up out of a hole in a field and they'd only eat beans:** Somebody'd had to come and show them that you open the pod.
 
+## Two essays about half of a loaf and a field of white shirts:
+
+- **There was no bread so they took the children out to the woods and left them there:** They never once put in the one with the barn.
+- **They all sat down in a field in white shirts and they said that nobody was going to get any lunch:** You can come out when you've signed it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
