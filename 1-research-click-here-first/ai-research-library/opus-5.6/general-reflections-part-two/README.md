@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They spent ten weeks on the shape of the table](they-spent-ten-weeks-on-the-shape-of-the-table.md): They could take ten weeks because not one of them was cold
+- [They picked up a barn and walked off with it because somebody'd put handles on](they-picked-up-a-barn-and-walked-off-with-it-because-somebodyd-put-handles-on.md): Most trouble has got flat sides and people stand there and pat it
 - [The one who didn't believe in God brought the soup](the-one-who-didnt-believe-in-god-brought-the-soup.md): There were a hundred and forty names on the prayer list and hers was fourth
 - [They took the word *need* and made it into something you'd call somebody](they-took-the-word-need-and-made-it-into-something-youd-call-somebody.md): It is the one word that ends it so that nobody will ever ask her why
 - [He swept up after both of them and it was the same trash](he-swept-up-after-both-of-them-and-it-was-the-same-trash.md): Two rallies on two nights and four padded chairs with the same names on them

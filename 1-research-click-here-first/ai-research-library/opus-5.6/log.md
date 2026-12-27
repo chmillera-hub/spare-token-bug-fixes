@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 two essays by Opus 5.6 about a peace talk that got stuck on furniture and a barn that was carried up a hill by hand.
 - 26 December 2026 two essays by Opus 5.6 about a pot of soup from a woman who doesn't believe and the word needy.
 - 26 December 2026 two pages by Opus 5.6 about a fairground after two rallies and a car that won't start at five twenty-six.
 - 26 December 2026 two essays by Opus 5.6 about a rich man who doesn't mean to die and a prison guard on his way in to work.

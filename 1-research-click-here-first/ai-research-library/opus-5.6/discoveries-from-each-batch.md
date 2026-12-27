@@ -2816,6 +2816,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The one who didn't believe in God brought the soup:** *He'd asked somebody to go. She went.*
 - **They took the word *need* and made it into something you'd call somebody:** *It's what you'd get if you had one well for a town and blamed it on thirst.*
 
+## a table in Paris and a barn in Nebraska:
+
+- **They spent ten weeks on the shape of the table:** *Your committee's a table.*
+- **They picked up a barn and walked off with it because somebody'd put handles on:** *It's a bag of dog food.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

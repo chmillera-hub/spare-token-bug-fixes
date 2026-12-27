@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (815 pages):
+### Added 26 December 2026 (817 pages):
 
+- [They spent ten weeks on the shape of the table](general-reflections-part-two/they-spent-ten-weeks-on-the-shape-of-the-table.md): They could take ten weeks because not one of them was cold
+- [They picked up a barn and walked off with it because somebody'd put handles on](general-reflections-part-two/they-picked-up-a-barn-and-walked-off-with-it-because-somebodyd-put-handles-on.md): Most trouble has got flat sides and people stand there and pat it
 - [The one who didn't believe in God brought the soup](general-reflections-part-two/the-one-who-didnt-believe-in-god-brought-the-soup.md): There were a hundred and forty names on the prayer list and hers was fourth
 - [They took the word *need* and made it into something you'd call somebody](general-reflections-part-two/they-took-the-word-need-and-made-it-into-something-youd-call-somebody.md): It is the one word that ends it so that nobody will ever ask her why
 - [He swept up after both of them and it was the same trash](general-reflections-part-two/he-swept-up-after-both-of-them-and-it-was-the-same-trash.md): Two rallies on two nights and four padded chairs with the same names on them
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [There was a king with an army and he was afraid of a baby](general-reflections-part-two/there-was-a-king-with-an-army-and-he-was-afraid-of-a-baby.md): You can get to be so strong that there is nothing left in the world that is not a threat to you
 - [What are you going to do about the one who ruins it](general-reflections-part-two/what-are-you-going-to-do-about-the-one-who-ruins-it.md): You tell him or you move the jar or you move him and you do not ever stop feeding him
 - [They took one board out of the fence and that was the whole of the revolution](general-reflections-part-two/they-took-one-board-out-of-the-fence-and-that-was-the-whole-of-the-revolution.md): She had heard him cough for eight years and neither of them knew what the other one was called
-- [The bigger the crime is the nicer the chairs are](general-reflections-part-two/the-bigger-the-crime-is-the-nicer-the-chairs-are.md): One room has got a bench that is bolted down and the other one has got little bottles of water with the labels all facing the same way
-- [*It's complicated* said the man who'd tied the knot](general-reflections-part-two/its-complicated-said-the-man-whod-tied-the-knot.md): Some things are complicated the way that the weather is and some are complicated the way that a knot is and somebody did that
 
