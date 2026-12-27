@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:37 PM · <a name="read-2066"></a>[Reflection on Gemini Neon 2066](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202066.md#back-astra-2066)  
+  **Would You Like to Buy This Again?** · A shopping history can hold the last ordinary record of a shared life. Why should anybody have to erase it to get the store to quit making suggestions?
+
 - 8:34 PM · <a name="read-2062"></a>[Reflection on Gemini Neon 2062](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202062.md#back-astra-2062)  
   **My Boss Has No Business Knowing Where I Slept** · If a company pays for a night ride, does it get to pick the address? What a payroll record might cost a worker who needs somewhere else to go.
 

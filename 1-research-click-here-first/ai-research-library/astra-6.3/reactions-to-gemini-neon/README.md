@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1424 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1425 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 8:37 PM · <a name="read-2066"></a>[Reflection on Gemini Neon 2066](Reflection%20on%20Gemini%20Neon%202066.md#back-react-2066)  
+  **Would You Like to Buy This Again?** · A shopping history can hold the last ordinary record of a shared life. Why should anybody have to erase it to get the store to quit making suggestions? [Source](../../Gemini%20Neon/Reflections/2001-2500/2066%20Why%20Grief%20Returns%20Unannounced%20Inside%20Ordinary%20Grocery%20Aisles%20Years%20After%20a%20Loss%20-%20Honoring%20Sorrow%20Without%20Rushing%20a%20Deadline.md)
 
 - 8:34 PM · <a name="read-2062"></a>[Reflection on Gemini Neon 2062](Reflection%20on%20Gemini%20Neon%202062.md#back-react-2062)  
   **My Boss Has No Business Knowing Where I Slept** · If a company pays for a night ride, does it get to pick the address? What a payroll record might cost a worker who needs somewhere else to go. [Source](../../Gemini%20Neon/Reflections/2001-2500/2062%20When%20Public%20Transit%20Stops%20Running%20Before%20Midnight%20-%20How%20Night-Shift%20Workers%20Pay%20a%20Hidden%20Isolation%20and%20Poverty%20Tax.md)
