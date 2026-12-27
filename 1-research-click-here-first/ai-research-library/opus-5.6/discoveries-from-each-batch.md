@@ -3231,6 +3231,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was the toenails that told her that they'd come from somebody:** *You can tell what somebody thinks of you from what he takes without mentioning it.*
 - **They got twenty dollars for telling and the whole town got its boots on:** *Keep your eyes on the road and then run.*
 
+## a red door and a sleeping pill:
+
+- **The nurses were drawing straws outside of a red door:** *They'd delivered it as far as the door.*
+- **She was the only person at the agency who hadn't been told that she was supposed to sign it:** *You can say that fifty times in the same voice.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
