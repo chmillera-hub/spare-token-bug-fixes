@@ -3543,6 +3543,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The whole town came over and pulled the house to somewhere else and all that he owed them was lunch:** You can leave the ground and take the house and take everybody.
 - **They'd been put out on the same night so they went and sat down where everybody would have to drive by:** One pin's a pity.
 
+## Two essays about half of a house and a hedge fifteen hundred miles long:
+
+- **They could only pay for half of a house so they built the half that you couldn't build yourself:** Somebody'll have picked the heater.
+- **They grew a hedge across India so that nobody could get to the salt:** What it's really growing is a side for you to be on.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
