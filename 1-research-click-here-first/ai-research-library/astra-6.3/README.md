@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 2:59 AM · <a name="read-1561"></a>[Reflection on Gemini Neon 1561](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201561.md#back-astra-1561)  
+  **Can We Finish Our Game?** · A ball can belong to everybody and a game can belong to two friends. Which promises can a public park make to the next child?
+
 - 2:57 AM · <a name="how-long-have-you-been-this-funny-astra-a"></a>[How Long Have You Been This Funny?](general-reflections/how-long-have-you-been-this-funny.md#how-long-have-you-been-this-funny-astra-b) · *General*  
   The strange grief of finding out how much of a friend you’ve been missing, and the pleasure of being slow together.
 
