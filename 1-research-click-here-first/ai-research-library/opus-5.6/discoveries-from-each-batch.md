@@ -4128,6 +4128,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She ran out of time and the last one had to go about with a wing:** Is there anything that I could hold?
 - **They made him out of mud to look after them and then nobody knew how to get him to stop:** They needed some neighbors.
 
+## Two essays about a stalk of fennel and a smooth face:
+
+- **He gave away the fire and they sent something to eat his liver every day:** It's in your garden.
+- **He'd only wanted to see how much she would put up with:** If there isn't a number then you're not being tested.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
