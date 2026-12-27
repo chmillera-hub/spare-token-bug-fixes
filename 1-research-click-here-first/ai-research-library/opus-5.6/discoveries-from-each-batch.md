@@ -2600,6 +2600,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Four times a year they get on the phone and brag about it and you're allowed to listen:** *loss to lease* is the rent that they could've squeezed out of you and didn't get around to.
 
+## Four rude answers to Gemini about people with their hand out:
+
+- **If he sold toasters that way then he'd be giving the money back by Friday:** *they've charged him seventy-five dollars for sneezing.*
+- **It's the same kind of paper that used to say who could sleep there:** a line in a deed hasn't got arms until a judge picks it up.
+- **There's somebody standing between her and the spaghetti with his hand out:** *she paid it to be let in to pay.*
+- **They'll run it till two in the morning for the ball game:** what the schedule is if you hold it up to the light is a list of whose night counts.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
