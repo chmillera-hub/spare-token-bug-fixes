@@ -4016,6 +4016,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd hung a sword over the chair and he sat in it every day of his life:** Well get out of the chair then.
 - **She could only say the last thing that you'd said and he was looking at himself:** Start her off.
 
+## Two essays about a dog in some hay and two green children:
+
+- **The dog didn't even like hay:** A selfish dog would have eaten it.
+- **Two green children came up out of a hole in a field and they'd only eat beans:** Somebody'd had to come and show them that you open the pod.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
