@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They'd buried their children along the road and sixteen years later they passed the hat for Ireland](theyd-buried-their-children-along-the-road-and-sixteen-years-later-they-passed-the-hat-for-ireland.md): In 1847 some Choctaw people who had been marched off their own land sent a hundred and seventy dollars to people in Ireland. This essay says that they did not give in spite of that road and that they were the only ones who could read the newspaper
+- [There were three keys and one of the men said no](there-were-three-keys-and-one-of-the-men-said-no.md): In 1962 on a submarine off Cuba it took three officers to fire and the third one would not. This essay looks at the furniture and asks why it takes three keys to end the world and only one to put a family out on the sidewalk
 - [*What side of the bed does he sleep on?* said the man with the stamp](what-side-of-the-bed-does-he-sleep-on-said-the-man-with-the-stamp.md): The ones who have been pretending know all about the toothbrush and the ones who mean it go blank
 - [Seven thousand people fell out of the sky on a town of ten thousand and everybody had a bed by dark](seven-thousand-people-fell-out-of-the-sky-on-a-town-of-ten-thousand-and-everybody-had-a-bed-by-dark.md): They put the food out on the ice and nobody asked anyone if he had made a poor choice of airplane
 - [They ran out of food at ten to twelve and nobody went home](they-ran-out-of-food-at-ten-to-twelve-and-nobody-went-home.md): Everyone in a line is either ahead of you or behind you and there is not any beside

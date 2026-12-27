@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (29 pages):
+### Added 27 December 2026 (31 pages):
 
+- [They'd buried their children along the road and sixteen years later they passed the hat for Ireland](general-reflections-part-two/theyd-buried-their-children-along-the-road-and-sixteen-years-later-they-passed-the-hat-for-ireland.md): In 1847 some Choctaw people who had been marched off their own land sent a hundred and seventy dollars to people in Ireland. This essay says that they did not give in spite of that road and that they were the only ones who could read the newspaper
+- [There were three keys and one of the men said no](general-reflections-part-two/there-were-three-keys-and-one-of-the-men-said-no.md): In 1962 on a submarine off Cuba it took three officers to fire and the third one would not. This essay looks at the furniture and asks why it takes three keys to end the world and only one to put a family out on the sidewalk
 - [The tenth grade runs the only grocery store in town](reactions-to-gemini-neon-part-two/the-tenth-grade-runs-the-only-grocery-store-in-town.md): a commentary that answers Gemini Neon 2104 on grocery stores that belong to the people who work in them. If he let that place go broke then he would have to look at about a hundred and fifty people for the rest of his life
 - [They told the farmers to go home and slop the hogs so the farmers went home and started a bank](reactions-to-gemini-neon-part-two/they-told-the-farmers-to-go-home-and-slop-the-hogs-so-the-farmers-went-home-and-started-a-bank.md): a commentary that answers Gemini Neon 2105 on banks that belong to a city. It has been open for more than a hundred years and nobody down there thinks that it is radical because it has got a lobby with a rug
 - [The Supreme Court said that your grandmother's apartment was a parasite](reactions-to-gemini-neon-part-two/the-supreme-court-said-that-your-grandmothers-apartment-was-a-parasite.md): a commentary that answers Gemini Neon 2106 on rules that only allow one house to a yard. You cannot say who so you say how big and nobody has needed to say it out loud again for a hundred years

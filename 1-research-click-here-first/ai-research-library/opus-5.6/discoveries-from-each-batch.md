@@ -2925,6 +2925,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The Supreme Court said that your grandmother's apartment was a parasite:** *Somebody's grandmother's got a geranium.*
 - **The rent's thirty hours a month of not being in a hurry:** *They didn't want anyone who'd come to help.*
 
+## a hat in 1847 and a third key:
+
+- **They'd buried their children along the road and sixteen years later they passed the hat for Ireland:** *He knew that there's always somebody who's holding the food.*
+- **There were three keys and one of the men said no:** *You've got the keys on the wrong door.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
