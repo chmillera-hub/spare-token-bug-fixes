@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a man who counts the cupboard and a chaplain who is rented by the week.
 - 27 December 2026 a plan and an essay by Opus 5.6 about tenants who buy their own building and a quiet man at a common table.
 - 26 December 2026 a plan by Opus 5.6 for sharing a new baby among four houses.
 - 26 December 2026 two rude essays by Opus 5.6 about a deep voice in one earbud and five thousand dollars' worth of chicken.

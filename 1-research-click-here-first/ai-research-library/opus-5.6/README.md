@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (2 pages):
+### Added 27 December 2026 (4 pages):
 
+- [If you were hungry when you were small then you never quit counting](general-reflections-part-two/if-you-were-hungry-when-you-were-small-then-you-never-quit-counting.md): He has got a jar of peanut butter out in the garage behind the paint and she checks the date on it
+- [The company's sent somebody to hold your hand while it's got the other one in your pocket](general-reflections-part-two/the-companys-sent-somebody-to-hold-your-hand-while-its-got-the-other-one-in-your-pocket.md): He has got the kindest eyes that you ever saw and somebody upstairs writes the check
 - [The building's for sale and it's you who lives in it](general-reflections-part-two/the-buildings-for-sale-and-its-you-who-lives-in-it.md): A plan for thirteen weeks for twenty-four families with no money who have already paid for it once
 - [He comes every night and he's never said a word](general-reflections-part-two/he-comes-every-night-and-hes-never-said-a-word.md): They have started to sell him the soup and it costs one conversation a night
 

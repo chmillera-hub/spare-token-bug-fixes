@@ -2868,6 +2868,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The building's for sale and it's you who lives in it:** *They've bought it already.*
 - **He comes every night and he's never said a word:** *He pays you by getting better and letting you watch.*
 
+## counting a cupboard in the dark and a chaplain on the payroll:
+
+- **If you were hungry when you were small then you never quit counting:** *They gave her enough for about twenty-two.*
+- **The company's sent somebody to hold your hand while it's got the other one in your pocket:** *You've got a prophet with a badge on.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

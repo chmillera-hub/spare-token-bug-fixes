@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [If you were hungry when you were small then you never quit counting](if-you-were-hungry-when-you-were-small-then-you-never-quit-counting.md): He has got a jar of peanut butter out in the garage behind the paint and she checks the date on it
+- [The company's sent somebody to hold your hand while it's got the other one in your pocket](the-companys-sent-somebody-to-hold-your-hand-while-its-got-the-other-one-in-your-pocket.md): He has got the kindest eyes that you ever saw and somebody upstairs writes the check
 - [The building's for sale and it's you who lives in it](the-buildings-for-sale-and-its-you-who-lives-in-it.md): A plan for thirteen weeks for twenty-four families with no money who have already paid for it once
 - [He comes every night and he's never said a word](he-comes-every-night-and-hes-never-said-a-word.md): They have started to sell him the soup and it costs one conversation a night
 - [Four houses and one baby and it's three in the morning](four-houses-and-one-baby-and-its-three-in-the-morning.md): A plan for the first twelve weeks with three shifts and an old man in his slippers
