@@ -3548,6 +3548,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They could only pay for half of a house so they built the half that you couldn't build yourself:** Somebody'll have picked the heater.
 - **They grew a hedge across India so that nobody could get to the salt:** What it's really growing is a side for you to be on.
 
+## Two essays about a letter to a man with red oxen and a flour sack with violets on it:
+
+- **She could read any handwriting in the world and people had gotten so used to nobody trying:** Or you could turn it over and have a sniff.
+- **The mill found out that she was making his shirts out of the sack:** It never needed to have the rooster on it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
