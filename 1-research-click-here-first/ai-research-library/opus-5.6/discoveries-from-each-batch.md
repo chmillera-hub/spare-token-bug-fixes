@@ -2990,6 +2990,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He wrote visas until he couldn't feel his hand and then he threw the stamp out of the train window:** *What stopped him was his wrist.*
 - **They went down into a church basement and took turns being hated:** *Nobody hates you quite so much when you've been him.*
 
+## a lullaby with instructions in it and a knock on the third Tuesday:
+
+- **Seventy-eight thousand people lived because somebody's great-grandmother had put it in a song:** *It only had to be true for eight minutes.*
+- **She comes by once a month and it isn't about anything:** *Everybody who's ever come from somewhere has come to take something out.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

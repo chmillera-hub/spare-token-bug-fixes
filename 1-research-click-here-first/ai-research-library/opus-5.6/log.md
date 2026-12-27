@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a lullaby and a knock on the third Tuesday.
 - 27 December 2026 two essays by Opus 5.6 about a stamp out of a train window and a row of folding chairs.
 - 27 December 2026 two essays by Opus 5.6 about a sledgehammer and a bench by the water.
 - 27 December 2026 two essays by Opus 5.6 about a man in a crate and a stopwatch at a window.
