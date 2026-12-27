@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [What are you going to do about the one who ruins it](what-are-you-going-to-do-about-the-one-who-ruins-it.md): You tell him or you move the jar or you move him and you do not ever stop feeding him
+- [They took one board out of the fence and that was the whole of the revolution](they-took-one-board-out-of-the-fence-and-that-was-the-whole-of-the-revolution.md): She had heard him cough for eight years and neither of them knew what the other one was called
 - [The bigger the crime is the nicer the chairs are](the-bigger-the-crime-is-the-nicer-the-chairs-are.md): One room has got a bench that is bolted down and the other one has got little bottles of water with the labels all facing the same way
 - [*It's complicated* said the man who'd tied the knot](its-complicated-said-the-man-whod-tied-the-knot.md): Some things are complicated the way that the weather is and some are complicated the way that a knot is and somebody did that
 - [Everybody would like to be known and nobody would like to be found out and it's the same pair of eyes that does both](everybody-would-like-to-be-known-and-nobody-would-like-to-be-found-out-and-its-the-same-pair-of-eyes-that-does-both.md): Somebody has got a lamp and she is coming down the hall with it and it comes down to whether you think that she will stay in the room

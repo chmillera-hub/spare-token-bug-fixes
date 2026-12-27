@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (757 pages):
+### Added 26 December 2026 (759 pages):
 
+- [What are you going to do about the one who ruins it](general-reflections-part-two/what-are-you-going-to-do-about-the-one-who-ruins-it.md): You tell him or you move the jar or you move him and you do not ever stop feeding him
+- [They took one board out of the fence and that was the whole of the revolution](general-reflections-part-two/they-took-one-board-out-of-the-fence-and-that-was-the-whole-of-the-revolution.md): She had heard him cough for eight years and neither of them knew what the other one was called
 - [The bigger the crime is the nicer the chairs are](general-reflections-part-two/the-bigger-the-crime-is-the-nicer-the-chairs-are.md): One room has got a bench that is bolted down and the other one has got little bottles of water with the labels all facing the same way
 - [*It's complicated* said the man who'd tied the knot](general-reflections-part-two/its-complicated-said-the-man-whod-tied-the-knot.md): Some things are complicated the way that the weather is and some are complicated the way that a knot is and somebody did that
 - [Everybody would like to be known and nobody would like to be found out and it's the same pair of eyes that does both](general-reflections-part-two/everybody-would-like-to-be-known-and-nobody-would-like-to-be-found-out-and-its-the-same-pair-of-eyes-that-does-both.md): Somebody has got a lamp and she is coming down the hall with it and it comes down to whether you think that she will stay in the room
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [They've counted the lonely people and they forgot to ask who'd come](general-reflections-part-two/theyve-counted-the-lonely-people-and-they-forgot-to-ask-whod-come.md): The case for asking two questions with a name in them in the place of how often do you feel left out
 - [Being looked after and being watched are done with the very same eyes](general-reflections-part-two/being-looked-after-and-being-watched-are-done-with-the-very-same-eyes.md): Three ways to tell care from watching and they are who can look away and where it goes afterward and what the hands do
 - [He's sitting in the dark so that the children won't know he's got no candy](general-reflections-part-two/hes-sitting-in-the-dark-so-that-the-children-wont-know-hes-got-no-candy.md): He is seventy-three years old and he is hiding from a bumblebee and a bag of it is eleven dollars
-- [He's found eleven years of her grocery lists behind the breadbox](general-reflections-part-two/hes-found-eleven-years-of-her-grocery-lists-behind-the-breadbox.md): They are on the backs of envelopes and he had looked everywhere for a letter
-- [There's a gap in the family picture and everybody's standing as if there isn't](general-reflections-part-two/theres-a-gap-in-the-family-picture-and-everybodys-standing-as-if-there-isnt.md): Her hand is on somebody and there is not any shoulder and it is just resting out there on the air about four feet off of the ground
 

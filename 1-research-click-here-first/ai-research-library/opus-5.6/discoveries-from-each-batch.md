@@ -2683,6 +2683,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bigger the crime is the nicer the chairs are:** *I'd sooner bring him up than send them down.*
 - ***It's complicated* said the man who'd tied the knot:** people have mixed up a chore with a mystery.
 
+## what to do about the one who ruins it and a board out of a fence:
+
+- **What are you going to do about the one who ruins it:** *You don't have to win against him. You only have to have moved her.*
+- **They took one board out of the fence and that was the whole of the revolution:** you can keep the nails.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
