@@ -2703,6 +2703,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody gets paid for every hour that you can't stand your own face:** *How many evenings was that and who's got them now?*
 - **There's no such thing as somebody who doesn't pay taxes and I'd like that word back:** he's like a watchdog who's been taught to sleep through burglars and bark at the paperboy.
 
+## kindness that can not look up and a museum with no today in it:
+
+- **You can be as kind as you like so long as nothing changes:** *You just can't go up there with a hammer because there's somebody living on the roof.*
+- **They built a museum about it and it isn't over:** *It's the color that lets you off.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
