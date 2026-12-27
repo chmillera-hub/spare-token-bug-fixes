@@ -3029,6 +3029,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Ten thousand people came to get him out and he didn't belong to any country:** *Everybody knows just what to do about a person when he's in a hole.*
 - **They asked for one more shower a week and the governor sent the state police:** *By the time that there's a yard there's been a letter.*
 
+## beans on a hill and a school with an airplane:
+
+- **They planted parsnips on that hill in 1649 and it's got a gate on it now and a golf course:** *There's a sprinkler going on it right now.*
+- **Nobody'd let them in at the school so they built one and it had an airplane:** *They needed the chair.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
