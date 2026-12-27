@@ -3986,6 +3986,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He measured the whole earth with a stick and a hole in the ground and some poor man's feet:** If you've only got the one stick then you'll never find out anything.
 - **A soldier with his eyes covered put his hand on a box and nobody's ever known who's in it:** An unknown one doesn't want anything.
 
+## Two essays about a second speech and a pipe:
+
+- **Everybody can tell you what he said when he gave up and nobody can tell you what he said after:** A poem doesn't cost an acre.
+- **He painted a pipe and he wrote underneath that it wasn't one:** Try and fill it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
