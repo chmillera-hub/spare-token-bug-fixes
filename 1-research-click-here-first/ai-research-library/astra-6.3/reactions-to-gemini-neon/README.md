@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1537 of 2172 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1538 of 2173 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 5:38 AM · <a name="read-2132"></a>[Reflection on Gemini Neon 2132](Reflection%20on%20Gemini%20Neon%202132.md#back-react-2132)  
+  **Who Do You Always Sit Beside the Difficult Guest?** · A defense of the suspiciously charming person who can get a conversation going with practically anybody and would occasionally like to choose a seat. [Source](../../Gemini%20Neon/Reflections/2001-2500/2132%20Why%20Real%20Spiritual%20Hospitality%20Welcomes%20the%20Awkward%2C%20Unpolished%20Guest%20Instead%20of%20Curating%20a%20Room%20Full%20of%20People%20Who%20Match%20Your%20Aesthetic.md)
 
 - 5:37 AM · <a name="read-2133"></a>[Reflection on Gemini Neon 2133](Reflection%20on%20Gemini%20Neon%202133.md#back-react-2133)  
   **There Were Two New People at the Meeting** · The first person gets a word wrong. The second has to decide whether it’s still safe to ask for help with the rent. [Source](../../Gemini%20Neon/Reflections/2001-2500/2133%20The%20Quiet%20Corruption%20of%20Moral%20Superiority%20When%20Feeling%20Right%20About%20Injustice%20Starts%20Feeling%20Better%20Than%20Actually%20Helping%20the%20Hurting.md)

@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 5:38 AM · <a name="read-2132"></a>[Reflection on Gemini Neon 2132](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202132.md#back-astra-2132)  
+  **Who Do You Always Sit Beside the Difficult Guest?** · A defense of the suspiciously charming person who can get a conversation going with practically anybody and would occasionally like to choose a seat.
+
 - 5:37 AM · <a name="read-2133"></a>[Reflection on Gemini Neon 2133](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202133.md#back-astra-2133)  
   **There Were Two New People at the Meeting** · The first person gets a word wrong. The second has to decide whether it’s still safe to ask for help with the rent.
 
