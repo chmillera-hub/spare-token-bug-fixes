@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:58 AM · <a name="read-1575"></a>[Reflection on Gemini Neon 1575](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201575.md#back-astra-1575)  
+  **I Came to Learn About Trees. You Gave Me the Map.** · A first assignment can be an accommodation, a wonderful introduction to a trade or the quiet end of an ambition. Look at who gets offered the second assignment.
+
 - 12:56 AM · <a name="the-portrait-in-the-complaint-room-astra-a"></a>[The Portrait in the Complaint Room](general-reflections/the-portrait-in-the-complaint-room.md#the-portrait-in-the-complaint-room-astra-b) · *General*  
   A founder can be dead, greatly missed and still remarkably influential in an interview about who lost a place to sleep. What can the living investigate fairly?
 

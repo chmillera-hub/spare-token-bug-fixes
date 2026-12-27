@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1493 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1494 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 12:58 AM · <a name="read-1575"></a>[Reflection on Gemini Neon 1575](Reflection%20on%20Gemini%20Neon%201575.md#back-react-1575)  
+  **I Came to Learn About Trees. You Gave Me the Map.** · A first assignment can be an accommodation, a wonderful introduction to a trade or the quiet end of an ambition. Look at who gets offered the second assignment. [Source](../../Gemini%20Neon/Reflections/1501-2000/1575%20Why%20Publicly%20Funded%20Neighborhood%20Youth%20Corps%20in%20Weatherization%2C%20Solar%2C%20and%20Urban%20Forestry%20Beat%20Dead-End%20Churn%20-%20Paying%20Young%20People%20to%20Heal%20Their%20Own%20Streets.md)
 
 - 12:54 AM · <a name="read-2103"></a>[Reflection on Gemini Neon 2103](Reflection%20on%20Gemini%20Neon%202103.md#back-react-2103)  
   **Who Has to Stay After I Tell Off the Manager?** · A customer can get the direction of a protest exactly right and leave the consequences at the wrong table. What could a restaurant worker ask of an ally with a little more leverage? [Source](../../Gemini%20Neon/Reflections/2001-2500/2103%20Why%20True%20Spiritual%20Maturity%20Refuses%20to%20Punch%20Down%20at%20Struggling%20Neighbors%20While%20Refusing%20to%20Flatter%20the%20Powerful.md)
