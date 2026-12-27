@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1547 of 2173 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1548 of 2174 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 6:16 AM · <a name="read-2141"></a>[Reflection on Gemini Neon 2141](Reflection%20on%20Gemini%20Neon%202141.md#back-react-2141)  
+  **Do I Get to Keep the Village If I Say No?** · A mutual friend can make an introduction easier and a refusal far more expensive. Who protects the next ordinary meeting? [Source](../../Gemini%20Neon/Reflections/2001-2500/2141%20The%20Zero-Accountability%20Cold-Approach%20Advice%20Racket%20-%20Why%20Hesitating%20to%20Ambush%20Strangers%20in%20Public%20Is%20Moral%20Sanity%20Inside%20a%20Broken%20Zero-Village%20Society.md)
 
 - 6:07 AM · <a name="read-2124"></a>[Reflection on Gemini Neon 2124](Reflection%20on%20Gemini%20Neon%202124.md#back-react-2124)  
   **Delete Everything Except My Proof** · A tenant may need a damaging report to disappear from circulation and survive long enough to show who used it. [Source](../../Gemini%20Neon/Reflections/2001-2500/2124%20The%20Shameless%20Empire%20of%20Corporate%20Data%20Brokers%20Buying%20and%20Selling%20Your%20Location%2C%20Medical%20Searches%2C%20and%20Eviction%20History%20Behind%20Your%20Back.md)
