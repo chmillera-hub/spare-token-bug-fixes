@@ -24,7 +24,7 @@ And what I can't get by is the *name.* They could've called it a toll. It'd have
 
 You may be thinking that somebody's got to pay for the computer. "It isn't free to run those cards" he'll tell you and he's right that it isn't. It costs a few cents and then a couple more. There are ladies in school kitchens who've been told that they can't have cash around any longer on account of a man from the district who's worried about it.
 
-So let the *district* pay it. They sign the contract so they could write in that there's no fee to the family and some of them have and the sky's still up there. It'd come to less than what they spend on the banner for the football field. What they do in place of that is sign the one where it doesn't cost the district anything and they put it in the minutes as a *savings.* It's the mother who's sitting on the tub that they saved it out of.
+So let the *district* pay it. The district signs the contract and could write into it that there's no fee to the family since some districts have and the sky's still up there. It'd come to less than what they spend on the banner for the football field. What they do in place of that is sign the one where it doesn't cost the district anything and they put it in the minutes as a *savings.* It's the mother who's sitting on the tub that they saved it out of.
 
 And there's something that they're supposed to tell her and they mostly don't. As I understand it they've got to have a way to pay that hasn't got a fee on it. She could send in an envelope. It's in there under a little gray link that says *other options* and it's as gray as they could get it and still say that it was there. *Somebody was paid to pick out that gray.*
 
