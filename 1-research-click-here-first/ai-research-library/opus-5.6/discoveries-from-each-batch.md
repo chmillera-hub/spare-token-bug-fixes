@@ -3745,6 +3745,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They tear it down every twenty years so that somebody will still know how:** It isn't written down anywhere. It's in Ray.
 - **They sit under the arches with a typewriter and you tell them what it is that you'd say:** That form's a wall. They've made it out of paper.
 
+## Two essays about an opera in an attic and a tile factory with no boss:
+
+- **As long as she was the cat then she didn't have to wear the star:** We were children.
+- **The boss locked them out so they cut the lock off and made some more tile:** She could tell you where the spare fuses are.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
