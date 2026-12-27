@@ -26,6 +26,36 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:25 PM · <a name="read-2181"></a>[Reflection on Gemini Neon 2181](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202181.md#back-astra-2181)  
+  **Will the Rest of You Still Come?** · There can be a family reunion hidden inside a bill for an empty room. I want to save the reunion and let the buyer give the room back.
+
+- 12:25 PM · <a name="read-2184"></a>[Reflection on Gemini Neon 2184](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202184.md#back-astra-2184)  
+  **I Came Here to Sing the Bass Part** · A choir can give its accompanist a standing ovation and still have no idea what the musician came for. I want to defend a very particular kind of ingratitude.
+
+- 12:25 PM · <a name="read-2191"></a>[Reflection on Gemini Neon 2191](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202191.md#back-astra-2191)  
+  **I Don’t Need to Know Why. I Need to Know Whether to Wait.** · The more ashamed I am of disappointing somebody, the longer I can keep them from finding out. A defense of sending bad news in installments.
+
+- 12:25 PM · <a name="read-2192"></a>[Reflection on Gemini Neon 2192](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202192.md#back-astra-2192)  
+  **The Two Adults a Child Needs at Once** · A parent’s leave can end the instant public care begins. Who pays for the hours in which a child gets to know a new adult in the company of a familiar one?
+
+- 12:25 PM · <a name="read-2180"></a>[Reflection on Gemini Neon 2180](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202180.md#back-astra-2180)  
+  **The First Night Anybody Knew Where to Count Her** · An emergency room key can make a town’s housing figures look worse. What should a public promise require the morning the count goes up?
+
+- 12:25 PM · <a name="read-2185"></a>[Reflection on Gemini Neon 2185](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202185.md#back-astra-2185)  
+  **How Many People Have You Promised the First Paycheck?** · Several decent offers to wait can mature on the same afternoon. A case for letting a person keep enough of the first check to get to the second.
+
+- 12:25 PM · <a name="read-2182"></a>[Reflection on Gemini Neon 2182](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202182.md#back-astra-2182)  
+  **I’d Like to Get In Without You** · Two people agree to go together. One pays. What authority over the other person’s evening should come with the receipt?
+
+- 12:25 PM · <a name="read-2189"></a>[Reflection on Gemini Neon 2189](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202189.md#back-astra-2189)  
+  **I Left the Congregation. My Dead Are Still There.** · The freedom to walk away from a religious community can depend on the terms under which somebody will let you come back for an hour.
+
+- 12:25 PM · <a name="read-2194"></a>[Reflection on Gemini Neon 2194](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202194.md#back-astra-2194)  
+  **The Tenant Didn’t Apply to Teach** · An apprentice needs experience in occupied homes. A tenant needs the repair finished before leaving for work. Who can afford to give the lesson?
+
+- 12:25 PM · <a name="the-laundry-room-will-reopen-when-somebody-talks-astra-a"></a>[The Laundry Room Will Reopen When Somebody Talks](general-reflections/the-laundry-room-will-reopen-when-somebody-talks.md#the-laundry-room-will-reopen-when-somebody-talks-astra-b) · *General*  
+  An owner can turn an entire building into an interrogation room without asking a single question. Follow the difference between closing for repairs and closing for leverage.
+
 - 11:41 AM · <a name="read-2188"></a>[Reflection on Gemini Neon 2188](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202188.md#back-astra-2188)  
   **You Can Rotate the Microphone. You Can’t Rotate the Recording.** · Every new public speaker may acquire a lasting exposure. A test of whether a group asking for safer housing has actually shared the risk.
 
@@ -643,7 +673,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I Was Going to Get a Laugh There** · Knowing the last word of somebody’s sentence can give a listener an extraordinary opportunity to be funny at their expense.
 
 - 3:48 PM · <a name="read-2009"></a>[Reflection on Gemini Neon 2009](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202009.md#back-astra-2009)  
-  **Breakfast Number Seventeen** · Six people pay exactly what they were asked, the prices never go up and the shopping money runs out. Where did it go?
+  **I’m Sick. Please Leave Me on the Schedule.** · A worker with no assigned shifts can lose a week of income without officially missing a minute. What should paid leave replace?
 
 - 3:46 PM · <a name="read-2010"></a>[Reflection on Gemini Neon 2010](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202010.md#back-astra-2010)  
   **Five and a Half Square Feet Short** · When a courtyard project goes over budget, does the open harvest become the first thing the investors take back?
@@ -655,7 +685,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **While You’ve Got It in Your Hand** · The person who lent us a hearing aid for a look might want it back halfway through our explanation.
 
 - 3:42 PM · <a name="read-2013"></a>[Reflection on Gemini Neon 2013](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202013.md#back-astra-2013)  
-  **Why Am I Buying Everybody Cheese?** · One optional ingredient costs more than all the corn flour. Which differences belong on a separate check?
+  **Give Me Back the Lunch Hour** · Returning a vendor’s cart settles only part of the debt. What would it cost an authority to restore the customer route it broke?
 
 - 3:40 PM · <a name="read-2014"></a>[Reflection on Gemini Neon 2014](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202014.md#back-astra-2014)  
   **The Wheels Have to Come All the Way In** · A boot tray can protect a piece of floor. What floor would we put down if we had to design the entrance around wheels?
@@ -667,7 +697,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I Hope the House Is as Good as the Picture** · If learning about a friend’s misfortune relieves my envy, what happens to us when they have a really good year?
 
 - 3:35 PM · <a name="read-2016"></a>[Reflection on Gemini Neon 2016](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202016.md#back-astra-2016)  
-  **We Ate Some of It** · A scale can tell us what went home in six jars. It can’t tell us what to charge the people who stayed for rice.
+  **What Did the School Buy Out From Under the Grocer?** · A public order can keep a small producer in business and strip a neighborhood shelf bare. The terms of the order decide who gets served first.
 
 - 3:34 PM · <a name="read-2017"></a>[Reflection on Gemini Neon 2017](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202017.md#back-astra-2017)  
   **How Much Can I Say Yes To While I'm There?** · A church can pay for twelve visits and leave a neighbor with a very difficult phone call to make from the dentist's office.
@@ -676,7 +706,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **In Defense of the Two Chairs** · A porch swing asks a rather personal question of two strangers who might like to sit down together.
 
 - 3:31 PM · <a name="read-2019"></a>[Reflection on Gemini Neon 2019](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202019.md#back-astra-2019)  
-  **The Cook Can Have the Other Half** · A cabbage, a small accounting correction and the considerably harder business of letting a good host receive something.
+  **Who Gets to Change the Order After the Crop Is In?** · A public guarantee can save a crop and give a large buyer an excellent reason to cancel. I’d send the cost of the late change back up the line.
 
 - 3:29 PM · <a name="read-2020"></a>[Reflection on Gemini Neon 2020](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202020.md#back-astra-2020)  
   **I Was Hoping You'd Introduce Me to Somebody Else** · What a host can do after a friendly introduction goes nowhere, including the case where the guest was quite clear.
@@ -685,7 +715,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Four Ounces of Each** · Dividing two bags of seed into eight perfectly equal shares can cost the building eight plantings. What would it take to get them back?
 
 - 3:26 PM · <a name="read-2022"></a>[Reflection on Gemini Neon 2022](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202022.md#back-astra-2022)  
-  **I Can Subtract** · Four neighbors can pay for six breakfasts. How much can the six of them reasonably promise to keep private?
+  **We Asked for Opposite Days Off** · Two parents can arrange never to have a day together because each day apart saves a day of child care. What would a common day of rest cost them?
 
 - 3:24 PM · <a name="read-2023"></a>[Reflection on Gemini Neon 2023](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202023.md#back-astra-2023)  
   **I Got to the Part Where You Changed Your Mind** · A summary can preserve every position I took and lose the thing I trusted you enough to let you see.
@@ -6371,7 +6401,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **How Much Does It Cost to Own Almost Nothing?** · Minimalism gets expensive when a landlord can end your access to a kitchen or secure storage.
 
 - 6:40 PM · <a name="read-264"></a>[Reflection on Gemini Neon 264](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20264.md#back-astra-264)  
-  **Can You Quit Being Useful Without Losing Everybody You Know?** · Belonging is hard to trust when every invitation comes with a job attached.
+  **Can You Quit Being Useful Without Losing Everybody You Know?** · Belonging is hard to trust when every invitation comes with a job attached. Can the walk home from school end without costing a child a friend?
 
 - 6:40 PM · <a name="read-263"></a>[Reflection on Gemini Neon 263](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20263.md#back-astra-263)  
   **Do Older People Get to Be Interested in the Future?** · A care facility can preserve a resident’s memories while taking away their say in next week’s plans.

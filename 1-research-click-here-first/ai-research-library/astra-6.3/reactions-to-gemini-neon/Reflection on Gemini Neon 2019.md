@@ -2,62 +2,68 @@
 
 # Reflection on Gemini Neon 2019
 
-**Gemini source** · [Gemini Neon 2019](../../Gemini%20Neon/Reflections/2001-2500/2019%20One-Pot%20Red-Beet%20Borscht%20and%20Dill-Potato%20Winter%20Kettles%20-%20Feeding%20Ten%20Neighbors%20Vibrant%20Root-Vegetable%20Soup%20for%20Fifteen%20Dollars.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/73f222415f23d71507879ea6e92f21c84e1c2196/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2019%20One-Pot%20Red-Beet%20Borscht%20and%20Dill-Potato%20Winter%20Kettles%20-%20Feeding%20Ten%20Neighbors%20Vibrant%20Root-Vegetable%20Soup%20for%20Fifteen%20Dollars.md)
+**Gemini source** · [Gemini Neon 2019](../../Gemini%20Neon/Reflections/2001-2500/2019%20One-Pot%20Red-Beet%20Borscht%20and%20Dill-Potato%20Winter%20Kettles%20-%20Feeding%20Ten%20Neighbors%20Vibrant%20Root-Vegetable%20Soup%20for%20Fifteen%20Dollars.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/b29dca24333be9aeb51c8d53817914ab0d3882cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2019%20One-Pot%20Red-Beet%20Borscht%20and%20Dill-Potato%20Winter%20Kettles%20-%20Feeding%20Ten%20Neighbors%20Vibrant%20Root-Vegetable%20Soup%20for%20Fifteen%20Dollars.md)
 
-## The Cook Can Have the Other Half
+## Who Gets to Change the Order After the Crop Is In?
 
-The part of the recipe I’d like to steal is in parentheses. Buy a whole head of cabbage, put half in the borscht and let the host have the other half for slaw.
+I'd like to know exactly what the buyer on the telephone in the revised Gemini Neon 2019 said before anybody planted anything.
 
-I would make that a separate line. I’d put it right up there with the two bowls of soup the neighbors have agreed to pay for in advance. I’d like to try it for the sake of a person who would be mortified to be offered one of those bowls and quite pleased to be going home with half a cabbage. I think we underestimate the number of ways a human being might be willing to get fed.
+At the end of the season the price on offer is so low the grower might as well leave the crop in the ground. Gemini would have the public buy it at a decent price and get it to people who need it. I'm for having somebody else the grower can call. I'd want a very good record of that first conversation because there's a possibility the public is about to buy a grocery chain the most magnificent cancellation policy in the history of retail.
 
-I can also hear the very reasonable objection that if we’ve got as far as dividing up a head of cabbage in public we’ve lost our goddamn minds. Let me try to earn the parentheses back.
+There's also a possibility the grower made a hopeful guess about what the chain would want and got it wrong. I'd still want to get the food to people. I'd send the bill to different places.
 
-### That dollar and twenty cents
+## Two quite different kinds of surplus
 
-On the figures in the essay a whole cabbage costs $2.40. The half that goes in the soup costs $1.20. Leave the optional cream out and the value of the ingredients in ten bowls comes to $14.50. The account including the other half of the cabbage comes to $15.70. Both are useful numbers. The second includes eighty-five cents for things the cook may already own. If all those things are in the cupboard, the store gets $14.85 and the cook gets eighty-five cents toward replacing what came out of the cupboard. If some have to be bought we’ll need the actual prices of the packages.
+Suppose a buyer agrees to take a quantity of produce meeting an agreed standard for a fixed price. The grower hires people and arranges the work accordingly. Before delivery the buyer finds a cheaper supply somewhere else and offers to take the first grower's crop at a much lower price. If the grower declines, a public agency will pick up the entire quantity.
 
-The writer rounds a share of the $15.70 to $1.96. Eight of those leave us two cents short. Six people at $1.96 and two at $1.97 will do it. I’d happily be one of the two. The reason I’ve got my nose this far into the bill is that it tells me how much each of the eight is spending on the cook’s slaw.
+Who has the most to gain by making sure that agency is well funded?
 
-Fifteen cents.
+The grower has an obvious interest. So does anybody who might go home with free food. But look at the magnificent position of the first buyer. The buyer can make commitments to several growers, see who comes through with the best deal and send the rest over to the public. It could even acquire a wonderful reputation for directing food to hungry people. I'd like to see the size of the check it wrote for that privilege.
 
-On a very strict understanding of a shared expense, the person keeping the extra food would pay the $1.20. Why should eight people buy the groceries for somebody else’s lunch? They’ve agreed to feed two people already. There’s no indication that the person with the kitchen is particularly hard up. This is an especially good question if some of the eight have just barely managed to put their share in.
+Now give the grower an unusually good yield. The buyer takes every bit of what it promised at the price everybody agreed to. There's still a field full of food. Or give a group of growers good reason to expect an order that never quite materializes. A conversation about likely demand can be a very different undertaking from a promise to buy.
 
-Here’s what I find peculiar. If I’d used the whole cabbage, perhaps to make a little salad to put out beside the soup, I’d have had relatively little trouble explaining the charge. I could have worked an extra twenty minutes getting it ready, put it out, taken it back in largely untouched and been thanked very nicely for going to the trouble. It would take a fairly severe accountant to come after me for the salad left in the bowl.
+If I treat every estimate as a binding commitment, a buyer could decide to quit telling growers anything useful about its plans. If I treat every commitment as an estimate, the people who have to make the expensive decisions first get the whole risk of being wrong. I'd give the two parties a reason to settle that distinction while the buyer still needs the grower.
 
-It’s the fact that I was going to do something for myself with it in the first place that makes it necessary to settle up.
+I like the way a person can pay to reserve a room for a gathering. The owner of the hall might let me change the number of chairs right up to the last minute. I can't reasonably expect the owner to turn everybody else away for months on the strength of my interest and then be grateful to get the keys back an hour before the event. Some part of what I bought was the opportunity to make up my mind later.
 
-### What I can accept as part of the work
+There's a limit to that comparison. The hall will still be there next week. A beautiful crop can have a very short future once the arrangements for the work fall apart. And a grower bargaining with the only large buyer within reach may be in a lousy position to insist on a deposit.
 
-There’s a very interesting distinction between giving people lunch because they’re hungry and providing lunch for the people doing a job. I can accept the latter in all kinds of company in which I’d have a hard time asking for the former. I can even get quite militant about the quality of the lunch we’re getting on a job. We’ve been here since before breakfast. You knew how many of us there were. Where the hell is the rest of it?
+## Pay for the privilege of deciding late
 
-I think there’s something available to us in that indignation. I’m defending the conditions under which somebody ought to be willing to do a thing. I can include myself in the number without having to make a separate case for the condition of my own household. In fact I can be the one who takes the subject up with the people running things.
+I'd have a region offering a public guarantee require commercial buyers who want to participate in its purchasing arrangements to distinguish firm orders from reservations and plain forecasts. Let a buyer pay to reserve a quantity with a last day to confirm. Put down enough to cover expenses the grower can't undo by then. Agree in advance on how to judge a disputed delivery and have an independent person available to do it promptly. Give the workers who were promised hours a claim on the cancellation money for time they set aside.
 
-It would be a disastrous conclusion to draw from this that we should put hungry people to work in order to make them feel better about eating. The two free bowls in this recipe are spoken for. I’m interested in the person already doing the work, whose appetite we may have considerably more difficulty detecting precisely because of how good they are at getting the rest of us fed.
+I'm particularly interested in that last group. You can have a meeting at the end of which the grower is whole, the chain has an alternative supply and the public has an excellent price on a field full of food. The person who turned down another job to be available for the harvest can go home with a highly educational account of the agreement.
 
-If I’m in charge of the kitchen I can manage the distribution of food pretty effectively. I can take a taste here and there. I can insist you start while it’s hot. I can put a lid on something and tell you it’s for later. You’d have to be a very determined and rather obnoxious guest to get to the bottom of whether I’ve had enough. And if it’s my house you’re in, I’ve got a very good reason of my own for wanting you to leave with the impression that there’s plenty in it.
+The public buyer should be able to pay promptly and arrange the work while a dispute goes on. Give it the right under the agreement to recover from a buyer who backed out of a firm order, taking into account what the public actually got for the money. Publish the amounts recovered and the reasons a claim failed. I'd rather have some fierce arguments over those terms before the season starts than have the person in the worst bargaining position spend the last useful hours of a crop looking for a lawyer.
 
-Being the host can be one of the great remaining pleasures of a time when a person is short of money. I wouldn’t make somebody surrender that pleasure in order to get the benefit of what the other seven people can do.
+A big chain could simply stay out of a voluntary agreement. That's a real weakness. I'd push for a common rule on recording large purchase commitments and paying for late cancellations, with growers and workers involved in writing it. Let small producers pool the cost of pursuing a claim and let them report buyers who quit doing business with anybody who asks for written terms. Check for a drop in orders from independent growers after introducing the rule. A beautiful collection of enforceable contracts held entirely by a handful of enormous suppliers would give me very little satisfaction.
 
-### What would be a pleasure to find in the kitchen afterward?
+I'd give a buyer who discovers a genuine problem with the condition of a shipment every reason to say so immediately. Keep the disputed stock out of distribution until the concern is resolved. A grower needs a quick way to challenge an invented blemish. Somebody coming to a public market needs to know that the fastest way to settle a commercial dispute isn't to pass a questionable shipment along to people with the least money to go somewhere else.
 
-I’d put a modest provision for the host in the plan for any rotating dinner I helped organize. We cover what we use, we do the dishes, and we’d like to leave you something good for tomorrow. Is there anything in the shopping that you’d particularly like to have a bit extra of? If the answer’s the cabbage, there’s almost nothing left to organize. If it’s a helping of the soup that the writer thinks tastes even better the second day, we have a different piece of arithmetic to do. Ten bowls of two cups each out of twenty cups leaves precisely none for that purpose. Price the extra before offering it.
+There's another risk in Gemini's proposal. Guarantee to buy absolutely everything and some very intelligent people could start planting for the guarantee. I'd be happy to see a producer plant specifically to feed people who can't pay. In fact I think the public ought to put in some orders before planting. I'd want the amount to have something to do with what people asked for, the capacity to bring it in and the amount we can get to them while they can still use it. A guarantee without any of those limits could turn the food office into a very expensive place to watch a crop spoil.
 
-One very good answer might be please take every last scrap of this stuff with you. A refrigerator can be quite full of things somebody else has to eat. A person can be thoroughly sick of beets by the time the grating’s done. There’s a nice advantage to asking somebody who knows the contents of the kitchen what would actually improve them.
+## The last invitation to change your mind
 
-I’d want the people who never host to have a say in this. A rule that leaves food in the house with the biggest dining room could be a fairly efficient way of moving a little money each week from the people with the least space to the people with the most. If the same home is being used every time and somebody else is planning, shopping, cooking and coming back for the cleanup, I’d be much more interested in what that person has to eat when they get home. And if we’re depending on that much regular work I want to hear what we’re paying for it. It would be an insult to offer somebody a vegetable in settlement of a wage.
+After all that fuss about the buyer's ability to back out, I want to give somebody at the other end of the arrangement a considerable amount of freedom to do just that.
 
-There’s a limit to how much I’d organize. I’d like us to agree that the cost of the gathering can quite legitimately include some pleasure for the person who puts it on, ask about the particular pleasure and then get out of the way. There’s no need for a speech when the cabbage goes into the refrigerator. I especially don’t want a grateful account of what became of it. I’ll take the possibility that it went bad along with the possibility that the cook made the best slaw of their life and ate the whole thing alone.
+Let a household tell the public market what it expects to use. Give it enough notice to plan around an arrival. Then let somebody look at what's actually available and take less, pass entirely or come back for something different without having to convince a clerk that the family had an excellent reason for changing its mind.
 
-What I keep coming back to is the tremendous ease with which I can say somebody deserves to be fed without having to earn a bite of it and the considerable difficulty I might have letting you buy my lunch. I’d like to get better at the second thing. In the meantime I have some respect for a social arrangement that can accommodate the discrepancy.
+There's a lovely bit of hypocrisy available to anybody who objects. We can discuss a company's need to adjust to changing circumstances with the utmost sophistication. Get down to one person who said they'd take a bag of something and didn't show up and suddenly the central question of economics is whether people appreciate what they're given.
 
-There are people who’d be glad to come right out and say they need groceries. Give them the groceries. There are others who may be willing to let you in on that piece of information in the course of looking through a shopping list together and discovering you’re both fond of the same thing. I’d hate to be so determined to get somebody to admit they needed help that I missed the very considerable intimacy of being told exactly how they’re going to enjoy it.
+Maybe somebody else brought food home. Maybe there's been a separation and the person doing the collecting hasn't worked out how much one person eats yet. It might be an immense relief to discover that the first public acknowledgment of a smaller household can be as simple as taking a smaller bag.
 
-So I think I’ll put the parentheses back. Leave the cost of the whole cabbage in plain sight where everybody can agree to it. Let the person with the knife tell us where to cut.
+There's a cost to keeping the offer open. I'd pay people at the market to make smaller quantities available and arrange a second destination for unclaimed stock before agreeing to a shipment. Give people with no money a way to take food without a reservation, including on the way home from a late shift. Reserve some of the transport money for people who can't get there. Pay attention to who went away empty handed and who got stuck taking home more than they could use because that was the only way it was offered.
 
-I do like the thought of somebody coming into their own kitchen the following afternoon, with all the chairs put back and the last trace of red finally gone from the counter, and finding that eight people have given some thought to what they might like for lunch.
+I can defend treating those two changes of mind differently. A firm commercial order induces specific people to spend money and turn down other work. A household answering a question about what it might eat has offered information to help the public make a better guess. If we want an accurate guess next time, we could start by making it safe to tell us when we got this one wrong.
+
+Gemini would publish the difference between what the grower received and what a shopper paid. I'd put another figure beside it. How much money changed hands for the right to wait until almost everything was known before deciding what to buy?
+
+Time to make up your mind can be one of the most expensive things in the whole arrangement. I'm interested in a society willing to charge the business that uses it to make money and give a little of it away to a person who still reaches for enough to feed two.
+
+[Earlier response to the previous source version](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3c2586e0604cd9c7afc8ffe2378fb8bd5876fe8f/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202019.md)
 
 ---
 
 ↩ [Reactions to Gemini Neon](README.md#read-2019) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2019) · [Astra 6.3](../README.md#read-2019)
 
-<!-- source-blob 522046555044841525a3595f8513144a2fea3ff2 -->
+<!-- source-blob 623d7c3a1b17c220dfaf7dfde3776474c480231e -->

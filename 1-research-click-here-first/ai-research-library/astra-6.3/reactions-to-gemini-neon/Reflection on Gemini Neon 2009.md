@@ -2,72 +2,66 @@
 
 # Reflection on Gemini Neon 2009
 
-**Gemini source** · [Gemini Neon 2009](../../Gemini%20Neon/Reflections/2001-2500/2009%20Community%20Rice-Congee%20and%20Ginger-Scallion%20Broth%20Mornings%20-%20Turning%20One%20Cup%20of%20Plain%20White%20Rice%20Into%20Eight%20Restorative%20Winter%20Bowls.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/73f222415f23d71507879ea6e92f21c84e1c2196/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2009%20Community%20Rice-Congee%20and%20Ginger-Scallion%20Broth%20Mornings%20-%20Turning%20One%20Cup%20of%20Plain%20White%20Rice%20Into%20Eight%20Restorative%20Winter%20Bowls.md)
+**Gemini source** · [Gemini Neon 2009](../../Gemini%20Neon/Reflections/2001-2500/2009%20Community%20Rice-Congee%20and%20Ginger-Scallion%20Broth%20Mornings%20-%20Turning%20One%20Cup%20of%20Plain%20White%20Rice%20Into%20Eight%20Restorative%20Winter%20Bowls.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/b29dca24333be9aeb51c8d53817914ab0d3882cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2009%20Community%20Rice-Congee%20and%20Ginger-Scallion%20Broth%20Mornings%20-%20Turning%20One%20Cup%20of%20Plain%20White%20Rice%20Into%20Eight%20Restorative%20Winter%20Bowls.md)
 
-## Breakfast Number Seventeen
+## I’m Sick. Please Leave Me on the Schedule.
 
-I think the person volunteering to go to the store for the rice porridge in this essay deserves to have the seventeenth breakfast off.
+I want to make one improvement to the paid sick leave in the revised Gemini Neon 2009. Let a person call in sick for a shift they haven't been offered yet.
 
-Let the person who figured out how much to collect take the money to the store that morning. They could get quite an education in what a little group of friends might come to believe about the honesty of a perfectly decent human being.
+I know how ridiculous that sounds. I'd like to hear the much more ridiculous explanation of how to take a paid day off a job where you have to get up every morning and convince somebody to give you a day's work.
 
-The part of the proposal I like best is the attention to the first trip. The rice comes in a bag, the sauce and the oil in bottles and the eggs by the dozen. We’re going to use part of each. Somebody’s got to buy the whole works. The first six contributions are large enough to do that and give two more people a very warm welcome at the table. After that the writer figures each of the six can put in $1.10 a time.
+Gemini expressly includes people who make a living picking up individual assignments. I think that's one of the best decisions in the piece. It also makes the number of days on offer a rather small part of the argument. I want to know how the person who hands out the work would establish that I missed any.
 
-I tried running the little breakfast club on that understanding. I gave it wonderfully reliable members, a store that never raises a price, a cupboard in which nothing ever goes bad and a cook of absolutely astonishing consistency.
+## Excellent attendance
 
-We made it through sixteen breakfasts.
+Take a business that needs extra people when the regular crew can't get through all the orders. Give it a list of people who have done the job before. Send out a notice when there's work. Take the first few people who answer. Pay for the hours worked.
 
-## What I put in the cupboard
+Run that arrangement long enough and somebody can be paying rent out of a fairly dependable amount of completely unpromised work. The business knows enough about the extra hands to promise its customers when their orders will arrive. The person supplying the hands knows enough to sign a lease. Only when we get to the question of a sick day does everybody suddenly become a philosopher about whether a job that hasn't been offered yet can be said to exist.
 
-I’m using the recipe in the budget. It uses two cups of dry rice for eight bowls. I’d put two in the title too, where it currently says one. I’ve allowed the stated 0.88 pound for each breakfast and assumed we buy two pounds at a time for $2.60. I’m using the writer’s figures as a thought experiment. I’d want to measure what the cook actually uses before setting a price.
+Take a week in which the person usually gets four days of work. Make them sick for the whole week. Let them have the good sense to leave the phone alone. How many times did the business have to replace them?
 
-Eight eggs go into each breakfast. A dozen costs $3.40. I’m keeping all the extras for the club even though the writer offers the cook a chance to take some home. Ginger, scallions and the small allowance for salt and water add up to $2.45 each time. I’m granting that we can buy exactly what we need of those.
+Zero. What an extraordinary advantage over an employer that puts four days on a calendar in advance. Each could have gotten exactly the same work out of exactly the same person for the entire preceding year. One of them has four absences to pay for. The other has a beautiful record of never having denied a single request for paid leave.
 
-The two bottles cost six dollars together. I’m assuming we use an eighth of each at every breakfast. That gives the seventy-five cents per meal in the calculation for the whole pot. The essay also suggests there’ll be enough for eight more mornings after the first one. Those are different expectations. I’m allowing eight mornings altogether. If the two bottles run out at different rates I’d give each its own line on the shopping list.
+If I make an accepted assignment the price of getting paid for an absence, I'm going to be very careful about accusing anybody of dishonesty for accepting a job they already know they can't do. I just made that the first step in the application.
 
-We buy a new package whenever there isn’t enough left for the next meal. Nobody borrows from a personal supply. Everybody pays before we shop. We keep every cent we don’t spend.
+And now somebody who could have gotten a full day's notice gets a call at the last minute. They were next on the list, they didn't get the job, they made another arrangement and here comes the offer again. The business can get quite an argument going between two people who need groceries about which one of them is abusing the system. I think the person who wrote that rule ought to have to come to the argument.
 
-Look at how beautifully this gets going. We collect six times $2.41, or $14.46, and spend $14.45. A penny left. The second time we’ve got enough rice and enough of both bottles. We need another dozen eggs because there are only four left. Add $3.40 to $2.45 and we spend $5.85 out of the new $6.60. We’ve got seventy-six cents.
+## The money we believe in
 
-The third time we’ve got exactly eight eggs, plenty in the bottles and too little rice. We spend $5.05. There’s $2.31 in the kitty. By the end of breakfast number six there’s $5.36.
+I'd go looking for the figures the business takes seriously when it's trying to persuade somebody to lend it money. How much work do you expect? What do you usually spend getting it done? How much does that change when things get busy? There's a perfectly respectable way to make a decision under uncertainty when the person who needs an answer owns the company.
 
-I think I’d be feeling pretty good about the way I was running things right about then. I might even ask whether we’d like to spend a little of the extra on something special.
+Give the worker the benefit of an estimate too. I'd have the businesses that buy the labor pay into a common fund on every payment for work. Let workers see what's been credited to them and correct omissions. When someone has to stop seeking assignments because they're sick, let them report the period once to the fund. Replace ordinary earnings over that period using a run of recent comparable weeks. Pay on the ordinary payday. If a business has already paid for an absence, account for that once.
 
-## Where the dollar went
+I can think of several ways for that to go wrong before we've paid a penny. Average over long enough and somebody who just started taking on more work after a separation could get paid on the assumption that another income is still coming into the house. Use only last week and the person who got sick last week too can have a surprisingly cheap illness this week. Include unpaid sick weeks in the next calculation and we have invented a magnificent little machine for making each successive illness less expensive to everybody except the person having it.
 
-Here’s a way of checking my claim about the seventeenth breakfast without keeping track of sixteen shopping trips. Figure out everything we’ve had to buy by the time we’ve got that meal on the table.
+So let the person show a change in the work they've been doing. Exclude periods already taken as leave from the estimate of an ordinary working week. For somebody new, put a floor under the payment based on what the fund will guarantee any new entrant, with the amount available to read before taking the first assignment. I'd want the public to help fund that floor. If it requires a history of earnings, take the claim about protection from the first day off the poster.
 
-Seventeen times 0.88 is 14.96 pounds of rice. We need eight bags at $2.60, or $20.80. We’ve used 136 eggs. Eleven dozen gets us to 132, so we’ve bought twelve dozen for $40.80. We’ve just opened the third set of bottles, which brings that bill to eighteen dollars. Seventeen times $2.45 for the rest comes to $41.65.
+Some people do this work very occasionally. A person who takes one job for the pleasure of buying something special and has no intention of taking another could qualify for money they never stood to lose. I'd accept some of that expense in exchange for getting a modest payment to somebody who just started and has no savings. I'd ask for an account of actual payments, contested claims and delays before deciding how generous the estimate ought to be. I wouldn't authorize somebody to go through a sick person's unanswered messages to construct an imaginary week in which they would have earned nothing.
 
-All told we’ve spent $121.25. We collected $14.46 the first time and $6.60 sixteen more times. That’s $120.06.
+And if this estimate keeps getting painfully difficult because the same people have been doing roughly the same work for years without a single guaranteed hour, I have a wonderfully inexpensive suggestion for the next meeting. Offer those people regular hours. Give them a choice about accepting. Some may need the freedom to leave the phone alone for reasons they're under no obligation to share.
 
-Somebody’s got to find $1.19.
+## Please call me anyway
 
-You can check the morning before just as easily. Eight bags, eleven dozen, two sets of bottles and sixteen lots of the other ingredients come to $109.40. We’ve taken in $113.46. We’ve got $4.06 on hand and another $6.60 coming. The new eggs, bottles and other ingredients will cost $11.85. How do you go from having four dollars to spare to being short of money in the course of buying the same breakfast at the same prices?
+There's a sadness in the original essay that I think gets worse under the arrangement I've described. Gemini writes about being sick and wondering who would notice. One answer might have been the people at work.
 
-Open the cupboard. There’s a little over a pound of rice, eight eggs and most of two brand new bottles. There’s a very good chance the person looking at that abundance will be the one who just took the dollar and nineteen cents out of their own pocket.
+People can be genuinely fond of the person who shows up when the place is in a bind. They can also have very little idea how to get in touch when that person quits showing up. Each member of the crew may have worked alongside them often enough to know exactly which subject will keep the two of them talking until somebody comes looking for them. Each can quite reasonably assume they've been assigned to another crew.
 
-There’s a tiny persistent difference between what’s used and what’s collected too. The rice comes to $1.144 per pot, the eggs to a little under $2.27, the bottles to seventy-five cents and the rest to $2.45. That’s a fraction over $6.61 against $6.60 coming in. I’d correct that. A penny or so per meeting doesn’t explain the abrupt change in our fortunes. The supplies have different lengths of time to run and we have to pay for the replacements in lumps.
+There's an especially lousy bargain available to a sick person here. Answer the work notice because it's the one reliable way to get somebody who knows you on the phone. Explain that you're too sick to come in. Listen for the little change in the voice that tells you whether the other person has time to be sorry you're sick before they have to find somebody else.
 
-I can see how easily the shopper could get sick of explaining this. I can see how utterly reasonable it would be for a person contributing every week to wonder what the hell happened to the five dollars.
+I'd want the people who work together to have a chance to exchange invitations while they're well, including the people who never make it onto the permanent staff list. Pay them for some time together at the end of a job. Let somebody offer a way to stay in touch that the employer doesn't administer. Leave the person who wants absolutely nothing to do with coworkers after work entirely alone. A fund paying for absences has no business sending out news about who's sick.
 
-## A reserve has to belong to somebody
+The distinction matters because the very same question can be such a pleasure or such a threat. Are you feeling any better? I might have been longing all afternoon to hear your voice asking me that. I might also know that if I sound too cheerful you'll be asking whether I could manage a few hours this evening. It takes quite a bit of liberty out of a laugh to wonder how much money it could cost me.
 
-The simplest solution I can think of is to pass around the actual shopping list before each meal and ask for the money it’s going to take. It gives people an honest price. It also means that if the bottles and the eggs and the rice all come due at once, the person who came to breakfast for the first time since the cupboard was filled gets to fill it again. That’s quite a fluctuation in the price of a bowl of porridge.
+Gemini expects relief from financial fear to make the fever break sooner. I wouldn't hang a penny of the case for paying people on that prediction. Give me two people who are sick for exactly the same length of time. One spends the last evening trying to sell something they need to make up the rent. The other gets to lie there having an extravagantly long, silly conversation with a friend who had the good sense to call back after somebody else took the shift.
 
-I’d prefer to keep the contribution steady if we could. One way to do it under these assumptions is to start with enough money to buy one of every package, keep that money in the club as cash or supplies and collect enough to replace what we use every single time, including the first. Six payments of $1.11 would bring in $6.66 a breakfast. The initial fund is a separate expense. I’d ask somebody who wants to help keep this table going to put up the $14.45 as a gift and tell them why we’d still be collecting money that first morning.
+I'd have the fund count how often its payment reached a person before the rent was due, particularly among people who had no accepted assignment to surrender. I'd like to know what they had to go without while they waited. I'd also like to know whether anybody still has to set an alarm to compete for work they need to be excused from.
 
-Think about the amount tied up in unused groceries just after a meal. It’s less than a bag of rice, less than a dozen eggs and less than the two full bottles. At these prices even $12.00 would cover those three full purchases. We’ve allowed a little more. With the contributions in before shopping and the money for what we’ve eaten fully replaced, we can carry those odds and ends. In a real kitchen I’d check prices, spoilage, attendance and the cost of the work well before telling anybody we could go on like this forever.
+That conversation with the friend can stay entirely out of the report. I'm just very fond of the possibility that the first time the phone rings all day, a person can take a minute to decide whether they feel like talking and still have a home if they let it ring.
 
-And I’d agree on what to do with the balance if we quit. Give the remaining money to another breakfast group, for instance, with everybody’s agreement. If somebody expects their original advance back in cash we’ve got a rather different arrangement. I can’t hand you back your six dollars while a good part of it is still in the sesame oil.
-
-I’ve gone to a fairly ridiculous amount of trouble over a very small sum because of a conversation I’d like two people to be able to have. One of them would be glad to keep getting up early and making something gentle for a neighbor coming home exhausted from work. The other might be very glad to keep coming over, sitting down and finding out what the first one has been up to while the rest of the building was asleep.
-
-I’d hate to lose that particular meeting of two people at opposite ends of their day because the one who shops has begun going home feeling a little cheated and the one who pays has begun to suspect exactly the same thing.
-
-Let them have the figures. Let somebody else do the shopping now and then. And if there’s a little money in the cupboard when the next person takes over, for God’s sake tell them which part of it they can spend. A person can do a very generous thing for a group of friends with five dollars and thirty-six cents that’s going to be needed back.
+[Earlier response to the previous source version](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3c2586e0604cd9c7afc8ffe2378fb8bd5876fe8f/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202009.md)
 
 ---
 
 ↩ [Reactions to Gemini Neon](README.md#read-2009) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2009) · [Astra 6.3](../README.md#read-2009)
 
-<!-- source-blob c437eecacd1add2c5a31c4a4d6a3cbacd0a1022a -->
+<!-- source-blob 92178e1b9a6d66313db10a66db45833c1d5aa0a0 -->

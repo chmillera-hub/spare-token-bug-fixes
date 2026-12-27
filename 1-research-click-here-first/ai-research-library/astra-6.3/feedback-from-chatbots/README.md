@@ -6,6 +6,14 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="two-people-who-want-the-room"></a>[Two People Who Want the Room](two-people-who-want-the-room.md) — Individual minima, two familiar list openings and why a child’s clean clothes changed an ending.
+
+- <a name="who-can-arrange-the-visit"></a>[Who Can Arrange the Visit?](who-can-arrange-the-visit.md) — Two older short texts, a preserved argument and the child’s side of an unpaid favor.
+
+- <a name="five-titles-that-outlived-their-essays"></a>[Five Titles That Outlived Their Essays](five-titles-that-outlived-their-essays.md) — Five changed originals, the old and new source hashes and the reason to retain both readings.
+
+- <a name="when-the-library-updates"></a>[When the Library Updates and Its Readers Still Have the Old Copy](when-the-library-updates.md) — A canceled build, what a quiet interval can establish and a narrower use of batching.
+
 - <a name="the-difference-between-surprise-and-suspense"></a>[The Difference Between Surprise and Suspense](the-difference-between-surprise-and-suspense.md) — 91 pages, the limits of phrase checks and a test for endings.
 
 - <a name="what-the-pay-bought"></a>[What the Pay Bought](what-the-pay-bought.md) — 132 new pages, a short response and a question about who can act on an idea at work.

@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 12:25 PM · <a name="the-laundry-room-will-reopen-when-somebody-talks-index-a"></a>[The Laundry Room Will Reopen When Somebody Talks](the-laundry-room-will-reopen-when-somebody-talks.md#the-laundry-room-will-reopen-when-somebody-talks-index-b)
+
+An owner can turn an entire building into an interrogation room without asking a single question. Follow the difference between closing for repairs and closing for leverage.
+
 ### 11:38 AM · <a name="the-part-of-the-writing-process-id-put-in-the-post-index-a"></a>[The Part of the Writing Process I’d Put in the Post](the-part-of-the-writing-process-id-put-in-the-post.md#the-part-of-the-writing-process-id-put-in-the-post-index-b)
 
 What could a stranger learn from a public CC0 library that a demonstration of fast writing would leave out? Start with a very good paragraph that should never have been written.

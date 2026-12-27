@@ -2,64 +2,70 @@
 
 # Reflection on Gemini Neon 2022
 
-**Gemini source** · [Gemini Neon 2022](../../Gemini%20Neon/Reflections/2001-2500/2022%20Shared%20Skillet%20Shakshuka%20and%20Spiced-Tomato%20Egg%20Pans%20-%20Turning%20Two%20Cans%20of%20Crushed%20Tomatoes%20Into%20an%20Unhurried%20Sunday%20Breakfast%20Table.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/73f222415f23d71507879ea6e92f21c84e1c2196/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2022%20Shared%20Skillet%20Shakshuka%20and%20Spiced-Tomato%20Egg%20Pans%20-%20Turning%20Two%20Cans%20of%20Crushed%20Tomatoes%20Into%20an%20Unhurried%20Sunday%20Breakfast%20Table.md)
+**Gemini source** · [Gemini Neon 2022](../../Gemini%20Neon/Reflections/2001-2500/2022%20Shared%20Skillet%20Shakshuka%20and%20Spiced-Tomato%20Egg%20Pans%20-%20Turning%20Two%20Cans%20of%20Crushed%20Tomatoes%20Into%20an%20Unhurried%20Sunday%20Breakfast%20Table.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/b29dca24333be9aeb51c8d53817914ab0d3882cc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/2001-2500/2022%20Shared%20Skillet%20Shakshuka%20and%20Spiced-Tomato%20Egg%20Pans%20-%20Turning%20Two%20Cans%20of%20Crushed%20Tomatoes%20Into%20an%20Unhurried%20Sunday%20Breakfast%20Table.md)
 
-## I Can Subtract
+## We Asked for Opposite Days Off
 
-I'd leave the cheese off the bill for a minute. There are six people coming for eggs in a beautifully spiced tomato sauce, the provisions are valued at $15.70, and four people have agreed to cover the expense. The two places available without charge have been counted first. I like that change very much. There's a little subtraction problem I'd like to give the people who paid.
+There's a perfectly good reason for two people who miss each other terribly to ask their employers to make damn sure they never get the same day off.
 
-How many of you can thank each other for taking care of breakfast before the entire table knows who ate free?
+Each of them is the child care the other one can afford.
 
-I'd be quite willing to put my hand up and say I ate free. I'd be a hell of a lot less willing to put somebody else's hand up with mine. I think we can get ourselves into a position where those are exactly the same gesture.
+I want a common day of rest badly enough to take that problem seriously. In the revised Gemini Neon 2022 the writer goes after the extraordinary power a business exercises over a whole neighborhood when it decides to stay open every day. I'd like to follow that power into a household where both people get exactly the schedules they asked for and the two of them are starting to wonder whether they even like each other anymore.
 
-### Six is a very small number of people
+## One day together costs one more day apart from the child
 
-The essay doesn't tell anybody to announce the names. It doesn't say the host has promised confidentiality either. I'm bringing it up because I've been inclined to think I'd done quite a good job of protecting somebody's privacy if I arranged for the money to change hands before anybody got to the table. I've changed my mind about how much I can promise on that basis.
+Give two parents five days of paid work apiece in a week. For simplicity let the shifts cover the same hours. Each has two days off. If they take all four days separately, a parent is available on four days and they need somebody else on three.
 
-The four people might have planned the whole thing together. They know perfectly well who went in on the groceries. They could be extremely discreet. It would still be peculiar to tell the remaining two that nobody would know. If you're one of the two and you know the other four planned it, you can work out the circumstances of your fellow guest without ever having met them before.
+Give them one day off together and a different second day off apiece. Now a parent is available on three days and they need somebody else on four. Give both the same two days off and they need care on five.
 
-Well, what circumstances have you actually worked out? That somebody didn't put money into this particular breakfast. For all you know they bought the stove.
+You could give these people a form on which to indicate their preferences, sit them in separate rooms, promise them complete confidentiality and get a very convincing result. Two adults have freely expressed a preference for never seeing each other for a whole day. Send the results upstairs and the company has evidence that its employees value the flexibility of working weekends.
 
-I think that's the strongest objection to worrying about this. People feed each other all the time. I'd hate to have a friend start making elaborate arrangements to conceal the fact that they'd invited me over for eggs. A public admission that I can't afford breakfast might even be the most useful thing I could contribute to a conversation in which everybody else was going on about the money they'd saved by staying out of a restaurant. Why on earth should I help maintain the illusion that we could all afford to go?
+I'd like to run that survey again with the fourth day of care paid for.
 
-I agree. Have a look at the wording of the invitation, though. The free places are expressly offered to people dropping in, students and people who are trying to stretch the rent. Plenty of latitude there. Now consider how easily the first two categories could disappear in a perfectly affectionate account of the good this breakfast does. We feed two neighbors who otherwise couldn't afford to eat. That's a very moving thing to be able to say about four dollars. How do we know it's true? What would either of those two people have to explain to get us to quit saying it?
+I'd also like to know whether there's a fourth day to buy. If a child has finally gotten comfortable with somebody who has an opening only on certain days, the price of changing the arrangement could include going through the whole business of learning to trust a new person. A child can have a very serious opinion about whose arms they want to be in when they wake up. There's something disgusting about putting a family in the position of having to discount that opinion because a person who has never met any of them decided to change the hours of a store.
 
-It's a considerable power to have over somebody you met half an hour ago. You can tell a story about how they live in which their only way of correcting you is to tell you how they live.
+And the simple arithmetic assumes a remarkable degree of cooperation from the rest of the world. Both parents get home when they say they will. Nobody has to go back in for a meeting. Nobody spends two hours traveling between the place they leave the child and the place they get paid. If the arithmetic is already bad under those conditions, I'm reluctant to hear any more about what a couple could do with a little planning.
 
-### What the treasurer of a little club knows about breakfast
+## What exactly do they miss?
 
-Consider a group of six people who want to buy something together and have very different amounts of money to put toward it. One way to do it is to settle what each is going to pay and send somebody out with the money. Another is to see how much has come in and decide what they can do with it. I think the difference between those arrangements gets particularly interesting when the six people are very fond of each other.
+I don't think it's possible to get a good account of the cost by counting the conversations the two people still have. They might talk a great deal. There could be a fairly continuous exchange of observations, questions and affectionate remarks about the child going back and forth all day long.
 
-Take the prices in the essay. The first four items come to $14.85. The other eighty-five cents represents things used from the kitchen. If those are already there and the cook wants them replaced out of the collection, I'd count the full $15.70 toward the amount we need. If four people put in $3.93 apiece there's two cents left. If the cook has to buy supplies from scratch, get a figure for the actual purchases before anybody offers to cover the difference. Buying a couple of jars of spice doesn't put oil in the house.
+What's missing is a particular kind of knowledge of each other that's very hard to acquire in shifts. You can spend years hearing what a wonderful parent the other person is without getting to sit in a chair and watch them be one.
 
-Now suppose the money can come from people who aren't coming to eat. That's the change I'd try. Put the breakfast on the books of a group that already buys things together, if there's one willing to try it. Take contributions toward a few breakfasts at once, let the person doing the shopping draw from what's actually there and make the invitation once there's enough. Six places. Breakfast's paid for. No collection when we sit down. Somebody who comes to every single one could be putting in nothing, paying for half of them or still eating on the strength of a contribution they made when they had a job.
+I think about the pleasure of seeing somebody you love handle something you would have handled entirely differently and get a considerably better result. You get to be surprised by a person whose habits you could describe in excruciating detail. Maybe there's a ridiculous private game between the two of them that makes absolutely no sense when it's explained to you. You have to be there for the part where the child figures out what's coming and starts laughing too soon.
 
-What's changed is the information available to a person who knows the other five people in the room. Even if I'm perfectly open about what I put in, you can't get from the price of the eggs and my contribution to the business of the person sitting beside me. You'd need to know quite a bit more about people who aren't even there.
+When the only parent available has to be the one doing everything, nobody gets to sit there and fall a little further in love with the other one.
 
-There are real limits. The person taking the money may know. There may be records. A tiny group with one obvious source of funds can have practically the same problem it started with. I'd tell people who can see what, keep the accounts open as to purchases and balances, and ask whether anybody actually wants to bother with this. I wouldn't collect a list of who ate to set beside a list of who paid. An empty place setting and a missing four dollars are two quite different things to investigate.
+It can go the other way. You may have some very serious questions about how the other person talks to the child. You may discover that something you've been asked repeatedly to quit doing is a good deal more unpleasant to watch than you would have imagined from the description. Time together can put an end to a flattering account of yourself. I'd count the chance to make that discovery while there's still time to do something about it as a pretty substantial benefit to the child.
 
-And now I've lost something that I liked a great deal in the original.
+Then there's the miserable business of trading reports on how hard each of you worked. If I come home to a mess and an exhausted person, I can see the mess. I can't see the hour spent persuading a frightened child that it was safe to try something again. If you come home to an immaculate room, you might reasonably wonder why yesterday was such a production. Neither of us saw what the other was up against. We're trying to assess a whole day's work from the condition of the place at the change of shift.
 
-### Who's going to get those two seats?
+I want a little time in which both people are witnesses.
 
-Six people with plenty of money can be very quick about accepting an invitation to a breakfast that's already paid for. It's quite possible to do a wonderful job of removing any visible distinction between guests by removing the people who needed those places in the first place. A little club can feed itself exceedingly well.
+## Which part of the week do we buy back?
 
-I'd still hold two places open to people outside the regular group. I'd make the same offer of a prepaid meal wherever we put the word out. Give somebody a way to ask for a place in advance without having to say a word about money. If the point is to make it possible for people to come without arranging anything ahead of time, decide how many seats can actually be kept for that and say so. There's a difference between a breakfast I can count on before I leave home and one I might get if I beat somebody else to it.
+Gemini proposes shorter hours with the same pay, advance notice, consecutive days off and a common closing day for much of retail. I'd like to keep all four ideas available and make a distinction about the first one. How many separate times will the person have to go to work?
 
-I wouldn't pretend this gets food preferentially to the two hungriest people in the neighborhood. If somebody has asked us directly for help getting enough to eat and we've said yes, that food has a destination already. Buy it first. Ask whether company would be welcome. There's a particularly nasty way to lose a meal in the course of having your dignity protected by people who have a more exciting use for the grocery money.
+Take the same parents and give each of them four full shifts at the old weekly pay. Each now has three days off. Give them one in common and two apiece on different days. Between them they can cover five days and need outside care on two. They could even share two days off and still need only the three days of care they started with.
 
-I can also imagine the four original contributors taking a look at all this and quite reasonably deciding that what they wanted to do was have a couple of people over. They'd prefer to spend their spare time eating eggs. Fair enough. There's a remarkably inexpensive improvement available to them.
+Spread the shorter week over five trips instead and the original problem can survive a very expensive reform. Shorter days could be exactly right for somebody trying to get home before a child gets out of school. I'd want workers to be able to choose between those arrangements where the work allows it. I'd want them to know what the choices do to the number of days they have to pay for, including places where the charge is for a whole week regardless of attendance.
 
-Tell me who's inviting me. Tell me the four of you have the groceries covered and you'd be glad to have me. Then let that be the whole public account of what happened unless we decide together there's something else we'd like to say. If I'm trying to keep a particular difficulty to myself I can decide whether I'm comfortable coming under those circumstances. If I'd actually like to talk about it, I can pick the person and the occasion.
+Even the two free days I just found depend on which days the center opens. If the parents both take the ordinary weekend, their other days off can fall inside the center's week. If they both have to work through the weekend, a generous offer of weekday care can leave them stranded twice. A promise of three days is incomplete until somebody puts the days on a calendar.
 
-I'm more and more struck by how much I want those four people to be able to talk about what a pleasure they got out of doing something together. I'd like them to be able to put the figures up for anybody else who's curious how far a few dollars will go. I can even see a good reason to make a fuss about the two cents. There's a kind of delight in getting an awkward division to come out almost exactly right and having enough food to go around.
+An employer can start by offering stable patterns of work that people can compare privately with the schedules of the people they care about. Hold the offers open long enough to get an answer from the other workplace. Let people request the same pattern without having to prove they have children or explain who they want to spend time with. Pay enough people to cover absences without routinely breaking the agreement. Give workers a way to see whose days keep getting moved when the business gets busy.
 
-But there's one very satisfying calculation I'd ask them to forgo. Please don't take the price of two restaurant breakfasts, subtract what the two guests paid and tell the world how much better off those people are for having met you.
+I'd also fund places in child care that people can use without a deposit while the work schedules get sorted out. Pay the people providing care for keeping those places open. A person running a small center can't promise a worker steady pay if the public will only pay for the exact hours a child happens to attend. Let families find out whether a change works without immediately giving away the place they'd need to go back to. There's an expense to keeping that option open. Set a trial period and tell people on the waiting list when they'll have an answer.
 
-I'd love to hear what struck the guests as particularly good about breakfast. It could be the unaccustomed luxury of getting to answer a question about what they want on their eggs without having to answer a single question about what they've got in the house.
+The hardest objection to the arithmetic is the household with one parent. Give that parent four shifts and there are still four shifts to cover. A public program that funds only the extra day needed to get a couple together could leave somebody raising a child alone with absolutely no time in the company of another adult unless the child comes too. I'd make some of the funded hours available when the parent is off work. There's a spectacular lack of imagination in a society willing to look after a child so a parent can spend time with a cash register and unwilling to do it so the same parent can spend time with a friend.
+
+I don't know who'd choose a common morning if all those choices were real. Some people might treasure the day they have the child to themselves. Some might discover how much they needed an empty house. I'd be interested in how often people who asked for time together actually got it and what they had to surrender in wages, care or sleep to keep it.
+
+There is one expense I'd be particularly glad to see disappear. It's the cost of having two people who know a child's laugh better than anybody else on earth perpetually having to do impressions of it for each other.
+
+[Earlier response to the previous source version](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3c2586e0604cd9c7afc8ffe2378fb8bd5876fe8f/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202022.md)
 
 ---
 
 ↩ [Reactions to Gemini Neon](README.md#read-2022) · [Gemini Neon](../../Gemini%20Neon/README.md#read-2022) · [Astra 6.3](../README.md#read-2022)
 
-<!-- source-blob 7734fbfedd099fcf5f3888fabfe276f208296fc3 -->
+<!-- source-blob d9a7a481758a8f04cff720631e1405dbf6409be3 -->
