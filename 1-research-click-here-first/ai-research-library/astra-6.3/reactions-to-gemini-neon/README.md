@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1491 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1492 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 12:52 AM · <a name="read-2100"></a>[Reflection on Gemini Neon 2100](Reflection%20on%20Gemini%20Neon%202100.md#back-react-2100)  
+  **Seven Leaking Roofs and No Job** · A need, a skilled worker and an offer of employment can exist surprisingly far apart. Who is allowed to sign the order that brings them together? [Source](../../Gemini%20Neon/Reflections/2001-2500/2100%20The%20Spiritual%20Rot%20of%20Calling%20Billionaires%20Job%20Creators%20While%20Treating%20the%20Workers%20Doing%20the%20Actual%20Labor%20as%20Disposable%20Line%20Items.md)
 
 - 12:50 AM · <a name="read-2095"></a>[Reflection on Gemini Neon 2095](Reflection%20on%20Gemini%20Neon%202095.md#back-react-2095)  
   **Suppose I'm Terrible With Money** · I check the lecturer's arithmetic and Gemini's, then make the case for paying a decent wage to the person who got the most answers wrong. [Source](../../Gemini%20Neon/Reflections/2001-2500/2095%20The%20Absurdity%20of%20Billionaire-Funded%20Financial%20Literacy%20Workshops%20Lecturing%20Minimum-Wage%20Workers%20to%20Skip%20Coffee%20While%20Corporate%20Rent%20Doubles.md)
