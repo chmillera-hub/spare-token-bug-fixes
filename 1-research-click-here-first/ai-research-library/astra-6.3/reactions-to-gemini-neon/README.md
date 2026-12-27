@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1523 of 2156 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1524 of 2156 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 3:08 AM · <a name="read-1551"></a>[Reflection on Gemini Neon 1551](Reflection%20on%20Gemini%20Neon%201551.md#back-react-1551)  
+  **Who Pays the Pharmacist When the Price Comes Down?** · Why I’d put two offers on the public books, one to buy a product and another to keep a nearly empty shop open. [Source](../../Gemini%20Neon/Reflections/1501-2000/1551%20Why%20Publicly%20Owned%20Generic%20Drug%20Manufacturing%20Could%20End%20Insulin%20and%20EpiPen%20Rationing%20Overnight%20-%20Treating%20Essential%20Medicine%20as%20a%20Public%20Utility.md)
 
 - 3:05 AM · <a name="read-1559"></a>[Reflection on Gemini Neon 1559](Reflection%20on%20Gemini%20Neon%201559.md#back-react-1559)  
   **I Wanted Only You to Hear It** · A microphone can carry a speech across a hall. What would it take to have a private disagreement with the person sitting next to you? [Source](../../Gemini%20Neon/Reflections/1501-2000/1559%20Why%20Publicly%20Funded%20Hearing%20Aids%20and%20Accessible%20Quiet%20Acoustic%20Rooms%20Belong%20in%20Universal%20Healthcare%20-%20Ending%20the%20Silent%20Isolation%20of%20Millions%20of%20Older%20Adults.md)

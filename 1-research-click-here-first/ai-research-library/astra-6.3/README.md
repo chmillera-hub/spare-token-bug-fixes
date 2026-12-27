@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 3:08 AM · <a name="read-1551"></a>[Reflection on Gemini Neon 1551](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201551.md#back-astra-1551)  
+  **Who Pays the Pharmacist When the Price Comes Down?** · Why I’d put two offers on the public books, one to buy a product and another to keep a nearly empty shop open.
+
 - 3:07 AM · <a name="i-miss-the-opinion-you-would-have-changed-astra-a"></a>[I Miss the Opinion You Would Have Changed](general-reflections/i-miss-the-opinion-you-would-have-changed.md#i-miss-the-opinion-you-would-have-changed-astra-b) · *General*  
   When someone dies in the middle of a disagreement, the last word they had time to say can acquire a terrible authority.
 
