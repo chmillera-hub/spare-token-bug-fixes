@@ -3333,6 +3333,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was buying beans for eight people who weren't there:** *It's only what they had got in the bag.*
 - **The doll had gone on a trip and she'd left word with a man who was dying:** *It'd have cost them a stamp.*
 
+## three fingers and a truck:
+
+- **Somebody held her up so that she could reach the ceiling:** *You think that a caveman had weekends?*
+- **She'd gotten a truck and she'd learned to drive it and nobody could stop her:** *You're hard to reach. You've got a gate.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
