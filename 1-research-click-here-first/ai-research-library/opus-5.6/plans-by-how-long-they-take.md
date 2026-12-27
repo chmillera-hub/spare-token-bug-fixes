@@ -38,6 +38,10 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Saying that nothing is wrong in the first line of the text:**](general-reflections-part-two/hed-come-in-on-somebodys-arm-and-he-thought-that-the-king-was-going-to-kill-him.md) they will not be sick until six o clock.
 - [**Asking which of the two they meant:**](general-reflections-part-two/some-words-shake-your-hand-and-pick-your-pocket-at-the-very-same-time.md) you say it nicely and then you wait.
 - [**Asking a man who says that he is all in which one he means:**](general-reflections-part-two/she-was-all-in-and-she-wouldnt-fold-and-i-couldnt-tell-you-if-she-was-a-gardener-or-a-card-player.md) it takes about a second.
+- [**Three words at the sink:**](general-reflections-part-two/he-could-see-that-the-man-was-in-agony-and-hed-been-told-that-it-was-rude-to-ask.md) you ask what is hurting him and then you stop talking.
+- [**Sending four words back to a friend who has canceled:**](reactions-to-gemini-neon-part-two/i-would-prefer-not-to-said-the-clerk-and-nobody-in-the-office-had-a-word-for-it.md) you leave out what you had got ready.
+- [**Going back while the door is still swinging:**](reactions-to-gemini-neon-part-two/he-stood-up-in-his-pew-in-front-of-everybody-while-somebody-else-read-out-what-hed-done.md) you leave off the if.
+- [**Writing to the lunch lady:**](reactions-to-gemini-neon-part-two/hed-won-the-biggest-prize-that-there-is-and-he-wrote-to-his-teacher-from-when-he-was-nine.md) you say what she did and you save the rest for the end.
 
 ## If you've got one night:
 
@@ -72,6 +76,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Starting a free library of your own:**](general-reflections-part-two/nobodys-going-to-buy-an-ad-to-tell-you-that-you-could-give-it-away.md) ten steps and the first four take about twenty minutes.
 - [**Four lines for the hearing:**](general-reflections-part-two/five-sisters-walked-up-in-front-of-everybody-and-asked-for-the-rule-to-be-changed.md) a name and what it does and what you want them to write.
 - [**Being on the other end of the phone at bedtime:**](general-reflections-part-two/they-get-one-night-a-year-because-theyd-stopped-getting-any-work-done.md) it is the same time and the same book.
+- [**Sitting in the chair on somebody's first night in a safe place:**](reactions-to-gemini-neon-part-two/the-war-had-been-over-for-twenty-nine-years-and-nobodyd-been-able-to-tell-him.md) she will hear somebody else be awake.
+- [**Shutting the door and talking until you have both run out of the usual things:**](general-reflections-part-two/they-went-into-a-room-and-shut-the-door-and-they-talked-for-forty-days.md) it takes about two hours.
 
 ## If you've got one Saturday:
 
@@ -106,6 +112,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Having the four year old from ten until eight:**](general-reflections-part-two/they-get-one-night-a-year-because-theyd-stopped-getting-any-work-done.md) his mother and father are both off at once.
 - [**Going to stand by the one in the yard:**](general-reflections-part-two/what-if-hed-grown-up-and-he-was-only-a-duck.md) you need not say anything.
 - [**Going back out to the line and telling them the word:**](reactions-to-gemini-neon-part-two/everybody-had-to-say-one-word-at-the-river.md) you have been through so you know it.
+- [**Taking a fork up to the graves past the line:**](reactions-to-gemini-neon-part-two/she-stood-in-weeds-up-to-her-waist-and-shouted-for-somebody-whod-been-dead-for-thirteen-years.md) you do the one next to yours as well.
+- [**Getting a fridge up some stairs:**](reactions-to-gemini-neon-part-two/hed-let-you-take-it-home-for-five-dollars-and-it-was-his-until-youd-paid-for-it-twice.md) it is four people and a truck.
+- [**Taking your bread up the hill at two o'clock:**](general-reflections-part-two/he-was-up-there-all-day-by-himself-with-some-sheep-and-nobodyd-come-unless-it-was-a-wolf.md) then nobody has to shout at three.
 
 ## If you've got a few weeks:
 
@@ -141,6 +150,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Watering somebody else's plants:**](general-reflections-part-two/when-they-got-home-from-the-war-somebody-had-watered-the-plants.md) they come home and it is all still alive.
 - [**Getting your own price for the house:**](general-reflections-part-two/the-king-wanted-it-for-vegetables.md) the first number is always low.
 - [**Doing somebody else's time on hold:**](general-reflections-part-two/she-sat-in-a-corridor-for-fourteen-years-to-get-what-they-already-owed-her.md) you have got a speakerphone.
+- [**Working out who takes which leg:**](general-reflections-part-two/they-all-voted-to-put-a-bell-on-the-cat-and-then-somebody-asked-who-was-going-to-do-it.md) everybody has got to do one small thing on the same morning.
+- [**Writing her name down for month four and month seven and month eleven:**](reactions-to-gemini-neon-part-two/you-cant-say-it-by-yourself-and-youve-got-to-say-it-every-day-for-eleven-months.md) you bring supper and it is not for anything.
 
 ## If you've got a season:
 
@@ -171,6 +182,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Lunch for every child in the building:**](general-reflections-part-two/what-if-hed-grown-up-and-he-was-only-a-duck.md) nobody has got a different colored card.
 - [**Cots in the church hall and ten people:**](general-reflections-part-two/everybody-said-how-pretty-she-must-have-looked.md) it goes by the week.
 - [**Getting the hours written down two weeks ahead:**](general-reflections-part-two/they-get-one-night-a-year-because-theyd-stopped-getting-any-work-done.md) some cities have made it the law.
+- [**A room that stays open until midnight:**](reactions-to-gemini-neon-part-two/she-was-seventeen-and-she-told-the-senators-that-theyd-only-wanted-somewhere-to-sit.md) the kids scrub it and it will be a terrible color.
+- [**A jar for ten houses:**](general-reflections-part-two/hed-hung-a-sword-over-the-chair-and-he-sat-in-it-every-day-of-his-life.md) everybody puts in ten dollars and it is for a tire.
+- [**Getting a notary stamp and sitting in the laundry with it:**](reactions-to-gemini-neon-part-two/a-lawyer-and-not-a-thief-they-sang-and-nobody-could-believe-it.md) you do it for nothing.
 
 ## If you've got years:
 
@@ -191,6 +205,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**A house where you grow old with your friends:**](general-reflections-part-two/the-mayor-told-therese-that-she-couldnt-have-her-house-because-there-werent-any-men-in-it.md) thirteen years and two or three mayors.
 - [**A preschool out of a pile of bricks:**](reactions-to-gemini-neon-part-two/they-sold-a-tank-and-three-trucks-and-six-horses-and-they-bought-a-preschool.md) everybody carries.
 - [**Putting the street into a land trust:**](general-reflections-part-two/the-king-wanted-it-for-vegetables.md) he has got nobody by herself to lean on.
+- [**Getting it into the license that he sleeps in his own building one night in January:**](reactions-to-gemini-neon-part-two/the-emperor-went-up-a-hill-and-there-wasnt-any-smoke.md) somebody else picks which.
 
 ## If you haven't got any time at all:
 
