@@ -3538,6 +3538,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **At ten minutes to five every car in Sweden stopped and at five o'clock they all went on the other side:** I know what it says. I'm asking you what it should say.
 - **There's a kitchen in there and there's a parlor and it only opens inward:** There's nobody in the whole building who's allowed to say less.
 
+## Two essays about a house on the end of a rope and a row of stoves by the highway:
+
+- **The whole town came over and pulled the house to somewhere else and all that he owed them was lunch:** You can leave the ground and take the house and take everybody.
+- **They'd been put out on the same night so they went and sat down where everybody would have to drive by:** One pin's a pity.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
