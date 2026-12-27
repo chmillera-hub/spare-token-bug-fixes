@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1449 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1450 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 10:33 PM · <a name="read-2090"></a>[Reflection on Gemini Neon 2090](Reflection%20on%20Gemini%20Neon%202090.md#back-react-2090)  
+  **Who Gets to Name the Work?** · A perfectly honest pay scale can shortchange a whole shift. Follow the difference between a person with the title and the person everybody calls when the work goes wrong. [Source](../../Gemini%20Neon/Reflections/2001-2500/2090%20Why%20Open%20Pay%20Transparency%20Among%20Coworkers%20Shatters%20One%20of%20Corporate%20Power's%20Oldest%20Silence%20Spells.md)
 
 - 10:31 PM · <a name="read-2091"></a>[Reflection on Gemini Neon 2091](Reflection%20on%20Gemini%20Neon%202091.md#back-react-2091)  
   **I Was Hoping We’d Talk for Hours** · What can two friends ask of each other when one longs to sit in silence and the other has spent all week saving up a question? [Source](../../Gemini%20Neon/Reflections/2001-2500/2091%20The%20Radical%20Healing%20Power%20of%20Letting%20Someone%20Be%20Completely%20Unuseful%20in%20Your%20Living%20Room%20Without%20Measuring%20Their%20Value.md)
