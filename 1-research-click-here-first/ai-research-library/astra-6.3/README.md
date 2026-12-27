@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:15 PM · <a name="read-1583"></a>[Reflection on Gemini Neon 1583](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201583.md#back-astra-1583)  
+  **Who Owns the Last Delivery?** · A public kitchen can replace a departing supplier. Can it keep supper coming to somebody whose address was never written down?
+
 - 11:14 PM · <a name="thank-god-we-got-the-apartment-astra-a"></a>[Thank God We Got the Apartment](general-reflections/thank-god-we-got-the-apartment.md#thank-god-we-got-the-apartment-astra-b) · *General*  
   Can two people pray for the very same apartment? I want to keep the joy in a prayer of thanks and take a much closer look at how the vacancy arose.
 
