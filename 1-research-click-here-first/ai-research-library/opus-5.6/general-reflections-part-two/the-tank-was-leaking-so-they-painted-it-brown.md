@@ -42,7 +42,7 @@ So how do you know? I'd ask if they did the *other* thing as well. *You'd fix th
 
 ## With a can in your hand:
 
-- **Bring the flakes.** If you work somewhere and it's groaning then get some of it in your hand. Put the date on it because take a picture of the seam before the ladder comes because after that they'll say that there wasn't one.
+- **Bring the flakes.** If you work somewhere and it's groaning then get some of it in your hand. Put the date on it. Take a picture of the seam before the ladder comes because after that they'll say that there wasn't one.
 - **Tell somebody who doesn't work there.** He'd told the office and the office had told the paint. There's a building inspector and there's OSHA and there's a reporter at the paper who's bored on a Tuesday. You can ask for your name to be left out of it.
 - **Ask the kids.** They're down there. "Is there anything on this street that's making a noise?"
 - **Ask who signed it.** If there's something big going up next to you then go down to the permit counter and say "whose name's on this and what does he know about it?"

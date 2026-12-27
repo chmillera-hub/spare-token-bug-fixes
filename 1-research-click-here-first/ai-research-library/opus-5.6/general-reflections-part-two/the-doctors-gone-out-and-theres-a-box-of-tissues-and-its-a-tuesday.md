@@ -53,7 +53,7 @@ And she needs somebody too because she's going to have to bury her girl and you 
 ## Some of it for Tuesday and some for later:
 
 - **Tonight:** return the library books or don't and have breakfast for supper. You've heard enough for one day.
-- **Do the birthdays:** get a box and some cards and write one for each year up to twenty-one because don't try to be wise. Put in what they were like today. *When you were four you thought that the moon was somebody's porch light.* Do three and have a nap.
+- **Do the birthdays:** get a box and some cards and write one for each year up to twenty-one. You don't need to be wise in them. Put in what they were like today. *When you were four you thought that the moon was somebody's porch light.* Do three and have a nap.
 - **Say it into your phone:** read them the book that they always want. Get your voice doing the bear. You'll hate how you sound and they'll wear it out.
 - **Take the help that people ought to have given without asking:** make a list on the refrigerator and let Jeanette run it. It's lunches on Tuesday and the gutters and somebody who'll sit there while he sleeps. Tell people *I can't answer that text but please keep sending them.*
 - **Ask for what hurts:** if you're in pain at three in the morning then call the nurse at three in the morning because that's not being a bother because that's the whole job.

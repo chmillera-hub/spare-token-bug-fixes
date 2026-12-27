@@ -23,6 +23,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Writing to somebody who said a true thing in a room:**](reactions-to-gemini-neon-part-two/he-put-eighteen-hundred-and-ninety-letters-in-the-sea-and-three-hundred-and-fifteen-of-them-wrote-back.md) one text and it can be late.
 - [**Signing up for a Wednesday in February:**](general-reflections-part-two/the-trees-are-out-on-the-curb-already-and-there-used-to-be-a-boat.md) one phone call to the kitchen that was full on Christmas.
 - [**Asking somebody who went quiet if it got better or if she gave up on telling you:**](general-reflections-part-two/shed-stopped-crying-so-they-wrote-down-that-shed-settled-in.md) one question and then you stay.
+- [**Looking up who gives to the person who votes for you:**](general-reflections-part-two/they-charged-a-man-with-hoarding-once-and-hed-got-a-ton-of-it-in-the-pantry.md) four minutes and a card to write the top five on.
+- [**Asking at the counter if there is a plain one:**](reactions-to-gemini-neon-part-two/the-city-kept-some-horses-and-nobody-had-to-pay-for-the-medicine.md) the pharmacist will often know of one that costs a tenth as much.
 
 ## If you've got one night:
 
@@ -47,6 +49,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Letting somebody off so that it stays done:**](reactions-to-gemini-neon-part-two/they-cut-it-into-a-rock-in-three-kinds-of-writing-so-that-nobody-could-say-later-on-that-you-still-owed.md) one sheet of paper that you give to her.
 - [**One person and one hour with the phone in another room:**](general-reflections-part-two/it-was-the-same-little-flame-and-he-only-quit-letting-it-go-out-the-back.md) you say when you have got to go.
 - [**Answering the letter that you never answered:**](general-reflections-part-two/somebody-wrote-to-juliet-and-the-man-who-looked-after-the-tomb-felt-bad-and-wrote-her-back.md) the line that she had not meant to put in.
+- [**Picking a day with somebody out loud:**](reactions-to-gemini-neon-part-two/they-used-to-have-a-saint-for-not-going-in-on-monday.md) nine at night on a Sunday on the back steps will do.
 
 ## If you've got one Saturday:
 
@@ -68,6 +71,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Finding out who has got the key at midnight:**](reactions-to-gemini-neon-part-two/the-school-was-warm-and-full-of-food-and-it-was-locked-so-he-broke-the-window-and-left-a-note.md) three doors to knock on and one sheet of phone numbers.
 - [**Ten pictures with the names on the back:**](general-reflections-part-two/every-january-they-get-the-strings-out-and-nobody-can-read-them.md) a pencil and whoever still knows.
 - [**Forty doors and one question:**](general-reflections-part-two/six-million-people-stood-in-the-same-line-and-nobody-asked-them-for-a-card.md) it is whether there is anybody that you talk to.
+- [**Sitting in the eviction court with a pad:**](reactions-to-gemini-neon-part-two/the-bishop-had-a-man-on-salary-to-do-his-fighting-and-youd-got-to-bring-your-own-stick.md) it is a public room.
+- [**Doing her wash along with yours:**](general-reflections-part-two/they-gave-everybody-two-more-hours-of-daylight-and-it-took-fifty-five-years-to-get-them-all-back.md) two hours of somebody else given back to her.
 
 ## If you've got a few weeks:
 
@@ -96,6 +101,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Timing them back:**](reactions-to-gemini-neon-part-two/hed-brought-his-own-watch-and-he-was-timing-the-man-who-was-timing-them.md) a page by the keyboard and six people who will meet.
 - [**Up the stairs with something to read and back again in two weeks:**](general-reflections-part-two/the-library-had-four-legs-and-it-came-up-the-creek-because-there-wasnt-any-road.md) one third floor.
 - [**Writing down what he does that is not in the book:**](general-reflections-part-two/the-man-in-the-elevator-knew-whose-mother-was-sick-and-so-they-taught-everybody-to-push-a-button.md) four names on it before they vote.
+- [**Everybody at work puts their days on one piece of paper:**](reactions-to-gemini-neon-part-two/they-used-to-have-a-saint-for-not-going-in-on-monday.md) so that each of them has got one that matches with somebody.
 
 ## If you've got a season:
 
@@ -117,6 +123,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Reading out what the county gets from the jail store:**](reactions-to-gemini-neon-part-two/the-judge-said-not-guilty-and-the-jailer-said-thatll-be-fifteen-shillings.md) one letter to the sheriff and one meeting.
 - [**A room with the lights on for people who have got the same thing:**](general-reflections-part-two/they-put-fifty-children-who-couldnt-talk-on-the-same-bus-and-by-the-spring-it-was-a-different-bus.md) gas money and four others.
 - [**Six people in the short line:**](general-reflections-part-two/they-didnt-say-white-and-black-because-it-sounded-a-good-deal-nicer-to-say-gold-and-silver.md) a letter each and very good manners.
+- [**A clipboard and one page that a tired person could read on her porch:**](reactions-to-gemini-neon-part-two/he-put-thousand-dollar-bills-in-envelopes-with-his-initials-on-them-and-then-he-said-that-hed-never-bought-a-man-who-wasnt-for-sale.md) a law that people write by themselves.
 
 ## If you've got years:
 
@@ -132,6 +139,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Buying the school and going to the courthouse on the same day:**](general-reflections-part-two/theyd-paid-for-the-school-once-already-and-then-they-bought-it-with-nickels-and-a-cow.md) a cake with a sheet of paper next to it.
 - [**A budget that the street gets to write on:**](reactions-to-gemini-neon-part-two/they-asked-them-what-they-wanted-and-they-said-a-sewer.md) a little book and someone who watches the babies.
 - [**A crew that splits it evenly and nobody is the boss:**](general-reflections-part-two/five-thousand-men-who-all-make-the-same-carry-two-hundred-thousand-lunches-and-none-of-thems-the-boss.md) a pot at the end of the month and two people extra.
+- [**Writing the word never on a deed:**](reactions-to-gemini-neon-part-two/the-rents-been-eighty-eight-cents-since-1521-and-nobodys-ever-put-it-up.md) one lawyer and a land trust.
 
 ## If you haven't got any time at all:
 
