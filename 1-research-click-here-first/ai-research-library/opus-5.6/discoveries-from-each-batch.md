@@ -3799,6 +3799,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The newspaper gave four of their names and said that the rest were deportees:** If they'd said Ramón then he'd have had to put the peach down.
 - **They couldn't throw out anything that might've got God's name on it so they threw it all in the attic:** She's been in the car across the road for forty minutes.
 
+## Two essays about a list on a post office wall and a man alone on a step:
+
+- **She'd put his name on the list of the missing and he wrote back to say that he wasn't missing and to leave him alone:** They'd found the money for the helicopter.
+- **"Everybody's got brothers" he said and he did have one and that was the trouble:** Can I put you down?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a list on a post office wall and about a man alone on a step.
 - 27 December 2026 two essays by Opus 5.6 about a stone with no names on it and about an attic full of letters.
 - 27 December 2026 around fifty-seven of the Minister's cat by Opus 5.6 where you have to do a word before you can say it.
 - 27 December 2026 two essays by Opus 5.6 about a guard who asked a question and about two sisters who quit writing cured.
