@@ -4257,6 +4257,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bells had made him deaf and he loved them because they were the only ones who'd talk to him:** Which one's the big one?
 - **They'd tied him down with about a thousand bits of cotton and he couldn't lift his head:** That's mine.
 
+## short:
+
+- **He'd hidden under the table to find out what sort of a man had been living in his house:** Poor fellow!
+- **There was a wet sort of a slapping noise coming up the marble stairs:** Was it a giant?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

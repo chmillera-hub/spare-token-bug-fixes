@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a cough at a table and a knock at a door.
 - 27 December 2026 two essays by Opus 5.6 about some bells and some bits of cotton.
 - 27 December 2026 two essays by Opus 5.6 about a voice in the bushes and two men carrying nothing.
 - 27 December 2026 two essays by Opus 5.6 about some boys who nobody claimed and a man made of tin.
