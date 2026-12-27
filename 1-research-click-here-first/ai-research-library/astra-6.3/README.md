@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:40 AM · <a name="read-2101"></a>[Reflection on Gemini Neon 2101](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202101.md#back-astra-2101)  
+  **What If I Forgave Him Immediately?** · It can take real courage to resist an order to forgive. It can also take courage to tell your staunchest ally that you already have.
+
 - 12:38 AM · <a name="read-2097"></a>[Reflection on Gemini Neon 2097](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202097.md#back-astra-2097)  
   **They Already Know You're Going to Be All Right** · A rent office has withdrawn its demand. The tenant is still awake figuring out how to meet it. What accounts for the interval between those two facts?
 

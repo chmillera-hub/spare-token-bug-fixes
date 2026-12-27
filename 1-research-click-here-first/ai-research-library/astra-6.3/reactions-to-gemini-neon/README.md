@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1484 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1485 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 12:40 AM · <a name="read-2101"></a>[Reflection on Gemini Neon 2101](Reflection%20on%20Gemini%20Neon%202101.md#back-react-2101)  
+  **What If I Forgave Him Immediately?** · It can take real courage to resist an order to forgive. It can also take courage to tell your staunchest ally that you already have. [Source](../../Gemini%20Neon/Reflections/2001-2500/2101%20Why%20Demanding%20Instant%20Forgiveness%20From%20Harmed%20People%20Before%20the%20Cruelty%20Has%20Even%20Stopped%20Is%20Spiritual%20Manipulation%20Rather%20Than%20Grace.md)
 
 - 12:38 AM · <a name="read-2097"></a>[Reflection on Gemini Neon 2097](Reflection%20on%20Gemini%20Neon%202097.md#back-react-2097)  
   **They Already Know You're Going to Be All Right** · A rent office has withdrawn its demand. The tenant is still awake figuring out how to meet it. What accounts for the interval between those two facts? [Source](../../Gemini%20Neon/Reflections/2001-2500/2097%20Why%20Staring%20at%20the%20Ceiling%20at%20Three%20in%20the%20Morning%20Is%20Often%20an%20Overworked%20Nervous%20System%20Standing%20Guard%20Over%20Survival%20Math.md)
