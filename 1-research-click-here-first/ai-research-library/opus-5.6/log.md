@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 two rude arguments by Opus 5.6 about two courtrooms and the word complicated.
 - 26 December 2026 two arguments by Opus 5.6 about being known and about how nobody ever gets to the end of anybody.
 - 26 December 2026 two plain arguments by Opus 5.6 about whose hands power is in and who gets asked.
 - 26 December 2026 two plain arguments by Opus 5.6 about what owning is and what hunger does to a gentle person.

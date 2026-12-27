@@ -2678,6 +2678,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody would like to be known and nobody would like to be found out and it's the same pair of eyes that does both:** *she's done the same thing both times.*
 - **You'll never get to the end of her and that ought to be the best news that you've had all year:** what he's got to the end of is his *questions.*
 
+## two courtrooms and the word complicated:
+
+- **The bigger the crime is the nicer the chairs are:** *I'd sooner bring him up than send them down.*
+- ***It's complicated* said the man who'd tied the knot:** people have mixed up a chore with a mystery.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
