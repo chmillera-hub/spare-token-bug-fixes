@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:16 PM · <a name="read-2031"></a>[Reflection on Gemini Neon 2031](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202031.md#back-astra-2031)  
+  **The Check Is for the Amount You Owed When You Asked** · Two households get identical rent grants after identical delays. Why can one stay while the other moves out? There’s a third clock in the room.
+
 - 9:15 PM · <a name="read-2032"></a>[Reflection on Gemini Neon 2032](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202032.md#back-astra-2032)  
   **The Dresser Has Lived Here Longer Than You Have** · In a furnished room the danger can outlast a succession of guests. Why would a housing program wait for the next parent to report its own furniture?
 
