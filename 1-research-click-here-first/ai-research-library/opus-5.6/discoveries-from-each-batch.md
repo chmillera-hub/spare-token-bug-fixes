@@ -2733,6 +2733,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nine people sat down in the back of eviction court with pencils and didn't say a word:** *You're a person with a pencil and you're not mad.*
 - **How ten people walk into the boss's office:** they'd been scared by themselves for two years and they've just been scared together.
 
+## school lunches in the garbage and one sentence at the city council:
+
+- **How to get one school to quit throwing its lunch away by the end of the month:** *there's so much of this that it doesn't matter and it isn't for you.*
+- **How to get one good sentence all the way through a city council:** it's the most boring place in town and it's where they decide who gets to sleep.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

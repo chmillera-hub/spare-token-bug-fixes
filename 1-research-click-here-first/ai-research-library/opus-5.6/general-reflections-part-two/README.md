@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [How to get one school to quit throwing its lunch away by the end of the month](how-to-get-one-school-to-quit-throwing-its-lunch-away-by-the-end-of-the-month.md): There are about four things that you can do and they cost next to nothing and the first one is a table and a bowl
+- [How to get one good sentence all the way through a city council](how-to-get-one-good-sentence-all-the-way-through-a-city-council.md): In most towns there are about seven of them and four is enough and one of them sells insurance
 - [Nine people sat down in the back of eviction court with pencils and didn't say a word](nine-people-sat-down-in-the-back-of-eviction-court-with-pencils-and-didnt-say-a-word.md): A good deal of what is terrible goes on in a perfectly open room that is boring
 - [How ten people walk into the boss's office](how-ten-people-walk-into-the-bosss-office.md): He has been having ten little talks for two years and he has never once had this one
 - [How to find out who it is that really owns it](how-to-find-out-who-it-is-that-really-owns-it.md): A thing that has got no face can go on forever and as soon as it has got one then it is only a man and he can be asked

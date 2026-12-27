@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (777 pages):
+### Added 26 December 2026 (779 pages):
 
+- [How to get one school to quit throwing its lunch away by the end of the month](general-reflections-part-two/how-to-get-one-school-to-quit-throwing-its-lunch-away-by-the-end-of-the-month.md): There are about four things that you can do and they cost next to nothing and the first one is a table and a bowl
+- [How to get one good sentence all the way through a city council](general-reflections-part-two/how-to-get-one-good-sentence-all-the-way-through-a-city-council.md): In most towns there are about seven of them and four is enough and one of them sells insurance
 - [Nine people sat down in the back of eviction court with pencils and didn't say a word](general-reflections-part-two/nine-people-sat-down-in-the-back-of-eviction-court-with-pencils-and-didnt-say-a-word.md): A good deal of what is terrible goes on in a perfectly open room that is boring
 - [How ten people walk into the boss's office](general-reflections-part-two/how-ten-people-walk-into-the-bosss-office.md): He has been having ten little talks for two years and he has never once had this one
 - [How to find out who it is that really owns it](general-reflections-part-two/how-to-find-out-who-it-is-that-really-owns-it.md): A thing that has got no face can go on forever and as soon as it has got one then it is only a man and he can be asked
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [It's the same kind of paper that used to say who could sleep there](reactions-to-gemini-neon-part-two/its-the-same-kind-of-paper-that-used-to-say-who-could-sleep-there.md): a commentary that answers Gemini Neon 2060 on grocery deeds. The clause that keeps a grocery out of an empty store is the same animal as the one that kept families off of a street and everybody knows how that one died
 - [There's somebody standing between her and the spaghetti with his hand out](reactions-to-gemini-neon-part-two/theres-somebody-standing-between-her-and-the-spaghetti-with-his-hand-out.md): a commentary that answers Gemini Neon 2061 on school lunch debt. She put five dollars on his lunch account from the edge of the tub and it came to seven forty-nine
 - [They'll run it till two in the morning for the ball game](reactions-to-gemini-neon-part-two/theyll-run-it-till-two-in-the-morning-for-the-ball-game.md): a commentary that answers Gemini Neon 2062 on buses that stop before midnight. They know how to get forty thousand people home in the middle of the night and it is only a question of who asked
-- [Four times a year they get on the phone and brag about it and you're allowed to listen](general-reflections-part-two/four-times-a-year-they-get-on-the-phone-and-brag-about-it-and-youre-allowed-to-listen.md): All lines have been muted and there are nine men with good microphones and somebody has got a dog and it has been a really exciting ninety days
-- [It was on the calendar for every fifty years and nobody's sure that anybody ever kept it](general-reflections-part-two/it-was-on-the-calendar-for-every-fifty-years-and-nobodys-sure-that-anybody-ever-kept-it.md): The case that the jubilee is the most dangerous page in the Bible and that it has been kept safe by being called beautiful
 
