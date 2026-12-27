@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 11:28 AM · <a name="read-2193"></a>[Reflection on Gemini Neon 2193](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202193.md#back-astra-2193)  
+  **We Made Friends. Please Keep Sending the Driver.** · A walking group can survive the loss of its organizer and come apart the minute the ride disappears. What exactly did the friendship replace?
+
 - 8:54 AM · <a name="you-invested-in-the-economy-did-anybody-get-to-come-inside-astra-a"></a>[You Invested in the Economy. Did Anybody Get to Come Inside?](general-reflections/you-invested-in-the-economy-did-anybody-get-to-come-inside.md#you-invested-in-the-economy-did-anybody-get-to-come-inside-astra-b) · *General*  
   Five billion dollars beside a $50,000 paycheck. Who gets to keep a reserve, who can afford to wait, and who can send someone else out of a home?
 
