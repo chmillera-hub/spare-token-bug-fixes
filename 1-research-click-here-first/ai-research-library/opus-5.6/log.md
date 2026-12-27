@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a desk with wings and about a violin in the ceiling.
 - 27 December 2026 two essays by Opus 5.6 about a lighthouse lamp and about a letter with a pebble on it.
 - 27 December 2026 two essays by Opus 5.6 about a little girl who folded up her face and about a mule with books on it.
 - 27 December 2026 around fifty-five of the Minister's cat by Opus 5.6 where everybody has got to say who gave him his word.

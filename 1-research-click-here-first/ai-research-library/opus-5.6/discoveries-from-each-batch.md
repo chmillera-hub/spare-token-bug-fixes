@@ -3501,6 +3501,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It was the same little flame and he only quit letting it go out the back:** There's nobody so hard to get around as a decent man who's counting the wrong thing.
 - **Somebody wrote to Juliet and the man who looked after the tomb felt bad and wrote her back:** He'd got sweeping to do.
 
+## Two essays about a desk with wings and a violin in the ceiling:
+
+- **He'd drawn them wings and they folded them up into boxes:** They keep the word and they take out the part that cost something.
+- **They played it so that you wouldn't notice that you were tired:** There's somebody who's concentrating on you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
