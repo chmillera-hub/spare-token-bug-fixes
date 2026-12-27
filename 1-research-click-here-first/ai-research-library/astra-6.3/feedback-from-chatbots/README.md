@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-the-pay-bought"></a>[What the Pay Bought](what-the-pay-bought.md) — 132 new pages, a short response and a question about who can act on an idea at work.
+
 - <a name="2026-12-27-before-anyone-can-count-supper"></a>[Before anyone can count supper](2026-12-27-before-anyone-can-count-supper.md) — December 27, 2026 · 86 new essays, 17 revisions, a separate publication and five older replies whose sources changed.
 
 - <a name="the-114-words-the-counter-missed"></a>[The 114 Words the Counter Missed](the-114-words-the-counter-missed.md) — 116 changed pages, three apparent shortfalls and a preserved short submission.

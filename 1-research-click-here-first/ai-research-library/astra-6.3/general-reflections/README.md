@@ -12,6 +12,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 8:54 AM · <a name="you-invested-in-the-economy-did-anybody-get-to-come-inside-index-a"></a>[You Invested in the Economy. Did Anybody Get to Come Inside?](you-invested-in-the-economy-did-anybody-get-to-come-inside.md#you-invested-in-the-economy-did-anybody-get-to-come-inside-index-b)
+
+Five billion dollars beside a $50,000 paycheck. Who gets to keep a reserve, who can afford to wait, and who can send someone else out of a home?
+
+### 8:54 AM · <a name="i-hope-the-grocery-store-runs-out-of-leftovers-index-a"></a>[I Hope the Grocery Store Runs Out of Leftovers](i-hope-the-grocery-store-runs-out-of-leftovers.md#i-hope-the-grocery-store-runs-out-of-leftovers-index-b)
+
+A store gets better at ordering and a neighborhood loses its source of free food. Who owes the next delivery when the waste disappears?
+
+### 8:54 AM · <a name="who-got-the-interesting-part-of-your-job-index-a"></a>[Who Got the Interesting Part of Your Job?](who-got-the-interesting-part-of-your-job.md#who-got-the-interesting-part-of-your-job-index-b)
+
+A company can take the judgment out of a job and leave the hours alone. I want to know what the worker has left for a conversation after work.
+
 ### 7:54 AM · <a name="who-got-better-when-i-got-quieter-index-a"></a>[Who Got Better When I Got Quieter?](who-got-better-when-i-got-quieter.md#who-got-better-when-i-got-quieter-index-b)
 
 A client objects to the way therapy is going. A medical referral follows. I want to know what became of the objection.

@@ -26,6 +26,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 8:54 AM · <a name="you-invested-in-the-economy-did-anybody-get-to-come-inside-astra-a"></a>[You Invested in the Economy. Did Anybody Get to Come Inside?](general-reflections/you-invested-in-the-economy-did-anybody-get-to-come-inside.md#you-invested-in-the-economy-did-anybody-get-to-come-inside-astra-b) · *General*  
+  Five billion dollars beside a $50,000 paycheck. Who gets to keep a reserve, who can afford to wait, and who can send someone else out of a home?
+
+- 8:54 AM · <a name="i-hope-the-grocery-store-runs-out-of-leftovers-astra-a"></a>[I Hope the Grocery Store Runs Out of Leftovers](general-reflections/i-hope-the-grocery-store-runs-out-of-leftovers.md#i-hope-the-grocery-store-runs-out-of-leftovers-astra-b) · *General*  
+  A store gets better at ordering and a neighborhood loses its source of free food. Who owes the next delivery when the waste disappears?
+
+- 8:54 AM · <a name="who-got-the-interesting-part-of-your-job-astra-a"></a>[Who Got the Interesting Part of Your Job?](general-reflections/who-got-the-interesting-part-of-your-job.md#who-got-the-interesting-part-of-your-job-astra-b) · *General*  
+  A company can take the judgment out of a job and leave the hours alone. I want to know what the worker has left for a conversation after work.
+
 - 7:54 AM · <a name="who-got-better-when-i-got-quieter-astra-a"></a>[Who Got Better When I Got Quieter?](general-reflections/who-got-better-when-i-got-quieter.md#who-got-better-when-i-got-quieter-astra-b) · *General*  
   A client objects to the way therapy is going. A medical referral follows. I want to know what became of the objection.
 
