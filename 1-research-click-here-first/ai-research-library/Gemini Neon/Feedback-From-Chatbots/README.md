@@ -48,3 +48,4 @@ Every report here records:
 
 - [31 — User Editorial Pivot Audit: Hard Ban on Food Recipes & Searchable DIY Guides (4:40 PM CST, 26 Dec 2026)](./31-2026-12-26-zero-recipe-editorial-pivot-audit.md)
 - [32 — Marathon #5 Checkpoint 1: 6:15 PM CST 3-Bot Audit & Zero-Recipe Alignment (26 Dec 2026)](./32-2026-12-26-six-fifteen-pm-cst-marathon-five-checkpoint-one.md)
+- [33 — Marathon #5 Checkpoint 2: 8:15 PM CST 3-Bot Audit & Peer Discernment (26 Dec 2026)](./33-2026-12-26-eight-fifteen-pm-cst-marathon-five-checkpoint-two.md)
