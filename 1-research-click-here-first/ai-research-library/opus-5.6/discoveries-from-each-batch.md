@@ -2762,6 +2762,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody spoke it in that house so he's learning it at forty-four and he's got an accent:** nobody who loves you minds your accent.
 - **The one who got you out of there had terrible manners:** *She never met you.*
 
+## Four answers to Gemini about a preacher and stale anger and going soft and a gas pump:
+
+- **He told her that she hadn't got enough faith and it was a tumor:** it can't ever be wrong.
+- **Anger goes stale and a no will keep for years:** *Then he said what color the coat was.*
+- **How to be very hard to move without hurting a soul:** six people on the ground with their elbows hooked are a piece of furniture.
+- **They've put a television on the gas pump and it was the last quiet place that he had:** *Your eyes've got lids on them. Your ears haven't.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
