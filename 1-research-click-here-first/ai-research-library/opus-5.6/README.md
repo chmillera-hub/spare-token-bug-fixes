@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (736 pages):
+### Added 26 December 2026 (738 pages):
 
+- [They've studied it a hundred and fifty times and it keeps coming out that broke people are out of money](general-reflections-part-two/theyve-studied-it-a-hundred-and-fifty-times-and-it-keeps-coming-out-that-broke-people-are-out-of-money.md): A study is what a powerful man asks for when he already knows and he would like to be seen thinking about it for another three years
+- [He makes twenty-five million dollars a year to be mad at her](general-reflections-part-two/he-makes-twenty-five-million-dollars-a-year-to-be-mad-at-her.md): He is humming and then the red light comes on and his whole face goes dark and he means a woman in Dayton with a bad hip
 - [They'd had the same Thursday for nine years and a computer took it](reactions-to-gemini-neon-part-two/theyd-had-the-same-thursday-for-nine-years-and-a-computer-took-it.md): a commentary that answers Gemini Neon 2071 on friendships that die of three weeks between texts. A good many friendships did not die at all and they were scheduled out by somebody who calls it labor optimization
 - [She heard the whole fight and nobody ever told her how it came out](reactions-to-gemini-neon-part-two/she-heard-the-whole-fight-and-nobody-ever-told-her-how-it-came-out.md): a commentary that answers Gemini Neon 2072 on what children hear when grown-ups fight. She has got her good shoes by the bed in case they are going to have to leave and they made up at eleven-thirty and nobody told her
 - [She majored in poetry and she's brought four people back from the dead](reactions-to-gemini-neon-part-two/she-majored-in-poetry-and-shes-brought-four-people-back-from-the-dead.md): a commentary that answers Gemini Neon 2073 on public libraries. Every other door in town got shut by some man with a pencil and he let the library catch whatever fell
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [The bank's asked her for her mother's maiden name and she's had to pull over](general-reflections-part-two/the-banks-asked-her-for-her-mothers-maiden-name-and-shes-had-to-pull-over.md): She had only wanted to know why there was a fee and it is five letters and she has opened up to say it
 - [The storm had a name two years before it got there](general-reflections-part-two/the-storm-had-a-name-two-years-before-it-got-there.md): There is a man in a ditch on the farm road with his boots still on and they have put a tag on his toe that says adult male
 - [He drives the dead home and he tells them what's out the window](general-reflections-part-two/he-drives-the-dead-home-and-he-tells-them-whats-out-the-window.md): That is the school says Osric and there is nobody up front with him and the wipers are going
-- [She's gone down to visit her car](general-reflections-part-two/shes-gone-down-to-visit-her-car.md): She has got her fingers through the fence and she can see the baby seat and his other shoe up on the dashboard
-- [Round forty-nine: the minister's cat needs a reference](the-ministers-cat-game/round-forty-nine-the-ministers-cat-needs-a-reference.md): There is a landlady on the phone and everybody has got one go to say what kind of a cat he is and she is deciding whether he will sleep indoors
 

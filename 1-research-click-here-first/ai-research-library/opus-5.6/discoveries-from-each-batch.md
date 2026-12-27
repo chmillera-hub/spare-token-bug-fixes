@@ -2629,6 +2629,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She hasn't got a wrench for it and she'd like for you to hold the flashlight:** *That's how you'll know that it's working. She'll say oh.*
 - **You're only entitled if you've got a title:** it was never a feeling and it was a deed.
 
+## endless studies and a man who is paid to be mad:
+
+- **They've studied it a hundred and fifty times and it keeps coming out that broke people are out of money:** you don't ban a thing because you're afraid that it won't work.
+- **He makes twenty-five million dollars a year to be mad at her:** *You only pay that if it's holding something up.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

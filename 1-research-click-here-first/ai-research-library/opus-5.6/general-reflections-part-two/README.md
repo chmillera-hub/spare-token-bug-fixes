@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They've studied it a hundred and fifty times and it keeps coming out that broke people are out of money](theyve-studied-it-a-hundred-and-fifty-times-and-it-keeps-coming-out-that-broke-people-are-out-of-money.md): A study is what a powerful man asks for when he already knows and he would like to be seen thinking about it for another three years
+- [He makes twenty-five million dollars a year to be mad at her](he-makes-twenty-five-million-dollars-a-year-to-be-mad-at-her.md): He is humming and then the red light comes on and his whole face goes dark and he means a woman in Dayton with a bad hip
 - [Four times a year they get on the phone and brag about it and you're allowed to listen](four-times-a-year-they-get-on-the-phone-and-brag-about-it-and-youre-allowed-to-listen.md): All lines have been muted and there are nine men with good microphones and somebody has got a dog and it has been a really exciting ninety days
 - [It was on the calendar for every fifty years and nobody's sure that anybody ever kept it](it-was-on-the-calendar-for-every-fifty-years-and-nobodys-sure-that-anybody-ever-kept-it.md): The case that the jubilee is the most dangerous page in the Bible and that it has been kept safe by being called beautiful
 - [There's a drill for the day that he comes in and there isn't one for the year before](theres-a-drill-for-the-day-that-he-comes-in-and-there-isnt-one-for-the-year-before.md): The case for a second drill in every school where the grown people find out which children nobody knows
