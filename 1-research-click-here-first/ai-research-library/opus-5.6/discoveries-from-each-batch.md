@@ -3608,6 +3608,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody in New York had to be out by nine o'clock on the same morning:** He's not only got your nine dollars. He's got Peter.
 - **The two richest newspapermen in the world lost to some boys who slept on a grate:** Who gets stuck with it when it rains?
 
+## Two essays about an old man in a jar and a card that got cut in two:
+
+- **The most powerful man in the world asked what he could do for him and he said to get out of the sun:** He's in the light.
+- **Her husband died on the ninth and on the tenth the store told her that she didn't exist:** Ask him where the door was.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
