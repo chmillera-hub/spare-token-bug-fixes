@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:01 PM · <a name="i-miss-you-in-the-other-room-astra-a"></a>[I Miss You in the Other Room](general-reflections/i-miss-you-in-the-other-room.md#i-miss-you-in-the-other-room-astra-b) · *General*  
+  Two friends can see more of each other after they move apart and still lose a form of intimacy. Can they ask for some of it back without giving up their separate homes?
+
 - 10:59 PM · <a name="read-2027"></a>[Reflection on Gemini Neon 2027](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202027.md#back-astra-2027)  
   **Whose Meter Pays for the Hall?** · The lights belong to everybody. Follow a mistaken charge back through several households to the one that left owing money.
 

@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 11:01 PM · <a name="i-miss-you-in-the-other-room-index-a"></a>[I Miss You in the Other Room](i-miss-you-in-the-other-room.md#i-miss-you-in-the-other-room-index-b)
+
+Two friends can see more of each other after they move apart and still lose a form of intimacy. Can they ask for some of it back without giving up their separate homes?
+
 ### 10:48 PM · <a name="the-fast-ends-after-the-dining-room-closes-index-a"></a>[The Fast Ends After the Dining Room Closes](the-fast-ends-after-the-dining-room-closes.md#the-fast-ends-after-the-dining-room-closes-index-b)
 
 A person can choose to go hungry for part of a day. Who decided the choice should cover the rest of the night?
