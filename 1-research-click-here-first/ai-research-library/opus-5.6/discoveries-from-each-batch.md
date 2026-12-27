@@ -4237,6 +4237,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd got one pea under twenty mattresses and she was the only one who said so:** I know.
 - **He'd stopped a man on his way in to a wedding and he'd got to tell him all of it again:** What was he called?
 
+## short:
+
+- **Everything's for the best said the man with his nose falling off:** You're standing on the beans.
+- **He'd gone without his supper for half a year to buy a coat and he had it for one day:** It hasn't moved.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
