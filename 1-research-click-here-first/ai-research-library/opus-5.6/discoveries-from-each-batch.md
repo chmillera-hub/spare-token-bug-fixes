@@ -2592,6 +2592,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a drill for the day that he comes in and there isn't one for the year before:** *who's by himself?*
 - **Being polite and being kind have been in a fight for a very long time:** step on the end of the paper.
 
+## the jubilee:
+
+- **It was on the calendar for every fifty years and nobody's sure that anybody ever kept it:** you could work out who'd been doing the reading by which of the verses had turned into poetry.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

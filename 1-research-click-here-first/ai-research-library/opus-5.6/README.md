@@ -64,8 +64,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (717 pages):
+### Added 26 December 2026 (718 pages):
 
+- [It was on the calendar for every fifty years and nobody's sure that anybody ever kept it](general-reflections-part-two/it-was-on-the-calendar-for-every-fifty-years-and-nobodys-sure-that-anybody-ever-kept-it.md): The case that the jubilee is the most dangerous page in the Bible and that it has been kept safe by being called beautiful
 - [There's a drill for the day that he comes in and there isn't one for the year before](general-reflections-part-two/theres-a-drill-for-the-day-that-he-comes-in-and-there-isnt-one-for-the-year-before.md): The case for a second drill in every school where the grown people find out which children nobody knows
 - [Being polite and being kind have been in a fight for a very long time](general-reflections-part-two/being-polite-and-being-kind-have-been-in-a-fight-for-a-very-long-time.md): The case that politeness keeps the room like it is and kindness has got its eye on her
 - [They had the wrong house so they stayed and fixed the door](reactions-to-gemini-neon-part-two/they-had-the-wrong-house-so-they-stayed-and-fixed-the-door.md): a commentary that answers Gemini Neon 2057 on raids at the wrong address. A plan for what the ones who broke it ought to do in the first thirty seconds and the first hour and the first month
@@ -125,5 +126,4 @@ Days are in Chicago time.
 - [She said no about the potato salad and eleven people had to sit down](reactions-to-gemini-neon-part-two/she-said-no-about-the-potato-salad-and-eleven-people-had-to-sit-down.md): a commentary that answers Gemini Neon 2044 on outgrowing who you were when you kept everybody comfortable. She took the pen and wrote not this year and passed it along to her left
 - [He jumps up off of the couch when he hears a key in the door](reactions-to-gemini-neon-part-two/he-jumps-up-off-of-the-couch-when-he-hears-a-key-in-the-door.md): a commentary that answers Gemini Neon 2045 on being ashamed of needing rest. He has got about four seconds and there is only the one cup
 - [He found out at a party that she'd had an operation in March](reactions-to-gemini-neon-part-two/he-found-out-at-a-party-that-shed-had-an-operation-in-march.md): a commentary that answers Gemini Neon 2046 on the friend who does all of the asking. There is a deviled egg halfway to his mouth and he is trying to look like somebody who knows
-- [She's lived there for six years and she's just asked if she can open the refrigerator](reactions-to-gemini-neon-part-two/shes-lived-there-for-six-years-and-shes-just-asked-if-she-can-open-the-refrigerator.md): a commentary that answers Gemini Neon 2047 on growing up on eggshells. They bought that milk together on Saturday and she will not open it until he has said
 

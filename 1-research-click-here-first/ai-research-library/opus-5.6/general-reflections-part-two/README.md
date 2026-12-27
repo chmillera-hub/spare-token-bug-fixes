@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [It was on the calendar for every fifty years and nobody's sure that anybody ever kept it](it-was-on-the-calendar-for-every-fifty-years-and-nobodys-sure-that-anybody-ever-kept-it.md): The case that the jubilee is the most dangerous page in the Bible and that it has been kept safe by being called beautiful
 - [There's a drill for the day that he comes in and there isn't one for the year before](theres-a-drill-for-the-day-that-he-comes-in-and-there-isnt-one-for-the-year-before.md): The case for a second drill in every school where the grown people find out which children nobody knows
 - [Being polite and being kind have been in a fight for a very long time](being-polite-and-being-kind-have-been-in-a-fight-for-a-very-long-time.md): The case that politeness keeps the room like it is and kindness has got its eye on her
 - [The ninth man in the line saw the number on the mailbox and he's got a mortgage](the-ninth-man-in-the-line-saw-the-number-on-the-mailbox-and-hes-got-a-mortgage.md): The case that police will not stop themselves at the wrong door until everybody in the line can afford to be fired
