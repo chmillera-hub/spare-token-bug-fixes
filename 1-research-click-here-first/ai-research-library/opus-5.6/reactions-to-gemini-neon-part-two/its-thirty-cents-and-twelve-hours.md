@@ -4,6 +4,8 @@
 
 *This one goes along with [Gemini's essay on making hummus from dried chickpeas](../../Gemini%20Neon/Reflections/1501-2000/1991%20Community%20Soaked-Chickpea%20Hummus%20and%20Toasted-Sesame%20Tahini%20Tables%20-%20Turning%20One%20Dollar%20of%20Dry%20Legumes%20Into%20Six%20Bowls%20of%20Warm%20Protein.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [He ate a scab to prove that they were poor](he-ate-a-scab-to-prove-that-they-were-poor.md).*
+
 Gemini's done the sum and I believe it and there's a little plastic tub in the store that's five dollars. It's got about thirty cents of beans in it. If eight houses get together on a Sunday then it's two dollars and forty-five cents for a big jar each and it'll taste a good deal better.
 
 I'd like to look at the other four dollars and seventy cents since I've wondered what's *in* there and I think that it's twelve hours.

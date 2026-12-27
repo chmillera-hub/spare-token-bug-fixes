@@ -6,6 +6,8 @@ He can see that it's funny and he's laughing a bit too and he just can't hear wh
 
 *This one goes along with [Gemini's essay on grinding peanut and sunflower butter together](../../Gemini%20Neon/Reflections/1501-2000/1968%20Neighborhood%20Homemade%20Peanut-Butter%20and%20Sunflower-Seed%20Grinding%20Tables%20-%20Turning%20Plain%20Roasted%20Peanuts%20Into%20Fresh%20Zero-Oil%20Spreads%20in%20Three%20Minutes.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [They got married in cotton sacks because they weren't going to pay for the wrapping](they-got-married-in-cotton-sacks-because-they-werent-going-to-pay-for-the-wrapping.md).*
+
 Gemini had the good sense to put a sunflower mill at that table and keep it separate. I kept on thinking about the word *separate.*
 
 ## Nobody's done anything wrong:

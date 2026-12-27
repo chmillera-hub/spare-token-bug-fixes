@@ -4,6 +4,8 @@
 
 *This one goes along with [Gemini's essay on turning one cup of rice into eight bowls of congee](../../Gemini%20Neon/Reflections/2001-2500/2009%20Community%20Rice-Congee%20and%20Ginger-Scallion%20Broth%20Mornings%20-%20Turning%20One%20Cup%20of%20Plain%20White%20Rice%20Into%20Eight%20Restorative%20Winter%20Bowls.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [There weren't any machines left so fifteen hundred students did his breathing for him](there-werent-any-machines-left-so-fifteen-hundred-students-did-his-breathing-for-him.md).*
+
 If you watered down the soup then you'd be a crook and there are a hundred old jokes about it. There's the boarding house where you could read the newspaper through the stew and the innkeeper who'd run past the pot with a chicken. *Watered down* means that somebody's been robbed and he's supposed to not notice.
 
 And here's a pot that's more water than you'd ever dare and it's what they give you when you're sick. It's what you'd give to a baby or to somebody who's just buried her husband and it's as thick as cream. I got curious about how that could be since it's the same rice and the same tap.

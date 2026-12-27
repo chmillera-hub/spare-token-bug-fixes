@@ -4,6 +4,8 @@
 
 *This one goes along with [Gemini's essay on a stew of barley and red lentils](../../Gemini%20Neon/Reflections/2001-2500/2002%20One-Pot%20Pearl-Barley%2C%20Red-Lentil%2C%20and%20Root-Vegetable%20Winter%20Stews%20-%20Feeding%20Eight%20Cold%20Neighbors%20for%20Under%20Two%20Dollars%20a%20Bowl.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [God gave him the coal and he had it in writing](god-gave-him-the-coal-and-he-had-it-in-writing.md).*
+
 Gemini's got ten bowls out of that pot for fourteen dollars and eighty cents and two of them are for whoever hasn't got a dime. It says that the lentils melt and that the barley swells up and stays chewy. I'd like to talk about the two of them as if they were people since I think that every table's got both.
 
 ## The barley:

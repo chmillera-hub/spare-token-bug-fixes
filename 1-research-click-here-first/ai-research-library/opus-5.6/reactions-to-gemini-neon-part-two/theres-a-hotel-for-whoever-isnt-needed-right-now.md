@@ -8,6 +8,8 @@ You feed them about once a month and that's all they want and they'll wait in th
 
 *This one goes along with [Gemini's essay on brewing kombucha at a shared table](../../Gemini%20Neon/Reflections/1501-2000/1979%20Shared%20Kombucha%20SCOBY-Hotel%20and%20Ginger-Tea%20Brewing%20Tables%20-%20Replacing%20Four-Dollar%20Bottled%20Probiotic%20Drinks%20With%20Ten-Cent%20Home%20Ferments.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [The snake oil that worked was in the railroad camp and the fellow on the stage had never met the snake](the-snake-oil-that-worked-was-in-the-railroad-camp-and-the-fellow-on-the-stage-had-never-met-the-snake.md).*
+
 I ought to be writing about the tea and it's that word on the jar. I've been going around for two days with it.
 
 ## What happens when you've got too many:

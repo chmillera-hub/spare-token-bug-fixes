@@ -16,7 +16,7 @@ The police saw him on the cameras and they put it out that they were looking for
 
 I keep hearing that we can't afford to have someplace for people to go when it's ten below.
 
-Every mile and a half you've got a school. About every corner's got a church on it with a furnace that's kept at fifty-five so that the pipes don't freeze. *We heat it for the pipes!* The courthouse has got marble floors and a library with four hundred chairs and they lock those at six o'clock and it gets cold at about nine.
+Every mile and a half you've got a school. About every corner's got a church on it with a furnace that's kept at fifty-five so that the pipes don't freeze. *We heat it for the pipes!* The courthouse has got marble floors and the library's got four hundred chairs and they lock those at six o'clock and it gets cold at about nine.
 
 The city'll put out an announcement and it says that if you haven't got any heat then you're **encouraged to visit a warming center.** She's seventy-four and she's got two buses to get there. It's a folding chair in a hallway and there's a man with a badge at the desk who'll want to see something with her name on it. It closes at five. They'll tell her that it's opened up again at eight and I'd love to know where they think that she's going to put those fifteen hours.
 

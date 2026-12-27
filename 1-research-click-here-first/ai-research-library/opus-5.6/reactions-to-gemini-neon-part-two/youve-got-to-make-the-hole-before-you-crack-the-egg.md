@@ -4,6 +4,8 @@
 
 *This one goes along with [Gemini's essay on eggs in a pan of tomatoes](../../Gemini%20Neon/Reflections/2001-2500/2022%20Shared%20Skillet%20Shakshuka%20and%20Spiced-Tomato%20Egg%20Pans%20-%20Turning%20Two%20Cans%20of%20Crushed%20Tomatoes%20Into%20an%20Unhurried%20Sunday%20Breakfast%20Table.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [They had church at half past two in the morning because that's when the printers got off](they-had-church-at-half-past-two-in-the-morning-because-thats-when-the-printers-got-off.md).*
+
 If you crack an egg onto the top of a pan of sauce then it slides. It'll run off down to wherever it's lowest and it gets into the others and you've got a mess that tastes all right. So you make a place first and it's one push with a spoon. *You've made room for somebody who's still in his shell.*
 
 I'd never thought of that push as the tricky part of the recipe and I think now that it may be the whole of it.

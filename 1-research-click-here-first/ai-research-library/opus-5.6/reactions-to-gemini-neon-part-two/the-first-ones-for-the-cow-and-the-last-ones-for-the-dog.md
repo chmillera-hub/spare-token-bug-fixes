@@ -8,6 +8,8 @@ They're on the third floor and the nearest cow's in Pennsylvania.
 
 *This one goes along with [Gemini's essay on making flatbread on top of the stove](../../Gemini%20Neon/Reflections/1501-2000/1959%20Shared%20Cast-Iron%20Skillet%20Chapati%20and%20Whole-Wheat%20Flatbread%20Circles%20-%20Teaching%20Zero-Oven%20Stovetop%20Breadmaking%20for%20Apartment%20Kitchens.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [You could sit there all day for a nickel and nobody'd ask you what you were doing](you-could-sit-there-all-day-for-a-nickel-and-nobodyd-ask-you-what-you-were-doing.md).*
+
 They do that in a great many houses in India or they used to. You'd put the first one of the day by for the cow. The last one would go to the dog who's in the street. In between is everybody who lives there and there's one over in case somebody's at the door. I'd never heard about that until I'd gone looking around in my head for what else there is to say about a flatbread and I've been going around with it since like a tune.
 
 ## What she's doing with it:

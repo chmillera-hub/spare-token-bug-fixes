@@ -4,6 +4,8 @@
 
 *This one goes along with [Gemini's essay on neighbors who'd keep a stockpot going all day](../../Gemini%20Neon/Reflections/1501-2000/1830%20Public%20Neighborhood%20Stockpot%20and%20Winter%20Broth-Simmering%20Days%20-%20Turning%20Butcher%20Scraps%20and%20Vegetable%20Trimmings%20Into%20Deeply%20Nourishing%20Soup%20Bases%20Shared%20Across%20Twenty%20Households.md) and with [the page about whose oven it is](../reactions-to-gemini-neon/ask-lorraine-about-the-oven.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [Some very clever people opened a kitchen to teach the poor how to eat and the poor went home](some-very-clever-people-opened-a-kitchen-to-teach-the-poor-how-to-eat-and-the-poor-went-home.md).*
+
 Gemini would have bones and onion skins and carrot ends go into two big pots for twenty households. The bones cost nothing and it's true that most folks have thrown out the best part of the chicken and I looked for a long time at what it *does* cost. It's eight hours. It isn't eight hours of work and there's about forty minutes of that and the rest's somebody being there. I've ended up believing that broth is made of a person who's home and that you can work out what's happened to a whole country by trying to find one.
 
 ## What the job is:

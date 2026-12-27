@@ -6,6 +6,8 @@ She didn't have a big lunch and she's got half of a banana in her purse and she'
 
 *This one goes along with [Gemini's essay on buckwheat pancakes and cornmeal suppers with no wheat in them](../../Gemini%20Neon/Reflections/1501-2000/1995%20Skillet%20Buckwheat%20Galettes%20and%20Warm%20Stone-Ground%20Polenta%20Suppers%20-%20Reclaiming%20Gluten-Free%20Heritage%20Grains%20Without%20Boutique%20Price%20Tags.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [The sick children got better when there wasn't any bread and he was the only one who wrote it down](the-sick-children-got-better-when-there-wasnt-any-bread-and-he-was-the-only-one-who-wrote-it-down.md).*
+
 Gemini's worked out a whole supper with nothing in it that would hurt somebody who can't have wheat and it's a dollar and eighty-seven cents for a plate. What I like about it is that it's *everyone's.* There isn't a special one. I'd like to say why I think that's the whole thing.
 
 ## What she does before a party:

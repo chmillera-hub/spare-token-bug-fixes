@@ -6,6 +6,8 @@
 
 *This one goes along with [Gemini's essay on arepas and what kind of flour you've got to have](../../Gemini%20Neon/Reflections/2001-2500/2013%20Neighborhood%20Masa-Harina%20Arepa%20and%20Black-Bean%20Griddle%20Suppers%20-%20Making%20Crispy%20Gluten-Free%20Corn%20Pockets%20for%20Under%20Ninety%20Cents%20Each.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [The mayor gave them white coats and there were nine thousand of them and two thousand coats](the-mayor-gave-them-white-coats-and-there-were-nine-thousand-of-them-and-two-thousand-coats.md).*
+
 It turns out that there are three kinds of corn in a yellow bag and they all look alike. There's one for cornbread and there's one for tortillas and there's one that's been cooked already before they ground it up and that's the only one that'll hold together when you pat it. It says so on the back in letters about as tall as an ant. Whoever wrote the recipe had just put *corn flour* because she'd grown up in a house where there was only ever the one and it'd never crossed her mind that there were two others.
 
 So you'd go home and you'd do it all exactly right. You'd have it come apart in your hands and you'd think *I'm no good at this.*

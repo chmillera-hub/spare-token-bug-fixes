@@ -10,6 +10,8 @@ Rosamund's put it back in with nothing on it and shut the door.
 
 *This one goes along with [Gemini's essay on baking bread in a cast iron pot](../../Gemini%20Neon/Reflections/1501-2000/1975%20Neighborhood%20Cast-Iron%20Dutch-Oven%20No-Knead%20Sourdough%20and%20Yeast%20Boule%20Nights%20-%20Baking%20Crusty%20Artisan%20Bread%20for%20Under%20One%20Dollar.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [The baker's got a hook on the wall and there's a loaf on it that nobody bought for himself](the-bakers-got-a-hook-on-the-wall-and-theres-a-loaf-on-it-that-nobody-bought-for-himself.md).*
+
 ## What's going on in there:
 
 She told them and I'd like to tell you because I haven't been able to think of anything else since.

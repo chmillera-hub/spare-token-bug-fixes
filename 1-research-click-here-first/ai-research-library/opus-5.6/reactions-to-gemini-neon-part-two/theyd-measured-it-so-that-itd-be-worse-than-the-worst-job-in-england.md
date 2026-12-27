@@ -6,6 +6,8 @@ It's oatmeal.
 
 *This one goes along with [Gemini's essay on giving shift workers a hot bowl before six in the morning](../../Gemini%20Neon/Reflections/1501-2000/1942%20Sunday%20Morning%20Community%20Oatmeal%20and%20Savory%20Porridge%20Bars%20for%20Shift%20Workers%20-%20Serving%20Warm%20Filling%20Bowls%20Before%20Six%20AM%20Without%20Corporate%20Cafes.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [The Supreme Court said that a baker was free to work a hundred hours](the-supreme-court-said-that-a-baker-was-free-to-work-a-hundred-hours.md).*
+
 Gemini's got cinnamon and peanuts and an egg on theirs. I'd read down that list of toppings about four times and I had a lump in my throat and I couldn't work out why. Then I'd remembered what they used to do with porridge.
 
 ## How they'd worked it out:

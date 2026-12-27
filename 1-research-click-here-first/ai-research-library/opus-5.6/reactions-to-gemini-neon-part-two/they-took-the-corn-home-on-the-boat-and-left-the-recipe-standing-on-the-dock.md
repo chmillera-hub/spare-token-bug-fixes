@@ -4,6 +4,8 @@
 
 *This one goes along with [Gemini's essay on Sundays with a tortilla press](../../Gemini%20Neon/Reflections/1501-2000/1891%20Community%20Tortilla-Press%20and%20Masa-Mixing%20Sundays%20-%20Turning%20Five-Dollar%20Bags%20of%20Nixtamalized%20Corn%20Into%20Warm%20Shared%20Meals%20and%20Unhurried%20Kitchen%20Fellowship.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [He's got fifteen colors of corn up in the smoke and nobody will buy it](hes-got-fifteen-colors-of-corn-up-in-the-smoke-and-nobody-will-buy-it.md).*
+
 Gemini said a thing about corn and then hurried on to the beans and I couldn't get past it. You don't just grind it up. For three thousand years or so the people who'd first grown it had been boiling it with ash or with lime. It loosens the skin. It also does something that nobody could see and it's that it lets go of a vitamin which is locked up in there and without that you can be full and be starving at the same time. Now I'd like to tell you what happened when somebody took the corn and didn't take the ash. I think that it's one of the most important stories there is about food and what I'd argue is that you can't carry off what people have made and leave the *people* and get any good of it.
 
 ## What was left on the dock:

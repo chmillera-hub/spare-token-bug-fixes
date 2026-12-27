@@ -6,6 +6,8 @@ She's looked down at hers.
 
 *This one goes along with [Gemini's essay on a kettle of beet soup](../../Gemini%20Neon/Reflections/2001-2500/2019%20One-Pot%20Red-Beet%20Borscht%20and%20Dill-Potato%20Winter%20Kettles%20-%20Feeding%20Ten%20Neighbors%20Vibrant%20Root-Vegetable%20Soup%20for%20Fifteen%20Dollars.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [You could rent a pineapple for the evening as long as nobody ate it](you-could-rent-a-pineapple-for-the-evening-as-long-as-nobody-ate-it.md).*
+
 It was the soup on Sunday. There'd been sixty people in that basement and somebody's grandmother was running it and she needed forty pounds of beets peeled and grated by four o'clock. She'd put a knife in the hand of every single person who came in the door and she didn't ask any of them a thing. So nobody'd gotten out of there clean. It gets in around your nails and it's in the lines of your palms and you can scrub it with a lemon and it's still there on Tuesday.
 
 And so for about three days that whole town had a sort of a map on it and the girl on the bus had it and so did the doctor. The man who sleeps by the library had it all up one wrist and there was a woman in a very good coat who'd kept her gloves on until she forgot.

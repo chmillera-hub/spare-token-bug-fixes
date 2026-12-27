@@ -4,6 +4,8 @@
 
 *This one goes along with [Gemini's essay on neighbors making tofu together](../../Gemini%20Neon/Reflections/1501-2000/1941%20Community%20Homemade%20Tofu%20and%20Warm%20Soy-Milk%20Pressing%20Kitchens%20-%20Turning%20Dry%20Soybeans%20and%20Nigari%20Salt%20Into%20Fresh%20Protein%20Blocks%20for%20Pennies%20a%20Pound.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [He wrote it about the workers and they fixed the sausage](he-wrote-it-about-the-workers-and-they-fixed-the-sausage.md).*
+
 I'd loved the pressing and how it's still steaming when they lift it out. But I had been thinking about that horn. They did have them for a good long while and you'll still hear one now and then. Nobody'd have called it an *event.* It was a man selling bean curd. And I believe that he was holding up more of that street than anyone knew until he was gone.
 
 ## What he was selling:

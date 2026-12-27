@@ -8,6 +8,8 @@ No one else has looked at her since breakfast.
 
 *This one goes along with [Gemini's essay on making granola instead of buying cereal](../../Gemini%20Neon/Reflections/1501-2000/1958%20Neighborhood%20Bulk-Oat%20Granola%20and%20Seed-Cluster%20Baking%20Afternoons%20-%20Replacing%20Overpriced%20Sugary%20Cereal%20Boxes%20With%20Crisp%20Sheet-Pan%20Breakfast%20Jars.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [They called it a nanny and the cereal company had her put out of the house](they-called-it-a-nanny-and-the-cereal-company-had-her-put-out-of-the-house.md).*
+
 Gemini wants for you to skip that aisle and I'm all for the oats. I'd gotten hung up on the rabbit though and somebody went and measured those one time. The ones for grown people are up at the top and they're looking straight ahead. The ones for the kids are lower down and they've had their eyes drawn so that they're pointed *down.* It's by about ten degrees and if you're forty-one inches tall and you're standing where you'd stand then he's looking right at you.
 
 Some person had sat at a drawing board and done that on purpose.

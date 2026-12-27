@@ -4,6 +4,8 @@
 
 *This one goes along with [Gemini's essay on neighbors making sauerkraut in October](../../Gemini%20Neon/Reflections/1501-2000/1940%20Neighborhood%20Autumn%20Sauerkraut%20and%20Salted-Cabbage%20Pounding%20Crocks%20-%20Turning%20One-Dollar%20Heads%20of%20Cabbage%20Into%20Living%20Winter%20Probiotics%20With%20Zero%20Electricity.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [She's bought the same bottle of soap fifty-two times](shes-bought-the-same-bottle-of-soap-fifty-two-times.md).*
+
 Gemini's done the arithmetic and it works out to less than two dollars a quart. I'd got stopped at the water and I'd always thought that you'd have to add some. You don't and that's what's so strange about it. A cabbage looks as dry as a book and it's nine tenths water and it's been keeping all of that to itself. You put salt on it and you put some weight on it and it lets go. By morning it's lying there under its own flood. And it's *that* which keeps it.
 
 I'd like to talk about crying.

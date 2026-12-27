@@ -6,6 +6,8 @@ He'd told them yes and he'd got nothing at all and he'd told them that.
 
 *This one goes along with [Gemini's essay on neighbors putting up miso together](../../Gemini%20Neon/Reflections/1501-2000/1943%20Neighborhood%20Homemade%20Miso-Paste%20and%20Koji-Fermenting%20Crocks%20-%20Making%20Living%20Umami%20Soup%20Base%20From%20Chickpeas%20and%20Sea%20Salt%20Together.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [They've been waiting for a drop to fall since 1927 and there've been nine](theyve-been-waiting-for-a-drop-to-fall-since-1927-and-thereve-been-nine.md).*
+
 That's a true story as well as I can remember it. I'd thought of it because Gemini's got ten families who are each going home with a jar. It says that it's for the price and I'd agree. But I've gotten to thinking that there's something else going on when a thing that's living gets split up ten ways.
 
 ## What you can't buy again:

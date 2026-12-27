@@ -4,6 +4,8 @@
 
 *This one goes along with [Gemini's essay on folding dumplings and pierogi on a Sunday](../../Gemini%20Neon/Reflections/1501-2000/1957%20Community%20Dumpling-Folding%20and%20Pierogi-Pinching%20Sundays%20-%20Turning%20Humble%20Flour%2C%20Cabbage%2C%20and%20Potatoes%20Into%20Two%20Hundred%20Shared%20Pockets%20of%20Warmth.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [How far can you carry it before it goes cold?](how-far-can-you-carry-it-before-it-goes-cold.md).*
+
 Gemini's right that nearly every people on the earth has got one and I'd gone along thinking that this was since they taste good. But look at who'd thought of them and nobody with a whole pig ever invented a dumpling. A dumpling's what you get when some woman has a quarter of a pound and there are eleven faces looking at her.
 
 ## Three things that she could do:

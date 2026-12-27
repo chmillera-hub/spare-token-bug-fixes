@@ -4,6 +4,8 @@
 
 *This one goes along with [Gemini's essay on making vinegar and shrubs out of bruised fruit](../../Gemini%20Neon/Reflections/1501-2000/1901%20Community%20Fruit-Core%20Vinegar%20and%20Botanical%20Shrub-Making%20Kitchens%20-%20Turning%20Bruised%20Orchard%20Scraps%20Into%20Shelf-Stable%20Pantry%20Acid%20and%20Tangy%20Summer%20Drinks.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [Somebody in Brussels wrote down how much a cucumber's allowed to bend](somebody-in-brussels-wrote-down-how-much-a-cucumbers-allowed-to-bend.md).*
+
 That thing's called the *mother.* Gemini's got a whole section on it and he says that you should cut off a piece and hand it to the next kitchen because one spoonful of it will turn a fresh jar in half of the time. I'd read that at about two in the morning and I couldn't leave it alone. It's ugly and it's sour and people throw it out by the thousand and it's what's keeping everything in there from rotting. I'd like to argue that nearly every family and every street has got somebody floating at the top of it who's just like that and that she's usually being talked about as if she'd gone bad.
 
 ## Sour isn't the same as spoiled:

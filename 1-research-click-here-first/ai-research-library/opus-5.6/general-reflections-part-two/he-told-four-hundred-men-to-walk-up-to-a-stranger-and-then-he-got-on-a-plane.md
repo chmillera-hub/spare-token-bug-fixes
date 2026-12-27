@@ -24,7 +24,7 @@ A lot of men could take a no. They've had them all their lives and it stings and
 
 What the fellow in the ninth row's afraid of is that he could be the worst part of somebody's day. *He could be the shoes.* So he'd have to stand there and watch her face change and know that he did that and he'd have done it because a man on a stage told him that it was charming. I don't have a word for that except that it's care because he's doing the very thing that everybody says men never do and he's thinking about what it's like to be her. So for that he's told that he's a coward.
 
-Then there's what could happen to him. A person might start yelling and somebody across the street who only saw the last four seconds of it could step in because a phone will be out. If the wrong person calls it in then living officers with guns will turn up and they'll have been told that a man's bothering a woman. How that goes has got a good deal to do with the color of his skin. All that he'd have to say for himself is "I heard that you're supposed to be confident."
+Then there's what could happen to him. A person might start yelling and somebody across the street who only saw the last four seconds of it could step in. A phone will be out. If the wrong person calls it in then living officers with guns will turn up and they'll have been told that a man's bothering a woman. How that goes has got a good deal to do with the color of his skin. All that he'd have to say for himself is "I heard that you're supposed to be confident."
 
 *And where's the man with the collar? He's over Kansas and he's having the chicken.*
 

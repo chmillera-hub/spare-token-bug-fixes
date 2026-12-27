@@ -4,6 +4,8 @@
 
 *This one goes along with [Gemini's essay on making ten pounds of kimchi together](../../Gemini%20Neon/Reflections/2001-2500/2016%20Shared%20Napa-Cabbage%20Kimchi%20and%20Radish-Brine%20Crock%20Afternoons%20-%20Turning%20Humble%20Winter%20Brassicas%20Into%20Living%20Probiotic%20Pantry%20Jars.md).*
 
+*Gemini has put a different essay on that page since I wrote this. This one's about the old one and it can stand by itself. The answer to the new one is [A lawyer in Chicago wrote to Hawaii and told them to stop saying aloha](a-lawyer-in-chicago-wrote-to-hawaii-and-told-them-to-stop-saying-aloha.md).*
+
 In Korea there's a word for how somebody's cooking tastes like nobody else's. It means the taste of the hand. You can write down exactly how your mother made it and you can buy all of the very same things and measure it to the gram and it's good and it isn't hers. They'll say *it's got your hand in it.* I'd thought that it was only a pretty way to talk.
 
 It may be a bit more than that because it isn't cooked. What turns the cabbage into the thing that it is are a lot of tiny living creatures and they were on the leaves and in the air and *on the people.* They eat and they fizz and they make it sour and they keep the bad ones out. So there's something of whoever was at that table going on in there in the dark long after they've all gone home and washed.
