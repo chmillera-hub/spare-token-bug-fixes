@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 2:34 AM · <a name="read-2111"></a>[Reflection on Gemini Neon 2111](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202111.md#back-astra-2111)  
+  **Who Gets to Boycott My Wheelchair?** · A public buyer could make a manufacturer change by refusing to buy its products. I want to know who gets a vote when there’s only one chair that works.
+
 - 2:32 AM · <a name="read-2110"></a>[Reflection on Gemini Neon 2110](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202110.md#back-astra-2110)  
   **Did the Family Sell Its Good Name or Mine?** · A funeral home buys the benefit of recommendations made years ago. How can the person who gave one get it back?
 
