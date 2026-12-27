@@ -3687,6 +3687,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was a thief and he hid them for the money and then the money ran out:** He was embarrassed.
 - **The good mothers missed it seven times out of ten and then they went back for it:** Nobody had ever been good at not dropping it.
 
+## Two essays about plants that got watered and a card with eight sentences on it:
+
+- **When they got home from the war somebody had watered the plants:** You get good at whatever you've been doing.
+- **The army printed up a card so that you could only say that you were quite well:** It's a list of what they're willing to have heard.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
