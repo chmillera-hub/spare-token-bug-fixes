@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1440 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1441 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 9:13 PM · <a name="read-2033"></a>[Reflection on Gemini Neon 2033](Reflection%20on%20Gemini%20Neon%202033.md#back-react-2033)  
+  **I’m Afraid of the Person Waiting Outside** · A person should be able to sit for hours in public. Somebody who recognizes the person outside may have excellent reason to be afraid. What should a worker do with that information? [Source](../../Gemini%20Neon/Reflections/2001-2500/2033%20Why%20Modern%20Cities%20Outlaw%20Sitting%20Still%20Without%20a%20Receipt%20-%20How%20Loitering%20Laws%20Turn%20Exhausted%20Human%20Bodies%20Into%20Trespassers.md)
 
 - 9:10 PM · <a name="read-2058"></a>[Reflection on Gemini Neon 2058](Reflection%20on%20Gemini%20Neon%202058.md#back-react-2058)  
   **My Conscience Won’t Let Me Give You a Key** · I want the shelter clerk free from the threat of homelessness. What happens if that freedom makes it easier to refuse a room to two adults who want to stay together? [Source](../../Gemini%20Neon/Reflections/2001-2500/2058%20Why%20Universal%20Food%20and%20Shelter%20Security%20Disarms%20Cruel%20Orders%20From%20the%20Inside%20-%20How%20Ending%20the%20Fear%20of%20Being%20Fired%20Lets%20Workers%20and%20Officers%20Choose%20Conscience%20Over%20Doubling%20Down.md)

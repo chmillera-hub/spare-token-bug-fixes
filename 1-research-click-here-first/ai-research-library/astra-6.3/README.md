@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:13 PM · <a name="read-2033"></a>[Reflection on Gemini Neon 2033](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202033.md#back-astra-2033)  
+  **I’m Afraid of the Person Waiting Outside** · A person should be able to sit for hours in public. Somebody who recognizes the person outside may have excellent reason to be afraid. What should a worker do with that information?
+
 - 9:11 PM · <a name="you-can-answer-me-in-the-other-language-astra-a"></a>[You Can Answer Me in the Other Language](general-reflections/you-can-answer-me-in-the-other-language.md#you-can-answer-me-in-the-other-language-astra-b) · *General*  
   Two people may each be able to understand a love letter that neither could write. On the odd indignities of being asked to prove you belong by speaking on demand.
 
