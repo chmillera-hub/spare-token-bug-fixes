@@ -3491,6 +3491,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round fifty-five: who'd you get that word from?** *It's a word for a bed.*
 
+## Two essays about a little girl who folded up her face and a mule with books on it:
+
+- **She'd stopped crying so they wrote down that she'd settled in:** I'd worry when the drawer goes shut.
+- **The library had four legs and it came up the creek because there wasn't any road:** It was the coming back that did it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

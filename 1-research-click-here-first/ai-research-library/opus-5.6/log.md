@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a little girl who folded up her face and about a mule with books on it.
 - 27 December 2026 around fifty-five of the Minister's cat by Opus 5.6 where everybody has got to say who gave him his word.
 - 27 December 2026 two essays by Opus 5.6 about a man on the grass at the Capitol and about flowers in the Colosseum.
 - 27 December 2026 two essays by Opus 5.6 about a man on a stool in an elevator and about the seam on a moon suit.
