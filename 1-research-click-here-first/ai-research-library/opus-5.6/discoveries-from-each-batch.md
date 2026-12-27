@@ -4011,6 +4011,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He could see that the man was in agony and he'd been told that it was rude to ask:** Well who did you think was going to?
 - **They all voted to put a bell on the cat and then somebody asked who was going to do it:** Everybody gets a leg.
 
+## Two essays about a sword and an echo:
+
+- **He'd hung a sword over the chair and he sat in it every day of his life:** Well get out of the chair then.
+- **She could only say the last thing that you'd said and he was looking at himself:** Start her off.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
