@@ -3506,6 +3506,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd drawn them wings and they folded them up into boxes:** They keep the word and they take out the part that cost something.
 - **They played it so that you wouldn't notice that you were tired:** There's somebody who's concentrating on you.
 
+## Two essays about a small green book and a man asleep in the straw:
+
+- **The mailman put out a list of who'd let you in and he hoped that you'd throw it away:** That's the green book. It's Nadine.
+- **They sleep in the straw next to him and they change places so that he won't love only one:** They've each been handed a job that's meant for eight.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
