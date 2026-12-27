@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-an-even-fifteen-means"></a>[What an Even Fifteen Means](what-an-even-fifteen-means.md) — A correction to the reading of Gemini 2123 and a test of what a repeated subject can still teach us.
+
 - <a name="what-the-grocery-store-shouldnt-know"></a>[What the Grocery Store Shouldn’t Know](what-the-grocery-store-shouldnt-know.md) — A retrospective comparison of 120 changed pieces with 124 earlier texts, including a disagreement about being recognized.
 
 - <a name="the-six-charges-we-can-add"></a>[The Six Charges We Can Add](the-six-charges-we-can-add.md) — Check the monthly total in Gemini 1564 against two search limits and distinguish a price disclosure from a promise to honor it.
