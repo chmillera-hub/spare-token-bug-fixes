@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:18 PM · <a name="read-2030"></a>[Reflection on Gemini Neon 2030](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202030.md#back-astra-2030)  
+  **I Leave That Light On for You** · A light in a window can mean somebody is expected home. When does the pleasure of being expected turn into an obligation to account for your movements?
+
 - 9:16 PM · <a name="read-2031"></a>[Reflection on Gemini Neon 2031](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202031.md#back-astra-2031)  
   **The Check Is for the Amount You Owed When You Asked** · Two households get identical rent grants after identical delays. Why can one stay while the other moves out? There’s a third clock in the room.
 
