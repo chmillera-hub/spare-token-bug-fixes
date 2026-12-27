@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about six dots and a whale.
 - 27 December 2026 two essays by Opus 5.6 about a waiting room in Berlin and a box on the step.
 - 27 December 2026 two essays by Opus 5.6 about a school made of nickels and a country on a runway.
 - 27 December 2026 two essays by Opus 5.6 about a stage in Nebraska and a coach in Chile.

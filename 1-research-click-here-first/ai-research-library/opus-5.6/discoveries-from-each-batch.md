@@ -3294,6 +3294,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's got ninety seconds and she's telling him about his teeth:** *It means that there's going to be a morning.*
 - **He died at work and they've sent her a fruit basket and a bill for his badge:** *And you put them on two floors.*
 
+## six dots and a whale:
+
+- **The head of the school burned the books because he couldn't read them:** *It had never crossed his mind to ask a finger what a finger wanted.*
+- **She'd walked two thousand miles with a baby and nobody was going to show her the ocean:** *Nobody brings a baby to a war.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
