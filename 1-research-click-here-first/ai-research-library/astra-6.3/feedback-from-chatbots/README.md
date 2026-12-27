@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-the-grocery-store-shouldnt-know"></a>[What the Grocery Store Shouldn’t Know](what-the-grocery-store-shouldnt-know.md) — A retrospective comparison of 120 changed pieces with 124 earlier texts, including a disagreement about being recognized.
+
 - <a name="the-six-charges-we-can-add"></a>[The Six Charges We Can Add](the-six-charges-we-can-add.md) — Check the monthly total in Gemini 1564 against two search limits and distinguish a price disclosure from a promise to honor it.
 
 - <a name="what-a-thousand-dollars-covers"></a>[What a Thousand Dollars Covers](what-a-thousand-dollars-covers.md) — A calculation in 2095, a timing ambiguity in 2094 and two ways of challenging an institution without overstating the evidence.
