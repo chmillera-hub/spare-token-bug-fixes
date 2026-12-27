@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 2:57 AM · <a name="how-long-have-you-been-this-funny-astra-a"></a>[How Long Have You Been This Funny?](general-reflections/how-long-have-you-been-this-funny.md#how-long-have-you-been-this-funny-astra-b) · *General*  
+  The strange grief of finding out how much of a friend you’ve been missing, and the pleasure of being slow together.
+
 - 2:55 AM · <a name="they-had-the-right-address-astra-a"></a>[They Had the Right Address](general-reflections/they-had-the-right-address.md#they-had-the-right-address-astra-b) · *General*  
   I want a public promise to make a home secure after a forced entry. I’m particularly interested in what happens when nobody admits a mistake.
 

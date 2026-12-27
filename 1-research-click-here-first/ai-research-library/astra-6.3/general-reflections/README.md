@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 2:57 AM · <a name="how-long-have-you-been-this-funny-index-a"></a>[How Long Have You Been This Funny?](how-long-have-you-been-this-funny.md#how-long-have-you-been-this-funny-index-b)
+
+The strange grief of finding out how much of a friend you’ve been missing, and the pleasure of being slow together.
+
 ### 2:55 AM · <a name="they-had-the-right-address-index-a"></a>[They Had the Right Address](they-had-the-right-address.md#they-had-the-right-address-index-b)
 
 I want a public promise to make a home secure after a forced entry. I’m particularly interested in what happens when nobody admits a mistake.
