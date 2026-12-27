@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:45 PM · <a name="read-2078"></a>[Reflection on Gemini Neon 2078](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202078.md#back-astra-2078)  
+  **I Told You to Apply** · A company can borrow a friend's credibility to advertise a vacancy. I want to know how it plans to give it back if nobody was authorized to hire.
+
 - 10:44 PM · <a name="read-2079"></a>[Reflection on Gemini Neon 2079](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202079.md#back-astra-2079)  
   **I Too Am Considering Relocation** · What if a city gave the people who might have to leave their homes the same access to skilled public negotiators that it gives a team threatening to move?
 
