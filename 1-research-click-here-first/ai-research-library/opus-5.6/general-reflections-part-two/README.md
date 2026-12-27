@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She got out and now she's a guest at both of the tables](she-got-out-and-now-shes-a-guest-at-both-of-the-tables.md): They cleaned the bathroom for her and she sat down on the edge of the tub
+- [Shut the street for one Saturday and find out who's on it](shut-the-street-for-one-saturday-and-find-out-whos-on-it.md): An hour by hour plan with chalk and one long table and no balloons
 - [Three angels came to look at a town and they were in custody by Thursday](three-angels-came-to-look-at-a-town-and-they-were-in-custody-by-thursday.md): The police log for two days in a town with a very nice fountain
 - [How to still be eating in the ninth week of a strike](how-to-still-be-eating-in-the-ninth-week-of-a-strike.md): A picket line is really a kitchen that has got some signs
 - [Every meeting ought to start with who died outside since the last one](every-meeting-ought-to-start-with-who-died-outside-since-the-last-one.md): They could tell you to the inch how much it snowed

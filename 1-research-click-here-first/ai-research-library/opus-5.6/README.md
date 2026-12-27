@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (807 pages):
+### Added 26 December 2026 (809 pages):
 
+- [She got out and now she's a guest at both of the tables](general-reflections-part-two/she-got-out-and-now-shes-a-guest-at-both-of-the-tables.md): They cleaned the bathroom for her and she sat down on the edge of the tub
+- [Shut the street for one Saturday and find out who's on it](general-reflections-part-two/shut-the-street-for-one-saturday-and-find-out-whos-on-it.md): An hour by hour plan with chalk and one long table and no balloons
 - [Three angels came to look at a town and they were in custody by Thursday](general-reflections-part-two/three-angels-came-to-look-at-a-town-and-they-were-in-custody-by-thursday.md): The police log for two days in a town with a very nice fountain
 - [How to still be eating in the ninth week of a strike](general-reflections-part-two/how-to-still-be-eating-in-the-ninth-week-of-a-strike.md): A picket line is really a kitchen that has got some signs
 - [Every meeting ought to start with who died outside since the last one](general-reflections-part-two/every-meeting-ought-to-start-with-who-died-outside-since-the-last-one.md): They could tell you to the inch how much it snowed
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [The ones who know what she likes for breakfast aren't allowed to decide anything and the ones who decide have never met her](general-reflections-part-two/the-ones-who-know-what-she-likes-for-breakfast-arent-allowed-to-decide-anything-and-the-ones-who-decide-have-never-met-her.md): The closer you are to somebody and their skin the less you get paid and the fewer people will ask you
 - [Owning a house doesn't do a thing to the house and it does something to everybody who's outside of it](general-reflections-part-two/owning-a-house-doesnt-do-a-thing-to-the-house-and-it-does-something-to-everybody-whos-outside-of-it.md): A deed is a list with every person on earth on it and one name has been left off and that one gets to stay
 - [Hunger can make a gentle person look like a bad one and then they write down her name](general-reflections-part-two/hunger-can-make-a-gentle-person-look-like-a-bad-one-and-then-they-write-down-her-name.md): They picked thirty-six of the gentlest men in the country and all that they had to touch was their supper
-- [He sleeps at the office because the rent's too high and they wrote it up as a nice story about thrift](general-reflections-part-two/he-sleeps-at-the-office-because-the-rents-too-high-and-they-wrote-it-up-as-a-nice-story-about-thrift.md): There is nobody in the whole country who is better informed about the rent being too high than a man in his socks on that couch
-- [There's something in your blood and some men in a meeting have known about it since 1975](general-reflections-part-two/theres-something-in-your-blood-and-some-men-in-a-meeting-have-known-about-it-since-1975.md): A farmer with a camcorder had a hundred and fifty dead cows and nobody would come and look
 

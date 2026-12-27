@@ -2796,6 +2796,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Three angels came to look at a town and they were in custody by Thursday:** *Subject asked him for the name of somebody because a policy can't have an idea.*
 - **How to still be eating in the ninth week of a strike:** *Don't ever hold a vote before supper.*
 
+## the one who got out and a street that is shut on a Saturday:
+
+- **She got out and now she's a guest at both of the tables:** *You can't get to know somebody who's a beam.*
+- **Shut the street for one Saturday and find out who's on it:** *There'll be a square with nothing in it.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
