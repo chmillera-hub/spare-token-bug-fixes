@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 3:11 AM · <a name="read-1543"></a>[Reflection on Gemini Neon 1543](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201543.md#back-astra-1543)  
+  **Forty-Two Signatures. One Lease Up for Renewal.** · A tenants’ union can fill a hearing room together. How does it stay together when the owner can respond one household at a time?
+
 - 3:10 AM · <a name="read-1549"></a>[Reflection on Gemini Neon 1549](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201549.md#back-astra-1549)  
   **He Threw It Away. Feed Him Again.** · A school can abolish lunch debt and still make one very public decision about food binding for the rest of the day.
 
