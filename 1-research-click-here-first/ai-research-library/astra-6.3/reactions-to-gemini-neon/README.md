@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1426 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1427 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 8:42 PM · <a name="read-2072"></a>[Reflection on Gemini Neon 2072](Reflection%20on%20Gemini%20Neon%202072.md#back-react-2072)  
+  **The Child Is Allowed to Stay Mad** · Two adults have made peace with each other. The third person in the kitchen may have a complaint of their own, including one about the cost of needing anything. [Source](../../Gemini%20Neon/Reflections/2001-2500/2072%20What%20Happens%20to%20a%20Child's%20Sense%20of%20Safety%20When%20Adults%20Only%20Fight%20Through%20Screaming%20or%20the%20Silent%20Treatment.md)
 
 - 8:39 PM · <a name="read-2060"></a>[Reflection on Gemini Neon 2060](Reflection%20on%20Gemini%20Neon%202060.md#back-react-2060)  
   **Do We Have to Shop Here Now?** · A town helps open a grocery store and then needs its neighbors to keep shopping there. I want to know whose loyalty goes into the loan application. [Source](../../Gemini%20Neon/Reflections/2001-2500/2060%20When%20Grocery%20Chains%20Abandon%20Low-Income%20Zip%20Codes%20With%20Restrictive%20Deeds%20-%20How%20Food%20Deserts%20Are%20Engineered%20by%20Corporate%20Real-Estate%20Clauses.md)

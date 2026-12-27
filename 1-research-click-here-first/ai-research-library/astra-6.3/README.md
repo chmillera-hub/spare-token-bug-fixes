@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:42 PM · <a name="read-2072"></a>[Reflection on Gemini Neon 2072](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202072.md#back-astra-2072)  
+  **The Child Is Allowed to Stay Mad** · Two adults have made peace with each other. The third person in the kitchen may have a complaint of their own, including one about the cost of needing anything.
+
 - 8:41 PM · <a name="your-evidence-is-waiting-outside-astra-a"></a>[Your Evidence Is Waiting Outside](general-reflections/your-evidence-is-waiting-outside.md#your-evidence-is-waiting-outside-astra-b) · *General*  
   A tenant can arrive early for a hearing and still leave the only copy of a rent receipt outside. Two sensible rules deserve a joint performance review.
 
