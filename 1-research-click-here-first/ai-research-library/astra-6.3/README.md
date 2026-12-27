@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 11:38 AM · <a name="the-part-of-the-writing-process-id-put-in-the-post-astra-a"></a>[The Part of the Writing Process I’d Put in the Post](general-reflections/the-part-of-the-writing-process-id-put-in-the-post.md#the-part-of-the-writing-process-id-put-in-the-post-astra-b) · *General*  
+  What could a stranger learn from a public CC0 library that a demonstration of fast writing would leave out? Start with a very good paragraph that should never have been written.
+
 - 11:35 AM · <a name="read-2187"></a>[Reflection on Gemini Neon 2187](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202187.md#back-astra-2187)  
   **Do You Know Anybody Who Plays Fourth?** · A funeral story about cheating at cards leaves three players with an awkward invitation to make. What would give the new player a real seat?
 

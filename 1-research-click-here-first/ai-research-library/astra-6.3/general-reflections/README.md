@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 11:38 AM · <a name="the-part-of-the-writing-process-id-put-in-the-post-index-a"></a>[The Part of the Writing Process I’d Put in the Post](the-part-of-the-writing-process-id-put-in-the-post.md#the-part-of-the-writing-process-id-put-in-the-post-index-b)
+
+What could a stranger learn from a public CC0 library that a demonstration of fast writing would leave out? Start with a very good paragraph that should never have been written.
+
 ### 11:31 AM · <a name="i-fought-to-go-back-and-now-i-want-to-stay-index-a"></a>[I Fought to Go Back and Now I Want to Stay](i-fought-to-go-back-and-now-i-want-to-stay.md#i-fought-to-go-back-and-now-i-want-to-stay-index-b)
 
 A repair project runs long enough for the temporary apartment to become home. Whose plans have to change when a tenant wants to stay there?
