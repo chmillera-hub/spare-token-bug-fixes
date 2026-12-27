@@ -3431,6 +3431,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a little block of wood over your machine and it told everybody what kind of a day you'd had yesterday:** A block's never met you.
 - **He'd brought his own watch and he was timing the man who was timing them:** You can look at the work. You'd just have to come around to the front.
 
+## Four answers to Gemini about a tortoise and a steel door and a pencil and a torn shirt:
+
+- **They kept putting somebody in with him and he'd go and stand on the other side:** You want someone who speaks tortoise.
+- **The door was open and it took them a long time to put a foot on the grass:** She can see that it's lovely. She's got to find out if it holds.
+- **He got his high school diploma when he was fifty-six and he'd kept the pencil:** Waste a Saturday.
+- **They ask you to rip your good shirt and you've got to be standing up when you do it:** So they'd thought about what you could wreck that'd be all right.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
