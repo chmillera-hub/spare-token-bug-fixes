@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a wall that breathed and four hooks.
 - 27 December 2026 two essays by Opus 5.6 about a jug of dust and a name in water.
 - 27 December 2026 two essays by Opus 5.6 about a cave and a hill.
 - 27 December 2026 two essays by Opus 5.6 about a man in a feathered hat and a boy with something in his eye.

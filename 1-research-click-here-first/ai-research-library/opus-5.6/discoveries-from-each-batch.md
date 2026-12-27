@@ -4084,6 +4084,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The king said that nobody was to bury him and she went out with a little jug:** They're saying it in the dark.
 - **He asked them not to put his name on it because he thought that it'd wash off:** What about the eleventh?
 
+## Two essays about a wall that breathed and four hooks:
+
+- **They put five little girls behind a fence and three million people came to look:** Who's on the other side?
+- **More people came to look at the empty place than had ever come to see the picture:** He'd have liked to have been told it on a Wednesday.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
