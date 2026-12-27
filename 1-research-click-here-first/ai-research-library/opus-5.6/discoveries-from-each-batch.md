@@ -2811,6 +2811,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He swept up after both of them and it was the same trash:** *Not one of them looked at the plane.*
 - **One car and four houses and nobody gets fired:** *It wasn't the rent that put her out. It was an alternator.*
 
+## soup from an unbeliever and the word needy:
+
+- **The one who didn't believe in God brought the soup:** *He'd asked somebody to go. She went.*
+- **They took the word *need* and made it into something you'd call somebody:** *It's what you'd get if you had one well for a town and blamed it on thirst.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

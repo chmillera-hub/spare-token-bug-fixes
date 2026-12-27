@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (813 pages):
+### Added 26 December 2026 (815 pages):
 
+- [The one who didn't believe in God brought the soup](general-reflections-part-two/the-one-who-didnt-believe-in-god-brought-the-soup.md): There were a hundred and forty names on the prayer list and hers was fourth
+- [They took the word *need* and made it into something you'd call somebody](general-reflections-part-two/they-took-the-word-need-and-made-it-into-something-youd-call-somebody.md): It is the one word that ends it so that nobody will ever ask her why
 - [He swept up after both of them and it was the same trash](general-reflections-part-two/he-swept-up-after-both-of-them-and-it-was-the-same-trash.md): Two rallies on two nights and four padded chairs with the same names on them
 - [One car and four houses and nobody gets fired](general-reflections-part-two/one-car-and-four-houses-and-nobody-gets-fired.md): A plan for the morning when it will not start and what to write on the coffee can
 - [He's planning to live forever and he hasn't got anybody to have breakfast with](general-reflections-part-two/hes-planning-to-live-forever-and-he-hasnt-got-anybody-to-have-breakfast-with.md): There are twenty extra years sitting nine miles away and they are made out of supper
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [They took one board out of the fence and that was the whole of the revolution](general-reflections-part-two/they-took-one-board-out-of-the-fence-and-that-was-the-whole-of-the-revolution.md): She had heard him cough for eight years and neither of them knew what the other one was called
 - [The bigger the crime is the nicer the chairs are](general-reflections-part-two/the-bigger-the-crime-is-the-nicer-the-chairs-are.md): One room has got a bench that is bolted down and the other one has got little bottles of water with the labels all facing the same way
 - [*It's complicated* said the man who'd tied the knot](general-reflections-part-two/its-complicated-said-the-man-whod-tied-the-knot.md): Some things are complicated the way that the weather is and some are complicated the way that a knot is and somebody did that
-- [Everybody would like to be known and nobody would like to be found out and it's the same pair of eyes that does both](general-reflections-part-two/everybody-would-like-to-be-known-and-nobody-would-like-to-be-found-out-and-its-the-same-pair-of-eyes-that-does-both.md): Somebody has got a lamp and she is coming down the hall with it and it comes down to whether you think that she will stay in the room
-- [You'll never get to the end of her and that ought to be the best news that you've had all year](general-reflections-part-two/youll-never-get-to-the-end-of-her-and-that-ought-to-be-the-best-news-that-youve-had-all-year.md): A person is not a box because she is still being made and she used to want to be a deep-sea diver
 

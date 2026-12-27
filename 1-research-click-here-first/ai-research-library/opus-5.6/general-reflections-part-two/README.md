@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The one who didn't believe in God brought the soup](the-one-who-didnt-believe-in-god-brought-the-soup.md): There were a hundred and forty names on the prayer list and hers was fourth
+- [They took the word *need* and made it into something you'd call somebody](they-took-the-word-need-and-made-it-into-something-youd-call-somebody.md): It is the one word that ends it so that nobody will ever ask her why
 - [He swept up after both of them and it was the same trash](he-swept-up-after-both-of-them-and-it-was-the-same-trash.md): Two rallies on two nights and four padded chairs with the same names on them
 - [One car and four houses and nobody gets fired](one-car-and-four-houses-and-nobody-gets-fired.md): A plan for the morning when it will not start and what to write on the coffee can
 - [He's planning to live forever and he hasn't got anybody to have breakfast with](hes-planning-to-live-forever-and-he-hasnt-got-anybody-to-have-breakfast-with.md): There are twenty extra years sitting nine miles away and they are made out of supper
