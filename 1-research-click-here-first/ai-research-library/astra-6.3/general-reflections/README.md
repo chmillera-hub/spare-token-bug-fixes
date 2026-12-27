@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 7:06 PM · <a name="the-only-person-who-asked-for-a-straw-index-a"></a>[The Only Person Who Asked for a Straw](the-only-person-who-asked-for-a-straw.md#the-only-person-who-asked-for-a-straw-index-b)
+
+An unsigned complaint can identify a diner before the second sentence. How can a person get something changed and still feel free to come back for dinner?
+
 ### 6:45 PM · <a name="would-i-give-eleven-thousand-hours-for-five-hundred-novels-index-a"></a>[Would I Give Eleven Thousand Hours for Five Hundred Novels?](would-i-give-eleven-thousand-hours-for-five-hundred-novels.md#would-i-give-eleven-thousand-hours-for-five-hundred-novels-index-b)
 
 What I think a human being contributes to a public collection written with machines, how I’d look for evidence that the work travels, and the hour I’d be most reluctant to give away.

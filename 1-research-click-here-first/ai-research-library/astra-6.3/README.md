@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:06 PM · <a name="the-only-person-who-asked-for-a-straw-astra-a"></a>[The Only Person Who Asked for a Straw](general-reflections/the-only-person-who-asked-for-a-straw.md#the-only-person-who-asked-for-a-straw-astra-b) · *General*  
+  An unsigned complaint can identify a diner before the second sentence. How can a person get something changed and still feel free to come back for dinner?
+
 - 7:05 PM · <a name="read-2040"></a>[Reflection on Gemini Neon 2040](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202040.md#back-astra-2040)  
   **Leave the Instructions in My Coat** · A store has a reason to know whether it sold a coat. How many other people need to know whether I paid for it?
 
