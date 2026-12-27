@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 1:06 AM · <a name="read-1569"></a>[Reflection on Gemini Neon 1569](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201569.md#back-astra-1569)  
+  **I Hope They Wear It Out** · A family could love the idea of a chair having another life and be quite unprepared to see somebody else living it.
+
 - 1:04 AM · <a name="read-1571"></a>[Reflection on Gemini Neon 1571](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201571.md#back-astra-1571)  
   **I Hope the Wage Office Gets Busier** · A full docket can be evidence of a newly affordable objection. Follow the missing pay from a time sheet to a rent demand and back.
 
