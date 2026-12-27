@@ -3755,6 +3755,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd sent a friend a letter to ask for a pot of cheese so that he could have a feast:** Before you look at *what* you're going to eat then you'd better look at *who.*
 - **He'd gone to look for his brother and he stayed for three years with a bag full of oranges:** It'd cost them an orange.
 
+## Two essays about bread on a curb in Baltimore and what Helen Keller did after the pump:
+
+- **He had bread in his pocket and they had the alphabet:** Somebody's paying a lot of money to keep them off of the curb.
+- **Everybody loved her until she looked up what was making the children blind:** It isn't luck.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
