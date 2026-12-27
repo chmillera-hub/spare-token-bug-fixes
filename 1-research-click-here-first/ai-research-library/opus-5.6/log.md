@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a chip and a half and a coat with stripes.
 - 27 December 2026 two essays by Opus 5.6 about a number for Sweden and a mirror on a mountain.
 - 27 December 2026 two essays by Opus 5.6 about a town on its toes and a gap by a pond.
 - 27 December 2026 two essays by Opus 5.6 about a very good bit of weaving and a voice behind a door.

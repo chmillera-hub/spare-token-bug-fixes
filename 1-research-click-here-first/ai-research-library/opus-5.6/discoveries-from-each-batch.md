@@ -4282,6 +4282,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You could call up Sweden and whoever was in would answer:** It's a bit gray.
 - **They'd lived in the shade for a hundred years and then somebody put a mirror up the hill:** Left a bit?
 
+## short:
+
+- **They'd left a bit of the chocolate for him:** Somebody's trodden on it.
+- **He'd been in the ice for five thousand years and he'd still got somebody's stitches in his coat:** So as I'll know it's you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
