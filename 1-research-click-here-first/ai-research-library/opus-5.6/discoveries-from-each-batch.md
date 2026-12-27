@@ -4057,6 +4057,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The judge told her to sit down and she went on standing there:** I have many things to say.
 - **He stood up in his pew in front of everybody while somebody else read out what he'd done:** Nobody'd asked him.
 
+## Four answers to Gemini about a clerk and an ox and some smoke and a chair:
+
+- **I would prefer not to said the clerk and nobody in the office had a word for it:** You take off the note and you leave on the light.
+- **The famous man said that he was too stupid to know what was being done to him:** He was building a house.
+- **The emperor went up a hill and there wasn't any smoke:** It's got to rain on him.
+- **She was seventeen and she told the senators that they'd only wanted somewhere to sit:** We'd got nowhere to go.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
