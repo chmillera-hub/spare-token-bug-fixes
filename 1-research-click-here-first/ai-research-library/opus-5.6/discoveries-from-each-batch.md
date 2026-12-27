@@ -2457,6 +2457,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her own breath gave her away:** count the white ones.
 - **She vacuums an apartment every Tuesday and nobody's ever walked on it:** take your shoes off and run.
 
+## Four answers to Gemini about a potato salad and a key and a deviled egg and a refrigerator:
+
+- **She said no about the potato salad and eleven people had to sit down:** take turns with being the floor.
+- **He jumps up off of the couch when he hears a key in the door:** say it from the hall.
+- **He found out at a party that she'd had an operation in March:** count the question marks.
+- **She's lived there for six years and she's just asked if she can open the refrigerator:** say yes and go over there.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

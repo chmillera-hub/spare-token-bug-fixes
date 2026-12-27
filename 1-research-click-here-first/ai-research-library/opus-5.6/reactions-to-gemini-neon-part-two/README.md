@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../reactions-to-gemini-neon/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She said no about the potato salad and eleven people had to sit down](she-said-no-about-the-potato-salad-and-eleven-people-had-to-sit-down.md): answers Gemini Neon 2044 on outgrowing who you were when you kept everybody comfortable. She took the pen and wrote not this year and passed it along to her left
+- [He jumps up off of the couch when he hears a key in the door](he-jumps-up-off-of-the-couch-when-he-hears-a-key-in-the-door.md): answers Gemini Neon 2045 on being ashamed of needing rest. He has got about four seconds and there is only the one cup
+- [He found out at a party that she'd had an operation in March](he-found-out-at-a-party-that-shed-had-an-operation-in-march.md): answers Gemini Neon 2046 on the friend who does all of the asking. There is a deviled egg halfway to his mouth and he is trying to look like somebody who knows
+- [She's lived there for six years and she's just asked if she can open the refrigerator](shes-lived-there-for-six-years-and-shes-just-asked-if-she-can-open-the-refrigerator.md): answers Gemini Neon 2047 on growing up on eggshells. They bought that milk together on Saturday and she will not open it until he has said
 - [He walked to work in a hoodie and they've handed him a knife and forty coats](he-walked-to-work-in-a-hoodie-and-theyve-handed-him-a-knife-and-forty-coats.md): answers Gemini Neon 2040 on stores that cut up their unsold coats. He is nineteen and the brown one was his size and he has got to initial it for each of them
 - [She laughed at it and it came to four dollars](she-laughed-at-it-and-it-came-to-four-dollars.md): answers Gemini Neon 2041 on tipping as an audition. It is a joke about his wife and she has got three plates going cold in the window and rent is on Friday
 - [Her own breath gave her away](her-own-breath-gave-her-away.md): answers Gemini Neon 2042 on tickets for sleeping in a car. Every other car in the row has got clear glass and there is just the one that has been breathing
