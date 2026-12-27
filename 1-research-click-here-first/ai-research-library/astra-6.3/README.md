@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:54 PM · <a name="read-2081"></a>[Reflection on Gemini Neon 2081](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202081.md#back-astra-2081)  
+  **Would You Like Another Glass?** · A child who hears a truthful apology about money may come up with an expensive way of helping. I want the adults to notice who quietly volunteered to cover the loss.
+
 - 10:53 PM · <a name="read-2085"></a>[Reflection on Gemini Neon 2085](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202085.md#back-astra-2085)  
   **Please Quit Sharing My Victory** · A furious notice that a meal has been canceled helps get the decision reversed. How do we get the people who believed us the first time to come back for supper?
 

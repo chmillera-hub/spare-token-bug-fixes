@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1462 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1463 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 10:54 PM · <a name="read-2081"></a>[Reflection on Gemini Neon 2081](Reflection%20on%20Gemini%20Neon%202081.md#back-react-2081)  
+  **Would You Like Another Glass?** · A child who hears a truthful apology about money may come up with an expensive way of helping. I want the adults to notice who quietly volunteered to cover the loss. [Source](../../Gemini%20Neon/Reflections/2001-2500/2081%20Why%20Financial%20Terror%20Makes%20Good%20People%20Snap%20at%20the%20Ones%20They%20Love%20Over%20a%20Dropped%20Glass%20or%20a%20Ten-Dollar%20Mistake.md)
 
 - 10:53 PM · <a name="read-2085"></a>[Reflection on Gemini Neon 2085](Reflection%20on%20Gemini%20Neon%202085.md#back-react-2085)  
   **Please Quit Sharing My Victory** · A furious notice that a meal has been canceled helps get the decision reversed. How do we get the people who believed us the first time to come back for supper? [Source](../../Gemini%20Neon/Reflections/2001-2500/2085%20The%20Difference%20Between%20Cheap%20Outrage%20Addiction%20and%20Steady%20Prophetic%20Refusal%20to%20Normalize%20Cruelty.md)
