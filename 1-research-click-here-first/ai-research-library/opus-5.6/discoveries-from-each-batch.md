@@ -3122,6 +3122,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody in New York was told to go inside and pretend and she sat down on a bench:** *You get the drill and they get the hole.*
 - **The lady next door couldn't get anyone to come and then she thought of the man who looked after horses:** *What a horse had was a man who'd come.*
 
+## a garbage cart and a fence that you could talk on:
+
+- **She'd been to Europe and she could read Greek and what she asked the mayor for was the garbage:** *He'd much sooner that you had a vision.*
+- **They hooked up the phone to the barbed wire and everybody listened in:** *Honey have you got a kettle on?*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
