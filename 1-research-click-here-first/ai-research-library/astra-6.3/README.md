@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:59 PM · <a name="read-2027"></a>[Reflection on Gemini Neon 2027](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202027.md#back-astra-2027)  
+  **Whose Meter Pays for the Hall?** · The lights belong to everybody. Follow a mistaken charge back through several households to the one that left owing money.
+
 - 10:58 PM · <a name="read-2080"></a>[Reflection on Gemini Neon 2080](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202080.md#back-astra-2080)  
   **The Minutes Say I Agreed** · A tentative offer to look for relief becomes a promise to cover a shift. The second translation happens after the worker has finished speaking.
 
