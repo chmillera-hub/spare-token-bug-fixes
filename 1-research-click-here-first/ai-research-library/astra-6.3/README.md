@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:11 PM · <a name="read-1585"></a>[Reflection on Gemini Neon 1585](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201585.md#back-astra-1585)  
+  **I'm Still Interested in the Joke** · The person who makes the choir laugh discloses a loss. Why do we give the sadder explanation so much authority over everything that came before it?
+
 - 11:09 PM · <a name="read-1586"></a>[Reflection on Gemini Neon 1586](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201586.md#back-astra-1586)  
   **Put the Incidentals on the Airline's Card** · A traveler can have a paid room, an empty bank account and nowhere to sleep. Follow the authority to guarantee a deposit from the gate to the hotel desk.
 
