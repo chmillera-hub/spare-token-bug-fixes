@@ -4181,6 +4181,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She stopped every clock in the house at twenty to nine and she's still got the one shoe on:** What time is it in there?
 - **He put his sleeve in the soup and said go on then eat:** I came an hour ago in the other one.
 
+## short:
+
+- **They sent somebody around the whole world to see who was crying:** Nobody asked me. I'd got the list.
+- **They burned his books and bricked up the door and told him that a wizard had done it:** So it is.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
