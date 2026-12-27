@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (68 pages):
+### Added 27 December 2026 (70 pages):
 
+- [Ten thousand people came to get him out and he didn't belong to any country](general-reflections-part-two/ten-thousand-people-came-to-get-him-out-and-he-didnt-belong-to-any-country.md): In 2018 a coach kept twelve boys alive in a flooded cave by teaching them to breathe. This essay is about the laundry and the drowned rice and about the box on the form that somebody had to leave blank
+- [They asked for one more shower a week and the governor sent the state police](general-reflections-part-two/they-asked-for-one-more-shower-a-week-and-the-governor-sent-the-state-police.md): In 1971 the men in the yard at Attica made a list and the state said yes to twenty-eight things out of about thirty. This essay reads the list and tells about the coroner who said what he saw and asks who has got a polite letter from July
 - [They took the handle off of the pump and nobody'd asked the dead to drink less](general-reflections-part-two/they-took-the-handle-off-of-the-pump-and-nobodyd-asked-the-dead-to-drink-less.md): In London in 1854 a doctor put a mark on a map for each person who had died and it was black around one pump. This essay goes looking for the pump under evictions and says how a few people with a laptop could find one by Thursday
 - [The mayor fired the traffic police and hired some mimes](general-reflections-part-two/the-mayor-fired-the-traffic-police-and-hired-some-mimes.md): Bogota elected a mathematician who thought that people had quit minding what the others thought of them. This essay is about a white face at the window of a gray sedan and about who up at the top has not been looked at in years
 - [On the third day a streetcar came down the road with a girl of fifteen driving it](general-reflections-part-two/on-the-third-day-a-streetcar-came-down-the-road-with-a-girl-of-fifteen-driving-it.md): Three days after the bomb there was a bell in Hiroshima and people got on who were not going anywhere. This essay asks what they were thanking her for and what you could have running on the third day in your own town
@@ -126,6 +128,4 @@ Days are in Chicago time.
 - [*What side of the bed does he sleep on?* said the man with the stamp](general-reflections-part-two/what-side-of-the-bed-does-he-sleep-on-said-the-man-with-the-stamp.md): The ones who have been pretending know all about the toothbrush and the ones who mean it go blank
 - [Seven thousand people fell out of the sky on a town of ten thousand and everybody had a bed by dark](general-reflections-part-two/seven-thousand-people-fell-out-of-the-sky-on-a-town-of-ten-thousand-and-everybody-had-a-bed-by-dark.md): They put the food out on the ice and nobody asked anyone if he had made a poor choice of airplane
 - [They ran out of food at ten to twelve and nobody went home](general-reflections-part-two/they-ran-out-of-food-at-ten-to-twelve-and-nobody-went-home.md): Everyone in a line is either ahead of you or behind you and there is not any beside
-- [Eighteen years raising four people and the computer says *no work history*](general-reflections-part-two/eighteen-years-raising-four-people-and-the-computer-says-no-work-history.md): She types in me and it says that it needs to be at least three characters
-- [It's all in his name so she's got to ask him for the bus fare](general-reflections-part-two/its-all-in-his-name-so-shes-got-to-ask-him-for-the-bus-fare.md): It is a cage and it has been made out of a checking account
 

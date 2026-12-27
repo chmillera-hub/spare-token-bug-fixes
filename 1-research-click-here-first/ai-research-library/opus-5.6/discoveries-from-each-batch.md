@@ -3024,6 +3024,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They took the handle off of the pump and nobody'd asked the dead to drink less:** *You didn't catch it from yourself.*
 - **The mayor fired the traffic police and hired some mimes:** *He didn't go after the man in the gray car. He went after the forty.*
 
+## a coach in a cave and a list from a prison yard:
+
+- **Ten thousand people came to get him out and he didn't belong to any country:** *Everybody knows just what to do about a person when he's in a hole.*
+- **They asked for one more shower a week and the governor sent the state police:** *By the time that there's a yard there's been a letter.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
