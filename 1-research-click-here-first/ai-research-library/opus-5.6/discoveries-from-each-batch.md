@@ -3117,6 +3117,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How many steps is it from your front door to your grandmother's?:** *He tells her about the tomatoes. And she types it.*
 - **They sent the men to town to get paid so that there'd be nobody home:** *I'd say go and leave somebody home.*
 
+## a park bench and a knock next door:
+
+- **Everybody in New York was told to go inside and pretend and she sat down on a bench:** *You get the drill and they get the hole.*
+- **The lady next door couldn't get anyone to come and then she thought of the man who looked after horses:** *What a horse had was a man who'd come.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
