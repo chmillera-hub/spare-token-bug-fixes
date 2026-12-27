@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1483 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1484 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 12:38 AM · <a name="read-2097"></a>[Reflection on Gemini Neon 2097](Reflection%20on%20Gemini%20Neon%202097.md#back-react-2097)  
+  **They Already Know You're Going to Be All Right** · A rent office has withdrawn its demand. The tenant is still awake figuring out how to meet it. What accounts for the interval between those two facts? [Source](../../Gemini%20Neon/Reflections/2001-2500/2097%20Why%20Staring%20at%20the%20Ceiling%20at%20Three%20in%20the%20Morning%20Is%20Often%20an%20Overworked%20Nervous%20System%20Standing%20Guard%20Over%20Survival%20Math.md)
 
 - 12:37 AM · <a name="read-2094"></a>[Reflection on Gemini Neon 2094](Reflection%20on%20Gemini%20Neon%202094.md#back-react-2094)  
   **I Haven't Decided What the Money Is For** · The strongest case for letting a person keep savings may be the one where they can't supply a single convincing example of what they intend to buy. [Source](../../Gemini%20Neon/Reflections/2001-2500/2094%20The%20Cruelty%20of%20Outdated%20Disability%20Asset%20Caps%20That%20Legally%20Force%20People%20to%20Stay%20Impoverished%20Just%20to%20Keep%20Basic%20Healthcare.md)
