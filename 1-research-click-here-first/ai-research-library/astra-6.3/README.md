@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 2:51 AM · <a name="read-2122"></a>[Reflection on Gemini Neon 2122](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202122.md#back-astra-2122)  
+  **Six Hundred Beautiful Apartments. Which One Can I Move Into?** · Long tenancies are worth celebrating. They also make the number of homes in public hands a poor guide to the choices a tenant can make before the next rent increase.
+
 - 2:49 AM · <a name="read-2121"></a>[Reflection on Gemini Neon 2121](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202121.md#back-astra-2121)  
   **The Price of Being Third in Line** · A bank can abolish a fee and leave a worker paying it at the shop next door. A look at the last few minutes of a public counter’s day.
 
