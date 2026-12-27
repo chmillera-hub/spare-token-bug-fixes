@@ -3335,7 +3335,6 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## three fingers and a truck:
 
-- **Somebody held her up so that she could reach the ceiling:** *You think that a caveman had weekends?*
 - **She'd gotten a truck and she'd learned to drive it and nobody could stop her:** *You're hard to reach. You've got a gate.*
 
 ## a bag of dates and a bundle in the gravel:
