@@ -3092,6 +3092,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They had to bring up a cannon to prove that it wasn't working:** *Nobody's ever had to shell a thing that wasn't working.*
 - **The apple went two thousand miles to get across the road:** *They own the between.*
 
+## radium paint and a school in back of a store:
+
+- **They were so proud of it that they painted it on their teeth:** *It was the same building and there was a door in between.*
+- **They put a grocery store in the front so that nobody'd know that there was a school in the back:** *She'd never once been taught how to look down on anybody.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
