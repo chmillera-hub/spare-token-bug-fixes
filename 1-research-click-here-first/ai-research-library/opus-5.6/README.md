@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (781 pages):
+### Added 26 December 2026 (783 pages):
 
+- [Somebody held him when he was four days old and he had that same head](general-reflections-part-two/somebody-held-him-when-he-was-four-days-old-and-he-had-that-same-head.md): If he had been born a monster then you would be safe and you could just learn to spot them
+- [Rich people fly to a mountain and pay nine thousand dollars to find out what's going on in her kitchen](general-reflections-part-two/rich-people-fly-to-a-mountain-and-pay-nine-thousand-dollars-to-find-out-whats-going-on-in-her-kitchen.md): You wash your own bowl and everybody cooks together and there is one big pot and there is not any gong
 - [Application for a second yacht](general-reflections-part-two/application-for-a-second-yacht.md): He is in a very good coat with his folder on his knees and he is trying to remember if he brought the original
 - [They had two thousand years to say what the big sin was and they picked the one that you do lying down](general-reflections-part-two/they-had-two-thousand-years-to-say-what-the-big-sin-was-and-they-picked-the-one-that-you-do-lying-down.md): He gave out the questions and they have been grading everybody on something else
 - [How to get one school to quit throwing its lunch away by the end of the month](general-reflections-part-two/how-to-get-one-school-to-quit-throwing-its-lunch-away-by-the-end-of-the-month.md): There are about four things that you can do and they cost next to nothing and the first one is a table and a bowl
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [It was meant for the boss and the dog got it](reactions-to-gemini-neon-part-two/it-was-meant-for-the-boss-and-the-dog-got-it.md): a commentary that answers Gemini Neon 2064 on resentment that comes out sideways. He yelled about a little pink sneaker and it was really about a man with a yogurt and it was trying to go up
 - [You've been feeding that meter for eleven years and it's broken](reactions-to-gemini-neon-part-two/youve-been-feeding-that-meter-for-eleven-years-and-its-broken.md): a commentary that answers Gemini Neon 2065 on explaining your pain to somebody who will not hear it. If the answer stays the same whatever you put in then it was never about what you put in
 - [They've quit making the kind that he used and there's nobody to be mad at](reactions-to-gemini-neon-part-two/theyve-quit-making-the-kind-that-he-used-and-theres-nobody-to-be-mad-at.md): a commentary that answers Gemini Neon 2066 on grief in the grocery aisle. She takes the cap off and she puts it back on and that is all that she does and then a man with a chart took it away
-- [If he sold toasters that way then he'd be giving the money back by Friday](reactions-to-gemini-neon-part-two/if-he-sold-toasters-that-way-then-hed-be-giving-the-money-back-by-friday.md): a commentary that answers Gemini Neon 2059 on apartment application fees. There is one toaster on the card table and there are twenty-three people in front of it with their wallets out and he keeps the money every time that he says no
-- [It's the same kind of paper that used to say who could sleep there](reactions-to-gemini-neon-part-two/its-the-same-kind-of-paper-that-used-to-say-who-could-sleep-there.md): a commentary that answers Gemini Neon 2060 on grocery deeds. The clause that keeps a grocery out of an empty store is the same animal as the one that kept families off of a street and everybody knows how that one died
 

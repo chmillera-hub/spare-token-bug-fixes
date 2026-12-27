@@ -2743,6 +2743,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Application for a second yacht:** *He notices that he's smiling at her. He's got no idea when he'd started.*
 - **They had two thousand years to say what the big sin was and they picked the one that you do lying down:** *That's the exam. He gave out the questions.*
 
+## the back of a neck and a gong on a mountain:
+
+- **Somebody held him when he was four days old and he had that same head:** *There was somebody with her hand under his head and a man with a stamp made her take it out.*
+- **Rich people fly to a mountain and pay nine thousand dollars to find out what's going on in her kitchen:** *You sell a man a wall and then you sell him a picture of what's on the other side.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
