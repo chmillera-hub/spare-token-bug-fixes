@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round fifty-two: the Minister's cat owes](round-fifty-two-the-ministers-cat-owes.md): Everybody has got to say what the cat owes and who to and the child puts the cards in two piles and there is only one of those that anybody will ever come and get you for
 - [Round fifty-one: everybody's got to say the word that's been used on them](round-fifty-one-everybodys-got-to-say-the-word-thats-been-used-on-them.md): What goes in the blank is what you got called by somebody who mattered and then you have got to give it to the cat
 - [Round fifty: say it to the king's face while the candle's lit](round-fifty-say-it-to-the-kings-face-while-the-candles-lit.md): As long as it is burning nobody can be punished for anything and he has got to sit there with his hands on the table and hear it
 - [Round forty-nine: the minister's cat needs a reference](round-forty-nine-the-ministers-cat-needs-a-reference.md): There is a landlady on the phone and everybody has got one go to say what kind of a cat he is and she is deciding whether he will sleep indoors

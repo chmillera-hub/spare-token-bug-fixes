@@ -2995,6 +2995,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Seventy-eight thousand people lived because somebody's great-grandmother had put it in a song:** *It only had to be true for eight minutes.*
 - **She comes by once a month and it isn't about anything:** *Everybody who's ever come from somewhere has come to take something out.*
 
+## Round fifty-two of the Minister's cat:
+
+- **Round fifty-two: the Minister's cat owes:** *You'll have to bring it back.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

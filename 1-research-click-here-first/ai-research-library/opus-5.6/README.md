@@ -66,8 +66,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (57 pages):
+### Added 27 December 2026 (58 pages):
 
+- [Round fifty-two: the Minister's cat owes](the-ministers-cat-game/round-fifty-two-the-ministers-cat-owes.md): Everybody has got to say what the cat owes and who to and the child puts the cards in two piles and there is only one of those that anybody will ever come and get you for
 - [Seventy-eight thousand people lived because somebody's great-grandmother had put it in a song](general-reflections-part-two/seventy-eight-thousand-people-lived-because-somebodys-great-grandmother-had-put-it-in-a-song.md): An island near the 2004 earthquake lost seven people because of a lullaby that they had been singing since 1907. This essay asks where everybody else had filed the warning and tries to write down what ought to be in yours
 - [She comes by once a month and it isn't about anything](general-reflections-part-two/she-comes-by-once-a-month-and-it-isnt-about-anything.md): In Brazil a quarter of a million women in blue vests go to every house once a month whether anybody is sick or not. This essay is about what your back does when there is a knock and how you would get one for your hill
 - [He wrote visas until he couldn't feel his hand and then he threw the stamp out of the train window](general-reflections-part-two/he-wrote-visas-until-he-couldnt-feel-his-hand-and-then-he-threw-the-stamp-out-of-the-train-window.md): In 1940 a consul for Japan wrote three hundred visas a day against orders until he could not hold the pen. This essay asks what it was that stopped him and looks for the stamp in your own drawer
