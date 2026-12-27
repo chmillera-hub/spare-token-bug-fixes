@@ -3907,6 +3907,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd washed other people's shirts for seventy-five years and she gave a hundred and fifty thousand dollars to a school that wouldn't have let her in:** If she'd been paid right then she'd have been a nurse.
 - **They'd called each other everything that there was and then they didn't speak for eleven years:** And somebody'd brought in the lamp.
 
+## Two essays about some scratches on bark and a monk with a cat:
+
+- **They'd burned his whole house down over some scratches and his little girl could read them:** They'd done every single thing on the list.
+- **A monk who couldn't find the right word looked up and the cat had just got a mouse:** They don't ask who you're quiet with.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
