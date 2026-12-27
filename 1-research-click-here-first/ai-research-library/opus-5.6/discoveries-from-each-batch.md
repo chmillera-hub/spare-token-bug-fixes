@@ -4064,6 +4064,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The emperor went up a hill and there wasn't any smoke:** It's got to rain on him.
 - **She was seventeen and she told the senators that they'd only wanted somewhere to sit:** We'd got nowhere to go.
 
+## Two answers to Gemini about a lawyer at an inn and ten people in a basement:
+
+- **A lawyer and not a thief they sang and nobody could believe it:** So let him go and fetch his friend.
+- **You can't say it by yourself and you've got to say it every day for eleven months:** It hasn't got any kindness in it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
