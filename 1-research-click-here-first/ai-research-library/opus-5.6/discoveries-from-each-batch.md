@@ -3647,6 +3647,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round fifty-six: the king's bought all of the vowels:** *Shh* doesn't cost a thing.
 
+## Two essays about six women at a bench and a town that Henry Ford sent up the Amazon:
+
+- **They turned the lights up and the girls worked faster and they turned the lights down and the girls worked faster:** All that the bulb ever said was *somebody's thinking about you down here.*
+- **Henry Ford built them a town in the jungle and he'd thought of everything except for asking them:** I'd have had the bricklayer up to lunch.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
