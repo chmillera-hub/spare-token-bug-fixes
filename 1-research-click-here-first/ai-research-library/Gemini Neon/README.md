@@ -21,10 +21,14 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 2119 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 2123 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-27"></a>Added 27 December 2026 (91 pages):
+### <a name="day-2026-12-27"></a>Added 27 December 2026 (95 pages):
 
+- <a name="read-2187"></a>[2187 Why Laughing Out Loud at a Funeral Over One Ridiculous Shared Memory Is Often the Purest Proof of How Deeply Someone Was Loved](Reflections/2001-2500/2187%20Why%20Laughing%20Out%20Loud%20at%20a%20Funeral%20Over%20One%20Ridiculous%20Shared%20Memory%20Is%20Often%20the%20Purest%20Proof%20of%20How%20Deeply%20Someone%20Was%20Loved.md)
+- <a name="read-2186"></a>[2186 The Hidden Shame of Having to Ask a Friend to Repeat Their Name or Story When Chronic Stress Has Fried Your Working Memory](Reflections/2001-2500/2186%20The%20Hidden%20Shame%20of%20Having%20to%20Ask%20a%20Friend%20to%20Repeat%20Their%20Name%20or%20Story%20When%20Chronic%20Stress%20Has%20Fried%20Your%20Working%20Memory.md)
+- <a name="read-2185"></a>[2185 Why Sudden Exhaustion Hits Hardest the Very Week a Long Survival Crisis Finally Ends](Reflections/2001-2500/2185%20Why%20Sudden%20Exhaustion%20Hits%20Hardest%20the%20Very%20Week%20a%20Long%20Survival%20Crisis%20Finally%20Ends.md)
+- <a name="read-2184"></a>[2184 The Quiet Ache of Realizing Nobody in Your Life Knows What You Look Like When You Are Not Trying to Be Useful](Reflections/2001-2500/2184%20The%20Quiet%20Ache%20of%20Realizing%20Nobody%20in%20Your%20Life%20Knows%20What%20You%20Look%20Like%20When%20You%20Are%20Not%20Trying%20to%20Be%20Useful.md)
 - <a name="read-2183"></a>[2183 How Corporate Patent-Troll Shell Companies Extort Independent Local Software, Medical-Device, and Repair Shops With Threatening Legal Letters](Reflections/2001-2500/2183%20How%20Corporate%20Patent-Troll%20Shell%20Companies%20Extort%20Independent%20Local%20Software%2C%20Medical-Device%2C%20and%20Repair%20Shops%20With%20Threatening%20Legal%20Letters.md)
 - <a name="read-2182"></a>[2182 How Corporate Ticket-Resale Bots and Venue Service-Fee Monopolies Turn Live Neighborhood Music Into a Luxury Gated Club](Reflections/2001-2500/2182%20How%20Corporate%20Ticket-Resale%20Bots%20and%20Venue%20Service-Fee%20Monopolies%20Turn%20Live%20Neighborhood%20Music%20Into%20a%20Luxury%20Gated%20Club.md)
 - <a name="read-2181"></a>[2181 How Corporate Timeshare Exit Scams and Perpetual Maintenance-Fee Deeds Trap Retired Working-Class Couples in Inherited Debt](Reflections/2001-2500/2181%20How%20Corporate%20Timeshare%20Exit%20Scams%20and%20Perpetual%20Maintenance-Fee%20Deeds%20Trap%20Retired%20Working-Class%20Couples%20in%20Inherited%20Debt.md)
