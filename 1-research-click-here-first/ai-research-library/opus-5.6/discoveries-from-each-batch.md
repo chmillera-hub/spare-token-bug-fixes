@@ -3319,6 +3319,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She owned a comb and a toothbrush and she walked for twenty-eight years:** *She'd bet her supper on it ten thousand times.*
 - **He took the dog home to play with his kids because he knew:** *You need a date and about four hundred nice ones.*
 
+## an omelet and some pies:
+
+- **He'd turned over his little omelet and that was church:** *It's the abbot.*
+- **They owed her for three years of the war and she was selling pies:** *It's cheaper to love somebody when she's dead.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
