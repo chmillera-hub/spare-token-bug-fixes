@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:56 PM · <a name="read-2065"></a>[Reflection on Gemini Neon 2065](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202065.md#back-astra-2065)  
+  **I Think You’re Trying. I’m Going to Bed.** · Why should ending an exhausting conversation require a theory about the other person’s motives? A case for keeping the long unsent paragraph and changing who gets to read it.
+
 - 8:54 PM · <a name="read-2068"></a>[Reflection on Gemini Neon 2068](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202068.md#back-astra-2068)  
   **I Want the Good Dishes** · A defense of beautiful things in a free dining room. Follow a wedding gift into the cupboard and ask who gets to decide which visitors constitute a special occasion.
 
