@@ -3717,6 +3717,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Forty countries didn't want them so a man with a big mustache printed up a passport for people from nowhere:** It said that the person who's got this is the person who's got this.
 - **There were four languages in his town and they were all of them for shouting in:** He'd only said *excuse me.*
 
+## Four answers to Gemini about a knot and a country that wasn't there and a pair of white gloves and a car that wouldn't go:
+
+- **A great many people had made a very good living off of that knot:** You don't need to know one thing about interest rates to open a door.
+- **He sold them a country and when they got there it was a swamp:** You weren't stupid because you'd believed somebody.
+- **Twenty-two people died in the street over who was going to be let in to see Macbeth:** What a glove's for.
+- **He'd got a patent on the automobile and he'd never made one:** Ask them to show you that it goes.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
