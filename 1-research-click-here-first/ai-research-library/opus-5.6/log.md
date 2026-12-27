@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about Nicodemus and Halifax.
 - 27 December 2026 two essays by Opus 5.6 about a grave in Chicago and a door in New Hampshire.
 - 27 December 2026 two essays by Opus 5.6 about a bus in Nagoya and a village in Delano.
 - 27 December 2026 two essays by Opus 5.6 about ads for lost mothers and fifty years of meetings.

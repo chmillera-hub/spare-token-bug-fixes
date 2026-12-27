@@ -3161,6 +3161,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They buried him at night under eighteen inches of concrete because they were afraid of his tenants:** *Say the two numbers in the same sentence.*
 - **They knew that he didn't believe a word of it and they gave him a bed until April:** *And the other was that he was cold.*
 
+## Nicodemus and Halifax:
+
+- **They'd been sold a town and when they got there it was smoke coming up out of the ground:** *You count shovels first.*
+- **Boston had a train on its way by ten that night and they've been getting a tree ever since:** *I'd put my name down for the ninth week.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
