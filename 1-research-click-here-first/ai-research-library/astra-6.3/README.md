@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:31 PM · <a name="read-2091"></a>[Reflection on Gemini Neon 2091](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202091.md#back-astra-2091)  
+  **I Was Hoping We’d Talk for Hours** · What can two friends ask of each other when one longs to sit in silence and the other has spent all week saving up a question?
+
 - 10:30 PM · <a name="read-2025"></a>[Reflection on Gemini Neon 2025](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202025.md#back-astra-2025)  
   **How Many Suspects Do We Need to Keep the Program Open?** · An arrest avoided can be worth celebrating. Pay a store for each incident it averts and the person who quietly puts the food back may be worth nothing at all.
 
