@@ -4079,6 +4079,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They woke up in the cave and his money was two hundred years old:** Take the coin.
 - **He was up there all day by himself with some sheep and nobody'd come unless it was a wolf:** He'd only got the wrong animal.
 
+## Two essays about a jug of dust and a name in water:
+
+- **The king said that nobody was to bury him and she went out with a little jug:** They're saying it in the dark.
+- **He asked them not to put his name on it because he thought that it'd wash off:** What about the eleventh?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
