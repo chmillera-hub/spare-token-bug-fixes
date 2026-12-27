@@ -3966,6 +3966,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She sat in a corridor for fourteen years to get what they already owed her:** What are you going to do about Thursday?
 - **It says FREE on the box and it says FREE on the flag:** They don't look very free.
 
+## Two essays about a horse at the door and a voice down a wire:
+
+- **They came to the rich man's door at the new year and sang until he had to feed them:** It's got a smile on and it's got its foot in the door.
+- **They'd taken away his passport so he sang down the phone:** Well is his voice allowed out?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
