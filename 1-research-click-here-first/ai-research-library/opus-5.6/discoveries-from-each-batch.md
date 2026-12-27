@@ -2639,6 +2639,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **His name's nine feet tall on the front of the hospital and they're suing the woman who mops it:** *I counted up what it'd cost to be a letter.*
 - **They couldn't find the money for a nurse and they found it for a truck that can drive over a bomb:** *Somebody decided which of those there'd be too many of.*
 
+## an office where nobody looked and a man with a steel door:
+
+- **She badged in on a Friday morning and nobody found her until the Tuesday:** *We were watching you the entire time and nobody was looking.*
+- **She cleans the room that he's going to hide in:** everybody whom he's afraid of works for him.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (740 pages):
+### Added 26 December 2026 (742 pages):
 
+- [She badged in on a Friday morning and nobody found her until the Tuesday](general-reflections-part-two/she-badged-in-on-a-friday-morning-and-nobody-found-her-until-the-tuesday.md): It takes a tremendous amount of planning to build a place where the only thing in the whole outfit that knows that she is there is the door
+- [She cleans the room that he's going to hide in](general-reflections-part-two/she-cleans-the-room-that-hes-going-to-hide-in.md): You move the tuxedos over and there is a panel and she is in there with a spray bottle wiping the dust off of some cans of peaches
 - [His name's nine feet tall on the front of the hospital and they're suing the woman who mops it](general-reflections-part-two/his-names-nine-feet-tall-on-the-front-of-the-hospital-and-theyre-suing-the-woman-who-mops-it.md): There are two ways to have your name on a hospital and one is up in soft blue lights and the other is down at the bottom of a list and it says versus
 - [They couldn't find the money for a nurse and they found it for a truck that can drive over a bomb](general-reflections-part-two/they-couldnt-find-the-money-for-a-nurse-and-they-found-it-for-a-truck-that-can-drive-over-a-bomb.md): They are ready for a war with their own neighbors and they are not ready for a bee sting
 - [They've studied it a hundred and fifty times and it keeps coming out that broke people are out of money](general-reflections-part-two/theyve-studied-it-a-hundred-and-fifty-times-and-it-keeps-coming-out-that-broke-people-are-out-of-money.md): A study is what a powerful man asks for when he already knows and he would like to be seen thinking about it for another three years
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [They've got a chart and it says how much for a leg](general-reflections-part-two/theyve-got-a-chart-and-it-says-how-much-for-a-leg.md): There is an arm and a hand and a thumb by itself and his wife is holding down the corner since it wants to roll up
 - [There's a man at the senior center who's teaching her how to fall](general-reflections-part-two/theres-a-man-at-the-senior-center-whos-teaching-her-how-to-fall.md): There are nine of them on gym mats in their stocking feet and the youngest is seventy-four
 - [She's got a nine and you need a ten](general-reflections-part-two/shes-got-a-nine-and-you-need-a-ten.md): There are forty beds with a door on them and eleven hundred people and she has been answering as well as she can because she was brought up to be polite
-- [She's been sorry for somebody else since nine o'clock this morning](general-reflections-part-two/shes-been-sorry-for-somebody-else-since-nine-oclock-this-morning.md): It is the sixty-first one and there is a card taped to the side of her screen and the one who did it has got an office with a plant in it
-- [The bank's asked her for her mother's maiden name and she's had to pull over](general-reflections-part-two/the-banks-asked-her-for-her-mothers-maiden-name-and-shes-had-to-pull-over.md): She had only wanted to know why there was a fee and it is five letters and she has opened up to say it
 

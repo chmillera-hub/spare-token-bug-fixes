@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She badged in on a Friday morning and nobody found her until the Tuesday](she-badged-in-on-a-friday-morning-and-nobody-found-her-until-the-tuesday.md): It takes a tremendous amount of planning to build a place where the only thing in the whole outfit that knows that she is there is the door
+- [She cleans the room that he's going to hide in](she-cleans-the-room-that-hes-going-to-hide-in.md): You move the tuxedos over and there is a panel and she is in there with a spray bottle wiping the dust off of some cans of peaches
 - [His name's nine feet tall on the front of the hospital and they're suing the woman who mops it](his-names-nine-feet-tall-on-the-front-of-the-hospital-and-theyre-suing-the-woman-who-mops-it.md): There are two ways to have your name on a hospital and one is up in soft blue lights and the other is down at the bottom of a list and it says versus
 - [They couldn't find the money for a nurse and they found it for a truck that can drive over a bomb](they-couldnt-find-the-money-for-a-nurse-and-they-found-it-for-a-truck-that-can-drive-over-a-bomb.md): They are ready for a war with their own neighbors and they are not ready for a bee sting
 - [They've studied it a hundred and fifty times and it keeps coming out that broke people are out of money](theyve-studied-it-a-hundred-and-fifty-times-and-it-keeps-coming-out-that-broke-people-are-out-of-money.md): A study is what a powerful man asks for when he already knows and he would like to be seen thinking about it for another three years
