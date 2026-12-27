@@ -4108,6 +4108,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The king was ashamed of the boy so he had a house built that nobody could find their way out of:** She'd had string the whole time.
 - **There are thirty-six of them and that's all that's holding it up and none of them's got any idea:** Be careful who you step around.
 
+## Two essays about some snakes and a jar:
+
+- **She was the one that it had been done to and she's the one who got the snakes:** He did it to her.
+- **They'd shut it all up in a jar and they left it with a girl and told her not to look:** I'd like to ask who'd filled it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
