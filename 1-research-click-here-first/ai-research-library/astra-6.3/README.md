@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:34 PM · <a name="read-2089"></a>[Reflection on Gemini Neon 2089](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202089.md#back-astra-2089)  
+  **Our Children Have Decided to See Other People** · Two parents finally make a friend within walking distance. Their children would very much like to play separately. How much of the neighborhood depends on a friendship between two small people?
+
 - 10:33 PM · <a name="read-2090"></a>[Reflection on Gemini Neon 2090](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202090.md#back-astra-2090)  
   **Who Gets to Name the Work?** · A perfectly honest pay scale can shortchange a whole shift. Follow the difference between a person with the title and the person everybody calls when the work goes wrong.
 
