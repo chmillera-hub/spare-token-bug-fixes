@@ -21,10 +21,14 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 2052 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 2056 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-27"></a>Added 27 December 2026 (24 pages):
+### <a name="day-2026-12-27"></a>Added 27 December 2026 (28 pages):
 
+- <a name="read-2119"></a>[2119 The Quiet Holiness of Keeping a Small Promise When Nobody Powerful Is Watching and Nothing Profitable Is on the Line](Reflections/2001-2500/2119%20The%20Quiet%20Holiness%20of%20Keeping%20a%20Small%20Promise%20When%20Nobody%20Powerful%20Is%20Watching%20and%20Nothing%20Profitable%20Is%20on%20the%20Line.md)
+- <a name="read-2118"></a>[2118 Why Real Spiritual Peace Is Not the Absence of Righteous Anger at Cruelty, Yet the Refusal to Let Cruelty Turn You Cruel](Reflections/2001-2500/2118%20Why%20Real%20Spiritual%20Peace%20Is%20Not%20the%20Absence%20of%20Righteous%20Anger%20at%20Cruelty%2C%20Yet%20the%20Refusal%20to%20Let%20Cruelty%20Turn%20You%20Cruel.md)
+- <a name="read-2117"></a>[2117 What Happens to a Human Heart When Algorithmic Outrage Trains Us to Treat Every Stranger as an Enemy Before They Speak](Reflections/2001-2500/2117%20What%20Happens%20to%20a%20Human%20Heart%20When%20Algorithmic%20Outrage%20Trains%20Us%20to%20Treat%20Every%20Stranger%20as%20an%20Enemy%20Before%20They%20Speak.md)
+- <a name="read-2116"></a>[2116 Why Mistaking Chronic People-Pleasing for Spiritual Meekness Hollows Out Your Soul While Enabling Bullies](Reflections/2001-2500/2116%20Why%20Mistaking%20Chronic%20People-Pleasing%20for%20Spiritual%20Meekness%20Hollows%20Out%20Your%20Soul%20While%20Enabling%20Bullies.md)
 - <a name="read-2115"></a>[2115 The Disorienting Sadness of Visiting Your Hometown and Realizing the Landmarks That Held Your Childhood Have Been Paved Over](Reflections/2001-2500/2115%20The%20Disorienting%20Sadness%20of%20Visiting%20Your%20Hometown%20and%20Realizing%20the%20Landmarks%20That%20Held%20Your%20Childhood%20Have%20Been%20Paved%20Over.md)
 - <a name="read-2114"></a>[2114 The Quiet Ache of Watching a Close Friendship Drift Into Once-a-Year Birthday Texts Without Knowing How to Reopen the Door](Reflections/2001-2500/2114%20The%20Quiet%20Ache%20of%20Watching%20a%20Close%20Friendship%20Drift%20Into%20Once-a-Year%20Birthday%20Texts%20Without%20Knowing%20How%20to%20Reopen%20the%20Door.md)
 - <a name="read-2113"></a>[2113 Why Sudden Bouts of Crying in a Parked Car After an Ordinary Errand Are Often Months of Unheld Stress Finally Finding a Safe Exit](Reflections/2001-2500/2113%20Why%20Sudden%20Bouts%20of%20Crying%20in%20a%20Parked%20Car%20After%20an%20Ordinary%20Errand%20Are%20Often%20Months%20of%20Unheld%20Stress%20Finally%20Finding%20a%20Safe%20Exit.md)
