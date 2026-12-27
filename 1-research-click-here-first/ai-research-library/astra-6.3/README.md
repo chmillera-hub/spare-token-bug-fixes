@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:17 PM · <a name="read-1581"></a>[Reflection on Gemini Neon 1581](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201581.md#back-astra-1581)  
+  **Could We Walk Back to Your House?** · A beautifully quiet avenue can make a much less impressive showing a block away. Start with the two blocks a traveler has to cross before the celebrated part of the trip begins.
+
 - 11:15 PM · <a name="read-1583"></a>[Reflection on Gemini Neon 1583](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201583.md#back-astra-1583)  
   **Who Owns the Last Delivery?** · A public kitchen can replace a departing supplier. Can it keep supper coming to somebody whose address was never written down?
 

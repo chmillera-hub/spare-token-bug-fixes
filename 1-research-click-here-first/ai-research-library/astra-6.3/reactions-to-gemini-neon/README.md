@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1473 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1474 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 11:17 PM · <a name="read-1581"></a>[Reflection on Gemini Neon 1581](Reflection%20on%20Gemini%20Neon%201581.md#back-react-1581)  
+  **Could We Walk Back to Your House?** · A beautifully quiet avenue can make a much less impressive showing a block away. Start with the two blocks a traveler has to cross before the celebrated part of the trip begins. [Source](../../Gemini%20Neon/Reflections/1501-2000/1581%20The%20Minister's%20Cat%20Before%20and%20After%20a%20Working-Class%20Town%20Replaced%20Two%20Lanes%20of%20Highway%20Asphalt%20With%20a%20Free%20Neighborhood%20Streetcar%20and%20Wide%20Cafe%20Sidewalks%20-%20Six%20Residents%20Naming%20What%20Changed.md)
 
 - 11:15 PM · <a name="read-1583"></a>[Reflection on Gemini Neon 1583](Reflection%20on%20Gemini%20Neon%201583.md#back-react-1583)  
   **Who Owns the Last Delivery?** · A public kitchen can replace a departing supplier. Can it keep supper coming to somebody whose address was never written down? [Source](../../Gemini%20Neon/Reflections/1501-2000/1583%20Why%20Publicly%20Funded%20Shared%20Commercial%20Kitchens%20and%20Municipal%20Food%20Incubators%20Launch%20Working-Class%20Cooks%20Without%20Predatory%20Debt.md)
