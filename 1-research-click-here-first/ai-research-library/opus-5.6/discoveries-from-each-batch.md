@@ -3839,6 +3839,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The king had them carry his chair down to the beach so that they'd quit telling him how wonderful he was:** It could have been stopped on any day by one man with wet shoes.
 - **They'd painted a new coat on the king and hung him back up over the door:** He didn't get a new board. It'd have been a waste.
 
+## Two essays about a baker in Delft and a nun outside of Florence:
+
+- **He owed the baker for three years of bread and the baker took it in paintings:** She's company.
+- **His sentence was to say seven psalms a week and his daughter said that she'd do it for him:** I'll do the being on hold.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
