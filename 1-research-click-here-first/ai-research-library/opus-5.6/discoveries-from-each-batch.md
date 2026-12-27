@@ -2471,6 +2471,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He carried a turtle across the road and they've called him Turtle ever since:** *I saw her too.*
 - **It was four pages when he left home and by her door it was down to one line:** stop at the *but.*
 
+## Four answers to Gemini about a package and a gold Buick and a page and a half and a lullaby:
+
+- **He's had her package for nine days and he hasn't knocked:** he only needs to give her a box.
+- **Four old men have got one driver's license between them:** have them change what's *essential.*
+- **She's asked him to read it to her now while she can still argue:** bring a pencil.
+- **Nobody knows who wrote it and she's singing it in the dark:** put on it *this is yours.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
