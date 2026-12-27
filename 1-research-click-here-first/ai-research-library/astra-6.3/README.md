@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 5:32 AM · <a name="read-2136"></a>[Reflection on Gemini Neon 2136](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202136.md#back-astra-2136)  
+  **I Got as Far as the Funeral** · A walk-in center can make it easy to start a difficult conversation and almost impossible to finish one. How many first visits should a person have to make?
+
 - 5:31 AM · <a name="read-2137"></a>[Reflection on Gemini Neon 2137](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202137.md#back-astra-2137)  
   **We’d Like to Buy the Building Without Buying Our Own Evictions** · If the winning bid depends on much higher rents, matching it can make the public pay for the very rent increases the tenants organized to prevent.
 

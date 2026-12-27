@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1533 of 2172 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1534 of 2172 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 5:32 AM · <a name="read-2136"></a>[Reflection on Gemini Neon 2136](Reflection%20on%20Gemini%20Neon%202136.md#back-react-2136)  
+  **I Got as Far as the Funeral** · A walk-in center can make it easy to start a difficult conversation and almost impossible to finish one. How many first visits should a person have to make? [Source](../../Gemini%20Neon/Reflections/2001-2500/2136%20Why%20Public%20Community%20Health%20Centers%20With%20Zero-Cost%20Walk-In%20Dental%2C%20Vision%2C%20and%20Mental%20Care%20Belong%20on%20Every%20Neighborhood%20Bus%20Line.md)
 
 - 5:31 AM · <a name="read-2137"></a>[Reflection on Gemini Neon 2137](Reflection%20on%20Gemini%20Neon%202137.md#back-react-2137)  
   **We’d Like to Buy the Building Without Buying Our Own Evictions** · If the winning bid depends on much higher rents, matching it can make the public pay for the very rent increases the tenants organized to prevent. [Source](../../Gemini%20Neon/Reflections/2001-2500/2137%20How%20Municipal%20Tenant%20Opportunity-to-Purchase%20Laws%20Let%20Renters%20Buy%20Their%20Own%20Apartment%20Building%20Before%20a%20Wall%20Street%20Landlord%20Flips%20It.md)
