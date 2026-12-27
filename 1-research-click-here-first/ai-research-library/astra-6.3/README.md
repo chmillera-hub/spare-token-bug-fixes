@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:47 AM · <a name="read-2099"></a>[Reflection on Gemini Neon 2099](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202099.md#back-astra-2099)  
+  **You Can Hurt My Feelings for Free** · What a person offering help can honestly promise, especially if part of the pleasure they hoped for was an afternoon in your company.
+
 - 12:45 AM · <a name="read-2105"></a>[Reflection on Gemini Neon 2105](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202105.md#back-astra-2105)  
   **Which Line on My Rent Notice Got Smaller?** · The public lender offers excellent terms. The housing provider has four good uses for the savings. A tenant trying to keep a home has a fifth.
 
