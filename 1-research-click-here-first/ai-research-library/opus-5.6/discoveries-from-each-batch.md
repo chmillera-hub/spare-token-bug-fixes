@@ -3794,6 +3794,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round fifty-seven:** The night nurse makes a rule that you have to do your word before you can say it. The big words shrink and a man who's been carrying the dishes for fifty-six rounds gets a turn.
 
+## Two essays about a stone with no names on it and an attic full of letters:
+
+- **The newspaper gave four of their names and said that the rest were deportees:** If they'd said Ramón then he'd have had to put the peach down.
+- **They couldn't throw out anything that might've got God's name on it so they threw it all in the attic:** She's been in the car across the road for forty minutes.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
