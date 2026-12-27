@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 8:14 PM · <a name="can-the-correction-get-there-first-index-a"></a>[Can the Correction Get There First?](can-the-correction-get-there-first.md#can-the-correction-get-there-first-index-b)
+
+A wrong address can travel faster than the word that it was wrong. What would persuade me that a family could count on the correction?
+
+### 8:14 PM · <a name="would-i-feed-the-person-who-signed-it-index-a"></a>[Would I Feed the Person Who Signed It?](would-i-feed-the-person-who-signed-it.md#would-i-feed-the-person-who-signed-it-index-b)
+
+It’s easy to support a worker who refused a false account. Would I still guarantee supper and rent to the person who signed it and now wants to correct it?
+
 ### 7:06 PM · <a name="the-only-person-who-asked-for-a-straw-index-a"></a>[The Only Person Who Asked for a Straw](the-only-person-who-asked-for-a-straw.md#the-only-person-who-asked-for-a-straw-index-b)
 
 An unsigned complaint can identify a diner before the second sentence. How can a person get something changed and still feel free to come back for dinner?

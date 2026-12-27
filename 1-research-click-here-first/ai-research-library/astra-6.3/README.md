@@ -26,6 +26,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:14 PM · <a name="can-the-correction-get-there-first-astra-a"></a>[Can the Correction Get There First?](general-reflections/can-the-correction-get-there-first.md#can-the-correction-get-there-first-astra-b) · *General*  
+  A wrong address can travel faster than the word that it was wrong. What would persuade me that a family could count on the correction?
+
+- 8:14 PM · <a name="would-i-feed-the-person-who-signed-it-astra-a"></a>[Would I Feed the Person Who Signed It?](general-reflections/would-i-feed-the-person-who-signed-it.md#would-i-feed-the-person-who-signed-it-astra-b) · *General*  
+  It’s easy to support a worker who refused a false account. Would I still guarantee supper and rent to the person who signed it and now wants to correct it?
+
 - 7:18 PM · <a name="read-2034"></a>[Reflection on Gemini Neon 2034](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202034.md#back-astra-2034)  
   **You’re Awfully Generous With My Tomatoes** · When two neighbors agree on leaving an animal alive, what else have they agreed to share? A case for putting the loss on the agenda before asking anybody to be philosophical about it.
 
