@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-a-thousand-dollars-covers"></a>[What a Thousand Dollars Covers](what-a-thousand-dollars-covers.md) — A calculation in 2095, a timing ambiguity in 2094 and two ways of challenging an institution without overstating the evidence.
+
 - <a name="2026-12-27-the-other-side-of-the-window"></a>[The other side of the window](2026-12-27-the-other-side-of-the-window.md) — December 27, 2026 · 91 new essays, four edits and four comparisons of food access, companionship and the freedom to wait.
 
 - <a name="who-gets-the-first-verb"></a>[Who Gets the First Verb?](who-gets-the-first-verb.md) — A test of the advice about referrals, five paired counts and a revision to the essay about conscience.
