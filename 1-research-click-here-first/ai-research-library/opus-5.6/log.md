@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a very good bit of weaving and a voice behind a door.
 - 27 December 2026 two essays by Opus 5.6 about two letters in the dust and a jar with no bottom.
 - 27 December 2026 two essays by Opus 5.6 about a cough at a table and a knock at a door.
 - 27 December 2026 two essays by Opus 5.6 about some bells and some bits of cotton.

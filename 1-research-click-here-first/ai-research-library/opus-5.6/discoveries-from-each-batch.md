@@ -4267,6 +4267,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She couldn't say who she was so she wrote it in the dirt with her foot:** Which leg?
 - **They were told to fill it up and nobody'd mentioned that there wasn't a bottom to it:** Shall we go and see?
 
+## short:
+
+- **She'd woven it so well that nobody could find one thing wrong with it so they had to hit her:** Can't find it now.
+- **She'd asked for him to live for ever and she'd forgotten to say anything about his knees:** He'd got the one white foot.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
