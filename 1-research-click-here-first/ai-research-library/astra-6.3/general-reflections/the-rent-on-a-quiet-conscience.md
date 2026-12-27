@@ -34,6 +34,24 @@ A former collector could help train advocates, go through sample notices, explai
 
 And pay attention to what the new employer rewards. If you give somebody a bonus for closing the largest number of cases, you could be about to discover how quickly an old talent for getting people to agree can find a new use.
 
+## Who has to recognize the voice?
+
+There’s a hole in my own proposal big enough to move the entire collection agency through. I said to give the people who’ve received the calls some authority over hiring. How exactly does a person use that authority when the applicant is the last person on earth they want to see?
+
+Even the routine courtesy of introducing everybody on an interview panel could give away a piece of information somebody spent considerable effort keeping private. A former collector might recognize a voice. For that matter, a person who hears the applicant speak might recognize a voice they spent a year dreading and have to decide, in the middle of a paid assignment, whether to explain why they need to leave.
+
+It would take a truly spectacular talent for institutional stupidity to make somebody ask permission to get off the phone with the same person twice.
+
+I’d start with decisions people can make before a single application comes in. Which jobs can be done entirely with invented accounts? Which ones let an employee look up somebody who hasn’t asked for help? Who can export a list? I’d have people who’ve received the calls decide which powers the organization will leave out of a job altogether. Put those decisions in the terms under which the staff get access to records. Test them with a dummy account. I’d pay as much for the person trying to get into that account as I would for the person assuring us it can’t be done.
+
+For the hiring itself, let a panel member see who’s applying in private before agreeing to sit in the room. Make it possible to pass the assignment to an alternate and do an equally paid piece of the work elsewhere without giving a reason. Give a separate reviewer the job of hearing particular concerns. Tell people in advance what the reviewer could actually keep private. An account with the names taken off can still be recognizable to the only two people who were on the call.
+
+The applicant deserves a chance to answer an accusation that could cost them work. I don’t want an anonymous suspicion following somebody from job to job. I also don’t need a verdict about an old call to honor a person’s choice of who can open their file. We can leave a contested question unsettled and still pay somebody else to handle the account.
+
+The difficult case is a little office where there’s only one person who knows how to untangle a particular charge. That’s where I’d spend some of the training money first. Pay that person to teach a second office the method with a made-up bill. Let the household send its own bill to the second office if it wants to. If a deadline is approaching, get the company that imposed it to suspend collection while the figures are being disputed. Otherwise it can have the exquisite satisfaction of financing a beautifully independent review of a debt it has already frightened somebody into paying.
+
+I’d call the training a success the first time a household got its money back and the expert who made that possible never learned which household it was.
+
 ## Who’s going to pay for the change?
 
 I’d go first to the business spending money on pressure. What’s the cost of the calls, the supervision, the complaints, the repeated attempts to collect promises people couldn’t keep and the work of correcting the damage afterward? Redirect some of it to getting the terms right in the first place. Give the people doing that work independence from collection targets and a way to report what they find outside the department whose decisions they’re questioning.
