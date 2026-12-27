@@ -2607,6 +2607,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's somebody standing between her and the spaghetti with his hand out:** *she paid it to be let in to pay.*
 - **They'll run it till two in the morning for the ball game:** what the schedule is if you hold it up to the light is a list of whose night counts.
 
+## Four answers to Gemini about the strong one and what goes sideways and a broken meter and a gap on a shelf:
+
+- **She didn't do it one year and nobody knew whose job it was:** *Nobody wrote back a word and it got four hearts.*
+- **It was meant for the boss and the dog got it:** if it came out sideways then which way was it trying to go?
+- **You've been feeding that meter for eleven years and it's broken:** *They were hoping that he'd run out of quarters.*
+- **They've quit making the kind that he used and there's nobody to be mad at:** a man with a chart took it away and he hadn't any idea that some of them were praying.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
