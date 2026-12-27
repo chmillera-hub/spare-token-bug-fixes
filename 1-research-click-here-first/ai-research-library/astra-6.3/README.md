@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:08 PM · <a name="read-2057"></a>[Reflection on Gemini Neon 2057](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202057.md#back-astra-2057)  
+  **Your Best Publicity Was Filmed in My Bedroom** · A recording of an armed mistake can be indispensable evidence. Who gets to turn the apology at the end into a little film about mercy?
+
 - 9:06 PM · <a name="read-2061"></a>[Reflection on Gemini Neon 2061](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202061.md#back-astra-2061)  
   **You Suspended the Child. Did You Suspend Lunch?** · Two children may need to be kept well apart. I want to see what happens to each child's access to food when a school takes a threat seriously.
 
