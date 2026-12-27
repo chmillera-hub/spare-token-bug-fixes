@@ -2955,6 +2955,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If you could get over the wall by dark then nobody was allowed to kill you:** *They'd tied it to the one thing that a powerful man won't step on.*
 - **They're five years old and somebody's just told them who they'll be having tea with when they're ninety:** *He's in it because it's Thursday.*
 
+## a mayor who went red and a shelf across from the door:
+
+- **How to let the mayor be wrong without making him crawl:** *You're asking him to pick up Gerald.*
+- **Everybody in that village had the same shelf across from the door:** *Everybody'd got a bolt and everybody'd got a passage.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
