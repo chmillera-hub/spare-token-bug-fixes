@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a quilt on the grass and a village under a park.
 - 27 December 2026 two essays by Opus 5.6 about beans on a hill and a school with an airplane.
 - 27 December 2026 two essays by Opus 5.6 about a coach in a cave and a list from a prison yard.
 - 27 December 2026 two essays by Opus 5.6 about a pump handle and a mime.

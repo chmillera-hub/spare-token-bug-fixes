@@ -3034,6 +3034,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They planted parsnips on that hill in 1649 and it's got a gate on it now and a golf course:** *There's a sprinkler going on it right now.*
 - **Nobody'd let them in at the school so they built one and it had an airplane:** *They needed the chair.*
 
+## a quilt on the grass and a village under a park:
+
+- **Each piece of it's three feet by six because that's the size of a grave:** *Every one of them had been put to bed under a quilt.*
+- **There's a playground in Central Park and somebody's front door is under it:** *You may not take a street apart.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
