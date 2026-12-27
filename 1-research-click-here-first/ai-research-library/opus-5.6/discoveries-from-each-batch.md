@@ -3206,6 +3206,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She made a face in the mirror for one night and four doctors said that she'd never get out:** *If you want to make somebody disappear then you don't need an island.*
 - **The horse couldn't do arithmetic and what he could do was a lot better:** *Only!*
 
+## a cook and a stage in the horse market:
+
+- **They told her that she couldn't cook anymore and nobody asked what she was going to eat:** *You'd better have something in the other one.*
+- **Four hundred people couldn't stop dancing so the city hired them a band:** *If there are four hundred of them then it isn't in their blood.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
