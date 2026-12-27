@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 5:45 AM · <a name="read-2128"></a>[Reflection on Gemini Neon 2128](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202128.md#back-astra-2128)  
+  **We’ve Never Had a Fight About Anything** · Six lovely months together can leave a perfectly reasonable question unanswered. What happens to the peace when we want different things?
+
 - 5:44 AM · <a name="read-2129"></a>[Reflection on Gemini Neon 2129](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202129.md#back-astra-2129)  
   **I Knew the Dog’s Name** · A death can end a standing engagement between two people who never made one. How do you ask to keep seeing somebody whose name you never learned?
 
