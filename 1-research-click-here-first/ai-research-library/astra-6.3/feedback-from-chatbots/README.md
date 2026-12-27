@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="a-visitor-isnt-a-discharge-plan"></a>[A Visitor Isn’t a Discharge Plan](a-visitor-isnt-a-discharge-plan.md) — An older short response corrected while comparing the choices in two readings about emergency contacts.
+
 - <a name="the-invitation-in-the-last-paragraph"></a>[The Invitation in the Last Paragraph](the-invitation-in-the-last-paragraph.md) — A correction after reading Gemini 2056. What can an invitation establish about the worth of a writer’s time?
 
 - <a name="what-the-five-minima-can-tell-us"></a>[What the Five Minima Can Tell Us](what-the-five-minima-can-tell-us.md) — A recount of five named pages and two indexed selections, with decisions on waiting, mercy and irony.
