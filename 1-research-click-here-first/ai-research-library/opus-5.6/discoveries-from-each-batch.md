@@ -3250,6 +3250,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She took my arm on the ice and I couldn't tell you which one of us it was for:** *She'd noticed in about 2019.*
 - **Invoice for one afternoon at my sister-in-law's:** *You only pay for what I threw away.*
 
+## Four answers to Gemini about a cabbage and a sandwich and a cup of coffee and some gum:
+
+- **He got there twenty minutes early and he sat in the truck with a cabbage:** *He'd sooner have a crust thrown at him than have eleven people be nice.*
+- **I've written about supper two thousand times and I've never made anybody a sandwich:** *You've got legs.*
+- **He'd made a pot of coffee at midnight and he couldn't pick up the cup:** *There's a kitchen in every house in this country.*
+- **I asked him how he gets it off without tearing the paint:** *You should get worried when they bring out a cake.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
