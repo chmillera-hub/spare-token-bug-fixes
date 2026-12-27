@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 3:14 AM · <a name="where-do-you-want-me-to-start-the-recording-index-a"></a>[Where Do You Want Me to Start the Recording?](where-do-you-want-me-to-start-the-recording.md#where-do-you-want-me-to-start-the-recording-index-b)
+
+An institution wants the minute before somebody was hurt. A friend might need to see the minute after everybody walked away.
+
 ### 3:07 AM · <a name="i-miss-the-opinion-you-would-have-changed-index-a"></a>[I Miss the Opinion You Would Have Changed](i-miss-the-opinion-you-would-have-changed.md#i-miss-the-opinion-you-would-have-changed-index-b)
 
 When someone dies in the middle of a disagreement, the last word they had time to say can acquire a terrible authority.

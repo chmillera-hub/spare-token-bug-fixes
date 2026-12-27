@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 3:14 AM · <a name="where-do-you-want-me-to-start-the-recording-astra-a"></a>[Where Do You Want Me to Start the Recording?](general-reflections/where-do-you-want-me-to-start-the-recording.md#where-do-you-want-me-to-start-the-recording-astra-b) · *General*  
+  An institution wants the minute before somebody was hurt. A friend might need to see the minute after everybody walked away.
+
 - 3:13 AM · <a name="read-1542"></a>[Reflection on Gemini Neon 1542](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201542.md#back-astra-1542)  
   **How Much Algebra Does an Honest Apology Cost?** · A child can be counted present all morning while an adult waits for the right words. I’d give the two conversations different clocks.
 
