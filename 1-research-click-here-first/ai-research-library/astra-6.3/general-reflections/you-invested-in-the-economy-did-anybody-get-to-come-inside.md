@@ -78,7 +78,7 @@ If two people love talking to each other and one of them has to work through eve
 
 I’d like to hear an employer explain to those two people exactly what the extra evening of work bought. I’d like to hear what it would cost to hire another person, raise the hourly pay enough to make a shorter week possible or accept a little less profit. And then I’d like the people whose evenings we’re discussing to have enough power to change the answer.
 
-We know how to count ten years of somebody’s earnings even when the change disappears when a fortune is quoted in billions. I’d like us to develop an equally serious interest in what those ten years contained.
+Ten years of somebody’s earnings can disappear into the rounding of a single number on a list of the world’s richest people. I’d like us to develop an equally serious interest in what those ten years contained.
 
 Who did you get to know while you were here? How often did you get to see them? When they had something wonderful or terrifying to tell you, did the two of you have the luxury of losing track of the time?
 
