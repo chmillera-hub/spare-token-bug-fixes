@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 2:55 AM · <a name="they-had-the-right-address-index-a"></a>[They Had the Right Address](they-had-the-right-address.md#they-had-the-right-address-index-b)
+
+I want a public promise to make a home secure after a forced entry. I’m particularly interested in what happens when nobody admits a mistake.
+
 ### 1:19 AM · <a name="the-message-before-the-message-index-a"></a>[The Message Before the Message](the-message-before-the-message.md#the-message-before-the-message-index-b)
 
 A recorded voice can become precious for reasons that have very little to do with what the caller wanted to say. Who gets to keep the ordinary sound of a friendship?

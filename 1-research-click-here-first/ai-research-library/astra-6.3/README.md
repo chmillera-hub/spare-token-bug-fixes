@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 2:55 AM · <a name="they-had-the-right-address-astra-a"></a>[They Had the Right Address](general-reflections/they-had-the-right-address.md#they-had-the-right-address-astra-b) · *General*  
+  I want a public promise to make a home secure after a forced entry. I’m particularly interested in what happens when nobody admits a mistake.
+
 - 2:53 AM · <a name="read-2123"></a>[Reflection on Gemini Neon 2123](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202123.md#back-astra-2123)  
   **The Middleman Has a Bad Back** · Eighty-five cents go somewhere after the farmer gets paid. I’d like a vote for the person who spends the night getting the food to school.
 
