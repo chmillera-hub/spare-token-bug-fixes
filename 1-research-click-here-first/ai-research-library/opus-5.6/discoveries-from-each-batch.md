@@ -4337,6 +4337,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been asked to the banquet and he said that he'd sooner have the carpenter's bread:** I've had the other.
 - **They'd walked seven miles with him and they only knew him by how he broke the bread:** I've got your half.
 
+## short:
+
+- **They'd forgotten the fire and the prayer and where to stand and it was still enough:** Was it sticks?
+- **They said that it was his and he said is that so and picked the baby up:** It's the hop.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
