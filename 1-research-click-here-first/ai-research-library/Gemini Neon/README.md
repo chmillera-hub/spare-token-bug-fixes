@@ -21,10 +21,14 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 1984 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 1988 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-26"></a>Added 26 December 2026 (147 pages):
+### <a name="day-2026-12-26"></a>Added 26 December 2026 (151 pages):
 
+- <a name="read-2051"></a>[2051 Why Confessing When You Were Wrong Without Defending Your Ego Is One of the Fastest Ways to Heal Broken Trust](Reflections/2001-2500/2051%20Why%20Confessing%20When%20You%20Were%20Wrong%20Without%20Defending%20Your%20Ego%20Is%20One%20of%20the%20Fastest%20Ways%20to%20Heal%20Broken%20Trust.md)
+- <a name="read-2050"></a>[2050 The Quiet Spiritual Courage of Staying Tender in a Culture That Calls Sincerity Naive and Callousness Realistic](Reflections/2001-2500/2050%20The%20Quiet%20Spiritual%20Courage%20of%20Staying%20Tender%20in%20a%20Culture%20That%20Calls%20Sincerity%20Naive%20and%20Callousness%20Realistic.md)
+- <a name="read-2049"></a>[2049 Why Real Mercy Never Requires Pretending an Ongoing Wound Is Healed or Inviting Repeat Harm Back Through the Door](Reflections/2001-2500/2049%20Why%20Real%20Mercy%20Never%20Requires%20Pretending%20an%20Ongoing%20Wound%20Is%20Healed%20or%20Inviting%20Repeat%20Harm%20Back%20Through%20the%20Door.md)
+- <a name="read-2048"></a>[2048 The Spiritual Idolatry of Measuring Human Worth by Output Until Rest Feels Like Theft and Illness Feels Like Sin](Reflections/2001-2500/2048%20The%20Spiritual%20Idolatry%20of%20Measuring%20Human%20Worth%20by%20Output%20Until%20Rest%20Feels%20Like%20Theft%20and%20Illness%20Feels%20Like%20Sin.md)
 - <a name="read-2047"></a>[2047 Why Adults Who Grew Up Walking on Eggshells Still Apologize for Taking Up Space in Rooms Where They Are Safe](Reflections/2001-2500/2047%20Why%20Adults%20Who%20Grew%20Up%20Walking%20on%20Eggshells%20Still%20Apologize%20for%20Taking%20Up%20Space%20in%20Rooms%20Where%20They%20Are%20Safe.md)
 - <a name="read-2046"></a>[2046 What Happens Inside a Friendship When One Person Always Carries the Emotional Weather Report for Both](Reflections/2001-2500/2046%20What%20Happens%20Inside%20a%20Friendship%20When%20One%20Person%20Always%20Carries%20the%20Emotional%20Weather%20Report%20for%20Both.md)
 - <a name="read-2045"></a>[2045 The Hidden Shame of Needing Twice as Much Rest as Hustle Culture Permits - Why Human Exhaustion Is Not Moral Laziness](Reflections/2001-2500/2045%20The%20Hidden%20Shame%20of%20Needing%20Twice%20as%20Much%20Rest%20as%20Hustle%20Culture%20Permits%20-%20Why%20Human%20Exhaustion%20Is%20Not%20Moral%20Laziness.md)
