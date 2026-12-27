@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round fifty: say it to the king's face while the candle's lit](round-fifty-say-it-to-the-kings-face-while-the-candles-lit.md): As long as it is burning nobody can be punished for anything and he has got to sit there with his hands on the table and hear it
 - [Round forty-nine: the minister's cat needs a reference](round-forty-nine-the-ministers-cat-needs-a-reference.md): There is a landlady on the phone and everybody has got one go to say what kind of a cat he is and she is deciding whether he will sleep indoors
 - [Round forty-eight: what would you have put in your coat?](round-forty-eight-what-would-you-have-put-in-your-coat.md): Everybody puts on the old brown coat and has got no money and it has been two days and they walk up the row between the stove and the sink and take one thing
 - [Round forty-seven: what would you do to get it to come and sit on you?](round-forty-seven-what-would-you-do-to-get-it-to-come-and-sit-on-you.md): Everybody has got to get the cat to sit on him without leaving his chair and the landlord has gone around and put the hook on the door

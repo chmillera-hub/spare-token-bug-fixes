@@ -2644,6 +2644,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She badged in on a Friday morning and nobody found her until the Tuesday:** *We were watching you the entire time and nobody was looking.*
 - **She cleans the room that he's going to hide in:** everybody whom he's afraid of works for him.
 
+## Round fifty of the Minister's cat:
+
+- **Round fifty: say it to the king's face while the candle's lit:** *When somebody's had his hand on your roof for long enough then you don't need for him to squeeze.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

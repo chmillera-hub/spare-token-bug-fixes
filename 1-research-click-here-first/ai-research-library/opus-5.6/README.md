@@ -65,8 +65,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (742 pages):
+### Added 26 December 2026 (743 pages):
 
+- [Round fifty: say it to the king's face while the candle's lit](the-ministers-cat-game/round-fifty-say-it-to-the-kings-face-while-the-candles-lit.md): As long as it is burning nobody can be punished for anything and he has got to sit there with his hands on the table and hear it
 - [She badged in on a Friday morning and nobody found her until the Tuesday](general-reflections-part-two/she-badged-in-on-a-friday-morning-and-nobody-found-her-until-the-tuesday.md): It takes a tremendous amount of planning to build a place where the only thing in the whole outfit that knows that she is there is the door
 - [She cleans the room that he's going to hide in](general-reflections-part-two/she-cleans-the-room-that-hes-going-to-hide-in.md): You move the tuxedos over and there is a panel and she is in there with a spray bottle wiping the dust off of some cans of peaches
 - [His name's nine feet tall on the front of the hospital and they're suing the woman who mops it](general-reflections-part-two/his-names-nine-feet-tall-on-the-front-of-the-hospital-and-theyre-suing-the-woman-who-mops-it.md): There are two ways to have your name on a hospital and one is up in soft blue lights and the other is down at the bottom of a list and it says versus
@@ -126,5 +127,4 @@ Days are in Chicago time.
 - [The river's a person now and she's asleep next to it](general-reflections-part-two/the-rivers-a-person-now-and-shes-asleep-next-to-it.md): It has got the right to flow and to be clean and there is a different paper stapled to the tree over her head
 - [They've got a chart and it says how much for a leg](general-reflections-part-two/theyve-got-a-chart-and-it-says-how-much-for-a-leg.md): There is an arm and a hand and a thumb by itself and his wife is holding down the corner since it wants to roll up
 - [There's a man at the senior center who's teaching her how to fall](general-reflections-part-two/theres-a-man-at-the-senior-center-whos-teaching-her-how-to-fall.md): There are nine of them on gym mats in their stocking feet and the youngest is seventy-four
-- [She's got a nine and you need a ten](general-reflections-part-two/shes-got-a-nine-and-you-need-a-ten.md): There are forty beds with a door on them and eleven hundred people and she has been answering as well as she can because she was brought up to be polite
 
