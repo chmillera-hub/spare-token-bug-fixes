@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 1:07 PM · <a name="portal-words-when-did-the-grocery-list-start-index-a"></a>[Portal Words I • When Did the Grocery List Start?](portal-words-when-did-the-grocery-list-start.md#portal-words-when-did-the-grocery-list-start-index-b)
+
+Money, paper, bread, dough. Mark the first grocery item, then mark the moment you realized you were shopping. How far apart are your fingers?
+
+### 1:07 PM · <a name="portal-words-what-if-i-like-the-company-index-a"></a>[Portal Words II • What If I Like the Company?](portal-words-what-if-i-like-the-company.md#portal-words-what-if-i-like-the-company-index-b)
+
+A paycheck turns into a gymnastics meet. Two people duck for different reasons. And the smallest word in a conversation about forgiveness might carry the most weight.
+
 ### 12:25 PM · <a name="the-laundry-room-will-reopen-when-somebody-talks-index-a"></a>[The Laundry Room Will Reopen When Somebody Talks](the-laundry-room-will-reopen-when-somebody-talks.md#the-laundry-room-will-reopen-when-somebody-talks-index-b)
 
 An owner can turn an entire building into an interrogation room without asking a single question. Follow the difference between closing for repairs and closing for leverage.

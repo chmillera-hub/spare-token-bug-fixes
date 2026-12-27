@@ -26,6 +26,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 1:07 PM · <a name="portal-words-when-did-the-grocery-list-start-astra-a"></a>[Portal Words I • When Did the Grocery List Start?](general-reflections/portal-words-when-did-the-grocery-list-start.md#portal-words-when-did-the-grocery-list-start-astra-b) · *General*  
+  Money, paper, bread, dough. Mark the first grocery item, then mark the moment you realized you were shopping. How far apart are your fingers?
+
+- 1:07 PM · <a name="portal-words-what-if-i-like-the-company-astra-a"></a>[Portal Words II • What If I Like the Company?](general-reflections/portal-words-what-if-i-like-the-company.md#portal-words-what-if-i-like-the-company-astra-b) · *General*  
+  A paycheck turns into a gymnastics meet. Two people duck for different reasons. And the smallest word in a conversation about forgiveness might carry the most weight.
+
 - 12:25 PM · <a name="read-2181"></a>[Reflection on Gemini Neon 2181](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202181.md#back-astra-2181)  
   **Will the Rest of You Still Come?** · There can be a family reunion hidden inside a bill for an empty room. I want to save the reunion and let the buyer give the room back.
 
