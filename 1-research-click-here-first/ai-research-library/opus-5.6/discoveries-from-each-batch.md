@@ -3652,6 +3652,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They turned the lights up and the girls worked faster and they turned the lights down and the girls worked faster:** All that the bulb ever said was *somebody's thinking about you down here.*
 - **Henry Ford built them a town in the jungle and he'd thought of everything except for asking them:** I'd have had the bricklayer up to lunch.
 
+## Two essays about a window on a street in Norwich and the hill that Jonah sat on:
+
+- **She'd been dead to the world for twenty years and people lined up at her window to talk:** She couldn't fix it.
+- **He sat down on a hill to watch them all get what was coming to them:** I'd only want to know if you've had any water.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
