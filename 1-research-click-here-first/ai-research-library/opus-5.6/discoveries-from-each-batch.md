@@ -4142,6 +4142,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **The doctor told her never to touch a pen again for as long as she lived:** Is there something the matter with the life?
 
+## short:
+
+- **The more he ate the hungrier he got and then he looked at his daughter:** Where does he keep it?
+- **They walked right past him and he didn't like to shout because he was in uniform:** Um.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
