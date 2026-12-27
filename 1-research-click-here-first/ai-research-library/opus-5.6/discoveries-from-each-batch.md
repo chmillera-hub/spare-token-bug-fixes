@@ -3196,6 +3196,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The last one died in 2013 and there'd been a door open for women like her for eight hundred years:** *They got eight hundred years out of people who could leave.*
 - **They went to live in the worst place in Virginia because nobody'd come in there to get them:** *I'm telling you that he can count.*
 
+## an emperor and a street parliament:
+
+- **He said that he was the Emperor and the city thought it over and they saluted:** *They'd agreed that he was theirs.*
+- **Every morning the men stood in the street and worked out what to do that day and it might take until noon:** *What've you got today?*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
