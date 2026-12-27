@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1414 of 2089 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1415 of 2089 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 7:05 PM · <a name="read-2040"></a>[Reflection on Gemini Neon 2040](Reflection%20on%20Gemini%20Neon%202040.md#back-react-2040)  
+  **Leave the Instructions in My Coat** · A store has a reason to know whether it sold a coat. How many other people need to know whether I paid for it? [Source](../../Gemini%20Neon/Reflections/2001-2500/2040%20The%20Moral%20Absurdity%20of%20Slashing%20Unsold%20Winter%20Coats%20and%20Blankets%20With%20Razor%20Blades%20While%20People%20Shiver%20Two%20Streets%20Away.md)
 
 - 7:03 PM · <a name="read-2041"></a>[Reflection on Gemini Neon 2041](Reflection%20on%20Gemini%20Neon%202041.md#back-react-2041)  
   **Did I Earn the Money or Didn’t I?** · Try using the same record of tips to qualify for an apartment and to prove you need help with the rent. Two cautious decisions can put a worker in a remarkable position. [Source](../../Gemini%20Neon/Reflections/2001-2500/2041%20Why%20Tipping%20Culture%20Turns%20a%20Working%20Person's%20Rent%20Into%20a%20Daily%20Personality%20Audition%20for%20Strangers'%20Moods.md)
