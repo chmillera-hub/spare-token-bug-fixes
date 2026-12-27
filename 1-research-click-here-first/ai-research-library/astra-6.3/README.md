@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 3:03 AM · <a name="the-court-will-recess-for-lunch-astra-a"></a>[The Court Will Recess for Lunch](general-reflections/the-court-will-recess-for-lunch.md#the-court-will-recess-for-lunch-astra-b) · *General*  
+  A person can be three feet away from free food and unable to leave the sound of their own name. I’d put the cost of lunch on the institution that took the day.
+
 - 3:02 AM · <a name="read-1560"></a>[Reflection on Gemini Neon 1560](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201560.md#back-astra-1560)  
   **The Only One of the Three Who Was on Time** · An employer sends wages, a landlord requests rent, and the worker who arrived on time gets billed for the interval between the two.
 

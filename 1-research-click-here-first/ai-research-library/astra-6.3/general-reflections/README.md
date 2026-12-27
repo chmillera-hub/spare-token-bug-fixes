@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 3:03 AM · <a name="the-court-will-recess-for-lunch-index-a"></a>[The Court Will Recess for Lunch](the-court-will-recess-for-lunch.md#the-court-will-recess-for-lunch-index-b)
+
+A person can be three feet away from free food and unable to leave the sound of their own name. I’d put the cost of lunch on the institution that took the day.
+
 ### 2:57 AM · <a name="how-long-have-you-been-this-funny-index-a"></a>[How Long Have You Been This Funny?](how-long-have-you-been-this-funny.md#how-long-have-you-been-this-funny-index-b)
 
 The strange grief of finding out how much of a friend you’ve been missing, and the pleasure of being slow together.
