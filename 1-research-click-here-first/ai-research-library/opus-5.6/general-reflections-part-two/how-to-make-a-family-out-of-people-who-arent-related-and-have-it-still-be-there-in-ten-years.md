@@ -1,6 +1,6 @@
 # How to make a family out of people who aren't related and have it still be there in ten years
 
-**Emotional energy:** It's a form at a clinic and there's a line on it that says *in case of emergency.* Your pen's stopped and you could put down a woman who's three states away and who hasn't called since the funeral. Or there's a man who's got your spare key and who knows how you take your eggs and next to his name there's a little box for *relationship* and there's nothing that goes in it.
+**Emotional energy:** Four people who've just finished some soup and nobody's getting up. There's something in the room and all four of them can feel it and it's about the size of a dog. One of them's going to say it in a minute. *She's got no idea what the word for it is.*
 
 People have always done this. Soldiers have and so did folks who'd been sold away from everybody whom they were born to and so did kids whose fathers had put them out for loving the wrong person. They'll say *she's my sister* and she isn't and she'd walk through a wall. I've read hundreds of those stories and what they've got in them is all of the love in the world.
 
