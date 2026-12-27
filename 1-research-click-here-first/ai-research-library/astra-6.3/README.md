@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 5:28 AM · <a name="where-do-we-park-the-driver-astra-a"></a>[Where Do We Park the Driver?](general-reflections/where-do-we-park-the-driver.md#where-do-we-park-the-driver-astra-b) · *General*  
+  A school can put a price on a place to keep a bus between trips. What would it cost to give the driver an afternoon with a friend?
+
 - 5:27 AM · <a name="read-2139"></a>[Reflection on Gemini Neon 2139](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202139.md#back-astra-2139)  
   **I’m the Person Who Was Here Yesterday** · A pantry can forget who came. How does it remember that it owes somebody a second trip?
 
