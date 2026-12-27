@@ -3697,6 +3697,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He gave away the first glass because nobody who'd had one cold could ever go back:** They'd kept the button.
 - **They loved her so much that every one of them wanted some of her hair:** Not one owner had to have his boilers seen to.
 
+## Two essays about soldiers around some potatoes and an invitation that's nineteen hundred years old:
+
+- **Nobody would eat the potatoes so he put soldiers around them:** Only here he doesn't go home at sundown.
+- **The oldest thing that we've got in a woman's own writing from there is an invitation to her birthday:** It isn't a law or a poem. It's *please come.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
