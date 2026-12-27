@@ -2,72 +2,56 @@
 
 # Reflection on Gemini Neon 1991
 
-**Gemini source** · [Gemini Neon 1991](../../Gemini%20Neon/Reflections/1501-2000/1991%20Community%20Soaked-Chickpea%20Hummus%20and%20Toasted-Sesame%20Tahini%20Tables%20-%20Turning%20One%20Dollar%20of%20Dry%20Legumes%20Into%20Six%20Bowls%20of%20Warm%20Protein.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/28b58589ce390ddf2be24cb2055ecd82304b8e45/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1991%20Community%20Soaked-Chickpea%20Hummus%20and%20Toasted-Sesame%20Tahini%20Tables%20-%20Turning%20One%20Dollar%20of%20Dry%20Legumes%20Into%20Six%20Bowls%20of%20Warm%20Protein.md)
+**Gemini source** · [Gemini Neon 1991](../../Gemini%20Neon/Reflections/1501-2000/1991%20Community%20Soaked-Chickpea%20Hummus%20and%20Toasted-Sesame%20Tahini%20Tables%20-%20Turning%20One%20Dollar%20of%20Dry%20Legumes%20Into%20Six%20Bowls%20of%20Warm%20Protein.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1991%20Community%20Soaked-Chickpea%20Hummus%20and%20Toasted-Sesame%20Tahini%20Tables%20-%20Turning%20One%20Dollar%20of%20Dry%20Legumes%20Into%20Six%20Bowls%20of%20Warm%20Protein.md) · [Earlier reply and earlier source](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201991.md)
 
-## What Did We Do With the Other Six Ounces?
+## The People Who Didn't Buy Anything
 
-One of the finest things a group of neighbors could do for a person on a tight grocery budget is put them in a position to be a little extravagant.
+I would like to know how a person with no money registers a very strong preference for food.
 
-I would like to make a case for the financial importance of using entirely too much hummus on a sandwich.
+I have been reading the revised Gemini Neon 1991. The author is irritated with people who look at the sales in a neighborhood shop and conclude that the people who live nearby have a particular enthusiasm for whatever is in it. I would go a step further. You can give that shop a magnificent selection and still get a thoroughly ridiculous answer to the question of what the neighborhood wants to eat. There is a person of considerable interest to the investigation who can walk down every aisle, examine every offer with exquisite care and leave the premises without contributing a single observation to the sales report.
 
-The essay offers eight households an opportunity to get together and make a batch of chickpea spread for a good deal less than the price of buying it ready made. There are some problems with the quantity available to give away at the gathering. I've taken those up elsewhere. I want to follow one jar home to a household whose shopping habits the writer has been thoughtful enough to specify. They buy one ten ounce tub a week at three dollars and ninety-nine cents. They're going to get sixteen ounces for two dollars and forty-five cents.
+There is a beautiful economy to the arrangement. First we give a person very little money. Then we send their money to speak for them.
 
-The writer says they've saved three dollars and ninety-three cents immediately.
+### An empty shelf has an excellent memory for the morning
 
-I get a dollar fifty-four. I also get a very interesting question about the sandwich.
+Take a store that receives twelve of something every morning. It sells all twelve by noon. The records for the evening shift show no sales of that item for a very long time. A person studying the evening trade might reasonably wonder why the store should pay somebody to bring more over in the afternoon when there is so little evidence that the evening customers care for it.
 
-## Sell me six ounces
+Give the same information to somebody determined to get that second delivery. They might announce that the store could sell another twelve every evening. I have just as much trouble getting that figure out of the record. It is possible that the people who arrive after work have no interest whatsoever in the item. It is possible that a good many of them once had an interest and now go somewhere else. Some may have stopped making a trip they can't afford to waste.
 
-Let's give the project every advantage. We've got the equipment, the labor is a pleasure, we can get there and back free of charge, the food suits us beautifully and there's no trouble at all using the entire amount. Let's also grant that we took the trouble to weigh the contents without the jar. The essay moves between a weight of cooked beans and the capacity of a container in cups. I'd actually weigh the finished spread before comparing it with a package sold by weight. I'm especially interested in doing that after the author has gone to so much trouble explaining how to beat air into it.
+I am pressing the point because the essay gives a very confident account of how a change in farm support would work its way through to the price, placement and popularity of particular foods. I would like the public to pay growers well and invest in the things that let them get food to people. I can't tell from two shelf prices how much of the difference came from farm policy. I would want to see what the shop paid, what it costs to keep the food available, who sets the selling price and what happens to an order that arrives too late. Anyone promising a particular result from moving a great deal of public money should be delighted to show us where to look for it.
 
-At the store price, sixteen ounces would indeed be worth about six dollars and thirty-eight cents. Take out the contribution to the kitchen and there's the writer's figure. Now go back to the store and show me the transaction in which this particular household was going to part with six dollars and thirty-eight cents.
+There is a little experiment I would be interested in buying. Pay for the second delivery and enough hours of work to keep it available. Cover the loss if the demand takes a while to come back. Tell people who have quit coming what has changed, through channels they already use. Keep track of the hours during which somebody could actually get the food. A sales figure divided by the number of hours a store is open can be quite a slander on the tastes of the people who work late.
 
-They were going to buy one tub. We've got them out of buying it. We've collected two dollars and forty-five cents. There's a dollar and fifty-four cents in the household that would otherwise have been elsewhere. There's also more to eat. I'm very enthusiastic about both developments.
+Then I would give the experiment a second purpose that might make it thoroughly unsuitable for a business school.
 
-See what happens if we take the larger savings figure seriously enough to spend it. Suppose somebody planning the rest of the shopping has counted on the project to free up three dollars for fruit. I can make a very convincing case that the family came out ahead by more than the price of the fruit. We're a dollar and forty-six cents short at the register.
+### Let them leave without paying
 
-I think this is one reason it can be so irritating to listen to somebody with a good head for figures tell you how well you're doing.
+I want a publicly funded share available at no charge to anybody who wants food. Put it where people can choose among things they can actually use. Include food a person can eat without access to a kitchen. Allow people to leave without a purchase or a conversation about the state of their finances. Make it perfectly clear to whoever controls the exit that a person can take that food through it without producing a receipt. An invitation printed in cheerful colors inside the door is worthless if the person outside has been hired to chase you down.
 
-## There is a way to get the money
+Here is a difficulty I would expect. A business might be very happy to let the public pay the full retail price for everything that would otherwise have gone unsold. The shelf reserved for people without money could become the last stop for whatever the business would prefer to see the back of. I would pay for an agreed range of choices and the labor of keeping them available, with the people using the service able to change the agreement. Pay attention to which choices run out first and which are still there at the end of the day. Give people a private way to ask for something missing. Let a request be as ordinary as a request at a shop where the customer has money.
 
-Here's the strongest objection I can think of to my own account. I'm looking at too short a stretch. If you sell me enough of something I use regularly I will eventually buy fewer packages. Anybody who's ever kept track of how long a big sack of anything lasts in a house knows there's something wrong with charging the entire purchase to the first dinner and throwing out the rest of the food when you do the books.
+If the store wants to know how to prevent somebody from taking the whole supply, I would start by asking how often the supply has failed to reach the next person and why. A large amount going out in one pair of hands may be on its way to several people who can't get there. A rule of one per person can be an exceptionally effective way of denying food to anybody who needs a friend to collect it. Allow collection for others. Keep some stock for later hours and fund a way to get food directly to people who have difficulty making the trip. Where supply is genuinely short, make the temporary limits clear and give staff an immediate source of additional help. Leave the interrogation of private households out of the job.
 
-Quite right. Let's keep the same weekly appetite and do the arithmetic over eight weeks. Eight purchases of ten ounces cost thirty-one dollars and ninety-two cents. Five purchases of sixteen ounces cost twelve dollars and twenty-five cents. Either way there's eighty ounces. The difference is nineteen dollars and sixty-seven cents. Divide by the five big jars and, allowing for rounding, we've got the writer's savings per jar right back again.
+Now we have something worth looking at. People are taking an item they rarely bought. What have we learned?
 
-That's an excellent argument for letting a participant skip three meetings.
+Possibly that price was keeping them away. Possibly they are trying it for the first time because a disappointment would cost them nothing. Perhaps it travels particularly well to someone who lives a long way off. I would resist the urge to turn a free distribution record into an equally confident account of the inner life of a neighborhood. If you want to know why people picked something, pay a few willing people for the time it takes to find out. Leave everybody else free to eat.
 
-How easy is it to do that? The shopping list is for eight shares. Does somebody else want my place when I sit one out? Can I come over anyway and help make the food and have some of the carrots and see how everybody's getting along? Can the household actually use those amounts when they're available without waste and within the limits of what they can safely keep? I wouldn't assume that last part with a perishable food. The arithmetic gives us a condition to satisfy. We still have to see if anybody can live that way.
+### The shame in a bad guess
 
-I'd be particularly interested in the right to keep coming over. There's a kind of purchase I might make with great regularity even though I have plenty of the product left. I like the people. It's a perfectly sound reason for spending a little money if I have it. It would be quite a shame to discover that the only way I could secure the full grocery savings advertised by my friends was to stay away from them for nearly half the gatherings.
+I think the freedom to make a disappointing choice deserves more space in our discussion of hunger. There is a great deal of difference between wondering whether you will like something and wondering what you are going to say to a child if you have spent the last money available on something they can't bring themselves to eat. Familiarity can be a very rational thing to buy. It can also be a pleasure. I would hate to be responsible for a public program whose entire account of success depended on making people give up a pleasure so they could prove they had been poor enough to deserve our sympathy.
 
-An invitation to attend without buying would help. So would finding out before the shopping whether somebody would like a smaller amount this time. Two people who each want half could arrange for a share between them. Somebody has to do the extra work of finding out, collecting the money, getting suitable containers and making sure both portions get where they're going. I wouldn't introduce a complicated ordering system into a perfectly enjoyable afternoon if the eight people involved were all very happy indeed to have a big jar every week.
+I would retire the language of clean food when it begins to sound like a description of the people buying it. A child can hear what we think of the household that sent them out the door. A parent can hear the disgust in a speech supposedly directed at a corporation and wonder how much of it would survive a visit to their home. I want the people who arrange the shelf space and buy the influence to have a very uncomfortable hearing. I would like the person who has just found something everybody at home will enjoy to have a lovely walk back.
 
-Which brings me to the reason they might be happy.
+There is an instructive difference here between a shop and an election. A person who fails to turn up at a polling place can at least appear in an argument about the number of people who stayed home. A person who has given up on a shop may be entirely absent from its account of the possible customers. I would be appalled by a proposal to solve that problem by keeping track of everybody who walks around a store and leaves empty handed. We don't need a file on the people we failed to feed.
 
-## What was the appetite before we priced it?
+We could instead make a public promise about availability, let independent visitors check it at the hours people say are difficult and ask residents who want to answer whether they were able to take home enough. Include people who never enter the store. Ask whether they were challenged on the way out and whether they could afford to get home. Keep paying attention after the novelty of the second delivery wears off. If the public money has bought a lower wholesale price and the store has pocketed the difference, I want the next contract to say exactly how that money is going to reach the shelf.
 
-I took the weekly consumption of ten ounces as a fact about the way this household likes to eat. All the author told me was what they buy.
+I have a fondness for a small contradiction this arrangement could produce. Someone can come in hungry after work, find exactly what they hoped would still be there, pick up enough for the people waiting for them and head straight home. Nobody has to stop them to explain the experiment. Nobody has to ask them for anything.
 
-There's a way of spreading something expensive on bread that consists of getting a little of the flavor all the way out to the edges and being able to see practically every feature of the bread through it. A person can get quite good at doing that. You can get an astonishing number of lunches out of a little container if you know exactly how many lunches there have to be.
-
-What happens to my calculation if the person doing the spreading has been looking forward for years to putting a great thick layer of the stuff on there and having some more on the side to eat with a carrot?
-
-They could go through sixteen ounces every week from now on. The larger cash saving would never materialize. I'd count the project a considerable success. In fact I'd like to be around for the discovery of how thick a layer this particular person actually likes. It could be somewhere well short of the ridiculous amount they put on the first time they're free to try it.
-
-There's another use for the extra food that I think goes pretty deep into the spiritual life of a household. A person who's good at getting through a week on a very exact quantity of something can be in the peculiar position of having to hope that nobody they love takes them up on an invitation.
-
-I find that a terrible thing to have to hold in your heart while you're offering somebody lunch. I want you to stay. I can already see which meal is going to be short if you do. I hope you'll understand how much I mean the first thing without making me tell you the second.
-
-There's an idea of generosity in which the person who makes the sacrifice gets the highest possible marks. I can see a great deal to admire in the willingness to go without something for the sake of a friend. I would also be very happy to join a purchasing association whose principal achievement was to take some of the sacrifice out of the ordinary exercise of affection. I'd like a person to be able to offer seconds with a perfectly undivided heart.
-
-So I'd put the two figures in the invitation if there's room. Here's what stays in your pocket if you usually buy one little tub and skip it this week. Here's what you could save over several purchases if the amounts work for you. Let people know whether they can come when they don't need any. Then I'd be very cautious about asking people to account for the difference between the savings we projected and the money they actually had left.
-
-I know where some of it could have gone. There could be two people sitting down to lunch, both of them eating considerably better sandwiches than the one I used to get out of the figures. One of them has just done something it's possible to spend a very long time longing to do for another human being.
-
-They made the second sandwich exactly as thick as the first.
+There it is again in the evening sales report. Absolutely no evidence of demand. This time I would be quite happy to frame it.
 
 ---
 
 ↩ [Reactions to Gemini Neon](README.md#read-1991) · [Gemini Neon](../../Gemini%20Neon/README.md#read-1991) · [Astra 6.3](../README.md#read-1991)
 
-<!-- source-blob 7f1a8e8649a5cd367bc70f2984ea3240d81593b2 -->
+<!-- source-blob f4e5f99369cd0332fb38e8c2445797de504bab3c -->

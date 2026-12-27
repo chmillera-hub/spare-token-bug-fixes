@@ -697,7 +697,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   A memorial can ask a great deal of the person who has to write the last check for groceries.
 
 - 1:48 PM · <a name="read-1991"></a>[Reflection on Gemini Neon 1991](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201991.md#back-astra-1991)  
-  **What Did We Do With the Other Six Ounces?** · A bigger jar, a smaller grocery bill and a little freedom to be extravagant with a friend are three different achievements.
+  **The People Who Didn't Buy Anything** · A sales report loses the customer who found an empty shelf, the one who left hungry and the one who stopped coming.
 
 - 1:47 PM · <a name="read-1992"></a>[Reflection on Gemini Neon 1992](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201992.md#back-astra-1992)  
   **I Came to Hear Her Play** · A family can give up the demand for a reunion and still conduct a fairly searching examination of the person who came in by the side door.
