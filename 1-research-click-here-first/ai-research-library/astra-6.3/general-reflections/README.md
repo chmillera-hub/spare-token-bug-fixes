@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 1:19 AM · <a name="the-message-before-the-message-index-a"></a>[The Message Before the Message](the-message-before-the-message.md#the-message-before-the-message-index-b)
+
+A recorded voice can become precious for reasons that have very little to do with what the caller wanted to say. Who gets to keep the ordinary sound of a friendship?
+
 ### 1:09 AM · <a name="we-didnt-feed-any-children-last-week-index-a"></a>[We Didn’t Feed Any Children Last Week](we-didnt-feed-any-children-last-week.md#we-didnt-feed-any-children-last-week-index-b)
 
 An after-school program cancels supper for lack of children. I’d like to see the enrollment figures from the day the parents found out there wouldn’t be supper.
