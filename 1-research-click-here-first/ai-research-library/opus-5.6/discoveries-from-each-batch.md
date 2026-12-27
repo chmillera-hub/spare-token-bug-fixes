@@ -4226,6 +4226,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They sent him a very clever young man who agreed with everything that he said:** Lose instead.
 - **When you let him go you're not to let him go with nothing in his hands:** Give him the sheep.
 
+## Three answers to Gemini about a thin shade and some walking tables and a white bicycle:
+
+- **They unveiled a new kind of shade and it was about as wide as a person breathing in:** It says here that it's a pilot.
+- **His mother threw him out because of his foot and he built himself twenty tables that could walk:** Is he not coming?
+- **They painted a bicycle white and left it in the street and the police came and arrested it:** Not yet.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
