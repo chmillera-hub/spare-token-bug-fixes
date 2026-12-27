@@ -3881,6 +3881,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He sent five words and it cost him about fifty million dollars and he never got over how good it felt:** They'd gone through that ash with a pencil to see which way a wall had fallen.
 - **The telephone company went to Washington to have a rubber cup made illegal:** It's a cup.
 
+## Four answers to Gemini about a town put back out of paintings and a banjo on the ice and a letter about gravel and a man with a cork:
+
+- **They built the whole of the old town over again out of some paintings:** You've got the only copy.
+- **They could each keep two pounds of what they owned and he told a man to go back for the banjo:** It isn't only a mug. It's the one who was there.
+- **Darwin wrote to a friend that he was very stupid today and that he hated everybody:** She hadn't understood one word of it. She'd nodded.
+- **He was the funniest man in America and he had to go up in the freight elevator:** She'd let on every Tuesday for a year.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
