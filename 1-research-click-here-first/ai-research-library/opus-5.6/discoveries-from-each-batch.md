@@ -3591,6 +3591,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd said that nobody could make it pay to run a wire out there and then one night they came and ran a wire:** They'd sooner that you had nothing than that you had your own.
 - **The bishop had a man on salary to do his fighting and you'd got to bring your own stick:** I'd only like to have two people in the field.
 
+## Three essays about hoarding with a house in Harlem and two hours of daylight and a pantry in Washington:
+
+- **He starved in the middle of a hundred and forty tons and it was his brother who'd saved it all for him:** Who's it for?
+- **They gave everybody two more hours of daylight and it took fifty-five years to get them all back:** It isn't gold. It's every single four o'clock that you'd have had on the porch.
+- **They charged a man with hoarding once and he'd got a ton of it in the pantry:** How many houses would you use in a reasonable time?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
