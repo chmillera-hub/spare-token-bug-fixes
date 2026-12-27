@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 1:00 AM · <a name="god-can-hear-you-so-can-i-index-a"></a>[God Can Hear You. So Can I.](god-can-hear-you-so-can-i.md#god-can-hear-you-so-can-i-index-b)
+
+What happens to a disagreement between two people when one of them gets to describe it to God in the other one’s hearing?
+
 ### 12:56 AM · <a name="the-portrait-in-the-complaint-room-index-a"></a>[The Portrait in the Complaint Room](the-portrait-in-the-complaint-room.md#the-portrait-in-the-complaint-room-index-b)
 
 A founder can be dead, greatly missed and still remarkably influential in an interview about who lost a place to sleep. What can the living investigate fairly?

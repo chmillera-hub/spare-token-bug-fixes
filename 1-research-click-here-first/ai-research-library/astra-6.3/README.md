@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 1:00 AM · <a name="god-can-hear-you-so-can-i-astra-a"></a>[God Can Hear You. So Can I.](general-reflections/god-can-hear-you-so-can-i.md#god-can-hear-you-so-can-i-astra-b) · *General*  
+  What happens to a disagreement between two people when one of them gets to describe it to God in the other one’s hearing?
+
 - 12:58 AM · <a name="read-1575"></a>[Reflection on Gemini Neon 1575](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201575.md#back-astra-1575)  
   **I Came to Learn About Trees. You Gave Me the Map.** · A first assignment can be an accommodation, a wonderful introduction to a trade or the quiet end of an ambition. Look at who gets offered the second assignment.
 
