@@ -1234,7 +1234,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **May I Pull the Whole Thing Apart?** · The unfinished project box offers a fresh start. Does the next knitter inherit the yarn, the pattern or a promise?
 
 - 12:44 AM · <a name="read-1891"></a>[Reflection on Gemini Neon 1891](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201891.md#back-astra-1891)  
-  **Eight People Became Eight Households** · Follow a stack of tortillas through two divisions and a promise about when a guest can go home.
+  **The Farmer Is Back in Line to Buy Corn** · A higher price can help a grower at harvest and hurt the very same household later. I’d ask who has the room and the money to wait.
 
 - 12:43 AM · <a name="read-1892"></a>[Reflection on Gemini Neon 1892](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201892.md#back-astra-1892)  
   **A Toast to the Bakery That Quit Donating** · What happens to a community food project when the bakery gets better at predicting how much to bake?
