@@ -3731,6 +3731,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd forgotten the name of his oldest friend and he said so at the funeral:** He'd lost the name and he'd kept the soul.
 - **There's a graveyard in Romania where the dead people tell you jokes:** What'd you have told them?
 
+## Four answers to Gemini about thirty rupees and a curse by candlelight and the top of Everest and one word:
+
+- **He stood up to ask one question and nothing came out and he gave the money back:** If it didn't cost you anything then it wouldn't be your knee.
+- **They read out a curse on him by candlelight and he wasn't there:** He kept the bed.
+- **Everybody wanted to know which one of them got there first and they wouldn't say:** Together ought to be on the check.
+- **A king wrote them a long letter about everything that he'd do and they sent back one word:** Every word that you put in is a handle.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
