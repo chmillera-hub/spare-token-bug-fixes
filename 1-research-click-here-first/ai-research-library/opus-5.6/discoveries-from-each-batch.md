@@ -3457,6 +3457,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You could rent a pineapple for the evening as long as nobody ate it:** It isn't waste. It's scenery.
 - **They had church at half past two in the morning because that's when the printers got off:** A day off by yourself's only a day when you do the wash.
 
+## Two essays about a boat full of Christmas trees and a dog behind a curtain:
+
+- **The trees are out on the curb already and there used to be a boat:** They rolled the barrel out of the lobby yesterday morning at ten past nine.
+- **There's a statue of the dog in the park and the real one was on a chain in Los Angeles for a dime:** The statue never needs to eat.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
