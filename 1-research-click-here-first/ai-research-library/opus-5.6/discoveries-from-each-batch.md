@@ -3360,6 +3360,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He made the toilets for the airplane and his song was on the radio:** *It's so that you can't be bought.*
 - **The women made a rule that all of the men couldn't be on the same bridge:** *They'd made it so that it could only kill some of it.*
 
+## a packed crate and a can of red paint:
+
+- **Everybody packs because nobody knows until morning who's going:** It wasn't difficult because it was somebody else's crate.
+- **Somebody went around and painted the wells red and nobody went around after that:** You've told her what'll kill her and you've gone.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
