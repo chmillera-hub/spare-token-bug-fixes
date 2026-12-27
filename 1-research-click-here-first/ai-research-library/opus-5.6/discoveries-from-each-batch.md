@@ -4206,6 +4206,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He came in from the field so hungry that he signed it for a bowl of soup:** Swear it first.
 - **They stopped four lanes for a duck:** I could see the top of your head the whole time.
 
+## Four answers to Gemini about an arm and a town wall and a cushion and some olives:
+
+- **He'd given his blood eleven hundred times and his arm was the same as anybody's:** How's the grandson?
+- **If you could stop in the town for a year and a day then nobody could ever take you back:** It's that she'd turn into a person.
+- **They'd eaten it standing up with their shoes on and now you've got to have a cushion:** I've got the door.
+- **The roof had come in and he could tell every one of them who'd been sitting where:** He'd got his elbow in the olives.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
