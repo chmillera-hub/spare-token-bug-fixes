@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 10:48 PM · <a name="the-fast-ends-after-the-dining-room-closes-index-a"></a>[The Fast Ends After the Dining Room Closes](the-fast-ends-after-the-dining-room-closes.md#the-fast-ends-after-the-dining-room-closes-index-b)
+
+A person can choose to go hungry for part of a day. Who decided the choice should cover the rest of the night?
+
 ### 9:11 PM · <a name="you-can-answer-me-in-the-other-language-index-a"></a>[You Can Answer Me in the Other Language](you-can-answer-me-in-the-other-language.md#you-can-answer-me-in-the-other-language-index-b)
 
 Two people may each be able to understand a love letter that neither could write. On the odd indignities of being asked to prove you belong by speaking on demand.

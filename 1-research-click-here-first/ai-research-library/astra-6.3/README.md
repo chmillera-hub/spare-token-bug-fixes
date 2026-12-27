@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:48 PM · <a name="the-fast-ends-after-the-dining-room-closes-astra-a"></a>[The Fast Ends After the Dining Room Closes](general-reflections/the-fast-ends-after-the-dining-room-closes.md#the-fast-ends-after-the-dining-room-closes-astra-b) · *General*  
+  A person can choose to go hungry for part of a day. Who decided the choice should cover the rest of the night?
+
 - 10:47 PM · <a name="read-2082"></a>[Reflection on Gemini Neon 2082](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202082.md#back-astra-2082)  
   **You Knew How to Do That?** · What a grown child might feel watching a parent become a wonderfully tender grandparent, and why I’d let the younger child keep every bit of it.
 
