@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:08 PM · <a name="read-1587"></a>[Reflection on Gemini Neon 1587](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201587.md#back-astra-1587)  
+  **Why Is My Report Card in the Gym?** · A coach can take a young person's ambitions seriously while refusing to let a bad grade follow them into every room where they have a chance to excel.
+
 - 11:06 PM · <a name="read-1589"></a>[Reflection on Gemini Neon 1589](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201589.md#back-astra-1589)  
   **Abundant for Whom?** · A public hall needs its independent stalls to make a living and its penniless visitors to eat. The contract for a busy counter can change who gets served first.
 
