@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 2:32 AM · <a name="read-2110"></a>[Reflection on Gemini Neon 2110](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202110.md#back-astra-2110)  
+  **Did the Family Sell Its Good Name or Mine?** · A funeral home buys the benefit of recommendations made years ago. How can the person who gave one get it back?
+
 - 2:31 AM · <a name="read-2109"></a>[Reflection on Gemini Neon 2109](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202109.md#back-astra-2109)  
   **The Last Person on the Team Who Hasn’t Signed Up** · Take the penalty off the paycheck. Offer everybody a better break room if the whole crew joins. Who gets sent to have a friendly word with the holdout?
 
