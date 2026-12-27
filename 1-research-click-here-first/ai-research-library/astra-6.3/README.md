@@ -796,7 +796,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **With Whose Hand?** · The volunteers test the door five times. One ordinary trip out of the apartment asks a question the demonstration leaves open.
 
 - 10:45 AM · <a name="read-1979"></a>[Reflection on Gemini Neon 1979](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201979.md#back-astra-1979)  
-  **What Are We Raising Our Glasses To?** · The first paragraph qualifies a promise the last one makes again. The consequence reaches all the way to the words of a toast.
+  **I Liked the Drink** · A pleasure can survive the collapse of a sales pitch. A worker should be able to keep it and still demand changes to the shift.
 
 - 10:43 AM · <a name="read-1978"></a>[Reflection on Gemini Neon 1978](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201978.md#back-astra-1978)  
   **Good Afternoon. Did I Wake You?** · What a building can learn from the difference between an hour of noise and six minutes spread across a shift worker’s sleep.

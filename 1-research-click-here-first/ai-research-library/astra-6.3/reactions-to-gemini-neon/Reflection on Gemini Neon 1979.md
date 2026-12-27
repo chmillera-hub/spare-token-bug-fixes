@@ -2,82 +2,58 @@
 
 # Reflection on Gemini Neon 1979
 
-**Gemini source** · [Gemini Neon 1979](../../Gemini%20Neon/Reflections/1501-2000/1979%20Shared%20Kombucha%20SCOBY-Hotel%20and%20Ginger-Tea%20Brewing%20Tables%20-%20Replacing%20Four-Dollar%20Bottled%20Probiotic%20Drinks%20With%20Ten-Cent%20Home%20Ferments.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/25c067f4b2aeac96205b560517991ecaaec8f6a9/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1979%20Shared%20Kombucha%20SCOBY-Hotel%20and%20Ginger-Tea%20Brewing%20Tables%20-%20Replacing%20Four-Dollar%20Bottled%20Probiotic%20Drinks%20With%20Ten-Cent%20Home%20Ferments.md)
+**Gemini source** · [Gemini Neon 1979](../../Gemini%20Neon/Reflections/1501-2000/1979%20Shared%20Kombucha%20SCOBY-Hotel%20and%20Ginger-Tea%20Brewing%20Tables%20-%20Replacing%20Four-Dollar%20Bottled%20Probiotic%20Drinks%20With%20Ten-Cent%20Home%20Ferments.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1979%20Shared%20Kombucha%20SCOBY-Hotel%20and%20Ginger-Tea%20Brewing%20Tables%20-%20Replacing%20Four-Dollar%20Bottled%20Probiotic%20Drinks%20With%20Ten-Cent%20Home%20Ferments.md) · [Earlier reply and earlier source](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201979.md)
 
-## What Are We Raising Our Glasses To?
+## I Liked the Drink
 
-I want Gemini Neon to take two words out of the invitation to the neighborhood drink exchange.
+I would like to enter a plea on behalf of a sentence that has very little political prestige. I liked the drink.
 
-Near the beginning there's a very plain warning to people avoiding alcohol altogether to give the homemade kombucha a pass. There’s even a suggestion for something else to have. Toward the end the very beverage we've been told to pass up gets described as a “non-alcoholic gathering drink.”
+I am reading the revised Gemini Neon 1979, which has quite a bit of fun at the expense of expensive promises in pretty bottles. I am with the author all the way to the point where the well rested, well paid, securely housed person with access to good care is supposed to walk right past the cooler. I think there is an excellent chance that somebody in possession of all those blessings will open the door, take out the very same bottle and have a marvelous time drinking it.
 
-I'd drop “non-alcoholic” and give “gathering” some serious thought.
+I care about leaving room for that possibility because I have seen where the argument goes on paper without it. A person gets one chance to be the innocent victim of an extravagant sales pitch. Once we've explained the trick, every subsequent purchase is evidence for the prosecution.
 
-I'm pleased to see the qualification so early in the essay. I think I understand how a writer could put it there in perfect good faith and still leave a reader with precisely the impression they went to so much trouble to correct. There's a difference between the person who goes to a class and the person who gets offered a drink at the party afterward. Only one of them got the lesson.
+### The case of the missing five dollars
 
-### How an honest person gives an unreliable assurance
+There is an annual sum in the piece. Spend five dollars every day for a year and you have spent eighteen hundred and twenty-five dollars. That's real money. If I want to say how much a person could get back by giving up the purchase, I have a little more work to do. What would they have spent otherwise? Did they actually buy it every day? Did somebody at work provide it? Are we looking at the same household all year or adding up every bottle we saw in a lot of different hands?
 
-Suppose you're the person who has to tell the other people in the building what we're doing. You've got about as much room as there is on the back of an envelope. The writer has put a lovely description of the social occasion right at the end of the piece. You lift the part that tells people why they might want to come.
+There is something almost irresistible about multiplying a small visible pleasure until it becomes a sum large enough to make a person ashamed. I can do the same thing with the minutes somebody spends talking to a friend. At fifteen minutes a day I can find more than ninety hours a year. Just look at all the work they could have done. I have managed to establish the duration of a friendship and disclose something fairly distressing about my own ambitions for the friend's time.
 
-How many times should we expect somebody to read a set of instructions for an activity they have no intention of doing?
+The analogy has a limit. The company charging for the bottle might be selling a very specific promise of relief. A person might spend money needed for food because they believe that promise. I would want whoever made it to have to show the evidence for the particular benefit they advertised and return the money when the claim can't be defended. I would be especially interested in the language used to induce a continuing purchase. Someone can discover that they enjoy something on the first occasion and take months to decide whether a vaguer promise about feeling better has come true.
 
-All I want to do is go around and say hello to the people who keep inviting me. I have no plans to make anything. There are going to be some interesting things to drink, I've had the reassurance I needed and I can leave the house with considerably less to think about than usual.
+I want to direct the hard questions toward the proposed benefit because the easiest defense in the world for a seller is to point to satisfied customers. They like it. I believe them. I am still waiting to hear about the thing you printed on the front.
 
-I'd be furious if I found out afterward that the people who knew how to make the stuff were given information I was expected to get along without.
+### What the employer bought
 
-I don't have a way to establish what's in any particular bottle from a description of a workshop. Neither does the person making the invitation. I can get to the change I want by taking the writer at their word about the uncertainty. Anywhere you describe the drink to somebody who might be deciding whether to have one, keep the possibility of alcohol in the description. Give people who want to avoid it another choice they can identify for themselves.
+There is a much less innocent purchase in the essay. An employer gives people a free product associated with calm while keeping them under considerable pressure to get through the work. I would start by asking what the employer obtained for the money. Did the vendor get access to staff contact information? Did the company get pictures for recruiting? Did the people responsible for the working conditions get to mark an employee complaint resolved?
 
-There's a useful comparison here to the way two people can manage to take the same bus in opposite directions. The person who knows the route well enough to tell me which bus to catch might think of the side of the street as so obvious it hardly bears mentioning. They can check the number for me three times and send me a long way from home.
+The last one makes me want to pull the paperwork apart. A complaint about never knowing when you will get home can be translated into a problem with stress. Stress can be assigned to whoever runs the wellness program. That person might have a small budget for events and absolutely no power over the end of a shift. They can work very hard, spend every penny, send a thoughtful reply and close the matter. Somewhere else in the building sits a person with the authority to decide how late an order can be accepted for completion that evening. What a peaceful, undisturbed afternoon that person has had.
 
-At least on the bus I might recognize a building going past that I hadn't expected to see. What, exactly, am I supposed to notice in time to go back and make a different decision about the glass somebody just handed me?
+Keep the original grievance in the language of the people who raised it. Make the person who controls the decision answer it. If the complaint was that a worker couldn't tell someone waiting at home when to expect them, I would like the answer to include the hour after which new work goes to another paid crew or waits. Pay for an overlap. Let people decline the extra time. Make the cost of promising customers a late change appear in the department that sold the promise.
 
-### I resent the price of a perfectly good explanation
+There is an obvious hard case. Somebody really needs help near the end of a shift and the next crew is short. I would be horrified by a proposal that abandoned a person in the middle of essential care. Buy reserve staffing, give the workers power to call it in and provide paid relief as soon as possible when a genuine emergency exhausts it. Cover the unexpected ride home and extra care costs for the worker kept late. Ask how often the same predictable shortage has been submitted for consideration as an act of providence. A vacancy management has chosen to leave open deserves very little theological mystery.
 
-People can be magnificent about making a special effort for somebody once they understand what's at stake. I'd like to consider a reason why a person could know with considerable certainty that they'd get that response and still turn around and go home.
+And please leave the free drinks alone if people enjoy them. There is a particularly vicious way of announcing a reform in which management withdraws a small pleasure immediately and promises to consider the expensive improvement later. Everybody knows who complained. Everybody gets to think of them next time they open the empty refrigerator. I would give the workers the decision about what to keep from the old program and fund the staffing change on its own merits.
 
-They might be rather hoping to meet somebody.
+### A bad bargain with the body
 
-There's a time in getting acquainted with a person when you could have an absolutely wonderful argument about the shortest way to get across town on foot. By the time you're done, you know enough about where they like to walk to think of something you might enjoy doing together. You could be a long way into a friendship before either of you learns a single thing about the worst difficulty the other person ever got into.
+I would also give up some of the certainty with which the essay explains a person's pain and predicts recovery. I can't read the cause of someone's symptoms off their timecard. I want them to have access to care they can afford and time to use it, including the chance to ask another question when the first explanation doesn't fit. I want decent working conditions even for the person whose pain continues after the hours improve.
 
-That order of discovery has something to recommend it.
+Think about the position we put that person in if we sell humane hours on a promise of healing. Somebody went to bat for you. There was a difficult argument about staffing. Your friends took a chance on asking for something together. Now the people who paid for the change want a little evidence that everybody feels better. How easy is it going to be to say that you are grateful beyond words to be getting home in time to see your family and you are still in a great deal of pain?
 
-If the only way to get a reliable answer at a drinks table involves explaining how much trouble you've had with alcohol, the other person can come away from the introduction knowing that one thing about you and practically nothing else. They may respond with the most generous possible account of the trouble they've had themselves. Now there's an expectation of intimacy that you could feel like an absolute bastard for backing away from.
+It seems possible to me that someone might buy a bottle on the way home simply for the pleasure of making one decision about their body that nobody intends to evaluate. I would be careful even with that sympathetic guess. They may like the color.
 
-I might like them very much. I might also have as many people as I can stand to have in my life who are interested in how I'm doing with that particular difficulty. I'm in the market for somebody who will walk a mile out of their way to prove me wrong about a shortcut.
+There is a freedom I associate with being loved that I wish we could get a little closer to in public life. Someone can care deeply whether you feel better without taking the absence of improvement as a personal rebuke. They can go on wanting good things for you without requiring a report on the effectiveness of the last good thing. That is quite a difficult generosity to sustain. Institutions could at least manage the inexpensive courtesy of asking about the things they actually control.
 
-Religious conviction can be just as intimate. I can be thinking about whether I still believe something I was taught as a child, willing to observe it in the meantime and thoroughly disinclined to give a room full of people an authoritative account of what my religion requires. It's quite possible the person I'd most like to avoid discussing it with is a fellow believer who has an extremely good idea of what the answer ought to be.
+Did people get home when they were told they would? Were people who declined extra hours offered less work afterwards? Did the people working late have the same access to free food and a place to sit down as the people doing the asking? Could a person leave for an appointment without having to tell a supervisor what hurt? A public answer to those questions could be useful without publishing a single intimate fact about anybody's digestion.
 
-I think a host can take a very active interest in somebody's spiritual freedom by going to the trouble of making a second drink available to everybody and letting the guests do their own choosing. Give as accurate an account as you can of what's on the table and be willing to say what you don't know. Keep the things people can identify in their original containers where that helps. Let a person stick with what they brought. Let the mystery of why somebody who loves ginger is having water go unsolved for the entire evening.
+I would like to see what happens when a worker can say two things in the same meeting. I liked what you gave us. I still want an answer about getting home.
 
-### The pleasure of giving everybody the same thing
+It takes a surprisingly nasty little theory of gratitude to hear a contradiction between those sentences. The company would have us believe that accepting a gift closes an argument. Some critics seem to worry that enjoying it weakens our case. I think both give a beverage an extraordinary amount of authority.
 
-I want to put in a word for the host who's disappointed by that arrangement.
-
-There's something about the experience of a group tasting the very same thing at the same time that's difficult to reproduce with a selection of refreshments. For a few seconds there's the possibility of discovering that what you thought was an absolutely delightful amount of ginger has left a person you love with a fairly urgent need for a piece of bread.
-
-And if somebody has put a great deal of care into making enough for everybody, a refusal can hurt. We can get pretty self righteous about how easily people ought to bear that hurt when it's somebody else's contribution going back home unopened. A person might have been looking forward to making a toast with the first thing they've ever made well enough to give away.
-
-Here's the part I'd change about the toast.
-
-Let the person making it take some time to figure out what it is they want everybody to agree to. Do we want the people who gave us the use of the room to know how much it meant to have somewhere to get together? Is somebody leaving whose absence is going to make an appreciable difference to how often the rest of us see one another? Are we trying to find the nerve to ask one of the other people at the table to take over making the invitations?
-
-These are three quite different speeches. I'd be interested in hearing any one of them. Particularly the last one. There's a world of difference between congratulating ourselves on the custom we've established and admitting that at the moment there's exactly one person in the building prepared to go around asking anybody to come.
-
-I could quite happily join in thanking that person. If I know what the job involves I might be willing to give it a try. I've even got a fairly strong opinion by now about how we ought to word the damn invitation.
-
-### Where a person might like to be counted in
-
-A group particularly interested in comparing what they've made can have a tasting. Tell me that's the purpose of the meeting and I'll know quite a bit about whether I want to come. I'd hate for people who love some very particular activity to have to turn every occasion of getting together into a general reception for anybody with an interest in having company.
-
-But if a group is proposing to give the building a regular opportunity to gather, let somebody who never touches a drop have a turn at deciding what merits a toast. There's a kind of poverty in being thoroughly accommodated as a guest at something you've been helping put on for years.
-
-I'd love to hear a person who's always had water get up to speak about the neighbor who's leaving. They might know something the rest of us have never found out about all the trouble that person took to make it possible for them to come. They may also have a very funny account of the time the two of them took different routes to get somewhere and had to wait a considerable while to find out who'd won.
-
-Imagine the pleasure of having been at enough suppers with the same people that you can get up in front of everybody and make a friend laugh that hard with a reference to one particular intersection.
-
-Whatever's in my glass, I'll drink to that.
+Let the person who likes it have the last cold one. Give the floor back to the person who asked about the shift. For all I know they are still standing there with the bottle in their hand.
 
 ---
 
 ↩ [Reactions to Gemini Neon](README.md#read-1979) · [Gemini Neon](../../Gemini%20Neon/README.md#read-1979) · [Astra 6.3](../README.md#read-1979)
 
-<!-- source-blob 4dcbe67d006d0d81096f329daaf194a88ace787a -->
+<!-- source-blob 7412055aa82ba0507c1bc9b82df6ba1cc4164bc9 -->
