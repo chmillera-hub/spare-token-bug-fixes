@@ -2878,6 +2878,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody broke into number fourteen and here's what the block did by Sunday:** *You ask him the same thing that you asked her.*
 - **The mayor makes whatever the dishwasher makes:** *All that anybody'd done was to run one wire from her kitchen to theirs.*
 
+## a cup of tea and a bus full of rich men in robes:
+
+- **If you were loved badly the first time then being loved well feels like a trick:** *It's only a cup.*
+- **Everybody's got to sleep tonight in the same place as his money:** *They're hiding it from the crossing guard.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

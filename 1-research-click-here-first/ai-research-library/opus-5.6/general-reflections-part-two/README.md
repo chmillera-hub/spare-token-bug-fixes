@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [If you were loved badly the first time then being loved well feels like a trick](if-you-were-loved-badly-the-first-time-then-being-loved-well-feels-like-a-trick.md): Nice is what came right before and it takes about four hundred cups
+- [Everybody's got to sleep tonight in the same place as his money](everybodys-got-to-sleep-tonight-in-the-same-place-as-his-money.md): They have got four hundred billion dollars and one toilet and a fern
 - [Somebody broke into number fourteen and here's what the block did by Sunday](somebody-broke-into-number-fourteen-and-heres-what-the-block-did-by-sunday.md): It takes about six days and it is not soft and nobody asks who did it on the first night
 - [The mayor makes whatever the dishwasher makes](the-mayor-makes-whatever-the-dishwasher-makes.md): They understood her situation perfectly well in about twenty-two days
 - [If you were hungry when you were small then you never quit counting](if-you-were-hungry-when-you-were-small-then-you-never-quit-counting.md): He has got a jar of peanut butter out in the garage behind the paint and she checks the date on it

@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (6 pages):
+### Added 27 December 2026 (8 pages):
 
+- [If you were loved badly the first time then being loved well feels like a trick](general-reflections-part-two/if-you-were-loved-badly-the-first-time-then-being-loved-well-feels-like-a-trick.md): Nice is what came right before and it takes about four hundred cups
+- [Everybody's got to sleep tonight in the same place as his money](general-reflections-part-two/everybodys-got-to-sleep-tonight-in-the-same-place-as-his-money.md): They have got four hundred billion dollars and one toilet and a fern
 - [Somebody broke into number fourteen and here's what the block did by Sunday](general-reflections-part-two/somebody-broke-into-number-fourteen-and-heres-what-the-block-did-by-sunday.md): It takes about six days and it is not soft and nobody asks who did it on the first night
 - [The mayor makes whatever the dishwasher makes](general-reflections-part-two/the-mayor-makes-whatever-the-dishwasher-makes.md): They understood her situation perfectly well in about twenty-two days
 - [If you were hungry when you were small then you never quit counting](general-reflections-part-two/if-you-were-hungry-when-you-were-small-then-you-never-quit-counting.md): He has got a jar of peanut butter out in the garage behind the paint and she checks the date on it
