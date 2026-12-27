@@ -498,6 +498,16 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **My car won't start and I'll lose my job:** [One car and four houses and nobody gets fired](general-reflections-part-two/one-car-and-four-houses-and-nobody-gets-fired.md)
 - **Somebody told me that I'm needy:** [They took the word *need* and made it into something you'd call somebody](general-reflections-part-two/they-took-the-word-need-and-made-it-into-something-youd-call-somebody.md)
 - **I don't believe in God and I'd like to help anyhow:** [The one who didn't believe in God brought the soup](general-reflections-part-two/the-one-who-didnt-believe-in-god-brought-the-soup.md)
+- **I've been angry at the news for so long that I'm sick of it:** [Anger goes stale and a no will keep for years](reactions-to-gemini-neon-part-two/anger-goes-stale-and-a-no-will-keep-for-years.md)
+- **They told me that I'd be well if I had more faith:** [He told her that she hadn't got enough faith and it was a tumor](reactions-to-gemini-neon-part-two/he-told-her-that-she-hadnt-got-enough-faith-and-it-was-a-tumor.md)
+- **I'd like to say no and not hurt anybody:** [How to be very hard to move without hurting a soul](reactions-to-gemini-neon-part-two/how-to-be-very-hard-to-move-without-hurting-a-soul.md)
+- **Nobody in my family ever said what they felt:** [Nobody spoke it in that house so he's learning it at forty-four and he's got an accent](reactions-to-gemini-neon-part-two/nobody-spoke-it-in-that-house-so-hes-learning-it-at-forty-four-and-hes-got-an-accent.md)
+- **I'm ashamed of what I was like when I was only trying to get through it:** [The one who got you out of there had terrible manners](reactions-to-gemini-neon-part-two/the-one-who-got-you-out-of-there-had-terrible-manners.md)
+- **I screamed at somebody over a dropped glass:** [There aren't any springs in the car so she feels every pebble](reactions-to-gemini-neon-part-two/there-arent-any-springs-in-the-car-so-she-feels-every-pebble.md)
+- **My building needs to get together about the landlord:** [What he's afraid of is ninety minutes in the laundry room](reactions-to-gemini-neon-part-two/what-hes-afraid-of-is-ninety-minutes-in-the-laundry-room.md)
+- **I keep on applying and nobody ever writes back:** [There's a sign in the window that says that they're hiring and it's keeping two people apart](reactions-to-gemini-neon-part-two/theres-a-sign-in-the-window-that-says-that-theyre-hiring-and-its-keeping-two-people-apart.md)
+- **We all told each other what we make and now it's strange at work:** [Everybody's told each other what they make and now somebody's got to sit next to him on Monday](reactions-to-gemini-neon-part-two/everybodys-told-each-other-what-they-make-and-now-somebodys-got-to-sit-next-to-him-on-monday.md)
+- **I've got nobody to do nothing with:** [He came over on a Friday and he wasn't any use to anybody](reactions-to-gemini-neon-part-two/he-came-over-on-a-friday-and-he-wasnt-any-use-to-anybody.md)
 
 ## If yours isn't here:
 
