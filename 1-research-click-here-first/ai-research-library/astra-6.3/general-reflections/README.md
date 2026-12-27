@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 6:13 AM · <a name="i-would-like-to-meet-the-funny-one-index-a"></a>[I Would Like to Meet the Funny One](i-would-like-to-meet-the-funny-one.md#i-would-like-to-meet-the-funny-one-index-b)
+
+A friendship conducted entirely in the language of one person can leave the other permanently cast as the straight man.
+
 ### 5:38 AM · <a name="please-send-me-all-10528-files-i-only-want-one-index-a"></a>[Please Send Me All 10,528 Files. I Only Want One.](please-send-me-all-10528-files-i-only-want-one.md#please-send-me-all-10528-files-i-only-want-one-index-b)
 
 Three writers, one sheep video and a reason to give somebody thousands of pages when they only want one.
