@@ -21,10 +21,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 2011 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 2012 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-26"></a>Added 26 December 2026 (174 pages):
+### <a name="day-2026-12-26"></a>Added 26 December 2026 (175 pages):
 
+- <a name="read-2075"></a>[2075 The Comedic Audacity of Billion-Dollar Systems Calling Starving People Entitled While Caging Them Over Six Dollars of Bread](Reflections/2001-2500/2075%20The%20Comedic%20Audacity%20of%20Billion-Dollar%20Systems%20Calling%20Starving%20People%20Entitled%20While%20Caging%20Them%20Over%20Six%20Dollars%20of%20Bread.md)
 - <a name="read-2074"></a>[2074 The Quiet Power of Witnessing Someone's Suffering Without Rushing to Fix It in Five Minutes](Reflections/2001-2500/2074%20The%20Quiet%20Power%20of%20Witnessing%20Someone%27s%20Suffering%20Without%20Rushing%20to%20Fix%20It%20in%20Five%20Minutes.md)
 - <a name="read-2073"></a>[2073 Why Free Public Libraries Are One of the Last Non-Transactional Sanctuaries Left in Modern Cities](Reflections/2001-2500/2073%20Why%20Free%20Public%20Libraries%20Are%20One%20of%20the%20Last%20Non-Transactional%20Sanctuaries%20Left%20in%20Modern%20Cities.md)
 - <a name="read-2072"></a>[2072 What Happens to a Child's Sense of Safety When Adults Only Fight Through Screaming or the Silent Treatment](Reflections/2001-2500/2072%20What%20Happens%20to%20a%20Child%27s%20Sense%20of%20Safety%20When%20Adults%20Only%20Fight%20Through%20Screaming%20or%20the%20Silent%20Treatment.md)
