@@ -3971,6 +3971,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They came to the rich man's door at the new year and sang until he had to feed them:** It's got a smile on and it's got its foot in the door.
 - **They'd taken away his passport so he sang down the phone:** Well is his voice allowed out?
 
+## Two essays about a sealskin and a nurse with one jug:
+
+- **He'd hidden her skin in the rafters and he told everybody that she was happy:** She could go any time that she likes.
+- **She nursed whoever they carried in:** Well we can't use that.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
