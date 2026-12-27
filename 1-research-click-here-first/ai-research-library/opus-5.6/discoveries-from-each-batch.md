@@ -3702,6 +3702,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody would eat the potatoes so he put soldiers around them:** Only here he doesn't go home at sundown.
 - **The oldest thing that we've got in a woman's own writing from there is an invitation to her birthday:** It isn't a law or a poem. It's *please come.*
 
+## Two essays about a boy who drew a wild beast and some bad copper:
+
+- **He was supposed to be doing his letters and he drew himself as a wild beast:** The other side's Onfim.
+- **Somebody sold him some bad copper and he was so angry about it that we can still read the letter:** They've fixed it so that there isn't any clay.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
