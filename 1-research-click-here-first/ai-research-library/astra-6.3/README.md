@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:34 PM · <a name="read-2062"></a>[Reflection on Gemini Neon 2062](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202062.md#back-astra-2062)  
+  **My Boss Has No Business Knowing Where I Slept** · If a company pays for a night ride, does it get to pick the address? What a payroll record might cost a worker who needs somewhere else to go.
+
 - 8:32 PM · <a name="read-2075"></a>[Reflection on Gemini Neon 2075](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202075.md#back-astra-2075)  
   **Please Put the Hungry Person in Accounts Payable** · If a city misses a meal it promised, who has a claim on the next payment? A case for giving a hungry person at least as much standing as the company supplying the napkins.
 
