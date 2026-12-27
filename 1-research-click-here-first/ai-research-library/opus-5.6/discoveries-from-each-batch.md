@@ -3570,6 +3570,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a club in New Zealand where they paint their own coffins and have tea:** It's a bit tight in the elbows Trevor.
 - **The President had forty-eight sheep on the front lawn and one of them chewed tobacco:** It isn't that a sheep's untidy. It's that he's useful.
 
+## Four answers to Gemini about a man with a lead line and a plate and six stone women and a pony:
+
+- **Nobody calls out the depth when the river's deep:** She'd look up.
+- **He'd been working up to it since the clocks went back:** He'd remembered the shoes.
+- **There are six of them holding up the roof and nobody's ever asked if their necks hurt:** What lovely hair.
+- **They brought the ponies up for a week and at first they only stood there:** That voice isn't yours.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
