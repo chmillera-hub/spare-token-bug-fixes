@@ -3869,6 +3869,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The donkey had worked for him for twenty years and he heard him ask what the hide would fetch:** You can find something better than being dead just about anywhere.
 - **They'd only got twelve gold plates so they left one of the wise women off of the list:** He could have had the china one himself.
 
+## Two essays about a wall with a salad behind it and a man in a hall:
+
+- **She'd sooner have died than gone another day without some of what was growing over that wall:** There's a gate.
+- **Her father was there the whole time:** He'd got the paper up and he hadn't turned the page.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
