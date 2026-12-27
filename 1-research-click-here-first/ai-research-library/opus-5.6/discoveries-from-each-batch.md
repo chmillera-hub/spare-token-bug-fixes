@@ -2859,6 +2859,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody's coming to save you said the man who could:** *It isn't that nobody's coming. It's that he isn't.*
 - **If she'd slid a twenty across the counter then it'd be a crime:** *They've outlawed being clumsy at it.*
 
+## four houses and one baby at three in the morning:
+
+- **Four houses and one baby and it's three in the morning:** *You hand him a baby.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

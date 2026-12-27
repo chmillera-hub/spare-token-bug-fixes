@@ -65,8 +65,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (831 pages):
+### Added 26 December 2026 (832 pages):
 
+- [Four houses and one baby and it's three in the morning](general-reflections-part-two/four-houses-and-one-baby-and-its-three-in-the-morning.md): A plan for the first twelve weeks with three shifts and an old man in his slippers
 - [*Nobody's coming to save you* said the man who could](general-reflections-part-two/nobodys-coming-to-save-you-said-the-man-who-could.md): He has got a gate and an orange car and there was an aunt with a couch in episode forty
 - [If she'd slid a twenty across the counter then it'd be a crime](general-reflections-part-two/if-shed-slid-a-twenty-across-the-counter-then-itd-be-a-crime.md): They have not outlawed buying people and they have outlawed being clumsy at it
 - [Nine things that you'd have to believe in order to sleep at night if you owned her building](general-reflections-part-two/nine-things-that-youd-have-to-believe-in-order-to-sleep-at-night-if-you-owned-her-building.md): There are some sentences that hold up the bed and somebody went around and collected them
@@ -126,5 +127,4 @@ Days are in Chicago time.
 - [How to find out who it is that really owns it](general-reflections-part-two/how-to-find-out-who-it-is-that-really-owns-it.md): A thing that has got no face can go on forever and as soon as it has got one then it is only a man and he can be asked
 - [Eleven weeks to go from strangers to somebody who'd know if you were gone](general-reflections-part-two/eleven-weeks-to-go-from-strangers-to-somebody-whod-know-if-you-were-gone.md): A war will do it to you in a week and so will being nineteen and this is a way for two people to do it on purpose
 - [Eight weeks to make one hospital quit suing people](general-reflections-part-two/eight-weeks-to-make-one-hospital-quit-suing-people.md): You do not have to be stronger than nine floors and you only have to stand in the one place where it is ashamed
-- [The first hour on the sidewalk with somebody's whole life in bags](general-reflections-part-two/the-first-hour-on-the-sidewalk-with-somebodys-whole-life-in-bags.md): It is the kids and the medicine and the shoebox and the thing that nobody could ever buy her again
 
