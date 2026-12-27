@@ -4036,6 +4036,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody's cross with the little girl and nobody's asked why she was so hungry:** It's three things and she'd gone around in the right order.
 - **She paid for the legs with her voice and then nobody could make out what she wanted:** You left it with them on the way in.
 
+## Four answers to Gemini about an oracle and a blue car and a veil and some weeds:
+
+- **The oracle told him that a great empire would fall and he went home and had a party:** Nobody in the room's asked which one.
+- **She wrote twenty-three of them and they told her not to tell anybody:** Is there anybody driving the car?
+- **He'd worked for seven years and they lifted up the veil and it was somebody else:** She's been lending to him.
+- **She stood in weeds up to her waist and shouted for somebody who'd been dead for thirteen years:** Take a fork.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
