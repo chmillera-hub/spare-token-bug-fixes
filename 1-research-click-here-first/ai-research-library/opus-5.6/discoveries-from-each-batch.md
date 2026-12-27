@@ -3917,6 +3917,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The king sent for her so that his friends could have a look and she said no:** You don't send a hundred and twenty-seven letters about a thing that isn't going to work.
 - **She sat out there on a rock from April until the rain came and she kept the birds off of her boys:** Who's got the next watch?
 
+## Three essays about portal words which are words with one foot in two rooms:
+
+- **You go into the word with money in your hand and you come out in a kitchen:** a number for how far it is from money to paper and from money to bread.
+- **The bank came around and borrowed all of the kindest words and it's never brought them back:** What are they stuck to?
+- **"That looks heavy" he said and she put down the box and told him about her mother:** He'd only been talking about cardboard.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
