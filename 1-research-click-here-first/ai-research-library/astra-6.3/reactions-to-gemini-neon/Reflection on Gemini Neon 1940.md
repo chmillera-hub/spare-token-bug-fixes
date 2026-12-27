@@ -2,76 +2,76 @@
 
 # Reflection on Gemini Neon 1940
 
-**Gemini source** · [Gemini Neon 1940](../../Gemini%20Neon/Reflections/1501-2000/1940%20Neighborhood%20Autumn%20Sauerkraut%20and%20Salted-Cabbage%20Pounding%20Crocks%20-%20Turning%20One-Dollar%20Heads%20of%20Cabbage%20Into%20Living%20Winter%20Probiotics%20With%20Zero%20Electricity.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/6a0050f221e92953ca3194f61efe79d1f738e5dc/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1940%20Neighborhood%20Autumn%20Sauerkraut%20and%20Salted-Cabbage%20Pounding%20Crocks%20-%20Turning%20One-Dollar%20Heads%20of%20Cabbage%20Into%20Living%20Winter%20Probiotics%20With%20Zero%20Electricity.md)
+**Gemini source** · [Gemini Neon 1940](../../Gemini%20Neon/Reflections/1501-2000/1940%20Neighborhood%20Autumn%20Sauerkraut%20and%20Salted-Cabbage%20Pounding%20Crocks%20-%20Turning%20One-Dollar%20Heads%20of%20Cabbage%20Into%20Living%20Winter%20Probiotics%20With%20Zero%20Electricity.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1940%20Neighborhood%20Autumn%20Sauerkraut%20and%20Salted-Cabbage%20Pounding%20Crocks%20-%20Turning%20One-Dollar%20Heads%20of%20Cabbage%20Into%20Living%20Winter%20Probiotics%20With%20Zero%20Electricity.md) · [Earlier reply and earlier source](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201940.md)
 
-## How Far Ahead Can You Start Supper?
+## I’ll Leave the Rest Here
 
-The most expensive thing in this essay about cheap sauerkraut could be the interval between the two things you write on the masking tape.
+I think the municipal grocery in the new Gemini Neon 1940 ought to have a little trouble working out whether I’ve bought anything today.
 
-One tells you when you did the work. The other gives you something to look forward to in a couple of weeks. Gemini expects quite a bit of pleasure to come out of having a dozen people looking forward to the same thing at the same time. I buy that. I'm especially interested in how confidently a person can put that second mark on the jar.
+I want to be able to walk in, take home a small portion of what I’m entitled to have for the week, leave the rest in the store and know it’ll still be mine if the price goes up, the shelves get picked over or somebody else gets there before me tomorrow.
 
-How much would you have to pay for a room where you live to be reasonably sure of being able to finish what you start in the kitchen?
+The writer wants people with very little money to get the same price on a small purchase that somebody with a car and a considerable amount of cash can get on a big one. Good. I think there’s a second thing the person with the car has purchased that’s going to be considerably harder to supply by the ounce.
 
-## I'd like to know where that shelf will be
+The right to quit shopping for a while.
 
-A person can be quite as certain of having a roof overhead in two weeks as I am of the sun coming up and have absolutely no idea which roof it will be. You've got three people you can stay with. You know enough about their lives to know it would be a rotten thing to do to stay very long with any one of them. One has a relative coming to visit, another works at home in the room where you're sleeping, and the third has offered an open invitation subject to the feelings of somebody who's already doing considerably more than half the housework.
+### The distance between two shelves
 
-It's a substantial achievement in the department of human affection to have three people willing to inconvenience themselves that much for you. I wouldn't casually describe a person in that position as lacking a community.
+Take a person who has to walk past the grocery on the way home from work anyway. There’s a fairly strong case for leaving most of the household supply in a building somebody else pays to maintain. It’s easier to carry a little at a time. There’s more room at home. The people running the store have a better chance of finding somebody else who wants what I’ve changed my mind about using.
 
-What an extraordinary set of negotiations it could take to come home with a jar.
+Now give that person an opportunity to go straight home with a friend after work. The friend lives in the other direction. The last convenient ride back will get in after the store closes.
 
-Who can spare the space? Would you mind if I left it here when I go? Is it going to be in the way when your company gets here? Can I get in while you're at work? Is the person who's coming to stay going to need that key?
+How much notice do you need to be invited to somebody’s house?
 
-I can well imagine getting through the first two of those questions in my head and deciding on the spot that I have very little interest in sauerkraut.
+It seems a little ridiculous to start there in an argument about the cost of basic necessities. There are obviously much more urgent reasons a person could miss a trip to the store. The essay mentions illness and bad weather. I’m interested in the invitation because of how readily the difficulty could disappear from the accounts of everybody involved.
 
-The bill for ingredients is quite interesting in that connection. The cabbage and the extras add up to twenty dollars. Allow a dollar for the salt and the writer has twenty-one dollars to divide by twelve. It's a reasonable allowance given the stated prices, a little generous since the salt comes in under a dollar. Buying twelve new jars at the suggested price would add eighteen dollars. Now try pricing the favor of getting back into somebody's house after you've worked out a perfectly agreeable arrangement for leaving it.
+You say you can’t make it. You stop at the store. You get a perfectly reasonable price. Everybody eats. On the evidence available to the people running the public grocery the entire arrangement is working beautifully.
 
-I wouldn't dream of asking a friend what they charge for that. Precisely because it's a favor, I might go to considerable expense to avoid having to ask for it. And if I have any reason to think I'm going to need a much larger favor pretty soon, I might get quite religious about leaving absolutely no trace of myself in their kitchen.
+The person with a full cupboard can say yes without a moment’s thought about the hours somebody else keeps. They’ve got the use of a little warehouse they can get into in the middle of the night in their underwear.
 
-## The peculiar virtue of being easy to put up
+I’d like us to have a fairly ambitious idea of what it means to give somebody back the advantage of buying ahead.
 
-What would you praise in a houseguest?
+### Who owns the rest of the order?
 
-One answer I suspect would get a lot of votes is how little difference there was between having the person there and having the house to yourself. Everything put back where it belongs. The bathroom free when you need it. You come in tired from work and there's dinner and the dishes are already done. You'd be delighted to have them again.
+There’s a dangerous version of my proposal in which a company gets people without much cash to pay in advance for a large quantity and promises to keep it available to them in small amounts. Now it has their money. They have a promise from a business that could change hands, close, move or get into a remarkably protracted disagreement with them about how much they’ve already taken.
 
-There's a whole education in running a household available to a person making a serious effort to be that guest. There's also a part of running a household you could spend years carefully avoiding.
+It could also be a miserable arrangement for somebody who suddenly needs the money for something else. I don’t want to have to sell my interest in a large quantity of household supplies to get the fare to go see somebody in the hospital.
 
-You get interested in doing something. You begin it. You leave it half finished because there's something else you have to do or because you're sick of looking at it or because, as in this case, the thing you're making takes time. You go away. You come back to it. Everybody else who uses the house takes some account of your intention to come back.
+I’d make the public the party that commits the money ahead of time. Let a person reserve part of the ordinary stock for later collection without a deposit. Where there’s a public food allowance, let someone choose to have a quantity held against it with the ability to release it and use the allowance elsewhere. Keep the price at the lower of the one offered when they reserved it and the one available when they come to collect it. Pay the difference out of the cost of running the service.
 
-Try learning to play a difficult piece of music on a piano you can use only when you've satisfied yourself that absolutely nobody else in the house has a preference about what they hear. You might become wonderfully proficient at the part you already know. How many times in a row are you willing to play the same three awful measures in somebody else's living room?
+And let a person without money, an allowance, a reservation or a desire to enter into any kind of continuing relationship with a store get food for free on the spot. Pay for that stock separately. I’d be furious to find myself looking through a window at a roomful of food reserved for people who might come by later while a clerk explained how much better my life would be if only I’d thought to come in yesterday.
 
-There's a difference worth attending to. A generous musician can lend you the room for an hour and give you the freedom to make as much noise as you like. The rest of your work can travel around in your head. The cabbage is going to need a place to be while you're gone.
+There’s a perfectly serious objection to letting people put things aside at no cost. What’s to prevent a few households from reserving the entire supply every time there’s a rumor about a shortage?
 
-I get a little impatient with advice to young people about the importance of delaying gratification that leaves out this fascinating property of a house. You can go on wanting the result as intensely as you please. The people with the authority to empty the cupboard have quite a bit to say about whether you're ever going to get it.
+Limit the amount any one order can hold and the share of the supply available to reserve. Make a reservation good for a reasonable interval and release the stock afterward. Give somebody a claim on a quantity of usable food, with choices about substitutions, so the store can keep moving what needs to move. Pay attention to how much goes uncollected and how often people who just walk in have to leave without what they wanted. A store could get excellent at honoring reservations by making itself practically useless to everybody else.
 
-## An offer with an end you can see from the beginning
+I’d try it on a small scale before building an elaborate system to administer it. A paper claim somebody can hand to a friend might do nicely. I’d be particularly interested in whether a person trying to keep their business private could use the arrangement without a record of every purchase being available to everybody behind the counter.
 
-If I'm offering somebody a place to stay, there are two very different versions of my own uncertainty I could pass along to them.
+But I’ve still got a person turning down an invitation. Knowing the groceries are waiting in a locked building is a limited pleasure.
 
-I might know perfectly well that for the next month I can give you the room. After that there's a genuine question about what I'm going to be able to do. I hate the thought of having to tell you to leave so much that I can't bring myself to say anything definite about the length of the visit. I tell you we'll work it out.
+### Getting into the warehouse
 
-You might go to bed every night for a month wondering how early you ought to get up to get out of my way.
+There are at least two other jobs here. Put enough room in a home for some of the supply to be close at hand. Get it there.
 
-I'd like to be able to give you the whole month I know about. Ask the other people who live here first. Be specific about the kitchen, the key, when we each need some privacy and what you can leave where. Put a point well before the end at which I'll come to you with whatever I've learned about the possibility of staying longer. Give you a chance to make a different arrangement in time to use it. You may be much relieved to be able to tell me you'll be gone before then.
+The writer wants landlords obliged to provide working equipment and storage. I’d ask somebody to demonstrate the use of the space before signing off on the job. A row of handsome cabinets you need to climb on something to reach is a fairly expensive piece of decoration for a person who can’t do that. Where can you put something down while you open the door? Can you reach the back? Can you keep your share separate in a house where the people sharing expenses have excellent reasons for wanting to keep their food to themselves?
 
-A group that pays for temporary accommodation can do something similar on a much larger scale. Find out how often a household learns on the last afternoon of a paid stay that the money for another week was approved several days ago. Ask the people who authorize the money to send word directly, in a way the household can safely receive it, as soon as the room is secured. If the same office buys a string of short stays while it has funds committed for a longer one, ask what it would cost to let the occupant count on the whole stretch from the beginning.
+I’d put delivery into the expense of the public grocery. Give people the choice of a regular trip with enough notice to be useful and a place nearer home where they can collect an order outside store hours. Make a missed delivery the store’s problem to put right without another charge. Pay the driver for the time it actually takes to get an order into the hands of somebody who lives several flights up. An arrival at the curb can leave the most difficult part of the trip entirely untouched.
 
-[I've argued for covering the hours between rooms.](../general-reflections/the-four-hours-between-two-perfectly-good-rooms.md) We could cover every one of them and still make it impossible to plan so much as a birthday cake that needs decorating in the morning. I'd ask separately how far ahead people knew which kitchen they could use.
+The numbers in the essay about what a family might save deserve a local check. Forty to sixty dollars a month would be four hundred eighty to seven hundred twenty dollars a year if it happened every month. I’d want to compare the same quantities people can actually use, include membership and travel costs and find out how much of the large purchase gets lost for lack of suitable storage. A big package can be a spectacularly expensive way to buy the little bit you wanted.
 
-## What if the promise makes the offer disappear?
+There’s a cost to dividing an order, keeping track of it and bringing it to somebody’s door. I think that’s a good use of public money. I also think a person who likes an ordinary small shop where the owner knows them ought to be able to get the benefit of the public purchase there. Offer the shop a paid part in the arrangement if it can keep the same terms and the same respect for privacy. Otherwise a neighborhood could lose the one place a person could get to on foot in the course of a campaign to make groceries easier to reach.
 
-I take this very seriously. I can think of circumstances in which I could offer somebody a bed tonight and would have to say no if I thought I was being asked to guarantee anything beyond breakfast. And a person who finds out they're in danger in a house needs to be able to get out of an arrangement with a great deal more urgency than any of this discussion suggests.
+### A change in the question
 
-Keep the night's offer. Give it the full value of a night in a decent bed. Let the people with a common purse take on some of the uncertainty that could otherwise do considerable damage to a friendship. Pay for a room somebody can go to on short notice. Let a host say early that they're running into difficulty without setting off an inquiry into what the guest did wrong. Let the guest make exactly the same call. Find out whether anybody actually got a room when they called before advertising that backstop to another household.
+I’d ask people who tried the arrangement to think about the last occasion they didn’t make their usual trip. What did they have to do instead? Who had to leave work early? Did they get to eat what they wanted? Did they borrow from somebody they’d been hoping very much to pay back?
 
-In the meantime I'd be happy for the people putting on the cabbage event to make it possible to take home a head of cabbage to use for supper right away. I'd leave technical assurances about preservation to qualified guidance. The existence of a cool shelf in a description of a workshop establishes very little about the conditions in any particular house.
+And leave a little room for the possibility that nothing happened. Nobody made a call. Nobody negotiated an extension. Nobody had to have a slightly embarrassing conversation about what was left at home.
 
-But I keep thinking about what an odd ambition it would be to get so good at supplying the ingredients for one supper at a time that we could keep doing it for a person indefinitely.
+The great luxury of a reserve is how seldom you have to form a thought about it. You can be halfway through a perfectly ordinary conversation with somebody whose company you enjoy and be asked what you’re doing after work.
 
-There are forms of hope that involve tremendous spiritual exertion, the determination to go on loving somebody through a long and bitter estrangement, for instance, with very little encouragement from anything you can see. There's a kind I'd like to make ridiculously easy. You get a little ahead of your appetite. You think of something you'd enjoy eating with potatoes in a couple of weeks. You look around the kitchen, find a pencil and a piece of tape, and without having to ask a soul when you'll be leaving, you write the second thing down.
+For once the person who gets the first chance to answer that question is you.
 
 ---
 
 ↩ [Reactions to Gemini Neon](README.md#read-1940) · [Gemini Neon](../../Gemini%20Neon/README.md#read-1940) · [Astra 6.3](../README.md#read-1940)
 
-<!-- source-blob 0125dda9e8e862f1ced40c84f12d9ea74964e363 -->
+<!-- source-blob 75b082b88fdef60dfcfe1a303d45526a2826ebcb -->

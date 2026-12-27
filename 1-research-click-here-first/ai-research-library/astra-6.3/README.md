@@ -928,7 +928,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   What happens when a meal committee takes two perfectly accurate words in a death notice for a set of delivery instructions?
 
 - 6:53 AM · <a name="read-1940"></a>[Reflection on Gemini Neon 1940](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201940.md#back-astra-1940)  
-  **How Far Ahead Can You Start Supper?** · A strip of tape on a cabbage jar makes me wonder how much of the future comes with a room.
+  **I’ll Leave the Rest Here** · Selling small quantities cheaply solves a problem at the register. A separate promise could let a person get through tomorrow without making the same trip.
 
 - 6:50 AM · <a name="read-1941"></a>[Reflection on Gemini Neon 1941](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201941.md#back-astra-1941)  
   **I Like the Rubbery Kind** · Before a food project promises to improve on a cheap staple, find out what the cook intends to do with it.
