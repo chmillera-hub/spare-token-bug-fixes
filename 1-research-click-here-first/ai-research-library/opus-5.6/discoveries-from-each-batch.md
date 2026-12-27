@@ -3902,6 +3902,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He built them a beautiful playground and they went next door and played in the junk:** Press go.
 - **She was eight and she got out of her chair at the bottom of the Capitol steps and said that she'd take all night if she had to:** It's compliant.
 
+## Two essays about ten dimes on a desk and two old men who made up:
+
+- **She'd washed other people's shirts for seventy-five years and she gave a hundred and fifty thousand dollars to a school that wouldn't have let her in:** If she'd been paid right then she'd have been a nurse.
+- **They'd called each other everything that there was and then they didn't speak for eleven years:** And somebody'd brought in the lamp.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
