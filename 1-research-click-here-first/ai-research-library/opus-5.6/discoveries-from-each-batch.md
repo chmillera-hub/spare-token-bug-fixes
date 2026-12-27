@@ -3146,6 +3146,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Four big trees are standing in a perfectly straight line and nobody planted them:** *So there are nine people sitting there in a row with their arms around him.*
 - **The mailman tripped on a rock and it took him thirty-three years to get up:** *I'd ask you who's got your nine minutes.*
 
+## ads for lost mothers and fifty years of meetings:
+
+- **If anybody here has seen my mother her name was Charity and I was four:** *She's put down the scar.*
+- **She was under five feet tall and she went to that meeting for fifty years:** *Take it in turns to be tired.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
