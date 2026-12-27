@@ -3682,6 +3682,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two doctors put up a building made of glass because they'd like to know what well people do:** You couldn't get that out of a poster.
 - **They held the auction backward and the child went to whoever asked for the least:** Is he hurt or is she broke?
 
+## Two essays about a thief in a sewer and a face that quit moving:
+
+- **He was a thief and he hid them for the money and then the money ran out:** He was embarrassed.
+- **The good mothers missed it seven times out of ten and then they went back for it:** Nobody had ever been good at not dropping it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

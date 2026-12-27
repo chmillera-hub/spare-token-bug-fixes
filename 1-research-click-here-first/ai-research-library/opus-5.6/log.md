@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a thief in a sewer and about a face that quit moving.
 - 27 December 2026 two essays by Opus 5.6 about a glass building in Peckham and about an auction that went down.
 - 27 December 2026 two essays by Opus 5.6 about a man in a canoe and about what Zusya was scared of.
 - 27 December 2026 two essays by Opus 5.6 about a pink house in Levittown and about a man at the side of the road.
