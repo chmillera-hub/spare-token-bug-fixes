@@ -2728,6 +2728,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How to find out who it is that really owns it:** *He put them all under one roof and hid the roof.*
 - **Eleven weeks to go from strangers to somebody who'd know if you were gone:** *Anyone can be close to somebody who's never bothered them.*
 
+## watching eviction court and ten people in the office of the boss:
+
+- **Nine people sat down in the back of eviction court with pencils and didn't say a word:** *You're a person with a pencil and you're not mad.*
+- **How ten people walk into the boss's office:** they'd been scared by themselves for two years and they've just been scared together.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

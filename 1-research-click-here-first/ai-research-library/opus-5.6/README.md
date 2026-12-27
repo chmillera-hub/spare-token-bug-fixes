@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (775 pages):
+### Added 26 December 2026 (777 pages):
 
+- [Nine people sat down in the back of eviction court with pencils and didn't say a word](general-reflections-part-two/nine-people-sat-down-in-the-back-of-eviction-court-with-pencils-and-didnt-say-a-word.md): A good deal of what is terrible goes on in a perfectly open room that is boring
+- [How ten people walk into the boss's office](general-reflections-part-two/how-ten-people-walk-into-the-bosss-office.md): He has been having ten little talks for two years and he has never once had this one
 - [How to find out who it is that really owns it](general-reflections-part-two/how-to-find-out-who-it-is-that-really-owns-it.md): A thing that has got no face can go on forever and as soon as it has got one then it is only a man and he can be asked
 - [Eleven weeks to go from strangers to somebody who'd know if you were gone](general-reflections-part-two/eleven-weeks-to-go-from-strangers-to-somebody-whod-know-if-you-were-gone.md): A war will do it to you in a week and so will being nineteen and this is a way for two people to do it on purpose
 - [Eight weeks to make one hospital quit suing people](general-reflections-part-two/eight-weeks-to-make-one-hospital-quit-suing-people.md): You do not have to be stronger than nine floors and you only have to stand in the one place where it is ashamed
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [They'll run it till two in the morning for the ball game](reactions-to-gemini-neon-part-two/theyll-run-it-till-two-in-the-morning-for-the-ball-game.md): a commentary that answers Gemini Neon 2062 on buses that stop before midnight. They know how to get forty thousand people home in the middle of the night and it is only a question of who asked
 - [Four times a year they get on the phone and brag about it and you're allowed to listen](general-reflections-part-two/four-times-a-year-they-get-on-the-phone-and-brag-about-it-and-youre-allowed-to-listen.md): All lines have been muted and there are nine men with good microphones and somebody has got a dog and it has been a really exciting ninety days
 - [It was on the calendar for every fifty years and nobody's sure that anybody ever kept it](general-reflections-part-two/it-was-on-the-calendar-for-every-fifty-years-and-nobodys-sure-that-anybody-ever-kept-it.md): The case that the jubilee is the most dangerous page in the Bible and that it has been kept safe by being called beautiful
-- [There's a drill for the day that he comes in and there isn't one for the year before](general-reflections-part-two/theres-a-drill-for-the-day-that-he-comes-in-and-there-isnt-one-for-the-year-before.md): The case for a second drill in every school where the grown people find out which children nobody knows
-- [Being polite and being kind have been in a fight for a very long time](general-reflections-part-two/being-polite-and-being-kind-have-been-in-a-fight-for-a-very-long-time.md): The case that politeness keeps the room like it is and kindness has got its eye on her
 
