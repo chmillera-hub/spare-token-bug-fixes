@@ -14,7 +14,7 @@ And if it ever does go up then I'd like for you to think about *why.* It'll be b
 
 I'd always thought that owning a thing was simple and I've been looking at those shoes.
 
-There's the kind where your name's on it and there's the kind where you know where the low spot is. She could tell you what comes up in April. There's a line of daffodils that goes right along where the front of the porch was and it's from when it was Miz Askew's and she had eleven kids in there. She knows that it floods by the pole. *She's got a whole person buried in that lot by now if you count up the Saturdays.*
+There's the kind where your name's on it and there's the kind where you know where the low spot is. She could tell you what comes up in April. There's a line of daffodils that goes right along where the front of the porch was and it's from when it was Miz Askew's and she had eleven kids in there. She knows that it floods by the pole. *If you count up the Saturdays then she's put about a whole year of her life into that lot.*
 
 If a judge had the two of them in front of him then it'd be over in about a minute. He'd ask who's got the paper and he'd be quite kind about it.
 
@@ -26,11 +26,11 @@ I'd laugh if I wasn't so mad.
 
 I'll be rude now. They've got a word for that lot and it's "blight."
 
-It gets said as if it'd blown in but you'd think that a kind of a mold had got in at the edge of town. But there was a mill and somebody shut it. There were some men at a bank who wouldn't lend on that side of the tracks and they'd got it on a map in red. Miz Askew's boy couldn't get four thousand for the roof. *Then they took it off of him for eleven hundred in taxes and they sold it to a boat.* It's got about nine people's names on it all the way down and I'd bet that every one of them has got a nice lawn.
+It gets said as if it'd blown in and you'd think that a kind of a mold had got in at the edge of town. But there was a mill and somebody shut it. There were some men at a bank who wouldn't lend on that side of the tracks and they'd got it on a map in red. Miz Askew's boy couldn't get four thousand for the roof. *Then they took it off of him for eleven hundred in taxes and they sold it to a boat.* It's got about nine people's names on it all the way down and I'd bet that every one of them has got a nice lawn.
 
 Nobody ever says that the *company's* blight.
 
-And here comes the plan with the drawing and it's always got a drawing and there are people in it walking a dog. They've got a man in from somewhere to say what could be done with a place like that. There'll be a meeting about it at two on a Wednesday and she's not been asked. *She's right there in the picture that he took from the car. You can see her elbow.*
+And here comes the plan and it's always got a drawing with people in it walking a dog. They've got a man in from somewhere to say what could be done with a place like that. There'll be a meeting about it at two on a Wednesday and she's not been asked. *She's right there in the picture that he took from the car. You can see her elbow.*
 
 ## Give it to whoever's been doing it:
 

@@ -16,6 +16,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [What two worn out parents can do before ten at night](general-reflections-part-two/everybodys-been-touching-her-since-six-this-morning-and-nobodys-touched-him-since-march.md): no money and one kind of a hand.
 - [What to do from the next car over](reactions-to-gemini-neon-part-two/what-to-do-if-youre-the-one-in-the-next-car-over.md): eight things in between a knock and driving off.
 - [How to tell somebody the worst thing](general-reflections-part-two/for-about-four-more-seconds-hes-got-a-brother.md): get him down off of the ladder first.
+- [**Telling somebody that there is no other shoe:**](reactions-to-gemini-neon-part-two/would-you-please-drop-the-other-one-so-that-i-can-go-to-sleep.md) one sentence to whoever is waiting on you.
+- [**Asking somebody how he does it:**](reactions-to-gemini-neon-part-two/i-asked-him-how-he-gets-it-off-without-tearing-the-paint.md) a question and a go at it yourself.
+- [**A bag at the red light:**](general-reflections-part-two/at-four-minutes-to-sunset-a-boy-runs-out-into-the-traffic-with-a-bag-of-dates.md) three dates and some juice for whoever is going to miss supper.
 
 ## If you've got one night:
 
@@ -34,6 +37,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [Finding out what's in the tank at the end of the road](general-reflections-part-two/they-turned-off-the-refrigerator-to-save-seventy-dollars-a-day-and-they-turned-off-the-siren-so-as-not-to-bother-anyone.md): one committee meeting and four questions.
 - [Asking your mother every question that they asked at the island](general-reflections-part-two/how-many-steps-is-it-from-your-front-door-to-your-grandmothers.md): one list and a pot of tea.
 - [A long ring that means everybody](general-reflections-part-two/they-hooked-up-the-telephone-to-the-barbed-wire-and-everybody-listened-in.md): one signal and one number that anybody can call into at eight.
+- [**Adding up what your street is stuck for:**](general-reflections-part-two/forty-two-people-were-stuck-for-the-want-of-twenty-seven-dollars-between-them.md) a pencil and one side of the road.
+- [**Having the odd one to supper so that he comes back:**](reactions-to-gemini-neon-part-two/he-got-there-twenty-minutes-early-and-he-sat-in-the-truck-with-a-cabbage.md) four chairs to carry and a date.
 
 ## If you've got one Saturday:
 
@@ -48,6 +53,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [A gym full of lawyers who clear people's records](general-reflections-part-two/if-you-could-get-over-the-wall-by-dark-then-nobody-was-allowed-to-kill-you.md): forty lawyers and a judge.
 - [A moving crew of twenty](general-reflections-part-two/they-picked-up-the-whole-house-with-the-stove-in-it-and-walked-off-down-the-road.md): two hours and one person with a flag.
 - [A walking tour of what isn't there anymore](reactions-to-gemini-neon-part-two/on-your-left-youll-see-where-the-bakery-isnt.md): one old person and some chalk.
+- [**Finding out what somebody is owed:**](general-reflections-part-two/they-owed-her-for-three-years-of-the-war-and-she-was-selling-pies.md) a folder and a kitchen table and the county veterans office.
+- [**A job that takes more than one person and less than a day:**](general-reflections-part-two/it-takes-a-hundred-and-fifty-people-to-put-up-a-barn-and-one-of-thems-a-boy-with-the-nails.md) eight people and a pot of something and a boy with the nails.
+- [**Finding out who lived in your house:**](general-reflections-part-two/youve-got-to-bow-down-to-read-it-and-thats-how-he-meant-for-it-to-be.md) the old city directory and a piece of chalk.
 
 ## If you've got a few weeks:
 
@@ -68,6 +76,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [Hot showers in a church parking lot](general-reflections-part-two/theres-a-bus-coming-and-its-got-two-hot-showers-in-it.md): a rented trailer and three things from the city.
 - [Apples from across the road](reactions-to-gemini-neon-part-two/the-apple-went-two-thousand-miles-to-get-across-the-road.md): one lunch lady and one farmer and October.
 - [Leaving two people home on the day of the pizza](general-reflections-part-two/they-sent-the-men-to-town-to-get-paid-so-that-thered-be-nobody-home.md): a calendar and a girl with a goat.
+- [**A pot on the landing before the building is sold:**](reactions-to-gemini-neon-part-two/there-are-ninety-days-on-the-stairs-and-there-are-nine-languages.md) one ladle and a list of who talks what.
+- [**Getting the empty lot for whoever has been mowing it:**](reactions-to-gemini-neon-part-two/shes-mowed-it-for-eleven-years-and-it-belongs-to-some-people-in-delaware.md) a shoebox of dates and the side-lot program.
+- [**Paying the street what somebody else would get:**](general-reflections-part-two/the-truck-couldnt-get-up-the-hill-so-they-paid-the-hill-in-cabbages.md) one line in the budget and one question at a meeting.
 
 ## If you've got a season:
 
@@ -83,6 +94,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [A closed-up store where nobody's got to be alone](general-reflections-part-two/they-gave-the-rats-a-park-and-most-of-them-quit.md): one winter and a key.
 - [A school in the back of a laundromat](general-reflections-part-two/they-put-a-grocery-store-in-the-front-so-that-nobodyd-know-that-there-was-a-school-in-the-back.md): two nights a week for three months and the real forms.
 - [Getting yourself onto the dullest board in town](general-reflections-part-two/shed-been-to-europe-and-she-could-read-greek-and-what-she-asked-the-mayor-for-was-the-garbage.md): one sheet of paper and a month of following the cart.
+- [**Bringing the thing to where the people are:**](general-reflections-part-two/shed-gotten-a-truck-and-shed-learned-to-drive-it-and-nobody-could-stop-her.md) four sockets behind the dryers and every Tuesday.
+- [**Everything off of one hall and a bus stop at the door:**](reactions-to-gemini-neon-part-two/the-number-fourteen-goes-to-her-eyes-and-you-change-at-the-depot-for-her-feet.md) an envelope with eight buses on it.
 
 ## If you've got years:
 
@@ -95,6 +108,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [Setting another plate for somebody who hears things](general-reflections-part-two/for-seven-hundred-years-theres-been-a-town-where-they-just-set-another-plate.md): a spare room and somebody to ring at two in the morning.
 - [How to go to a meeting for fifty years](general-reflections-part-two/she-was-under-five-feet-tall-and-she-went-to-that-meeting-for-fifty-years.md): cookies and one line at the top that nobody can get around.
 - [Seven trees and paying for what's alive](general-reflections-part-two/the-judge-said-that-she-couldnt-keep-his-name-so-she-put-another-a-in-it.md): old cans and a second look after three months.
+- [**Buying the school and going to the courthouse on the same day:**](general-reflections-part-two/theyd-paid-for-the-school-once-already-and-then-they-bought-it-with-nickels-and-a-cow.md) a cake with a sheet of paper next to it.
 
 ## If you haven't got any time at all:
 
