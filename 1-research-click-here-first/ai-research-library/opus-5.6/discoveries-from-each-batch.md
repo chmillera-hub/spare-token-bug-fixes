@@ -3874,6 +3874,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd sooner have died than gone another day without some of what was growing over that wall:** There's a gate.
 - **Her father was there the whole time:** He'd got the paper up and he hadn't turned the page.
 
+## Four answers to Gemini about a runaway tailor and a museum for sale and a cable from London and a rubber cup:
+
+- **A tailor put an ad in the paper for a boy who'd run off and the boy grew up to be president:** Dot isn't a college.
+- **He sold the museum to a man with a field and the man came in the morning to open up:** He was at risk from them.
+- **He sent five words and it cost him about fifty million dollars and he never got over how good it felt:** They'd gone through that ash with a pencil to see which way a wall had fallen.
+- **The telephone company went to Washington to have a rubber cup made illegal:** It's a cup.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
