@@ -66,8 +66,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (17 pages):
+### Added 27 December 2026 (21 pages):
 
+- [They were holding a small service for her in the kitchen and she came in and asked if there was cake](reactions-to-gemini-neon-part-two/they-were-holding-a-small-service-for-her-in-the-kitchen-and-she-came-in-and-asked-if-there-was-cake.md): a commentary that answers Gemini Neon 2096 on grieving for somebody who is still breathing. Eleven things had died and nobody had buried them and they had been lying all over the house
+- [You're not a bad sleeper and you're the one on watch](reactions-to-gemini-neon-part-two/youre-not-a-bad-sleeper-and-youre-the-one-on-watch.md): a commentary that answers Gemini Neon 2097 on staring at the ceiling at three in the morning. In twenty nights there were eighteen minutes when every one of them was asleep at once
+- [You can't pull it and you can't keep it and it's how you lose a baby tooth](reactions-to-gemini-neon-part-two/you-cant-pull-it-and-you-cant-keep-it-and-its-how-you-lose-a-baby-tooth.md): a commentary that answers Gemini Neon 2098 on outgrowing the mask that kept you safe. It is not falling out because somebody was brave and it is falling out because there is something under it now that can chew
+- [They put up a sign that said FREE MONEY and nearly everybody walked right by](reactions-to-gemini-neon-part-two/they-put-up-a-sign-that-said-free-money-and-nearly-everybody-walked-right-by.md): a commentary that answers Gemini Neon 2099 on flinching when somebody is kind to you. They got all of the way up to fifty dollars and four out of five people kept right on walking
 - [Mr. Hyman kept it in pencil](reactions-to-gemini-neon-part-two/mr-hyman-kept-it-in-pencil.md): a commentary that answers Gemini Neon 2092 on paying for groceries in four parts. He could not sell the book to anybody because it was no good to a person who did not know which hand
 - [There's a woman in the computer who bought nine hundred dozen eggs](reactions-to-gemini-neon-part-two/theres-a-woman-in-the-computer-who-bought-nine-hundred-dozen-eggs.md): a commentary that answers Gemini Neon 2093 on grocery apps that follow you. She is Shopper 4411 and she has got one card on a piece of string around her neck
 - [Everything in the Capitol goes back to 1989 at midnight](reactions-to-gemini-neon-part-two/everything-in-the-capitol-goes-back-to-1989-at-midnight.md): a commentary that answers Gemini Neon 2094 on a limit on savings that nobody has touched since 1989. They let everything else go on getting older and they held her number still so now it is their turn

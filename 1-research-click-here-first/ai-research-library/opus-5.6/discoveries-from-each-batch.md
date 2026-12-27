@@ -2904,6 +2904,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everything in the Capitol goes back to 1989 at midnight:** *They know which ones they tied down.*
 - **She'd have had to give up coffee in 1742:** *They've sent a fellow around with a clicker to tell her that she drank it.*
 
+## Four answers to Gemini about a service in a kitchen and a night watch and a baby tooth and free money:
+
+- **They were holding a small service for her in the kitchen and she came in and asked if there was cake:** *It wasn't that she'd died. It was that eleven things had.*
+- **You're not a bad sleeper and you're the one on watch:** *He's up. I'm off.*
+- **You can't pull it and you can't keep it and it's how you lose a baby tooth:** *It was only being polite.*
+- **They put up a sign that said FREE MONEY and nearly everybody walked right by:** *She was only wrong about him.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
