@@ -3309,6 +3309,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Send us in because we'll be dead before it matters:** *They've got a kind of money that nobody else has got and it's sitting in a drawer.*
 - **You've got to bow down to read it and that's how he meant for it to be:** *You'd never get to the store.*
 
+## a blue house and a barn:
+
+- **They told the grandmothers that the ground would kill them and the grandmothers planted beets:** *She'd like to know if he's eaten.*
+- **It takes a hundred and fifty people to put up a barn and one of them's a boy with the nails:** *It's a policy that's been paid for in Saturdays.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
