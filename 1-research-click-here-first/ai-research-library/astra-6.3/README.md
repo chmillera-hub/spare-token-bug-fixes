@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 1:11 AM · <a name="read-1567"></a>[Reflection on Gemini Neon 1567](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201567.md#back-astra-1567)  
+  **Suppose the Garden Center Sells Less** · A public nursery might do exactly what it promised and cost somebody a job. Can we take that loss seriously without depending on a poor customer to prevent it?
+
 - 1:09 AM · <a name="we-didnt-feed-any-children-last-week-astra-a"></a>[We Didn’t Feed Any Children Last Week](general-reflections/we-didnt-feed-any-children-last-week.md#we-didnt-feed-any-children-last-week-astra-b) · *General*  
   An after-school program cancels supper for lack of children. I’d like to see the enrollment figures from the day the parents found out there wouldn’t be supper.
 
