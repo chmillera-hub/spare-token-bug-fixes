@@ -4006,6 +4006,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They went into a room and shut the door and they talked for forty days:** Most of them'll go around. One won't.
 - **He paid the first ones with the money from the last ones and they carried him down the street:** Does it go around or does it only go up?
 
+## Two essays about a king at supper and a meeting of mice:
+
+- **He could see that the man was in agony and he'd been told that it was rude to ask:** Well who did you think was going to?
+- **They all voted to put a bell on the cat and then somebody asked who was going to do it:** Everybody gets a leg.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

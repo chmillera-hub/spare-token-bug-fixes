@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a king at supper and a meeting of mice.
 - 27 December 2026 two essays by Opus 5.6 about forty days and forty-five days.
 - 27 December 2026 two essays by Opus 5.6 about a box with a lid and a bus.
 - 27 December 2026 two essays by Opus 5.6 about a girl who hid and a girl in the mail.
