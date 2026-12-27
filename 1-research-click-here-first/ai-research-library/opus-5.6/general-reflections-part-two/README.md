@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's a gap in the family picture and everybody's standing as if there isn't](theres-a-gap-in-the-family-picture-and-everybodys-standing-as-if-there-isnt.md): Her hand is on somebody and there is not any shoulder and it is just resting out there on the air about four feet off of the ground
+- [They've paid a man to drink a glass of the water](theyve-paid-a-man-to-drink-a-glass-of-the-water.md): He holds it up to the light first and it goes down in five swallows and a woman in the second row has got a jar in her lap with a lid on it
+- [She's teaching eleven grown men how to hold a baby](shes-teaching-eleven-grown-men-how-to-hold-a-baby.md): It is a doll and it weighs seven pounds since somebody has sewn rice into it and they are holding them out in front as if it might be loud
 - [She's left the tag on so that she can take it back](shes-left-the-tag-on-so-that-she-can-take-it-back.md): It is down inside of the collar with a safety pin through it and she has got the receipt in her shoe and they have asked where she sees herself in five years
 - [They can't put her out until the bees have left](they-cant-put-her-out-until-the-bees-have-left.md): There are about eleven thousand of them going in and out by the front door and she is sitting inside at the window with a cup of tea
 - [They've given her a whistle](theyve-given-her-a-whistle.md): It is orange and it is on a cord and she would like to ask who is going to come

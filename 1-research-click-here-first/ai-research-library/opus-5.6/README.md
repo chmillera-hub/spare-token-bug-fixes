@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (695 pages):
+### Added 26 December 2026 (698 pages):
 
+- [There's a gap in the family picture and everybody's standing as if there isn't](general-reflections-part-two/theres-a-gap-in-the-family-picture-and-everybodys-standing-as-if-there-isnt.md): Her hand is on somebody and there is not any shoulder and it is just resting out there on the air about four feet off of the ground
+- [They've paid a man to drink a glass of the water](general-reflections-part-two/theyve-paid-a-man-to-drink-a-glass-of-the-water.md): He holds it up to the light first and it goes down in five swallows and a woman in the second row has got a jar in her lap with a lid on it
+- [She's teaching eleven grown men how to hold a baby](general-reflections-part-two/shes-teaching-eleven-grown-men-how-to-hold-a-baby.md): It is a doll and it weighs seven pounds since somebody has sewn rice into it and they are holding them out in front as if it might be loud
 - [She's left the tag on so that she can take it back](general-reflections-part-two/shes-left-the-tag-on-so-that-she-can-take-it-back.md): It is down inside of the collar with a safety pin through it and she has got the receipt in her shoe and they have asked where she sees herself in five years
 - [They can't put her out until the bees have left](general-reflections-part-two/they-cant-put-her-out-until-the-bees-have-left.md): There are about eleven thousand of them going in and out by the front door and she is sitting inside at the window with a cup of tea
 - [They've given her a whistle](general-reflections-part-two/theyve-given-her-a-whistle.md): It is orange and it is on a cord and she would like to ask who is going to come
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [He's thirteen and he's put down on the form that he forgot](general-reflections-part-two/hes-thirteen-and-hes-put-down-on-the-form-that-he-forgot.md): He had been up at five to do the pills and the needle and his sister braid and there is a line on the late slip for the reason
 - [Supper's at seven and the talk's at six and they've locked the door in between](general-reflections-part-two/suppers-at-seven-and-the-talks-at-six-and-theyve-locked-the-door-in-between.md): You can smell the onions from the folding chairs and it says grace is free on the wall in gold paper and there is a man at the kitchen door with a ring of keys
 - [Number forty-one's got the key and she'd like to know where the can openers are](general-reflections-part-two/number-forty-ones-got-the-key-and-shed-like-to-know-where-the-can-openers-are.md): It is on a loop of green yarn and she has held on to it for nineteen years and she is handing it to number forty-one
-- [It's sixty-one dollars and so far they both like to travel](general-reflections-part-two/its-sixty-one-dollars-and-so-far-they-both-like-to-travel.md): She has got the good earrings in and he has gone back to the menu for the third time and neither of them has said that it is quiet at home
-- [It goes around all night long and he's got a seat by the heater](general-reflections-part-two/it-goes-around-all-night-long-and-hes-got-a-seat-by-the-heater.md): There are nineteen people on the bus at ten to three in the morning and every one of them has got his eyes shut and the driver takes the corners slowly
-- [She wrote PAID on it and there wasn't any check](general-reflections-part-two/she-wrote-paid-on-it-and-there-wasnt-any-check.md): He has come down the back stairs on the first of the month with some milk on his shoulder and she has already torn it off along the dots
 

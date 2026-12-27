@@ -2537,6 +2537,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They can't put her out until the bees have left:** everywhere that it says *colony* put *household.*
 - **They've given her a whistle:** hand them to the houses.
 
+## a photograph and a glass of water and a doll full of rice:
+
+- **There's a gap in the family picture and everybody's standing as if there isn't:** you can shut a door on somebody and leave him on the steps.
+- **They've paid a man to drink a glass of the water:** turn your chair around.
+- **She's teaching eleven grown men how to hold a baby:** one's for the head.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
