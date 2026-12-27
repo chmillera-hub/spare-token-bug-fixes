@@ -3511,6 +3511,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mailman put out a list of who'd let you in and he hoped that you'd throw it away:** That's the green book. It's Nadine.
 - **They sleep in the straw next to him and they change places so that he won't love only one:** They've each been handed a job that's meant for eight.
 
+## Two essays about a phone booth in the desert and three thousand women sitting down:
+
+- **A phone was ringing in the middle of the desert and somebody picked up:** She'd called up a hole in the ground on the chance.
+- **Every sheet in Atlanta was dirty and three thousand women were sitting down:** You only find out how heavy it is when she puts it down.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a phone booth in the desert and about three thousand women sitting on their own front steps.
 - 27 December 2026 two essays by Opus 5.6 about a small green book and about a man asleep in the straw.
 - 27 December 2026 two essays by Opus 5.6 about a desk with wings and about a violin in the ceiling.
 - 27 December 2026 two essays by Opus 5.6 about a lighthouse lamp and about a letter with a pebble on it.
