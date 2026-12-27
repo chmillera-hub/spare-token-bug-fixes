@@ -42,7 +42,7 @@ They've all looked around. It was the butter.
 
 "It could be" he says and he's smiling at her. "It's a good month for it."
 
-He'd had it on a wall in pencil. *He told them that there was a lad in with him who was only nineteen and he'd said to his little sister on the phone that he was at a sort of a school. "When do you get out?" she'd asked him. "June" he said because he'd not had to change a word.*
+He'd had it on a wall in pencil. *He told them that there was a lad in with him who was only nineteen and he'd said to his little sister on the phone that he was at a sort of a school. "When do you get out?" she'd asked him. "June" he said. He'd not had to change a word.*
 
 ## The widow:
 
@@ -50,7 +50,7 @@ He'd had it on a wall in pencil. *He told them that there was a lad in with him 
 
 The nun's got her hand on her arm because she knows that one and she thinks that it's for *him.*
 
-"It's not for George" says the widow. "I did stop doing that because it's for whoever comes." She's having a bit of trouble with her face. *"It's nineteen years and I've had a clean fork out every night. I thought that if I'd got it laid then somebody'd knock."*
+"It's not for George" says the widow. "I did stop doing that. It's for whoever comes." She's having a bit of trouble with her face. *"It's nineteen years and I've had a clean fork out every night. I thought that if I'd got it laid then somebody'd knock."*
 
 And the landlord's sitting there. He lives under her floor.
 
@@ -72,7 +72,7 @@ The woman who cleans the offices has lifted up her head. "There was a fire" she 
 
 And the gravedigger's looking at him. He's got a very kind sort of a face when he forgets to do the other one.
 
-"That's what I meant" he says. "It was my sister's baby because she's had a tooth."
+"That's what I meant" he says. "It was my sister's baby and she's had a tooth."
 
 *They all thought that they'd known him. Fifty-nine rounds and he's never once let on that there was a baby.*
 
@@ -80,7 +80,7 @@ And the gravedigger's looking at him. He's got a very kind sort of a face when h
 
 You'd think that this one was about being clever and it wasn't at all.
 
-- **They mostly didn't know that it'd got two in it.** The poet did although the landlord had to be shown. *He'd said an ordinary thing about milk and he'd evicted somebody.*
+- **They mostly didn't know that it'd got two in it.** The poet did and the landlord had to be shown. *He'd said an ordinary thing about milk and he'd evicted somebody.*
 - **You hear the one that you've lived in.** She heard a lock. The baker heard a cot and the nun heard a widow. Nobody'd got it wrong because they'd all been there. *You go in by your own door because it's the only one that you've got a key to.*
 - **The ones with money thought that theirs only had the one side.** "Lost everything" was a number that he'd have back by the spring and he'd no idea what he'd done to the table. He's a decent man. *It's that nobody's ever said it to him and meant the other.*
 - **The kind ones were hiding in there.** The boy said "June" so that his sister'd not know. You could say a true thing to a child and hold the other half of it behind your back.
