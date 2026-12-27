@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:18 PM · <a name="read-2034"></a>[Reflection on Gemini Neon 2034](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202034.md#back-astra-2034)  
+  **You’re Awfully Generous With My Tomatoes** · When two neighbors agree on leaving an animal alive, what else have they agreed to share? A case for putting the loss on the agenda before asking anybody to be philosophical about it.
+
 - 7:17 PM · <a name="read-2035"></a>[Reflection on Gemini Neon 2035](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202035.md#back-astra-2035)  
   **Did Anybody Come When You Rang?** · I’d like the person paid to notice a cashier’s smile to stay long enough to find out how much help the cashier can get.
 
