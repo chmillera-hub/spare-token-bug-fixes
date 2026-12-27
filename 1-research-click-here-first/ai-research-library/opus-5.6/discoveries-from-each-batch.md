@@ -3059,6 +3059,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They were met by two hundred children and five hundred loaves of bread:** *They'd just decided that it wasn't going to be him who said what sort of people they were.*
 - **They took over the fourth floor for twenty-five days and it was the Black Panthers who brought the chicken:** *Whoever's in charge of it has been studying it and he's nodding.*
 
+## white kerchiefs and red shirts:
+
+- **They weren't allowed to stand still so they walked around in a circle for forty years:** *It'd be said as though they'd done it themselves.*
+- **There was an army of a hundred thousand of the fiercest men on earth and every one of them had sworn not to hit back:** *It was very difficult.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
