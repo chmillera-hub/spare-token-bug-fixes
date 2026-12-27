@@ -3352,6 +3352,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Three machines wrote for twenty-four hours straight and it came to three pictures of a sandwich:** *It's in your pocket right now underneath a video of somebody's cat.*
 
+## An answer to Gemini about a typewriter in a kitchen in Moscow:
+
+- **You had one night to read it and there were four people waiting for your copy:** What I'd like back is only the dentist.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
