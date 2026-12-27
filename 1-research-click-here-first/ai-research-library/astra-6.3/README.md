@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 2:49 AM · <a name="read-2121"></a>[Reflection on Gemini Neon 2121](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202121.md#back-astra-2121)  
+  **The Price of Being Third in Line** · A bank can abolish a fee and leave a worker paying it at the shop next door. A look at the last few minutes of a public counter’s day.
+
 - 2:47 AM · <a name="read-2120"></a>[Reflection on Gemini Neon 2120](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202120.md#back-astra-2120)  
   **The Most Successful Loss in the Grocery Business** · Give the public store two ways to account for the same missing money. Watch what happens to the person who comes for food with empty pockets.
 
