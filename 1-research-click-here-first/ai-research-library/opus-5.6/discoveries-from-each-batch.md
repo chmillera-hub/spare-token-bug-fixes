@@ -3019,6 +3019,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **On the third day a streetcar came down the road with a girl of fifteen driving it:** *There was a next thing.*
 - **He asked his brother whether he was a follower or only a fan:** *It hardly ever is the cross. It's mostly the feed store.*
 
+## a pump handle and a mime:
+
+- **They took the handle off of the pump and nobody'd asked the dead to drink less:** *You didn't catch it from yourself.*
+- **The mayor fired the traffic police and hired some mimes:** *He didn't go after the man in the gray car. He went after the forty.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
