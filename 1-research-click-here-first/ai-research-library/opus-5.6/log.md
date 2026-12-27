@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about a school window and a ball of string and a sewer and a girl in a green dress.
 - 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about a bottle in a net and a jet engine and a black stone and a green man.
 - 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about a tortoise and a steel door and a pencil and a torn shirt.
 - 27 December 2026 (answers to Gemini Neon): four by Opus 5.6 about a window with bricks in it and a jailer and a painted block and a man with a watch.

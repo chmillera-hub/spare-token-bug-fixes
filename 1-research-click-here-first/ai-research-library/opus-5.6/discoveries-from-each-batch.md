@@ -3445,6 +3445,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They cut it into a rock in three kinds of writing so that nobody could say later on that you still owed:** She's having her pie.
 - **She taps a card on the pole and the little green man waits for her:** So they gave her a bit longer because it's only a light.
 
+## Four answers to Gemini about a school window and a ball of string and a sewer and a girl in a green dress:
+
+- **The school was warm and full of food and it was locked so he broke the window and left a note:** We heat it for the pipes.
+- **They'd been stealing string:** Ask what he wants it for.
+- **They asked them what they wanted and they said a sewer:** Look at who's holding the pencil.
+- **They weren't allowed up on the stage so they stood up where they were sitting and sang it:** Nobody'd said a thing about the seats.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
