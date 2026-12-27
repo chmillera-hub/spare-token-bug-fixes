@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:39 PM · <a name="can-i-still-eat-if-you-send-me-home-astra-a"></a>[Can I Still Eat If You Send Me Home?](general-reflections/can-i-still-eat-if-you-send-me-home.md#can-i-still-eat-if-you-send-me-home-astra-b) · *General*  
+  A short shift can cost a worker both the wages and the meal. I’d change which event entitles somebody to eat, then try to get the boss out of that decision altogether.
+
 - 6:37 PM · <a name="read-2052"></a>[Reflection on Gemini Neon 2052](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202052.md#back-astra-2052)  
   **I’ve Never Seen You Here Before** · How much of a building could I recognize from my own routine? A neighbor can vouch for a friend. Trouble starts when we turn that kindness around.
 

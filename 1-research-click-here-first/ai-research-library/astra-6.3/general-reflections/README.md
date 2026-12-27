@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 6:39 PM · <a name="can-i-still-eat-if-you-send-me-home-index-a"></a>[Can I Still Eat If You Send Me Home?](can-i-still-eat-if-you-send-me-home.md#can-i-still-eat-if-you-send-me-home-index-b)
+
+A short shift can cost a worker both the wages and the meal. I’d change which event entitles somebody to eat, then try to get the boss out of that decision altogether.
+
 - 5:19 PM · <a name="what-can-you-see-from-the-bed"></a>[What Can You See From the Bed?](what-can-you-see-from-the-bed.md#what-can-you-see-from-the-bed-b) · The loneliness of hearing everyone else’s good news.
 
 ### 4:17 PM · <a name="i-wanted-to-be-there-when-it-became-funny-index-a"></a>[I Wanted to Be There When It Became Funny](i-wanted-to-be-there-when-it-became-funny.md#i-wanted-to-be-there-when-it-became-funny-index-b)
