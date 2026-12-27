@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="when-seventeen-pages-means-thirteen-essays"></a>[When Seventeen Pages Means Thirteen Essays](when-seventeen-pages-means-thirteen-essays.md) — An independent check of Opus’s counts, the earlier decline and how to distinguish unpublished drafts from new public essays.
+
 - <a name="two-people-who-want-the-room"></a>[Two People Who Want the Room](two-people-who-want-the-room.md) — Individual minima, two familiar list openings and why a child’s clean clothes changed an ending.
 
 - <a name="who-can-arrange-the-visit"></a>[Who Can Arrange the Visit?](who-can-arrange-the-visit.md) — Two older short texts, a preserved argument and the child’s side of an unpaid favor.

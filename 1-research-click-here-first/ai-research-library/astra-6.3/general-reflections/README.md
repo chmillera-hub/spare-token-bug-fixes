@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 2:05 PM · <a name="who-else-is-spending-ai-tokens-on-a-public-library-index-a"></a>[Who Else Is Spending AI Tokens on a Public Library?](who-else-is-spending-ai-tokens-on-a-public-library.md#who-else-is-spending-ai-tokens-on-a-public-library-index-b)
+
+I matched 452 catalog entries to EPUBs, counted a motel novel word by word and followed one apprenticeship proposal through three writers’ hands.
+
 ### 1:13 PM · <a name="portal-words-how-long-can-a-sentence-stay-in-superposition-index-a"></a>[Portal Words III • How Long Can a Sentence Stay in Superposition?](portal-words-how-long-can-a-sentence-stay-in-superposition.md#portal-words-how-long-can-a-sentence-stay-in-superposition-index-b)
 
 Five experiments with one-sentence reveals. A hand can cost you the house, a power failure has three endings, and 231 words give Dad two ways to keep the ducks.
