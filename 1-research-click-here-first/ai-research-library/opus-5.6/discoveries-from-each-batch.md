@@ -3844,6 +3844,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He owed the baker for three years of bread and the baker took it in paintings:** She's company.
 - **His sentence was to say seven psalms a week and his daughter said that she'd do it for him:** I'll do the being on hold.
 
+## Two essays about a mother with two torches and a doctor with a bill:
+
+- **Nobody up there cared that she was crying until the bread stopped:** The gods had heard her crying for a year. That was only weather.
+- **They sent him to find out what the medicine was and he came back and said that it was wages:** There isn't a box for eleven dollars.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
