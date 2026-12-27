@@ -4031,6 +4031,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd sold the cow for some beans and he stole from somebody who'd never done anything to him:** She'd given him some cheese.
 - **He came home after five years and there was nobody there:** How come he'd got English?
 
+## Two essays about three bowls and a lost voice:
+
+- **Everybody's cross with the little girl and nobody's asked why she was so hungry:** It's three things and she'd gone around in the right order.
+- **She paid for the legs with her voice and then nobody could make out what she wanted:** You left it with them on the way in.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
