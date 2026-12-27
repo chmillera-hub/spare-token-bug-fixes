@@ -3829,6 +3829,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody knows what the little man was called and nobody's ever asked for the name of the king:** The room's got a camera in it now.
 - **They'd promised him a thousand and when the rats were gone they said that they'd only been joking:** You've got no way to put the rats back.
 
+## Two essays about a girl with a story and a woman with a loom:
+
+- **She stopped in the middle because he couldn't very well kill her until he'd heard the rest of it:** You could tell from how the truck door shut.
+- **There were a hundred and eight of them in her house and they were eating everything:** You come to help. You get your feet up under the table.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
