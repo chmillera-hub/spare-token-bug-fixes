@@ -3385,6 +3385,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her father had told her that water goes to people:** It's got to be small enough that you can do it with a broken collarbone.
 - **They dug up the pope and put him in a chair and yelled at him:** You've got the right to a voice and here's one.
 
+## telling men to walk up to strangers:
+
+- **He told four hundred men to walk up to a stranger and then he got on a plane:** What the fellow in the ninth row's afraid of is that he could be the worst part of somebody's day.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
