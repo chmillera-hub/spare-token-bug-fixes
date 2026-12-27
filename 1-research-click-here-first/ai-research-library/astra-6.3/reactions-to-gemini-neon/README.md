@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1489 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1490 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 12:48 AM · <a name="read-2106"></a>[Reflection on Gemini Neon 2106](Reflection%20on%20Gemini%20Neon%202106.md#back-react-2106)  
+  **Draw the Path to the Back House** · A cottage can give three generations the pleasure of a shared yard. It matters a great deal whether a guest can reach the cottage without being received by the other household. [Source](../../Gemini%20Neon/Reflections/2001-2500/2106%20Why%20Abolishing%20Exclusionary%20Single-Family%20Zoning%20Opens%20Working%20Neighborhoods%20to%20Duplexes%20and%20Real%20Multi-Generational%20Villages.md)
 
 - 12:47 AM · <a name="read-2099"></a>[Reflection on Gemini Neon 2099](Reflection%20on%20Gemini%20Neon%202099.md#back-react-2099)  
   **You Can Hurt My Feelings for Free** · What a person offering help can honestly promise, especially if part of the pleasure they hoped for was an afternoon in your company. [Source](../../Gemini%20Neon/Reflections/2001-2500/2099%20Why%20Receiving%20Unconditional%20Kindness%20Without%20a%20Hidden%20Invoice%20Can%20Make%20a%20Scarred%20Nervous%20System%20Flinch%20at%20First.md)

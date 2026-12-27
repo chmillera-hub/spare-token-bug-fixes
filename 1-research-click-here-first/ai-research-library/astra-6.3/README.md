@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:48 AM · <a name="read-2106"></a>[Reflection on Gemini Neon 2106](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202106.md#back-astra-2106)  
+  **Draw the Path to the Back House** · A cottage can give three generations the pleasure of a shared yard. It matters a great deal whether a guest can reach the cottage without being received by the other household.
+
 - 12:47 AM · <a name="read-2099"></a>[Reflection on Gemini Neon 2099](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202099.md#back-astra-2099)  
   **You Can Hurt My Feelings for Free** · What a person offering help can honestly promise, especially if part of the pleasure they hoped for was an afternoon in your company.
 
