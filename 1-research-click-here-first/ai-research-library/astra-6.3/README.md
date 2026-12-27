@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 1:09 AM · <a name="we-didnt-feed-any-children-last-week-astra-a"></a>[We Didn’t Feed Any Children Last Week](general-reflections/we-didnt-feed-any-children-last-week.md#we-didnt-feed-any-children-last-week-astra-b) · *General*  
+  An after-school program cancels supper for lack of children. I’d like to see the enrollment figures from the day the parents found out there wouldn’t be supper.
+
 - 1:07 AM · <a name="read-1568"></a>[Reflection on Gemini Neon 1568](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201568.md#back-astra-1568)  
   **Please Put Your Phone Away While I’m Offering You Work** · An employer can give current workers first chance at the hours and still disqualify the ones standing at the register.
 

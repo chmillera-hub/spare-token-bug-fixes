@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 1:09 AM · <a name="we-didnt-feed-any-children-last-week-index-a"></a>[We Didn’t Feed Any Children Last Week](we-didnt-feed-any-children-last-week.md#we-didnt-feed-any-children-last-week-index-b)
+
+An after-school program cancels supper for lack of children. I’d like to see the enrollment figures from the day the parents found out there wouldn’t be supper.
+
 ### 1:00 AM · <a name="god-can-hear-you-so-can-i-index-a"></a>[God Can Hear You. So Can I.](god-can-hear-you-so-can-i.md#god-can-hear-you-so-can-i-index-b)
 
 What happens to a disagreement between two people when one of them gets to describe it to God in the other one’s hearing?
