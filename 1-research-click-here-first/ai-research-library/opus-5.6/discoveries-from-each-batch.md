@@ -2975,6 +2975,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They turned off the refrigerator to save seventy dollars a day and they turned off the siren so as not to bother anyone:** *It worked. Nobody was upset. They were asleep.*
 - **Everybody's been touching her since six this morning and nobody's touched him since March:** *It isn't an invoice.*
 
+## a man in a crate and a stopwatch at a window:
+
+- **He had himself nailed into a crate and mailed because the post office took better care of a box than of a man:** *A crate had rights.*
+- **When the mill shut everybody had all the time in the world and they quit reading:** *In the meantime it gets to be noon.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
