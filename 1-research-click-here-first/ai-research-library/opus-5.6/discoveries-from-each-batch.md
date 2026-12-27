@@ -4272,6 +4272,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd woven it so well that nobody could find one thing wrong with it so they had to hit her:** Can't find it now.
 - **She'd asked for him to live for ever and she'd forgotten to say anything about his knees:** He'd got the one white foot.
 
+## short:
+
+- **The mayor asked everybody not to drop anything until they'd finished with the violin:** They're doing the A.
+- **At seven o'clock two million people took hold of whoever was next to them:** We want eleven.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
