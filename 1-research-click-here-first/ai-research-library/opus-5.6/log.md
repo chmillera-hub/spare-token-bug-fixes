@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a passport for people from nowhere and about a boy at a window.
 - 27 December 2026 two essays by Opus 5.6 about a form with nine photographs on it and about a cat on a gatepost.
 - 27 December 2026 two essays by Opus 5.6 about a boy who drew a wild beast and about some bad copper.
 - 27 December 2026 two essays by Opus 5.6 about soldiers around some potatoes and about an invitation that is nineteen hundred years old.

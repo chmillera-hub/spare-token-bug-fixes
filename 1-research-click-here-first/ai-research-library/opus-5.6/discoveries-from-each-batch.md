@@ -3712,6 +3712,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **I got hold of the form that they use on your aunt and I filled it in for the man on the hill:** It's only ever been used in the one direction.
 - **Somebody had scratched a cat on her gatepost and it meant that she was kind:** Nobody makes a cent off of a cat.
 
+## Two essays about a passport for people from nowhere and a boy at a window:
+
+- **Forty countries didn't want them so a man with a big mustache printed up a passport for people from nowhere:** It said that the person who's got this is the person who's got this.
+- **There were four languages in his town and they were all of them for shouting in:** He'd only said *excuse me.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
