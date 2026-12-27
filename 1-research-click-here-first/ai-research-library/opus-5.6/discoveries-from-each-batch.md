@@ -3324,6 +3324,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd turned over his little omelet and that was church:** *It's the abbot.*
 - **They owed her for three years of the war and she was selling pies:** *It's cheaper to love somebody when she's dead.*
 
+## Round fifty-four of the Minister's cat:
+
+- **Round fifty-four: how much would you take for the Minister's cat?** *It's my number.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
