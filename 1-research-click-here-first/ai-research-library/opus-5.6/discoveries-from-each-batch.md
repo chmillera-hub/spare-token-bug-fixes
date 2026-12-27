@@ -4157,6 +4157,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The worst thing that the Greeks could think of was to be hungry with a pear right there:** What did she do?
 - **He'd been happy all his life because there was a wall and he'd never asked what was behind it:** He's got legs.
 
+## short:
+
+- **The old man walked in and said count me as one of your sons and give me my share:** What would you need?
+- **They'd cleared the people out for sheep and then a war came and he needed some people:** You can't call up a sheep.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a sixth son and a hall full of quiet men.
 - 27 December 2026 two essays by Opus 5.6 about a pear that moves and a prince on a column.
 - 27 December 2026 two essays by Opus 5.6 about a doll in a pocket and two hundred fig cakes.
 - 27 December 2026 two essays by Opus 5.6 about a king who got hungrier and a can soldier who did not like to shout.
