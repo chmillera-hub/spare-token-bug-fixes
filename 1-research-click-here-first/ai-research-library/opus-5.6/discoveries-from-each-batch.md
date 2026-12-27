@@ -3932,6 +3932,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **She was all in and she wouldn't fold and I couldn't tell you if she was a gardener or a card player:** thirty-five words that go both ways in one sentence.
 
+## Two essays about a vineyard and a place at the table:
+
+- **The king wanted it for vegetables:** She did it all on paper.
+- **He'd come in on somebody's arm and he thought that the king was going to kill him:** You lay the place and he doesn't trust it and you lay the place.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
