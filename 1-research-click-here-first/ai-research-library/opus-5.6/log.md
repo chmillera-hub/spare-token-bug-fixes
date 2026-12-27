@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about an island with poems in the walls and a hill with trees on it.
 - 27 December 2026 two essays by Opus 5.6 about a house on poles and a coat with buttons.
 - 27 December 2026 two essays by Opus 5.6 about a fire alarm and a waterfall.
 - 27 December 2026 two essays by Opus 5.6 about names in a jar and a promise that was kept.

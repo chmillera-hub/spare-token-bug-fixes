@@ -3112,6 +3112,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They picked up the whole house with the stove in it and walked off down the road:** *It's the only thing that I know of that's called mobile so that you'll think that you could go.*
 - **He knew that she was four feet tall because she came up to the third button:** *If you're off by one inch then they'll talk about the inch.*
 
+## an island with poems in the walls and a hill with trees on it:
+
+- **How many steps is it from your front door to your grandmother's?:** *He tells her about the tomatoes. And she types it.*
+- **They sent the men to town to get paid so that there'd be nobody home:** *I'd say go and leave somebody home.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
