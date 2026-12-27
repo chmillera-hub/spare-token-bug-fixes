@@ -3201,6 +3201,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He said that he was the Emperor and the city thought it over and they saluted:** *They'd agreed that he was theirs.*
 - **Every morning the men stood in the street and worked out what to do that day and it might take until noon:** *What've you got today?*
 
+## ten days on an island and a horse in Berlin:
+
+- **She made a face in the mirror for one night and four doctors said that she'd never get out:** *If you want to make somebody disappear then you don't need an island.*
+- **The horse couldn't do arithmetic and what he could do was a lot better:** *Only!*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
