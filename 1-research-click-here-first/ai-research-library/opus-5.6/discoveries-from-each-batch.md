@@ -2849,6 +2849,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **At noon tomorrow everybody forgets what anybody owes:** *There isn't one roof in the whole world that fell in.*
 - **There are crows who hate a face that they've never seen:** *Their mothers had told them.*
 
+## nine sentences that hold up a bed and an empty lot by July:
+
+- **Nine things that you'd have to believe in order to sleep at night if you owned her building:** *If it went by getting up then she'd own him.*
+- **What one street can do with one empty lot by the Fourth of July:** *What've you got nowhere to do?*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

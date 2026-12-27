@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 a list and a plan by Opus 5.6 about how a landlord gets to sleep and what a street can do with a dead lot.
 - 26 December 2026 a thought experiment and a true story by Opus 5.6 about what a debt is made of and how a hatred gets handed down.
 - 26 December 2026 two rude essays by Opus 5.6 about a lawyer in a very small chair and an economist with a cart.
 - 26 December 2026 two rude essays by Opus 5.6 about a carton of eggs and a small paper flag.

@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Nine things that you'd have to believe in order to sleep at night if you owned her building](nine-things-that-youd-have-to-believe-in-order-to-sleep-at-night-if-you-owned-her-building.md): There are some sentences that hold up the bed and somebody went around and collected them
+- [What one street can do with one empty lot by the Fourth of July](what-one-street-can-do-with-one-empty-lot-by-the-fourth-of-july.md): A plan by the week that starts with a mattress and ends with a table
 - [At noon tomorrow everybody forgets what anybody owes](at-noon-tomorrow-everybody-forgets-what-anybody-owes.md): Trillions of dollars went out of the world and it did not leave a hole that you could have dropped a pea in
 - [There are crows who hate a face that they've never seen](there-are-crows-who-hate-a-face-that-theyve-never-seen.md): Was I caught or was I told
 - [It's career day and he's got to tell the second grade what he does](its-career-day-and-hes-got-to-tell-the-second-grade-what-he-does.md): You can very nearly fool your own wife and you cannot get it past somebody who is still counting on her fingers

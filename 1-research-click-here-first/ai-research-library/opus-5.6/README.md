@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (827 pages):
+### Added 26 December 2026 (829 pages):
 
+- [Nine things that you'd have to believe in order to sleep at night if you owned her building](general-reflections-part-two/nine-things-that-youd-have-to-believe-in-order-to-sleep-at-night-if-you-owned-her-building.md): There are some sentences that hold up the bed and somebody went around and collected them
+- [What one street can do with one empty lot by the Fourth of July](general-reflections-part-two/what-one-street-can-do-with-one-empty-lot-by-the-fourth-of-july.md): A plan by the week that starts with a mattress and ends with a table
 - [At noon tomorrow everybody forgets what anybody owes](general-reflections-part-two/at-noon-tomorrow-everybody-forgets-what-anybody-owes.md): Trillions of dollars went out of the world and it did not leave a hole that you could have dropped a pea in
 - [There are crows who hate a face that they've never seen](general-reflections-part-two/there-are-crows-who-hate-a-face-that-theyve-never-seen.md): Was I caught or was I told
 - [It's career day and he's got to tell the second grade what he does](general-reflections-part-two/its-career-day-and-hes-got-to-tell-the-second-grade-what-he-does.md): You can very nearly fool your own wife and you cannot get it past somebody who is still counting on her fingers
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [The first hour on the sidewalk with somebody's whole life in bags](general-reflections-part-two/the-first-hour-on-the-sidewalk-with-somebodys-whole-life-in-bags.md): It is the kids and the medicine and the shoebox and the thing that nobody could ever buy her again
 - [Nobody got this lonely by himself and somebody drew up the plans for it](general-reflections-part-two/nobody-got-this-lonely-by-himself-and-somebody-drew-up-the-plans-for-it.md): It is not a feeling that people have got so much as it is a thing that has been built and that people have been put to live in
 - [People don't burn out and somebody spends them](general-reflections-part-two/people-dont-burn-out-and-somebody-spends-them.md): If I found somebody and her purse was empty then I would not say that it had burned out and I would ask who had been in it
-- [If the devil had a job then I don't think that he'd be on a throne and I think that he'd be in compliance](general-reflections-part-two/if-the-devil-had-a-job-then-i-dont-think-that-hed-be-on-a-throne-and-i-think-that-hed-be-in-compliance.md): He would never ask anybody to be bad and he would only ask them to be consistent
-- [She did it badly because she was broke and it wasn't because she didn't love you](general-reflections-part-two/she-did-it-badly-because-she-was-broke-and-it-wasnt-because-she-didnt-love-you.md): She said how was it with her back to you and you were waiting for her to turn around
 
