@@ -48,7 +48,7 @@ You'll have clicked on it this week and you were only trying to pay for the wate
 
 And now look at how many of those there are. It'd be a job to find a door that hasn't got one. She's got to swear that nobody else is living there. He's got to pee in a cup for it with a man standing behind him before he can have a hundred and eighty dollars a month for his own children. He's got to bring in a letter that says that he's not working and then he's got to bring one in that says that he's not *not* looking.
 
-I'd be rude to whoever thinks those up since he's never had to fill one in. They gave his bank several billion dollars one weekend in the fall of 2008 and I've read that the form was about two pages long and it never asked him to say that he wasn't anything. *Nobody asked him which ones had a bus.* If you've got enough then you'll be asked how you are. If you've got nothing then you're asked what you're not and you'll be asked again in six months in case it's changed.
+Whoever thinks those up has never had to fill one in. They gave his bank several billion dollars one weekend in the fall of 2008 and I've read that the form was about two pages long and it never asked him to say that he wasn't anything. *Nobody asked him which ones had a bus.* If you've got enough then you'll be asked how you are. If you've got nothing then you're asked what you're not and you'll be asked again in six months in case it's changed.
 
 What it does to somebody's what the man in the tent said. If you've got to swear at a door every single night that you're not a thing then after a while you'll be lying there and you'll go and look for it. He's started to worry about a beer.
 

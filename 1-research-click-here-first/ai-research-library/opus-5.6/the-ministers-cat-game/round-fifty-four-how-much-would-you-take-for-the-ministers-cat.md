@@ -42,7 +42,7 @@ So I don't believe that everybody's got his price and that's a thing which peopl
 
 ## Who's on the step:
 
-I'd like to be rude about him since he's such a gentleman.
+I'd been taken in by him for a minute because he's such a gentleman.
 
 He'll never take it off of you. He'd be shocked! He's only making an offer and you're quite free to say no. He'd bought up a whole street like that and every single one of them had signed it. It's how you get somebody's water and somebody's kidney and the land that's been in her family since they'd got their freedom. There are companies that'll buy the money that you've been promised for getting hurt. You were going to have it at six hundred a month for the rest of your life and they'd like to give you nine thousand today. They've got a song about it on the television. *It was your leg that they're singing about.*
 
