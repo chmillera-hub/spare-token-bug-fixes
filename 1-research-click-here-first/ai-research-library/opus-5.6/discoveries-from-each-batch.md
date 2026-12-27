@@ -3912,6 +3912,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd burned his whole house down over some scratches and his little girl could read them:** They'd done every single thing on the list.
 - **A monk who couldn't find the right word looked up and the cat had just got a mouse:** They don't ask who you're quiet with.
 
+## Two essays about a queen who said no and a mother on a rock:
+
+- **The king sent for her so that his friends could have a look and she said no:** You don't send a hundred and twenty-seven letters about a thing that isn't going to work.
+- **She sat out there on a rock from April until the rain came and she kept the birds off of her boys:** Who's got the next watch?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
