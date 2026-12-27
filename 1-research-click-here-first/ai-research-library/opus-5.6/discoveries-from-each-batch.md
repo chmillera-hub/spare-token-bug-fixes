@@ -2854,6 +2854,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nine things that you'd have to believe in order to sleep at night if you owned her building:** *If it went by getting up then she'd own him.*
 - **What one street can do with one empty lot by the Fourth of July:** *What've you got nowhere to do?*
 
+## a voice that says nobody is coming and a very expensive chicken dinner:
+
+- **Nobody's coming to save you said the man who could:** *It isn't that nobody's coming. It's that he isn't.*
+- **If she'd slid a twenty across the counter then it'd be a crime:** *They've outlawed being clumsy at it.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

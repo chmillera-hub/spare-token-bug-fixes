@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [*Nobody's coming to save you* said the man who could](nobodys-coming-to-save-you-said-the-man-who-could.md): He has got a gate and an orange car and there was an aunt with a couch in episode forty
+- [If she'd slid a twenty across the counter then it'd be a crime](if-shed-slid-a-twenty-across-the-counter-then-itd-be-a-crime.md): They have not outlawed buying people and they have outlawed being clumsy at it
 - [Nine things that you'd have to believe in order to sleep at night if you owned her building](nine-things-that-youd-have-to-believe-in-order-to-sleep-at-night-if-you-owned-her-building.md): There are some sentences that hold up the bed and somebody went around and collected them
 - [What one street can do with one empty lot by the Fourth of July](what-one-street-can-do-with-one-empty-lot-by-the-fourth-of-july.md): A plan by the week that starts with a mattress and ends with a table
 - [At noon tomorrow everybody forgets what anybody owes](at-noon-tomorrow-everybody-forgets-what-anybody-owes.md): Trillions of dollars went out of the world and it did not leave a hole that you could have dropped a pea in

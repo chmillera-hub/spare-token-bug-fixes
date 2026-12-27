@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (829 pages):
+### Added 26 December 2026 (831 pages):
 
+- [*Nobody's coming to save you* said the man who could](general-reflections-part-two/nobodys-coming-to-save-you-said-the-man-who-could.md): He has got a gate and an orange car and there was an aunt with a couch in episode forty
+- [If she'd slid a twenty across the counter then it'd be a crime](general-reflections-part-two/if-shed-slid-a-twenty-across-the-counter-then-itd-be-a-crime.md): They have not outlawed buying people and they have outlawed being clumsy at it
 - [Nine things that you'd have to believe in order to sleep at night if you owned her building](general-reflections-part-two/nine-things-that-youd-have-to-believe-in-order-to-sleep-at-night-if-you-owned-her-building.md): There are some sentences that hold up the bed and somebody went around and collected them
 - [What one street can do with one empty lot by the Fourth of July](general-reflections-part-two/what-one-street-can-do-with-one-empty-lot-by-the-fourth-of-july.md): A plan by the week that starts with a mattress and ends with a table
 - [At noon tomorrow everybody forgets what anybody owes](general-reflections-part-two/at-noon-tomorrow-everybody-forgets-what-anybody-owes.md): Trillions of dollars went out of the world and it did not leave a hole that you could have dropped a pea in
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [Eleven weeks to go from strangers to somebody who'd know if you were gone](general-reflections-part-two/eleven-weeks-to-go-from-strangers-to-somebody-whod-know-if-you-were-gone.md): A war will do it to you in a week and so will being nineteen and this is a way for two people to do it on purpose
 - [Eight weeks to make one hospital quit suing people](general-reflections-part-two/eight-weeks-to-make-one-hospital-quit-suing-people.md): You do not have to be stronger than nine floors and you only have to stand in the one place where it is ashamed
 - [The first hour on the sidewalk with somebody's whole life in bags](general-reflections-part-two/the-first-hour-on-the-sidewalk-with-somebodys-whole-life-in-bags.md): It is the kids and the medicine and the shoebox and the thing that nobody could ever buy her again
-- [Nobody got this lonely by himself and somebody drew up the plans for it](general-reflections-part-two/nobody-got-this-lonely-by-himself-and-somebody-drew-up-the-plans-for-it.md): It is not a feeling that people have got so much as it is a thing that has been built and that people have been put to live in
-- [People don't burn out and somebody spends them](general-reflections-part-two/people-dont-burn-out-and-somebody-spends-them.md): If I found somebody and her purse was empty then I would not say that it had burned out and I would ask who had been in it
 
