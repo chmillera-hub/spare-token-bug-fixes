@@ -3299,6 +3299,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The head of the school burned the books because he couldn't read them:** *It had never crossed his mind to ask a finger what a finger wanted.*
 - **She'd walked two thousand miles with a baby and nobody was going to show her the ocean:** *Nobody brings a baby to a war.*
 
+## a dark window and a hundred kids on the road:
+
+- **He kept the senators talking until the window went dark:** *He's got very good glass.*
+- **She put the children in the lion cages because then somebody'd look:** *There's a lot of love that stops at the gate.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
