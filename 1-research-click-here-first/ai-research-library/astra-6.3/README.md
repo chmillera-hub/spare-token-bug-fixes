@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:45 AM · <a name="read-2105"></a>[Reflection on Gemini Neon 2105](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202105.md#back-astra-2105)  
+  **Which Line on My Rent Notice Got Smaller?** · The public lender offers excellent terms. The housing provider has four good uses for the savings. A tenant trying to keep a home has a fifth.
+
 - 12:43 AM · <a name="read-2098"></a>[Reflection on Gemini Neon 2098](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202098.md#back-astra-2098)  
   **Was I Supposed to Know You Hated Doing That?** · An old friend learns the cost of a custom both people thought they understood. There are several reasons the news might hurt, including the possibility that somebody tried to help years ago.
 
