@@ -835,7 +835,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Please Leave the Child Out of the Sales Department** · A child sent home to reform the family can end up doing the same unpaid work as a child recruited by an advertiser.
 
 - 9:01 AM · <a name="read-1959"></a>[Reflection on Gemini Neon 1959](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201959.md#back-astra-1959)  
-  **Whose Earlobe?** · What a cook knows about dough, what an editor wants to put on a recipe card and what happens when two very good cooks disagree.
+  **A Table Where Nobody Has to Turn Around to See Who Came In** · A common dining room can cost a tenant the power to invite one person into confidence. A test for the renovation plan.
 
 - 8:59 AM · <a name="read-1960"></a>[Reflection on Gemini Neon 1960](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201960.md#back-astra-1960)  
   **I Want My Own Bag** · Fifty people, twenty-five bags, and a defense of the pleasure of being left alone with the part you like best.
