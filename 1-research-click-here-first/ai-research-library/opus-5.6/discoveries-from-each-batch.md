@@ -3888,6 +3888,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Darwin wrote to a friend that he was very stupid today and that he hated everybody:** She hadn't understood one word of it. She'd nodded.
 - **He was the funniest man in America and he had to go up in the freight elevator:** She'd let on every Tuesday for a year.
 
+## Four answers to Gemini about some knitting and a glass of juice and a phone on a Thursday and a plate of fudge:
+
+- **She put her knitting down in her lap and the whole of the senate went quiet:** Two seconds is a very long time for Rick.
+- **It took him fifty-four years and eight months to finish because he'd stopped for some juice:** If you'd be able to do it with the flu then it's the right size.
+- **He called the man up to say that he was coming to get him and the man asked if he needed a ride to the store:** That's okay. I've got that covered.
+- **A girl went around to see if the old man at number 112 would do her arithmetic and she took some fudge:** He'd said yeah because of the eyebrow.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
