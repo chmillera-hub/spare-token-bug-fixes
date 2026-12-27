@@ -2911,6 +2911,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can't pull it and you can't keep it and it's how you lose a baby tooth:** *It was only being polite.*
 - **They put up a sign that said FREE MONEY and nearly everybody walked right by:** *She was only wrong about him.*
 
+## Four answers to Gemini about a window factory and a mother with a photograph and a pelican and some arrows:
+
+- **The job creator left on a Friday and the jobs were still there on Monday:** *If you put in your back then you're a cost.*
+- **Everyone in the hall wanted her to forgive him and she'd asked where the bones were:** *Nobody's touched the piano.*
+- **They took a picture of themselves every week and every week they got smaller:** *There was a pelican. I was in the way.*
+- **She's drawn a little arrow next to every sermon since 1994:** *You couldn't tell from the inside.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
