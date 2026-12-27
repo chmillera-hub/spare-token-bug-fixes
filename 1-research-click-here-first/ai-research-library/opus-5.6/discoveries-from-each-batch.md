@@ -2970,6 +2970,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She hated that apartment for six years and she's on the floor of it crying:** *Everything that was beautiful in there she carried up the stairs herself.*
 - **All of that shouting was a man who couldn't make the numbers come out:** *You had feet and they got bigger.*
 
+## a siren that was turned off and a hand on an ankle:
+
+- **They turned off the refrigerator to save seventy dollars a day and they turned off the siren so as not to bother anyone:** *It worked. Nobody was upset. They were asleep.*
+- **Everybody's been touching her since six this morning and nobody's touched him since March:** *It isn't an invoice.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
