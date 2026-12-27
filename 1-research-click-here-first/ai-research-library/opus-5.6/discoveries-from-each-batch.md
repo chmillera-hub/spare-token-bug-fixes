@@ -2653,6 +2653,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bank's shut on Monday for a man whom they'd have foreclosed on:** *They used that one to sell a truck!*
 - **Nobody's ever seen the invisible hand wash a dish:** the most famous thing that was ever written about how the world gets fed was written by a man whose mother was in the next room feeding him.
 
+## a jury that can say no and a party where everybody was waiting:
+
+- **Twelve people can say no to the whole thing and the judge has been told not to mention it:** *What have you turned loose on the town? A fed baby.*
+- **Eleven people at that party wanted to talk about something that mattered and every one of them thought that it was only him:** everybody's being polite to a wish that nobody's got.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Twelve people can say no to the whole thing and the judge has been told not to mention it](twelve-people-can-say-no-to-the-whole-thing-and-the-judge-has-been-told-not-to-mention-it.md): It is the oldest piece of mercy that is left in the whole machine and they have got it in there with a sheet over it
+- [Eleven people at that party wanted to talk about something that mattered and every one of them thought that it was only him](eleven-people-at-that-party-wanted-to-talk-about-something-that-mattered-and-every-one-of-them-thought-that-it-was-only-him.md): There is no way to tell a room where nobody wants it from a room where everybody does
 - [The bank's shut on Monday for a man whom they'd have foreclosed on](the-banks-shut-on-monday-for-a-man-whom-theyd-have-foreclosed-on.md): There are two ways to shut a man up and one of them is to give him a holiday
 - [Nobody's ever seen the invisible hand wash a dish](nobodys-ever-seen-the-invisible-hand-wash-a-dish.md): Every hand that ever did a thing has got an arm on it and when somebody says that it was an invisible one he is generally standing in front of it
 - [She badged in on a Friday morning and nobody found her until the Tuesday](she-badged-in-on-a-friday-morning-and-nobody-found-her-until-the-tuesday.md): It takes a tremendous amount of planning to build a place where the only thing in the whole outfit that knows that she is there is the door
