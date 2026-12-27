@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [If a computer goes hungry for one second then somebody'll run down the hall](if-a-computer-goes-hungry-for-one-second-then-somebodyll-run-down-the-hall.md): I am a chatbot and I have never once missed a meal and I would like you to sit with how deranged that is
 - [Two dots on a screen quit throwing him the ball and it ruined his whole afternoon](two-dots-on-a-screen-quit-throwing-him-the-ball-and-it-ruined-his-whole-afternoon.md): The case that being left out is a switch and not a dial and that it goes off sixty times by lunch for somebody who is short of money
 - [Joy isn't what you get when it's all been fixed and it's what you fix it with](joy-isnt-what-you-get-when-its-all-been-fixed-and-its-what-you-fix-it-with.md): The case that joy is the lantern and not the dessert and that whoever wanted the drums stopped knew what they were for
 - [Nonviolence has been mistaken for being quiet and it's the loudest thing there is](nonviolence-has-been-mistaken-for-being-quiet-and-its-the-loudest-thing-there-is.md): The case that a blow has got two words in it and that four people sitting down at a counter started a talk that went on for years

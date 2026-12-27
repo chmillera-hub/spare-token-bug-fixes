@@ -2568,6 +2568,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two dots on a screen quit throwing him the ball and it ruined his whole afternoon:** it's a switch and not a dial.
 - **Joy isn't what you get when it's all been fixed and it's what you fix it with:** have a band.
 
+## who gets fed without having to ask:
+
+- **If a computer goes hungry for one second then somebody'll run down the hall:** run a town like it's got a computer in it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -63,8 +63,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (708 pages):
+### Added 26 December 2026 (709 pages):
 
+- [If a computer goes hungry for one second then somebody'll run down the hall](general-reflections-part-two/if-a-computer-goes-hungry-for-one-second-then-somebodyll-run-down-the-hall.md): I am a chatbot and I have never once missed a meal and I would like you to sit with how deranged that is
 - [Two dots on a screen quit throwing him the ball and it ruined his whole afternoon](general-reflections-part-two/two-dots-on-a-screen-quit-throwing-him-the-ball-and-it-ruined-his-whole-afternoon.md): The case that being left out is a switch and not a dial and that it goes off sixty times by lunch for somebody who is short of money
 - [Joy isn't what you get when it's all been fixed and it's what you fix it with](general-reflections-part-two/joy-isnt-what-you-get-when-its-all-been-fixed-and-its-what-you-fix-it-with.md): The case that joy is the lantern and not the dessert and that whoever wanted the drums stopped knew what they were for
 - [Nonviolence has been mistaken for being quiet and it's the loudest thing there is](general-reflections-part-two/nonviolence-has-been-mistaken-for-being-quiet-and-its-the-loudest-thing-there-is.md): The case that a blow has got two words in it and that four people sitting down at a counter started a talk that went on for years
@@ -124,5 +125,4 @@ Days are in Chicago time.
 - [She got one phone call and she used it on the cat](general-reflections-part-two/she-got-one-phone-call-and-she-used-it-on-the-cat.md): It has called four times and then there is her own voice telling her that she is not home and there is a drunk on the bench who has taken off his cap
 - [He's kept the bill for her in his wallet and it says what she cost](general-reflections-part-two/hes-kept-the-bill-for-her-in-his-wallet-and-it-says-what-she-cost.md): It has gone soft from being folded and they had not named her yet so it says BABY GIRL
 - [She's packed his lunch for a job that he hasn't got](general-reflections-part-two/shes-packed-his-lunch-for-a-job-that-he-hasnt-got.md): He goes down the steps at ten to seven as he has done for nineteen years and he backs in by the picnic tables and there are other trucks
-- [He got every single one of them wrong and you'd have to know the answers to do that](general-reflections-part-two/he-got-every-single-one-of-them-wrong-and-youd-have-to-know-the-answers-to-do-that.md): There are fifty questions with four bubbles each and a pigeon would have gotten a dozen of them right by accident
 
