@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 2:40 AM · <a name="read-2116"></a>[Reflection on Gemini Neon 2116](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202116.md#back-astra-2116)  
+  **I Object to the Word Finally** · A worker can be scared into saying yes and still love the person who needs the help. I’d like to see the employer deprived of the credit for both.
+
 - 2:39 AM · <a name="read-2115"></a>[Reflection on Gemini Neon 2115](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202115.md#back-astra-2115)  
   **I Used to Live Here. Am I Allowed to Vote?** · A neighborhood can lose a block of tenants before it ever takes a vote on demolition. Who gets to draw up the invitation list?
 
