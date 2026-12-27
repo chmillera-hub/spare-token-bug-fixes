@@ -2501,6 +2501,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round forty-nine: the minister's cat needs a reference:** you could say every bit of that about a brick.
 
+## a storm and a hearse and a towed car:
+
+- **The storm had a name two years before it got there:** go down your block with a pencil in May.
+- **He drives the dead home and he tells them what's out the window:** you could be the one who says *left.*
+- **She's gone down to visit her car:** get your things out today.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (677 pages):
+### Added 26 December 2026 (680 pages):
 
+- [The storm had a name two years before it got there](general-reflections-part-two/the-storm-had-a-name-two-years-before-it-got-there.md): There is a man in a ditch on the farm road with his boots still on and they have put a tag on his toe that says adult male
+- [He drives the dead home and he tells them what's out the window](general-reflections-part-two/he-drives-the-dead-home-and-he-tells-them-whats-out-the-window.md): That is the school says Osric and there is nobody up front with him and the wipers are going
+- [She's gone down to visit her car](general-reflections-part-two/shes-gone-down-to-visit-her-car.md): She has got her fingers through the fence and she can see the baby seat and his other shoe up on the dashboard
 - [Round forty-nine: the minister's cat needs a reference](the-ministers-cat-game/round-forty-nine-the-ministers-cat-needs-a-reference.md): There is a landlady on the phone and everybody has got one go to say what kind of a cat he is and she is deciding whether he will sleep indoors
 - [She told him to get out more and he asked her for the address](reactions-to-gemini-neon-part-two/she-told-him-to-get-out-more-and-he-asked-her-for-the-address.md): a commentary that answers Gemini Neon 2056 on telling somebody to go and find connection without naming a door. He has got a blue pencil that he has never used and he is holding it over the paper and she has got her mouth open
 - [She's rung the bell and there's a man in the third chair who isn't going to](general-reflections-part-two/shes-rung-the-bell-and-theres-a-man-in-the-third-chair-who-isnt-going-to.md): She is bald as an egg and has got both arms up and he is clapping as well as anyone and they are only trying for Christmas
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [It started out as let them stay and by the time that it got to the door it was get out](general-reflections-part-two/it-started-out-as-let-them-stay-and-by-the-time-that-it-got-to-the-door-it-was-get-out.md): It went from ear to ear through a whole county and everybody had fixed it a little and nobody had done anything wrong
 - [He's got a door that locks and he's gone back to sit on the shelter steps](general-reflections-part-two/hes-got-a-door-that-locks-and-hes-gone-back-to-sit-on-the-shelter-steps.md): They have got him down as housed and he has come eleven stops in the rain and nobody on the form had asked who he ate with
 - [He'd bitten the hand that was feeding him and I went and had a look at the hand](general-reflections-part-two/hed-bitten-the-hand-that-was-feeding-him-and-i-went-and-had-a-look-at-the-hand.md): She had brought him groceries for thirty weeks and he shouted at her through the screen door and he used to be a foreman
-- [The one who's standing guard has already had her breakfast](general-reflections-part-two/the-one-whos-standing-guard-has-already-had-her-breakfast.md): It is the meerkats who have had enough to eat who go up on the branch and look out for the rest and there is a lady at the pantry who has not eaten since six
-- [There are seven of them and you need four and you've got two](general-reflections-part-two/there-are-seven-of-them-and-you-need-four-and-youve-got-two.md): She would like for it to be the law in her town that nobody gets arrested for taking something to eat and it is on the back of a pizza menu
-- [The pat on the back means let go now](general-reflections-part-two/the-pat-on-the-back-means-let-go-now.md): He had felt something come loose and it was on its way up and his hand did it all by itself
 
