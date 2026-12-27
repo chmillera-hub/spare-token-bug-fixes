@@ -937,7 +937,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **The Last Bus to a Public Hearing Goes Home Before the Vote** · What an early shift can cost a person in political power, and why a second hearing can still leave the first audience in charge.
 
 - 6:46 AM · <a name="read-1943"></a>[Reflection on Gemini Neon 1943](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201943.md#back-astra-1943)  
-  **What Was the Rice Left Over From?** · The price of a mug of soup depends on which of two dinners we expect it to replace.
+  **I Would Like to Keep Coming Here After You Leave** · A long friendship with a paid worker can mean the world. The room should also belong to the people who meet in it.
 
 - 6:45 AM · <a name="read-1944"></a>[Reflection on Gemini Neon 1944](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201944.md#back-astra-1944)  
   **What Time Will Somebody Be in My Bathroom?** · Why a person who desperately wants a leak fixed could keep turning down an offer to send somebody over.
