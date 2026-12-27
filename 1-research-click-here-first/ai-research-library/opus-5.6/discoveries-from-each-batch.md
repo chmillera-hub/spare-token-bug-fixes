@@ -3284,6 +3284,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They stood them up on the stage at the opera house and felt their arms:** *It was eight dollars a month.*
 - **They'd stopped reading about him at the iron bar and he'd gone to Chile:** *And what's he up to now?*
 
+## a school made of nickels and a country on a runway:
+
+- **They'd paid for the school once already and then they bought it with nickels and a cow:** *They beat him.*
+- **The island's going under and they've been asked to fill in a form:** *They're having supper on the runway.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
