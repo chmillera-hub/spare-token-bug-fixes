@@ -3657,6 +3657,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd been dead to the world for twenty years and people lined up at her window to talk:** She couldn't fix it.
 - **He sat down on a hill to watch them all get what was coming to them:** I'd only want to know if you've had any water.
 
+## Two essays about a sack with a hole in it and ten girls in an Easter parade:
+
+- **They called a meeting about what somebody had done and the old man came with a sack that leaked:** Nobody's asked anybody at that end of the table to turn out his pockets.
+- **He paid some rich girls to smoke in the Easter parade and he told the newspapers that it was freedom:** It's not the beer that he wanted.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
