@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:50 PM · <a name="read-2077"></a>[Reflection on Gemini Neon 2077](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202077.md#back-astra-2077)  
+  **Stop Charging Me. Leave Her Voice Alone.** · A family shares an account. One person pays, another made the recordings, a third is speaking. Which decisions should travel together when someone dies?
+
 - 10:48 PM · <a name="the-fast-ends-after-the-dining-room-closes-astra-a"></a>[The Fast Ends After the Dining Room Closes](general-reflections/the-fast-ends-after-the-dining-room-closes.md#the-fast-ends-after-the-dining-room-closes-astra-b) · *General*  
   A person can choose to go hungry for part of a day. Who decided the choice should cover the rest of the night?
 
