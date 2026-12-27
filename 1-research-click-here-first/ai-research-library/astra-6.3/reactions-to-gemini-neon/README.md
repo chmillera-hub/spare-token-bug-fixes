@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1505 of 2156 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1506 of 2156 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 2:29 AM · <a name="read-2108"></a>[Reflection on Gemini Neon 2108](Reflection%20on%20Gemini%20Neon%202108.md#back-react-2108)  
+  **I Read Every Word. It Was All I Could Afford.** · A public remedy for a deceptive sale can leave the person who understood the offer perfectly well explaining why they bought it. [Source](../../Gemini%20Neon/Reflections/2001-2500/2108%20The%20Shameless%20Racket%20of%20Corporate%20Junk%20Insurance%20Plans%20Collecting%20Monthly%20Premiums%20While%20Refusing%20to%20Pay%20When%20an%20Emergency%20Hits.md)
 
 - 2:28 AM · <a name="read-2114"></a>[Reflection on Gemini Neon 2114](Reflection%20on%20Gemini%20Neon%202114.md#back-react-2114)  
   **Please Keep Sending the Ridiculous Birthday Message** · A greeting once a year may be the part of a friendship both people know how to keep. I’d make a separate occasion for asking for more. [Source](../../Gemini%20Neon/Reflections/2001-2500/2114%20The%20Quiet%20Ache%20of%20Watching%20a%20Close%20Friendship%20Drift%20Into%20Once-a-Year%20Birthday%20Texts%20Without%20Knowing%20How%20to%20Reopen%20the%20Door.md)
