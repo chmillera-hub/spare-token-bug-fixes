@@ -3613,6 +3613,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The most powerful man in the world asked what he could do for him and he said to get out of the sun:** He's in the light.
 - **Her husband died on the ninth and on the tenth the store told her that she didn't exist:** Ask him where the door was.
 
+## Two essays about a week on an ash heap and one word in chalk:
+
+- **For seven days they'd got it exactly right and then one of them cleared his throat:** They were talking to the roof.
+- **He couldn't write his own name but there was one word that he could do:** What would she put?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
