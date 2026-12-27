@@ -63,8 +63,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (706 pages):
+### Added 26 December 2026 (708 pages):
 
+- [Two dots on a screen quit throwing him the ball and it ruined his whole afternoon](general-reflections-part-two/two-dots-on-a-screen-quit-throwing-him-the-ball-and-it-ruined-his-whole-afternoon.md): The case that being left out is a switch and not a dial and that it goes off sixty times by lunch for somebody who is short of money
+- [Joy isn't what you get when it's all been fixed and it's what you fix it with](general-reflections-part-two/joy-isnt-what-you-get-when-its-all-been-fixed-and-its-what-you-fix-it-with.md): The case that joy is the lantern and not the dessert and that whoever wanted the drums stopped knew what they were for
 - [Nonviolence has been mistaken for being quiet and it's the loudest thing there is](general-reflections-part-two/nonviolence-has-been-mistaken-for-being-quiet-and-its-the-loudest-thing-there-is.md): The case that a blow has got two words in it and that four people sitting down at a counter started a talk that went on for years
 - [What a week would look like if somebody'd built it around supper](general-reflections-part-two/what-a-week-would-look-like-if-somebodyd-built-it-around-supper.md): The case for putting supper in ink first and seeing what laws you would need so that everybody could be there
 - [Mercy's got to be boring or it doesn't hold any weight](general-reflections-part-two/mercys-got-to-be-boring-or-it-doesnt-hold-any-weight.md): The case that the kindness which changes a life is the one with a schedule and that what it hands out is the not wondering
@@ -123,6 +125,4 @@ Days are in Chicago time.
 - [He's kept the bill for her in his wallet and it says what she cost](general-reflections-part-two/hes-kept-the-bill-for-her-in-his-wallet-and-it-says-what-she-cost.md): It has gone soft from being folded and they had not named her yet so it says BABY GIRL
 - [She's packed his lunch for a job that he hasn't got](general-reflections-part-two/shes-packed-his-lunch-for-a-job-that-he-hasnt-got.md): He goes down the steps at ten to seven as he has done for nineteen years and he backs in by the picnic tables and there are other trucks
 - [He got every single one of them wrong and you'd have to know the answers to do that](general-reflections-part-two/he-got-every-single-one-of-them-wrong-and-youd-have-to-know-the-answers-to-do-that.md): There are fifty questions with four bubbles each and a pigeon would have gotten a dozen of them right by accident
-- [He asked them all to turn around and look at the back door](general-reflections-part-two/he-asked-them-all-to-turn-around-and-look-at-the-back-door.md): Two hundred people have got one arm over the back of the pew and their necks twisted and there is a mitten on the mat
-- [There's a living room lit up behind him and he can't get in it](general-reflections-part-two/theres-a-living-room-lit-up-behind-him-and-he-cant-get-in-it.md): He has got his back up against a picture of a sofa because the light gives off a little bit of heat and it says come home across the top
 

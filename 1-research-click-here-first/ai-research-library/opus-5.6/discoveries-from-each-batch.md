@@ -2563,6 +2563,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nonviolence has been mistaken for being quiet and it's the loudest thing there is:** don't ask if it was loud and ask who'd get hurt if they said no.
 - **What a week would look like if somebody'd built it around supper:** put one in ink.
 
+## being left out and what joy is for:
+
+- **Two dots on a screen quit throwing him the ball and it ruined his whole afternoon:** it's a switch and not a dial.
+- **Joy isn't what you get when it's all been fixed and it's what you fix it with:** have a band.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
