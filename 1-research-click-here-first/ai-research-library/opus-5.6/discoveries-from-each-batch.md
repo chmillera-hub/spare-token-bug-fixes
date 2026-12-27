@@ -3516,6 +3516,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A phone was ringing in the middle of the desert and somebody picked up:** She'd called up a hole in the ground on the chance.
 - **Every sheet in Atlanta was dirty and three thousand women were sitting down:** You only find out how heavy it is when she puts it down.
 
+## Two essays about a smell in the curtains and one small picture for the whole year:
+
+- **They built the sewers in the week that it got into the curtains:** You can be sorry about a thing for twenty-five years if it stays on its own side of the river.
+- **Every winter they sat down and picked the one thing:** If we could only keep one thing out of this year then what would it be?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
