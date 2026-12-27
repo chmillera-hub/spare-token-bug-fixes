@@ -4292,6 +4292,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They were having their dinner so she put her things in a bag and walked out of the president's front door:** I couldn't say sir.
 - **The nurse had taken her gloves off so that he'd know that it was a hand:** Don't call them yet.
 
+## short:
+
+- **Eighteen men sat around in their wigs to see if she'd done her own homework:** How did you do that?
+- **They'd dug up the whole of the inside of the island and sold it:** You never see a photograph of the grass.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
