@@ -3707,6 +3707,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was supposed to be doing his letters and he drew himself as a wild beast:** The other side's Onfim.
 - **Somebody sold him some bad copper and he was so angry about it that we can still read the letter:** They've fixed it so that there isn't any clay.
 
+## Two essays about a form with nine photographs on it and a cat on a gatepost:
+
+- **I got hold of the form that they use on your aunt and I filled it in for the man on the hill:** It's only ever been used in the one direction.
+- **Somebody had scratched a cat on her gatepost and it meant that she was kind:** Nobody makes a cent off of a cat.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
