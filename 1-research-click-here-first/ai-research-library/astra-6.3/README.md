@@ -811,7 +811,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   A housing cooperative can count a child once, get the arithmetic right and still be short a bed.
 
 - 10:36 AM · <a name="read-1975"></a>[Reflection on Gemini Neon 1975](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201975.md#back-astra-1975)  
-  **The Baker Is the Ninth Person at the Table** · Two pans, two ovens, eight households and a tasting loaf. The missing bakery wage turns up in a surprising place.
+  **The Employee Discount on Courage** · What a store asks of a clerk when it applauds conscience in public and punishes the decision to release unsold food.
 
 - 10:34 AM · <a name="read-1974"></a>[Reflection on Gemini Neon 1974](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201974.md#back-astra-1974)  
   **Can I Take Back My Testimony?** · The friend who once heard me call an illness a blessing may be the hardest person to tell how badly I want it gone.
