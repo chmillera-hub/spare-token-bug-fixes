@@ -42,6 +42,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Sending four words back to a friend who has canceled:**](reactions-to-gemini-neon-part-two/i-would-prefer-not-to-said-the-clerk-and-nobody-in-the-office-had-a-word-for-it.md) you leave out what you had got ready.
 - [**Going back while the door is still swinging:**](reactions-to-gemini-neon-part-two/he-stood-up-in-his-pew-in-front-of-everybody-while-somebody-else-read-out-what-hed-done.md) you leave off the if.
 - [**Writing to the lunch lady:**](reactions-to-gemini-neon-part-two/hed-won-the-biggest-prize-that-there-is-and-he-wrote-to-his-teacher-from-when-he-was-nine.md) you say what she did and you save the rest for the end.
+- [**Finding one thing in the heap and going off with it:**](general-reflections-part-two/shed-got-until-the-morning-to-sort-it-and-somebody-very-small-had-been-watching.md) it is the gas bill.
 
 ## If you've got one night:
 
@@ -78,6 +79,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Being on the other end of the phone at bedtime:**](general-reflections-part-two/they-get-one-night-a-year-because-theyd-stopped-getting-any-work-done.md) it is the same time and the same book.
 - [**Sitting in the chair on somebody's first night in a safe place:**](reactions-to-gemini-neon-part-two/the-war-had-been-over-for-twenty-nine-years-and-nobodyd-been-able-to-tell-him.md) she will hear somebody else be awake.
 - [**Shutting the door and talking until you have both run out of the usual things:**](general-reflections-part-two/they-went-into-a-room-and-shut-the-door-and-they-talked-for-forty-days.md) it takes about two hours.
+- [**Going round there to do the envelopes:**](general-reflections-part-two/she-ran-out-of-time-and-the-last-one-had-to-go-about-with-a-wing.md) you ask if there is anything that you could hold.
 
 ## If you've got one Saturday:
 
@@ -185,6 +187,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**A room that stays open until midnight:**](reactions-to-gemini-neon-part-two/she-was-seventeen-and-she-told-the-senators-that-theyd-only-wanted-somewhere-to-sit.md) the kids scrub it and it will be a terrible color.
 - [**A jar for ten houses:**](general-reflections-part-two/hed-hung-a-sword-over-the-chair-and-he-sat-in-it-every-day-of-his-life.md) everybody puts in ten dollars and it is for a tire.
 - [**Getting a notary stamp and sitting in the laundry with it:**](reactions-to-gemini-neon-part-two/a-lawyer-and-not-a-thief-they-sang-and-nobody-could-believe-it.md) you do it for nothing.
+- [**Buying up a whole town of doctor bills and tearing them up:**](general-reflections-part-two/half-of-the-church-says-debts-and-the-other-half-says-trespasses-and-theres-always-a-bit-of-a-crash.md) it takes about fifteen thousand dollars and you never find out who.
 
 ## If you've got years:
 
