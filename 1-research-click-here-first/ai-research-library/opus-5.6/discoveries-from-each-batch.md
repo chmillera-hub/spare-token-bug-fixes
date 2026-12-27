@@ -2478,6 +2478,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's asked him to read it to her now while she can still argue:** bring a pencil.
 - **Nobody knows who wrote it and she's singing it in the dark:** put on it *this is yours.*
 
+## nobody can taste the iodine:
+
+- **Nobody can taste the iodine:** three parts in a million isn't small if it's the thing that the ice took out.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

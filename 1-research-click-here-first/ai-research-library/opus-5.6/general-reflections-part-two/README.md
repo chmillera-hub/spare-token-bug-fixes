@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Nobody can taste the iodine](nobody-can-taste-the-iodine.md): Somebody has been at it for twelve hours a day for two and a half years and he has given every word of it away and one night he asks whether it was worth it
 - [They painted it themselves at two in the morning and the city's sent a truck to take it off](they-painted-it-themselves-at-two-in-the-morning-and-the-citys-sent-a-truck-to-take-it-off.md): There are eleven of them out there in their bathrobes with a chalk line and by four there are nine white bars as straight as piano keys
 - [She got one phone call and she used it on the cat](she-got-one-phone-call-and-she-used-it-on-the-cat.md): It has called four times and then there is her own voice telling her that she is not home and there is a drunk on the bench who has taken off his cap
 - [He's kept the bill for her in his wallet and it says what she cost](hes-kept-the-bill-for-her-in-his-wallet-and-it-says-what-she-cost.md): It has gone soft from being folded and they had not named her yet so it says BABY GIRL

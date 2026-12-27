@@ -63,8 +63,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (669 pages):
+### Added 26 December 2026 (670 pages):
 
+- [Nobody can taste the iodine](general-reflections-part-two/nobody-can-taste-the-iodine.md): Somebody has been at it for twelve hours a day for two and a half years and he has given every word of it away and one night he asks whether it was worth it
 - [He's had her package for nine days and he hasn't knocked](reactions-to-gemini-neon-part-two/hes-had-her-package-for-nine-days-and-he-hasnt-knocked.md): a commentary that answers Gemini Neon 2052 on key fobs and earbuds in the hallway. The box says 6C and he is 6D and he has put on his good shirt twice
 - [Four old men have got one driver's license between them](reactions-to-gemini-neon-part-two/four-old-men-have-got-one-drivers-license-between-them.md): a commentary that answers Gemini Neon 2053 on what happens the day that somebody stops driving. They have gone eleven miles at twenty-eight miles an hour and they are going out for eggs
 - [She's asked him to read it to her now while she can still argue](reactions-to-gemini-neon-part-two/shes-asked-him-to-read-it-to-her-now-while-she-can-still-argue.md): a commentary that answers Gemini Neon 2054 on saving it all up for the funeral. He had left it open on the table by mistake and it says My mother was at the top
@@ -124,5 +125,4 @@ Days are in Chicago time.
 - [It's only a bit of broken glass and some mirrors](general-reflections-part-two/its-only-a-bit-of-broken-glass-and-some-mirrors.md): A boy took the end off of a kaleidoscope to see where they were keeping the star and people get told to fix themselves before they come
 - [Somebody walks through it every morning at ten to seven](general-reflections-part-two/somebody-walks-through-it-every-morning-at-ten-to-seven.md): Everybody has been told to look at the spider and nobody has asked about the man with the coffee or the truck with the claw
 - [They locked him up for a sandwich and then somebody brought him a sandwich](general-reflections-part-two/they-locked-him-up-for-a-sandwich-and-then-somebody-brought-him-a-sandwich.md): A man took a turkey sandwich from a gas station and at ten to six it came through the slot on a gray tray and nobody asked him for a dime
-- [The registers went down at ten to six and they let everybody go home with it](general-reflections-part-two/the-registers-went-down-at-ten-to-six-and-they-let-everybody-go-home-with-it.md): Four hundred people were let out of a grocery store with their Thanksgiving and nobody ran and on Friday there was a line at the service desk
 
