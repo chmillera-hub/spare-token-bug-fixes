@@ -3623,6 +3623,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two hundred people climbed up on her roof on a Sunday morning because it was written in the book:** A bill's what you get when somebody wants to be finished with you.
 - **They wanted grandmothers because a young man would only have taken the certificate and gone to the city:** She was the one who'd stay.
 
+## Two essays about a jail in London and a school in a ditch:
+
+- **The guards wouldn't go in there without help so she walked in and picked up a baby:** And it's *we.*
+- **The school was a ditch and one of the children was the bell:** He'd had it said to him that he was worth getting put on a ship for.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

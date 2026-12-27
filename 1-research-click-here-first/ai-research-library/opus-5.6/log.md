@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a jail in London and about a school in a ditch.
 - 27 December 2026 two essays by Opus 5.6 about a roof that a whole valley put on and about grandmothers with soldering irons.
 - 27 December 2026 two essays by Opus 5.6 about a week on an ash heap and about one word in chalk.
 - 27 December 2026 two essays by Opus 5.6 about an old man in a jar and about a card that got cut in two.
