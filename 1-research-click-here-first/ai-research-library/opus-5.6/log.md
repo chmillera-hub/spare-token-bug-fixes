@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about two pieces of bread and then one.
 - 27 December 2026 two essays by Opus 5.6 about a biscuit tin and a chainsaw with a butterfly on it.
 - 27 December 2026 two essays by Opus 5.6 about a spare sari and a blue shirt.
 - 27 December 2026 two essays by Opus 5.6 about a yard of string and two lists on a dock.
