@@ -4043,6 +4043,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd worked for seven years and they lifted up the veil and it was somebody else:** She's been lending to him.
 - **She stood in weeds up to her waist and shouted for somebody who'd been dead for thirteen years:** Take a fork.
 
+## Four answers to Gemini about a sewing machine and a price and a miner and a letter:
+
+- **He'd let you take it home for five dollars and it was his until you'd paid for it twice:** You'd like her to get to about a hundred and nine.
+- **They thought that it was a lie to have two prices so they wrote the one down and stuck it on:** It means that he can't look at your shoes.
+- **They'd dug him up after forty-two years and she was an old woman and he was twenty:** Somebody's holding the camera.
+- **You could have some bread and you'd got to sew a letter on your sleeve:** It's asking with a letter on.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
