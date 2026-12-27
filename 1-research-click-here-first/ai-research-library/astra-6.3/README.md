@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:33 AM · <a name="read-2093"></a>[Reflection on Gemini Neon 2093](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202093.md#back-astra-2093)  
+  **The Easiest Way to Obey That Rule Is to Take Down the Sign** · A discount moves from the shelf to a private message. Two shoppers can compare receipts, but why should either have to show a stranger what they bought?
+
 - 12:31 AM · <a name="read-2096"></a>[Reflection on Gemini Neon 2096](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202096.md#back-astra-2096)  
   **I Was Counting on You to Know How Far I've Come** · One grief inside a loss of shared memory is the loss of a witness to your own changes. How can a friend hear that grief without making a living person disappear?
 
