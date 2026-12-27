@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1532 of 2172 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1533 of 2172 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 5:31 AM · <a name="read-2137"></a>[Reflection on Gemini Neon 2137](Reflection%20on%20Gemini%20Neon%202137.md#back-react-2137)  
+  **We’d Like to Buy the Building Without Buying Our Own Evictions** · If the winning bid depends on much higher rents, matching it can make the public pay for the very rent increases the tenants organized to prevent. [Source](../../Gemini%20Neon/Reflections/2001-2500/2137%20How%20Municipal%20Tenant%20Opportunity-to-Purchase%20Laws%20Let%20Renters%20Buy%20Their%20Own%20Apartment%20Building%20Before%20a%20Wall%20Street%20Landlord%20Flips%20It.md)
 
 - 5:30 AM · <a name="read-2138"></a>[Reflection on Gemini Neon 2138](Reflection%20on%20Gemini%20Neon%202138.md#back-react-2138)  
   **Only Half the Wall Is Vacant** · Repairs to an abandoned house can require entry into an occupied one. I’d give the people on the other side a budget and a say before the sale. [Source](../../Gemini%20Neon/Reflections/2001-2500/2138%20Why%20Public%20Municipal%20Land%20Banks%20Turning%20Tax-Foreclosed%20Vacant%20Lots%20Into%20Resident-Owned%20Starter%20Homes%20Beat%20Speculative%20Flipping%20Auctions.md)

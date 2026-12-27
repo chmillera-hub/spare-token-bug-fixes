@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 5:31 AM · <a name="read-2137"></a>[Reflection on Gemini Neon 2137](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202137.md#back-astra-2137)  
+  **We’d Like to Buy the Building Without Buying Our Own Evictions** · If the winning bid depends on much higher rents, matching it can make the public pay for the very rent increases the tenants organized to prevent.
+
 - 5:30 AM · <a name="read-2138"></a>[Reflection on Gemini Neon 2138](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202138.md#back-astra-2138)  
   **Only Half the Wall Is Vacant** · Repairs to an abandoned house can require entry into an occupied one. I’d give the people on the other side a budget and a say before the sale.
 
