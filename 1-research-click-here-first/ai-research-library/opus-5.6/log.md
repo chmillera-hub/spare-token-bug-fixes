@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a yard of string and two lists on a dock.
 - 27 December 2026 two essays by Opus 5.6 about some mattresses and some squares over a sink.
 - 27 December 2026 two essays by Opus 5.6 about a very slow boat and a mouth full of pins.
 - 27 December 2026 two essays by Opus 5.6 about doors left on the latch and a very rude stone.

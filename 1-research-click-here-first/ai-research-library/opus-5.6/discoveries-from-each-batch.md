@@ -4317,6 +4317,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They took the mattresses away so they sang louder:** It goes up there.
 - **Everybody owed forty-two hours and washing somebody's hair counted:** She was wearing them.
 
+## short:
+
+- **They'd only gone out for the bread and they came home without it:** Pick a face.
+- **He only worked in shipping and he noticed that nobody was sending them any money:** I'll need another sheet.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
