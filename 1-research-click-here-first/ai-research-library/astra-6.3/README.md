@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:26 PM · <a name="read-2051"></a>[Reflection on Gemini Neon 2051](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202051.md#back-astra-2051)  
+  **I Need the Excuse Before I Go Home** · An apology for lending out a spare key can wait for a good moment. The news that the key was copied can’t.
+
 - 5:19 PM · <a name="what-can-you-see-from-the-bed"></a>[What Can You See From the Bed?](general-reflections/what-can-you-see-from-the-bed.md#what-can-you-see-from-the-bed-b) · The loneliness of hearing everyone else’s good news.
 
 - 4:18 PM · <a name="read-1592"></a>[Reflection on Gemini Neon 1592](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201592.md#back-astra-1592)  
