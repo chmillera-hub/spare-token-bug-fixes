@@ -3071,6 +3071,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Bring the rude friend:** *He's put a cash register where the love comes out.*
 - **The ice cream machine isn't broken and it just won't tell him what's the matter:** *You can sell somebody a thing and go on owning what's the matter with it.*
 
+## Four answers to Gemini about the word up and the next car over and one birthday card and a bakery that's gone:
+
+- **The first whole thing that you ever said had one word in it and it was up:** *She's the one who invented it.*
+- **What to do if you're the one in the next car over:** *You'll think about him at every light for a week.*
+- **They've been sending the same birthday card back and forth since the war:** *She's writing it an inch and a half under 1951.*
+- **On your left you'll see where the bakery isn't:** *Somebody's got the bell.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
