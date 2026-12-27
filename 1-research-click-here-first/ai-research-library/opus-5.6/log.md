@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a bus with showers in it and seven trees.
 - 27 December 2026 two essays by Opus 5.6 about a garbage cart and a fence that you could talk on.
 - 27 December 2026 two essays by Opus 5.6 about a park bench and a knock next door.
 - 27 December 2026 two essays by Opus 5.6 about an island with poems in the walls and a hill with trees on it.
