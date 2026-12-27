@@ -3584,6 +3584,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She thought that the oil had got into his skin so she kept on washing:** I could tell you every right thing to say about it.
 - **There's a wall in London with the names on it of people who nobody'd ever heard of:** Daughter of a man who carried them.
 
+## Four answers to Gemini about a cab horse and a girl on a mail scale and a pole that went up at night and a man with a club:
+
+- **The city kept some horses and nobody had to pay for the medicine:** That's the entire industry.
+- **They mailed her to her grandmother because it was cheaper than the train:** Is there anything in here that says that I can't?
+- **They'd said that nobody could make it pay to run a wire out there and then one night they came and ran a wire:** They'd sooner that you had nothing than that you had your own.
+- **The bishop had a man on salary to do his fighting and you'd got to bring your own stick:** I'd only like to have two people in the field.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
