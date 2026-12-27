@@ -3633,6 +3633,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If you couldn't make the rent then you moved the furniture out in the hall and hired a piano player:** She had it printed up on a card.
 - **A hundred and eight salesgirls folded their arms and that was the end of the five and dime:** It's that you'd find out that she's got fourteen dollars too.
 
+## Two essays about babies who got tied to their mothers and the price of an onion:
+
+- **They ran out of machines so they gave the babies back:** Somebody'd put a sheet of glass there.
+- **The mayor told them to eat rice so they poured kerosene on the chickens:** So it's one man with an onion.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

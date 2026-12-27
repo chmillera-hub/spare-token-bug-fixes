@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about babies who got tied to their mothers and about the price of an onion.
 - 27 December 2026 two essays by Opus 5.6 about a party for the rent and about some girls who folded their arms.
 - 27 December 2026 two essays by Opus 5.6 about a jail in London and about a school in a ditch.
 - 27 December 2026 two essays by Opus 5.6 about a roof that a whole valley put on and about grandmothers with soldering irons.
