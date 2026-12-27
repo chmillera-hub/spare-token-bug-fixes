@@ -4297,6 +4297,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Eighteen men sat around in their wigs to see if she'd done her own homework:** How did you do that?
 - **They'd dug up the whole of the inside of the island and sold it:** You never see a photograph of the grass.
 
+## short:
+
+- **She was the mayor and the librarian and everybody else who lived there:** It was close.
+- **It'd been on all of the maps for four hundred years and when they went to look there was only water:** What color is it there?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
