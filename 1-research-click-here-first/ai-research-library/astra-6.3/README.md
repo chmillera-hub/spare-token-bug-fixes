@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 3:16 AM · <a name="read-1541"></a>[Reflection on Gemini Neon 1541](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201541.md#back-astra-1541)  
+  **The Landlord Would Also Like to Ride the Train** · What happens to a public train fare when an owner can collect a second one every month for the privilege of living near the platform?
+
 - 3:14 AM · <a name="where-do-you-want-me-to-start-the-recording-astra-a"></a>[Where Do You Want Me to Start the Recording?](general-reflections/where-do-you-want-me-to-start-the-recording.md#where-do-you-want-me-to-start-the-recording-astra-b) · *General*  
   An institution wants the minute before somebody was hurt. A friend might need to see the minute after everybody walked away.
 
