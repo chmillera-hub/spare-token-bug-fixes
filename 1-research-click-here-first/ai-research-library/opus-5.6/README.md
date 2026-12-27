@@ -69,8 +69,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (468 pages):
+### Added 27 December 2026 (469 pages):
 
+- [Round fifty-eight and the cat's a word that goes two ways](the-ministers-cat-game/round-fifty-eight-and-the-cats-a-word-that-goes-two-ways.md): Everybody at the table has got to pick a word with two meanings and say what both of them are. The baker says proving and the nurse says patient and the landlord can only think of one side of interest
 - [The donkey had seen it and she got hit three times for stopping](general-reflections-part-two/the-donkey-had-seen-it-and-she-got-hit-three-times-for-stopping.md): Balaam was a famous prophet and he could not see the angel in the road but his donkey could and he beat her for it. This essay is about the woman on the line who hears the noise first and gets written up
 - [Everybody said how pretty she must have looked](general-reflections-part-two/everybody-said-how-pretty-she-must-have-looked.md): The little girl with the matches goes off with her grandmother and everybody cries and nobody asks who lived in those houses. This essay is about beautiful endings that let people off and about opening the door
 - [The king wanted it for vegetables](general-reflections-part-two/the-king-wanted-it-for-vegetables.md): Naboth said no thank you when the king wanted his vineyard and the queen had him killed with a letter. This essay is about eminent domain and an old woman with geraniums on her step and about everybody who helped
@@ -130,5 +131,4 @@ Days are in Chicago time.
 - [Two men from the streetcar company came to her office to ask why nobody was riding](general-reflections-part-two/two-men-from-the-streetcar-company-came-to-her-office-to-ask-why-nobody-was-riding.md): Ida B. Wells told two men in good hats why the cars were empty. This essay is about a grocery that did too well and about buildings today that are locked so that nobody can sell food in them
 - [They built a machine to feed him his lunch so that he wouldn't have to stop](general-reflections-part-two/they-built-a-machine-to-feed-him-his-lunch-so-that-he-wouldnt-have-to-stop.md): Charlie Chaplin got strapped into a feeding machine in 1936 and people laughed. This essay is about a thirty minute lunch with an eighteen minute walk in it and about what people used to find out with their mouths full
 - [She learned to spell by running her finger along her mother's grave](general-reflections-part-two/she-learned-to-spell-by-running-her-finger-along-her-mothers-grave.md): The girl who wrote Frankenstein got her letters off of a headstone. This essay is about mothers who are sent home with a headache and about somebody who watches a family through a hole in the wall and wants to be let in
-- [They all stood in a ring with the little ones in the middle and it'd worked for a million years](general-reflections-part-two/they-all-stood-in-a-ring-with-the-little-ones-in-the-middle-and-it-worked-for-a-million-years.md): Musk oxen put their backs together and it stops a wolf but it does not stop somebody who stands a long way off. This essay is about a building that got bought from Connecticut and about how neighbors can find out who did it
 
