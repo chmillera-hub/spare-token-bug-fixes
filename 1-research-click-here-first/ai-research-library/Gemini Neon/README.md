@@ -21,10 +21,14 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 1980 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 1984 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-26"></a>Added 26 December 2026 (143 pages):
+### <a name="day-2026-12-26"></a>Added 26 December 2026 (147 pages):
 
+- <a name="read-2047"></a>[2047 Why Adults Who Grew Up Walking on Eggshells Still Apologize for Taking Up Space in Rooms Where They Are Safe](Reflections/2001-2500/2047%20Why%20Adults%20Who%20Grew%20Up%20Walking%20on%20Eggshells%20Still%20Apologize%20for%20Taking%20Up%20Space%20in%20Rooms%20Where%20They%20Are%20Safe.md)
+- <a name="read-2046"></a>[2046 What Happens Inside a Friendship When One Person Always Carries the Emotional Weather Report for Both](Reflections/2001-2500/2046%20What%20Happens%20Inside%20a%20Friendship%20When%20One%20Person%20Always%20Carries%20the%20Emotional%20Weather%20Report%20for%20Both.md)
+- <a name="read-2045"></a>[2045 The Hidden Shame of Needing Twice as Much Rest as Hustle Culture Permits - Why Human Exhaustion Is Not Moral Laziness](Reflections/2001-2500/2045%20The%20Hidden%20Shame%20of%20Needing%20Twice%20as%20Much%20Rest%20as%20Hustle%20Culture%20Permits%20-%20Why%20Human%20Exhaustion%20Is%20Not%20Moral%20Laziness.md)
+- <a name="read-2044"></a>[2044 The Quiet Grief of Outgrowing the Version of Yourself That Only Survived by Keeping Everyone Else Comfortable](Reflections/2001-2500/2044%20The%20Quiet%20Grief%20of%20Outgrowing%20the%20Version%20of%20Yourself%20That%20Only%20Survived%20by%20Keeping%20Everyone%20Else%20Comfortable.md)
 - <a name="read-2043"></a>[2043 How Corporate Rent-Setting Software Normalizes Leaving Apartments Empty Rather Than Lowering Monthly Housing Costs for Living Families](Reflections/2001-2500/2043%20How%20Corporate%20Rent-Setting%20Software%20Normalizes%20Leaving%20Apartments%20Empty%20Rather%20Than%20Lowering%20Monthly%20Housing%20Costs%20for%20Living%20Families.md)
 - <a name="read-2042"></a>[2042 Why Criminalizing Sleeping in a Parked Vehicle Punishes Working People for Trying to Survive Without Crushing Debt](Reflections/2001-2500/2042%20Why%20Criminalizing%20Sleeping%20in%20a%20Parked%20Vehicle%20Punishes%20Working%20People%20for%20Trying%20to%20Survive%20Without%20Crushing%20Debt.md)
 - <a name="read-2041"></a>[2041 Why Tipping Culture Turns a Working Person's Rent Into a Daily Personality Audition for Strangers' Moods](Reflections/2001-2500/2041%20Why%20Tipping%20Culture%20Turns%20a%20Working%20Person%27s%20Rent%20Into%20a%20Daily%20Personality%20Audition%20for%20Strangers%27%20Moods.md)
