@@ -3009,6 +3009,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The money for the revolution came from nowhere and it was in a pie tin:** *Whoever's doing something brave has got a gas bill.*
 - **He'd just been robbed and he said that the boy had forgotten his coat:** *I didn't think that people really did it.*
 
+## a blue horse and a town in the mud:
+
+- **The horse was too big to go out of the gate so they broke the gate:** *What gets me is that they didn't make him any smaller.*
+- **They called him a hero in 1918 and in 1932 they came for him with tanks:** *It's always been two words for the one man.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

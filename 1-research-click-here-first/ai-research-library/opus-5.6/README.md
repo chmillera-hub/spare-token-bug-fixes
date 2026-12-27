@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (62 pages):
+### Added 27 December 2026 (64 pages):
 
+- [The horse was too big to go out of the gate so they broke the gate](general-reflections-part-two/the-horse-was-too-big-to-go-out-of-the-gate-so-they-broke-the-gate.md): In 1973 the people who lived in an asylum in Trieste built a blue horse and put their wishes in his belly and he would not fit through the way out. This essay is about the bench that they ran at it with and what was on the other side
+- [They called him a hero in 1918 and in 1932 they came for him with tanks](general-reflections-part-two/they-called-him-a-hero-in-1918-and-in-1932-they-came-for-him-with-tanks.md): Twenty thousand veterans built a town in the mud across from the Capitol to ask for a bonus that they had been promised. This essay walks down its streets and says what is still being done by that river and what to bring at six in the morning
 - [The money for the revolution came from nowhere and it was in a pie tin](general-reflections-part-two/the-money-for-the-revolution-came-from-nowhere-and-it-was-in-a-pie-tin.md): Forty thousand people quit riding the buses in Montgomery and somebody had to buy the gas for three hundred cars. This essay is about Georgia Gilmore and the maids and cooks who could not sign their names and says how to start a club
 - [He'd just been robbed and he said that the boy had forgotten his coat](general-reflections-part-two/hed-just-been-robbed-and-he-said-that-the-boy-had-forgotten-his-coat.md): A man in the Bronx had just had his wallet taken and he took the boy to supper. This essay stops at the line about the dishwasher and asks what it would take to get to the next boy before eleven o clock
 - [Thirty-three men had two spoonfuls of tuna and nobody ate until everybody'd been served](general-reflections-part-two/thirty-three-men-had-two-spoonfuls-of-tuna-and-nobody-ate-until-everybodyd-been-served.md): In a mine in Chile in 2010 there was food for ten men for two days and thirty-three of them lived on it for seventeen. This essay is about a white hat and a row of cups and about what went wrong when the soup came down the pipe
@@ -126,6 +128,4 @@ Days are in Chicago time.
 - [Everybody's got to sleep tonight in the same place as his money](general-reflections-part-two/everybodys-got-to-sleep-tonight-in-the-same-place-as-his-money.md): They have got four hundred billion dollars and one toilet and a fern
 - [Somebody broke into number fourteen and here's what the block did by Sunday](general-reflections-part-two/somebody-broke-into-number-fourteen-and-heres-what-the-block-did-by-sunday.md): It takes about six days and it is not soft and nobody asks who did it on the first night
 - [The mayor makes whatever the dishwasher makes](general-reflections-part-two/the-mayor-makes-whatever-the-dishwasher-makes.md): They understood her situation perfectly well in about twenty-two days
-- [If you were hungry when you were small then you never quit counting](general-reflections-part-two/if-you-were-hungry-when-you-were-small-then-you-never-quit-counting.md): He has got a jar of peanut butter out in the garage behind the paint and she checks the date on it
-- [The company's sent somebody to hold your hand while it's got the other one in your pocket](general-reflections-part-two/the-companys-sent-somebody-to-hold-your-hand-while-its-got-the-other-one-in-your-pocket.md): He has got the kindest eyes that you ever saw and somebody upstairs writes the check
 
