@@ -3049,6 +3049,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They found her son in her heart and he'd been out of the house for forty years:** *And his mother's in his liver.*
 - **When they hear the hunt start they come and they don't ask who it is that's getting eaten:** *You'd like for me to be disappointed.*
 
+## a motel with forty doors and a boy by the third tree:
+
+- **The motel's for sale and it's already got forty doors and forty toilets:** *You've bought the place three times already and he's still got it.*
+- **If they take her on the way to work then somebody's got to be at that school by three:** *He's got to have seen her at the tree.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
