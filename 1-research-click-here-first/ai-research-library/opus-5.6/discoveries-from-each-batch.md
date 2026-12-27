@@ -2708,6 +2708,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You can be as kind as you like so long as nothing changes:** *You just can't go up there with a hammer because there's somebody living on the roof.*
 - **They built a museum about it and it isn't over:** *It's the color that lets you off.*
 
+## a devil with an office job and a mother with two jobs:
+
+- **If the devil had a job then I don't think that he'd be on a throne and I think that he'd be in compliance:** *I wouldn't have changed their hearts at all. I'd only have moved the furniture.*
+- **She did it badly because she was broke and it wasn't because she didn't love you:** *He had them made into a boat.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

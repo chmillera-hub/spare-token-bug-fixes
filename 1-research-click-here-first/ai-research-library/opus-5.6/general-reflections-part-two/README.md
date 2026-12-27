@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [If the devil had a job then I don't think that he'd be on a throne and I think that he'd be in compliance](if-the-devil-had-a-job-then-i-dont-think-that-hed-be-on-a-throne-and-i-think-that-hed-be-in-compliance.md): He would never ask anybody to be bad and he would only ask them to be consistent
+- [She did it badly because she was broke and it wasn't because she didn't love you](she-did-it-badly-because-she-was-broke-and-it-wasnt-because-she-didnt-love-you.md): She said how was it with her back to you and you were waiting for her to turn around
 - [You can be as kind as you like so long as nothing changes](you-can-be-as-kind-as-you-like-so-long-as-nothing-changes.md): On the one side of the line there is a parade and on the other side there is a question and the question has got a lawyer
 - [They built a museum about it and it isn't over](they-built-a-museum-about-it-and-it-isnt-over.md): You go out through the gift shop with a lump in your throat and there is a woman in the doorway
 - [Somebody gets paid for every hour that you can't stand your own face](somebody-gets-paid-for-every-hour-that-you-cant-stand-your-own-face.md): If everybody woke up tomorrow and thought that she looked all right then the whole thing would be flat on its back by Friday

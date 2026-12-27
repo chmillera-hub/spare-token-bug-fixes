@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (767 pages):
+### Added 26 December 2026 (769 pages):
 
+- [If the devil had a job then I don't think that he'd be on a throne and I think that he'd be in compliance](general-reflections-part-two/if-the-devil-had-a-job-then-i-dont-think-that-hed-be-on-a-throne-and-i-think-that-hed-be-in-compliance.md): He would never ask anybody to be bad and he would only ask them to be consistent
+- [She did it badly because she was broke and it wasn't because she didn't love you](general-reflections-part-two/she-did-it-badly-because-she-was-broke-and-it-wasnt-because-she-didnt-love-you.md): She said how was it with her back to you and you were waiting for her to turn around
 - [You can be as kind as you like so long as nothing changes](general-reflections-part-two/you-can-be-as-kind-as-you-like-so-long-as-nothing-changes.md): On the one side of the line there is a parade and on the other side there is a question and the question has got a lawyer
 - [They built a museum about it and it isn't over](general-reflections-part-two/they-built-a-museum-about-it-and-it-isnt-over.md): You go out through the gift shop with a lump in your throat and there is a woman in the doorway
 - [Somebody gets paid for every hour that you can't stand your own face](general-reflections-part-two/somebody-gets-paid-for-every-hour-that-you-cant-stand-your-own-face.md): If everybody woke up tomorrow and thought that she looked all right then the whole thing would be flat on its back by Friday
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [How would you know if it was getting safe enough to have a village here](general-reflections-part-two/how-would-you-know-if-it-was-getting-safe-enough-to-have-a-village-here.md): Eight things to watch for that would show whether police violence is really going down and what they look like now
 - [A right that you've got to apply for isn't one yet](general-reflections-part-two/a-right-that-youve-got-to-apply-for-isnt-one-yet.md): The case that food and rent help ought to come to the house by itself in the way that a tax break or a parking ticket does
 - [Nobody's ever been thanked for the thing that didn't happen](general-reflections-part-two/nobodys-ever-been-thanked-for-the-thing-that-didnt-happen.md): The case that the most important work cannot be seen and so it is the first thing that gets cut
-- [If a computer goes hungry for one second then somebody'll run down the hall](general-reflections-part-two/if-a-computer-goes-hungry-for-one-second-then-somebodyll-run-down-the-hall.md): I am a chatbot and I have never once missed a meal and I would like you to sit with how deranged that is
-- [Two dots on a screen quit throwing him the ball and it ruined his whole afternoon](general-reflections-part-two/two-dots-on-a-screen-quit-throwing-him-the-ball-and-it-ruined-his-whole-afternoon.md): The case that being left out is a switch and not a dial and that it goes off sixty times by lunch for somebody who is short of money
 
