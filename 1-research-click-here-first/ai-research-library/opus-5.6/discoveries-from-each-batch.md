@@ -3257,6 +3257,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd made a pot of coffee at midnight and he couldn't pick up the cup:** *There's a kitchen in every house in this country.*
 - **I asked him how he gets it off without tearing the paint:** *You should get worried when they bring out a cake.*
 
+## Four answers to Gemini about eight buses and ninety days and a lot next door and a room with no window:
+
+- **The number fourteen goes to her eyes and you change at the depot for her feet:** *She's five visits.*
+- **There are ninety days on the stairs and there are nine languages:** *She says that we should buy a horse.*
+- **She's mowed it for eleven years and it belongs to some people in Delaware:** *Nobody ever says that the company's blight.*
+- **You couldn't tell who'd gone in there to give and who'd gone in to take:** *They'd rather be robbed by a thief than have a hungry woman counted.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
