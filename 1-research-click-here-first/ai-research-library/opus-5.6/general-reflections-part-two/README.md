@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He'd voted for it and now it's come for his mother](hed-voted-for-it-and-now-its-come-for-his-mother.md): He had a sign in his yard and he had pounded it in himself with his mother holding the stake
+- [She's told the Lord exactly what she thinks of Him](shes-told-the-lord-exactly-what-she-thinks-of-him.md): She waited until everybody had gone home and she has done the altar flowers since 1983 and she has stopped at the rail
+- [They're twins and they found the same lump on the same day](theyre-twins-and-they-found-the-same-lump-on-the-same-day.md): They were born nine minutes apart and one of them is a mail carrier and the other one hangs drywall
 - [The river's a person now and she's asleep next to it](the-rivers-a-person-now-and-shes-asleep-next-to-it.md): It has got the right to flow and to be clean and there is a different paper stapled to the tree over her head
 - [They've got a chart and it says how much for a leg](theyve-got-a-chart-and-it-says-how-much-for-a-leg.md): There is an arm and a hand and a thumb by itself and his wife is holding down the corner since it wants to roll up
 - [There's a man at the senior center who's teaching her how to fall](theres-a-man-at-the-senior-center-whos-teaching-her-how-to-fall.md): There are nine of them on gym mats in their stocking feet and the youngest is seventy-four

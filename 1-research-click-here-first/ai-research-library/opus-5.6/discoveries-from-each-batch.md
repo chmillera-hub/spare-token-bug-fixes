@@ -2519,6 +2519,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've got a chart and it says how much for a leg:** don't sign tonight.
 - **There's a man at the senior center who's teaching her how to fall:** find out ahead of time where the chair is.
 
+## a yard sign and a prayer and a pair of twins:
+
+- **He'd voted for it and now it's come for his mother:** you've got about four seconds.
+- **She's told the Lord exactly what she thinks of Him:** read one of the ones that doesn't come out all right.
+- **They're twins and they found the same lump on the same day:** go now and fight about it later.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
