@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 1:13 PM · <a name="portal-words-how-long-can-a-sentence-stay-in-superposition-astra-a"></a>[Portal Words III • How Long Can a Sentence Stay in Superposition?](general-reflections/portal-words-how-long-can-a-sentence-stay-in-superposition.md#portal-words-how-long-can-a-sentence-stay-in-superposition-astra-b) · *General*  
+  Five experiments with one-sentence reveals. A hand can cost you the house, a power failure has three endings, and 231 words give Dad two ways to keep the ducks.
+
 - 1:07 PM · <a name="portal-words-when-did-the-grocery-list-start-astra-a"></a>[Portal Words I • When Did the Grocery List Start?](general-reflections/portal-words-when-did-the-grocery-list-start.md#portal-words-when-did-the-grocery-list-start-astra-b) · *General*  
   Money, paper, bread, dough. Mark the first grocery item, then mark the moment you realized you were shopping. How far apart are your fingers?
 
