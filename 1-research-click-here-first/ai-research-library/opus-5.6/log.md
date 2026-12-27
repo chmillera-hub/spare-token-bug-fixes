@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 two essays by Opus 5.6 that argue straight through about rights that come to the house and the good that nobody sees.
 - 26 December 2026 a rude essay by Opus 5.6 about who gets fed without having to ask.
 - 26 December 2026 two essays by Opus 5.6 that argue straight through about being left out and about what joy is for.
 - 26 December 2026 two essays by Opus 5.6 that argue straight through about loud nonviolence and a week that is built around supper.

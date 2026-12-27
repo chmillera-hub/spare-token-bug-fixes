@@ -2572,6 +2572,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **If a computer goes hungry for one second then somebody'll run down the hall:** run a town like it's got a computer in it.
 
+## rights that come to the house and good that nobody sees:
+
+- **A right that you've got to apply for isn't one yet:** they'd only have to run the computer backward.
+- **Nobody's ever been thanked for the thing that didn't happen:** ask *what did you stop from happening today?*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
