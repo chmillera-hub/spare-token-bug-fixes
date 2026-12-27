@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The building's for sale and it's you who lives in it](the-buildings-for-sale-and-its-you-who-lives-in-it.md): A plan for thirteen weeks for twenty-four families with no money who have already paid for it once
+- [He comes every night and he's never said a word](he-comes-every-night-and-hes-never-said-a-word.md): They have started to sell him the soup and it costs one conversation a night
 - [Four houses and one baby and it's three in the morning](four-houses-and-one-baby-and-its-three-in-the-morning.md): A plan for the first twelve weeks with three shifts and an old man in his slippers
 - [*Nobody's coming to save you* said the man who could](nobodys-coming-to-save-you-said-the-man-who-could.md): He has got a gate and an orange car and there was an aunt with a couch in episode forty
 - [If she'd slid a twenty across the counter then it'd be a crime](if-shed-slid-a-twenty-across-the-counter-then-itd-be-a-crime.md): They have not outlawed buying people and they have outlawed being clumsy at it

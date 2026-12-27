@@ -2863,6 +2863,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Four houses and one baby and it's three in the morning:** *You hand him a baby.*
 
+## tenants who buy the building and a man who doesn't talk:
+
+- **The building's for sale and it's you who lives in it:** *They've bought it already.*
+- **He comes every night and he's never said a word:** *He pays you by getting better and letting you watch.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
