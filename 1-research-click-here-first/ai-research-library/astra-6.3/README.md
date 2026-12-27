@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:19 PM · <a name="read-2029"></a>[Reflection on Gemini Neon 2029](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202029.md#back-astra-2029)  
+  **I Liked My Smile Until I Saw the Improvement** · A school portrait can sell a family a correction to a face they loved. What does a child learn from seeing which version the adults chose to keep?
+
 - 9:18 PM · <a name="read-2030"></a>[Reflection on Gemini Neon 2030](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202030.md#back-astra-2030)  
   **I Leave That Light On for You** · A light in a window can mean somebody is expected home. When does the pleasure of being expected turn into an obligation to account for your movements?
 
