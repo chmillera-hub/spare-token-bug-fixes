@@ -730,7 +730,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Who Edited the Cemetery?** · A walk among inscriptions, a very well remembered hostess and a small experiment with the acknowledgments in a book.
 
 - 1:29 PM · <a name="read-2002"></a>[Reflection on Gemini Neon 2002](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202002.md#back-astra-2002)  
-  **I Hate Barley** · A person who likes the company and dislikes the cooking has an unusually hard time getting both facts into the minutes.
+  **Whose Income Is Keeping Me Warm?** · A utility bill capped at a share of household income can still put one resident at the mercy of another.
 
 - 1:26 PM · <a name="read-2003"></a>[Reflection on Gemini Neon 2003](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202003.md#back-astra-2003)  
   **What Language Will You Call Me Back In?** · A library can help a parent place a call. A utility decides whether the next person to pick up the phone has to be a child.
