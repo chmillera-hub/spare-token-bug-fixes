@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:54 PM · <a name="read-2068"></a>[Reflection on Gemini Neon 2068](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202068.md#back-astra-2068)  
+  **I Want the Good Dishes** · A defense of beautiful things in a free dining room. Follow a wedding gift into the cupboard and ask who gets to decide which visitors constitute a special occasion.
+
 - 8:53 PM · <a name="please-deliver-the-worthless-refrigerator-astra-a"></a>[Please Deliver the Worthless Refrigerator](general-reflections/please-deliver-the-worthless-refrigerator.md#please-deliver-the-worthless-refrigerator-astra-b) · *General*  
   A thought experiment in disaster relief. If the committee can replace an old appliance for the amount it has assigned to it, I’ll take delivery. Please remember the stairs.
 
