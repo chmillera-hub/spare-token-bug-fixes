@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (749 pages):
+### Added 26 December 2026 (751 pages):
 
+- [Owning a house doesn't do a thing to the house and it does something to everybody who's outside of it](general-reflections-part-two/owning-a-house-doesnt-do-a-thing-to-the-house-and-it-does-something-to-everybody-whos-outside-of-it.md): A deed is a list with every person on earth on it and one name has been left off and that one gets to stay
+- [Hunger can make a gentle person look like a bad one and then they write down her name](general-reflections-part-two/hunger-can-make-a-gentle-person-look-like-a-bad-one-and-then-they-write-down-her-name.md): They picked thirty-six of the gentlest men in the country and all that they had to touch was their supper
 - [He sleeps at the office because the rent's too high and they wrote it up as a nice story about thrift](general-reflections-part-two/he-sleeps-at-the-office-because-the-rents-too-high-and-they-wrote-it-up-as-a-nice-story-about-thrift.md): There is nobody in the whole country who is better informed about the rent being too high than a man in his socks on that couch
 - [There's something in your blood and some men in a meeting have known about it since 1975](general-reflections-part-two/theres-something-in-your-blood-and-some-men-in-a-meeting-have-known-about-it-since-1975.md): A farmer with a camcorder had a hundred and fifty dead cows and nobody would come and look
 - [Twelve people can say no to the whole thing and the judge has been told not to mention it](general-reflections-part-two/twelve-people-can-say-no-to-the-whole-thing-and-the-judge-has-been-told-not-to-mention-it.md): It is the oldest piece of mercy that is left in the whole machine and they have got it in there with a sheet over it
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [They can't put her out until the bees have left](general-reflections-part-two/they-cant-put-her-out-until-the-bees-have-left.md): There are about eleven thousand of them going in and out by the front door and she is sitting inside at the window with a cup of tea
 - [They've given her a whistle](general-reflections-part-two/theyve-given-her-a-whistle.md): It is orange and it is on a cord and she would like to ask who is going to come
 - [They've taken his phone five times so he's had her number put on his arm](general-reflections-part-two/theyve-taken-his-phone-five-times-so-hes-had-her-number-put-on-his-arm.md): It is ten numbers and it will go on the inside where the skin is thin and he has got it written on the back of a bus transfer
-- [He let them all try on the handcuffs and a boy's asked him who they're for](general-reflections-part-two/he-let-them-all-try-on-the-handcuffs-and-a-boys-asked-him-who-theyre-for.md): It is career day and there is a hand up in the third row and he has had his coat on since he got there
-- [They're paying her four cents to teach it to say that it doesn't know](general-reflections-part-two/theyre-paying-her-four-cents-to-teach-it-to-say-that-it-doesnt-know.md): There are two answers on the screen side by side and she has got her feet in a pan of warm water
 

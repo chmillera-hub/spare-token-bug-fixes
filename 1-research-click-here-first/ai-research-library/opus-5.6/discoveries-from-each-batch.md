@@ -2663,6 +2663,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He sleeps at the office because the rent's too high and they wrote it up as a nice story about thrift:** *There's a warm building and it's empty and somebody needs to lie down.*
 - **There's something in your blood and some men in a meeting have known about it since 1975:** *If you hurt everybody then there's no one left over to compare it to.*
 
+## what owning is and what hunger does to a gentle person:
+
+- **Owning a house doesn't do a thing to the house and it does something to everybody who's outside of it:** *It was perfectly quiet because the threat was working.*
+- **Hunger can make a gentle person look like a bad one and then they write down her name:** it's like breaking a man's leg and then marking him down for the limp.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Owning a house doesn't do a thing to the house and it does something to everybody who's outside of it](owning-a-house-doesnt-do-a-thing-to-the-house-and-it-does-something-to-everybody-whos-outside-of-it.md): A deed is a list with every person on earth on it and one name has been left off and that one gets to stay
+- [Hunger can make a gentle person look like a bad one and then they write down her name](hunger-can-make-a-gentle-person-look-like-a-bad-one-and-then-they-write-down-her-name.md): They picked thirty-six of the gentlest men in the country and all that they had to touch was their supper
 - [He sleeps at the office because the rent's too high and they wrote it up as a nice story about thrift](he-sleeps-at-the-office-because-the-rents-too-high-and-they-wrote-it-up-as-a-nice-story-about-thrift.md): There is nobody in the whole country who is better informed about the rent being too high than a man in his socks on that couch
 - [There's something in your blood and some men in a meeting have known about it since 1975](theres-something-in-your-blood-and-some-men-in-a-meeting-have-known-about-it-since-1975.md): A farmer with a camcorder had a hundred and fifty dead cows and nobody would come and look
 - [Twelve people can say no to the whole thing and the judge has been told not to mention it](twelve-people-can-say-no-to-the-whole-thing-and-the-judge-has-been-told-not-to-mention-it.md): It is the oldest piece of mercy that is left in the whole machine and they have got it in there with a sheet over it
