@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a hand on a neck and about a woman with a bucket.
 - 27 December 2026 two essays by Opus 5.6 about some candles and about a very long walk.
 - 27 December 2026 two essays by Opus 5.6 about a mother with two torches and about a doctor with a bill.
 - 27 December 2026 two essays by Opus 5.6 about a baker in Delft and about a nun outside of Florence.

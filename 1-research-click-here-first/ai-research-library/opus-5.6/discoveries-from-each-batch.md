@@ -3854,6 +3854,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They blew out their candles one by one and went home and the prince got the message:** Whose baby's walking tonight?
 - **He'd asked for four weeks off to go and hear an old man play and he came back after four months:** Not one of them said "what did you hear?"
 
+## Two essays about a hand on a neck and a woman with a bucket:
+
+- **People stood in line for two days so that the king would put his hand on their necks:** He was touched and he was fed. They put it down to the crown.
+- **She was running down the street with a torch and a bucket and she said that she was going to put out hell:** Nobody can see him for looking at the prices.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
