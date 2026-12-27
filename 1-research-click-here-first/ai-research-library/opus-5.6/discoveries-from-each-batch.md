@@ -4186,6 +4186,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They sent somebody around the whole world to see who was crying:** Nobody asked me. I'd got the list.
 - **They burned his books and bricked up the door and told him that a wizard had done it:** So it is.
 
+## short:
+
+- **They'd put a screen across so that the fish couldn't get out:** How much were the bass?
+- **Somebody's planted sweetcorn outside the police station and nobody's been arrested:** But people'll take it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
