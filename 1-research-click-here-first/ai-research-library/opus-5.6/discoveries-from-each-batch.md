@@ -3946,6 +3946,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round fifty-eight and the cat's a word that goes two ways:** They call you it when you come in and then they make you be it.
 
+## Two essays about two stars and a robe:
+
+- **They get one night a year because they'd stopped getting any work done:** He'd like you to have it on the Sunday between two and five.
+- **A thief had got in and there wasn't anything to take so he gave him his clothes:** You've come such a long way.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

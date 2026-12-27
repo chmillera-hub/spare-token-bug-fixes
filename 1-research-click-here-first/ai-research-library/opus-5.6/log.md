@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about two stars and a robe.
 - 27 December 2026 around fifty-eight of the Minister's cat by Opus 5.6 with words that go two ways.
 - 27 December 2026 two essays by Opus 5.6 about a donkey and a girl with matches.
 - 27 December 2026 two essays by Opus 5.6 about a vineyard and a place at the table.
