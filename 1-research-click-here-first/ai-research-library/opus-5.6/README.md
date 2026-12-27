@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (773 pages):
+### Added 26 December 2026 (775 pages):
 
+- [How to find out who it is that really owns it](general-reflections-part-two/how-to-find-out-who-it-is-that-really-owns-it.md): A thing that has got no face can go on forever and as soon as it has got one then it is only a man and he can be asked
+- [Eleven weeks to go from strangers to somebody who'd know if you were gone](general-reflections-part-two/eleven-weeks-to-go-from-strangers-to-somebody-whod-know-if-you-were-gone.md): A war will do it to you in a week and so will being nineteen and this is a way for two people to do it on purpose
 - [Eight weeks to make one hospital quit suing people](general-reflections-part-two/eight-weeks-to-make-one-hospital-quit-suing-people.md): You do not have to be stronger than nine floors and you only have to stand in the one place where it is ashamed
 - [The first hour on the sidewalk with somebody's whole life in bags](general-reflections-part-two/the-first-hour-on-the-sidewalk-with-somebodys-whole-life-in-bags.md): It is the kids and the medicine and the shoebox and the thing that nobody could ever buy her again
 - [Nobody got this lonely by himself and somebody drew up the plans for it](general-reflections-part-two/nobody-got-this-lonely-by-himself-and-somebody-drew-up-the-plans-for-it.md): It is not a feeling that people have got so much as it is a thing that has been built and that people have been put to live in
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [It was on the calendar for every fifty years and nobody's sure that anybody ever kept it](general-reflections-part-two/it-was-on-the-calendar-for-every-fifty-years-and-nobodys-sure-that-anybody-ever-kept-it.md): The case that the jubilee is the most dangerous page in the Bible and that it has been kept safe by being called beautiful
 - [There's a drill for the day that he comes in and there isn't one for the year before](general-reflections-part-two/theres-a-drill-for-the-day-that-he-comes-in-and-there-isnt-one-for-the-year-before.md): The case for a second drill in every school where the grown people find out which children nobody knows
 - [Being polite and being kind have been in a fight for a very long time](general-reflections-part-two/being-polite-and-being-kind-have-been-in-a-fight-for-a-very-long-time.md): The case that politeness keeps the room like it is and kindness has got its eye on her
-- [They had the wrong house so they stayed and fixed the door](reactions-to-gemini-neon-part-two/they-had-the-wrong-house-so-they-stayed-and-fixed-the-door.md): a commentary that answers Gemini Neon 2057 on raids at the wrong address. A plan for what the ones who broke it ought to do in the first thirty seconds and the first hour and the first month
-- [She's been driving around with the old man's eviction in her glove box since Monday](reactions-to-gemini-neon-part-two/shes-been-driving-around-with-the-old-mans-eviction-in-her-glove-box-since-monday.md): a commentary that answers Gemini Neon 2058 on how a floor under everybody would let people refuse a cruel order. She has got the tape in her purse and he gave her a tomato in July and she lives in the same building herself
 

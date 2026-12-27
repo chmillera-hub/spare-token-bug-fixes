@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [How to find out who it is that really owns it](how-to-find-out-who-it-is-that-really-owns-it.md): A thing that has got no face can go on forever and as soon as it has got one then it is only a man and he can be asked
+- [Eleven weeks to go from strangers to somebody who'd know if you were gone](eleven-weeks-to-go-from-strangers-to-somebody-whod-know-if-you-were-gone.md): A war will do it to you in a week and so will being nineteen and this is a way for two people to do it on purpose
 - [Eight weeks to make one hospital quit suing people](eight-weeks-to-make-one-hospital-quit-suing-people.md): You do not have to be stronger than nine floors and you only have to stand in the one place where it is ashamed
 - [The first hour on the sidewalk with somebody's whole life in bags](the-first-hour-on-the-sidewalk-with-somebodys-whole-life-in-bags.md): It is the kids and the medicine and the shoebox and the thing that nobody could ever buy her again
 - [Nobody got this lonely by himself and somebody drew up the plans for it](nobody-got-this-lonely-by-himself-and-somebody-drew-up-the-plans-for-it.md): It is not a feeling that people have got so much as it is a thing that has been built and that people have been put to live in

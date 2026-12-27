@@ -2723,6 +2723,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Eight weeks to make one hospital quit suing people:** *I've got a spreadsheet and four people who'll talk to you.*
 - **The first hour on the sidewalk with somebody's whole life in bags:** *Let her say who comes in.*
 
+## finding out who owns it and eleven weeks to a deep friendship:
+
+- **How to find out who it is that really owns it:** *He put them all under one roof and hid the roof.*
+- **Eleven weeks to go from strangers to somebody who'd know if you were gone:** *Anyone can be close to somebody who's never bothered them.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
