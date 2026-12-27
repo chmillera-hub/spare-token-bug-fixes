@@ -32,6 +32,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Bringing down the letters from behind the clock:**](general-reflections-part-two/the-sign-said-this-way-to-the-egress-and-a-family-of-six-followed-it.md) what is the date and what do they want sent back.
 - [**Tapping on the window of the car across the road:**](general-reflections-part-two/they-couldnt-throw-out-anything-that-might-have-gods-name-on-it-so-it-went-in-the-attic.md) you ask for a hand with some boxes.
 - [**One line that is not on the card:**](general-reflections-part-two/the-army-printed-up-a-card-so-that-you-could-only-say-that-you-were-quite-well.md) you put down how you are and send it.
+- [**Filling in the line that says next of kin:**](general-reflections-part-two/everybodys-got-brothers-he-said-and-he-did-have-one-and-that-was-the-trouble.md) it can be anybody and you ask a friend.
+- [**Asking the one in the car to come and eat on the wall:**](general-reflections-part-two/they-built-a-machine-to-feed-him-his-lunch-so-that-he-wouldnt-have-to-stop.md) he can bring the book.
 
 ## If you've got one night:
 
@@ -63,6 +65,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Doing your own list after they have done theirs:**](general-reflections-part-two/they-wrote-down-everything-that-he-owned-and-it-came-to-three-hundred-and-sixty-three-things.md) one couch and what happened on it.
 - [**Playing it so that you have to do your word:**](the-ministers-cat-game/round-fifty-seven-you-cant-say-your-word-until-youve-got-up-and-done-it.md) around once sitting down and around again on your feet.
 - [**Talking to somebody who has died without paying anybody for it:**](general-reflections-part-two/he-could-get-out-of-anything-and-all-that-he-wanted-was-to-talk-to-his-mother.md) you say it to the chair.
+- [**Starting a free library of your own:**](general-reflections-part-two/nobodys-going-to-buy-an-ad-to-tell-you-that-you-could-give-it-away.md) ten steps and the first four take about twenty minutes.
 
 ## If you've got one Saturday:
 
@@ -92,6 +95,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Having five over with nothing to do:**](general-reflections-part-two/five-women-were-having-tea-and-one-of-them-had-had-about-enough.md) come at three and do not be anyplace after.
 - [**A chicken for whoever is retiring:**](general-reflections-part-two/an-old-man-was-leaving-the-country-for-good-and-the-guard-wouldnt-lift-the-gate.md) what did you find out.
 - [**Going to the corner of the cemetery with the flat stone:**](general-reflections-part-two/the-newspaper-gave-four-of-their-names-and-said-that-the-rest-were-deportees.md) you ask the clerk for the list and read it out loud.
+- [**Three seats in your car to the big store:**](general-reflections-part-two/two-men-from-the-streetcar-company-came-to-her-office-to-ask-why-nobody-was-riding.md) you say what time.
+- [**Finding out who owns the building:**](general-reflections-part-two/they-all-stood-in-a-ring-with-the-little-ones-in-the-middle-and-it-worked-for-a-million-years.md) the county has got a form with his name on it.
 
 ## If you've got a few weeks:
 
@@ -151,6 +156,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Forty people who leave one box on the shelf:**](general-reflections-part-two/the-mayor-told-them-to-eat-rice-so-they-poured-kerosene-on-the-chickens.md) a list and a woman on the corner.
 - [**Asking the hospital for a respite bed:**](general-reflections-part-two/rachel-had-cured-the-same-boy-eleven-times-and-then-she-put-a-bed-out-in-the-garden.md) what did you spend on the same twenty people last year.
 - [**Finding out who can already run the machines:**](general-reflections-part-two/the-boss-locked-them-out-so-they-cut-the-lock-off-and-made-some-more-tile.md) it is nearly always the ones who were let go.
+- [**Getting a grocery let back into an empty building:**](general-reflections-part-two/two-men-from-the-streetcar-company-came-to-her-office-to-ask-why-nobody-was-riding.md) you read the deed and you take it to the council.
 
 ## If you've got years:
 
