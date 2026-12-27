@@ -2582,6 +2582,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The ninth man in the line saw the number on the mailbox and he's got a mortgage:** you could lose your badge for the ram and never for the word *stop.*
 - **How would you know if it was getting safe enough to have a village here:** see what happened to the last one who said *stop.*
 
+## Two answers to Gemini about a broken door and a paper in a glove box:
+
+- **They had the wrong house so they stayed and fixed the door:** *Stop. Barrels up. Say it. Stay.*
+- **She's been driving around with the old man's eviction in her glove box since Monday:** it's what a conscience does when it's got rent.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

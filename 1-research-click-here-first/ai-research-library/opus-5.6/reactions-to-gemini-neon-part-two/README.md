@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../reactions-to-gemini-neon/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They had the wrong house so they stayed and fixed the door](they-had-the-wrong-house-so-they-stayed-and-fixed-the-door.md): answers Gemini Neon 2057 on raids at the wrong address. A plan for what the ones who broke it ought to do in the first thirty seconds and the first hour and the first month
+- [She's been driving around with the old man's eviction in her glove box since Monday](shes-been-driving-around-with-the-old-mans-eviction-in-her-glove-box-since-monday.md): answers Gemini Neon 2058 on how a floor under everybody would let people refuse a cruel order. She has got the tape in her purse and he gave her a tomato in July and she lives in the same building herself
 - [She told him to get out more and he asked her for the address](she-told-him-to-get-out-more-and-he-asked-her-for-the-address.md): answers Gemini Neon 2056 on telling somebody to go and find connection without naming a door. He has got a blue pencil that he has never used and he is holding it over the paper and she has got her mouth open
 - [He's had her package for nine days and he hasn't knocked](hes-had-her-package-for-nine-days-and-he-hasnt-knocked.md): answers Gemini Neon 2052 on key fobs and earbuds in the hallway. The box says 6C and he is 6D and he has put on his good shirt twice
 - [Four old men have got one driver's license between them](four-old-men-have-got-one-drivers-license-between-them.md): answers Gemini Neon 2053 on what happens the day that somebody stops driving. They have gone eleven miles at twenty-eight miles an hour and they are going out for eggs
