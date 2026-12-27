@@ -3365,6 +3365,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody packs because nobody knows until morning who's going:** It wasn't difficult because it was somebody else's crate.
 - **Somebody went around and painted the wells red and nobody went around after that:** You've told her what'll kill her and you've gone.
 
+## a hammer and a forest that's one tree:
+
+- **He was going to cut through the mountain because she'd dropped the water:** This is what it costs when nobody will send the truck.
+- **The tree's been dying for a while and it's forty-seven thousand trees:** It's a whole forest of grandparents.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
