@@ -3375,6 +3375,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They were transported for seven years because of how they'd asked for a raise:** They've never minded if you do that one at a time.
 - **He knew what everybody at table six was having until the second that they paid:** Even a no would let you sleep.
 
+## a phone and a fever:
+
+- **The other eight got a phone call and Elizabeth's family didn't have a phone:** Who haven't we reached and who's going over there tonight?
+- **They'd been told that they couldn't catch it so they went into the houses:** They'd been paying in a shilling a month. That's what it was for.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
