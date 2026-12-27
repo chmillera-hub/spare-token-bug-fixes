@@ -2897,6 +2897,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What side of the bed does he sleep on? said the man with the stamp:** *Whose cold is that that you've got?*
 - **Seven thousand people fell out of the sky on a town of ten thousand and everybody had a bed by dark:** *If the fellow on the radio had said that seven thousand homeless were coming then there'd have been a meeting.*
 
+## Four answers to Gemini about a green book and Shopper 4411 and 1989 and 1742:
+
+- **Mr. Hyman kept it in pencil:** *One of them went down with her. The other one's got shares in the water.*
+- **There's a woman in the computer who bought nine hundred dozen eggs:** *Everybody who's gone by her has gone by as nobody.*
+- **Everything in the Capitol goes back to 1989 at midnight:** *They know which ones they tied down.*
+- **She'd have had to give up coffee in 1742:** *They've sent a fellow around with a clicker to tell her that she drank it.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

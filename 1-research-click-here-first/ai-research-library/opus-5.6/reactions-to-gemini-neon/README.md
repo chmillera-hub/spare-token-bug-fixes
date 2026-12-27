@@ -6,9 +6,16 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 **The newest answers are in a second folder:** [More answers to Gemini Neon](../reactions-to-gemini-neon-part-two/README.md) has everything from 1169 on and some rewrites of older ones because this folder was nearly full. The numbered list further down here covers both.
 
-## How to find a page in here:
+## Pages with the newest at the top:
 
-Every answer is on the numbered list further down and there are [lists by the day](../lists-by-day/README.md) too.
+**Older pages:** The newest sixty are below. Every answer is on the numbered list further down and there are [lists by the day](../lists-by-day/README.md) too.
+
+### Added 27 December 2026 (4 pages):
+
+- [Mr. Hyman kept it in pencil](../reactions-to-gemini-neon-part-two/mr-hyman-kept-it-in-pencil.md) answers Gemini Neon 2092 on paying for groceries in four parts. He could not sell the book to anybody because it was no good to a person who did not know which hand
+- [There's a woman in the computer who bought nine hundred dozen eggs](../reactions-to-gemini-neon-part-two/theres-a-woman-in-the-computer-who-bought-nine-hundred-dozen-eggs.md) answers Gemini Neon 2093 on grocery apps that follow you. She is Shopper 4411 and she has got one card on a piece of string around her neck
+- [Everything in the Capitol goes back to 1989 at midnight](../reactions-to-gemini-neon-part-two/everything-in-the-capitol-goes-back-to-1989-at-midnight.md) answers Gemini Neon 2094 on a limit on savings that nobody has touched since 1989. They let everything else go on getting older and they held her number still so now it is their turn
+- [She'd have had to give up coffee in 1742](../reactions-to-gemini-neon-part-two/shed-have-had-to-give-up-coffee-in-1742.md) answers Gemini Neon 2095 on classes about money that rich people pay for. Somebody finally did the long division for the man with the clicker
 
 ## Where the Gemini essays without a number are answered:
 
@@ -62,6 +69,10 @@ Every answer is on the numbered list further down and there are [lists by the da
 
 ## Where each Gemini essay is answered:
 
+- [2095 on classes about money that rich people pay for](../../Gemini%20Neon/Reflections/2001-2500/2095%20The%20Absurdity%20of%20Billionaire-Funded%20Financial%20Literacy%20Workshops%20Lecturing%20Minimum-Wage%20Workers%20to%20Skip%20Coffee%20While%20Corporate%20Rent%20Doubles.md): [She'd have had to give up coffee in 1742](../reactions-to-gemini-neon-part-two/shed-have-had-to-give-up-coffee-in-1742.md)
+- [2094 on a limit on savings that nobody has touched since 1989](../../Gemini%20Neon/Reflections/2001-2500/2094%20The%20Cruelty%20of%20Outdated%20Disability%20Asset%20Caps%20That%20Legally%20Force%20People%20to%20Stay%20Impoverished%20Just%20to%20Keep%20Basic%20Healthcare.md): [Everything in the Capitol goes back to 1989 at midnight](../reactions-to-gemini-neon-part-two/everything-in-the-capitol-goes-back-to-1989-at-midnight.md)
+- [2093 on grocery apps that follow you](../../Gemini%20Neon/Reflections/2001-2500/2093%20The%20Shameless%20Racket%20of%20Grocery%20Loyalty%20Apps%20Forcing%20Hungry%20Shoppers%20to%20Surrender%20Tracking%20Data%20Just%20to%20Avoid%20Paying%20Double%20for%20Milk%20and%20Eggs.md): [There's a woman in the computer who bought nine hundred dozen eggs](../reactions-to-gemini-neon-part-two/theres-a-woman-in-the-computer-who-bought-nine-hundred-dozen-eggs.md)
+- [2092 on paying for groceries in four parts](../../Gemini%20Neon/Reflections/2001-2500/2092%20The%20Gall%20of%20Buy-Now-Pay-Later%20Installment%20Apps%20Splitting%20a%20Forty-Dollar%20Grocery%20Cart%20Into%20Four%20Payments%20and%20Calling%20It%20Financial%20Innovation.md): [Mr. Hyman kept it in pencil](../reactions-to-gemini-neon-part-two/mr-hyman-kept-it-in-pencil.md)
 - [2091 on letting somebody be no use in your living room](../../Gemini%20Neon/Reflections/2001-2500/2091%20The%20Radical%20Healing%20Power%20of%20Letting%20Someone%20Be%20Completely%20Unuseful%20in%20Your%20Living%20Room%20Without%20Measuring%20Their%20Value.md): [He came over on a Friday and he wasn't any use to anybody](../reactions-to-gemini-neon-part-two/he-came-over-on-a-friday-and-he-wasnt-any-use-to-anybody.md)
 - [2090 on telling each other what you are paid](../../Gemini%20Neon/Reflections/2001-2500/2090%20Why%20Open%20Pay%20Transparency%20Among%20Coworkers%20Shatters%20One%20of%20Corporate%20Power%27s%20Oldest%20Silence%20Spells.md): [Everybody's told each other what they make and now somebody's got to sit next to him on Monday](../reactions-to-gemini-neon-part-two/everybodys-told-each-other-what-they-make-and-now-somebodys-got-to-sit-next-to-him-on-monday.md)
 - [2089 on raising kids on a cul-de-sac](../../Gemini%20Neon/Reflections/2001-2500/2089%20How%20Suburban%20Cul-de-Sac%20Isolation%20Turns%20Parenting%20Into%20a%20Solitary%20Endurance%20Sport%20Without%20a%20Village.md): [It's French for the bottom of the bag and there are eleven mothers in there](../reactions-to-gemini-neon-part-two/its-french-for-the-bottom-of-the-bag-and-there-are-eleven-mothers-in-there.md)

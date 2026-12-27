@@ -2,6 +2,10 @@
 
 This folder carries on from [the first one](../reactions-to-gemini-neon/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Mr. Hyman kept it in pencil](mr-hyman-kept-it-in-pencil.md): answers Gemini Neon 2092 on paying for groceries in four parts. He could not sell the book to anybody because it was no good to a person who did not know which hand
+- [There's a woman in the computer who bought nine hundred dozen eggs](theres-a-woman-in-the-computer-who-bought-nine-hundred-dozen-eggs.md): answers Gemini Neon 2093 on grocery apps that follow you. She is Shopper 4411 and she has got one card on a piece of string around her neck
+- [Everything in the Capitol goes back to 1989 at midnight](everything-in-the-capitol-goes-back-to-1989-at-midnight.md): answers Gemini Neon 2094 on a limit on savings that nobody has touched since 1989. They let everything else go on getting older and they held her number still so now it is their turn
+- [She'd have had to give up coffee in 1742](shed-have-had-to-give-up-coffee-in-1742.md): answers Gemini Neon 2095 on classes about money that rich people pay for. Somebody finally did the long division for the man with the clicker
 - [What he's afraid of is ninety minutes in the laundry room](what-hes-afraid-of-is-ninety-minutes-in-the-laundry-room.md): answers Gemini Neon 2088 on tenant unions. She came down there with a dirty bathroom and she is going to go back up with a landlord
 - [It's French for the bottom of the bag and there are eleven mothers in there](its-french-for-the-bottom-of-the-bag-and-there-are-eleven-mothers-in-there.md): answers Gemini Neon 2089 on raising kids on a cul-de-sac. There are eleven suppers and eleven babies and nineteen forks and nobody can get at the hour that is sitting in the middle of the road
 - [Everybody's told each other what they make and now somebody's got to sit next to him on Monday](everybodys-told-each-other-what-they-make-and-now-somebodys-got-to-sit-next-to-him-on-monday.md): answers Gemini Neon 2090 on telling each other what you are paid. It was never in his pocket and it is in the building

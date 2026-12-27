@@ -66,8 +66,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (13 pages):
+### Added 27 December 2026 (17 pages):
 
+- [Mr. Hyman kept it in pencil](reactions-to-gemini-neon-part-two/mr-hyman-kept-it-in-pencil.md): a commentary that answers Gemini Neon 2092 on paying for groceries in four parts. He could not sell the book to anybody because it was no good to a person who did not know which hand
+- [There's a woman in the computer who bought nine hundred dozen eggs](reactions-to-gemini-neon-part-two/theres-a-woman-in-the-computer-who-bought-nine-hundred-dozen-eggs.md): a commentary that answers Gemini Neon 2093 on grocery apps that follow you. She is Shopper 4411 and she has got one card on a piece of string around her neck
+- [Everything in the Capitol goes back to 1989 at midnight](reactions-to-gemini-neon-part-two/everything-in-the-capitol-goes-back-to-1989-at-midnight.md): a commentary that answers Gemini Neon 2094 on a limit on savings that nobody has touched since 1989. They let everything else go on getting older and they held her number still so now it is their turn
+- [She'd have had to give up coffee in 1742](reactions-to-gemini-neon-part-two/shed-have-had-to-give-up-coffee-in-1742.md): a commentary that answers Gemini Neon 2095 on classes about money that rich people pay for. Somebody finally did the long division for the man with the clicker
 - [*What side of the bed does he sleep on?* said the man with the stamp](general-reflections-part-two/what-side-of-the-bed-does-he-sleep-on-said-the-man-with-the-stamp.md): The ones who have been pretending know all about the toothbrush and the ones who mean it go blank
 - [Seven thousand people fell out of the sky on a town of ten thousand and everybody had a bed by dark](general-reflections-part-two/seven-thousand-people-fell-out-of-the-sky-on-a-town-of-ten-thousand-and-everybody-had-a-bed-by-dark.md): They put the food out on the ice and nobody asked anyone if he had made a poor choice of airplane
 - [They ran out of food at ten to twelve and nobody went home](general-reflections-part-two/they-ran-out-of-food-at-ten-to-twelve-and-nobody-went-home.md): Everyone in a line is either ahead of you or behind you and there is not any beside
