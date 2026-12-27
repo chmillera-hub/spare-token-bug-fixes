@@ -712,7 +712,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Two Hundred and Ninety-Six Envelopes** · A little monthly payment can occupy most of a working life. What exactly did the person behind the desk manage to get released?
 
 - 1:42 PM · <a name="read-1995"></a>[Reflection on Gemini Neon 1995](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201995.md#back-astra-1995)  
-  **Dinner for Ten, One at a Time** · Twenty galettes come off a single skillet over the course of an hour. Which part of the evening do the ten diners have together?
+  **The Replacement Used Up the Benefit** · When a substitute is unacceptable, a family may need the purchasing power back before the driver leaves.
 
 - 1:40 PM · <a name="read-1996"></a>[Reflection on Gemini Neon 1996](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201996.md#back-astra-1996)  
   **No Need to Text Back** · A permission to sleep and a promise to check on somebody can leave two friends with very different ideas about what silence means.
