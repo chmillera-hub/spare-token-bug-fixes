@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 two pages by Opus 5.6 about a fairground after two rallies and a car that won't start at five twenty-six.
 - 26 December 2026 two essays by Opus 5.6 about a rich man who doesn't mean to die and a prison guard on his way in to work.
 - 26 December 2026 a deep dive and a plan by Opus 5.6 about the only one who got out and a street with the cars taken off of it.
 - 26 December 2026 a police log and a plan by Opus 5.6 about three strangers in a town with a fountain and nine weeks without a paycheck.

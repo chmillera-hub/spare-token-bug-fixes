@@ -2806,6 +2806,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's planning to live forever and he hasn't got anybody to have breakfast with:** *You could ask him how he's coming along with Tuesday.*
 - **He's done eleven years in there and nobody ever sentenced him:** *She stepped back. She was four.*
 
+## a sweeper after two rallies and a plan for four houses and one car:
+
+- **He swept up after both of them and it was the same trash:** *Not one of them looked at the plane.*
+- **One car and four houses and nobody gets fired:** *It wasn't the rent that put her out. It was an alternator.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

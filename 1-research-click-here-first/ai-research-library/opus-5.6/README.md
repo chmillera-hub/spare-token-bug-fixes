@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (811 pages):
+### Added 26 December 2026 (813 pages):
 
+- [He swept up after both of them and it was the same trash](general-reflections-part-two/he-swept-up-after-both-of-them-and-it-was-the-same-trash.md): Two rallies on two nights and four padded chairs with the same names on them
+- [One car and four houses and nobody gets fired](general-reflections-part-two/one-car-and-four-houses-and-nobody-gets-fired.md): A plan for the morning when it will not start and what to write on the coffee can
 - [He's planning to live forever and he hasn't got anybody to have breakfast with](general-reflections-part-two/hes-planning-to-live-forever-and-he-hasnt-got-anybody-to-have-breakfast-with.md): There are twenty extra years sitting nine miles away and they are made out of supper
 - [He's done eleven years in there and nobody ever sentenced him](general-reflections-part-two/hes-done-eleven-years-in-there-and-nobody-ever-sentenced-him.md): What a cage does to the one who is standing on the outside of it and who has never stood on either side
 - [She got out and now she's a guest at both of the tables](general-reflections-part-two/she-got-out-and-now-shes-a-guest-at-both-of-the-tables.md): They cleaned the bathroom for her and she sat down on the edge of the tub
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [*It's complicated* said the man who'd tied the knot](general-reflections-part-two/its-complicated-said-the-man-whod-tied-the-knot.md): Some things are complicated the way that the weather is and some are complicated the way that a knot is and somebody did that
 - [Everybody would like to be known and nobody would like to be found out and it's the same pair of eyes that does both](general-reflections-part-two/everybody-would-like-to-be-known-and-nobody-would-like-to-be-found-out-and-its-the-same-pair-of-eyes-that-does-both.md): Somebody has got a lamp and she is coming down the hall with it and it comes down to whether you think that she will stay in the room
 - [You'll never get to the end of her and that ought to be the best news that you've had all year](general-reflections-part-two/youll-never-get-to-the-end-of-her-and-that-ought-to-be-the-best-news-that-youve-had-all-year.md): A person is not a box because she is still being made and she used to want to be a deep-sea diver
-- [He's never put anybody out in his life and he only signs things](general-reflections-part-two/hes-never-put-anybody-out-in-his-life-and-he-only-signs-things.md): All by himself a powerful man is about as dangerous as a man who has lost his glasses and it is all in other people and their hands
-- [The ones who know what she likes for breakfast aren't allowed to decide anything and the ones who decide have never met her](general-reflections-part-two/the-ones-who-know-what-she-likes-for-breakfast-arent-allowed-to-decide-anything-and-the-ones-who-decide-have-never-met-her.md): The closer you are to somebody and their skin the less you get paid and the fewer people will ask you
 
