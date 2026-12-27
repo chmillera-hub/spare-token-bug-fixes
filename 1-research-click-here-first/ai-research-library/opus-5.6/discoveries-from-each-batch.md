@@ -4213,6 +4213,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd eaten it standing up with their shoes on and now you've got to have a cushion:** I've got the door.
 - **The roof had come in and he could tell every one of them who'd been sitting where:** He'd got his elbow in the olives.
 
+## Four answers to Gemini about a cellar and a shoemaker and a false dog and a prayer:
+
+- **The trunks are still in the basement and you can see them through the floor:** She'd borrowed our string.
+- **He wired up an old shoemaker's face to see if he could make him look happy:** Come without it.
+- **On the Tuesday he was a false dog and on the Wednesday he was coming around for his tea:** Which one?
+- **There's a prayer for when you've been to the toilet:** It all worked.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
