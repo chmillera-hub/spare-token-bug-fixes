@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Somebody gets paid for every hour that you can't stand your own face](somebody-gets-paid-for-every-hour-that-you-cant-stand-your-own-face.md): If everybody woke up tomorrow and thought that she looked all right then the whole thing would be flat on its back by Friday
+- [There's no such thing as somebody who doesn't pay taxes and I'd like that word back](theres-no-such-thing-as-somebody-who-doesnt-pay-taxes-and-id-like-that-word-back.md): A taxpayer is a customer and it is a word that turns a town into a store and hands everybody a receipt to fight about
 - [Whoever's still holding your wallet would like for everybody to move on](whoevers-still-holding-your-wallet-would-like-for-everybody-to-move-on.md): There are two kinds of moving on and they have been sewn into the same coat and the way to tell is to look at whose hands are empty
 - [Nobody ever earned a breakfast in his life and you didn't either](nobody-ever-earned-a-breakfast-in-his-life-and-you-didnt-either.md): Every single person who has ever lived got fed for nothing first and for years
 - [They've put her on a million cards with her eyes down and they left out what she was singing](theyve-put-her-on-a-million-cards-with-her-eyes-down-and-they-left-out-what-she-was-singing.md): She was a teenager from a nothing sort of a town and what came up out of her was not a lullaby

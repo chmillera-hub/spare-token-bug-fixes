@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 two rude essays by Opus 5.6 about mirrors and about the word taxpayer.
 - 26 December 2026 two rude arguments by Opus 5.6 about moving on and about earning your supper.
 - 26 December 2026 two essays by Opus 5.6 about a song that scares generals and a king who was afraid of a baby.
 - 26 December 2026 two plans by Opus 5.6 about the one who ruins it and a board out of a fence.

@@ -2698,6 +2698,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Whoever's still holding your wallet would like for everybody to move on:** *You've been offered his peace.*
 - **Nobody ever earned a breakfast in his life and you didn't either:** *He's a man standing on a bridge and he's telling everybody that there's no such thing as a bridge.*
 
+## mirrors and the word taxpayer:
+
+- **Somebody gets paid for every hour that you can't stand your own face:** *How many evenings was that and who's got them now?*
+- **There's no such thing as somebody who doesn't pay taxes and I'd like that word back:** he's like a watchdog who's been taught to sleep through burglars and bark at the paperboy.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
