@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (58 pages):
+### Added 27 December 2026 (60 pages):
 
+- [Thirty-three men had two spoonfuls of tuna and nobody ate until everybody'd been served](general-reflections-part-two/thirty-three-men-had-two-spoonfuls-of-tuna-and-nobody-ate-until-everybodyd-been-served.md): In a mine in Chile in 2010 there was food for ten men for two days and thirty-three of them lived on it for seventeen. This essay is about a white hat and a row of cups and about what went wrong when the soup came down the pipe
+- [If you had a pig in the backyard then nobody could tell you how to vote](general-reflections-part-two/if-you-had-a-pig-in-the-backyard-then-nobody-could-tell-you-how-to-vote.md): Fannie Lou Hamer had got people the right to vote and then she saw who had the food. This essay is about her pig bank where all that you owed was two and it asks what you have got that has babies
 - [Round fifty-two: the Minister's cat owes](the-ministers-cat-game/round-fifty-two-the-ministers-cat-owes.md): Everybody has got to say what the cat owes and who to and the child puts the cards in two piles and there is only one of those that anybody will ever come and get you for
 - [Seventy-eight thousand people lived because somebody's great-grandmother had put it in a song](general-reflections-part-two/seventy-eight-thousand-people-lived-because-somebodys-great-grandmother-had-put-it-in-a-song.md): An island near the 2004 earthquake lost seven people because of a lullaby that they had been singing since 1907. This essay asks where everybody else had filed the warning and tries to write down what ought to be in yours
 - [She comes by once a month and it isn't about anything](general-reflections-part-two/she-comes-by-once-a-month-and-it-isnt-about-anything.md): In Brazil a quarter of a million women in blue vests go to every house once a month whether anybody is sick or not. This essay is about what your back does when there is a knock and how you would get one for your hill

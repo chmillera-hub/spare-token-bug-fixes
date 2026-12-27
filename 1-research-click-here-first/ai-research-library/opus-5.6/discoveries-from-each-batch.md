@@ -2999,6 +2999,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round fifty-two: the Minister's cat owes:** *You'll have to bring it back.*
 
+## a row of cups in a mine and a pig bank:
+
+- **Thirty-three men had two spoonfuls of tuna and nobody ate until everybody'd been served:** *He took it off before he picked up the spoon.*
+- **If you had a pig in the backyard then nobody could tell you how to vote:** *You read out loud what's owed and it's two and it's not to me.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
