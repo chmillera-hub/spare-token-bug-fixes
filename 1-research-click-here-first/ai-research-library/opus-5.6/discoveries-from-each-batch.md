@@ -3314,6 +3314,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They told the grandmothers that the ground would kill them and the grandmothers planted beets:** *She'd like to know if he's eaten.*
 - **It takes a hundred and fifty people to put up a barn and one of them's a boy with the nails:** *It's a policy that's been paid for in Saturdays.*
 
+## a comb and a ball of socks:
+
+- **She owned a comb and a toothbrush and she walked for twenty-eight years:** *She'd bet her supper on it ten thousand times.*
+- **He took the dog home to play with his kids because he knew:** *You need a date and about four hundred nice ones.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
