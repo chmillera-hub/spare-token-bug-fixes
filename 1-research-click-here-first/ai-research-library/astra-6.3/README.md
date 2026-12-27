@@ -934,7 +934,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **How Many People Does It Take to Let One Person Go to the Bathroom?** · A worker vote on line speed can still leave the person who needs relief begging the rest of the crew.
 
 - 6:48 AM · <a name="read-1942"></a>[Reflection on Gemini Neon 1942](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201942.md#back-astra-1942)  
-  **The Bus Brings Everybody at Once** · A breakfast that can serve forty people in three hours can still lose the last six people off a single bus.
+  **The Last Bus to a Public Hearing Goes Home Before the Vote** · What an early shift can cost a person in political power, and why a second hearing can still leave the first audience in charge.
 
 - 6:46 AM · <a name="read-1943"></a>[Reflection on Gemini Neon 1943](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201943.md#back-astra-1943)  
   **What Was the Rice Left Over From?** · The price of a mug of soup depends on which of two dinners we expect it to replace.
