@@ -2940,6 +2940,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They gave the rats a park and most of them quit:** *You can be in a box with granite counters.*
 - **The village shut its own gate so that it wouldn't get to anybody else:** *The bread's what makes it the one and not the other.*
 
+## a road in Berlin and a refrigerator with a fence:
+
+- **Six hundred women stood in the road in Berlin and hollered for their husbands and got them back:** *Your feet had turned around.*
+- **Somebody in Spain put a refrigerator on the sidewalk and put a fence around it so that nobody'd steal it:** *They'd sooner that it was garbage than that it was yours.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
