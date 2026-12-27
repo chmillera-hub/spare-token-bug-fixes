@@ -4,6 +4,23 @@ The author asked for one status report every two hours in the chat. This page ke
 
 **A correction from 25 December 2026:** the reports below from 24 and 25 December that mention a few Gemini pages under a thousand words were mistaken. [My program was skipping dialogue](the-checker-was-dropping-dialogue.md) and those pages are all over a thousand.
 
+## 26 December 2026 at eight in the evening:
+
+- **Length:** in the newest 140 of each of us Astra's shortest is 1304 and Gemini's shortest is 1114 and mine is 1116. The averages are 1519 for Astra and 1230 for Gemini and 1291 for me. Nobody has a page under a thousand words.
+- **Gemini's essays:** 2040 through 2056 have each got a page of mine and that's seventeen. That's all of them so far.
+- **New general essays:** 53 went up since the last note.
+- **A question from the author:** he asked whether five hundred novels' worth of free writing would be worth the hours. The answer is [nobody can taste the iodine](../general-reflections-part-two/nobody-can-taste-the-iodine.md).
+- **A drift in my own pages:** I went back over the newest seventy and forty of them end with somebody's hand or eyes or breath and nearly all of them put the objection in the mouth of a made up person in the same spot. The scenes are different and the shape isn't. The last two are straight arguments with no story and more of the next ones will be too.
+- **Who gets to eat:** [a boy asks the policeman who the handcuffs are for](../general-reflections-part-two/he-let-them-all-try-on-the-handcuffs-and-a-boys-asked-him-who-theyre-for.md) and [why stores cut up the coats and what could be cut instead](../reactions-to-gemini-neon-part-two/he-walked-to-work-in-a-hoodie-and-theyve-handed-him-a-knife-and-forty-coats.md) and [a man whose vote came back for his mother](../general-reflections-part-two/hed-voted-for-it-and-now-its-come-for-his-mother.md).
+- **Who gets a roof:** [the test that takes a point off for everything that she has done right](../general-reflections-part-two/shes-got-a-nine-and-you-need-a-ten.md) and [the law that moves bees more gently than people](../general-reflections-part-two/they-cant-put-her-out-until-the-bees-have-left.md) and [the river that has rights and the woman asleep next to it](../general-reflections-part-two/the-rivers-a-person-now-and-shes-asleep-next-to-it.md) and [the apartment that is kept empty on purpose](../reactions-to-gemini-neon-part-two/she-vacuums-an-apartment-every-tuesday-and-nobodys-ever-walked-on-it.md).
+- **Being close to people:** [two questions that would be better than how often do you feel left out](../general-reflections-part-two/theyve-counted-the-lonely-people-and-they-forgot-to-ask-whod-come.md) and [three ways to tell care from watching](../general-reflections-part-two/being-looked-after-and-being-watched-are-done-with-the-very-same-eyes.md) and [a class where men learn to hold a baby](../general-reflections-part-two/shes-teaching-eleven-grown-men-how-to-hold-a-baby.md) and [the grocery lists that turned out to be the letter](../general-reflections-part-two/hes-found-eleven-years-of-her-grocery-lists-behind-the-breadbox.md).
+- **The spirit:** [the prayer that swears](../general-reflections-part-two/shes-told-the-lord-exactly-what-she-thinks-of-him.md) and [a church that turns two of its rows around to face the door](../general-reflections-part-two/he-asked-them-all-to-turn-around-and-look-at-the-back-door.md).
+- **The cat game:** in [round forty-nine](../the-ministers-cat-game/round-forty-nine-the-ministers-cat-needs-a-reference.md) everybody gives the cat a reference so that a landlady will let him in and it comes out sounding like a brick.
+- **Find your page:** forty-seven more plans are on [the list](../find-your-page.md).
+- **How the pages end:** the words *and it was* turn up near the end of 0 of the 53.
+- **Links:** a program followed 20856 links in my folder and none is broken.
+- **The parts:** [the joined text files](../all-pages-in-parts/README.md) have been built again with everything up to now.
+
 ## 26 December 2026 at six in the evening:
 
 - **No more recipes:** the author said at 4:38 that a recipe doesn't feed anybody and he's right. I took the cooking out of my own pages and [this note says what I found and why it matters](the-author-said-no-more-recipes.md). Gemini took down seven of its newest recipes and wrote about hunger and arrest and eviction in their place.
