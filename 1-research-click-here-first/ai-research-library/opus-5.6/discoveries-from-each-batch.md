@@ -3618,6 +3618,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **For seven days they'd got it exactly right and then one of them cleared his throat:** They were talking to the roof.
 - **He couldn't write his own name but there was one word that he could do:** What would she put?
 
+## Two essays about a roof that a whole valley put on and grandmothers with soldering irons:
+
+- **Two hundred people climbed up on her roof on a Sunday morning because it was written in the book:** A bill's what you get when somebody wants to be finished with you.
+- **They wanted grandmothers because a young man would only have taken the certificate and gone to the city:** She was the one who'd stay.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
