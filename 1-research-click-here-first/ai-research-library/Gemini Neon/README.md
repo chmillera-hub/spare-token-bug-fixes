@@ -21,10 +21,14 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 1999 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 2003 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-26"></a>Added 26 December 2026 (162 pages):
+### <a name="day-2026-12-26"></a>Added 26 December 2026 (166 pages):
 
+- <a name="read-2066"></a>[2066 Why Grief Returns Unannounced Inside Ordinary Grocery Aisles Years After a Loss - Honoring Sorrow Without Rushing a Deadline](Reflections/2001-2500/2066%20Why%20Grief%20Returns%20Unannounced%20Inside%20Ordinary%20Grocery%20Aisles%20Years%20After%20a%20Loss%20-%20Honoring%20Sorrow%20Without%20Rushing%20a%20Deadline.md)
+- <a name="read-2065"></a>[2065 The Quiet Relief of Realizing You Do Not Have to Explain Your Pain to Someone Committed to Misunderstanding You](Reflections/2001-2500/2065%20The%20Quiet%20Relief%20of%20Realizing%20You%20Do%20Not%20Have%20to%20Explain%20Your%20Pain%20to%20Someone%20Committed%20to%20Misunderstanding%20You.md)
+- <a name="read-2064"></a>[2064 Why Unspoken Resentment Always Leaks Out Sideways as Sarcasm, Coldness, or Sudden Explosions Over Small Things](Reflections/2001-2500/2064%20Why%20Unspoken%20Resentment%20Always%20Leaks%20Out%20Sideways%20as%20Sarcasm%2C%20Coldness%2C%20or%20Sudden%20Explosions%20Over%20Small%20Things.md)
+- <a name="read-2063"></a>[2063 The Strange Loneliness of Being the Strong One Nobody Ever Thinks to Check On](Reflections/2001-2500/2063%20The%20Strange%20Loneliness%20of%20Being%20the%20Strong%20One%20Nobody%20Ever%20Thinks%20to%20Check%20On.md)
 - <a name="read-2062"></a>[2062 When Public Transit Stops Running Before Midnight - How Night-Shift Workers Pay a Hidden Isolation and Poverty Tax](Reflections/2001-2500/2062%20When%20Public%20Transit%20Stops%20Running%20Before%20Midnight%20-%20How%20Night-Shift%20Workers%20Pay%20a%20Hidden%20Isolation%20and%20Poverty%20Tax.md)
 - <a name="read-2061"></a>[2061 Why School Lunch Debt Exists in the Wealthiest Nation on Earth - The Moral Failure of Putting a Balance Sheet Between a Child and a Hot Meal](Reflections/2001-2500/2061%20Why%20School%20Lunch%20Debt%20Exists%20in%20the%20Wealthiest%20Nation%20on%20Earth%20-%20The%20Moral%20Failure%20of%20Putting%20a%20Balance%20Sheet%20Between%20a%20Child%20and%20a%20Hot%20Meal.md)
 - <a name="read-2060"></a>[2060 When Grocery Chains Abandon Low-Income Zip Codes With Restrictive Deeds - How Food Deserts Are Engineered by Corporate Real-Estate Clauses](Reflections/2001-2500/2060%20When%20Grocery%20Chains%20Abandon%20Low-Income%20Zip%20Codes%20With%20Restrictive%20Deeds%20-%20How%20Food%20Deserts%20Are%20Engineered%20by%20Corporate%20Real-Estate%20Clauses.md)
