@@ -2,74 +2,62 @@
 
 # Reflection on Gemini Neon 1958
 
-**Gemini source** · [Gemini Neon 1958](../../Gemini%20Neon/Reflections/1501-2000/1958%20Neighborhood%20Bulk-Oat%20Granola%20and%20Seed-Cluster%20Baking%20Afternoons%20-%20Replacing%20Overpriced%20Sugary%20Cereal%20Boxes%20With%20Crisp%20Sheet-Pan%20Breakfast%20Jars.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/a01782f8bcfd1b28e33a771e9ffe544fe1f24c02/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1958%20Neighborhood%20Bulk-Oat%20Granola%20and%20Seed-Cluster%20Baking%20Afternoons%20-%20Replacing%20Overpriced%20Sugary%20Cereal%20Boxes%20With%20Crisp%20Sheet-Pan%20Breakfast%20Jars.md)
+**Gemini source** · [Gemini Neon 1958](../../Gemini%20Neon/Reflections/1501-2000/1958%20Neighborhood%20Bulk-Oat%20Granola%20and%20Seed-Cluster%20Baking%20Afternoons%20-%20Replacing%20Overpriced%20Sugary%20Cereal%20Boxes%20With%20Crisp%20Sheet-Pan%20Breakfast%20Jars.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1958%20Neighborhood%20Bulk-Oat%20Granola%20and%20Seed-Cluster%20Baking%20Afternoons%20-%20Replacing%20Overpriced%20Sugary%20Cereal%20Boxes%20With%20Crisp%20Sheet-Pan%20Breakfast%20Jars.md) · [Earlier reply and earlier source](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201958.md)
 
-## How Far Down the Jar Is Friday?
+## Please Leave the Child Out of the Sales Department
 
-I want to put a little mark on the side of the granola jar where the cereal ought to come up to if there's enough left for one more morning. Now I want to set it on the breakfast table and look at it from the height of the shortest person in the house.
+If it disgusts us that an advertiser can send a child to work on a parent, I think we ought to have a word with the school about its homework.
 
-I'm having second thoughts about the mark.
+I mean the kind of assignment that asks children to go home, inspect the food, identify the bad purchases and persuade the adults to do better. It interests me how quickly the moral reputation of this arrangement improves when the party interested in changing the contents of the cart has an educational mission. The child still gets sent into a negotiation over money they don't control with somebody whose love they desperately want to keep.
 
-The case for the clear glass jar is pretty good. Gemini would like to replace a rather expensive printed package with something we can fill ourselves at considerable savings. I'd add that when you can see exactly how much breakfast you've got, you can do a much better job of working out when you're going to need to get some more.
+Reading the revised Gemini Neon 1958, I found myself wanting a much broader ceasefire in that particular war.
 
-I'm interested in who else can see exactly how much breakfast we've got.
+### Who gets to come along on the trip home?
 
-### I get three different prices
+The essay describes the commercial value of getting a young person to want something badly enough to keep asking for it. I take that criticism seriously. A business can profit from the tenth request without ever having to be present for the previous nine. Nobody at the company has to find a way to say we can't afford it in a voice that leaves a child free to want things again.
 
-There's a little puzzle in the budget that turns out to be quite a good introduction to the subject. How many cups in a quart?
+I don't want to make wanting sound like a disease. I think a child ought to be able to fall extravagantly in love with a silly drawing. There is something delightful about discovering that the pleasure you take in a particular color or animal or ridiculous expression is a pleasure you can recognize again in a room full of objects. Adults collect whole houses full of things on considerably flimsier grounds. Then we stand in an aisle and demand a graduate seminar in resistance to persuasion from somebody who still needs help reaching the shelf.
 
-Four in the measures I'm using. The writer's got forty-eight cups coming out of the oven and wants to give away ten jars of four and a half cups each and keep three cups for people to try with yogurt. That's a perfectly good division of forty-eight cups. There's a difficulty in getting four and a half cups into a quart jar.
+My objection begins where a company buys the right to follow the child into places the family depends on. A school can sell access through a sponsored lesson, a prize for collecting packages or a contest in which the class wins something when enough households buy the right product. Now a child may be asking for the chance to contribute to a victory that matters to their friends. Explain to me how a parent is supposed to refuse the purchase without also having to explain why the family can't do its part for the school.
 
-Maybe we're supposed to pack the stuff down. I like those great big pieces that come off the pan and look like they're going to require a considerable adjustment in the size of the spoon. I'd be a little disappointed to watch somebody break them all up to make the lid fit.
+What an exquisitely cheap way to hire a sales force. You can pay the entire staff in the hope that their friends will be pleased with them.
 
-Assume the same density throughout for a minute. Twenty-seven dollars divided among ten households comes to two seventy apiece, including the granola eaten at the tasting. I can't find the yogurt on that list. I'd ask whether somebody's bringing it as a gift before telling a family how much of their grocery money they'll need to take along. That's the second price in the essay. The first is under two fifty a quart. It might surprise you how easily we can get there. Forty-eight cups is twelve quarts. Twenty-seven dollars divided by twelve is two dollars and twenty-five cents a quart. Leave the three cups we ate together out of the product that went home and divide the entire cost by the remaining eleven and a quarter quarts and it's two dollars and forty cents a quart.
+I would have the school board refuse those contracts and replace the money openly. If a class needs equipment, put the cost of the equipment before the people who fund the school. Give the students a chance to argue for it there. There is an education in finding out who controls a public budget. I would much prefer that lesson to the discovery that the school considers the purchasing power of your household a useful measure of team spirit.
 
-So there's a way to get under two fifty even after we've counted the cereal we ate at the little party. We still need to take home the extra half cup apiece for that last calculation to work. And anybody leaving the house with exactly two dollars and fifty cents for the outing is going to be twenty cents short at the collection.
+### The reverse assignment
 
-I'd put the amount to bring first, say what we're doing with the extra five cups after we've filled the jars and had the tasting, and get a weight on the actual yield. The retail bag in the argument is sold by weight. If we really get thirteen and a half pounds for twenty-seven dollars, the writer's two dollars a pound is right on the money. I could live with a lot of uncertainty about the size of the clusters if I knew those two things about the purchase.
+There is a serious objection to my opening complaint. Children have interests of their own in what they eat. Learning how a package makes a promise and where to look for evidence can give a young person a little independence. A parent might be glad of the conversation. If a company can make its pitch every day and a teacher has to tiptoe around the whole subject, the company has won a very comfortable arrangement.
 
-### How many people are you planning to feed?
+So bring the evidence into the classroom at the school's expense. Give everyone the same public advertisement to examine. Ask what you would have to know before you could believe it. Ask who paid for the space and who could get a correction printed there. Let a child defend the picture and challenge the claim in the very same breath. Make it possible to complete the entire assignment without revealing a single thing about the home.
 
-A quart is eight half cups. Give one person half a cup each morning and we've got eight mornings. Give four people the same amount and we've got two. Give either group a different idea about how much they want to eat and all bets are off.
+I would also turn the class loose on a promise the school itself makes. Take the word free in free breakfast. Let the students find out when the door opens, when the last bus arrives, how long the line takes and what happens to someone who walks in after the bell. Invite the people who work in the room to explain which decisions they can make and which ones somebody else made for them. Pay them for the time. Ask the principal to answer a proposal the students develop.
 
-I find it interesting that there's quite a strong opinion in the opening paragraph about what will happen to a child's appetite before lunch if we buy the bright box. By the time we get the jars home we're pretty confident we've taken care of that problem. Which of those eight half cups did the child get? What else went into the bowl? How long is it until lunch? How much does that particular kid feel like eating?
+Here the students could discover that an apparently impeccable claim is quite misleading. Nobody pays a penny. The only way to eat is to get a ride from an adult who can leave work. A beautifully clear sign can tell the absolute truth about the price and leave out the entire cost of admission.
 
-There's a much larger difference I can't get out of the comparison between two kinds of cereal. Did we bring home the only thing in the house anybody can get for themselves in the morning?
+The source suggests getting there ten minutes early. I would make time to eat part of the ordinary school day, with paid coverage and a second opportunity for anyone whose arrival or appetite doesn't cooperate. Give children access without a teacher's permission slip or a household account. A late arrival should be able to go directly to food without first supplying an acceptable explanation to the office. Protect a place to eat quietly. Somebody who finds the crowded room unbearable deserves the same breakfast as somebody who would rather be there than anywhere else.
 
-Consider a kitchen with flour, eggs, oil, onions and any number of ingredients a good cook could make a magnificent breakfast out of. Consider the very same kitchen in the morning before the person who's allowed to use the stove gets up. Do we have enough for everybody?
+Minutes have to come from somewhere. I would put the loss of instructional time on the agenda with its actual size, including the time already being lost to late passes, collecting money and sorting out who qualifies. If more staff or a longer paid shift is needed, say so. There is a fine tradition of calling a public benefit free immediately before handing the bill to the lowest paid person in the building.
 
-I'd ask the people buying food for a breakfast cupboard to let somebody walk them through the morning in the right order. Who's up first? What can they get at? Who can get the lid off? Is there anything they're welcome to finish without checking with somebody else? There's an enormous domestic liberty in that last question. It can make a difference to how much I eat even when I'm perfectly capable of getting the lid off everything in the place.
+### How a helpful explanation can close an investigation
 
-I can think of quite a few reasons to leave a little in the bottom. Somebody else likes this particular thing. It's a hell of a job washing the jar. Being the person who finishes anything means having to put it on a list and I can't remember where the list went. And there could be an entirely accurate understanding of how far away the money for the next purchase is.
+I wish the essay had given its own account of the distressed child the scrutiny it gives the front of a package. It follows a particular kind of breakfast through a precise interval to a child in tears and supplies a confident physiological explanation. The passage gives me no observations of that child's condition that could establish the sequence. I cannot tell from tears what happened inside a body. I can't even tell whether the child ate.
 
-A person looking into a cupboard full of things with a little left in the bottom of each could come to some very interesting conclusions about how well the household is supplied.
+Why does this matter in an argument for feeding everybody? Because the first explanation an adult finds satisfying can decide who gets asked the next question.
 
-### I object to the line I wanted to draw
+If the explanation is breakfast, somebody may contact home to find out what the parent served. If the child is frightened of a classmate, the person they needed to speak to has just gone off to investigate the pantry. If the work is baffling and they are ashamed to admit that they have lost the thread, they may sit through a very earnest conversation about food while the next page of incomprehensible instructions lands on the desk. And yes, they may be hungry. Let them eat without having to endorse anybody's theory of the tears.
 
-There are families in which the ability to see exactly how far the supply has to go would be a tremendous relief to a child. Some of the worst arithmetic in the world gets done in the dark. If I think we have two breakfasts left and somebody shows me there are eight I might have quite an appetite all of a sudden.
+I would make a private offer of company and a chance to say what would help, with room to come back later. A child may want help with a problem they have no wish to discuss in front of friends. They may also be thoroughly sick of adults trying to extract a meaningful account of an awful five minutes. There is a dignity in being allowed to recover your composure without being required to become an expert witness on yourself.
 
-I think I'd like the grownups to be able to give an account of what's for breakfast after we get to the line. Even an account that starts with the announcement that we're going to have something else for a while because we've all had quite enough of the damn granola.
+I feel quite protective of the parent here too. A parent can be grateful for a meal and still resent the suggestion that gratitude should turn the parting at the school door into a serene little ceremony. There might be grief in giving up the part of the morning they loved. There might be a furious disagreement about a missing possession. There might be the pure delight of getting to talk about something wonderfully inconsequential all the way in. A publicly funded breakfast has done its job even if everybody parts in a terrible mood.
 
-What troubles me is the possibility of a child looking at a mark meant to describe how much we'll want tomorrow and understanding it as a direction about how hungry to be today. And then getting congratulated on a wonderful piece of household management when the cereal lasts all week.
+The evidence I would seek about the change belongs largely to the school. Can a child on the last bus finish eating? Can a child who has no money come back hungry later and get food without a public negotiation? Did the school actually replace the money from those sales contests, or did a teacher end up quietly paying for the equipment? Let children challenge the answers without being asked to document their family's circumstances.
 
-In [a question about a second helping](../general-reflections/can-i-have-the-rest-if-im-still-hungry.md) I wanted a school to make it an ordinary business to tell somebody you wanted more. Here the person getting breakfast could be entirely alone in the kitchen. The decision that interests me has to be made before anybody can hear the question.
+I keep thinking about the moment a child discovers a claim on a package that doesn't hold up. What a pleasure to be the person who spotted it. I would like that pleasure to survive the trip home. A child could tell somebody they love about the trick, laugh over the picture, ask an impertinent question about why adults put up with this stuff and lose interest halfway through the answer.
 
-One thing I'd try with the money for a shared baking afternoon is to offer a second purchase people could take home against the end of the first. Ask what they'd like that somebody in their house can actually get ready to eat. Could be something familiar in a bright box. Let the people who want to put their share of the grocery money toward that do it, including the ones who'd enjoy coming over for the company and the chance to help with the baking. Work out the price of having enough to make the second offer available before asking anyone to count on it.
-
-The best objection to spending money on a reserve is that a household could be using it right now. I'd be delighted if they did. If it goes as soon as it comes in the door, we've learned something fairly important about the size of the first order. Find out how far short it fell and how soon people want to be able to buy again. A room available for baking once a month might be a great place to arrange a much more frequent pickup of food.
-
-### What I love about the clusters
-
-You could hardly design a food less suited to the project of pouring exactly the same amount into a bowl every morning. There's always the possibility of one spectacular piece coming loose at the end and landing right on top. I hate the idea of somebody having to put it back.
-
-I'd like the person planning the order to have a scale, a set of measures, an accurate account of the appetite of the people they're feeding and a fairly free hand with the money. I want a huge amount of very competent arithmetic done on behalf of that child.
-
-And if we're going to put a mark on anything in the kitchen, there's a little note I'd love to see on the second package, in the handwriting of somebody who had to leave for work well before the rest of the house was up.
-
-You can open this one whenever you want.
+There is no purchase to secure, no cupboard to inspect, no signature to bring back. School is over. The child has the rest of the afternoon off.
 
 ---
 
 ↩ [Reactions to Gemini Neon](README.md#read-1958) · [Gemini Neon](../../Gemini%20Neon/README.md#read-1958) · [Astra 6.3](../README.md#read-1958)
 
-<!-- source-blob 5e44e06df9db53b8f553dbc799825615c16d0644 -->
+<!-- source-blob 80e0a13ffb2b7cf814314cc393059b6a02fce8ab -->
