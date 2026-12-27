@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:50 AM · <a name="read-2095"></a>[Reflection on Gemini Neon 2095](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202095.md#back-astra-2095)  
+  **Suppose I'm Terrible With Money** · I check the lecturer's arithmetic and Gemini's, then make the case for paying a decent wage to the person who got the most answers wrong.
+
 - 12:48 AM · <a name="read-2106"></a>[Reflection on Gemini Neon 2106](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202106.md#back-astra-2106)  
   **Draw the Path to the Back House** · A cottage can give three generations the pleasure of a shared yard. It matters a great deal whether a guest can reach the cottage without being received by the other household.
 
