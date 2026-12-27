@@ -66,8 +66,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (116 pages):
+### Added 27 December 2026 (117 pages):
 
+- [Round fifty-three: the Minister's cat is *not*](the-ministers-cat-game/round-fifty-three-the-ministers-cat-is-not.md): Everybody has got to say what the cat is not and ten grown people had each got the word ready in a pocket. It is about who threw it and about the little box that says I am not a robot
 - [There's a bus coming and it's got two hot showers in it](general-reflections-part-two/theres-a-bus-coming-and-its-got-two-hot-showers-in-it.md): In San Francisco somebody took old city buses and put showers in them. This essay is about how being clean is really about doors and it has a plan for doing it with a rented trailer where you live
 - [The judge said that she couldn't keep his name so she put another *a* in it](general-reflections-part-two/the-judge-said-that-she-couldnt-keep-his-name-so-she-put-another-a-in-it.md): Wangari Maathai started with seven trees and five of them died. This essay is about paying for what is still alive in three months and about a president who was frightened of some women with old cans
 - [She'd been to Europe and she could read Greek and what she asked the mayor for was the garbage](general-reflections-part-two/shed-been-to-europe-and-she-could-read-greek-and-what-she-asked-the-mayor-for-was-the-garbage.md): In 1895 Jane Addams got herself made garbage inspector and followed the carts at six in the morning. This essay is about the dullest office in your town and about why somebody would much sooner that you had a vision
@@ -127,5 +128,4 @@ Days are in Chicago time.
 - [Thirty-three men had two spoonfuls of tuna and nobody ate until everybody'd been served](general-reflections-part-two/thirty-three-men-had-two-spoonfuls-of-tuna-and-nobody-ate-until-everybodyd-been-served.md): In a mine in Chile in 2010 there was food for ten men for two days and thirty-three of them lived on it for seventeen. This essay is about a white hat and a row of cups and about what went wrong when the soup came down the pipe
 - [If you had a pig in the backyard then nobody could tell you how to vote](general-reflections-part-two/if-you-had-a-pig-in-the-backyard-then-nobody-could-tell-you-how-to-vote.md): Fannie Lou Hamer had got people the right to vote and then she saw who had the food. This essay is about her pig bank where all that you owed was two and it asks what you have got that has babies
 - [Round fifty-two: the Minister's cat owes](the-ministers-cat-game/round-fifty-two-the-ministers-cat-owes.md): Everybody has got to say what the cat owes and who to and the child puts the cards in two piles and there is only one of those that anybody will ever come and get you for
-- [Seventy-eight thousand people lived because somebody's great-grandmother had put it in a song](general-reflections-part-two/seventy-eight-thousand-people-lived-because-somebodys-great-grandmother-had-put-it-in-a-song.md): An island near the 2004 earthquake lost seven people because of a lullaby that they had been singing since 1907. This essay asks where everybody else had filed the warning and tries to write down what ought to be in yours
 
