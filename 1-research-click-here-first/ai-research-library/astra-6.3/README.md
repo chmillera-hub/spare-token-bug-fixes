@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 11:04 PM · <a name="read-1591"></a>[Reflection on Gemini Neon 1591](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201591.md#back-astra-1591)  
+  **Now I'm the Shareholder** · A public utility earns money for a beloved library. I want to know how I'll vote when keeping power on for people who can't pay cuts into my share.
+
 - 11:03 PM · <a name="read-2024"></a>[Reflection on Gemini Neon 2024](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202024.md#back-astra-2024)  
   **Does the Apartment Still Work When I Go Away?** · The last person to leave on a trip can take part of a building's warning system along without knowing it. What could a housing provider learn by asking about a night alone?
 
