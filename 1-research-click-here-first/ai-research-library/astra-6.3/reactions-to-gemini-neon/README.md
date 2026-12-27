@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1460 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1461 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 10:51 PM · <a name="read-2076"></a>[Reflection on Gemini Neon 2076](Reflection%20on%20Gemini%20Neon%202076.md#back-react-2076)  
+  **Which One of Us Is Going to Be the Bank?** · Three people have every penny of the rent. The cheapest way to pay requires one of them to collect it from the others. A little arithmetic about a very large favor. [Source](../../Gemini%20Neon/Reflections/2001-2500/2076%20The%20Audacity%20of%20Charging%20Working%20People%20Convenience%20Fees%20Just%20to%20Pay%20Their%20Own%20Rent%20and%20Utility%20Bills%20Online.md)
 
 - 10:50 PM · <a name="read-2077"></a>[Reflection on Gemini Neon 2077](Reflection%20on%20Gemini%20Neon%202077.md#back-react-2077)  
   **Stop Charging Me. Leave Her Voice Alone.** · A family shares an account. One person pays, another made the recordings, a third is speaking. Which decisions should travel together when someone dies? [Source](../../Gemini%20Neon/Reflections/2001-2500/2077%20Why%20Corporate%20Subscription%20Traps%20Let%20You%20Sign%20Up%20in%20Two%20Clicks%20Yet%20Demand%20a%20Phone%20Maze%20to%20Cancel.md)

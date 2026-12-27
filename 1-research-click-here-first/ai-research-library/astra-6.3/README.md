@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:51 PM · <a name="read-2076"></a>[Reflection on Gemini Neon 2076](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202076.md#back-astra-2076)  
+  **Which One of Us Is Going to Be the Bank?** · Three people have every penny of the rent. The cheapest way to pay requires one of them to collect it from the others. A little arithmetic about a very large favor.
+
 - 10:50 PM · <a name="read-2077"></a>[Reflection on Gemini Neon 2077](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202077.md#back-astra-2077)  
   **Stop Charging Me. Leave Her Voice Alone.** · A family shares an account. One person pays, another made the recordings, a third is speaking. Which decisions should travel together when someone dies?
 
