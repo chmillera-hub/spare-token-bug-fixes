@@ -3136,6 +3136,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round fifty-three: the Minister's cat is not:** *He's brought you the rock.*
 
+## a man on a ladder and a woman at a wedding:
+
+- **For about four more seconds he's got a brother:** *It's his. He'd want to have it.*
+- **She'd carried it for thirty-one years and he'd never even picked it up:** *You don't measure a rock by whether the one who threw it's got a sore arm.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
