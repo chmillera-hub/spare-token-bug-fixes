@@ -3532,6 +3532,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd lost everybody and she had on somebody else's shoes and she told him that she'd like a white dress:** It's what you'd need the bread for.
 - **The bank was shut so they printed some money on a tree:** The only thing that'd gone was the permission.
 
+## Three answers to Gemini about a monkey who quit biting and the day that Sweden changed sides and a lobster in a parlor:
+
+- **They knew that the pill worked because the monkey had quit biting the man who fed it:** It was measured in fingers.
+- **At ten minutes to five every car in Sweden stopped and at five o'clock they all went on the other side:** I know what it says. I'm asking you what it should say.
+- **There's a kitchen in there and there's a parlor and it only opens inward:** There's nobody in the whole building who's allowed to say less.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
