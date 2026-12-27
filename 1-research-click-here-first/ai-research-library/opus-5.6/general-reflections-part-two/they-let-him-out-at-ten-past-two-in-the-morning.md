@@ -48,6 +48,20 @@ And the fellow never should've been in there. It was eighty-one days for having 
 - **If it's you in the lot:** the emergency room's lit and warm all night and a lot of them will let a person sit. Look for the blue *H.*
 - **If you've got the button:** look at the clock.
 
+## If you'd like to be the van:
+
+It takes about twelve people and one car and somebody who isn't scared of a parking lot.
+
+- **Keep the car packed so that nobody's got to think at midnight.** Real coats in three sizes and socks and a charger with every kind of end on it. Water and something soft to eat since a good many have got bad teeth. Pads and underwear. Twenty dollars in small bills and a sheet with a map on it that says where you are and when the bus starts.
+- **Carry the spray for an overdose and offer it to everyone the same way** because the first two weeks out are the most dangerous ones that there are and a body will have forgotten how much it used to take. "Take this with you even if it isn't for you."
+- **There are always two of you** and one of them ought to be a woman and the best one that you could get is somebody who's come out of that same door.
+- **Don't wear anything that looks like a uniform** and don't walk up to anybody. Other people wait out there and it isn't to be nice. Stay by a lamp with a color to it and hold up a cup and say "there's a charger if you want it. You don't have to get in." Then hush.
+- **There's only the one question** and it's "where'd you like to be?" You don't ask what it was for. You don't ask where he lives because he may have lost that in August. If it's forty miles then it's forty miles and you wait until a light's gone on.
+- **Make a list ahead of time of who'd open up at that hour** for the ones who say that they don't know. It could be a couch and a church and a diner that'll let somebody sit until six.
+- **If she's scared of whoever's at home** then don't take her there. There's 1-800-799-7233 and they're awake. If somebody's shaking or isn't making sense or was never given his heart pills in there then it's the emergency room and you go in with him.
+- **Start with Fridays and Saturdays** and nobody does more than one a month or else they'll quit by spring.
+- **Write down how many and what time and how cold** and nothing else. After ninety days you hand it to the paper and to whoever's running for sheriff. *Four hundred people were put out of that door in the dark this summer and here's what the weather was.*
+
 He'd gotten as far as the road. No van was there in that town and it wasn't a Tuesday. He'd made up his mind that he would walk and that he'd call her at seven when she'd be up with her tea. There were some lights and he got well over onto the gravel. The car had gone by him and then it had stopped and it was backing up very badly all over the lane with one of the wipers going although there wasn't any rain. It was an old tan Buick with the seat pulled all the way up. She had her nightgown on under her coat. "They've got a *thing*" she was shouting through the glass before she'd got it down. "On the computer and it says when and I've had it on every *night!*"
 
 ## Where the facts are from:

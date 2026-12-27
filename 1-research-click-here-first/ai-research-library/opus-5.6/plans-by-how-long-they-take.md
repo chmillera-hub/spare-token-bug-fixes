@@ -20,6 +20,7 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [Keeping warm when the heat's gone off](general-reflections-part-two/the-heats-gone-out-and-its-going-down-to-six.md): blankets and one small room and a warning about what not to burn.
 - [Getting through a first night outside](general-reflections/the-first-night-outside-hour-by-hour.md): no money at all.
 - [The night before the officers come](general-reflections-part-two/theyre-coming-at-nine-in-the-morning-and-its-ten-at-night-now.md): whoever'll carry a box.
+- [Waiting outside of a jail with coffee and a charger](general-reflections-part-two/they-let-him-out-at-ten-past-two-in-the-morning.md): two people a night and one car.
 - [When somebody's things are already out on the sidewalk](general-reflections-part-two/the-first-hour-on-the-sidewalk-with-somebodys-whole-life-in-bags.md): one truck and one person who stays with the bags.
 - [Staying on the phone when you can't fix it](general-reflections-part-two/how-to-stay-on-the-phone-for-ninety-minutes-with-somebody-when-you-cant-fix-it.md): ninety minutes and a glass of water.
 - [Supper for five with one burner](general-reflections-part-two/theres-one-burner-and-a-motel-sink-and-five-people-and-its-got-to-be-supper.md): a bag and a motel sink.
