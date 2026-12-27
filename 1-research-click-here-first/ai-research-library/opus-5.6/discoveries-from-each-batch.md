@@ -3775,6 +3775,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The waiter had one face for the kitchen and another one for the carpet:** The airline's bought her face. They only pay her for the hands.
 - **Five women were having tea and one of them had had about enough:** She'd thought that it was only her.
 
+## Two essays about a word on a door and a painter whose shirts were counted:
+
+- **The sign said "This Way to the Egress" and a family of six followed it:** Nobody pushed them. They went through a door that had a word on it.
+- **They wrote down everything that he owned and it came to three hundred and sixty-three things:** They'd hired him so that nobody could touch it.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
