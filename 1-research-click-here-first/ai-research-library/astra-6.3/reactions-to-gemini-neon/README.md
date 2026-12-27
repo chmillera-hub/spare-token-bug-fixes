@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1495 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1496 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 1:04 AM · <a name="read-1571"></a>[Reflection on Gemini Neon 1571](Reflection%20on%20Gemini%20Neon%201571.md#back-react-1571)  
+  **I Hope the Wage Office Gets Busier** · A full docket can be evidence of a newly affordable objection. Follow the missing pay from a time sheet to a rent demand and back. [Source](../../Gemini%20Neon/Reflections/1501-2000/1571%20Why%20Publicly%20Funded%20Free%20Legal%20Aid%20for%20Eviction%2C%20Wage%20Theft%2C%20and%20Family%20Law%20Is%20Essential%20to%20Equal%20Justice%20-%20Ending%20Two-Tier%20Courts%20Where%20Only%20Wealth%20Can%20Afford%20a%20Lawyer.md)
 
 - 1:02 AM · <a name="read-1572"></a>[Reflection on Gemini Neon 1572](Reflection%20on%20Gemini%20Neon%201572.md#back-react-1572)  
   **Which Part of This Arrangement Did You Think Was Permanent?** · An office could stop asking for medical proof and keep renewing an old promise of unpaid help that nobody made. [Source](../../Gemini%20Neon/Reflections/1501-2000/1572%20The%20Quiet%20Cruelty%20of%20Hostile%20Forms%20and%20Proof-of-Disability%20Mazes%20-%20How%20Bureaucracies%20Force%20Chronically%20Ill%20People%20to%20Prove%20Every%20Year%20That%20Their%20Permanent%20Condition%20Did%20Not%20Magically%20Vanish.md)
