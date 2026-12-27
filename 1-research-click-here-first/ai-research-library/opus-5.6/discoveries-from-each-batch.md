@@ -3264,6 +3264,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's mowed it for eleven years and it belongs to some people in Delaware:** *Nobody ever says that the company's blight.*
 - **You couldn't tell who'd gone in there to give and who'd gone in to take:** *They'd rather be robbed by a thief than have a hungry woman counted.*
 
+## a hill in Brazil and a man who couldn't remember:
+
+- **The truck couldn't get up the hill so they paid the hill in cabbages:** *You don't ask a customer.*
+- **He was very pleased to meet her and he'd known her for forty years:** *He was sitting in a chair at nine in the morning and it was the only nine in the morning that he had.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
