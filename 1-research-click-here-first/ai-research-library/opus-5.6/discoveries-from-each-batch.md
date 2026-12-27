@@ -2688,6 +2688,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What are you going to do about the one who ruins it:** *You don't have to win against him. You only have to have moved her.*
 - **They took one board out of the fence and that was the whole of the revolution:** you can keep the nails.
 
+## a song that scares generals and a king who was afraid of a baby:
+
+- **They've put her on a million cards with her eyes down and they left out what she was singing:** *Nobody's ever needed to have it explained to them why a general wouldn't like that song.*
+- **There was a king with an army and he was afraid of a baby:** every child who gets born is somebody who hasn't agreed to it *yet.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

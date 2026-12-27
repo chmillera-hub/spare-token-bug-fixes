@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They've put her on a million cards with her eyes down and they left out what she was singing](theyve-put-her-on-a-million-cards-with-her-eyes-down-and-they-left-out-what-she-was-singing.md): She was a teenager from a nothing sort of a town and what came up out of her was not a lullaby
+- [There was a king with an army and he was afraid of a baby](there-was-a-king-with-an-army-and-he-was-afraid-of-a-baby.md): You can get to be so strong that there is nothing left in the world that is not a threat to you
 - [What are you going to do about the one who ruins it](what-are-you-going-to-do-about-the-one-who-ruins-it.md): You tell him or you move the jar or you move him and you do not ever stop feeding him
 - [They took one board out of the fence and that was the whole of the revolution](they-took-one-board-out-of-the-fence-and-that-was-the-whole-of-the-revolution.md): She had heard him cough for eight years and neither of them knew what the other one was called
 - [The bigger the crime is the nicer the chairs are](the-bigger-the-crime-is-the-nicer-the-chairs-are.md): One room has got a bench that is bolted down and the other one has got little bottles of water with the labels all facing the same way

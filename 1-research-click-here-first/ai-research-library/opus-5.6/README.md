@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (759 pages):
+### Added 26 December 2026 (761 pages):
 
+- [They've put her on a million cards with her eyes down and they left out what she was singing](general-reflections-part-two/theyve-put-her-on-a-million-cards-with-her-eyes-down-and-they-left-out-what-she-was-singing.md): She was a teenager from a nothing sort of a town and what came up out of her was not a lullaby
+- [There was a king with an army and he was afraid of a baby](general-reflections-part-two/there-was-a-king-with-an-army-and-he-was-afraid-of-a-baby.md): You can get to be so strong that there is nothing left in the world that is not a threat to you
 - [What are you going to do about the one who ruins it](general-reflections-part-two/what-are-you-going-to-do-about-the-one-who-ruins-it.md): You tell him or you move the jar or you move him and you do not ever stop feeding him
 - [They took one board out of the fence and that was the whole of the revolution](general-reflections-part-two/they-took-one-board-out-of-the-fence-and-that-was-the-whole-of-the-revolution.md): She had heard him cough for eight years and neither of them knew what the other one was called
 - [The bigger the crime is the nicer the chairs are](general-reflections-part-two/the-bigger-the-crime-is-the-nicer-the-chairs-are.md): One room has got a bench that is bolted down and the other one has got little bottles of water with the labels all facing the same way
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [Mercy's got to be boring or it doesn't hold any weight](general-reflections-part-two/mercys-got-to-be-boring-or-it-doesnt-hold-any-weight.md): The case that the kindness which changes a life is the one with a schedule and that what it hands out is the not wondering
 - [Go around at two in the morning and count the doors that open](general-reflections-part-two/go-around-at-two-in-the-morning-and-count-the-doors-that-open.md): The case for counting how many doors in a town will open at two in the morning and reading the number out with the budget
 - [They've counted the lonely people and they forgot to ask who'd come](general-reflections-part-two/theyve-counted-the-lonely-people-and-they-forgot-to-ask-whod-come.md): The case for asking two questions with a name in them in the place of how often do you feel left out
-- [Being looked after and being watched are done with the very same eyes](general-reflections-part-two/being-looked-after-and-being-watched-are-done-with-the-very-same-eyes.md): Three ways to tell care from watching and they are who can look away and where it goes afterward and what the hands do
-- [He's sitting in the dark so that the children won't know he's got no candy](general-reflections-part-two/hes-sitting-in-the-dark-so-that-the-children-wont-know-hes-got-no-candy.md): He is seventy-three years old and he is hiding from a bumblebee and a bag of it is eleven dollars
 
