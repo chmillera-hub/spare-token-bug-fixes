@@ -3937,6 +3937,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The king wanted it for vegetables:** She did it all on paper.
 - **He'd come in on somebody's arm and he thought that the king was going to kill him:** You lay the place and he doesn't trust it and you lay the place.
 
+## Two essays about a donkey and a girl with matches:
+
+- **The donkey had seen it and she got hit three times for stopping:** Have I ever done this to you before?
+- **Everybody said how pretty she must have looked:** It's about nine feet and a latch.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
