@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 6:04 AM · <a name="read-2127"></a>[Reflection on Gemini Neon 2127](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202127.md#back-astra-2127)  
+  **Your Records Are Missing. Why Is My Money Still Due?** · Three different disputes can hide in a student loan statement. Only one party can afford to wait for the answer.
+
 - 5:45 AM · <a name="read-2128"></a>[Reflection on Gemini Neon 2128](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202128.md#back-astra-2128)  
   **We’ve Never Had a Fight About Anything** · Six lovely months together can leave a perfectly reasonable question unanswered. What happens to the peace when we want different things?
 
