@@ -4089,6 +4089,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They put five little girls behind a fence and three million people came to look:** Who's on the other side?
 - **More people came to look at the empty place than had ever come to see the picture:** He'd have liked to have been told it on a Wednesday.
 
+## Two essays about a rose and a list:
+
+- **Her father picked a rose and the bill for it was his daughter:** He'd let her say it.
+- **He was frightened of going mad so he put all of the words in order:** You walk along with your hand on the wall.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
