@@ -22,7 +22,7 @@ I'd like you to have that in your mind when you see her with the pins in.
 
 There's a woman who comes on Thursdays and does the nails.
 
-She's from Hanoi and she's got her head down. *And the lady in the chair's telling her about the divorce.* She tells her about the girl who he's gone off with and about the tablets and what her daughter said to her at the wedding. She's crying onto the towel. "You're so easy to talk to" she says because it's because she's nobody so you can say it to her because she'll never be at the party. The lady's not once asked her anything back in four years and there's a photograph of a little lad stuck to the lamp.
+She's from Hanoi and she's got her head down. *And the lady in the chair's telling her about the divorce.* She tells her about the girl who he's gone off with and about the tablets and what her daughter said to her at the wedding. She's crying onto the towel. "You're so easy to talk to" she says. It's because she's nobody and you can say it to her because she'll never be at the party. The lady's not once asked her anything back in four years and there's a photograph of a little lad stuck to the lamp.
 
 She's told her own sister on the phone that it's like being a drain.
 
