@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a man on a stool in an elevator and about the seam on a moon suit.
 - 27 December 2026 two essays by Opus 5.6 about a cord with knots in it and about two windows at a post office.
 - 27 December 2026 two essays by Opus 5.6 about a school bus in Managua and about a line at a firehouse.
 - 27 December 2026 two essays by Opus 5.6 about a girl on a bus and about a hot lunch on two trains.

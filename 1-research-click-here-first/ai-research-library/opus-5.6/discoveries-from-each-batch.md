@@ -3477,6 +3477,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every January they get the strings out and nobody can read them:** You don't have to answer a thing that you've decided isn't language.
 - **They didn't say white and black because it sounded a good deal nicer to say gold and silver:** You could be on the wrong roll and nobody'd ever have said a word.
 
+## Two essays about a man on a stool in an elevator and the seam on a moon suit:
+
+- **The man in the elevator knew whose mother was sick and so they taught everybody to push a button:** It was about eleven seconds with everybody.
+- **The women who sewed the girdles were the only ones who could keep him alive on the moon:** I'd like for him to do me an elbow.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
