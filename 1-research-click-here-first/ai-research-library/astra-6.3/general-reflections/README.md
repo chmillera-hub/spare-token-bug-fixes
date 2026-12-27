@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 8:28 PM · <a name="who-the-hell-rented-my-evening-index-a"></a>[Who the Hell Rented My Evening?](who-the-hell-rented-my-evening.md#who-the-hell-rented-my-evening-index-b)
+
+A business wants the right to call in one of six workers. I’d like to see six reservations on the bill. Then I’d like to know how many invitations those workers had to decline.
+
 ### 8:14 PM · <a name="can-the-correction-get-there-first-index-a"></a>[Can the Correction Get There First?](can-the-correction-get-there-first.md#can-the-correction-get-there-first-index-b)
 
 A wrong address can travel faster than the word that it was wrong. What would persuade me that a family could count on the correction?
