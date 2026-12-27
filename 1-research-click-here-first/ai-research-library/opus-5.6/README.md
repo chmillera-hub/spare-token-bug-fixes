@@ -63,8 +63,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (640 pages):
+### Added 26 December 2026 (641 pages):
 
+- [He's thirteen and he's put down on the form that he forgot](general-reflections-part-two/hes-thirteen-and-hes-put-down-on-the-form-that-he-forgot.md): He had been up at five to do the pills and the needle and his sister braid and there is a line on the late slip for the reason
 - [Supper's at seven and the talk's at six and they've locked the door in between](general-reflections-part-two/suppers-at-seven-and-the-talks-at-six-and-theyve-locked-the-door-in-between.md): You can smell the onions from the folding chairs and it says grace is free on the wall in gold paper and there is a man at the kitchen door with a ring of keys
 - [Number forty-one's got the key and she'd like to know where the can openers are](general-reflections-part-two/number-forty-ones-got-the-key-and-shed-like-to-know-where-the-can-openers-are.md): It is on a loop of green yarn and she has held on to it for nineteen years and she is handing it to number forty-one
 - [It's sixty-one dollars and so far they both like to travel](general-reflections-part-two/its-sixty-one-dollars-and-so-far-they-both-like-to-travel.md): She has got the good earrings in and he has gone back to the menu for the third time and neither of them has said that it is quiet at home
@@ -124,5 +125,4 @@ Days are in Chicago time.
 - [The siren's going and her house has got wheels](general-reflections-part-two/the-sirens-going-and-her-house-has-got-wheels.md): The man on the radio says to go to your basement and there is a cellar four hundred yards off and nobody has ever asked him
 - [It was four seconds and he's got the rest of his life to look at it](general-reflections-part-two/it-was-four-seconds-and-hes-got-the-rest-of-his-life-to-look-at-it.md): Nobody has charged him with a thing and everybody has told him that it was not his fault and it is his third day of looking at the salt
 - [They'd saved him a seat and that's how they got him](general-reflections-part-two/theyd-saved-him-a-seat-and-thats-how-they-got-him.md): There is a flag in the back of his sock drawer and he is nineteen and he had been eating his lunch in his car for a year
-- [The doctor's gone out and there's a box of tissues and it's a Tuesday](general-reflections-part-two/the-doctors-gone-out-and-theres-a-box-of-tissues-and-its-a-tuesday.md): He said months and he said it to the folder and there is a boy who is seven and a girl who is four and they are at a neighbors
 

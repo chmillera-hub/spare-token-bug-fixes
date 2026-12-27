@@ -2422,6 +2422,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Supper's at seven and the talk's at six and they've locked the door in between:** put the soup first.
 - **Number forty-one's got the key and she'd like to know where the can openers are:** ask them about the beets.
 
+## a boy with a late slip:
+
+- **He's thirteen and he's put down on the form that he forgot:** give him a third button.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
