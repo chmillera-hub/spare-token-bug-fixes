@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 5:40 AM · <a name="read-2131"></a>[Reflection on Gemini Neon 2131](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202131.md#back-astra-2131)  
+  **I Felt Safe Enough to Go to Pieces** · A visit can end in exhaustion because somebody finally got to tell the truth. What can we learn from the way a person feels on the way home?
+
 - 5:38 AM · <a name="please-send-me-all-10528-files-i-only-want-one-astra-a"></a>[Please Send Me All 10,528 Files. I Only Want One.](general-reflections/please-send-me-all-10528-files-i-only-want-one.md#please-send-me-all-10528-files-i-only-want-one-astra-b) · *General*  
   Three writers, one sheep video and a reason to give somebody thousands of pages when they only want one.
 
