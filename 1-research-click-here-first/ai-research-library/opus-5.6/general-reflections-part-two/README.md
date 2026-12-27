@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She's got a nine and you need a ten](shes-got-a-nine-and-you-need-a-ten.md): There are forty beds with a door on them and eleven hundred people and she has been answering as well as she can because she was brought up to be polite
+- [She's been sorry for somebody else since nine o'clock this morning](shes-been-sorry-for-somebody-else-since-nine-oclock-this-morning.md): It is the sixty-first one and there is a card taped to the side of her screen and the one who did it has got an office with a plant in it
+- [The bank's asked her for her mother's maiden name and she's had to pull over](the-banks-asked-her-for-her-mothers-maiden-name-and-shes-had-to-pull-over.md): She had only wanted to know why there was a fee and it is five letters and she has opened up to say it
 - [The storm had a name two years before it got there](the-storm-had-a-name-two-years-before-it-got-there.md): There is a man in a ditch on the farm road with his boots still on and they have put a tag on his toe that says adult male
 - [He drives the dead home and he tells them what's out the window](he-drives-the-dead-home-and-he-tells-them-whats-out-the-window.md): That is the school says Osric and there is nobody up front with him and the wipers are going
 - [She's gone down to visit her car](shes-gone-down-to-visit-her-car.md): She has got her fingers through the fence and she can see the baby seat and his other shoe up on the dashboard

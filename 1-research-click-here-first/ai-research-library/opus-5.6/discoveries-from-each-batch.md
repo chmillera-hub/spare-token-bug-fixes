@@ -2507,6 +2507,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He drives the dead home and he tells them what's out the window:** you could be the one who says *left.*
 - **She's gone down to visit her car:** get your things out today.
 
+## a score and a headset and a maiden name:
+
+- **She's got a nine and you need a ten:** every single thing that she's done right has cost her a point.
+- **She's been sorry for somebody else since nine o'clock this morning:** ask who decided it and how to put it in writing to him.
+- **The bank's asked her for her mother's maiden name and she's had to pull over:** pick one off of the bank's list and ask it tonight.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (680 pages):
+### Added 26 December 2026 (683 pages):
 
+- [She's got a nine and you need a ten](general-reflections-part-two/shes-got-a-nine-and-you-need-a-ten.md): There are forty beds with a door on them and eleven hundred people and she has been answering as well as she can because she was brought up to be polite
+- [She's been sorry for somebody else since nine o'clock this morning](general-reflections-part-two/shes-been-sorry-for-somebody-else-since-nine-oclock-this-morning.md): It is the sixty-first one and there is a card taped to the side of her screen and the one who did it has got an office with a plant in it
+- [The bank's asked her for her mother's maiden name and she's had to pull over](general-reflections-part-two/the-banks-asked-her-for-her-mothers-maiden-name-and-shes-had-to-pull-over.md): She had only wanted to know why there was a fee and it is five letters and she has opened up to say it
 - [The storm had a name two years before it got there](general-reflections-part-two/the-storm-had-a-name-two-years-before-it-got-there.md): There is a man in a ditch on the farm road with his boots still on and they have put a tag on his toe that says adult male
 - [He drives the dead home and he tells them what's out the window](general-reflections-part-two/he-drives-the-dead-home-and-he-tells-them-whats-out-the-window.md): That is the school says Osric and there is nobody up front with him and the wipers are going
 - [She's gone down to visit her car](general-reflections-part-two/shes-gone-down-to-visit-her-car.md): She has got her fingers through the fence and she can see the baby seat and his other shoe up on the dashboard
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [She put her address in it and threw it as far as she could](general-reflections-part-two/she-put-her-address-in-it-and-threw-it-as-far-as-she-could.md): She is nine and it is a ginger beer bottle and it is just what people are doing when they put something up online at one in the morning
 - [Those aren't her footsteps](general-reflections-part-two/those-arent-her-footsteps.md): There is a man in ladies heels in a tray of pebbles and there is somebody who puts on the television before he has got his coat off
 - [The lamp comes on at ten past six and there's nobody in there](general-reflections-part-two/the-lamp-comes-on-at-ten-past-six-and-theres-nobody-in-there.md): There is a woman in a car with her boy asleep on her and forty feet away there is a light in a window that has been turned on for nobody
-- [It started out as let them stay and by the time that it got to the door it was get out](general-reflections-part-two/it-started-out-as-let-them-stay-and-by-the-time-that-it-got-to-the-door-it-was-get-out.md): It went from ear to ear through a whole county and everybody had fixed it a little and nobody had done anything wrong
-- [He's got a door that locks and he's gone back to sit on the shelter steps](general-reflections-part-two/hes-got-a-door-that-locks-and-hes-gone-back-to-sit-on-the-shelter-steps.md): They have got him down as housed and he has come eleven stops in the rain and nobody on the form had asked who he ate with
-- [He'd bitten the hand that was feeding him and I went and had a look at the hand](general-reflections-part-two/hed-bitten-the-hand-that-was-feeding-him-and-i-went-and-had-a-look-at-the-hand.md): She had brought him groceries for thirty weeks and he shouted at her through the screen door and he used to be a foreman
 
