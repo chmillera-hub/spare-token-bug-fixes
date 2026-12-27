@@ -3991,6 +3991,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody can tell you what he said when he gave up and nobody can tell you what he said after:** A poem doesn't cost an acre.
 - **He painted a pipe and he wrote underneath that it wasn't one:** Try and fill it.
 
+## Two essays about a girl who hid and a girl in the mail:
+
+- **They'd come to rescue her and she hid:** There wasn't anybody who'd gone the other way.
+- **They mailed their little girl to her grandmother because it was cheaper than the train:** Your sofa is four stops away.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
