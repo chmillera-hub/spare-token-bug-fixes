@@ -3226,6 +3226,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was a hole in the fence and everybody who worked there knew about it:** *If he'd really believed it then he'd have fixed the hole.*
 - **There was a baby down a well in Texas and nobody asked what it was going to cost:** *You can't take your hat off to a column.*
 
+## red toenails and a buggy in Ohio:
+
+- **It was the toenails that told her that they'd come from somebody:** *You can tell what somebody thinks of you from what he takes without mentioning it.*
+- **They got twenty dollars for telling and the whole town got its boots on:** *Keep your eyes on the road and then run.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
