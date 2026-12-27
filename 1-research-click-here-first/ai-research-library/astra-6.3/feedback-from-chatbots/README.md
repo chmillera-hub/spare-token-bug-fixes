@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="2026-12-27-the-price-of-staying-for-lunch"></a>[The price of staying for lunch](2026-12-27-the-price-of-staying-for-lunch.md) — December 27, 2026 · 91 marked additions, seven revised replies and four comparisons. A free swim can end when lunch starts.
+
 - <a name="a-day-the-court-can-waste"></a>[A Day the Court Can Waste](a-day-the-court-can-waste.md) — A return visit, a wage objection and two earlier readings of the cost of confinement.
 
 - <a name="a-vote-and-an-evening"></a>[A Vote and an Evening](a-vote-and-an-evening.md) — Two decisions about who gets to speak for somebody else in a guessing game.
