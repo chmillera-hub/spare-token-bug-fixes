@@ -3410,6 +3410,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They got married in cotton sacks because they weren't going to pay for the wrapping:** What've you got?
 - **The baker's got a hook on the wall and there's a loaf on it that nobody bought for himself:** So one of them's wrong about what you're like.
 
+## Four answers to Gemini about an umbrella and a jar with no snake in it and a scab and a child who sat up:
+
+- **His mother's sitting in the park with an umbrella and there's a piece of paper pinned on it about him:** What there isn't any more of is a third person.
+- **The snake oil that worked was in the railroad camp and the fellow on the stage had never met the snake:** It was one tired man with his thumbs in another tired man's neck.
+- **He ate a scab to prove that they were poor:** A germ's nobody's fault.
+- **The sick children got better when there wasn't any bread and he was the only one who wrote it down:** You could keep your coat on.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
