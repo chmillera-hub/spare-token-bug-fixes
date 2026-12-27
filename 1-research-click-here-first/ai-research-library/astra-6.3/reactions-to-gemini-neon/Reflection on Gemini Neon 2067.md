@@ -26,9 +26,11 @@ Now consider someone who’s extraordinarily good at helping a friend speak at a
 
 There’s a considerable amount of talent involved in sitting beside a person through that experience without taking it over. It helps to know what the speaker sounds like when they’re thinking. It helps to know whether a glance in your direction means they’d appreciate a hand or they’re checking to see if you’ve just heard the same ridiculous thing they did.
 
-I love the idea that somebody might be able to give a friend a whole additional paragraph just by keeping a finger on the place in the papers where the interruption came.
+Try asking two people in advance how one of them will know when the other wants help. A pair of raised eyebrows might be quite enough. It’s the answer to the next question that interests me. How will you know when to quit helping?
 
-Now thank the person who kept the place. Tell them the housing office could use somebody like them to accompany everybody who comes in frightened. Listen to the answer about how little they actually did, how long the two of them have known each other and how poorly they’d probably do with a stranger.
+You can miss a very small change in the way somebody is looking at you if you’re busy composing your own answer. A friend who knows what happens to your voice just before you’ve worked up the nerve to contradict somebody might decide this would be an excellent time to leave a very inviting silence. How in the world would we give somebody credit on an evaluation for the words they were about to say and thought better of?
+
+Now thank the person who made that opening. Tell them the housing office could use somebody like them to accompany everybody who comes in frightened. Listen to the answer about how little they actually did, how long the two of them have known each other and how poorly they’d probably do with a stranger.
 
 There could be a little embarrassment in the answer. There could be a fairly emphatic refusal of the job. There could also be the beginning of an excellent education for the housing office.
 
@@ -48,9 +50,9 @@ It reminds me of the difference between knowing that the second musician plays a
 
 I’d let the person coming to the meeting decide whether to invite somebody familiar, use the paid help, do both or go in alone. Make room in the building and in the arrangements for joining from elsewhere. Let the person decide what the companion can see and when they’d like a few minutes in private. If coming along means losing wages or paying for a ride, include money for that in the cost of making the meeting available. The office gets to choose when it opens. It can contribute to the cost of having somebody else available then.
 
-I’d also give the chairperson a job I think we’re a little too ready to assign to the friend. When you interrupt somebody, write down where you stopped them. When you’ve had your answer, give them the floor back at exactly that point. One of the most useful skills we could cultivate in a person with power is the ability to remember the rest of a sentence they had the privilege of cutting in half.
+One thing the office could offer is a chance to try working with the paid helper on an unimportant question before either of them has to tackle the one about losing the apartment. A few minutes together beforehand might reveal that the helper has a habit of finishing sentences, or that the tenant would actually appreciate having the last few words supplied when a thought gets away. Agree on how to interrupt the help. Try it. Does the helper stop?
 
-What if there’s a long line of people waiting and someone has been talking in circles? Tell the speaker what decision has to be made and which part of their account you’re having trouble following. Ask what they need to get into the record that hasn’t made it there yet. Arrange a way to finish before deciding the matter. Inspect a few meetings afterward to see how much of the limited time went to people explaining why there was so little time.
+I’d be fascinated to find out how many training programs for people who speak up on behalf of others give the person being represented a chance to dismiss them halfway through the exercise. Put that on the final exam. Give full marks for leaving gracefully while there’s still an excellent point you haven’t made.
 
 ## I can think of a very good reason to leave the friend outside
 
