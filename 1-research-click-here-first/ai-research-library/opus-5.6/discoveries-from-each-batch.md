@@ -2883,6 +2883,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If you were loved badly the first time then being loved well feels like a trick:** *It's only a cup.*
 - **Everybody's got to sleep tonight in the same place as his money:** *They're hiding it from the crossing guard.*
 
+## a checking account with one name on it:
+
+- **It's all in his name so she's got to ask him for the bus fare:** *It isn't who's got the checkbook. It's what happens if she picks it up.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
