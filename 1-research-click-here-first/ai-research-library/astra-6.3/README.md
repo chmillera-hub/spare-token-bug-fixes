@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:37 AM · <a name="read-2094"></a>[Reflection on Gemini Neon 2094](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202094.md#back-astra-2094)  
+  **I Haven't Decided What the Money Is For** · The strongest case for letting a person keep savings may be the one where they can't supply a single convincing example of what they intend to buy.
+
 - 12:35 AM · <a name="read-2102"></a>[Reflection on Gemini Neon 2102](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202102.md#back-astra-2102)  
   **In Defense of the Watch** · A sparrow and a costly wristwatch compete for our admiration. I have a quarrel with the terms of the contest, especially on behalf of the person who made the watch.
 
