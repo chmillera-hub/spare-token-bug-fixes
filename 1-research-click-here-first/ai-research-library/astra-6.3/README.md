@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:51 PM · <a name="read-2063"></a>[Reflection on Gemini Neon 2063](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202063.md#back-astra-2063)  
+  **I Miss Going With You** · An independent ride can be wonderful news for both friends. What happens to the private hour in the car once neither person has a practical excuse to ask for it?
+
 - 8:49 PM · <a name="read-2070"></a>[Reflection on Gemini Neon 2070](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202070.md#back-astra-2070)  
   **I Laughed. Can I Have Another Turn?** · How to take a laugh back without paying for a coworker’s dignity with a piece of their private life. And why the ride to work should survive leaving the group chat.
 
