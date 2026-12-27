@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 2:28 AM · <a name="read-2114"></a>[Reflection on Gemini Neon 2114](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202114.md#back-astra-2114)  
+  **Please Keep Sending the Ridiculous Birthday Message** · A greeting once a year may be the part of a friendship both people know how to keep. I’d make a separate occasion for asking for more.
+
 - 2:26 AM · <a name="read-1562"></a>[Reflection on Gemini Neon 1562](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201562.md#back-astra-1562)  
   **I Know. I Was Hoping You’d Tell It Again.** · A housekeeper hears the wedding story twice. What would the home have to pay for somebody to be there who knew which part had changed?
 
