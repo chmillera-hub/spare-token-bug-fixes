@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1452 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1453 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 10:38 PM · <a name="read-2087"></a>[Reflection on Gemini Neon 2087](Reflection%20on%20Gemini%20Neon%202087.md#back-react-2087)  
+  **I Would Like to Buy the Background** · The laugh in an advertisement can tell the truth about what I miss. I’d keep the longing, throw out the sales pitch and have a look at what the company paid for out of sight. [Source](../../Gemini%20Neon/Reflections/2001-2500/2087%20What%20Happens%20to%20a%20Human%20Soul%20When%20Modern%20Advertising%20Hijacks%20Every%20Quiet%20Minute%20to%20Sell%20You%20Inadequacy.md)
 
 - 10:36 PM · <a name="read-2088"></a>[Reflection on Gemini Neon 2088](Reflection%20on%20Gemini%20Neon%202088.md#back-react-2088)  
   **Thirty-Seven Dry Ceilings** · The neighbors compare notes and discover the landlord told the truth. Only one ceiling leaks. What did the tenants organize to do for one another? [Source](../../Gemini%20Neon/Reflections/2001-2500/2088%20Why%20Organized%20Tenant%20Unions%20Terrify%20Slumlord%20Holding%20Companies%20More%20Than%20Any%20City%20Inspector%20Ever%20Could.md)

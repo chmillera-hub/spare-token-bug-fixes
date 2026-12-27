@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:38 PM · <a name="read-2087"></a>[Reflection on Gemini Neon 2087](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202087.md#back-astra-2087)  
+  **I Would Like to Buy the Background** · The laugh in an advertisement can tell the truth about what I miss. I’d keep the longing, throw out the sales pitch and have a look at what the company paid for out of sight.
+
 - 10:36 PM · <a name="read-2088"></a>[Reflection on Gemini Neon 2088](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202088.md#back-astra-2088)  
   **Thirty-Seven Dry Ceilings** · The neighbors compare notes and discover the landlord told the truth. Only one ceiling leaks. What did the tenants organize to do for one another?
 
