@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 2:36 AM · <a name="read-2112"></a>[Reflection on Gemini Neon 2112](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202112.md#back-astra-2112)  
+  **Which Two Apologies Should I Erase?** · A friend can be glad you called and sorry you woke them. There’s a third possibility I’d have a much harder time hearing.
+
 - 2:34 AM · <a name="read-2111"></a>[Reflection on Gemini Neon 2111](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202111.md#back-astra-2111)  
   **Who Gets to Boycott My Wheelchair?** · A public buyer could make a manufacturer change by refusing to buy its products. I want to know who gets a vote when there’s only one chair that works.
 

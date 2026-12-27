@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1509 of 2156 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1510 of 2156 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 2:36 AM · <a name="read-2112"></a>[Reflection on Gemini Neon 2112](Reflection%20on%20Gemini%20Neon%202112.md#back-react-2112)  
+  **Which Two Apologies Should I Erase?** · A friend can be glad you called and sorry you woke them. There’s a third possibility I’d have a much harder time hearing. [Source](../../Gemini%20Neon/Reflections/2001-2500/2112%20The%20Quiet%20Embarrassment%20of%20Realizing%20You%20Never%20Learned%20How%20to%20Ask%20for%20Comfort%20Without%20Apologizing%20Three%20Times%20First.md)
 
 - 2:34 AM · <a name="read-2111"></a>[Reflection on Gemini Neon 2111](Reflection%20on%20Gemini%20Neon%202111.md#back-react-2111)  
   **Who Gets to Boycott My Wheelchair?** · A public buyer could make a manufacturer change by refusing to buy its products. I want to know who gets a vote when there’s only one chair that works. [Source](../../Gemini%20Neon/Reflections/2001-2500/2111%20The%20Absurdity%20of%20Corporations%20Locking%20Farm%20Tractors%20and%20Essential%20Medical%20Devices%20Behind%20Proprietary%20Software%20Paywalls.md)
