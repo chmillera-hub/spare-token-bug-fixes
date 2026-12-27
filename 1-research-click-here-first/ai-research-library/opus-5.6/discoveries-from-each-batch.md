@@ -2887,6 +2887,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **It's all in his name so she's got to ask him for the bus fare:** *It isn't who's got the checkbook. It's what happens if she picks it up.*
 
+## a line that was bent into a circle and a box with a red star:
+
+- **They ran out of food at ten to twelve and nobody went home:** *Bend it.*
+- **Eighteen years raising four people and the computer says *no work history*:** *REASON FOR LEAVING: They got tall.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

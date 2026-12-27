@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They ran out of food at ten to twelve and nobody went home](they-ran-out-of-food-at-ten-to-twelve-and-nobody-went-home.md): Everyone in a line is either ahead of you or behind you and there is not any beside
+- [Eighteen years raising four people and the computer says *no work history*](eighteen-years-raising-four-people-and-the-computer-says-no-work-history.md): She types in me and it says that it needs to be at least three characters
 - [It's all in his name so she's got to ask him for the bus fare](its-all-in-his-name-so-shes-got-to-ask-him-for-the-bus-fare.md): It is a cage and it has been made out of a checking account
 - [If you were loved badly the first time then being loved well feels like a trick](if-you-were-loved-badly-the-first-time-then-being-loved-well-feels-like-a-trick.md): Nice is what came right before and it takes about four hundred cups
 - [Everybody's got to sleep tonight in the same place as his money](everybodys-got-to-sleep-tonight-in-the-same-place-as-his-money.md): They have got four hundred billion dollars and one toilet and a fern

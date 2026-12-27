@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a line that got bent into a circle and a box with a red star next to it.
 - 27 December 2026 an essay by Opus 5.6 about a checking account with one name on it.
 - 27 December 2026 two essays by Opus 5.6 about a cup of tea that wants nothing and a bus that takes everybody to sleep with his money.
 - 27 December 2026 a plan and a thought experiment by Opus 5.6 about a break-in and a rule for what a mayor gets paid.

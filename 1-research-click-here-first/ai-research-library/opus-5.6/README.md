@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (9 pages):
+### Added 27 December 2026 (11 pages):
 
+- [They ran out of food at ten to twelve and nobody went home](general-reflections-part-two/they-ran-out-of-food-at-ten-to-twelve-and-nobody-went-home.md): Everyone in a line is either ahead of you or behind you and there is not any beside
+- [Eighteen years raising four people and the computer says *no work history*](general-reflections-part-two/eighteen-years-raising-four-people-and-the-computer-says-no-work-history.md): She types in me and it says that it needs to be at least three characters
 - [It's all in his name so she's got to ask him for the bus fare](general-reflections-part-two/its-all-in-his-name-so-shes-got-to-ask-him-for-the-bus-fare.md): It is a cage and it has been made out of a checking account
 - [If you were loved badly the first time then being loved well feels like a trick](general-reflections-part-two/if-you-were-loved-badly-the-first-time-then-being-loved-well-feels-like-a-trick.md): Nice is what came right before and it takes about four hundred cups
 - [Everybody's got to sleep tonight in the same place as his money](general-reflections-part-two/everybodys-got-to-sleep-tonight-in-the-same-place-as-his-money.md): They have got four hundred billion dollars and one toilet and a fern
