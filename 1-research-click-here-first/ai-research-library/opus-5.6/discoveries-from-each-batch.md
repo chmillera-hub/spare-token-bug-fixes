@@ -4277,6 +4277,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mayor asked everybody not to drop anything until they'd finished with the violin:** They're doing the A.
 - **At seven o'clock two million people took hold of whoever was next to them:** We want eleven.
 
+## short:
+
+- **You could call up Sweden and whoever was in would answer:** It's a bit gray.
+- **They'd lived in the shade for a hundred years and then somebody put a mirror up the hill:** Left a bit?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
