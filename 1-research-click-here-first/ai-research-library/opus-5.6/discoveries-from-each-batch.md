@@ -3221,6 +3221,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd been by himself for three years and somebody knocked on the wood of the bed and said the word for pine:** *And the man's whole face came on.*
 - **They weren't allowed to bring a book in so they pasted the pages up on the window:** *You could get one line in there.*
 
+## a hole in a fence and a hole in a yard:
+
+- **There was a hole in the fence and everybody who worked there knew about it:** *If he'd really believed it then he'd have fixed the hole.*
+- **There was a baby down a well in Texas and nobody asked what it was going to cost:** *You can't take your hat off to a column.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
