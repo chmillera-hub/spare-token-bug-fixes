@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (672 pages):
+### Added 26 December 2026 (675 pages):
 
+- [She's rung the bell and there's a man in the third chair who isn't going to](general-reflections-part-two/shes-rung-the-bell-and-theres-a-man-in-the-third-chair-who-isnt-going-to.md): She is bald as an egg and has got both arms up and he is clapping as well as anyone and they are only trying for Christmas
+- [He's been a tree for forty minutes and there's nobody there for him](general-reflections-part-two/hes-been-a-tree-for-forty-minutes-and-theres-nobody-there-for-him.md): He has gone along each of the rows twice and he has come to the end and she had said that she would try
+- [There were seven of them and there was one good pair of boots](general-reflections-part-two/there-were-seven-of-them-and-there-was-one-good-pair-of-boots.md): Whoever is first up will get them and there is somebody lying in the dark at half past four listening
 - [They're cousins and they've run into each other at the pawn shop](general-reflections-part-two/theyre-cousins-and-theyve-run-into-each-other-at-the-pawn-shop.md): She is holding a food processor in both arms like a baby and on Sunday she told the whole table that they were redoing the kitchen
 - [Everybody at the bus station's asleep sitting up](general-reflections-part-two/everybody-at-the-bus-stations-asleep-sitting-up.md): There are thirty-one of them in there at two in the morning and he has got a newspaper up in front of his face and it is upside down
 - [Nobody can taste the iodine](general-reflections-part-two/nobody-can-taste-the-iodine.md): Somebody has been at it for twelve hours a day for two and a half years and he has given every word of it away and one night he asks whether it was worth it
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [The pat on the back means let go now](general-reflections-part-two/the-pat-on-the-back-means-let-go-now.md): He had felt something come loose and it was on its way up and his hand did it all by itself
 - [Round forty-eight: what would you have put in your coat?](the-ministers-cat-game/round-forty-eight-what-would-you-have-put-in-your-coat.md): Everybody puts on the old brown coat and has got no money and it has been two days and they walk up the row between the stove and the sink and take one thing
 - [He can't move until somebody touches him](general-reflections-part-two/he-cant-move-until-somebody-touches-him.md): In freeze tag the one who is frozen cannot unfreeze himself and the girl who runs over to touch him could get caught
-- [You didn't say Simon says](general-reflections-part-two/you-didnt-say-simon-says.md): She had done just what he told her and she is out and the county plays it with a woman who took two buses
-- [Her first word was more](general-reflections-part-two/her-first-word-was-more.md): She did not say please and she did not say what she had done to deserve it and somebody has to teach you to be ashamed of that
-- [It's only a bit of broken glass and some mirrors](general-reflections-part-two/its-only-a-bit-of-broken-glass-and-some-mirrors.md): A boy took the end off of a kaleidoscope to see where they were keeping the star and people get told to fix themselves before they come
 

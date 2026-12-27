@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She's rung the bell and there's a man in the third chair who isn't going to](shes-rung-the-bell-and-theres-a-man-in-the-third-chair-who-isnt-going-to.md): She is bald as an egg and has got both arms up and he is clapping as well as anyone and they are only trying for Christmas
+- [He's been a tree for forty minutes and there's nobody there for him](hes-been-a-tree-for-forty-minutes-and-theres-nobody-there-for-him.md): He has gone along each of the rows twice and he has come to the end and she had said that she would try
+- [There were seven of them and there was one good pair of boots](there-were-seven-of-them-and-there-was-one-good-pair-of-boots.md): Whoever is first up will get them and there is somebody lying in the dark at half past four listening
 - [They're cousins and they've run into each other at the pawn shop](theyre-cousins-and-theyve-run-into-each-other-at-the-pawn-shop.md): She is holding a food processor in both arms like a baby and on Sunday she told the whole table that they were redoing the kitchen
 - [Everybody at the bus station's asleep sitting up](everybody-at-the-bus-stations-asleep-sitting-up.md): There are thirty-one of them in there at two in the morning and he has got a newspaper up in front of his face and it is upside down
 - [Nobody can taste the iodine](nobody-can-taste-the-iodine.md): Somebody has been at it for twelve hours a day for two and a half years and he has given every word of it away and one night he asks whether it was worth it

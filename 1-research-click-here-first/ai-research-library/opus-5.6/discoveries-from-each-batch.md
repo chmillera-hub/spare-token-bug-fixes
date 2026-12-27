@@ -2487,6 +2487,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They're cousins and they've run into each other at the pawn shop:** pass around a pad after the plates are cleared.
 - **Everybody at the bus station's asleep sitting up:** all that's changed is the angle.
 
+## a brass bell and a cardboard tree and a pair of boots:
+
+- **She's rung the bell and there's a man in the third chair who isn't going to:** nobody'd thought to ask what you do if you aren't going to be done.
+- **He's been a tree for forty minutes and there's nobody there for him:** have it twice.
+- **There were seven of them and there was one good pair of boots:** tell it with both halves.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
