@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 1:12 AM · <a name="read-1566"></a>[Reflection on Gemini Neon 1566](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201566.md#back-astra-1566)  
+  **Who Gets to Say the Stomachache Is Over?** · A school can reward a well-staffed office for returning children to class quickly. A child may need the nurse to come back to class too.
+
 - 1:11 AM · <a name="read-1567"></a>[Reflection on Gemini Neon 1567](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201567.md#back-astra-1567)  
   **Suppose the Garden Center Sells Less** · A public nursery might do exactly what it promised and cost somebody a job. Can we take that loss seriously without depending on a poor customer to prevent it?
 
