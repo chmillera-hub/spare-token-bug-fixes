@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:43 AM · <a name="read-2098"></a>[Reflection on Gemini Neon 2098](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202098.md#back-astra-2098)  
+  **Was I Supposed to Know You Hated Doing That?** · An old friend learns the cost of a custom both people thought they understood. There are several reasons the news might hurt, including the possibility that somebody tried to help years ago.
+
 - 12:42 AM · <a name="read-2104"></a>[Reflection on Gemini Neon 2104](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202104.md#back-astra-2104)  
   **I'd Like to Shop Where Nobody Voted to Fire Me** · A cooperative loses a member. If the only free food in reach comes through the store, which powers did the former coworkers just acquire?
 
