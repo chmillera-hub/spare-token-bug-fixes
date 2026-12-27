@@ -2821,6 +2821,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They spent ten weeks on the shape of the table:** *Your committee's a table.*
 - **They picked up a barn and walked off with it because somebody'd put handles on:** *It's a bag of dog food.*
 
+## the faces on the money and a phone call at ten past eleven:
+
+- **Who'd be on the money if somebody had to have kept you alive to get on it:** *He dug the sewer.*
+- **How to stay on the phone for ninety minutes with somebody when you can't fix it:** *There isn't any part. You're not the plumber. You're the light in the hall.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

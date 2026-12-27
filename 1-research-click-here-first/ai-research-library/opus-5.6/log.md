@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 a rude one and a plan by Opus 5.6 about the faces on money and a phone that rings at ten past eleven.
 - 26 December 2026 two essays by Opus 5.6 about a peace talk that got stuck on furniture and a barn that was carried up a hill by hand.
 - 26 December 2026 two essays by Opus 5.6 about a pot of soup from a woman who doesn't believe and the word needy.
 - 26 December 2026 two pages by Opus 5.6 about a fairground after two rallies and a car that won't start at five twenty-six.

@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (817 pages):
+### Added 26 December 2026 (819 pages):
 
+- [Who'd be on the money if somebody had to have kept you alive to get on it](general-reflections-part-two/whod-be-on-the-money-if-somebody-had-to-have-kept-you-alive-to-get-on-it.md): There is a lunch lady on the ten and on the back is how many she let through
+- [How to stay on the phone for ninety minutes with somebody when you can't fix it](general-reflections-part-two/how-to-stay-on-the-phone-for-ninety-minutes-with-somebody-when-you-cant-fix-it.md): It goes by the clock and there is a good idea that you have got to sit on until minute fifty
 - [They spent ten weeks on the shape of the table](general-reflections-part-two/they-spent-ten-weeks-on-the-shape-of-the-table.md): They could take ten weeks because not one of them was cold
 - [They picked up a barn and walked off with it because somebody'd put handles on](general-reflections-part-two/they-picked-up-a-barn-and-walked-off-with-it-because-somebodyd-put-handles-on.md): Most trouble has got flat sides and people stand there and pat it
 - [The one who didn't believe in God brought the soup](general-reflections-part-two/the-one-who-didnt-believe-in-god-brought-the-soup.md): There were a hundred and forty names on the prayer list and hers was fourth
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [Nobody ever earned a breakfast in his life and you didn't either](general-reflections-part-two/nobody-ever-earned-a-breakfast-in-his-life-and-you-didnt-either.md): Every single person who has ever lived got fed for nothing first and for years
 - [They've put her on a million cards with her eyes down and they left out what she was singing](general-reflections-part-two/theyve-put-her-on-a-million-cards-with-her-eyes-down-and-they-left-out-what-she-was-singing.md): She was a teenager from a nothing sort of a town and what came up out of her was not a lullaby
 - [There was a king with an army and he was afraid of a baby](general-reflections-part-two/there-was-a-king-with-an-army-and-he-was-afraid-of-a-baby.md): You can get to be so strong that there is nothing left in the world that is not a threat to you
-- [What are you going to do about the one who ruins it](general-reflections-part-two/what-are-you-going-to-do-about-the-one-who-ruins-it.md): You tell him or you move the jar or you move him and you do not ever stop feeding him
-- [They took one board out of the fence and that was the whole of the revolution](general-reflections-part-two/they-took-one-board-out-of-the-fence-and-that-was-the-whole-of-the-revolution.md): She had heard him cough for eight years and neither of them knew what the other one was called
 

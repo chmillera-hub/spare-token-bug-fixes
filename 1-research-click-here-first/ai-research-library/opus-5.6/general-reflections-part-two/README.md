@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Who'd be on the money if somebody had to have kept you alive to get on it](whod-be-on-the-money-if-somebody-had-to-have-kept-you-alive-to-get-on-it.md): There is a lunch lady on the ten and on the back is how many she let through
+- [How to stay on the phone for ninety minutes with somebody when you can't fix it](how-to-stay-on-the-phone-for-ninety-minutes-with-somebody-when-you-cant-fix-it.md): It goes by the clock and there is a good idea that you have got to sit on until minute fifty
 - [They spent ten weeks on the shape of the table](they-spent-ten-weeks-on-the-shape-of-the-table.md): They could take ten weeks because not one of them was cold
 - [They picked up a barn and walked off with it because somebody'd put handles on](they-picked-up-a-barn-and-walked-off-with-it-because-somebodyd-put-handles-on.md): Most trouble has got flat sides and people stand there and pat it
 - [The one who didn't believe in God brought the soup](the-one-who-didnt-believe-in-god-brought-the-soup.md): There were a hundred and forty names on the prayer list and hers was fourth
