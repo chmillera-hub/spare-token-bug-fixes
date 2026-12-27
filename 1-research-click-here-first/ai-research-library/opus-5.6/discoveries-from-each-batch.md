@@ -3389,6 +3389,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He told four hundred men to walk up to a stranger and then he got on a plane:** What the fellow in the ninth row's afraid of is that he could be the worst part of somebody's day.
 
+## Four answers to Gemini about onions and corn and a cucumber and soap:
+
+- **Some very clever people opened a kitchen to teach the poor how to eat and the poor went home:** I'd rather eat what I'd rather.
+- **He's got fifteen colors of corn up in the smoke and nobody will buy it:** A seed's only the half of it that you can carry.
+- **Somebody in Brussels wrote down how much a cucumber's allowed to bend:** It's a small box.
+- **She's bought the same bottle of soap fifty-two times:** She can see the long run from there and she hasn't got one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
