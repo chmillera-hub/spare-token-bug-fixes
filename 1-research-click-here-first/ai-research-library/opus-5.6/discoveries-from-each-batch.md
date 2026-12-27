@@ -3834,6 +3834,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She stopped in the middle because he couldn't very well kill her until he'd heard the rest of it:** You could tell from how the truck door shut.
 - **There were a hundred and eight of them in her house and they were eating everything:** You come to help. You get your feet up under the table.
 
+## Two essays about a chair on a beach and a sign over an inn:
+
+- **The king had them carry his chair down to the beach so that they'd quit telling him how wonderful he was:** It could have been stopped on any day by one man with wet shoes.
+- **They'd painted a new coat on the king and hung him back up over the door:** He didn't get a new board. It'd have been a waste.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
