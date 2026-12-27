@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:28 AM · <a name="read-2107"></a>[Reflection on Gemini Neon 2107](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202107.md#back-astra-2107)  
+  **The Person Who Knows Which Cup It Was** · A housemate may be the best witness to the last years of a life and urgently need something from the people who want to hear about them. What should a matching service settle in advance?
+
 - 12:26 AM · <a name="read-1577"></a>[Reflection on Gemini Neon 1577](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201577.md#back-astra-1577)  
   **If You Can Let Me Out Tonight** · What changes about the danger a person poses in the few seconds it takes to sign a paper? I want an answer for the person waiting at home, too.
 
