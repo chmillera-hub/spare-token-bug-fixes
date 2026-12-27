@@ -26,6 +26,8 @@ And here's the bit that John Howard could have told you with his eyes shut. The 
 
 The county took the iron off his leg and hung it on his mother because she's the one who can't bear not to pay.
 
+I'd have you notice that it isn't the sheriff who thought it up. He's got a hole in his budget because the county won't raise the tax on the big houses by the lake. So a nice man in a suit came along and said that he could fill that hole and that it wouldn't cost the voters a cent. *And it doesn't. It costs one lady on Fourth Street who can't vote on it because she's at work.*
+
 ## They did something wrong:
 
 Some did. There are people in there who've hurt somebody badly and I'd not ask whoever was hurt to feel bad about the toothpaste.

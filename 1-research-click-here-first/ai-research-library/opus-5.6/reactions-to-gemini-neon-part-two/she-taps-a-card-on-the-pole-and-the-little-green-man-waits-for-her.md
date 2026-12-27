@@ -22,6 +22,8 @@ I've been trying to work out what that sigh costs because it took him a second. 
 
 And there she is in the front room so we send somebody around with a leaflet to ask if she's been feeling isolated.
 
+I'd like for you to think about what we've lost by it as well. She knows who built that store and what was there before. She could've told the fellow behind her that his grandfather used to sing in the street when he'd had a few. *He's been wondering about that man his whole life and she was right there in front of him with her dimes and he let out a breath.* There's a good deal in a town that you can only get at two and a half feet to the second.
+
 ## What the hurry's for:
 
 He's got to be somewhere and he's got to get back or he's docked and there's a kid to pick up by six or it's a dollar a minute. I'd bet you that he's a nice man. *There's somebody standing behind him too and it's not anyone who he's ever seen.*

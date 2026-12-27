@@ -22,6 +22,8 @@ He's known since about the tenth. Somebody upstairs had told him that he'd got t
 
 So you've got thirty days with the black side out and everybody on the floor can tell.
 
+People are nice about it and that's nearly worse. They'll find that they've got to be somewhere. The fellow who's had his lunch with you since the spring has started eating at his desk because it might be catching and he's got a boy in college. *Nobody's told him to do that. It's the best thing about a block if you're the one who hangs it because then everybody else does the rest of it for you.* You find out on about the ninth day that you've quit saying hello to people first so that they won't have to decide.
+
 The part that I can't get past is that you'll try. You'd come in at six. You'd eat at your desk and you'd have a chart. You'll go home and lie there and wonder what's the matter with you that you can't seem to get to where you're good any more. You were good in March! Nobody has turned into somebody else over a weekend. *They needed a reason and they've gone and made it out of you.*
 
 ## Sometimes it's real:

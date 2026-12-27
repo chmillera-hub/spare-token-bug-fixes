@@ -12,6 +12,8 @@ Before that about nine out of ten of the ones that bad would've died. It got to 
 
 They were twenty years old and nobody'd showed them how. If you got tired then he turned blue and so you didn't get tired.
 
+You'd think that it would've been too much to ask of anybody that age. There were some who'd come off their six hours and sit down on the stairs and cry because it hadn't worked for the one that they'd had. Then they'd be back in the morning. *I don't think that they were any braver than whoever's on your street. It's only that somebody had walked into a room and told them just what was needed and where to stand.* Most people are waiting for that their whole lives and it never comes because everybody's too polite to say that it's bad.
+
 ## What they did with the other hand:
 
 You only need one hand for the bag.

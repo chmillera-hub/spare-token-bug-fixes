@@ -30,6 +30,8 @@ A woman's got one in her hand and it's ten past nine at night and she's just com
 
 What she's got the matter with her has got a name on it and it's a schedule. Somebody made that out on Thursday and he gave her a close and then an open with six hours in between. The chain that sells the calm is the same one that's got her on the schedule. They'll take it out of her at four in the morning and then they've got it for sale up by the door at nine.
 
+She did try the other door. She'd waited five weeks for it and the doctor had eleven minutes and he was looking at a screen. He's a good man and he's got a schedule as well. He asked her if she'd been under any stress. *She laughed because she'd thought that he was being funny.* So there's nobody left to ask but the bottle and the bottle's the only one of the lot of them that's been trained to look her in the eye.
+
 I've got to hand it to them because Clark Stanley only had the one end of it.
 
 ## Somebody will say that it does help her:

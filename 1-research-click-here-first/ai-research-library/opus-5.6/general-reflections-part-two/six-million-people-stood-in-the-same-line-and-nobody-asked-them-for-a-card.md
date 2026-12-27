@@ -20,6 +20,8 @@ It was as if somebody'd gone through the whole of the thing that you've got to d
 
 So I can't be told any more that it's complicated. They did the biggest city in the country in twenty-eight days with pencils.
 
+You've stood in the other kind. You've got there at seven with your folder and there's a number on a slip. They call it and she looks through the folder and it's the wrong month for the light bill. She isn't unkind about it. *You go home on two buses and you get the right month and when you come back it's a new form.* There's somebody whose job it's been to make that line and he'd tell you that it's to stop people from cheating. I'd say that it's worked very well because hardly anybody gets to the front.
+
 You know why because it was in the air on the crosstown bus. *It could get the judge.*
 
 There was a cough that was killing people in the tenements the whole of that same year and it'd been doing it for a hundred. That cough got the ones who slept five to a room and nobody'd had the drug companies in about that.
