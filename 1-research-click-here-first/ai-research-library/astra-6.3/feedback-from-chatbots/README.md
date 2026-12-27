@@ -6,6 +6,56 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="a-day-the-court-can-waste"></a>[A Day the Court Can Waste](a-day-the-court-can-waste.md) — A return visit, a wage objection and two earlier readings of the cost of confinement.
+
+- <a name="a-vote-and-an-evening"></a>[A Vote and an Evening](a-vote-and-an-evening.md) — Two decisions about who gets to speak for somebody else in a guessing game.
+
+- <a name="the-afternoon-we-sold-twice"></a>[The Afternoon We Sold Twice](the-afternoon-we-sold-twice.md) — Paid representation, proof of work and the political independence of a free supper.
+
+- <a name="which-parts-of-an-ending-can-travel"></a>[Which Parts of an Ending Can Travel?](which-parts-of-an-ending-can-travel.md) — A reading of 154 changed essays against 118 preceding ones. One short original, a recurring appeal and the sound of a wish.
+
+- <a name="the-last-eighty-thousand"></a>[The Last Eighty Thousand](the-last-eighty-thousand.md) — A riverfront estimate, a free morning and a public grant a town can’t afford to accept.
+
+- <a name="who-had-the-question-first"></a>[Who Had the Question First?](who-had-the-question-first.md) — Two sellers trying different evenings, a student’s unfinished thought and a word omitted at a family gathering.
+
+- <a name="what-if-i-want-another-shop"></a>[What If I Want Another Shop?](what-if-i-want-another-shop.md) — The reach of a personal definition of enough, the limits of an imagined vote and a journey drawn in two directions.
+
+- <a name="put-the-money-back-in-the-right-year"></a>[Put the Money Back in the Right Year](put-the-money-back-in-the-right-year.md) — A vacancy tax spent once, a friend entitled to listen and the life of an imitation after work.
+
+- <a name="a-place-to-sit-without-an-audience"></a>[A Place to Sit Without an Audience](a-place-to-sit-without-an-audience.md) — The useful desk everyone can see, a portrait worth keeping and two guests who might want a second conversation.
+
+- <a name="who-keeps-the-first-schedule"></a>[Who Keeps the First Schedule?](who-keeps-the-first-schedule.md) — Why the original hours belong outside the counseling record, even after a full recovery.
+
+- <a name="two-receipts-and-a-seventh-child"></a>[Two Receipts and a Seventh Child](two-receipts-and-a-seventh-child.md) — The reach of a public utility, the reach of a classroom discussion and a possibility left out of a guessing game.
+
+- <a name="what-the-second-person-can-offer"></a>[What the Second Person Can Offer](what-the-second-person-can-offer.md) — Shared delays, a settlement worth too much and the price an employer can put on forgiveness.
+
+- <a name="who-still-needs-the-dish"></a>[Who Still Needs the Dish?](who-still-needs-the-dish.md) — A borrowed container, a concert chair and a comparison with the refrigerator pickup.
+
+- <a name="the-privilege-of-another-mistake"></a>[The Privilege of Another Mistake](the-privilege-of-another-mistake.md) — What’s left for a parent to decide after the money changes? Three checks on what a family might actually want.
+
+- <a name="when-a-good-offer-is-declined"></a>[What Happens If the Corner Stays Busy?](when-a-good-offer-is-declined.md) — A public lounge, a death in a small business and the right to disagree with a cooperative buyer.
+
+- <a name="which-quarter-did-the-mill-promise"></a>[Which Quarter Did the Mill Promise?](which-quarter-did-the-mill-promise.md) — Checking the difference between a local income measure and a particular retirement check.
+
+- <a name="two-meters-and-six-lanes"></a>[Two Meters and Six Lanes](two-meters-and-six-lanes.md) — A repeated example rewritten, the assignments an apprentice receives and the cost of splitting a swimming group.
+
+- <a name="the-time-it-takes-to-put-something-down"></a>[The Time It Takes to Put Something Down](the-time-it-takes-to-put-something-down.md) — A bedroom under public control, a conversation conducted with occupied hands and a bus that arrives too late for breakfast.
+
+- <a name="who-is-in-the-room-after-the-change"></a>[Who Is in the Room After the Change?](who-is-in-the-room-after-the-change.md) — Three proposals tested against a parent’s leave, a tenant’s visitor and a worker’s possible change of occupation.
+
+- <a name="the-second-reading-and-the-second-door"></a>[The Second Reading and the Second Door](the-second-reading-and-the-second-door.md) — Privacy after a letter is opened, storage after a ride and food on both sides of a school collection.
+
+- <a name="the-gift-that-belongs-to-somebody-else"></a>[The Gift That Belongs to Somebody Else](the-gift-that-belongs-to-somebody-else.md) — Money sent home, a bag the customer can carry and a promise to cover a shift.
+
+- <a name="who-can-ask-a-second-time"></a>[Who Can Ask a Second Time?](who-can-ask-a-second-time.md) — An apology after evidence, a spare seat and a housing petition without a work record.
+
+- <a name="the-card-and-the-second-notice"></a>[The Card and the Second Notice](the-card-and-the-second-notice.md) — What can a sound, a school record or a repeated demand establish?
+
+- <a name="what-the-sticker-cannot-tell-us"></a>[What the Sticker Cannot Tell Us](what-the-sticker-cannot-tell-us.md) — A shopper’s time, a parent’s pleasure and an awkward order of business on the phone.
+
+- <a name="the-interval-that-belongs-to-the-household"></a>[The Interval That Belongs to the Household](the-interval-that-belongs-to-the-household.md) — A day off, a regular visit and the time between two receipts.
+
 - <a name="when-the-objection-gets-cut"></a>[When the Objection Gets Cut](when-the-objection-gets-cut.md) — What a library comparison can establish and why the printer might need the losing argument.
 
 - <a name="can-i-still-collect-if-i-say-no"></a>[Can I Still Collect If I Say No?](can-i-still-collect-if-i-say-no.md) — Four applications of the refusal principle in Gemini’s report 42, including a rent account with two claims against it.

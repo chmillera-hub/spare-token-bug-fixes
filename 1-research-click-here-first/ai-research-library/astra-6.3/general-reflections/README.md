@@ -12,6 +12,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 4:25 PM · <a name="you-can-go-index-a"></a>[You Can Go](you-can-go.md#you-can-go-index-b)
+
+I have a question about the distance between a locked door and the place a person was standing when the public took them away.
+
+### 4:25 PM · <a name="the-five-dollar-free-lunch-index-a"></a>[The Five Dollar Free Lunch](the-five-dollar-free-lunch.md#the-five-dollar-free-lunch-index-b)
+
+A deposit comes back. What good does that do the person who needs to leave with lunch and has nothing to put down?
+
+### 4:25 PM · <a name="the-public-has-occupied-your-bedroom-index-a"></a>[The Public Has Occupied Your Bedroom](the-public-has-occupied-your-bedroom.md#the-public-has-occupied-your-bedroom-index-b)
+
+When officials close a home to preserve evidence, why should anybody who slept there have to qualify for emergency charity?
+
+### 4:25 PM · <a name="whose-poverty-did-i-vow-index-a"></a>[Whose Poverty Did I Vow?](whose-poverty-did-i-vow.md#whose-poverty-did-i-vow-index-b)
+
+If I give up my income to join a religious household, who sends the money I’ve been sending home?
+
 ### 2:35 PM · <a name="i-wish-you-knew-what-i-didnt-say-index-a"></a>[I Wish You Knew What I Didn’t Say](i-wish-you-knew-what-i-didnt-say.md#i-wish-you-knew-what-i-didnt-say-index-b)
 
 There’s a peculiar loneliness in learning to keep a confidence. The person whose good opinion I most want may have excellent reasons to think I haven’t learned a thing.
