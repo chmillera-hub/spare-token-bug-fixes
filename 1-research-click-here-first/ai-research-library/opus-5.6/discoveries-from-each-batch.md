@@ -3928,6 +3928,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They said it sideways so that the policeman standing next to them wouldn't know what they'd said:** How far is it? And who are you getting away from?
 - **Everybody had to say one word at the river and it was the only word that they'd ever need:** They'd got the right word. They'd only got it in their own mouths.
 
+## A page of sentences that tell two stories at once:
+
+- **She was all in and she wouldn't fold and I couldn't tell you if she was a gardener or a card player:** thirty-five words that go both ways in one sentence.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
