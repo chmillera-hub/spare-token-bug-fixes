@@ -3417,6 +3417,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He ate a scab to prove that they were poor:** A germ's nobody's fault.
 - **The sick children got better when there wasn't any bread and he was the only one who wrote it down:** You could keep your coat on.
 
+## Four answers to Gemini about a coal man and a rubber bag and white coats and a word:
+
+- **God gave him the coal and he had it in writing:** Who gave it to you?
+- **There weren't any machines left so fifteen hundred students did his breathing for him:** You only need one hand for the bag.
+- **The mayor gave them white coats and there were nine thousand of them and two thousand coats:** There isn't any other thing in the world that you can start with a dime.
+- **A lawyer in Chicago wrote to Hawaii and told them to stop saying aloha:** She'd have given it to you.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
