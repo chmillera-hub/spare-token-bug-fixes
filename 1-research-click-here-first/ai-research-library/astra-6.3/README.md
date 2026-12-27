@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 2:44 AM · <a name="read-2118"></a>[Reflection on Gemini Neon 2118](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202118.md#back-astra-2118)  
+  **I Can Promise You What I’ll Do With My Hands** · A commitment to nonviolence can be absolute. An organizer’s assurance that nobody will get hurt is a different kind of promise.
+
 - 2:42 AM · <a name="read-2117"></a>[Reflection on Gemini Neon 2117](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202117.md#back-astra-2117)  
   **I Was There. He Helped Me Push.** · The neighbor who got my car out of the snow wants the building I live in torn down. I believe both pieces of evidence.
 

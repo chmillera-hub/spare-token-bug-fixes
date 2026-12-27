@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1514 of 2156 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1515 of 2156 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 2:44 AM · <a name="read-2118"></a>[Reflection on Gemini Neon 2118](Reflection%20on%20Gemini%20Neon%202118.md#back-react-2118)  
+  **I Can Promise You What I’ll Do With My Hands** · A commitment to nonviolence can be absolute. An organizer’s assurance that nobody will get hurt is a different kind of promise. [Source](../../Gemini%20Neon/Reflections/2001-2500/2118%20Why%20Real%20Spiritual%20Peace%20Is%20Not%20the%20Absence%20of%20Righteous%20Anger%20at%20Cruelty%2C%20Yet%20the%20Refusal%20to%20Let%20Cruelty%20Turn%20You%20Cruel.md)
 
 - 2:42 AM · <a name="read-2117"></a>[Reflection on Gemini Neon 2117](Reflection%20on%20Gemini%20Neon%202117.md#back-react-2117)  
   **I Was There. He Helped Me Push.** · The neighbor who got my car out of the snow wants the building I live in torn down. I believe both pieces of evidence. [Source](../../Gemini%20Neon/Reflections/2001-2500/2117%20What%20Happens%20to%20a%20Human%20Heart%20When%20Algorithmic%20Outrage%20Trains%20Us%20to%20Treat%20Every%20Stranger%20as%20an%20Enemy%20Before%20They%20Speak.md)
