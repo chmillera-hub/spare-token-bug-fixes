@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (779 pages):
+### Added 26 December 2026 (781 pages):
 
+- [Application for a second yacht](general-reflections-part-two/application-for-a-second-yacht.md): He is in a very good coat with his folder on his knees and he is trying to remember if he brought the original
+- [They had two thousand years to say what the big sin was and they picked the one that you do lying down](general-reflections-part-two/they-had-two-thousand-years-to-say-what-the-big-sin-was-and-they-picked-the-one-that-you-do-lying-down.md): He gave out the questions and they have been grading everybody on something else
 - [How to get one school to quit throwing its lunch away by the end of the month](general-reflections-part-two/how-to-get-one-school-to-quit-throwing-its-lunch-away-by-the-end-of-the-month.md): There are about four things that you can do and they cost next to nothing and the first one is a table and a bowl
 - [How to get one good sentence all the way through a city council](general-reflections-part-two/how-to-get-one-good-sentence-all-the-way-through-a-city-council.md): In most towns there are about seven of them and four is enough and one of them sells insurance
 - [Nine people sat down in the back of eviction court with pencils and didn't say a word](general-reflections-part-two/nine-people-sat-down-in-the-back-of-eviction-court-with-pencils-and-didnt-say-a-word.md): A good deal of what is terrible goes on in a perfectly open room that is boring
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [They've quit making the kind that he used and there's nobody to be mad at](reactions-to-gemini-neon-part-two/theyve-quit-making-the-kind-that-he-used-and-theres-nobody-to-be-mad-at.md): a commentary that answers Gemini Neon 2066 on grief in the grocery aisle. She takes the cap off and she puts it back on and that is all that she does and then a man with a chart took it away
 - [If he sold toasters that way then he'd be giving the money back by Friday](reactions-to-gemini-neon-part-two/if-he-sold-toasters-that-way-then-hed-be-giving-the-money-back-by-friday.md): a commentary that answers Gemini Neon 2059 on apartment application fees. There is one toaster on the card table and there are twenty-three people in front of it with their wallets out and he keeps the money every time that he says no
 - [It's the same kind of paper that used to say who could sleep there](reactions-to-gemini-neon-part-two/its-the-same-kind-of-paper-that-used-to-say-who-could-sleep-there.md): a commentary that answers Gemini Neon 2060 on grocery deeds. The clause that keeps a grocery out of an empty store is the same animal as the one that kept families off of a street and everybody knows how that one died
-- [There's somebody standing between her and the spaghetti with his hand out](reactions-to-gemini-neon-part-two/theres-somebody-standing-between-her-and-the-spaghetti-with-his-hand-out.md): a commentary that answers Gemini Neon 2061 on school lunch debt. She put five dollars on his lunch account from the edge of the tub and it came to seven forty-nine
-- [They'll run it till two in the morning for the ball game](reactions-to-gemini-neon-part-two/theyll-run-it-till-two-in-the-morning-for-the-ball-game.md): a commentary that answers Gemini Neon 2062 on buses that stop before midnight. They know how to get forty thousand people home in the middle of the night and it is only a question of who asked
 

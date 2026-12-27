@@ -2738,6 +2738,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **How to get one school to quit throwing its lunch away by the end of the month:** *there's so much of this that it doesn't matter and it isn't for you.*
 - **How to get one good sentence all the way through a city council:** it's the most boring place in town and it's where they decide who gets to sleep.
 
+## a form for a yacht and a finger that moved in church:
+
+- **Application for a second yacht:** *He notices that he's smiling at her. He's got no idea when he'd started.*
+- **They had two thousand years to say what the big sin was and they picked the one that you do lying down:** *That's the exam. He gave out the questions.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
