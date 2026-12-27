@@ -2755,6 +2755,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There's a sign in the window that says that they're hiring and it's keeping two people apart:** *It's facing in.*
 - **The Riverside Sleepers would like to talk to the city about a new stadium:** it'd have a retractable roof and we'd leave it shut.
 
+## Four answers to Gemini about an interpreter in her head and a dropped glass and a late language and terrible manners:
+
+- **There's an interpreter who lives in her head and he hasn't had a day off since 2011:** politeness runs *uphill* the way that heat does.
+- **There aren't any springs in the car so she feels every pebble:** *It wasn't a bigger pebble.*
+- **Nobody spoke it in that house so he's learning it at forty-four and he's got an accent:** nobody who loves you minds your accent.
+- **The one who got you out of there had terrible manners:** *She never met you.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
