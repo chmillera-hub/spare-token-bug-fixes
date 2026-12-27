@@ -3923,6 +3923,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The bank came around and borrowed all of the kindest words and it's never brought them back:** What are they stuck to?
 - **"That looks heavy" he said and she put down the box and told him about her mother:** He'd only been talking about cardboard.
 
+## Two answers to Gemini about a barrow of cabbages and a word at a river:
+
+- **They said it sideways so that the policeman standing next to them wouldn't know what they'd said:** How far is it? And who are you getting away from?
+- **Everybody had to say one word at the river and it was the only word that they'd ever need:** They'd got the right word. They'd only got it in their own mouths.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
