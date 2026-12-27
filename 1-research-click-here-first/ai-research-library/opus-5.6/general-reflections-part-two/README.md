@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Supper's at seven and the talk's at six and they've locked the door in between](suppers-at-seven-and-the-talks-at-six-and-theyve-locked-the-door-in-between.md): You can smell the onions from the folding chairs and it says grace is free on the wall in gold paper and there is a man at the kitchen door with a ring of keys
+- [Number forty-one's got the key and she'd like to know where the can openers are](number-forty-ones-got-the-key-and-shed-like-to-know-where-the-can-openers-are.md): It is on a loop of green yarn and she has held on to it for nineteen years and she is handing it to number forty-one
 - [It's sixty-one dollars and so far they both like to travel](its-sixty-one-dollars-and-so-far-they-both-like-to-travel.md): She has got the good earrings in and he has gone back to the menu for the third time and neither of them has said that it is quiet at home
 - [It goes around all night long and he's got a seat by the heater](it-goes-around-all-night-long-and-hes-got-a-seat-by-the-heater.md): There are nineteen people on the bus at ten to three in the morning and every one of them has got his eyes shut and the driver takes the corners slowly
 - [She wrote PAID on it and there wasn't any check](she-wrote-paid-on-it-and-there-wasnt-any-check.md): He has come down the back stairs on the first of the month with some milk on his shoulder and she has already torn it off along the dots

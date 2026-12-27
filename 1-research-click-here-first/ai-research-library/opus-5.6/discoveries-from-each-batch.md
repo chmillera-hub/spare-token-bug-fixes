@@ -2417,6 +2417,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's sixty-one dollars and so far they both like to travel:** bring one real thing.
 - **It goes around all night long and he's got a seat by the heater:** you're allowed to be asleep in public as long as the thing that you're sitting on is moving.
 
+## a sermon before supper and a key on green yarn:
+
+- **Supper's at seven and the talk's at six and they've locked the door in between:** put the soup first.
+- **Number forty-one's got the key and she'd like to know where the can openers are:** ask them about the beets.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
