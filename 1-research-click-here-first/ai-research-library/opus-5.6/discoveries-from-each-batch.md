@@ -3996,6 +3996,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd come to rescue her and she hid:** There wasn't anybody who'd gone the other way.
 - **They mailed their little girl to her grandmother because it was cheaper than the train:** Your sofa is four stops away.
 
+## Two essays about a box with a lid and a bus:
+
+- **Everybody at the table's got a box and nobody's allowed to look in yours:** She'd like you to come around to her side of the table.
+- **They gave him a ticket and a sandwich and the city was very pleased with its numbers:** Nobody ever says that he's ours.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
