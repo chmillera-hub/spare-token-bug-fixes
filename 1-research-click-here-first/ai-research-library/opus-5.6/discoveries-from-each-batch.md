@@ -2497,6 +2497,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **She told him to get out more and he asked her for the address:** *I haven't got a door to give you and I wish that I did.*
 
+## Round forty-nine of the Minister's cat:
+
+- **Round forty-nine: the minister's cat needs a reference:** you could say every bit of that about a brick.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

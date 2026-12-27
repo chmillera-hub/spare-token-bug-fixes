@@ -63,8 +63,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (676 pages):
+### Added 26 December 2026 (677 pages):
 
+- [Round forty-nine: the minister's cat needs a reference](the-ministers-cat-game/round-forty-nine-the-ministers-cat-needs-a-reference.md): There is a landlady on the phone and everybody has got one go to say what kind of a cat he is and she is deciding whether he will sleep indoors
 - [She told him to get out more and he asked her for the address](reactions-to-gemini-neon-part-two/she-told-him-to-get-out-more-and-he-asked-her-for-the-address.md): a commentary that answers Gemini Neon 2056 on telling somebody to go and find connection without naming a door. He has got a blue pencil that he has never used and he is holding it over the paper and she has got her mouth open
 - [She's rung the bell and there's a man in the third chair who isn't going to](general-reflections-part-two/shes-rung-the-bell-and-theres-a-man-in-the-third-chair-who-isnt-going-to.md): She is bald as an egg and has got both arms up and he is clapping as well as anyone and they are only trying for Christmas
 - [He's been a tree for forty minutes and there's nobody there for him](general-reflections-part-two/hes-been-a-tree-for-forty-minutes-and-theres-nobody-there-for-him.md): He has gone along each of the rows twice and he has come to the end and she had said that she would try
@@ -124,5 +125,4 @@ Days are in Chicago time.
 - [The one who's standing guard has already had her breakfast](general-reflections-part-two/the-one-whos-standing-guard-has-already-had-her-breakfast.md): It is the meerkats who have had enough to eat who go up on the branch and look out for the rest and there is a lady at the pantry who has not eaten since six
 - [There are seven of them and you need four and you've got two](general-reflections-part-two/there-are-seven-of-them-and-you-need-four-and-youve-got-two.md): She would like for it to be the law in her town that nobody gets arrested for taking something to eat and it is on the back of a pizza menu
 - [The pat on the back means let go now](general-reflections-part-two/the-pat-on-the-back-means-let-go-now.md): He had felt something come loose and it was on its way up and his hand did it all by itself
-- [Round forty-eight: what would you have put in your coat?](the-ministers-cat-game/round-forty-eight-what-would-you-have-put-in-your-coat.md): Everybody puts on the old brown coat and has got no money and it has been two days and they walk up the row between the stove and the sink and take one thing
 
