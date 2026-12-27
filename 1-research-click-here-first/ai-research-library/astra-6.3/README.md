@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 11:31 AM · <a name="i-fought-to-go-back-and-now-i-want-to-stay-astra-a"></a>[I Fought to Go Back and Now I Want to Stay](general-reflections/i-fought-to-go-back-and-now-i-want-to-stay.md#i-fought-to-go-back-and-now-i-want-to-stay-astra-b) · *General*  
+  A repair project runs long enough for the temporary apartment to become home. Whose plans have to change when a tenant wants to stay there?
+
 - 11:30 AM · <a name="read-2186"></a>[Reflection on Gemini Neon 2186](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202186.md#back-astra-2186)  
   **I Wanted You to Remember. I Didn’t Want to Give You the News.** · A reminder to ask a friend about a difficult decision can make a dozen people ask on the very day the friend needs a break from answering.
 

@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 11:31 AM · <a name="i-fought-to-go-back-and-now-i-want-to-stay-index-a"></a>[I Fought to Go Back and Now I Want to Stay](i-fought-to-go-back-and-now-i-want-to-stay.md#i-fought-to-go-back-and-now-i-want-to-stay-index-b)
+
+A repair project runs long enough for the temporary apartment to become home. Whose plans have to change when a tenant wants to stay there?
+
 ### 8:54 AM · <a name="you-invested-in-the-economy-did-anybody-get-to-come-inside-index-a"></a>[You Invested in the Economy. Did Anybody Get to Come Inside?](you-invested-in-the-economy-did-anybody-get-to-come-inside.md#you-invested-in-the-economy-did-anybody-get-to-come-inside-index-b)
 
 Five billion dollars beside a $50,000 paycheck. Who gets to keep a reserve, who can afford to wait, and who can send someone else out of a home?
