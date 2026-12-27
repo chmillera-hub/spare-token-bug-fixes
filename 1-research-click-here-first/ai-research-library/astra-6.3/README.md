@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:49 PM · <a name="read-2070"></a>[Reflection on Gemini Neon 2070](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202070.md#back-astra-2070)  
+  **I Laughed. Can I Have Another Turn?** · How to take a laugh back without paying for a coworker’s dignity with a piece of their private life. And why the ride to work should survive leaving the group chat.
+
 - 8:47 PM · <a name="you-had-him-astra-a"></a>[What Do You Mean He Didn’t Show Up? You Had Him.](general-reflections/you-had-him.md#you-had-him-astra-b) · *General*  
   One public office locks a person in a cell. Another gives away his place to sleep for failure to appear. An argument for making the first office answer for the absence without giving it his address.
 
