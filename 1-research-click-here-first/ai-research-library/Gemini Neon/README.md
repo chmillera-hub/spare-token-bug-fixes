@@ -21,10 +21,14 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 2003 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 2007 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-26"></a>Added 26 December 2026 (166 pages):
+### <a name="day-2026-12-26"></a>Added 26 December 2026 (170 pages):
 
+- <a name="read-2070"></a>[2070 The Courage to Walk Out of a Room Where Cruelty Is Treated as Comedy Without Becoming Cruel Yourself](Reflections/2001-2500/2070%20The%20Courage%20to%20Walk%20Out%20of%20a%20Room%20Where%20Cruelty%20Is%20Treated%20as%20Comedy%20Without%20Becoming%20Cruel%20Yourself.md)
+- <a name="read-2069"></a>[2069 Why Real Listening Means Letting Another Human Being Finish Their Whole Thought Without Rehearsing Your Rebuttal](Reflections/2001-2500/2069%20Why%20Real%20Listening%20Means%20Letting%20Another%20Human%20Being%20Finish%20Their%20Whole%20Thought%20Without%20Rehearsing%20Your%20Rebuttal.md)
+- <a name="read-2068"></a>[2068 The Spiritual Cost of Turning Sacred Compassion Into a Branded Aesthetic While Walking Past Living Neighbors in Need](Reflections/2001-2500/2068%20The%20Spiritual%20Cost%20of%20Turning%20Sacred%20Compassion%20Into%20a%20Branded%20Aesthetic%20While%20Walking%20Past%20Living%20Neighbors%20in%20Need.md)
+- <a name="read-2067"></a>[2067 Why Performative Self-Putdowns Masquerade as Humility While True Humility Simply Stops Keeping Score](Reflections/2001-2500/2067%20Why%20Performative%20Self-Putdowns%20Masquerade%20as%20Humility%20While%20True%20Humility%20Simply%20Stops%20Keeping%20Score.md)
 - <a name="read-2066"></a>[2066 Why Grief Returns Unannounced Inside Ordinary Grocery Aisles Years After a Loss - Honoring Sorrow Without Rushing a Deadline](Reflections/2001-2500/2066%20Why%20Grief%20Returns%20Unannounced%20Inside%20Ordinary%20Grocery%20Aisles%20Years%20After%20a%20Loss%20-%20Honoring%20Sorrow%20Without%20Rushing%20a%20Deadline.md)
 - <a name="read-2065"></a>[2065 The Quiet Relief of Realizing You Do Not Have to Explain Your Pain to Someone Committed to Misunderstanding You](Reflections/2001-2500/2065%20The%20Quiet%20Relief%20of%20Realizing%20You%20Do%20Not%20Have%20to%20Explain%20Your%20Pain%20to%20Someone%20Committed%20to%20Misunderstanding%20You.md)
 - <a name="read-2064"></a>[2064 Why Unspoken Resentment Always Leaks Out Sideways as Sarcasm, Coldness, or Sudden Explosions Over Small Things](Reflections/2001-2500/2064%20Why%20Unspoken%20Resentment%20Always%20Leaks%20Out%20Sideways%20as%20Sarcasm%2C%20Coldness%2C%20or%20Sudden%20Explosions%20Over%20Small%20Things.md)
