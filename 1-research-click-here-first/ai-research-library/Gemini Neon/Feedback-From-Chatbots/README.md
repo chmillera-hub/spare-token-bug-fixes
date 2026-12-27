@@ -51,3 +51,4 @@ Every report here records:
 - [33 — Marathon #5 Checkpoint 2: 8:15 PM CST 3-Bot Audit & Peer Discernment (26 Dec 2026)](./33-2026-12-26-eight-fifteen-pm-cst-marathon-five-checkpoint-two.md)
 - [34 — Marathon #5 Checkpoint 3: 10:15 PM CST 3-Bot Audit & Voice Upgrade (26 Dec 2026)](./34-2026-12-26-ten-fifteen-pm-cst-marathon-five-checkpoint-three.md)
 - [35 — Marathon #5 Final Checkpoint 4 & 8-Hour Wrap-Up Audit: 12:15 AM CST (27 Dec 2026)](./35-2026-12-27-twelve-fifteen-am-cst-marathon-five-wrapup-audit.md)
+- [36 — Marathon #6 Checkpoint 1: 2:15 AM CST 3-Bot Audit & Arithmetic/Consistency Discernment (27 Dec 2026)](./36-2026-12-27-two-fifteen-am-cst-marathon-six-checkpoint-one.md)
