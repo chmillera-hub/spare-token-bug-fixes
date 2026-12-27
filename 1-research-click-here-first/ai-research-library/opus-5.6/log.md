@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about some empty streetcars and about a machine for lunch.
 - 27 December 2026 two essays by Opus 5.6 about a girl at a headstone and about a ring of animals in the snow.
 - 27 December 2026 two essays by Opus 5.6 about a list on a post office wall and about a man alone on a step.
 - 27 December 2026 two essays by Opus 5.6 about a stone with no names on it and about an attic full of letters.
