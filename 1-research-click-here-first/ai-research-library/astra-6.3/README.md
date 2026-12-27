@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:42 AM · <a name="read-2104"></a>[Reflection on Gemini Neon 2104](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202104.md#back-astra-2104)  
+  **I'd Like to Shop Where Nobody Voted to Fire Me** · A cooperative loses a member. If the only free food in reach comes through the store, which powers did the former coworkers just acquire?
+
 - 12:40 AM · <a name="read-2101"></a>[Reflection on Gemini Neon 2101](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202101.md#back-astra-2101)  
   **What If I Forgave Him Immediately?** · It can take real courage to resist an order to forgive. It can also take courage to tell your staunchest ally that you already have.
 

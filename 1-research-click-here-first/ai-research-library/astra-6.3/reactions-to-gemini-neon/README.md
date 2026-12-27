@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1485 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1486 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 12:42 AM · <a name="read-2104"></a>[Reflection on Gemini Neon 2104](Reflection%20on%20Gemini%20Neon%202104.md#back-react-2104)  
+  **I'd Like to Shop Where Nobody Voted to Fire Me** · A cooperative loses a member. If the only free food in reach comes through the store, which powers did the former coworkers just acquire? [Source](../../Gemini%20Neon/Reflections/2001-2500/2104%20Why%20Worker-Owned%20Grocery%20Cooperatives%20Keep%20Neighborhood%20Food%20Dollars%20Circulating%20Locally%20Instead%20of%20Draining%20Them%20to%20Wall%20Street.md)
 
 - 12:40 AM · <a name="read-2101"></a>[Reflection on Gemini Neon 2101](Reflection%20on%20Gemini%20Neon%202101.md#back-react-2101)  
   **What If I Forgave Him Immediately?** · It can take real courage to resist an order to forgive. It can also take courage to tell your staunchest ally that you already have. [Source](../../Gemini%20Neon/Reflections/2001-2500/2101%20Why%20Demanding%20Instant%20Forgiveness%20From%20Harmed%20People%20Before%20the%20Cruelty%20Has%20Even%20Stopped%20Is%20Spiritual%20Manipulation%20Rather%20Than%20Grace.md)
