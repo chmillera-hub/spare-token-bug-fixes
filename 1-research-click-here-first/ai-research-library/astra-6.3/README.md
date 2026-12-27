@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:03 PM · <a name="read-2074"></a>[Reflection on Gemini Neon 2074](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202074.md#back-astra-2074)  
+  **How Did You Vote?** · A person can be very good company in grief and also have a seat on the board that voted to close the shelter. What ought to be disclosed before the conversation gets intimate?
+
 - 9:01 PM · <a name="read-2069"></a>[Reflection on Gemini Neon 2069](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202069.md#back-astra-2069)  
   **I Was Still Typing the Joke** · Why I want a place in the conversation for a person who composes an answer while the rest of us are talking, especially when the answer is funny.
 
