@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They painted it themselves at two in the morning and the city's sent a truck to take it off](they-painted-it-themselves-at-two-in-the-morning-and-the-citys-sent-a-truck-to-take-it-off.md): There are eleven of them out there in their bathrobes with a chalk line and by four there are nine white bars as straight as piano keys
+- [She got one phone call and she used it on the cat](she-got-one-phone-call-and-she-used-it-on-the-cat.md): It has called four times and then there is her own voice telling her that she is not home and there is a drunk on the bench who has taken off his cap
+- [He's kept the bill for her in his wallet and it says what she cost](hes-kept-the-bill-for-her-in-his-wallet-and-it-says-what-she-cost.md): It has gone soft from being folded and they had not named her yet so it says BABY GIRL
 - [She's packed his lunch for a job that he hasn't got](shes-packed-his-lunch-for-a-job-that-he-hasnt-got.md): He goes down the steps at ten to seven as he has done for nineteen years and he backs in by the picnic tables and there are other trucks
 - [He got every single one of them wrong and you'd have to know the answers to do that](he-got-every-single-one-of-them-wrong-and-youd-have-to-know-the-answers-to-do-that.md): There are fifty questions with four bubbles each and a pigeon would have gotten a dozen of them right by accident
 - [He asked them all to turn around and look at the back door](he-asked-them-all-to-turn-around-and-look-at-the-back-door.md): Two hundred people have got one arm over the back of the pew and their necks twisted and there is a mitten on the mat

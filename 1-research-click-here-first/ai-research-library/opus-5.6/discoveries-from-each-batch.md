@@ -2444,6 +2444,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He got every single one of them wrong and you'd have to know the answers to do that:** look on his left.
 - **He asked them all to turn around and look at the back door:** unbolt two rows.
 
+## a crosswalk and a cat and a hospital bill:
+
+- **They painted it themselves at two in the morning and the city's sent a truck to take it off:** bring a stopwatch and not only a bear.
+- **She got one phone call and she used it on the cat:** swap keys with somebody on your hall.
+- **He's kept the bill for her in his wallet and it says what she cost:** these ones are mine.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (650 pages):
+### Added 26 December 2026 (653 pages):
 
+- [They painted it themselves at two in the morning and the city's sent a truck to take it off](general-reflections-part-two/they-painted-it-themselves-at-two-in-the-morning-and-the-citys-sent-a-truck-to-take-it-off.md): There are eleven of them out there in their bathrobes with a chalk line and by four there are nine white bars as straight as piano keys
+- [She got one phone call and she used it on the cat](general-reflections-part-two/she-got-one-phone-call-and-she-used-it-on-the-cat.md): It has called four times and then there is her own voice telling her that she is not home and there is a drunk on the bench who has taken off his cap
+- [He's kept the bill for her in his wallet and it says what she cost](general-reflections-part-two/hes-kept-the-bill-for-her-in-his-wallet-and-it-says-what-she-cost.md): It has gone soft from being folded and they had not named her yet so it says BABY GIRL
 - [She's packed his lunch for a job that he hasn't got](general-reflections-part-two/shes-packed-his-lunch-for-a-job-that-he-hasnt-got.md): He goes down the steps at ten to seven as he has done for nineteen years and he backs in by the picnic tables and there are other trucks
 - [He got every single one of them wrong and you'd have to know the answers to do that](general-reflections-part-two/he-got-every-single-one-of-them-wrong-and-youd-have-to-know-the-answers-to-do-that.md): There are fifty questions with four bubbles each and a pigeon would have gotten a dozen of them right by accident
 - [He asked them all to turn around and look at the back door](general-reflections-part-two/he-asked-them-all-to-turn-around-and-look-at-the-back-door.md): Two hundred people have got one arm over the back of the pew and their necks twisted and there is a mitten on the mat
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [There's a man on that bench who's never bought anything and he's made of bronze](reactions-to-gemini-neon-part-two/theres-a-man-on-that-bench-whos-never-bought-anything-and-hes-made-of-bronze.md): a commentary that answers Gemini Neon 2033 on how you cannot sit still without a receipt. He has been reading the same page since 1987 and nobody has ever asked him to move and fifteen feet away there is a man who has been there for twenty minutes
 - [It hasn't got a smell and it feels just like being tired](reactions-to-gemini-neon-part-two/it-hasnt-got-a-smell-and-it-feels-just-like-being-tired.md): a commentary that answers Gemini Neon 2024 on putting up smoke alarms and the other kind. All four of them have got a bit of a headache and it makes you not mind and the only one who would know is somebody who comes in from outside
 - [What did they give you when you were sick?](reactions-to-gemini-neon-part-two/what-did-they-give-you-when-you-were-sick.md): a commentary that answers Gemini Neon 2025 on a pot of rice and split yellow beans with ginger. Everybody has got a bowl like that and there is a man in a suit whose hand has gone up to his own forehead
-- [Somebody's coming to supper and it's you](reactions-to-gemini-neon-part-two/somebodys-coming-to-supper-and-its-you.md): a commentary that answers Gemini Neon 2026 on keeping one real mug and one cloth napkin. He is standing up at the sink with his coat on and he has counted the people in the room and he got none
-- [There's one switch in there that only says MISC](reactions-to-gemini-neon-part-two/theres-one-switch-in-there-that-only-says-misc.md): a commentary that answers Gemini Neon 2027 on mapping out a breaker box with a neighbor. Nobody in the room could tell him what she was for so they flipped it
-- [There's a bird that'll show you where it is and they've been burning his share](general-reflections-part-two/theres-a-bird-thatll-show-you-where-it-is-and-theyve-been-burning-his-share.md): He knows where the honey is and he cannot get in and there are people who throw his piece on the fire so that he will be back tomorrow
 
