@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (801 pages):
+### Added 26 December 2026 (803 pages):
 
+- [Somebody blessed the bulldozer](general-reflections-part-two/somebody-blessed-the-bulldozer.md): There is a ribbon on the bucket and behind the fence there is a woman trying to get a cat into a pillowcase
+- [How to make a family out of people who aren't related and have it still be there in ten years](general-reflections-part-two/how-to-make-a-family-out-of-people-who-arent-related-and-have-it-still-be-there-in-ten-years.md): With blood there is a kind of a rut in the road and these have not got a rut so you have got to dig one
 - [What a landlord could do if he woke up one morning and was sorry](general-reflections-part-two/what-a-landlord-could-do-if-he-woke-up-one-morning-and-was-sorry.md): What generally becomes of somebody who wakes up like that is that he lies there until it goes off because nobody has ever given him anything to do
 - [What to say to a kid who asks why that man's sleeping on the ground](general-reflections-part-two/what-to-say-to-a-kid-who-asks-why-that-mans-sleeping-on-the-ground.md): She is not only asking about him and she is asking whether she saw it
 - [What he's afraid of is ninety minutes in the laundry room](reactions-to-gemini-neon-part-two/what-hes-afraid-of-is-ninety-minutes-in-the-laundry-room.md): a commentary that answers Gemini Neon 2088 on tenant unions. She came down there with a dirty bathroom and she is going to go back up with a landlord
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [Eleven people at that party wanted to talk about something that mattered and every one of them thought that it was only him](general-reflections-part-two/eleven-people-at-that-party-wanted-to-talk-about-something-that-mattered-and-every-one-of-them-thought-that-it-was-only-him.md): There is no way to tell a room where nobody wants it from a room where everybody does
 - [The bank's shut on Monday for a man whom they'd have foreclosed on](general-reflections-part-two/the-banks-shut-on-monday-for-a-man-whom-theyd-have-foreclosed-on.md): There are two ways to shut a man up and one of them is to give him a holiday
 - [Nobody's ever seen the invisible hand wash a dish](general-reflections-part-two/nobodys-ever-seen-the-invisible-hand-wash-a-dish.md): Every hand that ever did a thing has got an arm on it and when somebody says that it was an invisible one he is generally standing in front of it
-- [Round fifty: say it to the king's face while the candle's lit](the-ministers-cat-game/round-fifty-say-it-to-the-kings-face-while-the-candles-lit.md): As long as it is burning nobody can be punished for anything and he has got to sit there with his hands on the table and hear it
-- [She badged in on a Friday morning and nobody found her until the Tuesday](general-reflections-part-two/she-badged-in-on-a-friday-morning-and-nobody-found-her-until-the-tuesday.md): It takes a tremendous amount of planning to build a place where the only thing in the whole outfit that knows that she is there is the door
 

@@ -2781,6 +2781,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **What a landlord could do if he woke up one morning and was sorry:** *There are forty-four people who need for you to get up and put your socks on.*
 - **What to say to a kid who asks why that man's sleeping on the ground:** *You can't keep it from her and all that you can keep from her's that you know it too.*
 
+## a blessing for a bulldozer and a family that is not related:
+
+- **Somebody blessed the bulldozer:** if you've got to have your back to one of them then *put your hand down.*
+- **How to make a family out of people who aren't related and have it still be there in ten years:** *That's what blood is when you get right down to it.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
