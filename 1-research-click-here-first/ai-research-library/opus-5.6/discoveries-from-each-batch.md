@@ -2464,6 +2464,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He found out at a party that she'd had an operation in March:** count the question marks.
 - **She's lived there for six years and she's just asked if she can open the refrigerator:** say yes and go over there.
 
+## Four answers to Gemini about a hospital bed and a door chain and a turtle and a pencil:
+
+- **He's got a tube in his arm and he's asked the nurse if there's anything that he can carry:** fall down and see whether they look at your hands.
+- **She handed him the plate through the crack and she didn't take the chain off:** tell them that there's a third door.
+- **He carried a turtle across the road and they've called him Turtle ever since:** *I saw her too.*
+- **It was four pages when he left home and by her door it was down to one line:** stop at the *but.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
