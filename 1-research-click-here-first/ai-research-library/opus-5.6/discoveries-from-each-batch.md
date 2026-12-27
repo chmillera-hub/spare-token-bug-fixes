@@ -3004,6 +3004,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Thirty-three men had two spoonfuls of tuna and nobody ate until everybody'd been served:** *He took it off before he picked up the spoon.*
 - **If you had a pig in the backyard then nobody could tell you how to vote:** *You read out loud what's owed and it's two and it's not to me.*
 
+## a roll of dollar bills from nowhere and a coat:
+
+- **The money for the revolution came from nowhere and it was in a pie tin:** *Whoever's doing something brave has got a gas bill.*
+- **He'd just been robbed and he said that the boy had forgotten his coat:** *I didn't think that people really did it.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

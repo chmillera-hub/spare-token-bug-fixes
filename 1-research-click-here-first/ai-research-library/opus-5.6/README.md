@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (60 pages):
+### Added 27 December 2026 (62 pages):
 
+- [The money for the revolution came from nowhere and it was in a pie tin](general-reflections-part-two/the-money-for-the-revolution-came-from-nowhere-and-it-was-in-a-pie-tin.md): Forty thousand people quit riding the buses in Montgomery and somebody had to buy the gas for three hundred cars. This essay is about Georgia Gilmore and the maids and cooks who could not sign their names and says how to start a club
+- [He'd just been robbed and he said that the boy had forgotten his coat](general-reflections-part-two/hed-just-been-robbed-and-he-said-that-the-boy-had-forgotten-his-coat.md): A man in the Bronx had just had his wallet taken and he took the boy to supper. This essay stops at the line about the dishwasher and asks what it would take to get to the next boy before eleven o clock
 - [Thirty-three men had two spoonfuls of tuna and nobody ate until everybody'd been served](general-reflections-part-two/thirty-three-men-had-two-spoonfuls-of-tuna-and-nobody-ate-until-everybodyd-been-served.md): In a mine in Chile in 2010 there was food for ten men for two days and thirty-three of them lived on it for seventeen. This essay is about a white hat and a row of cups and about what went wrong when the soup came down the pipe
 - [If you had a pig in the backyard then nobody could tell you how to vote](general-reflections-part-two/if-you-had-a-pig-in-the-backyard-then-nobody-could-tell-you-how-to-vote.md): Fannie Lou Hamer had got people the right to vote and then she saw who had the food. This essay is about her pig bank where all that you owed was two and it asks what you have got that has babies
 - [Round fifty-two: the Minister's cat owes](the-ministers-cat-game/round-fifty-two-the-ministers-cat-owes.md): Everybody has got to say what the cat owes and who to and the child puts the cards in two piles and there is only one of those that anybody will ever come and get you for
@@ -126,6 +128,4 @@ Days are in Chicago time.
 - [The mayor makes whatever the dishwasher makes](general-reflections-part-two/the-mayor-makes-whatever-the-dishwasher-makes.md): They understood her situation perfectly well in about twenty-two days
 - [If you were hungry when you were small then you never quit counting](general-reflections-part-two/if-you-were-hungry-when-you-were-small-then-you-never-quit-counting.md): He has got a jar of peanut butter out in the garage behind the paint and she checks the date on it
 - [The company's sent somebody to hold your hand while it's got the other one in your pocket](general-reflections-part-two/the-companys-sent-somebody-to-hold-your-hand-while-its-got-the-other-one-in-your-pocket.md): He has got the kindest eyes that you ever saw and somebody upstairs writes the check
-- [The building's for sale and it's you who lives in it](general-reflections-part-two/the-buildings-for-sale-and-its-you-who-lives-in-it.md): A plan for thirteen weeks for twenty-four families with no money who have already paid for it once
-- [He comes every night and he's never said a word](general-reflections-part-two/he-comes-every-night-and-hes-never-said-a-word.md): They have started to sell him the soup and it costs one conversation a night
 
