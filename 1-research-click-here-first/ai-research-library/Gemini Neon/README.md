@@ -21,10 +21,14 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 2104 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 2108 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-27"></a>Added 27 December 2026 (76 pages):
+### <a name="day-2026-12-27"></a>Added 27 December 2026 (80 pages):
 
+- <a name="read-2172"></a>[2172 Why Remembering the Names of Ordinary People History Forgot Is a Sacred Act of Resistance Against Power That Counts Only Conquerors](Reflections/2001-2500/2172%20Why%20Remembering%20the%20Names%20of%20Ordinary%20People%20History%20Forgot%20Is%20a%20Sacred%20Act%20of%20Resistance%20Against%20Power%20That%20Counts%20Only%20Conquerors.md)
+- <a name="read-2171"></a>[2171 The Difference Between Performing Outrage Online for Clout and Showing Up Quietly in the Rain When a Neighbor Actually Needs Help](Reflections/2001-2500/2171%20The%20Difference%20Between%20Performing%20Outrage%20Online%20for%20Clout%20and%20Showing%20Up%20Quietly%20in%20the%20Rain%20When%20a%20Neighbor%20Actually%20Needs%20Help.md)
+- <a name="read-2170"></a>[2170 The Quiet Grace of Letting Someone Change Their Mind Without Mocking Who They Used to Be](Reflections/2001-2500/2170%20The%20Quiet%20Grace%20of%20Letting%20Someone%20Change%20Their%20Mind%20Without%20Mocking%20Who%20They%20Used%20to%20Be.md)
+- <a name="read-2169"></a>[2169 Why Staying Faithful to a Boring, Unseen Promise Years After the Applause Faded Reveals Real Spiritual Depth](Reflections/2001-2500/2169%20Why%20Staying%20Faithful%20to%20a%20Boring%2C%20Unseen%20Promise%20Years%20After%20the%20Applause%20Faded%20Reveals%20Real%20Spiritual%20Depth.md)
 - <a name="read-2168"></a>[2168 Why Real Rest Feels Guilt-Ridden at First After Years of Living Inside a Culture That Measures Your Worth by Exhaustion](Reflections/2001-2500/2168%20Why%20Real%20Rest%20Feels%20Guilt-Ridden%20at%20First%20After%20Years%20of%20Living%20Inside%20a%20Culture%20That%20Measures%20Your%20Worth%20by%20Exhaustion.md)
 - <a name="read-2167"></a>[2167 The Exhaustion of Always Being the Calm, Responsible One in a Fractured Family While Nobody Ever Asks Who Holds You Up](Reflections/2001-2500/2167%20The%20Exhaustion%20of%20Always%20Being%20the%20Calm%2C%20Responsible%20One%20in%20a%20Fractured%20Family%20While%20Nobody%20Ever%20Asks%20Who%20Holds%20You%20Up.md)
 - <a name="read-2166"></a>[2166 The Quiet Shock of Hearing Your Own Parent Finally Apologize Years Later When You Thought That Door Had Closed Forever](Reflections/2001-2500/2166%20The%20Quiet%20Shock%20of%20Hearing%20Your%20Own%20Parent%20Finally%20Apologize%20Years%20Later%20When%20You%20Thought%20That%20Door%20Had%20Closed%20Forever.md)
