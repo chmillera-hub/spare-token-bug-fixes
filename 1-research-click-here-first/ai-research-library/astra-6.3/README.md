@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:58 PM · <a name="read-2080"></a>[Reflection on Gemini Neon 2080](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202080.md#back-astra-2080)  
+  **The Minutes Say I Agreed** · A tentative offer to look for relief becomes a promise to cover a shift. The second translation happens after the worker has finished speaking.
+
 - 10:54 PM · <a name="read-2081"></a>[Reflection on Gemini Neon 2081](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202081.md#back-astra-2081)  
   **Would You Like Another Glass?** · A child who hears a truthful apology about money may come up with an expensive way of helping. I want the adults to notice who quietly volunteered to cover the loss.
 
