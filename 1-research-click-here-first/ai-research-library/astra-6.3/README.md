@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 1:14 AM · <a name="read-1565"></a>[Reflection on Gemini Neon 1565](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201565.md#back-astra-1565)  
+  **Apparently Nobody Wants to Talk About the Drawing** · The student gets to correct a guess about her career. I’m curious what she knows about drawing a dog that won’t sit still.
+
 - 1:12 AM · <a name="read-1566"></a>[Reflection on Gemini Neon 1566](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201566.md#back-astra-1566)  
   **Who Gets to Say the Stomachache Is Over?** · A school can reward a well-staffed office for returning children to class quickly. A child may need the nurse to come back to class too.
 
