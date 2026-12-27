@@ -2596,6 +2596,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **It was on the calendar for every fifty years and nobody's sure that anybody ever kept it:** you could work out who'd been doing the reading by which of the verses had turned into poetry.
 
+## what the big companies say to their investors:
+
+- **Four times a year they get on the phone and brag about it and you're allowed to listen:** *loss to lease* is the rent that they could've squeezed out of you and didn't get around to.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

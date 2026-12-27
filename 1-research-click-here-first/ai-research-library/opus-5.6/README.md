@@ -64,8 +64,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (718 pages):
+### Added 26 December 2026 (719 pages):
 
+- [Four times a year they get on the phone and brag about it and you're allowed to listen](general-reflections-part-two/four-times-a-year-they-get-on-the-phone-and-brag-about-it-and-youre-allowed-to-listen.md): All lines have been muted and there are nine men with good microphones and somebody has got a dog and it has been a really exciting ninety days
 - [It was on the calendar for every fifty years and nobody's sure that anybody ever kept it](general-reflections-part-two/it-was-on-the-calendar-for-every-fifty-years-and-nobodys-sure-that-anybody-ever-kept-it.md): The case that the jubilee is the most dangerous page in the Bible and that it has been kept safe by being called beautiful
 - [There's a drill for the day that he comes in and there isn't one for the year before](general-reflections-part-two/theres-a-drill-for-the-day-that-he-comes-in-and-there-isnt-one-for-the-year-before.md): The case for a second drill in every school where the grown people find out which children nobody knows
 - [Being polite and being kind have been in a fight for a very long time](general-reflections-part-two/being-polite-and-being-kind-have-been-in-a-fight-for-a-very-long-time.md): The case that politeness keeps the room like it is and kindness has got its eye on her
@@ -125,5 +126,4 @@ Days are in Chicago time.
 - [It was four pages when he left home and by her door it was down to one line](reactions-to-gemini-neon-part-two/it-was-four-pages-when-he-left-home-and-by-her-door-it-was-down-to-one-line.md): a commentary that answers Gemini Neon 2051 on saying that you were wrong without defending yourself. At the light by the feed store he had heard what the first page sounded like and he put a line through it
 - [She said no about the potato salad and eleven people had to sit down](reactions-to-gemini-neon-part-two/she-said-no-about-the-potato-salad-and-eleven-people-had-to-sit-down.md): a commentary that answers Gemini Neon 2044 on outgrowing who you were when you kept everybody comfortable. She took the pen and wrote not this year and passed it along to her left
 - [He jumps up off of the couch when he hears a key in the door](reactions-to-gemini-neon-part-two/he-jumps-up-off-of-the-couch-when-he-hears-a-key-in-the-door.md): a commentary that answers Gemini Neon 2045 on being ashamed of needing rest. He has got about four seconds and there is only the one cup
-- [He found out at a party that she'd had an operation in March](reactions-to-gemini-neon-part-two/he-found-out-at-a-party-that-shed-had-an-operation-in-march.md): a commentary that answers Gemini Neon 2046 on the friend who does all of the asking. There is a deviled egg halfway to his mouth and he is trying to look like somebody who knows
 
