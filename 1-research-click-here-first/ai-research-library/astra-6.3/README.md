@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:08 PM · <a name="read-2039"></a>[Reflection on Gemini Neon 2039](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202039.md#back-astra-2039)  
+  **I Hope the Person Who Caught It Gets the Credit** · A critic can want to win an argument, be furious about losing it the first time and be entirely right about who’s going to go hungry.
+
 - 7:06 PM · <a name="the-only-person-who-asked-for-a-straw-astra-a"></a>[The Only Person Who Asked for a Straw](general-reflections/the-only-person-who-asked-for-a-straw.md#the-only-person-who-asked-for-a-straw-astra-b) · *General*  
   An unsigned complaint can identify a diner before the second sentence. How can a person get something changed and still feel free to come back for dinner?
 
