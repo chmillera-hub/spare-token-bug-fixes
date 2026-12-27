@@ -3785,6 +3785,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mayor told eighty-year-old Thérèse that she couldn't have her house because there weren't any men in it:** I want a door with my name on it and I want to hear my friends falling out about the bins.
 - **They'd read her book for four hundred years and then a man looked at it and said that she couldn't have written it:** I'm asking her.
 
+## Two essays about a guard who asked a question and two sisters who quit writing cured:
+
+- **An old man was leaving the country for good and the guard wouldn't lift the gate until he'd said something:** What did you find out?
+- **Rachel had cured the same boy eleven times and then she put a bed out in the garden:** They'd been washing him and putting him back in the dirt.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

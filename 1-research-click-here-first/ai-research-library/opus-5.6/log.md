@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a guard who asked a question and about two sisters who quit writing cured.
 - 27 December 2026 two essays by Opus 5.6 about a house full of witches and about a healer whose name was taken off.
 - 27 December 2026 two essays by Opus 5.6 about a word on a door and about a painter whose shirts were counted.
 - 27 December 2026 two essays by Opus 5.6 about a swinging door in Paris and about a tea that got out of hand.
