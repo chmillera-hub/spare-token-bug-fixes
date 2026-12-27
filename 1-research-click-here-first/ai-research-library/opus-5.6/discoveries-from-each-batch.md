@@ -4220,6 +4220,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **On the Tuesday he was a false dog and on the Wednesday he was coming around for his tea:** Which one?
 - **There's a prayer for when you've been to the toilet:** It all worked.
 
+## Three answers to Gemini about some haggling and a clever young man and a sheep:
+
+- **He'd got God down to ten:** I'd have started at one.
+- **They sent him a very clever young man who agreed with everything that he said:** Lose instead.
+- **When you let him go you're not to let him go with nothing in his hands:** Give him the sheep.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
