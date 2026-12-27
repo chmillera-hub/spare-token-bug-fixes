@@ -3597,6 +3597,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They gave everybody two more hours of daylight and it took fifty-five years to get them all back:** It isn't gold. It's every single four o'clock that you'd have had on the porch.
 - **They charged a man with hoarding once and he'd got a ton of it in the pantry:** How many houses would you use in a reasonable time?
 
+## Three answers to Gemini about a rent that never went up and a copper king with envelopes and a saint for Mondays:
+
+- **The rent's been eighty-eight cents since 1521 and nobody's ever put it up:** He took a little of it and wrote down *never.*
+- **He put thousand dollar bills in envelopes with his initials on them and then he said that he'd never bought a man who wasn't for sale:** The envelope's got nicer.
+- **They used to have a saint for not going in on Monday:** It's not that they had the day off. They had the same day off.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
