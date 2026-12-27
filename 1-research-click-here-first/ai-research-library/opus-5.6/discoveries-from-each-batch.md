@@ -4147,6 +4147,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The more he ate the hungrier he got and then he looked at his daughter:** Where does he keep it?
 - **They walked right past him and he didn't like to shout because he was in uniform:** Um.
 
+## short:
+
+- **Her mother gave her a doll and said tell her everything and don't show anybody:** The morning's wiser than the evening.
+- **There's a lot of these people about nowadays said the man with three thousand sheep:** They were a wall to us.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
