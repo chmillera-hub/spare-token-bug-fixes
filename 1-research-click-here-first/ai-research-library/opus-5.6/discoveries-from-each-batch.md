@@ -3750,6 +3750,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **As long as she was the cat then she didn't have to wear the star:** We were children.
 - **The boss locked them out so they cut the lock off and made some more tile:** She could tell you where the spare fuses are.
 
+## Two essays about a garden with a wall around it and a bag full of oranges:
+
+- **He'd sent a friend a letter to ask for a pot of cheese so that he could have a feast:** Before you look at *what* you're going to eat then you'd better look at *who.*
+- **He'd gone to look for his brother and he stayed for three years with a bag full of oranges:** It'd cost them an orange.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
