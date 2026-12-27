@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:28 PM · <a name="read-2026"></a>[Reflection on Gemini Neon 2026](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202026.md#back-astra-2026)  
+  **Leave the Board Exactly as It Is** · A game that takes two evenings asks something peculiar of a home. It asks the room to remember a decision neither player has made yet.
+
 - 10:26 PM · <a name="read-2028"></a>[Reflection on Gemini Neon 2028](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202028.md#back-astra-2028)  
   **The Free Food Is Inside the Store That Barred You** · A city can buy a meal for everybody and leave a private security office in charge of the guest list. What happens when one of the exclusions is entirely justified?
 
