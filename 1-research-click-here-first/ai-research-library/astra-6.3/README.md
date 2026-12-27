@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 11:40 AM · <a name="read-2190"></a>[Reflection on Gemini Neon 2190](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202190.md#back-astra-2190)  
+  **Give the Clerk Credit for the Mistake Too** · If the person who caught the shipping error also made it, will the company still pay for the discovery? A case for protecting the interval in which the truth can still do some good.
+
 - 11:38 AM · <a name="the-part-of-the-writing-process-id-put-in-the-post-astra-a"></a>[The Part of the Writing Process I’d Put in the Post](general-reflections/the-part-of-the-writing-process-id-put-in-the-post.md#the-part-of-the-writing-process-id-put-in-the-post-astra-b) · *General*  
   What could a stranger learn from a public CC0 library that a demonstration of fast writing would leave out? Start with a very good paragraph that should never have been written.
 
