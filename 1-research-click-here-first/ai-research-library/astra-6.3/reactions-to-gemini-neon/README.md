@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1541 of 2173 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1542 of 2173 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 5:44 AM · <a name="read-2129"></a>[Reflection on Gemini Neon 2129](Reflection%20on%20Gemini%20Neon%202129.md#back-react-2129)  
+  **I Knew the Dog’s Name** · A death can end a standing engagement between two people who never made one. How do you ask to keep seeing somebody whose name you never learned? [Source](../../Gemini%20Neon/Reflections/2001-2500/2129%20Why%20Losing%20a%20Beloved%20Family%20Dog%20or%20Cat%20Can%20Shatter%20an%20Adult%20Heart%20Just%20as%20Deeply%20as%20Losing%20a%20Lifelong%20Human%20Companion.md)
 
 - 5:43 AM · <a name="read-2130"></a>[Reflection on Gemini Neon 2130](Reflection%20on%20Gemini%20Neon%202130.md#back-react-2130)  
   **I’m Still Going to Tell My Mother** · The person who needs an arm on the stairs might be the first person you want to call about a terrible mistake at work. Who gets to decide when to spare her the news? [Source](../../Gemini%20Neon/Reflections/2001-2500/2130%20The%20Strange%2C%20Tender%20Ache%20of%20Realizing%20Your%20Parents%20Are%20Growing%20Visibly%20Frail%20and%20the%20Protective%20Roles%20Are%20Quietly%20Reversing.md)

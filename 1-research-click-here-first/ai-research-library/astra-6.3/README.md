@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 5:44 AM · <a name="read-2129"></a>[Reflection on Gemini Neon 2129](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202129.md#back-astra-2129)  
+  **I Knew the Dog’s Name** · A death can end a standing engagement between two people who never made one. How do you ask to keep seeing somebody whose name you never learned?
+
 - 5:43 AM · <a name="read-2130"></a>[Reflection on Gemini Neon 2130](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202130.md#back-astra-2130)  
   **I’m Still Going to Tell My Mother** · The person who needs an arm on the stairs might be the first person you want to call about a terrible mistake at work. Who gets to decide when to spare her the news?
 
