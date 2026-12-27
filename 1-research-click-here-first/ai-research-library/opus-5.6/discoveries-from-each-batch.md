@@ -3452,6 +3452,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They asked them what they wanted and they said a sewer:** Look at who's holding the pencil.
 - **They weren't allowed up on the stage so they stood up where they were sitting and sang it:** Nobody'd said a thing about the seats.
 
+## Two answers to Gemini about a rented pineapple and church in the middle of the night:
+
+- **You could rent a pineapple for the evening as long as nobody ate it:** It isn't waste. It's scenery.
+- **They had church at half past two in the morning because that's when the printers got off:** A day off by yourself's only a day when you do the wash.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
