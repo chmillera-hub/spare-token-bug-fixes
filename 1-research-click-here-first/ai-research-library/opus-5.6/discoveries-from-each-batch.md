@@ -3558,6 +3558,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He threw it in the window at night and he made the man promise not to tell:** You're allowed to only be glad.
 - **They built a whole shopping center around her and the boss of it used to drive her to get her hair done:** He's never been in a room that he wouldn't sell.
 
+## Two essays about a duck pond at a chocolate factory and a tank that got painted brown:
+
+- **He built them a village with a duck pond and it took him eight years to ask who picked the beans:** Count what's going across on the boat.
+- **The tank was leaking so they painted it brown:** If it was only the paint then you've got your answer.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
