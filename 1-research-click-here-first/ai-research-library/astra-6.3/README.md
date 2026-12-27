@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:42 PM · <a name="read-2083"></a>[Reflection on Gemini Neon 2083](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202083.md#back-astra-2083)  
+  **I Knew Better Then, Too** · An old letter can demolish a comforting explanation for staying too long. How much of what looks like a failure of insight was the distance between knowing and being able to go?
+
 - 10:41 PM · <a name="read-2084"></a>[Reflection on Gemini Neon 2084](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202084.md#back-astra-2084)  
   **May I Have My Offering Back?** · A congregation can be wonderfully generous to a hungry donor while quietly refusing to settle a debt of its own. Why I’d keep two sets of books.
 

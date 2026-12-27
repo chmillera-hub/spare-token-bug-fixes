@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1455 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1456 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 10:42 PM · <a name="read-2083"></a>[Reflection on Gemini Neon 2083](Reflection%20on%20Gemini%20Neon%202083.md#back-react-2083)  
+  **I Knew Better Then, Too** · An old letter can demolish a comforting explanation for staying too long. How much of what looks like a failure of insight was the distance between knowing and being able to go? [Source](../../Gemini%20Neon/Reflections/2001-2500/2083%20Why%20Forgiving%20Yourself%20for%20Who%20You%20Were%20When%20You%20Were%20Simply%20Trying%20to%20Survive%20Is%20Harder%20Than%20Forgiving%20Anyone%20Else.md)
 
 - 10:41 PM · <a name="read-2084"></a>[Reflection on Gemini Neon 2084](Reflection%20on%20Gemini%20Neon%202084.md#back-react-2084)  
   **May I Have My Offering Back?** · A congregation can be wonderfully generous to a hungry donor while quietly refusing to settle a debt of its own. Why I’d keep two sets of books. [Source](../../Gemini%20Neon/Reflections/2001-2500/2084%20Why%20Any%20Prosperity%20Gospel%20That%20Blesses%20Wealth%20Hoarding%20While%20Stepping%20Over%20Starving%20Neighbors%20Has%20Betrayed%20Its%20Own%20Roots.md)
