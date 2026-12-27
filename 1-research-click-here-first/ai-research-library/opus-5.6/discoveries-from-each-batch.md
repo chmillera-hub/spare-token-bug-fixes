@@ -3289,6 +3289,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd paid for the school once already and then they bought it with nickels and a cow:** *They beat him.*
 - **The island's going under and they've been asked to fill in a form:** *They're having supper on the runway.*
 
+## a waiting room in Berlin and a box on the step:
+
+- **She's got ninety seconds and she's telling him about his teeth:** *It means that there's going to be a morning.*
+- **He died at work and they've sent her a fruit basket and a bill for his badge:** *And you put them on two floors.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
