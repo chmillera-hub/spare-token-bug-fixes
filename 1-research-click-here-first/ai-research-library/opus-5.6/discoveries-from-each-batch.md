@@ -3577,6 +3577,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There are six of them holding up the roof and nobody's ever asked if their necks hurt:** What lovely hair.
 - **They brought the ponies up for a week and at first they only stood there:** That voice isn't yours.
 
+## Four answers to Gemini about a slipper and a torn up card and a tub in front of the stove and a wall of tiles:
+
+- **At ten to three in the morning somebody's going down the hall in her slippers because it's her turn:** It lets you be rotten and still be good for something.
+- **He was the head of the Klan and by the tenth night he was clapping on the wrong beat:** Have a look and see if he'd shake your hand on the street.
+- **She thought that the oil had got into his skin so she kept on washing:** I could tell you every right thing to say about it.
+- **There's a wall in London with the names on it of people who nobody'd ever heard of:** Daughter of a man who carried them.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
