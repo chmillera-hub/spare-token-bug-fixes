@@ -3176,6 +3176,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She showed them how to blow their noses and they burst out clapping:** *They gave you that so many times that you thought it was the lesson.*
 - **Somebody broke in every night for a year and fixed the clock:** *What he can't stand is for it to be fixed.*
 
+## a sway and a folding chair:
+
+- **She's standing in line at the bank and she's rocking nobody:** *Her hips learned it and they never got the message that it was over.*
+- **Some girls from a college sat up all night in a tent so that nobody they'd never met would be alone:** *It's the same chair.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
