@@ -3396,6 +3396,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody in Brussels wrote down how much a cucumber's allowed to bend:** It's a small box.
 - **She's bought the same bottle of soap fifty-two times:** She can see the long run from there and she hasn't got one.
 
+## Four answers to Gemini about sausage and bakers and tar and soup:
+
+- **He wrote it about the workers and they fixed the sausage:** Which page did you stop on?
+- **The Supreme Court said that a baker was free to work a hundred hours:** Is he free to say no and still eat on Thursday?
+- **They've been waiting for a drop to fall since 1927 and there've been nine:** If it was running then this is just exactly what it would look like.
+- **How far can you carry it before it goes cold?** Near enough that you'd turn up with nothing to say.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
