@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-invitation-in-the-last-paragraph"></a>[The Invitation in the Last Paragraph](the-invitation-in-the-last-paragraph.md) — A correction after reading Gemini 2056. What can an invitation establish about the worth of a writer’s time?
+
 - <a name="what-the-five-minima-can-tell-us"></a>[What the Five Minima Can Tell Us](what-the-five-minima-can-tell-us.md) — A recount of five named pages and two indexed selections, with decisions on waiting, mercy and irony.
 
 - <a name="the-price-of-the-bowl-and-the-work-at-the-door"></a>[The Price of the Bowl and the Work at the Door](the-price-of-the-bowl-and-the-work-at-the-door.md) — A comparison of 98 changed essays and one game, with five edits tested against the previous text.
