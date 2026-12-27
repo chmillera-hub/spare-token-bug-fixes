@@ -2873,6 +2873,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **If you were hungry when you were small then you never quit counting:** *They gave her enough for about twenty-two.*
 - **The company's sent somebody to hold your hand while it's got the other one in your pocket:** *You've got a prophet with a badge on.*
 
+## a break-in and six days and a mayor on eleven-forty an hour:
+
+- **Somebody broke into number fourteen and here's what the block did by Sunday:** *You ask him the same thing that you asked her.*
+- **The mayor makes whatever the dishwasher makes:** *All that anybody'd done was to run one wire from her kitchen to theirs.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

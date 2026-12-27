@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Somebody broke into number fourteen and here's what the block did by Sunday](somebody-broke-into-number-fourteen-and-heres-what-the-block-did-by-sunday.md): It takes about six days and it is not soft and nobody asks who did it on the first night
+- [The mayor makes whatever the dishwasher makes](the-mayor-makes-whatever-the-dishwasher-makes.md): They understood her situation perfectly well in about twenty-two days
 - [If you were hungry when you were small then you never quit counting](if-you-were-hungry-when-you-were-small-then-you-never-quit-counting.md): He has got a jar of peanut butter out in the garage behind the paint and she checks the date on it
 - [The company's sent somebody to hold your hand while it's got the other one in your pocket](the-companys-sent-somebody-to-hold-your-hand-while-its-got-the-other-one-in-your-pocket.md): He has got the kindest eyes that you ever saw and somebody upstairs writes the check
 - [The building's for sale and it's you who lives in it](the-buildings-for-sale-and-its-you-who-lives-in-it.md): A plan for thirteen weeks for twenty-four families with no money who have already paid for it once
