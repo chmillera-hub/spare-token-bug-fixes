@@ -3380,6 +3380,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The other eight got a phone call and Elizabeth's family didn't have a phone:** Who haven't we reached and who's going over there tonight?
 - **They'd been told that they couldn't catch it so they went into the houses:** They'd been paying in a shilling a month. That's what it was for.
 
+## a trickle of water and a dead man in a chair:
+
+- **Her father had told her that water goes to people:** It's got to be small enough that you can do it with a broken collarbone.
+- **They dug up the pope and put him in a chair and yelled at him:** You've got the right to a voice and here's one.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

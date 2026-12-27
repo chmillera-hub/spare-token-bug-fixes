@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a trickle of water and a dead man in a chair.
 - 27 December 2026 two essays by Opus 5.6 about a phone and a fever.
 - 27 December 2026 two essays by Opus 5.6 about six men under a sycamore and a waiter in Berlin.
 - 27 December 2026 two essays by Opus 5.6 about a hammer and a forest that's one tree.
