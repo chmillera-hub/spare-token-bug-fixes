@@ -3328,6 +3328,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round fifty-four: how much would you take for the Minister's cat?** *It's my number.*
 
+## a bag of beans and a doll on a trip:
+
+- **She was buying beans for eight people who weren't there:** *It's only what they had got in the bag.*
+- **The doll had gone on a trip and she'd left word with a man who was dying:** *It'd have cost them a stamp.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
