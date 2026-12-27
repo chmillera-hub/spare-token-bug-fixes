@@ -3424,6 +3424,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The mayor gave them white coats and there were nine thousand of them and two thousand coats:** There isn't any other thing in the world that you can start with a dime.
 - **A lawyer in Chicago wrote to Hawaii and told them to stop saying aloha:** She'd have given it to you.
 
+## Four answers to Gemini about a bricked-up window and a jailer and a painted block and a man with a watch:
+
+- **He bricked up the window because he'd have been charged for the light:** It's there to get you to tell your daughter.
+- **The judge said not guilty and the jailer said that'll be fifteen shillings:** They took the iron off his leg and they hung it on his mother.
+- **There was a little block of wood over your machine and it told everybody what kind of a day you'd had yesterday:** A block's never met you.
+- **He'd brought his own watch and he was timing the man who was timing them:** You can look at the work. You'd just have to come around to the front.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
