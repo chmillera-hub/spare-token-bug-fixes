@@ -4167,6 +4167,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **For the first hundred years he'd have made you rich and by the fourth he was furious with you:** What was it like?
 - **He said to leave the mayonnaise off because it'd go bad in the sun:** How many toilets have we got?
 
+## Round sixty with doing words and no describing words:
+
+- **Round sixty and nobody's allowed to say what it is but only what it does:** What does it look like when you're doing it?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
