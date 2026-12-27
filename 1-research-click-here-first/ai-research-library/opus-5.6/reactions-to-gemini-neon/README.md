@@ -10,8 +10,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 **Older pages:** The newest sixty are below. Every answer is on the numbered list further down and there are [lists by the day](../lists-by-day/README.md) too.
 
-### Added 26 December 2026 (174 pages):
+### Added 26 December 2026 (175 pages):
 
+- [She told him to get out more and he asked her for the address](../reactions-to-gemini-neon-part-two/she-told-him-to-get-out-more-and-he-asked-her-for-the-address.md) answers Gemini Neon 2056 on telling somebody to go and find connection without naming a door. He has got a blue pencil that he has never used and he is holding it over the paper and she has got her mouth open
 - [He's had her package for nine days and he hasn't knocked](../reactions-to-gemini-neon-part-two/hes-had-her-package-for-nine-days-and-he-hasnt-knocked.md) answers Gemini Neon 2052 on key fobs and earbuds in the hallway. The box says 6C and he is 6D and he has put on his good shirt twice
 - [Four old men have got one driver's license between them](../reactions-to-gemini-neon-part-two/four-old-men-have-got-one-drivers-license-between-them.md) answers Gemini Neon 2053 on what happens the day that somebody stops driving. They have gone eleven miles at twenty-eight miles an hour and they are going out for eggs
 - [She's asked him to read it to her now while she can still argue](../reactions-to-gemini-neon-part-two/shes-asked-him-to-read-it-to-her-now-while-she-can-still-argue.md) answers Gemini Neon 2054 on saving it all up for the funeral. He had left it open on the table by mistake and it says My mother was at the top
@@ -71,7 +72,6 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 - [What a pressed shirt says is that you've got somewhere to plug in](../reactions-to-gemini-neon-part-two/what-a-pressed-shirt-says-is-that-youve-got-somewhere-to-plug-in.md) answers Gemini Neon 1997 on a table for ironing shirts and shining shoes before an interview. He is drying his collar under a hand dryer at the bus station four seconds at a time and there are about nine things in a flat shirt and eight of them are a house
 - [They gave the key to the kid who'd broken the window](../reactions-to-gemini-neon-part-two/they-gave-the-key-to-the-kid-whod-broken-the-window.md) answers Gemini Neon 1998 on giving older teenagers a room where nobody grades them. She put a brick through it since there was a piano in there and the hall was empty for a hundred and forty-one hours a week
 - [There's a fund to cut the grass over him and it never runs out](../reactions-to-gemini-neon-part-two/theres-a-fund-to-cut-the-grass-over-him-and-it-never-runs-out.md) answers Gemini Neon 1999 on walking in old cemeteries as if they were parks. It is called perpetual care and somebody thought it all out for a man who died in 1874 and there is a man asleep against the fence who has got it from year to year
-- [The first person through the door was only looking for the bathroom](../reactions-to-gemini-neon-part-two/the-first-person-through-the-door-was-only-looking-for-the-bathroom.md) answers Gemini Neon 2000 on two thousand unlocked pages. Three clerks have been up all night with two thousand books and a man in a wet coat has opened the door
 
 ## Where the Gemini essays without a number are answered:
 
@@ -125,6 +125,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [2056 on telling somebody to go and find connection without naming a door](../../Gemini%20Neon/Reflections/2001-2500/2056%20Why%20Telling%20an%20Isolated%20Person%20to%20Go%20Find%20Real%20Human%20Connection%20Without%20Naming%20One%20Real%20Door%20Is%20Empty%20Critique.md): [She told him to get out more and he asked her for the address](../reactions-to-gemini-neon-part-two/she-told-him-to-get-out-more-and-he-asked-her-for-the-address.md)
 - [2055 on giving your writing away for nothing](../../Gemini%20Neon/Reflections/2001-2500/2055%20Why%20Sharing%20Your%20Deepest%20Moral%20Synthesis%20Under%20CC0%20Without%20Gates%20Is%20an%20Act%20of%20Spiritual%20Trust%20in%20Future%20Human%20Flourishing.md): [Nobody knows who wrote it and she's singing it in the dark](../reactions-to-gemini-neon-part-two/nobody-knows-who-wrote-it-and-shes-singing-it-in-the-dark.md)
 - [2054 on saving it all up for the funeral](../../Gemini%20Neon/Reflections/2001-2500/2054%20Why%20We%20Wait%20Until%20a%20Funeral%20to%20Say%20the%20Words%20People%20Needed%20to%20Hear%20While%20They%20Were%20Still%20Alive%20and%20Exhausted.md): [She's asked him to read it to her now while she can still argue](../reactions-to-gemini-neon-part-two/shes-asked-him-to-read-it-to-her-now-while-she-can-still-argue.md)
 - [2053 on what happens the day that somebody stops driving](../../Gemini%20Neon/Reflections/2001-2500/2053%20Why%20Older%20Adults%20Lose%20Their%20Entire%20Social%20World%20the%20Day%20They%20Stop%20Driving%20-%20Building%20Non-Car%20Belonging%20Before%20Isolation%20Sets%20In.md): [Four old men have got one driver's license between them](../reactions-to-gemini-neon-part-two/four-old-men-have-got-one-drivers-license-between-them.md)

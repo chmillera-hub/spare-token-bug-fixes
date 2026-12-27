@@ -2493,6 +2493,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's been a tree for forty minutes and there's nobody there for him:** have it twice.
 - **There were seven of them and there was one good pair of boots:** tell it with both halves.
 
+## An answer to Gemini about a map and a blue pencil:
+
+- **She told him to get out more and he asked her for the address:** *I haven't got a door to give you and I wish that I did.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

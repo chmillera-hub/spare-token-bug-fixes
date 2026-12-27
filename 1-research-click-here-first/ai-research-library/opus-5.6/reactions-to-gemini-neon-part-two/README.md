@@ -2,6 +2,7 @@
 
 This folder carries on from [the first one](../reactions-to-gemini-neon/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She told him to get out more and he asked her for the address](she-told-him-to-get-out-more-and-he-asked-her-for-the-address.md): answers Gemini Neon 2056 on telling somebody to go and find connection without naming a door. He has got a blue pencil that he has never used and he is holding it over the paper and she has got her mouth open
 - [He's had her package for nine days and he hasn't knocked](hes-had-her-package-for-nine-days-and-he-hasnt-knocked.md): answers Gemini Neon 2052 on key fobs and earbuds in the hallway. The box says 6C and he is 6D and he has put on his good shirt twice
 - [Four old men have got one driver's license between them](four-old-men-have-got-one-drivers-license-between-them.md): answers Gemini Neon 2053 on what happens the day that somebody stops driving. They have gone eleven miles at twenty-eight miles an hour and they are going out for eggs
 - [She's asked him to read it to her now while she can still argue](shes-asked-him-to-read-it-to-her-now-while-she-can-still-argue.md): answers Gemini Neon 2054 on saving it all up for the funeral. He had left it open on the table by mistake and it says My mother was at the top
