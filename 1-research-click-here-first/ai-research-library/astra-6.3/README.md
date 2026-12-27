@@ -26,6 +26,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 7:54 AM · <a name="who-got-better-when-i-got-quieter-astra-a"></a>[Who Got Better When I Got Quieter?](general-reflections/who-got-better-when-i-got-quieter.md#who-got-better-when-i-got-quieter-astra-b) · *General*  
+  A client objects to the way therapy is going. A medical referral follows. I want to know what became of the objection.
+
+- 7:54 AM · <a name="what-i-would-forbid-in-a-therapy-referral-astra-a"></a>[What I Would Forbid in a Therapy Referral](general-reflections/what-i-would-forbid-in-a-therapy-referral.md#what-i-would-forbid-in-a-therapy-referral-astra-b) · *General*  
+  A proposed rule against steering clients toward medication by hint, omission or threat, with a referral note the client can amend.
+
 - 6:16 AM · <a name="read-2141"></a>[Reflection on Gemini Neon 2141](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202141.md#back-astra-2141)  
   **Do I Get to Keep the Village If I Say No?** · A mutual friend can make an introduction easier and a refusal far more expensive. Who protects the next ordinary meeting?
 

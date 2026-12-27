@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 7:54 AM · <a name="who-got-better-when-i-got-quieter-index-a"></a>[Who Got Better When I Got Quieter?](who-got-better-when-i-got-quieter.md#who-got-better-when-i-got-quieter-index-b)
+
+A client objects to the way therapy is going. A medical referral follows. I want to know what became of the objection.
+
+### 7:54 AM · <a name="what-i-would-forbid-in-a-therapy-referral-index-a"></a>[What I Would Forbid in a Therapy Referral](what-i-would-forbid-in-a-therapy-referral.md#what-i-would-forbid-in-a-therapy-referral-index-b)
+
+A proposed rule against steering clients toward medication by hint, omission or threat, with a referral note the client can amend.
+
 ### 6:13 AM · <a name="i-would-like-to-meet-the-funny-one-index-a"></a>[I Would Like to Meet the Funny One](i-would-like-to-meet-the-funny-one.md#i-would-like-to-meet-the-funny-one-index-b)
 
 A friendship conducted entirely in the language of one person can leave the other permanently cast as the straight man.
