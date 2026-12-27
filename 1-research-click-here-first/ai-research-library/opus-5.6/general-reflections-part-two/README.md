@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They've counted the lonely people and they forgot to ask who'd come](theyve-counted-the-lonely-people-and-they-forgot-to-ask-whod-come.md): The case for asking two questions with a name in them in the place of how often do you feel left out
+- [Being looked after and being watched are done with the very same eyes](being-looked-after-and-being-watched-are-done-with-the-very-same-eyes.md): Three ways to tell care from watching and they are who can look away and where it goes afterward and what the hands do
 - [He's sitting in the dark so that the children won't know he's got no candy](hes-sitting-in-the-dark-so-that-the-children-wont-know-hes-got-no-candy.md): He is seventy-three years old and he is hiding from a bumblebee and a bag of it is eleven dollars
 - [He's found eleven years of her grocery lists behind the breadbox](hes-found-eleven-years-of-her-grocery-lists-behind-the-breadbox.md): They are on the backs of envelopes and he had looked everywhere for a letter
 - [There's a gap in the family picture and everybody's standing as if there isn't](theres-a-gap-in-the-family-picture-and-everybodys-standing-as-if-there-isnt.md): Her hand is on somebody and there is not any shoulder and it is just resting out there on the air about four feet off of the ground

@@ -63,8 +63,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (700 pages):
+### Added 26 December 2026 (702 pages):
 
+- [They've counted the lonely people and they forgot to ask who'd come](general-reflections-part-two/theyve-counted-the-lonely-people-and-they-forgot-to-ask-whod-come.md): The case for asking two questions with a name in them in the place of how often do you feel left out
+- [Being looked after and being watched are done with the very same eyes](general-reflections-part-two/being-looked-after-and-being-watched-are-done-with-the-very-same-eyes.md): Three ways to tell care from watching and they are who can look away and where it goes afterward and what the hands do
 - [He's sitting in the dark so that the children won't know he's got no candy](general-reflections-part-two/hes-sitting-in-the-dark-so-that-the-children-wont-know-hes-got-no-candy.md): He is seventy-three years old and he is hiding from a bumblebee and a bag of it is eleven dollars
 - [He's found eleven years of her grocery lists behind the breadbox](general-reflections-part-two/hes-found-eleven-years-of-her-grocery-lists-behind-the-breadbox.md): They are on the backs of envelopes and he had looked everywhere for a letter
 - [There's a gap in the family picture and everybody's standing as if there isn't](general-reflections-part-two/theres-a-gap-in-the-family-picture-and-everybodys-standing-as-if-there-isnt.md): Her hand is on somebody and there is not any shoulder and it is just resting out there on the air about four feet off of the ground
@@ -123,6 +125,4 @@ Days are in Chicago time.
 - [Every bill on Tamarack Street came back and it said zero](general-reflections-part-two/every-bill-on-tamarack-street-came-back-and-it-said-zero.md): Somebody came in on the Tuesday with cash in an envelope and a list of the addresses and he wanted no receipt
 - [There's a row at the back of the lot where nobody's supposed to notice](general-reflections-part-two/theres-a-row-at-the-back-of-the-lot-where-nobodys-supposed-to-notice.md): There are eleven of them along the fence behind the garden center and nobody has ever said that they could and nobody has ever said that they could not
 - [Call her honey while you still can](general-reflections-part-two/call-her-honey-while-you-still-can.md): It is the second week in May and the whole aisle has gone pink and somebody has patted her arm and told her to call her mother
-- [Nobody at that table knows what she's been saying over the potatoes](general-reflections-part-two/nobody-at-that-table-knows-what-shes-been-saying-over-the-potatoes.md): She is ninety-one and she says it every Sunday with everybody looking down and it took him five weeks to find out that it was not grace
-- [He's thirteen and he's put down on the form that he forgot](general-reflections-part-two/hes-thirteen-and-hes-put-down-on-the-form-that-he-forgot.md): He had been up at five to do the pills and the needle and his sister braid and there is a line on the late slip for the reason
 
