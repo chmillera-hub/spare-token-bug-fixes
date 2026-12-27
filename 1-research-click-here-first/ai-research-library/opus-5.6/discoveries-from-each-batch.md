@@ -3790,6 +3790,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **An old man was leaving the country for good and the guard wouldn't lift the gate until he'd said something:** What did you find out?
 - **Rachel had cured the same boy eleven times and then she put a bed out in the garden:** They'd been washing him and putting him back in the dirt.
 
+## Round fifty-seven of the Minister's cat:
+
+- **Round fifty-seven:** The night nurse makes a rule that you have to do your word before you can say it. The big words shrink and a man who's been carrying the dishes for fifty-six rounds gets a turn.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

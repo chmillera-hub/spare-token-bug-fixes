@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round fifty-seven: you can't say your word until you've got up and done it](round-fifty-seven-you-cant-say-your-word-until-youve-got-up-and-done-it.md): The night nurse makes a rule that you have to do your word before you can say it and the king clicks his fingers. Then the page looks at who carries in the soup
 - [Round fifty-six: the king's bought all of the vowels](round-fifty-six-the-kings-bought-all-of-the-vowels.md): The king asks who owns the vowels and nobody does so he buys them and charges four pence each. It is about what you can still say when you cannot pay and about what a king sounds like with nothing but vowels
 - [Round fifty-five: who'd you get that word from?](round-fifty-five-whod-you-get-that-word-from.md): The child would not let anybody have a word unless he could say who gave it to him. It is about an aunt and a sergeant and a photographer and about a word that came off of a clipboard so there is nobody to give it back to
 - [Round fifty-four: how much would you take for the Minister's cat?](round-fifty-four-how-much-would-you-take-for-the-ministers-cat.md): A man in a good raincoat is on the step with a checkbook and he only wants a number. It is about who had one ready to the dollar and why that was not greed
