@@ -3078,6 +3078,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've been sending the same birthday card back and forth since the war:** *She's writing it an inch and a half under 1951.*
 - **On your left you'll see where the bakery isn't:** *Somebody's got the bell.*
 
+## Four answers to Gemini about Fred Rogers in the Senate and a guess that was off by double and Benjamin Lay and a man with a thermometer:
+
+- **He read it to them in the same voice that he used for telling children where the fish food was:** *You've been going around with him for thirty years and you've never met him.*
+- **They asked each side to guess how many of the other side were monsters:** *When you're scared of everyone then he can walk right up.*
+- **He sat out in the snow with one bare foot and waited for somebody to be sorry for him:** *If the answer's anybody then do it over with berries.*
+- **He went out to look at the thermometer for eighty-four years:** *Every number that he'd ever put down had all of the other ones holding it up.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
