@@ -50,7 +50,7 @@ And call at noon. If you only do one thing off of this whole page then do that o
 
 You aren't and nobody's asked you to be one. There are people who are trained for this and some of them are wonderful and if she'd like one then help her to find one and offer to sit in the waiting room. I'm only a bit tired of how fast it's said. She calls up at eleven and somebody says "have you thought about talking to someone?" *She was. She was talking to you.* There's a whole country in which everybody's referring everybody else to somebody who's got an opening in March.
 
-I'll be rude about who's done that. If you make it cost two hundred dollars to be listened to then you've turned a thing that every village had for nothing into something with a waiting list. They'll tell you to reach out and it's on the poster. The insurance company that paid for the poster covers six visits.
+Somebody decided on that. If you make it cost two hundred dollars to be listened to then you've turned a thing that every village had for nothing into something with a waiting list. They'll tell you to reach out and it's on the poster. The insurance company that paid for the poster covers six visits.
 
 - **If you own the insurance company** then take the six off.
 - **If you run a phone company** then nobody ought to be cut off in the middle of one of those since she was late with a bill.

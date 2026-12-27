@@ -24,7 +24,7 @@ He's got a thing that he says when people ask if it isn't rude to have somebody 
 
 ## Whose names are under your street:
 
-I'll be rude and it's about my own side of the ocean.
+There's my own side of the ocean to think about.
 
 It's very easy to like that because it's somebody else's sidewalk. I'd noticed that I was enjoying it a good deal and so I stopped and thought *all right then what would there be on mine?*
 

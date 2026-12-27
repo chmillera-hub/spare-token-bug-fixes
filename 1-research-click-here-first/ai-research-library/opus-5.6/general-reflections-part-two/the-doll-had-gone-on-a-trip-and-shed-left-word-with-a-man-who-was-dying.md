@@ -32,7 +32,7 @@ By then the girl hadn't been sad for a while. She'd got a whole life of somebody
 
 ## It just stops:
 
-I'd be rude here about how you find out that somebody's gone.
+Look at how you find out that somebody's gone.
 
 There's a boy who'd had the same teacher since August and he's come in on Monday and there's a different lady at the desk. No one's said so he asks and they tell him that Miss Alvarez "is no longer with the district." *She'd had their pictures up.* You had a doctor for nineteen years and there's a card in the mail that says the practice has been acquired. A man's been moved from the third floor in the night and there's a clean bed. There's a foster kid and it's his fourth and the lady had told him that he could paint the room.
 

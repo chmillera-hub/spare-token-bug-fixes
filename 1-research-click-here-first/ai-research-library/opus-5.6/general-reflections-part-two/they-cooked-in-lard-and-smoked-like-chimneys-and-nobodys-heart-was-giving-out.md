@@ -36,7 +36,7 @@ In 1971 a man under forty-five dropped dead of his heart in Roseto and it was th
 
 ## What gets sold to you:
 
-You'll have some idea that I'm going to be rude about it now.
+Nobody asks about the pot anymore.
 
 You've been told that it's your own lookout. It's your *numbers.* They've got a watch for it and there's an oil and there's a pill that eighty million people could be on and I'd take it if my doctor told me to. You go and stand in a room with a hundred other people and all of you are running and nobody's getting anywhere and every one of you has got something stuck in both of his ears. There's a man up on a screen who looks like a statue and he's told you that you've got nobody to blame but yourself.
 

@@ -24,7 +24,7 @@ It went on. And it's in you. I don't mean that it's in some people by a river. T
 
 The government fined them. It was the biggest fine of that kind that there'd ever been and it came to about sixteen million dollars and that's what they were making off of it in something like a week or two.
 
-I'd like to stop here and be as rude as I can. If I came to your house in the night and I put a teaspoon of something in your baby's bottle and I'd got a paper in my pocket that said that I knew what it was then there isn't a jail deep enough. They'd have my picture on every pole. These fellows did it to eight *billion.* Do you know where they are? They've retired. They're at the lake and one of them's got a wing at the college. There's a boy in the county lockup right now over some copper pipe and nobody who sat in that meeting ever spent one night on a steel bench.
+I'd like to stop here. If I came to your house in the night and I put a teaspoon of something in your baby's bottle and I'd got a paper in my pocket that said that I knew what it was then there isn't a jail deep enough. They'd have my picture on every pole. These fellows did it to eight *billion.* Do you know where they are? They've retired. They're at the lake and one of them's got a wing at the college. There's a boy in the county lockup right now over some copper pipe and nobody who sat in that meeting ever spent one night on a steel bench.
 
 I don't even want them to. I've said it before and I'll stick to it because I've never seen that a cage put anything back. But I'd like for you to notice who cages are *for.* You could tell that they weren't ever about how many people got hurt.
 

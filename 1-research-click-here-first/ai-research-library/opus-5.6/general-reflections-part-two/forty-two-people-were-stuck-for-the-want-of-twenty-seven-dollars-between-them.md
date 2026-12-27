@@ -28,7 +28,7 @@ So Yunus told him "they just did."
 
 ## The man who comes in the morning:
 
-I'd like to be rude about him since he's done so well for himself.
+The man who comes in the morning has done very well for himself.
 
 He's got a storefront now. It's yellow. You'll find it next to the laundry and there are more of those in this country than there are McDonald's and they'll let you have three hundred until Friday. The three hundred's to fix your car so that you can get to work to pay him. By the time that it's been a year then you've given him nine hundred and you still owe him the three.
 

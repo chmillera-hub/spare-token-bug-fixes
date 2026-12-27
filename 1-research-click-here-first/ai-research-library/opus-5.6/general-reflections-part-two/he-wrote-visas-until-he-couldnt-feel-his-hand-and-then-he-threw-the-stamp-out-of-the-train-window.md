@@ -38,13 +38,13 @@ There were two hundred thousand Jews in that country who weren't in that line.
 
 ## A stamp in your own drawer:
 
-I'd like to be rude to someone and I'm not sure where he sits.
+There's a consul in nearly every office.
 
 He's very nice and he's got a plant. There's a woman across from him who's been told that her claim's been denied and he can see on his screen that it's because box eleven's blank. *He could put a one in it.* He knows what it's supposed to be. He tells her that she'll need to send it in again and that it's sixty days. "I'm so sorry. I don't make the rules."
 
 He doesn't but somebody does. There's a man four floors up who made box eleven and he made it so that a certain number of people would leave it blank. That's his whole trade. It's called *friction* and there's a conference for it and he'd been given a number to get down to. And he can't do one bit of it with his own hand because he wouldn't know where to find the drawer and he needs about eleven thousand nice people with a plant.
 
-I'm rude to the one upstairs. To the one with the plant I'd only say *that he's the consul.* It may feel to you as if you're about the smallest thing in the building and he'd felt that. You've been thinking that they've got all of the power and they've got none and they've had to borrow yours.
+It's the one upstairs whom I'm after. To the one with the plant I'd only say *that he's the consul.* It may feel to you as if you're about the smallest thing in the building and he'd felt that. You've been thinking that they've got all of the power and they've got none and they've had to borrow yours.
 
 ## He got fired for it:
 

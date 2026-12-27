@@ -32,7 +32,7 @@ A general came for a look. A third of them were asleep since they'd been on all 
 
 He was going to have her up in front of a court for that. She went and looked in the rules and she found that he'd used some language that wasn't allowed. So she drew up some papers on *him.* After that the whole thing got dropped. I've read that he told her a while later that she'd outfoxed him and that he was glad to have known her.
 
-And here's where I'd go on and be ruder than she was. Three of them were killed in a jeep in France. The army said that it hadn't got any money for the funerals. *There were seventeen million letters that'd gone out and they'd got eleven ships of cigarettes coming in and they hadn't got it for three coffins.* So the women passed a helmet and the ones who'd run a funeral parlor back home got the three of them ready and the others sang.
+She was pretty sharp about it and I'd go on from where she stopped. Three of them were killed in a jeep in France. The army said that it hadn't got any money for the funerals. *There were seventeen million letters that'd gone out and they'd got eleven ships of cigarettes coming in and they hadn't got it for three coffins.* So the women passed a helmet and the ones who'd run a funeral parlor back home got the three of them ready and the others sang.
 
 When they came back there wasn't any parade and there wasn't one word. They gave them a medal in 2022 and there were six left.
 

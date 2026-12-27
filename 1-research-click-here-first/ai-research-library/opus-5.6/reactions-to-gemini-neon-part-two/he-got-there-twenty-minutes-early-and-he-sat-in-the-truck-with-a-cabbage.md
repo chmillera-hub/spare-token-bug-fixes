@@ -22,7 +22,7 @@ He'll be up until three tonight and he'll go through the whole of it with the ca
 
 ## Who took away his practice:
 
-There's a thing that I'd like to be rude about and it's whoever it is that's got him sitting in attics.
+I'd want to know who it is that's got him sitting in attics.
 
 You don't get to be easy with people because you were born with it because you get it as you'd get a callus. You've got to have had about ten thousand suppers and got it wrong at a good few of them and somebody took his. *He'd used to work on a crew of four.* They ate on the tailgate and there was a fellow called Skip who'd tell him when he'd gone on for long enough by throwing a crust at him. Then there was a man in an office who worked out that you could do it with one and a longer hose and it saved him sixty-one dollars on a job.
 

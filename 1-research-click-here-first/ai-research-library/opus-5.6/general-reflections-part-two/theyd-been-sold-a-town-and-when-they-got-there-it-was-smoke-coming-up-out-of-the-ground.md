@@ -32,7 +32,7 @@ There was a state with a treasury and there was a railroad that had been given a
 
 I've seen that so often that I've about given up on its being an accident. It's who's been cold so if you want to know who'll stop for you then you could look at who's got nothing in the trunk.
 
-And I'll be rude about the handbill because somebody's printing one this morning and it's got a palm tree on it. They'll tell you that there's work and that there's housing included and that you'd only have to get yourself here. She'll have sold her mother's sewing machine. He'll have driven nineteen hundred miles with everybody in the back. *And it's eleven to a room and it's not eighteen an hour and it's twelve and he'll have to pay for his own boots.* Or it's the college with a fountain on the front of the brochure and it's shut in two years and she'd borrowed forty thousand for it. Whoever makes those up is never there on the day that you get off of the wagon because he's got the next train to fill.
+Somebody's printing that handbill this morning and it's got a palm tree on it. They'll tell you that there's work and that there's housing included and that you'd only have to get yourself here. She'll have sold her mother's sewing machine. He'll have driven nineteen hundred miles with everybody in the back. *And it's eleven to a room and it's not eighteen an hour and it's twelve and he'll have to pay for his own boots.* Or it's the college with a fountain on the front of the brochure and it's shut in two years and she'd borrowed forty thousand for it. Whoever makes those up is never there on the day that you get off of the wagon because he's got the next train to fill.
 
 ## You can't blame them for selling hope:
 

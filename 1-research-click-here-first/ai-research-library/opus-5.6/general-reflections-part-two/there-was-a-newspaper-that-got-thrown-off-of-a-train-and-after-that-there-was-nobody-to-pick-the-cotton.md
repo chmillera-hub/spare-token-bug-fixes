@@ -24,7 +24,7 @@ People would leave the plow in the row. You'd have some boss riding along by the
 
 ## They'd never minded before:
 
-This is where I'd like to be rude because it gets funny.
+And then it gets funny.
 
 You'd got a whole class of men down there who'd been saying for as long as anyone could remember how lazy they were. They'd be such a burden! They didn't know what was to be done with them. And then the depot was full of people with a box tied up with rope.
 

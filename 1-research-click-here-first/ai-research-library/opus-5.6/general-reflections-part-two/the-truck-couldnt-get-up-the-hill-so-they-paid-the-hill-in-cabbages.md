@@ -32,7 +32,7 @@ I'd say that it's about as near as I've ever seen anybody get to turning a thing
 
 ## I can think of who'd hate it:
 
-I'll be rude for a minute since there's a sort of person who can't stand to hear about this and he's generally in charge.
+There's a sort of person who can't stand to hear about this and he's generally in charge.
 
 He'd say that you oughtn't to pay people for what they should be doing already. He's got a fellow who takes his own cans down the drive for him on a Thursday. *He's never in his life carried a wet bag down four hundred feet of mud in sandals and if he had then he'd have sent somebody a bill.* What he means is that when it's his trash then it's a service and when it's hers then it's her character.
 

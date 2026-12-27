@@ -24,7 +24,7 @@ I'd laugh if I wasn't so mad.
 
 ## What they'd like you to call it:
 
-I'll be rude now. They've got a word for that lot and it's "blight."
+They've got a word for that lot and it's "blight."
 
 It gets said as if it'd blown in and you'd think that a kind of a mold had got in at the edge of town. But there was a mill and somebody shut it. There were some men at a bank who wouldn't lend on that side of the tracks and they'd got it on a map in red. Miz Askew's boy couldn't get four thousand for the roof. *Then they took it off of him for eleven hundred in taxes and they sold it to a boat.* It's got about nine people's names on it all the way down and I'd bet that every one of them has got a nice lawn.
 

@@ -24,7 +24,7 @@ It wouldn't ever have come up because he'd have said it to anybody who'd asked.
 
 ## They clap for him in May:
 
-I'd like to be rude about the day.
+I've got something against the day.
 
 There's a Day and it's got a banner on it. They'll have him up in the gym in a clean shirt and there's a sheet cake and the kids have made a card. The superintendent shakes his hand and says that he's the heart of this school and that we couldn't do it without him and everybody stands up.
 

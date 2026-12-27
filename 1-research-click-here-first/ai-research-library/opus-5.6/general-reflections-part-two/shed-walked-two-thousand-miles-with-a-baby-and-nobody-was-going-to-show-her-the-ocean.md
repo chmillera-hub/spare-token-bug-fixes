@@ -30,7 +30,7 @@ One of the captains put down what she said and it's nearly the only time that yo
 
 The whole lot of them had been there for a month and a half! It was a few miles off but nobody'd thought to mention it. They could hear it from the fort at night.
 
-I'd like to be rude about that although I don't even dislike him because he was all right as they went and he called the baby Pomp and he'd danced him on his knee. But he'd had her along for nine months and it hadn't once gone through his head that she might *want* something. She was who dug the roots.
+I don't dislike him because he was all right as they went and he called the baby Pomp and he'd danced him on his knee. But he'd had her along for nine months and it hadn't once gone through his head that she might *want* something. She was who dug the roots.
 
 You could ask her for anything because she was a very handy person to have about.
 

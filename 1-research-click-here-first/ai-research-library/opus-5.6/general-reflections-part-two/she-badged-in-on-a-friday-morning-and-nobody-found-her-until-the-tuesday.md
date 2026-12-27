@@ -4,7 +4,7 @@
 
 This one happened. I'm going from what I remember of the news in the summer of 2024 and I'm not going to put her name down since she had people and she was a good deal more than what I'm about to use her for. She was sixty and she worked for a very big bank in an office out in Arizona and she came in at about seven on a Friday. She died at her desk. *There were folks in and out of that building the whole time and it was four days.*
 
-I'd like to be careful with her and I'd like to be as rude as I know how about everything else. My claim's that nobody in there was a bad person and that it couldn't have happened by accident. It takes a tremendous amount of planning to build a place where somebody can be dead for four days and the only thing in the whole outfit that knows that she's there is the *door.*
+I'd like to be careful with her and I don't mean to be careful with anything else. My claim's that nobody in there was a bad person and that it couldn't have happened by accident. It takes a tremendous amount of planning to build a place where somebody can be dead for four days and the only thing in the whole outfit that knows that she's there is the *door.*
 
 ## The door knew:
 

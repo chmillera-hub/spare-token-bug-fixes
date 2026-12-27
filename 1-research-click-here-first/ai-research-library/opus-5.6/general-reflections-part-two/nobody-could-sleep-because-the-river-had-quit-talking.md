@@ -16,7 +16,7 @@ They'd call it progress. The dam was for the lights and it was so that barges co
 
 A treaty from 1855 with the president's name on it said that they could fish there for as long as they liked. So you couldn't just do it so they had some lawyers in and they worked out what a waterfall was worth. *It came to about thirty-seven hundred dollars for each person.* The chief there was named Tommy Thompson and he was about a hundred years old and he'd been in charge of the fishing since he was twenty. He wouldn't take it since he told them that he wasn't ever going to sign his name for his salmon. He was in a nursing home by the time that they shut the gates and somebody had to go and tell him. They said that he cried like it was a child.
 
-I'll be rude about who came out to watch.
+You ought to see who came out to watch.
 
 There was a band and there were men in overcoats who'd got a ribbon and a speech and somebody had a very fine lunch laid on. They'd bought it and paid for it and they'd got the paper and so there couldn't be anything wrong with it. *You see that everywhere when somebody's got all of the power. He'll always want to pay you.* It isn't so that you'll have the money. It's so that he'll have a receipt because if you've got a receipt then it wasn't taken and you can sleep.
 

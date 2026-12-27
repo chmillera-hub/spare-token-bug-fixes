@@ -30,7 +30,7 @@ So you've got a whole town that's being wound up like a clock and there isn't on
 
 ## More drums:
 
-It's five hundred years on and I'm rude about it because I had an email from them this morning and you did as well.
+It's five hundred years on and I had an email from them this morning and you did as well.
 
 You're worn to a thread. You've got two jobs and your back's gone and you're awake at three with your jaw shut like a trap and you've told somebody. *And they've hired you a band* so there's a challenge on. It's ten thousand steps and there's a leader board and there's a webinar at noon on resilience and it's mandatory. They've got a man in to teach you to breathe and he's very nice and he's only got the twenty minutes because you've got to be back on the floor.
 

@@ -26,7 +26,7 @@ I'd like you to think about that truck before noon.
 
 The truck hadn't got anything the matter with it since it'd been paid for. It'd got a man and a machine and gas in it and it was right there on the street where the sick people were. If you'd called up the city to say that nobody was doing anything about TB in East Harlem then they'd have told you that there was a mobile unit. They'd have sent you a picture of it. *It was open from noon to six.* So a man who's washing dishes from ten until eight could look at it out of the window.
 
-And that's what I'd like to be rude about because you're surrounded by those.
+You're surrounded by those.
 
 You'll find a food pantry that's open on the second Tuesday from ten until eleven-thirty and you've got to bring a bill. There's a clinic and it's free and the first thing that they've got's in May. There's the number that's there for you day or night and you're the forty-first caller. There's a law about the heat and there's one inspector. *They've got one of everything so that if anybody asks then they can point at it.* There's somebody whose whole career it's been to make sure that there's a truck. He's never in his life gone and stood next to it to see if anybody got on.
 

@@ -34,7 +34,7 @@ I've made her up but I'd bet you that there was one.
 
 ## Who has got the rope:
 
-I'd like to be rude about the fifty pounds.
+It's the fifty pounds that sticks in me.
 
 It's such a *small* sort of a meanness and I believe that it's the kind that you've got to look out for. Everybody could see what was happening because it'd been in all of the papers in November with the glass in the street. And there was a man in a government with a decent haircut and he said that they'd be glad to help as long as it was only the little ones and as long as it didn't cost anything and as long as they'd be going home again after.
 

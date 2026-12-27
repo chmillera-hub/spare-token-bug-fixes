@@ -22,7 +22,7 @@ And it only works if everyone does it. That's how it is with pretending because 
 
 ## There was a real one:
 
-I said that I'd be rude and I've saved this up.
+I've been saving something up.
 
 A very fancy hotel's in the mountains in West Virginia with columns on it. It's got a golf course and they'll bring you a peach at breakfast that's been cut up like a flower. And right at that time when children in Brooklyn were being told to put a newspaper over their heads somebody came and said that he was going to add on a wing.
 

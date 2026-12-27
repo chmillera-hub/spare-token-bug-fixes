@@ -18,7 +18,7 @@ And there were the tissues and he'd never thought about it but people cry at tho
 
 ## What they were told:
 
-Here's where I'm going to be rude. I've got nothing to say against a single person who was in one of those chairs. They came for the same reason that people go to a well. I want to talk about the two who had the microphone.
+I've got nothing to say against a single person who was in one of those chairs. They came for the same reason that people go to a well. I want to talk about the two who had the microphone.
 
 Each of them flew in. There's a road from the airport and it goes by a trailer court and a plant that's shut and a place that buys blood. Each of them had it read out to him in the car by somebody with a tablet. *Forgotten. It tests very well here.*
 

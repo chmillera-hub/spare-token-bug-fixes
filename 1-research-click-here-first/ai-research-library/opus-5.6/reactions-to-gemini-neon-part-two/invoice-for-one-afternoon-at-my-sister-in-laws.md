@@ -40,7 +40,7 @@ When you're with somebody who's safe then you can let the whole crew go home. Th
 
 ## There are people who've got to do it all week:
 
-I'd be sorry to leave that out and I'd like to be rude about it.
+I'd be sorry to leave that out.
 
 You've got to go to your sister-in-law's four times in a year. There's a girl on the desk at a hotel who does all eleven of those from seven until three and she gets paid for the one. If you're the only Black man in that meeting then you've got *Weather* going and *Editing* and *Translation* the whole day long and you've got it to do as well as your job and there's a review in June and it says that you could be a bit more relaxed. A woman's got a manager who's always just behind her chair. He'd tell you that they're all very informal there.
 

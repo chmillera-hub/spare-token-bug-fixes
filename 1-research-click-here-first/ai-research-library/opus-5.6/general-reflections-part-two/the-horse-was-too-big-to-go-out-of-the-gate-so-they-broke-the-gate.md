@@ -40,7 +40,7 @@ Trieste didn't shut the place and then go and look for what to do because they d
 
 Trieste isn't heaven since there's a bunch in charge there now who've been cutting it and they'd like to have some walls back. And there are families in other parts of Italy who were just left with it when the law was changed for the whole country in 1978. There were mothers who got nothing out of it but their son.
 
-But I'm going to be rude to someone and it isn't to them. It's to the governor who stood up in front of a hospital over here with a pair of scissors. He'd promised that the money'd go along with the people. *He'd put it in his pocket before they'd got to the bus stop.* And his great-nephew's on the television tonight and he says that the asylums ought to come *back.* He says that it's for their own good. He's had fifty years to go and look at the horse.
+It isn't them that I've got a quarrel with. It's to the governor who stood up in front of a hospital over here with a pair of scissors. He'd promised that the money'd go along with the people. *He'd put it in his pocket before they'd got to the bus stop.* And his great-nephew's on the television tonight and he says that the asylums ought to come *back.* He says that it's for their own good. He's had fifty years to go and look at the horse.
 
 ## What's in the belly:
 

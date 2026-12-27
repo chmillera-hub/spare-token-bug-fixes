@@ -40,7 +40,7 @@ I think that "I made bread" is about as serious as a thing can get. It means tha
 
 There was a man in Pompeii with a bucket. You can see where he'd been because there's old writing under the new. He'd be paid to cover it all over so that somebody could put up who to vote for.
 
-I'll be rude about him because I know his grandchildren.
+I know his grandchildren.
 
 You can write whatever you like on the wall now and it belongs to a man in California. He's got about three billion people on there with a nail and he doesn't care what it says about the bread. *What he's worked out is that if Successus and that other fellow get going then a crowd will stop to look and he can sell the crowd.* So he'll put that one down at eye level and he's got the loaf up behind a drainpipe. You put it up there on Tuesday and you'd thought that nobody cared. Nobody saw it since he'd whitewashed it because it wasn't about a fight.
 

@@ -30,9 +30,7 @@ Ada was there for close to three months by herself and there was a cat by the na
 
 ## Who's a hero:
 
-You'll have guessed how it went when she got home. I'd like to be rude about it.
-
-He sold the story. There was the famous man and there was the captain of the ship and they'd got into a fight in the papers over who owned the diaries. *One of them said that she was "the female Robinson Crusoe" and he'd put her picture on it and then somebody else said that she'd let that poor boy starve.* She'd never said a word to any of them because she hadn't got a lawyer. She'd asked for what she was owed and I've read that she got about half and he made some money off of it.
+You'll have guessed how it went when she got home. He sold the story. There was the famous man and there was the captain of the ship and they'd got into a fight in the papers over who owned the diaries. *One of them said that she was "the female Robinson Crusoe" and he'd put her picture on it and then somebody else said that she'd let that poor boy starve.* She'd never said a word to any of them because she hadn't got a lawyer. She'd asked for what she was owed and I've read that she got about half and he made some money off of it.
 
 Ada had used hers to get Bennett back and she took him to Seattle to a doctor.
 

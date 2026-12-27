@@ -28,7 +28,7 @@ The new man didn't want it going because he'd have had to explain it. So he got 
 
 So it stopped at ten to eleven or thereabouts. *There was a clock that was going and an official of the government of France had paid a man to have it not go.*
 
-I'll be rude about him now but it's hard to since he did it so well himself.
+You could nearly admire him since he did it so well himself.
 
 You've got that fellow where you live. There's a lot on the corner with a fence around it and somebody went in there and planted beans and the city sent out a truck and pulled up the beans. A man built some little wooden houses for people who were sleeping on the bridge in the winter and they came with a claw on a crane. Somebody'd put down a wood plank so that a wheelchair could get up a curb and there was a *notice* on it by Thursday. It hadn't been fixed for eleven years. It wasn't on the list and then somebody fixes it and *now* there's a man there and he's got a form.
 

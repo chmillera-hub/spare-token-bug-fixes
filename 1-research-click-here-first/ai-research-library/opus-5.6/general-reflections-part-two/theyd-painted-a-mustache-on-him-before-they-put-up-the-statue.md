@@ -34,7 +34,7 @@ So I expect that everybody'd like to think that he would've been one of the ones
 
 ## What they did with him after that:
 
-I'm going to be rude for a while because it gets worse.
+It gets worse.
 
 There were some men in charge of that country who'd noticed what a good thing it'd be to have about just then. They were getting ready for a war. So here's a dog who'll go where he's told and he doesn't ask what for and he'll wait until he drops. They had him in the schoolbooks. *You're to be like that and it's the Emperor who's getting off of the train.* They cast him in bronze in 1934 while he was still alive and they'd got him there at his own unveiling.
 

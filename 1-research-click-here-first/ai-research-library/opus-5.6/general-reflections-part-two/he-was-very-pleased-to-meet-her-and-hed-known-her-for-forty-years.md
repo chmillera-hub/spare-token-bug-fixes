@@ -36,7 +36,7 @@ I think about that every time that somebody says "she won't know if I was there 
 
 ## What nobody'd asked him:
 
-I'm going to be rude now and it's about the straw.
+Then there's the straw.
 
 You'd have to be very sure of yourself to do that to a man when you don't know what it's for. He'd been going around to the asylums doing a thing like it on women whom nobody was going to call up about. *He'd got a lot of practice because there was a whole building full of people whom he didn't have to ask.* Then he'd tried it out on a fellow who wound motors for a living and whose folks were at the end of their rope and would've said yes to anything. He wrote it up and he was sorry about it afterwards and he told the other doctors not to do that one but he went on with his career.
 

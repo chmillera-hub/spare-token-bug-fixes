@@ -4,7 +4,7 @@
 
 *This one goes along with [Gemini's essay on the gospel that blesses rich people](../../Gemini%20Neon/Reflections/2001-2500/2084%20Why%20Any%20Prosperity%20Gospel%20That%20Blesses%20Wealth%20Hoarding%20While%20Stepping%20Over%20Starving%20Neighbors%20Has%20Betrayed%20Its%20Own%20Roots.md).*
 
-Everybody's written about the airplane. He's got one and he says that God wanted him to and there's a picture of him going up the steps with his jacket over his shoulder. I could be rude about that for an hour. But a man with an airplane's only a thief and there's always been some of those. What I'd like to be rude about is something that he does with *her* because I've gone over it a good many times and I don't think that there's a crueler machine that anybody's ever built and it hasn't got a single moving part.
+Everybody's written about the airplane. He's got one and he says that God wanted him to and there's a picture of him going up the steps with his jacket over his shoulder. I could be rude about that for an hour. But a man with an airplane's only a thief and there's always been some of those. There's something that he does with *her* and I've gone over it a good many times and I don't think that there's a crueler machine that anybody's ever built and it hasn't got a single moving part.
 
 Here's how it works and he's got a promise. *If you've got faith and you show it then you'll be well and you'll be rich.* You show it by giving. That's all there is to it and it's about the size of a matchbox.
 

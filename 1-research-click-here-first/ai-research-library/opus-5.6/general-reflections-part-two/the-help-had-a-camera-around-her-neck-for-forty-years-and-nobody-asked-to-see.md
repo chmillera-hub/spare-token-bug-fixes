@@ -22,7 +22,7 @@ The families liked her as far as I can tell because a few of them even paid for 
 
 ## Who else is in the house:
 
-I'd like to be rude about the drawer.
+I'd like to go through the rest of the drawers.
 
 You could go through your day tomorrow and count who's only got a job on. There's the lady at the front desk and she's got four languages. The man who does the leaves was a judge in the place that he'd had to leave. There's a boy who's bringing you your Thai food and he's going to work out something about how a cell folds up if he ever gets three nights in a row to sleep. *Not one of them's going to say so because nobody likes to hear it from the help.*
 

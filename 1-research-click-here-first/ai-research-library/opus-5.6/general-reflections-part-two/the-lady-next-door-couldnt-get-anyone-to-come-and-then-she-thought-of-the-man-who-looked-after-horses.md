@@ -22,7 +22,7 @@ Reporters who were there put down that they'd seen grown men crying. She'd said 
 
 ## Everybody was sorry:
 
-I'd like to look at the four months and I'll try to be as rude as they've got coming.
+I'd like to look at the four months.
 
 Nobody had told Etta that it was all right. There's the policeman and he'd got daughters and he'd have liked to do something. There was the man at the charity in a good warm room and he'd shown her the rule. *Each one of them had handed it on to somebody else as nicely as you'd pass the salt.* You could have gone around that call until spring and you'd have been thanked for your concern every single time.
 

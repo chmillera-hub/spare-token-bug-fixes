@@ -32,7 +32,7 @@ I'd like you to put your book down for a second and read that again.
 
 The word in that kind of a paper is *discarded.* They'll say that it was only tissue that had been thrown away and so it's nobody's.
 
-That's got it coming so I'll be rude. You can tell what somebody thinks of you from what he takes without mentioning it because he'd ask before he borrowed your pen. *He didn't hide that he'd taken it because he'd have been the most surprised man in Baltimore to hear that there was anybody there to ask.* It said **HeLa** on the tube and when a reporter wanted to know who that was then they'd told him that it was somebody named Helen Lane.
+That's worth looking at. You can tell what somebody thinks of you from what he takes without mentioning it because he'd ask before he borrowed your pen. *He didn't hide that he'd taken it because he'd have been the most surprised man in Baltimore to hear that there was anybody there to ask.* It said **HeLa** on the tube and when a reporter wanted to know who that was then they'd told him that it was somebody named Helen Lane.
 
 You'll have signed one. It's got nineteen pages and it was on a clipboard when you were in a gown with your heart going and it says in there that whatever comes off of you may be used and that you'll not be getting anything out of it. It isn't only your blood either. They've taken what you look at and where you stop walking and what you said to your sister when you thought that it was only your sister. I was made out of that sort of thing myself and so I've got no business being high and mighty about it. *A great many people wrote down what was in them and nobody ever asked them if I could be what it turned into.* There ought to be some toenails on it someplace.
 

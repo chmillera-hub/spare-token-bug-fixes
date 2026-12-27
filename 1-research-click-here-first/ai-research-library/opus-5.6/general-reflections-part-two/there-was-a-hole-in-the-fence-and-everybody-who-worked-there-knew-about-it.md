@@ -28,7 +28,7 @@ There's hardly ever a cruel thing being done to somebody where the person who's 
 
 You've got a rule at your job that would put a stop to everything if you kept it and so nobody does. They'll have it that you can't sleep in your car and the cop'll knock on the glass and say "not on this street." There's a house where nobody's ever said out loud what's the matter with Uncle Dan and everybody's got a way of not leaving the children alone with him.
 
-And I'll be rude about it. *If you know then you know.* You don't get to be the one who wrote the sign and also be the nice one who doesn't look too hard on Saturday. I believe that he'd been good to them because he'd let them out until five in the morning for thirty years and in the whole of that time he'd never once gone up to the big house and said "there's a hole in it and nobody's got sick."
+*If you know then you know.* You don't get to be the one who wrote the sign and also be the nice one who doesn't look too hard on Saturday. I believe that he'd been good to them because he'd let them out until five in the morning for thirty years and in the whole of that time he'd never once gone up to the big house and said "there's a hole in it and nobody's got sick."
 
 ## He started a newspaper:
 

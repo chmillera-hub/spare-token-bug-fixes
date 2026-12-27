@@ -32,7 +32,7 @@ You didn't tell it yourself because it'd be rude. Somebody who knew you would ha
 
 They took him to San Francisco and they gave him a room and he was very good company and he wasn't scared of the streetcars much. They'd had an airplane go over so that they could see his face and he laughed and asked them if there was a white man up there. *What had stopped him in the doorway was a theater. The show wasn't what did it and he never looked at that. He'd turned around in his seat and looked at all the people. He'd never seen more than about forty together in his life.*
 
-I'm going to be rude now about how nice they were.
+What bothers me is how nice they were.
 
 He lived in a museum. The people there were fond of him and I don't doubt that for a minute. But he'd got a bed in there and he'd got a job with a broom and on a Sunday he'd sit out in front and make arrowheads and there'd be a thousand people. *There was a man and he was in the case.* When he was dying the professor who loved him was off in the East and he'd written that nobody was to cut him up. He said that if they told him that it was for science then science could go to hell but it got there too late. They'd taken his brain out and sent it off in a jar and there it sat in a tank in Maryland and they'd lost track of it until 1999.
 

@@ -26,7 +26,7 @@ He knows about it since I've read what they say to each other. There are doctors
 
 But he can't. He's got the nine minutes and there are eleven more in the hall and there's a drawer with samples in it and nobody's ever left him a sample of a month's rent. So he does the kind thing that's within reach and she goes home and there's a name for it now. It's in her chart. *She's got something.*
 
-And I'd like to be rude about who that's handy for because it's very handy.
+And you'd want to know who that's handy for because it's very handy.
 
 There were three hundred families in that building and they all got the letter. By about Thanksgiving a hundred and ten of them couldn't sleep. If those hundred and ten had found each other in the hallway in their bathrobes then there'd have been somebody in trouble and it wouldn't have been them. What they've got in place of that is a hundred and ten little white bags with a staple. Each of them's been told that it's *in there* and that it's a kind of a chemistry. Each one of them's gone home to work on it. The fellow who sent the letters hasn't got to answer to anyone and he sleeps like a stone. I'd bet that he'd come out at a two.
 

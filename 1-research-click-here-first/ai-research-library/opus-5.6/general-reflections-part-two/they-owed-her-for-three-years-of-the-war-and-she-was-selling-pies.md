@@ -22,7 +22,7 @@ And on the way home with her army pass in her hand a conductor told her that she
 
 ## What Washington said:
 
-So she'd asked for what she was owed and I'd like for you to see how it went because I'm going to be rude.
+So she'd asked for what she was owed and I'd like for you to see how it went.
 
 The War Department wrote back in 1865 that they couldn't find that she'd ever been hired. A general and three colonels had put it in writing. *They hadn't got it on the right form.* She'd had some friends ask again and there was a banker and there was a man who'd been the Secretary of State. It got put down as "interesting." It went to a committee.
 

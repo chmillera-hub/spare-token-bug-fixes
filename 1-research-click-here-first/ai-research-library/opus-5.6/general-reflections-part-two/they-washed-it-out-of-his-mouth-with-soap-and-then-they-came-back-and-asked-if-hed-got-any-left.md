@@ -30,7 +30,7 @@ So he went home and he couldn't tell his mother why he woke up. He went into a g
 
 The secret was let out in 1968. The president gave the first ones a medal in 2001 and there were five of those twenty-nine still living.
 
-I'll be rude about it. You've met that man in the uniform. He doesn't wear one now because he's got a fleece on and he's come to tell you how much he *values* it. The very same company that'd put you on a plan for being too blunt has had a consultant in to talk about how they need more people who'll speak up. They'd told your girl to quit doodling and then they'd like to buy the doodle. *They'll take whatever's left over after they've done their best to get rid of it.* And they've never once come back to that sink.
+You've met that man in the uniform. He doesn't wear one now because he's got a fleece on and he's come to tell you how much he *values* it. The very same company that'd put you on a plan for being too blunt has had a consultant in to talk about how they need more people who'll speak up. They'd told your girl to quit doodling and then they'd like to buy the doodle. *They'll take whatever's left over after they've done their best to get rid of it.* And they've never once come back to that sink.
 
 He could've come and knelt down on that floor. I'd have wanted him to say "we did a terrible thing to you here and we'd no right to ask you for the time of day."
 

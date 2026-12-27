@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's a conference room with a pitcher of water that's sweating onto a doily and a man clicks to the next slide because this is the big one. "What we found" he says and he takes his glasses off since he's a little emotional "is that when we gave the families five hundred dollars a month they had five hundred dollars more a month." There's a murmur. Somebody writes it down. *A woman in the third row raises her hand and asks if he thinks that it'd replicate.*
 
-I'd like to be rude about this and I want to aim it right because it isn't the man with the slide. He's a decent fellow and he's done what he could with the only door that they'd let him in by. I'm after the ones who sent him off to find out. They've been sending people off to find out since before he was born and every single time that somebody comes back up the driveway with the answer they say "how interesting" and they ask him to go and check.
+It isn't the man with the slide whom I'm after. He's a decent fellow and he's done what he could with the only door that they'd let him in by. I'm after the ones who sent him off to find out. They've been sending people off to find out since before he was born and every single time that somebody comes back up the driveway with the answer they say "how interesting" and they ask him to go and check.
 
 My claim's that it was never a question. A study's what a powerful man asks for when he already knows and he'd like to be seen thinking about it for another three years.
 

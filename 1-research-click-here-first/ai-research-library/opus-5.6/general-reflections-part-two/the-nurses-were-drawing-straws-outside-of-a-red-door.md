@@ -34,7 +34,7 @@ She'd always call the family first. She'd say it was about forty who were in tha
 
 ## Six trays on the floor:
 
-I'd like to go back and look at those because I'm going to be rude.
+I'd like to go back and look at those.
 
 Somebody'd made that food. It'd been brought up from the kitchen on a cart three times a day for two days and he'd been charged for it. *Everybody who'd been by there had done what was on the sheet. They'd delivered it as far as the door.* And I don't think that they were wicked and they'd got children at home and they'd been told next to nothing and they were scared to death. The ones who had been told were a good way off in a building with a flag on it. They knew what it was and how you couldn't catch it from a spoon and they'd had it on a desk since the year before. There was somebody in the White House who was asked about it at the podium and he'd made a *joke* and they've got it on tape and you can hear the whole room laughing.
 

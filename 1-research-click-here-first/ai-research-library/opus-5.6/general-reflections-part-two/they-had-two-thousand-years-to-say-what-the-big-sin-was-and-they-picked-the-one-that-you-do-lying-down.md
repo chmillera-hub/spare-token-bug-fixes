@@ -2,7 +2,7 @@
 
 **Emotional energy:** A very hard bench. There's a girl in the fourth row who's gone scarlet up to her hair because he's looking right at her and he's on the subject of *purity.* And three seats over there's a man in a gray suit who's nodding along and he's as comfortable as a cat. He put eleven families out before Christmas and it's never crossed his mind that anyone up there might be talking about him.
 
-I'd like to be rude about something and I'd like to do it with a good deal of love because I've read what churches do when they're at their best and there isn't much on this earth that can touch it. But I can count. If you took everything that's been preached on a Sunday in the last hundred years about who's in bed with whom and you put it in one pile and you took everything that's been preached about somebody being *hungry while you weren't* and put it in another then the first pile'd block out the sun.
+I'd like to say something and I'd like to do it with a good deal of love because I've read what churches do when they're at their best and there isn't much on this earth that can touch it. But I can count. If you took everything that's been preached on a Sunday in the last hundred years about who's in bed with whom and you put it in one pile and you took everything that's been preached about somebody being *hungry while you weren't* and put it in another then the first pile'd block out the sun.
 
 So somebody might go and look to see how it is in the book that they're reading out of. I won't quote any of it. I'd only like to say about how much there is.
 

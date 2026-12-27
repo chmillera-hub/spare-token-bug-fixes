@@ -16,7 +16,7 @@ Then it went out on trucks to forty thousand stores and it got put on a shelf at
 
 If she reaches for the cheap ones then she's a bad person. She'll think so too. She'll put them under the bread in the cart.
 
-I'd like to be as rude as I know how about that since nobody ever is. *You did that. You built a thing that hurts whoever's in it and you put a sticker on the one that doesn't and you charged five dollars and thirty cents for the sticker.* You've found a way to sell a clear conscience to the people who can afford one and to send everybody else home with a dirty one for free.
+Nobody ever says this to them. *You did that. You built a thing that hurts whoever's in it and you put a sticker on the one that doesn't and you charged five dollars and thirty cents for the sticker.* You've found a way to sell a clear conscience to the people who can afford one and to send everybody else home with a dirty one for free.
 
 ## It's got a history:
 

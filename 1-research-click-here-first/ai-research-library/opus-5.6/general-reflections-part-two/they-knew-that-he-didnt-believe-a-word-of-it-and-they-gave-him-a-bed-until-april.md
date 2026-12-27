@@ -24,7 +24,7 @@ I'd like you to look at how those two are standing side by side and neither one'
 
 ## The ones who check:
 
-I'll be rude now and it won't take long since you know all of them.
+This won't take long since you know all of them.
 
 There's a place downtown with a cross on it and you can sleep there if you sit through the talk. That's all right with me and I don't mind a talk but there's a man at the back with a list and if you've dropped off then you're out. There's an apartment that you can have once you've shown that you're *motivated.* You'll need to have been clean for ninety days and to have kept your appointments and there's a lady who's got to write down that you're engaged in your own recovery. *She's got a word for the other ones. She says that they're only after the housing.*
 

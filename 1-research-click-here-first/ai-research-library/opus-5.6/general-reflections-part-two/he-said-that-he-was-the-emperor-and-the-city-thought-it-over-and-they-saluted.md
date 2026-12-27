@@ -36,7 +36,7 @@ He'd get as far as about the second block.
 
 There'd be a spike on the ledge where he'd used to sit. Somebody'd call it in because of the sword. There'd be four of them in a circle around him with their hands on their belts all shouting something different at an old man who's telling them who he is. *He'd be in the back of a car or he'd be dead.* If he's lucky then it's three days in a room with a drain in the floor and a shot and then he's out at the bus stop with a paper bag. And the room's about four thousand dollars a day and you could've fed him on that for a year.
 
-I'm going to be rude now for a different reason.
+There's a different kind of a crown going around now.
 
 Some very rich men are about today who think just what he did. They've each of them got it in their heads that they were picked and that they ought to tell everyone what to do. One's bought an island and one's got a town that he's named himself and there are flags for it. *And nobody's called it in.* They're on the stage at a conference in a very good chair and there's a line to shake hands. The only thing that I can see that's different is that Norton was broke. He'd wanted for there to be a bridge and he'd wanted to know if you'd eaten.
 

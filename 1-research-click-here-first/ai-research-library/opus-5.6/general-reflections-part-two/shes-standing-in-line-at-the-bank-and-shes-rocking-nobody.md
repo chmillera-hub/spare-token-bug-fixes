@@ -30,7 +30,7 @@ I don't know if anybody ever did it for you. Maybe you can't remember but if you
 
 ## Ten days:
 
-I'm going to be rude now for a while because of what we do with her.
+I'll tell you what gets done with her now.
 
 Just about one woman in four in this country's back at work inside of two weeks. I'd like for you to go and look at somebody who had a baby ten days ago. *She's still bleeding* and she's standing up at a register on a rubber mat and it's gone twenty past four and there's nobody on her hip and she's swaying so hard that a customer asks her if she's all right. Her shirt's wet and he's across town being bounced by a cousin who's fourteen.
 

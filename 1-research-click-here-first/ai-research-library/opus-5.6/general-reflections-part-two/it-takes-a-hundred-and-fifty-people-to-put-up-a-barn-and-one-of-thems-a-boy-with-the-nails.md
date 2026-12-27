@@ -28,7 +28,7 @@ He's not going to owe anybody and he won't write it down but he's been to thirty
 
 I'd call that insurance because they don't buy the other kind. *It's a policy that's been paid for in Saturdays.* And when he puts in his claim then nobody's going to send a man out to ask him if he'd left a lantern lit.
 
-That's what I'll be rude about. You've been paying one of those for twenty years and it's got a nice jingle. Then the water heater goes and there's a fellow who's never met you and he's paid by how little he can get you to take. He's got a phrase and it's "wear and tear." You'd have to call up nine times and each time you've got to tell a new one about the worst day of your life. *There's a hundred and fifty people on your block who'd each paid in and they've got a tower downtown with a waterfall in the lobby. You've built a barn all right but it's just not on your land.*
+You've been paying one of those for twenty years and it's got a nice jingle. Then the water heater goes and there's a fellow who's never met you and he's paid by how little he can get you to take. He's got a phrase and it's "wear and tear." You'd have to call up nine times and each time you've got to tell a new one about the worst day of your life. *There's a hundred and fifty people on your block who'd each paid in and they've got a tower downtown with a waterfall in the lobby. You've built a barn all right but it's just not on your land.*
 
 And it's got it fixed so that you'd never think to ask next door because you'd be ashamed to and you'd say "oh we've got insurance."
 

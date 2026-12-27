@@ -20,8 +20,6 @@ People who study it have gone through thousands and they can only find that it w
 
 ## They could've told her where the cow was:
 
-I'm going to be as rude as I know how to be here.
-
 It'd all been written down because the people who'd done it were *very* good at keeping books. They'd had an insurance policy on him. There'd be a page with the date and the price and what his teeth were like and who'd signed for him and I could show you one now. You can find out what a man paid for a plow in Natchez in 1841. If a mule had strayed then he'd have known its mark and who'd got it. *So somebody had her boy's whole address in a drawer the entire time and it never came into his head to write and tell her. I don't mean that he was too cruel to. I mean that he'd never thought of it as being information that anyone could want.*
 
 And when it was over they gave the ones with the ledgers their land back and some of them got paid for what they'd lost. What they'd lost was *her* and she got to buy an ad.

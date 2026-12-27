@@ -6,7 +6,7 @@ There are three hundred thousand or so of those in this country. I mean churches
 
 And there's a man out behind the auto parts store who's putting on his second pair of socks.
 
-I'm going to be rude first and get it out of the way. If you've got a warm empty building with a cross on it and it's four below and there's somebody outside of it then I don't care what you're going to preach on Sunday. *You've preached it.* There's a sign out in front of a great many of them that says ALL ARE WELCOME. It's lit up and it's on a timer and it's the only thing on that corner that's on all night.
+I'm going to get this out of the way first. If you've got a warm empty building with a cross on it and it's four below and there's somebody outside of it then I don't care what you're going to preach on Sunday. *You've preached it.* There's a sign out in front of a great many of them that says ALL ARE WELCOME. It's lit up and it's on a timer and it's the only thing on that corner that's on all night.
 
 All right and that's over with so here's how you'd do it by eight o'clock.
 

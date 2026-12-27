@@ -34,7 +34,7 @@ I'd bet you not because I'd bet that the only thing that anyone's ever given you
 
 ## Nineteen thousand dollars:
 
-Now I'll be rude about where it went.
+I found out where it went.
 
 A good many towns have got some of those schools now and they're lovely and there's a low shelf and there are the pegs. It'll be in an old house with a big tree. It's got a waiting list and it's nineteen thousand dollars a year and there's a man in tech who's put both of his in there and he'll tell you at supper about how they follow the child. *It was made for the ones on the stairs.* It was worked out by a woman sitting on the floor with the poorest little children in the whole of Italy and somebody's picked it up and carried it across town and shut the gate.
 

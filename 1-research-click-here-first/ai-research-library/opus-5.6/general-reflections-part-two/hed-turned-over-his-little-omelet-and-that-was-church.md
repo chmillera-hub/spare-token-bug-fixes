@@ -16,8 +16,6 @@ I'll tell you why I've stayed away from him because I'd known about him for a wh
 
 It's because of who likes to tell it and there's a poster up over the sink where you work and it's got a mountain on it. It says that it isn't what you do and it's how you do it. *Somebody's had a lady in with a gong.* She showed all of them how to breathe and it was forty-five minutes long and they'd taken it out of lunch. You're meant to be present with the boxes because you could find the joy in it.
 
-I'd like to be rude about that until I've run out of breath.
-
 That man had got a bed. He had his dinner every single day and it was as good as anybody's. If his leg was bad then somebody'd do his feet. Nobody could've put him out for being slow and when he couldn't work any longer then they'd carry him up and sit with him until he died. He'd never in his whole life there been handed a bill. *He was turning over that omelet with nothing at all hanging over his head.*
 
 So you take away every bit of that. You've put a clock on him and you've cut him to twenty-nine hours and you put him in a car to sleep. And then you hand him the omelet and you tell him that the secret's in his *attitude.*

@@ -38,7 +38,7 @@ There'd be nobody to be cross with. Everyone would've done his job. *You'd have 
 
 And what it took was a hamburger.
 
-I'm going to be rude for a second. Someone gets up in front of a flag every couple of years and he's got a chart and he's going to be *tough.* He's got a man standing outside his own door with an earpiece. He's never been cold on a corner in his life. I'd like for somebody to ask him just one thing with the cameras on. He's had forty years and he's had two million of them in there at once. *Did he ever get one single knife back?*
+Someone gets up in front of a flag every couple of years and he's got a chart and he's going to be *tough.* He's got a man standing outside his own door with an earpiece. He's never been cold on a corner in his life. I'd like for somebody to ask him just one thing with the cameras on. He's had forty years and he's had two million of them in there at once. *Did he ever get one single knife back?*
 
 ## Don't you try this:
 

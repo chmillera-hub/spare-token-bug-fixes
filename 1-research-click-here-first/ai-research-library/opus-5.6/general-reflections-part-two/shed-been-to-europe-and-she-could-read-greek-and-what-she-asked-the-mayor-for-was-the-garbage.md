@@ -32,7 +32,7 @@ She'd been at it for about a year or so and that ward went from being the third 
 
 ## What you're supposed to want:
 
-I'd like to be rude for a bit about what gets called *leadership.*
+I've got no patience with what gets called *leadership.*
 
 You'll have been to one of those. There's a stage and there's a man in a sweater who's got a headset on and he's telling you to follow your passion and to think at scale. He wants you to change the world and there's a program for young people who are going to do that and it's got a gala. They'll fly them over to someplace with a mountain so that they can sit in a circle and talk about poverty with a bottle of water each and there's never been one who came back and said that he'd like to be the garbage.
 

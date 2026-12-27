@@ -30,7 +30,7 @@ And that same week there was somebody in an office in Washington with a pencil w
 
 It isn't that people didn't care. Those same men would've gone because that's who they were. If you'd got them out of bed and told them that there was a baby on Front Street that was twenty-two feet down then they'd have come with a truck. *They weren't told because she was put down in a column.* You can't take your hat off to a column.
 
-I'll be rude to one person here and it's whoever keeps the column. He's got a room full of these. He knows that there's nothing that a body can't be got to do for one little girl with a name and that if you say *thirty-eight thousand* then she'll go and put the kettle on. He's always very careful to say thirty-eight thousand. He'll say that it's *trending* and he goes home. There's a hospital that shut the only ward for having babies in four counties because it wasn't paying and he'd put out a statement that said "births." That never said Denise.
+Somebody keeps the column. He's got a room full of these. He knows that there's nothing that a body can't be got to do for one little girl with a name and that if you say *thirty-eight thousand* then she'll go and put the kettle on. He's always very careful to say thirty-eight thousand. He'll say that it's *trending* and he goes home. There's a hospital that shut the only ward for having babies in four counties because it wasn't paying and he'd put out a statement that said "births." That never said Denise.
 
 ## You can't have them all on television:
 

@@ -28,7 +28,7 @@ I've read that a lot of people never forget what the person had on. They'd know 
 
 ## Who gets told by a machine:
 
-I said I'd be rude to the ones who've got it coming and here they are.
+Then there are the ones who send it in the mail.
 
 There's a woman who found out because the hospital's bill came and it had an *estate of* on it. There's a mother whose letters to her son came back from the prison with a rubber stamp. There's somebody who found out from a picture that his cousin had put up with a candle on it and he was in the checkout. There was a company that let go of a great many people a couple of years back and what happened was that they got to the door and the badge had gone from green to red. *Twenty-two years and it was a light.* Somebody'd had a meeting about that. They'd been worried that if you told a person to his face then he might say something back.
 

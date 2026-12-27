@@ -20,7 +20,7 @@ Do you see where it goes? The kindness can be as big as you want. You could give
 
 I don't want to be misunderstood here and I'd be ashamed if anybody put down a sandwich because of something that I'd said. If somebody's hungry today then what she needs is a sandwich today. I'd never say a word against whoever's holding it. The ones who'll stand in a cold church basement for thirty years are the best people whom I've ever read about.
 
-What I'm rude about is what gets done with them.
+It's what gets done with them that bothers me.
 
 There's a sort of a man who loves a volunteer. He'll come down for the picture. He'll put on the apron and he's got a joke about the hairnet. And he can sleep that night because it's *being taken care of.* If you added up what the basement gave out in a year then you'd find that it was about what he saved by cutting the thing that people used to get in the mail. So he took it out of one pocket and she's putting it back with her bare hands and he's got her on a poster. "This is the kind of community that we are" he says. It is! It's the kind of a community in which somebody of seventy-four's got to carry forty-pound bags of rice down the stairs because he wouldn't sign something.
 

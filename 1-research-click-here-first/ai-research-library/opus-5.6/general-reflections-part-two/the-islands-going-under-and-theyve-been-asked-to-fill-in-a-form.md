@@ -18,7 +18,7 @@ A man from there stood up in a bow tie and he cried and it was at one of those i
 
 *It was on everybody's phone by supper. They all said how powerful it was.*
 
-I'd like to be rude about that word because I've begun to be scared of it. When somebody tells you that you're being so powerful then have a look at what he's doing with his hands. Everybody in that room said it and then everybody went back to the hotel and somebody'd got to work on the sentence. They spent two nights on whether it ought to say "phase out" or if it could be "phase down." There were more people in that building from oil and gas than there were from any of the countries that were going under. *And he's still standing there in the water.*
+I've begun to be scared of that word. When somebody tells you that you're being so powerful then have a look at what he's doing with his hands. Everybody in that room said it and then everybody went back to the hotel and somebody'd got to work on the sentence. They spent two nights on whether it ought to say "phase out" or if it could be "phase down." There were more people in that building from oil and gas than there were from any of the countries that were going under. *And he's still standing there in the water.*
 
 ## So they're moving the country:
 

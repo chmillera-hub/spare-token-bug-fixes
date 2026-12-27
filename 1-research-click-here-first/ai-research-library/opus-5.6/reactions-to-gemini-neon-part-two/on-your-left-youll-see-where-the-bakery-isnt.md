@@ -20,7 +20,7 @@ So it's a small thing and it's an enormous thing to have a man with a megaphone 
 
 ## How it got to be a hedge:
 
-I said that I'd be rude to people who've got it coming. It wasn't a flood.
+It wasn't a flood.
 
 A fellow from four states away bought up that side of the block out of a list. He'd got it down as *underperforming* and there were seven stores on it and they were all paying and there were apartments over them. He got the taxes knocked off for twelve years for tearing it down. *The town paid him to do that.* It's in the minutes and the bank with the drive-through's got one teller and she's in a television.
 

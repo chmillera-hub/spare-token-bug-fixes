@@ -32,7 +32,7 @@ So this is what I've been wanting to say to you about it.
 
 When did they last send you a check? When was there a pizza party?
 
-I'd be as rude as I can about this because somebody who's getting ready to take something doesn't come in frowning. You'll get an email with a balloon on it. They'll have a day at the zoo for everybody's family on the same afternoon that the board's going to vote. The landlord will be giving out a turkey. There'll be a settlement and it's four hundred dollars each and you only have to sign here to say that you won't ever ask about the water. They'll call a meeting about it for the week between Christmas and New Year's and they'll put it in the paper in the smallest type that there is and then they'll say that *nobody came.*
+Somebody who's getting ready to take something doesn't come in frowning. You'll get an email with a balloon on it. They'll have a day at the zoo for everybody's family on the same afternoon that the board's going to vote. The landlord will be giving out a turkey. There'll be a settlement and it's four hundred dollars each and you only have to sign here to say that you won't ever ask about the water. They'll call a meeting about it for the week between Christmas and New Year's and they'll put it in the paper in the smallest type that there is and then they'll say that *nobody came.*
 
 Some people do nothing else. They've gone to college for it. They call it *community engagement* and what it's for is to find out who'd have stood in the road and see to it that he's at the zoo.
 

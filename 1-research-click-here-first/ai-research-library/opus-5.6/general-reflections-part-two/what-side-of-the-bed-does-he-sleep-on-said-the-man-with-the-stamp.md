@@ -38,7 +38,7 @@ You could do it with nearly anyone who's been married for forty years with a cak
 
 ## Who else has got to go in that room?
 
-I'd like to be rude now because it's been building up.
+I've been trying not to bring this up.
 
 There's a man who's worth eleven billion dollars and he's on his third. They've got a contract that's ninety pages long and says what she gets if it's five years and what she gets if it's ten and there's a bonus for a baby. *Nobody's ever put those two in separate rooms.* Nobody from the government's going to call up and ask him what color her toothbrush is. He'd have to have one of the staff look into it.
 

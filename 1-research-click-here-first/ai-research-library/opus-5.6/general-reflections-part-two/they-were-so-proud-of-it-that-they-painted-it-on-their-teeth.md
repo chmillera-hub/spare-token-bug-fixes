@@ -26,7 +26,7 @@ So the company got in a man from Harvard to have a look and he looked. He wrote 
 
 *And the president wrote to the state and told them that the man from Harvard had found that every girl was in perfect condition.*
 
-I said that I'd be rude and I'm going to be now. He'd got it in his desk and he sat there with it underneath his elbow. When one of them died then he let it be put around that she'd had something that you get from running around with men. Her mother had to walk past people in church. He'd got a daughter himself for all that I know and I'll bet you that he never let her anywhere near that brush.
+He'd got it in his desk and he sat there with it underneath his elbow. When one of them died then he let it be put around that she'd had something that you get from running around with men. Her mother had to walk past people in church. He'd got a daughter himself for all that I know and I'll bet you that he never let her anywhere near that brush.
 
 There are men doing just that this morning with their coffee. You'll have heard of some of them. There's always a study and it's always in a desk. They've got it for the thing in the frying pan and for the pill and the powder and what's in the water down the road from the plant and for what that phone does to a girl of thirteen. I know what it says without having read it because it's always the one page. *We know and how long have we got?*
 

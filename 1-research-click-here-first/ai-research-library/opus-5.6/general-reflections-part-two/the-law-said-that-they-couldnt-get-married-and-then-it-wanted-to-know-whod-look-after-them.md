@@ -10,7 +10,7 @@ So there was a whole generation of men who had a nice suit for Saturday night an
 
 ## You couldn't have thought of a neater one:
 
-I'd like you to look at how that was done and I'm going to be rude.
+I'd like you to look at how that was done.
 
 Take a grower who needed ten thousand people in the fall and none in the winter. *A man who's got a wife is a nuisance.* She'd want a stove and a school. She'll have a baby and then he'll want to know why there's no doctor. So what you'd like is a pair of hands that comes by itself and that doesn't make any more of them. He'll sleep in a shed. You don't have to pay for his being little and if you can just keep him from marrying then you'll never have to pay for him being old because there'll be nobody to complain about it.
 

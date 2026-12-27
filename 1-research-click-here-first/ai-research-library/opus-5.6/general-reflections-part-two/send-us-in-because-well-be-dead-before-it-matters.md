@@ -24,8 +24,6 @@ They've got a kind of money that nobody else has got and it's sitting in a drawe
 
 ## The ones who said no:
 
-I'll be rude now.
-
 Nobody ever let them go in. Yamada had gone to see the government and he'd gone to the power company and they'd bowed and there was a good deal of tea. They told him that it was very moving and that they would look into it and there were questions about the insurance.
 
 So who went? They'd got a company that hired a company that hired a company. And down at the bottom of that there'd be a fellow outside of a train station in the morning who was picking up men that slept there. *He'd tell them that it was "cleaning."* A few of those had debts. There were some who weren't given the badge that counts it up or who'd been told to put a bit of lead over theirs. The company at the top got so much for each man by the day and by the time that it'd come down through all of those hands he'd got about a tenth of it.

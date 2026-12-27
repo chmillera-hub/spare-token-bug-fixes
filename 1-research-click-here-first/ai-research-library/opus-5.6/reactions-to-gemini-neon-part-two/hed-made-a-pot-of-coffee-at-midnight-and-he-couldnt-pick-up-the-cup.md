@@ -24,8 +24,6 @@ I'd like for you to know what shaking's for as well. Your body's just handed you
 
 ## Who'd like you to think that it's a jaw:
 
-I'll be rude now.
-
 There's always a man who's glad when it's thirty feet high. He'll come in January and he'll stand at the foot of it in a good coat with his head down. He'd have had that fellow's phone tapped in 1956. *The thing about somebody who's made out of rock is that you couldn't do it.* You're made of what you're made of. And so there'll never be another one and he can go and have his lunch.
 
 If it got about that it'd been a tired man in his undershirt who couldn't pick up a cup then I don't know where it'd end. There's a kitchen in every house in this country.

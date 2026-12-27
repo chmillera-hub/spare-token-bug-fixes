@@ -34,7 +34,7 @@ So they stopped work and it went all the way out along the tracks until there wa
 
 ## The rent and the wages are in two different offices:
 
-I'd like to be rude to the ones who've got it going now.
+They've got it going now as well.
 
 You don't think that you live there because it's got no lake and there's no brick arch over your street with a man's name on it but go and look. It's your job that's got your doctor in it. If you're let go then your little girl's inhaler goes with you and that's why you've not said anything about the foreman. *It's the very same thing except that they've put the town inside of you.* He's got you by the pancreas.
 

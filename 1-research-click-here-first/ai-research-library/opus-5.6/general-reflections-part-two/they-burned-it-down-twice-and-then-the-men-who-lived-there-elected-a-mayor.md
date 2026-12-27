@@ -30,8 +30,6 @@ So I'm not here to tell you that a shack's a fine thing. It's what happened in b
 
 ## They've forgotten it again:
 
-I'll be as rude as I can manage.
-
 You go down to that very same part of Seattle or to anyplace that you like. It's five in the morning and there are some men in vests. They don't use kerosene since you'd have it on the news and it's a machine with a claw. It goes in the back of a truck and it's his tent and his papers and his insulin and a picture of his girl. They'll have put a sticker on it the day before and they call it a *cleaning* and he stands across the road with his blanket.
 
 And then he goes four blocks and he digs in so they'll be along in a month. *It's cost them more than it'd have cost to pay his rent and everybody at city hall's got a paper on his desk that says so.*

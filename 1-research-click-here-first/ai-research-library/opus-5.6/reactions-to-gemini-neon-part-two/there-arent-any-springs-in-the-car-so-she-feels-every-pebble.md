@@ -24,7 +24,7 @@ There've been people who tried to measure it. They gave some folks a puzzle to d
 
 ## Who took the springs out:
 
-I'd like to be rude for a paragraph. I think I'm entitled.
+I think I'm entitled.
 
 It's not an accident that so many people haven't got any. If you want somebody to come in on her day off and not ask why then you'd want her to be about one pebble away from the ditch. Four in ten people in the richest country on earth would have a hard time laying their hands on four hundred dollars. They get told that they ought to have an *emergency fund.* I love that. There's a man on the radio with a beautiful voice who'll tell you to put away six months of what you make. She'd have to not eat for six months because it went to somebody else who's got springs on his springs. He's got a boat in case the other boat breaks.
 

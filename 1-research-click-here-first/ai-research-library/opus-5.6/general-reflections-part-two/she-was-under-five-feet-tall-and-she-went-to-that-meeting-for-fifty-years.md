@@ -28,7 +28,7 @@ I'd like to talk to you about time because it's the thing that they've got.
 
 Whoever wants your block isn't in any hurry. He's got a man who gets paid to come to the meeting and you've got to get a sitter so he doesn't need to win it. He'll be very nice and he'll say that they've heard you. Then he'll put it off so it'll be moved to September and it'll be another room and the one who'd promised you something has got a new job. *There'll be a new man and he'd like for you to start from the beginning.* He's seen a hundred of those groups so he knows that there'll be eighty the first night and thirty by the spring. There'll be a fight about the treasurer. One of you will get sick and one'll get a better place out on the island and by the third year there'll be four and one of the four's a bit odd.
 
-He's got that in his budget and it's got its own line. I've never been so rude about anything as I'd like to be about that line because what it says is *eleven years times the price of being tired* and they know just about what it comes to.
+He's got that in his budget and it's got its own line. I can't be polite about that line because what it says is *eleven years times the price of being tired* and they know just about what it comes to.
 
 *They'd never put in a number for somebody who brings cookies.*
 

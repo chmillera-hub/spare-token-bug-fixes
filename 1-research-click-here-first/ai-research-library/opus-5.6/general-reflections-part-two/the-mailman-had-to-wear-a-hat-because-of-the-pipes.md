@@ -32,7 +32,7 @@ And the noodles that you had in your nice hotel were made in there but the hotel
 
 ## Who draws the line:
 
-I'll be rude now and it isn't about the gangs.
+The gangs aren't the worst of it.
 
 You've got some men with a map and they know that there are thirty-three thousand people in there with no sewer. It's right in the middle of a city that's one of the richest there is and you could see the banks from the roof. For ninety years there's been somebody at a desk whose job it was to say *"that isn't ours."* He'd say it so nicely. He'd have to send across the street and ask somebody else and they'd say that it wasn't theirs.
 

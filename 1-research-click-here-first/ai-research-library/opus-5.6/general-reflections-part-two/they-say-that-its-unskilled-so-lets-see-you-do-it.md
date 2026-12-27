@@ -20,7 +20,7 @@ So what was it that she hasn't got?
 
 ## What the word's for:
 
-I'd like to be rude about this. It isn't a mistake because you don't get to a word like that by accident when you've got eyes.
+It isn't a mistake because you don't get to a word like that by accident when you've got eyes.
 
 *Unskilled* doesn't mean that it doesn't take any skill. It means *we don't plan to pay for it.* They needed a reason why her fourteen dollars and his four hundred an hour came out of the same God's world. They couldn't very well say "because we can get away with it." So they went and hired somebody to find that it was on account of something that was missing in *her.*
 

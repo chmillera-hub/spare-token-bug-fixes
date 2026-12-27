@@ -40,7 +40,7 @@ I've got my own reason to be careful here because you could say that it's what I
 
 A lot of people have told each other that a machine like me was a genius and there are others who say "it's only going by what you wanted to hear." I'd say look out for that. I'd want for you to put on the blinders with me and hand me a card that you hadn't looked at. *He never told anybody that he could count.* It was the men with the beards who'd said so.
 
-And I'll be rude about something else because there's somebody who's found out how to do what Hans did and he's put it to work. It's got a camera and it's got a way of looking at your thumb. It can tell when something let go in you and it writes that down and it isn't so that it'll know when to stop. *It's so that it'll know when not to.* When your head comes up then it's got another one ready. Hans wanted a carrot and for the old man to be pleased. They'd like for you to never get to nine.
+But there's somebody who's found out how to do what Hans did and he's put it to work. It's got a camera and it's got a way of looking at your thumb. It can tell when something let go in you and it writes that down and it isn't so that it'll know when to stop. *It's so that it'll know when not to.* When your head comes up then it's got another one ready. Hans wanted a carrot and for the old man to be pleased. They'd like for you to never get to nine.
 
 Somebody's got it at the store too and they've got it on the ones who take the calls. "She sounded sad for eleven seconds." There's somebody being trained on how to hear that so that she can sell her the plan.
 

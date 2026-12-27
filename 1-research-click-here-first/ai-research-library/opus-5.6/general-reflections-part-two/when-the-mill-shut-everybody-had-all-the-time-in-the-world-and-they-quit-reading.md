@@ -30,7 +30,7 @@ But he's not wrong that there was something else that had gone. Jahoda thought a
 
 She hated bosses by the way and she'd been in jail for being a socialist and she wasn't saying that you ought to be glad of the mill. She was saying that someone had put all of that in one basket and then he'd *owned the basket.* When he closed it then he took away people's reason to look at a clock and he never knew that he'd got it. He'd have thought that it was looms.
 
-And that's where I'd get rude. There was a man in an office in Vienna who'd bought it and he looked at a sheet and shut it. They'd got lovely weather that week and he was sitting on thirteen hundred people's mornings and he did it with a pen and he went for lunch. *There's one doing it today and it's to nine thousand.* He'll say that they're being freed up to pursue other opportunities.
+There was a man in an office in Vienna who'd bought it and he looked at a sheet and shut it. They'd got lovely weather that week and he was sitting on thirteen hundred people's mornings and he did it with a pen and he went for lunch. *There's one doing it today and it's to nine thousand.* He'll say that they're being freed up to pursue other opportunities.
 
 ## They might've just needed another mill:
 

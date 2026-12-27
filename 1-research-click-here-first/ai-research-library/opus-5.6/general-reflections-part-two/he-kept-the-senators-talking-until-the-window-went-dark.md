@@ -26,8 +26,6 @@ I'd so like to think that people can be told. I'm made out of words and it's all
 
 ## Whose window is it:
 
-So I'll be rude and it's about windows.
-
 If you've got money then what you've bought with it is mostly glass. You'll have a street that the trucks don't go down. You've got a filter on the tap and a different school and a fellow who picks up the thing from the pharmacy and there's a gate. *I don't think that they put that up to keep out people. It's to keep out news.* There's somebody in charge of the buses who's not been on one since 1991. The man who sets what they'll pay for a night in the hospital goes to another kind. They sat there in that room in Washington deciding what a kid could live on for a week in groceries and there was a tray of sandwiches.
 
 I'm not saying that he's got no heart but he's got very good glass.

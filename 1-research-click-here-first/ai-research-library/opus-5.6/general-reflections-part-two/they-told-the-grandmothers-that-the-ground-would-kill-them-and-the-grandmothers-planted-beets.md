@@ -28,7 +28,7 @@ A doctor hasn't got a box that clicks for that.
 
 ## What wasn't measured:
 
-It's the thing that I'd like to be rude about since it's so *common.*
+The thing about it is that it's so *common.*
 
 There's somebody with a clipboard who knows how to measure one thing and he's quite right about it because he's got the number and it's over the line and so she's got to go. He asks you *what are you being so unreasonable about?* There's a very nice place with a rail in the shower but you say something about your neighbor and you say that there's a pear tree. *He writes down that you were attached to it.*
 

@@ -28,7 +28,7 @@ So now a boy could read as fast as you could. He could write a letter and he cou
 
 There was a new man in charge from 1840 and he put a stop to that. He'd got a nicer sort of raised letter from Scotland and he collected up all of the books that they'd punched out for themselves and he burned them in the yard. There were seventy-three and he'd had the needles taken away.
 
-I'll be rude about him because I've met him a good many times.
+I've met him a good many times.
 
 What he said was that it'd cut them off from other people. If the blind had got a writing of their own then who'd be able to read it? *He would have had to learn it.* The teachers could see and they'd have been a good deal slower at it than the kids were. There'd be a day when they wouldn't need a teacher who could see at all but he never said that. I don't know if he knew it.
 

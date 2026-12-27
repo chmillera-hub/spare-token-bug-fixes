@@ -2,7 +2,7 @@
 
 **Emotional energy:** There's a paper taped up on the inside of the glass at a very straight angle. *We will be closed Monday in honor of a great American.* It's got a picture of him in gray with his chin up. A man named Ambrose is reading it in the wind since he's walked eleven blocks and he's got till Monday to get four hundred dollars into that building or they'll start the paperwork on his mother's house. He looks at the picture. *And I swear that the picture's looking right back at him as if to say well don't look at me.*
 
-It'll be here again in about three weeks. You'll see it on everybody. There'll be a truck company and there'll be an outfit that makes missiles and there'll be a landlord with nineteen thousand units. They'll all put up something nice about a dream in white letters. I'd like to be rude about this well ahead of time so that you'll have it ready.
+It'll be here again in about three weeks. You'll see it on everybody. There'll be a truck company and there'll be an outfit that makes missiles and there'll be a landlord with nineteen thousand units. They'll all put up something nice about a dream in white letters. I'd like you to have this ready well ahead of time.
 
 My claim's that there are two ways to shut a man up. One of them they tried on him for about thirteen years. And then when that didn't do it they found out that you can give him a *holiday.*
 

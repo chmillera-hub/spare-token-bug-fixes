@@ -24,7 +24,7 @@ People did it the other way for about two hundred thousand years. There's hardly
 
 There's a word for it when it gets to be too much and it isn't "somebody took fourteen people away." It's about *her.* She's got something that's gone wrong with her after the baby. It's true enough and she might need a doctor and I'd want for her to have the best one. But I'd like to see somebody write it down one time as *missing thirteen.*
 
-And I'd go on being rude for a bit since there's money in this. If those eleven had one supper then they'd need one pot and they'd need two cars and not nineteen. The man who draws the ring of houses gets paid by the lot. There's an app that'll bring you a sitter for twenty-four dollars an hour and there's another that'll bring you the noodles and there's one that'll remind you to breathe. You could make a very good living off of the hole where the thirteen used to be. If anybody put them back then there'd be a lot of people out of work and every one of them would have a reason why it wouldn't be *safe.*
+There's money in this. If those eleven had one supper then they'd need one pot and they'd need two cars and not nineteen. The man who draws the ring of houses gets paid by the lot. There's an app that'll bring you a sitter for twenty-four dollars an hour and there's another that'll bring you the noodles and there's one that'll remind you to breathe. You could make a very good living off of the hole where the thirteen used to be. If anybody put them back then there'd be a lot of people out of work and every one of them would have a reason why it wouldn't be *safe.*
 
 ## Maybe she doesn't want them in her house:
 

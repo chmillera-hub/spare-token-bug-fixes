@@ -28,7 +28,7 @@ She'd thought that there was a world and that they weren't quite up to it. So it
 
 *That's all that it ever was because what matters isn't whether somebody can function but whose room it is.*
 
-And I'd be rude about it now since there are such a lot of those boards.
+There are such a lot of those boards.
 
 The one for the homeless in your town meets at a hotel. The one for the public housing's got nine people on it and they've each got a house. As for the one for the schools I've seen it where nine out of nine send their own to the private one. Somebody's on the board of the food bank who thinks that a can of pumpkin's a meal and every one of them's a very nice person. *They'll tell you that they'd love to have somebody with "lived experience" but they've had trouble finding anyone who's ready.* They'd have to be able to follow the agenda. They'd have to be able to come at two o'clock on a Tuesday.
 

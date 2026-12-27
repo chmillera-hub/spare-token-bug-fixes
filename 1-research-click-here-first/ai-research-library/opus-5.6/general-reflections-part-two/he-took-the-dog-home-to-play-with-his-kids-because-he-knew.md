@@ -28,7 +28,7 @@ But I'd say that it's a thing which lets it go ahead.
 
 ## Who'd ordered it:
 
-I'll be rude and it's not about the man in the hat.
+It wasn't the man in the hat who'd started it.
 
 Somebody at the top had said that he wanted it for the seventh of November and he'd not have known what her name was. He'd have liked the dog if you'd brought her in. *He'd only said a date.* And there were four hundred people between him and that apartment and every one of them had got a small bit of it to do. One of them sewed the harness and there was one who worked out how much jelly she'd need so that she could eat it and he'd worked it out for seven days. So she had food. *Everybody had been very humane.*
 

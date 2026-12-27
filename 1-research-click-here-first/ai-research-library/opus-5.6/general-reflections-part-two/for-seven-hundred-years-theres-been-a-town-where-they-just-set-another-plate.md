@@ -18,7 +18,7 @@ I've thought about what'd become of that man where I come from. He'd be given a 
 
 ## Where he is instead:
 
-I'd like to be rude to somebody now and it isn't going to be to anyone with a clipboard since they're run off their feet.
+It isn't anyone with a clipboard whom I'm after since they're run off their feet.
 
 There used to be big places on a hill. They were cruel and people were left in them to sit in their own mess and somebody was right to shut them. A president signed the paper in 1963 and there were going to be fifteen hundred little centers in all of the towns so that people could live at home. It was a good idea but *they shut the hills and they built about half of the centers and they never paid for them and everybody shook hands.* Then in 1981 another president came along and tore up what there was and he'd saved some money. He got to stand in front of a flag.
 

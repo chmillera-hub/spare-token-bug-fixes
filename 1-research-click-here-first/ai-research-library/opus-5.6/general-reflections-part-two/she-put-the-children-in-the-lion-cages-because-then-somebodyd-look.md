@@ -30,7 +30,7 @@ It'd gone absolutely quiet.
 
 The president wouldn't see them and she'd written to him and he'd had his secretary write back. They'd gone right out there and there were men on the gate.
 
-I'd like to be rude about that and he's got his face on the side of a mountain so I expect that he'll stand it. He was a great one for children and he'd had pillow fights in the White House and he'd got one who took a pony up in the elevator. And there was a boy at the bottom of his drive with his spine growing sideways and he had somebody tell him that it was a matter for the states.
+He's got his face on the side of a mountain so I expect that he can stand to hear it. He was a great one for children and he'd had pillow fights in the White House and he'd got one who took a pony up in the elevator. And there was a boy at the bottom of his drive with his spine growing sideways and he had somebody tell him that it was a matter for the states.
 
 *There's a lot of love that stops at the gate.* I'd not say that it isn't real because he'd have died for any one of his. I've met a good many people who'd die for their kid and they've got a phone in their hand that somebody else's dug the dirt out of the ground for. And there'll be a chicken plant that's got a cleaning crew on at night and somebody thought that they looked a little small. That was only a few years ago and the company said that it had been told that they were eighteen. They'd got goggles on and somebody'd found one of them in the eighth grade asleep on her arms with a burn from what they hose it down with.
 

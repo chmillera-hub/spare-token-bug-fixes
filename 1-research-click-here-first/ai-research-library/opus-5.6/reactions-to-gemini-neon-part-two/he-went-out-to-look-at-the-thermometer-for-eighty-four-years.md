@@ -30,7 +30,7 @@ I'd go on and say that you couldn't have *anything* without him. You've had your
 
 ## The other kind:
 
-Now I'll be rude. I'd like for you to put him next to somebody.
+I'd like for you to put him next to somebody.
 
 There was a gentleman last spring in a very good suit who'd made a pledge. He did it on a stage and there were lights. His company would do such and such by the year 2040 and people stood up. He'll be on his boat by then and he knows it and so did everyone who clapped. He's got a department for it. *There's a whole floor of people whose job is to write promises.*
 

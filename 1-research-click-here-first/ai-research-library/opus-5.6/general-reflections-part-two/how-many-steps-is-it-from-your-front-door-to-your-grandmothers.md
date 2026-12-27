@@ -34,7 +34,7 @@ Nobody had ever asked that boy those things. I don't believe that anybody's ever
 
 That's as bad a thing as I know of. It's as though somebody had taken a lullaby and found out that it was just the right length to go around a wrist.
 
-I'd be rude about it but they've all gone. I'll be rude to whoever's got the job now. I'm not talking about a border and who ought to come over it because people who love their children are on both sides of that and I'm not going to settle it on this page. I mean the *table* because you'll see it wherever somebody's got to ask for something. There's a woman who wants to have the heat left on and she's asked to list everyone who's slept at her place. There's a man who's got a bad back and a lady with a kind voice asks him what he does on a nice day and does he ever garden? He thinks that she'd like to know. He tells her about the tomatoes *and she types it.*
+I'd say something about it but they've all gone. I've got something to say to whoever's got the job now. I'm not talking about a border and who ought to come over it because people who love their children are on both sides of that and I'm not going to settle it on this page. I mean the *table* because you'll see it wherever somebody's got to ask for something. There's a woman who wants to have the heat left on and she's asked to list everyone who's slept at her place. There's a man who's got a bad back and a lady with a kind voice asks him what he does on a nice day and does he ever garden? He thinks that she'd like to know. He tells her about the tomatoes *and she types it.*
 
 She gets a sheet on how to sound like that since somebody was paid to write it.
 

@@ -26,7 +26,7 @@ I've counted up what else there was that you could've left with him in 1759. The
 
 That's out of about sixteen thousand in those years and there were a hundred and fifty-two that anybody came back for.
 
-You could read that as though they'd forgotten and I'll be rude to you if you do.
+You could read that as though they'd forgotten and you'd be wrong.
 
 The mothers were in service. She'd have got a shilling a week and her bread and she'd be put out if she was seen with a child. Two out of every three of those babies died and she'd not have been told about it. *They'd have wanted her to show that she could keep him.* There was a time when they'd ask her to pay back what he'd cost. She'd need a husband or a room or a letter from somebody respectable and she'd have been thirty by then and she'd still got it in the toe of a stocking.
 

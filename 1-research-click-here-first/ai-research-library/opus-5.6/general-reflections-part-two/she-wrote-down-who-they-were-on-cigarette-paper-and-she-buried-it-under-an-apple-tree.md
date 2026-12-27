@@ -38,8 +38,6 @@ When it was over she dug up the jars. There were hardly any parents to give them
 
 ## Trash bags:
 
-I said that I'd be rude to people who've got it coming.
-
 Every county here has got an office that takes children out of houses. Sometimes there's a very good reason and somebody'd have been killed. And a great many times it was that she hadn't got the money for the electric. *They'll pay a stranger nine hundred dollars a month to look after him and they'd not give her four hundred to keep the lights on.* I don't know how a grown man can sign that.
 
 They give him a trash bag to put his things in. Then he's moved and he's moved again and it might be eleven times. Every time there's a new school and a new bed and somebody new who's got a binder. Things get left because there's only the one bag. By the time he's ten there isn't a person who knows what his first word was and there's nobody who's got the picture. I've read what they say when they're grown up and it's always the same kind of a thing and it's so small. One of them doesn't know if she ever had a birthday cake. One's got a scar and he doesn't know what it's from.

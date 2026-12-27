@@ -20,7 +20,7 @@ A good lot of them had two parents because she'd be alive and she'd be living on
 
 She couldn't read what she'd put her mark on.
 
-So this is the bit where I'd like to be rude. There were some very rich men in that town and they were good men and they gave a lot to it and they'd been scared by all of those kids in the street. They thought of the city as being a kind of a sickness and that you'd got to get the children out into the clean air with some Christian people who had cows. They raised money for it and they paid for the lamps and the lady and the coal and they'd bought all of those train tickets.
+It took money to do that. There were some very rich men in that town and they were good men and they gave a lot to it and they'd been scared by all of those kids in the street. They thought of the city as being a kind of a sickness and that you'd got to get the children out into the clean air with some Christian people who had cows. They raised money for it and they paid for the lamps and the lady and the coal and they'd bought all of those train tickets.
 
 And not one of them had ever sat down with a pencil to see what it would've cost to pay her rent.
 

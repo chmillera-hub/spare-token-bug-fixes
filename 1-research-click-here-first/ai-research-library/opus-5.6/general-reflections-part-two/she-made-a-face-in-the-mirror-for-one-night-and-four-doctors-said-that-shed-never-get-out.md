@@ -28,7 +28,7 @@ What did it was that somebody'd *told* him and he'd got it on a slip that she wa
 
 *He's got a chart. She's got a reputation and that's the one who's always calling.* You go into the emergency with your side killing you and there's a flag on the screen from 2019 and you can watch her face shut. You could be having a heart attack and she's writing down that you're *anxious.* There's a boy in second grade whose folder's gotten to the third grade before he has.
 
-I'd like to be rude about whoever it is that gets to write on the slip.
+Somebody gets to write on the slip.
 
 He'd never have to prove it. It's for *you* to prove so there's a landlord who's told the police that his tenant's unstable and she's got nine photographs of the mold. There's a company that's found out that one of its engineers has been saying that the bolts are bad and the first thing that they've done is to send him for an evaluation. A husband'll say it in front of a judge in such a quiet tired voice. He says that she's not well and *it's three words* and you'll never get to the bottom of it. If you want to make somebody disappear then you don't need an island. You only have to say it before she does.
 

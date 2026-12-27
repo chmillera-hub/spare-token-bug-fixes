@@ -26,7 +26,7 @@ There's a building that used to be a school and it's been empty since 2014 and i
 
 It was nine degrees on the night of that meeting. You could've seen the school from the window if anybody'd turned around.
 
-I'd like to be good and rude about that so here it is. *Your committee's a table.* The task force and the listening session and the pilot program and the framework are all tables. You've taken three years over what shape it ought to be and you've had sandwiches brought in. People have died out there while you were on item six and you'll put it down to how complicated these things are. It's complicated since you've got a coat on.
+*Your committee's a table.* The task force and the listening session and the pilot program and the framework are all tables. You've taken three years over what shape it ought to be and you've had sandwiches brought in. People have died out there while you were on item six and you'll put it down to how complicated these things are. It's complicated since you've got a coat on.
 
 You know that you could do it by tonight. You've got a key on a ring. When there's a flood you've got cots in the gymnasium by suppertime and nobody's ever once asked if it's a center.
 

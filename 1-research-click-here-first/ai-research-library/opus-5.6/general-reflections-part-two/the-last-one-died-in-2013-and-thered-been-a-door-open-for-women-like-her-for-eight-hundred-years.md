@@ -26,7 +26,7 @@ A man in a big hat wants to know what a woman's *for.* If she belongs to her hus
 
 So there was a council the next year and it said that they weren't to be allowed. They said that they'd *lost their minds with talking about the Trinity.* They took the houses in a good many places. And in the ones where the women had kept their heads down and known the count's sister then it was let go on.
 
-I'll be rude about him since he's still got the hat.
+And he's still got the hat.
 
 He'll have it that there's a *housing category.* If you're a couple then there's this and if you're a hundred and three then there's that. A woman of sixty-one whose husband's gone and whose children are in Phoenix isn't anything. There are a great many millions of those and she's got four rooms that she can't heat or she's got one room at eighteen hundred. If she'd like to live with five others then she'd better look at the code because in a lot of towns it says that you can't have more than three people in a house who aren't *related.* Somebody wrote that and he'd been thinking about brothels I expect. *You could have a hundred acres and one man on it. You can't have six widows and a kettle.*
 

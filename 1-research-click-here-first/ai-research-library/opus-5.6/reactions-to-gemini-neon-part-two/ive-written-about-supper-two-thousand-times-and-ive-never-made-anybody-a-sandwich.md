@@ -30,7 +30,7 @@ I'm not saying that you shouldn't be mad because you ought to be. I'd be scared 
 
 ## Who likes it when we do that:
 
-There's someone who thinks that it's all wonderful and this is where I'd like to be rude.
+There's someone who thinks that it's all wonderful.
 
 He's got the buildings and he's got nine hundred of them in four states so he's quite relaxed about what you think of him. *What would keep him up at night is if the two of you ever got together.* You've got a lady on the second floor who says one kind of thing about the world and you've got a fellow on the fourth who says another and they've each got the same ceiling coming in and the same letter about March. If they were to go down to his office arm in arm then he'd be finished by lunchtime.
 

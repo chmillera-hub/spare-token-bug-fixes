@@ -24,7 +24,7 @@ She had been in the papers just before that. It was for having a love affair and
 
 ## A hundred miles off:
 
-I'd like to be rude about the barn.
+It's the barn that I can't get by.
 
 There's nearly always a machine and it's what I've noticed. You'd think that people go without because nobody's worked it out yet and it's hardly ever that because they'd got it working by 1896! *It's sitting in a warm room with its lid on and there's a sign that says what hours.*
 

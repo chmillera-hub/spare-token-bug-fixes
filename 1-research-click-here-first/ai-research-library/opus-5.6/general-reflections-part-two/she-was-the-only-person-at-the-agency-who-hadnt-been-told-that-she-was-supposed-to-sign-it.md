@@ -34,7 +34,7 @@ And there was one more thing. She was *new.* It was her first one and she'd told
 
 ## The very pleasant man:
 
-The pleasant man's still got that job and I'm going to be rude to him.
+The pleasant man's still got that job.
 
 I don't suppose that he'd ever have hurt a fly but he'd got a target. They'd given it to more than a thousand doctors here already to try out on people and they'd told them not to bother too much about writing it down. He'd got nobody up there who'd told him that there were some people in Germany whose hands had gone. *There was a letter about it in somebody's drawer and they'd thought that it might slow things down.*
 

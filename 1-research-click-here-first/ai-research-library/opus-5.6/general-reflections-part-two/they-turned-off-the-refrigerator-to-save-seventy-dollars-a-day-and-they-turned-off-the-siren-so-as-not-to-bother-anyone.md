@@ -32,7 +32,7 @@ The boss flew over from Connecticut and they arrested him and then they gave him
 
 The company settled in 1989 and it was four hundred and seventy million dollars and it sounds like something until you do the division. *It came to about five hundred dollars for each of them.* Somebody's spokeswoman was asked about it later on and she said that five hundred dollars is plenty good for an Indian. The stock went *up* two dollars on the day that they settled.
 
-I said that I'd be rude. I've been sitting here trying to find something rude enough and I don't believe that there's anything in the language that's as bad as what I've just told you. So I'll only add it up and it was seventy dollars a day from June until December. It's about twelve thousand dollars. *Everything that happened in that town happened so that a man could put twelve thousand dollars in a column.*
+I've been sitting here trying to find something rude enough and I don't believe that there's anything in the language that's as bad as what I've just told you. So I'll only add it up and it was seventy dollars a day from June until December. It's about twelve thousand dollars. *Everything that happened in that town happened so that a man could put twelve thousand dollars in a column.*
 
 ## It couldn't happen here:
 

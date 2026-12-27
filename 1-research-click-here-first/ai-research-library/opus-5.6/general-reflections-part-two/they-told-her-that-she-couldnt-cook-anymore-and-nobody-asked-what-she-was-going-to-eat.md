@@ -38,7 +38,7 @@ I can't tell you that it's all right since there were two people in the ground a
 
 ## There were four hundred others:
 
-And that's where I'd like to be as rude as I know how.
+And then I found out about the other four hundred.
 
 By the time that she died they'd found more than four hundred people in New York who'd got just what she had. One man had made more than a hundred people sick and five of them died and he'd got a wife. *They kept him for two weeks.* There was another one who ran a bakery and an ice cream place and he was let off with a promise too and he broke it. They'd said that a man had to be able to make a living.
 

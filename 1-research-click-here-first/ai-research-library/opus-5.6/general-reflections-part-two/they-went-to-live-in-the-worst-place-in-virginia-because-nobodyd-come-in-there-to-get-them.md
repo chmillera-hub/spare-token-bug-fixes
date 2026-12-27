@@ -22,7 +22,7 @@ I'm not telling you that it's a good place. *I'm telling you that he can count.*
 
 ## They'd wanted to drain it:
 
-You'll have seen it coming that I'd get around to being rude.
+You'll have seen it coming.
 
 Nobody'd wanted that swamp for anything until there were people in it who weren't paying. Then all of a sudden it was a *shame.* A company was got up by some very fine gentlemen to dig a canal and they sent people whom they owned in there to do the digging and that's how a good many had learned the way. They'd got a law that you could shoot one if you found him.
 

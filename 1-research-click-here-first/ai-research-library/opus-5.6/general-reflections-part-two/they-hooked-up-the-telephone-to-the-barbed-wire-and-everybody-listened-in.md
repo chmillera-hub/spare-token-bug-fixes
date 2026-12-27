@@ -26,7 +26,7 @@ There was the long call and that was for when it was everybody. It'd be a fire o
 
 ## What it is that you've got now:
 
-I'll be as rude as I like here because it's a company.
+It's a company so I won't worry about its feelings.
 
 You've got a thing in your pocket that can reach four billion people. It rang nine times today and it was somebody about your car's warranty. There's a woman whom I can think of who's got eleven hundred friends in there and she had a lump and she sat in the parking lot with her thumb over it for twenty minutes trying to think who it'd be all right to bother.
 

@@ -28,7 +28,7 @@ Some brewery men right next door hadn't lost one. The brewery had given them all
 
 ## Where the pump is now:
 
-People up top have still got that leaflet and I'd like to be as rude about it as I can.
+People up top have still got that leaflet.
 
 You've had some of them. It says that you should cut out the coffee. It says to make a budget and to get your steps in and to be *resilient.* There's one in the lobby of the emergency room about stress. There's a fellow with a podcast who'll tell you what time to get up. If you've been put out of your apartment then there's a class that you've got to take about how to be a good tenant. *It's got a picture of a sponge.*
 

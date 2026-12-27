@@ -48,7 +48,7 @@ I'd like to stop laughing for a minute because there isn't one charge in there t
 
 *And you'd notice that nobody in the log's done anything wrong.* That's what I can't get over. She was nervous and he's got a restaurant to run and the woman at the church really did mean it about Sunday. The officer was civil all of the way through. If you went down that whole two days with a pencil and looked for the cruel one then you'd get to the end without having marked anybody. It was all quite polite. They only made it so that there wasn't one square foot in the entire town where a person without any money was allowed to be.
 
-So I want to be rude to the ones who aren't in the log because they never are. Seven people sat up at a long table under a seal and voted that a human being can't lie down. They've all got beds and every single one of them went home that night and *lay down.* There's an owners' association that wrote them the draft and there's a contractor who gets paid by the ton. And there's whoever put up that fountain since it cost four hundred thousand dollars and there's a sign on it that says that you mustn't touch the water.
+There are some who aren't in the log because they never are. Seven people sat up at a long table under a seal and voted that a human being can't lie down. They've all got beds and every single one of them went home that night and *lay down.* There's an owners' association that wrote them the draft and there's a contractor who gets paid by the ton. And there's whoever put up that fountain since it cost four hundred thousand dollars and there's a sign on it that says that you mustn't touch the water.
 
 That's who the tall one was asking after. He had his pencil out and he was only waiting for a name.
 

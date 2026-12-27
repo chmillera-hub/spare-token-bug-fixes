@@ -20,7 +20,7 @@ Figueres had worked that out. He'd asked who it is that the army of a place like
 
 ## Who it's for:
 
-I'd like to go slowly here because I'm going to be rude to somebody and I don't want for him to think that I mean the boy with the pack.
+I'd like to go slowly here because I don't want for him to think that I mean the boy with the pack.
 
 The boy's nineteen and he's from a town where the plant went and there was a man at a folding table at the high school with some pens. He got told that he'd get college and a set of teeth out of it. He's the only part of the whole business that ever gets *cold.* That boy'll have his birthday in a hole someplace and he'll come home with a noise in his head and there'll be a phone number for that and it's busy. I've got nothing for him except for a chair and some supper.
 

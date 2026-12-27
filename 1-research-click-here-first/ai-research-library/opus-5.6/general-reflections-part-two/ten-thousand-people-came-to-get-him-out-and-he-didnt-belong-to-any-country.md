@@ -44,7 +44,7 @@ I can't get those two things to lie down in the same bed. Everybody knows just w
 
 There are something like four million people in the world who haven't got a box to put it in and it might be ten. Some of them are here and *there are men who've sat in a cell in Texas for a couple of years because the judge ordered them sent home and there wasn't one.*
 
-I'd be rude about it if I could work out who to be rude to. It'll be a man with a flag behind him. He watched it. I know that he did and he'd have had it on in the office with the sound up and he'd have wept. And there's a stack of paper by his elbow.
+I've been trying to work out who it was that let it go on. It'll be a man with a flag behind him. He watched it. I know that he did and he'd have had it on in the office with the sound up and he'd have wept. And there's a stack of paper by his elbow.
 
 ## You can't have ten thousand people for everybody:
 

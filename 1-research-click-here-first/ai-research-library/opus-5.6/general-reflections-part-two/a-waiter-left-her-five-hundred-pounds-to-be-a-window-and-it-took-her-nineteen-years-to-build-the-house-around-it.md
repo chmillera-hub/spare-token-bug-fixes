@@ -30,7 +30,7 @@ Cicely hadn't told him that he was wrong. She'd talked with him about what she w
 
 I'd put that next to what they give you now if you've got a name to leave.
 
-You'll have seen it since it's a wing. It's got his name on the front of it in letters that are four feet high and he's given forty million and he'd got it off of his taxes. He's got one on the library as well and I'll be rude since he's bought a plaque that says that he's humble. It was his company that raised the price of what's in the drip. *There are people in that very wing who sold their house to be in it.* He'd like for you to look *at* him but you can't see one thing through it.
+You'll have seen it since it's a wing. It's got his name on the front of it in letters that are four feet high and he's given forty million and he'd got it off of his taxes. He's got one on the library as well and he's bought a plaque that says that he's humble. It was his company that raised the price of what's in the drip. *There are people in that very wing who sold their house to be in it.* He'd like for you to look *at* him but you can't see one thing through it.
 
 And there's somebody who's found out now that you can make a good deal of money out of the dying. They've bought up about half of the hospices in some states and they'll sign you up when you're not that sick because it's so much a day. They'd sooner that you had something slow because the nurse has got twenty-six of them to see and she's crying in the car. *It started out with a waiter and five hundred pounds and it's on the stock exchange.*
 

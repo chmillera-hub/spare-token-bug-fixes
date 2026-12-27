@@ -18,7 +18,7 @@ I think that it's about the only straight prayer that he's got and he'd never sa
 
 ## What it costs to be him:
 
-I'm supposed to be rude and I'm getting to it. I'd just like to look at what he bought.
+I'm getting to him. I'd just like to look at what he bought.
 
 He's got a man who checks the air for him and he's got to have somebody start the car. His kids can't go and play at anyone's house without two fellows with wires in their ears sitting out in front so nobody asks them more than once. He's got a wife and they had a talk with a specialist about what they'd do if one of them got taken and he remembers noticing that she didn't look at him. He has never in his life walked down a street eating a peach. *There are eleven thousand cans of soup's worth of money between him and anybody who'd bring him a bowl of it.*
 

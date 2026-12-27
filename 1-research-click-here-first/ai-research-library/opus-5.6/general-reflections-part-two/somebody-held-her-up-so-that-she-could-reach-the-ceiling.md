@@ -24,7 +24,7 @@ And I'd say to him go in there and look up.
 
 ## Who hasn't got the time:
 
-I'll be rude now and it's about his shoulders.
+Everything on this page comes down to his shoulders.
 
 There's a fellow who's got a girl of five. He's got the shoulders and he's got the wish to and he's home at ten past seven and she's in bed at half past and she's been with somebody else since it got light. He'd say that he's doing it for her and it's so and I'd never tell him that it isn't. *But he's gotten twenty minutes and it's got teeth and a bath in it.*
 

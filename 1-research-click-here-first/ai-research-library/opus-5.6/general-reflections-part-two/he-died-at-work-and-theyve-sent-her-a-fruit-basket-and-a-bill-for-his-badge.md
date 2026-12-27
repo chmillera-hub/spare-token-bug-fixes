@@ -30,7 +30,7 @@ There were nine of them and every one was from somebody who was sorry. I went ov
 
 But Benefits hadn't spoken to the pears and the pears hadn't spoken to Payroll. The man with the recorder doesn't know that she's got no insurance and he's never going to find out. *They've cut up what happened to her into nine pieces and each one's got a nice clean edge.* So there isn't a single person in that whole outfit who's had to look at it all in one go. She's the only one who's got the set.
 
-I'm going to be rude now because I don't believe that it's just how things worked out.
+I don't believe that it's just how things worked out.
 
 If somebody were to see all nine of them going up the stairs then he'd be sick and he'd say "good God turn her insurance back on." He could do it as well since it's one call. So you'd want to be sure that he never does see it. You've got to have a department for the basket and a different one for the badge. *And you put them on two floors.*
 

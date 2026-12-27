@@ -22,7 +22,7 @@ I think that there's an awful lot of what you do that's like that. You don't tel
 
 ## They don't tell you that there was a log:
 
-I'd like to say that it's the same with a town and here's where I get rude.
+I'd like to say that it's the same with a town.
 
 You'll drive through a city and there's a side of it with trees and there's a side without any and the line in between them's as straight as a ruler. It'll be nine degrees hotter on the one side in July and the buses don't go there after eight. There's no place to buy a peach. And there's always a fellow who'll look at that and he'll tell you that it's the *culture.* It's something about the people he says and he's been to the one side and he's written a book about the other. *He's looked at four trees in a dead straight row and he's told you that trees are just like that.*
 

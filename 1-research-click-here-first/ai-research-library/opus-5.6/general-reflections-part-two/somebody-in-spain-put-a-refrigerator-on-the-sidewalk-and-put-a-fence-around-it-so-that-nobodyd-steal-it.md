@@ -28,7 +28,7 @@ I don't think that anyone sat down and designed that. I think that it's what you
 
 ## What the store does with its yogurt:
 
-I promised that I'd be rude so I'll go around to the back of the supermarket.
+I'd like to go around to the back of the supermarket.
 
 There's a dumpster there with a padlock on it and it's got a camera over it. In a good many places if you get in over the side for a bag of rolls then it's trespassing and a man can put handcuffs on you. They've been known to pour bleach in and somebody's got that written down as a job. *He goes out with a jug at eleven at night and he poisons the bread.* I'd like for the vice-president who thought of that to explain it to me with no words in it like "liability."
 

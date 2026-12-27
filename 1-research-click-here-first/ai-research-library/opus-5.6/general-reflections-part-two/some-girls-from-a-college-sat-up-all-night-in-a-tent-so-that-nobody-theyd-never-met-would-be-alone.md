@@ -20,7 +20,7 @@ There'd be an old man who was doing the two to six on a Tuesday. A policeman who
 
 ## The other way that it's done:
 
-I'll be as rude as they've earned.
+Nobody'll do that for you.
 
 You'll be in a bed with a curtain. When it's over then somebody'll come in and switch off the machine and there's another one coming up from the emergency at seven so they'd like to have the room. You get a plastic bag and a tag and there's a service elevator. *They've got it so that nobody on the ward has to see you go by since it might upset them. They've got a false top for the gurney that makes it look like laundry.*
 

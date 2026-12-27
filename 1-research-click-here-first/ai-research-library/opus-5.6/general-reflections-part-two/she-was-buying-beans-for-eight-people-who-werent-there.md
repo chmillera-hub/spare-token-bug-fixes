@@ -30,7 +30,7 @@ I've read what she'd said about it when she was old and it'd make you laugh. She
 
 I don't know who and neither does anybody. There've been books on it. I'd like to leave that alone since it's all that anyone ever wants to talk about.
 
-What I'd be rude about is the rest of the line.
+But the rest of the line is what keeps me up.
 
 A hundred and forty thousand Jewish people were living in that country and three quarters of them were killed. It's the worst of anywhere in the west. The place wasn't full of monsters because it's just a very tidy country. *They'd had a wonderful system. They'd got a card on everybody and it had a box on it for religion and it was all up to date.* A man had worked so hard on that and he was proud of the card because you couldn't fake it. The trams ran on time and the conductor'd put in for the overtime for the night ones and they'd sent the bill for the electric to the houses afterwards.
 

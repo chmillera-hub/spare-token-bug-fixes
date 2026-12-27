@@ -24,7 +24,7 @@ I'd so like it if one of the two of you were to say something! You could be in t
 
 ## Nine hundred steps:
 
-There's a good bit of this that's got nothing to do with either one of you and it's where I'll be rude.
+There's a good bit of this that's got nothing to do with either one of you.
 
 You've got nine steps because it's a Sunday. You're two hundred miles off and you've got to be on the road by three. *Somebody saw to that.* The plant went and so there was nothing for you to stay for. You went where the work was and you've got a third of a house there with thirty years to go on it. If you'd wanted to be where you could come by on a Tuesday and bring in the wood then you'd have had to have a job that let you out at five and that was within about four miles and there hasn't been one of those since your father had it.
 

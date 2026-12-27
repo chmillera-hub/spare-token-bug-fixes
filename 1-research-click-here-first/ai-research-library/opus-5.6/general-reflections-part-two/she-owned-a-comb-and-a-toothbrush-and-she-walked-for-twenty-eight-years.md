@@ -24,7 +24,7 @@ She'd say that people were good and she'd say that everyone's got a spark in the
 
 ## Then why's anybody hungry:
 
-So this is where it's got to be rude because it'd be a lovely page to stop on and there's a man asleep in a bus shelter.
+It'd be a lovely page to stop on and there's a man asleep in a bus shelter.
 
 He's as hungry as she ever was and he's walked a good way too. He'd go by that same lady in the same yard. *She wouldn't ask him what it's all about. She'd get the kids in.*
 

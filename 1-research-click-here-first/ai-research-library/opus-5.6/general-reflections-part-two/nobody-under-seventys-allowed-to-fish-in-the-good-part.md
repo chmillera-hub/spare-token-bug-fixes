@@ -30,7 +30,7 @@ It'd be the parking spot next to the door and nobody'd be in it with his blinker
 
 This country used to have a bit of that since there was a man at every factory who'd got a broom. Everybody knew that he used to run the big press and that he'd hurt his back in it and nobody'd ever have said that he wasn't sweeping very fast.
 
-And then somebody came through with a chart. I'll be rude about him since he's never been cold. He'd looked at the easy jobs and *he saw that they were easy* and it drove him out of his mind. So he took all of the brooms and he sold them to a company and the chair by the door went. And they put the one of seventy-one out on a ladder at a hardware store for thirteen dollars or he's picking boxes with a thing on his wrist that buzzes at him when he slows down. *They've got the oldest people that there are doing the deep water.* The shallow part's got a yacht on it and the fellow at the wheel's thirty-four because he inherited it.
+And then somebody came through with a chart. He's never been cold. He'd looked at the easy jobs and *he saw that they were easy* and it drove him out of his mind. So he took all of the brooms and he sold them to a company and the chair by the door went. And they put the one of seventy-one out on a ladder at a hardware store for thirteen dollars or he's picking boxes with a thing on his wrist that buzzes at him when he slows down. *They've got the oldest people that there are doing the deep water.* The shallow part's got a yacht on it and the fellow at the wheel's thirty-four because he inherited it.
 
 He'll tell you that it goes to whoever can get it. The best diver on that whole island could've got it but she'd be ashamed.
 

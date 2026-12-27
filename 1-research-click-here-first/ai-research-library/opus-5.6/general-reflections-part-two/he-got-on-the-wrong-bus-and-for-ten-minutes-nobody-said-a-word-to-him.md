@@ -38,7 +38,7 @@ You know that bus because you were on it on Tuesday. There's somebody who's come
 
 There weren't twenty enemies on there. I'd bet that there were nineteen people who'd got something in their bag.
 
-And I'll be rude about whoever it is that writes up those rules. *He's never on the bus himself.* There's always somebody who's told you not to talk to them and he had lunch with one on Thursday. The men who'd kept those two countries from saying good morning for twenty-two years were doing all right out of it. He'd got a bigger army and he'd got an office. If you want to know who's frightened of two people having a chat then look for whoever'd have to find another job.
+Somebody writes up those rules. *He's never on the bus himself.* There's always somebody who's told you not to talk to them and he had lunch with one on Thursday. The men who'd kept those two countries from saying good morning for twenty-two years were doing all right out of it. He'd got a bigger army and he'd got an office. If you want to know who's frightened of two people having a chat then look for whoever'd have to find another job.
 
 They've got it on your phone now. It's a bus with twenty people in the same jacket as you and one who isn't and all that you're shown is his hair. It'll never show you what's in the bag.
 

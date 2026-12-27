@@ -36,7 +36,7 @@ I don't think that there's a cleverer thing that anyone's ever come up with. I d
 
 ## Then there's the other eleven months:
 
-I'd like to be rude and I've got two sorts to be rude at.
+But there are two sorts of people who've spoiled it.
 
 There's a big company with a big heart and it'll have a tent and there'll be a banner on it with the name and they've got a photographer. It's for the one month and then it's for the television and there's a soap opera and there's a phone company with a song. *They've found out that people who've gone without all day will buy anything after dark.* I've read that they throw out more food in that month than in any other. And the men who run that place have got bread at a price that'd make you weep and they'll put you away for saying so.
 

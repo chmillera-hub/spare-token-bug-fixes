@@ -20,7 +20,7 @@ And all that it'd take is about eleven gallons.
 
 ## Somebody took out the taps:
 
-I'll be a bit rude about it. That isn't how it's always been.
+That isn't how it's always been.
 
 There used to be a bathhouse in just about every big city in this country and it had the mayor's name carved over the door. They were built about a hundred and twenty years ago with marble in them because somebody'd got the idea that if people were all living on top of one another then it was everybody's business whether they could wash. It'd be a nickel or it'd be nothing. *They're condominiums now or they're a very nice restaurant and there's still a sign in the floor that says MEN.*
 

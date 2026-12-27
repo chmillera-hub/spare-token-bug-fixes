@@ -38,7 +38,7 @@ It's such a *good* story when it stops there because if he'd gotten better then 
 
 ## Who needs him to be a wreck:
 
-I'll be rude about it because there's money in there.
+There's money in stopping there.
 
 Somebody'll run a check on you and it goes back for seven years or it goes back forever. It's got the date of the bar on it and it hasn't got one word about Chile. *There's a girl in an office who's looking at two sheets of paper and she's going to throw one away and it says "2009" on it.* He's driven a forklift for eleven years since then and there hasn't been a scratch. She doesn't know that because there's nowhere on it to put that down.
 

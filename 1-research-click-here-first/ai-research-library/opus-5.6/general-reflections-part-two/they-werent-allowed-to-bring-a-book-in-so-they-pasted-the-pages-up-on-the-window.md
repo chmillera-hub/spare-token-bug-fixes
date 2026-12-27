@@ -36,7 +36,7 @@ And they'd got to be so good at words. I think that's what nobody'd reckoned on.
 
 ## You can't have your phone on the floor:
 
-I'll be rude to the one who's got that job now.
+The one who's got that job now is a good deal busier.
 
 You go through a thing like at the airport and there's a locker. You can't have a book and you can't have music in one ear since it's a safety issue. If you've got the headset on then it's their words that are in it and there's a light if you've said something that wasn't on the sheet. *They've closed up the gap* because it used to go over to the other side and now it's just the one second and they've found something for you to do in that. There's somebody with a stopwatch who's gone and looked at where you'd got a line in.
 

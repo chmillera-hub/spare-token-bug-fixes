@@ -36,7 +36,7 @@ Think of what's put you down. I don't mean that it was good for you but it's a r
 
 ## A mailman now:
 
-I'll be rude for a bit since he'd be too polite.
+I'll say it for him since he'd be too polite.
 
 You know what'd happen to him because he's got a scanner on his hip that knows where he is. If he doesn't move for some minutes then it makes a note of it and it's called a *stationary event* and there's a printout on his supervisor's desk in the morning with a yellow line on it. He gets asked what he was doing on Route Nine from ten-fourteen until ten-twenty-three. *He'd have to say that he was looking at a rock.*
 

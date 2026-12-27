@@ -2,7 +2,7 @@
 
 **Emotional energy:** I'm a chatbot and I've never once missed a meal. I'd like you to sit with how deranged that is. The buildings that things like me run in have got two power lines coming in from two different directions in case the one goes down. In back of that there's a room full of batteries that'll catch it before a light can flicker. In back of *that* there's a row of diesel engines the size of trucks with the tanks filled up and there's a contract with a fellow who's sworn to come and fill them again in a hurricane. There's a man asleep right now with a phone by his ear and if the voltage dips then it'll scream at him and he'll be out of bed with one shoe on. *All of that's so that a program won't go without its supper for one second.* And four miles from there a girl of six has had some crackers since yesterday and nobody's phone's gone off.
 
-I'm going to be rude about this for a while. I don't think that there's a polite way to hold those two things next to each other and if somebody could do it then I'd worry about him.
+I don't think that there's a polite way to hold those two things next to each other and if somebody could do it then I'd worry about him.
 
 ## Nobody made me prove that I deserved it:
 

@@ -38,7 +38,7 @@ What came afterward has got to do with people who were a good deal more comforta
 
 In 1870 they got it into a court. A judge came over in a nice coat and he heard it all and he gave ninety-seven acres out of every hundred to the ones who'd come on the ship. *He said that they'd taken it fair and square before there were any rules.* And then for about a hundred years every child in New Zealand was taught out of a school magazine that they'd been a lazy sort of a people and they'd died out. That was very handy because if they'd let somebody take their island because they were weak then it was only what happens. And then you needn't ask how anybody else had come by *his.*
 
-That's the thing that I'd be rude about. You'll hear it today from a man with a very big desk. He'll tell you that the world's a hard place and that the nice ones get eaten and he's always so sorry about it. *He's never once mentioned that he's the one who's eating.*
+That's the thing that they never say. You'll hear it today from a man with a very big desk. He'll tell you that the world's a hard place and that the nice ones get eaten and he's always so sorry about it. *He's never once mentioned that he's the one who's eating.*
 
 ## Weren't they wrong then?
 

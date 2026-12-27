@@ -32,7 +32,7 @@ And he kept hold of what the whip was *for.* I mean that he never wanted to have
 
 ## Quiet men who were on the committee:
 
-I'm going to be ruder about them than he was and he was pretty rude.
+I'd go further about them than he did.
 
 Four or five very old and very respected Friends ran the whole thing and they'd got land and they'd got people on it. When somebody'd bring it up they'd never once say that it was right. They'd say that it was a *tender* subject and that there wasn't unity on it yet and they'd say that Benjamin's spirit was out of order. They wrote it down in the minutes that he hadn't had permission to print. *It took them forty years to be ready to talk about it and there were children born and sold in that time.*
 

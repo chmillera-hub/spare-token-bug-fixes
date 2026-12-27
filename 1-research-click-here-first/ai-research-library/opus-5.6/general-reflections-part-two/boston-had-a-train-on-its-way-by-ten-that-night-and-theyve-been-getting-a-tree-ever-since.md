@@ -24,7 +24,7 @@ I don't know what else they were up to in Boston in 1917 and I expect that a goo
 
 ## The assessment:
 
-You'll know that this is where I get rude.
+I'd like for you to try that today.
 
 You'd call up about it now and there'd be a hold song. There'd be a *declaration* that's got to be signed and it's got to come from the one below him and he's got to show that it's more than he can manage. There's an amount for it. If it's a hundred and forty houses then you'd get it and if it's a hundred and thirty-one then you wouldn't. They'll have somebody out in a windbreaker with a tablet to look at your slab. It'll be nineteen days until they tell you that you've filled in the wrong one. *I've read of a town where the money for the flood came in when they'd had the next flood.*
 
