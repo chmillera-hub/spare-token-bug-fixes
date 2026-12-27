@@ -3438,6 +3438,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He got his high school diploma when he was fifty-six and he'd kept the pencil:** Waste a Saturday.
 - **They ask you to rip your good shirt and you've got to be standing up when you do it:** So they'd thought about what you could wreck that'd be all right.
 
+## Four answers to Gemini about a bottle and a jet engine and a black stone and a green man:
+
+- **He put eighteen hundred and ninety letters in the sea and three hundred and fifteen of them wrote back:** You can't know. Neither can I.
+- **He read the tag on the engine and he put down his wrench and that was the end of the air force:** What's on the stand in front of you?
+- **They cut it into a rock in three kinds of writing so that nobody could say later on that you still owed:** She's having her pie.
+- **She taps a card on the pole and the little green man waits for her:** So they gave her a bit longer because it's only a light.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
