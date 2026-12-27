@@ -3638,6 +3638,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They ran out of machines so they gave the babies back:** Somebody'd put a sheet of glass there.
 - **The mayor told them to eat rice so they poured kerosene on the chickens:** So it's one man with an onion.
 
+## Two essays about a man inside of a chess machine and where the word jaywalker is from:
+
+- **The machine beat Napoleon at chess and there was a man folded up inside of it with a candle:** And they'd clap for the doll.
+- **They needed a word for it so that it'd be her fault that she got run over:** She didn't lose it. She knows right where it is.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
