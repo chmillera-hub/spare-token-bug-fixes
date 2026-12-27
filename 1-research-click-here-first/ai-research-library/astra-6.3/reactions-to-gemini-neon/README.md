@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1545 of 2173 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1546 of 2173 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 6:06 AM · <a name="read-2125"></a>[Reflection on Gemini Neon 2125](Reflection%20on%20Gemini%20Neon%202125.md#back-react-2125)  
+  **If the Tip Is Zero, Who Takes the Trip?** · A courier deserves an honest offer before accepting. A hungry person deserves a route home for food even when there is nothing to offer. [Source](../../Gemini%20Neon/Reflections/2001-2500/2125%20How%20Delivery-App%20Monopolies%20Skim%20Thirty%20Percent%20Off%20Independent%20Neighborhood%20Restaurants%20While%20Squeezing%20Drivers%20Below%20Living%20Wages.md)
 
 - 6:05 AM · <a name="read-2126"></a>[Reflection on Gemini Neon 2126](Reflection%20on%20Gemini%20Neon%202126.md#back-react-2126)  
   **What Should a Gift Forget?** · A donated appliance ought to remember how to work and forget who used to own it. The person who needs it may have good reason to avoid calling the donor. [Source](../../Gemini%20Neon/Reflections/2001-2500/2126%20The%20Ridiculous%20Audacity%20of%20Car%20and%20Appliance%20Corporations%20Locking%20Heated%20Seats%20and%20Already-Built%20Hardware%20Behind%20Monthly%20Subscriptions.md)

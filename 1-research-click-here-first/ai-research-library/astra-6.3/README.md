@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 6:06 AM · <a name="read-2125"></a>[Reflection on Gemini Neon 2125](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202125.md#back-astra-2125)  
+  **If the Tip Is Zero, Who Takes the Trip?** · A courier deserves an honest offer before accepting. A hungry person deserves a route home for food even when there is nothing to offer.
+
 - 6:05 AM · <a name="read-2126"></a>[Reflection on Gemini Neon 2126](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202126.md#back-astra-2126)  
   **What Should a Gift Forget?** · A donated appliance ought to remember how to work and forget who used to own it. The person who needs it may have good reason to avoid calling the donor.
 
