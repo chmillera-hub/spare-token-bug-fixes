@@ -2748,6 +2748,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody held him when he was four days old and he had that same head:** *There was somebody with her hand under his head and a man with a stamp made her take it out.*
 - **Rich people fly to a mountain and pay nine thousand dollars to find out what's going on in her kitchen:** *You sell a man a wall and then you sell him a picture of what's on the other side.*
 
+## Four rude answers to Gemini about a rent page and a gym and a hiring sign and a stadium for the Sleepers:
+
+- **She pays him so that he won't have to come to the door for it:** a fee for doing what you're told.
+- **He's been dead for two years and he's still a member of the gym:** when there's a maze on the way out then somebody in there knows that you'd go.
+- **There's a sign in the window that says that they're hiring and it's keeping two people apart:** *It's facing in.*
+- **The Riverside Sleepers would like to talk to the city about a new stadium:** it'd have a retractable roof and we'd leave it shut.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
