@@ -43,6 +43,10 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Going back while the door is still swinging:**](reactions-to-gemini-neon-part-two/he-stood-up-in-his-pew-in-front-of-everybody-while-somebody-else-read-out-what-hed-done.md) you leave off the if.
 - [**Writing to the lunch lady:**](reactions-to-gemini-neon-part-two/hed-won-the-biggest-prize-that-there-is-and-he-wrote-to-his-teacher-from-when-he-was-nine.md) you say what she did and you save the rest for the end.
 - [**Finding one thing in the heap and going off with it:**](general-reflections-part-two/shed-got-until-the-morning-to-sort-it-and-somebody-very-small-had-been-watching.md) it is the gas bill.
+- [**Having a second look at somebody:**](general-reflections-part-two/he-put-his-sleeve-in-the-soup-and-said-go-on-then-eat.md) the first look belongs to your face and the second one is yours.
+- [**Ringing the one that your thumb stopped on:**](general-reflections-part-two/you-could-ring-up-sweden-and-whoever-was-in-would-answer.md) you say that nobody has died.
+- [**Turning off whatever is humming:**](general-reflections-part-two/the-mayor-asked-everybody-not-to-drop-anything-until-theyd-finished-with-the-violin.md) so that a very quiet thing can get said.
+- [**Putting the change in his palm:**](general-reflections-part-two/the-nurse-had-taken-her-gloves-off-so-that-hed-know-that-it-was-a-hand.md) and looking at him while you do it.
 
 ## If you've got one night:
 
@@ -80,6 +84,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Sitting in the chair on somebody's first night in a safe place:**](reactions-to-gemini-neon-part-two/the-war-had-been-over-for-twenty-nine-years-and-nobodyd-been-able-to-tell-him.md) she will hear somebody else be awake.
 - [**Shutting the door and talking until you have both run out of the usual things:**](general-reflections-part-two/they-went-into-a-room-and-shut-the-door-and-they-talked-for-forty-days.md) it takes about two hours.
 - [**Going round there to do the envelopes:**](general-reflections-part-two/she-ran-out-of-time-and-the-last-one-had-to-go-about-with-a-wing.md) you ask if there is anything that you could hold.
+- [**Standing on your own step in the middle of your own party:**](general-reflections-part-two/he-could-hear-them-singing-every-night-and-hed-never-once-been-asked-in.md) you find out what it sounds like from out there.
+- [**Sitting on the trunk and asking her to read you the letter:**](general-reflections-part-two/she-stopped-every-clock-in-the-house-at-twenty-to-nine-and-shes-still-got-the-one-shoe-on.md) you do not touch the cake.
+- [**Doing your own file with only doing words:**](the-ministers-cat-game/round-sixty-and-nobodys-allowed-to-say-what-it-is-but-only-what-it-does.md) you put what they called you on the left and what you did on the right.
 
 ## If you've got one Saturday:
 
@@ -188,6 +195,10 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**A jar for ten houses:**](general-reflections-part-two/hed-hung-a-sword-over-the-chair-and-he-sat-in-it-every-day-of-his-life.md) everybody puts in ten dollars and it is for a tire.
 - [**Getting a notary stamp and sitting in the laundry with it:**](reactions-to-gemini-neon-part-two/a-lawyer-and-not-a-thief-they-sang-and-nobody-could-believe-it.md) you do it for nothing.
 - [**Buying up a whole town of doctor bills and tearing them up:**](general-reflections-part-two/half-of-the-church-says-debts-and-the-other-half-says-trespasses-and-theres-always-a-bit-of-a-crash.md) it takes about fifteen thousand dollars and you never find out who.
+- [**Planting the ugliest bit of ground first:**](general-reflections-part-two/somebodys-planted-sweetcorn-outside-the-police-station-and-nobodys-been-arrested.md) the sign goes in on the same day.
+- [**Asking a whole village for a number and then sending a clerk round after:**](general-reflections-part-two/the-old-man-walked-in-and-said-count-me-as-one-of-your-sons-and-give-me-my-share.md) nobody can stand up for a word like poverty.
+- [**Putting the kitchen and the tap on the map:**](general-reflections-part-two/itd-been-on-all-of-the-maps-for-four-hundred-years-and-when-they-went-to-look-there-was-only-water.md) you ask the people under the overpass first.
+- [**Going to the planning meeting with a boy whose window is on it:**](general-reflections-part-two/theyd-lived-in-the-shade-for-a-hundred-years-and-then-somebody-put-a-mirror-up-the-hill.md) there is a drawing that shows where the shadow will be.
 
 ## If you've got years:
 

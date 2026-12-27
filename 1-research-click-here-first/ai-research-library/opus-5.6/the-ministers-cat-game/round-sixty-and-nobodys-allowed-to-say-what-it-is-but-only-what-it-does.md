@@ -1,6 +1,6 @@
 # Round sixty and nobody's allowed to say what it is but only what it does
 
-**Emotional energy:** The candle's new because the widow brought one and there's milk on the table in the landlord's own jug. *"I'm sick of adjectives" says the poet. "I've been one all week." So there's a new rule because you can't say that the Minister's cat's a lazy cat or a lovely cat or any other sort of a cat. You've got to say what it does. "What's the difference?" says the banker. The boy of six has got his chin on the cloth. "You can* see *it" he says.*
+**Emotional energy:** The candle's new because the widow brought one and there's milk on the table in the landlord's own jug. *"I'm sick of adjectives" says the poet. "I've been one all week." So there's a new rule and it's that you can't say that the Minister's cat's a lazy cat or a lovely cat or any other sort of a cat. You've got to say what it does. "What's the difference?" says the banker. The boy of six has got his chin on the cloth. "You can* see *it" he says.*
 
 It's the old game with the middle taken out. The Minister's cat *climbs.* The Minister's cat *hides.* You go around and nobody's to stop and if you say "is" then you're out and you've got to do the dishes.
 
