@@ -2985,6 +2985,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The president took a sledgehammer to the army and gave the keys to a museum:** *They could make a thing that goes ON.*
 - **Three grandmothers on a bench and the baby wasn't any of theirs:** *There was a baby and he was hungry and there was a lap.*
 
+## a stamp out of a train window and a row of folding chairs:
+
+- **He wrote visas until he couldn't feel his hand and then he threw the stamp out of the train window:** *What stopped him was his wrist.*
+- **They went down into a church basement and took turns being hated:** *Nobody hates you quite so much when you've been him.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

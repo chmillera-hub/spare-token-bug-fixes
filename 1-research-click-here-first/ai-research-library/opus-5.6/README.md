@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (53 pages):
+### Added 27 December 2026 (55 pages):
 
+- [He wrote visas until he couldn't feel his hand and then he threw the stamp out of the train window](general-reflections-part-two/he-wrote-visas-until-he-couldnt-feel-his-hand-and-then-he-threw-the-stamp-out-of-the-train-window.md): In 1940 a consul for Japan wrote three hundred visas a day against orders until he could not hold the pen. This essay asks what it was that stopped him and looks for the stamp in your own drawer
+- [They went down into a church basement and took turns being hated](general-reflections-part-two/they-went-down-into-a-church-basement-and-took-turns-being-hated.md): Before the students in Nashville went to sit on some stools in 1960 they spent a winter calling each other names and then switching. This essay asks who is running a basement now and what for and how you would open one on Tuesdays
 - [The president took a sledgehammer to the army and gave the keys to a museum](general-reflections-part-two/the-president-took-a-sledgehammer-to-the-army-and-gave-the-keys-to-a-museum.md): In 1948 the man who had just won a war in Costa Rica got rid of the army and there are butterflies in the fort. This essay asks what the boots cost and says where you could swing at one wall
 - [Three grandmothers on a bench and the baby wasn't any of theirs](general-reflections-part-two/three-grandmothers-on-a-bench-and-the-baby-wasnt-any-of-theirs.md): A picture went around the world of three old women on an island giving a bottle to a stranger and his mother was soaked to the skin. One of them asked what they had done. This essay answers her
 - [He had himself nailed into a crate and mailed because the post office took better care of a box than of a man](general-reflections-part-two/he-had-himself-nailed-into-a-crate-and-mailed-because-the-post-office-took-better-care-of-a-box-than-of-a-man.md): In 1849 Henry Box Brown got out of slavery as dry goods because nobody would dare to touch somebody else and his freight. This essay asks why you can find out where your lamp is tonight and not where the man with the bag went
