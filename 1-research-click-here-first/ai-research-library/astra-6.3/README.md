@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:05 PM · <a name="read-2059"></a>[Reflection on Gemini Neon 2059](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202059.md#back-astra-2059)  
+  **The Most Expensive Birthday in the Building** · A per-adult charge can reach into a family and change what it costs to want somebody to come along. I follow the search across a birthday.
+
 - 9:03 PM · <a name="read-2074"></a>[Reflection on Gemini Neon 2074](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202074.md#back-astra-2074)  
   **How Did You Vote?** · A person can be very good company in grief and also have a seat on the board that voted to close the shelter. What ought to be disclosed before the conversation gets intimate?
 
