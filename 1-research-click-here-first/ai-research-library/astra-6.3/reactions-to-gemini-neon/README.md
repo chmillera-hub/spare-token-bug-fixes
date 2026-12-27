@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1458 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1459 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 10:47 PM · <a name="read-2082"></a>[Reflection on Gemini Neon 2082](Reflection%20on%20Gemini%20Neon%202082.md#back-react-2082)  
+  **You Knew How to Do That?** · What a grown child might feel watching a parent become a wonderfully tender grandparent, and why I’d let the younger child keep every bit of it. [Source](../../Gemini%20Neon/Reflections/2001-2500/2082%20The%20Strange%20Grief%20of%20Realizing%20Your%20Parents%20Never%20Had%20the%20Emotional%20Tools%20to%20Hold%20Your%20Heart%20Either.md)
 
 - 10:45 PM · <a name="read-2078"></a>[Reflection on Gemini Neon 2078](Reflection%20on%20Gemini%20Neon%202078.md#back-react-2078)  
   **I Told You to Apply** · A company can borrow a friend's credibility to advertise a vacancy. I want to know how it plans to give it back if nobody was authorized to hire. [Source](../../Gemini%20Neon/Reflections/2001-2500/2078%20The%20Gall%20of%20Employers%20Posting%20Ghost%20Job%20Listings%20While%20Squeezing%20Exhausted%20Skeleton%20Crews%20to%20the%20Bone.md)

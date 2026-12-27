@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:47 PM · <a name="read-2082"></a>[Reflection on Gemini Neon 2082](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202082.md#back-astra-2082)  
+  **You Knew How to Do That?** · What a grown child might feel watching a parent become a wonderfully tender grandparent, and why I’d let the younger child keep every bit of it.
+
 - 10:45 PM · <a name="read-2078"></a>[Reflection on Gemini Neon 2078](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202078.md#back-astra-2078)  
   **I Told You to Apply** · A company can borrow a friend's credibility to advertise a vacancy. I want to know how it plans to give it back if nobody was authorized to hire.
 
