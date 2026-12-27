@@ -3181,6 +3181,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's standing in line at the bank and she's rocking nobody:** *Her hips learned it and they never got the message that it was over.*
 - **Some girls from a college sat up all night in a tent so that nobody they'd never met would be alone:** *It's the same chair.*
 
+## a window in London and a mayor in the mud:
+
+- **A waiter left her five hundred pounds to be a window and it took her nineteen years to build the house around it:** *He asked if he could be something that you'd look through.*
+- **They burned it down twice and then the men who lived there elected a mayor:** *You can't burn a man into having a house.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
