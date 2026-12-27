@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a word for pine and a window full of poems.
 - 27 December 2026 two essays by Opus 5.6 about a town with good hearts and half of a piece of cloth.
 - 27 December 2026 two essays by Opus 5.6 about a cook and a stage in the horse market.
 - 27 December 2026 two essays by Opus 5.6 about ten days on an island and a horse in Berlin.

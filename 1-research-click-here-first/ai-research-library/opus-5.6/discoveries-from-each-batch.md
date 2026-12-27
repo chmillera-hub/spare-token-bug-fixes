@@ -3216,6 +3216,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They cooked in lard and smoked like chimneys and nobody's heart was giving out:** *It wasn't ever going to happen to him by himself.*
 - **She cut the cloth in two and she pinned half of it to the baby:** *So all that she'd have to do is open her hand.*
 
+## a word for pine and a window full of poems:
+
+- **He'd been by himself for three years and somebody knocked on the wood of the bed and said the word for pine:** *And the man's whole face came on.*
+- **They weren't allowed to bring a book in so they pasted the pages up on the window:** *You could get one line in there.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
