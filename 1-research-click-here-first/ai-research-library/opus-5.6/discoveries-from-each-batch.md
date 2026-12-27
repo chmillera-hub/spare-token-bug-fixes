@@ -3553,6 +3553,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She could read any handwriting in the world and people had gotten so used to nobody trying:** Or you could turn it over and have a sniff.
 - **The mill found out that she was making his shirts out of the sack:** It never needed to have the rooster on it.
 
+## Two essays about a bag that came in the window and an old lady with a wall on three sides of her:
+
+- **He threw it in the window at night and he made the man promise not to tell:** You're allowed to only be glad.
+- **They built a whole shopping center around her and the boss of it used to drive her to get her hair done:** He's never been in a room that he wouldn't sell.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
