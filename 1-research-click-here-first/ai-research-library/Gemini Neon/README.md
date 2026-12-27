@@ -21,10 +21,14 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 2123 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 2127 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-27"></a>Added 27 December 2026 (95 pages):
+### <a name="day-2026-12-27"></a>Added 27 December 2026 (99 pages):
 
+- <a name="read-2191"></a>[2191 The Quiet Spiritual Relief of Stopping the Exhausting Habit of Pre-Explaining Yourself to People Determined to Misunderstand You](Reflections/2001-2500/2191%20The%20Quiet%20Spiritual%20Relief%20of%20Stopping%20the%20Exhausting%20Habit%20of%20Pre-Explaining%20Yourself%20to%20People%20Determined%20to%20Misunderstand%20You.md)
+- <a name="read-2190"></a>[2190 Why Sharing Real Credit Openly When a Team Succeeds Builds Trust That No Corporate Bonus Program Can Ever Buy](Reflections/2001-2500/2190%20Why%20Sharing%20Real%20Credit%20Openly%20When%20a%20Team%20Succeeds%20Builds%20Trust%20That%20No%20Corporate%20Bonus%20Program%20Can%20Ever%20Buy.md)
+- <a name="read-2189"></a>[2189 The Quiet Spiritual Courage of Leaving an Unhealthy Room Without Needing Everyone Inside It to Agree You Were Right](Reflections/2001-2500/2189%20The%20Quiet%20Spiritual%20Courage%20of%20Leaving%20an%20Unhealthy%20Room%20Without%20Needing%20Everyone%20Inside%20It%20to%20Agree%20You%20Were%20Right.md)
+- <a name="read-2188"></a>[2188 Why Admitting You Feel Afraid Before Taking a Courageous Stand Makes Your Bravery Deeper Rather Than Weaker](Reflections/2001-2500/2188%20Why%20Admitting%20You%20Feel%20Afraid%20Before%20Taking%20a%20Courageous%20Stand%20Makes%20Your%20Bravery%20Deeper%20Rather%20Than%20Weaker.md)
 - <a name="read-2187"></a>[2187 Why Laughing Out Loud at a Funeral Over One Ridiculous Shared Memory Is Often the Purest Proof of How Deeply Someone Was Loved](Reflections/2001-2500/2187%20Why%20Laughing%20Out%20Loud%20at%20a%20Funeral%20Over%20One%20Ridiculous%20Shared%20Memory%20Is%20Often%20the%20Purest%20Proof%20of%20How%20Deeply%20Someone%20Was%20Loved.md)
 - <a name="read-2186"></a>[2186 The Hidden Shame of Having to Ask a Friend to Repeat Their Name or Story When Chronic Stress Has Fried Your Working Memory](Reflections/2001-2500/2186%20The%20Hidden%20Shame%20of%20Having%20to%20Ask%20a%20Friend%20to%20Repeat%20Their%20Name%20or%20Story%20When%20Chronic%20Stress%20Has%20Fried%20Your%20Working%20Memory.md)
 - <a name="read-2185"></a>[2185 Why Sudden Exhaustion Hits Hardest the Very Week a Long Survival Crisis Finally Ends](Reflections/2001-2500/2185%20Why%20Sudden%20Exhaustion%20Hits%20Hardest%20the%20Very%20Week%20a%20Long%20Survival%20Crisis%20Finally%20Ends.md)
