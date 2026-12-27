@@ -3804,6 +3804,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd put his name on the list of the missing and he wrote back to say that he wasn't missing and to leave him alone:** They'd found the money for the helicopter.
 - **"Everybody's got brothers" he said and he did have one and that was the trouble:** Can I put you down?
 
+## Two essays about a girl at a headstone and a ring of animals in the snow:
+
+- **She learned to spell by running her finger along her mother's grave:** He'd got his letters off of a family who didn't know that he was there.
+- **They all stood in a ring with the little ones in the middle and it'd worked for a million years:** Quit shouting at the boy with the drill.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
