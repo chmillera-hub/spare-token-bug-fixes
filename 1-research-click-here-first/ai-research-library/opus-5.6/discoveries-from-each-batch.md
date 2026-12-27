@@ -4242,6 +4242,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everything's for the best said the man with his nose falling off:** You're standing on the beans.
 - **He'd gone without his supper for half a year to buy a coat and he had it for one day:** It hasn't moved.
 
+## short:
+
+- **They fell out of their prams and if nobody asked for them in seven days they got sent away:** Who do I make it out to?
+- **He'd told them that it was a very good head for a man who'd lost his own at work:** She'd got a yellow bucket.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
