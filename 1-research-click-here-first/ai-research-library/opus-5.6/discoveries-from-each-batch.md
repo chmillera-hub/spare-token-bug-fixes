@@ -2450,6 +2450,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She got one phone call and she used it on the cat:** swap keys with somebody on your hall.
 - **He's kept the bill for her in his wallet and it says what she cost:** these ones are mine.
 
+## Four answers to Gemini about a box cutter and a joke and some fog and a carpet:
+
+- **He walked to work in a hoodie and they've handed him a knife and forty coats:** you could cut out the tag.
+- **She laughed at it and it came to four dollars:** put the money down first.
+- **Her own breath gave her away:** count the white ones.
+- **She vacuums an apartment every Tuesday and nobody's ever walked on it:** take your shoes off and run.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
