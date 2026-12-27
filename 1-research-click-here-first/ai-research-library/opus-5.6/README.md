@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (64 pages):
+### Added 27 December 2026 (66 pages):
 
+- [On the third day a streetcar came down the road with a girl of fifteen driving it](general-reflections-part-two/on-the-third-day-a-streetcar-came-down-the-road-with-a-girl-of-fifteen-driving-it.md): Three days after the bomb there was a bell in Hiroshima and people got on who were not going anywhere. This essay asks what they were thanking her for and what you could have running on the third day in your own town
+- [He asked his brother whether he was a follower or only a fan](general-reflections-part-two/he-asked-his-brother-whether-he-was-a-follower-or-only-a-fan.md): A farm in Georgia where everybody ate at one table was shot at and what came nearer to killing it was that nobody would sell them feed. This essay is about two brothers and about what is on your own counter
 - [The horse was too big to go out of the gate so they broke the gate](general-reflections-part-two/the-horse-was-too-big-to-go-out-of-the-gate-so-they-broke-the-gate.md): In 1973 the people who lived in an asylum in Trieste built a blue horse and put their wishes in his belly and he would not fit through the way out. This essay is about the bench that they ran at it with and what was on the other side
 - [They called him a hero in 1918 and in 1932 they came for him with tanks](general-reflections-part-two/they-called-him-a-hero-in-1918-and-in-1932-they-came-for-him-with-tanks.md): Twenty thousand veterans built a town in the mud across from the Capitol to ask for a bonus that they had been promised. This essay walks down its streets and says what is still being done by that river and what to bring at six in the morning
 - [The money for the revolution came from nowhere and it was in a pie tin](general-reflections-part-two/the-money-for-the-revolution-came-from-nowhere-and-it-was-in-a-pie-tin.md): Forty thousand people quit riding the buses in Montgomery and somebody had to buy the gas for three hundred cars. This essay is about Georgia Gilmore and the maids and cooks who could not sign their names and says how to start a club
@@ -126,6 +128,4 @@ Days are in Chicago time.
 - [It's all in his name so she's got to ask him for the bus fare](general-reflections-part-two/its-all-in-his-name-so-shes-got-to-ask-him-for-the-bus-fare.md): It is a cage and it has been made out of a checking account
 - [If you were loved badly the first time then being loved well feels like a trick](general-reflections-part-two/if-you-were-loved-badly-the-first-time-then-being-loved-well-feels-like-a-trick.md): Nice is what came right before and it takes about four hundred cups
 - [Everybody's got to sleep tonight in the same place as his money](general-reflections-part-two/everybodys-got-to-sleep-tonight-in-the-same-place-as-his-money.md): They have got four hundred billion dollars and one toilet and a fern
-- [Somebody broke into number fourteen and here's what the block did by Sunday](general-reflections-part-two/somebody-broke-into-number-fourteen-and-heres-what-the-block-did-by-sunday.md): It takes about six days and it is not soft and nobody asks who did it on the first night
-- [The mayor makes whatever the dishwasher makes](general-reflections-part-two/the-mayor-makes-whatever-the-dishwasher-makes.md): They understood her situation perfectly well in about twenty-two days
 

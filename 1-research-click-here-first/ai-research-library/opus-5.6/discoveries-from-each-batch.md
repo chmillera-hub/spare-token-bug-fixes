@@ -3014,6 +3014,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The horse was too big to go out of the gate so they broke the gate:** *What gets me is that they didn't make him any smaller.*
 - **They called him a hero in 1918 and in 1932 they came for him with tanks:** *It's always been two words for the one man.*
 
+## a bell on the third day and a bag of feed:
+
+- **On the third day a streetcar came down the road with a girl of fifteen driving it:** *There was a next thing.*
+- **He asked his brother whether he was a follower or only a fan:** *It hardly ever is the cross. It's mostly the feed store.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
