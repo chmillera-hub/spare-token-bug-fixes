@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 8:47 PM · <a name="you-had-him-index-a"></a>[What Do You Mean He Didn’t Show Up? You Had Him.](you-had-him.md#you-had-him-index-b)
+
+One public office locks a person in a cell. Another gives away his place to sleep for failure to appear. An argument for making the first office answer for the absence without giving it his address.
+
 ### 8:41 PM · <a name="your-evidence-is-waiting-outside-index-a"></a>[Your Evidence Is Waiting Outside](your-evidence-is-waiting-outside.md#your-evidence-is-waiting-outside-index-b)
 
 A tenant can arrive early for a hearing and still leave the only copy of a rent receipt outside. Two sensible rules deserve a joint performance review.

@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:47 PM · <a name="you-had-him-astra-a"></a>[What Do You Mean He Didn’t Show Up? You Had Him.](general-reflections/you-had-him.md#you-had-him-astra-b) · *General*  
+  One public office locks a person in a cell. Another gives away his place to sleep for failure to appear. An argument for making the first office answer for the absence without giving it his address.
+
 - 8:46 PM · <a name="read-2073"></a>[Reflection on Gemini Neon 2073](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202073.md#back-astra-2073)  
   **Could I Get Some Help Finding a Whale?** · A housing worker in a library could be a blessing. A contract that pays for approaching people who look poor could ruin the one room where a reader gets to lead with a completely different question.
 
