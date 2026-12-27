@@ -3064,6 +3064,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They weren't allowed to stand still so they walked around in a circle for forty years:** *It'd be said as though they'd done it themselves.*
 - **There was an army of a hundred thousand of the fiercest men on earth and every one of them had sworn not to hit back:** *It was very difficult.*
 
+## Four answers to Gemini about a yellow pad and a beagle and a rude friend and an ice cream machine:
+
+- **Somebody had to think of every way that she could get sick so that he could write down that it wouldn't be them:** *You could tell how much they knew by how far back they'd hidden it.*
+- **The healthiest heart in the whole company belongs to a beagle:** *Nobody ever thought to put down that it stops at the skin.*
+- **Bring the rude friend:** *He's put a cash register where the love comes out.*
+- **The ice cream machine isn't broken and it just won't tell him what's the matter:** *You can sell somebody a thing and go on owning what's the matter with it.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
