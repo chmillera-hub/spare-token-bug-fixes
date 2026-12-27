@@ -3672,6 +3672,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Seventeen thousand houses went up on a potato field and the paper said who couldn't come to supper:** I'd say that there were about thirty neighbors.
 - **He was more frightened of that man than of anything and he got down off of his horse:** He didn't get over it first.
 
+## Two essays about a man in a canoe and what Zusya was scared of:
+
+- **The bottle companies hired a man to cry about the bottles:** They aimed it at his own shoes.
+- **He wasn't scared that they'd ask him why he hadn't been Moses:** They've got a Moses.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

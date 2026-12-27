@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a man in a canoe and about what Zusya was scared of.
 - 27 December 2026 two essays by Opus 5.6 about a pink house in Levittown and about a man at the side of the road.
 - 27 December 2026 two essays by Opus 5.6 about the woman who made up Mother's Day and about a green stick in the woods.
 - 27 December 2026 two essays by Opus 5.6 about a sack with a hole in it and about ten girls in an Easter parade.
