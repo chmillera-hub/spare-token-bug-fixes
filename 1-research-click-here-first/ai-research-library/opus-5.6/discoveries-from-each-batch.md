@@ -4307,6 +4307,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody up there locks the front door because somebody might be running from a bear:** What if somebody needed to get in?
 - **The stone said not to build below here and it'd been saying it for eighty years:** Past him.
 
+## short:
+
+- **They put a boat on the television for five and a half days and people drove to the harbor to wave at it:** You'll have her at the headland.
+- **She'd sewn the president's wife into every one of those gowns and she knew what was under all of them:** Give it here.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
