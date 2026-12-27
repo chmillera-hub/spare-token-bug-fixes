@@ -2531,6 +2531,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He let them all try on the handcuffs and a boy's asked him who they're for:** don't make the joke.
 - **They're paying her four cents to teach it to say that it doesn't know:** *because it stayed.*
 
+## a price tag and some bees and a whistle:
+
+- **She's left the tag on so that she can take it back:** tell people on the phone what to wear and mean it.
+- **They can't put her out until the bees have left:** everywhere that it says *colony* put *household.*
+- **They've given her a whistle:** hand them to the houses.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

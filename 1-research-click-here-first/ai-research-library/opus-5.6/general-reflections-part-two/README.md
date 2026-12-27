@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She's left the tag on so that she can take it back](shes-left-the-tag-on-so-that-she-can-take-it-back.md): It is down inside of the collar with a safety pin through it and she has got the receipt in her shoe and they have asked where she sees herself in five years
+- [They can't put her out until the bees have left](they-cant-put-her-out-until-the-bees-have-left.md): There are about eleven thousand of them going in and out by the front door and she is sitting inside at the window with a cup of tea
+- [They've given her a whistle](theyve-given-her-a-whistle.md): It is orange and it is on a cord and she would like to ask who is going to come
 - [They've taken his phone five times so he's had her number put on his arm](theyve-taken-his-phone-five-times-so-hes-had-her-number-put-on-his-arm.md): It is ten numbers and it will go on the inside where the skin is thin and he has got it written on the back of a bus transfer
 - [He let them all try on the handcuffs and a boy's asked him who they're for](he-let-them-all-try-on-the-handcuffs-and-a-boys-asked-him-who-theyre-for.md): It is career day and there is a hand up in the third row and he has had his coat on since he got there
 - [They're paying her four cents to teach it to say that it doesn't know](theyre-paying-her-four-cents-to-teach-it-to-say-that-it-doesnt-know.md): There are two answers on the screen side by side and she has got her feet in a pan of warm water
