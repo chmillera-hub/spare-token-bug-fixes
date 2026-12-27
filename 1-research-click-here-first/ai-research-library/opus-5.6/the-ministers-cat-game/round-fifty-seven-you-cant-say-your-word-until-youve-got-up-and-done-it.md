@@ -2,7 +2,7 @@
 
 **Emotional energy:** It was the night nurse who'd thought of it and she'd thought of it because she was cross. They'd gone around once already and the king had said *generous* and the landlord had said *caring* and the minister had said *humble* with his mouth full. She'd put her spoon down. *"Right" she said. "You can have that word when I've seen it." Nobody knew what she meant so she stood up and she took the shawl off of the back of her own chair and she went around and put it on the widow. She sat back down. "The Minister's cat is a* warm *cat" said the night nurse. "Your turn."*
 
-So that was the rule so you'd get up and do it in front of everybody and then you could say it.
+That was the rule. You'd get up and do it in front of everybody and then you could say it.
 
 It got very quiet because they were all trying to think of a small one.
 

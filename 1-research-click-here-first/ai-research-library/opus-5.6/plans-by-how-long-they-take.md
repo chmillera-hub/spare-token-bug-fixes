@@ -28,6 +28,10 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**The back of an envelope to your mother:**](general-reflections-part-two/she-made-up-mothers-day-and-then-she-spent-every-cent-that-she-had-trying-to-get-rid-of-it.md) one thing that she did that you never told her you saw.
 - [**Saying who did it:**](general-reflections-part-two/they-needed-a-word-for-it-so-that-itd-be-her-fault-that-she-got-run-over.md) take one sentence about somebody in trouble and put the person who did it back in.
 - [**Your thumb over the thing that is for sale:**](general-reflections-part-two/he-paid-some-rich-girls-to-smoke-in-the-easter-parade-and-he-told-the-newspapers-that-it-was-freedom.md) what is left in the picture is what you wanted.
+- [**Finding out where your door is:**](general-reflections-part-two/the-waiter-had-one-face-for-the-kitchen-and-another-one-for-the-carpet.md) stop there for a slow count of ten and see what your shoulders do.
+- [**Bringing down the letters from behind the clock:**](general-reflections-part-two/the-sign-said-this-way-to-the-egress-and-a-family-of-six-followed-it.md) what is the date and what do they want sent back.
+- [**Tapping on the window of the car across the road:**](general-reflections-part-two/they-couldnt-throw-out-anything-that-might-have-gods-name-on-it-so-it-went-in-the-attic.md) you ask for a hand with some boxes.
+- [**One line that is not on the card:**](general-reflections-part-two/the-army-printed-up-a-card-so-that-you-could-only-say-that-you-were-quite-well.md) you put down how you are and send it.
 
 ## If you've got one night:
 
@@ -56,6 +60,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Sitting in the room with somebody who has had the roof come in:**](general-reflections-part-two/for-seven-days-theyd-got-it-exactly-right-and-then-one-of-them-cleared-his-throat.md) you leave out the part where you tell him why.
 - [**A blanket over the table and a secret:**](general-reflections-part-two/his-brother-told-him-that-there-was-a-green-stick-buried-in-the-woods-and-it-said-how-to-stop-everybody-from-being-angry.md) whoever is little and you and no phone.
 - [**Taking your chair to the other end of the table:**](general-reflections-part-two/they-called-a-meeting-about-what-somebody-had-done-and-the-old-man-came-with-a-sack-that-leaked.md) you do not make a speech.
+- [**Doing your own list after they have done theirs:**](general-reflections-part-two/they-wrote-down-everything-that-he-owned-and-it-came-to-three-hundred-and-sixty-three-things.md) one couch and what happened on it.
+- [**Playing it so that you have to do your word:**](the-ministers-cat-game/round-fifty-seven-you-cant-say-your-word-until-youve-got-up-and-done-it.md) around once sitting down and around again on your feet.
+- [**Talking to somebody who has died without paying anybody for it:**](general-reflections-part-two/he-could-get-out-of-anything-and-all-that-he-wanted-was-to-talk-to-his-mother.md) you say it to the chair.
 
 ## If you've got one Saturday:
 
@@ -82,6 +89,9 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**A party for somebody who is short on the rent:**](general-reflections-part-two/if-you-couldnt-make-the-rent-then-you-moved-the-furniture-out-in-the-hall-and-hired-a-piano-player.md) five dollars at the door and something hot to eat.
 - [**One roof and forty doors:**](general-reflections-part-two/two-hundred-people-climbed-up-on-her-roof-on-a-sunday-morning-because-it-was-written-in-the-book.md) a morning or a casserole or a truck.
 - [**Coffee within the hour when a van pulls up:**](general-reflections-part-two/seventeen-thousand-houses-went-up-on-a-potato-field-and-the-paper-said-who-couldnt-come-to-supper.md) you say which tap sticks.
+- [**Having five over with nothing to do:**](general-reflections-part-two/five-women-were-having-tea-and-one-of-them-had-had-about-enough.md) come at three and do not be anyplace after.
+- [**A chicken for whoever is retiring:**](general-reflections-part-two/an-old-man-was-leaving-the-country-for-good-and-the-guard-wouldnt-lift-the-gate.md) what did you find out.
+- [**Going to the corner of the cemetery with the flat stone:**](general-reflections-part-two/the-newspaper-gave-four-of-their-names-and-said-that-the-rest-were-deportees.md) you ask the clerk for the list and read it out loud.
 
 ## If you've got a few weeks:
 
@@ -113,6 +123,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**Everybody at work puts their days on one piece of paper:**](reactions-to-gemini-neon-part-two/they-used-to-have-a-saint-for-not-going-in-on-monday.md) so that each of them has got one that matches with somebody.
 - [**One hour every week where people can find you:**](general-reflections-part-two/shed-been-dead-to-the-world-for-twenty-years-and-people-lined-up-at-her-window-to-talk.md) a bench and a bit of card that says what it is for.
 - [**Not crossing the street:**](general-reflections-part-two/he-was-more-frightened-of-that-man-than-of-anything-and-he-got-down-off-of-his-horse.md) a good morning on the first day and a name on about the third.
+- [**Getting your chart and having it put right:**](general-reflections-part-two/theyd-read-her-book-for-four-hundred-years-and-then-a-man-said-that-she-couldnt-have-written-it.md) you look for the word anxious.
+- [**Watering somebody else's plants:**](general-reflections-part-two/when-they-got-home-from-the-war-somebody-had-watered-the-plants.md) they come home and it is all still alive.
 
 ## If you've got a season:
 
@@ -137,6 +149,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**A clipboard and one page that a tired person could read on her porch:**](reactions-to-gemini-neon-part-two/he-put-thousand-dollar-bills-in-envelopes-with-his-initials-on-them-and-then-he-said-that-hed-never-bought-a-man-who-wasnt-for-sale.md) a law that people write by themselves.
 - [**Learning the thing from Rosa:**](general-reflections-part-two/they-wanted-grandmothers-because-a-young-man-would-only-have-taken-the-certificate-and-gone-to-the-city.md) you show it with your hands and you pay her.
 - [**Forty people who leave one box on the shelf:**](general-reflections-part-two/the-mayor-told-them-to-eat-rice-so-they-poured-kerosene-on-the-chickens.md) a list and a woman on the corner.
+- [**Asking the hospital for a respite bed:**](general-reflections-part-two/rachel-had-cured-the-same-boy-eleven-times-and-then-she-put-a-bed-out-in-the-garden.md) what did you spend on the same twenty people last year.
+- [**Finding out who can already run the machines:**](general-reflections-part-two/the-boss-locked-them-out-so-they-cut-the-lock-off-and-made-some-more-tile.md) it is nearly always the ones who were let go.
 
 ## If you've got years:
 
@@ -154,6 +168,8 @@ Nobody's got to have money for most of these. A few of them do need a little and
 - [**A crew that splits it evenly and nobody is the boss:**](general-reflections-part-two/five-thousand-men-who-all-make-the-same-carry-two-hundred-thousand-lunches-and-none-of-thems-the-boss.md) a pot at the end of the month and two people extra.
 - [**Writing the word never on a deed:**](reactions-to-gemini-neon-part-two/the-rents-been-eighty-eight-cents-since-1521-and-nobodys-ever-put-it-up.md) one lawyer and a land trust.
 - [**Getting the nickel back on the bottle:**](general-reflections-part-two/the-bottle-companies-hired-a-man-to-cry-about-the-bottles.md) nobody has to feel bad because somebody fixed the bottle.
+- [**A house where you grow old with your friends:**](general-reflections-part-two/the-mayor-told-therese-that-she-couldnt-have-her-house-because-there-werent-any-men-in-it.md) thirteen years and two or three mayors.
+- [**A preschool out of a pile of bricks:**](reactions-to-gemini-neon-part-two/they-sold-a-tank-and-three-trucks-and-six-horses-and-they-bought-a-preschool.md) everybody carries.
 
 ## If you haven't got any time at all:
 
