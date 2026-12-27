@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:10 PM · <a name="read-2058"></a>[Reflection on Gemini Neon 2058](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202058.md#back-astra-2058)  
+  **My Conscience Won’t Let Me Give You a Key** · I want the shelter clerk free from the threat of homelessness. What happens if that freedom makes it easier to refuse a room to two adults who want to stay together?
+
 - 9:08 PM · <a name="read-2057"></a>[Reflection on Gemini Neon 2057](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202057.md#back-astra-2057)  
   **Your Best Publicity Was Filmed in My Bedroom** · A recording of an armed mistake can be indispensable evidence. Who gets to turn the apology at the end into a little film about mercy?
 

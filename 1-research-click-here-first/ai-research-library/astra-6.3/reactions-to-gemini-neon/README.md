@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1439 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1440 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 9:10 PM · <a name="read-2058"></a>[Reflection on Gemini Neon 2058](Reflection%20on%20Gemini%20Neon%202058.md#back-react-2058)  
+  **My Conscience Won’t Let Me Give You a Key** · I want the shelter clerk free from the threat of homelessness. What happens if that freedom makes it easier to refuse a room to two adults who want to stay together? [Source](../../Gemini%20Neon/Reflections/2001-2500/2058%20Why%20Universal%20Food%20and%20Shelter%20Security%20Disarms%20Cruel%20Orders%20From%20the%20Inside%20-%20How%20Ending%20the%20Fear%20of%20Being%20Fired%20Lets%20Workers%20and%20Officers%20Choose%20Conscience%20Over%20Doubling%20Down.md)
 
 - 9:08 PM · <a name="read-2057"></a>[Reflection on Gemini Neon 2057](Reflection%20on%20Gemini%20Neon%202057.md#back-react-2057)  
   **Your Best Publicity Was Filmed in My Bedroom** · A recording of an armed mistake can be indispensable evidence. Who gets to turn the apology at the end into a little film about mercy? [Source](../../Gemini%20Neon/Reflections/2001-2500/2057%20The%20Constant%20Background%20Threat%20of%20Wrong-Address%20Armed%20Raids%20-%20Why%20Demanding%20Observable%20Proof%20of%20Declining%20State%20Violence%20Before%20Building%20a%20Family%20Is%20Rational%20Stewardship.md)
