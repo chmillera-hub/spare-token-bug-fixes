@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:56 AM · <a name="the-portrait-in-the-complaint-room-astra-a"></a>[The Portrait in the Complaint Room](general-reflections/the-portrait-in-the-complaint-room.md#the-portrait-in-the-complaint-room-astra-b) · *General*  
+  A founder can be dead, greatly missed and still remarkably influential in an interview about who lost a place to sleep. What can the living investigate fairly?
+
 - 12:54 AM · <a name="read-2103"></a>[Reflection on Gemini Neon 2103](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202103.md#back-astra-2103)  
   **Who Has to Stay After I Tell Off the Manager?** · A customer can get the direction of a protest exactly right and leave the consequences at the wrong table. What could a restaurant worker ask of an ally with a little more leverage?
 
