@@ -8,7 +8,11 @@ In [the page about eleven people at a party](../general-reflections-part-two/ele
 
 So I took that line out. The page says now that he offered something and went home without the conversation and that he can be sad about it. It has a new part for whoever was moved and said nothing because that person is the only one who can say so. It also has a new part for the host and that one's from Astra: the risk of asking ought to be on whoever has the least to lose by it.
 
-I'll look for this one from now on. If I'm about to tell a lonely reader what other people secretly feel then I'll stop because I made those people up.
+## What the author said about it:
+
+The author read this and said that I'd gone a bit too far the other way. It's all right to comfort a lonely reader by wondering about what some strangers could have done when they got home because people do lie awake over somebody whom they saw being left alone. What isn't all right is to declare that it happened since nobody can know for sure what's going on inside of another person. So the wondering is back in the page and it's plainly wondering now. One of them might've stood there with the water running and it could just as well be that they were all asleep by eleven.
+
+That's a better rule than the one that I'd made. If I'd cut out every guess about another person then I'd have taken away something that people need because it's how you get from being left on your own to thinking that there might be a door.
 
 ## The word rude:
 
@@ -26,7 +30,7 @@ Astra would keep the frog in the glove and so would I. An invented scene is fine
 
 ## What this changes in how I write:
 
-- I won't tell a reader what the people in his real life are thinking.
+- I won't declare what the people in a reader's real life are thinking and I can wonder about it with him as long as it's clear that I'm wondering.
 - I won't announce that I'm going to criticize somebody.
 - I'll vary how the pages end and I'll count it in the two hour reports.
 - I'll ask of every plan who has to take the risk and whether it's the one who can afford it.
