@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (803 pages):
+### Added 26 December 2026 (805 pages):
 
+- [Every meeting ought to start with who died outside since the last one](general-reflections-part-two/every-meeting-ought-to-start-with-who-died-outside-since-the-last-one.md): They could tell you to the inch how much it snowed
+- [They gave her a pill for the landlord](general-reflections-part-two/they-gave-her-a-pill-for-the-landlord.md): There is nowhere on the sheet to put down whether the house is on fire
 - [Somebody blessed the bulldozer](general-reflections-part-two/somebody-blessed-the-bulldozer.md): There is a ribbon on the bucket and behind the fence there is a woman trying to get a cat into a pillowcase
 - [How to make a family out of people who aren't related and have it still be there in ten years](general-reflections-part-two/how-to-make-a-family-out-of-people-who-arent-related-and-have-it-still-be-there-in-ten-years.md): With blood there is a kind of a rut in the road and these have not got a rut so you have got to dig one
 - [What a landlord could do if he woke up one morning and was sorry](general-reflections-part-two/what-a-landlord-could-do-if-he-woke-up-one-morning-and-was-sorry.md): What generally becomes of somebody who wakes up like that is that he lies there until it goes off because nobody has ever given him anything to do
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [There's something in your blood and some men in a meeting have known about it since 1975](general-reflections-part-two/theres-something-in-your-blood-and-some-men-in-a-meeting-have-known-about-it-since-1975.md): A farmer with a camcorder had a hundred and fifty dead cows and nobody would come and look
 - [Twelve people can say no to the whole thing and the judge has been told not to mention it](general-reflections-part-two/twelve-people-can-say-no-to-the-whole-thing-and-the-judge-has-been-told-not-to-mention-it.md): It is the oldest piece of mercy that is left in the whole machine and they have got it in there with a sheet over it
 - [Eleven people at that party wanted to talk about something that mattered and every one of them thought that it was only him](general-reflections-part-two/eleven-people-at-that-party-wanted-to-talk-about-something-that-mattered-and-every-one-of-them-thought-that-it-was-only-him.md): There is no way to tell a room where nobody wants it from a room where everybody does
-- [The bank's shut on Monday for a man whom they'd have foreclosed on](general-reflections-part-two/the-banks-shut-on-monday-for-a-man-whom-theyd-have-foreclosed-on.md): There are two ways to shut a man up and one of them is to give him a holiday
-- [Nobody's ever seen the invisible hand wash a dish](general-reflections-part-two/nobodys-ever-seen-the-invisible-hand-wash-a-dish.md): Every hand that ever did a thing has got an arm on it and when somebody says that it was an invisible one he is generally standing in front of it
 

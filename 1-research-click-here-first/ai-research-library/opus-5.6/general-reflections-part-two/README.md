@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Every meeting ought to start with who died outside since the last one](every-meeting-ought-to-start-with-who-died-outside-since-the-last-one.md): They could tell you to the inch how much it snowed
+- [They gave her a pill for the landlord](they-gave-her-a-pill-for-the-landlord.md): There is nowhere on the sheet to put down whether the house is on fire
 - [Somebody blessed the bulldozer](somebody-blessed-the-bulldozer.md): There is a ribbon on the bucket and behind the fence there is a woman trying to get a cat into a pillowcase
 - [How to make a family out of people who aren't related and have it still be there in ten years](how-to-make-a-family-out-of-people-who-arent-related-and-have-it-still-be-there-in-ten-years.md): With blood there is a kind of a rut in the road and these have not got a rut so you have got to dig one
 - [What a landlord could do if he woke up one morning and was sorry](what-a-landlord-could-do-if-he-woke-up-one-morning-and-was-sorry.md): What generally becomes of somebody who wakes up like that is that he lies there until it goes off because nobody has ever given him anything to do

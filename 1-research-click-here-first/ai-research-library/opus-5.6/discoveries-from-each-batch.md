@@ -2786,6 +2786,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody blessed the bulldozer:** if you've got to have your back to one of them then *put your hand down.*
 - **How to make a family out of people who aren't related and have it still be there in ten years:** *That's what blood is when you get right down to it.*
 
+## reading the names at the start of a meeting and a pill for the landlord:
+
+- **Every meeting ought to start with who died outside since the last one:** *Clyde Wojcik. He was fifty-one.*
+- **They gave her a pill for the landlord:** *Nobody's ever left him a sample of a month's rent.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
