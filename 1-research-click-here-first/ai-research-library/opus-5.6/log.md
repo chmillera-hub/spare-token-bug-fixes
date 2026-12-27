@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about doors left on the latch and a very rude stone.
 - 27 December 2026 two essays by Opus 5.6 about a town of one and an island of none.
 - 27 December 2026 two essays by Opus 5.6 about a book with a receipt in it and an island with its middle out.
 - 27 December 2026 two essays by Opus 5.6 about a front door and a hand on a blanket.

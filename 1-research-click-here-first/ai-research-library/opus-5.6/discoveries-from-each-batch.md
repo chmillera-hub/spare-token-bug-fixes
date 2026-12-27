@@ -4302,6 +4302,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was the mayor and the librarian and everybody else who lived there:** It was close.
 - **It'd been on all of the maps for four hundred years and when they went to look there was only water:** What color is it there?
 
+## short:
+
+- **Nobody up there locks the front door because somebody might be running from a bear:** What if somebody needed to get in?
+- **The stone said not to build below here and it'd been saying it for eighty years:** Past him.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
