@@ -2930,6 +2930,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd buried their children along the road and sixteen years later they passed the hat for Ireland:** *He knew that there's always somebody who's holding the food.*
 - **There were three keys and one of the men said no:** *You've got the keys on the wrong door.*
 
+## another plate and bare feet:
+
+- **For seven hundred years there's been a town where they just set another plate:** *A man's got a right to his buttons.*
+- **Thirty-eight people never watched her die and you've been scared of your neighbors ever since:** *Nobody's ever made a nickel out of Sophia Farrar.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

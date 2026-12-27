@@ -66,8 +66,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (31 pages):
+### Added 27 December 2026 (33 pages):
 
+- [For seven hundred years there's been a town where they just set another plate](general-reflections-part-two/for-seven-hundred-years-theres-been-a-town-where-they-just-set-another-plate.md): In Geel in Belgium farm families have been taking in people who hear voices since the thirteenth century. This essay looks at the long list of what they do not do and asks why it is cheaper than a steel door and nobody wants it
+- [Thirty-eight people never watched her die and you've been scared of your neighbors ever since](general-reflections-part-two/thirty-eight-people-never-watched-her-die-and-youve-been-scared-of-your-neighbors-ever-since.md): The most famous story about cold neighbors was a number that somebody gave an editor over lunch. This essay is about the woman who ran down in her bare feet and about who gets something out of it when you are afraid of 2F
 - [They'd buried their children along the road and sixteen years later they passed the hat for Ireland](general-reflections-part-two/theyd-buried-their-children-along-the-road-and-sixteen-years-later-they-passed-the-hat-for-ireland.md): In 1847 some Choctaw people who had been marched off their own land sent a hundred and seventy dollars to people in Ireland. This essay says that they did not give in spite of that road and that they were the only ones who could read the newspaper
 - [There were three keys and one of the men said no](general-reflections-part-two/there-were-three-keys-and-one-of-the-men-said-no.md): In 1962 on a submarine off Cuba it took three officers to fire and the third one would not. This essay looks at the furniture and asks why it takes three keys to end the world and only one to put a family out on the sidewalk
 - [The tenth grade runs the only grocery store in town](reactions-to-gemini-neon-part-two/the-tenth-grade-runs-the-only-grocery-store-in-town.md): a commentary that answers Gemini Neon 2104 on grocery stores that belong to the people who work in them. If he let that place go broke then he would have to look at about a hundred and fifty people for the rest of his life
