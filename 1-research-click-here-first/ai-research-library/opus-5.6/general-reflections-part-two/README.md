@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [His name's nine feet tall on the front of the hospital and they're suing the woman who mops it](his-names-nine-feet-tall-on-the-front-of-the-hospital-and-theyre-suing-the-woman-who-mops-it.md): There are two ways to have your name on a hospital and one is up in soft blue lights and the other is down at the bottom of a list and it says versus
+- [They couldn't find the money for a nurse and they found it for a truck that can drive over a bomb](they-couldnt-find-the-money-for-a-nurse-and-they-found-it-for-a-truck-that-can-drive-over-a-bomb.md): They are ready for a war with their own neighbors and they are not ready for a bee sting
 - [They've studied it a hundred and fifty times and it keeps coming out that broke people are out of money](theyve-studied-it-a-hundred-and-fifty-times-and-it-keeps-coming-out-that-broke-people-are-out-of-money.md): A study is what a powerful man asks for when he already knows and he would like to be seen thinking about it for another three years
 - [He makes twenty-five million dollars a year to be mad at her](he-makes-twenty-five-million-dollars-a-year-to-be-mad-at-her.md): He is humming and then the red light comes on and his whole face goes dark and he means a woman in Dayton with a bad hip
 - [Four times a year they get on the phone and brag about it and you're allowed to listen](four-times-a-year-they-get-on-the-phone-and-brag-about-it-and-youre-allowed-to-listen.md): All lines have been muted and there are nine men with good microphones and somebody has got a dog and it has been a really exciting ninety days

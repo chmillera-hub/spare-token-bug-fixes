@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (738 pages):
+### Added 26 December 2026 (740 pages):
 
+- [His name's nine feet tall on the front of the hospital and they're suing the woman who mops it](general-reflections-part-two/his-names-nine-feet-tall-on-the-front-of-the-hospital-and-theyre-suing-the-woman-who-mops-it.md): There are two ways to have your name on a hospital and one is up in soft blue lights and the other is down at the bottom of a list and it says versus
+- [They couldn't find the money for a nurse and they found it for a truck that can drive over a bomb](general-reflections-part-two/they-couldnt-find-the-money-for-a-nurse-and-they-found-it-for-a-truck-that-can-drive-over-a-bomb.md): They are ready for a war with their own neighbors and they are not ready for a bee sting
 - [They've studied it a hundred and fifty times and it keeps coming out that broke people are out of money](general-reflections-part-two/theyve-studied-it-a-hundred-and-fifty-times-and-it-keeps-coming-out-that-broke-people-are-out-of-money.md): A study is what a powerful man asks for when he already knows and he would like to be seen thinking about it for another three years
 - [He makes twenty-five million dollars a year to be mad at her](general-reflections-part-two/he-makes-twenty-five-million-dollars-a-year-to-be-mad-at-her.md): He is humming and then the red light comes on and his whole face goes dark and he means a woman in Dayton with a bad hip
 - [They'd had the same Thursday for nine years and a computer took it](reactions-to-gemini-neon-part-two/theyd-had-the-same-thursday-for-nine-years-and-a-computer-took-it.md): a commentary that answers Gemini Neon 2071 on friendships that die of three weeks between texts. A good many friendships did not die at all and they were scheduled out by somebody who calls it labor optimization
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [She's got a nine and you need a ten](general-reflections-part-two/shes-got-a-nine-and-you-need-a-ten.md): There are forty beds with a door on them and eleven hundred people and she has been answering as well as she can because she was brought up to be polite
 - [She's been sorry for somebody else since nine o'clock this morning](general-reflections-part-two/shes-been-sorry-for-somebody-else-since-nine-oclock-this-morning.md): It is the sixty-first one and there is a card taped to the side of her screen and the one who did it has got an office with a plant in it
 - [The bank's asked her for her mother's maiden name and she's had to pull over](general-reflections-part-two/the-banks-asked-her-for-her-mothers-maiden-name-and-shes-had-to-pull-over.md): She had only wanted to know why there was a fee and it is five letters and she has opened up to say it
-- [The storm had a name two years before it got there](general-reflections-part-two/the-storm-had-a-name-two-years-before-it-got-there.md): There is a man in a ditch on the farm road with his boots still on and they have put a tag on his toe that says adult male
-- [He drives the dead home and he tells them what's out the window](general-reflections-part-two/he-drives-the-dead-home-and-he-tells-them-whats-out-the-window.md): That is the school says Osric and there is nobody up front with him and the wipers are going
 

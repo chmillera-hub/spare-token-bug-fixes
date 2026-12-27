@@ -2634,6 +2634,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've studied it a hundred and fifty times and it keeps coming out that broke people are out of money:** you don't ban a thing because you're afraid that it won't work.
 - **He makes twenty-five million dollars a year to be mad at her:** *You only pay that if it's holding something up.*
 
+## a name on a hospital and a war truck:
+
+- **His name's nine feet tall on the front of the hospital and they're suing the woman who mops it:** *I counted up what it'd cost to be a letter.*
+- **They couldn't find the money for a nurse and they found it for a truck that can drive over a bomb:** *Somebody decided which of those there'd be too many of.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
