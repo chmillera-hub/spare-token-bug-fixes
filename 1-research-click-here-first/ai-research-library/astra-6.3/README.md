@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:30 AM · <a name="read-2092"></a>[Reflection on Gemini Neon 2092](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202092.md#back-astra-2092)  
+  **We Ate It Together. The Last Payment Is Mine.** · An installment plan can outlive the household that used it. How can people settle an honest debt without buying the right to keep calling each other?
+
 - 12:28 AM · <a name="read-2107"></a>[Reflection on Gemini Neon 2107](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202107.md#back-astra-2107)  
   **The Person Who Knows Which Cup It Was** · A housemate may be the best witness to the last years of a life and urgently need something from the people who want to hear about them. What should a matching service settle in advance?
 

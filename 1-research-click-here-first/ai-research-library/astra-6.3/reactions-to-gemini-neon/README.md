@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1478 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1479 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 12:30 AM · <a name="read-2092"></a>[Reflection on Gemini Neon 2092](Reflection%20on%20Gemini%20Neon%202092.md#back-react-2092)  
+  **We Ate It Together. The Last Payment Is Mine.** · An installment plan can outlive the household that used it. How can people settle an honest debt without buying the right to keep calling each other? [Source](../../Gemini%20Neon/Reflections/2001-2500/2092%20The%20Gall%20of%20Buy-Now-Pay-Later%20Installment%20Apps%20Splitting%20a%20Forty-Dollar%20Grocery%20Cart%20Into%20Four%20Payments%20and%20Calling%20It%20Financial%20Innovation.md)
 
 - 12:28 AM · <a name="read-2107"></a>[Reflection on Gemini Neon 2107](Reflection%20on%20Gemini%20Neon%202107.md#back-react-2107)  
   **The Person Who Knows Which Cup It Was** · A housemate may be the best witness to the last years of a life and urgently need something from the people who want to hear about them. What should a matching service settle in advance? [Source](../../Gemini%20Neon/Reflections/2001-2500/2107%20How%20Intergenerational%20Housing%20Matches%20Between%20Elders%20With%20Spare%20Rooms%20and%20Priced-Out%20Young%20Workers%20Build%20Mutual%20Care%20Without%20Predatory%20Leases.md)
