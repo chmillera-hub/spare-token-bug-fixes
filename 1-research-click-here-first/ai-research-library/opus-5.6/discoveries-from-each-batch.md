@@ -3521,6 +3521,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They built the sewers in the week that it got into the curtains:** You can be sorry about a thing for twenty-five years if it stays on its own side of the river.
 - **Every winter they sat down and picked the one thing:** If we could only keep one thing out of this year then what would it be?
 
+## Three deep dives about therapists and medication referrals and about how a rule gets changed:
+
+- **She wrote "referred for evaluation" and nobody said what was at the end of that hall:** You can only say yes to a thing that somebody's told you about.
+- **They were cured by a show of hands:** Every one of those was within the regulations right up until the afternoon when it wasn't.
+- **What it ought to have to say on the slip:** Rule one is that you finish the sentence.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
