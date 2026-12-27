@@ -4196,6 +4196,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd got a zip code and a barber and it rained for twenty-eight days:** I'd write to you.
 - **She'd used up all of the medicine papers so she went around the ward and asked for theirs:** It can be both.
 
+## short:
+
+- **Two hundred families got off the buses at three in the morning with a roll of black plastic each:** What's it for?
+- **He'd shown them where the good water was and now he carries the wood:** What was he saying?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

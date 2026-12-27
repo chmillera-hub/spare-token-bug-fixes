@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a sentence to stand on and a spring behind the thorns.
 - 27 December 2026 two essays by Opus 5.6 about a city in the mud and a ward full of paper.
 - 27 December 2026 two essays by Opus 5.6 about some expensive bass and some free sweetcorn.
 - 27 December 2026 two essays by Opus 5.6 about a list of who was crying and a bricked-up door.
