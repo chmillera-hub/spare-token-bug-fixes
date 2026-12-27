@@ -4262,6 +4262,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd hidden under the table to find out what sort of a man had been living in his house:** Poor fellow!
 - **There was a wet sort of a slapping noise coming up the marble stairs:** Was it a giant?
 
+## short:
+
+- **She couldn't say who she was so she wrote it in the dirt with her foot:** Which leg?
+- **They were told to fill it up and nobody'd mentioned that there wasn't a bottom to it:** Shall we go and see?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
