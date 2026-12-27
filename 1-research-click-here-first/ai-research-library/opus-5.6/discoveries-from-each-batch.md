@@ -3976,6 +3976,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd hidden her skin in the rafters and he told everybody that she was happy:** She could go any time that she likes.
 - **She nursed whoever they carried in:** Well we can't use that.
 
+## Two essays about a paddling pool and a jar:
+
+- **Two men had their pants rolled up and their feet in the same plastic pool:** Would you like to join me?
+- **His sister had his heart under her cloak and she smiled at the man at the border:** They're always more frightened of a tune.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
