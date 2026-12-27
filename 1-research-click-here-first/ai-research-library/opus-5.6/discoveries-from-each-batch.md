@@ -3279,6 +3279,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They took four explorers and a seamstress and guess who was still there:** *Only one of them held.*
 - **The mailman had to wear a hat because of the pipes:** *He knows where every single one of them lives and there aren't any numbers.*
 
+## a stage in Nebraska and a coach in Chile:
+
+- **They stood them up on the stage at the opera house and felt their arms:** *It was eight dollars a month.*
+- **They'd stopped reading about him at the iron bar and he'd gone to Chile:** *And what's he up to now?*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
