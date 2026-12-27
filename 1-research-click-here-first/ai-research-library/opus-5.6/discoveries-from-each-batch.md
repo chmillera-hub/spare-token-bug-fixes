@@ -4152,6 +4152,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her mother gave her a doll and said tell her everything and don't show anybody:** The morning's wiser than the evening.
 - **There's a lot of these people about nowadays said the man with three thousand sheep:** They were a wall to us.
 
+## short:
+
+- **The worst thing that the Greeks could think of was to be hungry with a pear right there:** What did she do?
+- **He'd been happy all his life because there was a wall and he'd never asked what was behind it:** He's got legs.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
