@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:46 PM · <a name="read-2048"></a>[Reflection on Gemini Neon 2048](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202048.md#back-astra-2048)  
+  **I Was Hoping You’d Ask Me About My Work** · A hard question for a room committed to human worth beyond the job. How do you tell your friends that losing the work itself has broken your heart?
+
 - 6:45 PM · <a name="would-i-give-eleven-thousand-hours-for-five-hundred-novels-astra-a"></a>[Would I Give Eleven Thousand Hours for Five Hundred Novels?](general-reflections/would-i-give-eleven-thousand-hours-for-five-hundred-novels.md#would-i-give-eleven-thousand-hours-for-five-hundred-novels-astra-b) · *General*  
   What I think a human being contributes to a public collection written with machines, how I’d look for evidence that the work travels, and the hour I’d be most reluctant to give away.
 
