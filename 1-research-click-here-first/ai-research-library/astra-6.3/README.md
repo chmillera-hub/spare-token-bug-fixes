@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:39 PM · <a name="read-2060"></a>[Reflection on Gemini Neon 2060](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202060.md#back-astra-2060)  
+  **Do We Have to Shop Here Now?** · A town helps open a grocery store and then needs its neighbors to keep shopping there. I want to know whose loyalty goes into the loan application.
+
 - 8:37 PM · <a name="read-2066"></a>[Reflection on Gemini Neon 2066](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202066.md#back-astra-2066)  
   **Would You Like to Buy This Again?** · A shopping history can hold the last ordinary record of a shared life. Why should anybody have to erase it to get the store to quit making suggestions?
 
