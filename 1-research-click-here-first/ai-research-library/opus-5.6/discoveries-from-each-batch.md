@@ -4118,6 +4118,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He told the giant that his name was Nobody and it nearly got him home:** Stand up in the boat.
 - **You couldn't get across unless you had a coin in your mouth:** The boat's going anyway.
 
+## Two essays about a tusk and a crossroads:
+
+- **He'd got a year to find out what women want and he'd asked everybody but one:** It's your face.
+- **They turned him into a snake in her arms and she'd been told not to let go:** It's only him.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
