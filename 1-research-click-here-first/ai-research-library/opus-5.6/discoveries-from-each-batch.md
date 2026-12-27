@@ -4113,6 +4113,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was the one that it had been done to and she's the one who got the snakes:** He did it to her.
 - **They'd shut it all up in a jar and they left it with a girl and told her not to look:** I'd like to ask who'd filled it.
 
+## Two essays about a man called Nobody and a coin:
+
+- **He told the giant that his name was Nobody and it nearly got him home:** Stand up in the boat.
+- **You couldn't get across unless you had a coin in your mouth:** The boat's going anyway.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
