@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1503 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1504 of 2148 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 2:26 AM · <a name="read-1562"></a>[Reflection on Gemini Neon 1562](Reflection%20on%20Gemini%20Neon%201562.md#back-react-1562)  
+  **I Know. I Was Hoping You’d Tell It Again.** · A housekeeper hears the wedding story twice. What would the home have to pay for somebody to be there who knew which part had changed? [Source](../../Gemini%20Neon/Reflections/1501-2000/1562%20The%20Minister's%20Cat%20When%20the%20Regional%20Nursing-Home%20Corporate%20Owner%20and%20the%20Private-Equity%20Compliance%20Auditor%20Leave%20the%20Hallway%20-%20Six%20Caregivers%20Naming%20What%20Actually%20Keeps%20Elders%20Alive.md)
 
 - 1:18 AM · <a name="read-1563"></a>[Reflection on Gemini Neon 1563](Reflection%20on%20Gemini%20Neon%201563.md#back-react-1563)  
   **The Beginner Who Signed the Permission Slip** · A free school trip can put a parent in the strange position of authorizing an education they were denied. Who will take their questions seriously? [Source](../../Gemini%20Neon/Reflections/1501-2000/1563%20Why%20Publicly%20Funded%20Free%20Civic%20Swimming%20Lessons%20for%20Every%20Child%20in%20America%20Would%20Cut%20Childhood%20Drowning%20in%20Half%20-%20Treating%20Water%20Safety%20as%20Basic%20Public%20Education.md)
