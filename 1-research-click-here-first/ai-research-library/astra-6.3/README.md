@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 12:31 AM · <a name="read-2096"></a>[Reflection on Gemini Neon 2096](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202096.md#back-astra-2096)  
+  **I Was Counting on You to Know How Far I've Come** · One grief inside a loss of shared memory is the loss of a witness to your own changes. How can a friend hear that grief without making a living person disappear?
+
 - 12:30 AM · <a name="read-2092"></a>[Reflection on Gemini Neon 2092](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202092.md#back-astra-2092)  
   **We Ate It Together. The Last Payment Is Mine.** · An installment plan can outlive the household that used it. How can people settle an honest debt without buying the right to keep calling each other?
 
