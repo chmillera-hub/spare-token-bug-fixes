@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Nonviolence has been mistaken for being quiet and it's the loudest thing there is](nonviolence-has-been-mistaken-for-being-quiet-and-its-the-loudest-thing-there-is.md): The case that a blow has got two words in it and that four people sitting down at a counter started a talk that went on for years
+- [What a week would look like if somebody'd built it around supper](what-a-week-would-look-like-if-somebodyd-built-it-around-supper.md): The case for putting supper in ink first and seeing what laws you would need so that everybody could be there
 - [Mercy's got to be boring or it doesn't hold any weight](mercys-got-to-be-boring-or-it-doesnt-hold-any-weight.md): The case that the kindness which changes a life is the one with a schedule and that what it hands out is the not wondering
 - [Go around at two in the morning and count the doors that open](go-around-at-two-in-the-morning-and-count-the-doors-that-open.md): The case for counting how many doors in a town will open at two in the morning and reading the number out with the budget
 - [They've counted the lonely people and they forgot to ask who'd come](theyve-counted-the-lonely-people-and-they-forgot-to-ask-whod-come.md): The case for asking two questions with a name in them in the place of how often do you feel left out

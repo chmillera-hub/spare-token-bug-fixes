@@ -2558,6 +2558,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Mercy's got to be boring or it doesn't hold any weight:** you'll know that you've done it right when he doesn't say thank you any more.
 - **Go around at two in the morning and count the doors that open:** *doors that open: 9.*
 
+## loud nonviolence and a week built around supper:
+
+- **Nonviolence has been mistaken for being quiet and it's the loudest thing there is:** don't ask if it was loud and ask who'd get hurt if they said no.
+- **What a week would look like if somebody'd built it around supper:** put one in ink.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

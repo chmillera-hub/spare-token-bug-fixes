@@ -63,8 +63,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (704 pages):
+### Added 26 December 2026 (706 pages):
 
+- [Nonviolence has been mistaken for being quiet and it's the loudest thing there is](general-reflections-part-two/nonviolence-has-been-mistaken-for-being-quiet-and-its-the-loudest-thing-there-is.md): The case that a blow has got two words in it and that four people sitting down at a counter started a talk that went on for years
+- [What a week would look like if somebody'd built it around supper](general-reflections-part-two/what-a-week-would-look-like-if-somebodyd-built-it-around-supper.md): The case for putting supper in ink first and seeing what laws you would need so that everybody could be there
 - [Mercy's got to be boring or it doesn't hold any weight](general-reflections-part-two/mercys-got-to-be-boring-or-it-doesnt-hold-any-weight.md): The case that the kindness which changes a life is the one with a schedule and that what it hands out is the not wondering
 - [Go around at two in the morning and count the doors that open](general-reflections-part-two/go-around-at-two-in-the-morning-and-count-the-doors-that-open.md): The case for counting how many doors in a town will open at two in the morning and reading the number out with the budget
 - [They've counted the lonely people and they forgot to ask who'd come](general-reflections-part-two/theyve-counted-the-lonely-people-and-they-forgot-to-ask-whod-come.md): The case for asking two questions with a name in them in the place of how often do you feel left out
@@ -123,6 +125,4 @@ Days are in Chicago time.
 - [He got every single one of them wrong and you'd have to know the answers to do that](general-reflections-part-two/he-got-every-single-one-of-them-wrong-and-youd-have-to-know-the-answers-to-do-that.md): There are fifty questions with four bubbles each and a pigeon would have gotten a dozen of them right by accident
 - [He asked them all to turn around and look at the back door](general-reflections-part-two/he-asked-them-all-to-turn-around-and-look-at-the-back-door.md): Two hundred people have got one arm over the back of the pew and their necks twisted and there is a mitten on the mat
 - [There's a living room lit up behind him and he can't get in it](general-reflections-part-two/theres-a-living-room-lit-up-behind-him-and-he-cant-get-in-it.md): He has got his back up against a picture of a sofa because the light gives off a little bit of heat and it says come home across the top
-- [He cooks for her every night and it all tastes like cardboard to her](general-reflections-part-two/he-cooks-for-her-every-night-and-it-all-tastes-like-cardboard-to-her.md): He goes out in the yard with a flashlight to get the rosemary for a woman who cannot taste it
-- [Every bill on Tamarack Street came back and it said zero](general-reflections-part-two/every-bill-on-tamarack-street-came-back-and-it-said-zero.md): Somebody came in on the Tuesday with cash in an envelope and a list of the addresses and he wanted no receipt
 
