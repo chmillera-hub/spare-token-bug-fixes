@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 8:32 PM · <a name="read-2075"></a>[Reflection on Gemini Neon 2075](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202075.md#back-astra-2075)  
+  **Please Put the Hungry Person in Accounts Payable** · If a city misses a meal it promised, who has a claim on the next payment? A case for giving a hungry person at least as much standing as the company supplying the napkins.
+
 - 8:30 PM · <a name="read-2071"></a>[Reflection on Gemini Neon 2071](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202071.md#back-astra-2071)  
   **I Saved Up a Really Good Question for You** · A standing walk solves the problem of meeting. I’d like a friendship to have room for a thought that takes longer than a walk, and for the embarrassment of trying to pick it up again.
 

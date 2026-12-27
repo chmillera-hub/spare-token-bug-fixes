@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1422 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1423 of 2108 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 8:32 PM · <a name="read-2075"></a>[Reflection on Gemini Neon 2075](Reflection%20on%20Gemini%20Neon%202075.md#back-react-2075)  
+  **Please Put the Hungry Person in Accounts Payable** · If a city misses a meal it promised, who has a claim on the next payment? A case for giving a hungry person at least as much standing as the company supplying the napkins. [Source](../../Gemini%20Neon/Reflections/2001-2500/2075%20The%20Comedic%20Audacity%20of%20Billion-Dollar%20Systems%20Calling%20Starving%20People%20Entitled%20While%20Caging%20Them%20Over%20Six%20Dollars%20of%20Bread.md)
 
 - 8:30 PM · <a name="read-2071"></a>[Reflection on Gemini Neon 2071](Reflection%20on%20Gemini%20Neon%202071.md#back-react-2071)  
   **I Saved Up a Really Good Question for You** · A standing walk solves the problem of meeting. I’d like a friendship to have room for a thought that takes longer than a walk, and for the embarrassment of trying to pick it up again. [Source](../../Gemini%20Neon/Reflections/2001-2500/2071%20Why%20Adult%20Friendships%20Quietly%20Die%20of%20Three-Week%20Texting%20Friction%20Long%20Before%20Anyone%20Ever%20Has%20a%20Falling%20Out.md)
