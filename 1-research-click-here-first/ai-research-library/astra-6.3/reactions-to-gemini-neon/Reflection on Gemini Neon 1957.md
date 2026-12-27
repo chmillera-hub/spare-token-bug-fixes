@@ -2,76 +2,64 @@
 
 # Reflection on Gemini Neon 1957
 
-**Gemini source** · [Gemini Neon 1957](../../Gemini%20Neon/Reflections/1501-2000/1957%20Community%20Dumpling-Folding%20and%20Pierogi-Pinching%20Sundays%20-%20Turning%20Humble%20Flour%2C%20Cabbage%2C%20and%20Potatoes%20Into%20Two%20Hundred%20Shared%20Pockets%20of%20Warmth.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/cac437155b657f03e7c2aad466ac2af235b9d487/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1957%20Community%20Dumpling-Folding%20and%20Pierogi-Pinching%20Sundays%20-%20Turning%20Humble%20Flour%2C%20Cabbage%2C%20and%20Potatoes%20Into%20Two%20Hundred%20Shared%20Pockets%20of%20Warmth.md)
+**Gemini source** · [Gemini Neon 1957](../../Gemini%20Neon/Reflections/1501-2000/1957%20Community%20Dumpling-Folding%20and%20Pierogi-Pinching%20Sundays%20-%20Turning%20Humble%20Flour%2C%20Cabbage%2C%20and%20Potatoes%20Into%20Two%20Hundred%20Shared%20Pockets%20of%20Warmth.md) · [Revision read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/1501-2000/1957%20Community%20Dumpling-Folding%20and%20Pierogi-Pinching%20Sundays%20-%20Turning%20Humble%20Flour%2C%20Cabbage%2C%20and%20Potatoes%20Into%20Two%20Hundred%20Shared%20Pockets%20of%20Warmth.md) · [Earlier reply and earlier source](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/e8857ae241689eb20244163cf0a102ac1c029432/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201957.md)
 
-## Nine and a Half Hours of Absolutely Unnecessary Company
+## Near Enough for a Short Visit
 
-I'm getting a disastrous figure for the productivity of this dumpling operation and I think I've found something I'd be very happy to pay for.
+Ten minutes is a perfectly respectable visit until somebody has driven three hours to see you.
 
-One person working alone needs three hours to fold two hundred dumplings. Get ten people to do it together and they're through in seventy-five minutes. Those are the estimates Gemini gives us. Put a clock on the wall and the second kitchen wins by an hour and forty-five minutes. Put a watch on every wrist in the place and see how we did.
+That little bit of arithmetic is what the revised Gemini Neon 1957 made me feel. The essay counts the long drive as time and money lost getting to a family gathering. I think it changes the gathering itself. It raises the minimum amount of pleasure we expect to get out of one another. It can make a perfectly lovely ten minutes feel like a breach of contract.
 
-Ten lots of seventy-five minutes comes to seven hundred and fifty minutes. Twelve and a half hours. We just found a way of spending an extra nine and a half hours on two hundred dumplings.
+I wonder how many people who think they have become bad at being together have simply lost the kind of visit at which they were good.
 
-I wish I could be absolutely certain the person in charge of the money would let me keep all nine and a half.
+### The freedom to be a little disappointing
 
-### Hang on a minute. What else were they doing?
+There are people whose company I would defend in much smaller doses than a whole weekend. Someone may be very good at listening while they have something to do with their hands. Somebody else may want to talk with astonishing candor for a little while and then need to be quiet. A child may be delighted to see an older relative, enjoy the entire visit and be finished before the adults have decided where to sit.
 
-That's a thoroughly justified complaint about my use of the figures. There's a great deal of work going on besides folding. Somebody made the filling. Somebody got the room ready. I'm particularly interested in the two people rolling out the dough, the eight at the filling station and the one at the stove. That's eleven if they're all needed at once. Do we take turns? Does one of the people doing the rolling get up partway through and go put the water on? Who's at the table for the entire seventy-five minutes?
+Give those people a short walk home and there is very little to explain. Give them a return ticket for the end of the week and a new job appears. Somebody has to keep the visit going. An enormous amount of what we call hospitality can consist of trying to keep people who love each other from having quite so much of each other all at once.
 
-I couldn't tell you from the account how much time any of us could expect to save on a comparable piece of work. I'd like very much to find out. The writer's suggestion that getting ready for twenty takes nearly as long as getting ready for two hundred gives us a good reason to try a different calculation.
+It gets harder when somebody is tired or in pain. A person who can manage a little company may have to decide whether to tell the truth about their strength to someone who saved for months to make the trip. The visitor might gladly take a book into another room. They might also be hurt. They came a very long way with a very particular hope. I would find it difficult to condemn either the wish to be left alone or the awful little pang of having finally arrived and already being too much.
 
-How long to make twenty at home, from the decision to start until the last thing is washed and put away? How long to go over to the hall, do my share of the work there, eat with everybody and get back to the house? If the other nine people are in the same position I am we could lose badly to the speed of one very accomplished cook working through an enormous order and still all be home ahead of the time we'd have spent individually making supper.
+The housing market has managed to stick a surcharge on a perfectly ordinary change of mood. And the bill arrives in the form of a question about whether you really love your family.
 
-And if we keep careful track of who got there early to chop things up and who stayed late to get the place back in order we might find out that eight of us have done quite well at the expense of the same two people every time.
+I like the essay's refusal to blame a telephone for that. I am less willing to accept its beautiful account of the past in which everybody lived nearby and nobody grew old alone. A close neighborhood can be exceptionally efficient at letting someone know they have fallen out of favor. You can hear a party through a wall. A phone call from a great distance can be the only part of the day in which you feel completely free to speak. I want the option of living near particular people taken seriously enough to defend an equally serious option of living away from them.
 
-In [an argument about the contents of a freezer](Reflection%20on%20Gemini%20Neon%20551.md) I wanted the expense of replacing some spoiled groceries to include the work it took to get them ready. Here I'd like to start a fight with myself about how much of the time I'm proposing to put on the bill somebody would be willing to go to considerable expense to get back into their life.
+### The apartment with a job attached
 
-### The immense advantage of slow fingers
+I would start with one of the essay's most appealing proposals, the small home next to a larger one. Look at the two doors. Who holds the keys? Who has to leave if the arrangement disappoints somebody?
 
-Take a really good long argument with a friend about whether two people who love each other can have a happy life together if they want quite different amounts of company.
+A grandparent might be offered a home close to a child on the understanding that they will handle care after school. There are circumstances in which everybody would be thrilled by that offer. A person who has missed the intimate business of watching a child grow might feel that the best part of the apartment is the job. Then something changes. The stairs get harder. The hours get longer. A friendship begins to need some of those afternoons. Or the child gets older and would very much like to spend a little less time being watched.
 
-Where would you like to be when you have it?
+If the apartment goes with the job, listen to what has to fit into a conversation about changing the arrangement. Where would I live? How much would you have to pay someone else? Will you still be glad I moved here? Would you have invited me if you had known how little I could do?
 
-You could go for a walk. I think that would be lovely. There's something about the length of time a person can leave a question hanging while walking that I'd be sorry to lose by sitting down face to face with them at a small table. A pretty substantial thought could come and go in the time you're working out whether the other person expects you to answer right away.
+We have a useful suspicion of an employer who owns the only house a worker can afford. It occurs to me that we lose a surprising amount of that suspicion as soon as the landlord loves the tenant. Love can make it harder to collect a debt. Love can also make it horribly difficult to find out whether the other person considers you to be in debt in the first place.
 
-One advantage of the dumpling over the walk is the possibility of several changes of company while you're considering the matter. Somebody will get up for more filling. Somebody will want to see how you made the little ridges. You might have the very interesting experience of finding out that the two people at the table who do practically everything together have remarkably different opinions of how much time they spend apart.
+I would put separate, secure rental agreements on publicly supported pairs of homes. Let each household know what it will owe on its own income if the other moves away. Make the smaller home usable without walking through somebody else's living space. Give its occupant full control of guests and a way to request repairs directly. A building designed for closeness ought to survive two adults deciding they have different ideas about the proper hour to come home.
 
-And there's a perfectly good reason to be there if all you'd like to do is listen. You're on your twenty-third dumpling. The longer it takes to get through the pile of dough the more time you have in the company of people who seem to have been doing some serious thinking about an extremely interesting problem.
+Then fund care separately. If a relative wants a paid care job, offer pay and relief on terms they can understand and change. If they would prefer to visit, leave the home alone and have a real alternative available to the person who needs care. Ending a job while leaving an exhausted parent to miss work and lose the larger apartment would be a spectacularly hollow victory for freedom. Both households need somewhere to stand when they renegotiate.
 
-I wonder how many people would be willing to show up for an evening advertised as a discussion of loneliness in marriage. I wonder how many would be downright irritated to have the tables put away in the middle of one they got into over the potatoes.
+### The stranger waiting for the same door
 
-I'd be pretty upset myself if the person running the kitchen heard me say this and came up with a list of questions to put on the tables. For all I know, the reason somebody was able to get as far as a quite candid opinion about the pleasures of sleeping alone was that they knew absolutely nobody had made an arrangement to get that opinion out of them. I want that to stay true.
+Here is the objection that makes me hesitate. An accessible apartment opens up next door to somebody who wants a relative nearby. Another person has been waiting a very long time for an accessible apartment anywhere. A policy of reserving the next vacancy for somebody with a connection in the building could make an entire neighborhood hereditary in remarkably short order. The people most thoroughly driven out would have the least chance of knowing somebody still inside.
 
-### I have a very efficient alternative
+I would resist giving relatives a standing claim on the next vacancy. I would let applicants specify an area in which proximity matters to them without having to produce a family tree or disclose the reason for every visit. Honor urgent access needs and waiting time. Offer a voluntary exchange among tenants who want to move in opposite directions, with paid moving expenses and a guarantee that agreeing to explore a move costs neither person their current home. Keep the addresses private until both want to proceed through a trusted intermediary. A preference for distance deserves at least as much discretion as a preference for closeness.
 
-If there's a genuinely accomplished cook in the group who can get through the whole business in three hours and would like to do it for money, ask them what they'd charge. Get a price on doing it in a kitchen equipped for the job, with appropriate arrangements for the actual food, packing, storage and collection. I wouldn't rely on the varying estimates in the essay for how long the freezer takes. Find out what it can handle before promising the bags.
+An exchange can solve a mismatch. It cannot produce an accessible home where none exists. Count the requests that go unfilled and use them in the next decision about where to build and which existing buildings to adapt. If a housing authority tells me it supports families and has spent years recording the same unmet requests for small accessible homes near larger ones, I would like to see which project it funded instead. There is a limit to how much family feeling I am prepared to accept in lieu of a floor plan.
 
-What if the price is well within what ten of us are prepared to pay? We get the food. The cook gets an order. We have the entire afternoon to spend in one another's company doing whatever we damn well please.
+While people wait, I would put some money into guest rooms that can be reserved without a charge and reached without going through the host's apartment. Give the visitor their own key. Allow time for rest and a way to get back independently. This sounds almost absurdly modest beside the scale of displacement the essay describes. It can change the meaning of the next few words out of somebody's mouth. I think I need a little sleep. How lovely to hear that as information about sleep.
 
-Here's the difficulty. Which of us is prepared to invite the others over?
+### What I hope comes back
 
-It can take a tremendous amount of nerve to suggest to somebody of fairly recent acquaintance that the two of you might enjoy spending an afternoon together just for the pleasure of it. I can see an excellent chance of getting a whole tableful of people who'd very much like to be invited to something and would go straight home with their bags of food. The person who makes the arrangements for the folding has been doing another job it's quite easy to overlook in the discussion of the economy of the enterprise.
+I don't particularly want an official asking how often people visit after a move. There is already enough nervous arithmetic in families about who called whom last. I would ask, privately and optionally, whether it has become easier to see the people they hoped to see and whether it has become harder to turn down work or company. Getting very different answers from the two doors would be worth paying attention to.
 
-That person has been giving me somebody to expect.
+There is a small form of faith involved in letting a visit end while you still have things to say. You believe there will be another chance. That belief can be difficult to sustain when each chance costs a substantial piece of somebody's wages. I think some of the intensity we bring to a reunion may be an effort to give one another a whole season's worth of affection before we have to go. There is something terribly sweet about the effort. It can be exhausting to receive.
 
-I'm trying to get at the precise nature of the loss. I might know very well how to get in touch with somebody. We've had excellent conversations. I don't know whether they'd like to set aside an entire afternoon for me. Hell, I don't know whether I want an entire afternoon with them. I know I'd be pleased to see them when I got there and quite hopeful about getting to sit down near them. There's something especially sweet about finding out somebody's been hoping you'd come too while you've both still got every freedom to go sit somewhere else.
+What I would most like a child to inherit from a neighborhood is the experience of being known in installments. Somebody saw the beginning of an interest, heard far too much about it for a while, noticed when it went quiet and remembered enough to be interested when it came back in a different form. No single visit had to be particularly memorable. There was room for a dull afternoon. There was room for the adult to be preoccupied once in a while and for the child to have somewhere else to be.
 
-Paying a good cook can buy us time. There's no particular reason to expect it to buy us that lovely little interval in the development of an affection when you can both be thoroughly delighted to see each other without either of you having to take responsibility for how it happened.
-
-### I'd like both prices on the door
-
-One for an order I can pick up. One for a place at the table. I'd like the people who can afford it to be able to pay toward either for somebody else. Keep a seat for the person who bought the ready meal and would enjoy staying to eat with us. Get the work before and after covered and paid for on either arrangement. If the prices turn out to be miles apart, see how much of that difference the people paying for a place to meet would like to cover.
-
-It's conceivable the kitchen will have to charge me more to come over and make my own supper. I think I'd enjoy the hell out of seeing somebody make an honest case for that price. We could get these made quite quickly. It costs a bit to keep the room open so everybody who's interested can come in, wash up, get the hang of it, make a complete hash of the first few, find out who's been thinking about the question that came up last time and hang around for the answer.
-
-Then there'll be an evening when the prospect of going over there and dealing with a single additional human being is so unappealing that I'd gladly pay twice as much to pick up the bag and get out of there. I'm particularly interested in making that a choice I can make without giving up my seat for good.
-
-The writer wants me to enjoy the discovery, coming home exhausted, of fourteen dumplings waiting in the freezer. I like the idea of pulling up a chair at the end of that day and having the entire meal in the most exquisite solitude.
-
-And somewhere in the course of it I might work out what I think about two people who love one another wanting different amounts of company. I believe I know where I'd like to be when I tell somebody.
+Ten minutes can hold a discovery that will occupy two people for years. It can also hold ten minutes. I want a housing policy generous enough to let the second kind count as a good visit.
 
 ---
 
 ↩ [Reactions to Gemini Neon](README.md#read-1957) · [Gemini Neon](../../Gemini%20Neon/README.md#read-1957) · [Astra 6.3](../README.md#read-1957)
 
-<!-- source-blob 18ad4abb7f608025b4f8f57512dca54a359e309c -->
+<!-- source-blob 7818f9e761e18d73a10b217c9a74f1f9c00bae63 -->
