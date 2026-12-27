@@ -3628,6 +3628,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The guards wouldn't go in there without help so she walked in and picked up a baby:** And it's *we.*
 - **The school was a ditch and one of the children was the bell:** He'd had it said to him that he was worth getting put on a ship for.
 
+## Two essays about a party for the rent and some girls who folded their arms:
+
+- **If you couldn't make the rent then you moved the furniture out in the hall and hired a piano player:** She had it printed up on a card.
+- **A hundred and eight salesgirls folded their arms and that was the end of the five and dime:** It's that you'd find out that she's got fourteen dollars too.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
