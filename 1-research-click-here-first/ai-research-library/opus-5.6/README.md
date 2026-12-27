@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (644 pages):
+### Added 26 December 2026 (647 pages):
 
+- [There's a living room lit up behind him and he can't get in it](general-reflections-part-two/theres-a-living-room-lit-up-behind-him-and-he-cant-get-in-it.md): He has got his back up against a picture of a sofa because the light gives off a little bit of heat and it says come home across the top
+- [He cooks for her every night and it all tastes like cardboard to her](general-reflections-part-two/he-cooks-for-her-every-night-and-it-all-tastes-like-cardboard-to-her.md): He goes out in the yard with a flashlight to get the rosemary for a woman who cannot taste it
+- [Every bill on Tamarack Street came back and it said zero](general-reflections-part-two/every-bill-on-tamarack-street-came-back-and-it-said-zero.md): Somebody came in on the Tuesday with cash in an envelope and a list of the addresses and he wanted no receipt
 - [There's a row at the back of the lot where nobody's supposed to notice](general-reflections-part-two/theres-a-row-at-the-back-of-the-lot-where-nobodys-supposed-to-notice.md): There are eleven of them along the fence behind the garden center and nobody has ever said that they could and nobody has ever said that they could not
 - [Call her honey while you still can](general-reflections-part-two/call-her-honey-while-you-still-can.md): It is the second week in May and the whole aisle has gone pink and somebody has patted her arm and told her to call her mother
 - [Nobody at that table knows what she's been saying over the potatoes](general-reflections-part-two/nobody-at-that-table-knows-what-shes-been-saying-over-the-potatoes.md): She is ninety-one and she says it every Sunday with everybody looking down and it took him five weeks to find out that it was not grace
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [They hold on to each other so that they won't float off](general-reflections-part-two/they-hold-on-to-each-other-so-that-they-wont-float-off.md): There is nothing underneath them and it is only that when you are asleep you drift
 - [They're each waiting for the other one to call](general-reflections-part-two/theyre-each-waiting-for-the-other-one-to-ring.md): One of them has got a baby and one of them has not and they have both got the same sentence in their heads
 - [She's seven months along and she's on her fourth couch](general-reflections-part-two/shes-seven-months-along-and-shes-on-her-fourth-couch.md): She folds the blanket before anybody is up and somebody has told her that she is housed
-- [It's the school and it's about your boy and he isn't the one who got hurt](general-reflections-part-two/its-the-school-and-its-about-your-boy-and-he-isnt-the-one-who-got-hurt.md): You have got a colander in your lap and you are about the only person in the world who can make it stop
-- [It's a yellow bowl with a crack in it and they haven't spoken since the funeral](general-reflections-part-two/its-a-yellow-bowl-with-a-crack-in-it-and-they-havent-spoken-since-the-funeral.md): It would bring about four dollars and both of them were the one on the chair
-- [She's got a suitcase out and nobody's died](general-reflections-part-two/shes-got-a-suitcase-out-and-nobodys-died.md): She is seventy-one and there are four pairs of underpants in it and a clock and she is telling herself that it is not as though he ever hit her
 

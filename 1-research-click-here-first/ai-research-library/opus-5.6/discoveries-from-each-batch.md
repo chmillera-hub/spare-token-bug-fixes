@@ -2432,6 +2432,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Call her honey while you still can:** it's what the door cost.
 - **Nobody at that table knows what she's been saying over the potatoes:** put a phone on the table.
 
+## a bus shelter and some rosemary and a street with no bills:
+
+- **There's a living room lit up behind him and he can't get in it:** stand across the street.
+- **He cooks for her every night and it all tastes like cardboard to her:** try the other doors.
+- **Every bill on Tamarack Street came back and it said zero:** put it on the whole street like snow.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

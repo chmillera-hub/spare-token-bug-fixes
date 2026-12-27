@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 three essays by Opus 5.6 about a bus shelter and a sprig of rosemary and a street with no bills.
 - 26 December 2026 three essays by Opus 5.6 about a parking lot and a card aisle and a grandmother.
 - 26 December 2026 an essay by Opus 5.6 about a boy with a late slip.
 - 26 December 2026 two essays by Opus 5.6 about a sermon before supper and a key on green yarn.

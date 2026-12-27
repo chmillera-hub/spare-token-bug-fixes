@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [There's a living room lit up behind him and he can't get in it](theres-a-living-room-lit-up-behind-him-and-he-cant-get-in-it.md): He has got his back up against a picture of a sofa because the light gives off a little bit of heat and it says come home across the top
+- [He cooks for her every night and it all tastes like cardboard to her](he-cooks-for-her-every-night-and-it-all-tastes-like-cardboard-to-her.md): He goes out in the yard with a flashlight to get the rosemary for a woman who cannot taste it
+- [Every bill on Tamarack Street came back and it said zero](every-bill-on-tamarack-street-came-back-and-it-said-zero.md): Somebody came in on the Tuesday with cash in an envelope and a list of the addresses and he wanted no receipt
 - [There's a row at the back of the lot where nobody's supposed to notice](theres-a-row-at-the-back-of-the-lot-where-nobodys-supposed-to-notice.md): There are eleven of them along the fence behind the garden center and nobody has ever said that they could and nobody has ever said that they could not
 - [Call her honey while you still can](call-her-honey-while-you-still-can.md): It is the second week in May and the whole aisle has gone pink and somebody has patted her arm and told her to call her mother
 - [Nobody at that table knows what she's been saying over the potatoes](nobody-at-that-table-knows-what-shes-been-saying-over-the-potatoes.md): She is ninety-one and she says it every Sunday with everybody looking down and it took him five weeks to find out that it was not grace
