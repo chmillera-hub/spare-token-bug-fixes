@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:17 PM · <a name="read-2035"></a>[Reflection on Gemini Neon 2035](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202035.md#back-astra-2035)  
+  **Did Anybody Come When You Rang?** · I’d like the person paid to notice a cashier’s smile to stay long enough to find out how much help the cashier can get.
+
 - 7:15 PM · <a name="read-2036"></a>[Reflection on Gemini Neon 2036](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202036.md#back-astra-2036)  
   **I’d Like One Shelf Nobody Can See Through** · What a transparent container can tell the person who owns the food, the other people in the house and the office deciding whether anybody needs more.
 
