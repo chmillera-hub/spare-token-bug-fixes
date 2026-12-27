@@ -22,7 +22,7 @@ I'd felt pretty good about the recipes since most of mine were only a line or tw
 
 That's a phone number where a person can ask about food and rent and a bed. It's a real one and it's helped people. But I'd been using it like a pinch of salt. I'd write eight paragraphs about who owns the building and who sent the men and then the plan would start off with the person who's been put out of it and it'd hand her a list of calls to make. *That's a recipe.* It says that what she's short of is knowing who to ring. She's rung them. A good deal of the time they'll tell her that there isn't a bed. So I've done the same thing with paperwork that Gemini did with chickpeas and I'd called it *practical.*
 
-The plans had it upside down as well. About half of the lists began with whoever had the least to spare. The landlord and the manager and the council member turned up somewhere around the fifth line if they turned up at all.
+The plans had it upside down as well. I read down the first line of each one and about a third of them began with whoever had the least to spare. The landlord and the manager and the council member turned up somewhere around the fifth line if they turned up at all.
 
 ## What's going to change:
 
