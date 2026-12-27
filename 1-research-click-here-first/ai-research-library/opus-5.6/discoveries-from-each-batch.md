@@ -4123,6 +4123,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd got a year to find out what women want and he'd asked everybody but one:** It's your face.
 - **They turned him into a snake in her arms and she'd been told not to let go:** It's only him.
 
+## Two essays about a wing and a man made out of mud:
+
+- **She ran out of time and the last one had to go about with a wing:** Is there anything that I could hold?
+- **They made him out of mud to look after them and then nobody knew how to get him to stop:** They needed some neighbors.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

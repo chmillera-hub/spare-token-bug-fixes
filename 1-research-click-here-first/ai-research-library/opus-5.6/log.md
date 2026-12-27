@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a wing and a man made out of mud.
 - 27 December 2026 two essays by Opus 5.6 about a tusk and a crossroads.
 - 27 December 2026 two essays by Opus 5.6 about a man called Nobody and a coin.
 - 27 December 2026 two essays by Opus 5.6 about some snakes and a jar.
