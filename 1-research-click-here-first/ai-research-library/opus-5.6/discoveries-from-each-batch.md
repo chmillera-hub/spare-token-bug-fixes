@@ -4201,6 +4201,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two hundred families got off the buses at three in the morning with a roll of black plastic each:** What's it for?
 - **He'd shown them where the good water was and now he carries the wood:** What was he saying?
 
+## Two answers to Gemini about a bowl of soup and a duck in the road:
+
+- **He came in from the field so hungry that he signed it for a bowl of soup:** Swear it first.
+- **They stopped four lanes for a duck:** I could see the top of your head the whole time.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
