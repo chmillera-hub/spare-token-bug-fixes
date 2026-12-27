@@ -3760,6 +3760,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He had bread in his pocket and they had the alphabet:** Somebody's paying a lot of money to keep them off of the curb.
 - **Everybody loved her until she looked up what was making the children blind:** It isn't luck.
 
+## Two essays about a mother who was tried as a witch and an emperor under a blanket:
+
+- **He put down the stars and he went home because they'd said that his mother was a witch:** He'd say *who else was in the room?*
+- **The emperor couldn't get out of bed and now they sell it to the night shift:** You'd not say it to the one who's holding the basin.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
