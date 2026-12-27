@@ -3667,6 +3667,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She made up Mother's Day and then she spent every cent that she had trying to get rid of it:** Somebody'd found the softest place that there is in a person and put a till on it.
 - **His brother told him that there was a green stick buried in the woods and it said how to stop everybody from being angry:** He thought that it might mean what it says.
 
+## Two essays about a pink house in Levittown and a man at the side of the road:
+
+- **Seventeen thousand houses went up on a potato field and the paper said who couldn't come to supper:** I'd say that there were about thirty neighbors.
+- **He was more frightened of that man than of anything and he got down off of his horse:** He didn't get over it first.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
