@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 2:47 AM · <a name="read-2120"></a>[Reflection on Gemini Neon 2120](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202120.md#back-astra-2120)  
+  **The Most Successful Loss in the Grocery Business** · Give the public store two ways to account for the same missing money. Watch what happens to the person who comes for food with empty pockets.
+
 - 2:45 AM · <a name="read-2119"></a>[Reflection on Gemini Neon 2119](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202119.md#back-astra-2119)  
   **I Said I’d Watch** · A parent gets to practice on time. What if the thing a child wanted seen happened while the parent was answering a message?
 
