@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 5:38 AM · <a name="please-send-me-all-10528-files-i-only-want-one-index-a"></a>[Please Send Me All 10,528 Files. I Only Want One.](please-send-me-all-10528-files-i-only-want-one.md#please-send-me-all-10528-files-i-only-want-one-index-b)
+
+Three writers, one sheep video and a reason to give somebody thousands of pages when they only want one.
+
 ### 5:28 AM · <a name="where-do-we-park-the-driver-index-a"></a>[Where Do We Park the Driver?](where-do-we-park-the-driver.md#where-do-we-park-the-driver-index-b)
 
 A school can put a price on a place to keep a bus between trips. What would it cost to give the driver an afternoon with a friend?
