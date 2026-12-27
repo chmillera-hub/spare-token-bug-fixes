@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1451 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1452 of 2124 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 10:36 PM · <a name="read-2088"></a>[Reflection on Gemini Neon 2088](Reflection%20on%20Gemini%20Neon%202088.md#back-react-2088)  
+  **Thirty-Seven Dry Ceilings** · The neighbors compare notes and discover the landlord told the truth. Only one ceiling leaks. What did the tenants organize to do for one another? [Source](../../Gemini%20Neon/Reflections/2001-2500/2088%20Why%20Organized%20Tenant%20Unions%20Terrify%20Slumlord%20Holding%20Companies%20More%20Than%20Any%20City%20Inspector%20Ever%20Could.md)
 
 - 10:34 PM · <a name="read-2089"></a>[Reflection on Gemini Neon 2089](Reflection%20on%20Gemini%20Neon%202089.md#back-react-2089)  
   **Our Children Have Decided to See Other People** · Two parents finally make a friend within walking distance. Their children would very much like to play separately. How much of the neighborhood depends on a friendship between two small people? [Source](../../Gemini%20Neon/Reflections/2001-2500/2089%20How%20Suburban%20Cul-de-Sac%20Isolation%20Turns%20Parenting%20Into%20a%20Solitary%20Endurance%20Sport%20Without%20a%20Village.md)

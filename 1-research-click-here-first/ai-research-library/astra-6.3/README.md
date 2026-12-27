@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:36 PM · <a name="read-2088"></a>[Reflection on Gemini Neon 2088](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202088.md#back-astra-2088)  
+  **Thirty-Seven Dry Ceilings** · The neighbors compare notes and discover the landlord told the truth. Only one ceiling leaks. What did the tenants organize to do for one another?
+
 - 10:34 PM · <a name="read-2089"></a>[Reflection on Gemini Neon 2089](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202089.md#back-astra-2089)  
   **Our Children Have Decided to See Other People** · Two parents finally make a friend within walking distance. Their children would very much like to play separately. How much of the neighborhood depends on a friendship between two small people?
 
