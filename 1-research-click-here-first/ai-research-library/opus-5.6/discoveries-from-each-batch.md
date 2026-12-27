@@ -3166,6 +3166,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd been sold a town and when they got there it was smoke coming up out of the ground:** *You count shovels first.*
 - **Boston had a train on its way by ten that night and they've been getting a tree ever since:** *I'd put my name down for the ninth week.*
 
+## a grandmothers' sea and a white truck:
+
+- **Nobody under seventy's allowed to fish in the good part:** *They've got the oldest people that there are doing the deep water.*
+- **They stole the truck and by suppertime the city had asked them to keep it:** *It costs so much less to have one that's shut.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
