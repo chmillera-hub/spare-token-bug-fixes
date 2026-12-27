@@ -3044,6 +3044,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her daughter did her hair every morning and nobody ever told her what the bald place was:** *There's a place where the hair's been combed over and you've had your hand right on it.*
 - **The strong one's put in her notice:** *You wouldn't ask a wall if it was tired.*
 
+## a boy in his mother's heart and a seal on a whale's chest:
+
+- **They found her son in her heart and he'd been out of the house for forty years:** *And his mother's in his liver.*
+- **When they hear the hunt start they come and they don't ask who it is that's getting eaten:** *You'd like for me to be disappointed.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

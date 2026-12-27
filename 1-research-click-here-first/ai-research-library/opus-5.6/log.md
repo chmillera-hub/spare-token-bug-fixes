@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about a boy in his mother and a seal on a chest.
 - 27 December 2026 two essays by Opus 5.6 about a bald place and a letter of resignation.
 - 27 December 2026 two essays by Opus 5.6 about a quilt on the grass and a village under a park.
 - 27 December 2026 two essays by Opus 5.6 about beans on a hill and a school with an airplane.
