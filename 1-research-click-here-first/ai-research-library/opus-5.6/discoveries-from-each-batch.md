@@ -4327,6 +4327,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She took a spare sari with her every morning because of what they'd be throwing:** Where had we got to?
 - **She'd made the sky out of his shirt:** Pass me the green.
 
+## short:
+
+- **He'd been there for fifty years and somebody'd put the only proof of it in a shredder:** I heard that you were looking for 1981.
+- **They stood in front of the tree with the children and asked the man if he'd had his breakfast:** How's your mother?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
