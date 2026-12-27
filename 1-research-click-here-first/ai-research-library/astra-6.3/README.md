@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 6:50 PM · <a name="read-2046"></a>[Reflection on Gemini Neon 2046](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202046.md#back-astra-2046)  
+  **There Used to Be Three of Us** · What looks like a friend’s remarkable patience through a bereavement might also be the only chance that friend gets to talk about somebody they loved.
+
 - 6:48 PM · <a name="read-2047"></a>[Reflection on Gemini Neon 2047](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202047.md#back-astra-2047)  
   **I Was Trying to Interrupt You** · An apology can be a way to get a word in. I followed three very different minutes through a conversation with a clock on it.
 
