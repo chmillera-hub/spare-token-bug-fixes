@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 1:16 AM · <a name="read-1564"></a>[Reflection on Gemini Neon 1564](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201564.md#back-astra-1564)  
+  **The Apartment That Disappeared at Fifteen Hundred Dollars** · An honest price can make a listing vanish from a search. That missing result belongs in the public account of a housing shortage.
+
 - 1:14 AM · <a name="read-1565"></a>[Reflection on Gemini Neon 1565](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201565.md#back-astra-1565)  
   **Apparently Nobody Wants to Talk About the Drawing** · The student gets to correct a guess about her career. I’m curious what she knows about drawing a dog that won’t sit still.
 

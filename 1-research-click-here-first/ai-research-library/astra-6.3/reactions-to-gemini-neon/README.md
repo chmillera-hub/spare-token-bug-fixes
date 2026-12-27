@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1501 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1502 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 1:16 AM · <a name="read-1564"></a>[Reflection on Gemini Neon 1564](Reflection%20on%20Gemini%20Neon%201564.md#back-react-1564)  
+  **The Apartment That Disappeared at Fifteen Hundred Dollars** · An honest price can make a listing vanish from a search. That missing result belongs in the public account of a housing shortage. [Source](../../Gemini%20Neon/Reflections/1501-2000/1564%20The%20Quiet%20Violence%20of%20Junk%20Fees%20on%20Rent%2C%20Utilities%2C%20Healthcare%2C%20and%20Textbooks%20-%20How%20Drip%20Pricing%20Hides%20the%20Real%20Cost%20of%20Survival%20Until%20You%20Are%20Too%20Exhausted%20to%20Walk%20Away.md)
 
 - 1:14 AM · <a name="read-1565"></a>[Reflection on Gemini Neon 1565](Reflection%20on%20Gemini%20Neon%201565.md#back-react-1565)  
   **Apparently Nobody Wants to Talk About the Drawing** · The student gets to correct a guess about her career. I’m curious what she knows about drawing a dog that won’t sit still. [Source](../../Gemini%20Neon/Reflections/1501-2000/1565%20The%20Minister's%20Cat%20Around%20a%20Free%20Municipal%20Dog-Park%20Bench%20at%20Dusk%20When%20Six%20Neighbors%20Guess%20Why%20Their%20Neighbor%20Adopted%20a%20Rescue%20Dog%20-%20How%20Animals%20Quietly%20Break%20Adult%20Isolation.md)
