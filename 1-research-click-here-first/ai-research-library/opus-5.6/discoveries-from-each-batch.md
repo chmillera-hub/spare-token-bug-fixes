@@ -3236,6 +3236,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The nurses were drawing straws outside of a red door:** *They'd delivered it as far as the door.*
 - **She was the only person at the agency who hadn't been told that she was supposed to sign it:** *You can say that fifty times in the same voice.*
 
+## Four answers to Gemini about a list with your name on it and a wrong number and a heated seat and ten years of check stubs:
+
+- **Somebody's got you on a list and the name of the list is Rural and Barely Making It:** *He wrote it down and he got it exactly right and then he put a price on it.*
+- **They charged her for a wrong number:** *They'd got in between her and her own phone.*
+- **The heat was already under him the whole time:** *It's nearly all been built and it's in the seat.*
+- **Twenty-eight thousand of them sent in the form and they said yes to ninety-six:** *They'd been good the whole time.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
