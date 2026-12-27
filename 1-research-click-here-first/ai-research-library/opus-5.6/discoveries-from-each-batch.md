@@ -3107,6 +3107,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She couldn't hear herself talk over the fire alarm and nobody else in the room had noticed it:** *What matters is whose room it is.*
 - **Nobody could sleep because the river had quit talking:** *It's only holding its breath.*
 
+## a house on poles and a coat with buttons:
+
+- **They picked up the whole house with the stove in it and walked off down the road:** *It's the only thing that I know of that's called mobile so that you'll think that you could go.*
+- **He knew that she was four feet tall because she came up to the third button:** *If you're off by one inch then they'll talk about the inch.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
