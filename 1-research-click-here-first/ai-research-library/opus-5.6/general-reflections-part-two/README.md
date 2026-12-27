@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Mercy's got to be boring or it doesn't hold any weight](mercys-got-to-be-boring-or-it-doesnt-hold-any-weight.md): The case that the kindness which changes a life is the one with a schedule and that what it hands out is the not wondering
+- [Go around at two in the morning and count the doors that open](go-around-at-two-in-the-morning-and-count-the-doors-that-open.md): The case for counting how many doors in a town will open at two in the morning and reading the number out with the budget
 - [They've counted the lonely people and they forgot to ask who'd come](theyve-counted-the-lonely-people-and-they-forgot-to-ask-whod-come.md): The case for asking two questions with a name in them in the place of how often do you feel left out
 - [Being looked after and being watched are done with the very same eyes](being-looked-after-and-being-watched-are-done-with-the-very-same-eyes.md): Three ways to tell care from watching and they are who can look away and where it goes afterward and what the hands do
 - [He's sitting in the dark so that the children won't know he's got no candy](hes-sitting-in-the-dark-so-that-the-children-wont-know-hes-got-no-candy.md): He is seventy-three years old and he is hiding from a bumblebee and a bag of it is eleven dollars

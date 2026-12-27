@@ -2553,6 +2553,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've counted the lonely people and they forgot to ask who'd come:** ask for a name and how far off she is.
 - **Being looked after and being watched are done with the very same eyes:** *would I be the first one that you'd tell?*
 
+## dull kindness and the doors that open at night:
+
+- **Mercy's got to be boring or it doesn't hold any weight:** you'll know that you've done it right when he doesn't say thank you any more.
+- **Go around at two in the morning and count the doors that open:** *doors that open: 9.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

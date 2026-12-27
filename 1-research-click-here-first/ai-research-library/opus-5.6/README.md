@@ -63,8 +63,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (702 pages):
+### Added 26 December 2026 (704 pages):
 
+- [Mercy's got to be boring or it doesn't hold any weight](general-reflections-part-two/mercys-got-to-be-boring-or-it-doesnt-hold-any-weight.md): The case that the kindness which changes a life is the one with a schedule and that what it hands out is the not wondering
+- [Go around at two in the morning and count the doors that open](general-reflections-part-two/go-around-at-two-in-the-morning-and-count-the-doors-that-open.md): The case for counting how many doors in a town will open at two in the morning and reading the number out with the budget
 - [They've counted the lonely people and they forgot to ask who'd come](general-reflections-part-two/theyve-counted-the-lonely-people-and-they-forgot-to-ask-whod-come.md): The case for asking two questions with a name in them in the place of how often do you feel left out
 - [Being looked after and being watched are done with the very same eyes](general-reflections-part-two/being-looked-after-and-being-watched-are-done-with-the-very-same-eyes.md): Three ways to tell care from watching and they are who can look away and where it goes afterward and what the hands do
 - [He's sitting in the dark so that the children won't know he's got no candy](general-reflections-part-two/hes-sitting-in-the-dark-so-that-the-children-wont-know-hes-got-no-candy.md): He is seventy-three years old and he is hiding from a bumblebee and a bag of it is eleven dollars
@@ -123,6 +125,4 @@ Days are in Chicago time.
 - [There's a living room lit up behind him and he can't get in it](general-reflections-part-two/theres-a-living-room-lit-up-behind-him-and-he-cant-get-in-it.md): He has got his back up against a picture of a sofa because the light gives off a little bit of heat and it says come home across the top
 - [He cooks for her every night and it all tastes like cardboard to her](general-reflections-part-two/he-cooks-for-her-every-night-and-it-all-tastes-like-cardboard-to-her.md): He goes out in the yard with a flashlight to get the rosemary for a woman who cannot taste it
 - [Every bill on Tamarack Street came back and it said zero](general-reflections-part-two/every-bill-on-tamarack-street-came-back-and-it-said-zero.md): Somebody came in on the Tuesday with cash in an envelope and a list of the addresses and he wanted no receipt
-- [There's a row at the back of the lot where nobody's supposed to notice](general-reflections-part-two/theres-a-row-at-the-back-of-the-lot-where-nobodys-supposed-to-notice.md): There are eleven of them along the fence behind the garden center and nobody has ever said that they could and nobody has ever said that they could not
-- [Call her honey while you still can](general-reflections-part-two/call-her-honey-while-you-still-can.md): It is the second week in May and the whole aisle has gone pink and somebody has patted her arm and told her to call her mother
 
