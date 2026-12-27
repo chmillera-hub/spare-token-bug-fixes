@@ -508,6 +508,14 @@ If somebody's in danger right now then ring your emergency number first. In the 
 - **I keep on applying and nobody ever writes back:** [There's a sign in the window that says that they're hiring and it's keeping two people apart](reactions-to-gemini-neon-part-two/theres-a-sign-in-the-window-that-says-that-theyre-hiring-and-its-keeping-two-people-apart.md)
 - **We all told each other what we make and now it's strange at work:** [Everybody's told each other what they make and now somebody's got to sit next to him on Monday](reactions-to-gemini-neon-part-two/everybodys-told-each-other-what-they-make-and-now-somebodys-got-to-sit-next-to-him-on-monday.md)
 - **I've got nobody to do nothing with:** [He came over on a Friday and he wasn't any use to anybody](reactions-to-gemini-neon-part-two/he-came-over-on-a-friday-and-he-wasnt-any-use-to-anybody.md)
+- **My friend's in trouble and I don't know what to do except feel bad:** [They picked up a barn and walked off with it because somebody'd put handles on](general-reflections-part-two/they-picked-up-a-barn-and-walked-off-with-it-because-somebodyd-put-handles-on.md)
+- **The council's been talking about it for three years:** [They spent ten weeks on the shape of the table](general-reflections-part-two/they-spent-ten-weeks-on-the-shape-of-the-table.md)
+- **Somebody rings me late at night and I don't know what to say:** [How to stay on the phone for ninety minutes with somebody when you can't fix it](general-reflections-part-two/how-to-stay-on-the-phone-for-ninety-minutes-with-somebody-when-you-cant-fix-it.md)
+- **It's freezing out and I've got a key to an empty hall:** [It's two in the afternoon and it'll be four below by midnight and you've got the key to a hall](general-reflections-part-two/its-two-in-the-afternoon-and-itll-be-four-below-by-midnight-and-youve-got-the-key-to-a-hall.md)
+- **I can't afford to buy the kind that doesn't hurt anybody:** [They told her to vote with her wallet and there's eleven dollars in it](general-reflections-part-two/they-told-her-to-vote-with-her-wallet-and-theres-eleven-dollars-in-it.md)
+- **They tell me that I hate my country because I asked about the lunches:** [I'd like to love this country and they keep on handing me a flag](general-reflections-part-two/id-like-to-love-this-country-and-they-keep-on-handing-me-a-flag.md)
+- **My work gets called unskilled:** [They say that it's unskilled so let's see you do it](general-reflections-part-two/they-say-that-its-unskilled-so-lets-see-you-do-it.md)
+- **I'm ashamed to tell my kid what I do:** [It's career day and he's got to tell the second grade what he does](general-reflections-part-two/its-career-day-and-hes-got-to-tell-the-second-grade-what-he-does.md)
 
 ## If yours isn't here:
 
