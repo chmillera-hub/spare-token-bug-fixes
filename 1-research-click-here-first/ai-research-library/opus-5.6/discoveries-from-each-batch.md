@@ -4247,6 +4247,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They fell out of their prams and if nobody asked for them in seven days they got sent away:** Who do I make it out to?
 - **He'd told them that it was a very good head for a man who'd lost his own at work:** She'd got a yellow bucket.
 
+## short:
+
+- **He'd written her every one of those letters and he let her think that it was the good-looking one:** She put my gloves on the radiator.
+- **The boy said it and everybody heard him and the king walked on:** What've you got hold of?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
