@@ -4050,6 +4050,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd dug him up after forty-two years and she was an old woman and he was twenty:** Somebody's holding the camera.
 - **You could have some bread and you'd got to sew a letter on your sleeve:** It's asking with a letter on.
 
+## Four answers to Gemini about a soldier and a teacher and two people who stood up:
+
+- **The war had been over for twenty-nine years and nobody'd been able to tell him:** She's a very good soldier.
+- **He'd won the biggest prize that there is and he wrote to his teacher from when he was nine:** It's that he went up the stairs.
+- **The judge told her to sit down and she went on standing there:** I have many things to say.
+- **He stood up in his pew in front of everybody while somebody else read out what he'd done:** Nobody'd asked him.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
