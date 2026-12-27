@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+### 9:11 PM · <a name="you-can-answer-me-in-the-other-language-index-a"></a>[You Can Answer Me in the Other Language](you-can-answer-me-in-the-other-language.md#you-can-answer-me-in-the-other-language-index-b)
+
+Two people may each be able to understand a love letter that neither could write. On the odd indignities of being asked to prove you belong by speaking on demand.
+
 ### 8:53 PM · <a name="please-deliver-the-worthless-refrigerator-index-a"></a>[Please Deliver the Worthless Refrigerator](please-deliver-the-worthless-refrigerator.md#please-deliver-the-worthless-refrigerator-index-b)
 
 A thought experiment in disaster relief. If the committee can replace an old appliance for the amount it has assigned to it, I’ll take delivery. Please remember the stairs.
