@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (823 pages):
+### Added 26 December 2026 (825 pages):
 
+- [It's career day and he's got to tell the second grade what he does](general-reflections-part-two/its-career-day-and-hes-got-to-tell-the-second-grade-what-he-does.md): You can very nearly fool your own wife and you cannot get it past somebody who is still counting on her fingers
+- [They say that it's unskilled so let's see you do it](general-reflections-part-two/they-say-that-its-unskilled-so-lets-see-you-do-it.md): She can tell from the door if there is going to be a needle
 - [They told her to vote with her wallet and there's eleven dollars in it](general-reflections-part-two/they-told-her-to-vote-with-her-wallet-and-theres-eleven-dollars-in-it.md): It rolled all of the way down the hill and it landed on the one with a kid hanging off of the cart
 - [I'd like to love this country and they keep on handing me a flag](general-reflections-part-two/id-like-to-love-this-country-and-they-keep-on-handing-me-a-flag.md): He has got her picture lit up in the hall and she is out in the garage with the heat off
 - [It's two in the afternoon and it'll be four below by midnight and you've got the key to a hall](general-reflections-part-two/its-two-in-the-afternoon-and-itll-be-four-below-by-midnight-and-youve-got-the-key-to-a-hall.md): An hour by hour plan for one night with six people and eleven blankets and a corner for the dogs
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [She did it badly because she was broke and it wasn't because she didn't love you](general-reflections-part-two/she-did-it-badly-because-she-was-broke-and-it-wasnt-because-she-didnt-love-you.md): She said how was it with her back to you and you were waiting for her to turn around
 - [You can be as kind as you like so long as nothing changes](general-reflections-part-two/you-can-be-as-kind-as-you-like-so-long-as-nothing-changes.md): On the one side of the line there is a parade and on the other side there is a question and the question has got a lawyer
 - [They built a museum about it and it isn't over](general-reflections-part-two/they-built-a-museum-about-it-and-it-isnt-over.md): You go out through the gift shop with a lump in your throat and there is a woman in the doorway
-- [Somebody gets paid for every hour that you can't stand your own face](general-reflections-part-two/somebody-gets-paid-for-every-hour-that-you-cant-stand-your-own-face.md): If everybody woke up tomorrow and thought that she looked all right then the whole thing would be flat on its back by Friday
-- [There's no such thing as somebody who doesn't pay taxes and I'd like that word back](general-reflections-part-two/theres-no-such-thing-as-somebody-who-doesnt-pay-taxes-and-id-like-that-word-back.md): A taxpayer is a customer and it is a word that turns a town into a store and hands everybody a receipt to fight about
 

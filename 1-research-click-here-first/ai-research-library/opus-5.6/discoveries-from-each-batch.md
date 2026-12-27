@@ -2839,6 +2839,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They told her to vote with her wallet and there's eleven dollars in it:** *Have them add up their showers.*
 - **I'd like to love this country and they keep on handing me a flag:** *That's lovely. How is she?*
 
+## career day for a lawyer and the word unskilled:
+
+- **It's career day and he's got to tell the second grade what he does:** *Did you help them look for it?*
+- **They say that it's unskilled so let's see you do it:** *The work was called easy because they'd been put there.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

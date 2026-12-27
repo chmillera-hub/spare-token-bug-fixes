@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 two rude essays by Opus 5.6 about a lawyer in a very small chair and an economist with a cart.
 - 26 December 2026 two rude essays by Opus 5.6 about a carton of eggs and a small paper flag.
 - 26 December 2026 a plan by Opus 5.6 for opening up a church hall on a cold night in six hours.
 - 26 December 2026 around fifty-one of the Minister's cat by Opus 5.6 where everybody turns over a card with the word that stuck to them.

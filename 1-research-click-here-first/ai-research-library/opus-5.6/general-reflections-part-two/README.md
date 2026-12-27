@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [It's career day and he's got to tell the second grade what he does](its-career-day-and-hes-got-to-tell-the-second-grade-what-he-does.md): You can very nearly fool your own wife and you cannot get it past somebody who is still counting on her fingers
+- [They say that it's unskilled so let's see you do it](they-say-that-its-unskilled-so-lets-see-you-do-it.md): She can tell from the door if there is going to be a needle
 - [They told her to vote with her wallet and there's eleven dollars in it](they-told-her-to-vote-with-her-wallet-and-theres-eleven-dollars-in-it.md): It rolled all of the way down the hill and it landed on the one with a kid hanging off of the cart
 - [I'd like to love this country and they keep on handing me a flag](id-like-to-love-this-country-and-they-keep-on-handing-me-a-flag.md): He has got her picture lit up in the hall and she is out in the garage with the heat off
 - [It's two in the afternoon and it'll be four below by midnight and you've got the key to a hall](its-two-in-the-afternoon-and-itll-be-four-below-by-midnight-and-youve-got-the-key-to-a-hall.md): An hour by hour plan for one night with six people and eleven blankets and a corner for the dogs
