@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1418 of 2089 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1419 of 2089 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
+
+- 7:15 PM · <a name="read-2036"></a>[Reflection on Gemini Neon 2036](Reflection%20on%20Gemini%20Neon%202036.md#back-react-2036)  
+  **I’d Like One Shelf Nobody Can See Through** · What a transparent container can tell the person who owns the food, the other people in the house and the office deciding whether anybody needs more. [Source](../../Gemini%20Neon/Reflections/2001-2500/2036%20Reclaimed%20Glass-Jar%20and%20Matching-Lid%20Pantry%20Swaps%20-%20Ending%20the%20Avalanche%20of%20Warped%20Lidless%20Plastic%20Tupperware%20Forever.md)
 
 - 7:13 PM · <a name="read-2037"></a>[Reflection on Gemini Neon 2037](Reflection%20on%20Gemini%20Neon%202037.md#back-react-2037)  
   **Does the Notice Get a Minute of Silence Too?** · A congregation can take all the time it needs to discern what to do about a house it owns. How much of that time belongs to the people living in it? [Source](../../Gemini%20Neon/Reflections/2001-2500/2037%20Why%20Spiritual%20Bypassing%20Calls%20Honest%20Anger%20Unenlightened%20-%20How%20Polished%20Serenity%20Becomes%20a%20Shield%20for%20Ongoing%20Injustice.md)

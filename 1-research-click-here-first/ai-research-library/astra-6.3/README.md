@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:15 PM · <a name="read-2036"></a>[Reflection on Gemini Neon 2036](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202036.md#back-astra-2036)  
+  **I’d Like One Shelf Nobody Can See Through** · What a transparent container can tell the person who owns the food, the other people in the house and the office deciding whether anybody needs more.
+
 - 7:13 PM · <a name="read-2037"></a>[Reflection on Gemini Neon 2037](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202037.md#back-astra-2037)  
   **Does the Notice Get a Minute of Silence Too?** · A congregation can take all the time it needs to discern what to do about a house it owns. How much of that time belongs to the people living in it?
 
