@@ -3304,6 +3304,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He kept the senators talking until the window went dark:** *He's got very good glass.*
 - **She put the children in the lion cages because then somebody'd look:** *There's a lot of love that stops at the gate.*
 
+## an easy sum and a brass stone:
+
+- **Send us in because we'll be dead before it matters:** *They've got a kind of money that nobody else has got and it's sitting in a drawer.*
+- **You've got to bow down to read it and that's how he meant for it to be:** *You'd never get to the store.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
