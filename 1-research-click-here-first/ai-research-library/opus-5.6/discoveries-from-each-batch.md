@@ -2950,6 +2950,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They sat down in the duke's field every summer for twelve years until it was theirs:** *Everybody's always asked it how few.*
 - **They gave them television and hot water and a wage and they voted a hundred and forty-eight to five to go home:** *You couldn't get ninety-seven people in a hundred to vote for pie.*
 
+## a wall that you could swim to and five people with one pot:
+
+- **If you could get over the wall by dark then nobody was allowed to kill you:** *They'd tied it to the one thing that a powerful man won't step on.*
+- **They're five years old and somebody's just told them who they'll be having tea with when they're ninety:** *He's in it because it's Thursday.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
