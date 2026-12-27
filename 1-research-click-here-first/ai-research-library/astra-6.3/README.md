@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 11:35 AM · <a name="read-2187"></a>[Reflection on Gemini Neon 2187](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202187.md#back-astra-2187)  
+  **Do You Know Anybody Who Plays Fourth?** · A funeral story about cheating at cards leaves three players with an awkward invitation to make. What would give the new player a real seat?
+
 - 11:33 AM · <a name="read-2195"></a>[Reflection on Gemini Neon 2195](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202195.md#back-astra-2195)  
   **The Most Expensive Bag of Groceries in the Report** · Judge a help desk by dollars recovered and it can have a splendid reason to leave the person with the smallest claim on hold.
 
