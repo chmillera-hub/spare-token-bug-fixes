@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about lost mail and a bar of soap.
 - 27 December 2026 two essays by Opus 5.6 about a window in London and a mayor in the mud.
 - 27 December 2026 two essays by Opus 5.6 about a sway and a folding chair.
 - 27 December 2026 two essays by Opus 5.6 about fifty handkerchiefs and a clock in the Pantheon.

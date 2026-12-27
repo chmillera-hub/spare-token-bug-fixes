@@ -3186,6 +3186,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A waiter left her five hundred pounds to be a window and it took her nineteen years to build the house around it:** *He asked if he could be something that you'd look through.*
 - **They burned it down twice and then the men who lived there elected a mayor:** *You can't burn a man into having a house.*
 
+## lost mail and a bar of soap:
+
+- **There were seventeen million letters in the airplane hangar and seven thousand five hundred of them were for a Robert Smith:** *They found every Robert Smith.*
+- **They washed it out of his mouth with soap and then they came back and asked if he'd got any left:** *They've never once come back to that sink.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
