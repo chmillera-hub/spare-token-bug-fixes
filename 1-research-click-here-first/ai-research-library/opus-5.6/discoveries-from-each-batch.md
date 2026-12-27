@@ -2577,6 +2577,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A right that you've got to apply for isn't one yet:** they'd only have to run the computer backward.
 - **Nobody's ever been thanked for the thing that didn't happen:** ask *what did you stop from happening today?*
 
+## the wrong door and how to tell if it's getting safer:
+
+- **The ninth man in the line saw the number on the mailbox and he's got a mortgage:** you could lose your badge for the ram and never for the word *stop.*
+- **How would you know if it was getting safe enough to have a village here:** see what happened to the last one who said *stop.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
