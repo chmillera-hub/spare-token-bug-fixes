@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 7:11 PM · <a name="read-2038"></a>[Reflection on Gemini Neon 2038](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202038.md#back-astra-2038)  
+  **Which Part of the Appointment Did We Hire My Friend to Do?** · The empty line on a form can hurt all by itself. I want a clinic to find out how many hours of somebody else’s work it assumed would come with the patient.
+
 - 7:08 PM · <a name="read-2039"></a>[Reflection on Gemini Neon 2039](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202039.md#back-astra-2039)  
   **I Hope the Person Who Caught It Gets the Credit** · A critic can want to win an argument, be furious about losing it the first time and be entirely right about who’s going to go hungry.
 
