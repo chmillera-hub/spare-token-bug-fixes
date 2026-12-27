@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (641 pages):
+### Added 26 December 2026 (644 pages):
 
+- [There's a row at the back of the lot where nobody's supposed to notice](general-reflections-part-two/theres-a-row-at-the-back-of-the-lot-where-nobodys-supposed-to-notice.md): There are eleven of them along the fence behind the garden center and nobody has ever said that they could and nobody has ever said that they could not
+- [Call her honey while you still can](general-reflections-part-two/call-her-honey-while-you-still-can.md): It is the second week in May and the whole aisle has gone pink and somebody has patted her arm and told her to call her mother
+- [Nobody at that table knows what she's been saying over the potatoes](general-reflections-part-two/nobody-at-that-table-knows-what-shes-been-saying-over-the-potatoes.md): She is ninety-one and she says it every Sunday with everybody looking down and it took him five weeks to find out that it was not grace
 - [He's thirteen and he's put down on the form that he forgot](general-reflections-part-two/hes-thirteen-and-hes-put-down-on-the-form-that-he-forgot.md): He had been up at five to do the pills and the needle and his sister braid and there is a line on the late slip for the reason
 - [Supper's at seven and the talk's at six and they've locked the door in between](general-reflections-part-two/suppers-at-seven-and-the-talks-at-six-and-theyve-locked-the-door-in-between.md): You can smell the onions from the folding chairs and it says grace is free on the wall in gold paper and there is a man at the kitchen door with a ring of keys
 - [Number forty-one's got the key and she'd like to know where the can openers are](general-reflections-part-two/number-forty-ones-got-the-key-and-shed-like-to-know-where-the-can-openers-are.md): It is on a loop of green yarn and she has held on to it for nineteen years and she is handing it to number forty-one
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [It's the school and it's about your boy and he isn't the one who got hurt](general-reflections-part-two/its-the-school-and-its-about-your-boy-and-he-isnt-the-one-who-got-hurt.md): You have got a colander in your lap and you are about the only person in the world who can make it stop
 - [It's a yellow bowl with a crack in it and they haven't spoken since the funeral](general-reflections-part-two/its-a-yellow-bowl-with-a-crack-in-it-and-they-havent-spoken-since-the-funeral.md): It would bring about four dollars and both of them were the one on the chair
 - [She's got a suitcase out and nobody's died](general-reflections-part-two/shes-got-a-suitcase-out-and-nobodys-died.md): She is seventy-one and there are four pairs of underpants in it and a clock and she is telling herself that it is not as though he ever hit her
-- [The siren's going and her house has got wheels](general-reflections-part-two/the-sirens-going-and-her-house-has-got-wheels.md): The man on the radio says to go to your basement and there is a cellar four hundred yards off and nobody has ever asked him
-- [It was four seconds and he's got the rest of his life to look at it](general-reflections-part-two/it-was-four-seconds-and-hes-got-the-rest-of-his-life-to-look-at-it.md): Nobody has charged him with a thing and everybody has told him that it was not his fault and it is his third day of looking at the salt
-- [They'd saved him a seat and that's how they got him](general-reflections-part-two/theyd-saved-him-a-seat-and-thats-how-they-got-him.md): There is a flag in the back of his sock drawer and he is nineteen and he had been eating his lunch in his car for a year
 

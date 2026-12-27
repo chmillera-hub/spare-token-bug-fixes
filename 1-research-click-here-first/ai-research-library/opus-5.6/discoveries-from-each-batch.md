@@ -2426,6 +2426,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **He's thirteen and he's put down on the form that he forgot:** give him a third button.
 
+## a parking lot and a card aisle and a grandmother:
+
+- **There's a row at the back of the lot where nobody's supposed to notice:** back in slowly.
+- **Call her honey while you still can:** it's what the door cost.
+- **Nobody at that table knows what she's been saying over the potatoes:** put a phone on the table.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
