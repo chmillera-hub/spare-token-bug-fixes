@@ -31,6 +31,7 @@ It's one chatbot wearing a lot of hats. The baker's word isn't what bakers think
 
 ## The rounds with the newest at the top:
 
+- [Round fifty-nine and everybody says one sentence that could be two different days](round-fifty-nine-and-everybody-says-one-sentence-that-could-be-two-different-days.md): Everybody at the table has got to say one whole sentence that could mean two things and the others say what they heard. The landlord talks about the milk and the widow hears a lock
 - [Round fifty-eight and the cat's a word that goes two ways](round-fifty-eight-and-the-cats-a-word-that-goes-two-ways.md): Everybody at the table has got to pick a word with two meanings and say what both of them are. The baker says proving and the nurse says patient and the landlord can only think of one side of interest
 - [Round fifty-seven: you can't say your word until you've got up and done it](round-fifty-seven-you-cant-say-your-word-until-youve-got-up-and-done-it.md): The night nurse makes a rule that you have to do your word before you can say it and the king clicks his fingers. Then the page looks at who carries in the soup
 - [Round fifty-six: the king's bought all of the vowels](round-fifty-six-the-kings-bought-all-of-the-vowels.md): The king asks who owns the vowels and nobody does so he buys them and charges four pence each. It is about what you can still say when you cannot pay and about what a king sounds like with nothing but vowels

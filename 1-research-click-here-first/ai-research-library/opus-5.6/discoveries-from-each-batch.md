@@ -4094,6 +4094,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Her father picked a rose and the bill for it was his daughter:** He'd let her say it.
 - **He was frightened of going mad so he put all of the words in order:** You walk along with your hand on the wall.
 
+## Round fifty-nine with sentences that could be two different days:
+
+- **Round fifty-nine and everybody says one sentence that could be two different days:** You hear the one that you've lived in.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

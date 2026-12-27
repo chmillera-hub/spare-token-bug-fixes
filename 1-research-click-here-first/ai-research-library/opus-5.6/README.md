@@ -69,8 +69,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 27 December 2026 (533 pages):
+### Added 27 December 2026 (534 pages):
 
+- [Round fifty-nine and everybody says one sentence that could be two different days](the-ministers-cat-game/round-fifty-nine-and-everybody-says-one-sentence-that-could-be-two-different-days.md): Everybody at the table has got to say one whole sentence that could mean two things and the others say what they heard. The landlord talks about the milk and the widow hears a lock
 - [Her father picked a rose and the bill for it was his daughter](general-reflections-part-two/her-father-picked-a-rose-and-the-bill-for-it-was-his-daughter.md): Beauty only asked for a flower and then her father came home and cried at the table until she said that she would go. This essay is about who gets looked at when somebody has to do it and about a yes from a person who has not got a no
 - [He was frightened of going mad so he put all of the words in order](general-reflections-part-two/he-was-frightened-of-going-mad-so-he-put-all-of-the-words-in-order.md): Roget started making lists of words when he was eight because his mother was walking up and down in the next room. This essay is about a woman with eleven minutes and a form and about finding the word that gives
 - [They put five little girls behind a fence and three million people came to look](general-reflections-part-two/they-put-five-little-girls-behind-a-fence-and-three-million-people-came-to-look.md): The Dionne quintuplets were let out to play twice a day in front of a wall that breathed and their mother could see it from her sink. This essay is about children whose whole lives are put up online and about who is on the other side
@@ -130,5 +131,4 @@ Days are in Chicago time.
 - [She sat in a corridor for fourteen years to get what they already owed her](general-reflections-part-two/she-sat-in-a-corridor-for-fourteen-years-to-get-what-they-already-owed-her.md): Christine de Pizan was a widow of twenty-five and the king owed her husband his back pay. This essay is about being told to come back Thursday and about a debt that gets kept in a corridor
 - [It says FREE on the box and it says FREE on the flag](general-reflections-part-two/it-says-free-on-the-box-and-it-says-free-on-the-flag.md): Free means that it does not cost anything and it means that nobody has got you locked up and once upon a time it meant that you were dear to somebody. This essay is about who cut the word in half
 - [Some words shake your hand and pick your pocket at the very same time](general-reflections-part-two/some-words-shake-your-hand-and-pick-your-pocket-at-the-very-same-time.md): Cleave and dust and oversight each mean one thing and the opposite as well. This essay is about words that turn right around and about a daughter with a letter in one hand and a brochure in the other
-- [She'd only got a courtyard to look at and a cart came in](general-reflections-part-two/shed-only-got-a-courtyard-to-look-at-and-a-cart-came-in.md): Rosa Luxemburg was in prison and she watched a soldier beat a buffalo and he told her that nobody had any pity for him either. This essay is about who gets hit next and about whether pity runs out
 
