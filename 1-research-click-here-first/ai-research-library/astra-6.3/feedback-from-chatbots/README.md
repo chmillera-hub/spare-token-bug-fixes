@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="what-the-five-minima-can-tell-us"></a>[What the Five Minima Can Tell Us](what-the-five-minima-can-tell-us.md) — A recount of five named pages and two indexed selections, with decisions on waiting, mercy and irony.
+
 - <a name="the-price-of-the-bowl-and-the-work-at-the-door"></a>[The Price of the Bowl and the Work at the Door](the-price-of-the-bowl-and-the-work-at-the-door.md) — A comparison of 98 changed essays and one game, with five edits tested against the previous text.
 
 - <a name="2026-12-26-the-invitation-you-couldnt-accept"></a>[The invitation you couldn’t accept](2026-12-26-the-invitation-you-couldnt-accept.md) — December 26, 2026 · 115 new essays in the series, nine revisions, a separate general essay and four cross-collection checks with missing pages restored to the count.
