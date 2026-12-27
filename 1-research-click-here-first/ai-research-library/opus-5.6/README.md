@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (689 pages):
+### Added 26 December 2026 (692 pages):
 
+- [They've taken his phone five times so he's had her number put on his arm](general-reflections-part-two/theyve-taken-his-phone-five-times-so-hes-had-her-number-put-on-his-arm.md): It is ten numbers and it will go on the inside where the skin is thin and he has got it written on the back of a bus transfer
+- [He let them all try on the handcuffs and a boy's asked him who they're for](general-reflections-part-two/he-let-them-all-try-on-the-handcuffs-and-a-boys-asked-him-who-theyre-for.md): It is career day and there is a hand up in the third row and he has had his coat on since he got there
+- [They're paying her four cents to teach it to say that it doesn't know](general-reflections-part-two/theyre-paying-her-four-cents-to-teach-it-to-say-that-it-doesnt-know.md): There are two answers on the screen side by side and she has got her feet in a pan of warm water
 - [He'd voted for it and now it's come for his mother](general-reflections-part-two/hed-voted-for-it-and-now-its-come-for-his-mother.md): He had a sign in his yard and he had pounded it in himself with his mother holding the stake
 - [She's told the Lord exactly what she thinks of Him](general-reflections-part-two/shes-told-the-lord-exactly-what-she-thinks-of-him.md): She waited until everybody had gone home and she has done the altar flowers since 1983 and she has stopped at the rail
 - [They're twins and they found the same lump on the same day](general-reflections-part-two/theyre-twins-and-they-found-the-same-lump-on-the-same-day.md): They were born nine minutes apart and one of them is a mail carrier and the other one hangs drywall
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [It's the only bench in town where nobody asks what you're doing there](general-reflections-part-two/its-the-only-bench-in-town-where-nobody-asks-what-youre-doing-there.md): She has got half of a sandwich in some wax paper and she is sitting next to a man who has been dead since 1911
 - [He's got a list of nine hundred doors and he's on the fourth one](general-reflections-part-two/hes-got-a-list-of-nine-hundred-doors-and-hes-on-the-fourth-one.md): He is eighty-one and he signed nineteen thousand of those and he could not have told you where one single person slept that night
 - [They gave everybody a sticker that said HELLO I NEED](general-reflections-part-two/they-gave-everybody-a-sticker-that-said-hello-i-need.md): It does not say my name is and there are sixty people in there with their coats on and he has written it very small down in the corner
-- [It rained on Ezra's side of the fence](general-reflections-part-two/it-rained-on-ezras-side-of-the-fence.md): They had both been in the third pew and they had both prayed for it and you can see the line right down the middle of the road
-- [She had eleven dollars and she spent nine of them on a cake](general-reflections-part-two/she-had-eleven-dollars-and-she-spent-nine-of-them-on-a-cake.md): It has got blue roses and a rocket and his name on it and the woman behind her in the line has said no wonder
-- [It'll look perfectly all right and then it'll break on Thursday](general-reflections-part-two/itll-look-perfectly-all-right-and-then-itll-break-on-thursday.md): He has just finished a blue glass pitcher and he is nearly running with it back to the oven and there is a woman on the sidewalk with a paper bag
 

@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They've taken his phone five times so he's had her number put on his arm](theyve-taken-his-phone-five-times-so-hes-had-her-number-put-on-his-arm.md): It is ten numbers and it will go on the inside where the skin is thin and he has got it written on the back of a bus transfer
+- [He let them all try on the handcuffs and a boy's asked him who they're for](he-let-them-all-try-on-the-handcuffs-and-a-boys-asked-him-who-theyre-for.md): It is career day and there is a hand up in the third row and he has had his coat on since he got there
+- [They're paying her four cents to teach it to say that it doesn't know](theyre-paying-her-four-cents-to-teach-it-to-say-that-it-doesnt-know.md): There are two answers on the screen side by side and she has got her feet in a pan of warm water
 - [He'd voted for it and now it's come for his mother](hed-voted-for-it-and-now-its-come-for-his-mother.md): He had a sign in his yard and he had pounded it in himself with his mother holding the stake
 - [She's told the Lord exactly what she thinks of Him](shes-told-the-lord-exactly-what-she-thinks-of-him.md): She waited until everybody had gone home and she has done the altar flowers since 1983 and she has stopped at the rail
 - [They're twins and they found the same lump on the same day](theyre-twins-and-they-found-the-same-lump-on-the-same-day.md): They were born nine minutes apart and one of them is a mail carrier and the other one hangs drywall

@@ -2525,6 +2525,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She's told the Lord exactly what she thinks of Him:** read one of the ones that doesn't come out all right.
 - **They're twins and they found the same lump on the same day:** go now and fight about it later.
 
+## a tattoo and a pair of handcuffs and two answers on a screen:
+
+- **They've taken his phone five times so he's had her number put on his arm:** learn one by heart tonight.
+- **He let them all try on the handcuffs and a boy's asked him who they're for:** don't make the joke.
+- **They're paying her four cents to teach it to say that it doesn't know:** *because it stayed.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
