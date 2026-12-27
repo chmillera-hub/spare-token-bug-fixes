@@ -4069,6 +4069,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **A lawyer and not a thief they sang and nobody could believe it:** So let him go and fetch his friend.
 - **You can't say it by yourself and you've got to say it every day for eleven months:** It hasn't got any kindness in it.
 
+## Two essays about a man in a feathered hat and a boy with something in his eye:
+
+- **He'd been the most hated man in America and he gave all of his wages to the kids outside:** There's plenty and it hasn't been shared out.
+- **He'd got a splinter in his eye and after that everything was ugly:** She didn't tell him that he was wrong about the roses.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
