@@ -3527,6 +3527,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They were cured by a show of hands:** Every one of those was within the regulations right up until the afternoon when it wasn't.
 - **What it ought to have to say on the slip:** Rule one is that you finish the sentence.
 
+## Two essays about a wedding dress made out of a parachute and money made out of wood:
+
+- **She'd lost everybody and she had on somebody else's shoes and she told him that she'd like a white dress:** It's what you'd need the bread for.
+- **The bank was shut so they printed some money on a tree:** The only thing that'd gone was the permission.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
