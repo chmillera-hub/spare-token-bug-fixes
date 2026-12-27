@@ -3274,6 +3274,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd painted a mustache on him before they put up the statue:** *They were the same people.*
 - **Somebody wrote on the wall that he was amazed that the wall hadn't fallen down:** *You'd be the only one who ever wrote back to the baker.*
 
+## a seamstress on the ice and a mailman with a hat:
+
+- **They took four explorers and a seamstress and guess who was still there:** *Only one of them held.*
+- **The mailman had to wear a hat because of the pipes:** *He knows where every single one of them lives and there aren't any numbers.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
