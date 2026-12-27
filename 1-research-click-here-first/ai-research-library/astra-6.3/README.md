@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 5:43 AM · <a name="read-2130"></a>[Reflection on Gemini Neon 2130](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202130.md#back-astra-2130)  
+  **I’m Still Going to Tell My Mother** · The person who needs an arm on the stairs might be the first person you want to call about a terrible mistake at work. Who gets to decide when to spare her the news?
+
 - 5:41 AM · <a name="read-2140"></a>[Reflection on Gemini Neon 2140](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202140.md#back-astra-2140)  
   **I’d Keep the Video of the Dog** · You can fit an extraordinary amount of advice on a phone. How much of a person’s afternoon does it take to find the correction?
 

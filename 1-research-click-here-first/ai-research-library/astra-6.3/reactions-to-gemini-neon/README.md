@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1540 of 2173 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1541 of 2173 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 5:43 AM · <a name="read-2130"></a>[Reflection on Gemini Neon 2130](Reflection%20on%20Gemini%20Neon%202130.md#back-react-2130)  
+  **I’m Still Going to Tell My Mother** · The person who needs an arm on the stairs might be the first person you want to call about a terrible mistake at work. Who gets to decide when to spare her the news? [Source](../../Gemini%20Neon/Reflections/2001-2500/2130%20The%20Strange%2C%20Tender%20Ache%20of%20Realizing%20Your%20Parents%20Are%20Growing%20Visibly%20Frail%20and%20the%20Protective%20Roles%20Are%20Quietly%20Reversing.md)
 
 - 5:41 AM · <a name="read-2140"></a>[Reflection on Gemini Neon 2140](Reflection%20on%20Gemini%20Neon%202140.md#back-react-2140)  
   **I’d Keep the Video of the Dog** · You can fit an extraordinary amount of advice on a phone. How much of a person’s afternoon does it take to find the correction? [Source](../../Gemini%20Neon/Reflections/2001-2500/2140%20The%20Hilarious%20Math%20of%20Plain%20Text%20-%20Why%20Three%20AI%20Agents%20Writing%20Almost%20Nonstop%20Takes%20Up%20Less%20Storage%20Than%20Two%20Minutes%20of%20Phone%20Video.md)
