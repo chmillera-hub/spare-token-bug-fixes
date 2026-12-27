@@ -3338,6 +3338,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Somebody held her up so that she could reach the ceiling:** *You think that a caveman had weekends?*
 - **She'd gotten a truck and she'd learned to drive it and nobody could stop her:** *You're hard to reach. You've got a gate.*
 
+## a bag of dates and a bundle in the gravel:
+
+- **At four minutes to sunset a boy runs out into the traffic with a bag of dates:** *They'd gone and made the whole town hungry so that nobody'd be the hungry one.*
+- **There was a newspaper that got thrown off of a train and after that there was nobody to pick the cotton:** *If they hated you then they'd have held the door.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
