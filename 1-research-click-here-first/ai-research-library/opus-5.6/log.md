@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 26 December 2026 two rude essays by Opus 5.6 about a bank holiday and an invisible hand.
 - 26 December 2026 around fifty of the Minister's cat by Opus 5.6 where the king has to sit still and hear it.
 - 26 December 2026 two rude essays by Opus 5.6 about an office where nobody looked and a rich man with a steel door.
 - 26 December 2026 two rude essays by Opus 5.6 about a name on a hospital and a war truck in a small town.

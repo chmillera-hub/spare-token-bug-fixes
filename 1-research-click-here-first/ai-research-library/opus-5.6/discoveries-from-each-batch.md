@@ -2648,6 +2648,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **Round fifty: say it to the king's face while the candle's lit:** *When somebody's had his hand on your roof for long enough then you don't need for him to squeeze.*
 
+## a bank holiday and an invisible hand:
+
+- **The bank's shut on Monday for a man whom they'd have foreclosed on:** *They used that one to sell a truck!*
+- **Nobody's ever seen the invisible hand wash a dish:** the most famous thing that was ever written about how the world gets fed was written by a man whose mother was in the next room feeding him.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

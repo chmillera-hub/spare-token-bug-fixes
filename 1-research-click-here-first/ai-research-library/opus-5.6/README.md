@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (743 pages):
+### Added 26 December 2026 (745 pages):
 
+- [The bank's shut on Monday for a man whom they'd have foreclosed on](general-reflections-part-two/the-banks-shut-on-monday-for-a-man-whom-theyd-have-foreclosed-on.md): There are two ways to shut a man up and one of them is to give him a holiday
+- [Nobody's ever seen the invisible hand wash a dish](general-reflections-part-two/nobodys-ever-seen-the-invisible-hand-wash-a-dish.md): Every hand that ever did a thing has got an arm on it and when somebody says that it was an invisible one he is generally standing in front of it
 - [Round fifty: say it to the king's face while the candle's lit](the-ministers-cat-game/round-fifty-say-it-to-the-kings-face-while-the-candles-lit.md): As long as it is burning nobody can be punished for anything and he has got to sit there with his hands on the table and hear it
 - [She badged in on a Friday morning and nobody found her until the Tuesday](general-reflections-part-two/she-badged-in-on-a-friday-morning-and-nobody-found-her-until-the-tuesday.md): It takes a tremendous amount of planning to build a place where the only thing in the whole outfit that knows that she is there is the door
 - [She cleans the room that he's going to hide in](general-reflections-part-two/she-cleans-the-room-that-hes-going-to-hide-in.md): You move the tuxedos over and there is a panel and she is in there with a spray bottle wiping the dust off of some cans of peaches
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [She's told the Lord exactly what she thinks of Him](general-reflections-part-two/shes-told-the-lord-exactly-what-she-thinks-of-him.md): She waited until everybody had gone home and she has done the altar flowers since 1983 and she has stopped at the rail
 - [They're twins and they found the same lump on the same day](general-reflections-part-two/theyre-twins-and-they-found-the-same-lump-on-the-same-day.md): They were born nine minutes apart and one of them is a mail carrier and the other one hangs drywall
 - [The river's a person now and she's asleep next to it](general-reflections-part-two/the-rivers-a-person-now-and-shes-asleep-next-to-it.md): It has got the right to flow and to be clean and there is a different paper stapled to the tree over her head
-- [They've got a chart and it says how much for a leg](general-reflections-part-two/theyve-got-a-chart-and-it-says-how-much-for-a-leg.md): There is an arm and a hand and a thumb by itself and his wife is holding down the corner since it wants to roll up
-- [There's a man at the senior center who's teaching her how to fall](general-reflections-part-two/theres-a-man-at-the-senior-center-whos-teaching-her-how-to-fall.md): There are nine of them on gym mats in their stocking feet and the youngest is seventy-four
 

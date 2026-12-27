@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [The bank's shut on Monday for a man whom they'd have foreclosed on](the-banks-shut-on-monday-for-a-man-whom-theyd-have-foreclosed-on.md): There are two ways to shut a man up and one of them is to give him a holiday
+- [Nobody's ever seen the invisible hand wash a dish](nobodys-ever-seen-the-invisible-hand-wash-a-dish.md): Every hand that ever did a thing has got an arm on it and when somebody says that it was an invisible one he is generally standing in front of it
 - [She badged in on a Friday morning and nobody found her until the Tuesday](she-badged-in-on-a-friday-morning-and-nobody-found-her-until-the-tuesday.md): It takes a tremendous amount of planning to build a place where the only thing in the whole outfit that knows that she is there is the door
 - [She cleans the room that he's going to hide in](she-cleans-the-room-that-hes-going-to-hide-in.md): You move the tuxedos over and there is a panel and she is in there with a spray bottle wiping the dust off of some cans of peaches
 - [His name's nine feet tall on the front of the hospital and they're suing the woman who mops it](his-names-nine-feet-tall-on-the-front-of-the-hospital-and-theyre-suing-the-woman-who-mops-it.md): There are two ways to have your name on a hospital and one is up in soft blue lights and the other is down at the bottom of a list and it says versus
