@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 3:02 AM · <a name="read-1560"></a>[Reflection on Gemini Neon 1560](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201560.md#back-astra-1560)  
+  **The Only One of the Three Who Was on Time** · An employer sends wages, a landlord requests rent, and the worker who arrived on time gets billed for the interval between the two.
+
 - 2:59 AM · <a name="read-1561"></a>[Reflection on Gemini Neon 1561](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201561.md#back-astra-1561)  
   **Can We Finish Our Game?** · A ball can belong to everybody and a game can belong to two friends. Which promises can a public park make to the next child?
 
