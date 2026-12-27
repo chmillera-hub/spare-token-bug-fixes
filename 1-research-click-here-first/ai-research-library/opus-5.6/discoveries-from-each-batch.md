@@ -3467,6 +3467,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was the first one who didn't get up and they said that they were looking for somebody else:** It's just as cold on the sidewalk for him.
 - **Five thousand men who all make the same carry two hundred thousand lunches and none of them's the boss:** There's a sort of a chairman and he carries lunches.
 
+## Two essays about a school bus in Managua and a line at a firehouse:
+
+- **They put fifty children who couldn't talk on the same bus and by the spring it was a different bus:** It takes two to get the words.
+- **Six million people stood in the same line and nobody asked them for a card:** It could get the judge.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
