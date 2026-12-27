@@ -2673,6 +2673,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He's never put anybody out in his life and he only signs things:** *there wasn't anything holding it up but him.*
 - **The ones who know what she likes for breakfast aren't allowed to decide anything and the ones who decide have never met her:** they'd set it up so that knowing couldn't get up the stairs.
 
+## being known and never getting to the end of anybody:
+
+- **Everybody would like to be known and nobody would like to be found out and it's the same pair of eyes that does both:** *she's done the same thing both times.*
+- **You'll never get to the end of her and that ought to be the best news that you've had all year:** what he's got to the end of is his *questions.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (753 pages):
+### Added 26 December 2026 (755 pages):
 
+- [Everybody would like to be known and nobody would like to be found out and it's the same pair of eyes that does both](general-reflections-part-two/everybody-would-like-to-be-known-and-nobody-would-like-to-be-found-out-and-its-the-same-pair-of-eyes-that-does-both.md): Somebody has got a lamp and she is coming down the hall with it and it comes down to whether you think that she will stay in the room
+- [You'll never get to the end of her and that ought to be the best news that you've had all year](general-reflections-part-two/youll-never-get-to-the-end-of-her-and-that-ought-to-be-the-best-news-that-youve-had-all-year.md): A person is not a box because she is still being made and she used to want to be a deep-sea diver
 - [He's never put anybody out in his life and he only signs things](general-reflections-part-two/hes-never-put-anybody-out-in-his-life-and-he-only-signs-things.md): All by himself a powerful man is about as dangerous as a man who has lost his glasses and it is all in other people and their hands
 - [The ones who know what she likes for breakfast aren't allowed to decide anything and the ones who decide have never met her](general-reflections-part-two/the-ones-who-know-what-she-likes-for-breakfast-arent-allowed-to-decide-anything-and-the-ones-who-decide-have-never-met-her.md): The closer you are to somebody and their skin the less you get paid and the fewer people will ask you
 - [Owning a house doesn't do a thing to the house and it does something to everybody who's outside of it](general-reflections-part-two/owning-a-house-doesnt-do-a-thing-to-the-house-and-it-does-something-to-everybody-whos-outside-of-it.md): A deed is a list with every person on earth on it and one name has been left off and that one gets to stay
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [There's a gap in the family picture and everybody's standing as if there isn't](general-reflections-part-two/theres-a-gap-in-the-family-picture-and-everybodys-standing-as-if-there-isnt.md): Her hand is on somebody and there is not any shoulder and it is just resting out there on the air about four feet off of the ground
 - [They've paid a man to drink a glass of the water](general-reflections-part-two/theyve-paid-a-man-to-drink-a-glass-of-the-water.md): He holds it up to the light first and it goes down in five swallows and a woman in the second row has got a jar in her lap with a lid on it
 - [She's teaching eleven grown men how to hold a baby](general-reflections-part-two/shes-teaching-eleven-grown-men-how-to-hold-a-baby.md): It is a doll and it weighs seven pounds since somebody has sewn rice into it and they are holding them out in front as if it might be loud
-- [She's left the tag on so that she can take it back](general-reflections-part-two/shes-left-the-tag-on-so-that-she-can-take-it-back.md): It is down inside of the collar with a safety pin through it and she has got the receipt in her shoe and they have asked where she sees herself in five years
-- [They can't put her out until the bees have left](general-reflections-part-two/they-cant-put-her-out-until-the-bees-have-left.md): There are about eleven thousand of them going in and out by the front door and she is sitting inside at the window with a cup of tea
 
