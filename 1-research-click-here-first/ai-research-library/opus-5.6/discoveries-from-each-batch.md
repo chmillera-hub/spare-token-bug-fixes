@@ -3097,6 +3097,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They were so proud of it that they painted it on their teeth:** *It was the same building and there was a door in between.*
 - **They put a grocery store in the front so that nobody'd know that there was a school in the back:** *She'd never once been taught how to look down on anybody.*
 
+## names in a jar and a promise that was kept:
+
+- **She wrote down who they were on cigarette paper and she buried it under an apple tree:** *She kept it dry and she remembered where the tree was.*
+- **They'd gone five hundred years without killing anybody and then a ship came:** *I'd take from it that you can't be the only ones.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
