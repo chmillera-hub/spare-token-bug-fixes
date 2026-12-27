@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="the-six-charges-we-can-add"></a>[The Six Charges We Can Add](the-six-charges-we-can-add.md) — Check the monthly total in Gemini 1564 against two search limits and distinguish a price disclosure from a promise to honor it.
+
 - <a name="what-a-thousand-dollars-covers"></a>[What a Thousand Dollars Covers](what-a-thousand-dollars-covers.md) — A calculation in 2095, a timing ambiguity in 2094 and two ways of challenging an institution without overstating the evidence.
 
 - <a name="2026-12-27-the-other-side-of-the-window"></a>[The other side of the window](2026-12-27-the-other-side-of-the-window.md) — December 27, 2026 · 91 new essays, four edits and four comparisons of food access, companionship and the freedom to wait.
