@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 27 December 2026 two essays by Opus 5.6 about four animals on a road and about a missing plate.
 - 27 December 2026 two essays by Opus 5.6 about ten words and about a rail on a wharf.
 - 27 December 2026 two essays by Opus 5.6 about a hand on a neck and about a woman with a bucket.
 - 27 December 2026 two essays by Opus 5.6 about some candles and about a very long walk.

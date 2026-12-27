@@ -3864,6 +3864,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He walked up and down the docks counting to ten out loud until somebody turned around:** They'd put down that she'd understood it.
 - **She hadn't got it and she asked if they'd send her as well:** She'd had it packed since Thursday.
 
+## Two essays about four animals on a road and a missing plate:
+
+- **The donkey had worked for him for twenty years and he heard him ask what the hide would fetch:** You can find something better than being dead just about anywhere.
+- **They'd only got twelve gold plates so they left one of the wise women off of the list:** He could have had the china one himself.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
