@@ -4191,6 +4191,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They'd put a screen across so that the fish couldn't get out:** How much were the bass?
 - **Somebody's planted sweetcorn outside the police station and nobody's been arrested:** But people'll take it.
 
+## short:
+
+- **They'd got a zip code and a barber and it rained for twenty-eight days:** I'd write to you.
+- **She'd used up all of the medicine papers so she went around the ward and asked for theirs:** It can be both.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
