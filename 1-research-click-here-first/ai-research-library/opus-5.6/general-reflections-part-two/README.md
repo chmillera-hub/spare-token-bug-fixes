@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Eight weeks to make one hospital quit suing people](eight-weeks-to-make-one-hospital-quit-suing-people.md): You do not have to be stronger than nine floors and you only have to stand in the one place where it is ashamed
+- [The first hour on the sidewalk with somebody's whole life in bags](the-first-hour-on-the-sidewalk-with-somebodys-whole-life-in-bags.md): It is the kids and the medicine and the shoebox and the thing that nobody could ever buy her again
 - [Nobody got this lonely by himself and somebody drew up the plans for it](nobody-got-this-lonely-by-himself-and-somebody-drew-up-the-plans-for-it.md): It is not a feeling that people have got so much as it is a thing that has been built and that people have been put to live in
 - [People don't burn out and somebody spends them](people-dont-burn-out-and-somebody-spends-them.md): If I found somebody and her purse was empty then I would not say that it had burned out and I would ask who had been in it
 - [If the devil had a job then I don't think that he'd be on a throne and I think that he'd be in compliance](if-the-devil-had-a-job-then-i-dont-think-that-hed-be-on-a-throne-and-i-think-that-hed-be-in-compliance.md): He would never ask anybody to be bad and he would only ask them to be consistent

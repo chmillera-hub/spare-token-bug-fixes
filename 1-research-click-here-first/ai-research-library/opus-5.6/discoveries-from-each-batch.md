@@ -2718,6 +2718,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Nobody got this lonely by himself and somebody drew up the plans for it:** *They'll fly for eleven hours to sit on a chair in a square and look at some people. And then they'll come home and vote against the bench.*
 - **People don't burn out and somebody spends them:** he's running the whole place on the fact that she can't stand to hear anyone cry.
 
+## a hospital that sues people and the first hour on the sidewalk:
+
+- **Eight weeks to make one hospital quit suing people:** *I've got a spreadsheet and four people who'll talk to you.*
+- **The first hour on the sidewalk with somebody's whole life in bags:** *Let her say who comes in.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

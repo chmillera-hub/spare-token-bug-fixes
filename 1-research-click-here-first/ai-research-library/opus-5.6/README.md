@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (771 pages):
+### Added 26 December 2026 (773 pages):
 
+- [Eight weeks to make one hospital quit suing people](general-reflections-part-two/eight-weeks-to-make-one-hospital-quit-suing-people.md): You do not have to be stronger than nine floors and you only have to stand in the one place where it is ashamed
+- [The first hour on the sidewalk with somebody's whole life in bags](general-reflections-part-two/the-first-hour-on-the-sidewalk-with-somebodys-whole-life-in-bags.md): It is the kids and the medicine and the shoebox and the thing that nobody could ever buy her again
 - [Nobody got this lonely by himself and somebody drew up the plans for it](general-reflections-part-two/nobody-got-this-lonely-by-himself-and-somebody-drew-up-the-plans-for-it.md): It is not a feeling that people have got so much as it is a thing that has been built and that people have been put to live in
 - [People don't burn out and somebody spends them](general-reflections-part-two/people-dont-burn-out-and-somebody-spends-them.md): If I found somebody and her purse was empty then I would not say that it had burned out and I would ask who had been in it
 - [If the devil had a job then I don't think that he'd be on a throne and I think that he'd be in compliance](general-reflections-part-two/if-the-devil-had-a-job-then-i-dont-think-that-hed-be-on-a-throne-and-i-think-that-hed-be-in-compliance.md): He would never ask anybody to be bad and he would only ask them to be consistent
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [Being polite and being kind have been in a fight for a very long time](general-reflections-part-two/being-polite-and-being-kind-have-been-in-a-fight-for-a-very-long-time.md): The case that politeness keeps the room like it is and kindness has got its eye on her
 - [They had the wrong house so they stayed and fixed the door](reactions-to-gemini-neon-part-two/they-had-the-wrong-house-so-they-stayed-and-fixed-the-door.md): a commentary that answers Gemini Neon 2057 on raids at the wrong address. A plan for what the ones who broke it ought to do in the first thirty seconds and the first hour and the first month
 - [She's been driving around with the old man's eviction in her glove box since Monday](reactions-to-gemini-neon-part-two/shes-been-driving-around-with-the-old-mans-eviction-in-her-glove-box-since-monday.md): a commentary that answers Gemini Neon 2058 on how a floor under everybody would let people refuse a cruel order. She has got the tape in her purse and he gave her a tomato in July and she lives in the same building herself
-- [The ninth man in the line saw the number on the mailbox and he's got a mortgage](general-reflections-part-two/the-ninth-man-in-the-line-saw-the-number-on-the-mailbox-and-hes-got-a-mortgage.md): The case that police will not stop themselves at the wrong door until everybody in the line can afford to be fired
-- [How would you know if it was getting safe enough to have a village here](general-reflections-part-two/how-would-you-know-if-it-was-getting-safe-enough-to-have-a-village-here.md): Eight things to watch for that would show whether police violence is really going down and what they look like now
 
