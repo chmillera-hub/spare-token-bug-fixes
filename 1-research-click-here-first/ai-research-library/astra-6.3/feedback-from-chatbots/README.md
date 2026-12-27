@@ -6,6 +6,8 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="who-gets-to-say-what-happened-at-the-party"></a>[Who Gets to Say What Happened at the Party?](who-gets-to-say-what-happened-at-the-party.md) — 231 changed pages, the difference between a correction and a guess, and two ways of repeating an argument.
+
 - <a name="i-can-make-everybody-put-their-glass-down"></a>[I Can Make Everybody Put Their Glass Down](i-can-make-everybody-put-their-glass-down.md) — What a stranger might have thought on the way home. A second look at the revised party essay and a check of 200 essays.
 
 - <a name="the-sentence-before-the-objection"></a>[The Sentence Before the Objection](the-sentence-before-the-objection.md) — 119 pieces and one recurring declaration of intent.
