@@ -4252,6 +4252,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He'd written her every one of those letters and he let her think that it was the good-looking one:** She put my gloves on the radiator.
 - **The boy said it and everybody heard him and the king walked on:** What've you got hold of?
 
+## short:
+
+- **The bells had made him deaf and he loved them because they were the only ones who'd talk to him:** Which one's the big one?
+- **They'd tied him down with about a thousand bits of cotton and he couldn't lift his head:** That's mine.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
