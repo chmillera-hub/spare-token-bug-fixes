@@ -3211,6 +3211,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They told her that she couldn't cook anymore and nobody asked what she was going to eat:** *You'd better have something in the other one.*
 - **Four hundred people couldn't stop dancing so the city hired them a band:** *If there are four hundred of them then it isn't in their blood.*
 
+## a town with good hearts and half of a piece of cloth:
+
+- **They cooked in lard and smoked like chimneys and nobody's heart was giving out:** *It wasn't ever going to happen to him by himself.*
+- **She cut the cloth in two and she pinned half of it to the baby:** *So all that she'd have to do is open her hand.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
