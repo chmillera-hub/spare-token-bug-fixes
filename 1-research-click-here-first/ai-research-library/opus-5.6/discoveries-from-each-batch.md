@@ -2834,6 +2834,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 - **It's two in the afternoon and it'll be four below by midnight and you've got the key to a hall:** *There wasn't a right person. There was somebody who had a key.*
 
+## a carton of eggs and a small paper flag:
+
+- **They told her to vote with her wallet and there's eleven dollars in it:** *Have them add up their showers.*
+- **I'd like to love this country and they keep on handing me a flag:** *That's lovely. How is she?*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

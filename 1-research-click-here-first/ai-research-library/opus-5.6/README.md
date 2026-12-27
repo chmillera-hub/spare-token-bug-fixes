@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (821 pages):
+### Added 26 December 2026 (823 pages):
 
+- [They told her to vote with her wallet and there's eleven dollars in it](general-reflections-part-two/they-told-her-to-vote-with-her-wallet-and-theres-eleven-dollars-in-it.md): It rolled all of the way down the hill and it landed on the one with a kid hanging off of the cart
+- [I'd like to love this country and they keep on handing me a flag](general-reflections-part-two/id-like-to-love-this-country-and-they-keep-on-handing-me-a-flag.md): He has got her picture lit up in the hall and she is out in the garage with the heat off
 - [It's two in the afternoon and it'll be four below by midnight and you've got the key to a hall](general-reflections-part-two/its-two-in-the-afternoon-and-itll-be-four-below-by-midnight-and-youve-got-the-key-to-a-hall.md): An hour by hour plan for one night with six people and eleven blankets and a corner for the dogs
 - [Round fifty-one: everybody's got to say the word that's been used on them](the-ministers-cat-game/round-fifty-one-everybodys-got-to-say-the-word-thats-been-used-on-them.md): What goes in the blank is what you got called by somebody who mattered and then you have got to give it to the cat
 - [Who'd be on the money if somebody had to have kept you alive to get on it](general-reflections-part-two/whod-be-on-the-money-if-somebody-had-to-have-kept-you-alive-to-get-on-it.md): There is a lunch lady on the ten and on the back is how many she let through
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [They built a museum about it and it isn't over](general-reflections-part-two/they-built-a-museum-about-it-and-it-isnt-over.md): You go out through the gift shop with a lump in your throat and there is a woman in the doorway
 - [Somebody gets paid for every hour that you can't stand your own face](general-reflections-part-two/somebody-gets-paid-for-every-hour-that-you-cant-stand-your-own-face.md): If everybody woke up tomorrow and thought that she looked all right then the whole thing would be flat on its back by Friday
 - [There's no such thing as somebody who doesn't pay taxes and I'd like that word back](general-reflections-part-two/theres-no-such-thing-as-somebody-who-doesnt-pay-taxes-and-id-like-that-word-back.md): A taxpayer is a customer and it is a word that turns a town into a store and hands everybody a receipt to fight about
-- [Whoever's still holding your wallet would like for everybody to move on](general-reflections-part-two/whoevers-still-holding-your-wallet-would-like-for-everybody-to-move-on.md): There are two kinds of moving on and they have been sewn into the same coat and the way to tell is to look at whose hands are empty
-- [Nobody ever earned a breakfast in his life and you didn't either](general-reflections-part-two/nobody-ever-earned-a-breakfast-in-his-life-and-you-didnt-either.md): Every single person who has ever lived got fed for nothing first and for years
 

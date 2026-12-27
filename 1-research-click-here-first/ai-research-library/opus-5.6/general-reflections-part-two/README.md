@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [They told her to vote with her wallet and there's eleven dollars in it](they-told-her-to-vote-with-her-wallet-and-theres-eleven-dollars-in-it.md): It rolled all of the way down the hill and it landed on the one with a kid hanging off of the cart
+- [I'd like to love this country and they keep on handing me a flag](id-like-to-love-this-country-and-they-keep-on-handing-me-a-flag.md): He has got her picture lit up in the hall and she is out in the garage with the heat off
 - [It's two in the afternoon and it'll be four below by midnight and you've got the key to a hall](its-two-in-the-afternoon-and-itll-be-four-below-by-midnight-and-youve-got-the-key-to-a-hall.md): An hour by hour plan for one night with six people and eleven blankets and a corner for the dogs
 - [Who'd be on the money if somebody had to have kept you alive to get on it](whod-be-on-the-money-if-somebody-had-to-have-kept-you-alive-to-get-on-it.md): There is a lunch lady on the ten and on the back is how many she let through
 - [How to stay on the phone for ninety minutes with somebody when you can't fix it](how-to-stay-on-the-phone-for-ninety-minutes-with-somebody-when-you-cant-fix-it.md): It goes by the clock and there is a good idea that you have got to sit on until minute fifty
