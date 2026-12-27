@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (805 pages):
+### Added 26 December 2026 (807 pages):
 
+- [Three angels came to look at a town and they were in custody by Thursday](general-reflections-part-two/three-angels-came-to-look-at-a-town-and-they-were-in-custody-by-thursday.md): The police log for two days in a town with a very nice fountain
+- [How to still be eating in the ninth week of a strike](general-reflections-part-two/how-to-still-be-eating-in-the-ninth-week-of-a-strike.md): A picket line is really a kitchen that has got some signs
 - [Every meeting ought to start with who died outside since the last one](general-reflections-part-two/every-meeting-ought-to-start-with-who-died-outside-since-the-last-one.md): They could tell you to the inch how much it snowed
 - [They gave her a pill for the landlord](general-reflections-part-two/they-gave-her-a-pill-for-the-landlord.md): There is nowhere on the sheet to put down whether the house is on fire
 - [Somebody blessed the bulldozer](general-reflections-part-two/somebody-blessed-the-bulldozer.md): There is a ribbon on the bucket and behind the fence there is a woman trying to get a cat into a pillowcase
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [Hunger can make a gentle person look like a bad one and then they write down her name](general-reflections-part-two/hunger-can-make-a-gentle-person-look-like-a-bad-one-and-then-they-write-down-her-name.md): They picked thirty-six of the gentlest men in the country and all that they had to touch was their supper
 - [He sleeps at the office because the rent's too high and they wrote it up as a nice story about thrift](general-reflections-part-two/he-sleeps-at-the-office-because-the-rents-too-high-and-they-wrote-it-up-as-a-nice-story-about-thrift.md): There is nobody in the whole country who is better informed about the rent being too high than a man in his socks on that couch
 - [There's something in your blood and some men in a meeting have known about it since 1975](general-reflections-part-two/theres-something-in-your-blood-and-some-men-in-a-meeting-have-known-about-it-since-1975.md): A farmer with a camcorder had a hundred and fifty dead cows and nobody would come and look
-- [Twelve people can say no to the whole thing and the judge has been told not to mention it](general-reflections-part-two/twelve-people-can-say-no-to-the-whole-thing-and-the-judge-has-been-told-not-to-mention-it.md): It is the oldest piece of mercy that is left in the whole machine and they have got it in there with a sheet over it
-- [Eleven people at that party wanted to talk about something that mattered and every one of them thought that it was only him](general-reflections-part-two/eleven-people-at-that-party-wanted-to-talk-about-something-that-mattered-and-every-one-of-them-thought-that-it-was-only-him.md): There is no way to tell a room where nobody wants it from a room where everybody does
 

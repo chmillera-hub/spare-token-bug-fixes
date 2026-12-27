@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [Three angels came to look at a town and they were in custody by Thursday](three-angels-came-to-look-at-a-town-and-they-were-in-custody-by-thursday.md): The police log for two days in a town with a very nice fountain
+- [How to still be eating in the ninth week of a strike](how-to-still-be-eating-in-the-ninth-week-of-a-strike.md): A picket line is really a kitchen that has got some signs
 - [Every meeting ought to start with who died outside since the last one](every-meeting-ought-to-start-with-who-died-outside-since-the-last-one.md): They could tell you to the inch how much it snowed
 - [They gave her a pill for the landlord](they-gave-her-a-pill-for-the-landlord.md): There is nowhere on the sheet to put down whether the house is on fire
 - [Somebody blessed the bulldozer](somebody-blessed-the-bulldozer.md): There is a ribbon on the bucket and behind the fence there is a woman trying to get a cat into a pillowcase

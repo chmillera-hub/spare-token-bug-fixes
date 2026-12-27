@@ -2791,6 +2791,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Every meeting ought to start with who died outside since the last one:** *Clyde Wojcik. He was fifty-one.*
 - **They gave her a pill for the landlord:** *Nobody's ever left him a sample of a month's rent.*
 
+## three angels in a police log and eating through a strike:
+
+- **Three angels came to look at a town and they were in custody by Thursday:** *Subject asked him for the name of somebody because a policy can't have an idea.*
+- **How to still be eating in the ninth week of a strike:** *Don't ever hold a vote before supper.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
