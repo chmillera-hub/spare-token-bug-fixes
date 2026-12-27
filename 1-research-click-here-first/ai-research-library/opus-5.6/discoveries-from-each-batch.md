@@ -4138,6 +4138,10 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She'd got until the morning to sort it and somebody very small had been watching:** He'd gone back and told everybody.
 - **Half of the church says debts and the other half says trespasses and there's always a bit of a crash:** They'd not have thought that that was a metaphor.
 
+## An answer to Gemini about a doctor and a pen:
+
+- **The doctor told her never to touch a pen again for as long as she lived:** Is there something the matter with the life?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
