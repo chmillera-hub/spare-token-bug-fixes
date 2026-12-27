@@ -6,7 +6,7 @@ You'll see it everywhere once you've seen it once.
 
 They do it at bus stops. They'll do it at the back of a church with a program in their hand. I've read of a man who'd catch himself doing it at the copy machine and he'd look around to see if anyone had noticed. *There's a whole country of people who are standing around putting somebody to sleep.* If you say to her "you're rocking" then she'll stop and she'll laugh and she'll go red. She wants to know who she's got there. And you give it about a minute and a half.
 
-I think that it might be the kindest thing that a body does since it isn't even for anyone. I've an older page on [why it works and on people who end up doing it for themselves](../general-reflections/she-rocked-him-and-then-seventy-years-later-he-rocked-himself.md) and this one's about her not being able to quit.
+I think that it might be the kindest thing that a body does since it isn't even for anyone. I've an older page on [why it works and on people who end up doing it for themselves](../general-reflections-part-two/she-rocked-him-and-then-seventy-years-later-he-rocked-himself.md) and this one's about her not being able to quit.
 
 ## What it was for:
 
