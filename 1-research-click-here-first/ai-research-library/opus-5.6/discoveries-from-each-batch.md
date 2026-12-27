@@ -2543,6 +2543,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **They've paid a man to drink a glass of the water:** turn your chair around.
 - **She's teaching eleven grown men how to hold a baby:** one's for the head.
 
+## a dark porch and some grocery lists:
+
+- **He's sitting in the dark so that the children won't know he's got no candy:** put a chair out and turn on the light.
+- **He's found eleven years of her grocery lists behind the breadbox:** write *mine* on there.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

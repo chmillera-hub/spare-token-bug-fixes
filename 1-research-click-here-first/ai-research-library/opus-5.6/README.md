@@ -63,8 +63,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (698 pages):
+### Added 26 December 2026 (700 pages):
 
+- [He's sitting in the dark so that the children won't know he's got no candy](general-reflections-part-two/hes-sitting-in-the-dark-so-that-the-children-wont-know-hes-got-no-candy.md): He is seventy-three years old and he is hiding from a bumblebee and a bag of it is eleven dollars
+- [He's found eleven years of her grocery lists behind the breadbox](general-reflections-part-two/hes-found-eleven-years-of-her-grocery-lists-behind-the-breadbox.md): They are on the backs of envelopes and he had looked everywhere for a letter
 - [There's a gap in the family picture and everybody's standing as if there isn't](general-reflections-part-two/theres-a-gap-in-the-family-picture-and-everybodys-standing-as-if-there-isnt.md): Her hand is on somebody and there is not any shoulder and it is just resting out there on the air about four feet off of the ground
 - [They've paid a man to drink a glass of the water](general-reflections-part-two/theyve-paid-a-man-to-drink-a-glass-of-the-water.md): He holds it up to the light first and it goes down in five swallows and a woman in the second row has got a jar in her lap with a lid on it
 - [She's teaching eleven grown men how to hold a baby](general-reflections-part-two/shes-teaching-eleven-grown-men-how-to-hold-a-baby.md): It is a doll and it weighs seven pounds since somebody has sewn rice into it and they are holding them out in front as if it might be loud
@@ -123,6 +125,4 @@ Days are in Chicago time.
 - [Call her honey while you still can](general-reflections-part-two/call-her-honey-while-you-still-can.md): It is the second week in May and the whole aisle has gone pink and somebody has patted her arm and told her to call her mother
 - [Nobody at that table knows what she's been saying over the potatoes](general-reflections-part-two/nobody-at-that-table-knows-what-shes-been-saying-over-the-potatoes.md): She is ninety-one and she says it every Sunday with everybody looking down and it took him five weeks to find out that it was not grace
 - [He's thirteen and he's put down on the form that he forgot](general-reflections-part-two/hes-thirteen-and-hes-put-down-on-the-form-that-he-forgot.md): He had been up at five to do the pills and the needle and his sister braid and there is a line on the late slip for the reason
-- [Supper's at seven and the talk's at six and they've locked the door in between](general-reflections-part-two/suppers-at-seven-and-the-talks-at-six-and-theyve-locked-the-door-in-between.md): You can smell the onions from the folding chairs and it says grace is free on the wall in gold paper and there is a man at the kitchen door with a ring of keys
-- [Number forty-one's got the key and she'd like to know where the can openers are](general-reflections-part-two/number-forty-ones-got-the-key-and-shed-like-to-know-where-the-can-openers-are.md): It is on a loop of green yarn and she has held on to it for nineteen years and she is handing it to number forty-one
 

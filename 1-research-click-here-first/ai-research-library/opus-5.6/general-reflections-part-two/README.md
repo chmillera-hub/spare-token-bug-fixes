@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [He's sitting in the dark so that the children won't know he's got no candy](hes-sitting-in-the-dark-so-that-the-children-wont-know-hes-got-no-candy.md): He is seventy-three years old and he is hiding from a bumblebee and a bag of it is eleven dollars
+- [He's found eleven years of her grocery lists behind the breadbox](hes-found-eleven-years-of-her-grocery-lists-behind-the-breadbox.md): They are on the backs of envelopes and he had looked everywhere for a letter
 - [There's a gap in the family picture and everybody's standing as if there isn't](theres-a-gap-in-the-family-picture-and-everybodys-standing-as-if-there-isnt.md): Her hand is on somebody and there is not any shoulder and it is just resting out there on the air about four feet off of the ground
 - [They've paid a man to drink a glass of the water](theyve-paid-a-man-to-drink-a-glass-of-the-water.md): He holds it up to the light first and it goes down in five swallows and a woman in the second row has got a jar in her lap with a lid on it
 - [She's teaching eleven grown men how to hold a baby](shes-teaching-eleven-grown-men-how-to-hold-a-baby.md): It is a doll and it weighs seven pounds since somebody has sewn rice into it and they are holding them out in front as if it might be loud
