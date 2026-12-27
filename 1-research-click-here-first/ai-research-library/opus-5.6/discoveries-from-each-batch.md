@@ -2844,6 +2844,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **It's career day and he's got to tell the second grade what he does:** *Did you help them look for it?*
 - **They say that it's unskilled so let's see you do it:** *The work was called easy because they'd been put there.*
 
+## what a debt is made of and how crows hand down a face:
+
+- **At noon tomorrow everybody forgets what anybody owes:** *There isn't one roof in the whole world that fell in.*
+- **There are crows who hate a face that they've never seen:** *Their mothers had told them.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

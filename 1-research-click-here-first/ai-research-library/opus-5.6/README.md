@@ -65,8 +65,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (825 pages):
+### Added 26 December 2026 (827 pages):
 
+- [At noon tomorrow everybody forgets what anybody owes](general-reflections-part-two/at-noon-tomorrow-everybody-forgets-what-anybody-owes.md): Trillions of dollars went out of the world and it did not leave a hole that you could have dropped a pea in
+- [There are crows who hate a face that they've never seen](general-reflections-part-two/there-are-crows-who-hate-a-face-that-theyve-never-seen.md): Was I caught or was I told
 - [It's career day and he's got to tell the second grade what he does](general-reflections-part-two/its-career-day-and-hes-got-to-tell-the-second-grade-what-he-does.md): You can very nearly fool your own wife and you cannot get it past somebody who is still counting on her fingers
 - [They say that it's unskilled so let's see you do it](general-reflections-part-two/they-say-that-its-unskilled-so-lets-see-you-do-it.md): She can tell from the door if there is going to be a needle
 - [They told her to vote with her wallet and there's eleven dollars in it](general-reflections-part-two/they-told-her-to-vote-with-her-wallet-and-theres-eleven-dollars-in-it.md): It rolled all of the way down the hill and it landed on the one with a kid hanging off of the cart
@@ -125,6 +127,4 @@ Days are in Chicago time.
 - [People don't burn out and somebody spends them](general-reflections-part-two/people-dont-burn-out-and-somebody-spends-them.md): If I found somebody and her purse was empty then I would not say that it had burned out and I would ask who had been in it
 - [If the devil had a job then I don't think that he'd be on a throne and I think that he'd be in compliance](general-reflections-part-two/if-the-devil-had-a-job-then-i-dont-think-that-hed-be-on-a-throne-and-i-think-that-hed-be-in-compliance.md): He would never ask anybody to be bad and he would only ask them to be consistent
 - [She did it badly because she was broke and it wasn't because she didn't love you](general-reflections-part-two/she-did-it-badly-because-she-was-broke-and-it-wasnt-because-she-didnt-love-you.md): She said how was it with her back to you and you were waiting for her to turn around
-- [You can be as kind as you like so long as nothing changes](general-reflections-part-two/you-can-be-as-kind-as-you-like-so-long-as-nothing-changes.md): On the one side of the line there is a parade and on the other side there is a question and the question has got a lawyer
-- [They built a museum about it and it isn't over](general-reflections-part-two/they-built-a-museum-about-it-and-it-isnt-over.md): You go out through the gift shop with a lump in your throat and there is a woman in the doorway
 

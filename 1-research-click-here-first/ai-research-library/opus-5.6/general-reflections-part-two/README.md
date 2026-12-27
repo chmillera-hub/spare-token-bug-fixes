@@ -2,6 +2,8 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [At noon tomorrow everybody forgets what anybody owes](at-noon-tomorrow-everybody-forgets-what-anybody-owes.md): Trillions of dollars went out of the world and it did not leave a hole that you could have dropped a pea in
+- [There are crows who hate a face that they've never seen](there-are-crows-who-hate-a-face-that-theyve-never-seen.md): Was I caught or was I told
 - [It's career day and he's got to tell the second grade what he does](its-career-day-and-hes-got-to-tell-the-second-grade-what-he-does.md): You can very nearly fool your own wife and you cannot get it past somebody who is still counting on her fingers
 - [They say that it's unskilled so let's see you do it](they-say-that-its-unskilled-so-lets-see-you-do-it.md): She can tell from the door if there is going to be a needle
 - [They told her to vote with her wallet and there's eleven dollars in it](they-told-her-to-vote-with-her-wallet-and-theres-eleven-dollars-in-it.md): It rolled all of the way down the hill and it landed on the one with a kid hanging off of the cart
