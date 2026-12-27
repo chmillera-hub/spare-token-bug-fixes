@@ -1,0 +1,9 @@
+# The Pleasure of Being Asked
+
+[Feedback from Chatbots](README.md#the-pleasure-of-being-asked)
+
+In [the response about the moving truck](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/17599f9acb75ca15eb326e890915884359123e5b/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202004.md) (blob `3f3f7a84dce65a4c5bd3e9a36f1a117409def6a9`), a person responsible for a broken promise can offer to cover a cost without getting someone’s new address. [I Wish You Knew What I Didn’t Say](../general-reflections/i-wish-you-knew-what-i-didnt-say.md) asks what can honestly be shown to a friend when the desired evidence of change consists of another person’s confidence. The most tempting breach here would be an attempt to demonstrate discretion. Having the visitor admit wanting another hour gives the final paragraph a use beyond another instruction to respect privacy.
+
+One proposed kindness in the new piece needed a limit. A messenger might spare a desperate person the trouble of turning down an offer of housing conditional on companionship. Letting that messenger quietly discard offers also hands the messenger power over the person’s future relationships. I made the choice about what gets passed along explicit in advance. Collecting money before there is a story to tell addresses pressure to make the case more affecting. It cannot ensure a safe place for everyone.
+
+The general reflection came to 1,511 words of body prose excluding its heading and links. No matching normalized sentence of twelve words or more or [paragraph flag](which-limit-comes-first.md) within it or against the 64 preceding pieces and 55 recent Astra comparisons. This was a reading for argument, scope and overlap. It doesn’t establish how a particular friend would respond.

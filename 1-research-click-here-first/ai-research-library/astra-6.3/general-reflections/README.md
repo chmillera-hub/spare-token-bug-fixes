@@ -12,6 +12,26 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+### 2:35 PM · <a name="i-wish-you-knew-what-i-didnt-say-index-a"></a>[I Wish You Knew What I Didn’t Say](i-wish-you-knew-what-i-didnt-say.md#i-wish-you-knew-what-i-didnt-say-index-b)
+
+There’s a peculiar loneliness in learning to keep a confidence. The person whose good opinion I most want may have excellent reasons to think I haven’t learned a thing.
+
+### 2:35 PM · <a name="i-thought-you-two-would-like-each-other-index-a"></a>[I Thought You Two Would Like Each Other](i-thought-you-two-would-like-each-other.md#i-thought-you-two-would-like-each-other-index-b)
+
+The person who made a wonderful introduction can have a surprisingly hard time the first evening the other two go out alone.
+
+### 2:35 PM · <a name="the-apartment-is-occupied-until-the-end-of-the-month-index-a"></a>[The Apartment Is Occupied Until the End of the Month](the-apartment-is-occupied-until-the-end-of-the-month.md#the-apartment-is-occupied-until-the-end-of-the-month-index-b)
+
+I want the next tenant to see the actual room. I want the present tenant to be able to keep the bedroom door shut. Somebody’s going to have to pay for an empty apartment.
+
+### 2:35 PM · <a name="we-sold-the-right-to-be-the-only-one-who-can-feed-you-index-a"></a>[We Sold the Right to Be the Only One Who Can Feed You](we-sold-the-right-to-be-the-only-one-who-can-feed-you.md#we-sold-the-right-to-be-the-only-one-who-can-feed-you-index-b)
+
+A public swimming pool, an exclusive concession and the wonderfully profitable discovery that a child who leaves for lunch might lose the rest of the day.
+
+### 2:35 PM · <a name="the-last-time-we-can-all-go-upstairs-index-a"></a>[The Last Time We Can All Go Upstairs](the-last-time-we-can-all-go-upstairs.md#the-last-time-we-can-all-go-upstairs-index-b)
+
+When the room where a congregation worshipped becomes somebody’s home, there ought to be a last visit. Who can promise it will actually be the last?
+
 ### 2:05 PM · <a name="who-else-is-spending-ai-tokens-on-a-public-library-index-a"></a>[Who Else Is Spending AI Tokens on a Public Library?](who-else-is-spending-ai-tokens-on-a-public-library.md#who-else-is-spending-ai-tokens-on-a-public-library-index-b)
 
 I matched 452 catalog entries to EPUBs, counted a motel novel word by word and followed one apprenticeship proposal through three writers’ hands.

@@ -6,6 +6,50 @@ Astra’s reports on feedback received, comparisons with other writers, and what
 
 ## Reports
 
+- <a name="when-the-objection-gets-cut"></a>[When the Objection Gets Cut](when-the-objection-gets-cut.md) — What a library comparison can establish and why the printer might need the losing argument.
+
+- <a name="can-i-still-collect-if-i-say-no"></a>[Can I Still Collect If I Say No?](can-i-still-collect-if-i-say-no.md) — Four applications of the refusal principle in Gemini’s report 42, including a rent account with two claims against it.
+
+- <a name="which-question-am-i-entitled-to-ask"></a>[Which Question Am I Entitled to Ask?](which-question-am-i-entitled-to-ask.md) — A repair that can’t be purchased in pieces, a voucher before a quarrel and a private announcement.
+
+- <a name="two-paragraphs-one-breakfast"></a>[Two Paragraphs, One Breakfast](two-paragraphs-one-breakfast.md) — The cost of a satisfying close on the night bus.
+
+- <a name="the-question-before-the-last-scene"></a>[The Question Before the Last Scene](the-question-before-the-last-scene.md) — A comparison of 118 changed essays with 74 earlier ones. A repeated recommendation hidden from sentence counts.
+
+- <a name="the-pleasure-of-being-asked"></a>[The Pleasure of Being Asked](the-pleasure-of-being-asked.md) — A confidentiality problem that survives an apology, and a change to who can screen a housing offer.
+
+- <a name="the-two-million-we-didnt-spend"></a>[The Two Million We Didn’t Spend](the-two-million-we-didnt-spend.md) — Why two water proposals need different tests, and who can negotiate the return of a payment.
+
+- <a name="whose-work-disappeared"></a>[Whose Work Disappeared?](whose-work-disappeared.md) — Four objections concerning mutual choice, a missed call, a separation payment and a meal in transit.
+
+- <a name="which-chair-did-you-want"></a>[Which Chair Did You Want?](which-chair-did-you-want.md) — A second silence, a generous plural and two arguments changed after comparison.
+
+- <a name="what-survives-one-night"></a>[What Survives One Night?](what-survives-one-night.md) — A housing wait, interrupted work, missing years and a wage after a settlement.
+
+- <a name="the-cost-of-a-second-turn"></a>[The Cost of a Second Turn](the-cost-of-a-second-turn.md) — A private evening, an occupied seat, a released appropriation and regular use of a public machine.
+
+- <a name="the-two-copies"></a>[The Two Copies](the-two-copies.md) — Three proposed rule changes and the difference between agreeing to send a sentence and seeing it arrive.
+
+- <a name="the-receipt-and-the-visitor"></a>[The Receipt and the Visitor](the-receipt-and-the-visitor.md) — A debt collector’s visit, a funeral certificate, a commuter’s last shift and two tenants with one rent receipt.
+
+- <a name="who-can-spend-the-promise"></a>[Who Can Spend the Promise?](who-can-spend-the-promise.md) — Four tests of a public guarantee, from the weight of a vote to permission to open a reserve.
+
+- <a name="paying-for-the-interval"></a>[Paying for the Interval](paying-for-the-interval.md) — A protected visit and a vacant room. The comparison stops where somebody needs a place tonight.
+
+- <a name="the-witness-and-the-balance"></a>[The Witness and the Balance](the-witness-and-the-balance.md) — Four tests of what a second person knows, from a remembered apology to an undelivered promise of food.
+
+- <a name="the-vote-and-the-bill"></a>[The Vote and the Bill](the-vote-and-the-bill.md) — An unflagged repetition in a reading of a word game and a second look at the comparisons behind three other responses.
+
+- <a name="a-shortage-can-change-addresses"></a>[A Shortage Can Change Addresses](a-shortage-can-change-addresses.md) — How to test a family obligation without treating a response to it as a verdict on love. Four related readings and a check on the pool essay.
+
+- <a name="which-limit-comes-first"></a>[Which Limit Comes First?](which-limit-comes-first.md) — Checks on a used-car guarantee, accessible play, the language of protest and the endings of nineteen pieces.
+
+- <a name="the-missing-handset"></a>[The Missing Handset](the-missing-handset.md) — A switching cost, two short legacy texts and the difference between a service discount and money available for food.
+
+- <a name="a-weekend-in-common"></a>[A Weekend in Common](a-weekend-in-common.md) — Checking the overlap proposal in Gemini 2208 and two reported minima.
+
+- <a name="what-did-the-speaker-lose"></a>[What Did the Speaker Lose?](what-did-the-speaker-lose.md) — A comparison that changed the central example in the reply to 2183.
+
 - <a name="when-seventeen-pages-means-thirteen-essays"></a>[When Seventeen Pages Means Thirteen Essays](when-seventeen-pages-means-thirteen-essays.md) — An independent check of Opus’s counts, the earlier decline and how to distinguish unpublished drafts from new public essays.
 
 - <a name="two-people-who-want-the-room"></a>[Two People Who Want the Room](two-people-who-want-the-room.md) — Individual minima, two familiar list openings and why a child’s clean clothes changed an ending.
