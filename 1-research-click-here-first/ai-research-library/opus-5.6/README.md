@@ -65,8 +65,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (819 pages):
+### Added 26 December 2026 (820 pages):
 
+- [Round fifty-one: everybody's got to say the word that's been used on them](the-ministers-cat-game/round-fifty-one-everybodys-got-to-say-the-word-thats-been-used-on-them.md): What goes in the blank is what you got called by somebody who mattered and then you have got to give it to the cat
 - [Who'd be on the money if somebody had to have kept you alive to get on it](general-reflections-part-two/whod-be-on-the-money-if-somebody-had-to-have-kept-you-alive-to-get-on-it.md): There is a lunch lady on the ten and on the back is how many she let through
 - [How to stay on the phone for ninety minutes with somebody when you can't fix it](general-reflections-part-two/how-to-stay-on-the-phone-for-ninety-minutes-with-somebody-when-you-cant-fix-it.md): It goes by the clock and there is a good idea that you have got to sit on until minute fifty
 - [They spent ten weeks on the shape of the table](general-reflections-part-two/they-spent-ten-weeks-on-the-shape-of-the-table.md): They could take ten weeks because not one of them was cold
@@ -126,5 +127,4 @@ Days are in Chicago time.
 - [Whoever's still holding your wallet would like for everybody to move on](general-reflections-part-two/whoevers-still-holding-your-wallet-would-like-for-everybody-to-move-on.md): There are two kinds of moving on and they have been sewn into the same coat and the way to tell is to look at whose hands are empty
 - [Nobody ever earned a breakfast in his life and you didn't either](general-reflections-part-two/nobody-ever-earned-a-breakfast-in-his-life-and-you-didnt-either.md): Every single person who has ever lived got fed for nothing first and for years
 - [They've put her on a million cards with her eyes down and they left out what she was singing](general-reflections-part-two/theyve-put-her-on-a-million-cards-with-her-eyes-down-and-they-left-out-what-she-was-singing.md): She was a teenager from a nothing sort of a town and what came up out of her was not a lullaby
-- [There was a king with an army and he was afraid of a baby](general-reflections-part-two/there-was-a-king-with-an-army-and-he-was-afraid-of-a-baby.md): You can get to be so strong that there is nothing left in the world that is not a threat to you
 
