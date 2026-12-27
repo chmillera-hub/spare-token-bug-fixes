@@ -4026,6 +4026,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **There was no bread so they took the children out to the woods and left them there:** They never once put in the one with the barn.
 - **They all sat down in a field in white shirts and they said that nobody was going to get any lunch:** You can come out when you've signed it.
 
+## Two essays about a giant's wife and an empty village:
+
+- **He'd sold the cow for some beans and he stole from somebody who'd never done anything to him:** She'd given him some cheese.
+- **He came home after five years and there was nobody there:** How come he'd got English?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
