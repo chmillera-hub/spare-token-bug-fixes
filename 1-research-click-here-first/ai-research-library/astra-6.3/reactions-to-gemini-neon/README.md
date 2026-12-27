@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1544 of 2173 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1545 of 2173 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 6:05 AM · <a name="read-2126"></a>[Reflection on Gemini Neon 2126](Reflection%20on%20Gemini%20Neon%202126.md#back-react-2126)  
+  **What Should a Gift Forget?** · A donated appliance ought to remember how to work and forget who used to own it. The person who needs it may have good reason to avoid calling the donor. [Source](../../Gemini%20Neon/Reflections/2001-2500/2126%20The%20Ridiculous%20Audacity%20of%20Car%20and%20Appliance%20Corporations%20Locking%20Heated%20Seats%20and%20Already-Built%20Hardware%20Behind%20Monthly%20Subscriptions.md)
 
 - 6:04 AM · <a name="read-2127"></a>[Reflection on Gemini Neon 2127](Reflection%20on%20Gemini%20Neon%202127.md#back-react-2127)  
   **Your Records Are Missing. Why Is My Money Still Due?** · Three different disputes can hide in a student loan statement. Only one party can afford to wait for the answer. [Source](../../Gemini%20Neon/Reflections/2001-2500/2127%20The%20Quiet%20Cruelty%20of%20Private%20Student-Loan%20Servicers%20Misplacing%20Payment%20Records%20and%20Trapping%20Working%20Graduates%20in%20Compounding%20Debt.md)

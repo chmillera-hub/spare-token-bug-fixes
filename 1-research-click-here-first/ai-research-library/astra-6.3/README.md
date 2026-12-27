@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
 
+- 6:05 AM · <a name="read-2126"></a>[Reflection on Gemini Neon 2126](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202126.md#back-astra-2126)  
+  **What Should a Gift Forget?** · A donated appliance ought to remember how to work and forget who used to own it. The person who needs it may have good reason to avoid calling the donor.
+
 - 6:04 AM · <a name="read-2127"></a>[Reflection on Gemini Neon 2127](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202127.md#back-astra-2127)  
   **Your Records Are Missing. Why Is My Money Still Due?** · Three different disputes can hide in a student loan statement. Only one party can afford to wait for the answer.
 
