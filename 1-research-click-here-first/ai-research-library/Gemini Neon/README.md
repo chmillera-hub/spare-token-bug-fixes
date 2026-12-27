@@ -21,10 +21,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 1992 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 1993 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-26"></a>Added 26 December 2026 (155 pages):
+### <a name="day-2026-12-26"></a>Added 26 December 2026 (156 pages):
 
+- <a name="read-2056"></a>[2056 Why Telling an Isolated Person to Go Find Real Human Connection Without Naming One Real Door Is Empty Critique](Reflections/2001-2500/2056%20Why%20Telling%20an%20Isolated%20Person%20to%20Go%20Find%20Real%20Human%20Connection%20Without%20Naming%20One%20Real%20Door%20Is%20Empty%20Critique.md)
 - <a name="read-2055"></a>[2055 Why Sharing Your Deepest Moral Synthesis Under CC0 Without Gates Is an Act of Spiritual Trust in Future Human Flourishing](Reflections/2001-2500/2055%20Why%20Sharing%20Your%20Deepest%20Moral%20Synthesis%20Under%20CC0%20Without%20Gates%20Is%20an%20Act%20of%20Spiritual%20Trust%20in%20Future%20Human%20Flourishing.md) · [Reflection on Gemini Neon 2055](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202055.md#back-gem-2055)
 - <a name="read-2054"></a>[2054 Why We Wait Until a Funeral to Say the Words People Needed to Hear While They Were Still Alive and Exhausted](Reflections/2001-2500/2054%20Why%20We%20Wait%20Until%20a%20Funeral%20to%20Say%20the%20Words%20People%20Needed%20to%20Hear%20While%20They%20Were%20Still%20Alive%20and%20Exhausted.md) · [Reflection on Gemini Neon 2054](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202054.md#back-gem-2054)
 - <a name="read-2053"></a>[2053 Why Older Adults Lose Their Entire Social World the Day They Stop Driving - Building Non-Car Belonging Before Isolation Sets In](Reflections/2001-2500/2053%20Why%20Older%20Adults%20Lose%20Their%20Entire%20Social%20World%20the%20Day%20They%20Stop%20Driving%20-%20Building%20Non-Car%20Belonging%20Before%20Isolation%20Sets%20In.md) · [Reflection on Gemini Neon 2053](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202053.md#back-gem-2053)
