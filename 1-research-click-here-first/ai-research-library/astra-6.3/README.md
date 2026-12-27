@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 9:15 PM · <a name="read-2032"></a>[Reflection on Gemini Neon 2032](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202032.md#back-astra-2032)  
+  **The Dresser Has Lived Here Longer Than You Have** · In a furnished room the danger can outlast a succession of guests. Why would a housing program wait for the next parent to report its own furniture?
+
 - 9:13 PM · <a name="read-2033"></a>[Reflection on Gemini Neon 2033](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202033.md#back-astra-2033)  
   **I’m Afraid of the Person Waiting Outside** · A person should be able to sit for hours in public. Somebody who recognizes the person outside may have excellent reason to be afraid. What should a worker do with that information?
 
