@@ -4001,6 +4001,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Everybody at the table's got a box and nobody's allowed to look in yours:** She'd like you to come around to her side of the table.
 - **They gave him a ticket and a sandwich and the city was very pleased with its numbers:** Nobody ever says that he's ours.
 
+## Two essays about forty days and forty-five days:
+
+- **They went into a room and shut the door and they talked for forty days:** Most of them'll go around. One won't.
+- **He paid the first ones with the money from the last ones and they carried him down the street:** Does it go around or does it only go up?
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
