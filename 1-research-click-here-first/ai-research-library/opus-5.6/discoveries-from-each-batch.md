@@ -3370,6 +3370,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He was going to cut through the mountain because she'd dropped the water:** This is what it costs when nobody will send the truck.
 - **The tree's been dying for a while and it's forty-seven thousand trees:** It's a whole forest of grandparents.
 
+## six men under a sycamore and a waiter in Berlin:
+
+- **They were transported for seven years because of how they'd asked for a raise:** They've never minded if you do that one at a time.
+- **He knew what everybody at table six was having until the second that they paid:** Even a no would let you sleep.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
