@@ -3102,6 +3102,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She wrote down who they were on cigarette paper and she buried it under an apple tree:** *She kept it dry and she remembered where the tree was.*
 - **They'd gone five hundred years without killing anybody and then a ship came:** *I'd take from it that you can't be the only ones.*
 
+## a fire alarm and a waterfall:
+
+- **She couldn't hear herself talk over the fire alarm and nobody else in the room had noticed it:** *What matters is whose room it is.*
+- **Nobody could sleep because the river had quit talking:** *It's only holding its breath.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
