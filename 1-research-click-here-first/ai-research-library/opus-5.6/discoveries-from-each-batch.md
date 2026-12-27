@@ -3814,6 +3814,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Two men from the streetcar company came to her office to ask why nobody was riding:** He'd thought that it was the electricity.
 - **They built a machine to feed him his lunch so that he wouldn't have to stop:** That's not a joke. That's a strap.
 
+## Two essays about how to start a free library and a man with a bowl of lemons:
+
+- **Nobody's going to buy an ad to tell you that you could give it away:** ten plain steps for doing what this library does.
+- **The man who sold the course had never done the thing and he'd got a very nice kitchen:** You can rent it by the hour. It comes with the lemons.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
