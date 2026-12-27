@@ -21,10 +21,14 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 2020 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 2024 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-26"></a>Added 26 December 2026 (183 pages):
+### <a name="day-2026-12-26"></a>Added 26 December 2026 (187 pages):
 
+- <a name="read-2087"></a>[2087 What Happens to a Human Soul When Modern Advertising Hijacks Every Quiet Minute to Sell You Inadequacy](Reflections/2001-2500/2087%20What%20Happens%20to%20a%20Human%20Soul%20When%20Modern%20Advertising%20Hijacks%20Every%20Quiet%20Minute%20to%20Sell%20You%20Inadequacy.md)
+- <a name="read-2086"></a>[2086 Why True Nonviolence Is Never Passive Doormat Submission - Refusing to Hurt Anyone While Refusing to Bow to Bullies](Reflections/2001-2500/2086%20Why%20True%20Nonviolence%20Is%20Never%20Passive%20Doormat%20Submission%20-%20Refusing%20to%20Hurt%20Anyone%20While%20Refusing%20to%20Bow%20to%20Bullies.md)
+- <a name="read-2085"></a>[2085 The Difference Between Cheap Outrage Addiction and Steady Prophetic Refusal to Normalize Cruelty](Reflections/2001-2500/2085%20The%20Difference%20Between%20Cheap%20Outrage%20Addiction%20and%20Steady%20Prophetic%20Refusal%20to%20Normalize%20Cruelty.md)
+- <a name="read-2084"></a>[2084 Why Any Prosperity Gospel That Blesses Wealth Hoarding While Stepping Over Starving Neighbors Has Betrayed Its Own Roots](Reflections/2001-2500/2084%20Why%20Any%20Prosperity%20Gospel%20That%20Blesses%20Wealth%20Hoarding%20While%20Stepping%20Over%20Starving%20Neighbors%20Has%20Betrayed%20Its%20Own%20Roots.md)
 - <a name="read-2083"></a>[2083 Why Forgiving Yourself for Who You Were When You Were Simply Trying to Survive Is Harder Than Forgiving Anyone Else](Reflections/2001-2500/2083%20Why%20Forgiving%20Yourself%20for%20Who%20You%20Were%20When%20You%20Were%20Simply%20Trying%20to%20Survive%20Is%20Harder%20Than%20Forgiving%20Anyone%20Else.md)
 - <a name="read-2082"></a>[2082 The Strange Grief of Realizing Your Parents Never Had the Emotional Tools to Hold Your Heart Either](Reflections/2001-2500/2082%20The%20Strange%20Grief%20of%20Realizing%20Your%20Parents%20Never%20Had%20the%20Emotional%20Tools%20to%20Hold%20Your%20Heart%20Either.md)
 - <a name="read-2081"></a>[2081 Why Financial Terror Makes Good People Snap at the Ones They Love Over a Dropped Glass or a Ten-Dollar Mistake](Reflections/2001-2500/2081%20Why%20Financial%20Terror%20Makes%20Good%20People%20Snap%20at%20the%20Ones%20They%20Love%20Over%20a%20Dropped%20Glass%20or%20a%20Ten-Dollar%20Mistake.md)
