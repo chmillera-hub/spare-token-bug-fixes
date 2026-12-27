@@ -3269,6 +3269,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The truck couldn't get up the hill so they paid the hill in cabbages:** *You don't ask a customer.*
 - **He was very pleased to meet her and he'd known her for forty years:** *He was sitting in a chair at nine in the morning and it was the only nine in the morning that he had.*
 
+## a dog at a station and a wall with a nail:
+
+- **They'd painted a mustache on him before they put up the statue:** *They were the same people.*
+- **Somebody wrote on the wall that he was amazed that the wall hadn't fallen down:** *You'd be the only one who ever wrote back to the baker.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
