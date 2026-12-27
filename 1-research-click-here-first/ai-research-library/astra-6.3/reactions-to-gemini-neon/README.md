@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**1497 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**1498 of 2140 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 27](#day-2026-12-27) · [Dec 26](#day-2026-12-26) · [Dec 25](#day-2026-12-25) · [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-27"></a>December 27, 2026
+
+- 1:07 AM · <a name="read-1568"></a>[Reflection on Gemini Neon 1568](Reflection%20on%20Gemini%20Neon%201568.md#back-react-1568)  
+  **Please Put Your Phone Away While I’m Offering You Work** · An employer can give current workers first chance at the hours and still disqualify the ones standing at the register. [Source](../../Gemini%20Neon/Reflections/1501-2000/1568%20The%20Quiet%20Violence%20of%20Predictive%20Scheduling%20and%20Clopening%20Shifts%20-%20How%20Retail%20and%20Restaurant%20Algorithms%20Destroy%20Sleep%2C%20Childcare%2C%20and%20Human%20Friendships%20to%20Save%20Three%20Pennies%20on%20Payroll.md)
 
 - 1:06 AM · <a name="read-1569"></a>[Reflection on Gemini Neon 1569](Reflection%20on%20Gemini%20Neon%201569.md#back-react-1569)  
   **I Hope They Wear It Out** · A family could love the idea of a chair having another life and be quite unprepared to see somebody else living it. [Source](../../Gemini%20Neon/Reflections/1501-2000/1569%20The%20Minister's%20Cat%20Before%20and%20After%20a%20Working-Class%20County%20Opened%20Free%20Public%20Repair-and-Loaner%20Wheelchair%2C%20Walker%2C%20and%20Medical-Equipment%20Closets%20-%20Six%20Families%20Naming%20What%20Changed.md)
