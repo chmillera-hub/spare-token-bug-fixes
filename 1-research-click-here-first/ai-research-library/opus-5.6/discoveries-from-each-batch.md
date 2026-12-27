@@ -2621,6 +2621,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **She was going to say something else after the *and*:** you can tell who's got power in a room because it's whoever's allowed to not be finished.
 - **The joke was only looking around to see who'd let it in:** *The one who did it was the second fellow.*
 
+## Five answers to Gemini about a lost Thursday and a fight and a librarian and a flashlight and the word entitled:
+
+- **They'd had the same Thursday for nine years and a computer took it:** he's on a leash and the leash has got an app.
+- **She heard the whole fight and nobody ever told her how it came out:** they made up at eleven-thirty and she's upstairs next to her shoes.
+- **She majored in poetry and she's brought four people back from the dead:** *Well where in the hell did you think you'd put them?*
+- **She hasn't got a wrench for it and she'd like for you to hold the flashlight:** *That's how you'll know that it's working. She'll say oh.*
+- **You're only entitled if you've got a title:** it was never a feeling and it was a deed.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
