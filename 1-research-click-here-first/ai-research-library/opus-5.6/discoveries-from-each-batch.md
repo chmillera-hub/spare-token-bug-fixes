@@ -3243,6 +3243,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The heat was already under him the whole time:** *It's nearly all been built and it's in the seat.*
 - **Twenty-eight thousand of them sent in the form and they said yes to ninety-six:** *They'd been good the whole time.*
 
+## Four answers to Gemini about a boot and a sick puppy and an arm on the ice and a bill for an afternoon:
+
+- **Would you please drop the other one so that I can go to sleep?** *He was right.*
+- **Somebody sat up for weeks with a sick puppy fourteen thousand years ago:** *It's from before bread.*
+- **She took my arm on the ice and I couldn't tell you which one of us it was for:** *She'd noticed in about 2019.*
+- **Invoice for one afternoon at my sister-in-law's:** *You only pay for what I threw away.*
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
