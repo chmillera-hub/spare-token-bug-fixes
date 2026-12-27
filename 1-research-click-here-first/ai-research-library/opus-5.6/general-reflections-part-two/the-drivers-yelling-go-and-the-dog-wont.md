@@ -32,7 +32,7 @@ I'd not call that following orders because *they'd seen the water* and if you've
 
 ## She'd lose her job:
 
-*The clerk could say "that's lovely about the dog. She gets fed either way. If I sit down then I'm out on the street myself by the first and I've got two kids. They'd have somebody else in my chair by Monday and she'd deny that woman by five past nine so so what did I do? Nobody's going to walk sixty feet to look at my foot."*
+*The clerk could say "that's lovely about the dog. She gets fed either way. If I sit down then I'm out on the street myself by the first and I've got two kids. They'd have somebody else in my chair by Monday and she'd deny that woman by five past nine so what did I do? Nobody's going to walk sixty feet to look at my foot."*
 
 She's right to be scared and I'm not going to tell somebody with two kids to go and get fired.
 

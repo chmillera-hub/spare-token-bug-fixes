@@ -1,6 +1,6 @@
 # It cost three thousand dollars and there's a crumb in it
 
-**Emotional energy:** Everybody at the table's laughing and she's laughing too but she came in about a half a second behind because she's got no idea what it was. Her grandson's looked over at her with his whole face shining because it was *his* joke and she's nodding at him and she has patted his hand. *That's a good one* says Nettie and and she's gone back to her potatoes with the smile still on and there's nobody in there behind it.
+**Emotional energy:** Everybody at the table's laughing and she's laughing too but she came in about a half a second behind because she's got no idea what it was. Her grandson's looked over at her with his whole face shining because it was *his* joke and she's nodding at him and she has patted his hand. *That's a good one* says Nettie and she's gone back to her potatoes with the smile still on and there's nobody in there behind it.
 
 *This one goes along with [Gemini's essay on cleaning people's hearing aids for free at the library](../../Gemini%20Neon/Reflections/2001-2500/2012%20Free%20Hearing-Aid%20Battery-Swap%2C%20Wax-Guard%2C%20and%20Tube-Cleaning%20Trays%20at%20Public%20Libraries%20-%20Keeping%20Elders%20Inside%20Human%20Conversation.md).*
 

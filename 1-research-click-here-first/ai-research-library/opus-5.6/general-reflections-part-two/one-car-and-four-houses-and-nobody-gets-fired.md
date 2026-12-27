@@ -14,7 +14,7 @@ I'd like to say something first about how a machine that costs eleven thousand d
 
 So what they've done is to charge you a fee to be poor. You pay for the car so that you can get to the job that pays for the car. There are lots on the edge of every town that'll sell you a bad one at twenty-four percent and take it back at the first late payment and sell the same one again in the spring to somebody else. I've heard of cars that've been sold nine times. *That man isn't in the car business. He's in the business of you having no bus.*
 
-I'd put the bus back. I'd put that first and I'd want it to come every ten minutes and not cost anything but but she's sitting there now and it's five twenty-six.
+I'd put the bus back. I'd put that first and I'd want it to come every ten minutes and not cost anything but she's sitting there now and it's five twenty-six.
 
 ## What the four houses do:
 

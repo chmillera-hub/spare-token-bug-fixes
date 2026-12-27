@@ -22,7 +22,7 @@ You'd only have to trust that it'll stay up without you for about four seconds. 
 
 Then I got to thinking about what I'd seen people do with one of those.
 
-There was a town with a library and a pool and a bus and a lady who'd come to your house if you had a new baby. They'd all had a bit of the edge but it wasn't much. You'd hardly notice it in your hand and then somebody came along who had a very big fistful and he said that his arm was tired. He'd said *why am I holding this up for people who are only running around under there?* It sounded sensible so so he'd let go and then the one next to him did.
+There was a town with a library and a pool and a bus and a lady who'd come to your house if you had a new baby. They'd all had a bit of the edge but it wasn't much. You'd hardly notice it in your hand and then somebody came along who had a very big fistful and he said that his arm was tired. He'd said *why am I holding this up for people who are only running around under there?* It sounded sensible so he'd let go and then the one next to him did.
 
 It doesn't fall all at once because the ones on either side of the hole have got to stretch and it sags. A few more of them can't reach. By and by there are nineteen kids hanging on to it like grim death with their knuckles white and it's about up to their waists and nobody's run in years.
 

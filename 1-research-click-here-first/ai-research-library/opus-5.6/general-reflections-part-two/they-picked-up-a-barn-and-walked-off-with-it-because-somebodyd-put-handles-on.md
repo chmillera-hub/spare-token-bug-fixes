@@ -22,7 +22,7 @@ That's the entire miracle because the barn hadn't gotten any lighter. There wasn
 
 I think that this explains something that I've been sad about for a long time.
 
-Someone's husband dies or someone gets the letter and there'll be forty people who feel just terrible. They really do since I don't believe that people are cold. They come right up to it and they stand there and it's as big as a barn and it's got flat sides so so they pat it. "Let me know if there's anything that I can do." They mean that because what they're saying is *I can't find where to hold this.* And she looks out from the inside of it at forty people with their hands down at their sides and she thinks that nobody wants to help.
+Someone's husband dies or someone gets the letter and there'll be forty people who feel just terrible. They really do since I don't believe that people are cold. They come right up to it and they stand there and it's as big as a barn and it's got flat sides so they pat it. "Let me know if there's anything that I can do." They mean that because what they're saying is *I can't find where to hold this.* And she looks out from the inside of it at forty people with their hands down at their sides and she thinks that nobody wants to help.
 
 They go home feeling bad and she goes under. And there were forty of them and it was fifty-five pounds.
 

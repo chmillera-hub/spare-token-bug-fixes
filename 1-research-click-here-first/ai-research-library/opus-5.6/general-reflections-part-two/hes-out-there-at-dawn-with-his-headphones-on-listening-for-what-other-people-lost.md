@@ -26,7 +26,7 @@ He can hear a dime under a foot of wet sand. If there was a person who was comin
 
 That man will spend a week finding out who *T* was and he'll write to strangers in four states. And there's a woman who's been walking a gray dog on that same beach at that same hour since the fall and she's said good morning to him about forty times. He's never once looked up so she thinks that he doesn't care for people.
 
-I don't say that to be mean to him. I believe that he'd worked out what it's safe to look for because a ring can't die on you. When it's lost it's *lost* and it's got a date on it and you could find it and he knows just what he'd do with that. He couldn't find what he'd lost himself if he went over the whole of the coast on his hands and knees so so he finds everybody else's.
+I don't say that to be mean to him. I believe that he'd worked out what it's safe to look for because a ring can't die on you. When it's lost it's *lost* and it's got a date on it and you could find it and he knows just what he'd do with that. He couldn't find what he'd lost himself if he went over the whole of the coast on his hands and knees so he finds everybody else's.
 
 A lot of people are like that and they do a tremendous amount of good. They'll drive you to the airport. They'll fix your gutters but you'd have to dig about eight inches to find out that nobody's asked them a question since 2022.
 

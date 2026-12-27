@@ -14,7 +14,7 @@ There are two neighborhoods in the same American city that are about nine miles 
 
 *That's twenty years.* It's been sitting there in plain sight and somebody's counted it over and over again. If you could sell a pill that gave a person twenty more years then it'd be the biggest thing since fire. They'd put you on the money. And there it is nine miles away and it's made out of supper and a warm bedroom and a doctor and not breathing what comes off of the highway and not lying awake about the first of the month.
 
-He knows about it and he's got to. He's paid the best people in the world to find out what makes somebody live and every one of them would've come back and told him the same boring thing on the first day. It's sleep and it's food and not being frightened all of the time and and it's having people. They've followed folks around for eighty years and what told them best who'd still be on his feet at the end of it was whether he'd had anybody to call up at night.
+He knows about it and he's got to. He's paid the best people in the world to find out what makes somebody live and every one of them would've come back and told him the same boring thing on the first day. It's sleep and it's food and not being frightened all of the time and it's having people. They've followed folks around for eighty years and what told them best who'd still be on his feet at the end of it was whether he'd had anybody to call up at night.
 
 So he had two ways to go. He could've bought twenty years apiece for sixty thousand people. *He looked at that and he said "no but what about me?"* He's spending two million dollars a year to try to get nine extra months for one man out of a mouse.
 
@@ -40,7 +40,7 @@ But notice how the promise goes. They'll go first and it'll come down to you lat
 - **If you work in his lab** then you've got his ear. Put the two neighborhoods up on the wall next to his liver.
 - **If you hold a council seat** then print the number at the top of the budget. *Here they get to be eighty-eight and here they get to be sixty-six.* Do it every year and make somebody read it into the microphone. Then say what in that budget's going to move it.
 - **If you've got an old neighbor** then you could be a medicine and you'd go by on Mondays and Thursdays. I'm quite serious about it because being by yourself does about as much harm to a body as a lot of cigarettes and somebody knocking's the only thing that touches it.
-- **If you're his sister** then he's scared. He'll never say so so you might call him up and call him that name.
+- **If you're his sister** then he's scared. He'll never say so and you might call him up and call him that name.
 - **If it's three in the morning and it's on your chest** then sit up and put a light on and say it to someone. "I got scared that I'm going to die." You'd be amazed at how fast they'll say "oh. Me too." And if it's the other way about and what's scaring you is having to go *on* then that's just as good a reason to wake somebody up. It's 988. They won't sell you anything.
 
 She did call him on a Sunday when he was on the machine that measures his breathing and somebody had to hold the phone.

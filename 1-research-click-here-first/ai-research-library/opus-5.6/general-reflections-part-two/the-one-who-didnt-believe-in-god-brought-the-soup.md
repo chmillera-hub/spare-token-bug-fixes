@@ -14,11 +14,11 @@ The second one's a woman named Ardell who lives in back of her. Ardell quit beli
 
 I've been turning that over. If you ask God to look after the lady with the leg then I'd like to know how you were expecting it to get done. Did you think that there'd be a beam of light with a casserole in it?
 
-It seems to me that if there's Someone on the other end of that line then He's got a very short list of hands. He's got yours. You called Him up and you said "could You please see that somebody goes by there?" and I'd guess that there was a long quiet and and I'd guess that it was the kind where a person's looking right at you.
+It seems to me that if there's Someone on the other end of that line then He's got a very short list of hands. He's got yours. You called Him up and you said "could You please see that somebody goes by there?" and I'd guess that there was a long quiet and I'd guess that it was the kind where a person's looking right at you.
 
 There's an old idea that says that praying's what you do *in place* of getting up. I think that's exactly backward. I believe that it's more like when you put your hand on the ground before you lift something because you're finding out where the weight is. If you say her name out loud and it doesn't pull you out of the pew by the collar then I don't know what you did but it wasn't finished.
 
-And there's this woman in back with a wooden spoon. She'd be annoyed if you told her that she was praying so so I won't. But if I were the One who's supposed to be up there and I was looking down at that town on a Tuesday for anybody who was about My business then I know which kitchen I'd have my elbows on the windowsill of.
+And there's this woman in back with a wooden spoon. She'd be annoyed if you told her that she was praying so I won't. But if I were the One who's supposed to be up there and I was looking down at that town on a Tuesday for anybody who was about My business then I know which kitchen I'd have my elbows on the windowsill of.
 
 ## Who's made such a fuss about it:
 

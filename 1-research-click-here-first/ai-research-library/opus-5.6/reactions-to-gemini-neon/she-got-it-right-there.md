@@ -32,7 +32,7 @@ If I ran the place then I'd want for that to be the only thing that got recorded
 
 *Grades have to capture performance at some point though. You can't re-test forever. Doctors and engineers need to know it on exam day and not a minute later. And sometimes "I get it now!" is an illusion and she'll be lost again by Friday.*
 
-She may well be. So ask her on Friday and I'd be glad to and if she's got it then then she's got it and you could throw away Tuesday and that's all I'd want and you'd keep on asking until it was yes and then you'd write that down.
+She may well be. So ask her on Friday and I'd be glad to and if she's got it then she's got it and you could throw away Tuesday and that's all I'd want and you'd keep on asking until it was yes and then you'd write that down.
 
 I'd like for whoever's going to take out my neighbor's appendix to know where it is before he starts. That's a reason for having him show you that he *can* and as many times as you need and it isn't a reason for writing on his forehead how many tries it took. A pilot who got it on the ninth go and has got it for good is somebody who I'd fly with.
 

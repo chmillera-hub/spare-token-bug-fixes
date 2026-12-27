@@ -12,7 +12,7 @@ Perdita gets a check and it isn't very big. She can have it and she can have the
 
 That number's been sitting there since 1989 and it'd buy you less than half of what it did. So nobody's touched the pole and it's gone down a notch every year by itself.
 
-She'd been putting away twenty a month for a new mattress and she was very proud of it. And there was a lady on the phone who'd told her very nicely that she'd got too much so she'd have to spend some by the thirty-first. *On what?* said Perdita. *On anything that you like* the lady told her so so she'd gone out and bought a television that she didn't want.
+She'd been putting away twenty a month for a new mattress and she was very proud of it. And there was a lady on the phone who'd told her very nicely that she'd got too much so she'd have to spend some by the thirty-first. *On what?* said Perdita. *On anything that you like* the lady told her so she'd gone out and bought a television that she didn't want.
 
 There's a brother who'd give her five hundred for her birthday and she's told him not to. She's got to say no to extra hours at the church. She'd won a ham.
 

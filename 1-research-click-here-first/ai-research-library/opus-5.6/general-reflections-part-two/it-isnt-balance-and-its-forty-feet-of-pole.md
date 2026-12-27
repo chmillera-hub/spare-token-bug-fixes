@@ -16,7 +16,7 @@ Take two men and call them Torvald and Cletus. They each work at the same place 
 
 Torvald's got a brother who's got a truck and he's got eleven hundred dollars in a coffee can. He rents from his aunt and his boss came to his wedding and he wobbles and you can see it. He says a word that he'd not like his boy to hear. By Friday he's got another car and he's a little short until March and if you'd asked him then he'd say *well you've just got to stay calm.*
 
-Cletus did everything that Torvald did and he'd stayed a good deal calmer but but he's got nothing in his hands and he missed Wednesday because there's no bus. He was let go on Thursday since that made three. The rent's due on the first and it goes to a company that's got an address in another state and they've got a machine that files on the sixth. He's in the parking lot with a boy by the twentieth.
+Cletus did everything that Torvald did and he'd stayed a good deal calmer but he's got nothing in his hands and he missed Wednesday because there's no bus. He was let go on Thursday since that made three. The rent's due on the first and it goes to a company that's got an address in another state and they've got a machine that files on the sixth. He's in the parking lot with a boy by the twentieth.
 
 People came by to look and somebody shook her head and she said that *some folks just can't manage their lives.*
 

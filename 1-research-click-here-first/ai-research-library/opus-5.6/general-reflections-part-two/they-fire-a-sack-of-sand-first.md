@@ -12,7 +12,7 @@ I thought *well of course.* You'd be out of your mind to do it any other way.
 
 It's a Tuesday in June and there's a boy named Wilfred and he's eighteen today.
 
-He's been in foster care since he was nine and he's lived in eleven houses. He's got a birthday cupcake and there's a garbage bag with his clothes in it on the porch. In some places it's changed now and he could've stayed on until he was twenty-one but there was a paper to sign about that. It was in with a lot of other papers and no one had said what it was so so he's done. He's a man. There's a van and somebody's going to drop him at a place where he can stay for a week and she's told him that she's proud of him.
+He's been in foster care since he was nine and he's lived in eleven houses. He's got a birthday cupcake and there's a garbage bag with his clothes in it on the porch. In some places it's changed now and he could've stayed on until he was twenty-one but there was a paper to sign about that. It was in with a lot of other papers and no one had said what it was so he's done. He's a man. There's a van and somebody's going to drop him at a place where he can stay for a week and she's told him that she's proud of him.
 
 *Boom.*
 

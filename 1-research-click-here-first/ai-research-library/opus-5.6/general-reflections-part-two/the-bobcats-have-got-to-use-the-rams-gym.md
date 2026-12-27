@@ -22,7 +22,7 @@ There's a boy in red named Merrick and there's a girl in blue named Ignacia.
 
 He'd shoved her brother in the lunch line and she'd told everybody that they've all got lice over there. They were on the late bus on a Thursday and it was only the two of them left and it was dark and she was staring straight ahead and he was too. It'd stopped at the light by where the mill used to be and she saw him look at it.
 
-It was *her* mill. I mean that her father had worked there and and his had as well. They'd both been let go on the very same day by the same man. He'd told the red town that it was because the blue ones had asked for a raise and he told the blue town that it was the red ones who'd gone slow.
+It was *her* mill. I mean that her father had worked there and his had as well. They'd both been let go on the very same day by the same man. He'd told the red town that it was because the blue ones had asked for a raise and he told the blue town that it was the red ones who'd gone slow.
 
 *My dad says it was you guys* said Merrick.
 

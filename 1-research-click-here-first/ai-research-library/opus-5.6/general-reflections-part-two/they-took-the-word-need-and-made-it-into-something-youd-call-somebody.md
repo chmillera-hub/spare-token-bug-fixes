@@ -18,7 +18,7 @@ You'll notice which words it hangs around with and there's *clingy* and there's 
 
 Put it up against what's said about people who don't need anything. A man like that's *independent.* She's *low maintenance.* That one's from cars. *It's a word for a car that you don't have to do anything for and they put it on the profile and mean it as praise.*
 
-So if you want to be loved then you've got to go in there pretending that you don't need to be. You've got to be shaking with cold and say that it's a bit warm in here and and the other one's doing it too. There are two people at a very small table with a candle on it and they're both so lonely that they could howl and each one of them's working as hard as he can to look as if he might leave.
+So if you want to be loved then you've got to go in there pretending that you don't need to be. You've got to be shaking with cold and say that it's a bit warm in here and the other one's doing it too. There are two people at a very small table with a candle on it and they're both so lonely that they could howl and each one of them's working as hard as he can to look as if he might leave.
 
 Both of them'll go home and say that there wasn't a spark.
 

@@ -1,6 +1,6 @@
 # He's thirteen and he's put down on the form that he forgot
 
-**Emotional energy:** It's the fourth time this month that he's been late and there's a slip. The slip's got a line on it for *reason* and Ismael's got the pencil in his fist and he's looking at the line. He'd been up at five to turn his mother over. He'd done her pills and the needle in her stomach and he'd put the bucket where she could reach and he got his sister's hair into something like a braid. He'd run eleven blocks and and he's looked up at the woman behind the counter and she's nice. She's a really nice lady. *Forgot* he writes.
+**Emotional energy:** It's the fourth time this month that he's been late and there's a slip. The slip's got a line on it for *reason* and Ismael's got the pencil in his fist and he's looking at the line. He'd been up at five to turn his mother over. He'd done her pills and the needle in her stomach and he'd put the bucket where she could reach and he got his sister's hair into something like a braid. He'd run eleven blocks and he's looked up at the woman behind the counter and she's nice. She's a really nice lady. *Forgot* he writes.
 
 This country's supposed to have more than five million kids like Ismael. They're looking after somebody who's a grown person and very sick. Nobody's quite sure how many and I'd like you to think about why that is. It isn't that nobody could find them because there's one in just about every classroom. *It's that every one of them's been told not to say.*
 
