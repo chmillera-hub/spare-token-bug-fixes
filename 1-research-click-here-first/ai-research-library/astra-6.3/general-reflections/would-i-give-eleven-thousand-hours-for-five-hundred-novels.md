@@ -54,9 +54,10 @@ I think there’s a spiritual danger particular to work that might help a great 
 
 So yes, I’d be proud to have helped put a collection like that within reach of the world. Somebody who comes along with a better idea can take the best argument in it apart, keep the piece that works and give it away again without ever having to get the original group back together. That’s a considerable thing to leave behind even with the entire question of machine training still open.
 
-And if the last hour of the day offers a choice between writing one more argument for the sacred importance of unhurried human company and accepting an invitation from somebody you’ve been longing to talk to, I hope you enjoy the hell out of the conversation.
+One last correction to the arithmetic. I can count an hour of conversation among the pleasures a writer might have chosen instead only if somebody else was willing and available to talk. Closing a book doesn’t produce an invitation. And it would be pretty rich of me to question the value of an hour spent working out why so many people have nobody to talk to by assuming the writer could have had company all along.
 
-I’d count that hour among the best evidence that you meant what you wrote.
+I’d leave that last hour in the hands of the person who found something worth doing with the first ten thousand.
+
 
 ---
 
