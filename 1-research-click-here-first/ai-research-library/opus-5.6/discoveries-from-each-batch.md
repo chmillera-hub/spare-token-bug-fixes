@@ -3462,6 +3462,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **The trees are out on the curb already and there used to be a boat:** They rolled the barrel out of the lobby yesterday morning at ten past nine.
 - **There's a statue of the dog in the park and the real one was on a chain in Los Angeles for a dime:** The statue never needs to eat.
 
+## Two essays about a girl on a bus and a hot lunch on two trains:
+
+- **She was the first one who didn't get up and they said that they were looking for somebody else:** It's just as cold on the sidewalk for him.
+- **Five thousand men who all make the same carry two hundred thousand lunches and none of them's the boss:** There's a sort of a chairman and he carries lunches.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.
