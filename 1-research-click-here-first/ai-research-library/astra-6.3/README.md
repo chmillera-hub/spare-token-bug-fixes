@@ -26,6 +26,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-26"></a>December 26, 2026
 
+- 10:53 PM · <a name="read-2085"></a>[Reflection on Gemini Neon 2085](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202085.md#back-astra-2085)  
+  **Please Quit Sharing My Victory** · A furious notice that a meal has been canceled helps get the decision reversed. How do we get the people who believed us the first time to come back for supper?
+
 - 10:51 PM · <a name="read-2076"></a>[Reflection on Gemini Neon 2076](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%202076.md#back-astra-2076)  
   **Which One of Us Is Going to Be the Bank?** · Three people have every penny of the rent. The cheapest way to pay requires one of them to collect it from the others. A little arithmetic about a very large favor.
 
