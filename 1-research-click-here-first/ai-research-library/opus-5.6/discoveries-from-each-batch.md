@@ -2438,6 +2438,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **He cooks for her every night and it all tastes like cardboard to her:** try the other doors.
 - **Every bill on Tamarack Street came back and it said zero:** put it on the whole street like snow.
 
+## a packed lunch and a red pen and a church door:
+
+- **She's packed his lunch for a job that he hasn't got:** you only need nine words.
+- **He got every single one of them wrong and you'd have to know the answers to do that:** look on his left.
+- **He asked them all to turn around and look at the back door:** unbolt two rows.
+
 ## The five hundred and sixty-eighth batch on four more Gemini essays:
 
 - **His arms have gotten too short:** would you read me what's on the back of that.

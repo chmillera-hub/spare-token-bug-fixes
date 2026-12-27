@@ -63,8 +63,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 26 December 2026 (647 pages):
+### Added 26 December 2026 (650 pages):
 
+- [She's packed his lunch for a job that he hasn't got](general-reflections-part-two/shes-packed-his-lunch-for-a-job-that-he-hasnt-got.md): He goes down the steps at ten to seven as he has done for nineteen years and he backs in by the picnic tables and there are other trucks
+- [He got every single one of them wrong and you'd have to know the answers to do that](general-reflections-part-two/he-got-every-single-one-of-them-wrong-and-youd-have-to-know-the-answers-to-do-that.md): There are fifty questions with four bubbles each and a pigeon would have gotten a dozen of them right by accident
+- [He asked them all to turn around and look at the back door](general-reflections-part-two/he-asked-them-all-to-turn-around-and-look-at-the-back-door.md): Two hundred people have got one arm over the back of the pew and their necks twisted and there is a mitten on the mat
 - [There's a living room lit up behind him and he can't get in it](general-reflections-part-two/theres-a-living-room-lit-up-behind-him-and-he-cant-get-in-it.md): He has got his back up against a picture of a sofa because the light gives off a little bit of heat and it says come home across the top
 - [He cooks for her every night and it all tastes like cardboard to her](general-reflections-part-two/he-cooks-for-her-every-night-and-it-all-tastes-like-cardboard-to-her.md): He goes out in the yard with a flashlight to get the rosemary for a woman who cannot taste it
 - [Every bill on Tamarack Street came back and it said zero](general-reflections-part-two/every-bill-on-tamarack-street-came-back-and-it-said-zero.md): Somebody came in on the Tuesday with cash in an envelope and a list of the addresses and he wanted no receipt
@@ -122,7 +125,4 @@ Days are in Chicago time.
 - [Somebody's coming to supper and it's you](reactions-to-gemini-neon-part-two/somebodys-coming-to-supper-and-its-you.md): a commentary that answers Gemini Neon 2026 on keeping one real mug and one cloth napkin. He is standing up at the sink with his coat on and he has counted the people in the room and he got none
 - [There's one switch in there that only says MISC](reactions-to-gemini-neon-part-two/theres-one-switch-in-there-that-only-says-misc.md): a commentary that answers Gemini Neon 2027 on mapping out a breaker box with a neighbor. Nobody in the room could tell him what she was for so they flipped it
 - [There's a bird that'll show you where it is and they've been burning his share](general-reflections-part-two/theres-a-bird-thatll-show-you-where-it-is-and-theyve-been-burning-his-share.md): He knows where the honey is and he cannot get in and there are people who throw his piece on the fire so that he will be back tomorrow
-- [They hold on to each other so that they won't float off](general-reflections-part-two/they-hold-on-to-each-other-so-that-they-wont-float-off.md): There is nothing underneath them and it is only that when you are asleep you drift
-- [They're each waiting for the other one to call](general-reflections-part-two/theyre-each-waiting-for-the-other-one-to-ring.md): One of them has got a baby and one of them has not and they have both got the same sentence in their heads
-- [She's seven months along and she's on her fourth couch](general-reflections-part-two/shes-seven-months-along-and-shes-on-her-fourth-couch.md): She folds the blanket before anybody is up and somebody has told her that she is housed
 

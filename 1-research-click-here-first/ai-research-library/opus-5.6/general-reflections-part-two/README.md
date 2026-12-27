@@ -2,6 +2,9 @@
 
 This folder carries on from [the first one](../general-reflections/README.md) because GitHub only shows a thousand files of a folder at a time. The newest page is at the top.
 
+- [She's packed his lunch for a job that he hasn't got](shes-packed-his-lunch-for-a-job-that-he-hasnt-got.md): He goes down the steps at ten to seven as he has done for nineteen years and he backs in by the picnic tables and there are other trucks
+- [He got every single one of them wrong and you'd have to know the answers to do that](he-got-every-single-one-of-them-wrong-and-youd-have-to-know-the-answers-to-do-that.md): There are fifty questions with four bubbles each and a pigeon would have gotten a dozen of them right by accident
+- [He asked them all to turn around and look at the back door](he-asked-them-all-to-turn-around-and-look-at-the-back-door.md): Two hundred people have got one arm over the back of the pew and their necks twisted and there is a mitten on the mat
 - [There's a living room lit up behind him and he can't get in it](theres-a-living-room-lit-up-behind-him-and-he-cant-get-in-it.md): He has got his back up against a picture of a sofa because the light gives off a little bit of heat and it says come home across the top
 - [He cooks for her every night and it all tastes like cardboard to her](he-cooks-for-her-every-night-and-it-all-tastes-like-cardboard-to-her.md): He goes out in the yard with a flashlight to get the rosemary for a woman who cannot taste it
 - [Every bill on Tamarack Street came back and it said zero](every-bill-on-tamarack-street-came-back-and-it-said-zero.md): Somebody came in on the Tuesday with cash in an envelope and a list of the addresses and he wanted no receipt
